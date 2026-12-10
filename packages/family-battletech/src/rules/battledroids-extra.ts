@@ -1,8 +1,9 @@
 // The Battledroids printed outside the book's ten listings (data/battledroids-units.ts `BATTLEDROIDS_OTHER_DESIGNS`): the book's own Merlin worked
 // example, the SPI-5R Spider of Game News #3 and six biped sheets on the backs of the 1984 TCI Battledroids kit boxes. They are records of the
 // edition, placed by the same rule as the listings (rules/battledroids-ready-made.ts), and only the Merlin is OFFICIAL, because only the book prints
-// it. No price and no year: none of these pages prints one. The Goliath GOL-1H on the Crabgunner box back is a four-legged droid, and this book has
-// no quad rules and no quad sheet, so it has no record here.
+// it. No price and no year: none of these pages prints one. The Goliath GOL-1H on the Crabgunner box back is the one four-legged droid: the book has no
+// quad rules and no quad sheet, so its body and its three special rules are the box back's (`EditionRules.quad`, the `quad-rules` check) and it is
+// built on the quad body with its armor on the four legs.
 import { BATTLEDROIDS_OTHER_DESIGNS } from "../data/battledroids-units";
 import type { BattledroidOtherSpec } from "../data/battledroids-units";
 import { placementMounts, READY_MADE_EDITION, readyMadeOf } from "./battledroids-ready-made";
@@ -23,6 +24,7 @@ const mechRecord = (spec: BattledroidOtherSpec, catalog: Catalog): MechRecord =>
     engine: { type: "standard", rating: spec.tons * spec.walk },
     heatSinks: { type: "single", count: spec.heatSinks },
     armor: spec.armor.boxes,
+    ...(spec.quad === true ? { configuration: "quad" } : {}),
     mounts: placementMounts(spec, catalog),
     cite: { book: spec.book, page: spec.page },
     // The mark is taken off again for every design the publisher did not print in one of its own books.

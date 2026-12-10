@@ -347,6 +347,8 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTech (Second Edition)": { printing: "FASA 1604", printed: "1985-01", approx: true },
   // The 1984 box prints its product number and its copyright year, and no printing number.
   Battledroids: { printing: "FASA 1604", printed: "1984-01", approx: true },
+  // The backs of the 1984 TCI kit boxes print a one-sided FASA copyright (1984) and no printing number; their four-legged droid and its three rules are cited as page 1.
+  "TCI Battledroids kit backs": { printing: "1984 box backs", printed: "1984-01", approx: true },
   // CityTech's cover prints its product number, "1608", and its copyright year 1986; no printing number is printed.
   CityTech: { printing: "FASA 1608", printed: "1986-01", approx: true },
   // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date

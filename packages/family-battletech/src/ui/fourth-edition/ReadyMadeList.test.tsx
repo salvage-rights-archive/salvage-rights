@@ -115,20 +115,21 @@ describe("Battledroids' designs", () => {
   const row = () => rulesetOf("battledroids");
   const others = () => row().rules?.otherDesigns ?? [];
 
-  it("lists the book's ten under its name, and the eight printed outside it under their own heading", () => {
+  it("lists the book's ten under its name, and the nine printed outside it under their own heading", () => {
     const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
     expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => heading.textContent)).toEqual([
       "Battledroids",
       "More designs for this edition",
     ]);
     const rows = within(view.container).getAllByRole("listitem");
-    expect(rows).toHaveLength(10 + 8);
-    // The book's ten and the Merlin are OFFICIAL; the Spider and the six box-back designs are not.
+    expect(rows).toHaveLength(10 + 9);
+    // The book's ten and the Merlin are OFFICIAL; the Spider and the seven box-back designs, the Goliath among them, are not.
     expect(rows.filter((item) => item.textContent?.includes("OFFICIAL"))).toHaveLength(11);
     expect(rows.some((item) => item.textContent?.includes("Merlin, Battledroids, p. 25, OFFICIAL"))).toBe(true);
     expect(rows.some((item) => item.textContent?.includes("SPI-5R Spider, Game News #3, p. 13"))).toBe(true);
     expect(rows.some((item) => item.textContent?.includes("WLV-3Nb Wolverine, TCI Battledroids kit backs, p. 1"))).toBe(true);
-    expect(others()).toHaveLength(8);
+    expect(rows.some((item) => item.textContent?.includes("GOL-1H Goliath, TCI Battledroids kit backs, p. 1"))).toBe(true);
+    expect(others()).toHaveLength(9);
   });
 
   it("takes the Merlin as an OFFICIAL design of this edition and the Spider as one that is not", async () => {

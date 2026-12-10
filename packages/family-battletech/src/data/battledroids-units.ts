@@ -157,7 +157,7 @@ export const BATTLEDROIDS_READY_MADE: readonly BattledroidSpec[] = [
 /** The magazine that prints the SPI-5R Spider (May 1985, p. 13): not a FASA book, so its design is not marked OFFICIAL. */
 export const BATTLEDROIDS_MAGAZINE = "Game News #3";
 
-/** The backs of the 1984 TCI Battledroids kit boxes, where six biped stat sheets are printed; a box back has one side, cited as page 1. */
+/** The backs of the 1984 TCI Battledroids kit boxes: six biped stat sheets, and the Crabgunner back with the one four-legged sheet and its special rules; a box back has one side, cited as page 1. */
 export const BATTLEDROIDS_KIT_BACKS = "TCI Battledroids kit backs";
 
 /** A design of this edition printed outside the book's ten listings: the Merlin worked example, the magazine's Spider, and the box backs' six
@@ -169,6 +169,8 @@ export interface BattledroidOtherSpec extends BattledroidSpec {
   book: string;
   /** Whether the game's publisher printed the design in a named book: only the Merlin, in Battledroids. */
   official: boolean;
+  /** A four-legged droid (the Goliath of the Crabgunner box back): its armor boxes are the quad's, front and rear legs. */
+  quad?: true;
 }
 
 /** An other design's record id: stable, distinct from the book's `battledroids-listing-*` ids. */
@@ -292,6 +294,22 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
     slips: [
       "Its armor boxes add to 160 against the factor of 188 it prints.",
       "The sheet prints 55 tons, but its own figures add to 55.5: its parts come to half a ton more than its tonnage.",
+    ],
+  },
+  {
+    // TCI Crabgunner box back, the one four-legged sheet: a PPC, the two machine guns and the rounds of both all in the center torso, an LRM 10 in each side
+    // torso. Its "Rt/Lt Arm" is the front pair of legs and its "Rt/Lt Leg" the rear pair. It prints no cockpit line and no engine tons; both are the book's.
+    id: otherDesignId("goliath-gol-1h"), book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false, quad: true,
+    chassis: "Goliath", model: "GOL-1H", tons: 80, walk: 4, jump: 0, heatSinks: 13,
+    engine: { maker: "Pitban", rating: 320, tons: 22.5 },
+    armor: {
+      factor: 296, tons: 18.5,
+      boxes: { HD: { front: 12 }, CT: { front: 50, rear: 40 }, LT: { front: 30, rear: 27 }, RT: { front: 30, rear: 27 }, FLL: { front: 20 }, FRL: { front: 20 }, RLL: { front: 20 }, RRL: { front: 20 } },
+    },
+    mounts: [["ppc-is", "CT"], ["lrm-10-is", "RT"], ["lrm-10-is", "LT"], ["ammo-lrm-10-is", "CT", 2], ["machine-gun-is", "CT", 2], ["ammo-machine-gun-is", "CT"]],
+    slips: [
+      "The sheet gives the head 12 armor points; a head holds at most 9, twice its 3 structure boxes plus three (p. 25).",
+      "It places 8 equipment boxes in the center torso (the PPC's 3, two tons of rounds 2, two machine guns 2 and their ton 1); the center torso of the chart has 2 open once the engine and the gyro are in, so the rest stands past its last cell.",
     ],
   },
 ];
