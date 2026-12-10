@@ -189,12 +189,11 @@ describe("the four DropShips (the readout's Leopard, Leopard CV, Union and Overl
     for (const [name] of SHIPS) expect(aeroReadyMadeList("aerotech2").find((row) => row.name === name)?.slips?.join(" "), name).toMatch(/quarters/);
   });
 
-  it("reads the sheet's Other as the bay personnel of the Bay Personnel Table (AeroTech 2: Revised Edition p. 68): a person and a technician for each 'Mech or fighter cubicle", () => {
+  it("reads the sheet's Other as the bay personnel of the Bay Personnel Table (AeroTech 2 errata 1.2, 11 January 2003, to p. 48; AeroTech 2: Revised Edition p. 68): a person and a technician for each 'Mech or fighter cubicle", () => {
     for (const [name, , , , , , , , , , , , , , other] of SHIPS) {
       const r = record(name);
       expect(craftBayPersonnel({ ...r, editionId: "aerotech2-revised" }).total, name).toBe(other);
-      // The 2000 book prints no such table.
-      expect(craftBayPersonnel(r).total, name).toBe(0);
+      expect(craftBayPersonnel(r).total, name).toBe(other);
       // The crew the sheets print is at least the minimum crew of the book (its base for the tonnage plus a gunner for each six weapons).
       expect(r.crew ?? 0, name).toBeGreaterThanOrEqual(craftCrew(r, catalog)?.minimum ?? 0);
     }
@@ -234,12 +233,12 @@ describe("the sheets' Battle Values and costs, against what the AeroTech 2 metho
     //  - (The Boomerang agrees: the recon camera our record adds has no price in the Master Rules list AeroTech 2 prices from, so it is left out, as the sheet leaves it out.)
     //  - A cost that ends exactly in half a C-bill (the F-10, F-11-R, F-12-S and SPR-8H): the sheet rounds down, we round half up.
     //  - The three Rievers: the sheet counts one ammunition bin twice (the SRM 6 of the F-100 and F-100A, the AC/5 of the F-100B), as if for each of the two arcs the weapon is in.
-    //  - The four DropShips: the book rounds a large craft to the nearest million (AeroTech 2 p. 50), the sheet does not; and the sheet is higher by a further 43,048, 43,048,
-    //    115,860 and 377,474 C-bills before the multiplier, which no cost line of the book accounts for.
+    //  - The four DropShips: the book rounds a large craft to the nearest million (AeroTech 2 p. 50), the sheet does not; and our subtotal is higher than the sheet's by 16,952, 16,952,
+    //    24,140 and 42,526 C-bills before the multiplier, once life support is charged for the bay personnel (errata 1.2), which no cost line of the book accounts for.
     const off: Record<string, number> = {
       "F-10 Cheetah": 1669463, "F-11-R Cheetah": 1579913, "F-12-S Cheetah": 1677113, "SPR-8H Sparrowhawk": 1684233,
       "F-100 Riever": 6151500, "F-100A Riever": 6192000, "F-100B Riever": 5868000,
-      "Leopard (Obsolete Version)": 170_000_000, "Leopard CV (Obsolete Version)": 166_000_000, "Union (Obsolete Version)": 219_000_000, "Overlord (Obsolete Version)": 324_000_000,
+      "Leopard (Obsolete Version)": 172_000_000, "Leopard CV (Obsolete Version)": 168_000_000, "Union (Obsolete Version)": 223_000_000, "Overlord (Obsolete Version)": 335_000_000,
     };
     const different: Record<string, number> = {};
     for (const spec of SHEETS) {
@@ -247,5 +246,12 @@ describe("the sheets' Battle Values and costs, against what the AeroTech 2 metho
       if (cost?.total !== spec.figures?.cost) different[name] = cost?.total ?? -1;
     }
     expect(different).toEqual(off);
+  });
+
+  it("charges life support for the bay personnel in AeroTech 2, as its newest errata says; AeroTech 2: Revised keeps its worked Mjolnir cost, which leaves them out", () => {
+    const r = record("Leopard (Obsolete Version)");
+    const line = (edition: string) => aeroCost({ ...r, editionId: edition }, catalog)?.lines.find((l) => l.label === "Life support");
+    expect(line("aerotech2")?.cost).toBe(5_000 * (9 + 12));
+    expect(line("aerotech2-revised")?.cost).toBe(5_000 * 9);
   });
 });
