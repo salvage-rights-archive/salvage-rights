@@ -182,11 +182,14 @@ export const BUILDING_WEIGHT = {
   turretShare: 0.1,
 };
 
-/** The Battle Value of a mobile structure (TO:AUE p. 191), which the owner chose to use for a building at speed 0. The book prints no rule for a static one. */
+/** The Battle Value of a mobile structure (TO:AUE p. 191), which the owner chose to use for a building at speed 0. The book prints no rule for a static one.
+ * The defensive share is the "Fixed Structure 0.25" row of the Unit Type Modifiers addendum (p. 193) in place of the mobile structure's 0.5: the row has no
+ * rule of its own, so using it here is our reading (owner, 2026-12-09). */
 export const BUILDING_BV = {
   cite: { book: TO_AUE, page: 191 },
+  modifierCite: { book: TO_AUE, page: 193 },
   armorFactor: 2.5,
   cfFactor: 1.5,
-  defensiveShare: 0.5,
+  defensiveShare: 0.25,
   perHex: 50,
 };
