@@ -80,6 +80,19 @@ describe("the edition gate", () => {
     }
   });
 
+  it("both current editions read the tw-tm-so construction figures: the same card, structure and Point Value", () => {
+    for (const c of CASES) {
+      const base = convertAero(build(c, "tw-tm-so"), catalog).unit.card;
+      for (const editionId of ["total-warfare", "bcr-tm"]) {
+        const r = convertAero({ ...build(c, "tw-tm-so"), editionId }, catalog);
+        expect(r.complete, `${c.label} ${editionId}`).toBe(true);
+        expect(r.unit.card.structure, `${c.label} ${editionId}`).toBe(base.structure);
+        expect(r.unit.card.pv, `${c.label} ${editionId}`).toBe(base.pv);
+        expect(r.unit.card, `${c.label} ${editionId}`).toEqual(base);
+      }
+    }
+  });
+
   it("an older edition is refused with the edition finding and no card", () => {
     for (const c of CASES) {
       const r = convertAero(build(c, "aerotech2"), catalog);

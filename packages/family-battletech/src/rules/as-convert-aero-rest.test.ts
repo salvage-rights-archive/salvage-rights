@@ -27,6 +27,33 @@ const spread = (record: AeroRecord, total: number): AeroRecord => {
 };
 const fighter = (mounts: Mount[], build: Partial<AeroRecord> = {}) => convertAero(spread(make("aerospace-fighter", 50, 6, { heatSinks: { type: "double", count: 30 }, fuelTons: 5, ...build }, mounts), 120), catalog);
 
+describe("a large craft heat-modifies its Long value as it does Short and Medium (Converting Heat errata v1.3)", () => {
+  it("thirty PPCs on too few sinks: the Nose's Long value drops with its Medium one (M and L are both 30 before heat)", () => {
+    const r = convertAero(spread(make("dropship", 3000, 4, { si: 20, crew: 130, heatSinks: { type: "single", count: 20 } }, times(30, ["NO", "ppc-is"] as Mount), "spheroid"), 600), catalog);
+    expect(r.heat?.reduces).toBe(true);
+    const nose = r.unit.card.arcs?.find((a) => a.name === "Nose")?.classes.std;
+    expect(nose?.m?.value).toBeLessThan(30);
+    expect(nose?.l).toEqual(nose?.m);
+    expect(specialsOf(r.unit.card)).not.toContain("OVL");
+  });
+});
+
+describe("the units that made no card: screen launchers, special-munition bins, the DTAC system", () => {
+  it("screen launchers add no damage and give SCR, one for each launcher whatever its arc (p. 130)", () => {
+    const r = convertAero(spread(make("dropship", 3000, 4, { si: 20, crew: 130, heatSinks: { type: "double", count: 300 } }, [["NO", "medium-laser-is"], ["NO", "screen-launcher-is"], ["AF", "screen-launcher-is"], ["NO", "ammo-screen-launcher-is"]], "spheroid"), 600), catalog);
+    expect(r.complete).toBe(true);
+    expect(specialsOf(r.unit.card)).toContain("SCR2");
+  });
+
+  it("a bin of Artemis-capable rounds counts the shots of the standard ammunition it is loaded as", () => {
+    const record = make("small-craft", 200, 5, { si: 10, crew: 5, heatSinks: { type: "single", count: 30 } }, [["NO", "lrm-15-is"]], "aerodyne");
+    const bin = { id: "bin", equipmentId: "ammo-artemis-capable-is", name: "LRM 15 Artemis-capable", arc: "NO", loadedAs: "ammo-lrm-15-is", amount: 2 };
+    const r = convertAero(spread({ ...record, mounts: [...record.mounts, bin] }, 300), catalog);
+    expect(r.findings.map((f) => f.code)).not.toContain("ammunition-shots");
+    expect(r.complete).toBe(true);
+  });
+});
+
 describe("Indirect Fire is never given to an airborne unit (p. 125)", () => {
   it("a fighter with LRMs gets LRM and no IF", () => {
     const r = fighter([["NO", "lrm-10-is"], ["NO", "lrm-10-is"], ["NO", "ammo-lrm-10-is"], ["NO", "ammo-lrm-10-is"]]);
@@ -86,15 +113,15 @@ describe("artillery on an aerospace unit (pp. 101, 111, 120, 143, errata v1.6)",
     expect((art.unit.card.pv ?? 0) - (base.unit.card.pv ?? 0)).toBe(16);
   });
 
-  it("the weapons the errata table gives a single damage (Thumper 1, Sniper 2) are valued; those with two figures are not guessed", () => {
+  it("single-figure artillery adds damage x 4; the Long Tom's 3/1 with its 6-inch radius takes the slash footnote: 3 x 4 + 1 x 2 + 2 x 2 = 18 (pp. 28, 139, 143)", () => {
     const t = fighter([["NO", "medium-laser-is"], ["NO", "thumper-artillery-is"], ["NO", "ammo-thumper-artillery-is"]]);
     const base = fighter([["NO", "medium-laser-is"]]);
     expect(specialsOf(t.unit.card)).toContain("ARTT-1");
     expect((t.unit.card.pv ?? 0) - (base.unit.card.pv ?? 0)).toBe(4);
     const lt = fighter([["NO", "medium-laser-is"], ["NO", "long-tom-artillery-is"], ["NO", "ammo-long-tom-artillery-is"]]);
     expect(specialsOf(lt.unit.card)).toContain("ARTLT-1");
-    expect(lt.unit.card.pv).toBe(base.unit.card.pv);
-    expect(lt.findings.map((f) => f.code)).toContain("pv-artillery-two-figures");
+    expect((lt.unit.card.pv ?? 0) - (base.unit.card.pv ?? 0)).toBe(18);
+    expect(lt.findings.map((f) => f.code)).toContain("pv-artillery-slash");
   });
 
   it("artillery cannons are standard weapons on an aerospace unit and earn no ART ability (errata p. 143)", () => {
