@@ -11,7 +11,7 @@ import { modularPoints } from "./advanced-armor";
 import type { BvOptions } from "../data/bv";
 import { ARMOR_COST, ENGINE_COST } from "../data/cost";
 import { aeroCatalogFigures, aeroWeaponFigures } from "../data/aero-weapons";
-import { aeroItemTons, vstolTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel, CREW_QUARTERS } from "./aero";
+import { aeroItemTons, vstolTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel, CREW_QUARTERS, craftBayPersonnel } from "./aero";
 import type { AeroMount, AeroRecord } from "./aero";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, speedFactor } from "./bv";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -567,11 +567,14 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
   } else {
     // The crew and the passengers in quarters; the crew's own quarters (CREW_QUARTERS) are not counted a second time.
     const passengers = Object.entries(record.quarters ?? {}).filter(([kind]) => !Object.hasOwn(CREW_QUARTERS, kind)).reduce((sum, [, people]) => sum + people, 0);
-    const crew = (record.crew ?? v?.crew?.minimum ?? 0) + passengers;
+    // AeroTech 2's newest errata (1.2, 11 January 2003, to p. 48) says life support costs must be included for the bay personnel. AeroTech 2: Revised Edition prints the same sentence (p. 68) but its
+    // worked Mjolnir cost (pp. 79-80) leaves them out, and has no later errata here, so only AeroTech 2 charges them.
+    const bayPeople = record.editionId === "aerotech2" ? craftBayPersonnel(record).total : 0;
+    const crew = (record.crew ?? v?.crew?.minimum ?? 0) + passengers + bayPeople;
     const arcs = new Set(record.mounts.filter((m) => catalog.byId(m.equipmentId ?? "")?.kind === "weapon").map((m) => m.arc)).size;
     add("Bridge", costs.bridge.base + costs.bridge.perTon * t, `${n(costs.bridge.base)} + ${n(costs.bridge.perTon)} x ${n(t)}`);
     add("Computer", costs.computer, n(costs.computer));
-    add("Life support", costs.lifeSupportPerPerson * crew, `${n(costs.lifeSupportPerPerson)} x ${n(crew)} crew and passengers`);
+    add("Life support", costs.lifeSupportPerPerson * crew, `${n(costs.lifeSupportPerPerson)} x ${n(crew)} ${bayPeople > 0 ? "crew, passengers and bay personnel" : "crew and passengers"}`);
     add("Sensors", costs.craftSensors, n(costs.craftSensors));
     add("Fire control computer", costs.fireControl, n(costs.fireControl));
     add("Gunnery control", costs.gunneryPerArc * arcs, `${n(costs.gunneryPerArc)} x ${n(arcs)} arcs`);
