@@ -63,6 +63,12 @@ describe("TechManual errata v8.0 equipment dates", () => {
   });
 });
 
+describe("Total Warfare errata v11.01 p. 228", () => {
+  it.each(["ba-improved-sensors-is", "ba-improved-sensors-clan"])("%s has a 2-hex range for either tech base", (id) => {
+    expect(catalog.byId(id)?.range).toEqual([0, 0, 0, 2]);
+  });
+});
+
 describe("anti-personnel weapons", () => {
   const armed = () => suit({ mounts: [mount("ba-ap-mount-is", "la"), mount(RIFLE, "la", { apm: true })] });
 
