@@ -9,6 +9,8 @@ import { STORAGE_READ_FAILED } from "../storage";
 import "../aero/aero.scss";
 import BuildingBoundary from "./BuildingBoundary";
 import BuildingSheet, { sheetLines } from "./BuildingSheet";
+import { isLegacyBuildingEdition } from "../../rules/building/legacy";
+import LegacyBuildingSheet from "./legacy/LegacyBuildingSheet";
 import { BUILDING_HOME, buildingEditorHref } from "./routes";
 import { openBuildingStorage } from "./storage";
 
@@ -51,6 +53,7 @@ function SheetLoader({ id }: { id: string }) {
     };
   }, [id]);
 
+  if (loaded.state === "ready" && isLegacyBuildingEdition(loaded.record.editionId)) return <LegacyBuildingSheet record={loaded.record} catalog={loaded.catalog} />;
   if (loaded.state === "ready") return <Sheet record={loaded.record} catalog={loaded.catalog} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;

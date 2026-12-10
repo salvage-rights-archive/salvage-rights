@@ -8,6 +8,7 @@ import { DEFAULT_EDITION } from "../../data/editions";
 import { buildingBv } from "../../rules/building/bv";
 import type { BuildingRecord } from "../../rules/building/building";
 import { toBuildingBlk } from "../../rules/building/blk";
+import { describeLegacy, isLegacyBuildingEdition } from "../../rules/building/legacy";
 import { newBuilding } from "../../rules/building/make";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
@@ -15,12 +16,14 @@ import { NumberField, SelectField, TextField } from "../aero/fields";
 import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { cfBandOf, classificationChoices, typeChoices } from "./edit";
+import LegacyNewBuilding from "./legacy/LegacyNewBuilding";
 import { buildingEditorHref, buildingSheetHref } from "./routes";
 import { openBuildingStorage } from "./storage";
 import type { BuildingEntry, BuildingStorage } from "./storage";
 
 /** What the shelf says of a saved record, one line. */
 export function describe(record: BuildingRecord, catalog?: Catalog): string {
+  if (isLegacyBuildingEdition(record.editionId)) return describeLegacy(record);
   if (record.kind === "emplacement") return `Older gun emplacement, ${String(record.mounts.length)} items`;
   const s = record.structure;
   const cls = s?.classification ? buildingClassOf(s.classification)?.label : undefined;
@@ -132,6 +135,7 @@ export default function BuildingShelf() {
           Create building
         </button>
       </form>
+      <LegacyNewBuilding storage={storage} onProblem={setProblem} />
       {entries.length > 0 && (
         <ul className="bt-list">
           {entries.map((entry) => {
@@ -152,9 +156,11 @@ export default function BuildingShelf() {
                       <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={buildingSheetHref(entry.id)}>
                         Record sheet
                       </Link>
-                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(record); }}>
-                        Download for MegaMekLab (.blk)
-                      </button>
+                      {!isLegacyBuildingEdition(record.editionId) && (
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(record); }}>
+                          Download for MegaMekLab (.blk)
+                        </button>
+                      )}
                     </>
                   )}
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={() => { setConfirming({ id: entry.id, name }); }}>
