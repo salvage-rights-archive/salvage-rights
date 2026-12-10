@@ -296,6 +296,16 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
   },
 ];
 
+/** The other designs as a screen lists them apart from the book's ten: id, name, page, book, slip and whether it is OFFICIAL. */
+export const BATTLEDROIDS_OTHER_DESIGNS_LIST: readonly ReadyMadeDesign[] = BATTLEDROIDS_OTHER_DESIGNS.map((spec) => ({
+  id: spec.id,
+  name: spec.model === spec.chassis ? spec.chassis : `${spec.model} ${spec.chassis}`,
+  sheet: spec.page,
+  book: spec.book,
+  slips: spec.slips,
+  official: spec.official,
+}));
+
 /** The ten listings as a screen sorts and prints them: id, name, page and any slip (figures only). */
 export const BATTLEDROIDS_READY_MADE_LIST: readonly ReadyMadeDesign[] = BATTLEDROIDS_READY_MADE.map((spec) => ({
   id: readyMadeId(spec),

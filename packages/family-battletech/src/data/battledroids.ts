@@ -2,7 +2,7 @@
 // for play and construction: Battledroids of 5 to 100 tons, the 14 rows of its Weapons Table (p. 20), the single heat sink and the jump jet its design
 // chapter gives (pp. 24-25), and nothing else. No price, no Battle Value, no levels and no dates. Nothing here quotes the book; every page is a printed
 // page read against the page image (edition-battledroids-1984-audit.md sections 3, 5, 6 and 9).
-import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
+import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_OTHER_DESIGNS_LIST, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 
@@ -85,6 +85,8 @@ export const BATTLEDROIDS: EditionDiff = {
       // The ten listings of pp. 16-17 and the fixed units of pp. 22-23 carry the book's own pages, which the map does not hold: the walk leaves
       // both lists as they are.
       readyMade: "own",
+      // The designs printed outside that list carry their own books and pages too (the Merlin in this book, the Spider in Game News, the kit backs).
+      otherDesigns: "own",
       fixedUnits: "own",
       "tonnage.page": 23,
       "minimumAmmo.page": 25,
@@ -143,6 +145,8 @@ export const BATTLEDROIDS: EditionDiff = {
     checkPages: CHECK_PAGES,
     // The ten Battledroids its Expert chapter lists (pp. 16-17), figure for figure, each with the slip its own figures leave.
     readyMade: BATTLEDROIDS_READY_MADE_LIST,
+    // The designs it prints outside that list: its own Merlin worked example, and the pages of Game News #3 and the 1984 TCI kit boxes.
+    otherDesigns: BATTLEDROIDS_OTHER_DESIGNS_LIST,
     // The three tanks, two jeeps and one 9-man squad it prints with no construction rules (pp. 22-23).
     fixedUnits: BATTLEDROIDS_FIXED_UNITS,
   },
