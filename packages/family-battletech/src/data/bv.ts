@@ -87,7 +87,8 @@ export const INDUSTRIAL_BV: Sourced & { offensiveFactor: number; tsmTonnage: num
   checked: "page",
   offensiveFactor: 0.9,
   tsmTonnage: 1.15,
-  noMovementHeatEngines: ["ice"],
+  // Fuel cell joins ICE: Total Warfare errata v11.01 p. 158 (these units make no walking or running heat); newer than the v4.1 BV text, which names ICE only.
+  noMovementHeatEngines: ["ice", "fuel-cell"],
   fireControlCockpit: "industrial-afc",
 };
 

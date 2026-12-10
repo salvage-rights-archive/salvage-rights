@@ -97,7 +97,9 @@ describe("the DemolitionMech of the v4.1 worked example (TechManual Battle Value
     const bv = battleValue(demolition, catalog);
     expect(bv.defensive.subtotal).toBe(273.5);
     expect(bv.defensive.rating).toBe(328.2);
-    expect(bv.offensive.heatEfficiency).toBe(5);
+    // The v4.1 worked example prints heat efficiency 5 (a walking heat of 2); Total Warfare errata v11.01 p. 158 (newer) gives a fuel cell no movement heat, so 6 + 1.
+    // The 380 is unchanged: the one small laser never nears the efficiency either way.
+    expect(bv.offensive.heatEfficiency).toBe(7);
     expect(bv.offensive.weaponRating).toBe(58);
     expect(bv.offensive.speedFactor).toBe(1);
     expect(bv.baseBv).toBe(380);

@@ -853,7 +853,7 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-extended-life-support-clan", name: "Extended Life Support (Battle Armor)", tons: 0.025, slots: 1, availability: [{ from: 2715 }], kind: "other", yearsInferred: true },
       { id: "ba-fuel-tank-clan", name: "Fuel Tank (Battle Armor)", tons: 0.05, slots: 1, availability: [{ from: 2744, to: 2781 }, { from: 3051 }], kind: "other", yearsInferred: true },
       { id: "ba-heat-sensor-clan", name: "Heat Sensor (Battle Armor)", tons: 0.02, slots: 1, availability: [{ from: 2880 }], prototypeYear: 2879, kind: "other", range: [0, 11, 23, 34] },
-      { id: "ba-improved-sensors-clan", name: "Improved Sensors (Battle Armor)", tons: 0.045, slots: 1, availability: [{ from: 2890 }], prototypeYear: 2887, kind: "other", range: [0, 0, 0, 3] },
+      { id: "ba-improved-sensors-clan", name: "Improved Sensors (Battle Armor)", tons: 0.045, slots: 1, availability: [{ from: 2890 }], prototypeYear: 2887, kind: "other", range: [0, 0, 0, 2], cite: { book: "Total Warfare", page: 228 } }, // 2 hexes for both bases: Total Warfare errata v11.01 p. 228
       { id: "ba-jump-booster-clan", name: "Jump Booster (Battle Armor)", tons: 0.125, slots: 2, availability: [{ from: 3062 }], kind: "other" },
       { id: "ba-laser-microphone-clan", name: "Laser Microphone (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 2200 }], kind: "other", range: [0, 0, 0, 34], yearsInferred: true },
       { id: "ba-lrm-1-clan", name: "LRM 1 (Battle Armor)", tons: 0.035, slots: 2, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", ammoKgPerShot: 8.3, damage: "1/Msl", range: [0, 7, 14, 21] },
