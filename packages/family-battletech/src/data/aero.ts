@@ -80,6 +80,9 @@ export const AERO_LOCATION_NAMES: Record<string, string> = {
 };
 
 const AT1 = "AeroTech";
+// The two older books that reprint the AeroTech fighter system: the BattleTech Manual (1987) and the BattleTech Compendium (1990). Their edition ids are the rulesets' own.
+const MAN87 = "The BattleTech Manual: The Rules of Warfare";
+const C90 = "The BattleTech Compendium";
 const BS = "BattleSpace";
 const AT2 = "AeroTech 2";
 const AT2R = "AeroTech 2: Revised Edition";
@@ -192,6 +195,31 @@ export const AERO_EDITIONS: AeroEdition[] = [
     ],
     types: [
       { type: "aerospace-fighter", label: "Aerospace fighter", weight: band(10, 100, 5), sheet: "fighter", armor: AT1_ARMOR, arcs: WING_ARCS, cite: cite(AT1, "32-33"), checked: "page" },
+    ],
+  },
+  {
+    id: "manual-1987",
+    name: "The BattleTech Manual (1987)",
+    books: [
+      { role: "play", title: MAN87, printing: "FASA 1626, 1987" },
+      { role: "construction", title: MAN87, printing: "FASA 1626, 1987" },
+    ],
+    types: [
+      // "Within these limits, any tonnage may be chosen" (p. 82): no least tonnage and no step are printed.
+      { type: "aerospace-fighter", label: "Aerospace fighter", weight: band(undefined, 100, undefined), sheet: "fighter", armor: AT1_ARMOR, arcs: WING_ARCS, cite: cite(MAN87, "82-83"), checked: "page" },
+      { type: "conventional-fighter", label: "Conventional fighter", weight: band(undefined, 50, undefined), sheet: "fighter", armor: AT1_ARMOR, arcs: WING_ARCS, cite: cite(MAN87, "82-83"), checked: "page" },
+    ],
+  },
+  {
+    id: "compendium-1990",
+    name: "The BattleTech Compendium (1990)",
+    books: [
+      { role: "play", title: C90, printing: "FASA 1640, 1990, corrected second printing" },
+      { role: "construction", title: C90, printing: "FASA 1640, 1990, corrected second printing" },
+    ],
+    types: [
+      { type: "aerospace-fighter", label: "Aerospace fighter", weight: band(undefined, 100, undefined), sheet: "fighter", armor: AT1_ARMOR, arcs: WING_ARCS, cite: cite(C90, "126-127"), checked: "page" },
+      { type: "conventional-fighter", label: "Conventional fighter", weight: band(undefined, 50, undefined), sheet: "fighter", armor: AT1_ARMOR, arcs: WING_ARCS, cite: cite(C90, "126-127"), checked: "page" },
     ],
   },
   {
@@ -329,7 +357,7 @@ export function aeroFigures(row: AeroTypeRow, shape?: AeroShape): AeroFigures {
 export type FighterKind = "aerospace" | "conventional";
 
 /** The edition ids of the editions that build fighters (BattleSpace builds none). */
-export const FIGHTER_EDITIONS = { at1: "aerotech-1986", at2: "aerotech2", at2r: "aerotech2-revised", current: "tw-tm-so" } as const;
+export const FIGHTER_EDITIONS = { at1: "aerotech-1986", m87: "manual-1987", c90: "compendium-1990", at2: "aerotech2", at2r: "aerotech2-revised", current: "tw-tm-so" } as const;
 const E = FIGHTER_EDITIONS;
 
 /** One value shared by the editions that print it, and the page each one prints it on. */
@@ -354,7 +382,7 @@ export function kindFigureOf<T>(group: KindGroup<T>, kind: FighterKind, editionI
   return figureOf(group[kind], editionId);
 }
 
-const BOOK_OF: Record<string, string> = { [E.at1]: AT1, [E.at2]: AT2, [E.at2r]: AT2R, [E.current]: TM };
+const BOOK_OF: Record<string, string> = { [E.at1]: AT1, [E.m87]: MAN87, [E.c90]: C90, [E.at2]: AT2, [E.at2r]: AT2R, [E.current]: TM };
 /** Cites for the editions named in `pages` (edition id to printed pages). */
 const pagesOf = (pages: Partial<Record<string, string>>): Record<string, string> =>
   Object.fromEntries(Object.entries(pages).map(([edition, p]) => [edition, cite(BOOK_OF[edition] ?? edition, p ?? "")]));
@@ -366,6 +394,8 @@ const share = <T>(pages: Partial<Record<string, string>>, value: T, note?: strin
   ...(note === undefined ? {} : { note }),
 });
 const ALL = (at1: string, at2: string, at2r: string, tm: string) => ({ [E.at1]: at1, [E.at2]: at2, [E.at2r]: at2r, [E.current]: tm });
+/** The two older books' pages: the Manual (1987) and the Compendium (1990). */
+const LEG = (m87: string, c90: string) => ({ [E.m87]: m87, [E.c90]: c90 });
 const LATER = (at2: string, at2r: string, tm: string) => ({ [E.at2]: at2, [E.at2r]: at2r, [E.current]: tm });
 
 export interface ArmsFigure {
@@ -378,6 +408,8 @@ export interface ArmsFigure {
   noSlot?: readonly string[];
   /** Most tons of weapons the aft arc may hold. */
   aftTons?: number;
+  /** The Compendium (p. 127) limits the aft arc to this many items (its rear location "can only mount 2"), where AeroTech and the Manual limit its tons. */
+  aftItems?: number;
 }
 export interface ArmorLimitFigure {
   /** Armor points a ton of the fighter may carry. */
@@ -399,8 +431,13 @@ export interface FighterFigures {
   cockpitArmor: FigureGroup<number>;
   armorBasePoints: FigureGroup<number>;
   armorLot: FigureGroup<number>;
-  armorRounding: FigureGroup<"nearest" | "down">;
+  /** "nearest-half-down": the Compendium's wording for ferro-aluminum, the nearest whole number with .5 rounded down (p. 119). */
+  armorRounding: FigureGroup<"nearest" | "down" | "nearest-half-down">;
   armorLimit: KindGroup<ArmorLimitFigure>;
+  /** What a conventional fighter adds for vertical or short takeoff: this share of its tonnage in conversion equipment (the Manual p. 82: 10 percent; the Compendium p. 127: 5 percent, rounded up to a half ton). Only these two books print it. */
+  vstol: FigureGroup<number>;
+  /** The least ammunition a weapon that uses any must carry: tons for each class of launcher or ballistic weapon, and for a machine gun (the Manual p. 82, the Compendium p. 127). */
+  minAmmo: FigureGroup<{ tons: number; machineGunTons: number }>;
   freeHeatSinks: FigureGroup<{ fusion: number; ice: number }>;
   /** A conventional fighter must carry sinks for the heat of all its energy weapons (its non-energy weapons make none). */
   energyHeatSinks: FigureGroup<true>;
@@ -422,6 +459,8 @@ export interface OmniFighterFigure {
   dated: boolean;
   /** Whether the book prints a page for each construction step (the current rules do); the older books print one paragraph for all of it. */
   stepPages: boolean;
+  /** The tech bases whose fighters may be Omni, where the book limits them (the Compendium: a Clan aerospace fighter, p. 126); absent: any. */
+  techBases?: readonly string[];
 }
 
 /**
@@ -451,74 +490,90 @@ export const SMALL_AEROSPACE_COCKPIT = {
 export const FIGHTER_FIGURES: FighterFigures = {
   /** Engine Rating = tons x (Safe Thrust - offset). */
   ratingOffset: {
-    aerospace: [share(ALL("32", "42", "61", "185"), 2)],
-    conventional: [share(LATER("42", "61", "185"), 0)],
+    aerospace: [share({ ...ALL("32", "42", "61", "185"), ...LEG("82", "127") }, 2)],
+    conventional: [share({ ...LATER("42", "61", "185"), ...LEG("82", "127") }, 0)],
   },
-  /** The smallest and largest Engine Rating of a fighter. */
-  ratingLimits: [share(ALL("33", "42", "61", "185"), { min: 10, max: 400 })],
-  /** Max Thrust (AeroTech: overthrust) is Safe Thrust times this, rounded up. */
-  maxThrustFactor: [share(ALL("7", "42", "61", "185"), 1.5)],
-  /** Structural Integrity is the higher of Safe Thrust and the tonnage over this, rounded down; fighters spend no mass on it. AeroTech states it on p. 7 and its examples follow it (its p. 32 wording is only permissive). */
-  siTonsDivisor: [share(ALL("7", "44", "62", "187"), 10)],
+  /** The smallest and largest Engine Rating of a fighter (the Manual's Engine Table p. 88 and the Compendium's Fusion Engines chart p. 114 run 10 to 400, as AeroTech's does). */
+  ratingLimits: [share({ ...ALL("33", "42", "61", "185"), ...LEG("88", "114") }, { min: 10, max: 400 })],
+  /** Max Thrust (AeroTech: overthrust) is Safe Thrust times this, rounded up (the Manual p. 54, the Compendium p. 80). */
+  maxThrustFactor: [share({ ...ALL("7", "42", "61", "185"), ...LEG("54", "80") }, 1.5)],
+  /** Structural Integrity is the higher of Safe Thrust and the tonnage over this, rounded down; fighters spend no mass on it. AeroTech states it on p. 7 and its examples follow it (its p. 32 wording is only permissive); the Manual p. 54 and the Compendium p. 81 state it outright. */
+  siTonsDivisor: [share({ ...ALL("7", "44", "62", "187"), ...LEG("54", "81") }, 10)],
   /** Engine type ids (ENGINE_TYPES) each kind may use. AeroTech 2 and Revised call the conventional "turbine" engine what TechManual calls internal combustion ("ice"); Light came to AeroTech 2 by its errata. */
   engineTypes: {
     aerospace: [
-      share({ [E.at1]: "33" }, ["standard"], "AeroTech prints one engine table, the standard fusion weights"),
+      share({ [E.at1]: "33", [E.m87]: "82" }, ["standard"], "AeroTech prints one engine table, the standard fusion weights; the Manual says an aerospace fighter uses only fusion engines from its Engine Table"),
+      share({ [E.c90]: "127, 122" }, ["standard", "xl", "xl-clan"], "an aerospace fighter uses only fusion engines from the Fusion Engines chart (p. 127); XL engines are open to aerospace fighters (p. 122)"),
       share({ [E.at2]: "42; errata v1.2", [E.at2r]: "61" }, ["standard", "xl", "xl-clan", "light"]),
       share({ [E.current]: "184-185" }, ["standard", "light", "xl", "xl-clan", "compact"]),
     ],
-    conventional: [share(LATER("44", "61", "185"), ["standard", "ice"], "errata v8.0 reads the TechManual row as ICE or fusion by tech base; no XL, Light or Compact for a conventional fighter")],
+    conventional: [
+      share({ [E.m87]: "82" }, ["standard", "ice"], "fusion or turbine (ice) engines; the Manual prints no XL engine"),
+      share({ [E.c90]: "127, 131" }, ["standard", "xl", "xl-clan", "ice"], "its cost chart prices a conventional XL engine (p. 131), so XL is read as open to a conventional fighter"),
+      share(LATER("44", "61", "185"), ["standard", "ice"], "errata v8.0 reads the TechManual row as ICE or fusion by tech base; no XL, Light or Compact for a conventional fighter"),
+    ],
   },
-  /** A conventional fighter's fusion engine weighs this many times the table's weight, rounded up to a half ton. */
-  conventionalFusionFactor: [share(LATER("42, 44", "61", "185"), 1.5)],
-  /** Fuel points a ton of fuel gives. */
+  /** A conventional fighter's fusion engine weighs this many times the table's weight, rounded up to a half ton (the Manual and the Compendium print the extra shielding at half the plant, and no rounding; the half ton is the shared rule). */
+  conventionalFusionFactor: [share({ ...LATER("42, 44", "61", "185"), ...LEG("82", "127") }, 1.5)],
+  /** Fuel points a ton of fuel gives. The Manual and the Compendium print 15 for an aerospace fighter and 30 for a conventional one. */
   fuelPoints: {
-    aerospace: [share({ [E.at1]: "32" }, 15), share(LATER("45", "63", "186"), 80)],
-    conventional: [share(LATER("45", "63", "186"), 160)],
+    aerospace: [share({ [E.at1]: "32", ...LEG("82", "127") }, 15), share(LATER("45", "63", "186"), 80)],
+    conventional: [share(LEG("82", "127"), 30), share(LATER("45", "63", "186"), 160)],
   },
   /** Fuel is carried in lots of this many tons (AeroTech prints none). */
   fuelLot: [share({ [E.at2]: "45", [E.at2r]: "62" }, 1), share({ [E.current]: "186" }, 0.5)],
   /** A cockpit and controls weigh this many tons (aerospace) or this share of the tonnage, rounded up to a half ton (conventional). */
   controls: {
-    aerospace: [share(ALL("32", "44", "62", "189"), 3)],
+    aerospace: [share({ ...ALL("32", "44", "62", "189"), ...LEG("82", "127") }, 3)],
     // Conflict 46 in the archive ledger.
-    conventional: [share(LATER("44", "62", "189"), 0.1, "AeroTech 2 Revised prints 10 tons in a percent column; read as 10 percent like the other two")],
+    conventional: [share({ ...LATER("44", "62", "189"), ...LEG("82", "127") }, 0.1, "AeroTech 2 Revised prints 10 tons in a percent column; read as 10 percent like the other two. The Manual prints no rounding and the Compendium rounds up to the half ton; the half ton is used for both")],
   },
-  /** Armor points the cockpit gives free, on the cockpit location (AeroTech only; its six armor areas include the cockpit). */
-  cockpitArmor: [share({ [E.at1]: "32" }, 10)],
+  /** Armor points the cockpit gives free, on the cockpit location (AeroTech, the Manual and the Compendium: an aerospace fighter's own cockpit; its six armor areas include the cockpit). */
+  cockpitArmor: [share({ [E.at1]: "32", ...LEG("82-83", "127") }, 10)],
   /** Armor points a ton of standard armor gives a fighter. */
-  armorBasePoints: [share(ALL("32", "45", "63", "192"), 16)],
-  /** Armor is bought in lots of this many tons. */
-  armorLot: [share(ALL("32", "42", "60", "190"), 0.5)],
-  /** How a ton of armor is turned into whole points: AeroTech 2 and Revised round to the nearest, TechManual rounds down. */
-  armorRounding: [share({ [E.at2]: "45-46", [E.at2r]: "63" }, "nearest" as const), share({ [E.current]: "191" }, "down" as const)],
+  armorBasePoints: [share({ ...ALL("32", "45", "63", "192"), ...LEG("82", "127") }, 16)],
+  /** Armor is bought in lots of this many tons (the Manual and the Compendium: half or whole tons). */
+  armorLot: [share({ ...ALL("32", "42", "60", "190"), ...LEG("82", "127") }, 0.5)],
+  /** How a ton of armor is turned into whole points: AeroTech 2 and Revised round to the nearest, TechManual rounds down, the Compendium to the nearest with .5 down. The Manual prints standard armor alone, whose lots are whole points. */
+  armorRounding: [share({ [E.at2]: "45-46", [E.at2r]: "63" }, "nearest" as const), share({ [E.current]: "191" }, "down" as const), share({ [E.c90]: "119" }, "nearest-half-down" as const)],
   /** The most armor a fighter may carry; absent for aerospace fighters in the books that print none. */
   armorLimit: {
     aerospace: [share({ [E.current]: "191" }, { pointsPerTon: 8, unit: "points" })],
-    conventional: [share({ [E.at2]: "46", [E.at2r]: "63" }, { pointsPerTon: 1, unit: "tons" }), share({ [E.current]: "191" }, { pointsPerTon: 1, unit: "points" })],
+    conventional: [share({ [E.at2]: "46", [E.at2r]: "63" }, { pointsPerTon: 1, unit: "tons" }), share({ [E.current]: "191", ...LEG("82", "127") }, { pointsPerTon: 1, unit: "points" })],
   },
+  vstol: [share({ [E.m87]: "82" }, 0.1), share({ [E.c90]: "127" }, 0.05)],
+  minAmmo: [share(LEG("82", "127"), { tons: 1, machineGunTons: 0.5 })],
   /** Heat sinks that come free with the engine: with any fusion engine, none with an internal combustion (turbine) one. */
-  freeHeatSinks: [share(ALL("33", "48", "67", "193"), { fusion: 10, ice: 0 })],
-  /** A conventional fighter must carry enough sinks (the free ones count) for the heat of all its energy weapons. AeroTech 2 p. 46 by its errata v1.2 (the book printed that such a fighter may not mount energy weapons), Revised p. 64 (which points to p. 20), TechManual p. 193. */
-  energyHeatSinks: [share(LATER("46; errata v1.2", "64, 20", "193"), true)],
-  /** Heat sink types each kind may use, where the book restricts them (a conventional fighter: single sinks only). */
+  freeHeatSinks: [share({ ...ALL("33", "48", "67", "193"), ...LEG("83", "127") }, { fusion: 10, ice: 0 })],
+  /** A conventional fighter must carry enough sinks (the free ones count) for the heat of all its energy weapons. AeroTech 2 p. 46 by its errata v1.2 (the book printed that such a fighter may not mount energy weapons), Revised p. 64 (which points to p. 20), TechManual p. 193, the Manual p. 83 and the Compendium p. 127. */
+  energyHeatSinks: [share({ ...LATER("46; errata v1.2", "64, 20", "193"), ...LEG("83", "127") }, true)],
+  /** Heat sink types each kind may use, where the book restricts them (a conventional fighter: single sinks only; the Manual lists no double sink at all; the Compendium prices double sinks for both kinds). */
   heatSinkTypes: {
-    aerospace: [share({ [E.at1]: "33" }, ["single"]), share(LATER("48", "67", "193"), ["single", "double"])],
-    conventional: [share({ [E.current]: "193" }, ["single"])],
+    aerospace: [share({ [E.at1]: "33", [E.m87]: "83" }, ["single"]), share({ ...LATER("48", "67", "193"), [E.c90]: "127" }, ["single", "double"])],
+    conventional: [share({ [E.current]: "193", [E.m87]: "83" }, ["single"])],
   },
-  /** Weapons an arc may hold; construction can never raise it for a fighter. */
-  arms: [share({ [E.at1]: "33" }, { items: 6, countsAmmo: true, aftTons: 2 }), share(LATER("47", "66", "196"), { items: 5, noSlot: ["case"] })],
+  /** Weapons an arc may hold; construction can never raise it for a fighter. The Manual repeats AeroTech's six items and two tons aft (p. 83); the Compendium's rear location "can only mount 2" items (p. 127). */
+  arms: [
+    share({ [E.at1]: "33", [E.m87]: "83" }, { items: 6, countsAmmo: true, aftTons: 2 }),
+    share({ [E.c90]: "127" }, { items: 6, countsAmmo: true, aftItems: 2 }),
+    share(LATER("47", "66", "196"), { items: 5, noSlot: ["case"] }),
+  ],
   /** The left and right wing arcs must hold the same weapons (AeroTech lets them differ). */
   wingsMatch: [share(LATER("46", "66", "195"), true)],
   /** A fighter has one external stores hardpoint for each this many tons, rounded down. */
   hardpointTons: [share({ [E.current]: "196" }, 5)],
   /** A turbine (internal combustion) conventional fighter with energy weapons carries power amplifiers of this share of their tons, rounded up to a half ton. */
-  powerAmplifier: [share({ [E.at2]: "46; errata v1.2", [E.at2r]: "64", [E.current]: "195" }, 0.1)],
+  powerAmplifier: [share({ [E.at2]: "46; errata v1.2", [E.at2r]: "64", [E.current]: "195", ...LEG("83", "127") }, 0.1)],
   /** Aerospace fighters may be Omni in AeroTech 2 (p. 46, "in the same way as OmniMechs", citing the Master Rules p. 120), its Revised Edition (p. 64, citing Master Rules, Revised p. 129) and the current rules (TechManual p. 181; conventional fighters, Small Craft and DropShips may not, pp. 181, 183). */
-  omni: [share({ [E.at2]: "46", [E.at2r]: "64" }, { alternateRequired: false, dated: false, stepPages: false }), share({ [E.current]: "181" }, { alternateRequired: true, dated: true, stepPages: true })],
+  omni: [
+    share({ [E.at2]: "46", [E.at2r]: "64" }, { alternateRequired: false, dated: false, stepPages: false }),
+    // The Compendium: OmniFighters are very similar to OmniMechs (p. 106); a Clan aerospace fighter may be one (p. 126). The Manual prints none.
+    share({ [E.c90]: "106" }, { alternateRequired: false, dated: false, stepPages: false, techBases: ["clan"] }),
+    share({ [E.current]: "181" }, { alternateRequired: true, dated: true, stepPages: true }),
+  ],
   /** Pod-mounted fuel: AeroTech 2: Revised Edition p. 55 ("Extra fuel may also be carried in the form of pods"), TechManual p. 186. AeroTech 2 has no sentence for it, but its own Vandal (printed p. 85, read on the
    * page image) carries 3 tons of fuel in the base and "+ 1 ton fuel" in its Primary configuration. */
-  podFuel: [share({ [E.at2]: "85", [E.at2r]: "55", [E.current]: "186" }, true)],
+  podFuel: [share({ [E.at2]: "85", [E.at2r]: "55", [E.current]: "186", [E.c90]: "106" }, true)],
 };
 
 /**
@@ -551,6 +606,8 @@ export interface AeroArmorType {
   like: string;
   /** Arcs that lose one weapon slot to the armor (a fighter only). */
   lostSlots: string[];
+  /** Slots each of those arcs loses where an edition prints another number than one (the Compendium: two, p. 119), by edition id. */
+  slotCost?: Record<string, number>;
   /** True for a type only fighters wear (the Advanced Armor Table prints NA for small craft and DropShips). */
   fighterOnly?: true;
   /** The editions that offer it, with their pages. */
@@ -561,9 +618,9 @@ export interface AeroArmorType {
 
 /** Fighter armor types. Ferro-aluminum takes a slot in each wing in AeroTech 2 and Revised (four weapons a wing) and in TechManual, whose table also prices the Light and Heavy kinds. */
 export const FIGHTER_ARMOR_TYPES: AeroArmorType[] = [
-  { id: "standard", name: "Standard", techBase: "both", like: "standard", lostSlots: [], ...typeOffer(ALL("32", "45", "63", "192")) },
-  { id: "ferro-aluminum", name: "Ferro-Aluminum (I.S.)", techBase: "inner-sphere", like: "ferro-fibrous", lostSlots: ["LW", "RW"], ...typeOffer({ [E.at2]: "46-47", [E.at2r]: "64, 66", [E.current]: "192" }) },
-  { id: "ferro-aluminum-clan", name: "Ferro-Aluminum (Clan)", techBase: "clan", like: "ferro-fibrous-clan", lostSlots: ["LW", "RW"], ...typeOffer({ [E.at2]: "46-47", [E.at2r]: "64, 66", [E.current]: "192" }) },
+  { id: "standard", name: "Standard", techBase: "both", like: "standard", lostSlots: [], ...typeOffer({ ...ALL("32", "45", "63", "192"), ...LEG("82", "127") }) },
+  { id: "ferro-aluminum", name: "Ferro-Aluminum (I.S.)", techBase: "inner-sphere", like: "ferro-fibrous", lostSlots: ["LW", "RW"], slotCost: { [E.c90]: 2 }, ...typeOffer({ [E.at2]: "46-47", [E.at2r]: "64, 66", [E.current]: "192", [E.c90]: "119, 127" }) },
+  { id: "ferro-aluminum-clan", name: "Ferro-Aluminum (Clan)", techBase: "clan", like: "ferro-fibrous-clan", lostSlots: ["LW", "RW"], slotCost: { [E.c90]: 2 }, ...typeOffer({ [E.at2]: "46-47", [E.at2r]: "64, 66", [E.current]: "192", [E.c90]: "119, 127" }) },
   { id: "light-ferro-aluminum", name: "Light Ferro-Aluminum", techBase: "inner-sphere", like: "light-ferro-fibrous", lostSlots: ["AF"], ...typeOffer({ [E.current]: "192" }) },
   { id: "heavy-ferro-aluminum", name: "Heavy Ferro-Aluminum", techBase: "inner-sphere", like: "heavy-ferro-fibrous", lostSlots: ["NO", "LW", "RW", "AF"], ...typeOffer({ [E.current]: "192" }) },
   // The Advanced Armor Table (TO:AUE printed p. 92, with the cost table p. 217): fighter slots are one in each wing (L/R) or one aft. Hardened armor is NA for fighters.

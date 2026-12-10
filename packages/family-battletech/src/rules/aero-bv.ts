@@ -11,7 +11,7 @@ import { modularPoints } from "./advanced-armor";
 import type { BvOptions } from "../data/bv";
 import { ARMOR_COST, ENGINE_COST } from "../data/cost";
 import { aeroCatalogFigures, aeroWeaponFigures } from "../data/aero-weapons";
-import { aeroItemTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel } from "./aero";
+import { aeroItemTons, vstolTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel } from "./aero";
 import type { AeroMount, AeroRecord } from "./aero";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, speedFactor } from "./bv";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -538,8 +538,9 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
   const si = fighter ? (fighterSI(record) ?? 0) : (v?.si ?? 0);
   const siEach = fighter === "aerospace" ? costs.siPerPoint["aerospace-fighter"] : fighter === "conventional" ? costs.siPerPoint["conventional-fighter"] : costs.siPerPoint.craft;
   add("Structural Integrity", siEach * si, `${n(siEach)} x ${n(si)}`);
-  add("Attitude thrusters", costs.attitudeThruster, n(costs.attitudeThruster));
-  if (kind === undefined) add("Landing gear", costs.landingGearPerTon * t, `${n(costs.landingGearPerTon)} x ${n(t)}`);
+  const printed = (line: "attitude" | "landing-gear" | "fuel") => !(costs.omitted ?? []).includes(line);
+  if (printed("attitude")) add("Attitude thrusters", costs.attitudeThruster, n(costs.attitudeThruster));
+  if (kind === undefined && printed("landing-gear")) add("Landing gear", costs.landingGearPerTon * t, `${n(costs.landingGearPerTon)} x ${n(t)}`);
   if (record.unitType === "dropship") {
     // Current rules: the collar's price follows the year (the pre-boom collar, the prototype boom, then 100,000); no year reads 100,000.
     const era = record.editionId === "tw-tm-so" && record.year !== null ? DROPSHIP_COLLAR_BY_YEAR.find((row) => record.year !== null && record.year < row.before) : undefined;
@@ -562,7 +563,7 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
   }
   // TechManual's DropShip example (p. 277) prices the fuel tanks on the fuel and its pumps together (408 tons for 400 of fuel); AeroTech 2: Revised Edition's WarShip example (p. 79) prices the fuel alone.
   const pumps = !fighter && record.editionId === "tw-tm-so" ? (v?.pumpTons ?? 0) : 0;
-  add("Fuel tanks", costs.fuelPerTon * (record.fuelTons + pumps), pumps > 0 ? `${n(costs.fuelPerTon)} x ${n(tidy(record.fuelTons + pumps))} t of fuel and pumps` : `${n(costs.fuelPerTon)} x ${n(record.fuelTons)} t`);
+  if (printed("fuel")) add("Fuel tanks", costs.fuelPerTon * (record.fuelTons + pumps), pumps > 0 ? `${n(costs.fuelPerTon)} x ${n(tidy(record.fuelTons + pumps))} t of fuel and pumps` : `${n(costs.fuelPerTon)} x ${n(record.fuelTons)} t`);
   if (fighter && fighterPatchworkActive(record)) {
     // Patchwork armor is priced a type at a time, on the tons of the locations that wear it (TO:AUE p. 189); the two Interstellar Operations types take their price from its cost table (p. 215).
     const types = new Map<string, number>();
@@ -579,7 +580,9 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
     else add("Armor", armorEach * record.armor.tons, `${n(armorEach)} x ${n(record.armor.tons)} t`);
   }
   const sinkEach = record.heatSinks.type === "double" ? costs.heatSinkEach.double : costs.heatSinkEach.single;
-  if (sinkEach !== undefined) add("Heat sinks", sinkEach * heatSinks, `${n(sinkEach)} x ${n(heatSinks)}`);
+  // The Manual and the Compendium charge a single sink only above the ten the engine gives free; a double sink is charged every time.
+  const paidSinks = costs.sinksOverFree === true && record.heatSinks.type !== "double" ? fighterHeat(record).added : heatSinks;
+  if (sinkEach !== undefined) add("Heat sinks", sinkEach * paidSinks, `${n(sinkEach)} x ${n(paidSinks)}`);
   if (fighter === "conventional" && costs.amplifierPerTon !== undefined) {
     const amps = fighterTally(record, catalog).lines.find((l) => l.label === "Power amplifiers")?.tons ?? 0;
     if (amps > 0) add("Power amplifiers", costs.amplifierPerTon * amps, `${n(costs.amplifierPerTon)} x ${n(amps)} t`);
@@ -591,6 +594,12 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
   if (adapters > 0 && adapterPrice !== undefined && "each" in adapterPrice) add("Towing adapter", adapterPrice.each * adapters, `${n(adapterPrice.each)} x ${n(adapters)}`);
   if (kind === undefined && record.unitType === "dropship" && big !== undefined) systemLines(record, big, add, unpriced);
   if (!fighter) bayLines(record, add, unpriced);
+  // The Compendium (p. 131) prices Omni capability as three quarters of every other structural cost; the weapons and equipment come after, outside it.
+  if (fighter === "aerospace" && record.omni !== undefined && costs.omniCapability !== undefined) {
+    const structure = tidy(lines.reduce((sum, line) => sum + line.cost, 0));
+    add("Omni capability", structure * costs.omniCapability, `${n(costs.omniCapability)} x ${n(structure)} of the other structural costs`);
+  }
+  if (fighter === "conventional" && vstolTons(record) > 0) unpriced.push({ id: null, name: "VSTOL equipment", why: "the cost chart prints no line for it" });
   const ammoClasses = new Set<string>();
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId.replace(ARTEMIS, ""));

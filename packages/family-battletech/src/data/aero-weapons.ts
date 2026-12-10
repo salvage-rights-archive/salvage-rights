@@ -22,6 +22,7 @@
 // "attack" is the table's single Attack Value (a missile or autocannon value is for the whole weapon), kept as the book prints it ("25/20/10"
 // for the heavy Gauss rifle). "maxRange" is the table's maximum range class. "ammoPerTon" is the Ammo per Ton column (Ammo (tons) in Revised).
 import type { Catalog, AeroRange, EquipmentRow } from "../rules/catalog";
+import { rowListed, rulesetOf } from "./rulesets";
 
 export interface AeroWeaponRow {
   /** The printed page of the edition's table that every field here was read from. */
@@ -50,7 +51,10 @@ export interface AeroWeaponFigures {
   note?: string;
 }
 
-export const AERO_WEAPON_EDITIONS = { at1: "aerotech-1986", at2: "aerotech2", at2r: "aerotech2-revised", current: "tw-tm-so" } as const;
+export const AERO_WEAPON_EDITIONS = { at1: "aerotech-1986", m87: "manual-1987", c90: "compendium-1990", at2: "aerotech2", at2r: "aerotech2-revised", current: "tw-tm-so" } as const;
+
+/** The editions whose fighters fire the ground Weapons Table's own figures (hex ranges, damage, shots a ton): AeroTech (1986) from its p. 15 table, the Manual (1987) from its Weapons Table p. 87 (the same seventeen weapons; its three artillery pieces are ground weapons and are not offered), and the Compendium (1990) from the Weapons and Equipment charts of pp. 115-116 as its own lists carry them. */
+const GROUND_FIGURE_EDITIONS: readonly string[] = [AERO_WEAPON_EDITIONS.at1, AERO_WEAPON_EDITIONS.m87, AERO_WEAPON_EDITIONS.c90];
 
 /** AeroTech (1986), Weapons Table printed p. 15: the 17 catalog weapons it lists (the table's Particle Cannon is the PPC). Its figures are the catalog's own
  * hex figures, so there are no rows to overlay; the test checks them against the page. */
@@ -217,7 +221,11 @@ const layer = (figures: AeroWeaponFigures, row: AeroWeaponRow | undefined): Aero
 export function aeroWeaponOffered(editionId: string, id: string): boolean {
   switch (editionId) {
     case AERO_WEAPON_EDITIONS.at1:
+    case AERO_WEAPON_EDITIONS.m87:
       return AT1_WEAPONS.ids.includes(id);
+    case AERO_WEAPON_EDITIONS.c90:
+      // The Compendium has no Artemis pairs here: its own list names the launcher and the Artemis system apart.
+      return !id.includes("+") && rowListed(id, rulesetOf(editionId));
     case AERO_WEAPON_EDITIONS.at2:
       return AT2_OFFERED.includes(id);
     case AERO_WEAPON_EDITIONS.at2r:
@@ -238,12 +246,15 @@ export function aeroWeaponFigures(catalog: Catalog, id: string, editionId: strin
   const row = catalog.byId(id.replace(/\+artemis$/, ""));
   if (!base || !row) return undefined;
   const own = { ...base, id };
-  if (editionId === AERO_WEAPON_EDITIONS.at1) {
+  if (GROUND_FIGURE_EDITIONS.includes(editionId)) {
+    // AeroTech (1986) reads the catalog row as it is; the Manual and the Compendium read the row as their own lists carry it.
+    const shown = editionId === AERO_WEAPON_EDITIONS.at1 ? row : (catalog.rowFor(id, editionId) ?? row);
+    if (!shown) return undefined;
     const figures: AeroWeaponFigures = { id };
-    if (row.heat !== undefined) figures.heat = row.heat;
-    if (row.damage !== undefined) figures.attack = row.damage;
-    if (row.range) figures.hexRange = row.range;
-    if (typeof row.tons === "number") figures.tons = row.tons;
+    if (shown.heat !== undefined) figures.heat = shown.heat;
+    if (shown.damage !== undefined) figures.attack = shown.damage;
+    if (shown.range) figures.hexRange = shown.range;
+    if (typeof shown.tons === "number") figures.tons = shown.tons;
     if (own.ammoPerTon !== undefined) figures.ammoPerTon = own.ammoPerTon;
     return figures;
   }
