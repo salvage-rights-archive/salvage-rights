@@ -8,7 +8,8 @@
 // the functions in rules/mech.ts must cope with that.
 
 import type { LocationCode } from "../rules/mech";
-import type { EditionLamMode, LamMovement } from "./master-rules";
+import type { EditionLamMode, EditionLamTable, LamMovement } from "./master-rules";
+import { IO_AE_LAM_TABLES } from "./lam-tables";
 import type { GameId } from "./rulesets";
 import type { UnitId } from "./units";
 
@@ -1101,6 +1102,8 @@ export const LAM: Sourced & {
   bombBays: { max: number; tons: number; slots: number; locations: LocationCode[]; ids: string[] };
   /** The mode figures the book prints, as play text (pp.100-107). */
   modes: EditionLamMode[];
+  /** The tables the book prints (pp. 100-106). */
+  tables: EditionLamTable[];
 } = {
   cite: { book: IO_AE, page: 108 },
   checked: "page",
@@ -1131,6 +1134,7 @@ export const LAM: Sourced & {
   },
   fuelTank: { tons: 1, slots: 1, points: 80, ids: ["lam-fuel-is", "lam-fuel-tanks-is"] },
   bombBays: { max: 20, tons: 1, slots: 1, locations: ["LT", "RT"], ids: ["lam-bomb-bay-is"] },
+  tables: IO_AE_LAM_TABLES,
   modes: [
     {
       mode: "BattleMech",
