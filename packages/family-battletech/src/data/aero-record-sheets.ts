@@ -123,7 +123,7 @@ const dropship = (s: Ship): AeroReadyMadeSpec => ({
   fuelTons: s.fuelTons, armor: { type: "standard", tons: s.armorTons, points: { ...s.armor } }, heatSinks: { type: "single", count: s.sinks }, mounts: s.mounts, crew: s.figures.crew, quarters: crewQuarters(s.figures.crew), bays: s.bays, figures: s.figures,
   notes: {
     sheet: `Max Thrust ${String(s.figures.max)}, structural integrity ${String(s.si)}, ${s.figures.fuelPoints.toLocaleString("en-US")} fuel points, ${String(s.figures.sinks)} single heat sinks in all, weapon heat ${String(s.figures.weaponHeat)}. Crew ${String(s.figures.crew)}, passengers 0, other ${String(s.figures.other)}; ${String(s.figures.boats)} life boats and ${String(s.figures.pods)} escape pods; launch rate ${String(s.figures.launch)} a turn. The sheet prints a Battle Value of ${s.figures.bv.toLocaleString("en-US")} and a cost of ${s.figures.cost.toLocaleString("en-US")} C-bills, as the book's own software worked them out; the AeroTech 2 method here gives the same Battle Value and, for most designs, the same cost.`,
-    ammunition: AMMO_NOTE,
+    ammunition: "The sheet lists its ammunition in rounds and names no area for it; the bins carry no arc, so each counts against all the weapons of its model in the Battle Value.",
   },
   slips: [
     `The sheet prints no quarters. The record weighs the crew's as AeroTech 2: Revised Edition pp. 65 and 68 give them (7 tons for each of the crew and gunners, 10 for an officer, one officer for each five regular crew: that ratio is our reading), and counts the ${String(s.figures.other)} others as the bay personnel, whom the bays' own mass quarters (p. 68). The tally then still leaves ${String(s.left)} tons over beyond the cargo the sheet lists, a shortfall of the sheet's own figures that is kept as printed.`,
@@ -220,13 +220,13 @@ export const TRO3025_SHEETS: readonly AeroReadyMadeSpec[] = [
   // ---- the DropShips (the "Obsolete Version" sheets: the designs as the readout prints them, built under AeroTech 2) ----------------------
   dropship({
     page: 202, chassis: "Leopard (Obsolete Version)", shape: "aerodyne", year: 2537, tons: 1900, safe: 4, si: 7, fuelTons: 137, sinks: 56, armorTons: 31.25, armor: { NO: 140, LW: 130, RW: 130, AF: 100 },
-    mounts: [...LEOPARD_WEAPONS, bin("NO", LRM20, 36), ...times(2, ["", POD])],
+    mounts: [...LEOPARD_WEAPONS, bin("", LRM20, 36), ...times(2, ["", POD])],
     bays: [{ kind: "mech", capacity: 4, doors: 4 }, { kind: "fighter", capacity: 2, doors: 2 }, { kind: "cargo", capacity: 14, doors: 0 }],
     left: 19.26, figures: ship({ max: 6, si: 7, fuelPoints: 5480, weaponHeat: 99, sinks: 80, bv: 2579, cost: 171358128, arcHeat: { NO: 35, LW: 25, RW: 25, AF: 14 }, crew: 9, other: 12, boats: 0, pods: 2, launch: 4 }),
   }),
   dropship({
     page: 204, chassis: "Leopard CV (Obsolete Version)", shape: "aerodyne", year: 2581, tons: 1900, safe: 4, si: 7, fuelTons: 137, sinks: 3, armorTons: 31.25, armor: { NO: 140, LW: 130, RW: 130, AF: 100 },
-    mounts: [...LEOPARD_WEAPONS, bin("NO", LRM20, 36), ...times(2, ["", POD])],
+    mounts: [...LEOPARD_WEAPONS, bin("", LRM20, 36), ...times(2, ["", POD])],
     bays: [{ kind: "fighter", capacity: 2, doors: 2 }, { kind: "fighter", capacity: 2, doors: 2 }, { kind: "fighter", capacity: 2, doors: 2 }, { kind: "cargo", capacity: 68, doors: 0 }],
     left: 18.26, figures: ship({ max: 6, si: 7, fuelPoints: 5480, weaponHeat: 99, sinks: 27, bv: 1745, cost: 167542128, arcHeat: { NO: 35, LW: 25, RW: 25, AF: 14 }, crew: 9, other: 12, boats: 0, pods: 2, launch: 12 }),
   }),
@@ -236,7 +236,7 @@ export const TRO3025_SHEETS: readonly AeroReadyMadeSpec[] = [
       ...at("NO", [1, PPC], [2, AC5], [2, LRM20], [2, ML]),
       ...["FL", "FR"].flatMap((arc) => at(arc, [1, PPC], [2, AC5], [2, LRM20], [1, LL], [2, ML])),
       ...["AL", "AR", "AF"].flatMap((arc) => at(arc, [1, LL], [2, ML])),
-      bin("NO", LRM20, 72), bin("NO", AC5, 100), ...times(7, ["", POD]),
+      bin("", LRM20, 72), bin("", AC5, 100), ...times(7, ["", POD]),
     ],
     bays: [{ kind: "mech", capacity: 4, doors: 2 }, { kind: "mech", capacity: 8, doors: 2 }, { kind: "fighter", capacity: 2, doors: 2 }, { kind: "cargo", capacity: 32, doors: 2 }],
     left: 40.5, slips: ["The sheet gives the Union 40 tons of armor (640 points), over the 39.6 tons the structure of a 3600-ton DropShip allows, so the record opens with an armor error."], figures: ship({ max: 5, si: 11, fuelPoints: 6450, weaponHeat: 148, sinks: 90, bv: 3259, cost: 222554080, arcHeat: { NO: 30, FL: 38, FR: 38, AL: 14, AR: 14, AF: 14 }, crew: 14, other: 28, boats: 0, pods: 7, launch: 4 }),
@@ -248,7 +248,7 @@ export const TRO3025_SHEETS: readonly AeroReadyMadeSpec[] = [
       ...["FL", "FR"].flatMap((arc) => at(arc, [1, PPC], [1, AC5], [1, LRM20], [1, LL], [2, ML])),
       ...["AL", "AR"].flatMap((arc) => at(arc, [1, PPC], [1, LL], [2, ML])),
       ...at("AF", [2, AC5], [1, LRM20], [2, LL], [2, ML]),
-      bin("NO", LRM20, 96), bin("NO", AC5, 200), bin("NO", AC20, 30), ...times(3, ["", LIFEBOAT]), ...times(3, ["", POD]),
+      bin("", LRM20, 96), bin("", AC5, 200), bin("", AC20, 30), ...times(3, ["", LIFEBOAT]), ...times(3, ["", POD]),
     ],
     bays: [{ kind: "mech", capacity: 36, doors: 6 }, { kind: "cargo", capacity: 15, doors: 1 }, { kind: "fighter", capacity: 6, doors: 2 }],
     left: 114.055, figures: ship({ max: 5, si: 18, fuelPoints: 9180, weaponHeat: 182, sinks: 120, bv: 4164, cost: 334275872, arcHeat: { NO: 42, FL: 31, FR: 31, AL: 24, AR: 24, AF: 30 }, crew: 43, other: 84, boats: 3, pods: 3, launch: 4 }),

@@ -19,6 +19,8 @@ import type { EquipmentRow } from "./catalog";
 import { groupOf } from "./catalog";
 import type { Catalog } from "./catalog";
 import { bvEntryOf } from "./bv";
+import { BATTLESPACE, bsKindOfUnitType, bsSectionOf, emptyBs } from "./battlespace-section";
+import type { BsSection } from "./battlespace-section";
 import { engineTons } from "./mech";
 import type { OfficialMark, TechBase } from "./mech";
 import { own, roundHalfUp, stemOf, tidy } from "./walk";
@@ -149,6 +151,8 @@ export interface AeroRecord {
   crew?: number;
   /** A fighter unit (BattleSpace) or squadron (Strategic Operations): the ids of the saved fighters in it. */
   fighterUnit?: { fighters: string[] };
+  /** BattleSpace (1993) craft: weapon classes per arc, armor per facing and the book's other figures (rules/battlespace-section.ts). Present on every unit of the BattleSpace edition; the AeroTech parts do not read it. */
+  bs?: BsSection;
   omni?: unknown;
   official?: OfficialMark;
   /** Design quirks (data/quirks.ts). */
@@ -230,7 +234,10 @@ export function newAeroRecord(fields: NewAeroFields, editionId: string): AeroRec
   if (fields.use !== undefined) record.use = fields.use;
   if (fields.era !== undefined) record.era = fields.era;
   if (fields.rulesLevel !== undefined && editionId === DEFAULT_AERO_EDITION) record.rulesLevel = fields.rulesLevel;
-  for (const loc of locationsOf(record).armor) record.armor.points[loc] = 0;
+  const bsKind = editionId === BATTLESPACE ? bsKindOfUnitType(fields.unitType) : undefined;
+  // A BattleSpace craft keeps its figures on its own section: the AeroTech armor locations are not its facings.
+  if (bsKind !== undefined) record.bs = emptyBs(bsKind);
+  else for (const loc of locationsOf(record).armor) record.armor.points[loc] = 0;
   return record;
 }
 
@@ -293,7 +300,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
 
 const RECORD_KEYS = [
   "schema", "id", "editionId", "name", "unitType", "shape", "use", "techBase", "year", "era", "rulesLevel", "tons", "thrust", "engine", "si", "fuelTons",
-  "armor", "heatSinks", "cockpit", "vstol", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "omni", "official", "notes", "picture",
+  "armor", "heatSinks", "cockpit", "vstol", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "bs", "omni", "official", "notes", "picture",
 ] as const;
 
 /**
@@ -340,6 +347,8 @@ export function withDefaults(value: unknown, fallbackId = ""): AeroRecord | unde
     record.fighterUnit = { ...unknownKeys(v.fighterUnit, ["fighters"]), fighters };
   }
   if (v.omni !== undefined) record.omni = v.omni;
+  // Every unit of the BattleSpace edition has the section, even one a file or an older save wrote without it.
+  if (v.bs !== undefined || record.editionId === BATTLESPACE) record.bs = bsSectionOf(v.bs, bsKindOfUnitType(record.unitType) ?? "dropship");
   const official = officialOf(v.official);
   if (official) record.official = official;
   if (isObject(v.picture) && isString(v.picture.dataUrl)) record.picture = { dataUrl: v.picture.dataUrl };

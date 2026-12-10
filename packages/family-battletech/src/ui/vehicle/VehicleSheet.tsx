@@ -2,6 +2,8 @@
 // structure diagrams, the weapons and equipment inventory, the ammunition and the notes. Our own drawing, with no logos or art; the arrangement of blocks
 // follows the publisher's. The type never goes under 20 units. Pure: it reads nothing but its props. The sheet is paper: white, with black ink.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
+import { bookFormsOf } from "../../data/book-forms";
+import type { VehicleSheetKind } from "../../data/book-forms";
 import { bookName, bvLabel, bvWord } from "../../data/editions";
 import { asksLevels, atLevelThree, listedLevel, namesEras, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
@@ -30,6 +32,7 @@ import type { SheetQuirks } from "../sheet/quirks";
 import type { Rect } from "../sheet/Frame";
 import { INK, squeeze, wrap } from "../sheet/text";
 import VehicleDiagram from "./VehicleDiagram";
+import BookVehicleSvg, { weaponLines } from "./BookVehicleSheet";
 import { dollCodes } from "./edit";
 
 export const SHEET_WIDTH = 1700;
@@ -204,8 +207,14 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
   const usesThree = three !== undefined && (atLevelThree(ruleset, record.rulesLevel) || record.mounts.some((m) => m.equipmentId !== null && listedLevel("equipment", m.equipmentId, ruleset)?.book === three.book));
   const builtFrom = book === undefined ? bookName("TechManual") : usesThree && three !== undefined ? `${book.name} and ${three.book}` : book.name;
   const noteText = [record.notes["notes"], ...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote]), `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${builtFrom}: combat vehicle construction.`].filter((t): t is string => t !== undefined && t !== "");
+  // The Manual and the Compendium print vehicle sheets of their own: their editions draw those, with the same text copy below.
+  const bookForm = bookFormsOf(record.editionId)?.vehicle;
+  const bookKind: VehicleSheetKind = motive?.sheet ?? "ground";
   return (
     <>
+      {bookForm !== undefined ? (
+        <BookVehicleSvg record={record} catalog={catalog} form={bookForm} kind={bookKind} name={name} mark={mark} markOfficial={official.badge === "OFFICIAL"} weapons={weaponLines(rows, ammo)} notes={noteText} />
+      ) : (
       <svg className="bt-sheet" viewBox={`0 0 ${String(SHEET_WIDTH)} ${String(SHEET_HEIGHT)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={`${name} record sheet`}>
         <rect width={SHEET_WIDTH} height={SHEET_HEIGHT} fill="#fff" />
         <text className="bt-sheet__head" x={40} y={40 + nameSize * 0.8} fontSize={nameSize} fill={INK}>
@@ -298,6 +307,7 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
           {TRADEMARK_LINE}
         </text>
       </svg>
+      )}
       <section className="sr-visually-hidden bt-sheet-text" aria-labelledby={`sheet-text-${record.id}`}>
         <h2 id={`sheet-text-${record.id}`}>{textHeading ?? "The record sheet as text"}</h2>
         <dl>

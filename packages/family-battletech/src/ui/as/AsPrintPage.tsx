@@ -9,6 +9,7 @@ import { fitSpecials, forceCards, printCard, printRoster, sheetsOf } from "../..
 import type { PrintCard, PrintRoster } from "../../rules/as-print";
 import { STORAGE_READ_FAILED } from "../storage";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
+import AsArcsTable from "./AsArcsTable";
 import AsCardFace from "./AsCardFace";
 import { forceHref } from "./AsForces";
 import { openAsStorage } from "./storage";
@@ -190,6 +191,11 @@ export default function AsPrintPage() {
           <Foot />
         </section>
       ))}
+      {loaded.cards.some((c) => c.arcs.length > 0) && (
+        <section className="as-sheet" aria-label="Firing arcs of the large aerospace cards">
+          {loaded.cards.map((card, n) => (card.arcs.length > 0 ? <AsArcsTable key={n} arcs={card.arcs} title={`${card.title}: firing arcs (back of the card)`} /> : null))}
+        </section>
+      )}
       {loaded.roster && showRoster && <Roster roster={loaded.roster} />}
     </div>
   );

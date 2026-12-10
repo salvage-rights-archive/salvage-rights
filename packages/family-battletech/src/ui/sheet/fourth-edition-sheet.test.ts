@@ -100,3 +100,15 @@ describe("the Fourth Edition's heat scale and engine makers", () => {
     expect(playCites("fourth-edition")).not.toMatch(/MASC|triple-strength|stealth/i);
   });
 });
+
+describe("a box design's printed slip on its sheet", () => {
+  it("is named on the Hermes II sheet, with the printed value, and absent from the Commando sheet", () => {
+    const hermes = fourthEditionReadyMechs(catalog).find((m) => m.name.model === "HER-2S");
+    if (hermes === undefined) throw new Error("no Hermes");
+    const { container, unmount } = render(createElement(RecordSheet, { record: hermes, catalog }));
+    expect(container.textContent).toMatch(/Corrected from the original print: .*"RI"/);
+    unmount();
+    const plain = render(createElement(RecordSheet, { record: commando(), catalog }));
+    expect(plain.container.textContent).not.toMatch(/Corrected from the original print/);
+  });
+});

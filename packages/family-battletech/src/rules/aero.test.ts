@@ -16,7 +16,7 @@ const QUARTERS = ["NO", "FL", "FR", "AL", "AR", "AF"];
 describe("aerospace locations", () => {
   it.each([
     ["aerotech-1986", ["CP", "NO", "LW", "RW", "FU", "EN"], WINGS, false],
-    ["battlespace", [], [], false],
+    ["battlespace", [], WINGS, false],
     ["aerotech2", WINGS, WINGS, false],
     ["aerotech2-revised", WINGS, WINGS, false],
     ["tw-tm-so", WINGS, WINGS, true],

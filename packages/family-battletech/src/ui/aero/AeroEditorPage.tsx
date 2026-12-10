@@ -31,9 +31,10 @@ import AeroBvPanel from "./AeroBvPanel";
 import { BaseFigures, FIGHTER_COMPARE, FighterPodSpace, fighterCompareNote } from "./FighterPodSpace";
 import { ArmorPanel, EnginePanel, HeatPanel, IdentityPanel, WeightLines } from "./AeroParts";
 import { fieldId } from "./fields";
-import { sheetProfileFor } from "../../data/aero-sheet";
 import { AERO_HOME, editorHref, sheetHref } from "./routes";
+import { hasRecordSheet } from "./edit";
 import type { AeroOnEdit } from "./edit";
+import BattleSpacePanels, { bsLineId } from "./battlespace/BattleSpacePanels";
 import { downloadAero, openAeroStorage } from "./storage";
 import type { AeroStorage } from "./storage";
 import "./aero.scss";
@@ -109,6 +110,17 @@ function Loader({ id }: { id: string }) {
 /** The id of the control a finding points at, when this unit's page has one. */
 export function targetFor(where: AeroFinding["where"], record: AeroRecord): string | undefined {
   if (!where) return undefined;
+  // A BattleSpace craft has its own controls: its weapons lines by place, its armor by facing, the figures every craft has by name.
+  if (record.bs !== undefined) {
+    const field = where.field;
+    if (field === undefined) return undefined;
+    const line = /^weapons\.(\d+)$/.exec(field);
+    if (line?.[1] !== undefined) return bsLineId(Number(line[1]));
+    if (["tons", "year", "thrust", "techBase"].includes(field)) return fieldId(field);
+    if (field === "heatSinks") return fieldId("bs-heat-sinks");
+    if (field.startsWith("armor.points")) return fieldId(`bs-armor-${field.slice("armor.points.".length) || (record.bs.kind === "station" ? "each" : "value")}`);
+    return undefined;
+  }
   if (where.mountId !== undefined && record.mounts.some((m) => m.id === where.mountId)) return mountDomId(where.mountId);
   if (where.arc !== undefined && (locationsOf(record).arcs.includes(where.arc) || record.mounts.some((m) => m.arc === where.arc))) return arcDomId(where.arc);
   const built = fighterKind(record) !== undefined || vesselGroup(record) !== undefined;
@@ -194,7 +206,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
   };
 
   const findings = useMemo(() => [...checkAero(record, catalog), ...(chassis ? fighterChassisFindings(chassis) : [])], [record, chassis, catalog]);
-  const tally = useMemo(() => (fighterKind(record) !== undefined ? fighterTally(record, catalog) : vessel(record, catalog)?.tally), [record, catalog]);
+  const tally = useMemo(() => (record.bs !== undefined ? undefined : fighterKind(record) !== undefined ? fighterTally(record, catalog) : vessel(record, catalog)?.tally), [record, catalog]);
   const offered = !chassis && fighterOmni.allowed(record).ok;
   /** A mark the books do not allow for this unit: Make Omni is hidden and the mark can be removed (the finding points here). */
   const refused = !chassis && omniMarkRefused(fighterOmni.allowed, record);
@@ -230,7 +242,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           >
             Save
           </button>
-          {sheetProfileFor(record.editionId, record.unitType) && (
+          {hasRecordSheet(record.editionId, record.unitType) && (
             <Link className="bt-button bt-button--secondary" to={sheetHref(doc.id, chassis ? activeId : undefined)}>
               Record sheet
             </Link>
@@ -339,6 +351,14 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
         {chassis && inBase ? <BaseFigures record={record} chassis={chassis} catalog={catalog} /> : <AeroBvPanel record={record} catalog={catalog} />}
       </div>
 
+      {record.bs !== undefined ? (
+        <div className="bt-editor__body">
+          <BattleSpacePanels record={record} onEdit={edit} />
+          <div className="bt-editor__fields" data-picture="false">
+            <AeroOfficialPanel key={record.id} record={record} onEdit={edit} />
+          </div>
+        </div>
+      ) : (
       <div className="bt-editor__body" {...(chassis ? { role: "tabpanel", id: OMNI_PANEL_ID, "aria-labelledby": omniTabId(activeId) } : {})}>
         <div className="bt-editor__fields" data-picture="false">
           <IdentityPanel record={record} catalog={catalog} onEdit={edit} fixed={fixedHere} />
@@ -350,6 +370,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
         <WeaponsPanel record={record} catalog={catalog} onEdit={edit} />
         <CraftPanel record={record} catalog={catalog} onEdit={edit} />
       </div>
+      )}
 
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
     </div>

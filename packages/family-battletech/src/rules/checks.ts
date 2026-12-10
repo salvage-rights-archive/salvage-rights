@@ -859,11 +859,17 @@ function configurationCheck({ record }: CheckInput): Finding[] {
  * Compendium, p.105). Conversion equipment weight and the landing gear and avionics slots are in weights() and layout(), so a clash on those cells
  * is a slots finding. */
 function lamCheck({ record, catalog }: CheckInput): Finding[] {
-  if (!own(LAM.conversionPercent, record.configuration)) return [];
+  const lamIds = [...LAM.bombBays.ids, ...LAM.fuelTank.ids];
+  if (!own(LAM.conversionPercent, record.configuration)) {
+    // Bomb bays and extra fuel tanks are Land-Air 'Mech equipment alone (IO:AE p.108 and the Land-Air BattleMech Components table).
+    return record.mounts
+      .filter((m) => lamIds.includes(m.equipmentId ?? ""))
+      .map((m) => finding("lam", "error", `${rowOf(catalog, record, m)?.name ?? m.name} is Land-Air 'Mech equipment; a ${mechTypeOf(record).label} cannot mount it.`, { where: { mountId: m.id, location: m.location ?? undefined }, cite: LAM.cite }));
+  }
   const out: Finding[] = [];
   const rules = rulesetOf(record.editionId).rules;
   const lam = rules?.lam;
-  const cite = lam === undefined ? LAM.cite : { book: rules?.book ?? LAM.cite.book, page: lam.page };
+  const cite = lam === undefined ? LAM.cite : { book: lam.borrowedFrom ?? rules?.book ?? LAM.cite.book, page: lam.page };
   const add = (message: string, where?: Finding["where"]) => out.push(finding("lam", "error", message, { where, cite }));
   // A book whose LAM adds only its own lines to the BattleMech construction rules: the weight cap, and none of IO:AE's restrictions.
   if (lam?.plain === true) {
@@ -893,6 +899,12 @@ function lamCheck({ record, catalog }: CheckInput): Finding[] {
   }
   const jets = record.mounts.filter((m) => rowOf(catalog, record, m)?.kind === "jump-jet").length;
   if (jets < LAM.minJumpMP) add(`A Land-Air 'Mech needs at least ${LAM.minJumpMP} jump jets; this one has ${jets}.`);
+  // Bomb bays: at most 20, each in a left or right torso (p.108).
+  const bayMounts = record.mounts.filter((m) => LAM.bombBays.ids.includes(m.equipmentId ?? ""));
+  if (bayMounts.length > LAM.bombBays.max) add(`A Land-Air 'Mech has at most ${String(LAM.bombBays.max)} bomb bays; this one has ${String(bayMounts.length)}.`);
+  for (const m of bayMounts) {
+    if (m.location !== null && !LAM.bombBays.locations.includes(m.location)) add(`A bomb bay goes in a left or right torso; this one is in the ${locationName(m.location)}.`, { mountId: m.id, location: m.location });
+  }
   const split = new Map<string, Set<string | null>>();
   for (const m of record.mounts) {
     const bar = LAM.barred.find((b) => b.ids.includes(m.equipmentId ?? ""));

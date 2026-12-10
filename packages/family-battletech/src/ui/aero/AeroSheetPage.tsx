@@ -12,6 +12,8 @@ import { fighterOmni } from "../../rules/aero-omni";
 import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
 import AeroBoundary from "./AeroBoundary";
 import FighterSheet from "./sheet/FighterSheet";
+import BattleSpaceSheet from "./battlespace/BattleSpaceSheet";
+import { hasRecordSheet } from "./edit";
 import { AERO_HOME, editorHref } from "./routes";
 import { openAeroStorage } from "./storage";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -88,6 +90,7 @@ function SheetLoader({ id }: { id: string }) {
 
 function Sheet({ record, catalog, savedId, configuration }: { record: AeroRecord; catalog: Catalog; savedId: string; configuration?: string | undefined }) {
   const profile = sheetProfileFor(record.editionId, record.unitType);
+  const bsSheet = record.bs !== undefined && hasRecordSheet(record.editionId, record.unitType);
   const errors = useMemo(() => checkAero(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
   const title = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed unit";
   return (
@@ -101,7 +104,7 @@ function Sheet({ record, catalog, savedId, configuration }: { record: AeroRecord
           <Link className="bt-button bt-button--secondary" to={editorHref(savedId, configuration)}>
             Edit
           </Link>
-          {profile && (
+          {(profile || bsSheet) && (
             <button
               type="button"
               className="bt-button"
@@ -113,14 +116,14 @@ function Sheet({ record, catalog, savedId, configuration }: { record: AeroRecord
             </button>
           )}
         </div>
-        {profile ? (
+        {profile || bsSheet ? (
           <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers.</p>
         ) : (
           <p role="status">{`We have no record sheet for this unit type under ${aeroEditionName(record.editionId)}.`}</p>
         )}
-        {profile && errors > 0 && <p role="status">{`This unit has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
+        {(profile || bsSheet) && errors > 0 && <p role="status">{`This unit has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
-      {profile && <FighterSheet record={record} catalog={catalog} profile={profile} />}
+      {bsSheet ? <BattleSpaceSheet record={record} /> : profile && <FighterSheet record={record} catalog={catalog} profile={profile} />}
     </div>
   );
 }

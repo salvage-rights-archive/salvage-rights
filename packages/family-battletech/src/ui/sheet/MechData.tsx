@@ -1,4 +1,5 @@
 // The 'Mech data block: type and movement, the weapons and equipment inventory, the ammunition and the Battle Value.
+import { fighterArc } from "../../data/lam-tables";
 import { mapsheetsText } from "../../rules/catalog";
 import type { InventoryLine } from "../../rules/catalog";
 import Frame from "./Frame";
@@ -53,23 +54,35 @@ export function inventoryStep(count: number, room: number) {
   return { ...step, capacity: Math.floor(room / step.pitch) };
 }
 
-function Inventory({ x, top, bottom, lines }: { x: number; top: number; bottom: number; lines: InventoryLine[] }) {
+/** A Land-Air Mech's inventory under the current rules makes room for the sheet's Aero column. */
+const LAM_COLUMNS = {
+  ...COLUMNS,
+  dmg: { at: 356, anchor: "start" as const, width: 66 },
+  min: { at: 442, anchor: "middle" as const },
+  sht: { at: 482, anchor: "middle" as const },
+  med: { at: 522, anchor: "middle" as const },
+  lng: { at: 562, anchor: "middle" as const },
+  aero: { at: 603, anchor: "middle" as const },
+};
+
+function Inventory({ x, top, bottom, lines, lam = false }: { x: number; top: number; bottom: number; lines: InventoryLine[]; /** A Land-Air Mech under the current rules: the Aero column (our reading: the fighter firing arc, IO:AE p. 106). */ lam?: boolean }) {
+  const cols: Record<string, { at: number; anchor: "start" | "middle"; width?: number }> = lam ? LAM_COLUMNS : COLUMNS;
   const step = inventoryStep(lines.length, bottom - top);
   const shown = lines.length > step.capacity ? lines.slice(0, step.capacity - 1) : lines;
   const hidden = lines.length - shown.length;
   const baseline = (index: number) => top + step.pitch * index + step.size * 0.35;
   return (
     <g>
-      {HEADINGS.map(([key, text]) => (
-        <text key={key} x={x + COLUMNS[key].at} y={top - 28} fontSize={20} fontWeight={700} textAnchor={COLUMNS[key].anchor} fill={INK}>
+      {[...HEADINGS, ...(lam ? ([["aero", "Aero"]] as [string, string][]) : [])].map(([key, text]) => (
+        <text key={key} x={x + cols[key]!.at} y={top - 28} fontSize={20} fontWeight={700} textAnchor={cols[key]!.anchor} fill={INK}>
           {text}
         </text>
       ))}
       <line x1={x + 12} x2={x + 628} y1={top - 20} y2={top - 20} stroke={INK} strokeWidth={2} />
       {shown.map((line, index) => {
-        const cell = (key: keyof typeof COLUMNS, text: string) => {
-          const column = COLUMNS[key];
-          const fit = "width" in column ? squeeze(text, step.size, column.width) : {};
+        const cell = (key: string, text: string) => {
+          const column = cols[key]!;
+          const fit = column.width !== undefined ? squeeze(text, step.size, column.width) : {};
           return (
             <text key={key} x={x + column.at} y={baseline(index)} fontSize={step.size} textAnchor={column.anchor} fill={text === "—" ? FAINT : INK} {...fit}>
               {text}
@@ -92,11 +105,12 @@ function Inventory({ x, top, bottom, lines }: { x: number; top: number; bottom: 
             {line.short !== "" && cell("sht", line.short)}
             {line.medium !== "" && cell("med", line.medium)}
             {line.long !== "" && cell("lng", line.long)}
+            {lam && !line.sub && fighterArc(line.location) !== "" && cell("aero", fighterArc(line.location))}
           </g>
         );
       })}
       {hidden > 0 && (
-        <text x={x + COLUMNS.type.at} y={baseline(shown.length)} fontSize={step.size} fontStyle="italic" fill={INK}>
+        <text x={x + cols.type!.at} y={baseline(shown.length)} fontSize={step.size} fontStyle="italic" fill={INK}>
           {`and ${String(hidden)} more (see the editor)`}
         </text>
       )}
@@ -136,6 +150,18 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
           {facts.movementNote}
         </text>
       )}
+      {facts.lamMovement !== undefined && (
+        <g data-lam-movement="">
+          {facts.lamMovement.airMech !== undefined && (
+            <text x={x + 262} y={y + 108} fontSize={MIN_SIZE} fill={INK} {...squeeze(`AirMech ${facts.lamMovement.airMech}`, MIN_SIZE, 366)}>
+              {`AirMech ${facts.lamMovement.airMech}`}
+            </text>
+          )}
+          <text x={x + 262} y={y + 130} fontSize={MIN_SIZE} fill={INK} {...squeeze(`Fighter ${facts.lamMovement.fighter}`, MIN_SIZE, 366)}>
+            {`Fighter ${facts.lamMovement.fighter}`}
+          </text>
+        </g>
+      )}
       {pair("Walking:", bracketed(facts.walk, facts.walkBest), x + 40, y + 156, 25, 200)}
       {pair("Running:", bracketed(facts.run, facts.runBest), x + 40, y + 188, 25, 200)}
       {pair("Jumping:", facts.jump, x + 40, y + 220, 25, 200)}
@@ -156,7 +182,7 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       <text x={x + rect.w - 24} y={y + 322 - up} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
         (hexes)
       </text>
-      <Inventory x={x} top={y + 372 - up} bottom={linesTop - 22 - (facts.heatKey === undefined ? 0 : 24)} lines={facts.inventory} />
+      <Inventory x={x} top={y + 372 - up} bottom={linesTop - 22 - (facts.heatKey === undefined ? 0 : 24)} lines={facts.inventory} lam={facts.lamSheet !== undefined} />
       {facts.heatKey !== undefined && (
         <text x={x + 24} y={linesTop - 28} fontSize={MIN_SIZE} fontStyle="italic" fill={INK}>
           {facts.heatKey}

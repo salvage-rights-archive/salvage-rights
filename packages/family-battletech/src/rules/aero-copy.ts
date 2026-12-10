@@ -6,6 +6,8 @@ import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
 import { fighterKind } from "./aero";
 import type { AeroRecord } from "./aero";
 import { fighterAllowed } from "./aero-omni";
+import { bsFromAero, bsLacksIn, bsLacksOut } from "./battlespace-copy";
+import { BATTLESPACE } from "./battlespace-section";
 import type { Catalog } from "./catalog";
 import type { Lack } from "./copy-edition";
 import { copyName, unclaim } from "./edition-fit";
@@ -43,6 +45,9 @@ export function aeroLacks(record: AeroRecord, target: string, catalog: Catalog):
   if (!aeroTechBases(target).includes(record.techBase)) {
     lacks.push({ what: `${record.techBase === "clan" ? "Clan" : record.techBase === "mixed" ? "Mixed" : "Inner Sphere"} technology`, why: `${name} does not build with it; the copy keeps it, and the rules check names it.` });
   }
+  // BattleSpace holds weapon classes per arc, not single weapons: what a copy into or out of it leaves behind is named by its own rule (rules/battlespace-copy.ts).
+  if (record.bs !== undefined && target !== BATTLESPACE) lacks.push(...bsLacksOut(record));
+  if (record.bs === undefined && target === BATTLESPACE) lacks.push(...bsLacksIn(record));
   if (record.omni !== undefined) lacks.push({ what: "The OmniFighter chassis", why: `the copy is an ordinary fighter with this configuration's parts${fighterAllowed({ unitType: record.unitType, editionId: target, techBase: record.techBase }).ok ? "; use Make Omni to build a chassis again" : ""}.` });
   if (record.official !== undefined) lacks.push({ what: "The OFFICIAL mark", why: "a copy is not the official design." });
   return lacks;
@@ -53,6 +58,15 @@ export function copyAeroToEdition(record: AeroRecord, target: string, catalog: C
   const lacks = aeroLacks(record, target, catalog);
   const copy: AeroRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: target, name: { ...record.name, model: copyName(record.name.model) } };
   delete copy.omni;
+  // Into BattleSpace the unit gets its own section and none of the AeroTech weapons or armor; out of it the section goes (the lacks name what it held).
+  if (target === BATTLESPACE && record.bs === undefined) {
+    copy.bs = bsFromAero(record);
+    copy.mounts = [];
+    copy.armor = { type: "standard", tons: 0, points: {} };
+  } else if (target !== BATTLESPACE && record.bs !== undefined) {
+    delete copy.bs;
+    copy.armor = { type: "standard", tons: 0, points: {} };
+  }
   unclaim(copy);
   // Rules levels belong to the current edition only (AeroRecord.rulesLevel): the other editions have none.
   if (target === DEFAULT_AERO_EDITION) copy.rulesLevel = copy.rulesLevel ?? "standard";
