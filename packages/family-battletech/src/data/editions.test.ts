@@ -89,8 +89,8 @@ describe("the Master Rules, Revised edition", () => {
       ["compendium-1990", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
       // The BattleTech Manual builds the BattleMech, the LAM and the seven vehicles, and lists its fixed infantry (plan manual-1987).
       ["manual-1987", ["mech", "vehicle", "infantry"]],
-      // BattleTech, Second Edition builds the BattleMech, and CityTech its vehicles (plan second-edition, tasks 2-3).
-      ["second-edition", ["mech", "vehicle"]],
+      // BattleTech, Second Edition builds the BattleMech, and CityTech its vehicles and fifteen platoons (plan second-edition, tasks 2-4).
+      ["second-edition", ["mech", "vehicle", "infantry"]],
     ]);
     // The picker runs newest first down to oldest by its books' dates, the newest errata of a book counting as its date.
     const dates = offeredEditions().map((e) => latestDate(e.books[0]?.title ?? "") ?? "");
