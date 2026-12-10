@@ -170,7 +170,7 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
     bvRow,
     ...(beside === undefined ? [] : [["BV1", `${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`] as [string, string]]),
-    ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
+    ["Cost", cost.none === true ? "not printed" : `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   // The data frame holds fourteen rows at 50 units; one more (the edition's level) takes them closer.
   const rowGap = data.length > 14 ? 46 : 50;
