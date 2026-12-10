@@ -3,7 +3,7 @@
 // only) opens with its weapons and an offer to convert it.
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
-import { BUILDING_ARMOR_PER_TON, POWER_GENERATORS, STRUCTURAL_OPTIONS, structuralOptionOf } from "../../data/building";
+import { BUILDING_ARMOR_PER_TON, buildingClassOf } from "../../data/building";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { toBuildingBlk } from "../../rules/building/blk";
@@ -13,7 +13,7 @@ import { checkBuilding } from "../../rules/building/checks";
 import type { BuildingFinding } from "../../rules/building/checks";
 import { armorRate, buildingTally, crewTally, heatBalance } from "../../rules/building/construct";
 import { buildingCost } from "../../rules/building/cost";
-import { convertEmplacement, emplacementBand, maxArmorTons } from "../../rules/building/make";
+import { convertEmplacement, emplacementBand } from "../../rules/building/make";
 import { conversionAlert } from "../../rules/megamek/export-notes";
 import { Disclosure, Rows, cbills } from "../editor/CalculatorPanel";
 import LeaveConfirm from "../editor/LeaveConfirm";
@@ -22,8 +22,10 @@ import { NumberField, SelectField, TextField } from "../aero/fields";
 import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import "../aero/aero.scss";
 import BuildingBoundary from "./BuildingBoundary";
-import { emplacementTypes, mountFor, offeredEquipment, setArmorTons, setCf, setGenerator, setOption, setType, turretable } from "./edit";
+import { emplacementTypes, setArmorTons } from "./edit";
 import type { BuildingOnEdit } from "./edit";
+import { EquipmentPanel, OpeningsPanel, StructurePanel } from "./BuildingPanels";
+import { feedOf, matesOf } from "../../rules/building/complex";
 import { BUILDING_HOME, buildingEditorHref, buildingSheetHref } from "./routes";
 import { downloadBuilding, openBuildingStorage } from "./storage";
 import type { BuildingStorage } from "./storage";
@@ -33,7 +35,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: BuildingStorage; catalog: Catalog; record: BuildingRecord };
+  | { state: "ready"; storage: BuildingStorage; catalog: Catalog; record: BuildingRecord; others: BuildingRecord[] };
 
 /** The editor for the unit named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function BuildingEditorPage() {
@@ -57,7 +59,10 @@ function Loader({ id }: { id: string }) {
         if (!live) return;
         if (!entry) setLoaded({ state: "missing" });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
-        else setLoaded({ state: "ready", storage, catalog, record: entry.record });
+        else {
+          const others = (await storage.list().catch(() => [])).flatMap((e) => (e.record ? [e.record] : []));
+          if (live) setLoaded({ state: "ready", storage, catalog, record: entry.record, others });
+        }
       } catch {
         if (live) setLoaded({ state: "failed" });
       }
@@ -67,7 +72,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} others={loaded.others} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -89,12 +94,15 @@ const TECH = [
   { value: "clan", label: "Clan" },
 ];
 
-function Editor({ initial, catalog, storage }: { initial: BuildingRecord; catalog: Catalog; storage: BuildingStorage }) {
+function Editor({ initial, catalog, storage, others }: { initial: BuildingRecord; catalog: Catalog; storage: BuildingStorage; others: BuildingRecord[] }) {
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft, reset } = useRecordHistory(initial, (r) => storage.save(r));
   const [alert, setAlert] = useState("");
   const headingRef = useRef<HTMLHeadingElement>(null);
-  const findings = useMemo(() => checkBuilding(record, catalog), [record, catalog]);
+  const mates = useMemo(() => matesOf(record, others), [record, others]);
+  const feed = useMemo(() => feedOf(mates, catalog), [mates, catalog]);
+  const findings = useMemo(() => checkBuilding(record, catalog, mates), [record, catalog, mates]);
   const title = `${record.name.chassis} ${record.name.model}`.trim();
+  const classLabel = buildingClassOf(record.structure?.classification ?? "gun-emplacement")?.label ?? "Building";
   const old = record.kind === "emplacement";
 
   return (
@@ -104,8 +112,8 @@ function Editor({ initial, catalog, storage }: { initial: BuildingRecord; catalo
           <Link className="bt-back" to={BUILDING_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs
           </Link>
-          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed gun emplacement"}</h1>
-          <p className="bt-hint">{old ? "A gun emplacement of MegaMek's older kind (weapons only)." : "Gun emplacement, built under Tactical Operations: Advanced Rules (pp. 126-132)."}</p>
+          <h1 ref={headingRef} tabIndex={-1}>{title || (old ? "Unnamed gun emplacement" : "Unnamed building")}</h1>
+          <p className="bt-hint">{old ? "A gun emplacement of MegaMek's older kind (weapons only)." : `${classLabel}, built under Tactical Operations: Advanced Rules (pp. 126-139).`}</p>
         </div>
         <div className="bt-actions">
           <button type="button" className="bt-button" disabled={!dirty} onClick={() => { void save(); }}>
@@ -128,6 +136,10 @@ function Editor({ initial, catalog, storage }: { initial: BuildingRecord; catalo
             className="bt-button bt-button--secondary"
             onClick={() => {
               const file = toBuildingBlk(record, catalog);
+              if (file.refused !== undefined) {
+                setAlert(file.refused);
+                return;
+              }
               downloadText(file.fileName, file.text);
               setStatus("Download for MegaMekLab started.");
               setAlert(conversionAlert(file.warnings));
@@ -153,9 +165,10 @@ function Editor({ initial, catalog, storage }: { initial: BuildingRecord; catalo
       <div className="bt-editor__body">
         <div className="bt-editor__fields" data-picture="false">
           <IdentityPanel record={record} onEdit={edit} />
-          {old ? <ConvertPanel record={record} onConvert={(next) => { reset(next); void storage.save(next).then(() => { setStatus("Converted and saved."); }, () => { setStatus("Converted. Save to keep it."); }); }} /> : <StructurePanel record={record} catalog={catalog} onEdit={edit} />}
+          {old ? <ConvertPanel record={record} onConvert={(next) => { reset(next); void storage.save(next).then(() => { setStatus("Converted and saved."); }, () => { setStatus("Converted. Save to keep it."); }); }} /> : <StructurePanel record={record} catalog={catalog} onEdit={edit} feed={feed} />}
         </div>
         <EquipmentPanel record={record} catalog={catalog} onEdit={edit} />
+        {!old && <OpeningsPanel record={record} onEdit={edit} />}
       </div>
 
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
@@ -188,98 +201,6 @@ function IdentityPanel({ record, onEdit }: { record: BuildingRecord; onEdit: Bui
   );
 }
 
-function StructurePanel({ record, catalog, onEdit }: { record: BuildingRecord; catalog: Catalog; onEdit: BuildingOnEdit }) {
-  const s = record.structure;
-  if (!s) return null;
-  const type = s.type ?? "light";
-  const [low, high] = emplacementBand(type);
-  const tons = s.armor === 0 ? 0 : Math.ceil(s.armor / armorRate(record));
-  const generator = record.mounts.find((m) => m.generator !== undefined)?.generator ?? "";
-  return (
-    <section className="bt-panel" aria-labelledby="bld-structure">
-      <h2 id="bld-structure">Structure</h2>
-      <p className="bt-hint">A gun emplacement is one hex, one level (TO:AR p. 115).</p>
-      <SelectField id="bld-type" label="Type" value={type} options={emplacementTypes().map((t) => ({ value: t.id, label: `${t.label} (CF ${String(t.cf[0])} to ${String(t.cf[1])})` }))} onChange={(v) => { onEdit((d) => { setType(d, v as typeof type); }); }} />
-      <NumberField id="bld-cf" label="Construction Factor" value={s.cf} min={low} max={high} hint={`${String(low)} to ${String(high)} for a ${type} emplacement.`} onValid={(v) => { if (v !== null) onEdit((d) => { setCf(d, v); }, "cf"); }} />
-      <NumberField id="bld-armor" label="Armor, tons" value={tons} min={0} max={maxArmorTons(record)} hint={`${number(s.armor)} points; at most ${String(maxArmorTons(record))} tons under the CF.`} onValid={(v) => { if (v !== null) onEdit((d) => { setArmorTons(d, v); }, "armor"); }} />
-      <SelectField
-        id="bld-generator"
-        label="Power generator"
-        value={generator}
-        options={[{ value: "", label: "None (local grid)" }, ...POWER_GENERATORS.map((g) => ({ value: g.id, label: g.label }))]}
-        onChange={(v) => { onEdit((d) => { const g = POWER_GENERATORS.find((x) => x.id === v); setGenerator(d, catalog, g?.id, { ...(g?.megamek === undefined ? {} : { megamek: g.megamek }), label: g?.label ?? "" }); }); }}
-        hint="Weighs what TO:AR p. 132 gives for the hex and the energy weapons; the rules check says if it is changed."
-      />
-      <fieldset className="bt-field">
-        <legend>Structural options</legend>
-        {STRUCTURAL_OPTIONS.filter((o) => o.classes.includes("gun-emplacement") && (o.types === undefined || o.types.includes(type))).map((o) => (
-          <label key={o.id} className="bt-check">
-            <input type="checkbox" checked={(s.options ?? []).includes(o.id)} onChange={(event) => { onEdit((d) => { setOption(d, o.id, event.target.checked); }); }} />
-            {` ${o.label} (${o.id === "heavy-metal" ? "room x 0.75, " : "no weight, "}cost x ${String(structuralOptionOf(o.id)?.costMultiplier ?? 1)})`}
-          </label>
-        ))}
-        <span className="bt-hint">MegaMek files cannot hold these; the download leaves them out and says so.</span>
-      </fieldset>
-    </section>
-  );
-}
-
-function EquipmentPanel({ record, catalog, onEdit }: { record: BuildingRecord; catalog: Catalog; onEdit: BuildingOnEdit }) {
-  const [pick, setPick] = useState("");
-  const [all, setAll] = useState(false);
-  const offered = useMemo(() => offeredEquipment(record, catalog, all, undefined), [record, catalog, all]);
-  const shown = record.mounts.filter((m) => m.generator === undefined);
-  return (
-    <section className="bt-panel" aria-labelledby="bld-equipment">
-      <h2 id="bld-equipment">{record.kind === "emplacement" ? "Weapons" : "Weapons and equipment"}</h2>
-      <div className="bt-field">
-        <label htmlFor="bld-add">Add an item</label>
-        <select id="bld-add" value={pick} onChange={(event) => { setPick(event.target.value); }}>
-          <option value="">Choose an item</option>
-          {offered.map((row) => (
-            <option key={row.id} value={row.id}>{`${row.name} (${row.techBase === "clan" ? "Clan" : "IS"}${typeof row.tons === "number" ? `, ${String(row.tons)} t` : ""})`}</option>
-          ))}
-        </select>
-        <button
-          type="button"
-          className="bt-button"
-          disabled={pick === ""}
-          onClick={() => {
-            const row = offered.find((r) => r.id === pick);
-            if (!row) return;
-            onEdit((d) => { d.mounts.push(mountFor(d, row)); });
-          }}
-        >
-          Add
-        </button>
-        <label className="bt-check">
-          <input type="checkbox" checked={all} onChange={(event) => { setAll(event.target.checked); }} />
-          {" Show every era and technology base"}
-        </label>
-      </div>
-      {shown.length === 0 ? <p className="bt-hint">Nothing mounted yet.</p> : (
-        <table className="bt-table">
-          <thead>
-            <tr><th scope="col">Item</th><th scope="col">Turret</th><th scope="col"><span className="sr-only">Remove</span></th></tr>
-          </thead>
-          <tbody>
-            {shown.map((m) => (
-              <tr key={m.id}>
-                <td>{m.name}</td>
-                <td>{record.kind === "building" && turretable(m) ? <input type="checkbox" aria-label={`${m.name} in the turret`} checked={m.turret === true} onChange={(event) => { onEdit((d) => { const x = d.mounts.find((y) => y.id === m.id); if (x) { if (event.target.checked) x.turret = true; else delete x.turret; } }); }} /> : ""}</td>
-                <td>
-                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${m.name}`} onClick={() => { onEdit((d) => { d.mounts = d.mounts.filter((y) => y.id !== m.id); }); }}>
-                    Remove
-                  </button>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      )}
-    </section>
-  );
-}
 
 /** The offer to turn an older emplacement into a gun emplacement building. */
 function ConvertPanel({ record, onConvert }: { record: BuildingRecord; onConvert: (next: BuildingRecord) => void }) {
