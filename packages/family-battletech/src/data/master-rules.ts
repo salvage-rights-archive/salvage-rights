@@ -259,14 +259,23 @@ export interface EditionRules {
    * sets no least weight for the parts and says only that the total may not exceed the tonnage (Fourth Edition p. 40). */
   underweight: { level: "error" | "note"; page: number };
   /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). `perWeapon` where the book asks
-   * it of each weapon rather than of each kind of weapon, so two launchers need two tons (BattleTech, Second Edition p. 39). */
-  minimumAmmo: { tons: number; machineGunTons: number; page: number; perWeapon?: true };
+   * it of each weapon rather than of each kind of weapon, so two launchers need two tons (BattleTech, Second Edition p. 39); `false` where a book
+   * derives the least of each weapon from the base and its own book shares one ton among the launchers (Battledroids p. 25). */
+  minimumAmmo: { tons: number; machineGunTons: number; page: number; perWeapon?: boolean };
   /** The rows of the Internal Structure Table this book prints differently from the shared one, with its page (BattleTech, Second Edition
    * prints 15 boxes for a 60 ton 'Mech's legs and 14 for a 65 tonner, its passing table p. 38). Absent: the shared table holds. */
   structure?: { page: number; rows: Record<number, Partial<StructureRow>> };
   /** How many of its free heat sinks the engine holds, where the book prints a count rather than the rating / 25 rule of the later books:
-   * the Second Edition's engine holds all ten (p. 39). Absent: the rating / 25 rule holds. */
+   * the Second Edition's engine holds all ten (p. 39), and Battledroids' engine holds none, so each sink takes a slot (pp. 24-25). Absent: the
+   * rating / 25 rule holds. */
   sinksInEngine?: number;
+  /** The jump jet's weight for each Jumping MP where the book gives one figure at every tonnage rather than the Jump Jets Table's bands, and where
+   * it caps the jets at the walking speed: Battledroids prints half a ton a jet for every tonnage, with no cap (p. 24). `cap: "none"` leaves the
+   * check's walking-speed limit out. Absent: the bands (TechManual p. 51) and the walking-speed cap. */
+  jumpJet?: { tonsPerMp: number; page: number; cap?: "none" };
+  /** The weight of an engine rating the book prints differently from the shared Engine Table, by rating: Battledroids prints 6.5 tons for its 170
+   * engine where the table prints 6 (p. 23). Absent: the shared table holds. */
+  engineWeight?: Record<number, number>;
   /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts
    * a weapon's own standard bins first, then shares these out, a ton to one kind of weapon at most. */
   munitionFills: { ammo: string[]; fills: string[]; page: number }[];

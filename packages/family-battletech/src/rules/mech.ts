@@ -352,11 +352,12 @@ export const superheavyOf = (record: Pick<MechRecord, "tons">): SuperheavyRules 
 export const slotsFor = (record: Pick<MechRecord, "tons">, standard: number): number => (superheavyOf(record) ? Math.ceil(Math.round(standard * SUPERHEAVY.slotFactor * 1e6) / 1e6) : standard);
 /** The structure points of a tonnage: TechManual's table, or the superheavy one above 100 tons. */
 /** The Internal Structure row for a tonnage: the shared table, with the edition's own rows over it where its book prints any (BattleTech, Second
- * Edition's 60 and 65 ton legs, p. 38). */
+ * Edition's 60 and 65 ton legs, p. 38; Battledroids' 5-ton row, p. 24). An edition's row for a tonnage the shared table has not is the whole row. */
 export const structureRowOf = (tons: number, editionId?: string): StructureRow | undefined => {
   const base = own(INTERNAL_STRUCTURE.rows, tons) ?? (tons > SUPERHEAVY.standardMaxTons ? own(SUPERHEAVY.structure.rows, tons) : undefined);
   const mine = editionId === undefined ? undefined : own(rulesetOf(editionId).rules?.structure?.rows ?? {}, tons);
-  return base === undefined || mine === undefined ? base : { ...base, ...mine };
+  if (mine === undefined) return base;
+  return base === undefined ? (mine as StructureRow) : { ...base, ...mine };
 };
 /** The critical slots a structure type takes on this 'Mech: the superheavy table's where it prints one (endo steel 7, endo composite 4), else the type's own. */
 export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): number {
@@ -492,20 +493,22 @@ function armorTonsFor(record: Pick<MechRecord, "editionId">, points: number, mul
   return t;
 }
 
-/** Engine weight: the printed column for the type times its stated factor, rounded up to a half ton. null if unknown. */
-export function engineTons(type: string, rating: number, fractional = false): number | null {
+/** Engine weight: the printed column for the type times its stated factor, rounded up to a half ton, with an edition's own figure for a rating over
+ * the shared table (Battledroids' 170 engine, p. 23). null if unknown. */
+export function engineTons(type: string, rating: number, fractional = false, editionId?: string): number | null {
   const engine = own(ENGINE_TYPES.types, type);
   if (engine?.weightTable) return own(engine.weightTable, rating) ?? null;
-  const standard = own(ENGINE_WEIGHTS.rows, rating);
+  const mine = editionId === undefined ? undefined : own(rulesetOf(editionId).rules?.engineWeight ?? {}, rating);
+  const standard = mine ?? own(ENGINE_WEIGHTS.rows, rating);
   // Fractional accounting (Maximum Tech p. 57) keeps the fraction, to two decimals.
   return engine && standard !== undefined ? (fractional ? Math.round(standard * engine.weightFactor * 100) / 100 : ceilHalf(standard * engine.weightFactor)) : null;
 }
 
 /** Structure weight: a tenth of the tonnage, times the type's factor, rounded up to a half ton; a tripod's is then 10 percent
  * heavier, rounded up to a half ton again (IO:AE printed p.159). null if unknown. */
-export function structureTons(type: string, tons: number, configuration = "biped", utilityShare: number | undefined = undefined, fractional = false): number | null {
+export function structureTons(type: string, tons: number, configuration = "biped", utilityShare: number | undefined = undefined, fractional = false, editionId?: string): number | null {
   const structure = own(STRUCTURE_TYPES.types, type);
-  if (!structure || !structureRowOf(tons)) return null;
+  if (!structure || !structureRowOf(tons, editionId)) return null;
   // A superheavy 'Mech's structure weighs twice what the type's share of a standard one does (IO:AE printed p.155: 20, 10, 15 and 40 percent).
   // A utility 'Mech allocates a fixed share of its tonnage to internal structure, whatever the type (Maximum Tech p. 64, the share is the edition's data).
   const heavy = tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1;
@@ -524,7 +527,7 @@ function frankenStructureTons(record: MechRecord): number | null {
   const share = FRANKENMECH.structureShare;
   let sum = 0;
   for (const loc of Object.keys(structurePoints(record)) as LocationCode[]) {
-    const donor = structureTons(record.frankenmech?.structures?.[loc] ?? record.chassis.structure, donorTons(record, loc));
+    const donor = structureTons(record.frankenmech?.structures?.[loc] ?? record.chassis.structure, donorTons(record, loc), "biped", undefined, false, record.editionId);
     if (donor === null) return null;
     sum += donor * (loc === "HD" || loc === "CT" || loc === "LT" || loc === "RT" ? share[loc] : share.limb);
   }
@@ -715,10 +718,10 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   const { chassis } = record;
   const lines: WeightLine[] = [];
 
-  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? levelThreeFor(rulesetOf(record.editionId), record.rulesLevel)?.options.utility.structureShare : undefined, record.levelThree?.fractional === true) });
+  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? levelThreeFor(rulesetOf(record.editionId), record.rulesLevel)?.options.utility.structureShare : undefined, record.levelThree?.fractional === true, record.editionId) });
   const conversion = conversionTons(record);
   if (conversion !== null) lines.push({ label: "Conversion equipment", tons: conversion });
-  lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record), record.levelThree?.fractional === true) });
+  lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record), record.levelThree?.fractional === true, record.editionId) });
 
   const gyro = own(GYROS.types, chassis.gyro);
   const rating = engineRatingOf(record);
