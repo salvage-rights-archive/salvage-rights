@@ -242,7 +242,9 @@ function convert(text: string, catalog: Catalog, editionId: string, newId: () =>
     const ours = writtenName(m, row, record, catalog);
     const again = look(ours);
     const againAs = again?.kind === "ammunition" ? standardAmmoOf(ours, again, catalog)?.id : undefined;
-    if (again?.id !== m.equipmentId || (againAs === again?.id ? undefined : againAs) !== m.loadedAs) m.spelling = spelledAs[i] ?? m.name;
+    const filesOwn = spelledAs[i];
+    if (filesOwn !== undefined && filesOwn.trim().toLowerCase() !== ours.trim().toLowerCase()) m.spelling = filesOwn;
+    else if (again?.id !== m.equipmentId || (againAs === again?.id ? undefined : againAs) !== m.loadedAs) m.spelling = spelledAs[i] ?? m.name;
   });
   const unknown = [...new Set(record.mounts.filter((m) => m.equipmentId === null && m.generator === undefined).map((m) => m.name))];
   if (unknown.length > 0) notes.push(`Not in our equipment table: ${unknown.join(", ")}.`);
