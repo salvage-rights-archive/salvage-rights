@@ -1,7 +1,7 @@
 // The Alpha Strike unit as a card shows it, plus the player's own additions. Plain data; nothing here throws on text it does not
 // understand: an unknown special is kept as typed (`raw`) and reported by `unitFindings`, never dropped.
 import type { RulesLevel } from "../data/chassis";
-import { AS_AEROSPACE_ROLES, AS_CITES, AS_EDITION, AS_GROUND_ROLES, AS_MOVE_MODES, AS_PLAY_SPECIAL_CODES, AS_SPECIAL_CODES, AS_UNIT_TYPES, ARTX_FAMILY, DEFAULT_SKILL } from "../data/alpha-strike";
+import { AS_AERO_SPECIAL_CODES, AS_AEROSPACE_ROLES, AS_CITES, AS_EDITION, AS_GROUND_ROLES, AS_MOVE_MODES, AS_PLAY_SPECIAL_CODES, AS_SPECIAL_CODES, AS_UNIT_TYPES, ARTX_FAMILY, DEFAULT_SKILL } from "../data/alpha-strike";
 
 /** 8" ground; 6" with mode "j" jump; vehicles carry their motive letter. */
 export interface AsMove {
@@ -22,6 +22,19 @@ export interface AsSpecial {
   raw: string;
 }
 
+/** The weapon classes an arc of a large aerospace unit may carry (ASC pp. 101-103, 114, 143): standard, capital, sub-capital and capital/sub-capital missiles. */
+export type AsArcClass = "std" | "cap" | "scap" | "msl";
+
+/** One firing arc of a Small Craft, DropShip, JumpShip, WarShip or space station: its damage by class at each range bracket, and the specials the arc carries on its own line. */
+export interface AsArc {
+  /** The arc as the card names it ("Nose", "Left Wing", "Left Side", "Front", "Fore-Left", ...). */
+  name: string;
+  /** Damage by weapon class; a class the arc has no weapons of is absent. */
+  classes: Partial<Record<AsArcClass, { s: AsDamage; m: AsDamage; l: AsDamage; e: AsDamage }>>;
+  /** What the card's SPE line of the arc holds (FLK, PNT, AC and the like, worked out for the arc alone). */
+  specials?: AsSpecial[];
+}
+
 export interface AsCard {
   type: string;
   size: number;
@@ -36,6 +49,8 @@ export interface AsCard {
   structure: number;
   threshold?: number;
   specials: AsSpecial[];
+  /** The firing arcs of a large aerospace unit (its card prints them on the back); absent for every other unit. Additive: `damage` stays the unit's own S/M/L/E line. */
+  arcs?: AsArc[];
 }
 
 export const AS_SOURCE_KINDS = ["manual", "file", "mordel", "mul-export", "scan", "converted"] as const;
@@ -96,7 +111,7 @@ export function newAsUnit(id: string): AsUnit {
 
 export type Parsed<T> = { ok: true; value: T } | { ok: false };
 
-const MOVE_PART = /^(\d+)\s*(?:"|″|”|in|inch|inches)?\s*([A-Za-z]*)$/;
+const MOVE_PART = /^(\d+(?:\.\d+)?)\s*(?:"|″|”|in|inch|inches)?\s*([A-Za-z]*)$/;
 
 /** `8"/6"j` becomes two moves; the quote marks and spaces are optional, a blank text is no movement. */
 export function parseMove(text: string): Parsed<AsMove[]> {
@@ -147,10 +162,10 @@ function splitTop(text: string): string[] {
 }
 
 /** A code is known if it is on the Appendix list or is an artillery code. */
-export const knownSpecial = (code: string): boolean => AS_SPECIAL_CODES.includes(code) || AS_PLAY_SPECIAL_CODES.includes(code) || ARTX_FAMILY.test(code);
+export const knownSpecial = (code: string): boolean => AS_SPECIAL_CODES.includes(code) || AS_PLAY_SPECIAL_CODES.includes(code) || AS_AERO_SPECIAL_CODES.includes(code) || ARTX_FAMILY.test(code);
 
 // Longest code first, so BHJ2 wins over BHJ; the value marks that may follow a code start with a digit, a slash, a dash or a star.
-const BY_LENGTH = [...AS_SPECIAL_CODES, ...AS_PLAY_SPECIAL_CODES].sort((a, b) => b.length - a.length);
+const BY_LENGTH = [...AS_SPECIAL_CODES, ...AS_PLAY_SPECIAL_CODES, ...AS_AERO_SPECIAL_CODES].sort((a, b) => b.length - a.length);
 
 /** Splits the head of a special into its code and the value text after it. */
 function splitCode(head: string): { code: string; rest: string } {
