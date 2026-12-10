@@ -121,7 +121,8 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               {entry.weapon === "lrm" && three !== undefined && (
                 <li>{`Range modifiers by hex, 0 to ${String(three.lrmRange.length - 1)}: ${three.lrmRange.map((n) => (n > 0 ? `+${String(n)}` : String(n))).join(", ")} (${here(`platoon:${entry.id}`)})`}</li>
               )}
-              <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
+              {/* The book's own balance figure, where it prints no price: the platoon is compared by its cost/tonnage. */}
+              <li>{entry.costTonnage !== undefined ? `Cost/tonnage ${String(entry.costTonnage)}: the book's balance figure (${cited(units.platoons.unitsPage)})` : cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
               {label !== undefined && <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${bvCite})`}</li>}
               {bv.bv !== undefined && listedBv?.additions !== undefined && <li className="bt-readout__note">{`Includes ${listedBv.additions.map((a) => `${a.label} +${String(a.points)}`).join(", ")}`}</li>}
               {bv.bv !== undefined && listedBv?.perSquad !== undefined && (

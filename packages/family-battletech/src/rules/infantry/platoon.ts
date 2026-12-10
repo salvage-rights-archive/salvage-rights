@@ -431,6 +431,9 @@ export function infantryCost(record: InfantryRecord, catalog: Catalog): Infantry
     const listed = listedInfantryCost(record, units, pricing, catalog);
     return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? (listed.unpriced.length > 0 ? listed.unpriced : ["the platoon type"]) : [], cite: listed.cite, ...(listed.optionCite === undefined ? {} : { optionCite: listed.optionCite }) };
   }
+  // Its book prints no price at all and borrows none (BattleTech, Second Edition): the platoon is balanced by its cost/tonnage, which the screens read
+  // from the entry, and no later book's method prices it.
+  if (units && pricing === undefined) return { total: 0, perTrooper: 0, notes: [], unpriced: ["the book prints no price"] };
   const p = platoonOf(record, catalog);
   const notes: string[] = [];
   const unpriced: string[] = [];

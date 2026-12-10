@@ -373,19 +373,22 @@ export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
     carry(equipment, base.equipment ?? new Map(), companion.equipment);
     carry(parts, base.parts ?? new Map(), companion.parts);
   }
+  const rules = deriveRules(base.rules, diff);
   return {
     ...base,
     edition: diff.edition,
     base: diff.base,
     pageMap: diff.pages,
     levels,
+    // A book that prints no price and borrows none (BattleTech, Second Edition) shows no cost at all, as it shows no Battle Value.
+    cost: rules.cost !== undefined || rules.costBorrowed !== undefined,
     levelLabels,
     levelText,
     ...(diff.techBases === undefined ? {} : { techBases: [...diff.techBases] }),
     listCite,
     equipment,
     parts,
-    rules: deriveRules(base.rules, diff),
+    rules,
     // What the older book leaves out of the BV1 note A (data/bv1.ts `bv1Book`); a later derivation still reads the newest declaration's list.
     bv1: diff.bv1 === undefined ? base.bv1 : { ...base.bv1, ...diff.bv1 },
   };
