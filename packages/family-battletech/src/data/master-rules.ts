@@ -250,6 +250,11 @@ export interface EditionRules {
   starLeagueLending: false;
   /** Armor points come from tons by rounding to the nearest point (p. 119), not down. */
   armorRounding: "nearest";
+  /** The book puts no limit on a torso's front and rear armor together: each of the eleven armor locations may carry twice the internal structure of its location, so the rear of a torso
+   * may carry as much as its front (Battledroids p. 25, BattleTech Second Edition p. 40, The BattleTech Manual p. 80). `page` is the book's own page for that rule. The checks, the armor
+   * editor, the paper doll and the record sheet all read it through `rearArmorOwnMaximum` (rules/mech.ts). Absent: front and rear together within twice the structure, as every book from the
+   * 1990 Compendium on prints, and the rule is offered as an alternative rule at Licensed non-canon (data/alternative-rules.ts). */
+  rearArmorOwnMaximum?: { page: number };
   /** Unused tonnage: an error where the book says a 'Mech's weight "may not fall short" of its tonnage (the page that says so), a note where it
    * sets no least weight for the parts and says only that the total may not exceed the tonnage (Fourth Edition p. 40). */
   underweight: { level: "error" | "note"; page: number };

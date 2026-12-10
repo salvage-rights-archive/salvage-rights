@@ -1,8 +1,8 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
-import { mapPath, outline, polygonPath, slab, type IDecor } from "./parts-kit";
+import { mapPath, outline, polygonPath, round, slab, type IDecor } from "./parts-kit";
 import { frontPod, FIGHTER_INSET, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
 import { HULL_TOP, STAR_AT, STAR_FACE, topPod } from "./parts-top";
-import { PARTS, type PartId } from "./parts";
+import { PART_PIVOTS, PARTS, type PartId } from "./parts";
 import { placePoint, type IPlacement } from "./geometry";
 import type { BubblePoint } from "./shape-bubbles";
 import type { IDollExtra, IDollGuide, IDollLayout, IDollLocation, IDollVariant } from "./layouts";
@@ -364,6 +364,82 @@ const withShields = (layout: IDollLayout, shields: NonNullable<IDollVariant["shi
     return { ...layout, front: [...added, ...layout.front.map((location) => moved.get(location.loc) ?? location)] };
 };
 
+// ---- Rear torsos as large as the front ones, for a design whose rear armor has a maximum of its own (rules/mech.ts `rearArmorOwnMaximum`): the
+// rule of Battledroids, the Second Edition and the 1987 Manual, whose sheets draw the back of the torso at the front's size. Each rear torso is its
+// front torso's back: the same plates under a back's drawing (parts-front.tsx, Backs; parts-top.tsx, the aft hull), filled as the front's are, so
+// a rear as full as the front is the same circles at the same spacing. The three stand as the front torsos do, moved down to where the small rear
+// torsos start, so whatever stood clear above those (feet, leg labels) is as clear of these. A side torso's name stands beside it, outside, as the
+// small one's did, and the center torso's under its foot.
+
+interface IBack {
+    /** The part that draws the back of the front torso part. */
+    part: PartId;
+    /** Where the name goes, in the part's own drawing units: for a side torso the end of its first line, beside the shoulder and clear of the
+     * shell (no further out than the small rear torso's name stood, so the figure is drawn no smaller for it); for a center torso the foot of the
+     * shell on the center line, which the name stands under. */
+    name: BubblePoint;
+    /** Where a side torso's short name (its code, at the sheet's size, where two lines are taller than the shoulder) hangs from: beside the
+     * fins, clear of their tips. Without it the short name stands where the name does. */
+    hang?: BubblePoint;
+}
+
+/** A hull seen from above: the stern vent hangs 26 under the spine's last plate, which ends 20 short of its row of 150. */
+const hullBacks = (rows: 2 | 3 | 4): Partial<Record<PartId, IBack>> => ({
+    [`hull-center-${rows}`]: { part: `hull-aft-center-${rows}`, name: [0, rows * 150 - 20 + 26] },
+    [`hull-flank-${rows}`]: { part: `hull-aft-flank-${rows}`, name: [-200, 46] },
+});
+
+const BACKS: Partial<Record<PartId, IBack>> = {
+    "torso-center": { part: "torso-center-back", name: [0, 604] },
+    "torso-center-trunk": { part: "torso-center-trunk-back", name: [0, 488] },
+    "torso-center-legless": { part: "torso-center-legless-back", name: [0, 750] },
+    "torso-side": { part: "torso-side-back", name: [-240, 214], hang: [-264, 284] },
+    "torso-side-wide": { part: "torso-side-wide-back", name: [-240, 214], hang: [-264, 284] },
+    // A superheavy's second shell stands a little further out than the first.
+    "torso-center-super": { part: "torso-center-back-super", name: [0, 618] },
+    "torso-center-trunk-super": { part: "torso-center-trunk-back-super", name: [0, 498] },
+    "torso-side-super": { part: "torso-side-back-super", name: [-246, 214], hang: [-270, 284] },
+    ...hullBacks(2), ...hullBacks(3), ...hullBacks(4),
+};
+
+/** How far under a shell's foot a name's first line stands, and where a short name (the code, at the sheet's size) hangs from. */
+const NAME_UNDER = { line: 30, hang: 10 } as const;
+/** How much lower than the small rear torsos the large ones start on a body seen from the front. */
+const SHOULDER_ROOM = 24;
+
+const REAR_OF_FRONT: [string, string][] = [["ltr", "lt"], ["rtr", "rt"], ["ctr", "ct"]];
+
+const withFullRear = (layout: IDollLayout): IDollLayout => {
+    const pairs = REAR_OF_FRONT.flatMap(([rearLoc, frontLoc]) => {
+        const rear = layout.rear.find((location) => location.loc === rearLoc), front = layout.front.find((location) => location.loc === frontLoc);
+        const back = front ? BACKS[front.part] : undefined;
+        return rear && front && back ? [{ rear, front, back }] : [];
+    });
+    // A layout with no rear torsos (the five-legged body) or with a torso that has no back drawn keeps what it has.
+    if (pairs.length !== REAR_OF_FRONT.length || pairs.length !== layout.rear.length) return layout;
+    const ysOf = (locations: IDollLocation[]): number[] =>
+        locations.flatMap((location) => PARTS[location.part].plates.flat().map((point) => placePoint(point, location.at)[1]));
+    const scale = pairs[0]?.front.at.scale ?? 1;
+    // Seen from the front a shoulder rises higher and further out than the small plate's corner did, right under a label that hangs below a foot
+    // (a quad's front leg, at the sheet's size): the group stands that much lower.
+    const drop = Math.min(...ysOf(layout.rear)) - Math.min(...ysOf(pairs.map(({ front }) => front))) + (layout.view === "front" ? SHOULDER_ROOM * scale : 0);
+    const rear = pairs.map(({ rear: small, front, back }): IDollLocation => {
+        const at: IPlacement = { ...front.at, y: front.at.y + drop };
+        const [px, py] = PART_PIVOTS[back.part];
+        const placed = ([x, y]: BubblePoint): BubblePoint => placePoint([x - px, y - py], at);
+        const [x, y] = back.name;
+        const large = { ...small, part: back.part, at, fillsLike: front.loc };
+        return small.loc === "ctr"
+            ? { ...large, labelAt: placed([x, y + NAME_UNDER.line]), labelAnchor: "middle", shortHangsFrom: placed([x, y + NAME_UNDER.hang]) }
+            : { ...large, labelAt: placed(back.name), labelAnchor: at.mirror ? "start" : "end", shortHangsFrom: back.hang && placed(back.hang) };
+    });
+    // The blueprint pen's center line runs through the rear torsos, from a little above them to a little below.
+    const guide = layout.guide ?? FRONT_GUIDE;
+    const ys = ysOf(rear);
+    const armor = `${guide.other} M 0,${round(Math.min(...ys) - 26 * scale)} L 0,${round(Math.max(...ys) + 30 * scale)}`;
+    return { ...layout, rear, guide: { ...guide, armor } };
+};
+
 /** The layout with the variant's swaps and additions; the layout itself when it has none. */
 export const applyVariant = (layout: IDollLayout, variant: IDollVariant): IDollLayout => {
     let out = layout;
@@ -376,5 +452,7 @@ export const applyVariant = (layout: IDollLayout, variant: IDollVariant): IDollL
     if (armless) out = withParts(out, swapped({ arm: "arm-cap" }));
     if (variant.lam && layout.id === "biped") out = landAir(out, variant.lam);
     if (variant.pods) out = withPods(out, variant.pods);
+    // Last, so that the backs are those of the torsos as every other swap left them, where every other move left the rear torsos.
+    if (variant.fullRear) out = withFullRear(out);
     return out;
 };
