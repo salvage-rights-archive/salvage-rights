@@ -5,8 +5,9 @@
 import { describe, expect, it } from "vitest";
 import { AERO_READY_MADE, aeroReadyMadeDesigns } from "../data/aero-ready-made";
 import { AT2RS_BOOK } from "../data/aero-record-sheets";
-import { craftDoors, craftFuelPoints, craftHeat, craftMaxThrust, craftTally, fighterArmor, fighterEngineTons, fighterHeat, fighterSI, fighterTally, fuelPoints, heatByArc, maxThrust } from "./aero";
+import { craftBayPersonnel, craftCrew, craftQuarters, craftDoors, craftFuelPoints, craftHeat, craftMaxThrust, craftTally, fighterArmor, fighterEngineTons, fighterHeat, fighterSI, fighterTally, fuelPoints, heatByArc, maxThrust } from "./aero";
 import type { AeroRecord } from "./aero";
+import { aeroBattleValue, aeroCost } from "./aero-bv";
 import { aeroOfficialState, checkAero } from "./aero-checks";
 import { aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { loadCatalog } from "./catalog";
@@ -178,10 +179,25 @@ describe("the four DropShips (the readout's Leopard, Leopard CV, Union and Overl
     expect(craftDoors(r)?.launchRate).toBe(name.startsWith("Leopard CV") ? launch : { "Leopard (Obsolete Version)": 12, "Union (Obsolete Version)": 12, "Overlord (Obsolete Version)": 16 }[name]);
   });
 
-  it("keeps the weight the sheets do not account for as a slip: the sheets print crew and passenger counts, not quarters, so the tally leaves tons over where the sheet prints its cargo", () => {
+  it("weighs the crew's quarters as AeroTech 2: Revised Edition pp. 65 and 68 give them, and keeps what is still left over as a slip: the sheets print crew and passenger counts, not quarters", () => {
+    const quarters = Object.fromEntries(SHIPS.map(([name]) => [name, craftQuarters(record(name), catalog).tons]));
+    // 7 tons for each crew member and gunner, 10 for an officer, and one officer for each five regular crew (our reading of that ratio): 2 + 7, 2 + 7, 3 + 11 and 8 + 35 people.
+    expect(quarters).toEqual({ "Leopard (Obsolete Version)": 69, "Leopard CV (Obsolete Version)": 69, "Union (Obsolete Version)": 107, "Overlord (Obsolete Version)": 325 });
     const left = Object.fromEntries(SHIPS.map(([name]) => [name, craftTally(record(name), catalog).remaining]));
-    expect(left).toEqual({ "Leopard (Obsolete Version)": 88.26, "Leopard CV (Obsolete Version)": 87.26, "Union (Obsolete Version)": 147.5, "Overlord (Obsolete Version)": 439.055 });
+    // Left over once the quarters are in: near the spare parts the book asks for (about 1 percent of the mass, AeroTech 2 p. 48: 19, 19, 36 and 97 tons) but not equal to it.
+    expect(left).toEqual({ "Leopard (Obsolete Version)": 19.26, "Leopard CV (Obsolete Version)": 18.26, "Union (Obsolete Version)": 40.5, "Overlord (Obsolete Version)": 114.055 });
     for (const [name] of SHIPS) expect(aeroReadyMadeList("aerotech2").find((row) => row.name === name)?.slips?.join(" "), name).toMatch(/quarters/);
+  });
+
+  it("reads the sheet's Other as the bay personnel of the Bay Personnel Table (AeroTech 2: Revised Edition p. 68): a person and a technician for each 'Mech or fighter cubicle", () => {
+    for (const [name, , , , , , , , , , , , , , other] of SHIPS) {
+      const r = record(name);
+      expect(craftBayPersonnel({ ...r, editionId: "aerotech2-revised" }).total, name).toBe(other);
+      // The 2000 book prints no such table.
+      expect(craftBayPersonnel(r).total, name).toBe(0);
+      // The crew the sheets print is at least the minimum crew of the book (its base for the tonnage plus a gunner for each six weapons).
+      expect(r.crew ?? 0, name).toBeGreaterThanOrEqual(craftCrew(r, catalog)?.minimum ?? 0);
+    }
   });
 });
 
@@ -196,5 +212,40 @@ describe("the Boomerang Spotter Plane (the readout's vehicle, p. 3 of the sheets
     // The one error is the weight band: AeroTech 2 builds a conventional fighter from 10 tons, the sheet (and the readout's vehicle) prints 5.
     expect(checkAero(r, catalog).filter((f) => f.level === "error").map((f) => [f.check, f.where])).toEqual([["type", { field: "tons" }]]);
     expect(aeroReadyMadeList("aerotech2").find((row) => row.name === "Boomerang Spotter Plane")?.slips?.join(" ")).toMatch(/under the 10 tons/);
+  });
+});
+
+describe("the sheets' Battle Values and costs, against what the AeroTech 2 method here works out (the book's own software printed the sheets)", () => {
+  const ours = (spec: (typeof SHEETS)[number]) => {
+    const name = nameOf(spec);
+    return { name, bv: aeroBattleValue(record(name), catalog), cost: aeroCost(record(name), catalog) };
+  };
+
+  it("agrees on the Battle Value of every one of the 43 designs, the item values read from the Master Rules the book points to (p. 53)", () => {
+    expect(SHEETS.length).toBe(43);
+    for (const spec of SHEETS) {
+      const { name, bv } = ours(spec);
+      expect([name, bv?.total, bv?.unvalued.length]).toEqual([name, spec.figures?.bv, 0]);
+    }
+  });
+
+  it("agrees on the cost of all but the designs listed here, each for its reason", () => {
+    // The sheet and our workings differ in these only; the reasons are our reading of the figures:
+    //  - The Boomerang: our record adds the recon camera (priced 10,250 from TechManual), which the sheet does not list.
+    //  - A cost that ends exactly in half a C-bill (the F-10, F-11-R, F-12-S and SPR-8H): the sheet rounds down, we round half up.
+    //  - The three Rievers: the sheet counts one ammunition bin twice (the SRM 6 of the F-100 and F-100A, the AC/5 of the F-100B), as if for each of the two arcs the weapon is in.
+    //  - The four DropShips: the book rounds a large craft to the nearest million (AeroTech 2 p. 50), the sheet does not; and the sheet is higher by a further 43,048, 43,048,
+    //    115,860 and 377,474 C-bills before the multiplier, which no cost line of the book accounts for.
+    const off: Record<string, number> = {
+      "Boomerang Spotter Plane": 79130, "F-10 Cheetah": 1669463, "F-11-R Cheetah": 1579913, "F-12-S Cheetah": 1677113, "SPR-8H Sparrowhawk": 1684233,
+      "F-100 Riever": 6151500, "F-100A Riever": 6192000, "F-100B Riever": 5868000,
+      "Leopard (Obsolete Version)": 170_000_000, "Leopard CV (Obsolete Version)": 166_000_000, "Union (Obsolete Version)": 219_000_000, "Overlord (Obsolete Version)": 324_000_000,
+    };
+    const different: Record<string, number> = {};
+    for (const spec of SHEETS) {
+      const { name, cost } = ours(spec);
+      if (cost?.total !== spec.figures?.cost) different[name] = cost?.total ?? -1;
+    }
+    expect(different).toEqual(off);
   });
 });

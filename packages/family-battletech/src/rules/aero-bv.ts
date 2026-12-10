@@ -11,7 +11,7 @@ import { modularPoints } from "./advanced-armor";
 import type { BvOptions } from "../data/bv";
 import { ARMOR_COST, ENGINE_COST } from "../data/cost";
 import { aeroCatalogFigures, aeroWeaponFigures } from "../data/aero-weapons";
-import { aeroItemTons, vstolTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel } from "./aero";
+import { aeroItemTons, vstolTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel, CREW_QUARTERS } from "./aero";
 import type { AeroMount, AeroRecord } from "./aero";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, speedFactor } from "./bv";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -58,7 +58,6 @@ interface ItemBv {
   options: BvOptions;
 }
 const ARTEMIS = /\+artemis$/;
-const isCapitalOrBomb = (row: EquipmentRow | undefined) => row !== undefined && (row.bayClass?.startsWith("Capital") === true || row.id.startsWith("bomb-"));
 
 /** The overlay row of an edition for a catalog id, if any. */
 function overlayOf(id: string, editionId: string): { bv: number | undefined; ammoBv: number | undefined } | undefined {
@@ -70,13 +69,12 @@ function overlayOf(id: string, editionId: string): { bv: number | undefined; amm
   return undefined;
 }
 
-/** A weapon's or item's BV in an edition: the overlay where the edition's book prints its own, else data/bv.ts. AeroTech 2 takes its standard
- * weapons from the BattleTech Master Rules of 1998, whose table we have not read yet, so only its capital weapons, bombs and AMS are valued. */
-function itemBv(id: string, editionId: string, catalog: Catalog): ItemBv | string {
+/** A weapon's or item's BV in an edition: the overlay where the edition's book prints its own, else data/bv.ts. AeroTech 2 sends its standard
+ * weapons to the BattleTech Master Rules (p. 53): the 1998 book, whose items read as the overlay of the Revised book (data/aero-bv.ts). */
+export function itemBv(id: string, editionId: string): ItemBv | string {
   const baseId = id.replace(ARTEMIS, "");
   const entry = bvEntryOf(baseId);
   const overlay = overlayOf(baseId, editionId);
-  if (editionId === "aerotech2" && !overlay && !isCapitalOrBomb(catalog.byId(baseId))) return "AeroTech 2 takes this from the BattleTech Master Rules (1998) table, which we have not read yet";
   const bv = overlay?.bv ?? entry?.bv;
   if (bv === undefined || !entry) return overlay?.bv !== undefined ? { bv: overlay.bv, options: {} } : "no printed Battle Value";
   const ammoBv = overlay?.ammoBv ?? entry.ammoBv;
@@ -157,7 +155,7 @@ function partsOf(record: AeroRecord, catalog: Catalog): Parts {
       }
       const entry = ammoBvEntryOf(id);
       const missile = entry?.id;
-      const value = missile === undefined ? undefined : itemBv(missile, record.editionId, catalog);
+      const value = missile === undefined ? undefined : itemBv(missile, record.editionId);
       // An AR10 round is worth its missile's figure and is held to the AR10 launchers that fire it.
       const weaponId = missile !== undefined && id.startsWith("ammo-ar-10-") ? `ar-10-launcher-${row.techBase === "clan" ? "clan" : "is"}` : missile;
       if (weaponId === undefined || value === undefined || typeof value === "string" || value.ammoBv === undefined) {
@@ -171,7 +169,7 @@ function partsOf(record: AeroRecord, catalog: Catalog): Parts {
     }
     // A control system with a multiplier has no value of its own: it is applied to the finished total.
     if (Object.hasOwn(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(id))) continue;
-    const value = itemBv(id, record.editionId, catalog);
+    const value = itemBv(id, record.editionId);
     if (typeof value === "string") {
       if (row.kind === "weapon") parts.unvalued.push({ mountId: mount.id, name, why: value });
       continue;
@@ -485,12 +483,12 @@ export interface AeroCost {
 
 const n = (x: number) => x.toLocaleString("en-US", { maximumFractionDigits: 3 });
 
-function ammoPriceOf(id: string, editionId: string): number | undefined {
+export function ammoPriceOf(id: string, editionId: string): number | undefined {
   const group = AERO_PRICE_OVERLAYS.find((g) => g.editions.includes(editionId));
   const key = stemOf(id);
   return group && Object.hasOwn(group.ammoPerTon, key) ? group.ammoPerTon[key] : undefined;
 }
-function weaponPriceOf(row: EquipmentRow, editionId: string, tons: number): number | undefined {
+export function weaponPriceOf(row: EquipmentRow, editionId: string, tons: number): number | undefined {
   const group = AERO_PRICE_OVERLAYS.find((g) => g.editions.includes(editionId));
   const key = stemOf(row.id);
   if (group && Object.hasOwn(group.weapons, key)) return group.weapons[key];
@@ -526,7 +524,10 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
     const control = fighterTally(record, catalog).lines.find((l) => l.label === "Cockpit and controls")?.tons ?? 0;
     add("Avionics", costs.avionicsPerControlTon * control, `${n(costs.avionicsPerControlTon)} x ${n(control)}`);
   } else {
-    const crew = (record.crew ?? v?.crew?.minimum ?? 0) + Object.values(record.quarters ?? {}).reduce((sum, people) => sum + people, 0);
+    // The crew and the passengers in quarters (the crew's own quarters are not counted twice). The book's own worked cost (AeroTech 2: Revised Edition, the Mjolnir, pp. 79-80) leaves the bay
+    // personnel of p. 68 out of its life support, so we do too.
+    const passengers = Object.entries(record.quarters ?? {}).filter(([kind]) => !Object.hasOwn(CREW_QUARTERS, kind)).reduce((sum, [, people]) => sum + people, 0);
+    const crew = (record.crew ?? v?.crew?.minimum ?? 0) + passengers;
     const arcs = new Set(record.mounts.filter((m) => catalog.byId(m.equipmentId ?? "")?.kind === "weapon").map((m) => m.arc)).size;
     add("Bridge", costs.bridge.base + costs.bridge.perTon * t, `${n(costs.bridge.base)} + ${n(costs.bridge.perTon)} x ${n(t)}`);
     add("Computer", costs.computer, n(costs.computer));
@@ -615,10 +616,6 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
       const tons = mount.amount ?? 1;
       if (each === undefined) unpriced.push({ id: row.id, name, why: "no ammunition price in this edition's table" });
       else add(name, each * tons, `${n(each)} x ${n(tons)} t`);
-      continue;
-    }
-    if (record.editionId === "aerotech2" && !isCapitalOrBomb(row)) {
-      unpriced.push({ id: row.id, name, why: "AeroTech 2 takes this from the BattleTech Master Rules (1998) price table, which we have not read yet" });
       continue;
     }
     const tons = aeroItemTons(row.id, record, catalog, mount.amount) ?? 0;
