@@ -15,9 +15,12 @@ import { fromInfantryBlk, isInfantryBlk } from "../rules/infantry/blk";
 import { matchListedPlatoon, matchListedSuit } from "../rules/listed-match";
 import type { ListedMatch } from "../rules/listed-match";
 import { readBlocks } from "../rules/megamek/blocks";
+import { fromBuildingBlk, isBuildingBlk } from "../rules/building/blk";
 import { fromProtoBlk, isProtoBlk } from "../rules/protomech/blk";
 import { fromSvBlk, isSvBlk } from "../rules/support-vehicle/blk";
 import { editorHref as aeroEditorHref } from "./aero/routes";
+import { buildingEditorHref } from "./building/routes";
+import { openBuildingStorage } from "./building/storage";
 import { openAeroStorage } from "./aero/storage";
 import { editorHref as baEditorHref } from "./battlearmor/routes";
 import { openBaStorage } from "./battlearmor/storage";
@@ -92,10 +95,12 @@ const ROUTES: [is: (text: string) => boolean, open: Opener][] = [
   [isProtoBlk, plain({ read: fromProtoBlk, unitType: "protomech", what: "ProtoMechs", open: openProtoStorage, href: protoEditorHref })],
   [isBaBlk, plain({ read: fromBaBlk, unitType: "battlearmor", what: "battle armor", listed: matchListedSuit, open: openBaStorage, href: baEditorHref })],
   [isInfantryBlk, plain({ read: fromInfantryBlk, unitType: "infantry", what: "conventional infantry", listed: matchListedPlatoon, open: openInfantryStorage, href: infantryEditorHref })],
+  // Gun emplacements and buildings of both kinds; the editions that keep a list of the families they build do not list buildings, so a file lands in the default edition.
+  [isBuildingBlk, plain({ read: fromBuildingBlk, unitType: "building", what: "gun emplacements", open: openBuildingStorage, href: buildingEditorHref })],
 ];
 
 /** The unit types of MegaMek's files that the app does not build, with what to call them. */
-const NOT_BUILT: Record<string, string> = { handheldweapon: "handheld weapons", gunemplacement: "gun emplacements", buildingentity: "buildings" };
+const NOT_BUILT: Record<string, string> = { handheldweapon: "handheld weapons" };
 
 /** Opens a .blk file of any family but combat vehicles; undefined for a file this module does not take. */
 export function openBlkFile(text: string, edition: string): Promise<BlkOpened> | undefined {

@@ -1225,6 +1225,10 @@ a.bt-button {
 }
 
 // The sheet is paper: white, with black ink, whatever the theme. Its type is the site's own.
+.bt-sheet + .bt-sheet {
+  margin-top: var(--sr-space-3);
+}
+
 .bt-sheet {
   display: block;
   width: 100%;
@@ -1312,6 +1316,10 @@ a.bt-button {
     border: 0;
     margin: 0;
     padding: 0;
+  }
+
+  .bt-sheet + .bt-sheet {
+    break-before: page;
   }
 
   .bt-sheet {

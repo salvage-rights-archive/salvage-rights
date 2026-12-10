@@ -8,7 +8,7 @@ const NO_CATALOG = "We could not load the equipment list, so the file cannot be 
 const NO_FILE = "We could not make the MegaMekLab file. Open the unit and try there.";
 
 /** What the list says after the press: `status` for its status line and `problem` for its alert, either of them empty. */
-export async function downloadForMegaMekLab(make: (catalog: Catalog) => { fileName: string; text: string; warnings: string[] }): Promise<{ status: string; problem: string }> {
+export async function downloadForMegaMekLab(make: (catalog: Catalog) => { fileName: string; text: string; warnings: string[]; /** Set where MegaMek has no such unit: no file is made and this says why. */ refused?: string }): Promise<{ status: string; problem: string }> {
   let catalog: Catalog;
   try {
     catalog = await loadCatalog();
@@ -17,6 +17,7 @@ export async function downloadForMegaMekLab(make: (catalog: Catalog) => { fileNa
   }
   try {
     const file = make(catalog);
+    if (file.refused !== undefined) return { status: "", problem: file.refused };
     downloadText(file.fileName, file.text);
     return { status: "Download for MegaMekLab started.", problem: conversionAlert(file.warnings) };
   } catch {

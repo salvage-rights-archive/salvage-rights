@@ -22,6 +22,9 @@ carried and the row says so. Nothing here overrides a document — it is the loo
 | Battery banks | One per 10 t, 100 charge each | Our rule, not the capture's: ch. 40 and 97 give the Tyro four banks and ch. 40 gives the Janissary six, while the Culverin's seven and the Kestrel's eight follow from the rule and no chapter counts them | 40, 97 |
 | Saker lift | One 'Mech per Saker | Sixteen Sakers for sixteen machines | 101 |
 | Drop pack mass | 3 t | Cassie loses "three tons… all at once—nearly ten percent of a Tyro's total mass" | 62 |
+| Ithax mass | 45 t | Delvan Beck's private machine, "all speed and maneuverability"; a larger build would have handled like a loaded grav-truck | 147 |
+| Lady Ren's ground speed | 32 km/h | On the new digitigrade legs and without the thrusters | 148 |
+| Grav-generator offset | 3 g now, 4 g promised | The Astra Labs cockpit's generator, built with Imbrium Gravitics, is limited by its batteries | 145, 148 |
 
 ## 2. People and the academy
 
@@ -38,6 +41,8 @@ carried and the row says so. Nothing here overrides a document — it is the loo
 | Arc's measured g tolerance | 4.7, then 4.9, 5.1, 5.4 | Ch. 45 prints 4.9; ch. 81 reprints the sheet at 5.1; ch. 87 estimates 5.4; ch. 6 is 4.7 | 6, 45, 81, 87 |
 | Cassie's g tolerance | 5.5 | Fitness 5 in the RPG's derived formula | 7 |
 | Ceiling beyond grav compensation | 9 g | A veteran pilot's figure | 7 |
+| Jessica's edema window | 72 hours | The swelling's high point after the infirmary collapse | 146 |
+| Jessica's return to a cockpit | One to two weeks | Silas clears duty but not mech interfacing until the scans are clean | 146 |
 | The space-based threshold | More than 5 g | At 5 or below, ground-based training | 6, 7 |
 
 ## 3. Fleets and the map
@@ -52,6 +57,12 @@ carried and the row says so. Nothing here overrides a document — it is the loo
 | Imperium | 23 systems | The emperor's briefing counts them | 18 |
 | Zurah V's distance | 301 parsecs from the core worlds | The atlas prints 982 ly and puts the system on Kepler-62 at 981.32 ly | 87 |
 | Vidako | 720 ly | The canon post's figure wins over Gaia's parallax | canon post |
+| Luna naval yards | Three space elevators, three carrier berths, twelve smaller berths | Nationalized by the first emperor Maximilian Ascania Solaris | 145 |
+| Morena's distance | 15.8 ly from Terra | The site of the first imperial yards and gates | 145 |
+| *Arcadius* completion | Three to four years out | *Valerius* is laid down; *Vitellius* is under tow after Tau Ceti | 145 |
+| Shamballa's size | 178 km long, 147 km mean diameter | Asteroid 2679 WLX, about 17 per cent ice by volume | 146 |
+| Shamballa's distance | About 300 ly from Terra | In the Carmine system, a red dwarf with two planets and a belt | 146 |
+| Shamballa's reactors | Six | "half a dozen fusion reactors" in a self-sustaining colony | 146 |
 
 ## 4. The tournament
 
@@ -62,6 +73,7 @@ carried and the row says so. Nothing here overrides a document — it is the loo
 | Champion's run | Three years | Calico Pierce, with ten duels behind him | 144 |
 | Top challenger's record | 5-0 | Estefanía Sandoval, out of fleet a year and a half | 144 |
 | Sandoval's machine | A third-generation Leviathan, then an older Black Harrier | — | 144 |
+| Ducal invitations | One per house | Every ducal house received one; the Montalbans will send Esteban because Santiago is seventeen | 147 |
 
 ## 5. What is deliberately not here
 

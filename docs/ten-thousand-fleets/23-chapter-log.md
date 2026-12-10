@@ -8252,5 +8252,128 @@ rather than a navy one. #27 is carried; #4 and #33 are carried; #12 is unchanged
 adaptation actually buys him, since the chapter gives no new sheet; and whether Arc and Cassie accept the Shamballa
 invitation at all.
 
-**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or
-interstitial.
+**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or interstitial.
+
+**Comments.** Captured on 2026-12-10: 20 comments, all reader discussion, no author reply.
+
+## Chapter 145 — Astra Labs
+
+**The yard.** Luna, 28 October 2848. Arc and Cassie take the shuttle *ISS Tongtian* down from Auctoritas to the Luna naval yards: three space elevators, three carrier berths and twelve smaller berths, nationalized by the first emperor **Maximilian Ascania Solaris**. The chapter places the Imperium's first yards and gates at **Morena**, 15.8 light years from Terra. Three carriers are named: ***ISS Vitellius*** (Rear Admiral Masarik), still damaged from Tau Ceti and under tow; ***ISS Arcadius***, three to four years from completion; and ***ISS Valerius***, laid down. A carrier carries a spinal rail gun and dorsal and ventral catapults.
+
+**The south pole.** Domes and the fleet academy, with **Eshika Kana** and **Kaia** on guard, **Jessica Morrow** and **Agent Clarke** on the medical side, and the Astra Labs range at **Shackleton Crater**. **Doctor Marcie Easley** hosts; **Lieutenant Hunter Riedel** is the test pilot and **Arlet** her assistant.
+
+**The cockpit.** Fourth generation, with **LeShaii crystal anchors** (through **Senator An'cet**): an armoured escape pod, and a grav-generator from **Imbrium Gravitics** that offsets **three g** for the pilot now, with four g promised next month. It draws hard on the cockpit's batteries.
+
+**The prototype.** **Project Star Kite**: longer wings, metallic-hydrogen thrusters, graphene muscles and thrust-vectoring nozzles, a chest escape pod, and no armour and no weapons. Its roles are hive-ship interception and air support, and it launches from the Shackleton catapult.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Luna yards** | Three elevators, three carrier berths, twelve smaller; first emperor; Morena | `11-` |
+| **The carriers** | *Vitellius* under tow; *Arcadius* and *Valerius* building; spinal rail gun, catapults | `11-`, `12-` |
+| **The Luna academy** | South-pole domes; Kana and Kaia; Morrow and Clarke | `11-`, `22-` |
+| **Astra Labs** | Easley, Riedel, Arlet; the range at Shackleton Crater | `09-`, `22-` |
+| **The cockpit** | LeShaii anchors; escape pod; grav-generator at 3 g, 4 g promised; batteries | `09-`, `11-` |
+| **Imbrium Gravitics** | The grav-generator's maker | `09-` |
+| **Star Kite** | Wings, thrusters, graphene muscles, no armour or weapons; interception and air support | `11-`, `12-` |
+
+**Matched already, and left alone.** `11-` had Auctoritas and the palace from chs 134–144; Luna is new. `09-` already had Astra Labs from chs 108–144 and now carries the visit, the cockpit and Imbrium Gravitics. `22-` already had Easley, Kana, Morrow and An'cet; the sweep adds Riedel and Arlet. `12-` already had *Vitellius* from chs 50 and 53; the tow is new, and the other two carriers and the Star Kite are new rows.
+
+**Open, filed where the docs keep them.** No whole item closes. #13 is unchanged. #4 and #33 are carried. The list remains at 44.
+
+**New questions, unnumbered.** Whether the Star Kite is the Kestrel's replacement or a separate programme; what the fourth-generation cockpit's production schedule is; and whether the 4 g rating is the grav-generator's or the pilot's limit — the chapter states the former.
+
+**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or interstitial. **Comments.** Captured the same day: 27 comments, all reader discussion, no author reply.
+## Chapter 146 — Chickoree Nightjar
+
+**The clearance.** Imperial Palace, Auctoritas Station, 28 October 2848. **Lieutenant Commander Silas**, the Guard's head of medical services, examines **Jessica Morrow** with **Janet Astruc** and **Isla Emonstone**: the cerebral edema from the infirmary collapse is much reduced, she is cleared for duty, and she is not cleared to interface with a mech until the scans are clean — perhaps a week, perhaps two. **Aegis** rides in her mind and wants to crack the tablet; Jessica keeps the AI to emergencies.
+
+**The meeting.** Seifert convenes the planning room with Kana, Clarke, Yarborough, Marlowe and **Captain Chickoree Nightjar**, the Torean commander of the ***ISS Tarnhelm***. The subject is the emperor's request for a definitive proposal to keep the princess imperial — codename **Celestial** — safe if she travels to the Singularity.
+
+**Shamballa.** Yarborough's briefing: asteroid 2679 WLX, 178 km long, mean diameter 147 km, about 17 per cent ice by volume, internal voids, high iron and silicates, in the **Carmine system** about 300 light years from Terra, a red dwarf with two planets and a mineral-rich belt. Its gate survived the war. A century and a half of Autenrieth-Fujita development has made it self-sustaining: hydroponics, artificial proteins, water and sewage, six fusion reactors, corporate security in armoured exoskeletons with visible cybernetics, and a tourist city that is casino, headquarters and company town over a slum warren. There is no law above the AFC board. Ogden the Second, married to the Livingston-Baylies heir and buying Rydin ore, sits at the centre of a three-corporation alliance and means to debut a zero-g line before offering it to the imperial fleet.
+
+**The argument.** Nightjar asks why the princess must go at all; Jessica answers that the court challenge was public and a refusal is a story, and that protection includes letting Cassie make the decision. Seifert asks what Cassie would choose; Jessica says she would go at once. Marlowe calls her the most naturally talented pilot she has seen, puts Arc within a class of the top in any other year, and says that with the rest of her academy time Cassie will beat her. Nightjar accepts the operation and prices it: a carrier group, a cruiser and two destroyers, and more mechs than the Guard can crew. Marlowe offers cadets.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Jessica's clearance** | Edema reduced; duty yes, cockpit no; one to two weeks | `22-` |
+| **Silas and the board** | Guard medical head; Astruc and Emonstone on the case | `22-` |
+| **Aegis** | In Jessica's mind; cracking programs kept for emergencies | `22-` |
+| **The Celestial plan** | Seifert, Kana, Clarke, Yarborough, Marlowe, Nightjar | `22-` |
+| **Shamballa** | Size, ice, Carmine system, 300 ly, gate, reactors, slums, no law | `11-` |
+| **The three-corp alliance** | Marriage, Rydin ore, zero-g line debut | `11-` |
+| **Nightjar and the Tarnhelm** | Captain named; carrier group, cruiser and two destroyers | `12-`, `22-` |
+| **Marlowe's assessment** | Cassie the best natural pilot she has seen; Arc wing-lead material | `22-` |
+
+**Matched already, and left alone.** `11-` had Shamballa as a polity, world and site; the ch. 146 briefing adds the rock's numbers, the system and the lawless board. `09-` had Autenrieth-Fujita, Livingston-Baylies and Rydin; the marriage and the ore agreement were already recorded, and only the three-corp framing is new. `12-` had the *Tarnhelm* from ch. 141; her captain and escort are new. `22-` had Seifert, Kana, Clarke, Yarborough, Marlowe, Astruc and Emonstone; the sweep adds Nightjar, Silas and Jessica's clearance. `19-` already had Aegis; Jessica as its carrier is new.
+
+**Open, filed where the docs keep them.** No whole item closes. #27 is unchanged. #4 and #33 are carried. The list remains at 44.
+
+**New questions, unnumbered.** Which cruiser and destroyers Nightjar finds; which cadets Marlowe sends; and whether the emperor approves the plan at all.
+
+**Not added.** The capture is body-only. **Comments.** Captured the same day: 13 comments, all reader discussion, no author reply.
+## Chapter 147 — Seeds
+
+**Five roads to Shamballa.** The chapter is five scenes, each a house or crew taking up the tournament's invitation.
+
+**Mars, 29 October 2848.** **Delvan Beck** lands his forty-five-ton **Ithax** at Beck Bioscience in Elysium City: thrust-vectoring nozzles at the legs, hips and rear torso, armour for a few solid hits, an **AFX 127 mm rifle** from a black-market pirate port, and his AI **Galene** criticising him. His parents **Miriam** and **Solomon** have spent the family's finances on the lace, the AI exemption and the machine; the invitation is Senator **Rebane**'s last favour. Delvan means to win and sell Beck genetics from the Singularity to the core.
+
+**Hadiqa, 5 November 2848.** **Mirha Al-Jahalin** brings the household's invitation to **Qasr al Shams** and her cousin **Malik**. Every ducal house has one. Santiago Montalban is seventeen, so the Montalbans will send his brother **Esteban**, the man who killed Mirha's father in a duel; Malik swears to kill him there. Their talk also touches **Safiya** as a possible candidate of their own.
+
+**Zurah V, 7 November 2848.** **Ishaan Katari**, Duke of Zurah, has an invitation by courier and sends his daughter **Indira**, whose neural lace is new and who has never sat in a real cockpit. He asks one match, won, then home.
+
+**Senja system, 9 November 2848.** **Annie Royce** and the *Black Queen's Revenge* take the hauler *Wide Load* near the L2 gate. A message from her backer, hidden in routine system traffic since Mikaboshi, orders her to Shamballa for the tournament and "piloting data". **Torsten** argues against it; Annie answers that they need Ogden's money and yards. She and Torsten met in cellblock C on Nepenthe.
+
+**Ranarsalr, 9 November 2848.** **Lars Rydin** has **Aiden Olsen** brought to his office on RHI's mining station: seventeen, surrendered to the corporation as an infant, laced at fifteen for spatial awareness, reflexes and processing speed, and credited with saving two workers in a collapse. Rydin asks whether he fights; Aiden tells him about the lunch tray and the fork. Rydin grins.
+
+**Shamballa, 11 November.** The chapter prints **2847**. **E-01** climbs out of her DF-4 Erinyes, takes the bottle in her living hand, and hears that Ogden is coming down. He arrives with a pregnant **Evelyn** and the security detail, praises the pilots' year, and promises the universe will see their work.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Delvan Beck** | Wash-out, heir, Galene, the Ithax, the AFX rifle, Rebane's favour | `09-`, `12-`, `22-` |
+| **The Becks** | Miriam and Solomon; the family's spend | `22-` |
+| **Hadiqa** | Qasr al Shams; one invitation per house; Esteban and the feud; Safiya | `11-`, `22-` |
+| **Zurah V** | Ishaan Katari sends Indira; one match | `22-` |
+| **Annie Royce** | *Wide Load*; Ogden's hidden summons; Torsten; Boots; Nepenthe | `22-` |
+| **Lars Rydin and Aiden** | RHI station at Ranarsalr; the interview | `11-`, `22-` |
+| **The Erinyes pilots** | E-01 and E-02; Ogden and Evelyn's visit | `22-` |
+
+**Matched already, and left alone.** `22-` already had Delvan Beck, Annie Royce, E-01 and the Autenrieths; the sweep adds their ch. 147 detail and rows for the Becks, Rydin, Aiden and Torsten. `09-` gains Beck Bioscience. `12-` gains the Ithax. `11-` gains Hadiqa's palace and Ranarsalr.
+
+**Open, filed where the docs keep them.** No whole item closes. #13 advances: the tournament now has a field. #4 and #33 are carried. The list remains at 44.
+
+**New questions, unnumbered.** Whether Esteban Montalban attends; whether Safiya Al-Jahalin enters; and whether the Shamballa date is a printing error for 2848 (the chapter's other four scenes are 2848 and the story's clock has passed it).
+
+**Not added.** The capture is body-only. **Comments.** Captured the same day: 17 comments, all reader discussion, no author reply.
+## Chapter 148 — Revelations
+
+**The bay.** Imperial Palace mech bay, Auctoritas Station, 12 November 2848. Cassie argues her father into reading Arc in. **Lady Ren** has been rebuilt: every armour panel replaced, a more forward stance on digitigrade legs that reach 32 km/h without thrusters, and a new cockpit and escape pod from Astra Labs, with the grav-generator used sparingly until higher-capacity batteries arrive. **Asura** — Arc's Kestrel — has been rebuilt past recognition on Culverin-derived legs and hips, three spare leg sets in storage under Natalie's supervision, a right arm and articulated hand opposite the left heavy laser, and cadet-uniform grey paint. The emperor also states the mech culture's purpose: a steam valve for the ducal houses after the **Aristan II** scuffle in his father's reign, and a revived chivalry cheaper than warships.
+
+**The read-in.** Wik Void Skimmer takes prints, retinas and voiceprints for Top Secret clearance from C'rise and then Arc, behind an airlock and a glass tunnel through an aquarium. The room beyond is round, glass-walled in water, with the emperor, **An'cet** and **Nakagami** at the liquor cabinet. The last guest arrives in a tank on crab-like legs: **Guild Representative Chasach of the Jendai**, the Imperium's fifth member species.
+
+**The revelation.** In Imperial Standard Year **2301**, a Jendai ship came through the gate artifact the first settlers of **Morena** found. The Jendai taught humans to make gates and signed the treaty that became the Imperium's basis. They were old, weary jailors; they destroyed **K2-155d** and dozens of worlds from orbit, and one prisoner survived, escaped to Vidako, and became the entity. The enemy — the minds in the darkness, masters of half a hundred servitor races — is what they guarded. The **Na'xir** are a lost servitor race, and they want the Jendai home world, to open the prison. The emperor says that cannot be permitted.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Lady Ren's refit** | Digitigrade legs, 32 km/h, Astra Labs cockpit and pod, battery-limited grav-generator | `11-`, `12-` |
+| **Asura** | Culverin legs and hips, spare sets, right hand and left heavy laser | `11-`, `12-` |
+| **Mech culture** | A ducal steam valve after Aristan II; cheaper than warships | `11-` |
+| **The read-in** | Top Secret; Wik; C'rise and Arc | `22-` |
+| **The Jendai** | Fifth member species; 2301 contact at Morena; gates and treaty | `11-`, `22-` |
+| **The prison** | Jendai jailors; K2-155d and dozens of worlds; the escaped entity | `11-` |
+| **The Na'xir** | Servitor race seeking the Jendai home world to open the prison | `11-` |
+
+**Matched already, and left alone.** `06-` had the entity and the Na'xir as threats; the prison motive is new. `11-` had Morena's yards and gates from ch. 145 and the four member peoples; the Jendai make five and the gate origin is new. `19-` had Wik and the intelligence service; the clearance ceremony is new. `22-` already had Altair, An'cet, Nakagami, Wik, Chasach, Cassie and Arc; the sweep adds the read-in and Chasach's chapter.
+
+**Open, filed where the docs keep them.** #13 advances. #4 and #33 are carried. The list remains at 44.
+
+**New questions, unnumbered.** Where the Jendai home world is; what the prison holds beyond the entity; and whether the Na'xir know the Imperium has the Jendai's treaty.
+
+**Not added.** The capture is body-only. **Comments.** Captured the same day: 11 comments, all reader discussion, no author reply.
