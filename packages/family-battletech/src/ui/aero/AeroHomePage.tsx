@@ -30,7 +30,8 @@ import { draftMissing, newDraft, recordFromDraft, settle, techBaseOptionsFor, ty
 import type { AeroDraft } from "./edit";
 import { NumberField, SelectField, TextField } from "./fields";
 import { sheetProfileFor } from "../../data/aero-sheet";
-import { AERO_EDITOR, AERO_FIGHTER, AERO_SHEET, editorHref, sheetHref } from "./routes";
+import { AERO_EDITOR, AERO_FIGHTER, AERO_SHEET, DROPSHIP_EDITION, editorHref, sheetHref } from "./routes";
+import ReadyMadeDropShips from "./ReadyMadeDropShips";
 import { downloadAero, fromAeroFile, openAeroStorage } from "./storage";
 import type { AeroEntry, AeroStorage } from "./storage";
 import "./aero.scss";
@@ -257,6 +258,8 @@ export default function AeroHomePage() {
           ))}
         </ul>
       </section>
+
+      <ReadyMadeDropShips editionId={DROPSHIP_EDITION} />
 
       <section className="bt-section" aria-labelledby="aero-saved">
         <h2 id="aero-saved" ref={headingRef} tabIndex={-1}>

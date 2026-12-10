@@ -400,6 +400,44 @@ export interface EditionRules {
   /** The fixed units the edition's book prints with no construction rules and no record sheet, as figures a screen sorts and shows: Battledroids'
    * three tanks, two jeeps and one squad (pp. 22-23). Absent: the book prints none. */
   fixedUnits?: readonly FixedUnit[];
+  /** The DropShips the edition's book prints as record sheets with no construction rules, as figures a screen shows and a sheet draws: The BattleTech Manual's
+   * Leopard, Union and Overlord (PDF pages 95-97). Absent: the book prints none. */
+  fixedDropShips?: readonly FixedDropShip[];
+}
+
+/** The areas of a DropShip's armor key: the boxes the sheet's small "Armor" picture names. "unplaced" is a group of boxes the key does not assign to an area. */
+export type DropShipArea = "nose" | "left side" | "right side" | "fuselage" | "engine" | "unplaced";
+
+/** A DropShip as the book's record sheet prints it: its header figures, the weapons of each firing arc with that arc's fire factors, and the boxes of its armor key. A figure
+ * the sheet does not print is named in `notPrinted` and given no value. */
+export interface FixedDropShip {
+  id: string;
+  /** "Leopard". */
+  name: string;
+  /** The PDF page of the sheet (the sheets are unnumbered). */
+  page: number;
+  thrust: number;
+  overthrust: number;
+  structuralIntegrity: number;
+  /** The total the sheet prints. */
+  heatSinks: number;
+  arcs: readonly {
+    id: string;
+    /** The arc's name in our words ("Left wing"). */
+    label: string;
+    fireFactors: number;
+    weapons: readonly { count: number; name: string }[];
+    /** Where the arc's block stands on our drawing of the sheet. */
+    at: { x: number; y: number };
+  }[];
+  /** The boxes of the armor drawing, one entry for each grid: how many, the area the key gives it, and where it stands on our drawing (cols across, a turn in degrees). */
+  armor: readonly { id: string; area: DropShipArea; boxes: number; cols: number; x: number; y: number; rot?: number }[];
+  /** The size of one box on our drawing, and where the sheet's header block ends. */
+  cell: number;
+  /** What the sheet does not print. */
+  notPrinted: readonly string[];
+  /** What the sheet shows that no figure holds, in our words, with the page. */
+  notes: readonly { text: string; page: number }[];
 }
 
 /** A one-page fighter system, as the Rules of Warfare prints it (p. 70): a weight class fixes the armor, the item tons and the bombs, and
