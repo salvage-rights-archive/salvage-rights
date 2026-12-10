@@ -85,7 +85,8 @@ export const CRITICAL_BOXES: { label: string; boxes: number }[] = [
 ];
 
 /** The hit boxes the critical table draws for a gyro type: a heavy-duty gyro survives two critical hits and is destroyed by the third
- * (Total Warfare p. 126); every other gyro is destroyed by the second. */
+ * (Total Warfare p. 126); every other gyro is destroyed by the second. Total Warfare errata v11.01, p. 22 only changes what the first
+ * heavy-duty hit does in play (no Piloting Skill Roll, +1 on later ones), not the box count. */
 export const criticalBoxes = (gyro: string): { label: string; boxes: number }[] =>
   CRITICAL_BOXES.map((row) => (row.label === "Gyro Hits" && gyro === "heavy-duty" ? { ...row, boxes: 3 } : row));
 
