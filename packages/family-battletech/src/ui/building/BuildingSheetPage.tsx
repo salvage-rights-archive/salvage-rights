@@ -70,7 +70,7 @@ function SheetLoader({ id }: { id: string }) {
 function Sheet({ record, catalog }: { record: BuildingRecord; catalog: Catalog }) {
   const errors = useMemo(() => checkBuilding(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
   const lines = useMemo(() => sheetLines(record, catalog), [record, catalog]);
-  const title = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed gun emplacement";
+  const title = `${record.name.chassis} ${record.name.model}`.trim() || (record.kind === "emplacement" ? "Unnamed gun emplacement" : "Unnamed building");
   return (
     <div className="sr-page bt-sheetpage">
       <div className="bt-sheetpage__bar">
@@ -87,17 +87,17 @@ function Sheet({ record, catalog }: { record: BuildingRecord; catalog: Catalog }
           </button>
         </div>
         <p className="bt-hint">Print on Letter paper at actual size, with background graphics on.</p>
-        {errors > 0 && <p role="status">{`This gun emplacement has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
+        {errors > 0 && <p role="status">{`This building has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
       <BuildingSheet record={record} catalog={catalog} />
       <table className="bt-sheet-text">
         <caption>{`${title}: weapons and equipment`}</caption>
         <thead>
-          <tr><th scope="col">Item</th><th scope="col">Where</th><th scope="col">Tons</th></tr>
+          <tr><th scope="col">Item</th><th scope="col">Hex</th><th scope="col">Level</th><th scope="col">Tons</th></tr>
         </thead>
         <tbody>
           {lines.map((l, i) => (
-            <tr key={i}><td>{`${l.label} ${l.mark}`.trim()}</td><td>{l.where}</td><td>{l.tons}</td></tr>
+            <tr key={i}><td>{`${l.label} ${l.mark}`.trim()}</td><td>{l.hex}</td><td>{l.level}</td><td>{l.tons}</td></tr>
           ))}
         </tbody>
       </table>
