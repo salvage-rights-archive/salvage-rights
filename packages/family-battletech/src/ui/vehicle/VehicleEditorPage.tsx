@@ -41,7 +41,7 @@ import type { MadeCopy, VehicleOnEdit } from "./edit";
 import { downloadVehicle, openVehicleStorage } from "./storage";
 import type { VehicleStorage } from "./storage";
 import "./vehicle.scss";
-import { bvSpelled, bvWord, editionName } from "../../data/editions";
+import { bvLabel, bvSpelled, bvWord, editionName } from "../../data/editions";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
 
 /** What the editor holds: a plain vehicle, or an OmniVehicle chassis whose selected configuration (or base) is shown as a record. */
@@ -417,14 +417,20 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
   const [open, setOpen] = useState(false);
   // Under an edition with a vehicle book of its own the cost lines name that book's pages and the notes say what the book does not price or value.
   const book = vehicleBookOf(record.editionId);
+  // A book that prints no Battle Value of any kind (BattleTech, Second Edition) shows none here, and says so with the price.
+  const noBv = bvLabel(record.editionId, "vehicle") === undefined;
   return (
     <section className="bt-panel" aria-labelledby="vehicle-figures">
-      <h2 id="vehicle-figures">{chassis ? "Pod space and cost" : `${bvSpelled(record.editionId, "vehicle") ?? "Battle Value"} and cost`}</h2>
+      <h2 id="vehicle-figures">{chassis ? "Pod space and cost" : noBv ? "Cost" : `${bvSpelled(record.editionId, "vehicle") ?? "Battle Value"} and cost`}</h2>
       <p>
-        {space !== undefined ? <strong>{vehiclePodSpaceText(space)}</strong> : <strong>{`${bvWord(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
-        {cost.none === true
-          ? ". The book prints no price."
-          : `${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
+        {space !== undefined ? <strong>{vehiclePodSpaceText(space)}</strong> : noBv ? null : <strong>{`${bvWord(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
+        {noBv
+          ? cost.none === true
+            ? "The book prints no Battle Value and no price."
+            : " The book prints no Battle Value."
+          : cost.none === true
+            ? ". The book prints no price."
+            : `${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       {beside !== undefined && <p className="bt-hint" data-testid="vehicle-bv1-beside">{`BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`}</p>}
       {(bv?.derivedItems ?? []).length > 0 && <p className="bt-hint" data-testid="vehicle-bv-derived">{`Valued as: ${(bv?.derivedItems ?? []).join(", ")}.`}</p>}

@@ -37,6 +37,9 @@ describe("the sheet of a Second Edition vehicle", () => {
     render(<VehicleSheet record={record} catalog={catalog} />);
     expect(text("Cost")).toBe("not printed");
     expect(screen.queryByText(/C-bills/)).toBeNull();
+    // The book prints no Battle Value either: the sheet has no row for one.
+    expect(screen.queryByText(/Battle Value/)).toBeNull();
+    expect(screen.queryByText(/^BV\d/)).toBeNull();
   });
 });
 
