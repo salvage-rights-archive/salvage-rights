@@ -2,7 +2,7 @@
 // structure, read off the page images. They are formulas and tables of our own tabulation; nothing of the book's text is kept. The Rulebook says that
 // every ship in the Sourcebook catalog "was constructed using a system other than" these rules, so nothing here is checked against the catalog:
 // the editor shows these figures beside a design as what the rules would give a ship of that mass, and a freshly built ship is held to the
-// ones it can be (rules/battlespace.ts). Left out: the Master Weapons Table (pp. 69-71), the cost steps (pp. 76-77) and the weapon bays' fire factors.
+// ones it can be (rules/battlespace.ts). The Master Weapons Table (pp. 69-71) is data/battlespace-weapons.ts, the bays built from it are rules/battlespace-bays.ts and the cost steps (pp. 76-78) are rules/battlespace-cost.ts.
 //
 // Page cut-offs: the scan loses the right-hand edge of several Rulebook pages (the K-F drive integrity formula on p. 72 reads "mass/60 tons)"). The
 // worked examples on pp. 64-73 are the check on each such figure (a 95,000-ton JumpShip: drive integrity 2.7, sail 43 tons, sail integrity 3), and
