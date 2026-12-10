@@ -75,7 +75,8 @@ export const ALSO_EARNS: { from: string[]; adds: string[]; cite: AscCite }[] = [
   { from: ["watchdog-cews-clan"], adds: ["WAT", "LPRB", "ECM", "RCN"], cite: sp(133) },
   { from: ["electronic-warfare-equipment-is"], adds: ["LPRB", "RCN"], cite: sp(126, true) },
   { from: ["beagle-active-probe-is", "prototype-beagle-active-probe-is", "active-probe-clan", "light-active-probe-clan"], adds: ["RCN"], cite: sp(130) },
-  { from: both(["remote-sensor-dispenser"]), adds: ["RCN"], cite: sp(130, true) },
+  // ASC errata v1.6, p. 130: a unit with RSD also receives RCN by default (the prototype remote sensors give RSD, line above).
+  { from: both(["remote-sensor-dispenser"]).concat(["prototype-remote-sensors-is"]), adds: ["RCN"], cite: sp(130, true) },
   { from: ["look-down-radar-is", "look-down-radar-clan", "recon-camera-is", "recon-camera-clan"], adds: ["RCN"], cite: sp(130) },
 ];
 

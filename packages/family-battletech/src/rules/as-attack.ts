@@ -110,7 +110,7 @@ export function targetNumber(input: AttackInput): AttackResult {
   // Target speed: an immobile target (or an emplacement) is -4, a standstill target 0, otherwise its TMM, one more when it jumped.
   const targetMove = input.targetType === "BD" ? "immobile" : input.targetMove;
   if (targetMove === "immobile") parts.push(part("target-move", AS_TARGET_MOVE.immobile, AS_TARGET_MOVE.immobile.value));
-  else if (targetMove === "standstill") parts.push(part("target-move", AS_TARGET_MOVE.tmm, 0));
+  else if (targetMove === "standstill" || flags.has("target-hull-down")) parts.push(part("target-move", AS_TARGET_MOVE.tmm, 0)); // a hull-down unit has +0 TMM (p. 38, errata v7.02)
   else {
     parts.push(part("target-move", AS_TARGET_MOVE.tmm, input.targetTmm));
     if (targetMove === "jump") {
@@ -146,6 +146,8 @@ export function targetNumber(input: AttackInput): AttackResult {
   for (const flag of flags) {
     if (!(flag in AS_ATTACK_FLAGS)) continue;
     if (physical !== undefined && AS_WEAPON_ONLY_FLAGS.includes(flag)) continue;
+    // From the target's rear there is no hull-down modifier; the flag itself adds nothing (p. 38, errata v7.02).
+    if (flag === "from-rear" || (flag === "target-hull-down" && flags.has("from-rear"))) continue;
     // A hull-down unit cannot also have partial cover (p. 38).
     if (flag === "partial-cover" && (!AS_PARTIAL_COVER_TYPES.includes(input.targetType) || flags.has("target-hull-down"))) continue;
     parts.push(part(flag, AS_ATTACK_FLAGS[flag], AS_ATTACK_FLAGS[flag].value));

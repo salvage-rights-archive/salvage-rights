@@ -599,20 +599,14 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
   const front = lines.filter((l) => !l.rear);
   const rearLines = lines.filter((l) => l.rear);
   const frontSum = sum(front);
-  const rearSum = sum(rearLines);
-  let arc: "front" | "rear" = "front";
+  // Errata v1.6 (p. 100, General Firing Arc Restrictions, item 1) deletes the sentence that swapped in the rear weapons when they delivered
+  // more than the forward ones: only the forward weapons make the base values; the rear ones feed the REAR special.
+  const arc: "front" | "rear" = "front";
   if (rearLines.length > 0) {
-    const better = (["short", "medium", "long"] as const).map((r) => rearSum[r] > frontSum[r]);
-    if (better.every(Boolean)) {
-      arc = "rear";
-      working.push({ step: "weapons", rule: "the rear weapons deliver more at every range, so they are used", detail: `${rangesText(rearSum)} against ${rangesText(frontSum)}`, cite: WEAPON_PAGES.arcs });
-    } else {
-      if (better.some(Boolean)) findings.push({ code: "rear-arc", part: "rear-facing weapons", message: "The rear weapons deliver more at some ranges and not others; the book does not say how to compare, so we used the forward weapons.", cite: WEAPON_PAGES.arcs });
-      working.push({ step: "weapons", rule: "rear-facing weapons are not counted", detail: `${rangesText(frontSum)} forward; the rear ones may earn the rear-firing special`, cite: WEAPON_PAGES.arcs });
-    }
+    working.push({ step: "weapons", rule: "rear-facing weapons are not counted", detail: `${rangesText(frontSum)} forward; the rear ones may earn the rear-firing special`, cite: WEAPON_PAGES.arcs });
   }
-  const used = arc === "front" ? front : rearLines;
-  const subtotal = arc === "front" ? frontSum : rearSum;
+  const used = front;
+  const subtotal = frontSum;
   const roundedUp = zero();
   for (const range of RANGES) {
     roundedUp[range] = upToTenth(subtotal[range]);
@@ -777,9 +771,8 @@ export function convertHeatOutput(record: MechRecord, catalog: Catalog, weapons:
     detail: `${fmt(all.used)}${hasRear ? ` (${all.arc})` : ""}`,
     cite: HEAT_PAGES.output,
   });
-  if (hasRear && all.arc !== weapons.arc) {
-    findings.push({ code: "arc-mismatch", part: "rear-facing weapons", message: `The damage step used the ${weapons.arc} weapons and the heat rule counts the ${all.arc} weapons' heat; the two rules each say so, and the book does not say to match them.`, cite: HEAT_PAGES.output });
-  }
+  // Damage always uses the forward weapons (ASC errata v1.6, p. 100) while heat counts the hotter arm (Converting Heat errata v1.3), so
+  // the two arcs may differ; both rules say so and no finding is raised.
 
   if (record.chassis.armorType === HEAT_SPECIAL.stealth.armorType || items.some((i) => HEAT_SPECIAL.stealth.ids.includes(i.row.id))) addSpecial("stealth armor or a stealth system, counted once", HEAT_SPECIAL.stealth.heat);
   if (items.some((i) => HEAT_SPECIAL.chameleon.ids.includes(i.row.id))) addSpecial("Chameleon Light Polarization Shield", HEAT_SPECIAL.chameleon.heat);
