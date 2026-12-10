@@ -148,9 +148,33 @@ export const SECOND_EDITION: EditionDiff = {
     structure: { page: 38, rows: { 60: { leg: 15 }, 65: { leg: 14 } } },
     // The engine holds all ten of its free heat sinks (p. 39): the book prints no rating / 25 rule, so none of them waits for a slot.
     sinksInEngine: 10,
-    // The heat scale is the same as the later books' (audit s. 1.8), cited to this book's heat rules (pp. 26-28), whose text adds the fire modifiers
-    // that its sheet prints with a minus sign (a slip the sheet makes). The sheet's own wording is read with the sheet (plan task 5).
-    heat: { cite: { book: BOOK, page: 27 } },
+    // The heat scale of the book's own pull-out sheet (PDF index 1, unnumbered), read on the page image: boxes 00 to 30 with no Overflow box, in
+    // the sheet's own words. Its sheet prints the fire modifiers with a minus sign ("-1 Modifier to Fire"); the rule of p. 28 adds the number to
+    // the to-hit number, so the sign here is the rule's, as the later books print it. The triggers equal every edition's table (audit s. 1.8).
+    heat: {
+      cite: { book: BOOK, page: 1 },
+      top: 30,
+      overflow: false,
+      rows: [
+        { level: 30, effect: "Shutdown" },
+        { level: 28, effect: "Ammo Explosion, avoid on 8+" },
+        { level: 26, effect: "Shutdown, avoid on 10+" },
+        { level: 25, effect: "-5 Movement Points" },
+        { level: 24, effect: "+4 Modifier to Fire" },
+        { level: 23, effect: "Ammo Explosion, avoid on 6+" },
+        { level: 22, effect: "Shutdown, avoid on 8+" },
+        { level: 20, effect: "-4 Movement Points" },
+        { level: 19, effect: "Ammo Explosion, avoid on 4+" },
+        { level: 18, effect: "Shutdown, avoid on 6+" },
+        { level: 17, effect: "+3 Modifier to Fire" },
+        { level: 15, effect: "-3 Movement Points" },
+        { level: 14, effect: "Shutdown, avoid on 4+" },
+        { level: 13, effect: "+2 Modifier to Fire" },
+        { level: 10, effect: "-2 Movement Points" },
+        { level: 8, effect: "+1 Modifier to Fire" },
+        { level: 5, effect: "-1 Movement Points" },
+      ],
+    },
     // CityTech's Vehicle Table and steps (pp. 30-33): three types, internal combustion or the standard fusion engine, standard armor alone, a power
     // amplifier a ton for each 10 tons of energy weapons, a turret a tenth of its weapons, and the single heat sink a field rather than an item. Its
     // pages, and the book its findings cite, are CityTech's.

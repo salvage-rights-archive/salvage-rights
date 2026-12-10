@@ -357,6 +357,21 @@ describe("under The BattleTech Compendium", () => {
   });
 });
 
+describe("the Second Edition's platoons", () => {
+  it("names CityTech where its platoon figures are printed there, not the 1985 book", async () => {
+    const units = listedUnits(rulesetOf("second-edition"))!;
+    const record = { ...newListedInfantry("second-edition", units.platoons.entries[0]!, "inner-sphere", false), id: "i1", name: { chassis: "Foot rifles", model: "" } };
+    await saveInfantry(record);
+    openInfantry("i1");
+    await waitFor(() => expect(figures("Platoon figures").some((text) => text?.includes("CityTech, p. 36"))).toBe(true));
+    // No figure sends the player to page 36 of the 1985 book: every cite of it names CityTech.
+    expect(figures("Platoon figures").filter((text) => text?.includes("p. 36"))).toEqual([
+      "28 troopers (Inner Sphere platoon, CityTech, p. 36)",
+      "Movement 1 Ground (CityTech, p. 36)",
+    ]);
+  });
+});
+
 describe("copy to another edition", () => {
   const openCopy = async (user: ReturnType<typeof userEvent.setup>) => {
     await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
