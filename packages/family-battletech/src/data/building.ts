@@ -167,6 +167,21 @@ export const BUILDING_COST = {
   cfDivisor: 100,
 };
 
+/** Flight decks, helipads and landing decks (TO:AUE pp. 83, 124-125, 130-131 and the construction data table, p. 219; crew in TO:AR p. 130). They take "turret space": no turret in a hex they
+ * occupy. */
+export const BUILDING_DECKS = {
+  cite: { book: TO_AUE, page: 124 } as BuildingCite,
+  landingCite: { book: TO_AUE, page: 130 } as BuildingCite,
+  turretCite: { book: TO_AUE, page: 83 } as BuildingCite,
+  /** A flight deck covers three consecutive hexes in a line (p. 124); the table's 1,500 tons are shared among them (p. 84). */
+  flightDeckHexes: 3,
+  /** A landing deck is a centre hex and every hex around it out to a radius of 1 (7 hexes) up to 3 (37), one to a structure (p. 130). */
+  landingMinRadius: 1,
+  landingMaxRadius: 3,
+  /** Round a multi-hex item's share of a hex up to this many tons (TO:AUE p. 84). */
+  shareStep: 0.5,
+};
+
 /** Advanced Building Minimum Crew Table (TO:AR p. 130). */
 export const BUILDING_CREW = {
   cite: ar(130),
@@ -177,6 +192,10 @@ export const BUILDING_CREW = {
   perTonCommunications: 1,
   perFieldKitchen: 3,
   perMash: 5,
+  /** The table's three deck rows: a flight deck 20 an item, a helipad 5 an item, a landing deck 3 a hex (TO:AR p. 130, read on the page image). */
+  perFlightDeck: 20,
+  perHelipad: 5,
+  perLandingDeckHex: 3,
   /** Officers: one when fewer than `officerFrom` other crew, else a tenth of them rounded up; none in a non-military building. */
   officerFrom: 10,
   officerEvery: 10,

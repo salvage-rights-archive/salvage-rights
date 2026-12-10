@@ -333,6 +333,7 @@ export function toBuildingBlk(record: BuildingRecord, catalog: Catalog): { fileN
     for (const [lvl, hex] of places) put(`Level ${String(lvl)} ${hex} Equipment`, ...written.filter((m) => (m.level ?? 0) === lvl && shift(m.location) === hex).map((m) => lineOf(m, record, catalog)));
     if (written.length !== record.mounts.length) warnings.push("MegaMek has no unspecified equipment, so the file leaves it out.");
     if (record.mounts.some((m) => m.automated === true)) warnings.push("MegaMek's files cannot mark a weapon as automated, so the file leaves that out.");
+    if (record.mounts.some((m) => (m.span ?? []).length > 0)) warnings.push("MegaMek's files cannot say that an item covers several hexes (a flight deck or landing deck), so the file puts it in its first hex only.");
     if ((s?.doors ?? []).length > 0) warnings.push("MegaMek's files cannot hold large doors, so the file leaves them out.");
     if ((s?.elevators ?? []).length > 0) warnings.push("MegaMek's files cannot hold industrial elevators, so the file leaves them out.");
     if (s?.subsurface !== undefined) warnings.push("MegaMek's files cannot say a building is subsurface, so the file leaves it out.");
