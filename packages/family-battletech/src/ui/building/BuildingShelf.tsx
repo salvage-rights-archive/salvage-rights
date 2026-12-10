@@ -14,7 +14,8 @@ import type { Catalog } from "../../rules/catalog";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
-import { cfBandOf, classificationChoices, typeChoices } from "./edit";
+import { cfBandOf, classificationChoices, makeMobile, typeChoices } from "./edit";
+import { mobileMotiveOf, mobileTypeRow } from "../../data/mobile-structure";
 import { buildingEditorHref, buildingSheetHref } from "./routes";
 import { openBuildingStorage } from "./storage";
 import type { BuildingEntry, BuildingStorage } from "./storage";
@@ -27,7 +28,8 @@ export function describe(record: BuildingRecord, catalog?: Catalog): string {
   const bv = catalog === undefined ? "" : `, Battle Value ${buildingBv(record, catalog).total.toLocaleString("en-US")}`;
   const size = s && (s.hexes.length > 1 || s.levels > 1) ? `, ${String(s.hexes.length)} hex${s.hexes.length === 1 ? "" : "es"}, ${String(s.levels)} level${s.levels === 1 ? "" : "s"}` : "";
   const complex = record.complex ? `, complex ${record.complex}` : "";
-  return `${cls ?? "Building"}${s?.type ? `, ${s.type}` : ""}, CF ${String(s?.cf ?? 0)}${size}${complex}${bv}`;
+  const mobile = s?.mobile === undefined ? "" : `, mobile (${mobileMotiveOf(s.mobile.motive)?.id ?? s.mobile.motive}, ${String(s.mobile.mp)} MP)`;
+  return `${s?.mobile === undefined ? (cls ?? "Building") : `Mobile ${(s.classification === "standard" ? "Building" : cls) ?? "structure"}`}${s?.type ? `, ${s.type}` : ""}, CF ${String(s?.cf ?? 0)}${size}${mobile}${complex}${bv}`;
 }
 
 export default function BuildingShelf() {
@@ -47,6 +49,7 @@ export default function BuildingShelf() {
   const [cf, setCf] = useState<number>();
   const [hexes, setHexes] = useState(1);
   const [levels, setLevels] = useState(1);
+  const [mobile, setMobile] = useState(false);
 
   useEffect(() => {
     let live = true;
@@ -88,7 +91,8 @@ export default function BuildingShelf() {
   };
   const create = async () => {
     if (!storage || chassis.trim() === "") return;
-    const made = newBuilding({ id: crypto.randomUUID(), editionId: DEFAULT_EDITION, chassis: chassis.trim(), model: model.trim(), techBase: tech === "clan" ? "clan" : "inner-sphere", classification, type, ...(cf === undefined ? {} : { cf }), hexes, levels, year: null });
+    const made = newBuilding({ id: crypto.randomUUID(), editionId: DEFAULT_EDITION, chassis: chassis.trim(), model: model.trim(), techBase: tech === "clan" ? "clan" : "inner-sphere", classification, type, ...(cf === undefined ? {} : { cf }), hexes: mobile ? Math.max(2, hexes) : hexes, levels, year: null });
+    if (mobile) makeMobile(made);
     try {
       await storage.save(made);
     } catch {
@@ -98,18 +102,27 @@ export default function BuildingShelf() {
     void navigate(buildingEditorHref(made.id));
   };
 
-  const types = typeChoices(classification);
-  const [low, high] = cfBandOf(classification, type);
-  const single = classification === "gun-emplacement";
+  const types = typeChoices(classification, mobile);
+  const [low, high] = mobile ? (mobileTypeRow(classification, type)?.cf ?? [1, 1]) : cfBandOf(classification, type);
+  const single = classification === "gun-emplacement" && !mobile;
   const chooseClass = (id: BuildingClassId) => {
     setClassification(id);
-    setType(typeChoices(id)[0]?.id ?? null);
+    setType(typeChoices(id, mobile)[0]?.id ?? null);
     setCf(undefined);
+  };
+  const chooseMobile = (on: boolean) => {
+    setMobile(on);
+    // A mobile structure is a Building (our "standard"), a Hangar or a Fortress.
+    const id: BuildingClassId = on ? (["standard", "hangar", "fortress"].includes(classification) ? classification : "standard") : classification;
+    setClassification(id);
+    setType(typeChoices(id, on)[0]?.id ?? null);
+    setCf(undefined);
+    if (on && hexes < 2) setHexes(2);
   };
   return (
     <section className="bt-section" aria-labelledby="bt-buildings">
       <h2 id="bt-buildings">Gun emplacements and buildings</h2>
-      <p className="bt-hint">Buildings of every classification of Tactical Operations: Advanced Rules. MegaMek holds only the hangar, standard building, fortress and gun emplacement; a download of any other says so and writes no file.</p>
+      <p className="bt-hint">Buildings of every classification of Tactical Operations: Advanced Rules, and mobile structures (Advanced Units &amp; Equipment). MegaMek holds only the hangar, standard building, fortress and gun emplacement; a download of any other says so and writes no file.</p>
       {entries.length > 0 && <div role="status">{status}</div>}
       {problem !== "" && <p role="alert" className="bt-problem">{problem}</p>}
       <form
@@ -122,11 +135,15 @@ export default function BuildingShelf() {
       >
         <TextField id="bt-new-building-name" label="Building name" value={chassis} onChange={setChassis} />
         <TextField id="bt-new-building-model" label="Building model" value={model} onChange={setModel} />
-        <SelectField id="bt-new-building-class" label="Building classification" value={classification} options={classificationChoices().map((c) => ({ value: c.id, label: c.label }))} onChange={(v) => { chooseClass(v as BuildingClassId); }} />
+        <label className="bt-check">
+          <input type="checkbox" checked={mobile} onChange={(event) => { chooseMobile(event.target.checked); }} />
+          {" Mobile structure (it moves: TO:AUE pp. 75-86)"}
+        </label>
+        <SelectField id="bt-new-building-class" label="Building classification" value={classification} options={classificationChoices(mobile).map((c) => ({ value: c.id, label: c.label }))} onChange={(v) => { chooseClass(v as BuildingClassId); }} />
         <SelectField id="bt-new-building-tech" label="Building technology base" value={tech} options={[{ value: "inner-sphere", label: "Inner Sphere" }, { value: "clan", label: "Clan" }]} onChange={setTech} />
         {types.length > 0 && <SelectField id="bt-new-building-type" label="Building type" value={type ?? types[0]?.id ?? ""} options={types.map((t) => ({ value: t.id, label: `${t.label} (CF ${String(t.cf[0])} to ${String(t.cf[1])})` }))} onChange={(v) => { setType(v as BuildingTypeId); setCf(undefined); }} />}
         <NumberField id="bt-new-building-cf" label="Building CF" value={cf ?? high} min={low} max={high} onValid={(v) => { setCf(v ?? undefined); }} />
-        {!single && <NumberField id="bt-new-building-hexes" label="Building hexes" value={hexes} min={1} onValid={(v) => { if (v !== null) setHexes(v); }} />}
+        {!single && <NumberField id="bt-new-building-hexes" label="Building hexes" value={hexes} min={mobile ? 2 : 1} onValid={(v) => { if (v !== null) setHexes(v); }} />}
         {!single && <NumberField id="bt-new-building-levels" label="Building levels" value={levels} min={1} onValid={(v) => { if (v !== null) setLevels(v); }} />}
         <button type="submit" className="bt-button" disabled={!storage || chassis.trim() === ""}>
           Create building

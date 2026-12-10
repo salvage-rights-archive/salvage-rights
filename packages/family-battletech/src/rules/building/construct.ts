@@ -20,12 +20,14 @@ import {
 } from "../../data/building";
 import type { BuildingClassRules, PowerGeneratorRow } from "../../data/building";
 import { ARTEMIS_IDS } from "../../data/bv";
+import { MOBILE_CREW, MOBILE_MOTIVES, MOBILE_RULES, mobileOwnPower } from "../../data/mobile-structure";
 import { groupOf } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { SMALL_BIN } from "../vehicle-shared";
 import { tidy } from "../walk";
 import type { BuildingMount, BuildingRecord } from "./building";
 import { adjacentIn, sameHex } from "./layout";
+import { mobileCapacity, mobileRules, mobileSystems } from "./mobile";
 
 /** Items that need no gunner: point defense and the like (the Minimum Crew Table counts only items that take a Gunnery Skill Roll, TO:AR p. 130). */
 const NO_GUNNER = /^(ams-|laser-anti-missile|a-pods|b-pods|m-pod|chaff|sprayer|searchlight|vehicular-mine|vehicular-grenade|taser|remote-sensor)/;
@@ -69,7 +71,7 @@ export const rowOf = (m: BuildingMount, catalog: Catalog, editionId?: string): E
 
 const blankFacts = (m: BuildingMount): ItemFacts => ({ mount: m, tons: null, weapon: false, ammo: false, energy: false, heavy: false, light: false, capital: false, capitalMissile: false, heat: 0, sink: 0, special: false, liquid: false, needsGunner: false });
 
-export function itemFacts(m: BuildingMount, record: Pick<BuildingRecord, "editionId">, catalog: Catalog): ItemFacts {
+export function itemFacts(m: BuildingMount, record: Pick<BuildingRecord, "editionId" | "structure">, catalog: Catalog): ItemFacts {
   const generator = powerGeneratorOf(m.generator);
   if (generator) return { ...blankFacts(m), tons: m.size ?? null, generator };
   if (m.special === "unspecified") return { ...blankFacts(m), tons: m.size ?? null, special: true };
@@ -84,6 +86,8 @@ export function itemFacts(m: BuildingMount, record: Pick<BuildingRecord, "editio
   const baseTons: number | null = ammo ? (SMALL_BIN.test(row.id.replace(/^ammo-/, "")) ? 0.5 : 1) : typeof building?.tons === "number" ? building.tons : typeof row.tons === "number" ? row.tons : chosen;
   // A heat sink outside an engine weighs a ton; the catalog gives the engine-mounted kind none.
   const tons = sinkRate > 0 && !baseTons ? 1 : baseTons;
+  // A mobile structure's Heavy weapons start at half a ton (TO:AUE p. 82); a building's at a quarter (TO:AR p. 129).
+  const heavyFrom = record.structure?.mobile === undefined ? BUILDING_WEIGHT.heavyFromTons : MOBILE_RULES.heavyFromTons;
   const reach = row.range ?? row.modes?.[0]?.range;
   const light = weapon && row.infantry !== undefined;
   const gunnery = weapon && !NO_GUNNER.test(row.id) && (reach === undefined || reach[3] > 1 || reach[2] > 1);
@@ -96,7 +100,7 @@ export function itemFacts(m: BuildingMount, record: Pick<BuildingRecord, "editio
     weapon,
     ammo,
     energy: weapon && (row.heavyEnergy === true || groupOf(row).id === "energy") && row.infantry === undefined,
-    heavy: (weapon || row.id in ARTEMIS_IDS) && !capital && tons !== null && tons >= BUILDING_WEIGHT.heavyFromTons && row.infantry === undefined,
+    heavy: (weapon || row.id in ARTEMIS_IDS) && !capital && tons !== null && tons >= heavyFrom && row.infantry === undefined,
     light,
     capital,
     capitalMissile: capital && /missile/i.test(row.bayClass ?? row.name),
@@ -113,6 +117,7 @@ const allFacts = (record: BuildingRecord, catalog: Catalog): ItemFacts[] => reco
 /** The rules of the building's classification (TO:AR pp. 126-139), or undefined where it has none we know. */
 export const rulesOf = (record: Pick<BuildingRecord, "structure">): BuildingClassRules | undefined => {
   const c = record.structure?.classification;
+  if (record.structure?.mobile !== undefined) return mobileRules(c);
   return c === null || c === undefined ? undefined : BUILDING_CLASS_RULES[c];
 };
 
@@ -150,6 +155,8 @@ export function hexLevels(record: BuildingRecord): number {
 export function capacity(record: BuildingRecord): number {
   const s = record.structure;
   if (!s) return 0;
+  // A mobile structure: CF times levels, a hangar's tripled up to 300 tons for each four levels (TO:AUE p. 77); no heavy-metal frame or open-space rule applies to it.
+  if (s.mobile !== undefined) return mobileCapacity(s.classification, s.cf, s.levels);
   const kind = rulesOf(record)?.capacity ?? "cf";
   if (kind === "none") return 0;
   let base = s.cf * s.levels;
@@ -194,7 +201,7 @@ export const energyHeat = (record: BuildingRecord, catalog: Catalog): number => 
 /** The generator the building has, if its mounts hold one (the first). */
 export const generatorOf = (record: BuildingRecord): BuildingMount | undefined => record.mounts.find((m) => m.generator !== undefined);
 /** Whether the building has a fusion or fission generator of its own: the case that needs no power amplifiers (p. 129). */
-export const hasOwnPower = (record: BuildingRecord): boolean => record.mounts.some((m) => generatesOwnPower(m.generator));
+export const hasOwnPower = (record: BuildingRecord): boolean => (record.structure?.mobile === undefined ? record.mounts.some((m) => generatesOwnPower(m.generator)) : mobileOwnPower(record.structure.mobile.power));
 
 const hexKey = (record: BuildingRecord, location: string): string => hexesOf(record).find((h) => sameHex(h, location)) ?? location;
 
@@ -205,7 +212,9 @@ export function amplifierByHex(record: BuildingRecord, catalog: Catalog): Map<st
   if (hasOwnPower(record)) return out;
   const held = new Map<string, number>();
   for (const f of allFacts(record, catalog)) if (f.energy) held.set(hexKey(record, f.mount.location), (held.get(hexKey(record, f.mount.location)) ?? 0) + (f.tons ?? 0));
-  for (const [hex, tons] of held) if (tons > 0) out.set(hex, ceilTo(tons * BUILDING_WEIGHT.amplifierShare, 0.1));
+  // A mobile structure's amplifiers are rounded up to the half ton (TO:AUE p. 83); a building's to the tenth of a ton (TO:AR p. 129).
+  const step = record.structure?.mobile === undefined ? 0.1 : MOBILE_RULES.amplifierStep;
+  for (const [hex, tons] of held) if (tons > 0) out.set(hex, ceilTo(tons * BUILDING_WEIGHT.amplifierShare, step));
   return out;
 }
 export const amplifierTons = (record: BuildingRecord, catalog: Catalog): number => tidy([...amplifierByHex(record, catalog).values()].reduce((a, b) => a + b, 0));
@@ -294,6 +303,8 @@ export interface HexLoad {
   generator: number;
   elevator: number;
   fireControl: number;
+  /** A mobile structure's share of its power and motive systems, its fuel, sealing and linkage in this hex (TO:AUE pp. 78-81); 0 for a building. */
+  systems: number;
   total: number;
   capacity: number;
   left: number;
@@ -328,7 +339,7 @@ export function hexLoads(record: BuildingRecord, catalog: Catalog): HexLoad[] {
     const key = hexKey(record, hex);
     let r = rows.get(key);
     if (!r) {
-      r = { hex: key, armor: stray ? 0 : armorTons(record), equipment: 0, ammunition: 0, turret: 0, pintle: 0, amplifiers: 0, generator: 0, elevator: 0, fireControl: 0, total: 0, capacity: stray ? 0 : room, left: 0, ...(stray ? { stray: true as const } : {}) };
+      r = { hex: key, armor: stray ? 0 : armorTons(record), equipment: 0, ammunition: 0, turret: 0, pintle: 0, amplifiers: 0, generator: 0, elevator: 0, fireControl: 0, systems: 0, total: 0, capacity: stray ? 0 : room, left: 0, ...(stray ? { stray: true as const } : {}) };
       rows.set(key, r);
     }
     return r;
@@ -352,7 +363,13 @@ export function hexLoads(record: BuildingRecord, catalog: Catalog): HexLoad[] {
     });
   }
   for (const e of record.structure?.elevators ?? []) row(e.hex).elevator += elevatorTons(e);
-  const total = (r: HexLoad): number => tidy(r.armor + r.equipment + r.ammunition + r.turret + r.pintle + r.amplifiers + r.generator + r.elevator + r.fireControl);
+  const sys = mobileSystems(record);
+  if (sys) {
+    hexes.forEach((h, i) => {
+      row(h).systems += sys.powerPerHex + sys.motivePerHex + sys.sealingPerHex + (sys.fuelByHex[i] ?? 0) + (sys.linkageHexes.some((l) => sameHex(l, h)) ? sys.linkageTons : 0);
+    });
+  }
+  const total = (r: HexLoad): number => tidy(r.armor + r.equipment + r.ammunition + r.turret + r.pintle + r.amplifiers + r.generator + r.elevator + r.fireControl + r.systems);
   // A non-missile capital weapon that does not fit its hex is divided as evenly as possible over the hex and the hexes next to it.
   for (const [hex, tons] of capital.weapon) {
     const here = row(hex);
@@ -388,7 +405,17 @@ export function buildingTally(record: BuildingRecord, catalog: Catalog): Buildin
   const hexes = hexCount(record);
   const elevators = (record.structure?.elevators ?? []).reduce((sum, e) => sum + elevatorTons(e), 0);
   const fireControl = [...capitalByHex(record, catalog).fireControl.values()].reduce((a, b) => a + b, 0);
+  const sys = mobileSystems(record);
   const lines: TallyLine[] = [
+    ...(sys
+      ? [
+          { label: "Power system", tons: tidy(sys.powerPerHex * sys.hexes) },
+          { label: "Motive system", tons: tidy(sys.motivePerHex * sys.hexes) },
+          { label: "Fuel", tons: sys.fuelTons },
+          { label: "Environmental sealing", tons: sys.sealingPerHex * sys.hexes },
+          { label: "Modular Structure Linkage", tons: sys.linkageTons * sys.linkageHexes.length },
+        ]
+      : []),
     { label: "Armor", tons: armorTons(record) * hexes },
     { label: "Weapons and equipment", tons: tidy(equipment) },
     { label: "Ammunition", tons: tidy(ammunition) },
@@ -445,15 +472,23 @@ export interface CrewTally {
 export function crewTally(record: BuildingRecord, catalog: Catalog): CrewTally {
   let nonGunners = 0;
   let gunners = 0;
+  const mobile = record.structure?.mobile;
+  // A mobile structure: its base crew per hex by class and motive type, four for each modular linkage, a mobile field base 5, and officers always (TO:AUE p. 80).
+  if (mobile !== undefined) {
+    const motive = MOBILE_MOTIVES.find((x) => x.id === mobile.motive);
+    const per = motive === undefined ? 0 : (motive.crewPerHex[(record.structure?.classification ?? "standard") as "hangar" | "standard" | "fortress"] ?? 0);
+    nonGunners += per * hexCount(record) + (mobileSystems(record)?.linkageHexes.length ?? 0) * MOBILE_RULES.linkageCrew;
+  }
   for (const f of allFacts(record, catalog)) {
     const id = f.row?.id ?? "";
+    if (mobile !== undefined && /^mobile-field-base-/.test(id)) nonGunners += MOBILE_CREW.perMobileFieldBase;
     if (/^communications-equipment-/.test(id)) nonGunners += BUILDING_CREW.perTonCommunications * Math.ceil(f.tons ?? 0);
     else if (/^field-kitchen-/.test(id)) nonGunners += BUILDING_CREW.perFieldKitchen;
     else if (/^mash-/.test(id)) nonGunners += BUILDING_CREW.perMash;
     if (f.needsGunner && f.weapon && !f.ammo && f.mount.automated !== true) gunners += f.capital ? BUILDING_CREW.perCapitalWeapon : f.heavy ? Math.ceil(tidy((f.tons ?? 0) / BUILDING_CREW.heavyTonsPerGunner)) : BUILDING_CREW.perMediumWeapon;
   }
   const others = nonGunners + gunners;
-  const military = record.structure?.military ?? rulesOf(record)?.military ?? true;
+  const military = mobile !== undefined ? true : (record.structure?.military ?? rulesOf(record)?.military ?? true);
   const officers = !military || others === 0 ? 0 : others < BUILDING_CREW.officerFrom ? 1 : Math.ceil(tidy(others / BUILDING_CREW.officerEvery));
   return { nonGunners, gunners, officers, minimum: others + officers };
 }

@@ -1,13 +1,16 @@
 // The printable building record sheet: SVG pages of 1700 by 2200 units (Letter proportions, the Classic sheet's own), our own drawing in the arrangement of the
 // Structure Record Sheet of Tactical Operations: Advanced Rules (the Structure Data block, a map of the hexes the building covers with its doors, elevators and turrets,
-// the weapons and equipment inventory with hex, level and turret marks, the armor and Construction Factor boxes), with the motive type "Static" and MP "NA" (p. 131).
+// the weapons and equipment inventory with hex, level and turret marks, the armor and Construction Factor boxes), with the motive type "Static" and MP "NA" (p. 131). A mobile structure
+// (TO:AUE pp. 75-86) shows its motive type, maximum MP, power system and fuel in the Structure Data block instead.
 // No logo or art. A long inventory goes on further pages of the same size. Pure: it reads nothing but its props; the sheet is paper.
 import { buildingClassOf, powerGeneratorOf } from "../../data/building";
+import { mobileClassOf, mobileMotiveOf, mobilePowerOf } from "../../data/mobile-structure";
 import type { BuildingRecord } from "../../rules/building/building";
 import { buildingBv } from "../../rules/building/bv";
 import { armorRate, armorTons, buildingTally, crewTally, hexCount, itemFacts } from "../../rules/building/construct";
 import { buildingCost } from "../../rules/building/cost";
 import { hexCentre, hexPoints, sameHex } from "../../rules/building/layout";
+import { mobileSystems } from "../../rules/building/mobile";
 import type { Catalog } from "../../rules/catalog";
 import { tidy } from "../../rules/walk";
 import Frame from "../sheet/Frame";
@@ -172,7 +175,15 @@ export default function BuildingSheet({ record, catalog }: { record: BuildingRec
   const pips = (n: number, top: number, left: number) =>
     Array.from({ length: n }, (_, i) => <rect key={i} x={left + (i % 30) * 34} y={top + Math.floor(i / 30) * 34} width={26} height={26} fill="#fff" stroke={INK} strokeWidth={2} />);
   const options = (s?.options ?? []).join(", ");
-  const money = `Battle Value ${String(bv.total)} (not printed for a building: the mobile structure method at 0 MP, TO:AUE p. 191, Fixed Structure 0.25, p. 193)      Cost ${cost.total.toLocaleString("en-US")} C-bills${cost.unpriced.length > 0 ? " (without some items)" : ""}`;
+  const mobile = s?.mobile;
+  const sys = mobileSystems(record);
+  const motive = mobileMotiveOf(mobile?.motive);
+  const power = mobilePowerOf(mobile?.power);
+  const typeName = mobile === undefined ? cls?.label : mobileClassOf(s?.classification)?.label;
+  const priceNote = `Cost ${cost.total.toLocaleString("en-US")} C-bills${cost.unpriced.length > 0 ? " (without some items)" : ""}`;
+  const money = mobile === undefined ? `Battle Value ${String(bv.total)} (not printed for a building: the mobile structure method at 0 MP, TO:AUE p. 191, Fixed Structure 0.25, p. 193)      ${priceNote}` : `Battle Value ${String(bv.total)} (TO:AUE p. 191)      ${priceNote}`;
+  const powerLine = mobile === undefined || sys === undefined ? "" : `Power: ${power?.label ?? mobile.power}, ${String(sys.powerTons)} t      Motive system: ${String(sys.motiveTons)} t      ${sys.fuelTons > 0 ? `Fuel: ${String(sys.fuelTons)} t for ${String(mobile.rangeKm ?? 0)} km` : "Fuel: none, unlimited range"}${mobile.sealed === true ? "      Sealed" : ""}${(mobile.linkages ?? []).length > 0 ? `      Linkages: ${String(mobile.linkages?.length ?? 0)}` : ""}`;
+  const weightLine = `Weight used: ${String(tally.total)} of ${String(tally.capacity)} tons      Minimum crew: ${String(crew.minimum)}`;
   const label = (n: number) => `${name} record sheet${pages.length > 1 ? `, page ${String(n + 1)} of ${String(pages.length)}` : ""}`;
   return (
     <>
@@ -188,14 +199,23 @@ export default function BuildingSheet({ record, catalog }: { record: BuildingRec
           {n === 0 && (
             <>
               <Frame rect={{ x: 30, y: 240, w: 1640, h: 360 }} title="STRUCTURE DATA">
-                <text x={60} y={320} fontSize={28} fill={INK}>{`Classification: ${cls?.label ?? "unknown"}${s?.type ? `, ${s.type[0]?.toUpperCase() ?? ""}${s.type.slice(1)}` : ""}${record.complex ? `      Complex: ${record.complex}` : ""}`}</text>
+                <text x={60} y={320} fontSize={28} fill={INK}>{`${mobile === undefined ? "Classification" : "Mobile structure"}: ${typeName ?? "unknown"}${s?.type ? `, ${s.type[0]?.toUpperCase() ?? ""}${s.type.slice(1)}` : ""}${record.complex ? `      Complex: ${record.complex}` : ""}`}</text>
                 <text x={60} y={368} fontSize={28} fill={INK}>{`Technology base: ${record.techBase === "clan" ? "Clan" : record.techBase === "mixed" ? "Mixed" : "Inner Sphere"}      Year: ${record.year === null ? "-" : String(record.year)}`}</text>
-                <text x={60} y={416} fontSize={28} fill={INK}>{`Motive type: Static      MP: NA      Size: ${String(count)} hex${count === 1 ? "" : "es"}, ${String(s?.levels ?? 1)} level${(s?.levels ?? 1) === 1 ? "" : "s"}`}</text>
+                <text x={60} y={416} fontSize={28} fill={INK}>{`Motive type: ${mobile === undefined ? "Static" : (motive?.label ?? mobile.motive)}      MP: ${mobile === undefined ? "NA" : `${String(mobile.mp)} (maximum; no cruising or flanking)`}      Size: ${String(count)} hex${count === 1 ? "" : "es"}, ${String(s?.levels ?? 1)} level${(s?.levels ?? 1) === 1 ? "" : "s"}`}</text>
                 <text x={60} y={464} fontSize={28} fill={INK} {...squeeze(`CF: ${String(cf)}      Armor: ${String(armorPoints)} points a hex (${String(armorTons(record))} tons at ${String(armorRate(record))} a ton)${options ? `      Options: ${options}` : ""}`, 28, 1560)}>
                   {`CF: ${String(cf)}      Armor: ${String(armorPoints)} points a hex (${String(armorTons(record))} tons at ${String(armorRate(record))} a ton)${options ? `      Options: ${options}` : ""}`}
                 </text>
-                <text x={60} y={512} fontSize={28} fill={INK}>{`Weight used: ${String(tally.total)} of ${String(tally.capacity)} tons      Minimum crew: ${String(crew.minimum)}`}</text>
-                <text x={60} y={560} fontSize={24} fill={INK} {...squeeze(money, 24, 1560)}>{money}</text>
+                {mobile === undefined ? (
+                  <>
+                    <text x={60} y={512} fontSize={28} fill={INK}>{weightLine}</text>
+                    <text x={60} y={560} fontSize={24} fill={INK} {...squeeze(money, 24, 1560)}>{money}</text>
+                  </>
+                ) : (
+                  <>
+                    <text x={60} y={512} fontSize={26} fill={INK} {...squeeze(powerLine, 26, 1560)}>{powerLine}</text>
+                    <text x={60} y={560} fontSize={24} fill={INK} {...squeeze(`${weightLine}      ${money}`, 24, 1560)}>{`${weightLine}      ${money}`}</text>
+                  </>
+                )}
               </Frame>
               <Frame rect={{ x: 30, y: 650, w: 1640, h: 400 }} title="HEXES">
                 <HexMap record={record} rect={{ x: 30, y: 680, w: 1640, h: 360 }} />

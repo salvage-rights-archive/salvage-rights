@@ -24,6 +24,21 @@ export function withDefaults(value: unknown, fallbackId = ""): BuildingRecord | 
         cf: isNumber(s.cf) ? s.cf : 0,
         armor: isNumber(s.armor) ? s.armor : 0,
         hexes: Array.isArray(s.hexes) ? s.hexes.filter((h): h is string => typeof h === "string") : [],
+        // A mobile structure's section (TO:AUE pp. 75-86): kept when it is an object, each field read leniently; anything else is dropped, and the record reads as a building.
+        mobile: undefined,
+        ...(isObject(s.mobile)
+          ? {
+              mobile: {
+                motive: str(s.mobile.motive, "ground"),
+                power: str(s.mobile.power, "fusion"),
+                mp: isNumber(s.mobile.mp) ? s.mobile.mp : 1,
+                ...(isNumber(s.mobile.rangeKm) ? { rangeKm: s.mobile.rangeKm } : {}),
+                ...(Array.isArray(s.mobile.fuelHexes) ? { fuelHexes: s.mobile.fuelHexes.filter((h): h is string => typeof h === "string") } : {}),
+                ...(Array.isArray(s.mobile.linkages) ? { linkages: s.mobile.linkages.filter((h): h is string => typeof h === "string") } : {}),
+                ...(s.mobile.sealed === true ? { sealed: true } : {}),
+              },
+            }
+          : {}),
         ...(Array.isArray(s.options) ? { options: s.options.filter((o): o is string => typeof o === "string") } : {}),
         ...(Array.isArray(s.doors) ? { doors: s.doors.filter(isObject).map((d, i) => ({ id: str(d.id, `door-${String(i + 1)}`), hex: str(d.hex, ""), side: isNumber(d.side) ? d.side : 0, height: isNumber(d.height) ? d.height : 1 })) } : {}),
         ...(Array.isArray(s.elevators) ? { elevators: s.elevators.filter(isObject).map((e, i) => ({ id: str(e.id, `elevator-${String(i + 1)}`), hex: str(e.hex, ""), capacity: isNumber(e.capacity) ? e.capacity : 0, from: isNumber(e.from) ? e.from : 0, to: isNumber(e.to) ? e.to : 0 })) } : {}),
