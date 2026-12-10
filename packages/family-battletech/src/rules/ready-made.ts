@@ -1,7 +1,7 @@
 // Which builder turns a ready-made design of an edition's list (`rules.readyMade`) into a unit: each edition that prints such designs names its
 // own here, so a list is never built by another edition's builder. An edition with a list and no builder offers no list (ui/fourth-edition/ReadyMadeList.tsx),
 // and a test holds every edition with a list to having one.
-import { readyMadeOf as battledroidsReadyMadeOf } from "./battledroids-ready-made";
+import { battledroidDesignOf as battledroidsReadyMadeOf } from "./battledroids-extra";
 import type { Catalog } from "./catalog";
 import { readyMadeOf as fourthEditionReadyMadeOf } from "./fourth-edition-ready-made";
 import type { MechRecord } from "./mech";

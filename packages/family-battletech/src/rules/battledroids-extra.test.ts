@@ -7,6 +7,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { BATTLEDROIDS_MAGAZINE, BATTLEDROIDS_OTHER_DESIGNS, BATTLEDROIDS_SHEETS, otherDesignId } from "../data/battledroids-units";
 import { rulesetOf } from "../data/rulesets";
 import { battledroidsOtherMechs, otherMechOf } from "./battledroids-extra";
+import { readyMadeBuilder } from "./ready-made";
 import type { Catalog } from "./catalog";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
@@ -46,6 +47,33 @@ describe("the Battledroids printed outside the book's ten listings", () => {
     expect(rulesetOf(EDITION).rules?.readyMade?.some((design) => design.name.includes("Merlin"))).toBe(false);
     for (const other of ["second-edition", "fourth-edition"]) expect(rulesetOf(other).rules?.readyMade?.some((design) => design.name.includes("Merlin")), other).not.toBe(true);
     expect(BATTLEDROIDS_MAGAZINE).toBe("Game News #3");
+  });
+
+  it("offers them on the edition's own list, apart from the book's ten, each with its page and its mark", () => {
+    const rows = rulesetOf(EDITION).rules?.otherDesigns ?? [];
+    expect(rows.map((row) => [row.id, row.name, row.book, row.sheet, row.official])).toEqual([
+      [otherDesignId("merlin"), "Merlin", BATTLEDROIDS_SHEETS, 25, true],
+      [otherDesignId("spider"), "SPI-5R Spider", BATTLEDROIDS_MAGAZINE, 13, false],
+      [otherDesignId("griffin-grf-2n"), "GRF-2N Griffin", "TCI Battledroids kit backs", 1, false],
+      [otherDesignId("shadow-hawk-shd-3h"), "SHD-3H Shadow Hawk", "TCI Battledroids kit backs", 1, false],
+      [otherDesignId("thunderbolt-thn-8t"), "THN-8T Thunderbolt", "TCI Battledroids kit backs", 1, false],
+      [otherDesignId("battlemaster-btl-5r"), "BTL-5R Battlemaster", "TCI Battledroids kit backs", 1, false],
+      [otherDesignId("wolverine-wlv-3nb"), "WLV-3Nb Wolverine", "TCI Battledroids kit backs", 1, false],
+      [otherDesignId("wolverine-wlv-3nc"), "WLV-3Nc Wolverine", "TCI Battledroids kit backs", 1, false],
+    ]);
+    // No year and no price on any of them, and no other edition lists them.
+    for (const row of rows) expect([row.id, row.year, row.cost]).toEqual([row.id, undefined, undefined]);
+    for (const other of ["second-edition", "fourth-edition", "rules-of-warfare"]) expect(rulesetOf(other).rules?.otherDesigns, other).toBeUndefined();
+  });
+
+  it("builds an other design through the edition's one builder, beside the book's ten", () => {
+    const build = readyMadeBuilder(EDITION);
+    if (build === undefined) throw new Error("the edition offers no builder");
+    const mech = (id: string): MechRecord => build(id, catalog) as MechRecord;
+    expect([mech(otherDesignId("spider")).editionId, mech("battledroids-listing-stg-3r").name.model]).toEqual([EDITION, "STG-3R"]);
+    expect((rulesetOf(EDITION).rules?.otherDesigns ?? []).map((row) => mech(row.id).name.model)).toEqual(
+      ["Merlin", "SPI-5R", "GRF-2N", "SHD-3H", "THN-8T", "BTL-5R", "WLV-3Nb", "WLV-3Nc"],
+    );
   });
 
   it("builds each at its printed tonnage, engine, movement, jump jets and heat sinks", () => {
