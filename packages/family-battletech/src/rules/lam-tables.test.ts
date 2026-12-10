@@ -123,12 +123,12 @@ describe("an edition after the Compendium that prints none (apocryphal, borrowed
 });
 
 describe("the Alpha Strike and BattleForce LAM rules", () => {
-  it("under the current rules lists the printed rules with their pages and says the Move values are not printed", () => {
+  it("under the current rules lists the printed rules with their pages and the printed conversion of the LAM and BIM numbers", () => {
     const modes = lamModes(lam(undefined), catalog);
-    expect(modes?.alpha.map((r) => r.title)).toEqual(["The special", "Mode switches and movement", "Attacks in AirMech mode", "Target movement modifiers", "Arcs, control rolls, damage", "Bimodal LAMs", "Unit transport"]);
+    expect(modes?.alpha.map((r) => r.title)).toEqual(["The special", "Converting the numbers", "Mode switches and movement", "Attacks in AirMech mode", "Target movement modifiers", "Arcs, control rolls, damage", "Bimodal LAMs", "Unit transport"]);
     expect(modes?.alpha.find((r) => r.title === "Attacks in AirMech mode")).toMatchObject({ cite: "ASCE p. 177", game: "Alpha Strike", text: expect.stringContaining("+2") });
     expect(modes?.alpha.find((r) => r.title === "The special")?.cite).toContain("IO:BF p. 144");
-    expect(modes?.alphaNotPrinted.join(" ")).toContain("Move numbers");
+    expect(modes?.alpha.find((r) => r.title === "Converting the numbers")).toMatchObject({ cite: "ASC pp. 120, 125", text: expect.stringContaining("LAM(30") });
   });
   it("older books carry none", () => {
     expect(lamModes(lam("manual-1987"), catalog)?.alpha).toEqual([]);
