@@ -6,18 +6,20 @@ import type { Catalog } from "../../rules/catalog";
 import { SHEET_HEAT } from "../../data/sheet";
 import { rulesetOf } from "../../data/rulesets";
 import { officialLabel, officialState, standardCompliance, verifiedLine } from "../../rules/official";
+import { printCorrectionsOf } from "../../rules/fourth-edition-ready-made";
 import { mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 import { ArmorDiagram, StructureDiagram } from "./Diagrams";
 import CriticalTable from "./CriticalTable";
 import { HeatData, HeatScale } from "./HeatData";
+import LamPage from "./LamPage";
 import MechData from "./MechData";
 import QuirkPage, { QuirkLine } from "./QuirkPage";
 import SheetText from "./SheetText";
 import UnitPicture from "./UnitPicture";
 import WarriorData from "./WarriorData";
 import type { SheetPilot } from "./WarriorData";
-import { sheetFacts } from "./facts";
+import { editionLine, sheetFacts } from "./facts";
 import { INK, squeeze } from "./text";
 
 export const SHEET_WIDTH = 1700;
@@ -64,6 +66,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
   const marks: [string, string][] = [
     ...(pilot ? [["Pilot", `${pilot.name.trim() || "unnamed"}, Gunnery ${String(pilot.gunnery)}, Piloting ${String(pilot.piloting)}${pilot.frayed ? ", Frayed" : ""}${pilot.handler ? `, Handler aboard${pilot.carries ? ` for ${pilot.carries}` : ""}` : ""}`] as [string, string]] : []),
     ...(gothic ? [] : [["Official", official.detail ? `${official.badge}, ${official.detail}` : official.badge] as [string, string]]),
+    ...printCorrectionsOf(record).map((line) => ["Print", line] as [string, string]),
     ...(verified === undefined ? [] : [["Verified", verified] as [string, string]]),
   ];
   return (
@@ -104,10 +107,10 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         {facts.quirks && <QuirkLine line={facts.quirks.line} room={QUIRK_ROOM} />}
 
         <MechData rect={RECTS.mech} facts={facts} />
-        <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(own ? { own } : {})} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
+        <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(facts.lamSheet ? { lam: true } : {})} {...(own ? { own } : {})} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
         <UnitPicture rect={quadvee ? QUADVEE_RECTS.picture : RECTS.picture} record={record} label={`${name}, unit picture`} />
         <ArmorDiagram rect={RECTS.armor} record={record} catalog={catalog} points={facts.points} {...(facts.alternativeRules === undefined ? {} : { notes: facts.alternativeRules.map((rule) => rule.short) })} />
-        <CriticalTable rect={RECTS.critical} {...(own ? { own } : {})} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
+        <CriticalTable rect={RECTS.critical} {...(facts.lamSheet ? { lam: facts.lamSheet } : {})} {...(own ? { own } : {})} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
         <StructureDiagram rect={RECTS.structure} record={record} catalog={catalog} points={facts.points} />
         <HeatScale rect={RECTS.scale} heat={heat} />
         <HeatData rect={RECTS.heat} facts={facts} heat={heat} {...(own ? { own } : {})} />
@@ -125,6 +128,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         </text>
       </svg>
       <SheetText facts={facts} record={record} marks={marks} {...(textHeading ? { heading: textHeading } : {})} />
+      <LamPage record={record} catalog={catalog} title={name} editionName={editionLine(record.editionId, rulesetOf(record.editionId))} />
       {quirksInPlay && facts.quirks && <QuirkPage title={name} quirks={facts.quirks} adjusted={facts.heatKey !== undefined} />}
     </>
   );

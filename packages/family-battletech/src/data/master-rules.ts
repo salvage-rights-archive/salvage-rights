@@ -2,6 +2,7 @@
 // edition's ruleset (`Ruleset.rules`, data/rulesets.ts). Every shared rule reads it through `rulesetOf(record.editionId).rules` and
 // branches only where the book differs; a ruleset with no `rules` (the current editions, Gothic) takes the existing code untouched.
 // Pages are printed pages, read against the page images (.superpowers/master-rules-audit.md). Nothing here quotes the book.
+import { BORROWED_COMPENDIUM_LAM } from "./lam-books";
 import { MASTER_RULES_REVISED_COST } from "./cost-master-rules";
 import type { EditionCost } from "./cost-master-rules";
 import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
@@ -199,6 +200,15 @@ export interface EditionLamMode {
   page: number;
 }
 
+/** A table a book prints for the Land-Air 'Mech: its title, the page, a head row and the rows, cells as the book gives them, and the notes under it. */
+export interface EditionLamTable {
+  title: string;
+  page: number;
+  head: readonly string[];
+  rows: readonly (readonly string[])[];
+  notes?: readonly string[];
+}
+
 /** How a book builds its Land-Air 'Mech, where it prints construction rules of its own (The BattleTech Compendium p. 105). Absent: Interstellar
  * Operations: Alternate Eras' rules (data/chassis `LAM`: 10 or 15 percent of the tonnage rounded to a whole ton, three jump jets, Inner Sphere only). */
 export interface EditionLam {
@@ -218,6 +228,43 @@ export interface EditionLam {
   plain: true;
   /** The modes the book's play rules give it (pp. 104-105), read on the page images and kept as this book's play text. Absent: no mode figures. */
   modes?: readonly EditionLamMode[];
+  /** The figures of the modes that the tool works out from the 'Mech (AirMech and fighter movement, fuel, structural integrity, bombs). Absent: none printed. */
+  movement?: LamMovement;
+  /** The book these rules are borrowed from, where the edition prints none of its own: a later book has no Land-Air 'Mech rules, so the nearest older book that has them
+   * is used and the 'Mech is apocryphal there (owner ruling 2026-12-10). The pages in a borrowed block are that book's own; the derivation leaves them as they are. */
+  borrowedFrom?: string;
+  /** The tables the book prints for the Land-Air 'Mech (conversion limits, critical hits, hit locations, bombs, skills). */
+  tables?: readonly EditionLamTable[];
+  /** What the book does not print, said on the page rather than left out. */
+  notPrinted?: readonly string[];
+}
+
+/** How a book works out the two other modes from the BattleMech's movement. */
+export interface LamMovement {
+  /** The page that prints the AirMech and fighter figures. */
+  page: number;
+  /** AirMech Walking MP: the BattleMech's Walking MP times this, rounded up (one third, or 0.33 in Interstellar Operations: Alternate Eras). */
+  airMechWalk: number;
+  /** AirMech Running MP: "third-of-run" is the BattleMech's Running MP times the same factor (The BattleTech Manual p. 74); "from-walk" is 1.5 times the AirMech Walking MP, rounded up. */
+  airMechRun: "third-of-run" | "from-walk";
+  /** AirMech Cruise MP per Jumping MP (a jump is multiplied by 3 in every book). */
+  cruisePerJump: number;
+  /** AirMech Flank MP as a multiple of the Cruise MP, rounded up; absent where the book has no such mode. */
+  flankFactor?: number;
+  fighter: {
+    /** Thrust: the BattleMech's Walking MP ("walk", the older books) or its Jumping MP ("jump", Interstellar Operations: Alternate Eras). */
+    thrust: "walk" | "jump";
+    /** Maximum (Over) Thrust: the BattleMech's Running MP ("run") or 1.5 times the Safe Thrust rounded up ("times-1.5"). */
+    maxThrust: "run" | "times-1.5";
+    /** Fuel points at the start; the free ton in the engine in the current book. */
+    fuel: number;
+    /** Fuel points that each extra full ton of tank adds (absent: the book has no extra tank). */
+    fuelPerTon?: number;
+    /** Structural integrity: "tonnage" is the tonnage divided by 10, less 1, or the Thrust, whichever is greater; "center-torso" is the center torso's internal structure points. */
+    structuralIntegrity: "tonnage" | "center-torso";
+    /** Bombs: none may be carried (the older books), or internal bomb bays of 1 ton each (the current book). */
+    bombs: "none" | "bays";
+  };
 }
 
 export interface EditionRules {
@@ -353,6 +400,44 @@ export interface EditionRules {
   /** The fixed units the edition's book prints with no construction rules and no record sheet, as figures a screen sorts and shows: Battledroids'
    * three tanks, two jeeps and one squad (pp. 22-23). Absent: the book prints none. */
   fixedUnits?: readonly FixedUnit[];
+  /** The DropShips the edition's book prints as record sheets with no construction rules, as figures a screen shows and a sheet draws: The BattleTech Manual's
+   * Leopard, Union and Overlord (PDF pages 95-97). Absent: the book prints none. */
+  fixedDropShips?: readonly FixedDropShip[];
+}
+
+/** The areas of a DropShip's armor key: the boxes the sheet's small "Armor" picture names. "unplaced" is a group of boxes the key does not assign to an area. */
+export type DropShipArea = "nose" | "left side" | "right side" | "fuselage" | "engine" | "unplaced";
+
+/** A DropShip as the book's record sheet prints it: its header figures, the weapons of each firing arc with that arc's fire factors, and the boxes of its armor key. A figure
+ * the sheet does not print is named in `notPrinted` and given no value. */
+export interface FixedDropShip {
+  id: string;
+  /** "Leopard". */
+  name: string;
+  /** The PDF page of the sheet (the sheets are unnumbered). */
+  page: number;
+  thrust: number;
+  overthrust: number;
+  structuralIntegrity: number;
+  /** The total the sheet prints. */
+  heatSinks: number;
+  arcs: readonly {
+    id: string;
+    /** The arc's name in our words ("Left wing"). */
+    label: string;
+    fireFactors: number;
+    weapons: readonly { count: number; name: string }[];
+    /** Where the arc's block stands on our drawing of the sheet. */
+    at: { x: number; y: number };
+  }[];
+  /** The boxes of the armor drawing, one entry for each grid: how many, the area the key gives it, and where it stands on our drawing (cols across, a turn in degrees). */
+  armor: readonly { id: string; area: DropShipArea; boxes: number; cols: number; x: number; y: number; rot?: number }[];
+  /** The size of one box on our drawing, and where the sheet's header block ends. */
+  cell: number;
+  /** What the sheet does not print. */
+  notPrinted: readonly string[];
+  /** What the sheet shows that no figure holds, in our words, with the page. */
+  notes: readonly { text: string; page: number }[];
 }
 
 /** A one-page fighter system, as the Rules of Warfare prints it (p. 70): a weight class fixes the armor, the item tons and the bombs, and
@@ -527,7 +612,9 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     stealth: 147,
   },
   // Patchwork armor is a Level Three option now (Maximum Tech p. 75), so its check runs.
-  checksOff: ["era", "shields", "lam", "superheavy", "primitive", "quadvee", "frankenmech"],
+  checksOff: ["era", "shields", "superheavy", "primitive", "quadvee", "frankenmech"],
+  // No Land-Air 'Mech rules of its own: the Compendium's are borrowed, and the 'Mech is apocryphal here (owner ruling 2026-12-10).
+  lam: BORROWED_COMPENDIUM_LAM,
   cost: MASTER_RULES_REVISED_COST,
   levelThree: {
     level: "experimental",

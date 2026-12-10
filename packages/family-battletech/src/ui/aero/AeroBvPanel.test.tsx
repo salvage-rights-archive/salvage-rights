@@ -11,13 +11,12 @@ const catalog = await loadCatalog();
 
 const fighter = (editionId: string) => ({
   ...newAeroRecord({ id: "f", unitType: "aerospace-fighter", tons: 50, safeThrust: 6, year: 3050 }, editionId),
-  mounts: [{ id: "m1", equipmentId: "medium-laser-is", name: "Medium Laser", arc: "NO" }],
+  mounts: [{ id: "m1", equipmentId: "atm-6-clan", name: "ATM 6", arc: "NO" }],
 });
 
 describe("the AeroTech Battle Value and cost panel", () => {
   it("an AeroTech 2 fighter with an item we cannot value shows 'at least' in the panel and leaves the sheet's BV field blank", () => {
-    // The Master Rules value no bomb of the Thunder family, so a fighter that carries one has a Battle Value of at least.
-    const record = { ...fighter("aerotech2"), mounts: [{ id: "m1", equipmentId: "bomb-thunder-fascam-is", name: "Thunder (FASCAM) Bomb", arc: "NO" }] };
+    const record = fighter("aerotech2");
     render(<AeroBvPanel record={record} catalog={catalog} />);
     expect(screen.getByTestId("bv-total").textContent).toMatch(/^at least \d/);
     const profile = sheetProfileFor(record.editionId, record.unitType);

@@ -231,13 +231,13 @@ describe("the sheets' Battle Values and costs, against what the AeroTech 2 metho
 
   it("agrees on the cost of all but the designs listed here, each for its reason", () => {
     // The sheet and our workings differ in these only; the reasons are our reading of the figures:
-    //  - The Boomerang: our record adds the recon camera (priced 10,250 from TechManual), which the sheet does not list.
+    //  - (The Boomerang agrees: the recon camera our record adds has no price in the Master Rules list AeroTech 2 prices from, so it is left out, as the sheet leaves it out.)
     //  - A cost that ends exactly in half a C-bill (the F-10, F-11-R, F-12-S and SPR-8H): the sheet rounds down, we round half up.
     //  - The three Rievers: the sheet counts one ammunition bin twice (the SRM 6 of the F-100 and F-100A, the AC/5 of the F-100B), as if for each of the two arcs the weapon is in.
     //  - The four DropShips: the book rounds a large craft to the nearest million (AeroTech 2 p. 50), the sheet does not; and the sheet is higher by a further 43,048, 43,048,
     //    115,860 and 377,474 C-bills before the multiplier, which no cost line of the book accounts for.
     const off: Record<string, number> = {
-      "Boomerang Spotter Plane": 79130, "F-10 Cheetah": 1669463, "F-11-R Cheetah": 1579913, "F-12-S Cheetah": 1677113, "SPR-8H Sparrowhawk": 1684233,
+      "F-10 Cheetah": 1669463, "F-11-R Cheetah": 1579913, "F-12-S Cheetah": 1677113, "SPR-8H Sparrowhawk": 1684233,
       "F-100 Riever": 6151500, "F-100A Riever": 6192000, "F-100B Riever": 5868000,
       "Leopard (Obsolete Version)": 170_000_000, "Leopard CV (Obsolete Version)": 166_000_000, "Union (Obsolete Version)": 219_000_000, "Overlord (Obsolete Version)": 324_000_000,
     };

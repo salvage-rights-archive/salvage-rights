@@ -49,3 +49,154 @@
     border-radius: var(--sr-radius);
   }
 }
+
+// ---- The BattleSpace editor and record sheet -----------------------------------------------------------------------------------
+
+.bs-lines {
+  display: grid;
+  gap: var(--sr-space-3);
+  padding: 0;
+  list-style: none;
+
+  > li {
+    padding: var(--sr-space-2);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+  }
+}
+
+.bs-totals {
+  border-collapse: collapse;
+  margin-top: var(--sr-space-3);
+
+  th,
+  td {
+    padding: 2px var(--sr-space-2);
+    border: var(--sr-border) solid var(--sr-line);
+    text-align: left;
+  }
+}
+
+.bs-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: var(--sr-space-1) var(--sr-space-3);
+  margin: 0;
+
+  > div {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--sr-space-2);
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+// The sheet is paper: white, with black ink, whatever the theme.
+.bs-sheet {
+  background: white;
+  color: black;
+  padding: 1rem;
+  border: 1px solid black;
+  max-width: 62rem;
+  margin: 0 auto;
+  font-size: 0.85rem;
+
+  h2,
+  h3,
+  h4 {
+    color: black;
+    margin: 0 0 0.25rem;
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  th,
+  td {
+    border: 1px solid black;
+    padding: 1px 4px;
+    text-align: left;
+  }
+
+  .bs-figures {
+    color: black;
+  }
+
+  &__block {
+    margin-bottom: 0.75rem;
+    break-inside: avoid;
+  }
+
+  &__armor {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.25rem 0.5rem;
+    margin-bottom: 0.4rem;
+
+    strong {
+      min-width: 6rem;
+    }
+  }
+
+  &__count {
+    min-width: 2.5rem;
+  }
+
+  &__boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    flex: 1 1 20rem;
+  }
+
+  &__box {
+    display: inline-block;
+    width: 0.7rem;
+    height: 0.7rem;
+    border: 1px solid black;
+  }
+
+  &__sinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+    align-items: flex-start;
+
+    strong {
+      min-width: 6rem;
+    }
+  }
+
+  &__circles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    flex: 1 1 20rem;
+  }
+
+  &__circle {
+    display: inline-block;
+    width: 0.7rem;
+    height: 0.7rem;
+    border: 1px solid black;
+    border-radius: 50%;
+  }
+
+  &__write {
+    margin: 0.4rem 0 0;
+  }
+
+  &__velocity {
+    max-width: 24rem;
+  }
+}

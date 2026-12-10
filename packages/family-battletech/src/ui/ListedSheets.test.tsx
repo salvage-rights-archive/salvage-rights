@@ -213,13 +213,13 @@ describe("the sheet pages", () => {
       unmount();
     }
   });
-  it("prints the Compendium's one suit page as one page, not a range of one", () => {
+  it("prints the Compendium suit sheet with the book form header: its sheet page and the rules pages as a range", () => {
     const C = "compendium-1990";
     const entry = listedUnits(rulesetOf(C))!.suits!.entries[0]!;
     const record = { ...newListedBattleArmor(C, entry, entry.options[0], "inner-sphere"), id: "c1", name: { chassis: "BattleArmor", model: "" } };
     const { container } = render(<ListedBaSheet record={record} catalog={catalog} />);
-    const header = textOf(container, "text").find((text) => text?.includes("the suits are on"));
-    expect(header).toContain("the suits are on p. 46,");
+    const header = textOf(container, "text").find((text) => text?.includes("the sheets are on"));
+    expect(header).toContain("the sheets are on PDF page 145, the rules on pp. 46 to 48");
     expect(header).not.toContain("46 to 46");
   });
   it("show the suit sheet under the edition, and the construction sheet under a current one", async () => {

@@ -84,6 +84,9 @@ const UNIT_TYPES: Edition["unitTypes"] = [
 // tool was built on and the one every saved record and earlier citation names, and no figure the tool keeps differs between
 // the two play books except the Type column, so the choice costs nothing. The Core Rulebook is the newer book (see BOOKS).
 const TECHMANUAL = { role: "construction", title: "TechManual", printing: "corrected sixth printing", errata: "v8.0 (22 August 2024)" } as const;
+/** The current rules: both editions built with the TechManual. A player without the Core Rulebook yet plays Total Warfare, so both count as current. */
+export const CURRENT_EDITIONS: readonly string[] = ["total-warfare", "bcr-tm"];
+
 export const EDITIONS: Edition[] = [
   {
     id: "total-warfare",

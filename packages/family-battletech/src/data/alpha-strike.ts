@@ -44,6 +44,10 @@ export const AS_UNIT_TYPES: AsUnitType[] = [
   { code: "SC", name: "Small craft", heat: false, aerospace: true },
   { code: "DS", name: "Spheroid DropShip", heat: false, aerospace: true },
   { code: "DA", name: "Aerodyne DropShip", heat: false, aerospace: true },
+  // Alpha Strike Companion p. 91 (aero conversion): the three capital types.
+  { code: "JS", name: "JumpShip", heat: false, aerospace: true },
+  { code: "WS", name: "WarShip", heat: false, aerospace: true },
+  { code: "SS", name: "Space station", heat: false, aerospace: true },
   // PLAY-1: an armed building (a gun emplacement) as an opposing unit in Aces: Aces rulebook p. 6; buildings ASCE pp. 72-73.
   { code: "BD", name: "Building (emplacement)", heat: false, aerospace: false },
 ];
@@ -53,7 +57,7 @@ export const AS_GROUND_ROLES = ["Ambusher", "Brawler", "Juggernaut", "Missile Bo
 export const AS_AEROSPACE_ROLES = ["Attack Fighter", "Dogfighter", "Fast Dogfighter", "Fire Support", "Interceptor", "Transport"];
 
 /** Movement mode letters seen after a number of inches on p. 27 (jump) and p. 28 (the vehicle motive types). */
-export const AS_MOVE_MODES = ["j", "t", "h", "w", "v", "g", "n", "s"];
+export const AS_MOVE_MODES = ["j", "t", "h", "w", "v", "g", "n", "s", "a", "p", "k"]; // a, p, k: the aerospace movement codes (Alpha Strike Companion p. 93)
 
 /**
  * The special-ability codes, without their value marks: `IF#` is `IF`. They come from the one table in data/as-specials.ts (names, pages,
@@ -150,6 +154,8 @@ export const AS_AMMO_SAFE = ["CASEII", "ENE"] as const;
  * p. 6). The books we hold print the idea on those pages but not the code IMMOBILE itself, so it is kept as our identifier.
  */
 export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE"];
+/** Special-ability codes the Alpha Strike Companion's aerospace conversion prints (pp. 116-133) that the Commander's Edition table does not: kept as written, never reported unknown. */
+export const AS_AERO_SPECIAL_CODES = ["FUEL", "DT", "SPC", "KF", "LF", "ATMO", "SDS", "CAP", "SCAP", "MSL", "TELE", "NC3"];
 // ==== PLAY-2: attack core rows (own block; the table-state and Aces pieces add theirs elsewhere in this file) ==================
 // Figures and our own short labels, each row with its page, read against the page images: ASCE pp. 41-46 with the Attack Modifiers
 // Table (p. 44), the Multiple Attack Rolls option (pp. 174-175), the Aces rulebook pp. 3, 5, 6 and the Alpha Strike Quick-Start p. 21.
@@ -262,7 +268,7 @@ export type CardLayout = "mech" | "vehicle" | "infantry" | "fighter" | "proto" |
 
 export const AS_CARD_LAYOUT_OF: Record<string, CardLayout> = {
   BM: "mech", IM: "mech", PM: "proto", CV: "vehicle", SV: "vehicle", MS: "vehicle", BA: "infantry", CI: "infantry", BD: "infantry",
-  AF: "fighter", CF: "fighter", SC: "large-air", DS: "large-air", DA: "large-air",
+  AF: "fighter", CF: "fighter", SC: "large-air", DS: "large-air", DA: "large-air", JS: "large-air", WS: "large-air", SS: "large-air",
 };
 
 /** One row of the Critical Hits box: its label, the boxes in groups (a gap between groups) and a short effect after each group. */

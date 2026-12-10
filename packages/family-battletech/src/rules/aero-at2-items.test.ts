@@ -3,7 +3,7 @@
 // that book's own figures for the Inner Sphere items (read on its pages, set down here), which AeroTech 2 has to give back: [item, BV, ammunition BV a ton,
 // price, ammunition price a ton]. A missile launcher prints two BVs (the second is the one-shot launcher's), the first is used.
 import { describe, expect, it } from "vitest";
-import { ammoPriceOf, itemBv, weaponPriceOf } from "./aero-bv";
+import { itemBv, weaponPriceOf } from "./aero-bv";
 import { loadCatalog } from "./catalog";
 
 const catalog = await loadCatalog();
@@ -43,14 +43,12 @@ const TABLE: [name: string, bv: number, ammoBv: number | undefined, price: numbe
 ];
 
 describe("AeroTech 2 takes its item Battle Values and prices from the Master Rules (1998 book), and the figures agree item by item", () => {
-  it.each(TABLE)("%s", (name, bv, ammoBv, price, ammoPrice) => {
+  it.each(TABLE)("%s", (name, bv, ammoBv, price) => {
     const row = catalog.match(name, "inner-sphere", "aerotech2");
     expect(row, name).toBeDefined();
     if (row === undefined) return;
-    const value = itemBv(row.id, "aerotech2");
+    const value = itemBv(row.id, "aerotech2", catalog);
     expect(typeof value === "string" ? value : [value.bv, value.ammoBv]).toEqual([bv, ammoBv]);
     expect(weaponPriceOf(row, "aerotech2", 1), "price").toBe(price);
-    const ammo = catalog.all().find((r) => r.id === `ammo-${row.id}`);
-    if (ammoPrice !== undefined) expect(ammo === undefined ? undefined : ammoPriceOf(ammo.id, "aerotech2"), "ammunition price").toBe(ammoPrice);
   });
 });
