@@ -2,7 +2,7 @@
 // Aerospace Units" (p. 142, with the errata v1.6 replacement of its defensive steps) for aerospace and conventional fighters, and "...Large
 // Aerospace Craft" (p. 144, errata v1.6 for its Movement Factor) for Small Craft, DropShips, JumpShips, WarShips and space stations. The
 // figures are in data/as-convert-aero.ts. Ground units are rules/as-pv.ts; nothing here reads a record.
-import { AERO_ARTILLERY, AERO_PV_ARMOR, AERO_PV_BLANKET, AERO_PV_DEFENSE, AERO_PV_DEFENSE_MODIFIERS, AERO_PV_FORCE, AERO_PV_LARGE, AERO_PV_MOVEMENT, AERO_PV_OFFENSE, AERO_PV_PAGES } from "../data/as-convert-aero";
+import { AERO_ARTILLERY, AERO_ARTILLERY_SLASH, AERO_PV_ARMOR, AERO_PV_BLANKET, AERO_PV_DEFENSE, AERO_PV_DEFENSE_MODIFIERS, AERO_PV_FORCE, AERO_PV_LARGE, AERO_PV_MOVEMENT, AERO_PV_OFFENSE, AERO_PV_PAGES } from "../data/as-convert-aero";
 import type { AscCite } from "../data/as-convert";
 import type { PointValue, PvFinding, PvLine } from "./as-pv";
 import type { AsArc, AsCard, AsDamage, AsSpecial } from "./as-unit";
@@ -18,6 +18,22 @@ const rating = (specials: AsSpecial[], code: string): number => {
   return s === undefined ? 0 : Number(s.values[0] ?? 0) || 0;
 };
 const LARGE_CODES = ["LG", "VLG", "SLG"];
+
+/** One artillery weapon's factor: its damage times 4; a slashed value adds 2 a point of outer damage and 2 for every full 2 inches of radius past 2 (p. 143, the ** footnote of p. 139). */
+function artilleryFactor(f: (typeof AERO_ARTILLERY)[string]): { value: number; detail: string } {
+  const inner = f.damage * AERO_PV_OFFENSE.artxPerDamage;
+  if (f.outer === undefined) return { value: inner, detail: `damage ${fmt(f.damage)} x ${fmt(AERO_PV_OFFENSE.artxPerDamage)} = ${fmt(inner)}` };
+  const outer = f.outer * AERO_ARTILLERY_SLASH.perOuter;
+  const steps = Math.floor(Math.max(0, f.radius - AERO_ARTILLERY_SLASH.freeRadius) / 2);
+  const radius = steps * AERO_ARTILLERY_SLASH.perTwoInchesOver;
+  const value = inner + outer + radius;
+  return { value, detail: `damage ${fmt(f.damage)}/${fmt(f.outer)}, radius ${fmt(f.radius)}": ${fmt(f.damage)} x ${fmt(AERO_PV_OFFENSE.artxPerDamage)} + ${fmt(f.outer)} x ${fmt(AERO_ARTILLERY_SLASH.perOuter)} + ${fmt(steps)} x ${fmt(AERO_ARTILLERY_SLASH.perTwoInchesOver)} = ${fmt(value)}` };
+}
+const slashFinding = (raw: string): PvFinding => ({
+  code: "pv-artillery-slash",
+  message: `${raw} has a slashed damage value. The aerospace table (p. 143) multiplies damage by 4 and points to the slash footnote printed under the ground table (p. 139): 2 a point of the second value and 2 for every 2 full inches of radius past 2. Errata v1.6 rewrites that footnote for ground units only (times 6, 3 and 3); we keep the times-4 figures for aerospace units. MegaMek applies the ground errata's times-6 figures to aerospace units too.`,
+  cite: AERO_ARTILLERY_SLASH.cite,
+});
 
 /** The Movement Factor: 0.25 a point of Thrust, with the errata's 0.5 for 7 to 9 and 2 for 10 or more (errata v1.6 p. 144). */
 function movementFactor(thrust: number): { value: number; detail: string; cite: AscCite } {
@@ -99,18 +115,20 @@ function smallAero(card: AsCard, thrust: number, working: PvLine[], findings: Pv
     special += v;
     working.push({ rule: "offensive special: BT", detail: `Size ${fmt(card.size)} x (Move ${fmt(thrust)} x ${fmt(AERO_PV_OFFENSE.btMoveFactor)}) = ${fmt(v)}`, cite: AERO_PV_PAGES.offenseTable });
   }
-  // Artillery: the damage of each artillery weapon times 4 (p. 143). The damage is the errata table's single figure; a weapon the table gives two figures is not guessed.
+  // Artillery: the damage of each artillery weapon times 4 (p. 143), with the slash rule of the ** footnote for a weapon with two damage figures.
   for (const art of card.specials.filter((x) => x.code.startsWith("ART"))) {
     const family = art.code.slice(3);
     const count = Number(art.values[0] ?? 1) || 1;
     const figures = Object.hasOwn(AERO_ARTILLERY, family) ? AERO_ARTILLERY[family] : undefined;
-    if (figures === undefined) findings.push({ code: "pv-artillery-unknown", message: `The artillery ability ${art.raw} has no row in the artillery table we follow, so its Point Value factor is left out.`, cite: AERO_PV_PAGES.offenseTable });
-    else if (figures.damage === null) findings.push({ code: "pv-artillery-two-figures", message: `The errata artillery table gives the weapon behind ${art.raw} two damage figures (impact point and mid-radius) and no page says which an aerospace unit uses, so its factor (damage times 4) is left out of the Point Value.`, cite: figures.cite });
-    else {
-      const v = count * figures.damage * AERO_PV_OFFENSE.artxPerDamage;
-      special += v;
-      working.push({ rule: `offensive special: ${art.raw}`, detail: `${fmt(count)} weapon${count === 1 ? "" : "s"} x damage ${fmt(figures.damage)} x ${fmt(AERO_PV_OFFENSE.artxPerDamage)} = ${fmt(v)}`, cite: figures.cite });
+    if (figures === undefined) {
+      findings.push({ code: "pv-artillery-unknown", message: `The artillery ability ${art.raw} has no row in the artillery table we follow, so its Point Value factor is left out.`, cite: AERO_PV_PAGES.offenseTable });
+      continue;
     }
+    const each = artilleryFactor(figures);
+    const v = count * each.value;
+    special += v;
+    working.push({ rule: `offensive special: ${art.raw}`, detail: `${fmt(count)} weapon${count === 1 ? "" : "s"} x (${each.detail}) = ${fmt(v)}`, cite: figures.outer === undefined ? figures.cite : AERO_ARTILLERY_SLASH.cite });
+    if (figures.outer !== undefined) findings.push(slashFinding(art.raw));
   }
   let blanket = AERO_PV_BLANKET.base;
   for (const [code, plus] of Object.entries(AERO_PV_BLANKET.plus)) if (find(card.specials, code)) blanket += plus;
@@ -198,6 +216,7 @@ function largeAero(card: AsCard, thrust: number, working: PvLine[], findings: Pv
   const value = Math.max(1, roundHalfUp(subtotal));
   working.push({ rule: "Point Value: offense + defense, rounded normally, at least 1", detail: `${fmt(offense)} + ${fmt(defense)} = ${fmt(subtotal)} gives ${fmt(value)}`, cite });
   findings.push({ code: "pv-large-errata", message: "The errata v1.6 rewrites the small aerospace defense (a defense factor with a DropShip modifier) but names only the Movement Factor for large craft; we used the printed large-craft steps.", cite: AERO_PV_PAGES.errataThrust });
-  findings.push({ code: "pv-published", message: "The published card sets (CAT35AS001, CAT35AS002) print Point Values that differ from the printed steps (66 on the Leopard 3056 card against 68 by the book steps; 121 on the Achilles 3055 card against about 128). We follow the book as printed. MegaMek adds a flat 4 to the Movement Factor and reads the offense differently, which does not reproduce the published figures either (72 for the Leopard).", cite: AERO_PV_PAGES.errataThrust });
+  findings.push({ code: "pv-threshold-example", message: "The Threshold Factor uses the card's Threshold (p. 95: Armor over 3, over 4 arcs). The p. 144 text calls it a third of the Armor and its DropShip example uses 11 for 32 Armor; we read that as carried over from the fighter text, as MegaMek does.", cite });
+  findings.push({ code: "pv-published", message: "The published card sets (CAT35AS001, CAT35AS002, printed 2020-2021, before errata v1.6) print Point Values that neither the printed steps nor MegaMek reproduce (66 on the Leopard 3056 card, 68 by the book, 75 by MegaMek). We follow the book. MegaMek adds 4 to the Movement Factor, counts Point Defense in every arc, and, on a forum ruling, applies the offensive abilities, blanket multipliers and force bonuses to large craft.", cite: AERO_PV_PAGES.errataThrust });
   return { value, offense, defense, subtotal, working, findings };
 }
