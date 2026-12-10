@@ -16,7 +16,8 @@ const fighter = (editionId: string) => ({
 
 describe("the AeroTech Battle Value and cost panel", () => {
   it("an AeroTech 2 fighter with an item we cannot value shows 'at least' in the panel and leaves the sheet's BV field blank", () => {
-    const record = fighter("aerotech2");
+    // The Master Rules value no bomb of the Thunder family, so a fighter that carries one has a Battle Value of at least.
+    const record = { ...fighter("aerotech2"), mounts: [{ id: "m1", equipmentId: "bomb-thunder-fascam-is", name: "Thunder (FASCAM) Bomb", arc: "NO" }] };
     render(<AeroBvPanel record={record} catalog={catalog} />);
     expect(screen.getByTestId("bv-total").textContent).toMatch(/^at least \d/);
     const profile = sheetProfileFor(record.editionId, record.unitType);

@@ -121,8 +121,11 @@ export interface BvOverlayGroup {
 export const AERO_BV_OVERLAYS: BvOverlayGroup[] = [
   {
     // BattleTech Master Rules, Revised Edition, Inner Sphere and Clan Weapons and Equipment BV tables, printed pp. 156-158.
-    editions: [AT2R],
-    cite: { [AT2R]: "BattleTech Master Rules, Revised Edition pp. 156-158" },
+    // AeroTech 2 (p. 53) sends the reader to the Master Rules for these figures; the book it means is the 1998 one (FASA 1707, BV tables printed
+    // pp. 143-144), whose figures for the items below read the same (checked item by item in aero-record-sheets.test.ts; which book the 2000 text
+    // means is our reading).
+    editions: [AT2, AT2R],
+    cite: { [AT2]: "AeroTech 2 p. 53 (to the BattleTech Master Rules), read in BattleTech Master Rules (FASA 1707, 1998) pp. 143-144", [AT2R]: "BattleTech Master Rules, Revised Edition pp. 156-158" },
     checked: "page",
     rows: {
       "large-laser-is": [124], "ac-10-is": [124], "ac-20-is": [undefined, 20], "gauss-rifle-is": [321, 37], "lb-20-x-ac-is": [undefined, 27],
@@ -309,8 +312,10 @@ const perTons = (entries: [string, AmmoPrice | undefined][]): Record<string, num
 export const AERO_PRICE_OVERLAYS: PriceOverlayGroup[] = [
   {
     // BattleTech Master Rules, Revised Edition, Weapon and Equipment Prices, printed p. 151: one table (data/cost-master-rules.ts), which the BattleMech cost reads too.
-    editions: [AT2R],
-    cite: { [AT2R]: "BattleTech Master Rules, Revised Edition p. 151" },
+    // AeroTech 2 (p. 52) prices standard-scale weapons and ammunition per Weapon and Equipment Prices (p. 138, BMR): the 1998 Master Rules (FASA 1707)
+    // price table, printed p. 138 (our reading of the book meant), whose figures for the items below read the same as the Revised table.
+    editions: [AT2, AT2R],
+    cite: { [AT2]: "AeroTech 2 p. 52 (to the BattleTech Master Rules p. 138), read in BattleTech Master Rules (FASA 1707, 1998) p. 138", [AT2R]: "BattleTech Master Rules, Revised Edition p. 151" },
     checked: "page",
     weapons: Object.fromEntries(Object.entries(MR.prices).filter(([key, price]) => typeof price === "number" && !AT2R_LEAVES_OUT.includes(key))) as Record<string, number>,
     // The Arrow IV round's price is the current munition price, which the book's list prints equal, so the edition's table does not repeat it.

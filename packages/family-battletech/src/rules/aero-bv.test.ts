@@ -135,8 +135,9 @@ describe("the AeroTech 2 Revised price overlay (Master Rules, Revised p. 151)", 
   it("gives exactly these weapon and ammunition prices, cited to the Master Rules page", () => {
     expect(group?.weapons).toEqual(WEAPONS);
     expect(group?.ammoPerTon).toEqual(AMMO_PER_TON);
-    expect(group?.cite).toEqual({ "aerotech2-revised": "BattleTech Master Rules, Revised Edition p. 151" });
-    expect([group?.editions, group?.checked]).toEqual([["aerotech2-revised"], "page"]);
+    expect(group?.cite?.["aerotech2-revised"]).toBe("BattleTech Master Rules, Revised Edition p. 151");
+    expect(group?.cite?.aerotech2).toMatch(/AeroTech 2 p. 52.*FASA 1707, 1998\) p. 138/);
+    expect([group?.editions, group?.checked]).toEqual([["aerotech2", "aerotech2-revised"], "page"]);
   });
   it("holds no price the Master Rules cost table prints differently, nor repeats a figure that table holds under another value", () => {
     for (const [key, price] of Object.entries(group?.ammoPerTon ?? {})) {

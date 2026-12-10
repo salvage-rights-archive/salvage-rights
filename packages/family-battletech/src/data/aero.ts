@@ -896,6 +896,17 @@ export const CRAFT_BAYS: CraftBayRow[] = [
   BAY("battle-armor-6", "Battle armor bay (6 troopers)", [share({ [E.current]: "239" }, { tons: 12, carries: 6 })]),
 ];
 
+/** The Bay Personnel Table (AeroTech 2: Revised Edition p. 68): the people a cubicle of a bay kind needs, the unit's own personnel and its technicians. The AeroTech 2 book of 2000 prints
+ * no such table. The mechanized infantry row is left out: the table's squad of 5 is not the 7 our bay row carries. The mass of the bays includes their Spartan quarters (p. 68). The book's own worked cost
+ * (the Mjolnir, pp. 79-80) does not charge life support for them, so the cost here does not either. */
+export const BAY_PERSONNEL: FigureGroup<Record<string, { people: number; techs: number }>> = [
+  share({ [E.at2r]: "68" }, {
+    mech: { people: 1, techs: 1 }, fighter: { people: 1, techs: 1 }, "small-craft": { people: 4, techs: 1 }, protomech: { people: 5, techs: 1 },
+    "vehicle-light": { people: 4, techs: 1 }, "vehicle-heavy": { people: 7, techs: 1 }, "battle-armor": { people: 5, techs: 1 },
+    "infantry-foot": { people: 28, techs: 0 }, "infantry-jump": { people: 21, techs: 0 }, "infantry-motorized": { people: 28, techs: 0 },
+  }),
+];
+
 /** The bay kinds an edition prints. */
 export function craftBaysFor(editionId: string): CraftBayRow[] {
   return CRAFT_BAYS.filter((row) => figureOf(row.figures, editionId) !== undefined);
