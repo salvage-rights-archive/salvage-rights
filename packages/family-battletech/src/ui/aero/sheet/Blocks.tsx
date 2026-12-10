@@ -239,7 +239,7 @@ export function SinkCircles({ x, y, w, count, rows }: { x: number; y: number; w:
   );
 }
 
-const heatOf = (profile: SheetProfile) => (profile.flagged ? FLAGGED_HEAT : AT1_HEAT);
+const heatOf = (profile: SheetProfile) => profile.heat ?? (profile.flagged ? FLAGGED_HEAT : AT1_HEAT);
 
 /** The AeroTech 2 and AeroTech (1986) heat scale: an Overflow box over the boxes 30 to 0, each effect written beside its level. */
 export function HeatScale({ rect, profile }: { rect: Rect; profile: SheetProfile }) {
@@ -253,7 +253,7 @@ export function HeatScale({ rect, profile }: { rect: Rect; profile: SheetProfile
         Overflow
       </text>
       <rect x={x + 130} y={y + 44} width={60} height={32} fill="#fff" stroke={INK} strokeWidth={2} />
-      <g data-heat-source={profile.flagged ? "flagged" : "own"}>
+      <g data-heat-source={profile.flagged && profile.heat === undefined ? "flagged" : "own"}>
         {Array.from({ length: AERO_HEAT_TOP + 1 }, (_, index) => {
           const level = AERO_HEAT_TOP - index;
           const top = y + 96 + index * pitch;
@@ -373,9 +373,10 @@ export function SinksStrip({ rect, facts, profile }: Props) {
 export function PilotBlock({ rect, profile }: { rect: Rect; profile: SheetProfile }) {
   const { x, y, w } = rect;
   const at1 = profile.layout === "at1";
-  const cols = PILOT_TRACK.hits.length;
+  const track = profile.hitsTrack;
+  const cols = track?.length ?? PILOT_TRACK.hits.length;
   const cell = (w - 220) / cols;
-  const rows: [string, string[]][] = at1 ? [["Hits taken", PILOT_TRACK.hits]] : [["Hits Taken", PILOT_TRACK.hits], ["Consciousness #", PILOT_TRACK.consciousness], ["Modifier", PILOT_TRACK.modifier]];
+  const rows: [string, string[]][] = track !== undefined ? [["Hits taken", PILOT_TRACK.hits.slice(0, cols)], ["Consciousness #", track]] : at1 ? [["Hits taken", PILOT_TRACK.hits]] : [["Hits Taken", PILOT_TRACK.hits], ["Consciousness #", PILOT_TRACK.consciousness], ["Modifier", PILOT_TRACK.modifier]];
   return (
     <Frame rect={rect} title="PILOT DATA">
       <Blank x={x + 24} y={y + 76} w={w - 48} label="Name:" />
