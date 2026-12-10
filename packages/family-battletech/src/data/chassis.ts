@@ -1104,6 +1104,8 @@ export const LAM: Sourced & {
   modes: EditionLamMode[];
   /** The tables the book prints (pp. 100-106). */
   tables: EditionLamTable[];
+  /** What the book leaves unsaid. */
+  notPrinted: string[];
 } = {
   cite: { book: IO_AE, page: 108 },
   checked: "page",
@@ -1135,6 +1137,9 @@ export const LAM: Sourced & {
   fuelTank: { tons: 1, slots: 1, points: 80, ids: ["lam-fuel-is", "lam-fuel-tanks-is"] },
   bombBays: { max: 20, tons: 1, slots: 1, locations: ["LT", "RT"], ids: ["lam-bomb-bay-is"] },
   tables: IO_AE_LAM_TABLES,
+  notPrinted: [
+    "What the record sheet's Aero column holds: the pages that print the sheet (IO:AE pp. 100-109 and the LAM Record Sheet) do not say. Our reading, shown as such: the fighter firing arc of each weapon, by the LAM Fighter Firing Arcs Table (p. 106)",
+  ],
   modes: [
     {
       mode: "BattleMech",
