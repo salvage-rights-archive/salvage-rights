@@ -73,7 +73,7 @@ describe("the Master Rules, Revised edition", () => {
   });
   it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle, the ProtoMech, infantry and battle armor and nothing else, the newest rules first", () => {
     expect(EDITIONS.map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
-    expect(offeredEditions().map((e) => e.id)).toEqual(["bcr-tm", "total-warfare", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990", "manual-1987", "second-edition"]);
+    expect(offeredEditions().map((e) => e.id)).toEqual(["bcr-tm", "total-warfare", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990", "manual-1987", "second-edition", "battledroids"]);
     expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([
       ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
       ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
@@ -91,6 +91,8 @@ describe("the Master Rules, Revised edition", () => {
       ["manual-1987", ["mech", "vehicle", "infantry"]],
       // BattleTech, Second Edition builds the BattleMech, and CityTech its vehicles and fifteen platoons (plan second-edition, tasks 2-4).
       ["second-edition", ["mech", "vehicle", "infantry"]],
+      // Battledroids builds the Battledroid alone, and prints its tanks, jeeps and squad as fixed units (plan battledroids).
+      ["battledroids", ["mech"]],
     ]);
     // The picker runs newest first down to oldest by its books' dates, the newest errata of a book counting as its date.
     const dates = offeredEditions().map((e) => latestDate(e.books[0]?.title ?? "") ?? "");
