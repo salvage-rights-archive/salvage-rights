@@ -159,8 +159,10 @@ export interface LegacyLine {
   ourReading?: string;
 }
 export interface LegacyTally {
-  /** The tons the building may hold in all. */
+  /** The tons the building may hold in all: its CF for each hex. */
   capacity: number;
+  /** Where reading the capacity per hex is ours, not the book's own words. */
+  capacityOurReading?: string;
   lines: LegacyLine[];
   total: number;
   left: number;
@@ -254,9 +256,10 @@ export function legacyTally(record: BuildingRecord, catalog: Catalog): LegacyTal
     },
   ].filter((l) => l.tons !== 0 || l.label === "Internal structure" || l.label === "Walls (armor)");
   const total = tidy(lines.reduce((sum, l) => sum + l.tons, 0));
-  const capacity = c.capacity === "cf" ? s.cf : s.cf * hexes;
+  const capacity = s.cf * hexes;
   return {
     capacity,
+    ...(c.capacityOurReading === undefined ? {} : { capacityOurReading: c.capacityOurReading }),
     lines,
     total,
     left: tidy(capacity - total),
@@ -421,14 +424,9 @@ export function legacyCost(record: BuildingRecord, catalog: Catalog): LegacyCost
   if (paidSinks > 0) add("Heat sinks", K.heatSinkEach * paidSinks, `${money(K.heatSinkEach)} x ${String(paidSinks)}${tally.plant?.engine === "fusion" ? " over 10" : ""}`);
   const ferro = design.ferro === true && c.ferro !== undefined;
   const armorEach = ferro ? K.armorPerTon.ferro : K.armorPerTon.standard;
-  if (c.armorCostByCf) {
-    // The Manual's line reads "(CF + Turret armor)": taken as printed.
-    add("Armor", armorEach * (s.cf + tally.turretArmorTons), `${money(armorEach)} x (CF ${String(s.cf)} + ${String(tally.turretArmorTons)} t turret armor)`);
-    notes.push("The Manual's armor line reads \"Total Armor Tonnage (CF + Turret armor)\", so it is priced on the CF plus the turret armor. The armor tonnage its p. 84 works out is the walls' CF over three plus the turret armor, which would price lower.");
-  } else {
-    const tons = tally.wallTons + tally.turretArmorTons;
-    add("Armor", armorEach * tons, `${money(armorEach)} x ${String(tons)} t`);
-  }
+  const armorTons = tally.wallTons + tally.turretArmorTons;
+  add("Armor", armorEach * armorTons, `${money(armorEach)} x ${String(armorTons)} t`);
+  if (c.armorCostOurReading !== undefined) notes.push(c.armorCostOurReading);
   if (tally.turretTons > 0) add("Turret", K.turretPerTon * tally.turretTons, `${money(K.turretPerTon)} x ${String(tally.turretTons)} t`);
   if (tally.amplifierTons > 0) add("Power amplifiers", K.amplifierPerTon * tally.amplifierTons, `${money(K.amplifierPerTon)} x ${String(tally.amplifierTons)} t`);
   const items = record.mounts.flatMap((m) => {
