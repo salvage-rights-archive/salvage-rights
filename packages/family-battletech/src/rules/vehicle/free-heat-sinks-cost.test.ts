@@ -16,7 +16,7 @@ beforeAll(async () => {
 const tank = (engine: string, sinks: number): VehicleRecord => ({
   ...newVehicleRecord({ id: "v", editionId: "tw-tm-so", motive: "tracked", tons: 50, year: 3060, rulesLevel: "standard" }),
   engine: { type: engine },
-  heatSinks: { type: "single", count: sinks },
+  heatSinks: { count: sinks },
 });
 const sinkLine = (record: VehicleRecord) => vehicleCost(record, catalog)?.lines.find((l) => l.label === "Heat sinks")?.cost ?? 0;
 
