@@ -515,6 +515,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     const entry = WEAPONS.get(row.id) ?? EQUIPMENT.get(row.id);
     if (entry?.options.gauss || entry?.options.gaussSlots) explosive += gaussPoints(item, entry.options.gaussSlots ?? slots);
     if (COOLANT_POD_IDS.includes(row.id)) explosive += slots; // 1 point a slot (TO:AUE p. 193)
+    if (PROTOTYPE_IMPROVED_JUMP_JET.ids.includes(row.id)) explosive += slots * PROTOTYPE_IMPROVED_JUMP_JET.explosivePerSlot; // IO errata v1.21
     if (own(BV_RULE_ITEMS.harjel.multipliers, row.id) !== undefined) explosive += slots * BV_RULE_ITEMS.harjel.perSlot; // 1 point a critical slot (IO:AE p. 185)
   }
   const defensiveSubtotal = Math.max(BV_METHOD.minimumDefensive, armor + structureBv + gyro + defensiveEquipment - explosive);
