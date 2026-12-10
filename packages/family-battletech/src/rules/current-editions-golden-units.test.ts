@@ -175,7 +175,7 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
       const record = { ...newListedInfantry(edition, entry, entry.motive === "jump" ? "clan" : "inner-sphere", i === 1), ...at };
       out[`listed-platoon-${String(i)}`] = { findings: checkInfantry(record, catalog).map(findingLine), cost: costFigures({ total: infantryCost(record, catalog).total }), bv: String(infantryBv(record, catalog).bv ?? -1) };
     }
-    for (const [i, entry] of units.suits.entries.slice(0, 3).entries()) {
+    for (const [i, entry] of units.suits!.entries.slice(0, 3).entries()) {
       const record = { ...newListedBattleArmor(edition, entry, undefined), ...at };
       out[`listed-suit-${String(i)}`] = { findings: checkBa(record, catalog).map(findingLine), cost: costFigures(baCost(record, catalog)), bv: String(baBattleValue(record, catalog).total) };
     }

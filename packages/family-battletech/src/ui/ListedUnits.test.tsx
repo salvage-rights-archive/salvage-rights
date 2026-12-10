@@ -8,6 +8,7 @@ import { MemoryRouter, RouterProvider, createMemoryRouter, useLocation } from "r
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_UNITS as U } from "../data/master-rules-units";
 import { listedUnits, rulesetOf } from "../data/rulesets";
+import { costRulesOf } from "../rules/cost";
 import { loadCatalog } from "../rules/catalog";
 import { listedInfantryFacts } from "./infantry/ListedInfantrySheet";
 import { listedBaFacts } from "./battlearmor/ListedBaSheet";
@@ -28,7 +29,7 @@ import { openInfantryStorage } from "./infantry/storage";
 
 const MR = "master-rules-revised";
 const TW = "total-warfare";
-const suit = (id: string) => U.suits.entries.find((s) => s.id === id)!;
+const suit = (id: string) => U.suits!.entries.find((s) => s.id === id)!;
 const platoon = (id: string) => U.platoons.entries.find((p) => p.id === id)!;
 
 beforeEach(() => {
@@ -73,7 +74,7 @@ describe("the new-unit form under the edition", () => {
     await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
     expect(within(form).queryByLabelText("Weight class")).toBeNull();
     expect(within(form).queryByLabelText("Body")).toBeNull();
-    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual(U.suits.entries.filter((s) => s.techBase === "inner-sphere").map((s) => s.name));
+    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual(U.suits!.entries.filter((s) => s.techBase === "inner-sphere").map((s) => s.name));
     await user.selectOptions(within(form).getByLabelText("Tech base"), "clan");
     expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual(["Elemental", "Gnome", "Salamander", "Sylph", "Undine"]);
   });
@@ -279,7 +280,7 @@ describe("the Rules of Warfare, which prints no Battle Value of any kind", () =>
     const ROW = "rules-of-warfare";
     const units = listedUnits(rulesetOf(ROW))!;
     const platoonRecord = { ...newListedInfantry(ROW, units.platoons.entries[0]!, "inner-sphere", false), id: "i1", name: { chassis: "Foot", model: "" } };
-    const suitRecord = { ...newListedBattleArmor(ROW, units.suits.entries.find((s) => s.id === "elemental")!, undefined), id: "b1", name: { chassis: "Elemental", model: "" } };
+    const suitRecord = { ...newListedBattleArmor(ROW, units.suits!.entries.find((s) => s.id === "elemental")!, undefined), id: "b1", name: { chassis: "Elemental", model: "" } };
     expect(listedInfantryFacts(platoonRecord, await loadCatalog()).join(" ")).not.toMatch(/Battle Value|\bBV\b/);
     expect(listedBaFacts(suitRecord, await loadCatalog()).join(" ")).not.toMatch(/Battle Value|\bBV\b/);
     await saveInfantry(platoonRecord);
@@ -304,6 +305,58 @@ describe("the shelves", () => {
   });
 });
 
+describe("under The BattleTech Compendium", () => {
+  const C = "compendium-1990";
+  const cu = () => listedUnits(rulesetOf(C))!;
+  const priced = () => costRulesOf(C)!;
+  const cite = () => `${priced().book}, p. ${String(priced().cost.units!.page)}`;
+
+  it("opens a platoon under the book, priced by its own infantry table (p. 130)", async () => {
+    const foot = { ...newListedInfantry(C, cu().platoons.entries[0]!, "inner-sphere", true), id: "ci1", name: { chassis: "Foot", model: "Rifles" } };
+    await saveInfantry(foot);
+    openInfantry("ci1");
+    await byId("field-listed");
+    expect(cite()).toBe("The BattleTech Compendium, p. 130");
+    expect(figures("Platoon figures")).toEqual([
+      "Foot platoon, rifles",
+      "28 troopers (Inner Sphere platoon, p. 44)",
+      "Movement 1 Ground (p. 44)",
+      "Damage 7 at full strength (p. 144)",
+      // The panel already names the edition, so its own book's cite is the page alone.
+      "Cost 3,000,000 C-bills (p. 130)",
+    ]);
+  });
+
+  it("makes an Inner Sphere point from the new-unit form, as p. 46 gives the Inner Sphere the same suit", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user, C);
+    await user.type(within(form).getByLabelText("Name"), "Squad");
+    await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
+    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual([cu().suits!.entries[0]!.name]);
+    // The suit's tables are on one page (p. 46); the note does not print a range of one page.
+    expect(form.textContent).toContain("The BattleTech Compendium, p. 46");
+    expect(form.textContent).not.toContain("pp. 46-46");
+    await user.click(within(form).getByRole("button", { name: "Start building" }));
+    await waitFor(async () => {
+      const [entry] = await (await openBaStorage()).list();
+      expect(entry?.record).toMatchObject({ editionId: C, techBase: "inner-sphere", troopers: 5, listed: { entry: "elemental" } });
+    });
+  });
+
+  it("opens its one BattleArmor point, with no Battle Value and its price in the book's own table (p. 130)", async () => {
+    const entry = cu().suits!.entries[0]!;
+    const point = { ...newListedBattleArmor(C, entry, entry.options[0], "inner-sphere"), id: "cb1", name: { chassis: "BattleArmor", model: "Point" } };
+    await saveBa(point);
+    openBa("cb1");
+    await byId("field-listed");
+    const lines = figures("Suit figures");
+    expect(lines).toContain("Cost 3,500,000 C-bills (p. 130)");
+    expect(lines.some((line) => line?.includes("BV1"))).toBe(false);
+    // The troopers scale no figure under a book that prints no Battle Value, so the hint cites no Battle Value page.
+    expect(document.getElementById("field-troopers-hint")?.textContent).toBe("Up to 5.");
+  });
+});
+
 describe("copy to another edition", () => {
   const openCopy = async (user: ReturnType<typeof userEvent.setup>) => {
     await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
@@ -314,7 +367,7 @@ describe("copy to another edition", () => {
     await saveInfantry(platoonUnit("jump-laser", { techBase: "clan" }));
     openInfantry("i1");
     const dialog = await openCopy(user);
-    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)"]);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare"]);
     expect(within(dialog).getByText(/^Portable laser/)).toBeTruthy();
     expect(within(dialog).getByText(/25 troopers/)).toBeTruthy();
     // This copy leaves things off, so the dialog does not promise to keep every part and item.

@@ -181,16 +181,17 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   } else if (total < record.tons) {
     const unused = tons(tidy(record.tons - total));
     // The book says a 'Mech's weight may not fall short of its tonnage, so the unused tons are an error there, a warning elsewhere. A book that
-    // sets no least weight for the parts (the Fourth Edition, p. 40) makes it a note and claims no rule.
-    const message =
-      rules === undefined || rules.underweight.level === "note"
-        ? `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused.`
-        : `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused, and ${rules.name} does not let a 'Mech weigh less than its tonnage.`;
-    out.push(
-      rules === undefined
-        ? finding("weight", "warning", message, { where, cite: tm(PAGE.weight) })
-        : finding("weight", rules.underweight.level, message, { where, cite: { book: rules.book, page: rules.underweight.page } }),
-    );
+    // sets no least weight for the parts (the Fourth Edition, p. 40) makes it a note and claims no rule; a book that prints no under-weight rule
+    // at all (The BattleTech Manual p. 78) has nothing to say about the unused tons.
+    const underweight = rules?.underweight;
+    if (rules !== undefined && underweight === undefined) return out;
+    const base = `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused`;
+    if (underweight === undefined || rules === undefined) {
+      out.push(finding("weight", "warning", `${base}.`, { where, cite: tm(PAGE.weight) }));
+    } else {
+      const message = underweight.level === "note" ? `${base}.` : `${base}, and ${rules.name} does not let a 'Mech weigh less than its tonnage.`;
+      out.push(finding("weight", underweight.level, message, { where, cite: { book: rules.book, page: underweight.page } }));
+    }
   }
   return out;
 }
@@ -506,7 +507,7 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
     const row = rowOf(catalog, record, mount);
     const rule = hostRule(row);
     const where = { location: mount.location ?? undefined, mountId: mount.id };
-    if (mount.rear && !mountCanFireRear(mount)) {
+    if (mount.rear && !mountCanFireRear(mount, edition)) {
       out.push(finding("placement", "error", `${mount.name} is set to fire to the rear, but an arm weapon takes the firing arc of its arm; only torso, leg and head mounts may fire rearward.`, { where, cite: tm(57), rule: "placement-rear" }));
     }
     if (mount.linkedTo !== undefined) {
@@ -845,13 +846,21 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   return out;
 }
 
-/** The Land-Air 'Mech construction changes (Interstellar Operations: Alternate Eras, p.108). Conversion equipment weight
- * and the landing gear and avionics slots are in weights() and layout(), so a clash on those cells is a slots finding. */
+/** The Land-Air 'Mech construction changes (Interstellar Operations: Alternate Eras, p.108), or the book's own where it prints them (The BattleTech
+ * Compendium, p.105). Conversion equipment weight and the landing gear and avionics slots are in weights() and layout(), so a clash on those cells
+ * is a slots finding. */
 function lamCheck({ record, catalog }: CheckInput): Finding[] {
   if (!own(LAM.conversionPercent, record.configuration)) return [];
   const out: Finding[] = [];
-  const cite = LAM.cite;
+  const rules = rulesetOf(record.editionId).rules;
+  const lam = rules?.lam;
+  const cite = lam === undefined ? LAM.cite : { book: rules?.book ?? LAM.cite.book, page: lam.page };
   const add = (message: string, where?: Finding["where"]) => out.push(finding("lam", "error", message, { where, cite }));
+  // A book whose LAM adds only its own lines to the BattleMech construction rules: the weight cap, and none of IO:AE's restrictions.
+  if (lam?.plain === true) {
+    if (lam.maxTons !== undefined && isPositive(record.tons) && record.tons > lam.maxTons) add(`A Land-Air 'Mech weighs at most ${tons(lam.maxTons)}; this one is ${tons(record.tons)}.`, { field: "tons" });
+    return out;
+  }
   if (record.techBase !== "inner-sphere" && !(record.techBase === "clan" && isStarLeagueTech("inner-sphere", configurationOf(record.configuration)?.availability))) add(`A Land-Air 'Mech uses Inner Sphere technology only; this one is ${techBaseName(record.techBase)}.`, { field: "techBase" });
   if (isPositive(record.tons) && record.tons > LAM.maxTons) add(`A Land-Air 'Mech weighs at most ${tons(LAM.maxTons)}; this one is ${tons(record.tons)}.`, { field: "tons" });
   const { engine, gyro, structure, armorType } = record.chassis;
@@ -1263,7 +1272,7 @@ export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins:
   const least = (kind: Kind) => (kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons);
   const fits = (bin: EquipmentRow, kind: Kind) =>
     (kind.missiles !== undefined && (bin.feeds as readonly string[] | undefined)?.includes(kind.missiles) === true) ||
-    rules.munitionFills.some((fill) => fill.ammo.includes(stemOf(bin.id)) && fill.fills.includes(kind.weapon));
+    (rules.munitionFills ?? []).some((fill) => fill.ammo.includes(stemOf(bin.id)) && fill.fills.includes(kind.weapon));
   const short = [...kinds.values()].filter((kind) => kind.carried < least(kind));
   // The most kinds that the spare bins can bring up to the least, the earlier kinds first where several choices cover as many.
   const used = spare.map(() => false);
