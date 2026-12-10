@@ -7,6 +7,7 @@ import { controlSystemTons } from "../data/control-systems";
 import { ENGINE_TYPES, RULES_LEVELS } from "../data/chassis";
 import type { CustomQuirk, UnitQuirk } from "../data/quirks";
 import type { RulesLevel } from "../data/chassis";
+import { CURRENT_EDITIONS } from "../data/editions";
 import { SMALL_AEROSPACE_COCKPIT, AERO_LOCATION_NAMES, DEFAULT_AERO_EDITION, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, aeroFigures, aeroTypesFor, fighterArmorPointsPerTon, fighterArmorTypes, fighterPatchworkPointsPerTon, fighterPatchworkTypes, figureOf, kindFigureOf } from "../data/aero";
 import type { AeroShape, AeroType, FighterKind } from "../data/aero";
 import { CRAFT_FIGURES, craftArmorPointsPerTon, craftBayFigure } from "../data/aero";
@@ -1546,7 +1547,7 @@ export function artemisLinked(record: AeroRecord, catalog: Catalog): Set<string>
  */
 export function fireControlLinked(record: AeroRecord, catalog: Catalog, items: RegExp, hosts: RegExp, taken: ReadonlySet<string> = new Set()): Set<string> {
   const linked = new Set<string>();
-  if (record.editionId !== DEFAULT_AERO_EDITION) return linked;
+  if (record.editionId !== DEFAULT_AERO_EDITION && !CURRENT_EDITIONS.includes(record.editionId)) return linked;
   const arcKey = (m: AeroMount) => `${m.arc}${m.aft === true ? "*" : ""}`;
   const counts = new Map<string, number>();
   for (const m of record.mounts) if (items.test(m.equipmentId ?? "")) counts.set(arcKey(m), (counts.get(arcKey(m)) ?? 0) + 1);
