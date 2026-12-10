@@ -124,7 +124,9 @@ export function costRulesOf(editionId: string | undefined): EditionRules | undef
   const rules = rulesetOf(editionId).rules;
   if (!rules) return undefined;
   const borrowed = rules.costBorrowed;
-  return borrowed === undefined ? rules : (rulesetOf(borrowed.edition).rules ?? rules);
+  if (borrowed !== undefined) return rulesetOf(borrowed.edition).rules ?? rules;
+  // An edition whose book prints no price at all (BattleTech, Second Edition) has no cost tables to read.
+  return rules.cost === undefined ? undefined : rules;
 }
 
 /** What an edition with cost tables prices a row at, or nothing: the row must be one it offers, and not one its book prints no price for. The edition's

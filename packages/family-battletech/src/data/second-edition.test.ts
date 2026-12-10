@@ -70,8 +70,8 @@ describe("BattleTech, Second Edition (1985)", () => {
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
     expect(edition().ownUnitTypes).toBe(true);
     expect(edition().noBattleValue).toBe(true);
-    // The 1985 book builds the 'Mech, CityTech its vehicles; its infantry join with their own task (plan task 4).
-    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true]]);
+    // The 1985 book builds the 'Mech, and CityTech its vehicles and fifteen platoons (plan tasks 3-4).
+    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true], ["infantry", true]]);
   });
 
   it("dates its book, and the 1987 Manual is the newer of the two", () => {
