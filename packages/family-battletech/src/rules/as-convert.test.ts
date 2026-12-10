@@ -25,6 +25,8 @@ import {
 } from "./as-convert";
 import type { Step, WeaponDamage, WeaponLine } from "./as-convert";
 import { createCatalog, expand } from "./catalog";
+import { convertClassicMech } from "./as-convert-all";
+import { formatSpecials } from "./as-unit";
 import { bipedRecord, mount } from "./fixtures";
 import type { MechRecord, Mount } from "./mech";
 
@@ -141,12 +143,30 @@ describe("structure (ASC pp. 97-99)", () => {
   });
 });
 
-describe("a Land-Air 'Mech's Move is not printed, and the finding says where the special is", () => {
-  it("names the books' pages for the LAM special", () => {
-    const finding = convertBody(mech(50, 4, [], {}, { configuration: "lam" }), catalog).findings.find((f) => f.code === "lam-movement");
-    expect(finding?.message).toContain("IO:BF p. 144");
-    expect(finding?.message).toContain("ASCE pp. 177-178");
-    expect(finding?.message).toContain("IO:AE pp. 198-199");
+describe("a Land-Air 'Mech converts as a BattleMech and earns the LAM or BIM special (ASC pp. 120, 125)", () => {
+  const jets = (n: number) => many(n, "jump-jet-is");
+  const lam = (configuration: "lam" | "bimodal-lam") => mech(50, 5, jets(5), {}, { configuration });
+  it("the Phoenix Hawk LAM: AirMech Cruise 15 gives 30 inches g, Safe Thrust 5 gives 5a, and the ground and jump Move are a BattleMech's", () => {
+    const body = convertBody(lam("lam"), catalog);
+    expect(body.findings.map((f) => f.code)).not.toContain("lam-movement");
+    expect(body.card.move).toEqual([{ inches: 10, mode: "j" }]);
+    expect(body.lamSpecial).toEqual({ code: "LAM", ground: 30, thrust: 5 });
+  });
+  it("an older edition's LAM is refused with a finding to copy it to the current edition first", () => {
+    for (const editionId of ["manual-1987", "compendium-1990", "fourth-edition"]) {
+      const body = convertBody({ ...lam("lam"), editionId }, catalog);
+      const finding = body.findings.find((f) => f.code === "edition");
+      expect(finding?.message).toContain("copy it to the current edition first");
+      expect(body.card.move).toBeUndefined();
+      expect(body.lamSpecial).toBeUndefined();
+    }
+  });
+  it("a bimodal LAM earns BIM with its Safe Thrust only (the Shadow Hawk, Safe Thrust 4, BIM(4a))", () => {
+    expect(convertBody(mech(55, 4, jets(4), {}, { configuration: "bimodal-lam" }), catalog).lamSpecial).toEqual({ code: "BIM", thrust: 4 });
+  });
+  it("names the specials on the card in the book's form", () => {
+    expect(formatSpecials(convertClassicMech(lam("lam"), catalog).unit.card.specials ?? [])).toContain('LAM(30"g/5a)');
+    expect(formatSpecials(convertClassicMech(lam("bimodal-lam"), catalog).unit.card.specials ?? [])).toContain("BIM(5a)");
   });
 });
 
@@ -154,7 +174,6 @@ describe("a part the book has no value for is a finding, not a guess", () => {
   const codes = (r: MechRecord) => convertBody(r, catalog).findings.map((f) => f.code);
   it.each([
     ["a mechanical jump booster", mech(50, 4, [item("mechanical-jump-booster-is")]), "jump-equipment", "move"],
-    ["a Land-Air 'Mech", mech(50, 4, [], {}, { configuration: "lam" }), "lam-movement", "move"],
     ["a shield with MASC", mech(50, 5, [item("shield-medium-is", "LA"), item("masc-is")]), "penalty-with-boost", "move"],
     ["an armor type with no rule", mech(50, 4, [], { armorType: "mystery" }), "armor-type", "armor"],
     ["a large Clan standard engine", mech(50, 10, [], { engine: { type: "standard", rating: 500 } }, { techBase: "clan" }), "engine-structure", "structure"],

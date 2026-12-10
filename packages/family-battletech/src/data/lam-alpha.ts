@@ -1,7 +1,6 @@
 // The Alpha Strike and BattleForce rules for Land-Air BattleMechs, read from the books (our own words, printed pages): Interstellar Operations: BattleForce (p. 144, the
 // LAM special), Interstellar Operations: Alternate Eras (pp. 198-199, the BattleForce rules), and Alpha Strike: Commander's Edition (pp. 177-178 with its errata v7.01,
-// which adds a modifier on p. 178). The two Move values of the LAM (#g/#a) special, the WiGE "g" value and the aerodyne "a" value, have no conversion printed in the
-// Alpha Strike Companion's conversion chapter (pp. 91-99) or in any of these pages: the conversion fails there on purpose (rules/as-convert.ts) and says so.
+// which adds a modifier on p. 178), and the Alpha Strike Companion (pp. 120 and 125), which prints how the LAM and BIM specials are worked out (rules/as-convert.ts).
 export interface LamAlphaRule {
   /** What the rule is about. */
   title: string;
@@ -19,6 +18,12 @@ export const LAM_ALPHA_RULES: LamAlphaRule[] = [
     text: "A LAM carries a LAM (#g/#a) special, or a BIM (#a) special if it is bimodal. The numbers are its Move in the WiGE (AirMech) mode, marked g, and its aerodyne Thrust (fighter mode), marked a. The rules for LAMs are those of IO:AE p. 100.",
     cite: "IO:BF p. 144; ASCE p. 177; IO:AE p. 198",
     game: "both",
+  },
+  {
+    title: "Converting the numbers",
+    text: "The first number of the LAM special is 2 inches for every point of AirMech Cruising MP, marked g; the second is the Safe Thrust, marked a. A Phoenix Hawk LAM with Cruising MP 15 and Safe Thrust 5 has LAM(30\"g/5a). A bimodal LAM has BIM(#a), the Safe Thrust alone; a Shadow Hawk LAM with Safe Thrust 4 has BIM(4a).",
+    cite: "ASC pp. 120, 125",
+    game: "Alpha Strike",
   },
   {
     title: "Mode switches and movement",
@@ -57,11 +62,3 @@ export const LAM_ALPHA_RULES: LamAlphaRule[] = [
     game: "both",
   },
 ];
-
-/** What no page prints, so no figure is made: said on the sheet's page and in the conversion's finding. */
-export const LAM_ALPHA_NOT_PRINTED = [
-  "The Move numbers of the LAM (#g/#a) and BIM (#a) specials (the WiGE g value and the aerodyne a value): no book gives a conversion from the BattleMech's figures, so the card has no Move and no LAM special value.",
-];
-
-export const LAM_ALPHA_FINDING =
-  "No book prints how a Land-Air 'Mech's AirMech (g) and fighter (a) Move values are worked out (the LAM special: IO:BF p. 144, ASCE pp. 177-178, IO:AE pp. 198-199), so the card is left without them.";
