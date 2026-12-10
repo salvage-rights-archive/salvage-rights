@@ -8356,7 +8356,7 @@ invitation at all.
 
 **The read-in.** Wik Void Skimmer takes prints, retinas and voiceprints for Top Secret clearance from C'rise and then Arc, behind an airlock and a glass tunnel through an aquarium. The room beyond is round, glass-walled in water, with the emperor, **An'cet** and **Nakagami** at the liquor cabinet. The last guest arrives in a tank on crab-like legs: **Guild Representative Chasach of the Jendai**, the Imperium's fifth member species.
 
-**The revelation.** In Imperial Standard Year **2301**, a Jendai ship came through the gate artifact the first settlers of **Morena** found. The Jendai taught humans to make gates and signed the treaty that became the Imperium's basis. They were old, weary jailors; they destroyed **K2-155d** and dozens of worlds from orbit, and one prisoner survived, escaped to Vidako, and became the entity. The enemy — the minds in the darkness, masters of half a hundred servitor races — is what they guarded. The **Na'xir** are a lost servitor race, and they want the Jendai home world, to open the prison. The emperor says that cannot be permitted.
+**The revelation.** In Imperial Standard Year **2301**, a Jendai ship came through the gate artifact the first settlers of **Morena** found. The Jendai taught humans to make gates and signed the treaty that became the Imperium's basis. They were old, weary jailors; they destroyed **K2-155d** and dozens of worlds from orbit, and one prisoner survived, escaped to Vidako, and became the entity. The enemy — the minds in the darkness, masters of half a hundred servitor races — is what they guarded. The **Na'xir** are a lost servitor race, and they want the Jendai home world, to open the prison. The emperor's fear is thousands, millions or billions of the things the three of them fought on Vidako. Chasach calls the Jendai the first non-human sapient species humanity met, says the treaty is five centuries old, apologises to the three young ones for Vidako, and says the Na'xir must be exterminated. The emperor says the prison cannot be permitted to open.
 
 **Where it went.**
 
@@ -8369,6 +8369,7 @@ invitation at all.
 | **The Jendai** | Fifth member species; 2301 contact at Morena; gates and treaty | `11-`, `22-` |
 | **The prison** | Jendai jailors; K2-155d and dozens of worlds; the escaped entity | `11-` |
 | **The Na'xir** | Servitor race seeking the Jendai home world to open the prison | `11-` |
+| **Chasach's apology** | The first non-human sapient species met; a five-century-old treaty; the apology for Vidako; the Na'xir must be exterminated | `11-`, `22-` |
 
 **Matched already, and left alone.** `06-` had the entity and the Na'xir as threats; the prison motive is new. `11-` had Morena's yards and gates from ch. 145 and the four member peoples; the Jendai make five and the gate origin is new. `19-` had Wik and the intelligence service; the clearance ceremony is new. `22-` already had Altair, An'cet, Nakagami, Wik, Chasach, Cassie and Arc; the sweep adds the read-in and Chasach's chapter.
 

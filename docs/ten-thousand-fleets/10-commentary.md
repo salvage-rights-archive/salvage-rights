@@ -10,6 +10,10 @@ and physics questions there, corrects his own numbers when readers find them, an
 science feedback to Discord. Where a statement is his, it is marked **author**; where it is a reader's,
 it is marked **reader**; where it is our inference, it is marked **proposal**.
 
+Chapters 144-148 were captured on 2026-12-10: **88 comments**, none of them an author reply. They add
+no ruling here. The only chapter fact a reader pointed at, Chasach's apology for Vidako, was checked
+against the capture and wired into `11-`, `22-` and `23-`.
+
 ## 1. Author rulings that touch the game
 
 | Topic | Ch. | What David said | What it means here |
