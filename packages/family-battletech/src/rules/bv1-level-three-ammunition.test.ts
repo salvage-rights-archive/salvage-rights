@@ -6,6 +6,7 @@ import { bv1AmmoEntry, BV1_LEVEL_THREE } from "../data/bv1";
 import { battleValue1 } from "./bv1";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { eachRow } from "./each-row";
 import { bipedRecord, mount } from "./fixtures";
 import type { LocationCode, MechRecord } from "./mech";
 
@@ -31,31 +32,30 @@ describe("the multipliers of the Special Ammunition Battle Values table (p. 91)"
 });
 
 describe("a 'Mech's special ammunition", () => {
-  it("values a ton of armor-piercing rounds for an AC/10 at 15 x 6 = 90", () => {
-    expect(perTon("ammo-ac-10-is")).toBe(15);
-    expect(ammunition(armed([at("ac-10-is", "RA"), at("ammo-armor-piercing-is", "RT")]))).toBe(90);
-    expect(ammunition(armed([at("ac-10-is", "RA"), at("ammo-ac-10-is", "RT")]))).toBe(15);
+  // Each row: a weapon, a round, what a ton of the round is worth (the book's p. 91 multipliers on the weapon's figure).
+  eachRow([
+    ["the AC/10's standard ton is 15", () => perTon("ammo-ac-10-is"), 15],
+    ["a ton of armor-piercing rounds for an AC/10 is 15 x 6", () => ammunition(armed([at("ac-10-is", "RA"), at("ammo-armor-piercing-is", "RT")])), 90],
+    ["the AC/10's standard round on the record is 15", () => ammunition(armed([at("ac-10-is", "RA"), at("ammo-ac-10-is", "RT")])), 15],
+    ["caseless as the standard round (x 1)", () => ammunition(armed([at("ac-5-is", "RA"), at("ammo-caseless-ac-is", "RT")])), perTon("ammo-ac-5-is")],
+    ["tracer as the standard round (x 1)", () => ammunition(armed([at("ac-5-is", "RA"), at("ammo-tracer-ac-is", "RT")])), perTon("ammo-ac-5-is")],
+    ["heat-seeking as the standard round (x 1)", () => ammunition(armed([at("srm-4-is", "RA"), at("ammo-heat-seeking-srm-is", "RT")])), perTon("ammo-srm-4-is")],
+    ["smoke as the standard round (x 1)", () => ammunition(armed([at("lrm-15-is", "RA"), at("ammo-smoke-lrm-is", "RT")])), perTon("ammo-lrm-15-is")],
+    // Our reading of p. 91: a TAG elsewhere on the side is not on the record.
+    ["Semi-Guided without a TAG as the standard round", () => ammunition(armed([at("lrm-10-is", "RA"), at("ammo-semi-guided-is", "RT")])), perTon("ammo-lrm-10-is")],
+    ["Semi-Guided with a TAG on the unit at x 6", () => ammunition(armed([at("lrm-10-is", "RA"), at("ammo-semi-guided-is", "RT"), at("tag-is", "LA")])), perTon("ammo-lrm-10-is") * 6],
+    ["explosive Narc pods at 4 a ton", () => ammunition(armed([at("narc-missile-beacon-is", "RA"), at("ammo-narc-explosive-is", "RT")])), 4],
+    ["bola pods at 1 a ton", () => ammunition(armed([at("narc-missile-beacon-is", "RA"), at("ammo-bola-narc-pods-is", "RT")])), 1],
+  ])("values %s", (_label, actual, expected) => {
+    expect(actual()).toBe(expected);
   });
-  it("values the LB-X cluster round at 0.75 of the weapon's figure, flechette at half, the Swarm-I at 1.5 and the flare round at 0.05", () => {
-    expect(ammunition(armed([at("lb-10-x-ac-is", "RA"), at("ammo-lb-10-x-cluster-is", "RT")]))).toBeCloseTo(perTon("ammo-lb-10-x-is") * 0.75, 6);
-    expect(ammunition(armed([at("ac-5-is", "RA"), at("ammo-flechette-is", "RT")]))).toBeCloseTo(perTon("ammo-ac-5-is") * 0.5, 6);
-    expect(ammunition(armed([at("lrm-10-is", "RA"), at("ammo-swarm-i-is", "RT")]))).toBeCloseTo(perTon("ammo-lrm-10-is") * 1.5, 6);
-    expect(ammunition(armed([at("lrm-10-is", "RA"), at("ammo-flare-lrm-is", "RT")]))).toBeCloseTo(perTon("ammo-lrm-10-is") * 0.05, 6);
-  });
-  it("values caseless, tracer, heat-seeking, incendiary and smoke rounds as the standard round (x 1)", () => {
-    expect(ammunition(armed([at("ac-5-is", "RA"), at("ammo-caseless-ac-is", "RT")]))).toBe(perTon("ammo-ac-5-is"));
-    expect(ammunition(armed([at("ac-5-is", "RA"), at("ammo-tracer-ac-is", "RT")]))).toBe(perTon("ammo-ac-5-is"));
-    expect(ammunition(armed([at("srm-4-is", "RA"), at("ammo-heat-seeking-srm-is", "RT")]))).toBe(perTon("ammo-srm-4-is"));
-    expect(ammunition(armed([at("lrm-15-is", "RA"), at("ammo-smoke-lrm-is", "RT")]))).toBe(perTon("ammo-lrm-15-is"));
-  });
-  it("values the Semi-Guided round at x 6 only with a TAG on the unit, and as the standard round without (our reading of p. 91: a TAG elsewhere on the side is not on the record)", () => {
-    const lrm = perTon("ammo-lrm-10-is");
-    expect(ammunition(armed([at("lrm-10-is", "RA"), at("ammo-semi-guided-is", "RT")]))).toBe(lrm);
-    expect(ammunition(armed([at("lrm-10-is", "RA"), at("ammo-semi-guided-is", "RT"), at("tag-is", "LA")]))).toBe(lrm * 6);
-  });
-  it("values explosive Narc pods at 4 a ton and bola pods at 1 a ton, whatever else is carried", () => {
-    expect(ammunition(armed([at("narc-missile-beacon-is", "RA"), at("ammo-narc-explosive-is", "RT")]))).toBe(4);
-    expect(ammunition(armed([at("narc-missile-beacon-is", "RA"), at("ammo-bola-narc-pods-is", "RT")]))).toBe(1);
+  eachRow([
+    ["the LB-X cluster round at 0.75 of the weapon's figure", () => ammunition(armed([at("lb-10-x-ac-is", "RA"), at("ammo-lb-10-x-cluster-is", "RT")])), perTon("ammo-lb-10-x-is") * 0.75],
+    ["flechette at half", () => ammunition(armed([at("ac-5-is", "RA"), at("ammo-flechette-is", "RT")])), perTon("ammo-ac-5-is") * 0.5],
+    ["the Swarm-I at 1.5", () => ammunition(armed([at("lrm-10-is", "RA"), at("ammo-swarm-i-is", "RT")])), perTon("ammo-lrm-10-is") * 1.5],
+    ["the flare round at 0.05", () => ammunition(armed([at("lrm-10-is", "RA"), at("ammo-flare-lrm-is", "RT")])), perTon("ammo-lrm-10-is") * 0.05],
+  ])("values %s", (_label, actual, expected) => {
+    expect(actual()).toBeCloseTo(expected, 6);
   });
   it("leaves a round unvalued, with the reason, when the weapons on the unit give it two figures", () => {
     const found = battleValue1(armed([at("ac-5-is", "RA"), at("ac-10-is", "LA"), at("ammo-armor-piercing-is", "RT")]), catalog);

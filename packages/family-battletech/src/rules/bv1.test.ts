@@ -7,6 +7,7 @@ import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
 import { battleValue1, skillMultiplier1, speedFactor1 } from "./bv1";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { eachRow } from "./each-row";
 import { bipedRecord, mount } from "./fixtures";
 import { editRecord, setMyomer } from "./mech";
 import type { MechRecord, Mount } from "./mech";
@@ -214,49 +215,51 @@ describe("Review focus 2: no heat step when the heat sinks out-dissipate the hea
 describe("Review focus 3: explosive ammunition and Gauss rifles (p. 153)", () => {
   const ammo = (location: Mount["location"], extra: Partial<Mount> = {}) => at("ammo", "ammo-ac-10-is", location, extra);
   const protect = (location: Mount["location"]) => at("case", "case-is", location);
-  it("takes 20 a ton from a standard-engine Inner Sphere 'Mech's center torso, head and legs, with or without CASE", () => {
-    for (const loc of ["CT", "HD", "LL", "RL"] as const) expect(explosive(standard([ammo(loc)])), loc).toBe(20);
-    expect(explosive(standard([ammo("CT"), protect("CT")]))).toBe(20); // CASE does not help there
-  });
-  it("takes 20 a ton from a side torso with no CASE, and nothing with CASE in it", () => {
-    expect(explosive(standard([ammo("LT")]))).toBe(20);
-    expect(explosive(standard([ammo("LT"), protect("LT")]))).toBe(0);
-    expect(explosive(standard([ammo("LT"), protect("RT")]))).toBe(20); // the other torso's CASE is not in its location
-  });
-  it("takes 20 a ton from an arm unless CASE is in the arm or the torso next inward", () => {
-    expect(explosive(standard([ammo("LA")]))).toBe(20);
-    expect(explosive(standard([ammo("LA"), protect("LT")]))).toBe(0); // the next location inward is the left torso
-    expect(explosive(standard([ammo("RA"), protect("RT")]))).toBe(0);
-    expect(explosive(standard([ammo("RA"), protect("LT")]))).toBe(20); // the wrong side
-    expect(explosive(standard([ammo("LA"), protect("LA")]))).toBe(0); // CASE in its own location
-  });
-  it("treats a Light engine as a standard one", () => {
-    expect(explosive(standard([ammo("LT"), protect("LT")], {}, { engine: { type: "light", rating: 250 } }))).toBe(0);
-    expect(explosive(standard([ammo("LT")], {}, { engine: { type: "light", rating: 250 } }))).toBe(20);
-  });
-  it("takes 20 a ton wherever it is, CASE or not, from an Inner Sphere 'Mech with an XL engine", () => {
-    for (const loc of ["CT", "HD", "LL", "LT", "LA"] as const) expect(explosive(innerSphere([ammo(loc), protect("LT"), protect("RT")])), loc).toBe(20);
-  });
-  it("takes 20 a ton only from the center torso, head and legs of a Clan 'Mech, whatever its engine", () => {
-    for (const engine of ["xl-clan", "standard"]) {
-      const clan = (mounts: Mount[]) => innerSphere(mounts, { techBase: "clan" }, { engine: { type: engine, rating: 250 } });
-      for (const loc of ["CT", "HD", "LL", "RL"] as const) expect(explosive(clan([at("ammo", "ammo-lrm-10-clan", loc)])), `${engine} ${loc}`).toBe(20);
-      for (const loc of ["LT", "RT", "LA", "RA"] as const) expect(explosive(clan([at("ammo", "ammo-lrm-10-clan", loc)])), `${engine} ${loc}`).toBe(0);
-    }
-  });
-  it("counts the tons a bin holds: half a ton of machine gun ammunition is 10, 3 tons 60", () => {
-    expect(explosive(standard([at("a", "ammo-machine-gun-half-is", "CT")]))).toBe(10);
-    expect(explosive(standard([ammo("CT"), at("b", "ammo-ac-10-is", "CT"), at("c", "ammo-ac-10-is", "LL")]))).toBe(60);
-  });
-  it("counts a Gauss rifle as a ton of explosive ammunition where it is, by the same location rules, and its own ammunition as none", () => {
-    expect(explosive(standard([at("g", "gauss-rifle-is", "CT")]))).toBe(20);
-    expect(explosive(standard([at("g", "gauss-rifle-is", "RA")]))).toBe(20);
-    expect(explosive(standard([at("g", "gauss-rifle-is", "RA"), protect("RT")]))).toBe(0);
-    expect(explosive(standard([at("g", "gauss-rifle-is", "RA")], {}, { engine: { type: "xl", rating: 250 } }))).toBe(20);
-    expect(explosive(standard([at("g", "gauss-rifle-is", "RA"), at("ammo", "ammo-gauss-rifle-is", "RA"), at("ammo-2", "ammo-gauss-rifle-is", "CT")]))).toBe(20); // the rifle's 20 only: Gauss ammunition does not explode
-    const clan = (mounts: Mount[]) => innerSphere(mounts, { techBase: "clan" }, { engine: { type: "xl-clan", rating: 250 } });
-    expect(explosive(clan([at("g", "gauss-rifle-clan", "CT")]))).toBe(20);
-    expect(explosive(clan([at("g", "gauss-rifle-clan", "RT")]))).toBe(0);
+  const lightEngine = { engine: { type: "light", rating: 250 } };
+  const clanLrm = (engine: string, loc: Mount["location"]) => innerSphere([at("ammo", "ammo-lrm-10-clan", loc)], { techBase: "clan" }, { engine: { type: engine, rating: 250 } });
+  const clanGauss = (loc: Mount["location"], id: string) => innerSphere([at("g", id, loc)], { techBase: "clan" }, { engine: { type: "xl-clan", rating: 250 } });
+  type Row = [string, MechRecord, number];
+  const loc4 = ["CT", "HD", "LL", "RL"] as const;
+  // Each row: what it checks, the record, the points taken off (20 a ton).
+  const rows: Row[] = [
+    // A standard-engine Inner Sphere 'Mech: the center torso, head and legs, with or without CASE.
+    ...loc4.map((loc): Row => [`takes 20 a ton from a standard-engine Inner Sphere 'Mech's ${loc}`, standard([ammo(loc)]), 20]),
+    ["takes 20 a ton from the center torso with CASE: CASE does not help there", standard([ammo("CT"), protect("CT")]), 20],
+    // A side torso with no CASE, and nothing with CASE in it.
+    ["takes 20 a ton from a side torso with no CASE", standard([ammo("LT")]), 20],
+    ["takes nothing from a side torso with CASE in it", standard([ammo("LT"), protect("LT")]), 0],
+    ["takes 20 from a side torso when the other torso's CASE is not in its location", standard([ammo("LT"), protect("RT")]), 20],
+    // An arm unless CASE is in the arm or the torso next inward.
+    ["takes 20 a ton from an arm with no CASE", standard([ammo("LA")]), 20],
+    ["takes nothing from an arm when the next location inward is the left torso with CASE", standard([ammo("LA"), protect("LT")]), 0],
+    ["takes nothing from the right arm with CASE in the right torso", standard([ammo("RA"), protect("RT")]), 0],
+    ["takes 20 from the right arm when the CASE is on the wrong side", standard([ammo("RA"), protect("LT")]), 20],
+    ["takes nothing from an arm with CASE in its own location", standard([ammo("LA"), protect("LA")]), 0],
+    // A Light engine is treated as a standard one.
+    ["treats a Light engine as a standard one: CASE in the side torso", standard([ammo("LT"), protect("LT")], {}, lightEngine), 0],
+    ["treats a Light engine as a standard one: no CASE", standard([ammo("LT")], {}, lightEngine), 20],
+    // An Inner Sphere 'Mech with an XL engine: wherever it is, CASE or not.
+    ...(["CT", "HD", "LL", "LT", "LA"] as const).map((loc): Row => [`takes 20 a ton wherever it is, CASE or not, from an Inner Sphere XL 'Mech: ${loc}`, innerSphere([ammo(loc), protect("LT"), protect("RT")]), 20]),
+    // A Clan 'Mech, whatever its engine: only the center torso, head and legs.
+    ...["xl-clan", "standard"].flatMap((engine) => [
+      ...loc4.map((loc): Row => [`takes 20 a ton from a Clan 'Mech's ${loc}, ${engine} engine`, clanLrm(engine, loc), 20]),
+      ...(["LT", "RT", "LA", "RA"] as const).map((loc): Row => [`takes nothing from a Clan 'Mech's ${loc}, ${engine} engine`, clanLrm(engine, loc), 0]),
+    ]),
+    // The tons a bin holds.
+    ["counts half a ton of machine gun ammunition as 10", standard([at("a", "ammo-machine-gun-half-is", "CT")]), 10],
+    ["counts 3 tons as 60", standard([ammo("CT"), at("b", "ammo-ac-10-is", "CT"), at("c", "ammo-ac-10-is", "LL")]), 60],
+    // A Gauss rifle is a ton of explosive ammunition where it is, by the same location rules, and its own ammunition is none.
+    ["counts a Gauss rifle in the center torso", standard([at("g", "gauss-rifle-is", "CT")]), 20],
+    ["counts a Gauss rifle in an arm", standard([at("g", "gauss-rifle-is", "RA")]), 20],
+    ["counts nothing for a Gauss rifle in an arm with CASE in the torso", standard([at("g", "gauss-rifle-is", "RA"), protect("RT")]), 0],
+    ["counts a Gauss rifle in an arm with an XL engine", standard([at("g", "gauss-rifle-is", "RA")], {}, { engine: { type: "xl", rating: 250 } }), 20],
+    // The rifle's 20 only: Gauss ammunition does not explode.
+    ["counts the rifle's 20 only, as Gauss ammunition does not explode", standard([at("g", "gauss-rifle-is", "RA"), at("ammo", "ammo-gauss-rifle-is", "RA"), at("ammo-2", "ammo-gauss-rifle-is", "CT")]), 20],
+    ["counts a Clan Gauss rifle in the center torso", clanGauss("CT", "gauss-rifle-clan"), 20],
+    ["counts nothing for a Clan Gauss rifle in a side torso", clanGauss("RT", "gauss-rifle-clan"), 0],
+  ];
+  eachRow(rows)("%s", (_label, record, expected) => {
+    expect(explosive(record)).toBe(expected);
   });
   it("never takes the running total below 1 (p. 152)", () => {
     // A 20-ton 'Mech with no armor: structure 33 x 1.5 = 49.5, tonnage 20: 69.5. Five tons of AC/10 ammunition in the center torso: 100 off, so 1 - not -30.5.

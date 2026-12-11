@@ -8,6 +8,7 @@ import { newAeroRecord } from "./aero";
 import type { AeroRecord } from "./aero";
 import { aeroCost } from "./aero-bv";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 
@@ -18,19 +19,19 @@ function fighter(editionId: string, f: { type?: "aerospace-fighter" | "conventio
 const sinks = (record: AeroRecord) => aeroCost(record, catalog)?.lines.find((l) => l.label === "Heat sinks")?.cost;
 
 describe("heat sinks in an aerospace fighter's cost: the engine's free ten", () => {
-  it.each(["manual-1987", "compendium-1990"])("%s: a single sink is charged only over the ten the engine gives", (edition) => {
+  eachRow(["manual-1987", "compendium-1990"])("%s: a single sink is charged only over the ten the engine gives", (edition) => {
     expect([sinks(fighter(edition, { sinks: "single", added: 0 })), sinks(fighter(edition, { sinks: "single", added: 2 }))]).toEqual([0, 4_000]);
   });
   it("the Compendium charges every double sink, the engine's ten included (p. 131)", () => {
     expect([sinks(fighter("compendium-1990", { sinks: "double", added: 0 })), sinks(fighter("compendium-1990", { sinks: "double", added: 2 }))]).toEqual([60_000, 72_000]);
   });
-  it.each(["aerotech2", "aerotech2-revised", "tw-tm-so"])("%s: every sink counts, the free ten included", (edition) => {
+  eachRow(["aerotech2", "aerotech2-revised", "tw-tm-so"])("%s: every sink counts, the free ten included", (edition) => {
     expect([sinks(fighter(edition, { sinks: "single", added: 2 })), sinks(fighter(edition, { sinks: "double", added: 1 }))]).toEqual([24_000, 66_000]);
   });
 });
 
 describe("heat sinks in a conventional fighter's cost", () => {
-  it.each(["manual-1987", "compendium-1990"])("%s: a fusion engine's ten are free and an ICE engine pays for every sink", (edition) => {
+  eachRow(["manual-1987", "compendium-1990"])("%s: a fusion engine's ten are free and an ICE engine pays for every sink", (edition) => {
     const cf = (engine: string, added: number) => sinks(fighter(edition, { type: "conventional-fighter", engine, sinks: "single", added }));
     expect([cf("standard", 2), cf("ice", 3)]).toEqual([4_000, 6_000]);
   });

@@ -9,6 +9,7 @@ import { aeroCopyTargets, copyAeroToEdition } from "./aero-copy";
 import { AT1_HEAT, sheetProfileFor } from "../data/aero-sheet";
 import { checkAero } from "./aero-checks";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 
@@ -54,7 +55,7 @@ describe("Manual 1987 and Compendium 1990 fighters: figures", () => {
     expect(vstolTons(fighter(MANUAL))).toBe(0);
   });
 
-  it.each(["aerotech2", "aerotech2-revised"])("%s: VSTOL equipment is 5 percent of the mass (errata v1.2, Revised p. 65), on a conventional fighter only, and costs 5,000 a ton", (id) => {
+  eachRow(["aerotech2", "aerotech2-revised"])("%s: VSTOL equipment is 5 percent of the mass (errata v1.2, Revised p. 65), on a conventional fighter only, and costs 5,000 a ton", (id) => {
     const conv = fighter(id, { unitType: "conventional-fighter", tons: 25, safeThrust: 4, vstol: true } as Partial<AeroRecord>);
     expect(vstolTons(conv)).toBe(1.5);
     expect(lineOf(conv, "VSTOL equipment")).toBe(7_500);

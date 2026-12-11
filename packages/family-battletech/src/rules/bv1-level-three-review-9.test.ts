@@ -5,6 +5,7 @@ import { MASTER_RULES_REVISED } from "../data/rulesets";
 import { atLevelThree, battleValue1, specialAmmoBv } from "./bv1";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { eachRow } from "./each-row";
 import { bipedRecord, mount } from "./fixtures";
 import type { LocationCode, MechRecord } from "./mech";
 import { atLevelThree as atLevel } from "../data/rulesets";
@@ -22,24 +23,23 @@ const jets = (id: string, count: number) => Array.from({ length: count }, (_, i)
 
 describe("the heat movement makes, with the hot engines and the improved jump jets (pp. 58, 81, 92)", () => {
   const heat = (record: MechRecord) => bv(record).offensive.movementHeat;
-  it("is 2 running and a jump's 1 a hex (3 at least) for a standard engine and standard jets", () => {
-    expect([heat(base()), heat(base({ mounts: jets("jump-jet-is", 5) })), heat(base({ mounts: jets("jump-jet-is", 2) }))]).toEqual([2, 5, 3]);
-  });
-  it("is 6 running for an extra-extralight engine, whether Inner Sphere or Clan, large or not (p. 58)", () => {
-    for (const type of ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"]) expect([type, heat(withChassis({ engine: { type, rating: 200 } }))]).toEqual([type, 6]);
-    expect(heat(withChassis({ engine: { type: "xl", rating: 200 } }))).toBe(2);
-  });
-  it("doubles a jump's heat for an extra-extralight engine, at least 6: 5 jets 10, 2 jets 6 (the running figure is 6)", () => {
-    const xxl = (count: number) => heat(withChassis({ engine: { type: "xxl", rating: 200 } }, base({ mounts: jets("jump-jet-is", count) })));
-    expect([xxl(5), xxl(2)]).toEqual([10, 6]);
-  });
-  it("halves a jump's heat for improved jump jets, a point for every 2 hexes or part of 2, at least 3: 5 jets 3, 8 jets 4, 12 jets 6 (p. 81)", () => {
-    const improved = (count: number) => heat(base({ mounts: jets("improved-jump-jet-is", count) }));
-    expect([improved(5), improved(8), improved(12)]).toEqual([3, 4, 6]);
-  });
-  it("takes both together as the improved jets' figure doubled, at least 6: 8 improved jets give 4, doubled 8 (our reading of pp. 58 and 81, which do not say how the two meet)", () => {
-    const both = (count: number) => heat(withChassis({ engine: { type: "xxl", rating: 200 } }, base({ mounts: jets("improved-jump-jet-is", count) })));
-    expect([both(8), both(5)]).toEqual([8, 6]);
+  const xxlRunning = (type: string) => heat(withChassis({ engine: { type, rating: 200 } }));
+  const xxlJets = (count: number) => heat(withChassis({ engine: { type: "xxl", rating: 200 } }, base({ mounts: jets("jump-jet-is", count) })));
+  const improvedJets = (count: number) => heat(base({ mounts: jets("improved-jump-jet-is", count) }));
+  const bothJets = (count: number) => heat(withChassis({ engine: { type: "xxl", rating: 200 } }, base({ mounts: jets("improved-jump-jet-is", count) })));
+  eachRow([
+    ["is 2 running and a jump's 1 a hex (3 at least) for a standard engine and standard jets", () => [heat(base()), heat(base({ mounts: jets("jump-jet-is", 5) })), heat(base({ mounts: jets("jump-jet-is", 2) }))], [2, 5, 3]],
+    // p. 58: an extra-extralight engine, whether Inner Sphere or Clan, large or not.
+    ["is 6 running for an xxl engine", () => ["xxl", xxlRunning("xxl")], ["xxl", 6]],
+    ["is 6 running for an xxl-clan engine", () => ["xxl-clan", xxlRunning("xxl-clan")], ["xxl-clan", 6]],
+    ["is 6 running for a large-xxl engine", () => ["large-xxl", xxlRunning("large-xxl")], ["large-xxl", 6]],
+    ["is 6 running for a large-xxl-clan engine", () => ["large-xxl-clan", xxlRunning("large-xxl-clan")], ["large-xxl-clan", 6]],
+    ["is only 2 running for an XL engine", () => xxlRunning("xl"), 2],
+    ["doubles a jump's heat for an extra-extralight engine, at least 6: 5 jets 10, 2 jets 6 (the running figure is 6)", () => [xxlJets(5), xxlJets(2)], [10, 6]],
+    ["halves a jump's heat for improved jump jets, a point for every 2 hexes or part of 2, at least 3: 5 jets 3, 8 jets 4, 12 jets 6 (p. 81)", () => [improvedJets(5), improvedJets(8), improvedJets(12)], [3, 4, 6]],
+    ["takes both together as the improved jets' figure doubled, at least 6: 8 improved jets give 4, doubled 8 (our reading of pp. 58 and 81, which do not say how the two meet)", () => [bothJets(8), bothJets(5)], [8, 6]],
+  ])("movement heat %s", (_label, actual, expected) => {
+    expect(actual()).toEqual(expected);
   });
   it("counts in the heat step: two medium lasers (6 heat) and an XXL engine's running 6 make 12 against 10 sinks, so the heat adjustment applies; they do not with a standard engine (6 + 2 = 8)", () => {
     const armed = (record: MechRecord) => ({ ...record, mounts: [at("medium-laser-is", "RA"), at("medium-laser-is", "LA")] });
@@ -51,11 +51,11 @@ describe("the heat movement makes, with the hot engines and the improved jump je
 describe("hardened armor takes 1 from every running figure, MASC's and the supercharger's included (p. 90)", () => {
   // Walking 5 (rating 250 in 50 tons): running 8, MASC and the supercharger 10. The Target Movement Modifier is +4 at 10 to 17 hexes and +3 at 7 to 9; hardened armor makes 10 into 9 and 8 into 7.
   const walker = (extra: string[], armorType = "standard") => ({ ...withChassis({ engine: { type: "standard", rating: 250 }, armorType }, base()), mounts: extra.map((id, i) => at(id, "LT", i)) });
-  it("lowers MASC's run: +4 without hardened armor, +3 with it", () => {
-    expect([bv(walker(["masc-is"])).defensive.targetModifier, bv(walker(["masc-is"], "hardened")).defensive.targetModifier]).toEqual([4, 3]);
-  });
-  it("lowers the supercharger's run the same way", () => {
-    expect([bv(walker(["supercharger-is"])).defensive.targetModifier, bv(walker(["supercharger-is"], "hardened")).defensive.targetModifier]).toEqual([4, 3]);
+  eachRow([
+    ["MASC's run", "masc-is"],
+    ["the supercharger's run, the same way", "supercharger-is"],
+  ])("lowers %s: +4 without hardened armor, +3 with it", (_label, id) => {
+    expect([bv(walker([id])).defensive.targetModifier, bv(walker([id], "hardened")).defensive.targetModifier]).toEqual([4, 3]);
   });
 });
 
@@ -166,15 +166,12 @@ describe("the book's unit tables print Level Two figures, and a Level Three figu
 describe("inferno fuel and Artemis V rounds count as the standard round does (pp. 90-91; review 9 T4 leftovers)", () => {
   // The Level Three table of special ammunition (p. 91) has no row for either, and a rule not addressed has no significant impact on BV (p. 90): each is worth the ammunition BV of the standard round of its weapon.
   const unvalued = (result: ReturnType<typeof bv>) => result.unvalued.map((u) => u.name);
-  it("values a ton of the heavy flamer's inferno fuel as the standard fuel, 3 a ton (p. 90), and leaves nothing unvalued", () => {
-    const standard = bv(base({ mounts: [at("heavy-flamer-is", "RA"), at("ammo-heavy-flamer-is", "RT")] }));
-    const inferno = bv(base({ mounts: [at("heavy-flamer-is", "RA"), at("ammo-inferno-fuel-heavy-flamer-is", "RT")] }));
-    expect(unvalued(inferno)).toEqual([]);
-    expect(inferno.total).toBe(standard.total);
-  });
-  it("values a ton of the vehicle flamer's inferno fuel as its standard fuel", () => {
-    const standard = bv(base({ mounts: [at("vehicle-flamer-is", "RA"), at("ammo-vehicle-flamer-is", "RT")] }));
-    const inferno = bv(base({ mounts: [at("vehicle-flamer-is", "RA"), at("ammo-inferno-fuel-vehicle-flamer-is", "RT")] }));
+  eachRow([
+    ["the heavy flamer's inferno fuel as the standard fuel, 3 a ton (p. 90)", "heavy-flamer-is", "ammo-heavy-flamer-is", "ammo-inferno-fuel-heavy-flamer-is"],
+    ["the vehicle flamer's inferno fuel as its standard fuel", "vehicle-flamer-is", "ammo-vehicle-flamer-is", "ammo-inferno-fuel-vehicle-flamer-is"],
+  ])("values a ton of %s, and leaves nothing unvalued", (_label, flamer, standardFuel, infernoFuel) => {
+    const standard = bv(base({ mounts: [at(flamer, "RA"), at(standardFuel, "RT")] }));
+    const inferno = bv(base({ mounts: [at(flamer, "RA"), at(infernoFuel, "RT")] }));
     expect(unvalued(inferno)).toEqual([]);
     expect(inferno.total).toBe(standard.total);
   });

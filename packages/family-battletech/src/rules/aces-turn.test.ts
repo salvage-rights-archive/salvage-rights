@@ -23,6 +23,7 @@ import {
 import type { TurnRecords } from "./aces-turn";
 import { newAsUnit } from "./as-unit";
 import type { AsCard } from "./as-unit";
+import { eachRow } from "./each-row";
 
 // Every unit and card here is invented for the tests.
 const AT = "2026-01-01T00:00:00Z";
@@ -118,7 +119,7 @@ describe("Aces Initiative and Movement", () => {
     expect(unitById(game, "a3")?.play.moved).toEqual({ mode: "ground", tmm: 2 });
   });
 
-  it.each([
+  eachRow([
     ["no penalty on the first turn", {}, [0, 0]],
     ["the winner of the last turn has -2", { initiative: { player: 9, automated: 4, winner: "player", turn: 1 } }, [-2, 0]],
     ["a destroyed Force Commander has -2", { destroyCommander: true }, [0, -2]],

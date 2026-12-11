@@ -12,6 +12,7 @@ import { aeroOfficialState, checkAero } from "./aero-checks";
 import { aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { loadCatalog } from "./catalog";
 import { isPrintCorrection } from "../data/print-correction";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 // Tranche 1 only: the later tranches are held to their sheets in aero-record-sheets-2.test.ts.
@@ -98,7 +99,7 @@ describe("AeroTech 2: Record Sheets, from Technical Readout: 3025: the list", ()
 });
 
 describe("the fighters, one by one, against what each sheet prints", () => {
-  it.each(FIGHTERS)("p. %i %s", (page, model, tons, safe, max, si, fuel, armor, sinks, weaponHeat) => {
+  eachRow(FIGHTERS)("p. %i %s", (page, model, tons, safe, max, si, fuel, armor, sinks, weaponHeat) => {
     const r = record(model);
     expect(SHEETS.find((spec) => spec.model === model)?.page).toBe(page);
     expect([r.unitType, r.tons, r.thrust.safe, maxThrust(r), fighterSI(r), fuelPoints(r)]).toEqual(["aerospace-fighter", tons, safe, max, si, fuel]);
@@ -161,7 +162,7 @@ describe("the four DropShips (the readout's Leopard, Leopard CV, Union and Overl
     ["Overlord (Obsolete Version)", 247, "spheroid", 9700, 3, 5, 18, 9180, { NO: 220, LS: 210, RS: 210, AF: 150 }, 120, { NO: 42, FL: 31, FR: 31, AL: 24, AR: 24, AF: 30 }, { "ammo-lrm-20-is": 16, "ammo-ac-5-is": 10, "ammo-ac-20-is": 6 }, [["mech", 36, 6], ["cargo", 15, 1], ["fighter", 6, 2]], 43, 84, 3, 3, 4],
   ];
 
-  it.each(SHIPS)("%s (sheet %i)", (name, page, shape, tons, safe, max, si, fuelPts, armor, sinks, arcHeat, ammo, bays, crew, other, boats, pods, launch) => {
+  eachRow(SHIPS)("%s (sheet %i)", (name, page, shape, tons, safe, max, si, fuelPts, armor, sinks, arcHeat, ammo, bays, crew, other, boats, pods, launch) => {
     const r = record(name);
     expect([r.unitType, r.shape, r.tons, r.thrust.safe, craftMaxThrust(r), r.si, craftFuelPoints(r)]).toEqual(["dropship", shape, tons, safe, max, si, fuelPts]);
     expect(r.armor.points).toEqual(armor);

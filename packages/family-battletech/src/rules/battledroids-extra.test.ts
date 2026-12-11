@@ -233,9 +233,7 @@ describe("the Battledroids printed outside the book's ten listings", () => {
     // The Merlin and the Spider follow the edition's rules; only the book's example and the magazine's page do.
     expect(mechOf(mechs, "SPI-5R").editionId).toBe(EDITION);
     expect(runChecks(mechOf(mechs, "Merlin"), catalog).filter((finding) => finding.level === "error")).toEqual([]);
-  });
-
-  it("builds one design by the id its row names, and refuses an id that is not one of them", () => {
+    // And one design by the id its row names, refusing an id that is not one of them.
     expect(otherMechOf(otherDesignId("spider"), catalog).name.chassis).toBe("Spider");
     expect(() => otherMechOf("battledroids-listing-stg-3r", catalog)).toThrow();
   });
