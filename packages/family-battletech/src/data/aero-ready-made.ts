@@ -8,7 +8,7 @@
 // fixed units; its fighter chapter and the Compendium's (1990) print rules, no design; BattleSpace's catalog is held on its own section (data/battlespace-catalog.ts: weapon classes
 // by arc), not here. AeroTech 2: Record Sheets (FanPro 10973) prints about three hundred filled sheets: its designs are taken tranche by tranche, by the
 // book each was first printed in, in data/aero-record-sheets.ts (the plan is .superpowers/at2-record-sheets-plan.md in the main working copy).
-import { AT2RS_BOOK, TRO3025_SHEETS } from "./aero-record-sheets";
+import { AT2RS_BOOK, TRANCHE2_SHEETS, TRO3025_SHEETS } from "./aero-record-sheets";
 import type { SheetFigures } from "./aero-record-sheets";
 import type { ReadyMadeDesign } from "./master-rules";
 
@@ -40,6 +40,8 @@ export interface AeroReadyMadeSpec {
   safe: number;
   si?: number;
   engine?: string;
+  /** A conventional fighter built with vertical or short takeoff equipment (the sheet says "with VSTOL"). */
+  vstol?: boolean;
   fuelTons: number;
   armor: { type: string; tons: number; points: Readonly<Record<string, number>> };
   /** The heat sinks added beyond the engine's free ones. */
@@ -218,6 +220,7 @@ export const AERO_READY_MADE: readonly AeroReadyMadeSpec[] = [
   },
   // ---- AeroTech 2: Record Sheets, by the book each design was first printed in --------------------------------------------------------
   ...TRO3025_SHEETS,
+  ...TRANCHE2_SHEETS,
 ];
 
 /** A design's record id: stable, so a copy taken from the list can say which design it started from. The Record Sheets' designs say so ("sheet"), since a design may also be a book's own worked one. */
