@@ -135,8 +135,8 @@ describe("the rules check", () => {
     const fury = bsRecordOf(design("Fury"));
     fury.bs = { ...(fury.bs ?? { kind: "dropship", weapons: [] }), maxThrust: 7 };
     expect(checkBattleSpace(fury).map((f) => [f.check, f.level, f.cite])).toEqual([["bs-thrust", "warning", "BattleSpace Rulebook, p. 64"]]);
-    // The Swift prints Safe 13 and Maximum 21 (an AeroTech overthrust): no finding for a fighter.
-    expect(checkBattleSpace(bsRecordOf(design("SW-606 SWIFT")))).toEqual([]);
+    // A fighter's Maximum Thrust is its AeroTech Overthrust (p. 78). The Swift prints Safe 13 and Maximum 21, where 13 times 1.5 rounded up is 20: a note, never a warning, for a printed design.
+    expect(checkBattleSpace(bsRecordOf(design("SW-606 SWIFT"))).map((f) => [f.check, f.level])).toEqual([["bs-thrust", "note"]]);
   });
 
   it("holds an aerodyne DropShip to 35,000 tons and a spheroid to 100,000 (p. 64), a JumpShip to 500,000 (p. 72)", () => {
