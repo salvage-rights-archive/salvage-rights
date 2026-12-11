@@ -12,6 +12,8 @@
 // undetermined. The magazine prints no price, no Battle Value and no year of manufacture for any of these.
 import { BOOKS, EDITIONS, LEGACY_EDITIONS, offeredEditions } from "./editions";
 import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES } from "./battletechnology-books";
+import { buildsUnitType, rulesetOf } from "./rulesets";
+import { corrected } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
 import type { PlacedItem, PrintedPlate } from "../rules/ready-made-mech";
 
@@ -38,10 +40,38 @@ export interface MagazineMechSpec {
   slips?: readonly string[];
 }
 
-export type MagazineSpec = MagazineMechSpec;
+/** [catalog id, location (f, l, r, b, t or body), the tons of an ammunition bin or the size of an item chosen by weight]. */
+export type VehiclePlaced = readonly [id: string, location: string, tons?: number];
 
-/** A design's record id: the issue and the model, the same in every edition that offers it (a copy taken into the units gets its own id). */
-export const magazineDesignId = (spec: Pick<MagazineSpec, "issue" | "model">): string => `battletechnology-${spec.issue}-${spec.model.toLowerCase()}`;
+/** A combat vehicle as the issue's stat block prints it. The weights the block derives from these (engine, control, lift, structure, turret) are the rules', not stored. */
+export interface MagazineVehicleSpec {
+  family: "vehicle";
+  issue: string;
+  page: number;
+  chassis: string;
+  /** "" where the issue names the vehicle by its chassis alone. */
+  model: string;
+  tons: number;
+  motive: "tracked" | "hover" | "hydrofoil";
+  /** The cruising MP the sheet prints; the engine rating follows from it. */
+  cruise: number;
+  /** The engine type the sheet prints: "standard" (fusion) or "ice". */
+  engine: "standard" | "ice";
+  turret: boolean;
+  /** The armor points of each location the sheet prints (f, l, r, b, t), and the tons it prints for them. */
+  armor: Readonly<Record<string, number>>;
+  armorTons: number;
+  /** Every heat sink the sheet counts (a fusion engine gives ten free). */
+  heatSinks: number;
+  mounts: readonly VehiclePlaced[];
+  slips?: readonly string[];
+}
+
+export type MagazineSpec = MagazineMechSpec | MagazineVehicleSpec;
+
+/** A design's record id: the issue and the model (the chassis where the issue gives no model), the same in every edition that offers it (a copy taken into the units gets its own id). */
+export const magazineDesignId = (spec: Pick<MagazineSpec, "issue" | "model" | "chassis">): string =>
+  `battletechnology-${spec.issue}-${(spec.model === "" ? spec.chassis : spec.model).toLowerCase().replaceAll(/[^a-z0-9/]+/g, "-").replace(/^-|-$/g, "")}`;
 
 export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   {
@@ -112,7 +142,85 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["large-laser-is", "RA"], ["medium-laser-is", "CT"], ["medium-laser-is", "CT", 1, true], ["medium-laser-is", "RT"], ["medium-laser-is", "LT"]],
     slips: ["The sheet prints an armor factor of 120 (7.5 tons); its locations add to 119, which the same 7.5 tons hold. The rules do not say which point is the slip, so it is undetermined and the print is kept."],
   },
+  {
+    // Issue 0102, p. 37. The tracked assault tank: two AC/20 with two bins of ten rounds, an SRM 4 with its rounds and a flamer in the turret (the sheet says every
+    // weapon but the three lasers fires all round), a medium laser and two small lasers in the front.
+    family: "vehicle", issue: "0102", page: 37, chassis: "Devastator", model: "DVE-5B Mk III", tons: 80, motive: "tracked", cruise: 3, engine: "standard", turret: true,
+    armor: { f: 40, l: 30, r: 30, b: 20, t: 40 }, armorTons: 10, heatSinks: 10,
+    mounts: [
+      ["ac-20-is", "t"], ["ac-20-is", "t"], ["ammo-ac-20-is", "body", 2], ["ammo-ac-20-is", "body", 2], ["srm-4-is", "t"], ["ammo-srm-4-is", "body", 1], ["flamer-is", "t"],
+      ["medium-laser-is", "f"], ["small-laser-is", "f"], ["small-laser-is", "f"],
+    ],
+    slips: [
+      corrected("the sheet prints an engine of 17 tons; the 240 engine the rules give (3 MP x 80 tons) weighs 11.5 tons, shielded one and a half times and taken up to the half ton, 17.5, which the record carries"),
+      corrected("the sheet prints a turret of 3 tons; a tenth of the 31 tons of weapons it holds (both AC/20, the SRM 4 and the flamer: the sheet says every weapon but the three lasers fires all round), up to the half ton, is 3.5, which the record carries"),
+      "The sheet's parts add to 80 tons with its own engine and turret; with the rules' weights for them the record weighs 81, and the weight check reports a ton over. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the ton.",
+    ],
+  },
+  {
+    // Issue 0202, p. 49. The scout hover tank and armored carrier: two AC/2 and two medium lasers in the turret, ninety rounds, and three tons of cargo space.
+    family: "vehicle", issue: "0202", page: 49, chassis: "Whirlwind", model: "", tons: 45, motive: "hover", cruise: 8, engine: "standard", turret: true,
+    armor: { f: 22, l: 20, r: 20, b: 20, t: 22 }, armorTons: 6.5, heatSinks: 10,
+    mounts: [["ac-2-is", "t"], ["ac-2-is", "t"], ["medium-laser-is", "t"], ["medium-laser-is", "t"], ["ammo-ac-2-is", "body", 2], ["cargo-standard-is", "body", 3]],
+    slips: [
+      "The stat block prints 45 tons and the scenario text of the same issue calls the vehicle 40-ton. The stat block's own engine (rating 125 at 8 MP) needs the suspension factor of the 41 to 50 ton band (8 x 45 - 235 = 125; at 40 tons it would be 145), so the 45 tons stand and the scenario's 40 is the slip.",
+      corrected("the sheet prints an engine of 6.0 tons; a hover vehicle's engine weighs at least a fifth of its tonnage, 9 tons (TechManual p. 101, the rule the app applies to every edition), which the record carries"),
+      corrected("the sheet prints control systems of 2.25 tons and a turret of 1.4; the rules take each up to the half ton, 2.5 and 1.5, which the record carries"),
+      "The sheet's parts add to 44.15 of its 45 tons (with the three tons of cargo space its note allots), not to 45; with the rules' weights the record weighs 47.5, and the weight check reports 2.5 tons over. The rules do not say which part is the slip, so it is undetermined.",
+    ],
+  },
+  {
+    // Issue 0202, p. 49. The general-purpose heavy hover tank: a large laser and an SRM 4 in the front, a ton of rounds, a medium laser facing the rear. No turret.
+    family: "vehicle", issue: "0202", page: 49, chassis: "Harrier", model: "", tons: 50, motive: "hover", cruise: 10, engine: "standard", turret: false,
+    armor: { f: 30, l: 20, r: 20, b: 18 }, armorTons: 5.5, heatSinks: 12,
+    mounts: [["large-laser-is", "f"], ["srm-4-is", "f"], ["ammo-srm-4-is", "body", 1], ["medium-laser-is", "b"]],
+    slips: [
+      corrected("the sheet prints the SRM 4 ammunition as 15 rounds in a ton; an SRM 4 carries 25 rounds a ton (15 is the SRM 6 count), so the ton the sheet weighs holds 25"),
+    ],
+  },
+  {
+    // Issue 0203, p. 43. The tracked tank destroyer: an internal combustion engine and one AC/20 in the front with a ton of rounds. No turret.
+    family: "vehicle", issue: "0203", page: 43, chassis: "Predator", model: "", tons: 45, motive: "tracked", cruise: 5, engine: "ice", turret: false,
+    armor: { f: 30, l: 6, r: 6, b: 6 }, armorTons: 3, heatSinks: 0,
+    mounts: [["ac-20-is", "f"], ["ammo-ac-20-is", "f", 1]],
+    slips: [
+      corrected("the sheet prints an engine rating of 240; the rules give 225 (5 MP x 45 tons, a tracked vehicle having no suspension factor), which its engine name (IC-225b) and its 20-ton weight agree with"),
+      corrected("the sheet prints control systems of 2.25 tons; the rules take them up to the half ton, 2.5, which makes the parts add up to the 45 tons (the print adds to 44.75)"),
+    ],
+  },
+  {
+    // Issue 0204, p. 35. The self-propelled artillery piece: the Sniper in the front with ten rounds and the gunnery and targeting equipment the sheet weighs at a ton and a half.
+    family: "vehicle", issue: "0204", page: 35, chassis: "Sniper (SP)", model: "", tons: 50, motive: "tracked", cruise: 4, engine: "ice", turret: false,
+    armor: { f: 12, l: 12, r: 12, b: 12 }, armorTons: 3, heatSinks: 0,
+    mounts: [["sniper-artillery-is", "f"], ["ammo-sniper-artillery-is", "body", 1], ["gunnery-targeting-equipment-is", "body"]],
+  },
+  {
+    // Issue 0204, p. 35. The Sniper's ammunition carrier: an SRM 6 turret with a ton of rounds, ten tons of cargo bay, loading equipment and a passenger compartment.
+    family: "vehicle", issue: "0204", page: 35, chassis: "Ammo Carrier (Sniper)", model: "", tons: 50, motive: "tracked", cruise: 4, engine: "ice", turret: true,
+    armor: { f: 30, l: 25, r: 25, b: 20, t: 28 }, armorTons: 8, heatSinks: 0,
+    mounts: [["srm-6-is", "t"], ["ammo-srm-6-is", "t", 1], ["cargo-standard-is", "body", 10], ["loading-equipment-is", "body"], ["passenger-compartment-is", "body"]],
+    slips: [
+      corrected("the sheet prints a turret of 0.4 tons; a tenth of the 3 tons of SRM 6 it holds, up to the half ton, is 0.5, which makes the parts add up to the 50 tons (the print adds to 49.9)"),
+    ],
+  },
+  {
+    // Issue 0204, p. 37. The hydrofoil: a large laser and an SRM 6 in the turret, a ton of rounds and a ton and a half of communications gear.
+    family: "vehicle", issue: "0204", page: 37, chassis: "Viking", model: "", tons: 50, motive: "hydrofoil", cruise: 10, engine: "standard", turret: true,
+    armor: { f: 30, l: 20, r: 20, b: 20, t: 38 }, armorTons: 8, heatSinks: 10,
+    mounts: [["large-laser-is", "t"], ["srm-6-is", "t"], ["ammo-srm-6-is", "body", 1], ["communications-equipment-is", "body", 1.5]],
+    slips: [
+      corrected("the sheet prints lift equipment of 2.6 tons; the rules give a tenth of the tonnage, 5.0, which the record carries"),
+      corrected("the sheet prints a turret of 0.9 tons; a tenth of the 8 tons it holds, up to the half ton, is 1.0, which with the lift equipment makes the parts add up to the 50 tons (the print adds to 47.5)"),
+    ],
+  },
 ];
+
+/** Whether an edition builds combat vehicles of the motive type: its book has vehicle rules and its Vehicle Table names the type (the Second Edition's CityTech has no hydrofoil; the Third and Fourth Edition boxes have no vehicles at all). */
+export const buildsMotive = (editionId: string, motive: string): boolean => {
+  if (!buildsUnitType(editionId, "vehicle")) return false;
+  const motives = rulesetOf(editionId).rules?.vehicle?.motives;
+  return motives === undefined || motives.includes(motive);
+};
 
 /** The year of an issue's copyright line. */
 export const issueYear = (issue: string): number => BATTLETECHNOLOGY_ISSUES.find((one) => one.id === issue)?.year ?? 0;
@@ -145,9 +253,10 @@ export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
     const { canon, apocryphal } = magazineEditionsOf(year);
     const isCanon = canon.includes(editionId);
     if (!isCanon && !apocryphal.includes(editionId)) continue;
+    if (spec.family === "vehicle" && !buildsMotive(editionId, spec.motive)) continue;
     out.push({
       id: magazineDesignId(spec),
-      name: `${spec.model} ${spec.chassis}`,
+      name: spec.model === "" ? spec.chassis : `${spec.model} ${spec.chassis}`,
       sheet: spec.page,
       book: battletechnologyBook(spec.issue),
       family: spec.family,

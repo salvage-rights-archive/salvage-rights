@@ -39,6 +39,8 @@ const ADDED_SINCE = new Set([
   "autonomous-tactical-analysis-computer-is", "direct-tactical-analysis-control-system-is",
   // The Light Laser of BattleTechnology issue 0101 p. 41, held by rules/battletechnology-designs.test.ts.
   "light-laser-is",
+  // The vehicle equipment of BattleTechnology issues 0202 and 0204 (the Sniper and Viking sheets), held by rules/battletechnology-designs.test.ts.
+  "gunnery-targeting-equipment-is", "loading-equipment-is", "passenger-compartment-is",
 ]);
 const baseline = (edition?: string) => catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
