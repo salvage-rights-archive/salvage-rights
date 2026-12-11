@@ -89,10 +89,10 @@ const FROM_REVISED: Record<string, [string, number]> = {
 };
 
 describe("what each edition lacks that an older one had", () => {
-  it("Master Rules, Revised gains the Fourth Edition's two weights, Battledroids' 5-ton one and the Rules of Warfare's fighter, and nothing else (Task 9 adds the errata note)", () => {
+  it("Master Rules, Revised gains the Fourth Edition's two weights, Battledroids' 5-ton one, the Rules of Warfare fighter and the magazine equipment (the Light Laser and the vehicle items), and nothing else (Task 9 adds the errata note)", () => {
     // The fighter is the Rules of Warfare's own one-page system (p. 70), a unit type the later books build by other rules or not at all. The 5-ton
     // Battledroid comes from the 1984 book alone (plan battledroids, task 1).
-    expect([...apocryphalIn("master-rules-revised").keys()].sort()).toEqual(["configuration:lam", "unitType:fighter", "weight:10", "weight:15", "weight:5"]);
+    expect([...apocryphalIn("master-rules-revised").keys()].sort()).toEqual(["communications-equipment-is", "configuration:lam", "gunnery-targeting-equipment-is", "light-laser-is", "loading-equipment-is", "passenger-compartment-is", "unitType:fighter", "weight:10", "weight:15", "weight:5"]);
     // The Land-Air Mech is the Compendium's (pp. 104-105), which no later book up to Revised prints (owner ruling 2026-12-10).
     expect(apocryphalIn("master-rules-revised").get("configuration:lam")?.from).toBe("compendium-1990");
     expect(apocryphalIn("master-rules-revised").get("weight:5")?.from).toBe("battledroids");

@@ -9,6 +9,7 @@ import type { EditionDiff } from "./edition-diff";
 import { MANUAL_1987_COST } from "./cost-manual-1987";
 import { MANUAL_1987_DROPSHIPS } from "./manual-1987-dropships";
 import { MANUAL_1987_UNITS } from "./manual-1987-units";
+import { BATTLETECHNOLOGY_0101 } from "./battletechnology-books";
 
 const BOOK = "The BattleTech Manual: The Rules of Warfare";
 
@@ -127,6 +128,8 @@ export const MANUAL_1987: EditionDiff = {
       // The vehicle flamer and the inferno round: their rules are with the special weapons (p. 45) and the price list prices both (p. 86).
       ...rowsAt(45, ["vehicle-flamer-is", "ammo-vehicle-flamer-is", "ammo-inferno-is"]),
       ...rowsAt(79, ["heat-sink-is", "jump-jet-is"]),
+      // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
+      ["light-laser-is", 41, BATTLETECHNOLOGY_0101],
     ],
   },
   // The construction chapter prints the standard fusion engine, gyro, cockpit, standard structure and armor, the single heat sink, the
