@@ -64,29 +64,33 @@ describe("a turret holding other mounts", () => {
   // TechManual p.98: the turret weighs a tenth of what is mounted in it, up to the half ton; p.279 prices it at 5,000 per ton of its own weight.
   const held = (linked: string | undefined, id = "ac-10-is") => ({ ...mount("w", id, "LA", null), ...(linked === undefined ? {} : { linkedTo: linked }) });
   const record = (...mounts: Mount[]) => ({ ...bipedRecord(), mounts: [mount("t", "turret-is", "CT", null), ...mounts] });
-  it("weighs a tenth of the mounts linked to it, up to the half ton, and ignores unlinked ones", () => {
-    const turret = (r: ReturnType<typeof record>) => catalog.factsOf(r.mounts[0] as Mount, r);
-    expect(turret(record())).toEqual({ tons: 0, slots: 0 });
-    expect(turret(record(held("t", "medium-laser-is")))).toEqual({ tons: 0.5, slots: 0 }); // 1 ton: 0.1, up to 0.5
-    expect(turret(record(held("t"), held("t", "ac-5-is"), held(undefined, "ppc-is")))).toEqual({ tons: 2, slots: 0 }); // AC/10 12 tons + AC/5 8 tons = 20, a tenth is 2
-  });
-  it("is priced at 5,000 per ton of its own weight", () => {
-    const r = record(held("t", "ac-5-is"), held("t", "ac-5-is"), held("t", "ac-5-is"), held("t", "ac-5-is")); // 32 tons: a 3.5-ton turret
-    expect(unitCost(r, catalog).equipment).toBe(4 * 125_000 + 5_000 * 3.5);
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["weighs a tenth of the mounts linked to it, up to the half ton, and ignores unlinked ones", () => {
+      const turret = (r: ReturnType<typeof record>) => catalog.factsOf(r.mounts[0] as Mount, r);
+      expect(turret(record())).toEqual({ tons: 0, slots: 0 });
+      expect(turret(record(held("t", "medium-laser-is")))).toEqual({ tons: 0.5, slots: 0 }); // 1 ton: 0.1, up to 0.5
+      expect(turret(record(held("t"), held("t", "ac-5-is"), held(undefined, "ppc-is")))).toEqual({ tons: 2, slots: 0 }); // AC/10 12 tons + AC/5 8 tons = 20, a tenth is 2
+    }],
+    ["is priced at 5,000 per ton of its own weight", () => {
+      const r = record(held("t", "ac-5-is"), held("t", "ac-5-is"), held("t", "ac-5-is"), held("t", "ac-5-is")); // 32 tons: a 3.5-ton turret
+      expect(unitCost(r, catalog).equipment).toBe(4 * 125_000 + 5_000 * 3.5);
+    }],
+  ])("a turret holding other mounts: %s", (_name, run) => run());
 });
 
 describe("TO:AUE turrets and armored components (pp. 95, 159, 217, 223)", () => {
-  it("a BattleMech shoulder turret weighs a tenth of what is linked to it and takes its one mechanism slot; priced 10,000 a ton", () => {
-    const r = { ...bipedRecord(), mounts: [mount("t", "battlemech-turret-shoulder-is", "RT", null), { ...mount("w", "ac-10-is", "RT", null), linkedTo: "t" }, { ...mount("x", "ac-5-is", "RT", null), linkedTo: "t" }] };
-    expect(catalog.factsOf(r.mounts[0] as Mount, r)).toEqual({ tons: 2, slots: 1 });
-    expect(unitCost(r, catalog).equipment).toBe(200_000 + 125_000 + 10_000 * 2);
-  });
-  it("an armored component weighs half a ton a slot of the item it armors, 150,000 a slot", () => {
-    const r = { ...bipedRecord(), mounts: [mount("w", "ac-10-is", "RT", null), { ...mount("a", "armored-component-is", "RT", null), linkedTo: "w" }] };
-    expect(catalog.factsOf(r.mounts[1] as Mount, r)).toEqual({ tons: 3.5, slots: 0 }); // an AC/10 takes 7 slots
-    expect(unitCost(r, catalog).equipment).toBe(200_000 + 7 * 150_000);
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["a BattleMech shoulder turret weighs a tenth of what is linked to it and takes its one mechanism slot; priced 10,000 a ton", () => {
+      const r = { ...bipedRecord(), mounts: [mount("t", "battlemech-turret-shoulder-is", "RT", null), { ...mount("w", "ac-10-is", "RT", null), linkedTo: "t" }, { ...mount("x", "ac-5-is", "RT", null), linkedTo: "t" }] };
+      expect(catalog.factsOf(r.mounts[0] as Mount, r)).toEqual({ tons: 2, slots: 1 });
+      expect(unitCost(r, catalog).equipment).toBe(200_000 + 125_000 + 10_000 * 2);
+    }],
+    ["an armored component weighs half a ton a slot of the item it armors, 150,000 a slot", () => {
+      const r = { ...bipedRecord(), mounts: [mount("w", "ac-10-is", "RT", null), { ...mount("a", "armored-component-is", "RT", null), linkedTo: "w" }] };
+      expect(catalog.factsOf(r.mounts[1] as Mount, r)).toEqual({ tons: 3.5, slots: 0 }); // an AC/10 takes 7 slots
+      expect(unitCost(r, catalog).equipment).toBe(200_000 + 7 * 150_000);
+    }],
+  ])("TO:AUE turrets and armored components (pp. 95, 159, 217, 223): %s", (_name, run) => run());
 });
 
 describe("sheet names", () => {
@@ -113,12 +117,14 @@ describe("sheet names", () => {
 });
 
 describe("the table", () => {
-  it("gives every row a page citation and says whether it was read on the page or in the text", () => {
-    expect(rows.filter((r) => !r.cite.book || !(r.cite.page > 0) || (r.checked !== "page" && r.checked !== "text"))).toEqual([]);
-  });
-  it("offers a BattleMech only the rows that unit type may mount", () => {
-    const only = rows.find((r) => r.units !== undefined && !r.units.includes("mech"));
-    expect(only === undefined || !mountableOn(only, "mech")).toBe(true);
-    expect(catalog.offered("total-warfare", { techBase: "mixed", year: null }).every((r) => mountableOn(r, "mech"))).toBe(true);
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["gives every row a page citation and says whether it was read on the page or in the text", () => {
+      expect(rows.filter((r) => !r.cite.book || !(r.cite.page > 0) || (r.checked !== "page" && r.checked !== "text"))).toEqual([]);
+    }],
+    ["offers a BattleMech only the rows that unit type may mount", () => {
+      const only = rows.find((r) => r.units !== undefined && !r.units.includes("mech"));
+      expect(only === undefined || !mountableOn(only, "mech")).toBe(true);
+      expect(catalog.offered("total-warfare", { techBase: "mixed", year: null }).every((r) => mountableOn(r, "mech"))).toBe(true);
+    }],
+  ])("the table: %s", (_name, run) => run());
 });
