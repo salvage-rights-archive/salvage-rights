@@ -1,0 +1,20 @@
+// Local check of the deployed Worker: the same worker.js, the built app as assets, and a local D1 database.
+// Run from the repo root after `SITE_BASE=/ npm run build:free`:
+//   npx wrangler@4.148.0 dev -c deploy/sites/wrangler.jsonc --ip 0.0.0.0 --port 8787
+{
+  "name": "salvage-rights-local",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-13",
+  "assets": {
+    "directory": "../../dist/free",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "salvage-rights",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

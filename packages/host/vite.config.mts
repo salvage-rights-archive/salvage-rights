@@ -17,8 +17,11 @@ export default defineConfig(({ mode }) => {
   const ocr = edition.id === "dev";
   const nodeModules = join(repoRoot, "node_modules");
   const site = JSON.parse(readFileSync(join(repoRoot, "site.config.json"), "utf8")) as { basePath: string };
+  // GitHub Pages serves the site from a subfolder (site.config.json). A host that serves it from the root,
+  // such as FreeBuff Sites, sets SITE_BASE=/ instead of changing the published Pages path.
+  const base = process.env.SITE_BASE ?? site.basePath;
   return {
-    base: site.basePath,
+    base,
     plugins: [
       react(),
       // The host's own credits (fonts and pictures) and the two font licenses go into the build's notices file:
@@ -33,15 +36,15 @@ export default defineConfig(({ mode }) => {
         ],
         ocr ? [ocrNotice(nodeModules)] : [],
       ),
-      ...(ocr ? [ocrPlugin(nodeModules, site.basePath)] : []),
+      ...(ocr ? [ocrPlugin(nodeModules, base)] : []),
       // The security policy of the built pages; it also fills the base path into 404.html.
-      cspPlugin({ ocr, base: site.basePath }),
+      cspPlugin({ ocr, base }),
       // The free edition is the published one and has the plain name; the others say which edition they are. Colours
       // come from the site look: the header's dark steel and the dark theme's page colour (tokens.scss).
       pwaPlugin({
         name: edition.id === "free" ? "Salvage Rights" : `Salvage Rights (${edition.id})`,
         shortName: edition.id === "free" ? "Salvage Rights" : `SR ${edition.id}`.slice(0, 12),
-        base: site.basePath,
+        base,
         themeColor: "#171a19",
         backgroundColor: "#1c1f1e",
       }),
