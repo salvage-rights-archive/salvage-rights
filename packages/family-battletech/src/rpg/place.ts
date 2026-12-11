@@ -11,13 +11,13 @@ export interface ClassicPlacement {
 }
 
 /** The pilot a Classic unit of this edition and type is given from a conversion: Gunnery and Piloting held to the edge of the edition's table. */
-export function placeOnClassic(conversion: Conversion, source: string, unit: { editionId: string; unitType?: string }, name?: string): ClassicPlacement {
+export function placeOnClassic(conversion: Conversion, source: string, unit: { editionId: string; unitType?: string }, name?: string, characterId?: string): ClassicPlacement {
   const limit = classicLimit(unit.editionId, unit.unitType);
   const g = limited(conversion.gunnery, limit, "Gunnery");
   const p = limited(conversion.piloting, limit, "Piloting");
   const trimmed = name?.trim();
   return {
-    pilot: { ...(trimmed ? { name: trimmed } : {}), gunnery: g.value, piloting: p.value, from: source },
+    pilot: { ...(trimmed ? { name: trimmed } : {}), gunnery: g.value, piloting: p.value, from: source, ...(characterId === undefined ? {} : { characterId }) },
     notes: [g.note, p.note].filter((n): n is string => n !== undefined),
   };
 }

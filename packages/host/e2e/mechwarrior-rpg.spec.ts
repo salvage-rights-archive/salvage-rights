@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { DEV, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, importMech, test } from "./fixtures";
 
 // The MechWarrior RPG tile opens six cards, one for each book; each card opens that book's own page with its Character to pilot converter.
 // Every page passes axe in both themes and fits a 320 px screen with touch targets of 44 px.
@@ -73,4 +73,108 @@ test("the tile page and each book page fit a 320 px screen and their controls ar
       if (box) expect(box.height, `touch target height on ${p.where}`).toBeGreaterThanOrEqual(44);
     }
   }
+});
+
+/** Starts a new First Edition character and builds a MechWarrior: a name, DEX 8, the Academy and a 'Mech roll; saved. */
+async function buildMechWarrior(page: Page) {
+  await page.goto(`${BASE}/mw1`);
+  await page.getByRole("button", { name: "New character" }).click();
+  await expectPage(page.getByRole("heading", { level: 1 })).toHaveText("Unnamed character");
+  await page.getByLabel("Name", { exact: true }).fill("Ann Lee");
+  const next = (step: string) => page.getByRole("button", { name: `Next: ${step}` }).click();
+  await next("Character type");
+  await expect(page.getByRole("radio", { name: /^MechWarrior/ })).toBeChecked();
+  await next("Character points to spend");
+  await next("Attributes");
+  await page.getByRole("button", { name: "Raise DEX" }).click();
+  await page.getByRole("button", { name: "Raise DEX" }).click();
+  await next("Skills");
+  await next("Skill package");
+  await page.getByRole("radio", { name: /^Academy/ }).check();
+  await next("Handedness");
+  await next("Inborn abilities");
+  await next("Backup 'Mech");
+  await next("'Mech assignment");
+  await page.getByLabel("'Mech assignment, die 1").fill("3");
+  await page.getByLabel("'Mech assignment, die 2").fill("4");
+  await expect(page.getByText(/^Rolled 3 and 4: 7\./)).toBeVisible();
+  await next("Review");
+  // 150 less DEX 8 (30) and the Academy (75).
+  await expect(page.getByRole("group", { name: "Points" })).toContainText("45 left");
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.", { exact: true })).toBeVisible();
+}
+
+test("a MechWarrior is built step by step, its record sheet prints on one page, and it pilots a saved 'Mech", async ({ page, browserName }) => {
+  test.setTimeout(180_000);
+  await importMech(page, DEV);
+  await buildMechWarrior(page);
+
+  await page.getByRole("link", { name: "View the record sheet" }).click();
+  await expectPage(page.getByRole("heading", { level: 1 })).toHaveText("Ann Lee record sheet");
+  const sheet = page.getByRole("article", { name: "MechWarrior character record sheet" });
+  await expect(sheet).toContainText("Gunnery/Mech");
+  await expect(sheet.getByRole("img", { name: "Lethal HTK: 60 boxes", exact: true })).toBeVisible();
+  await page.emulateMedia({ media: "print" });
+  await expect(page.getByRole("button", { name: "Print" })).toBeHidden();
+  await expect(sheet).toBeVisible();
+  if (browserName === "chromium") {
+    for (const format of ["Letter", "A4"] as const) {
+      const pdf = await page.pdf({ format, preferCSSPageSize: true, printBackground: true });
+      expect((pdf.toString("latin1").match(/\/Type\s*\/Page[^s]/g) ?? []).length, format).toBe(1);
+    }
+  }
+  await page.emulateMedia({ media: "screen" });
+
+  await page.getByRole("link", { name: "Your characters" }).click();
+  await expectPage(page.getByRole("link", { name: "Ann Lee", exact: true })).toBeVisible();
+  await page.getByLabel("From a saved character").selectOption({ label: "Ann Lee" });
+  await expect(page.getByLabel("DEX (Dexterity)")).toHaveValue("8");
+  await expect(page.getByLabel("Pilot's name (optional)")).toHaveValue("Ann Lee");
+  await page.getByLabel("Which 'Mech").selectOption({ index: 1 });
+  await page.getByRole("button", { name: "Use as pilot" }).click();
+  // DEX 8 is a base target of 8, less Gunnery 2; DEX 8 and LRN 6 average 7, also 8, less Piloting 2.
+  await expect(page.getByTestId("rpg-status")).toContainText("now has Gunnery 6 and Piloting 6 (Ann Lee) as its pilot");
+});
+
+test("the builder's steps and the record sheet pass axe in both themes and fit a 320 px screen", async ({ page }) => {
+  test.setTimeout(300_000);
+  await buildMechWarrior(page);
+  const builder = page.url();
+  const sheet = builder.replace("/character?", "/character-sheet?");
+  const steps = ["Name and notes", "Character type", "Character points to spend", "Attributes", "Skills", "Skill package", "Inborn abilities", "'Mech assignment", "Review", "Advancement"];
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, theme);
+    await page.goto(builder);
+    for (const step of steps) {
+      await page.getByRole("navigation", { name: "Steps" }).getByRole("button", { name: step, exact: true }).click();
+      await scan(page, theme, `the builder at ${step}`, "Ann Lee");
+    }
+    await page.goto(sheet);
+    await scan(page, theme, "the record sheet", "Ann Lee record sheet");
+    await page.goto(`${BASE}/mw1`);
+    await expectPage(page.getByRole("link", { name: "Ann Lee", exact: true })).toBeVisible();
+    await scan(page, theme, "the book page with a saved character", "MechWarrior, First Edition");
+  }
+
+  await page.setViewportSize({ width: 320, height: 700 });
+  const fits = async (where: string) => {
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth), `no sideways scrolling at 320 px on ${where}`).toBe(false);
+    for (const control of await page.locator("main select, main input[type=number], main input[type=text], main button, main a.bt-button, main label.bt-check").all()) {
+      const box = await control.boundingBox();
+      if (box) expect(box.height, `touch target height on ${where}: ${await control.evaluate((e) => e.outerHTML.slice(0, 120))}`).toBeGreaterThanOrEqual(44);
+    }
+  };
+  await page.goto(builder);
+  for (const step of steps) {
+    // At this width the steps are a select, worked by keyboard like any other.
+    await page.getByLabel("Step", { exact: true }).selectOption({ label: step });
+    await fits(`the builder at ${step}`);
+  }
+  await page.goto(sheet);
+  await expectPage(page.getByRole("heading", { level: 1 })).toHaveText("Ann Lee record sheet");
+  await fits("the record sheet");
+  await page.goto(`${BASE}/mw1`);
+  await expectPage(page.getByRole("link", { name: "Ann Lee", exact: true })).toBeVisible();
+  await fits("the book page");
 });

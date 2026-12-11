@@ -9,7 +9,8 @@ export type SheetBlock =
   | { kind: "traits"; columns: string[] }
   | { kind: "derived"; ids: string[] }
   | { kind: "track"; id: string; label: string; boxes: string; rows?: number }
-  | { kind: "locations"; ids: string[] }
+  /** Body locations, each a derived figure; a figure that counts for two (each arm) is listed twice, with its own label each time. */
+  | { kind: "locations"; ids: (string | { id: string; label: string })[] }
   | { kind: "weapons"; columns: string[] }
   | { kind: "vehicles" }
   | { kind: "spas" }
@@ -24,6 +25,8 @@ export interface SheetBlockModel {
   title?: string;
   header?: string[];
   rows: SheetRow[];
+  /** For a skills block: how many columns the book's sheet prints it in. */
+  split?: number;
   /** For a track: how many boxes to draw, and in how many rows. */
   boxes?: number;
   trackRows?: number;
@@ -64,18 +67,25 @@ export function sheetModel(b: Built, layout: SheetLayout = b.module.sheet): Shee
           const line = b.lines.find((l) => l.key === def.id);
           rows.push({ cells: [def.name, ...block.columns.map((c) => line?.columns[c] ?? "")], ...(def.parent !== undefined ? { sub: true } : {}) });
         }
-        return { kind: "skills", header: ["Skill", ...block.columns], rows };
+        return { kind: "skills", header: ["Skill", ...block.columns], rows, ...(block.split !== undefined ? { split: block.split } : {}) };
       }
       case "traits":
         return { kind: "traits", header: ["Trait", ...block.columns], rows: Object.values(b.traits).map((t) => ({ cells: [b.module.traits.find((d) => d.id === t.id)?.name ?? t.id, String(t.points), t.active ? "" : "cancelled"] })) };
       case "derived":
-        return { kind: "derived", rows: block.ids.map((id) => ({ cells: [derived(id)?.label ?? id, String(derived(id)?.value ?? "")] })) };
+        // A figure the character does not have (a fighter, for a MechWarrior) has no line.
+        return { kind: "derived", rows: block.ids.flatMap((id) => { const d = derived(id); return d ? [{ cells: [d.label, String(d.value)] }] : []; }) };
       case "track": {
         const v = derived(block.boxes)?.value;
         return { kind: "track", title: block.label, rows: [], boxes: typeof v === "number" ? v : Number(v ?? 0) || 0, ...(block.rows !== undefined ? { trackRows: block.rows } : {}) };
       }
       case "locations":
-        return { kind: "locations", rows: block.ids.map((id) => ({ cells: [derived(id)?.label ?? id, String(derived(id)?.value ?? "")] })) };
+        return {
+          kind: "locations",
+          rows: block.ids.map((entry) => {
+            const { id, label } = typeof entry === "string" ? { id: entry, label: undefined } : entry;
+            return { cells: [label ?? derived(id)?.label ?? id, String(derived(id)?.value ?? "")] };
+          }),
+        };
       case "weapons":
         return { kind: "weapons", header: block.columns, rows: [] };
       case "vehicles":
