@@ -5,6 +5,7 @@ import { defaultDeck, difficultyAids, isAcesGame, newAcesGame, shiftSkill, undoL
 import type { GameSetup, SetupUnit } from "./aces-game";
 import { newAsUnit } from "./as-unit";
 import type { AsCard, AsUnit } from "./as-unit";
+import { eachRow } from "./each-row";
 
 // Every unit and card here is invented for the tests; no printed card.
 const AT = "2026-01-01T00:00:00Z";
@@ -51,7 +52,7 @@ const setup = (patch: Partial<GameSetup> = {}): GameSetup => ({
 });
 
 describe("Aces game setup", () => {
-  it.each([
+  eachRow([
     ["a Mech takes its role deck", { type: "BM" }, ["Brawler", "Brawler (Hover)"], "Brawler", "chosen"],
     ["a hover vehicle takes the Hover deck", { type: "CV", move: [{ inches: 12, mode: "h" }] }, ["Brawler", "Brawler (Hover)"], "Brawler (Hover)", "chosen"],
     ["a wheeled vehicle takes the Hover deck", { type: "CV", move: [{ inches: 10, mode: "w" }] }, ["Brawler (Hover)"], "Brawler (Hover)", "chosen"],

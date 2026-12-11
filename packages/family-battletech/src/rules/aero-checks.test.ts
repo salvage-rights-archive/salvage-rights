@@ -3,6 +3,7 @@ import { newAeroRecord, withDefaults } from "./aero";
 import type { AeroRecord } from "./aero";
 import { aeroLevelItems, aeroLowestLevel, aeroOfficialState, checkAero, checkUnder, markAeroOfficial } from "./aero-checks";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 
@@ -15,7 +16,7 @@ const kinds = (findings: ReturnType<typeof checkAero>) => findings.map((f) => `$
 const sound = { engine: { type: "standard" }, fuelTons: 2, armor: { type: "standard", tons: 5, points: { NO: 30, LW: 20, RW: 20, AF: 10 } }, heatSinks: { type: "single", count: 0 } };
 
 describe("aerospace rules check", () => {
-  it.each([
+  eachRow([
     ["type: weight over the edition's range", "tw-tm-so", { tons: 120 }, [], "type:error"],
     ["weight: parts over the unit's tons", "tw-tm-so", { fuelTons: 40 }, [], "weight:error"],
     ["engine: rating above the table", "tw-tm-so", { thrust: { safe: 12 } }, [], "engine:error"],

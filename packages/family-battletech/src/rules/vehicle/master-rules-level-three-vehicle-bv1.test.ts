@@ -35,32 +35,42 @@ describe("the bare vehicle", () => {
 });
 
 describe("additions to the Base Weapon Rating (p. 92)", () => {
-  it("adds 2 for each additional crew member, before the speed factor: two crew are 4", () => {
-    // Weapons, ammunition and equipment 4 x speed factor 1.00 (5 MP) = 4; 42.24 + 4 = 46.24, 46.
-    const crewed = tank("tracked", [["body", "additional-crew-is"], ["body", "additional-crew-is"]]);
-    expect(line(crewed, "Weapons, ammunition and equipment")).toBe(4);
-    expect([bv(crewed).offensive, bv(crewed).total]).toEqual([4, 46]);
-  });
-  it("adds 10 for a VTOL's mast mount", () => {
-    const plain = tank("vtol", [], { cruise: 8, tons: 10 });
-    const masted = tank("vtol", [["body", "vtol-mast-mount-is"]], { cruise: 8, tons: 10 });
-    expect((line(masted, "Weapons, ammunition and equipment") ?? 0) - (line(plain, "Weapons, ammunition and equipment") ?? 0)).toBe(10);
+  it("additions to the Base Weapon Rating (p. 92)", () => {
+    // adds 2 for each additional crew member, before the speed factor: two crew are 4
+    {
+      // Weapons, ammunition and equipment 4 x speed factor 1.00 (5 MP) = 4; 42.24 + 4 = 46.24, 46.
+      const crewed = tank("tracked", [["body", "additional-crew-is"], ["body", "additional-crew-is"]]);
+      expect(line(crewed, "Weapons, ammunition and equipment")).toBe(4);
+      expect([bv(crewed).offensive, bv(crewed).total]).toEqual([4, 46]);
+    }
+    // adds 10 for a VTOL's mast mount
+    {
+      const plain = tank("vtol", [], { cruise: 8, tons: 10 });
+      const masted = tank("vtol", [["body", "vtol-mast-mount-is"]], { cruise: 8, tons: 10 });
+      expect((line(masted, "Weapons, ammunition and equipment") ?? 0) - (line(plain, "Weapons, ammunition and equipment") ?? 0)).toBe(10);
+    }
   });
 });
 
 describe("additions to the Defensive Battle Rating (p. 92)", () => {
-  it("adds 10 for a bulldozer blade, before the type and movement factors: (44 + 10) x 0.96 = 51.84", () => {
-    expect([bv(tank("tracked", [["f", "bulldozer-is"]])).defensive, bv(tank("tracked", [["f", "bulldozer-is"]])).total]).toEqual([51.84, 52]);
-  });
-  it("adds 30 for a minesweeper: (44 + 30) x 0.96 = 71.04", () => {
-    expect(bv(tank("tracked", [["f", "minesweeper-is"]])).defensive).toBe(71.04);
-  });
-  it("adds 15 for each coolant system: (44 + 15) x 0.96 = 56.64", () => {
-    expect(bv(tank("tracked", [["b", "coolant-system-is"]])).defensive).toBe(56.64);
-  });
-  it("adds 5, 10 or 20 for a bridgelayer's light, medium or heavy bridge, after the factors: 42.24 + 10 = 52.24", () => {
-    const at = (id: string) => bv(tank("tracked", [["f", id]])).defensive;
-    expect([at("bridgelayer-light-is"), at("bridgelayer-medium-is"), at("bridgelayer-heavy-is")]).toEqual([47.24, 52.24, 62.24]);
+  it("additions to the Defensive Battle Rating (p. 92)", () => {
+    // adds 10 for a bulldozer blade, before the type and movement factors: (44 + 10) x 0.96 = 51.84
+    {
+      expect([bv(tank("tracked", [["f", "bulldozer-is"]])).defensive, bv(tank("tracked", [["f", "bulldozer-is"]])).total]).toEqual([51.84, 52]);
+    }
+    // adds 30 for a minesweeper: (44 + 30) x 0.96 = 71.04
+    {
+      expect(bv(tank("tracked", [["f", "minesweeper-is"]])).defensive).toBe(71.04);
+    }
+    // adds 15 for each coolant system: (44 + 15) x 0.96 = 56.64
+    {
+      expect(bv(tank("tracked", [["b", "coolant-system-is"]])).defensive).toBe(56.64);
+    }
+    // adds 5, 10 or 20 for a bridgelayer's light, medium or heavy bridge, after the factors: 42.24 + 10 = 52.24
+    {
+      const at = (id: string) => bv(tank("tracked", [["f", id]])).defensive;
+      expect([at("bridgelayer-light-is"), at("bridgelayer-medium-is"), at("bridgelayer-heavy-is")]).toEqual([47.24, 52.24, 62.24]);
+    }
   });
 });
 
@@ -85,23 +95,28 @@ describe("movement (p. 92)", () => {
 });
 
 describe("what falls to its side, and what counts nothing", () => {
-  it("shows a mobile HQ's 100 or 200 as a note, not in the figure, with its page: 3 to 6 tons is a field HQ, 7 or more a mobile HQ", () => {
-    const basic = bv(tank("tracked", [["b", "mobile-hq-is", 4]]));
-    const advanced = bv(tank("tracked", [["b", "mobile-hq-is", 7]]));
-    expect(basic.total).toBe(42);
-    expect((basic.noBv ?? []).join(" ")).toMatch(/its side adds 100/);
-    expect((advanced.noBv ?? []).join(" ")).toMatch(/its side adds 200/);
-    expect((advanced.noBv ?? []).join(" ")).toContain("Maximum Tech, Revised p. 92");
-  });
-  it("counts every other Level Three item that has no rule as nothing, and says p. 90 gives it none (the supercharger has a rule, p. 91, and CASE II is for Mechs alone, p. 77: neither is one of these)", () => {
-    for (const id of ["mash-core-unit-is", "drone-remote-equipment-is", "drone-sensor-equipment-is"]) {
-      const found = bv(tank("tracked", [id.startsWith("drone-sensor") ? ["body", id, 0.5] : ["body", id]]));
-      expect([id, found.unvalued]).toEqual([id, []]);
-      expect([id, (found.noBv ?? []).some((n) => /Maximum Tech, Revised p\. 90/.test(n))]).toEqual([id, true]);
-      expect([id, found.total]).toEqual([id, 42]);
+  it("what falls to its side, and what counts nothing", () => {
+    // shows a mobile HQ's 100 or 200 as a note, not in the figure, with its page: 3 to 6 tons is a field HQ, 7 or more a mobile HQ
+    {
+      const basic = bv(tank("tracked", [["b", "mobile-hq-is", 4]]));
+      const advanced = bv(tank("tracked", [["b", "mobile-hq-is", 7]]));
+      expect(basic.total).toBe(42);
+      expect((basic.noBv ?? []).join(" ")).toMatch(/its side adds 100/);
+      expect((advanced.noBv ?? []).join(" ")).toMatch(/its side adds 200/);
+      expect((advanced.noBv ?? []).join(" ")).toContain("Maximum Tech, Revised p. 92");
     }
-  });
-  it("leaves a Level Two vehicle as it was", () => {
-    expect(bv(tank("tracked", [], {}, "standard")).total).toBe(42);
+    // counts every other Level Three item that has no rule as nothing, and says p. 90 gives it none (the supercharger has a rule, p. 91, and CASE II is for Mechs alone, p. 77: neither is one of these)
+    {
+      for (const id of ["mash-core-unit-is", "drone-remote-equipment-is", "drone-sensor-equipment-is"]) {
+        const found = bv(tank("tracked", [id.startsWith("drone-sensor") ? ["body", id, 0.5] : ["body", id]]));
+        expect([id, found.unvalued]).toEqual([id, []]);
+        expect([id, (found.noBv ?? []).some((n) => /Maximum Tech, Revised p\. 90/.test(n))]).toEqual([id, true]);
+        expect([id, found.total]).toEqual([id, 42]);
+      }
+    }
+    // leaves a Level Two vehicle as it was
+    {
+      expect(bv(tank("tracked", [], {}, "standard")).total).toBe(42);
+    }
   });
 });

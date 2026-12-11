@@ -7,6 +7,7 @@ import { formatSpecials } from "./as-unit";
 import { locationsOf, newAeroRecord } from "./aero";
 import type { AeroRecord } from "./aero";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 type Kind = "aerospace-fighter" | "conventional-fighter" | "small-craft" | "dropship" | "jumpship" | "warship" | "space-station";
@@ -53,24 +54,22 @@ function build(c: Case, editionId: string): AeroRecord {
 }
 
 describe("every aerospace unit type converts", () => {
-  for (const c of CASES) {
-    it(`${c.label}: type ${c.code}, size ${String(c.size)}, movement "${c.mode}", its own abilities`, () => {
-      const r = convertAero(build(c, "tw-tm-so"), catalog);
-      const card = r.unit.card;
-      expect(r.complete).toBe(true);
-      expect(card.type).toBe(c.code);
-      expect(card.size).toBe(c.size);
-      expect(card.pv).toBeGreaterThan(0);
-      expect(card.armor).toBeGreaterThan(0);
-      if (c.mode === "") expect(card.move ?? []).toEqual([]);
-      else expect(card.move?.[0]?.mode).toBe(c.mode);
-      const specials = formatSpecials(card.specials ?? []).split(", ");
-      for (const s of c.has) expect(specials).toContain(s);
-      for (const s of c.hasNot) expect(specials).not.toContain(s);
-      // A fighter has no arcs; a large unit follows its recipe (pp. 101-103).
-      expect((card.arcs ?? []).map((a) => a.name)).toEqual(c.arcNames);
-    });
-  }
+  eachRow(CASES.map((c) => [c.label, c] as const))("%s: type, size, movement and its own abilities", (_label, c) => {
+    const r = convertAero(build(c, "tw-tm-so"), catalog);
+    const card = r.unit.card;
+    expect(r.complete).toBe(true);
+    expect(card.type).toBe(c.code);
+    expect(card.size).toBe(c.size);
+    expect(card.pv).toBeGreaterThan(0);
+    expect(card.armor).toBeGreaterThan(0);
+    if (c.mode === "") expect(card.move ?? []).toEqual([]);
+    else expect(card.move?.[0]?.mode).toBe(c.mode);
+    const specials = formatSpecials(card.specials ?? []).split(", ");
+    for (const s of c.has) expect(specials).toContain(s);
+    for (const s of c.hasNot) expect(specials).not.toContain(s);
+    // A fighter has no arcs; a large unit follows its recipe (pp. 101-103).
+    expect((card.arcs ?? []).map((a) => a.name)).toEqual(c.arcNames);
+  });
 });
 
 describe("the edition gate", () => {

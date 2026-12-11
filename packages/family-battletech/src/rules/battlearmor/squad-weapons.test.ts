@@ -5,6 +5,7 @@ import { checkBa } from "./checks";
 import { build, squadShareKg } from "./construct";
 import { newBaRecord } from "./record";
 import type { BaMount, BaRecord, BaTechBase } from "./record";
+import { eachRow } from "../each-row";
 
 const catalog = await loadCatalog();
 let n = 0;
@@ -15,27 +16,20 @@ const errors = (record: BaRecord) => checkBa(record, catalog).filter((f) => f.le
 const messages = (record: BaRecord) => errors(record).map((f) => f.message).join("\n");
 
 describe("the squad support weapon's weight", () => {
-  it("adds half the weapon to every Inner Sphere suit and two fifths to every Clan one", () => {
+  it("adds half the weapon to every Inner Sphere suit and two fifths to every Clan one, rounded up to a whole kilogram", () => {
     expect(build(suit([item("ba-small-laser-is", { squadSupport: true })]), catalog).totalKg).toBe(bareKg() + 100);
     expect(build(suit([item("ba-small-laser-clan", { squadSupport: true })], "clan"), catalog).totalKg).toBe(bareKg("clan") + 80);
-  });
-
-  it("rounds the share up to a whole kilogram", () => {
     expect(squadShareKg(101, "inner-sphere")).toBe(51);
     expect(squadShareKg(35, "clan")).toBe(14);
     expect(squadShareKg(200, "clan")).toBe(80);
     expect(build(suit([item("ba-magshot-gauss-rifle-is", { squadSupport: true })]), catalog).totalKg).toBe(bareKg() + 88);
   });
 
-  it("shares the ammunition's weight too", () => {
+  it("shares the ammunition's weight too, takes the slots of the whole weapon and ammunition in one location, and counts as a weapon there", () => {
     // 60 kg of launcher and 5 missiles of 8.3 kg: half of 101.5 kg, rounded up.
     const b = build(suit([item("ba-lrm-1-is", { squadSupport: true, shots: 5 })]), catalog);
     expect(b.totalKg).toBe(bareKg() + 51);
     expect(b.lines.filter((l) => l.label.includes("LRM")).map((l) => l.kg)).toEqual([51]);
-  });
-
-  it("takes the slots of the whole weapon and ammunition in one location, and counts as a weapon there", () => {
-    const b = build(suit([item("ba-lrm-1-is", { squadSupport: true, shots: 5 })]), catalog);
     expect(b.slots.body).toMatchObject({ items: 2, ammo: 2 });
     expect(b.weapons.body).toBe(1);
     // A light TAG is not a weapon in the table, but the mount counts as one (errata v2.2 to p. 270).
@@ -49,18 +43,15 @@ describe("the squad support weapon's weight", () => {
 });
 
 describe("what a squad support mount may not be", () => {
-  it("is not for a quad", () => {
+  it("is not for a quad, and is one to a suit", () => {
     const quad = { ...suit([item("ba-small-laser-is", { squadSupport: true })]), body: "quad" as const, ground: 2 };
     expect(messages(quad)).toContain("quad suit may not");
-  });
-
-  it("is one to a suit", () => {
     const two = suit([item("ba-small-laser-is", { squadSupport: true }), item("ba-flamer-is", { squadSupport: true })]);
     expect(messages(two)).toContain("one squad support weapon");
     expect(build(two, catalog).totalKg).toBe(bareKg() + 100 + 75);
   });
 
-  it.each(["ba-camo-system-is", "ba-extended-life-support-is", "ba-jump-booster-is", "ba-magnetic-clamps-is", "ba-mission-equipment-is", "ba-space-operations-adaptation-is"])("may not hold %s", (id) => {
+  eachRow(["ba-camo-system-is", "ba-extended-life-support-is", "ba-jump-booster-is", "ba-magnetic-clamps-is", "ba-mission-equipment-is", "ba-space-operations-adaptation-is"])("may not hold %s", (id) => {
     expect(errors(suit([item(id, { squadSupport: true })])).some((f) => f.message.includes("squad support mount may not hold"))).toBe(true);
   });
 
@@ -77,11 +68,8 @@ describe("one trooper's items", () => {
     expect(b.lines.reduce((sum, l) => sum + l.kg, 0)).toBe(b.totalKg);
   });
 
-  it("are listed nowhere when every suit is alike", () => {
+  it("are listed nowhere when every suit is alike, and show the fullest suit's slots, not the sum of them all", () => {
     expect(build(suit([item("ba-small-laser-is")]), catalog).suits).toBeUndefined();
-  });
-
-  it("show the fullest suit's slots, not the sum of them all", () => {
     const b = build(suit([item("ba-small-laser-is", { trooper: 1 }), item("ba-small-laser-is", { trooper: 2 })]), catalog);
     expect(b.slots.body?.items).toBe(1);
     expect(b.weapons.body).toBe(1);
@@ -108,11 +96,8 @@ describe("one trooper's items", () => {
     expect(errors(twice).filter((f) => f.check === "equipment")).toHaveLength(1);
   });
 
-  it("say that the tournament rules want every trooper alike", () => {
+  it("say that the tournament rules want every trooper alike, and name a trooper the squad no longer has, and keep the item", () => {
     expect(checkBa(suit([item("ba-small-laser-is", { trooper: 1 })]), catalog).some((f) => f.check === "squad" && f.level === "note")).toBe(true);
-  });
-
-  it("name a trooper the squad no longer has, and keep the item", () => {
     const record = suit([item("ba-small-laser-is", { trooper: 5 })]);
     const found = errors(record).filter((f) => f.check === "squad");
     expect(found.map((f) => f.message)).toEqual([expect.stringContaining("trooper 5")]);

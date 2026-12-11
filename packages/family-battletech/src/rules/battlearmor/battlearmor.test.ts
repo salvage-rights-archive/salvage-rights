@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
+import { eachRow } from "../each-row";
 import { armorTypeOf } from "../../data/battlearmor";
 import { armorChoices, manipulatorChoices, motiveChoices, suitOffered, weightClassChoices } from "./availability";
 import { battleValue, unitCost } from "./bv";
@@ -30,11 +31,8 @@ const grenadier = (): BaRecord => ({
 });
 
 describe("battle armor construction", () => {
-  it("weighs the Fenrir as the book works it", () => {
+  it("weighs the Fenrir as the book works it, and the Purifier's parts, and finds its mimetic slots (4 body, 3 right arm)", () => {
     expect(build(fenrir(), catalog).totalKg).toBe(550 + 320 + 250);
-  });
-
-  it("weighs the Purifier's parts and finds its mimetic slots (4 body, 3 right arm)", () => {
     const b = build(purifier(), catalog);
     expect(b.totalKg).toBe(175 + 150 + 15 + 300 + 350);
     expect(b.slots.body?.used).toBe(4);
@@ -75,12 +73,9 @@ describe("battle armor rules check", () => {
     expect(found(booster, "motive")).toHaveLength(1);
   });
 
-  it("allows one camo system, and mimetic armor is one (errata v8.0 to p. 253)", () => {
+  it("allows one camo system, and mimetic armor is one (errata v8.0 to p. 253), and reports a weapon over a location's limit, and slots over its size", () => {
     const both = { ...purifier(), mounts: [mount("ba-camo-system-is")] };
     expect(found(both, "equipment")).toHaveLength(1);
-  });
-
-  it("reports a weapon over a location's limit, and slots over its size", () => {
     const light = { ...newBaRecord({ weightClass: "light", year: 3070 }), mounts: [mount("ba-small-laser-is", "ra"), mount("ba-small-laser-is", "ra")] };
     expect(found(light, "slots").some((f) => f.message.includes("limit"))).toBe(true);
   });
@@ -127,16 +122,13 @@ describe("battle armor laser-reflective and reactive armor (TO:AUE p. 92)", () =
 });
 
 describe("battle armor Battle Value and cost", () => {
-  it("makes the Purifier Level I 466, as the v4.1 example does", () => {
-    const bv = battleValue(purifier(), catalog);
-    expect(bv.perSuit).toBeCloseTo(51.78, 2);
-    expect(bv.base).toBe(466);
-  });
-
-  it("makes the Grenadier squad 326, as the v4.1 example does", () => {
-    const bv = battleValue(grenadier(), catalog);
-    expect(bv.perSuit).toBeCloseTo(62.66, 2);
-    expect(bv.base).toBe(326);
+  eachRow([
+    ["Purifier Level I", purifier, 51.78, 466],
+    ["Grenadier squad", grenadier, 62.66, 326],
+  ])("makes the %s as the v4.1 example does", (_name, make, perSuit, base) => {
+    const bv = battleValue(make(), catalog);
+    expect(bv.perSuit).toBeCloseTo(perSuit, 2);
+    expect(bv.base).toBe(base);
   });
 
   it("prices structure and training for every trooper (p. 281, p. 285)", () => {
@@ -168,11 +160,8 @@ describe("armor of the other tech base on a mixed suit (TO:AUE p. 189; TechManua
   const suit = (type: string): BaRecord => ({ ...newBaRecord({ weightClass: "medium", year: 3140 }), mixed: true, armor: { type, points: 9, techBase: "clan" } });
   const armorKg = (record: BaRecord) => build(record, catalog).lines.find((l) => l.label.includes("armor"))?.kg;
 
-  it("weighs what its own tech base prints, not the chassis's", () => {
+  it("weighs what its own tech base prints, not the chassis's, and is built and dated by its own tech base", () => {
     expect([armorKg(suit("standard")), armorKg(suit("stealth-basic"))]).toEqual([9 * 25, 9 * 30]);
-  });
-
-  it("is built and dated by its own tech base", () => {
     expect(checkBa(suit("fire-resistant"), catalog).filter((f) => (f.check === "armor" || f.check === "dates") && f.level === "error")).toEqual([]);
     expect(armorKg(suit("fire-resistant"))).toBe(9 * 30);
   });

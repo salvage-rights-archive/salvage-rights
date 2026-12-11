@@ -3,6 +3,7 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { BATTLE_ARMOR_BV } from "../../data/bv";
 import { loadCatalog } from "../catalog";
+import { eachRow } from "../each-row";
 import type { Catalog } from "../catalog";
 import { priceOf } from "../cost";
 import { fromBaBlk, toBaBlk } from "./blk";
@@ -27,7 +28,7 @@ const bvOf = (id: string) => BATTLE_ARMOR_BV.flatMap((g) => g.rows).find((r) => 
 
 describe("new battle armor rows", () => {
   // id, tons, slots, price, first year, BV (undefined where no table prints one)
-  it.each([
+  eachRow([
     ["ba-ap-mount-is", 0.005, 1, 500, 3050, undefined],
     ["ba-ap-mount-clan", 0.005, 1, 500, 2868, undefined],
     ["ba-mission-equipment-is", 0, 1, 0, 1950, undefined],
@@ -58,13 +59,13 @@ describe("new battle armor rows", () => {
 });
 
 describe("TechManual errata v8.0 equipment dates", () => {
-  it.each(["ba-cutting-torch-is", "ba-cutting-torch-clan"])("%s is introduced in early spaceflight (2200), not pre-spaceflight (errata p. 27, entry p. 254)", (id) => {
+  eachRow(["ba-cutting-torch-is", "ba-cutting-torch-clan"])("%s is introduced in early spaceflight (2200), not pre-spaceflight (errata p. 27, entry p. 254)", (id) => {
     expect(catalog.byId(id)?.availability[0]?.from).toBe(2200);
   });
 });
 
 describe("Total Warfare errata v11.01 p. 228", () => {
-  it.each(["ba-improved-sensors-is", "ba-improved-sensors-clan"])("%s has a 2-hex range for either tech base", (id) => {
+  eachRow(["ba-improved-sensors-is", "ba-improved-sensors-clan"])("%s has a 2-hex range for either tech base", (id) => {
     expect(catalog.byId(id)?.range).toEqual([0, 0, 0, 2]);
   });
 });

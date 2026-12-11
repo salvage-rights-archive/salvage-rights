@@ -3,6 +3,7 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
+import { eachRow } from "../each-row";
 import { buildingBv } from "./bv";
 import { checkBuilding } from "./checks";
 import type { BuildingFinding } from "./checks";
@@ -23,30 +24,22 @@ const has = (f: BuildingFinding[], check: string, text: RegExp, level: BuildingF
 const run = (r: ReturnType<typeof building>) => checkBuilding(r, catalog);
 
 describe("internal weight capacity per hex (p. 127)", () => {
-  it("is CF times levels for a standard building: Ryana's Medium mall building, CF 40 and 3 levels, holds 120 tons a hex (p. 128)", () => {
-    expect(capacity(building({ classification: "standard", type: "medium", cf: 40, levels: 3 }))).toBe(120);
-  });
-  it("is CF times levels for a fortress: Tara's CF 150 buildings hold 750 and 600 tons a hex at 5 and 4 levels (p. 128)", () => {
-    expect(capacity(building({ classification: "fortress", type: "hardened", cf: 150, levels: 5 }))).toBe(750);
-    expect(capacity(building({ classification: "fortress", type: "hardened", cf: 150, levels: 4 }))).toBe(600);
-  });
-  it("is tripled for a hangar but at most 600 tons for every four levels, or part of four (p. 127)", () => {
-    expect(capacity(building({ classification: "hangar", type: "medium", cf: 16, levels: 4 }))).toBe(192);
-    expect(capacity(building({ classification: "hangar", type: "hardened", cf: 75, levels: 14 }))).toBe(2400);
-    expect(capacity(building({ classification: "hangar", type: "hardened", cf: 75, levels: 3 }))).toBe(600);
-    expect(capacity(building({ classification: "hangar", type: "light", cf: 8, levels: 1 }))).toBe(24);
-  });
-  it("is ten tons a level for each capital CF point of a Castles Brian (p. 127)", () => {
-    expect(capacity(building({ classification: "castle-brian", type: "heavy", cf: 50, levels: 4 }))).toBe(2000);
-  });
-  it("is none for tents, fences and bridges (p. 127)", () => {
-    expect(capacity(building({ classification: "tent", type: null, cf: 2 }))).toBe(0);
-    expect(capacity(building({ classification: "fence", type: null, cf: 1, levels: 2 }))).toBe(0);
-    expect(capacity(building({ classification: "bridge", type: "heavy", cf: 60 }))).toBe(0);
-  });
-  it("loses a quarter, rounded down, to a heavy-metal frame (p. 135) and is capped at 600 by open space (p. 137)", () => {
-    expect(capacity(building({ classification: "standard", type: "heavy", cf: 41, levels: 3, options: ["heavy-metal"] }))).toBe(92);
-    expect(capacity(building({ classification: "castle-brian", type: "hardened", cf: 150, levels: 2, options: ["open-space"] }))).toBe(600);
+  eachRow([
+    ["CF times levels for a standard building: Ryana's Medium mall building, CF 40 and 3 levels, holds 120 tons a hex (p. 128)", building({ classification: "standard", type: "medium", cf: 40, levels: 3 }), 120],
+    ["CF times levels for a fortress: Tara's CF 150 building holds 750 tons a hex at 5 levels (p. 128)", building({ classification: "fortress", type: "hardened", cf: 150, levels: 5 }), 750],
+    ["CF times levels for a fortress: Tara's CF 150 building holds 600 tons a hex at 4 levels (p. 128)", building({ classification: "fortress", type: "hardened", cf: 150, levels: 4 }), 600],
+    ["tripled for a hangar (p. 127): medium CF 16, 4 levels", building({ classification: "hangar", type: "medium", cf: 16, levels: 4 }), 192],
+    ["tripled for a hangar but at most 600 tons for every four levels, or part of four (p. 127): 14 levels", building({ classification: "hangar", type: "hardened", cf: 75, levels: 14 }), 2400],
+    ["tripled for a hangar but at most 600 tons for every four levels, or part of four (p. 127): 3 levels", building({ classification: "hangar", type: "hardened", cf: 75, levels: 3 }), 600],
+    ["tripled for a hangar (p. 127): light CF 8, 1 level", building({ classification: "hangar", type: "light", cf: 8, levels: 1 }), 24],
+    ["ten tons a level for each capital CF point of a Castles Brian (p. 127)", building({ classification: "castle-brian", type: "heavy", cf: 50, levels: 4 }), 2000],
+    ["none for a tent (p. 127)", building({ classification: "tent", type: null, cf: 2 }), 0],
+    ["none for a fence (p. 127)", building({ classification: "fence", type: null, cf: 1, levels: 2 }), 0],
+    ["none for a bridge (p. 127)", building({ classification: "bridge", type: "heavy", cf: 60 }), 0],
+    ["a quarter lost, rounded down, to a heavy-metal frame (p. 135)", building({ classification: "standard", type: "heavy", cf: 41, levels: 3, options: ["heavy-metal"] }), 92],
+    ["capped at 600 by open space (p. 137)", building({ classification: "castle-brian", type: "hardened", cf: 150, levels: 2, options: ["open-space"] }), 600],
+  ])("is %s", (_label, record, expected) => {
+    expect(capacity(record)).toBe(expected);
   });
 });
 
@@ -366,23 +359,20 @@ describe("crew (p. 130)", () => {
 });
 
 describe("cost of every classification (p. 208)", () => {
-  it("prices a standard building per hex per level: 10,000 x CF x levels x hexes, times 1 + CF / 100", () => {
-    const hexes = Array.from({ length: 6 }, (_, i) => `${String(i)}.0,${String(-i)}.0,0.0`);
-    expect(buildingCost(building({ classification: "standard", type: "medium", cf: 40, levels: 3, hexes }), catalog).total).toBe(10_080_000);
-  });
-  it("prices a tent 1,000 x CF, a hangar 8,000 x CF a level, a gun emplacement and a fortress 20,000 x CF a level", () => {
-    expect(buildingCost(building({ classification: "tent", type: null, cf: 2 }), catalog).total).toBe(2000 * 1.02);
-    expect(buildingCost(building({ classification: "hangar", type: "medium", cf: 10, levels: 2 }), catalog).total).toBe(160_000 * 1.1);
-    expect(buildingCost(building({ classification: "fortress", type: "medium", cf: 20 }), catalog).total).toBe(400_000 * 1.2);
-  });
-  it("prices a fence 800 x CF a hexside a level and a wall 5,000 x CF a hexside a level, by the hexside", () => {
-    expect(buildingCost(building({ classification: "fence", type: null, cf: 1, levels: 2, hexes: [HEX, H2, H3] }), catalog).total).toBe(4800 * 1.01);
-    expect(buildingCost(building({ classification: "wall", type: "heavy", cf: 90, levels: 3, hexes: Array.from({ length: 5 }, (_, i) => `${String(i)}.0,${String(-i)}.0,0.0`), options: ["heavy-metal"] }), catalog).total).toBe(8_437_500 * 1.9);
-  });
-  it("prices a bridge 12,000 x CF a hex, level fixed at 1, with its road, rail or MagLev surface a hex (our reading)", () => {
-    const hexes = Array.from({ length: 4 }, (_, i) => `${String(i)}.0,${String(-i)}.0,0.0`);
-    expect(buildingCost(building({ classification: "bridge", type: "medium", cf: 40, hexes }), catalog).total).toBe(1_950_000 * 1.4);
-    expect(buildingCost(building({ classification: "bridge", type: "rail", cf: 200, hexes: [HEX], extra: { surface: "maglev" } }), catalog).total).toBe((2_400_000 + 14_000) * 3);
+  const hexRow = (n: number) => Array.from({ length: n }, (_, i) => `${String(i)}.0,${String(-i)}.0,0.0`);
+  // Each row: the building and its total price.
+  eachRow([
+    ["a standard building per hex per level: 10,000 x CF x levels x hexes, times 1 + CF / 100", building({ classification: "standard", type: "medium", cf: 40, levels: 3, hexes: hexRow(6) }), 10_080_000],
+    ["a tent 1,000 x CF", building({ classification: "tent", type: null, cf: 2 }), 2000 * 1.02],
+    ["a hangar 8,000 x CF a level", building({ classification: "hangar", type: "medium", cf: 10, levels: 2 }), 160_000 * 1.1],
+    ["a gun emplacement and a fortress 20,000 x CF a level", building({ classification: "fortress", type: "medium", cf: 20 }), 400_000 * 1.2],
+    ["a fence 800 x CF a hexside a level, by the hexside", building({ classification: "fence", type: null, cf: 1, levels: 2, hexes: [HEX, H2, H3] }), 4800 * 1.01],
+    ["a wall 5,000 x CF a hexside a level, by the hexside", building({ classification: "wall", type: "heavy", cf: 90, levels: 3, hexes: hexRow(5), options: ["heavy-metal"] }), 8_437_500 * 1.9],
+    // Our reading: 12,000 x CF a hex, level fixed at 1, with its road, rail or MagLev surface a hex.
+    ["a bridge 12,000 x CF a hex, level fixed at 1", building({ classification: "bridge", type: "medium", cf: 40, hexes: hexRow(4) }), 1_950_000 * 1.4],
+    ["a bridge with its MagLev surface a hex", building({ classification: "bridge", type: "rail", cf: 200, hexes: [HEX], extra: { surface: "maglev" } }), (2_400_000 + 14_000) * 3],
+  ])("prices %s", (_label, record, expected) => {
+    expect(buildingCost(record, catalog).total).toBe(expected);
   });
   it("prices a Castles Brian from its capital CF times ten, sealed automatically (our reading)", () => {
     const c = buildingCost(building({ classification: "castle-brian", type: "hardened", cf: 100, levels: 2 }), catalog);
