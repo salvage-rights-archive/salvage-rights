@@ -30,7 +30,10 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     for (const row of rows) expect(row.textContent, row.textContent ?? "").toContain("OFFICIAL");
     const sabre = rows.find((row) => row.textContent?.startsWith("Sabre"));
     expect(sabre?.textContent).toContain("p. 34");
-    expect(sabre?.textContent).toMatch(/Kept as printed: .*250/);
+    // The Sabre's engine is a correction, shown on its own line and not under "Kept as printed"; the Vulcan's armor stays as printed, undetermined.
+    expect(sabre?.textContent).toMatch(/Corrected from the original print: .*250/);
+    expect(sabre?.textContent).not.toContain("Kept as printed");
+    expect(rows.find((row) => row.textContent?.startsWith("Vulcan"))?.textContent).toMatch(/Kept as printed: .*228.*undetermined/);
     expect(rows.find((row) => row.textContent?.startsWith("Overlord"))?.textContent).not.toContain("Kept as printed");
     const names = within(view.container).getAllByRole("button", { name: /^Add / }).map((button) => button.textContent);
     expect(new Set(names).size).toBe(10);
