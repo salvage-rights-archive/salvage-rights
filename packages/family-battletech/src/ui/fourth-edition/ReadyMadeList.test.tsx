@@ -190,8 +190,10 @@ describe("the designs of BattleTechnology magazine", () => {
     manual.unmount();
     // Total Warfare has no ruleset of its own: the edition id the page holds names it.
     const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
-    expect(within(current.container).getAllByRole("listitem")).toHaveLength(MAGAZINE_DESIGNS.length);
-    expect(within(current.container).getAllByText(/Licensed non-canon here, not OFFICIAL/)).toHaveLength(MAGAZINE_DESIGNS.length);
+    // Total Warfare builds every design but the Land-Air Mech, whose book is the Compendium (its own rules ask another build).
+    const OFFERED_TW = MAGAZINE_DESIGNS.filter((spec) => spec.family !== "mech" || spec.configuration !== "lam").length;
+    expect(within(current.container).getAllByRole("listitem")).toHaveLength(OFFERED_TW);
+    expect(within(current.container).getAllByText(/Licensed non-canon here, not OFFICIAL/)).toHaveLength(OFFERED_TW);
     await user.click(within(current.container).getByRole("button", { name: "Add FLC-4N Falcon" }));
     const falcon = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([falcon?.editionId, falcon?.rulesLevel, falcon?.official]).toEqual(["total-warfare", "licensed-noncanon", undefined]);
