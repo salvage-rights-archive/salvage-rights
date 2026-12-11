@@ -44,10 +44,10 @@ describe("the book's special munitions the catalog already holds", () => {
     [145, ["ammo-narc-capable-is", "ammo-narc-capable-clan"]],
     [146, ["ammo-improved-narc-ecm-is", "ammo-improved-narc-explosive-is", "ammo-improved-narc-haywire-is", "ammo-improved-narc-nemesis-is", "ammo-narc-explosive-is"]],
   ];
-  it("lists each with the page the book describes it on", () => {
+  it("lists each with the page the book describes it on (and 1 more checks, each labelled in the body)", () => {
+    // lists each with the page the book describes it on
     for (const [page, ids] of LISTED) expect(ids.map((id) => [id, pageOf(id)])).toEqual(ids.map((id) => [id, page]));
-  });
-  it("offers each to a record of its base under the edition, and leaves the later books' rounds out", () => {
+    // offers each to a record of its base under the edition, and leaves the later books' rounds out
     for (const [, ids] of LISTED) {
       for (const id of ids) {
         const row = catalog.byId(id)!;
@@ -93,40 +93,41 @@ describe("the items only the book prints", () => {
       expect([id, equipmentAvailable(row, under(EDITION, other), catalog)]).toEqual([id, false]);
     }
   });
-  it("are an availability error on a record of a current edition that carries one, and none under the edition", () => {
-    const record = under("total-warfare", "inner-sphere", { year: 3025, mounts: [mount("t", "ammo-flare-lrm-is", "RT", null)] });
-    const errors = (r: MechRecord) => runChecks(r, catalog).filter((f) => f.check === "availability" && f.level === "error");
-    const found = errors(record);
-    expect(found).toHaveLength(1);
-    expect(found[0]?.message).toContain("Master Rules, Revised");
-    expect(found[0]?.where).toEqual({ mountId: "t" });
-    expect(errors({ ...record, editionId: EDITION })).toEqual([]);
-  });
-  it("are an error on a 'Mech under the edition, citing the page of the book's list that offers the row (122 Inner Sphere, 123 Clan)", () => {
-    for (const [id, base, printed] of [["long-tom-artillery-is", "inner-sphere", 122], ["long-tom-artillery-clan", "clan", 123]] as const) {
-      const record = under(EDITION, base, { mounts: [mount("t", id, "RT", null)] });
-      const found = runChecks(record, catalog).filter((f) => f.check === "unit-type" && f.level === "error");
-      expect(found.map((f) => f.message), id).toEqual(["t is not equipment a BattleMech may mount."]);
-      expect(found[0]?.cite, id).toEqual({ book: BOOK, page: printed });
+  it("are an availability error on a record of a current edition that carries one, and none under the edition (and 4 more checks, each labelled in the body)", () => {
+    // are an availability error on a record of a current edition that carries one, and none under the edition
+    {
+      const record = under("total-warfare", "inner-sphere", { year: 3025, mounts: [mount("t", "ammo-flare-lrm-is", "RT", null)] });
+      const errors = (r: MechRecord) => runChecks(r, catalog).filter((f) => f.check === "availability" && f.level === "error");
+      const found = errors(record);
+      expect(found).toHaveLength(1);
+      expect(found[0]?.message).toContain("Master Rules, Revised");
+      expect(found[0]?.where).toEqual({ mountId: "t" });
+      expect(errors({ ...record, editionId: EDITION })).toEqual([]);
     }
-    // A current edition keeps the row's own cite (the current book), which names no page of this book.
-    const current = under("total-warfare", "inner-sphere", { mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
-    expect(runChecks(current, catalog).filter((f) => f.check === "unit-type" && f.level === "error")[0]?.cite?.book).toBe("Tactical Operations: Advanced Units and Equipment");
-  });
-  it("match the Long Tom Artillery and its ammunition from an import under a current edition", () => {
+    // are an error on a 'Mech under the edition, citing the page of the book's list that offers the row (122 Inner Sphere, 123 Clan)
+    {
+      for (const [id, base, printed] of [["long-tom-artillery-is", "inner-sphere", 122], ["long-tom-artillery-clan", "clan", 123]] as const) {
+        const record = under(EDITION, base, { mounts: [mount("t", id, "RT", null)] });
+        const found = runChecks(record, catalog).filter((f) => f.check === "unit-type" && f.level === "error");
+        expect(found.map((f) => f.message), id).toEqual(["t is not equipment a BattleMech may mount."]);
+        expect(found[0]?.cite, id).toEqual({ book: BOOK, page: printed });
+      }
+      // A current edition keeps the row's own cite (the current book), which names no page of this book.
+      const current = under("total-warfare", "inner-sphere", { mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
+      expect(runChecks(current, catalog).filter((f) => f.check === "unit-type" && f.level === "error")[0]?.cite?.book).toBe("Tactical Operations: Advanced Units and Equipment");
+    }
+    // match the Long Tom Artillery and its ammunition from an import under a current edition
     expect(catalog.match("Long Tom Artillery", "inner-sphere", "total-warfare")?.id).toBe("long-tom-artillery-is");
     expect(catalog.match("Long Tom Artillery", "clan", "total-warfare")?.id).toBe("long-tom-artillery-clan");
     expect(catalog.match("Long Tom Artillery Ammo", "inner-sphere", "total-warfare")?.id).toBe("ammo-long-tom-artillery-is");
     expect(catalog.match("Long Tom Artillery Ammo", "clan", "total-warfare")?.id).toBe("ammo-long-tom-artillery-clan");
-  });
-  it("never match a name from an import under a current edition", () => {
+    // never match a name from an import under a current edition
     expect(catalog.match("Precision Autocannon Ammo", "clan")).toBeUndefined();
     expect(catalog.match("Incendiary Autocannon Ammo", "inner-sphere")).toBeUndefined();
     expect(catalog.match("Flare LRM Ammo", "inner-sphere")).toBeUndefined();
     expect(catalog.match("Narc Missile Beacon (Explosive) Ammo", "clan")).toBeUndefined();
     expect(catalog.match("Narc Missile Beacon (Explosive) Ammo", "inner-sphere")?.id).toBe("ammo-narc-explosive-is");
-  });
-  it("match a name from an import under the edition that prints them, and under no other", () => {
+    // match a name from an import under the edition that prints them, and under no other
     for (const [id] of ONLY) {
       const row = catalog.byId(id)!;
       expect([id, catalog.match(row.name, row.techBase, EDITION)?.id, catalog.match(row.name, row.techBase, "total-warfare")?.id]).toEqual([id, id, undefined]);
@@ -143,11 +144,11 @@ describe("the single-shot launchers (p. 140)", () => {
     ...(["lrm", "srm"] as const).flatMap((family) => SIZES[family].map((n) => `${family}-${String(n)}-os-clan`)),
     "narc-missile-beacon-os-is", "narc-missile-beacon-os-clan",
   ];
-  it("lists each one-shot row of those launchers with page 140", () => {
+  it("lists each one-shot row of those launchers with page 140 (and 1 more checks, each labelled in the body)", () => {
+    // lists each one-shot row of those launchers with page 140
     expect(IDS.map((id) => [id, pageOf(id)])).toEqual(IDS.map((id) => [id, 140]));
     expect(MASTER_RULES_REVISED_LIST.filter(([id]) => /-(os|ios)-(is|clan)$/.test(id)).map(([id]) => id).sort()).toEqual([...IDS].sort());
-  });
-  it("offers each to a record of its base under the edition, and leaves out the improved, Streak and iNarc one-shots", () => {
+    // offers each to a record of its base under the edition, and leaves out the improved, Streak and iNarc one-shots
     for (const id of IDS) {
       const row = catalog.byId(id)!;
       expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, true]);

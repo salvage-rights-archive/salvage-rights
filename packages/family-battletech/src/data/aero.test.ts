@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { AERO_EDITIONS, CAPITAL_ARMOR_TYPES, CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_BAYS, CRAFT_FIGURES, FIGHTER_ARMOR_TYPES, FIGHTER_EDITIONS, FIGHTER_FIGURES, aeroEditionName, aeroFigures, aeroTypesFor, fighterArmorPointsPerTon } from "./aero";
 import type { FigureGroup } from "./aero";
 import { newer } from "./editions";
+import { eachRow } from "../rules/each-row";
 
 describe("the AeroTech editions", () => {
   it("newer() puts the AeroTech 2 errata over AeroTech 2, and Revised over both", () => {
@@ -10,7 +11,7 @@ describe("the AeroTech editions", () => {
     expect(newer("Strategic Operations: Advanced Aerospace Rules", "AeroTech 2: Revised Edition")).toBe("Strategic Operations: Advanced Aerospace Rules");
   });
 
-  it.each([
+  eachRow([
     // AeroTech (1986) prints three DropShips as statistics (pp. 29-31) and no rules to build one: the row says where their armor and arcs sit, `typeReady` keeps it off the new-unit form.
     ["aerotech-1986", ["aerospace-fighter", "dropship"]],
     ["battlespace", ["aerospace-fighter", "dropship", "jumpship", "warship", "space-station"]],
@@ -25,7 +26,7 @@ describe("the AeroTech editions", () => {
     expect(aeroEditionName(id)).not.toBe(id);
   });
 
-  it.each([
+  eachRow([
     ["aerotech-1986", { min: 10, max: 100, step: 5 }],
     ["aerotech2", { min: 10, max: 100, step: 5 }],
     ["aerotech2-revised", { min: 10, max: 100, step: 5 }],

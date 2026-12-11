@@ -5,6 +5,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { aeroLevelItems } from "./aero-checks";
 import { sabutaiPrime } from "./aero-omni-fixtures";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 import type { Catalog } from "./catalog";
 import { bipedRecord } from "./fixtures";
 import { equipmentLevel, levelItems } from "./levels";
@@ -20,7 +21,7 @@ const TO = "Tactical Operations: Advanced Units and Equipment";
 const cites = (change: (d: MechRecord) => void, what: string) => levelItems(editRecord(bipedRecord(), change), catalog).find((i) => i.what === what)?.cite;
 
 describe("where a level note points", () => {
-  it.each<[string, string, (d: MechRecord) => void, number]>([
+  eachRow<[string, string, (d: MechRecord) => void, number]>([
     ["hardened armor", "armor", (d) => void (d.chassis.armorType = "hardened"), 93],
     ["Ferro-Lamellor armor", "armor", (d) => void (d.chassis.armorType = "ferro-lamellor"), 92],
     ["Endo-Composite structure", "structure", (d) => void (d.chassis.structure = "endo-composite"), 154],
@@ -32,14 +33,16 @@ describe("where a level note points", () => {
     expect(cites(change, what)).toMatchObject({ book: TO, page });
   });
 
-  it("keeps a plain part on its table's page", () => {
-    expect(cites(() => undefined, "engine")).toMatchObject({ book: "TechManual", page: 50 });
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["keeps a plain part on its table's page", () => {
+      expect(cites(() => undefined, "engine")).toMatchObject({ book: "TechManual", page: 50 });
+    }],
 
-  it("does the same for a fighter's engine", () => {
-    const fighter = { ...sabutaiPrime(), engine: { ...sabutaiPrime().engine, type: "xxl-clan" } };
-    expect(aeroLevelItems(fighter, catalog).find((i) => i.what === "engine")?.cite).toBe(`${TO}, p. 121`);
-  });
+    ["does the same for a fighter's engine", () => {
+      const fighter = { ...sabutaiPrime(), engine: { ...sabutaiPrime().engine, type: "xxl-clan" } };
+      expect(aeroLevelItems(fighter, catalog).find((i) => i.what === "engine")?.cite).toBe(`${TO}, p. 121`);
+    }],
+  ])("where a level note points: plain part and fighter: %s", (_name, run) => run());
 });
 
 describe("the Remote Drone Command Console", () => {

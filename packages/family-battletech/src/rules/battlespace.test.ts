@@ -18,21 +18,18 @@ const design = (name: string) => {
 };
 
 describe("the Sourcebook catalog as printed", () => {
-  it("holds the 90 designs of printed pages 36 to 60, by kind", () => {
+  it("holds the 90 designs of printed pages 36 to 60, by kind, each with an id of its own and a printed page", () => {
     const count = (kind: string) => BS_CATALOG.filter((d) => d.kind === kind).length;
     expect(BS_CATALOG).toHaveLength(90);
     expect([count("fighter"), count("dropship"), count("jumpship"), count("warship"), count("station")]).toEqual([45, 24, 6, 12, 3]);
     expect(Math.min(...BS_CATALOG.map((d) => d.page))).toBe(36);
     expect(Math.max(...BS_CATALOG.map((d) => d.page))).toBe(60);
-  });
-
-  it("gives every design an id of its own and a printed page", () => {
     const ids = BS_CATALOG.map(bsDesignId);
     expect(new Set(ids).size).toBe(ids.length);
     expect(BS_CATALOG.every((d) => Number.isInteger(d.page) && d.mass > 0)).toBe(true);
   });
 
-  it("keeps the Fury as p. 42 prints it: classes by arc, three armor facings, 78 heat sinks", () => {
+  it("keeps the Fury as p. 42 prints it (classes by arc, three armor facings, 78 heat sinks), a fighter's mounts (the Sabre, p. 36), a WarShip's fighter column (the Sovetskii Soyuz, p. 57), and a station's table as the same in each of six arcs (the Bastion, p. 60)", () => {
     const fury = design("Fury");
     expect([fury.page, fury.mass, fury.safeThrust, fury.maxThrust, fury.fuelTons, fury.fuelPoints, fury.heatSinks, fury.crew, fury.troops, fury.cost]).toEqual([42, 1850, 4, 6, 140, 1400, 78, 8, 128, 30000000]);
     expect(fury.armor).toEqual({ Fore: 13, Side: 12, Aft: 12 });
@@ -46,18 +43,12 @@ describe("the Sourcebook catalog as printed", () => {
       "Aft Laser 3 1/-/-/-",
       "Aft AC 3 1/1/-/-",
     ]);
-  });
-
-  it("keeps a fighter's mounts (the Sabre, p. 36) and a WarShip's fighter column (the Sovetskii Soyuz, p. 57)", () => {
     const sabre = design("SABRE");
     expect([sabre.mass, sabre.safeThrust, sabre.maxThrust, sabre.armorValue, sabre.heatSinks]).toEqual([25, 11, 17, 2, 10]);
     expect(sabre.weapons.map((l) => [l.arc, l.weaponClass, l.heat, l.s, l.mounts])).toEqual([["Nose", "Laser", 3, 1, 1], ["LW", "Laser", 3, 1, 1], ["RW", "Laser", 3, 1, 1]]);
     const soyuz = design("Sovetskii Soyuz");
     expect([soyuz.page, soyuz.designation, soyuz.mass, soyuz.heatSinks, soyuz.armor]).toEqual([57, "Heavy Cruiser", 823000, 2150, { Fore: 74, "Fore-Side": 88, "Aft-Side": 88, Aft: 68 }]);
     expect(soyuz.weapons[0]).toEqual({ arc: "Nose", weaponClass: "Whale", heat: 40, s: 8, m: 8, l: 8, e: 8, ftr: true });
-  });
-
-  it("keeps a station's table as the same in each of six arcs (the Bastion, p. 60)", () => {
     const bastion = design("Bastion");
     expect([bastion.armorEachSide, bastion.heatSinks, bastion.mass, bastion.weaponsEachArc]).toEqual([20, 1000, 150000, 6]);
   });
@@ -92,24 +83,19 @@ describe("a printed design as a unit of the BattleSpace edition", () => {
     expect(bsRecordOf(design("Carrier")).techBase).toBe("clan");
   });
 
-  it("round-trips through a save: the section survives, and a BattleSpace unit written without one gets an empty one", () => {
+  it("round-trips through a save (the section survives, and a BattleSpace unit written without one gets an empty one), starts a new craft with an empty section and no AeroTech armor locations, and cleans a section read from a file", () => {
     const record = bsRecordOf(design("Gazelle"));
     const read = withDefaults(JSON.parse(JSON.stringify(record)) as unknown);
     expect(read).toEqual(record);
     const bare = withDefaults({ schema: 1, id: "x", editionId: "battlespace", unitType: "warship", name: { chassis: "Z", model: "" } });
     expect(bare?.bs).toEqual({ kind: "warship", weapons: [] });
-  });
-
-  it("starts a new BattleSpace craft with an empty section and no AeroTech armor locations", () => {
-    const record = newAeroRecord({ unitType: "jumpship", tons: 100000, safeThrust: 0.2 }, "battlespace");
-    expect(record.bs).toEqual({ kind: "jumpship", weapons: [] });
-    expect(record.armor.points).toEqual({});
-  });
-
-  it("cleans a section read from a file: a missing figure on a weapons line is a dash, other keys stay", () => {
-    const read = bsSectionOf({ kind: "warship", weapons: [{ arc: "Nose", weaponClass: "NAC", heat: 120, s: 40 }], later: "kept" });
-    expect(read.weapons).toEqual([{ arc: "Nose", weaponClass: "NAC", heat: 120, s: 40, m: null, l: null, e: null }]);
-    expect((read as unknown as Record<string, unknown>)["later"]).toBe("kept");
+    const fresh = newAeroRecord({ unitType: "jumpship", tons: 100000, safeThrust: 0.2 }, "battlespace");
+    expect(fresh.bs).toEqual({ kind: "jumpship", weapons: [] });
+    expect(fresh.armor.points).toEqual({});
+    // A missing figure on a weapons line is a dash, other keys stay.
+    const section = bsSectionOf({ kind: "warship", weapons: [{ arc: "Nose", weaponClass: "NAC", heat: 120, s: 40 }], later: "kept" });
+    expect(section.weapons).toEqual([{ arc: "Nose", weaponClass: "NAC", heat: 120, s: 40, m: null, l: null, e: null }]);
+    expect((section as unknown as Record<string, unknown>)["later"]).toBe("kept");
   });
 });
 
@@ -131,15 +117,12 @@ describe("the rules check", () => {
     expect(thrust).toEqual([]);
   });
 
-  it("says a large craft's Maximum Thrust is one and a half times Safe Thrust rounded up (p. 64), and not of a fighter's overthrust", () => {
+  it("says a large craft's Maximum Thrust is one and a half times Safe Thrust rounded up (p. 64), and not of a fighter's overthrust; holds an aerodyne DropShip to 35,000 tons and a spheroid to 100,000 (p. 64), a JumpShip to 500,000 (p. 72)", () => {
     const fury = bsRecordOf(design("Fury"));
     fury.bs = { ...(fury.bs ?? { kind: "dropship", weapons: [] }), maxThrust: 7 };
     expect(checkBattleSpace(fury).map((f) => [f.check, f.level, f.cite])).toEqual([["bs-thrust", "warning", "BattleSpace Rulebook, p. 64"]]);
     // A fighter's Maximum Thrust is its AeroTech Overthrust (p. 78). The Swift prints Safe 13 and Maximum 21, where 13 times 1.5 rounded up is 20: a note, never a warning, for a printed design.
     expect(checkBattleSpace(bsRecordOf(design("SW-606 SWIFT"))).map((f) => [f.check, f.level])).toEqual([["bs-thrust", "note"]]);
-  });
-
-  it("holds an aerodyne DropShip to 35,000 tons and a spheroid to 100,000 (p. 64), a JumpShip to 500,000 (p. 72)", () => {
     const aero = bsRecordOf(design("Fury"));
     aero.tons = 36000;
     expect(checkBattleSpace(aero).map((f) => f.check)).toEqual(["bs-mass"]);
@@ -150,7 +133,7 @@ describe("the rules check", () => {
     expect(checkBattleSpace(jump).map((f) => f.cite)).toEqual(["BattleSpace Rulebook, p. 72"]);
   });
 
-  it("flags a Maximum Thrust below Safe Thrust as an error and a negative damage figure", () => {
+  it("flags a Maximum Thrust below Safe Thrust as an error and a negative damage figure, and points a finding at a weapons line by its place", () => {
     const fury = bsRecordOf(design("Fury"));
     fury.bs = { ...(fury.bs ?? { kind: "dropship", weapons: [] }), maxThrust: 3 };
     const first = fury.bs.weapons[0];
@@ -158,13 +141,10 @@ describe("the rules check", () => {
     const levels = checkBattleSpace(fury).map((f) => `${f.check}:${f.level}`);
     expect(levels).toContain("bs-thrust:error");
     expect(levels).toContain("bs-weapons:error");
-  });
-
-  it("points a finding at a weapons line by its place", () => {
-    const fury = bsRecordOf(design("Fury"));
-    const first = fury.bs?.weapons[2];
-    if (first !== undefined) first.m = -2;
-    expect(checkBattleSpace(fury).find((f) => f.check === "bs-weapons")?.where).toEqual({ field: "weapons.2", arc: "LW" });
+    const placed = bsRecordOf(design("Fury"));
+    const third = placed.bs?.weapons[2];
+    if (third !== undefined) third.m = -2;
+    expect(checkBattleSpace(placed).find((f) => f.check === "bs-weapons")?.where).toEqual({ field: "weapons.2", arc: "LW" });
   });
 });
 

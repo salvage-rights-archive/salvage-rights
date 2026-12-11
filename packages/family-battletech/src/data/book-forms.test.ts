@@ -6,6 +6,7 @@ import { bookFormsOf } from "./book-forms";
 import { rulesetOf } from "./rulesets";
 import { weaponDamage } from "../rules/listed-units";
 import { listedUnits } from "./rulesets";
+import { eachRow } from "../rules/each-row";
 
 const RIFLE = [7, 7, 7, 7, 6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1];
 const MG_FLAMER = [10, 9, 9, 8, 8, 8, 7, 7, 7, 6, 6, 6, 5, 5, 5, 4, 4, 4, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1];
@@ -25,7 +26,7 @@ describe("the infantry record form", () => {
     expect(bookFormsOf("compendium-1990")?.infantry.strips).toBe(4);
   });
 
-  it.each(["manual-1987", "compendium-1990"])("%s prints the damage by the men left, 28 down to 1, in three rows, and marks where jump platoons start (21)", (edition) => {
+  eachRow(["manual-1987", "compendium-1990"])("%s prints the damage by the men left, 28 down to 1, in three rows, and marks where jump platoons start (21)", (edition) => {
     const form = bookFormsOf(edition)?.infantry;
     expect(form?.men).toBe(28);
     expect(form?.jumpStart).toBe(21);
@@ -36,7 +37,7 @@ describe("the infantry record form", () => {
     ]);
   });
 
-  it.each(["manual-1987", "compendium-1990"])("%s: the printed rows agree with the damage tables the edition's platoons use", (edition) => {
+  eachRow(["manual-1987", "compendium-1990"])("%s: the printed rows agree with the damage tables the edition's platoons use", (edition) => {
     const units = listedUnits(rulesetOf(edition));
     if (units === undefined) throw new Error("no units");
     const form = bookFormsOf(edition)?.infantry;
