@@ -4,6 +4,7 @@
 import { render, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeAll, describe, expect, it, vi } from "vitest";
+import { MAGAZINE_DESIGNS } from "../../data/battletechnology-designs";
 import { rulesetOf } from "../../data/rulesets";
 import type { Ruleset } from "../../data/rulesets";
 import { loadCatalog } from "../../rules/catalog";
@@ -18,14 +19,19 @@ beforeAll(async () => {
   catalog = await loadCatalog();
 });
 const designs = () => rulesetOf("fourth-edition").rules?.readyMade ?? [];
+/** What the edition's own book prints: the rows and headings outside the section of designs it takes from elsewhere (BattleTechnology magazine, a kit box), which has its own test. */
+const apart = (element: Element): boolean => element.closest("[aria-labelledby='bt-ready-other-designs']") !== null || element.id === "bt-ready-other-designs";
+const ownRows = (container: HTMLElement) => within(container).getAllByRole("listitem").filter((item) => !apart(item));
+const ownHeadings = (container: HTMLElement) => within(container).getAllByRole("heading", { level: 4 }).filter((item) => !apart(item));
+const ownButtons = (container: HTMLElement) => within(container).getAllByRole("button", { name: /^Add / }).filter((item) => !apart(item));
 const edition = (): Ruleset => rulesetOf("fourth-edition");
 
 describe("the box's ready-made 'Mechs", () => {
   it("lists the twenty-four, each OFFICIAL, grouped under the year its sheet prints", () => {
     const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={() => undefined} />);
     const years = [...new Set(designs().map((design) => design.year).filter((year): year is number => year !== undefined))].sort((a, b) => a - b);
-    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => Number(heading.textContent))).toEqual(years);
-    const rows = within(view.container).getAllByRole("listitem");
+    expect(ownHeadings(view.container).map((heading) => Number(heading.textContent))).toEqual(years);
+    const rows = ownRows(view.container);
     expect(rows).toHaveLength(24);
     for (const row of rows) expect(row.textContent, row.textContent ?? "").toContain("OFFICIAL");
     // The sheets name a design model first, as they title it.
@@ -40,9 +46,7 @@ describe("the box's ready-made 'Mechs", () => {
 
   it("gives every row a name of its own, so the twenty-four are told apart", () => {
     const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={() => undefined} />);
-    const names = within(view.container)
-      .getAllByRole("button", { name: /^Add / })
-      .map((button) => button.textContent?.trim() ?? "");
+    const names = ownButtons(view.container).map((button) => button.textContent?.trim() ?? "");
     expect(names).toHaveLength(24);
     expect(new Set(names).size).toBe(24);
   });
@@ -83,13 +87,13 @@ describe("the Third Edition box's ready-made 'Mechs", () => {
 
   it("lists the fourteen sheets, each OFFICIAL and named with the sheet it is printed on", () => {
     const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
-    const rows = within(view.container).getAllByRole("listitem");
+    const rows = ownRows(view.container);
     expect(rows).toHaveLength(14);
     for (const item of rows) expect(item.textContent, item.textContent ?? "").toContain("OFFICIAL");
     // The sheets print no page number: the row names its place in the booklet, and the years are the sheets' Technology Base (ruling 29).
     expect(rows.some((item) => item.textContent?.includes("LCT-1V Locust, sheet 1"))).toBe(true);
     const years = [...new Set(designs().map((design) => design.year).filter((year): year is number => year !== undefined))].sort((a, b) => a - b);
-    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => Number(heading.textContent))).toEqual(years);
+    expect(ownHeadings(view.container).map((heading) => Number(heading.textContent))).toEqual(years);
   });
 
   it("takes one as a design of this edition, marked OFFICIAL on the sheet that prints it", async () => {
@@ -155,8 +159,8 @@ describe("the Rules of Warfare's ready-made units", () => {
   const row = () => rulesetOf("rules-of-warfare");
   it("lists the nineteen designs of its two books under each book's name", () => {
     const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
-    expect(within(view.container).getAllByRole("listitem")).toHaveLength(19);
-    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => heading.textContent)).toEqual([
+    expect(ownRows(view.container)).toHaveLength(19);
+    expect(ownHeadings(view.container).map((heading) => heading.textContent)).toEqual([
       "CityTech, Second Edition",
       "BattleTech Compendium: The Rules of Warfare",
     ]);
@@ -170,5 +174,26 @@ describe("the Rules of Warfare's ready-made units", () => {
     await user.click(within(view.container).getByRole("button", { name: "Add Vedette" }));
     const made = add.mock.calls[0]?.[0] as VehicleRecord | undefined;
     expect([made?.editionId, made?.motive, made?.tons, made?.official?.book, made?.official?.page]).toEqual(["rules-of-warfare", "tracked", 50, "CityTech, Second Edition", 85]);
+  });
+});
+
+describe("the designs of BattleTechnology magazine", () => {
+  it("are offered by a FASA-era book as OFFICIAL and by a current book as Licensed non-canon, each taken as a unit of that edition", async () => {
+    const user = userEvent.setup();
+    const add = vi.fn<(made: ReadyMadeUnit) => void>();
+    // The Manual (1987) has no list of its own: the magazine's two 1987 designs are all it shows, under their own heading.
+    const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />);
+    const rows = within(manual.container).getAllByRole("listitem");
+    expect(rows).toHaveLength(2);
+    for (const item of rows) expect(item.textContent, item.textContent ?? "").toContain("OFFICIAL");
+    expect(rows[0]?.textContent).toContain("BattleTechnology Issue 0101, p. 41");
+    manual.unmount();
+    // Total Warfare has no ruleset of its own: the edition id the page holds names it.
+    const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
+    expect(within(current.container).getAllByRole("listitem")).toHaveLength(MAGAZINE_DESIGNS.length);
+    expect(within(current.container).getAllByText(/Licensed non-canon here, not OFFICIAL/)).toHaveLength(MAGAZINE_DESIGNS.length);
+    await user.click(within(current.container).getByRole("button", { name: "Add FLC-4N Falcon" }));
+    const falcon = add.mock.calls[0]?.[0] as MechRecord | undefined;
+    expect([falcon?.editionId, falcon?.rulesLevel, falcon?.official]).toEqual(["total-warfare", "licensed-noncanon", undefined]);
   });
 });

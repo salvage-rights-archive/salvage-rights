@@ -10,6 +10,7 @@ import { SECOND_EDITION_READY_MADE_LIST } from "../data/second-edition-ready-mad
 import { THIRD_EDITION_READY_MADE_LIST } from "../data/third-edition-ready-made";
 import { FOURTH_EDITION_READY_MADE_LIST } from "../data/fourth-edition-ready-made";
 import { RULES_OF_WARFARE_READY_MADE_LIST } from "../data/rules-of-warfare-ready-made";
+import { magazineListFor } from "../data/battletechnology-designs";
 
 /** Each edition's designs that print outside the other editions' lists, by the edition id a record of it carries. */
 const LISTS: Readonly<Record<string, readonly ReadyMadeDesign[]>> = {
@@ -25,6 +26,6 @@ export const correctionsOfDesign = (design: Pick<ReadyMadeDesign, "slips">): str
 
 /** What a ready-made design's print gets wrong, as notes for the unit's editor and sheet. */
 export function printCorrectionsOf(record: Pick<MechRecord, "id" | "editionId">): string[] {
-  const design = LISTS[record.editionId]?.find((one) => one.id === record.id);
+  const design = [...(LISTS[record.editionId] ?? []), ...magazineListFor(record.editionId)].find((one) => one.id === record.id);
   return design === undefined ? [] : correctionsOfDesign(design);
 }
