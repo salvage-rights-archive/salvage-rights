@@ -45,7 +45,7 @@ const derived = (b: Built, id: string) => b.derived.find((d) => d.id === id)?.va
 describe("the module", () => {
   it("is registered, and its data has one row for each id", () => {
     expect(moduleOf("mw1")).toBe(MW1);
-    expect(MODULES.mw2).toBeUndefined();
+    expect(MODULES.mw3).toBeUndefined();
     const dupes = (list: string[]): string[] => list.filter((x, i) => list.indexOf(x) !== i);
     expect(dupes(MW1.options.map((o) => `${o.group}/${o.id}`))).toEqual([]);
     expect(dupes(MW1.skills.map((s) => s.id))).toEqual([]);

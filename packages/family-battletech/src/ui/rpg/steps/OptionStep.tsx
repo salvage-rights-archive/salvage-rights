@@ -1,6 +1,6 @@
 // A step where one option of a list is taken: a class, a skill package, a handedness, a vehicle.
 import { useId } from "react";
-import { setOption } from "../picks";
+import { applyTemplate, setOption } from "../picks";
 import OptionRow from "./OptionRow";
 import Within from "./Within";
 import { offered } from "./common";
@@ -22,7 +22,12 @@ export default function OptionStep({ built, step, edit }: StepProps<"option">) {
         </li>
       )}
       {options.map((option) => (
-        <OptionRow key={option.id} built={built} option={option} type="radio" name={group} checked={taken.includes(option.id)} onChange={() => { edit((c) => { setOption(c, step.id, option.id); }); }}>
+        <OptionRow key={option.id} built={built} option={option} type="radio" name={group} checked={taken.includes(option.id)} onChange={() => {
+          edit((c) => {
+            setOption(c, step.id, option.id);
+            if (option.template) applyTemplate(c, option.template);
+          });
+        }}>
           <Within
             built={built}
             option={option}
