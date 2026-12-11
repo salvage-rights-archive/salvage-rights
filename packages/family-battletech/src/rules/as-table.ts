@@ -2,7 +2,7 @@
 // are given in (`Roll2d6`) so the page can roll for the player or take what was typed. The unit rules are in as-play.ts.
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
 import type { CritKind } from "../data/alpha-strike";
-import { applyEndPhase, critKind, currentDamage, currentMove, fireControlModifier, motiveResult, newPlayState, stage, tracksHeat } from "./as-play";
+import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, stage, tracksHeat } from "./as-play";
 import type { MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
 import { formatDamage } from "./as-unit";
 import type { AsCard } from "./as-unit";
@@ -87,7 +87,7 @@ export function applyMotive(play: PlayState, result: MotiveResult): PlayState {
 }
 
 /** What a weapon attack by this unit adds to its Target Number now: 2 for each Fire Control Hit and its heat level (ASCE pp. 50, 52). */
-export const attackModifier = (play: PlayState, card: AsCard): number => fireControlModifier(play) + (tracksHeat(card) ? play.heat : 0);
+export const attackModifier = (play: PlayState, card: AsCard, spas: readonly string[] = []): number => fireControlModifier(play) + (tracksHeat(card) ? effectiveHeat(play, spas) : 0);
 
 export interface CrippleCheck {
   id: "structure" | "damage" | "move";
@@ -116,7 +116,7 @@ export function crippleChecks(play: PlayState, card: AsCard): CrippleCheck[] {
 }
 
 /** The End Phase for every unit, then the next turn: staged damage lands, heat is settled, the per-turn answers are cleared. Every roll made is noted. */
-export function endTurn(table: TableState, cards: readonly AsCard[], roll: Roll2d6): TableState {
+export function endTurn(table: TableState, cards: readonly AsCard[], roll: Roll2d6, spas: readonly (readonly string[])[] = []): TableState {
   const last: TableState["last"] = [];
   const units = table.units.map((u, index): TableUnit => {
     const card = cards[index];
@@ -128,7 +128,7 @@ export function endTurn(table: TableState, cards: readonly AsCard[], roll: Roll2
       return value;
     };
     const staged = u.external > 0 ? [...u.play.staged, { damage: 0, heat: u.external }] : u.play.staged;
-    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate });
+    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true });
     for (const event of [...noted, ...result.events]) last.push({ index, event });
     return { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false };
   });

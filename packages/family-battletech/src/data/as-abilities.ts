@@ -5,7 +5,7 @@
 
 /**
  * The unit kinds an SPA may be given to, as type codes (p. 28) or one of: `vtol` (a vehicle with the v movement mode), `airborne` (the
- * aerospace types and VTOLs), `ground` (anything that is not airborne).
+ * aerospace types and VTOLs), `ground` (anything that is not airborne), `non-aero` (anything but the aerospace types; VTOLs count).
  */
 export type AsAbilityKind = string;
 
@@ -34,7 +34,8 @@ export const AS_SPAS: AsSpa[] = [
   spa("blood-stalker", "Blood Stalker", 2, 93),
   spa("cluster-hitter", "Cluster Hitter", 2, 93),
   spa("combat-intuition", "Combat Intuition", 3, 93),
-  spa("cross-country", "Cross-Country", 2, 93, { kinds: ["CV", "SV"] }),
+  // "Ground vehicles" (ASCE errata v7.02, Cross-Country p. 93): VTOL and WiGE vehicles are air vehicles and do not qualify.
+  spa("cross-country", "Cross-Country", 2, 93, { kinds: ["ground-vehicle"] }),
   spa("demoralizer", "Demoralizer", 3, 93),
   spa("dodge", "Dodge", 2, 95, { kinds: MECHS_PROTO }),
   spa("dust-off", "Dust-Off", 2, 95, { kinds: FLYERS }),
@@ -63,7 +64,8 @@ export const AS_SPAS: AsSpa[] = [
   spa("oblique-attacker", "Oblique Attacker", 1, 98),
   spa("range-master", "Range Master", 2, 98),
   spa("ride-the-wash", "Ride the Wash", 4, 98, { kinds: ["airborne"] }),
-  spa("sandblaster", "Sandblaster", 2, 99),
+  // Unit Type "Any non-aero": Campaign Operations errata v5.0, p. 79 (the ASCE table, p. 99, still prints "Any").
+  spa("sandblaster", "Sandblaster", 2, 99, { kinds: ["non-aero"] }),
   spa("shaky-stick", "Shaky Stick", 2, 99, { kinds: ["airborne"] }),
   spa("sharpshooter", "Sharpshooter", 4, 99),
   spa("slugger", "Slugger", 1, 99, { kinds: MECHS }),
