@@ -18,6 +18,7 @@ import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "..
 import { loadCatalog } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { ammoBinCost, ammoBinPrice, ammoPriceOf, priceOf, unitCost } from "./cost";
+import { eachRow } from "./each-row";
 import { bipedRecord, mount } from "./fixtures";
 import type { MechRecord, Mount } from "./mech";
 import { stemOf } from "./walk";
@@ -80,59 +81,61 @@ function handMech(editionId: string, patch: Partial<MechRecord> = {}): MechRecor
 const byLabel = (record: MechRecord, options = {}) => Object.fromEntries(unitCost(record, catalog, options).lines.map((l) => [l.label.replace(/ \(.*/, ""), l.cost]));
 
 describe("a 'Mech priced from the book's table", () => {
-  it("works out every line and the total as the page does", () => {
-    const cost = unitCost(handMech(EDITION), catalog);
-    expect(cost.unpriced).toEqual([]);
-    expect(cost.lines.map((l) => [l.label.replace(/ \(.*/, ""), Math.round(l.cost * 1000) / 1000])).toEqual([
-      ["Cockpit", 200_000],
-      ["Life support", 50_000],
-      ["Sensors", 100_000],
-      ["Musculature", 100_000],
-      ["Internal structure", 20_000],
-      ["Actuators", 58_000],
-      ["Engine", 666_666.667],
-      ["Gyro", 600_000],
-      ["Heat sinks", 4_000],
-      ["Armor", 50_000],
-      ["Jump jets", 90_000],
-      ["AC/10", 200_000],
-      ["Autocannon/10 Ammo", 6_000],
-      ["Medium Laser", 40_000],
-      ["Medium Laser", 40_000],
-    ]);
-    expect(cost.structural).toBeCloseTo(1_938_666.667, 3);
-    expect(cost.equipment).toBe(286_000);
-    expect(cost.conversion).toBe(0);
-    expect(cost.multiplier).toBe(1.5);
-    expect(cost.total).toBe(3_337_000);
-  });
-  it("leaves the ammunition out under Total Warfare, whose formulas are otherwise equal, and cites TechManual there", () => {
-    const current = unitCost(handMech("total-warfare"), catalog);
-    expect(current.total).toBe(3_328_000);
-    expect(current.lines.every((l) => l.cite.book === "TechManual")).toBe(true);
-  });
-  it("cites the book's table (p. 149) for the structural lines and its price list (p. 151) for the weapons", () => {
-    const cost = unitCost(handMech(EDITION), catalog);
-    const pages = cost.lines.map((l) => [l.label.replace(/ \(.*/, ""), l.cite.book, l.cite.page]);
-    expect(pages).toEqual([
-      ...["Cockpit", "Life support", "Sensors", "Musculature", "Internal structure", "Actuators", "Engine", "Gyro", "Heat sinks", "Armor", "Jump jets"].map((label) => [label, BOOK, 149]),
-      ["AC/10", BOOK, 151],
-      ["Autocannon/10 Ammo", BOOK, 151],
-      ["Medium Laser", BOOK, 151],
-      ["Medium Laser", BOOK, 151],
-    ]);
-  });
-  it("prices an OmniMech with the conversion cost (a quarter of the rest) added before the final multiplier (p. 149)", () => {
-    const cost = unitCost(handMech(EDITION), catalog, { omni: true });
-    expect(cost.conversion).toBeCloseTo(556_166.667, 3);
-    expect(cost.multiplier).toBe(1.5);
-    expect(cost.total).toBe(4_171_250);
-    const conversion = cost.lines.find((l) => l.label === "OmniMech conversion");
-    expect(conversion?.cite).toEqual({ book: BOOK, page: 149 });
-    expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).total).toBe(4_160_000);
-    expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).conversion).toBe(0);
-    expect(byLabel(handMech(EDITION), { omni: true })["OmniMech conversion"]).toBeCloseTo(556_166.667, 3);
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["works out every line and the total as the page does", () => {
+      const cost = unitCost(handMech(EDITION), catalog);
+      expect(cost.unpriced).toEqual([]);
+      expect(cost.lines.map((l) => [l.label.replace(/ \(.*/, ""), Math.round(l.cost * 1000) / 1000])).toEqual([
+        ["Cockpit", 200_000],
+        ["Life support", 50_000],
+        ["Sensors", 100_000],
+        ["Musculature", 100_000],
+        ["Internal structure", 20_000],
+        ["Actuators", 58_000],
+        ["Engine", 666_666.667],
+        ["Gyro", 600_000],
+        ["Heat sinks", 4_000],
+        ["Armor", 50_000],
+        ["Jump jets", 90_000],
+        ["AC/10", 200_000],
+        ["Autocannon/10 Ammo", 6_000],
+        ["Medium Laser", 40_000],
+        ["Medium Laser", 40_000],
+      ]);
+      expect(cost.structural).toBeCloseTo(1_938_666.667, 3);
+      expect(cost.equipment).toBe(286_000);
+      expect(cost.conversion).toBe(0);
+      expect(cost.multiplier).toBe(1.5);
+      expect(cost.total).toBe(3_337_000);
+    }],
+    ["leaves the ammunition out under Total Warfare, whose formulas are otherwise equal, and cites TechManual there", () => {
+      const current = unitCost(handMech("total-warfare"), catalog);
+      expect(current.total).toBe(3_328_000);
+      expect(current.lines.every((l) => l.cite.book === "TechManual")).toBe(true);
+    }],
+    ["cites the book's table (p. 149) for the structural lines and its price list (p. 151) for the weapons", () => {
+      const cost = unitCost(handMech(EDITION), catalog);
+      const pages = cost.lines.map((l) => [l.label.replace(/ \(.*/, ""), l.cite.book, l.cite.page]);
+      expect(pages).toEqual([
+        ...["Cockpit", "Life support", "Sensors", "Musculature", "Internal structure", "Actuators", "Engine", "Gyro", "Heat sinks", "Armor", "Jump jets"].map((label) => [label, BOOK, 149]),
+        ["AC/10", BOOK, 151],
+        ["Autocannon/10 Ammo", BOOK, 151],
+        ["Medium Laser", BOOK, 151],
+        ["Medium Laser", BOOK, 151],
+      ]);
+    }],
+    ["prices an OmniMech with the conversion cost (a quarter of the rest) added before the final multiplier (p. 149)", () => {
+      const cost = unitCost(handMech(EDITION), catalog, { omni: true });
+      expect(cost.conversion).toBeCloseTo(556_166.667, 3);
+      expect(cost.multiplier).toBe(1.5);
+      expect(cost.total).toBe(4_171_250);
+      const conversion = cost.lines.find((l) => l.label === "OmniMech conversion");
+      expect(conversion?.cite).toEqual({ book: BOOK, page: 149 });
+      expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).total).toBe(4_160_000);
+      expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).conversion).toBe(0);
+      expect(byLabel(handMech(EDITION), { omni: true })["OmniMech conversion"]).toBeCloseTo(556_166.667, 3);
+    }],
+  ])("a 'Mech priced from the book's table: %s", (_name, run) => run());
 });
 
 // ---------------------------------------------------------------------------------------------------------------------------------
@@ -162,133 +165,137 @@ const LRM20: [string, string] = ["lrm-20-is", "LRM 20"];
 const LL: [string, string] = ["large-laser-is", "Large Laser"];
 
 describe("a 'Mech's ammunition under the edition", () => {
-  it("buys the Wasp WSP-1A's ton of SRM 2 ammunition: (1,295,200 + 50,000 + 27,000) x 1.2 = 1,646,640, the printed cost", () => {
-    // 20 t, 120 engine, 6 jump jets, 10 sinks, 48 armor points (3 t). Structural 1,295,200 (cockpit 200,000 + life support 50,000 + sensors 40,000 + musculature 40,000
-    // + structure 8,000 + actuators 23,200 + engine 160,000 + gyro 600,000 + jump jets 144,000 + armor 30,000). Weapons: medium laser 40,000 + SRM 2 10,000.
-    // Ammunition: 1 t x 27,000. Multiplier 1 + 20 / 100.
-    const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), catalog);
-    expect(cost.unpriced).toEqual([]);
-    expect(cost.structural).toBe(1_295_200);
-    expect(cost.equipment).toBe(77_000);
-    expect(cost.total).toBe(1_646_640);
-    const bin = cost.lines.find((l) => /Ammo/.test(l.label));
-    expect([bin?.cost, bin?.how, bin?.cite]).toEqual([27_000, "27,000 x 1 t", { book: BOOK, page: 151 }]);
-  });
-  it("buys the Stinger STG-3R's ton of machine gun ammunition: (1,295,200 + 50,000 + 1,000) x 1.2 = 1,615,440", () => {
-    // Same 20 t chassis as the Wasp; weapons medium laser 40,000 + two machine guns 5,000 each = 50,000; ammunition 1 t x 1,000.
-    expect(unitCost(sheetMech(20, 120, 6, 10, 48, [ML, MG, MG], ["ammo-machine-gun-is"]), catalog).total).toBe(1_615_440);
-  });
-  it("buys the Phoenix Hawk PXH-1's ton of machine gun ammunition: (2,614,200 + 190,000 + 1,000) x 1.45 = 4,067,540", () => {
-    // 45 t, 270 engine, 6 jump jets, 10 sinks, 128 armor points (8 t = 80,000, the rest of the structural total after the fixed lines).
-    // Weapons: large laser 100,000 + two medium lasers 80,000 + two machine guns 10,000 = 190,000; ammunition 1 t x 1,000.
-    const cost = unitCost(sheetMech(45, 270, 6, 10, 128, [LL, ML, ML, MG, MG], ["ammo-machine-gun-is"]), catalog);
-    expect(cost.structural).toBe(2_614_200);
-    expect(cost.total).toBe(4_067_540);
-  });
-  it("buys the Archer ARC-2R's four tons of LRM 20 ammunition: (2,975,866.67 + 660,000 + 120,000) x 1.7 = 6,384,973.34, printed as 6,384,974", () => {
-    // 70 t, 280 engine, no jets, 20 single sinks (10 paid, 20,000), 176 armor points (11 t = 110,000). Structural 2,975,866.67 (the engine's third).
-    // Weapons: two LRM 20 at 250,000 + four medium lasers at 40,000 = 660,000. Ammunition: four 1-ton bins x 30,000.
-    const cost = unitCost(sheetMech(70, 280, 0, 20, 176, [LRM20, LRM20, ML, ML, ML, ML], Array(4).fill("ammo-lrm-20-is") as string[]), catalog);
-    expect(cost.structural).toBeCloseTo(2_975_866.667, 3);
-    expect(cost.lines.filter((l) => /Ammo/.test(l.label)).map((l) => l.cost)).toEqual([30_000, 30_000, 30_000, 30_000]);
-    expect(cost.total).toBe(6_384_973.34);
-    expect(Math.ceil(cost.total)).toBe(6_384_974);
-  });
-  it("leaves a 'Mech with no ammunition as it was", () => {
-    const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], []), catalog);
-    expect(cost.total).toBe(1_614_240);
-    expect(cost.lines.some((l) => /Ammo/.test(l.label))).toBe(false);
-  });
-  it("prices a half-ton bin at half the ton, a special munition as a multiple of its weapon's standard round, and names a bin the book prices no way", () => {
-    const half = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, MG], ["ammo-machine-gun-half-is"]), catalog);
-    expect(half.lines.find((l) => /Ammo/.test(l.label))?.cost).toBe(500);
-    const swarm = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, LRM20], ["ammo-swarm-is"]), catalog);
-    expect(swarm.lines.find((l) => /Ammo|Swarm/.test(l.label))?.cost).toBe(60_000); // 2 x 30,000 x 1 t
-    expect(swarm.unpriced).toEqual([]);
-    const lone = unitCost(sheetMech(20, 120, 6, 10, 48, [ML], ["ammo-swarm-is"]), catalog);
-    expect(lone.unpriced.map((u) => u.id)).toEqual(["ammo-swarm-is"]);
-    const unlisted = unitCost(sheetMech(20, 120, 6, 10, 48, [ML], ["ammo-er-atm-clan"]), catalog);
-    expect(unlisted.unpriced.map((u) => u.id)).toEqual(["ammo-er-atm-clan"]);
-  });
-  it("leaves a current-edition 'Mech's cost without ammunition (TechManual p. 282)", () => {
-    const record = { ...sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), editionId: "total-warfare" };
-    const cost = unitCost(record, catalog);
-    expect(cost.lines.some((l) => /Ammo/.test(l.label))).toBe(false);
-    expect(cost.total).toBe(1_614_240);
-  });
-  it("keeps the OmniMech conversion a quarter of the structural cost and the weapons and equipment together, the ammunition counted as equipment (p. 149)", () => {
-    // Our reading of "Weapons and Equipment Cost": the p. 151 list prices ammunition among the weapons, so the bin is part of that cost.
-    const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), catalog, { omni: true });
-    expect(cost.conversion).toBe(0.25 * (1_295_200 + 77_000));
-    expect(cost.total).toBe(2_058_300);
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["buys the Wasp WSP-1A's ton of SRM 2 ammunition: (1,295,200 + 50,000 + 27,000) x 1.2 = 1,646,640, the printed cost", () => {
+      // 20 t, 120 engine, 6 jump jets, 10 sinks, 48 armor points (3 t). Structural 1,295,200 (cockpit 200,000 + life support 50,000 + sensors 40,000 + musculature 40,000
+      // + structure 8,000 + actuators 23,200 + engine 160,000 + gyro 600,000 + jump jets 144,000 + armor 30,000). Weapons: medium laser 40,000 + SRM 2 10,000.
+      // Ammunition: 1 t x 27,000. Multiplier 1 + 20 / 100.
+      const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), catalog);
+      expect(cost.unpriced).toEqual([]);
+      expect(cost.structural).toBe(1_295_200);
+      expect(cost.equipment).toBe(77_000);
+      expect(cost.total).toBe(1_646_640);
+      const bin = cost.lines.find((l) => /Ammo/.test(l.label));
+      expect([bin?.cost, bin?.how, bin?.cite]).toEqual([27_000, "27,000 x 1 t", { book: BOOK, page: 151 }]);
+    }],
+    ["buys the Stinger STG-3R's ton of machine gun ammunition: (1,295,200 + 50,000 + 1,000) x 1.2 = 1,615,440", () => {
+      // Same 20 t chassis as the Wasp; weapons medium laser 40,000 + two machine guns 5,000 each = 50,000; ammunition 1 t x 1,000.
+      expect(unitCost(sheetMech(20, 120, 6, 10, 48, [ML, MG, MG], ["ammo-machine-gun-is"]), catalog).total).toBe(1_615_440);
+    }],
+    ["buys the Phoenix Hawk PXH-1's ton of machine gun ammunition: (2,614,200 + 190,000 + 1,000) x 1.45 = 4,067,540", () => {
+      // 45 t, 270 engine, 6 jump jets, 10 sinks, 128 armor points (8 t = 80,000, the rest of the structural total after the fixed lines).
+      // Weapons: large laser 100,000 + two medium lasers 80,000 + two machine guns 10,000 = 190,000; ammunition 1 t x 1,000.
+      const cost = unitCost(sheetMech(45, 270, 6, 10, 128, [LL, ML, ML, MG, MG], ["ammo-machine-gun-is"]), catalog);
+      expect(cost.structural).toBe(2_614_200);
+      expect(cost.total).toBe(4_067_540);
+    }],
+    ["buys the Archer ARC-2R's four tons of LRM 20 ammunition: (2,975,866.67 + 660,000 + 120,000) x 1.7 = 6,384,973.34, printed as 6,384,974", () => {
+      // 70 t, 280 engine, no jets, 20 single sinks (10 paid, 20,000), 176 armor points (11 t = 110,000). Structural 2,975,866.67 (the engine's third).
+      // Weapons: two LRM 20 at 250,000 + four medium lasers at 40,000 = 660,000. Ammunition: four 1-ton bins x 30,000.
+      const cost = unitCost(sheetMech(70, 280, 0, 20, 176, [LRM20, LRM20, ML, ML, ML, ML], Array(4).fill("ammo-lrm-20-is") as string[]), catalog);
+      expect(cost.structural).toBeCloseTo(2_975_866.667, 3);
+      expect(cost.lines.filter((l) => /Ammo/.test(l.label)).map((l) => l.cost)).toEqual([30_000, 30_000, 30_000, 30_000]);
+      expect(cost.total).toBe(6_384_973.34);
+      expect(Math.ceil(cost.total)).toBe(6_384_974);
+    }],
+    ["leaves a 'Mech with no ammunition as it was", () => {
+      const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], []), catalog);
+      expect(cost.total).toBe(1_614_240);
+      expect(cost.lines.some((l) => /Ammo/.test(l.label))).toBe(false);
+    }],
+    ["prices a half-ton bin at half the ton, a special munition as a multiple of its weapon's standard round, and names a bin the book prices no way", () => {
+      const half = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, MG], ["ammo-machine-gun-half-is"]), catalog);
+      expect(half.lines.find((l) => /Ammo/.test(l.label))?.cost).toBe(500);
+      const swarm = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, LRM20], ["ammo-swarm-is"]), catalog);
+      expect(swarm.lines.find((l) => /Ammo|Swarm/.test(l.label))?.cost).toBe(60_000); // 2 x 30,000 x 1 t
+      expect(swarm.unpriced).toEqual([]);
+      const lone = unitCost(sheetMech(20, 120, 6, 10, 48, [ML], ["ammo-swarm-is"]), catalog);
+      expect(lone.unpriced.map((u) => u.id)).toEqual(["ammo-swarm-is"]);
+      const unlisted = unitCost(sheetMech(20, 120, 6, 10, 48, [ML], ["ammo-er-atm-clan"]), catalog);
+      expect(unlisted.unpriced.map((u) => u.id)).toEqual(["ammo-er-atm-clan"]);
+    }],
+    ["leaves a current-edition 'Mech's cost without ammunition (TechManual p. 282)", () => {
+      const record = { ...sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), editionId: "total-warfare" };
+      const cost = unitCost(record, catalog);
+      expect(cost.lines.some((l) => /Ammo/.test(l.label))).toBe(false);
+      expect(cost.total).toBe(1_614_240);
+    }],
+    ["keeps the OmniMech conversion a quarter of the structural cost and the weapons and equipment together, the ammunition counted as equipment (p. 149)", () => {
+      // Our reading of "Weapons and Equipment Cost": the p. 151 list prices ammunition among the weapons, so the bin is part of that cost.
+      const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), catalog, { omni: true });
+      expect(cost.conversion).toBe(0.25 * (1_295_200 + 77_000));
+      expect(cost.total).toBe(2_058_300);
+    }],
+  ])("a 'Mech's ammunition under the edition: %s", (_name, run) => run());
 });
 
 // ---------------------------------------------------------------------------------------------------------------------------------
 // The price list (p. 151)
 // ---------------------------------------------------------------------------------------------------------------------------------
 describe("the book's price list", () => {
-  it("prices the Light Active Probe at 150,000 under the edition and 50,000 under Total Warfare", () => {
-    const edition = priceOf(row("light-active-probe-clan"), EDITION);
-    expect([edition?.price, edition?.cite]).toEqual([150_000, { book: BOOK, page: 151 }]);
-    expect(priceOf(row("light-active-probe-clan", "total-warfare"))?.price).toBe(50_000);
-    const record = handMech(EDITION, { techBase: "clan", mounts: [named("Light Active Probe", mount("p", "light-active-probe-clan", "HD", null))] });
-    expect(byLabel(record)["Light Active Probe"]).toBe(150_000);
-    expect(byLabel({ ...record, editionId: "total-warfare" })["Light Active Probe"]).toBe(50_000);
-  });
-  it("prices the Long Tom artillery at 450,000 and its ammunition at 10,000 a ton (p. 151)", () => {
-    for (const side of ["is", "clan"]) {
-      expect(priceOf(row(`long-tom-artillery-${side}`), EDITION)?.price).toBe(450_000);
-      expect(ammoPriceOf(row(`ammo-long-tom-artillery-${side}`), EDITION)?.price).toEqual({ perTon: 10_000 });
-      expect(ammoBinCost(row(`ammo-long-tom-artillery-${side}`), EDITION)).toBe(10_000);
-    }
-    // A current book prices the piece the same (TO:AUE p. 217), so the edition stores no price of its own: the lookup falls through.
-    expect(priceOf(row("long-tom-artillery-is", "total-warfare"))?.price).toBe(450_000);
-    expect(MASTER_RULES_REVISED_COST.prices["long-tom-artillery"]).toBeUndefined();
-  });
-  it("prices a half-ton bin at half the ton's price, not a whole ton's", () => {
-    expect(ammoBinCost(row("ammo-machine-gun-is"), EDITION)).toBe(1_000);
-    expect(ammoBinCost(row("ammo-machine-gun-half-is"), EDITION)).toBe(500);
-    expect(ammoBinCost(row("ammo-light-machine-gun-half-clan"), EDITION)).toBe(250);
-    expect(ammoBinCost(row("ammo-heavy-machine-gun-half-clan"), EDITION)).toBe(500);
-  });
-  it("prices a special munition as the book gives it: a price a ton, or a multiple of the standard round", () => {
-    expect(ammoPriceOf(row("ammo-inferno-is"), EDITION)?.price).toEqual({ perTon: 13_500 });
-    expect(ammoPriceOf(row("ammo-swarm-is"), EDITION)?.price).toEqual({ times: 2 });
-    expect(ammoPriceOf(row("ammo-swarm-i-clan"), EDITION)?.price).toEqual({ times: 3 });
-    expect(ammoPriceOf(row("ammo-thunder-vibrabomb-is"), EDITION)?.price).toEqual({ times: 2.5 });
-    expect(ammoPriceOf(row("ammo-arrow-iv-homing-is"), EDITION)?.price).toEqual({ perTon: 15_000 });
-    expect(ammoPriceOf(row("ammo-flare-lrm-is"), EDITION)?.price).toEqual({ times: 1 });
-    expect(ammoBinCost(row("ammo-swarm-is"), EDITION)).toBeUndefined();
-  });
-  it("is one function for the 'Mech and the vehicle, which differ only in the unit's word in what they say", () => {
-    // Swarm rounds are a multiple of the standard round of the launcher that fires them: with no launcher the reason names the unit asked for.
-    expect(ammoBinPrice(row("ammo-swarm-is"), 1, EDITION, [], catalog)).toBe("no weapon on the 'Mech fires it, so the standard round it is a multiple of is not known");
-    expect(ammoBinPrice(row("ammo-swarm-is"), 1, EDITION, [], catalog, { unit: "vehicle" })).toBe("no weapon on the vehicle fires it, so the standard round it is a multiple of is not known");
-    // A bin is the price a ton times its own tons, whatever the row's tons (a vehicle's bin has the size the player chose).
-    expect(ammoBinPrice(row("ammo-inferno-is"), 3, EDITION, [], catalog)).toMatchObject({ cost: 3 * 13_500 });
-  });
-  it("prices a single-shot launcher at half the launcher's price, as the list's Single-Shot Launchers row says (p. 151), citing the price page", () => {
-    const HALF: [id: string, price: number][] = [
-      ["srm-6-os-is", 40_000], ["srm-2-os-clan", 5_000], ["lrm-20-os-is", 125_000], ["lrm-5-os-clan", 15_000], ["mrm-10-os-is", 25_000], ["narc-missile-beacon-os-is", 50_000], ["narc-missile-beacon-os-clan", 50_000],
-    ];
-    for (const [id, price] of HALF) expect([id, priceOf(row(id), EDITION)]).toEqual([id, { price, cite: { book: BOOK, page: 151 }, checked: "page" }]);
-    // The improved single-shot launcher is a Level Three item (Maximum Tech p. 81: half a ton lighter, "at no additional cost"): the launcher's own price, not a fraction of it (review 9, T4).
-    expect(priceOf(row("lrm-10-ios-is"), EDITION)?.price).toBe(priceOf(row("lrm-10-is"), EDITION)?.price);
-    expect(priceOf(row("lrm-10-ios-is"), EDITION)?.cite).toEqual({ book: "Maximum Tech, Revised", page: 81 });
-    const cost = unitCost(handMech(EDITION, { mounts: [named("SRM 6 (OS)", mount("o", "srm-6-os-is", "RT", null))] }), catalog);
-    expect(cost.unpriced).toEqual([]);
-    expect(cost.lines.find((l) => l.label === "SRM 6 (OS)")?.cost).toBe(40_000);
-  });
-  it("gives no price under the edition to a row its book does not list, though a current book prints one", () => {
-    const ppc = row("light-ppc-is", "total-warfare");
-    expect(priceOf(ppc)?.price).toBeGreaterThan(0);
-    expect(priceOf(ppc, EDITION)).toBeUndefined();
-    const record = handMech(EDITION, { mounts: [mount("p", "light-ppc-is", "RA", null)] });
-    const cost = unitCost(record, catalog);
-    expect(cost.unpriced.map((u) => [u.id, u.why])).toEqual([["light-ppc-is", "Master Rules, Revised does not list it"]]);
-    expect(cost.lines.find((l) => l.label.startsWith("Light PPC"))).toBeUndefined();
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["prices the Light Active Probe at 150,000 under the edition and 50,000 under Total Warfare", () => {
+      const edition = priceOf(row("light-active-probe-clan"), EDITION);
+      expect([edition?.price, edition?.cite]).toEqual([150_000, { book: BOOK, page: 151 }]);
+      expect(priceOf(row("light-active-probe-clan", "total-warfare"))?.price).toBe(50_000);
+      const record = handMech(EDITION, { techBase: "clan", mounts: [named("Light Active Probe", mount("p", "light-active-probe-clan", "HD", null))] });
+      expect(byLabel(record)["Light Active Probe"]).toBe(150_000);
+      expect(byLabel({ ...record, editionId: "total-warfare" })["Light Active Probe"]).toBe(50_000);
+    }],
+    ["prices the Long Tom artillery at 450,000 and its ammunition at 10,000 a ton (p. 151)", () => {
+      for (const side of ["is", "clan"]) {
+        expect(priceOf(row(`long-tom-artillery-${side}`), EDITION)?.price).toBe(450_000);
+        expect(ammoPriceOf(row(`ammo-long-tom-artillery-${side}`), EDITION)?.price).toEqual({ perTon: 10_000 });
+        expect(ammoBinCost(row(`ammo-long-tom-artillery-${side}`), EDITION)).toBe(10_000);
+      }
+      // A current book prices the piece the same (TO:AUE p. 217), so the edition stores no price of its own: the lookup falls through.
+      expect(priceOf(row("long-tom-artillery-is", "total-warfare"))?.price).toBe(450_000);
+      expect(MASTER_RULES_REVISED_COST.prices["long-tom-artillery"]).toBeUndefined();
+    }],
+    ["prices a half-ton bin at half the ton's price, not a whole ton's", () => {
+      expect(ammoBinCost(row("ammo-machine-gun-is"), EDITION)).toBe(1_000);
+      expect(ammoBinCost(row("ammo-machine-gun-half-is"), EDITION)).toBe(500);
+      expect(ammoBinCost(row("ammo-light-machine-gun-half-clan"), EDITION)).toBe(250);
+      expect(ammoBinCost(row("ammo-heavy-machine-gun-half-clan"), EDITION)).toBe(500);
+    }],
+    ["prices a special munition as the book gives it: a price a ton, or a multiple of the standard round", () => {
+      expect(ammoPriceOf(row("ammo-inferno-is"), EDITION)?.price).toEqual({ perTon: 13_500 });
+      expect(ammoPriceOf(row("ammo-swarm-is"), EDITION)?.price).toEqual({ times: 2 });
+      expect(ammoPriceOf(row("ammo-swarm-i-clan"), EDITION)?.price).toEqual({ times: 3 });
+      expect(ammoPriceOf(row("ammo-thunder-vibrabomb-is"), EDITION)?.price).toEqual({ times: 2.5 });
+      expect(ammoPriceOf(row("ammo-arrow-iv-homing-is"), EDITION)?.price).toEqual({ perTon: 15_000 });
+      expect(ammoPriceOf(row("ammo-flare-lrm-is"), EDITION)?.price).toEqual({ times: 1 });
+      expect(ammoBinCost(row("ammo-swarm-is"), EDITION)).toBeUndefined();
+    }],
+    ["is one function for the 'Mech and the vehicle, which differ only in the unit's word in what they say", () => {
+      // Swarm rounds are a multiple of the standard round of the launcher that fires them: with no launcher the reason names the unit asked for.
+      expect(ammoBinPrice(row("ammo-swarm-is"), 1, EDITION, [], catalog)).toBe("no weapon on the 'Mech fires it, so the standard round it is a multiple of is not known");
+      expect(ammoBinPrice(row("ammo-swarm-is"), 1, EDITION, [], catalog, { unit: "vehicle" })).toBe("no weapon on the vehicle fires it, so the standard round it is a multiple of is not known");
+      // A bin is the price a ton times its own tons, whatever the row's tons (a vehicle's bin has the size the player chose).
+      expect(ammoBinPrice(row("ammo-inferno-is"), 3, EDITION, [], catalog)).toMatchObject({ cost: 3 * 13_500 });
+    }],
+    ["prices a single-shot launcher at half the launcher's price, as the list's Single-Shot Launchers row says (p. 151), citing the price page", () => {
+      const HALF: [id: string, price: number][] = [
+        ["srm-6-os-is", 40_000], ["srm-2-os-clan", 5_000], ["lrm-20-os-is", 125_000], ["lrm-5-os-clan", 15_000], ["mrm-10-os-is", 25_000], ["narc-missile-beacon-os-is", 50_000], ["narc-missile-beacon-os-clan", 50_000],
+      ];
+      for (const [id, price] of HALF) expect([id, priceOf(row(id), EDITION)]).toEqual([id, { price, cite: { book: BOOK, page: 151 }, checked: "page" }]);
+      // The improved single-shot launcher is a Level Three item (Maximum Tech p. 81: half a ton lighter, "at no additional cost"): the launcher's own price, not a fraction of it (review 9, T4).
+      expect(priceOf(row("lrm-10-ios-is"), EDITION)?.price).toBe(priceOf(row("lrm-10-is"), EDITION)?.price);
+      expect(priceOf(row("lrm-10-ios-is"), EDITION)?.cite).toEqual({ book: "Maximum Tech, Revised", page: 81 });
+      const cost = unitCost(handMech(EDITION, { mounts: [named("SRM 6 (OS)", mount("o", "srm-6-os-is", "RT", null))] }), catalog);
+      expect(cost.unpriced).toEqual([]);
+      expect(cost.lines.find((l) => l.label === "SRM 6 (OS)")?.cost).toBe(40_000);
+    }],
+    ["gives no price under the edition to a row its book does not list, though a current book prints one", () => {
+      const ppc = row("light-ppc-is", "total-warfare");
+      expect(priceOf(ppc)?.price).toBeGreaterThan(0);
+      expect(priceOf(ppc, EDITION)).toBeUndefined();
+      const record = handMech(EDITION, { mounts: [mount("p", "light-ppc-is", "RA", null)] });
+      const cost = unitCost(record, catalog);
+      expect(cost.unpriced.map((u) => [u.id, u.why])).toEqual([["light-ppc-is", "Master Rules, Revised does not list it"]]);
+      expect(cost.lines.find((l) => l.label.startsWith("Light PPC"))).toBeUndefined();
+    }],
+  ])("the book's price list: %s", (_name, run) => run());
 
   // What p. 151 prints for each row the book lists, by id without its tech base ending, written down from the page image apart from the code. A number is
   // C-bills each; perTon is for each ton of the item's weight. Heat sinks, jump jets and triple-strength myomer are priced by the structural table (p. 149)
@@ -340,55 +347,57 @@ describe("the book's price list", () => {
   const listedRows = MASTER_RULES_REVISED_LIST.map(([id]) => id);
   const stemOfAmmo = (id: string) => stemOf(id).replace(/-half$/, "");
 
-  it("prices every listed row as the page prints it, or names it as one the book prints no price for", () => {
-    const wrong: string[] = [];
-    for (const id of listedRows) {
-      const r = row(id);
-      if (r.kind === "ammunition") {
-        const found = ammoPriceOf(r, EDITION)?.price;
-        const printed = BOOK_AMMO[stemOfAmmo(id)];
-        if (NO_PRICE.includes(id)) {
-          if (found !== undefined) wrong.push(`${id} priced though the book prints none`);
-        } else if (printed === undefined) wrong.push(`${id} not in the test's page list`);
-        else if (JSON.stringify(found) !== JSON.stringify(typeof printed === "number" ? { perTon: printed } : printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
-      } else if (!BY_FORMULA.includes(stemOf(id))) {
-        const found = priceOf(r, EDITION)?.price;
-        // A single-shot launcher is "Half normal" (the Single-Shot Launchers row): half its launcher's printed price.
-        const launcher = r.oneShot ? BOOK_PRICE[stemOf(r.oneShot.of)] : undefined;
-        const printed = r.oneShot ? (typeof launcher === "number" ? launcher / 2 : undefined) : BOOK_PRICE[stemOf(id)];
-        if (printed === undefined) wrong.push(`${id} not in the test's page list`);
-        else if (JSON.stringify(found) !== JSON.stringify(printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
+  eachRow<[string, () => void | Promise<void>]>([
+    ["prices every listed row as the page prints it, or names it as one the book prints no price for", () => {
+      const wrong: string[] = [];
+      for (const id of listedRows) {
+        const r = row(id);
+        if (r.kind === "ammunition") {
+          const found = ammoPriceOf(r, EDITION)?.price;
+          const printed = BOOK_AMMO[stemOfAmmo(id)];
+          if (NO_PRICE.includes(id)) {
+            if (found !== undefined) wrong.push(`${id} priced though the book prints none`);
+          } else if (printed === undefined) wrong.push(`${id} not in the test's page list`);
+          else if (JSON.stringify(found) !== JSON.stringify(typeof printed === "number" ? { perTon: printed } : printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
+        } else if (!BY_FORMULA.includes(stemOf(id))) {
+          const found = priceOf(r, EDITION)?.price;
+          // A single-shot launcher is "Half normal" (the Single-Shot Launchers row): half its launcher's printed price.
+          const launcher = r.oneShot ? BOOK_PRICE[stemOf(r.oneShot.of)] : undefined;
+          const printed = r.oneShot ? (typeof launcher === "number" ? launcher / 2 : undefined) : BOOK_PRICE[stemOf(id)];
+          if (printed === undefined) wrong.push(`${id} not in the test's page list`);
+          else if (JSON.stringify(found) !== JSON.stringify(printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
+        }
       }
-    }
-    expect(wrong).toEqual([]);
-  });
-  it("prices every row only this book prints (`onlyEditions`)", () => {
-    const only = catalog.all().filter((r) => r.onlyEditions?.includes(EDITION));
-    expect(only.length).toBeGreaterThan(0);
-    // Maximum Tech lists rows it prints no price for (the targeting systems and the uplink), named in the edition's cost data.
-    const maximumTechNone = MASTER_RULES_REVISED_COST.levelThree?.unpriced ?? [];
-    const missing = only.filter((r) => (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined && !NO_PRICE.includes(r.id) && !maximumTechNone.includes(r.id));
-    expect(missing.map((r) => r.id)).toEqual([]);
-  });
-  it("names the rows with no printed price as unpriced, and nothing else", () => {
-    const none = listedRows.filter((id) => {
-      const r = row(id);
-      return !BY_FORMULA.includes(stemOf(id)) && (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined;
-    });
-    expect(none).toEqual(NO_PRICE);
-  });
-  it("keeps a current edition's prices and cites: TechManual's figure, whichever current edition id asks", () => {
-    const FIXED: [id: string, price: number | { perTon: number }, page: number][] = [
-      ["ac-10-is", 200_000, 290],
-      ["medium-laser-is", 40_000, 291],
-      ["hatchet-is", { perTon: 5_000 }, 292],
-    ];
-    for (const [id, price, page] of FIXED) {
-      for (const editionId of ["total-warfare", "classic"]) {
-        expect([id, editionId, priceOf(row(id, "total-warfare"), editionId)]).toEqual([id, editionId, { price, cite: { book: "TechManual", page }, checked: "page" }]);
+      expect(wrong).toEqual([]);
+    }],
+    ["prices every row only this book prints (`onlyEditions`)", () => {
+      const only = catalog.all().filter((r) => r.onlyEditions?.includes(EDITION));
+      expect(only.length).toBeGreaterThan(0);
+      // Maximum Tech lists rows it prints no price for (the targeting systems and the uplink), named in the edition's cost data.
+      const maximumTechNone = MASTER_RULES_REVISED_COST.levelThree?.unpriced ?? [];
+      const missing = only.filter((r) => (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined && !NO_PRICE.includes(r.id) && !maximumTechNone.includes(r.id));
+      expect(missing.map((r) => r.id)).toEqual([]);
+    }],
+    ["names the rows with no printed price as unpriced, and nothing else", () => {
+      const none = listedRows.filter((id) => {
+        const r = row(id);
+        return !BY_FORMULA.includes(stemOf(id)) && (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined;
+      });
+      expect(none).toEqual(NO_PRICE);
+    }],
+    ["keeps a current edition's prices and cites: TechManual's figure, whichever current edition id asks", () => {
+      const FIXED: [id: string, price: number | { perTon: number }, page: number][] = [
+        ["ac-10-is", 200_000, 290],
+        ["medium-laser-is", 40_000, 291],
+        ["hatchet-is", { perTon: 5_000 }, 292],
+      ];
+      for (const [id, price, page] of FIXED) {
+        for (const editionId of ["total-warfare", "classic"]) {
+          expect([id, editionId, priceOf(row(id, "total-warfare"), editionId)]).toEqual([id, editionId, { price, cite: { book: "TechManual", page }, checked: "page" }]);
+        }
       }
-    }
-  });
+    }],
+  ])("the book's price list against the page: %s", (_name, run) => run());
 });
 
 // ---------------------------------------------------------------------------------------------------------------------------------
@@ -421,56 +430,60 @@ describe("a part or item the book does not list", () => {
     expect(whyOf(record, name)).toEqual(["Master Rules, Revised prints no price for it"]);
     expect(lines(record, label)).toEqual([]);
   });
-  it("leaves a configuration the book does not list unpriced, with no actuators or structure line borrowed for it", () => {
-    const record = handMech(EDITION, { configuration: "tripod" });
-    const cost = unitCost(record, catalog);
-    expect(cost.unpriced.map((u) => u.why)).toContain("Master Rules, Revised prints no price for it");
-    expect(cost.lines.filter((l) => /^(Actuators|Internal structure)/.test(l.label))).toEqual([]);
-  });
-  it("leaves an item the book does not list unpriced before any special rule prices it: a retractable blade, a UMU, an improved jump jet", () => {
-    for (const id of ["retractable-blade-is", "umu-is", "prototype-improved-jump-jet-is", "environmental-sealing-is", "wheels-is"]) {
-      if (catalog.byId(id) === undefined) continue;
-      const record = handMech(EDITION, { mounts: [mount("x", id, "LA", null)] });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["leaves a configuration the book does not list unpriced, with no actuators or structure line borrowed for it", () => {
+      const record = handMech(EDITION, { configuration: "tripod" });
       const cost = unitCost(record, catalog);
-      expect([id, cost.unpriced.map((u) => [u.id, u.why])]).toEqual([id, [[id, "Master Rules, Revised does not list it"]]]);
-      expect([id, cost.lines.length]).toEqual([id, unitCost(handMech(EDITION, { mounts: [] }), catalog).lines.length]);
-    }
-  });
-  it("prices the parts Maximum Tech lists at the figures of its cost tables and cites its page: the XXL engine (p. 58), compact heat sinks and reactive armor (p. 88)", () => {
-    const cited = (record: MechRecord, start: string) => lines(record, start).map((l) => l.cite);
-    expect(cited(chassisWith({ engine: { type: "xxl", rating: 200 } }), "Engine")).toEqual([{ book: "Maximum Tech, Revised", page: 58 }]);
-    expect(cited(chassisWith({ heatSinks: { type: "compact", count: 12 } }), "Heat sinks")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
-    expect(cited(chassisWith({ heatSinks: { type: "single", count: 12, extra: [{ type: "compact", count: 2 }] } }), "Heat sinks (compact")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
-    expect(cited(chassisWith({ armorType: "reactive" }), "Armor")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
-    expect(cited(chassisWith({ cockpit: "small" }), "Cockpit")).toEqual([{ book: "Maximum Tech, Revised", page: 87 }]);
-    expect(cited(chassisWith({ gyro: "xl" }), "Gyro")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
-    for (const patch of [{ engine: { type: "xxl", rating: 200 } }, { heatSinks: { type: "compact", count: 12 } }, { armorType: "reactive" }] as Partial<MechRecord["chassis"]>[]) expect(unitCost(chassisWith(patch), catalog).unpriced.filter((u) => u.id === null)).toEqual([]);
-  });
-  it("still prices a part the book lists: a double heat sink, ferro-fibrous armor, an XL engine, endo steel", () => {
-    const record = chassisWith({ heatSinks: { type: "double", count: 12 }, armorType: "ferro-fibrous", engine: { type: "xl", rating: 200 }, structure: "endo-steel" });
-    expect(unitCost(record, catalog).unpriced.filter((u) => u.id === null)).toEqual([]);
-  });
+      expect(cost.unpriced.map((u) => u.why)).toContain("Master Rules, Revised prints no price for it");
+      expect(cost.lines.filter((l) => /^(Actuators|Internal structure)/.test(l.label))).toEqual([]);
+    }],
+    ["leaves an item the book does not list unpriced before any special rule prices it: a retractable blade, a UMU, an improved jump jet", () => {
+      for (const id of ["retractable-blade-is", "umu-is", "prototype-improved-jump-jet-is", "environmental-sealing-is", "wheels-is"]) {
+        if (catalog.byId(id) === undefined) continue;
+        const record = handMech(EDITION, { mounts: [mount("x", id, "LA", null)] });
+        const cost = unitCost(record, catalog);
+        expect([id, cost.unpriced.map((u) => [u.id, u.why])]).toEqual([id, [[id, "Master Rules, Revised does not list it"]]]);
+        expect([id, cost.lines.length]).toEqual([id, unitCost(handMech(EDITION, { mounts: [] }), catalog).lines.length]);
+      }
+    }],
+    ["prices the parts Maximum Tech lists at the figures of its cost tables and cites its page: the XXL engine (p. 58), compact heat sinks and reactive armor (p. 88)", () => {
+      const cited = (record: MechRecord, start: string) => lines(record, start).map((l) => l.cite);
+      expect(cited(chassisWith({ engine: { type: "xxl", rating: 200 } }), "Engine")).toEqual([{ book: "Maximum Tech, Revised", page: 58 }]);
+      expect(cited(chassisWith({ heatSinks: { type: "compact", count: 12 } }), "Heat sinks")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+      expect(cited(chassisWith({ heatSinks: { type: "single", count: 12, extra: [{ type: "compact", count: 2 }] } }), "Heat sinks (compact")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+      expect(cited(chassisWith({ armorType: "reactive" }), "Armor")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+      expect(cited(chassisWith({ cockpit: "small" }), "Cockpit")).toEqual([{ book: "Maximum Tech, Revised", page: 87 }]);
+      expect(cited(chassisWith({ gyro: "xl" }), "Gyro")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+      for (const patch of [{ engine: { type: "xxl", rating: 200 } }, { heatSinks: { type: "compact", count: 12 } }, { armorType: "reactive" }] as Partial<MechRecord["chassis"]>[]) expect(unitCost(chassisWith(patch), catalog).unpriced.filter((u) => u.id === null)).toEqual([]);
+    }],
+    ["still prices a part the book lists: a double heat sink, ferro-fibrous armor, an XL engine, endo steel", () => {
+      const record = chassisWith({ heatSinks: { type: "double", count: 12 }, armorType: "ferro-fibrous", engine: { type: "xl", rating: 200 }, structure: "endo-steel" });
+      expect(unitCost(record, catalog).unpriced.filter((u) => u.id === null)).toEqual([]);
+    }],
+  ])("a part or item the book does not list: %s", (_name, run) => run());
 });
 
 // ---------------------------------------------------------------------------------------------------------------------------------
 // The edition's own table: its shape, and one reading note
 // ---------------------------------------------------------------------------------------------------------------------------------
 describe("the edition's cost data", () => {
-  it("keeps equipment prices and ammunition prices apart", () => {
-    const { prices, ammo } = MASTER_RULES_REVISED_COST as unknown as { prices: Record<string, unknown>; ammo?: Record<string, unknown> };
-    expect(Object.keys(prices).filter((key) => key.startsWith("ammo-"))).toEqual([]);
-    expect(ammo).toBeDefined();
-    expect(Object.keys(ammo ?? {}).filter((key) => !key.startsWith("ammo-"))).toEqual([]);
-    for (const value of Object.values(ammo ?? {})) expect(value).toSatisfy((v: object) => "perTon" in v || "times" in v);
-  });
-  it("names only listed rows as ones the book prints no price for", () => {
-    const listed = [...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST].map(([id]) => id);
-    expect(MASTER_RULES_REVISED_COST.unpriced.filter((id) => !listed.includes(id))).toEqual([]);
-  });
-  it("gives the page of each table: the 'Mech's, the vehicle's, the ProtoMech's and the infantry's", () => {
-    expect((MASTER_RULES_REVISED_COST as unknown as { tables?: unknown }).tables).toEqual({ mech: 149, vehicle: 150, protomech: 150, infantry: 150 });
-    expect((MASTER_RULES_REVISED_COST as unknown as { tablePage?: unknown }).tablePage).toBeUndefined();
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["keeps equipment prices and ammunition prices apart", () => {
+      const { prices, ammo } = MASTER_RULES_REVISED_COST as unknown as { prices: Record<string, unknown>; ammo?: Record<string, unknown> };
+      expect(Object.keys(prices).filter((key) => key.startsWith("ammo-"))).toEqual([]);
+      expect(ammo).toBeDefined();
+      expect(Object.keys(ammo ?? {}).filter((key) => !key.startsWith("ammo-"))).toEqual([]);
+      for (const value of Object.values(ammo ?? {})) expect(value).toSatisfy((v: object) => "perTon" in v || "times" in v);
+    }],
+    ["names only listed rows as ones the book prints no price for", () => {
+      const listed = [...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST].map(([id]) => id);
+      expect(MASTER_RULES_REVISED_COST.unpriced.filter((id) => !listed.includes(id))).toEqual([]);
+    }],
+    ["gives the page of each table: the 'Mech's, the vehicle's, the ProtoMech's and the infantry's", () => {
+      expect((MASTER_RULES_REVISED_COST as unknown as { tables?: unknown }).tables).toEqual({ mech: 149, vehicle: 150, protomech: 150, infantry: 150 });
+      expect((MASTER_RULES_REVISED_COST as unknown as { tablePage?: unknown }).tablePage).toBeUndefined();
+    }],
+  ])("the edition's cost data: %s", (_name, run) => run());
 });
 
 describe("a Clan 'Mech under the edition", () => {
@@ -478,19 +491,21 @@ describe("a Clan 'Mech under the edition", () => {
     const base = handMech(EDITION, { techBase: "clan", ...patch });
     return { ...base, chassis: { ...base.chassis, engine: { type: "xl-clan", rating: 200 }, structure: "endo-steel-clan", heatSinks: { type: "double-clan", count: 12 } } };
   };
-  it("takes the book's one row for both bases, so says nothing of an assumed Inner Sphere price (p. 149)", () => {
-    expect(unitCost(clan(), catalog).notes).toEqual([]);
-    expect(unitCost({ ...clan(), editionId: "total-warfare" }, catalog).notes).toHaveLength(3);
-  });
-  it("charges the automatic CASE a location that holds ammunition at the table's CASE price, and says that is our reading (p. 136)", () => {
-    const record = clan({ mounts: [named("Machine Gun", mount("mg", "machine-gun-clan", "RA", null)), mount("a", "ammo-machine-gun-clan", "LT", null)] });
-    const cost = unitCost(record, catalog);
-    const line = cost.lines.find((l) => l.label === "CASE (LT)");
-    expect([line?.cost, line?.cite]).toEqual([50_000, { book: BOOK, page: 151 }]);
-    expect(line?.how).toContain("no separate price");
-    expect(line?.how).toContain("our reading");
-    expect(cost.lines.filter((l) => l.label.startsWith("CASE"))).toHaveLength(1);
-    const current = unitCost({ ...record, editionId: "total-warfare" }, catalog).lines.find((l) => l.label === "CASE (LT)");
-    expect(current?.how).toBe("50,000");
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["takes the book's one row for both bases, so says nothing of an assumed Inner Sphere price (p. 149)", () => {
+      expect(unitCost(clan(), catalog).notes).toEqual([]);
+      expect(unitCost({ ...clan(), editionId: "total-warfare" }, catalog).notes).toHaveLength(3);
+    }],
+    ["charges the automatic CASE a location that holds ammunition at the table's CASE price, and says that is our reading (p. 136)", () => {
+      const record = clan({ mounts: [named("Machine Gun", mount("mg", "machine-gun-clan", "RA", null)), mount("a", "ammo-machine-gun-clan", "LT", null)] });
+      const cost = unitCost(record, catalog);
+      const line = cost.lines.find((l) => l.label === "CASE (LT)");
+      expect([line?.cost, line?.cite]).toEqual([50_000, { book: BOOK, page: 151 }]);
+      expect(line?.how).toContain("no separate price");
+      expect(line?.how).toContain("our reading");
+      expect(cost.lines.filter((l) => l.label.startsWith("CASE"))).toHaveLength(1);
+      const current = unitCost({ ...record, editionId: "total-warfare" }, catalog).lines.find((l) => l.label === "CASE (LT)");
+      expect(current?.how).toBe("50,000");
+    }],
+  ])("a Clan 'Mech under the edition: %s", (_name, run) => run());
 });

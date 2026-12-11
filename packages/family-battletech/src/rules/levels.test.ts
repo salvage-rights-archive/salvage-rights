@@ -94,31 +94,33 @@ describe("chassis part levels", () => {
 describe("the level check", () => {
   const levelFindings = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.check === "level");
 
-  it("names an item above the unit's level with its page and the level it needs, and stops when the level is raised", () => {
-    const record = editRecord(bipedRecord({ rulesLevel: "standard" }), withMount("prototype"));
-    const [finding, ...rest] = levelFindings(record);
-    expect(rest).toEqual([]);
-    expect(finding).toMatchObject({ level: "error", where: { mountId: "extra" }, cite: { page: 330 } });
-    expect(finding?.message).toContain("Prototype Gun (equipment) is Experimental level; this unit is built at Standard level. It needs Experimental or higher.");
-    expect(levelFindings({ ...record, rulesLevel: "experimental" })).toEqual([]);
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["names an item above the unit's level with its page and the level it needs, and stops when the level is raised", () => {
+      const record = editRecord(bipedRecord({ rulesLevel: "standard" }), withMount("prototype"));
+      const [finding, ...rest] = levelFindings(record);
+      expect(rest).toEqual([]);
+      expect(finding).toMatchObject({ level: "error", where: { mountId: "extra" }, cite: { page: 330 } });
+      expect(finding?.message).toContain("Prototype Gun (equipment) is Experimental level; this unit is built at Standard level. It needs Experimental or higher.");
+      expect(levelFindings({ ...record, rulesLevel: "experimental" })).toEqual([]);
+    }],
 
-  it("holds Introductory to 3025 technology", () => {
-    const names = levelFindings(editRecord(bipedRecord({ rulesLevel: "introductory" }), (d) => void (d.chassis.heatSinks.type = "double"))).map((f) => f.message);
-    expect(names).toEqual([expect.stringContaining("Double (heat sink) is Standard level")]);
-  });
+    ["holds Introductory to 3025 technology", () => {
+      const names = levelFindings(editRecord(bipedRecord({ rulesLevel: "introductory" }), (d) => void (d.chassis.heatSinks.type = "double"))).map((f) => f.message);
+      expect(names).toEqual([expect.stringContaining("Double (heat sink) is Standard level")]);
+    }],
 
-  it("downgrades every error to a warning at Unlimited, where nothing is above the level", () => {
-    const record = editRecord(bipedRecord({ rulesLevel: "standard" }), (d) => {
-      withMount("prototype")(d);
-      d.armor.HD = { front: 12 };
-    });
-    expect(runChecks(record, catalog).filter((f) => f.level === "error").map((f) => f.check)).toEqual(expect.arrayContaining(["armor", "level"]));
-    const unlimited = runChecks({ ...record, rulesLevel: "unlimited" }, catalog);
-    expect(unlimited.filter((f) => f.level === "error")).toEqual([]);
-    expect(unlimited.filter((f) => f.check === "level")).toEqual([]);
-    expect(unlimited.filter((f) => f.check === "armor" && f.level !== "note").map((f) => f.level)).toEqual(["warning"]);
-  });
+    ["downgrades every error to a warning at Unlimited, where nothing is above the level", () => {
+      const record = editRecord(bipedRecord({ rulesLevel: "standard" }), (d) => {
+        withMount("prototype")(d);
+        d.armor.HD = { front: 12 };
+      });
+      expect(runChecks(record, catalog).filter((f) => f.level === "error").map((f) => f.check)).toEqual(expect.arrayContaining(["armor", "level"]));
+      const unlimited = runChecks({ ...record, rulesLevel: "unlimited" }, catalog);
+      expect(unlimited.filter((f) => f.level === "error")).toEqual([]);
+      expect(unlimited.filter((f) => f.check === "level")).toEqual([]);
+      expect(unlimited.filter((f) => f.check === "armor" && f.level !== "note").map((f) => f.level)).toEqual(["warning"]);
+    }],
+  ])("the level check: %s", (_name, run) => run());
 });
 
 describe("the Introductory level against the Quick-Start record sheets", () => {
@@ -132,30 +134,32 @@ describe("the Introductory level against the Quick-Start record sheets", () => {
 });
 
 describe("tech base choices", () => {
-  it("offers only Inner Sphere at Introductory, and keeps a current choice so the selector never blanks", () => {
-    expect(techBaseChoices("introductory", "inner-sphere", { year: 3085 }).map(([v]) => v)).toEqual(["inner-sphere"]);
-    expect(techBaseChoices("introductory", "clan", { year: 3085 }).map(([v]) => v)).toEqual(["inner-sphere", "clan"]);
-    expect(techBaseChoices(undefined, "inner-sphere", { year: 3085 }).map(([v]) => v)).toEqual(["inner-sphere", "clan"]);
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["offers only Inner Sphere at Introductory, and keeps a current choice so the selector never blanks", () => {
+      expect(techBaseChoices("introductory", "inner-sphere", { year: 3085 }).map(([v]) => v)).toEqual(["inner-sphere"]);
+      expect(techBaseChoices("introductory", "clan", { year: 3085 }).map(([v]) => v)).toEqual(["inner-sphere", "clan"]);
+      expect(techBaseChoices(undefined, "inner-sphere", { year: 3085 }).map(([v]) => v)).toEqual(["inner-sphere", "clan"]);
+    }],
 
-  it("hides Clan before the Clan Sub-Eras (2800, IO:AE p.17), keeps a current Clan record's choice, and reports it with the page", () => {
-    const offered = (year: number | null, era?: string, current = "inner-sphere") => techBaseChoices("standard", current, { year, era }).some(([v]) => v === "clan");
-    expect([offered(2799), offered(2800), offered(null), offered(null, "star-league"), offered(null, "early-succession-war"), offered(2400, undefined, "clan")]).toEqual([false, true, true, false, false, true]);
-    const found = runChecks(bipedRecord({ techBase: "clan", year: 2400 }), catalog).filter((f) => f.message.startsWith("Clan technology is not available"));
-    expect(found).toHaveLength(1);
-    expect(found[0]?.cite).toMatchObject({ page: 17 });
-  });
+    ["hides Clan before the Clan Sub-Eras (2800, IO:AE p.17), keeps a current Clan record's choice, and reports it with the page", () => {
+      const offered = (year: number | null, era?: string, current = "inner-sphere") => techBaseChoices("standard", current, { year, era }).some(([v]) => v === "clan");
+      expect([offered(2799), offered(2800), offered(null), offered(null, "star-league"), offered(null, "early-succession-war"), offered(2400, undefined, "clan")]).toEqual([false, true, true, false, false, true]);
+      const found = runChecks(bipedRecord({ techBase: "clan", year: 2400 }), catalog).filter((f) => f.message.startsWith("Clan technology is not available"));
+      expect(found).toHaveLength(1);
+      expect(found[0]?.cite).toMatchObject({ page: 17 });
+    }],
 
-  it("hides Mixed until its level and time: Advanced from production, Experimental from the prototype year, never before it; the current one stays", () => {
-    const offered = (level: RulesLevel, year: number | null, current = "inner-sphere") => techBaseChoices(level, current, { year }).some(([v]) => v === "mixed");
-    expect([offered("standard", 3085), offered("advanced", 3085), offered("advanced", null), offered("advanced", 3060), offered("experimental", 3060), offered("fan-made", 2830), offered("experimental", 2819), offered("standard", 3085, "mixed")]).toEqual([
-      false, true, true, false, true, false, false, true, // 2830: the Succession Wars keep the two technology bases apart (IO:AE p.9), so no Mixed
-    ]);
-  });
+    ["hides Mixed until its level and time: Advanced from production, Experimental from the prototype year, never before it; the current one stays", () => {
+      const offered = (level: RulesLevel, year: number | null, current = "inner-sphere") => techBaseChoices(level, current, { year }).some(([v]) => v === "mixed");
+      expect([offered("standard", 3085), offered("advanced", 3085), offered("advanced", null), offered("advanced", 3060), offered("experimental", 3060), offered("fan-made", 2830), offered("experimental", 2819), offered("standard", 3085, "mixed")]).toEqual([
+        false, true, true, false, true, false, false, true, // 2830: the Succession Wars keep the two technology bases apart (IO:AE p.9), so no Mixed
+      ]);
+    }],
 
-  it("reports mixed technology before its first prototype year, with the page", () => {
-    const found = runChecks(bipedRecord({ techBase: "mixed", year: 2800, rulesLevel: "advanced" }), catalog).filter((f) => f.message.startsWith("Mixed technology is not available"));
-    expect(found).toHaveLength(1);
-    expect(found[0]?.cite).toMatchObject({ page: 45 });
-  });
+    ["reports mixed technology before its first prototype year, with the page", () => {
+      const found = runChecks(bipedRecord({ techBase: "mixed", year: 2800, rulesLevel: "advanced" }), catalog).filter((f) => f.message.startsWith("Mixed technology is not available"));
+      expect(found).toHaveLength(1);
+      expect(found[0]?.cite).toMatchObject({ page: 45 });
+    }],
+  ])("tech base choices: %s", (_name, run) => run());
 });
