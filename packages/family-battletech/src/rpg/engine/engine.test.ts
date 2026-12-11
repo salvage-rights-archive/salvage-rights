@@ -141,7 +141,7 @@ describe("the standard checks", () => {
   });
 
   it("builds a character of an edition with no module without throwing", () => {
-    const b = build(newCharacter("mw2", ""));
+    const b = build(newCharacter("mw3", ""));
     expect(b.attributes).toEqual({});
     expect(b.findings).toEqual([]);
   });
@@ -235,5 +235,57 @@ describe("print slips", () => {
     expect(undetermined("y")).toBe("Undetermined: y");
     expect(isUndetermined(undetermined("y"))).toBe(true);
     expect(isUndetermined(corrected("y"))).toBe(false);
+  });
+});
+
+describe("priority picks", () => {
+  // A priority step reads the row of its table for a level: a number in the column is the budget of that name, a name is an option of that group.
+  const cite = { book: "Toy Rules", page: "p. 1" };
+  const tables = {
+    ...TOY.tables,
+    levels: {
+      id: "levels",
+      dice: { count: 1, sides: 6 as const },
+      cite,
+      rows: [
+        { from: 0, to: 0, result: "Priority 0", data: { points: 10, kind: "plain" } },
+        { from: 1, to: 1, result: "Priority 1", data: { points: 20, kind: "gifted" } },
+      ],
+    },
+  };
+  const procedure = TOY.procedures[0];
+  const withPriority = {
+    ...TOY,
+    options: [...TOY.options, { id: "plain", name: "Plain", group: "kind", cite }, { id: "gifted", name: "Gifted", group: "kind", cite, sets: ["gifted"], grants: [{ stat: "attr:wil", amount: 2 }] }],
+    tables,
+    procedures: [
+      {
+        ...(procedure as NonNullable<typeof procedure>),
+        budgets: [{ currency: "points", name: "Points", from: "fixed" as const, amount: 0 }],
+        steps: [{ kind: "priority" as const, id: "levels", title: "Levels", table: "levels" }, { kind: "review" as const, id: "review", title: "Review" }],
+      },
+    ],
+  };
+  const pri = (column: string, priority: number): Pick => ({ kind: "priority", step: "levels", column, priority });
+  const run = (picks: Pick[]): Built => {
+    const c = newCharacter("atow", "life", "t");
+    c.build = picks;
+    return build(c, withPriority);
+  };
+
+  it("sets the budget of a numeric column and applies the option a named column lands on", () => {
+    const b = run([pri("points", 1), pri("kind", 1)]);
+    expect(b.priorities).toEqual({ points: 1, kind: 1 });
+    expect(b.budgets.find((x) => x.currency === "points")?.available).toBe(20);
+    expect(b.picked.kind).toEqual(["gifted"]);
+    expect(b.flags.has("gifted")).toBe(true);
+    expect(b.attributes.wil?.score).toBe(5);
+    expect(ids(b)).not.toContain("unsupported-pick");
+  });
+
+  it("reports a level that is not on the table, and keeps it", () => {
+    const b = run([pri("points", 7)]);
+    expect(ids(b, "warning")).toContain("priority-unknown");
+    expect(b.budgets.find((x) => x.currency === "points")?.available).toBe(0);
   });
 });
