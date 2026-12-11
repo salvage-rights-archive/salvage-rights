@@ -153,4 +153,9 @@ describe("Campaign Operations special pilot abilities", () => {
     expect(as.get("animal-mimicry")?.cost).toBe(3);
     expect(coSpaById("animal-mimicry")?.cost).toBe(2);
   });
+
+  it("Urban Guerrilla makes the squad harder to hit: the book's –1 roll modifier is +1 to the attacker's target number (p. 82)", () => {
+    const toHit = coSpaById("urban-guerrilla")?.effects?.filter((x) => x.stat === "to-hit") ?? [];
+    expect(toHit.map((x) => x.delta)).toEqual([1]);
+  });
 });
