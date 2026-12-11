@@ -53,6 +53,8 @@
 
 .rpg-fields,
 .rpg-kind {
+  // A fieldset is as wide as its widest content unless told otherwise: the Second Edition's long choice kept it wider than a 320 px screen.
+  min-width: 0;
   margin: 0 0 var(--sr-space-3);
   padding: var(--sr-space-3);
   background: var(--sr-surface);
