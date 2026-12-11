@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../rules/catalog";
 import { AERO_WEAPON_EDITIONS as E, AT1_WEAPONS, AT2_WEAPONS, AT2R_WEAPONS, OVERLAY_FIELDS, aeroCatalogFigures, aeroWeaponFigures, aeroWeaponOffered } from "./aero-weapons";
+import { eachRow } from "../rules/each-row";
 
 const catalog = await loadCatalog();
 const baseOf = (id: string) => aeroCatalogFigures(catalog, id.replace(/\+artemis$/, ""));
@@ -23,7 +24,7 @@ describe("the aerospace weapon tables", () => {
     expect(repeats).toEqual([]);
   });
 
-  it.each([
+  eachRow([
     ["small-laser-is", 1, "3", [0, 1, 2, 3], 0.5, undefined],
     ["medium-laser-is", 3, "5", [0, 3, 6, 9], 1, undefined],
     ["large-laser-is", 8, "8", [0, 5, 10, 15], 5, undefined],
@@ -46,7 +47,7 @@ describe("the aerospace weapon tables", () => {
     expect(aeroWeaponFigures(catalog, id, E.at1)).toEqual({ id, heat, attack: damage, hexRange, tons, ...(shots ? { ammoPerTon: shots } : {}) });
   });
 
-  it.each([
+  eachRow([
     [E.at2, "srm-4-is", { attack: 6, maxRange: "Short" }],
     [E.at2r, "srm-4-is", { attack: 6 }],
     [E.at2, "ultra-ac-10-is", { heat: 6, maxRange: "Medium", attack: 15, tons: 13 }],

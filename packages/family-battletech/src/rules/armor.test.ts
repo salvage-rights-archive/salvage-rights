@@ -13,6 +13,7 @@ import { editRecord, engineTons, layout, weights } from "./mech";
 import type { Mount, MechRecord } from "./mech";
 import { shieldPoints } from "./shields";
 import { movementPenalty, penalisedMovement } from "./walk";
+import { eachRow } from "./each-row";
 
 const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER]));
 const shield = (size: "small" | "medium" | "large", location: Mount["location"], id = `shield-${size}-${String(location)}`): Mount => ({
@@ -49,7 +50,7 @@ describe("the newer armor, structure, engine and cockpit types", () => {
     ["xxl-clan", ENGINE_TYPES, ENGINE_COST, "clan", "experimental", undefined],
     ["torso-mounted", COCKPITS, COCKPIT_COST, "both", "experimental", undefined],
   ] as const;
-  it.each(rows)("%s has its tech base, level, cite, cost and Battle Value", (key, table, costTable, techBase, level, slots) => {
+  eachRow(rows)("%s has its tech base, level, cite, cost and Battle Value", (key, table, costTable, techBase, level, slots) => {
     const row = (table.types as Record<string, { techBase?: string; rulesLevel?: string; slots?: number; cite?: unknown; checked?: string }>)[key];
     expect(row?.techBase).toBe(techBase);
     expect(row?.rulesLevel).toBe(level);
@@ -63,7 +64,7 @@ describe("the newer armor, structure, engine and cockpit types", () => {
 });
 
 describe("armor weight and hardened armor", () => {
-  it.each([
+  eachRow([
     ["hardened", 48, 6], // 8 points a ton
     ["ferro-lamellor", 56, 4], // 14 points a ton
     ["industrial", 53, 5], // the book's worked example: 53 points in 5 tons
@@ -123,7 +124,7 @@ describe("the torso-mounted cockpit", () => {
 });
 
 describe("what the checks say about the newer parts", () => {
-  it.each([
+  eachRow([
     ["a Clan-only part on an Inner Sphere 'Mech", { armorType: "ferro-lamellor" }, {}, "Clan technology"],
     ["a part before its year", { armorType: "hardened" }, { year: 3040 }, "not available in 3040"],
     ["an IndustrialMech part", { structure: "industrial" }, {}, "printed for IndustrialMechs"],

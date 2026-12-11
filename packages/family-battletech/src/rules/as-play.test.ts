@@ -3,6 +3,7 @@ import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
 import { applyCrit, applyEndPhase, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, fireControlModifier, isImmobile, motiveResult, newPlayState, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
+import { eachRow } from "./each-row";
 
 // Invented cards only.
 const card = (over: Partial<AsCard> = {}): AsCard => ({
@@ -92,7 +93,7 @@ describe("table state", () => {
     expect(applyEndPhase(warm, c, { roll: rolls() }).state.heat).toBe(0);
   });
 
-  it.each<[string, (c: AsCard) => void]>([
+  eachRow<[string, (c: AsCard) => void]>([
     ["fire-control", (c) => expect(fireControlModifier(applyCrit(newPlayState(c), c, "fire-control").state)).toBe(2)],
     ["mp", (c) => {
       const s = applyCrit(newPlayState(c), c, "mp").state;
@@ -140,7 +141,7 @@ describe("table state", () => {
     expect([currentMove(s, slow, "asce")[0]?.inches, currentMove(s, slow, "aces")[0]?.inches]).toEqual([0, 1]);
   });
 
-  it.each<[string, Partial<PlayState>, boolean, boolean]>([
+  eachRow<[string, Partial<PlayState>, boolean, boolean]>([
     ["fresh", {}, false, false],
     ["no armor, structure at half", { armor: 0, structure: 2 }, true, true],
     ["no armor, structure above half", { armor: 0, structure: 3 }, false, false],
