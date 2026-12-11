@@ -8,6 +8,7 @@ import {
   armorLocations, armorTons, playFlank, baseSlots, crewTally, engineTons, flankMP, fuelPoints, fuelTonsForRange, itemFacts, maxArmorPoints, newSvRecord, rangeKm, sizeOf, slotTally, structuralIntegrity, structureTons, structurePoints, svTally, withDefaults,
 } from "./sv";
 import type { SupportVehicleRecord, SvMotiveId } from "./sv";
+import { eachRow } from "../each-row";
 
 const catalog = await loadCatalog();
 const build = (fields: Partial<SupportVehicleRecord> & { motive: SvMotiveId; tons: number }, mounts: [string, string, number?, number?][] = []): SupportVehicleRecord => {
@@ -70,7 +71,7 @@ describe("weight, crew and the rules check", () => {
     expect(crewTally(d, catalog)).toMatchObject({ base: 4, nonGunners: 6, gunners: 2, officers: 2, minimum: 14 });
     expect(svTally(d, catalog).total).toBeCloseTo(300, 2);
   });
-  it.each([
+  eachRow([
     ["a BAR the Armored modification is needed for", build({ motive: "wheeled", tons: 20, armor: { bar: 8, rating: "D", points: { f: 1 } } }), "armor"],
     ["an electric engine on a fixed-wing unit without the propeller", build({ motive: "fixed-wing", tons: 10, engine: { type: "battery", rating: "D" } }), "engine"],
     ["a Heavy weapon on a Small unit", build({ motive: "wheeled", tons: 3 }, [["f", "medium-laser-is"]]), "equipment"],

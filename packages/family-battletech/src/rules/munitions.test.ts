@@ -11,6 +11,7 @@ import { checkVehicle } from "./vehicle/checks";
 import { equipmentOffered } from "./vehicle/availability";
 import { newVehicleRecord, withDefaults } from "./vehicle/vehicle";
 import type { VehicleMount, VehicleRecord } from "./vehicle/vehicle";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const row = (id: string) => {
@@ -21,7 +22,7 @@ const row = (id: string) => {
 
 // Mines and vehicular grenade launcher munitions: TO:AUE pp. 137, 175-179 (entries), 195 and 197 (Battle Value), 198 (grenade modifier), 227 (dates and prices).
 describe("mine types and grenade munitions chosen for a dispenser or launcher", () => {
-  it.each([
+  eachRow([
     ["mine-active-is", [{ from: 2200 }], "advanced"],
     ["mine-emp-command-detonated-clan", [{ from: 3074 }], "experimental"],
     ["mine-emp-vibrabomb-is", [{ from: 2680, to: 2825 }, { from: 3058 }], "experimental"],

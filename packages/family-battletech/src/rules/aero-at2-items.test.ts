@@ -2,9 +2,10 @@
 // The book it means is, in our reading, the 1998 Master Rules (FASA 1707), whose BV tables are printed pp. 143-144 and whose price table is p. 138. These are
 // that book's own figures for the Inner Sphere items (read on its pages, set down here), which AeroTech 2 has to give back: [item, BV, ammunition BV a ton,
 // price, ammunition price a ton]. A missile launcher prints two BVs (the second is the one-shot launcher's), the first is used.
-import { describe, expect, it } from "vitest";
+import { describe, expect } from "vitest";
 import { itemBv, weaponPriceOf } from "./aero-bv";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const TABLE: [name: string, bv: number, ammoBv: number | undefined, price: number, ammoPrice: number | undefined][] = [
@@ -43,7 +44,7 @@ const TABLE: [name: string, bv: number, ammoBv: number | undefined, price: numbe
 ];
 
 describe("AeroTech 2 takes its item Battle Values and prices from the Master Rules (1998 book), and the figures agree item by item", () => {
-  it.each(TABLE)("%s", (name, bv, ammoBv, price) => {
+  eachRow(TABLE)("%s", (name, bv, ammoBv, price) => {
     const row = catalog.match(name, "inner-sphere", "aerotech2");
     expect(row, name).toBeDefined();
     if (row === undefined) return;

@@ -20,6 +20,7 @@ import {
   type MechRecord,
   type Mount,
 } from "./mech";
+import { eachRow } from "./each-row";
 
 const labels = (l: ReturnType<typeof layout>, loc: LocationCode) => (l.slots[loc] ?? []).map((c) => c.label);
 const chassis = (patch: Partial<MechRecord["chassis"]>, rest: Partial<MechRecord> = {}) => {
@@ -49,7 +50,7 @@ describe("layout", () => {
 
   // The positions Catalyst's record sheets print. Center torso: E engine, G gyro, . free (slots 1-12); the side torsos
   // start with the given number of engine cells.
-  it.each<[string, string, string, string, string, number]>([
+  eachRow<[string, string, string, string, string, number]>([
     ["standard", "standard", "Fusion Engine", "Gyro", "EEEGGGGEEE..", 0],
     ["xl", "standard", "XL Fusion Engine", "Gyro", "EEEGGGGEEE..", 3],
     ["xl-clan", "standard", "XL Fusion Engine", "Gyro", "EEEGGGGEEE..", 2],
@@ -89,7 +90,7 @@ describe("layout", () => {
   });
 
   // Hostile mounts: none may throw; a bad place means unplaced, and a slot far past the end means overflow.
-  it.each<[string, Mount["location"], number, "unplaced" | "overflow"]>([
+  eachRow<[string, Mount["location"], number, "unplaced" | "overflow"]>([
     ["a negative slot", "LA", -1, "unplaced"],
     ["a fractional slot", "LA", 2.5, "unplaced"],
     ["a huge slot", "LA", 1e9, "overflow"],
@@ -170,7 +171,7 @@ describe("weights", () => {
 
   // One row per rule worked in the book's own examples: endo-steel's half-ton rounding, the Compact engine factor,
   // the gyro's two roundings, ferro-fibrous armor's points per ton.
-  it.each<[string, Partial<MechRecord["chassis"]>, Partial<MechRecord>, string, number]>([
+  eachRow<[string, Partial<MechRecord["chassis"]>, Partial<MechRecord>, string, number]>([
     ["endo-steel at 25 tons", { structure: "endo-steel" }, { tons: 25 }, "Structure", 1.5],
     ["a 380 XL engine", { engine: { type: "xl", rating: 380 } }, {}, "Engine", 20.5],
     ["a 350 light engine", { engine: { type: "light", rating: 350 } }, {}, "Engine", 22.5],
@@ -184,7 +185,7 @@ describe("weights", () => {
 
 describe("structure points, armor limits and speed", () => {
   // The totals are the book's Maximum Armor Factor column.
-  it.each<[number, string, number]>([[20, "biped", 69], [55, "biped", 185], [100, "biped", 307], [70, "quad", 233]])(
+  eachRow<[number, string, number]>([[20, "biped", 69], [55, "biped", 185], [100, "biped", 307], [70, "quad", 233]])(
     "gives %i tons (%s) 3 head structure points, a head of 9, twice the structure elsewhere, %i in all",
     (tons, configuration, total) => {
       const record = bipedRecord({ tons, configuration });
@@ -200,7 +201,7 @@ describe("structure points, armor limits and speed", () => {
   );
 
   // The center leg has the structure of the side legs (IO:AE printed p.159, leg column of TechManual p.47) and may carry twice it.
-  it.each<[number, number, number]>([[20, 4, 8], [55, 13, 26], [100, 21, 42]])(
+  eachRow<[number, number, number]>([[20, 4, 8], [55, 13, 26], [100, 21, 42]])(
     "gives a %i-ton tripod a center leg of %i structure points and at most %i armor, as its side legs",
     (tons, structure, armor) => {
       const record = bipedRecord({ tons, configuration: "tripod" });
@@ -210,7 +211,7 @@ describe("structure points, armor limits and speed", () => {
 
   // A tripod's internal structure of any type weighs 10 percent more, rounded up to a half ton (IO:AE printed p.159); the
   // 45-ton endo steel row shows the increase is made on the weight rounded to a half ton: 2.5 becomes 2.75, and so 3.
-  it.each<[string, number, string, number]>([
+  eachRow<[string, number, string, number]>([
     ["standard", 55, "biped", 5.5],
     ["standard", 55, "tripod", 6.5],
     ["standard", 100, "tripod", 11],

@@ -7,6 +7,7 @@ import { loadCatalog } from "./catalog";
 import { newInfantryRecord } from "./infantry/platoon";
 import type { InfantryRecord } from "./infantry/platoon";
 import { matchListedPlatoon, matchListedSuit } from "./listed-match";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const REVISED = "master-rules-revised";
@@ -112,7 +113,7 @@ describe("matchListedPlatoon", () => {
     expect(found?.differs).toEqual(["Weapon: the book lists no Submachine Gun platoon. It is counted as the nearest listed type, the rifle platoon."]);
   });
 
-  it.each([
+  eachRow([
     ["inf-gauss-rifle-thunderstroke-ii-is", "foot-rifle"],
     ["inf-blade-sword-is", "foot-rifle"],
     ["inf-laser-pistol-is", "foot-rifle"],

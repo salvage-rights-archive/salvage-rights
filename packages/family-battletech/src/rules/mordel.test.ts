@@ -4,6 +4,7 @@ import { mordelBiped, mordelOdd, mordelQuad, mordelWith } from "./fixtures";
 import { unitCost } from "./cost";
 import { editRecord, layout, weights, type LocationCode, type MechRecord } from "./mech";
 import { changedSinceImport, fromMordel, importOmniSet, importOmniSingle, omniFacts, parseMordelRef } from "./mordel";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 let counter = 0;
@@ -29,7 +30,7 @@ const withEquipment = (equipment: unknown[], patch: Record<string, unknown> = {}
 const placed = (record: MechRecord, part: "structure" | "armor") => record.mounts.filter((m) => m.part === part).map((m) => `${m.location}${m.slot}`);
 
 describe("parseMordelRef", () => {
-  it.each<[string, { unitType: string; id: number } | null]>([
+  eachRow<[string, { unitType: string; id: number } | null]>([
     ["474", { unitType: "bm", id: 474 }],
     [" BM/474 ", { unitType: "bm", id: 474 }],
     ["https://mordel.net/unit.php?ut=bm&id=474", { unitType: "bm", id: 474 }],
@@ -219,7 +220,7 @@ describe("fromMordel", () => {
     expect(limbs.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location).sort()).toEqual(["LL", "RA"]);
   });
 
-  it.each<[string, string | null, string | null]>([
+  eachRow<[string, string | null, string | null]>([
     ["LRM 10 (Ammo 12)", "ammo-lrm-10-is", null],
     ["Machine Gun (Ammo 200)", "ammo-machine-gun-is", null],
     ["Machine Gun (Ammo 100)", "ammo-machine-gun-half-is", null],
@@ -243,7 +244,7 @@ describe("fromMordel", () => {
     expect(arm.notes.join("\n")).toMatch(/Medium Laser is in the LA, which this quad does not have/);
   });
 
-  it.each<[string, Record<string, unknown>, RegExp]>([
+  eachRow<[string, Record<string, unknown>, RegExp]>([
     ["year", { year: "3025" }, /year/],
     ["designer", { designer: 5 }, /designer/],
     ["battle value", { battle_value: "high" }, /battle value/],
@@ -261,7 +262,7 @@ describe("fromMordel", () => {
     expect(record.name.chassis).toBe("Test Walker");
   });
 
-  it.each<[string, unknown, RegExp | null]>([
+  eachRow<[string, unknown, RegExp | null]>([
     ["null", null, /not an object/],
     ["a list", [], /not an object/],
     ["an empty object", {}, /no unit/],
@@ -296,7 +297,7 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
     });
   const facts = (record: MechRecord, mount: ReturnType<typeof mountOf>) => (mount ? catalog.factsOf(mount, record) : undefined);
 
-  it.each<[string, Record<string, unknown>, string, (record: MechRecord) => string]>([
+  eachRow<[string, Record<string, unknown>, string, (record: MechRecord) => string]>([
     ["internal combustion, industrial cockpit and structure, Heavy Industrial armor", {}, "industrialmech ice industrial industrial standard", (r) => `${r.unitType} ${r.chassis.engine.type} ${r.chassis.cockpit} ${r.chassis.structure} ${r.chassis.armorType}`],
     ["a fuel cell", { engine: { type: "Fuel Cell", technology: IS, rating: 100 } }, "fuel-cell", (r) => r.chassis.engine.type],
     ["fission", { engine: { type: "Fission", technology: IS, rating: 100 } }, "fission", (r) => r.chassis.engine.type],
@@ -430,7 +431,7 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
 describe("changedSinceImport", () => {
   const base = imported(mordelBiped()).record;
   const ac = mountOf(base, "AC/10");
-  it.each<[string, (draft: MechRecord) => void, (string | undefined)[]]>([
+  eachRow<[string, (draft: MechRecord) => void, (string | undefined)[]]>([
     ["nothing", () => undefined, []],
     ["a changed readout text and arm", (d) => void ((d.notes.overview = "Mine."), (d.arms = { LA: { lowerArm: true, hand: false } })), ["notes.overview", "arms.LA"]],
     ["an armor edit and a tonnage", (d) => void ((d.armor.LA = { front: 20 }), (d.tons = 55)), ["armor.LA", "tons"]],
@@ -586,7 +587,7 @@ describe("Mordel's words for the superheavy, Primitive and QuadVee parts", () =>
 
 describe("canon designs whose printed sheet leaves arm actuators out", () => {
   const named = (name: string, extra: Record<string, unknown> = {}) => mordelWith(withEquipment([entry(1, "Medium Laser", "RA")]), { name, canon: true, ...extra });
-  it.each<[string, MechRecord["arms"]]>([
+  eachRow<[string, MechRecord["arms"]]>([
     ["Mackie MSK-5S", { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } }],
     ["Mackie MSK-6S", { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } }],
     ["Wasp WSP-1", { RA: { lowerArm: true, hand: false } }],

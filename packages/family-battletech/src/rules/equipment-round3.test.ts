@@ -3,10 +3,11 @@ import { COCKPITS } from "../data/chassis";
 import { COCKPIT_COST } from "../data/cost";
 import { loadCatalog, mountableOn } from "./catalog";
 import { isCapitalRow } from "./aero";
+import { eachRow } from "./each-row";
 
 // Items added in round 3 (IO:AE and TO:AUE tables): id, tech base, tons, slots, availability, prototype year.
 describe("TO:AUE sub-capital weapons, cruise missiles and heavy equipment (pp. 216-223)", () => {
-  it.each([
+  eachRow([
     ["light-scc-is", 200, 3073, { slots: 30 }],
     ["scl-3-is", 250, 3073, { slots: 32 }],
     ["piranha-is", 100, 3072, { slots: 18 }],
@@ -23,7 +24,7 @@ describe("TO:AUE sub-capital weapons, cruise missiles and heavy equipment (pp. 2
 });
 
 describe("IO:AE large-craft items (pp. 210-215)", () => {
-  it.each([
+  eachRow([
     ["dropshuttle-bay-is", 11000, [{ from: 2120, to: 2500 }], "advanced"],
     ["docking-collar-post-boom-is", 1000, [{ from: 2470 }], "advanced"],
     ["sldf-sds-jammer-system-is", 30000, [{ from: 2776, to: 2780 }], "experimental"],
@@ -34,7 +35,7 @@ describe("IO:AE large-craft items (pp. 210-215)", () => {
 });
 
 describe("IO:AE cockpit and pilot-interface items (pp. 62-64, 110, 212-213)", () => {
-  it.each([
+  eachRow([
     ["damage-interrupt-circuit-is", "inner-sphere", 0, 0, [{ from: 3055, to: 3060 }], undefined],
     ["direct-neural-interface-modification-is", "inner-sphere", 0, 0, [{ from: 3055 }], 3052, "advanced"],
     ["sldf-advanced-neurohelmet-fighter-is", "inner-sphere", 0, 0, [{ from: 2761, to: 2770 }], 2758, "advanced"],
@@ -61,7 +62,7 @@ describe("units the table does not offer (TO:AUE pp. 216-223)", () => {
 });
 
 describe("pre-boom docking collar and Clan sub-capital weapons (IO:AE pp. 33, 211-214)", () => {
-  it.each([
+  eachRow([
     ["docking-collar-pre-boom-is", [{ from: 2350, to: 2520 }], 2304],
     ["light-scc-is", [{ from: 3073 }], 3070],
     ["scl-2-clan", [{ from: 3091 }], undefined],

@@ -27,6 +27,7 @@ import {
   resolveConfiguration,
   splitRecord,
 } from "./omni";
+import { eachRow } from "./each-row";
 
 const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER]));
 let counter = 0;
@@ -178,7 +179,7 @@ describe("the Omni checks (TechManual pp.19-20, 44-58)", () => {
     expect(found(resolveBase(gladiator()), "omni-pod-space")[0]?.message).toContain("26.5 tons");
   });
 
-  it.each([
+  eachRow([
     ["pod MASC is refused", (r: MechRecord) => editRecord(r, (d) => void d.mounts.push({ ...clanMount("masc-2", "masc-clan", "RT", 9), pod: true })), "omni-pod-forbidden", "cannot be pod-mounted"],
     ["a pod heat sink of another type", (r: MechRecord) => editRecord(r, (d) => void d.mounts.push({ ...clanMount("hs-x", "heat-sink-clan", "LT", 10), pod: true })), "omni-heat-sink-type", "carries one type"],
     ["a Gauss rifle in an arm that keeps its actuators", (r: MechRecord) => editRecord(r, (d) => void delete d.arms), "omni-arm-actuators", "lower arm and hand"],
