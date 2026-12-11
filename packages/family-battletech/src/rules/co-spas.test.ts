@@ -39,7 +39,7 @@ describe("checkPilotSpas", () => {
   });
 
   it("warns when a Regular pilot has two, or more than 2 points", () => {
-    expect(messages([{ id: "dodge" }, { id: "iron-will" }], 4, 5).join(" ")).toMatch(/up to 1 different/);
+    expect(messages([{ id: "dodge" }, { id: "iron-will" }], 4, 5).join(" ")).toMatch(/up to 1 different ability; this one has 2/);
     expect(messages([{ id: "sniper" }], 4, 5).join(" ")).toMatch(/up to 2 points of abilities; this one has 3 points/);
   });
 

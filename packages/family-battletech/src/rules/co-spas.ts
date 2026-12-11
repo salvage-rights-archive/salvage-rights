@@ -97,7 +97,7 @@ export function checkPilotSpas({ spas, gunnery, piloting, unit }: PilotSpaSubjec
   const distinct = [...seen];
   const points = spaPointsOf(list.filter((s, i) => list.findIndex((t) => t.id === s.id) === i));
   if (distinct.length > limit.count) {
-    warn(limit.count === 0 ? `A ${rating} pilot (Gunnery ${String(gunnery)}, Piloting ${String(piloting)}) should have no special pilot abilities.` : `A ${rating} pilot may have up to ${String(limit.count)} different abilities; this one has ${String(distinct.length)}.`);
+    warn(limit.count === 0 ? `A ${rating} pilot (Gunnery ${String(gunnery)}, Piloting ${String(piloting)}) should have no special pilot abilities.` : `A ${rating} pilot may have up to ${String(limit.count)} different ${limit.count === 1 ? "ability" : "abilities"}; this one has ${String(distinct.length)}.`);
   }
   if (points > limit.points) {
     warn(`A ${rating} pilot may have up to ${point(limit.points)} of abilities; this one has ${point(points)}.`);
