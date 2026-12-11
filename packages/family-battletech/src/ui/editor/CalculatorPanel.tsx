@@ -1,6 +1,7 @@
 // Battle Value and C-Bill cost beneath the rules check. Both are worked out from the record by the rules engines (rules/bv.ts,
-// rules/cost.ts) and shown with the lines they come from. Nothing here is stored on the record: the pilot's skills and the
-// OmniMech choice are the player's questions of the moment ("what would it be with a Gunnery 3 pilot?"), not facts of the unit.
+// rules/cost.ts) and shown with the lines they come from. Nothing the player changes here is stored on the record: the pilot's skills and the
+// OmniMech choice are the player's questions of the moment ("what would it be with a Gunnery 3 pilot?"), not facts of the unit. The one
+// exception is a pilot given to the unit on the Character to pilot page (rules/unit-pilot.ts): the skills start from it, and it can be removed here.
 import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
 import { bookName, bvLabel, bvSpelled, playCites } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
@@ -14,9 +15,17 @@ import { changedSinceImport } from "../../rules/mordel";
 import { industrialRulesOf, mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 import type { PilotSpa } from "../../data/co-spas";
+import type { UnitPilot } from "../../rules/unit-pilot";
 import PilotSpasPanel from "./PilotSpasPanel";
 
 export const DEFAULT_PILOT = { gunnery: 4, piloting: 5 };
+
+/** The skills the calculator opens with: the unit's saved pilot, held to the edge of its edition's table, else Gunnery 4 and Piloting 5. */
+function startingPilot(record: MechRecord): { gunnery: number; piloting: number } {
+  if (!record.pilot) return DEFAULT_PILOT;
+  const top = bvLabel(record.editionId, mechTypeOf(record).id) === "BV1" ? 7 : 8;
+  return { gunnery: Math.min(top, record.pilot.gunnery), piloting: Math.min(top, record.pilot.piloting) };
+}
 const SKILLS = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 /** The skill table of BV1 runs 0 to 7 (p. 158). */
 const SKILLS_BV1 = SKILLS.filter((n) => n <= 7);
@@ -173,8 +182,8 @@ export function useScrolls() {
   return { box, scrolls };
 }
 
-export default function CalculatorPanel({ record, catalog, onCombatValue, onPilotSpas }: { record: MechRecord; catalog: Catalog; onCombatValue?: (value: number | undefined) => void; /** Given, the pilot's special pilot abilities (Campaign Operations) are offered under the skills. */ onPilotSpas?: (next: PilotSpa[]) => void }) {
-  const [pilot, setPilot] = useState(DEFAULT_PILOT);
+export default function CalculatorPanel({ record, catalog, onCombatValue, onPilotSpas, onPilot }: { record: MechRecord; catalog: Catalog; onCombatValue?: (value: number | undefined) => void; /** Given, the pilot's special pilot abilities (Campaign Operations) are offered under the skills. */ onPilotSpas?: (next: PilotSpa[]) => void; /** Given, a pilot saved with the unit can be removed here. */ onPilot?: (next: UnitPilot | undefined) => void }) {
+  const [pilot, setPilot] = useState(() => startingPilot(record));
   const [omniChoice, setOmni] = useState(false);
   // A configuration of an OmniMech chassis is an Omni by what it is; the box is for trying the 1.25 on any other 'Mech.
   const omni = record.omni !== undefined || omniChoice;
@@ -250,6 +259,22 @@ export default function CalculatorPanel({ record, catalog, onCombatValue, onPilo
           </div>
         ))}
       </div>
+      )}
+      {record.pilot !== undefined && (
+        <p className="bt-hint" data-testid="saved-pilot">
+          {`Pilot saved with this 'Mech: ${record.pilot.name?.trim() || "no name"}, Gunnery ${String(record.pilot.gunnery)}, Piloting ${String(record.pilot.piloting)}${record.pilot.from ? ` (${record.pilot.from})` : ""}. The skills above started from them, and the record sheet prints them. `}
+          {onPilot !== undefined && (
+            <button
+              type="button"
+              className="bt-button bt-button--secondary"
+              onClick={() => {
+                onPilot(undefined);
+              }}
+            >
+              Remove the saved pilot
+            </button>
+          )}
+        </p>
       )}
       {bv !== undefined && name === "BV2" && onPilotSpas !== undefined && <PilotSpasPanel gunnery={pilot.gunnery} piloting={pilot.piloting} unit="mech" spas={record.pilotSpas ?? []} onChange={onPilotSpas} />}
 
@@ -419,7 +444,7 @@ export default function CalculatorPanel({ record, catalog, onCombatValue, onPilo
           ruleset.cost ? `Cost: ${costCite}.` : undefined,
           bv === undefined
             ? undefined
-            : `Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech.`,
+            : `Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech${record.pilot === undefined ? "" : " from here; the saved pilot is the one given on the Character to pilot page"}.`,
           `Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`,
         ]
           .filter((part): part is string => part !== undefined)
