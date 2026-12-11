@@ -93,6 +93,7 @@ export const SECOND_EDITION: EditionDiff = {
       "structure.page": 38,
       "typePages.vehicle": 30,
       "vehicle.ammoLot.page": 32,
+      "vehicle.hoverEngine.page": 31,
       "vehicle.heatSinkField.page": 32,
       "vehicle.mechOnly.0.page": 30,
       // CityTech builds no VTOL, so its table has no turret line for one.
@@ -190,6 +191,8 @@ export const SECOND_EDITION: EditionDiff = {
       checkPages: VEHICLE_PAGES,
       // A ton of ammunition for each launcher or ballistic weapon; the machine gun's ton holds 200 shots (p. 32).
       ammoLot: { tons: 1, machineGunTons: 1, page: 32 },
+      // The note under the engine rating formula: the least engine of a hovercraft is 20% of the final vehicle tonnage (p. 31).
+      hoverEngine: { page: 31 },
       // The table's own lines beside the three types, in its own words (p. 30).
       terrain: { tracked: "heavy woods or water hexes", wheeled: "rough terrain, light woods, heavy woods or water hexes", hover: "light or heavy woods" },
       heatSinkField: { stems: ["heat-sink"], page: 32 },

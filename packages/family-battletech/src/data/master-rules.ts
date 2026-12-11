@@ -23,6 +23,10 @@ export interface EditionVehicleRules {
   /** The share of the shielded engine weight (the table weight x 1.5) that an XL or Light engine weighs, rounded up to the half ton once (our reading of p. 128: the book halves "the total weight of the
    * engine plus shielding", and cuts the Light engine's by three-quarters, read as three-quarters of it). */
   engineShare: Record<string, number>;
+  /** A hovercraft's least engine weight, as a share of its tons, and the page of the book that prints it. Every FASA-era vehicle book prints the 20 percent in its Vehicle Table or construction text
+   * (CityTech p. 31, the Manual p. 80, the Compendium p. 124, the Rules of Warfare p. 108, the Master Rules p. 118, the Revised p. 127), so each ruleset carries it; an edition whose book did not print it
+   * would not carry it and the minimum would not apply. The editions with no vehicle rules of their own build by TechManual, which prints it on p. 101. */
+  hoverEngine: { share: number; page: number };
   /** Power amplifiers round up to this many tons (p. 128: the tenth of a ton), so a vehicle's weights may carry tenths. */
   amplifierStep: number;
   /** The book states no total cap on armor (p. 128): only a VTOL's rotor holds at most 2 points. */
@@ -655,6 +659,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     engines: ["ice", "standard", "xl", "xl-clan", "light"],
     armor: ["standard", "ferro-fibrous", "ferro-fibrous-clan"],
     engineShare: { xl: 0.5, "xl-clan": 0.5, light: 0.75 },
+    hoverEngine: { share: 0.2, page: 127 },
     amplifierStep: 0.1,
     armorCap: false,
     ballistic: ["vehicle-flamer"],
