@@ -39,11 +39,14 @@ export const BATTLETECHNOLOGY_VEHICLE_ITEMS: readonly (readonly [id: string, pag
   // Issues 08 and 09: the Athena's communications and fire direction gear, the Iroquois transport's passenger bay and the Lifesaver's medical bay.
   ["communications-fire-direction-equipment-is", 51, battletechnologyBook("08")],
   ["passenger-bay-is", 45, battletechnologyBook("09")],
+  ["chin-turret-is", 49, battletechnologyBook("09")],
   ["medical-bay-is", 46, battletechnologyBook("09")],
 ];
 /** The experimental double heat sink the Modified Rifleman's sheet carries (issue 08, p. 57): listed by the 'Mech books printed in 1988 or after, as the edition lists name it. */
 export const BATTLETECHNOLOGY_MECH_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [
   ["experimental-double-heat-sink-is", 57, battletechnologyBook("08")],
+  ["lobster-claws-is", 59, battletechnologyBook("09")],
+  ["icewind-cooling-is", 20, battletechnologyBook("11")],
 ];
 /** The 'Mech equipment issues 12 and 13 (1990) print: the Rhino's ram plate, and the Brawler's infantry carriers and myomer whip. Listed by the books printed in 1990 or after. */
 export const BATTLETECHNOLOGY_1990_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [
@@ -52,10 +55,10 @@ export const BATTLETECHNOLOGY_1990_ITEMS: readonly (readonly [id: string, page: 
   ["jump-infantry-carrier-is", 55, battletechnologyBook("13")],
   ["myomer-whip-is", 55, battletechnologyBook("13")],
 ];
-/** The Minnow submarine's short range torpedo and its rounds (issue 12, p. 44, 1990), which the FASA-era vehicle books do not list. */
+/** The Minnow submarine's short range torpedo and its rounds (issue 12, Chart 3 on p. 43, 1990), which the FASA-era vehicle books do not list. */
 export const BATTLETECHNOLOGY_TORPEDOES: readonly (readonly [id: string, page: number, book: string])[] = [
-  ["srt-2-is", 44, battletechnologyBook("12")],
-  ["ammo-srt-2-is", 44, battletechnologyBook("12")],
+  ["srt-2-is", 43, battletechnologyBook("12")],
+  ["ammo-srt-2-is", 43, battletechnologyBook("12")],
 ];
 /** The Brawler's one-shot LRM 5 (issue 13, p. 55), which the Compendium of 1990 does not list. */
 export const BATTLETECHNOLOGY_ONE_SHOT: readonly [id: string, page: number, book: string] = ["lrm-5-os-is", 55, battletechnologyBook("13")];
