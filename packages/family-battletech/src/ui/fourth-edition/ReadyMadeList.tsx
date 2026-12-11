@@ -7,7 +7,8 @@
 import type { ReadyMadeDesign } from "../../data/master-rules";
 import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
-import { readyMadeBuilder } from "../../rules/ready-made";
+import { magazineBuilder, readyMadeBuilder } from "../../rules/ready-made";
+import { magazineListFor } from "../../data/battletechnology-designs";
 import type { ReadyMadeUnit } from "../../rules/ready-made";
 import { correctionsOfDesign } from "../../rules/ready-made-print-corrections";
 import { isPrintCorrection } from "../../data/print-correction";
@@ -43,14 +44,30 @@ export interface ReadyMadeSource<T> {
 }
 
 /** The source of a Classic edition's list: its ruleset's designs and its own builder (rules/ready-made.ts), or undefined where it has none (an edition with a list and no builder shows no list, rather than another edition's). */
-const sourceOf = (ruleset: Ruleset): ReadyMadeSource<ReadyMadeUnit> | undefined => {
-  const build = readyMadeBuilder(ruleset.edition ?? "");
-  return build === undefined ? undefined : { edition: ruleset.edition ?? "", designs: ruleset.rules?.readyMade ?? [], otherDesigns: ruleset.rules?.otherDesigns ?? [], build };
+const sourceOf = (ruleset: Ruleset, editionId: string | undefined): ReadyMadeSource<ReadyMadeUnit> | undefined => {
+  const id = ruleset.edition ?? editionId ?? "";
+  const own = readyMadeBuilder(id);
+  // The designs BattleTechnology magazine prints: offered by the FASA-era books printed in or after the issue's year (canon) and by the later books (apocryphal).
+  const magazine = magazineListFor(id);
+  const fromMagazine = magazineBuilder(id);
+  if (own === undefined && fromMagazine === undefined) return undefined;
+  const magazineIds = new Set(magazine.map((design) => design.id));
+  const build = (designId: string, catalog: Catalog): ReadyMadeUnit => {
+    const made = magazineIds.has(designId) ? fromMagazine : own;
+    if (made === undefined) throw new Error(`${designId}: no builder in ${id}`);
+    return made(designId, catalog);
+  };
+  return {
+    edition: id,
+    designs: own === undefined ? [] : (ruleset.rules?.readyMade ?? []),
+    otherDesigns: [...(own === undefined ? [] : (ruleset.rules?.otherDesigns ?? [])), ...magazine],
+    build,
+  };
 };
 
 /** A Classic edition's list (the Fourth and Third Edition boxes, the Rules of Warfare, the Second Edition, Battledroids). */
-export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ruleset; catalog: Catalog; onAdd: (made: ReadyMadeUnit) => void }) {
-  const source = sourceOf(ruleset);
+export default function ReadyMadeList({ ruleset, catalog, onAdd, editionId }: { ruleset: Ruleset; catalog: Catalog; onAdd: (made: ReadyMadeUnit) => void; editionId?: string }) {
+  const source = sourceOf(ruleset, editionId);
   return source === undefined ? null : <ReadyMadeRows source={source} catalog={catalog} onAdd={onAdd} />;
 }
 
@@ -75,12 +92,14 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
   const where = (design: ReadyMadeDesign) => (box === undefined ? `p. ${String(design.sheet)}` : box.sheet(design.sheet));
   return (
     <div className="bt-ready">
-      <h3 id="bt-ready-heading">{byBook ? "The book\u2019s ready-made units" : "The box\u2019s ready-made 'Mechs"}</h3>
-      <p className="bt-hint">
-        {byBook
-          ? "The designs the edition\u2019s own books print, each OFFICIAL as printed, grouped under the book it is printed in. One taken is a design of this edition: open it, change it, or copy it to another edition."
-          : `The ${box?.word ?? ""} record sheets the box prints, grouped by the year each sheet gives as its Technology Base. One taken is a design of this edition: open it, change it, or copy it to another edition.`}
-      </p>
+      <h3 id="bt-ready-heading">{designs.length === 0 ? "Ready-made units" : byBook ? "The book\u2019s ready-made units" : "The box\u2019s ready-made 'Mechs"}</h3>
+      {designs.length > 0 && (
+        <p className="bt-hint">
+          {byBook
+            ? "The designs the edition\u2019s own books print, each OFFICIAL as printed, grouped under the book it is printed in. One taken is a design of this edition: open it, change it, or copy it to another edition."
+            : `The ${box?.word ?? ""} record sheets the box prints, grouped by the year each sheet gives as its Technology Base. One taken is a design of this edition: open it, change it, or copy it to another edition.`}
+        </p>
+      )}
       {groups.map((group) => (
         <section key={group.key} aria-labelledby={`bt-ready-${group.key}`}>
           <h4 id={`bt-ready-${group.key}`}>{group.label}</h4>
@@ -109,14 +128,14 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
           <h4 id="bt-ready-other-designs">More designs for this edition</h4>
           <p className="bt-hint">
             Designs the edition prints outside its own list: the book\u2019s worked example, a magazine page, the backs of its kit boxes and a kit booklet. A design the
-            publisher printed in one of its own books is OFFICIAL as printed; the others are not.
+            publisher printed in one of its own books, or a FASA-licensed magazine in a book of the FASA years, is OFFICIAL as printed; the others are not.
           </p>
           <ul className="bt-list">
             {others.map((design) => (
               <li key={design.id}>
                 <span className="bt-row__text">
                   <strong>{design.name}</strong>, {design.book ?? ""}, p. {String(design.sheet)}
-                  {design.official === false ? "" : ", OFFICIAL"}
+                  {design.official === false ? (design.apocryphal === true ? ", Licensed non-canon here, not OFFICIAL" : "") : ", OFFICIAL"}
                 </span>
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}

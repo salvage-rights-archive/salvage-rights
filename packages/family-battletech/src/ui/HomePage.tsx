@@ -79,6 +79,7 @@ import type { FamilyStorage, SavedEntry } from "./storage";
 import emptyBay from "../artwork/empty-bay.jpg";
 import GamePicture from "./GamePicture";
 import ReadyMadeList from "./fourth-edition/ReadyMadeList";
+import { magazineListFor } from "../data/battletechnology-designs";
 
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
@@ -1090,7 +1091,9 @@ export default function HomePage() {
       <section className="bt-section" aria-labelledby="bt-add">
         <h2 id="bt-add">Add a 'Mech</h2>
         {/* The box prints twenty-four sheets of its own: they are offered under that edition alone. */}
-        {ruleset.rules?.readyMade !== undefined && catalog !== undefined && <ReadyMadeList ruleset={ruleset} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />}
+        {(ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0) && catalog !== undefined && (
+          <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />
+        )}
         <form
           className="bt-new"
           aria-labelledby="bt-new-heading"

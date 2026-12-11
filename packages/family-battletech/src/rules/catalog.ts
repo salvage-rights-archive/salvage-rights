@@ -420,14 +420,15 @@ let loading: Promise<Catalog> | undefined;
 /** The real table, loaded on first use so it is not part of a page's first load; expanded once and cached. */
 export function loadCatalog(): Promise<Catalog> {
   loading ??= (async () => {
-    const [weapons, ammunition, other, gothic, maximumTech] = await Promise.all([
+    const [weapons, ammunition, other, gothic, maximumTech, battletechnology] = await Promise.all([
       import("../data/equipment/weapons"),
       import("../data/equipment/ammunition"),
       import("../data/equipment/other"),
       import("../data/equipment/gothic"),
       import("../data/equipment/maximum-tech"),
+      import("../data/equipment/battletechnology"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;
