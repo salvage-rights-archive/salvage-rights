@@ -1,0 +1,130 @@
+// BattleTechnology magazine's designs of issues 0101 to 0204 (1987-1988): canon in the FASA-era books printed in or after each issue's year, apocryphal in the
+// FanPro and Catalyst books (owner ruling 2026-12-11), each built as a unit of the edition that offers it and checked against that edition's rules.
+import { beforeAll, describe, expect, it } from "vitest";
+import { MAGAZINE_DESIGNS, magazineDesignId, magazineEditionsOf, magazineListFor } from "../data/battletechnology-designs";
+import { BATTLETECHNOLOGY_0101 } from "../data/battletechnology-books";
+import { apocryphalIn, rulesetOf } from "../data/rulesets";
+import { isPrintCorrection } from "../data/print-correction";
+import type { Catalog } from "./catalog";
+import { loadCatalog } from "./catalog";
+import { runChecks } from "./checks";
+import { officialState } from "./official";
+import { magazineDesignOf } from "./battletechnology-designs";
+import { magazineBuilder, readyMadeBuilder } from "./ready-made";
+
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+const FASA_1987 = ["manual-1987", "compendium-1990", "third-edition", "rules-of-warfare", "fourth-edition", "master-rules-1998"];
+const LATER = ["master-rules-revised", "total-warfare", "bcr-tm"];
+const armorSum = (spec: (typeof MAGAZINE_DESIGNS)[number]): number =>
+  Object.values(spec.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0);
+
+describe("where BattleTechnology's designs are offered", () => {
+  it("makes them canon in each FASA-era book printed in or after the issue's year, and apocryphal in each later book, and in no earlier one", () => {
+    expect(magazineEditionsOf(1987)).toEqual({ canon: expect.arrayContaining(FASA_1987) as string[], apocryphal: expect.arrayContaining(LATER) as string[] });
+    expect(magazineEditionsOf(1987).canon).toHaveLength(FASA_1987.length);
+    // A 1988 issue: the Manual (1987) came out before it.
+    expect(magazineEditionsOf(1988).canon).toEqual(expect.not.arrayContaining(["manual-1987"]));
+    expect(magazineEditionsOf(1988).canon).toHaveLength(FASA_1987.length - 1);
+    // Battledroids (1984) and the Second Edition (1985, CityTech 1986) came out before either year.
+    for (const id of ["battledroids", "second-edition"]) expect(magazineListFor(id), id).toHaveLength(0);
+    expect(magazineBuilder("battledroids")).toBeUndefined();
+  });
+
+  it("lists each design with its issue and page, OFFICIAL where canon and Licensed non-canon where not", () => {
+    const manual = magazineListFor("manual-1987");
+    expect(manual.map((design) => design.name)).toEqual(["FLC-4N Falcon", "WVR/RFL Wolfman"]);
+    expect(manual.every((design) => design.official !== false && design.apocryphal === undefined)).toBe(true);
+    const falcon = magazineListFor("total-warfare").find((design) => design.name === "FLC-4N Falcon");
+    expect([falcon?.book, falcon?.sheet, falcon?.official, falcon?.apocryphal]).toEqual(["BattleTechnology Issue 0101", 41, false, true]);
+    expect(magazineListFor("fourth-edition")).toHaveLength(MAGAZINE_DESIGNS.length);
+  });
+
+  it("leaves each edition's own ready-made builder to its own list", () => {
+    expect(readyMadeBuilder("master-rules-1998")).toBeUndefined();
+    expect(magazineBuilder("master-rules-1998")).toBeDefined();
+  });
+});
+
+describe("the designs as units", () => {
+  it("builds every design under every edition that offers it, OFFICIAL with the issue and page where canon, at Licensed non-canon with no mark where not", () => {
+    for (const edition of [...FASA_1987, ...LATER]) {
+      for (const design of magazineListFor(edition)) {
+        const unit = magazineDesignOf(design.id, edition, catalog);
+        expect([edition, design.id, unit.editionId]).toEqual([edition, design.id, edition]);
+        expect(unit.source?.kind === "book" ? unit.source.cite : undefined, design.id).toEqual({ book: design.book, page: design.sheet });
+        const state = officialState(unit);
+        if (design.apocryphal === true) {
+          expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, false, "licensed-noncanon"]);
+        } else {
+          expect([edition, design.id, state.official, unit.rulesLevel]).toEqual([edition, design.id, true, "standard"]);
+          expect(state).toMatchObject({ book: design.book, page: design.sheet });
+        }
+      }
+    }
+  });
+
+  it("keeps the printed figures of the Falcon: 30 tons, a 180 engine, 12 sinks, six jets, and the armor of its stat block", () => {
+    const falcon = magazineDesignOf("battletechnology-0101-flc-4n", "fourth-edition", catalog);
+    expect([falcon.tons, falcon.chassis.engine.rating, falcon.chassis.heatSinks.count]).toEqual([30, 180, 12]);
+    expect(falcon.mounts.filter((mount) => mount.equipmentId === "jump-jet-is")).toHaveLength(6);
+    expect(falcon.mounts.filter((mount) => mount.equipmentId === "light-laser-is").map((mount) => mount.location).sort()).toEqual(["LA", "RA"]);
+    expect(falcon.mounts.filter((mount) => mount.equipmentId === "machine-gun-is").every((mount) => mount.rear === true)).toBe(true);
+    expect(falcon.armor.CT).toEqual({ front: 14, rear: 3 });
+    expect(falcon.year).toBeNull();
+    // A current book asks a Licensed non-canon unit for a year: the masthead's.
+    expect(magazineDesignOf("battletechnology-0101-flc-4n", "total-warfare", catalog).year).toBe(3027);
+    expect(magazineDesignOf("battletechnology-0204-wlf-1", "bcr-tm", catalog).year).toBe(3028);
+  });
+
+  it("flags nothing in any edition but what its slip says: the print's own slips, kept and named", () => {
+    const flagged: string[] = [];
+    for (const edition of [...FASA_1987, ...LATER]) {
+      for (const design of magazineListFor(edition)) {
+        const found = runChecks(magazineDesignOf(design.id, edition, catalog), catalog).filter((finding) => finding.level !== "note");
+        for (const finding of found) flagged.push(`${edition} ${design.name} ${finding.check}`);
+        // A finding is never left unexplained: the design carries a slip that says the print is kept.
+        if (found.length > 0) expect(design.slips?.length ?? 0, `${edition} ${design.name}`).toBeGreaterThan(0);
+      }
+    }
+    const weight = (name: string) => FASA_1987.filter((id) => magazineListFor(id).some((design) => design.name === name));
+    expect(flagged.filter((line) => line.includes("Battleax weight")).length).toBe(weight("BTX-7K Battleax").length + LATER.length);
+    // The Falcon, the Banshee-S, the Challenger and the Wolfhound build clean everywhere they are offered.
+    for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
+  });
+
+  it("adds each armor factor up as printed, except the four sheets whose locations do not, each of which says so and keeps the print", () => {
+    const off = MAGAZINE_DESIGNS.filter((spec) => armorSum(spec) !== spec.armorFactor).map((spec) => spec.model);
+    expect(off.sort()).toEqual(["BTX-7K", "CGR-SB", "WLF-1", "WVR/RFL"]);
+    for (const spec of MAGAZINE_DESIGNS.filter((one) => armorSum(one) !== one.armorFactor)) {
+      expect(spec.slips?.join(" ") ?? "", spec.model).toContain("armor factor");
+      // None is a correction: the rules cannot say which location is the slip, so the print stands as undetermined.
+      expect((spec.slips ?? []).some(isPrintCorrection), spec.model).toBe(false);
+    }
+  });
+
+  it("gives every mount an id of its own and every design an id of its own", () => {
+    expect(new Set(MAGAZINE_DESIGNS.map(magazineDesignId)).size).toBe(MAGAZINE_DESIGNS.length);
+    for (const spec of MAGAZINE_DESIGNS) {
+      const ids = magazineDesignOf(magazineDesignId(spec), "fourth-edition", catalog).mounts.map((mount) => mount.id);
+      expect([spec.model, new Set(ids).size]).toEqual([spec.model, ids.length]);
+    }
+  });
+});
+
+describe("the Light Laser, as far as the magazine prints it", () => {
+  it("is half a ton and one slot from issue 0101 p. 41, with no heat, damage or range invented", () => {
+    const row = catalog.byId("light-laser-is");
+    expect([row?.tons, row?.slots, row?.cite]).toEqual([0.5, 1, { book: BATTLETECHNOLOGY_0101, page: 41 }]);
+    expect([row?.heat, row?.damage, row?.range, row?.yearsInferred]).toEqual([undefined, undefined, undefined, true]);
+  });
+
+  it("is listed by each FASA-era book of 1987 and after at its issue's page, and reached at Licensed non-canon by the later books", () => {
+    for (const id of FASA_1987) expect([id, rulesetOf(id).equipment?.get("light-laser-is")], id).toEqual([id, { level: "standard", book: BATTLETECHNOLOGY_0101, page: 41 }]);
+    for (const id of ["battledroids", "second-edition"]) expect(rulesetOf(id).equipment?.has("light-laser-is"), id).toBe(false);
+    expect(apocryphalIn("master-rules-revised").get("light-laser-is")?.listed).toEqual({ level: "licensed-noncanon", book: BATTLETECHNOLOGY_0101, page: 41 });
+  });
+});

@@ -82,6 +82,8 @@ const ADDED_SINCE = new Set([
   "improved-smart-robotic-control-system-is", "improved-smart-robotic-control-system-clan", "improved-shielded-aerospace-srcs-is", "improved-shielded-aerospace-srcs-clan", "sds-drone-control-system-is", "improved-sds-drone-control-system-is", "caspar-ii-control-system-is", "improved-caspar-ii-control-system-is", "sds-self-destruct-system-is",
   // The tactical computers (IO:AE pp. 139-141), held by rules/aero-rulings.test.ts.
   "autonomous-tactical-analysis-computer-is", "direct-tactical-analysis-control-system-is",
+  // The Light Laser of BattleTechnology issue 0101 p. 41, held by rules/battletechnology-designs.test.ts.
+  "light-laser-is",
 ]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];

@@ -6,6 +6,7 @@ import { BOOKS, offeredEditions, playCites } from "./editions";
 import { repeatsBase } from "./edition-diff";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
+import { BATTLETECHNOLOGY_0101 } from "./battletechnology-books";
 import { MASTER_RULES_1998, MASTER_RULES_REVISED, apocryphalIn, buildsUnitType, rulesetOf } from "./rulesets";
 
 const BOOK = "BattleTech Master Rules";
@@ -44,7 +45,7 @@ describe("the 1998 edition as Revised with differences", () => {
     if (equipment === undefined) throw new Error("the 1998 edition keeps no list");
     const baseRow = [...(MASTER_RULES_REVISED.equipment ?? new Map()).values()].filter((entry) => entry.book === MASTER_RULES_REVISED_RULES.book);
     // Its Level Two rows are the Master Rules book's own, 42 fewer; its Level Three rows are Maximum Tech (1999)'s (task 13b).
-    expect([...equipment.values()].filter((entry) => entry.level === "standard")).toHaveLength(baseRow.length - 42);
+    expect([...equipment.values()].filter((entry) => entry.level === "standard" && entry.book === BOOK)).toHaveLength(baseRow.length - 42);
     // Except the Inner Sphere targeting computer, which the 1999 book lists at Level Three (task 13b).
     const reListed = new Set((MASTER_RULES_1998_DIFF.levelThree?.equipment?.plus ?? []).map(([id]) => id));
     for (const id of MASTER_RULES_1998_DIFF.equipment?.minus ?? []) if (!reListed.has(id)) expect(equipment.has(id), id).toBe(false);
@@ -74,7 +75,7 @@ describe("the 1998 edition as Revised with differences", () => {
       for (const id of ids) expect(page(id), id).toEqual({ level: "standard", book: BOOK, page: printed });
     }
     // Every Level Two entry names the 1998 book; the Level Three entries name Maximum Tech (1999).
-    expect([...equipment.values()].filter((entry) => entry.level === "standard").every((entry) => entry.book === BOOK)).toBe(true);
+    expect([...equipment.values()].filter((entry) => entry.level === "standard" && entry.book !== BATTLETECHNOLOGY_0101).every((entry) => entry.book === BOOK)).toBe(true);
     expect(equipment.get("x-pulse-laser-large-is")).toEqual({ level: "experimental", book: "Maximum Tech", page: 85 });
     expect(equipment.get("improved-jump-jet-is")).toEqual({ level: "experimental", book: "Maximum Tech", page: 81 });
   });
@@ -109,8 +110,8 @@ describe("the 1998 edition as Revised with differences", () => {
   it("leaves the older walks as they were, but for the Fourth Edition's two weights, Battledroids' 5-ton one and the Rules of Warfare's fighter", () => {
     // The three FASA errata emptied Revised's walk: the Long Tom in the split list (p. 114), "and smoke" (p. 130), and the
     // infantry LRM rows (p. 142). What each gains is the Fourth Edition's 10- and 15-ton 'Mechs (r.p40), Battledroids' 5-ton one (p. 23) and the Rules
-    // of Warfare's one-page fighter (p. 70), all at Licensed non-canon (ruling 12).
-    expect(apocryphalIn("master-rules-revised").size).toBe(5);
+    // of Warfare's one-page fighter (p. 70), all at Licensed non-canon (ruling 12), and the Light Laser of BattleTechnology issue 0101 (ruling 2026-12-11).
+    expect(apocryphalIn("master-rules-revised").size).toBe(6);
     expect(apocryphalIn(EDITION).size).toBe(5);
     expect(apocryphalIn("total-warfare").size).toBe(30);
   });
