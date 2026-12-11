@@ -3,23 +3,31 @@
 // never thrown, and a unit that no longer fits its map is dropped and counted.
 import { openStore } from "@salvage-rights/shared";
 import { parseMapFile, type MapFile } from "../../maps/format";
+import { readTurn, startTurn, type BoardTurn } from "../../maps/turn";
 import { readBoard, type BoardUnit } from "../../maps/units";
 
 const PREFIX = "board:";
 /** The key prefix of a map file the player loaded, kept apart from the maps the app ships. */
 const MAP_PREFIX = "map:";
 
-/** What reading a saved board gives: the units that could be read, and a sentence when something was lost. */
+/** What reading a saved board gives: the units that could be read, the turn, and a sentence when something was lost. */
 export interface BoardRead {
   units: BoardUnit[];
+  turn: BoardTurn;
   problem?: string;
+}
+
+/** A board as the device keeps it: the units on the map and whose turn it is. */
+export interface SavedBoard {
+  units: readonly BoardUnit[];
+  turn: BoardTurn;
 }
 
 export interface BoardStorage {
   /** False where the browser keeps nothing across a reload. */
   persistent: boolean;
   load(map: MapFile): Promise<BoardRead>;
-  save(map: MapFile, units: readonly BoardUnit[]): Promise<void>;
+  save(map: MapFile, board: SavedBoard): Promise<void>;
   clear(map: MapFile): Promise<void>;
 }
 
@@ -32,15 +40,18 @@ export async function openBoardStorage(): Promise<BoardStorage> {
     persistent: store.persistent,
     load: async (map) => {
       const stored = await store.get<unknown>(keyOf(map));
-      if (stored === undefined) return { units: [] };
+      if (stored === undefined) return { units: [], turn: startTurn() };
       const read = readBoard(map, stored);
-      if (read.dropped === 0) return { units: read.units };
+      const turn = readTurn((stored as { turn?: unknown }).turn);
+      if (read.dropped === 0) return { units: read.units, turn };
       return {
         units: read.units,
+        turn,
         problem: `This board lost ${String(read.dropped)} unit${read.dropped === 1 ? "" : "s"}: it no longer fits the map.`,
       };
     },
-    save: (map, units) => store.set(keyOf(map), { units: units.map((unit) => ({ ...unit })), savedAt: new Date().toISOString() }),
+    save: (map, board) =>
+      store.set(keyOf(map), { units: board.units.map((unit) => ({ ...unit })), turn: board.turn, savedAt: new Date().toISOString() }),
     clear: (map) => store.delete(keyOf(map)),
   };
 }
