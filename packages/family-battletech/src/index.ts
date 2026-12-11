@@ -2,6 +2,7 @@ import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
 import { EDITIONS, ERAS } from "./data/editions";
 import "./ui/shared-styles";
 import { FAMILY_ART, GAME_ART } from "./artwork/games";
+import { RPG_EDITIONS } from "./rpg/convert";
 
 const classicRoutes: FamilyRoute[] = [
   { path: "home", label: "Classic BattleTech", section: "workshop", load: () => import("./ui/HomePage") },
@@ -78,10 +79,12 @@ const aeroRoutes: FamilyRoute[] = [
   { path: "dropship", label: "DropShip record sheet", section: "workshop", load: () => import("./ui/aero/DropShipSheetPage") },
 ];
 
-// MechWarrior RPG: one page so far, the converter from a character of any of the six books to a pilot for a Classic or Alpha Strike unit (rpg/, ui/rpg/).
+// MechWarrior RPG: a home with a card for each of the six books, and one page for each book at /battletech/mechwarrior-rpg/<rpg id> (ui/rpg/routes.ts).
+// Each page holds the converter from a character of that book to a pilot for a Classic or Alpha Strike unit (rpg/, ui/rpg/); the character builder joins it later.
 // It lives in this family, not in a package of its own: it reads and writes the saved Classic and Alpha Strike units, and a family may not depend on another.
 const mechwarriorRoutes: FamilyRoute[] = [
-  { path: "pilot", label: "Character to pilot", section: "workshop", load: () => import("./ui/rpg/CharacterToPilotPage") },
+  { path: "home", label: "MechWarrior RPG", section: "workshop", load: () => import("./ui/rpg/RpgHomePage") },
+  ...RPG_EDITIONS.map((edition): FamilyRoute => ({ path: edition.id, label: `${edition.title}, character to pilot`, section: "workshop", load: () => import("./ui/rpg/RpgBookPage") })),
 ];
 
 const manifest: FamilyManifest = {

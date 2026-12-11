@@ -4,6 +4,53 @@
   max-width: 48rem;
 }
 
+// One card for each book on the home page.
+.rpg-books {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sr-space-2);
+  padding: 0;
+  list-style: none;
+
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  > li {
+    margin: 0;
+    padding: var(--sr-space-3);
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+    min-width: 0;
+  }
+
+  h3,
+  p {
+    margin: 0 0 var(--sr-space-1);
+  }
+}
+
+.rpg-about {
+  margin: 0 0 var(--sr-space-3);
+
+  > div {
+    margin: 0 0 var(--sr-space-1);
+  }
+
+  dt {
+    font-weight: 700;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  &__line {
+    display: block;
+  }
+}
+
 .rpg-fields,
 .rpg-kind {
   margin: 0 0 var(--sr-space-3);

@@ -45,7 +45,7 @@ export default function Figures({ conversion }: { conversion: Conversion }) {
       </dl>
       {conversion.weapons !== undefined && (
         <>
-          <h3 id="rpg-weapons">Gunnery for each weapon type</h3>
+          <h4 id="rpg-weapons">Gunnery for each weapon type</h4>
           <ul aria-labelledby="rpg-weapons" className="rpg-weapons">
             {conversion.weapons.map((w) => (
               <li key={w.id} data-weapon={w.id}>
@@ -57,7 +57,7 @@ export default function Figures({ conversion }: { conversion: Conversion }) {
       )}
       {conversion.notes.length > 0 && (
         <>
-          <h3 id="rpg-notes">Notes</h3>
+          <h4 id="rpg-notes">Notes</h4>
           <ul aria-labelledby="rpg-notes" className="rpg-notes">
             {conversion.notes.map((n) => (
               <li key={n}>{n}</li>
