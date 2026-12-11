@@ -4,7 +4,7 @@
 // own arrangement of those parts, not a copy of the book sheet; a DropShip gets the critical damage box the book prints on p. 21 (BattleSpaceTemplate.tsx), the other classes none.
 // The sheet is paper: white, with black ink.
 import type { AeroRecord } from "../../../rules/aero";
-import { BS_KIND_NAME } from "../../../rules/battlespace-section";
+import { BS_KIND_NAME, bsHasPrintedSections } from "../../../rules/battlespace-section";
 import BattleSpaceTemplate from "./BattleSpaceTemplate";
 import type { BsDamage, BsSection } from "../../../rules/battlespace-section";
 
@@ -14,7 +14,7 @@ const dash = (v: BsDamage | undefined): string => (v === null || v === undefined
 function Boxes({ label, count }: { label: string; count: number | undefined }) {
   const n = count === undefined ? 0 : Math.max(0, Math.min(400, Math.round(count)));
   return (
-    <div className="bs-sheet__armor" role="group" aria-label={`${label} armor, ${count === undefined ? "not set" : String(n)} boxes`}>
+    <div className="bs-sheet__armor" role="group" aria-label={count !== undefined && Math.round(count) > n ? `${label} armor, ${String(Math.round(count))}, the first ${String(n)} boxes drawn` : `${label} armor, ${count === undefined ? "not set" : String(n)} boxes`}>
       <strong>{label}</strong>
       <span className="bs-sheet__count">{count === undefined ? "-" : n}</span>
       <div className="bs-sheet__boxes" aria-hidden="true">
@@ -60,6 +60,8 @@ function facingsOf(bs: BsSection): { label: string; count: number | undefined }[
       ];
     }
     default: {
+      // A page that prints sections of its own (a magazine eight): one row for each, in print order.
+      if (bsHasPrintedSections(bs)) return Object.entries(bs.armor ?? {}).map(([label, count]) => ({ label, count }));
       const fore = bs.armor?.["Fore"] ?? bs.armor?.["Nose"];
       return [
         { label: "Fore", count: fore },

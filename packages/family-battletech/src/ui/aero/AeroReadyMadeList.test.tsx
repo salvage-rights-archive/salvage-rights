@@ -43,7 +43,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
     // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from.
     const rows = within(at2.container).getAllByRole("listitem").map((row) => row.textContent);
-    expect(rows).toHaveLength(62);
+    expect(rows).toHaveLength(64);
     expect(rows[0]).toContain("EST-R3 Eisensturm, p. 49, OFFICIAL");
     expect(rows.find((row) => row?.startsWith("SYD Z1 Seydlitz"))).toContain("p. 18, OFFICIAL");
     expect(within(at2.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "Record Sheets, from TRO 3025: Conventional fighters", "Record Sheets, from TRO 3025: Fighters", "Record Sheets, from TRO 3025: DropShips", "Record Sheets, from AeroTech 2: Conventional fighters", "Record Sheets, from TRO 3026: Conventional fighters", "Record Sheets, from AeroTech (1986): Fighters", "Record Sheets, from AeroTech 2: Fighters", "More designs for this edition"]);
@@ -68,9 +68,9 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     expect(compendium.find((row) => row.includes("Wildcat"))).toMatch(/Corrected from the original print/);
     expect(compendium.find((row) => row.includes("Cerberus"))).toMatch(/Kept as printed: .*undetermined/);
     const current = rowsOf("tw-tm-so");
-    expect(current).toHaveLength(4);
+    expect(current).toHaveLength(6);
     for (const row of current) expect(row).toContain("Licensed non-canon here, not OFFICIAL");
-    expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(4);
+    expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(6);
   });
 
   it("takes one into the player's units as a design of this edition under an id of its own, OFFICIAL as printed", async () => {
@@ -114,6 +114,6 @@ describe("the AeroTech home", () => {
     expect(screen.queryByRole("button", { name: "Add Eagle" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Build a unit under Total Warfare / TechManual / Strategic Operations" }));
     await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
-    expect(screen.getAllByRole("button", { name: /^Add / })).toHaveLength(4);
+    expect(screen.getAllByRole("button", { name: /^Add / })).toHaveLength(6);
   });
 });
