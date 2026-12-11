@@ -239,7 +239,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     mounts: [["jump-jet-clan", "CT"], ["jump-jet-clan", "RL", 2], ["jump-jet-clan", "LL", 2]],
     pods: [["lb-10-x-ac-clan", "LA"], ["ammo-lb-10-x-clan", "LA"], ["streak-srm-6-clan", "LT"], ["ammo-streak-srm-6-clan", "RT", 2], ["er-ppc-clan", "RA"]],
     slips: [
-      corrected("The page prints 22.75 tons of pod space; the fixed 42.5 tons and the five jump jets (5 tons) leave 22.5 of the chassis's 70, so 22.5 is the pod space the record carries."),
+      corrected("Page 131 prints 22.75 tons of pod space; the same page's equipment list (structure 7, engine 15, heat sinks 4, gyro 4, cockpit 3, armor 9.5) adds to 42.5 tons fixed, and with the five jump jets (5 tons) that leaves 22.5 of the chassis's 70, so 22.5 is the pod space the record carries."),
       "The pod list adds to 22 tons, half a ton under that pod space, so the design comes to 69.5 tons against its 70. The rules do not say which pod is the missing half ton, so the pod list is kept as printed and the half ton is a note, not an error.",
     ],
   },
