@@ -68,12 +68,11 @@ describe("the rules check of a built fighter", () => {
     expect(finding?.message).toContain("Maximum Thrust of 17");
   });
 
-  it("shows the Sparrowhawk's Safe 1 and Maximum 15 (p. 37) as a printed slip, a note and not a warning", () => {
+  it("has no thrust finding for the Sparrowhawk, corrected to Safe 10 against its printed Maximum 15 (p. 37)", () => {
     const sparrowhawk = bsRecordOf(design("SPR-H5 SPARROWHAWK"));
     const findings = checkBattleSpace(sparrowhawk).filter((f) => f.check === "bs-thrust");
-    expect(findings).toHaveLength(1);
-    expect(findings[0]?.level).toBe("note");
-    expect(findings[0]?.message).toMatch(/book prints 15, which differs; it is kept as printed, a printed difference and not a rule/);
+    expect(findings).toHaveLength(0);
+    expect(sparrowhawk.thrust.safe).toBe(10);
     expect(sparrowhawk.bs?.maxThrust).toBe(15);
   });
 

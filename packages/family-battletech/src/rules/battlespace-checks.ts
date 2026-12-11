@@ -159,7 +159,7 @@ export function checkBattleSpace(record: AeroRecord): AeroFinding[] {
       cite: `${BOOK}, p. 64`,
     });
   }
-  // A fighter's Maximum Thrust is its AeroTech Overthrust (p. 78); the 1.5 behind it is our reading. A printed design that differs is a printed slip, kept as printed (the Sparrowhawk's Safe 1 and Maximum 15, p. 37).
+  // A fighter's Maximum Thrust is its AeroTech Overthrust (p. 78); the 1.5 behind it is our reading. A printed design that still differs, where the rules cannot say which figure is wrong, is kept as printed.
   if (bs.kind === "fighter") {
     const thrust = bsFighterThrust(record, bs);
     if (thrust.differs) {

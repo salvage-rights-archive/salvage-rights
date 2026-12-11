@@ -175,7 +175,7 @@ export const BS_CATALOG_B: readonly BsDesign[] = [
     cost: 300000000,
     revenuePerMission: 300000,
     notes: "Infantry transport.",
-    slips: ["The Marine Points line is printed with no number."],
+    slips: ["Marine Points: not printed. The Marine Points line is printed with no number, and nothing in the rules settles it."],
   },
   {
     page: 43,
@@ -218,7 +218,7 @@ export const BS_CATALOG_B: readonly BsDesign[] = [
     troops: 135,
     marinePoints: 5,
     slips: [
-      "The entry stops after Marine Points: no Cost, Revenue/Mission or Notes line is printed for it on the page.",
+      "Cost, Revenue/Mission and Notes: not printed. The entry stops after Marine Points, and nothing in the rules settles those lines.",
     ],
   },
   {
@@ -688,6 +688,6 @@ export const BS_CATALOG_B: readonly BsDesign[] = [
     revenuePerMission: 5000000,
     extras: { "Revenue/Mission": "5,000,000+ C-bills" },
     notes: "Cannot operate in atmosphere.",
-    slips: ["The Aft armor (18) is higher than the Fore (14) and Side (15) values, which is unusual for a design of this kind."],
+    slips: ["Armor: undetermined. The Aft armor (18) is higher than the Fore (14) and Side (15) values, which is unusual for a design of this kind; the rules cannot settle which figure is wrong, so it is kept as printed."],
   },
 ];
