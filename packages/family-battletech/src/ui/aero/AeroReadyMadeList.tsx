@@ -2,7 +2,7 @@
 // one makes a unit of this edition to open, change or copy to another. The list is the Classic editions' list (ui/fourth-edition/ReadyMadeList.tsx)
 // fed with the AeroTech designs (data/aero-ready-made.ts), so the rows, the sections and the slips read the same way on both homes.
 import type { AeroRecord } from "../../rules/aero";
-import { aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-made";
+import { aeroMagazineList, aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-made";
 import type { Catalog } from "../../rules/catalog";
 import { ReadyMadeRows } from "../fourth-edition/ReadyMadeList";
 
@@ -10,5 +10,6 @@ export default function AeroReadyMadeList({ editionId, catalog, onAdd }: { editi
   // An edition whose books print no design the app holds shows no list, rather than another edition's.
   const build = aeroReadyMadeBuilder(editionId);
   if (build === undefined) return null;
-  return <ReadyMadeRows source={{ edition: editionId, designs: aeroReadyMadeList(editionId), build }} catalog={catalog} onAdd={onAdd} />;
+  // The magazine's designs (canon in the FASA-era editions, Licensed non-canon in the later ones) are listed apart from the book's own.
+  return <ReadyMadeRows source={{ edition: editionId, designs: aeroReadyMadeList(editionId), otherDesigns: aeroMagazineList(editionId), build }} catalog={catalog} onAdd={onAdd} />;
 }

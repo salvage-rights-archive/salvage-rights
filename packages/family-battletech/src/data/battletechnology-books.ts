@@ -24,6 +24,8 @@ export const BATTLETECHNOLOGY_ISSUES = [
   { id: "13", year: 1990, inUniverse: 3049 },
   { id: "14", year: 1991, inUniverse: 3050 },
   { id: "15", year: 1991, inUniverse: 3050 },
+  // Issue 20: the copyright line says 1993 and the masthead July 3053.
+  { id: "20", year: 1993, inUniverse: 3053 },
 ] as const;
 
 /** The title an issue is cited under, as the book table (data/editions.ts `BOOKS`) names it. */
@@ -66,5 +68,8 @@ export const BATTLETECHNOLOGY_ONE_SHOT: readonly [id: string, page: number, book
 export const BATTLETECHNOLOGY_1991_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [["dual-cockpit-seat-is", 53, battletechnologyBook("15")]];
 /** The Roo Scout's vehicle jump jets (issue 14, p. 45, 1991), as the edition lists of the vehicle books of 1991 and after name them. */
 export const BATTLETECHNOLOGY_VEHICLE_JETS: readonly [id: string, page: number, book: string] = ["vehicular-jump-jets-is", 45, battletechnologyBook("14")];
+/** The aerospace equipment BattleTechnology prints that the AeroTech books lack (the Wildcat tanker's service refueling arms, issue 10, p. 29): [catalog id, printed page, issue]. The AeroTech editions
+ * of the FASA years printed in or after the issue's year list it (the current edition reaches it at Licensed non-canon, by the row's own level). */
+export const BATTLETECHNOLOGY_AERO_ITEMS: readonly (readonly [id: string, page: number, issue: string])[] = [["service-refueling-arm-is", 29, "10"]];
 /** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
 export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];
