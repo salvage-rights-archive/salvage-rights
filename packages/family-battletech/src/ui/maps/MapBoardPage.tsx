@@ -8,6 +8,7 @@ import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../
 import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
 import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
 import { loadCatalog, type Catalog } from "../../rules/catalog";
+import { editionName, playCites } from "../../data/editions";
 import {
   FACINGS,
   addUnit,
@@ -53,6 +54,13 @@ interface UnitChoice extends UnitKind {
 /** A unit's tonnage and kind in words: "75 tons, heavy 'Mech", or "infantry" for a platoon. */
 const describe = (unit: UnitKind): string =>
   unit.role === "infantry" ? kindLabel(unit) : `${String(unit.tons)} tons, ${kindLabel(unit)}`;
+
+/** The edition the board plays under, with the pages its play rules are read from. */
+function editionLine(edition: string | null): string {
+  if (edition === null) return "Reading the edition this device plays under.";
+  const cites = playCites(edition);
+  return `Rules: ${editionName(edition)}.${cites === "" ? "" : ` ${cites}`}`;
+}
 
 /** A unit's weapons with their range bands, in a line: "Weapons: Medium Laser (3/6/9), LRM 20 (7/14/21)." */
 const weaponsLine = (unit: BoardUnit): string =>
@@ -196,6 +204,9 @@ export default function MapBoardPage() {
   const [fireNote, setFireNote] = useState<string | null>(null);
   /** Whose turn it is, and the seed the dice come from. */
   const [turnState, setTurnState] = useState<BoardTurn>(() => startTurn());
+  /** The edition this device plays under (data/editions.ts): the board follows its play rules. */
+  const [edition, setEdition] = useState<string | null>(null);
+  const editionRef = useRef<string | null>(null);
 
   const [room, setRoom] = useState<Room | null>(null);
   const [roomName, setRoomName] = useState("");
@@ -221,6 +232,21 @@ export default function MapBoardPage() {
   useEffect(() => {
     turnRef.current = turnState;
   }, [turnState]);
+  // The board follows the edition this device plays under: its play rules, and the ranges and damage of its records.
+  useEffect(() => {
+    let live = true;
+    void openFamilyStorage()
+      .then((storage) => storage.getEdition())
+      .then((id) => {
+        if (!live) return;
+        setEdition(id);
+        editionRef.current = id;
+      })
+      .catch(() => undefined);
+    return () => {
+      live = false;
+    };
+  }, []);
   /** The change the table did not take, so the next read can send it again. */
   const lastAction = useRef<{ id: string; target?: string; value?: number } | null>(null);
   const unsentRef = useRef(false);
@@ -331,7 +357,10 @@ export default function MapBoardPage() {
     const now = room;
     if (now === null) return;
     lastAction.current = action;
-    const state: ClassicState = { ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])), board: { map: mapRef.current.name, units: next, turn } };
+    const state: ClassicState = {
+      ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])),
+      board: { map: mapRef.current.name, units: next, turn, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
+    };
     void sendAction(now.code, now.token, now.version, { seat: now.seat, ...action }, state)
       .then((result) => {
         if (result.ok) {
@@ -479,6 +508,10 @@ export default function MapBoardPage() {
       const turn = readTurn(board.turn);
       setTurnState(turn);
       turnRef.current = turn;
+      if (typeof board.edition === "string" && board.edition !== editionRef.current) {
+        setEdition(board.edition);
+        editionRef.current = board.edition;
+      }
       void openBoardStorage()
         .then((storage) => storage.save(known ?? mapRef.current, { units: board.units, turn }))
         .catch(() => undefined);
@@ -726,6 +759,7 @@ export default function MapBoardPage() {
         <h2 id="map-board">The board</h2>
         <p role="status">{turnLabel(turnState, [sideName(0), sideName(1)])}</p>
         <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
+        <p className="bt-hint">{editionLine(edition)}</p>
         <p>
           <button
             type="button"

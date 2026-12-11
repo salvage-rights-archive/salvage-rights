@@ -16,7 +16,8 @@ const held = vi.hoisted(() => ({
 }));
 
 vi.mock("../storage", () => ({
-  openFamilyStorage: () => Promise.resolve({ list: () => Promise.resolve(held.entries) }),
+  openFamilyStorage: () =>
+    Promise.resolve({ list: () => Promise.resolve(held.entries), getEdition: () => Promise.resolve("total-warfare") }),
 }));
 
 vi.mock("../vehicle/storage", () => ({
