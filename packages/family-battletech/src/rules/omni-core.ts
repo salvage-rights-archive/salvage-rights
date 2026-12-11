@@ -9,6 +9,8 @@
 import type { CustomQuirk, UnitQuirk } from "../data/quirks";
 import { pruneCustomQuirks } from "./quirks";
 import { isCustomQuirks, isUnitQuirks } from "./quirk-shape";
+import { readPilotSpas } from "./co-spas";
+import type { PilotSpa } from "../data/co-spas";
 import { OMNI_TECHNOLOGY } from "../data/chassis";
 import type { RulesLevel } from "../data/chassis";
 import { namesEras, rulesetOf } from "../data/rulesets";
@@ -97,6 +99,8 @@ export interface ChassisCore<B, C extends ConfigurationCore<unknown>> {
   customQuirks?: CustomQuirk[];
   /** The alternative rules switched on for the whole unit (data/alternative-rules.ts): the base and every configuration are built by them. */
   alternativeRules?: string[];
+  /** The pilot's Campaign Operations abilities (data/co-spas.ts), shared by every configuration. */
+  pilotSpas?: PilotSpa[];
 }
 export type AnyChassis = ChassisCore<unknown, ConfigurationCore<unknown>>;
 
@@ -370,8 +374,9 @@ export interface IdentitySource {
   quirks?: UnitQuirk[] | undefined;
   customQuirks?: CustomQuirk[] | undefined;
   alternativeRules?: string[] | undefined;
+  pilotSpas?: PilotSpa[] | undefined;
 }
-type Identity = Pick<AnyChassis, "id" | "editionId" | "name" | "techBase" | "year" | "tons" | "notes"> & Partial<Pick<AnyChassis, "era" | "rulesLevel" | "picture" | "quirks" | "customQuirks" | "alternativeRules">>;
+type Identity = Pick<AnyChassis, "id" | "editionId" | "name" | "techBase" | "year" | "tons" | "notes"> & Partial<Pick<AnyChassis, "era" | "rulesLevel" | "picture" | "quirks" | "customQuirks" | "alternativeRules" | "pilotSpas">>;
 
 /** The identity of a chassis made from a record: id, edition, chassis name, tech base, year, tonnage and notes, and the era, level and picture where the record has them. (The OFFICIAL mark stays with the record.) */
 export function identityOf(record: IdentitySource): Identity {
@@ -389,6 +394,7 @@ export function identityOf(record: IdentitySource): Identity {
     ...(record.quirks ? { quirks: structuredClone(record.quirks) } : {}),
     ...(record.customQuirks ? { customQuirks: structuredClone(record.customQuirks) } : {}),
     ...(record.alternativeRules ? { alternativeRules: [...record.alternativeRules] } : {}),
+    ...(record.pilotSpas ? { pilotSpas: structuredClone(record.pilotSpas) } : {}),
   };
 }
 
@@ -413,6 +419,8 @@ export function writeIdentity(next: AnyChassis, edited: IdentitySource): void {
   else delete next.customQuirks;
   if (edited.alternativeRules) next.alternativeRules = [...edited.alternativeRules];
   else delete next.alternativeRules;
+  if (edited.pilotSpas) next.pilotSpas = structuredClone(edited.pilotSpas);
+  else delete next.pilotSpas;
 }
 
 /**
@@ -443,7 +451,7 @@ const isString = (v: unknown): v is string => typeof v === "string";
 const isNumber = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
 
-const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official", "quirks", "customQuirks", "alternativeRules"] as const;
+const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official", "quirks", "customQuirks", "alternativeRules", "pilotSpas"] as const;
 const CONFIGURATION_KEYS = ["id", "code", "name", "year", "rulesLevel", "mounts", "notes", "imageUrl", "picture", "source", "official"] as const;
 
 /** The record a family reads out of a plain object: the fields the shared reading takes from it. */
@@ -517,6 +525,8 @@ export function readChassis<B extends { mounts: unknown[] }, C extends Configura
   if (v.quirks !== undefined && isUnitQuirks(v.quirks)) chassis.quirks = structuredClone(v.quirks as UnitQuirk[]);
   if (v.customQuirks !== undefined && isCustomQuirks(v.customQuirks)) chassis.customQuirks = structuredClone(v.customQuirks as CustomQuirk[]);
   if (Array.isArray(v.alternativeRules) && v.alternativeRules.length > 0) chassis.alternativeRules = v.alternativeRules.filter(isString);
+  const spas = readPilotSpas(v.pilotSpas);
+  if (spas.length > 0) chassis.pilotSpas = spas;
   return chassis;
 }
 
@@ -542,7 +552,7 @@ export function omniTechnologyMessage(record: { editionId: string; techBase: str
  * Applies a change to what an editor shows: to a plain record as it is, or, for a chassis, to the selected configuration (or the base)
  * resolved to a record, and then written back into the base or that configuration. An id the chassis lacks edits the base.
  */
-export function applyEditToDoc<R extends { id: string; editionId: string; quirks?: UnitQuirk[]; customQuirks?: CustomQuirk[] }, Ch extends AnyChassis, L>(family: OmniFamily<R, Ch, L>, doc: R | Ch, selected: string, change: (record: R) => R, catalog: Catalog): R | Ch {
+export function applyEditToDoc<R extends { id: string; editionId: string; quirks?: UnitQuirk[]; customQuirks?: CustomQuirk[]; pilotSpas?: PilotSpa[] }, Ch extends AnyChassis, L>(family: OmniFamily<R, Ch, L>, doc: R | Ch, selected: string, change: (record: R) => R, catalog: Catalog): R | Ch {
   // A custom quirk's definition goes once nothing on the unit names it, in whatever configuration.
   if (!isChassis(doc)) return pruneCustomQuirks(change(doc as R));
   const chassis = doc as Ch;
@@ -554,12 +564,14 @@ export function applyEditToDoc<R extends { id: string; editionId: string; quirks
   // Design quirks and custom definitions are the chassis's, so a change to them made with a configuration shown is a change to the chassis.
   if (next === chassis) return next;
   const same = (a: unknown[] | undefined, b: unknown[] | undefined) => JSON.stringify(a ?? []) === JSON.stringify(b ?? []);
-  if (same(edited.quirks, current.quirks) && same(edited.customQuirks, current.customQuirks)) return pruneCustomQuirks(next);
+  if (same(edited.quirks, current.quirks) && same(edited.customQuirks, current.customQuirks) && same(edited.pilotSpas, current.pilotSpas)) return pruneCustomQuirks(next);
   const out = structuredClone(next);
   if (edited.quirks && edited.quirks.length > 0) out.quirks = structuredClone(edited.quirks);
   else delete out.quirks;
   if (edited.customQuirks && edited.customQuirks.length > 0) out.customQuirks = structuredClone(edited.customQuirks);
   else delete out.customQuirks;
+  if (edited.pilotSpas && edited.pilotSpas.length > 0) out.pilotSpas = structuredClone(edited.pilotSpas);
+  else delete out.pilotSpas;
   return pruneCustomQuirks(out);
 }
 
