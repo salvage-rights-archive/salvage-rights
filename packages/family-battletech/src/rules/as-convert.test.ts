@@ -29,6 +29,7 @@ import { convertClassicMech } from "./as-convert-all";
 import { formatSpecials } from "./as-unit";
 import { bipedRecord, mount } from "./fixtures";
 import type { MechRecord, Mount } from "./mech";
+import { eachRow } from "./each-row";
 
 const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER]));
 
@@ -44,7 +45,7 @@ function mech(tons: number, walk: number, mounts: Mount[] = [], chassis: Partial
 const withArmor = (record: MechRecord, points: number): MechRecord => ({ ...record, armor: { CT: { front: points - 4, rear: 4 } } });
 
 describe("unit type and size class (ASC p. 91, table p. 92, errata v1.6)", () => {
-  it.each([
+  eachRow([
     [20, "mech", "BM", 1],
     [35, "mech", "BM", 1],
     [40, "mech", "BM", 2],
@@ -69,7 +70,7 @@ describe("movement, jump and TMM (ASC pp. 92-95, errata v1.6 for rounding and th
   const jets = (count: number) => many(count, "jump-jet-is");
   const move = (record: MechRecord) => convertMovement(record, catalog).value;
   // Each row: the page example it checks, the 'Mech, its Move as a card prints it, TMM and the special its jump earns.
-  it.each([
+  eachRow([
     ["Barghest, 4 Walking MP (p. 92)", mech(70, 4), `8"`, 1],
     ["Panther, 4 walk and 4 jump: jump added to the Move (p. 93)", mech(35, 4, jets(4)), `8"j`, 1],
     ["Jenner, 7 walk and 5 jump (p. 93)", mech(35, 7, jets(5)), `14"/10"j`, 3, "JMPW1"],
@@ -86,7 +87,7 @@ describe("movement, jump and TMM (ASC pp. 92-95, errata v1.6 for rounding and th
     expect(result?.jumpSpecial ? `${result.jumpSpecial.code}${String(result.jumpSpecial.value)}` : undefined).toBe(special);
   });
 
-  it.each([
+  eachRow([
     [4, 0], [5, 1], [9, 2], [13, 3], [19, 4], [35, 5],
   ])("a Move of %i in has TMM +%i (the band's first inch)", (inches, tmm) => {
     expect(tmmOf(inches)).toBe(tmm);
@@ -95,7 +96,7 @@ describe("movement, jump and TMM (ASC pp. 92-95, errata v1.6 for rounding and th
 
 describe("armor (ASC pp. 95-97)", () => {
   // Armor factor, armor type, the Alpha Strike armor it converts to.
-  it.each([
+  eachRow([
     [107, "standard", 4], // 107 / 30 = 3.57, the book's example figure
     [105, "standard", 4], // 3.5 rounds up
     [104, "ferro-fibrous", 3],
@@ -116,7 +117,7 @@ describe("structure (ASC pp. 97-99)", () => {
   const structure = (tons: number, engineType: string, rating: number, structureType = "standard", techBase: MechRecord["techBase"] = "inner-sphere") =>
     convertStructure(mech(tons, 4, [], { engine: { type: engineType, rating }, structure: structureType }, { techBase })).value;
   // Tons, engine, rating, the table's value (page 98 read against the page image).
-  it.each([
+  eachRow([
     [45, "light", 180, 2], // the book's example: a 45-ton Inner Sphere light fusion engine
     [100, "compact", 400, 10],
     [100, "standard", 300, 8],
@@ -179,7 +180,7 @@ describe("a Land-Air 'Mech converts as a BattleMech and earns the LAM or BIM spe
 
 describe("a part the book has no value for is a finding, not a guess", () => {
   const codes = (r: MechRecord) => convertBody(r, catalog).findings.map((f) => f.code);
-  it.each([
+  eachRow([
     ["a mechanical jump booster", mech(50, 4, [item("mechanical-jump-booster-is")]), "jump-equipment", "move"],
     ["a shield with MASC", mech(50, 5, [item("shield-medium-is", "LA"), item("masc-is")]), "penalty-with-boost", "move"],
     ["an armor type with no rule", mech(50, 4, [], { armorType: "mystery" }), "armor-type", "armor"],
@@ -318,7 +319,7 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
 
 describe("heat dissipation (errata v1.3, p. 115)", () => {
   const sinks = (type: string, count: number, extra?: { type: string; count: number }[]): Partial<MechRecord["chassis"]> => ({ heatSinks: { type, count, ...(extra ? { extra } : {}) } });
-  it.each([
+  eachRow([
     ["ten single sinks", mech(50, 4, [], sinks("single", 10)), 10],
     ["the book's example: ten double sinks and a coolant pod make 21", mech(50, 4, [item("coolant-pod-is")], sinks("double", 10)), 21],
     ["mixed groups: ten Inner Sphere doubles and four Clan doubles", mech(50, 4, [], sinks("double", 10, [{ type: "double-clan", count: 4 }])), 28],
@@ -339,7 +340,7 @@ describe("heat dissipation (errata v1.3, p. 115)", () => {
 
 describe("heat output: movement and the special cases (errata v1.3, p. 115)", () => {
   const jets = (count: number, id = "jump-jet-is") => many(count, id);
-  it.each([
+  eachRow([
     ["a BattleMech without jump jets adds 2", mech(50, 4), 2],
     ["an IndustrialMech without jump jets adds none", mech(50, 4, [], {}, { unitType: "industrialmech" }), 0],
     ["jumping is 1 per 2 inches: 5 jets", mech(50, 4, jets(5)), 5],
@@ -357,7 +358,7 @@ describe("heat output: movement and the special cases (errata v1.3, p. 115)", ()
     const weapons = convertWeapons(record, catalog);
     return weapons.value && convertHeatOutput(record, catalog, weapons.value).value;
   };
-  it.each([
+  eachRow([
     // Short and Medium output, then Long output (weapons with no Long damage value left out).
     ["two medium lasers (3 each) and 2 for walking; they have no Long damage", mech(50, 4, many(2, "medium-laser-is")), 8, 2],
     ["a machine gun is heat-neutral; an anti-missile system adds 1 even at Long", mech(50, 4, [item("machine-gun-is"), item("ppc-is"), item("ams-is")]), 13, 13],
@@ -399,7 +400,7 @@ describe("heat-modified damage, final damage and the Overheat Value (errata v1.3
   };
   const sinks = (count: number) => mech(50, 4, [], { heatSinks: { type: "single", count } });
 
-  it.each([
+  eachRow([
     // The errata's own example: Long subtotal 4.5, 50 weapon heat at Long and 3 more that cannot reach Long, 2 for walking, 40 dissipation.
     // Long heat 52 gives 3.8, whole 4, one under the whole subtotal 5: OVL. The actual Long damage then uses 53 + 2 - 4: 3.6, so 4.
     ["the book's Long-range example: 4.5 subtotal, 40 dissipation", sinks(40), weaponsStep([[50, true], [3, false]], [4.5, 4.5, 4.5]), "4/4/4 OV1 OVL"],
@@ -426,7 +427,7 @@ describe("heat-modified damage, final damage and the Overheat Value (errata v1.3
 });
 
 describe("a part the heat rules have no answer for is a finding, not a guess", () => {
-  it.each([
+  eachRow([
     ["a mechanical jump booster", mech(50, 4, [item("mechanical-jump-booster-is"), item("medium-laser-is")]), "jump-equipment"],
     ["improved and standard jump jets together", mech(50, 4, [...many(3, "jump-jet-is"), ...many(2, "improved-jump-jet-is"), item("medium-laser-is")]), "mixed-jump-jets"],
     ["a heat sink kind the table lacks", mech(50, 4, [item("medium-laser-is")], { heatSinks: { type: "mystery", count: 10 } }), "heat-sink-type"],

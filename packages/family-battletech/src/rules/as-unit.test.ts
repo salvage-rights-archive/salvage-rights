@@ -1,12 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings } from "./as-unit";
 import type { AsDamage, AsSpecial, AsUnit } from "./as-unit";
+import { eachRow } from "./each-row";
 
 /** A special without its `raw` text, so a row states only the code, values and inner specials. */
 const bare = (s: AsSpecial): object => ({ code: s.code, values: s.values, ...(s.inner ? { inner: s.inner.map(bare) } : {}) });
 
 describe("Alpha Strike unit text forms", () => {
-  it.each([
+  eachRow([
     ['8"', [{ inches: 8, mode: "" }], '8"'],
     ['8"/6"j', [{ inches: 8, mode: "" }, { inches: 6, mode: "j" }], '8"/6"j'],
     ["10 t", [{ inches: 10, mode: "t" }], '10"t'],
@@ -20,7 +21,7 @@ describe("Alpha Strike unit text forms", () => {
     expect(parseMove("fast")).toEqual({ ok: false });
   });
 
-  it.each([
+  eachRow([
     ["3", { value: 3 }, "3"],
     ["0", { value: 0 }, "0"],
     ["0*", { value: 0, minimal: true }, "0*"],
@@ -31,11 +32,11 @@ describe("Alpha Strike unit text forms", () => {
     expect(formatDamage(damage)).toBe(canonical);
   });
 
-  it.each(["2*", "x", "1/2"])("refuses the damage %j", (text) => {
+  eachRow(["2*", "x", "1/2"])("refuses the damage %j", (text) => {
     expect(parseDamage(text)).toEqual({ ok: false });
   });
 
-  it.each([
+  eachRow([
     ["IF1", [{ code: "IF", values: ["1"] }]],
     ["CASE, ENE", [{ code: "CASE", values: [] }, { code: "ENE", values: [] }]],
     ["LRM1/1/0", [{ code: "LRM", values: ["1", "1", "0"] }]],
@@ -57,7 +58,7 @@ describe("Alpha Strike unit findings", () => {
     return u;
   };
 
-  it.each([
+  eachRow([
     ["a clean 'Mech", () => undefined, []],
     ["an unknown type", (u: AsUnit) => void (u.card.type = "ZZ"), ["type"]],
     ["an unknown role", (u: AsUnit) => void (u.card.role = "Tank"), ["role"]],

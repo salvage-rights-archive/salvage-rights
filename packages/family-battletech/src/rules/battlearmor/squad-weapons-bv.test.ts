@@ -22,17 +22,14 @@ describe("the squad support weapon's Battle Value", () => {
     expect(bv(suit([item("ba-small-laser-is", { squadSupport: true })])).offensive - bare).toBeCloseTo(every / 4, 6);
   });
 
-  it("divides a launcher's ammunition and the Swarm bonus too", () => {
+  it("divides a launcher's ammunition and the Swarm bonus too, and is the whole weapon's in a squad of one", () => {
+    expect(bv(suit([item("ba-small-laser-is", { squadSupport: true })], 1)).total).toBe(bv(suit([item("ba-small-laser-is")], 1)).total);
     const swarming = (mounts: BaMount[]): BaRecord => ({ ...suit(mounts, 5), weightClass: "medium", manipulators: { la: "battle-claw", ra: "battle-claw" } });
     const bare = bv(swarming([])).offensive;
     for (const weapon of [item("ba-srm-2-is", { shots: 4 }), item("ba-small-laser-is", { location: "ra" })]) {
       const every = bv(swarming([weapon])).offensive - bare;
       expect(bv(swarming([{ ...weapon, squadSupport: true }])).offensive - bare).toBeCloseTo(every / 5, 6);
     }
-  });
-
-  it("is the whole weapon's in a squad of one", () => {
-    expect(bv(suit([item("ba-small-laser-is", { squadSupport: true })], 1)).total).toBe(bv(suit([item("ba-small-laser-is")], 1)).total);
   });
 });
 
@@ -46,11 +43,8 @@ describe("the Swarm bonus", () => {
     expect(added("la")).toBeCloseTo(added("ra"), 6);
   });
 
-  it("counts every direct-fire weapon where the design says so (BV v4.1 p. 310)", () => {
+  it("counts every direct-fire weapon where the design says so (BV v4.1 p. 310), and keeps the choice when the record is read", () => {
     expect(added("body", { swarmAllDirectFire: true })).toBeCloseTo(added("ra"), 6);
-  });
-
-  it("keeps the choice when the record is read", () => {
     expect(withDefaults(claws([], { swarmAllDirectFire: true }))?.swarmAllDirectFire).toBe(true);
     expect(withDefaults(claws([]))).not.toHaveProperty("swarmAllDirectFire");
   });
@@ -71,13 +65,10 @@ describe("Battle Value where troopers carry different things", () => {
     expect(bv(suit([item("ba-ecm-suite-is", { trooper: 1 })])).defensive).toBeCloseTo(bare + (all - bare) / 4, 6);
   });
 
-  it("is the same as every suit's when each trooper has the item", () => {
+  it("is the same as every suit's when each trooper has the item, and counts nothing for a trooper the squad does not have", () => {
     const each = suit([1, 2, 3, 4].map((trooper) => item("ba-small-laser-is", { trooper })));
     expect(bv(each).total).toBe(bv(suit([item("ba-small-laser-is")])).total);
     expect(cost(each)).toBe(cost(suit([item("ba-small-laser-is")])));
-  });
-
-  it("counts nothing for a trooper the squad does not have", () => {
     const stray = suit([item("ba-small-laser-is", { trooper: 5 })]);
     expect(bv(stray).total).toBe(bv(suit([])).total);
     expect(cost(stray)).toBe(cost(suit([])));
@@ -85,11 +76,8 @@ describe("Battle Value where troopers carry different things", () => {
 });
 
 describe("cost", () => {
-  it("adds one trooper's item once", () => {
+  it("adds one trooper's item once, and gives every suit a squad support mount at the weapon's price and 5,000 more", () => {
     expect(cost(suit([item("ba-small-laser-is", { trooper: 3 })]))).toBe(cost(suit([])) + laserPrice);
-  });
-
-  it("gives every suit a squad support mount at the weapon's price and 5,000 more", () => {
     expect(cost(suit([item("ba-small-laser-is", { squadSupport: true })]))).toBe(cost(suit([])) + 4 * (laserPrice + 5_000));
     expect(cost(suit([item("ba-small-laser-is", { squadSupport: true })], 1))).toBe(cost(suit([], 1)) + laserPrice + 5_000);
   });

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { MUL_CREDIT, asOfficialMark, fromMulPage } from "./as-mul";
 import { formatSpecials, newAsUnit } from "./as-unit";
+import { eachRow } from "./each-row";
 
 const NOW = "2026-11-25T10:00:00.000Z";
 const bytes = (text: string): Uint8Array => new TextEncoder().encode(text);
@@ -68,13 +69,13 @@ describe("a saved Master Unit List page", () => {
     expect(mark).toMatchObject({ official: false, text: "NOT OFFICIAL: not from the Master Unit List" });
   });
 
-  it.each(["quoted-printable", "base64"] as const)("unpacks a web archive with the page encoded as %s, accents included", (encoding) => {
+  eachRow(["quoted-printable", "base64"] as const)("unpacks a web archive with the page encoded as %s, accents included", (encoding) => {
     const result = fromMulPage(bytes(mhtml(page({ note: "<p>café</p>" }), encoding)), NOW, () => "new-id");
     expect(result.ok).toBe(true);
     if (result.ok) expect(result.unit.name).toEqual({ chassis: "Test Hornet", model: "THR-1" });
   });
 
-  it.each([
+  eachRow([
     ["a page that is not a unit page", "<html><body><h1>Hello</h1></body></html>", /not a Master Unit List unit page/],
     ["a stat block without its damage", page({ chips: '<span class="aschip">ECM</span>' }), /could not read the damage/],
     ["a web archive holding no page", 'MIME-Version: 1.0\r\nContent-Type: multipart/related; boundary="b"\r\n\r\n--b\r\nContent-Type: image/png\r\n\r\nxx\r\n--b--\r\n', /could not find a web page/],

@@ -57,104 +57,114 @@ const CARDS: readonly { name: string; tons: number; engine?: number; cruise?: nu
 const armorOf = (record: MechRecord) => Object.values(record.armor).reduce((n, part) => n + part.front + (part.rear ?? 0), 0);
 
 describe("the ready-made units of the edition's two books", () => {
-  it("offers nineteen designs under this edition alone: seven Inner Sphere 'Mechs, six Clan OmniMechs and four vehicles", () => {
-    expect(designs()).toHaveLength(19);
-    const families = designs().map((row) => row.family ?? "mech");
-    expect(families.filter((f) => f === "mech")).toHaveLength(9);
-    expect(families.filter((f) => f === "omni")).toHaveLength(6);
-    expect(families.filter((f) => f === "vehicle")).toHaveLength(4);
-    for (const id of ["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]) expect(rulesetOf(id).rules?.readyMade, id).toBeUndefined();
-    expect(offeredEditions().map((e) => e.id)).toContain(EDITION);
-  });
-
-  it("prints the sheet's tonnage, engine, heat sinks and armor on every design, and each adds up to its tonnage", () => {
-    for (const card of CARDS) {
-      const made = readyMadeOf(design(card.name).id, catalog);
-      if ("motive" in made) continue;
-      // An OmniMech's own weight is its Prime configuration's (the base alone is no unit).
-      const mech = ("body" in made ? (resolveConfiguration(made, made.primaryId) as MechRecord) : made) as MechRecord;
-      expect(mech.tons, card.name).toBe(card.tons);
-      expect(mech.chassis.engine.rating, card.name).toBe(card.engine);
-      expect(mech.chassis.heatSinks.count, card.name).toBe(card.sinks);
-      expect(armorOf(mech), card.name).toBe(card.armor);
-      // A pod-mounted double heat sink is a heat sink of the 'Mech: it is counted in the chassis's sink total, so it weighs once there and
-      // nothing again in the pods. Three pages count theirs twice, in the fixed line and again in the pod space, and their parts therefore
-      // weigh what every item on the page adds to, not the chassis's printed figure: the Black Hawk 46 of its 50, the Mad Cat 73 of 75 and
-      // the Daishi 93 of 100 (each slip says so). Every other design weighs what it prints, but the Thor, whose own page adds to 69.5
-      // against its 70. The Bushwacker's 161 points are 9 t at the book's own ferro-fibrous rounding (p. 116) and its machine-gun ammunition is
-      // the sheet's half ton (p. 126), so it weighs 55.
-      const actual: Record<string, number> = { "Black Hawk": 46, "Mad Cat": 73, Daishi: 93, Thor: 69.5 };
-      expect(weights(mech, catalog.factsOf).total, card.name).toBe(actual[card.name] ?? card.tons);
-      if (actual[card.name] !== undefined) expect(design(card.name).slips?.join(" "), card.name).toMatch(/twice|half a ton|half-ton|half ton/);
+  it("offers and weighs the nineteen designs", () => {
+    {
+      // offers nineteen designs under this edition alone: seven Inner Sphere 'Mechs, six Clan OmniMechs and four vehicles
+      expect(designs()).toHaveLength(19);
+      const families = designs().map((row) => row.family ?? "mech");
+      expect(families.filter((f) => f === "mech")).toHaveLength(9);
+      expect(families.filter((f) => f === "omni")).toHaveLength(6);
+      expect(families.filter((f) => f === "vehicle")).toHaveLength(4);
+      for (const id of ["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]) expect(rulesetOf(id).rules?.readyMade, id).toBeUndefined();
+      expect(offeredEditions().map((e) => e.id)).toContain(EDITION);
+    }
+    {
+      // prints the sheet's tonnage, engine, heat sinks and armor on every design, and each adds up to its tonnage
+      for (const card of CARDS) {
+        const made = readyMadeOf(design(card.name).id, catalog);
+        if ("motive" in made) continue;
+        // An OmniMech's own weight is its Prime configuration's (the base alone is no unit).
+        const mech = ("body" in made ? (resolveConfiguration(made, made.primaryId) as MechRecord) : made) as MechRecord;
+        expect(mech.tons, card.name).toBe(card.tons);
+        expect(mech.chassis.engine.rating, card.name).toBe(card.engine);
+        expect(mech.chassis.heatSinks.count, card.name).toBe(card.sinks);
+        expect(armorOf(mech), card.name).toBe(card.armor);
+        // A pod-mounted double heat sink is a heat sink of the 'Mech: it is counted in the chassis's sink total, so it weighs once there and
+        // nothing again in the pods. Three pages count theirs twice, in the fixed line and again in the pod space, and their parts therefore
+        // weigh what every item on the page adds to, not the chassis's printed figure: the Black Hawk 46 of its 50, the Mad Cat 73 of 75 and
+        // the Daishi 93 of 100 (each slip says so). Every other design weighs what it prints, but the Thor, whose own page adds to 69.5
+        // against its 70. The Bushwacker's 161 points are 9 t at the book's own ferro-fibrous rounding (p. 116) and its machine-gun ammunition is
+        // the sheet's half ton (p. 126), so it weighs 55.
+        const actual: Record<string, number> = { "Black Hawk": 46, "Mad Cat": 73, Daishi: 93, Thor: 69.5 };
+        expect(weights(mech, catalog.factsOf).total, card.name).toBe(actual[card.name] ?? card.tons);
+        if (actual[card.name] !== undefined) expect(design(card.name).slips?.join(" "), card.name).toMatch(/twice|half a ton|half-ton|half ton/);
+      }
+    }
+    {
+      // adds every vehicle's parts to its tonnage, with the engine and armor the sheet prints
+      for (const card of CARDS.filter((one) => one.cruise !== undefined)) {
+        const made = readyMadeOf(design(card.name).id, catalog);
+        if (!("motive" in made)) throw new Error(`${card.name} is no vehicle`);
+        expect([made.cruise, made.heatSinks.count], card.name).toEqual([card.cruise, card.sinks]);
+        const points = Object.values(made.armor.points).reduce((a, b) => a + b, 0);
+        expect(points, card.name).toBe(card.armor);
+        const tally = vehicleTally(made, catalog);
+        expect(tally.unknown, card.name).toEqual([]);
+        // The Condor's parts come to 49.7 tons; the note on its slip records the shortfall (rulings 30 and 32).
+        expect(Math.abs(tally.total - card.tons), card.name).toBeLessThanOrEqual(0.5);
+      }
     }
   });
 
-  it("adds every vehicle's parts to its tonnage, with the engine and armor the sheet prints", () => {
-    for (const card of CARDS.filter((one) => one.cruise !== undefined)) {
-      const made = readyMadeOf(design(card.name).id, catalog);
-      if (!("motive" in made)) throw new Error(`${card.name} is no vehicle`);
-      expect([made.cruise, made.heatSinks.count], card.name).toEqual([card.cruise, card.sinks]);
-      const points = Object.values(made.armor.points).reduce((a, b) => a + b, 0);
-      expect(points, card.name).toBe(card.armor);
-      const tally = vehicleTally(made, catalog);
-      expect(tally.unknown, card.name).toEqual([]);
-      // The Condor's parts come to 49.7 tons; the note on its slip records the shortfall (rulings 30 and 32).
-      expect(Math.abs(tally.total - card.tons), card.name).toBeLessThanOrEqual(0.5);
+  it("marks, notes and cites each design", () => {
+    {
+      // marks each design OFFICIAL in the book it was printed in, even where our checks flag it
+      for (const row of designs()) {
+        const made = readyMadeOf(row.id, catalog);
+        const book = row.book ?? "";
+        expect(book, row.name).toMatch(/^(BattleTech Compendium: The Rules of Warfare|CityTech, Second Edition)$/);
+        if ("motive" in made) expect(officialState({ ...made, official: made.official } as never)).toBeTruthy();
+        else if (!("body" in made)) expect(officialState(made)).toMatchObject({ official: true, book });
+        expect(made.official?.page, row.name).toBe(row.sheet);
+      }
+    }
+    {
+      // keeps the Mad Cat's pod space at 27.5, its printed 28 noted, and the Vedette's turret at 1.0 with the printed 0.8 noted
+      expect(design("Mad Cat").slips?.join(" ")).toMatch(/27\.5/);
+      expect(design("Mad Cat").slips?.join(" ")).toMatch(/28/);
+      expect(design("Vedette").slips?.join(" ")).toMatch(/0\.8/);
+      const vedette = readyMadeOf(design("Vedette").id, catalog);
+      if (!("motive" in vedette)) throw new Error("the Vedette is no vehicle");
+      expect(vedette.turretTons).toBe(1);
+    }
+    {
+      // builds the Black Hawk from its locations, not its printed 160, and records the Thor's 69.5 t against 70
+      const made = readyMadeOf(design("Black Hawk").id, catalog);
+      if (!("body" in made)) throw new Error("the Black Hawk is no OmniMech");
+      expect(armorOf(resolveBase(made))).toBe(156);
+      expect(design("Black Hawk").slips?.join(" ")).toMatch(/160/);
+      expect(design("Thor").slips?.join(" ")).toMatch(/69\.5|70/);
+    }
+    {
+      // cites the printed page of each design, and both pages where both books print it
+      expect(design("RVN-3L").book).toBe(RULES_OF_WARFARE);
+      expect(design("RVN-3L").sheet).toBe(125);
+      expect(design("Condor").book).toBe(CITYTECH);
+      expect(design("Condor").sheet).toBe(84);
+      // The Mad Cat is one design printed twice: the box's sheet (p. 81) and the readout (p. 132).
+      const madCat = designs().filter((row) => row.name.includes("Mad Cat"));
+      expect(madCat).toHaveLength(1);
+      expect(madCat[0]?.also).toEqual({ book: RULES_OF_WARFARE, sheet: 132 });
+      expect(madCat[0]?.slips?.join(" ")).toMatch(/CASE/);
     }
   });
 
-  it("marks each design OFFICIAL in the book it was printed in, even where our checks flag it", () => {
-    for (const row of designs()) {
-      const made = readyMadeOf(row.id, catalog);
-      const book = row.book ?? "";
-      expect(book, row.name).toMatch(/^(BattleTech Compendium: The Rules of Warfare|CityTech, Second Edition)$/);
-      if ("motive" in made) expect(officialState({ ...made, official: made.official } as never)).toBeTruthy();
-      else if (!("body" in made)) expect(officialState(made)).toMatchObject({ official: true, book });
-      expect(made.official?.page, row.name).toBe(row.sheet);
+  it("prints no year, Battle Value or invented price", () => {
+    {
+      // prints no year on any design and no Battle Value of any kind
+      for (const row of designs()) expect(row.year, row.name).toBeUndefined();
+      expect([bvLabel(EDITION, "mech"), bvLabel(EDITION, "vehicle")]).toEqual([undefined, undefined]);
+      expect(ALL_EDITIONS.find((one) => one.id === EDITION)?.noBattleValue).toBe(true);
+    }
+    {
+      // gives a CityTech unit no price (the box prints none) and the readout's sheet cost where the sheet prints one
+      for (const row of designs().filter((one) => one.book === CITYTECH && !one.name.includes("Mad Cat"))) expect(row.cost, row.name).toBeUndefined();
+      // The Mad Cat is CityTech's design, but the Compendium's sheet prints its price (audit C s.4).
+      expect(design("Mad Cat").book).toBe(CITYTECH);
+      expect(design("RVN-3L").cost).toBe(5_692_950);
+      expect(design("Mad Cat").cost).toBe(24_012_734);
+      expect(rulesetOf(EDITION).rules?.cost?.tables.mech).toBe(RULES_OF_WARFARE_COST.tables.mech);
     }
   });
 
-  it("keeps the Mad Cat's pod space at 27.5, its printed 28 noted, and the Vedette's turret at 1.0 with the printed 0.8 noted", () => {
-    expect(design("Mad Cat").slips?.join(" ")).toMatch(/27\.5/);
-    expect(design("Mad Cat").slips?.join(" ")).toMatch(/28/);
-    expect(design("Vedette").slips?.join(" ")).toMatch(/0\.8/);
-    const vedette = readyMadeOf(design("Vedette").id, catalog);
-    if (!("motive" in vedette)) throw new Error("the Vedette is no vehicle");
-    expect(vedette.turretTons).toBe(1);
-  });
-
-  it("builds the Black Hawk from its locations, not its printed 160, and records the Thor's 69.5 t against 70", () => {
-    const made = readyMadeOf(design("Black Hawk").id, catalog);
-    if (!("body" in made)) throw new Error("the Black Hawk is no OmniMech");
-    expect(armorOf(resolveBase(made))).toBe(156);
-    expect(design("Black Hawk").slips?.join(" ")).toMatch(/160/);
-    expect(design("Thor").slips?.join(" ")).toMatch(/69\.5|70/);
-  });
-
-  it("cites the printed page of each design, and both pages where both books print it", () => {
-    expect(design("RVN-3L").book).toBe(RULES_OF_WARFARE);
-    expect(design("RVN-3L").sheet).toBe(125);
-    expect(design("Condor").book).toBe(CITYTECH);
-    expect(design("Condor").sheet).toBe(84);
-    // The Mad Cat is one design printed twice: the box's sheet (p. 81) and the readout (p. 132).
-    const madCat = designs().filter((row) => row.name.includes("Mad Cat"));
-    expect(madCat).toHaveLength(1);
-    expect(madCat[0]?.also).toEqual({ book: RULES_OF_WARFARE, sheet: 132 });
-    expect(madCat[0]?.slips?.join(" ")).toMatch(/CASE/);
-  });
-
-  it("prints no year on any design and no Battle Value of any kind", () => {
-    for (const row of designs()) expect(row.year, row.name).toBeUndefined();
-    expect([bvLabel(EDITION, "mech"), bvLabel(EDITION, "vehicle")]).toEqual([undefined, undefined]);
-    expect(ALL_EDITIONS.find((one) => one.id === EDITION)?.noBattleValue).toBe(true);
-  });
-
-  it("gives a CityTech unit no price (the box prints none) and the readout's sheet cost where the sheet prints one", () => {
-    for (const row of designs().filter((one) => one.book === CITYTECH && !one.name.includes("Mad Cat"))) expect(row.cost, row.name).toBeUndefined();
-    // The Mad Cat is CityTech's design, but the Compendium's sheet prints its price (audit C s.4).
-    expect(design("Mad Cat").book).toBe(CITYTECH);
-    expect(design("RVN-3L").cost).toBe(5_692_950);
-    expect(design("Mad Cat").cost).toBe(24_012_734);
-    expect(rulesetOf(EDITION).rules?.cost?.tables.mech).toBe(RULES_OF_WARFARE_COST.tables.mech);
-  });
 });

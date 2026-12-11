@@ -10,6 +10,7 @@ import { aeroBattleValue, aeroCost } from "./aero-bv";
 import { aeroOfficialState, checkAero } from "./aero-checks";
 import { aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const T2 = AERO_READY_MADE.filter((spec) => spec.book === AT2RS_BOOK && spec.source !== "TRO 3025");
@@ -69,7 +70,7 @@ describe("AeroTech 2: Record Sheets, tranche 2: the list", () => {
 });
 
 describe("the conventional fighters, one by one, against what each sheet prints", () => {
-  it.each(CONVENTIONAL)("%s (p. %i)", (name, page, tons, safe, max, si, fuel, armor, weaponHeat, left) => {
+  eachRow(CONVENTIONAL)("%s (p. %i)", (name, page, tons, safe, max, si, fuel, armor, weaponHeat, left) => {
     const vstol = VSTOL[name] ?? 0;
     const r = record(name);
     expect(sheetOf(name)?.page).toBe(page);
@@ -108,7 +109,7 @@ describe("the conventional fighters, one by one, against what each sheet prints"
 });
 
 describe("the aerospace fighters, one by one, against what each sheet prints", () => {
-  it.each(AEROSPACE)("%s (p. %i)", (name, page, tons, safe, max, si, fuel, armor, sinks, weaponHeat) => {
+  eachRow(AEROSPACE)("%s (p. %i)", (name, page, tons, safe, max, si, fuel, armor, sinks, weaponHeat) => {
     const r = record(name);
     expect(sheetOf(name)?.page).toBe(page);
     expect([r.unitType, r.tons, r.thrust.safe, maxThrust(r), fighterSI(r), fuelPoints(r)]).toEqual(["aerospace-fighter", tons, safe, max, si, fuel]);

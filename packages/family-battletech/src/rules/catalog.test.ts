@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { DEFAULT_EDITION, EDITIONS, editionName, newer, playCites } from "../data/editions";
 import { ammoLines, ammoSlotLabels, createCatalog, expand, inventoryLines, loadCatalog, podMountable, type EquipmentGroup } from "./catalog";
 import { bipedRecord, mount } from "./fixtures";
+import { eachRow } from "./each-row";
 
 const TM = { book: "TechManual", page: 341 };
 const GROUPS: EquipmentGroup[] = [
@@ -61,7 +62,7 @@ describe("expand", () => {
   });
 
   const OK = { kind: "weapon", techBase: "clan", tons: 1, slots: 1, cite: TM, checked: "page", availability: [{ from: 1 }] };
-  it.each([
+  eachRow([
     ["a duplicate id", { id: "dup-is" }, "dup-is"],
     ["a missing tons", { id: "no-tons-is", tons: undefined }, "no-tons-is"],
     ["a missing cite", { id: "no-cite-is", cite: undefined }, "no-cite-is"],
@@ -76,7 +77,7 @@ describe("expand", () => {
     expect(() => expand(groups as unknown as EquipmentGroup[])).toThrow(id);
   });
 
-  it.each([
+  eachRow([
     ["a range that runs backwards", { id: "range-is", range: [0, 6, 4, 9] }, "range-is"],    ["a negative heat", { id: "heat-is", heat: -1 }, "heat-is"],
   ])("throws naming the id for %s", (_label, change, id) => {
     const groups = [{ defaults: {}, items: [{ ...OK, name: "Item", ...change }] }];
@@ -207,7 +208,7 @@ describe("the equipment table", () => {
 
 describe("play statistics", () => {
   // Heat, damage and range as TechManual's Weapons and Equipment tables (printed pp. 341-343) print them.
-  it.each([
+  eachRow([
     ["medium-laser-is", 3, "5", [0, 3, 6, 9]],
     ["large-laser-is", 8, "8", [0, 5, 10, 15]],
     ["ppc-is", 10, "10", [3, 6, 12, 18]],
@@ -289,7 +290,7 @@ describe("play statistics", () => {
 
 describe("conventional infantry weapons", () => {
   // TechManual Conventional Infantry Weapons Table (printed pp. 349-352): damage is per trooper, range is a Base Range.
-  it.each([
+  eachRow([
     ["inf-bow-compound-is", { mode: "Melee", baseRange: 0, damage: 0.01, shots: "1" }, 0.001],
     ["inf-grenade-launcher-is", { mode: "Support", baseRange: 1, damage: 0.81, inferno: 0.34, shots: "10" }, 0.005],
     ["inf-laser-pistol-er-clan", { size: "Small", baseRange: 1, damage: 0.21, clip: "cells" }, 0.001],
@@ -310,7 +311,7 @@ describe("conventional infantry weapons", () => {
 describe("TechManual weapons table: the other unit types' columns (printed pp. 341-343)", () => {
   // The Space columns (NA leaves a unit type out; another number is that unit type's slots) and the Aero values in parentheses, which
   // agree with Total Warfare's Aero Attack Value and Aerospace Range columns (printed p. 303).
-  it.each([
+  eachRow([
     ["medium-laser-is", ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "abomination"], { aero: { rangeClass: "Short" } }],
     ["lrm-5-is", ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "abomination"], { aero: { damage: "3", rangeClass: "Long" } }],
     ["ultra-ac-5-is", ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"], { vehicle: { slots: 1 }, aero: { slots: 1, heat: 2, damage: "7", rangeClass: "Long" } }],
@@ -327,7 +328,7 @@ describe("TechManual weapons table: the other unit types' columns (printed pp. 3
 describe("Interstellar Operations: Alternate Eras unit-type columns", () => {
   // The Space columns of the Additional Alternate Era table (printed pp. 211, 213, 215): NA leaves the unit type out; a number that differs
   // from the 'Mech's is the slots on that unit type.
-  it.each([
+  eachRow([
     ["primitive-prototype-ac-5-is", ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], { vehicle: { slots: 1, note: "Support vehicle: 4 slots" }, aero: { slots: 1 } }],
     ["prototype-case-is", ["mech", "industrialmech", "vehicle", "aero"], { aero: { slots: 0 } }],
   ])("%s may be mounted only on the unit types whose column is not NA", async (id, units, by) => {
@@ -339,7 +340,7 @@ describe("Interstellar Operations: Alternate Eras unit-type columns", () => {
 
 describe("missile munitions from TO:AUE pp. 226-229 and IO:AE p. 213", () => {
   // id, tech base, first year, rules level, launcher families, the Ammo (per Ton) multiplier
-  it.each([
+  eachRow([
     ["ammo-heat-seeking-lrm-is", "inner-sphere", 2340, "advanced", ["lrm", "mml"], 0.5],
     ["ammo-smoke-lrm-clan", "clan", 2825, "advanced", ["lrm", "mml"], undefined],
     ["ammo-tandem-charge-srm-is", "inner-sphere", 3062, "experimental", ["srm", "mml"], 0.5],
@@ -352,7 +353,7 @@ describe("missile munitions from TO:AUE pp. 226-229 and IO:AE p. 213", () => {
   });
 
   // The book panel's staged years (TO:AUE entries pp. 180-184 over the merged table, IO:AE pp. 55-56 for stages TO:AUE leaves out): id, spans, prototype year
-  it.each([
+  eachRow([
     ["ammo-heat-seeking-srm-is", [{ from: 2370 }], 2365],
     ["ammo-heat-seeking-srm-clan", [{ from: 2370 }], undefined],
     ["ammo-smoke-srm-clan", [{ from: 2370 }], undefined],
@@ -371,7 +372,7 @@ describe("missile munitions from TO:AUE pp. 226-229 and IO:AE p. 213", () => {
     expect(row).toMatchObject({ tons: 3, slots: 2, rulesLevel: "advanced", availability: [{ from: 2355 }], by: { protomech: { slots: 1 }, vehicle: { slots: 1 } } });
   });
 
-  it.each([
+  eachRow([
     ["srt-6-is", "srm-6-is", "ammo-srt-6-is", 2380],
     ["lrt-20-clan", "lrm-20-clan", "ammo-lrt-20-clan", 2824],
   ])("%s is the launcher %s fitted as a torpedo launcher, with its own ammunition (TechManual p. 230)", async (id, launcher, ammo, from) => {
@@ -417,7 +418,7 @@ describe("missile munitions from TO:AUE pp. 226-229 and IO:AE p. 213", () => {
 
 describe("Tactical Operations: Advanced Units and Equipment unit-type columns (printed pp. 217, 219, 221, 223)", () => {
   // The Space columns of the Heavy Weapons and Equipment Construction Data: NA leaves the unit type out; a number that differs from the Mech column is the slots there.
-  it.each([
+  eachRow([
     ["rotary-ac-5-clan", ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], { vehicle: { slots: 1, note: "Support vehicle: 8 slots" }, aero: { slots: 1 } }],
     ["heavy-flamer-clan", ["mech", "industrialmech", "vehicle", "protomech", "building"], {}],
     ["light-mass-driver-is", ["ship"], {}],
@@ -476,7 +477,7 @@ describe("EDITIONS", () => {
 });
 
 describe("newer: the book whose printing or errata is latest wins a disagreement", () => {
-  it.each([
+  eachRow([
     ["TechManual", "Tactical Operations: Advanced Units and Equipment", "TechManual"], // errata 22 Aug 2024 over the 2024-06 printing
     ["Tactical Operations: Advanced Units and Equipment", "Interstellar Operations: Alternate Eras", "Tactical Operations: Advanced Units and Equipment"],
     ["Total Warfare", "BattleTech Core Rulebook", "BattleTech Core Rulebook"],
@@ -489,15 +490,15 @@ describe("newer: the book whose printing or errata is latest wins a disagreement
 });
 
 describe("artillery and the targeting computer on aerospace units (TO:AUE p. 217 Space table, TechManual p. 238, AeroTech 2 errata)", () => {
-  it.each(["thumper-artillery-is", "sniper-artillery-is", "thumper-artillery-clan", "sniper-artillery-clan", "arrow-iv-is", "arrow-iv-clan"])("%s is offered to a fighter, small craft, DropShip and mobile structure", async (id) => {
+  eachRow(["thumper-artillery-is", "sniper-artillery-is", "thumper-artillery-clan", "sniper-artillery-clan", "arrow-iv-is", "arrow-iv-clan"])("%s is offered to a fighter, small craft, DropShip and mobile structure", async (id) => {
     expect((await loadCatalog()).byId(id)?.units).toEqual(expect.arrayContaining(["aero", "smallcraft", "dropship", "building"]));
   });
-  it.each(["long-tom-artillery-is", "long-tom-artillery-clan"])("%s is offered to a small craft, DropShip and mobile structure, and not to a fighter (its fighter column is NA)", async (id) => {
+  eachRow(["long-tom-artillery-is", "long-tom-artillery-clan"])("%s is offered to a small craft, DropShip and mobile structure, and not to a fighter (its fighter column is NA)", async (id) => {
     const units = (await loadCatalog()).byId(id)?.units;
     expect(units).toEqual(expect.arrayContaining(["vehicle", "smallcraft", "dropship", "building"]));
     expect(units).not.toContain("aero");
   });
-  it.each(["targeting-computer-is", "targeting-computer-clan"])("%s may be mounted on a fighter, but not on a small craft or DropShip", async (id) => {
+  eachRow(["targeting-computer-is", "targeting-computer-clan"])("%s may be mounted on a fighter, but not on a small craft or DropShip", async (id) => {
     const units = (await loadCatalog()).byId(id)?.units;
     expect(units).toContain("aero");
     expect(units).not.toContain("smallcraft");
@@ -506,7 +507,7 @@ describe("artillery and the targeting computer on aerospace units (TO:AUE p. 217
 });
 
 describe("per-unit-type slots of the MASH (TechManual errata v8.0, equipment table, Space for SC and DS)", () => {
-  it.each(["is", "clan"])("a %s core unit takes 1 space on a small craft or a DropShip and the added theatre takes none", async (side) => {
+  eachRow(["is", "clan"])("a %s core unit takes 1 space on a small craft or a DropShip and the added theatre takes none", async (side) => {
     const real = await loadCatalog();
     for (const unit of ["smallcraft", "dropship"] as const) {
       expect(real.byId(`mash-core-unit-${side}`)?.by?.[unit]?.slots).toBe(1);
