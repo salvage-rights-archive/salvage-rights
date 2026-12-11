@@ -59,6 +59,14 @@ describe("bvLabel", () => {
   });
 });
 
+describe("the play books' errata dates", () => {
+  it("dates each play book by its newest errata (Tactical Operations: Advanced Rules v7.0, 23 September 2023, over its 2022 printing)", () => {
+    expect(latestDate("Tactical Operations: Advanced Rules")).toBe("2023-09-23");
+    expect(latestDate("BattleTech Core Rulebook")).toBe("2026-11-03");
+    expect(latestDate("Total Warfare")).toBe("2024-11");
+  });
+});
+
 describe("the Master Rules, Revised edition", () => {
   it("is a Classic edition named for its one book, which is both its play and its construction book", () => {
     const edition = ALL_EDITIONS.find((e) => e.id === "master-rules-revised");

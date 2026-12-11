@@ -97,7 +97,8 @@ const AT2_CRITICAL: CriticalRow[] = [
   { label: "Thrusters: Right", boxes: ["+1", "+2", "+3", "D"] },
 ];
 
-/** The current blank's Critical Damage (Blank Record Sheets CAT35001RS, index 12-13): no Cargo or Thrusters rows. */
+/** The current blank's Critical Damage (Blank Record Sheets CAT35001RS, index 12-13): no Cargo or Thrusters rows. The single Gear box at +5
+ * agrees with Total Warfare errata v11.01, p. 12 (Landing Modifiers Table: damaged landing gear is a flat +5, not +3 a box). */
 const CURRENT_CRITICAL: CriticalRow[] = [
   { label: "Avionics", boxes: ["+1", "+2", "+5"] },
   { label: "Engine", boxes: ["2", "4", "D"] },
