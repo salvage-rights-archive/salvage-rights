@@ -172,12 +172,30 @@ function afterCrits(value: number, state: PlayState, card: AsCard, variant: Play
   return afterHits(Math.floor(before / 2), state.moveHits.slice(at), variant, unit);
 }
 
-/** Each movement mode of the card as it is now. Heat is temporary, so it is taken off last, and not from a jump (ASCE pp. 51-52). */
-export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce"): AsMove[] {
+/** The state as the pilot's abilities leave it: a Hopper ignores the effects of the first MP hit (ASCE p. 97). */
+function withSpaHits(state: PlayState, spas: readonly string[]): PlayState {
+  if (!spas.includes("hopper")) return state;
+  const first = state.moveHits.indexOf("mp");
+  if (first < 0) return state;
+  const engineAfter = state.engineAfter && first < state.engineAfter.move ? { ...state.engineAfter, move: state.engineAfter.move - 1 } : state.engineAfter;
+  return { ...state, moveHits: state.moveHits.filter((_, i) => i !== first), ...(engineAfter ? { engineAfter } : {}) };
+}
+
+/** The heat level that counts for Move, TMM and attacks: a Hot Dog counts as one level lower (ASCE p. 97). */
+export const effectiveHeat = (state: PlayState, spas: readonly string[] = []): number => (spas.includes("hot-dog") ? Math.max(0, state.heat - 1) : state.heat);
+
+/**
+ * Each movement mode of the card as it is now. Heat is temporary, so it is taken off last, and not from a jump (ASCE pp. 51-52). `spas`
+ * are the pilot's abilities (ASCE pp. 97-99): Speed Demon adds 2 inches to a ground unit's Move, Hopper ignores the first MP hit, and
+ * Hot Dog counts heat one level lower.
+ */
+export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = []): AsMove[] {
+  const used = withSpaHits(state, spas);
+  const demon = spas.includes("speed-demon") && !AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace);
   return card.move.map((m) => {
-    const hit = afterCrits(m.inches, state, card, variant, "move");
+    const hit = afterCrits(m.inches + (demon && m.inches > 0 ? 2 : 0), used, card, variant, "move");
     if (state.shutdown) return { ...m, inches: 0 };
-    const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * state.heat : 0;
+    const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * effectiveHeat(state, spas) : 0;
     return { ...m, inches: Math.max(0, hit - heat) };
   });
 }
@@ -193,17 +211,17 @@ export function isImmobile(state: PlayState, card: AsCard, variant: PlayVariant 
  * The TMM a shooter uses against this unit (ASCE p. 42): -4 when immobile, otherwise the card's number after critical hits and
  * then heat (1 off from heat 2, not for a jump). Null for a card with no TMM, such as an aerospace unit.
  */
-export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant = "asce", jumping = false): number | null {
+export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant = "asce", jumping = false, spas: readonly string[] = []): number | null {
   if (isImmobile(state, card, variant)) return -4;
   if (card.tmm === null) return null;
-  const hit = afterCrits(card.tmm, state, card, variant, "tmm");
-  const heat = tracksHeat(card) && !jumping && state.heat >= AS_HEAT.tmmFromLevel ? 1 : 0;
+  const hit = afterCrits(card.tmm, withSpaHits(state, spas), card, variant, "tmm");
+  const heat = tracksHeat(card) && !jumping && effectiveHeat(state, spas) >= AS_HEAT.tmmFromLevel ? 1 : 0;
   return Math.max(0, hit - heat);
 }
 
 /** Records how the unit moved: standing still is TMM 0 and a jump adds 1 (ASCE p. 42); the strong and weak jump jets are for the attack piece. */
-export function recordMove(state: PlayState, card: AsCard, mode: MoveMode, variant: PlayVariant = "asce"): PlayState {
-  const base = currentTmm(state, card, variant, mode === "jump");
+export function recordMove(state: PlayState, card: AsCard, mode: MoveMode, variant: PlayVariant = "asce", spas: readonly string[] = []): PlayState {
+  const base = currentTmm(state, card, variant, mode === "jump", spas);
   const tmm = base !== null && base < 0 ? base : base === null || mode === "standstill" ? 0 : mode === "jump" ? base + 1 : base;
   return { ...state, moved: { mode, tmm } };
 }
@@ -369,6 +387,8 @@ export interface EndPhaseInput {
   overheat?: number;
   /** It deliberately overheats ('Mechs only, ASCE p. 53). */
   deliberate?: boolean;
+  /** The unit's pilot has Hot Dog: heat 4 does not shut it down, 5 does (ASCE p. 97). */
+  hotDog?: boolean;
   /** It stood in water of depth 1 or more. */
   inWater?: boolean;
 }
@@ -411,8 +431,9 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   }
   h += external;
   if (input.deliberate) h += 1;
-  s.heat = Math.min(AS_HEAT.max, Math.max(0, h));
-  if (s.heat >= AS_HEAT.max) {
+  const top = AS_HEAT.max + (input.hotDog === true ? 1 : 0);
+  s.heat = Math.min(top, Math.max(0, h));
+  if (s.heat >= top) {
     s.shutdown = true;
     note(w, "shutdown", "The unit shuts down.", "p. 53");
   }
