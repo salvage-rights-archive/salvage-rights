@@ -8,6 +8,7 @@ import { rulesetOf } from "../../data/rulesets";
 import { officialLabel, officialState, standardCompliance, verifiedLine } from "../../rules/official";
 import { printCorrectionsOf } from "../../rules/ready-made-print-corrections";
 import { mechTypeOf } from "../../rules/mech";
+import { spaLabel, spaShort } from "../../rules/co-spas";
 import type { MechRecord } from "../../rules/mech";
 import { ArmorDiagram, StructureDiagram } from "./Diagrams";
 import CriticalTable from "./CriticalTable";
@@ -17,7 +18,7 @@ import MechData from "./MechData";
 import QuirkPage, { QuirkLine } from "./QuirkPage";
 import SheetText from "./SheetText";
 import UnitPicture from "./UnitPicture";
-import WarriorData from "./WarriorData";
+import WarriorData, { spaExtra } from "./WarriorData";
 import type { SheetPilot } from "./WarriorData";
 import { editionLine, sheetFacts } from "./facts";
 import { INK, squeeze } from "./text";
@@ -63,7 +64,13 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
   const compliance = standardCompliance(record, catalog);
   const verified = !gothic && compliance.verified ? verifiedLine(compliance.edition, checkedOn ?? new Date().toLocaleDateString("en-CA")) : undefined;
   const credit = facts.designer === undefined ? "" : ` Designed by ${facts.designer} on mordel.net.`;
+  // The pilot's special pilot abilities (Campaign Operations): short names in the warrior block, which grows a line or two to carry them (a QuadVee's has the room already), the choices in the text.
+  const spaNames = (record.pilotSpas ?? []).map(spaShort);
+  const grow = quadvee ? 0 : spaExtra(spaNames, RECTS.warrior.w);
+  const warriorRect = quadvee ? QUADVEE_RECTS.warrior : { ...RECTS.warrior, h: RECTS.warrior.h + grow };
+  const pictureRect = quadvee ? QUADVEE_RECTS.picture : { ...RECTS.picture, y: RECTS.picture.y + grow, h: RECTS.picture.h - grow };
   const marks: [string, string][] = [
+    ...(spaNames.length > 0 ? [["Pilot abilities", (record.pilotSpas ?? []).map(spaLabel).join(", ")] as [string, string]] : []),
     ...(pilot ? [["Pilot", `${pilot.name.trim() || "unnamed"}, Gunnery ${String(pilot.gunnery)}, Piloting ${String(pilot.piloting)}${pilot.frayed ? ", Frayed" : ""}${pilot.handler ? `, Handler aboard${pilot.carries ? ` for ${pilot.carries}` : ""}` : ""}`] as [string, string]] : []),
     ...(gothic ? [] : [["Official", official.detail ? `${official.badge}, ${official.detail}` : official.badge] as [string, string]]),
     ...printCorrectionsOf(record).map((line) => ["Print", line] as [string, string]),
@@ -107,8 +114,8 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         {facts.quirks && <QuirkLine line={facts.quirks.line} room={QUIRK_ROOM} />}
 
         <MechData rect={RECTS.mech} facts={facts} />
-        <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(facts.lamSheet ? { lam: true } : {})} {...(own ? { own } : {})} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
-        <UnitPicture rect={quadvee ? QUADVEE_RECTS.picture : RECTS.picture} record={record} label={`${name}, unit picture`} />
+        <WarriorData rect={warriorRect} spas={spaNames}{...(facts.lamSheet ? { lam: true } : {})} {...(own ? { own } : {})} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
+        <UnitPicture rect={pictureRect}record={record} label={`${name}, unit picture`} />
         <ArmorDiagram rect={RECTS.armor} record={record} catalog={catalog} points={facts.points} {...(facts.alternativeRules === undefined ? {} : { notes: facts.alternativeRules.map((rule) => rule.short) })} />
         <CriticalTable rect={RECTS.critical} {...(facts.lamSheet ? { lam: facts.lamSheet } : {})} {...(own ? { own } : {})} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
         <StructureDiagram rect={RECTS.structure} record={record} catalog={catalog} points={facts.points} />

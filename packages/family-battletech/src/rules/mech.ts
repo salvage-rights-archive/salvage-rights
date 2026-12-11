@@ -3,6 +3,7 @@
 // that is not in a chassis table, a configuration with no fixed layout or a mount the catalog does not know gives
 // the best answer available, with null (or supported: false) where it cannot know.
 import type { CustomQuirk, UnitQuirk } from "../data/quirks";
+import type { PilotSpa } from "../data/co-spas";
 import {
   ARMOR,
   COCKPITS,
@@ -245,6 +246,8 @@ export interface MechRecord {
   quirks?: UnitQuirk[];
   /** The definitions of the custom quirks this unit uses. Absent: none. */
   customQuirks?: CustomQuirk[];
+  /** The pilot's Campaign Operations special pilot abilities (data/co-spas.ts). They go with the unit; the pilot's skills stay the player's question of the moment. An id this version does not know is kept. Absent: none. */
+  pilotSpas?: PilotSpa[];
   notes: { overview?: string; capabilities?: string; deployment?: string; variants?: string; notables?: string };
   /** Mordel's picture of the unit, as imported. */
   imageUrl?: string;
