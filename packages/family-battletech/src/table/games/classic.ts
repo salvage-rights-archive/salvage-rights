@@ -3,6 +3,7 @@
 // keeps the numbers straight. Everything here is pure, and every roll comes from the state's seed, so the two devices
 // show the same dice.
 import { addLog, randomSeed, rollDice } from "@salvage-rights/shared";
+import type { BoardUnit } from "../../maps/units";
 import type { TableAction, TableActionRequest, TableGame, TableResult, TableStateBase, TableView } from "@salvage-rights/shared";
 
 /** The eleven places a 'Mech takes a hit. The three rear places carry armour of their own. */
@@ -61,6 +62,14 @@ export interface ClassicState extends TableStateBase {
   /** The seat whose turn it is: 0 or 1. */
   active: number;
   sides: ClassicSide[];
+  /** The map board the players use, when they play on the map board page. */
+  board?: ClassicBoard;
+}
+
+/** The map board a table plays on: the map's name, and the units on it with their places and movement. */
+export interface ClassicBoard {
+  map: string;
+  units: BoardUnit[];
 }
 
 interface Blueprint {

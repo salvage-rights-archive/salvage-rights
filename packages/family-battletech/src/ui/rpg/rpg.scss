@@ -643,3 +643,20 @@
     break-inside: avoid;
   }
 }
+
+// The priority table is wide: it scrolls inside its own box so the page does not at 320 px.
+.rpg-priority-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.rpg-priority-table {
+  border-collapse: collapse;
+
+  th,
+  td {
+    padding: var(--sr-space-1) var(--sr-space-2);
+    border: var(--sr-border) solid var(--sr-line);
+    text-align: left;
+  }
+}

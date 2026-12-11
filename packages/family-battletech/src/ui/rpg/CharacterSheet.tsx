@@ -18,6 +18,10 @@ const HEADINGS: Record<string, string> = {
   level: "Skill level",
   "attribute-target": "Attribute target",
   "modified-target": "Modified target",
+  roll: "Roll",
+  pts: "Points",
+  points: "Points",
+  status: "Status",
 };
 const heading = (id: string): string => HEADINGS[id] ?? id;
 
@@ -125,7 +129,7 @@ function Block({ block }: { block: SheetBlockModel }) {
     case "box":
       return frame(block.title, <p>{block.text}</p>);
     case "traits":
-      return frame("Traits", <Table caption="Traits" header={block.header ?? []} rows={block.rows} />);
+      return frame(block.title ?? "Traits", <Table caption={block.title ?? "Traits"} header={(block.header ?? []).map((h, i) => (i === 0 ? h : heading(h)))} rows={block.rows} />);
     case "weapons":
       return frame("Weapons", <Table caption="Weapons" header={block.header ?? []} rows={block.rows} />);
     case "vehicles":

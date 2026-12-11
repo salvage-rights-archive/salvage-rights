@@ -54,3 +54,24 @@ export function addAdvance(c: Character, advance: Advance): void {
 export function removeAdvance(c: Character, index: number): void {
   c.advances = c.advances.filter((_, i) => i !== index);
 }
+
+/** The level one column of a priority step is given; `undefined` takes it back. */
+export function setPriority(c: Character, step: string, column: string, priority: number | undefined): void {
+  replace(c, (p) => p.kind === "priority" && p.step === step && p.column === column, priority === undefined ? undefined : { kind: "priority", step, column, priority });
+}
+
+/** The text a player wrote for one field of a text step; empty text takes it back. */
+export function setText(c: Character, step: string, field: string, text: string): void {
+  replace(c, (p) => p.kind === "text" && p.step === step && p.field === field, text === "" ? undefined : { kind: "text", step, field, text });
+}
+
+/** An archetype taken: its picks replace whatever the steps it fills in held, and the player may then change them. */
+export function applyTemplate(c: Character, template: Pick[]): void {
+  const steps = new Set(template.map((p) => p.step));
+  c.build = [...c.build.filter((p) => !steps.has(p.step)), ...template.map((p) => structuredClone(p))];
+}
+
+/** A book put in use or put away. */
+export function setBook(c: Character, book: string, on: boolean): void {
+  c.books = on ? [...c.books.filter((b) => b !== book), book] : c.books.filter((b) => b !== book);
+}

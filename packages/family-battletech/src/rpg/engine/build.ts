@@ -2,7 +2,9 @@
 // cost ledger, derived figures, skill lines and findings. Nothing here is stored. The fold, in order (design 2.9):
 //   1. read the character, the procedure and the books in use; find the flags the options set (until they settle, since a step may apply only
 //      when a flag is set);
-//   2. option, options and module picks: flags, grants, limit changes, prices written on rows, chosen sub-options, event rows;
+//   2. option, options, module and priority picks: flags, grants, limit changes, prices written on rows, chosen sub-options, event rows;
+//      a priority pick reads the row of the step's table for its level: a number in the pick's column becomes the budget of that name,
+//      a name is an option of the group of that name (MW2 race and vehicle);
 //   3. set picks and grants into each stat's raw value ("add" adds, "floor" raises to, "fix" sets and bars buying more);
 //   4. ratings through the edition's `rating`;
 //   5. opposed traits cancel;
@@ -62,8 +64,10 @@ export interface Built {
   values: Record<string, number>;
   /** What the player chose inside an option, by "<option id>.<choice id>". */
   chosen: Record<string, string>;
-  /** The option ids taken in each step, defaults included. */
+  /** The option ids taken in each step, defaults included. A priority pick that lands on a name puts it under its column ("race"). */
   picked: Record<string, string[]>;
+  /** The level given to each column of a priority step ("race": 2). */
+  priorities: Record<string, number>;
   texts: Record<string, string>;
   budgets: Budget[];
   derived: Derived[];
@@ -91,7 +95,19 @@ function withDefaults(character: Character, procedure: ProcedureDef): PickEntry[
   return entries;
 }
 
+/** What a priority pick lands on: the row of the step's table for its level, and the cell of its column. */
+export function priorityCell(module: RpgModule, step: StepDef | undefined, pick: Pick): { row?: RollRow; value?: number | string } {
+  if (pick.kind !== "priority" || step?.kind !== "priority") return {};
+  const row = module.tables[step.table]?.rows.find((r) => r.from === pick.priority);
+  const value = row?.data?.[pick.column];
+  return { ...(row ? { row } : {}), ...(value !== undefined ? { value } : {}) };
+}
+
 function optionsOf(module: RpgModule, step: StepDef | undefined, pick: Pick): OptionDef[] {
+  if (pick.kind === "priority") {
+    const { value } = priorityCell(module, step, pick);
+    return typeof value === "string" ? [optionOf(module, pick.column, value)].filter((o): o is OptionDef => o !== undefined) : [];
+  }
   const group = step && "group" in step ? step.group : undefined;
   const found = (id: string): OptionDef | undefined => optionOf(module, group, id);
   if (pick.kind === "option") return [found(pick.option)].filter((o): o is OptionDef => o !== undefined);
@@ -139,7 +155,8 @@ export function build(character: Character, moduleArg?: RpgModule): Built {
   // 1. Flags, until they settle.
   let flags: ReadonlySet<string> = new Set();
   for (let pass = 0; pass < 6; pass++) {
-    const next = new Set<string>();
+    // A book in use is a flag too ("book:companion"), so a step can apply only when it is.
+    const next = new Set<string>(character.books.map((id) => `book:${id}`));
     for (const e of entries) {
       const step = stepById.get(e.pick.step);
       if (!stepApplies(step, flags)) continue;
@@ -162,6 +179,7 @@ export function build(character: Character, moduleArg?: RpgModule): Built {
     values: {},
     chosen: {},
     picked: {},
+    priorities: {},
     texts: {},
     budgets: [],
     derived: [],
@@ -204,12 +222,20 @@ export function build(character: Character, moduleArg?: RpgModule): Built {
     const step = stepById.get(pick.step);
     const applicable = stepApplies(step, flags);
     const options = optionsOf(module, step, pick);
-    const known = pick.kind === "item" ? (module.items ?? []).some((i) => i.id === pick.item) : pick.kind === "option" || pick.kind === "options" || pick.kind === "module" ? options.length === idsOf(pick).length : true;
+    const cell = priorityCell(module, step, pick);
+    const known = pick.kind === "priority" ? cell.value !== undefined : pick.kind === "item" ? (module.items ?? []).some((i) => i.id === pick.item) : pick.kind === "option" || pick.kind === "options" || pick.kind === "module" ? options.length === idsOf(pick).length : true;
     b.applied.push({ index, pick, ...(step ? { step } : {}), applicable, known, options });
     if (!applicable) continue;
     if (pick.kind === "option" || pick.kind === "options") {
       b.picked[pick.step] = [...(b.picked[pick.step] ?? []), ...idsOf(pick)];
       for (const o of options) applyOption(o, index, pick);
+    } else if (pick.kind === "priority") {
+      b.priorities[pick.column] = pick.priority;
+      if (typeof cell.value === "number") b.values[`budget:${pick.column}`] = cell.value;
+      else if (typeof cell.value === "string") {
+        b.picked[pick.column] = [cell.value];
+        for (const o of options) applyOption(o, index, pick);
+      }
     } else if (pick.kind === "module") {
       const def = options[0];
       if (def) {

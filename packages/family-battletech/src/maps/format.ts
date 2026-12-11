@@ -26,7 +26,12 @@ export type TerrainKind =
   | "building"
   | "water"
   | "depth-1"
-  | "depth-2";
+  | "depth-2"
+  | "crater"
+  | "cliff"
+  | "cave"
+  | "seafloor"
+  | "reef";
 
 export interface TerrainRule {
   /** The name the board and the page show. */
@@ -58,10 +63,16 @@ export const TERRAIN: Record<TerrainKind, TerrainRule> = {
   snow: { label: "Snow", fill: "#eef1f2", cost: 2, impassable: false, cover: 0 },
   ice: { label: "Ice", fill: "#d2e6ec", cost: 2, impassable: false, cover: 0 },
   rubble: { label: "Rubble", fill: "#ab9b8c", cost: 2, impassable: false, cover: 1 },
-  building: { label: "Building", fill: "#8f8f97", cost: 1, impassable: true, cover: 2 },
+  building: { label: "Building", fill: "#7a7d8a", cost: 1, impassable: true, cover: 2 },
   water: { label: "Water", fill: "#74a5c8", cost: 0, impassable: true, cover: 0 },
   "depth-1": { label: "Shallow water", fill: "#5789af", cost: 3, impassable: false, cover: 1 },
   "depth-2": { label: "Deep water", fill: "#3f6d92", cost: 4, impassable: false, cover: 1 },
+  // Ground for the maps away from a temperate field: airless rock, a city's height, a sea floor, a canyon wall and a cave.
+  crater: { label: "Crater", fill: "#b9b1a4", cost: 2, impassable: false, cover: 1 },
+  cliff: { label: "Cliff", fill: "#5f574c", cost: 0, impassable: true, cover: 2 },
+  cave: { label: "Cave floor", fill: "#9a948a", cost: 1, impassable: false, cover: 2 },
+  seafloor: { label: "Sea floor", fill: "#7d8f94", cost: 2, impassable: false, cover: 0 },
+  reef: { label: "Reef", fill: "#6f8f7a", cost: 3, impassable: false, cover: 1 },
 };
 
 /** The kinds of ground, in the order a map legend lists them. */

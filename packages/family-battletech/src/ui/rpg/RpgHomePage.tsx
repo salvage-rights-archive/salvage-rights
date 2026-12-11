@@ -11,7 +11,7 @@ export default function RpgHomePage() {
     <div className="sr-page rpg-pilot">
       <h1>MechWarrior RPG</h1>
       <p>
-        Six role-playing books of the BattleTech universe. Each has a page of its own, with its rules worked to the numbers the wargame uses. Each page turns a character of that book into a pilot for a Classic BattleTech or Alpha Strike unit, and the First Edition's page also builds characters and prints their record sheets.
+        Six role-playing books of the BattleTech universe. Each has a page of its own, with its rules worked to the numbers the wargame uses. Each page turns a character of that book into a pilot for a Classic BattleTech or Alpha Strike unit, and the pages of the First and Second Editions also build characters and print their record sheets.
       </p>
       <GamePicture game="mechwarrior-rpg" />
       <section className="bt-section" aria-labelledby="rpg-books">
