@@ -24,6 +24,8 @@ export const BATTLETECHNOLOGY_ISSUES = [
   { id: "13", year: 1990, inUniverse: 3049 },
   { id: "14", year: 1991, inUniverse: 3050 },
   { id: "15", year: 1991, inUniverse: 3050 },
+  // Issue 20: the copyright line says 1993 and the masthead July 3053.
+  { id: "20", year: 1993, inUniverse: 3053 },
 ] as const;
 
 /** The title an issue is cited under, as the book table (data/editions.ts `BOOKS`) names it. */
