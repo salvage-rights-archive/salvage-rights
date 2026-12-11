@@ -164,7 +164,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["ac-2-is", "t"], ["ac-2-is", "t"], ["medium-laser-is", "t"], ["medium-laser-is", "t"], ["ammo-ac-2-is", "body", 2], ["cargo-standard-is", "body", 3]],
     slips: [
       "The stat block prints 45 tons and the scenario text of the same issue calls the vehicle 40-ton. The stat block's own engine (rating 125 at 8 MP) needs the suspension factor of the 41 to 50 ton band (8 x 45 - 235 = 125; at 40 tons it would be 145), so the 45 tons stand and the scenario's 40 is the slip.",
-      corrected("the sheet prints an engine of 6.0 tons; a hover vehicle's engine weighs at least a fifth of its tonnage, 9 tons (TechManual p. 101, the rule the app applies to every edition), which the record carries"),
+      corrected("the sheet prints an engine of 6.0 tons; a hover vehicle's engine weighs at least a fifth of its tonnage, 9 tons (every book that builds vehicles prints this minimum: CityTech p. 31, the Manual p. 80, the Compendium p. 124, the Rules of Warfare p. 108, the Master Rules p. 118, the Revised Master Rules p. 127, TechManual p. 101), which the record carries"),
       corrected("the sheet prints control systems of 2.25 tons and a turret of 1.4; the rules take each up to the half ton, 2.5 and 1.5, which the record carries"),
       "The sheet's parts add to 44.15 of its 45 tons (with the three tons of cargo space its note allots), not to 45; with the rules' weights the record weighs 47.5, and the weight check reports 2.5 tons over. The rules do not say which part is the slip, so it is undetermined.",
     ],
