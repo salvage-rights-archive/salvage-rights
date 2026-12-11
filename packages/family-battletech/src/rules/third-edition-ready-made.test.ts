@@ -122,109 +122,116 @@ const placesOf = (mech: MechRecord, keep: (mount: MechRecord["mounts"][number]) 
 const listed = (places: readonly Place[]) => places.map(([id, location, n]): [string, string, number] => [id, location, n]).sort((a, b) => a.join("|").localeCompare(b.join("|")));
 
 describe("the Third Edition's fourteen ready-made 'Mechs", () => {
-  it("offers every sheet of the booklet, each under its own name", () => {
-    expect(mechs.map((mech) => [mech.name.model, mech.name.chassis])).toEqual(CARDS.map((card) => [card.model, card.chassis]));
-    expect(new Set(mechs.map((mech) => mech.id)).size).toBe(14);
-    expect(mechs.every((mech) => mech.editionId === EDITION && mech.configuration === "biped" && mech.techBase === "inner-sphere")).toBe(true);
-    // The booklet prints no page number, so a design cites its sheet by place in the booklet, in the book of the box's sheets.
-    expect(mechs.map((mech) => (mech.source?.kind === "book" ? mech.source.cite : undefined))).toEqual(CARDS.map((card) => ({ book: THIRD_EDITION_SHEET, page: card.sheet })));
-  });
-
-  it("reads each sheet's tonnage, movement, engine, heat sinks and armor dot by dot", () => {
-    for (const card of CARDS) {
-      const mech = mechOf(card.model);
-      expect([card.model, mech.tons], card.model).toEqual([card.model, card.tons]);
-      // The engine rating is the tonnage times the Walking MP, and the Running MP follows at half again (p. 42, the sheet's own figures).
-      expect([card.model, mech.chassis.engine.rating], card.model).toEqual([card.model, card.tons * card.walk]);
-      expect([card.model, mech.chassis.engine.rating / mech.tons], card.model).toEqual([card.model, card.walk]);
-      const jets = mech.mounts.filter((mount) => mount.equipmentId === "jump-jet-is");
-      expect([card.model, jets.length], card.model).toEqual([card.model, card.jump]);
-      expect([card.model, mech.chassis.heatSinks.type, mech.chassis.heatSinks.count], card.model).toEqual([card.model, "single", card.sinks]);
-      // The armor is the dots on the page image, location by location.
-      expect([card.model, mech.armor], card.model).toEqual([card.model, card.armor]);
+  it("offers, reads, places and adds up the fourteen sheets", () => {
+    {
+      // offers every sheet of the booklet, each under its own name
+      expect(mechs.map((mech) => [mech.name.model, mech.name.chassis])).toEqual(CARDS.map((card) => [card.model, card.chassis]));
+      expect(new Set(mechs.map((mech) => mech.id)).size).toBe(14);
+      expect(mechs.every((mech) => mech.editionId === EDITION && mech.configuration === "biped" && mech.techBase === "inner-sphere")).toBe(true);
+      // The booklet prints no page number, so a design cites its sheet by place in the booklet, in the book of the box's sheets.
+      expect(mechs.map((mech) => (mech.source?.kind === "book" ? mech.source.cite : undefined))).toEqual(CARDS.map((card) => ({ book: THIRD_EDITION_SHEET, page: card.sheet })));
     }
-  });
-
-  it("places each sheet's weapons and ammunition where the Weapons Inventory prints them, with the (R) mounts to the rear", () => {
-    for (const card of CARDS) {
-      const mech = mechOf(card.model);
-      // The placed heat sinks and the jump jets are the chassis's, not the sheet's inventory; every other mount is the sheet's.
-      const front = placesOf(mech, (mount) => mount.equipmentId !== "heat-sink-is" && mount.equipmentId !== "jump-jet-is" && mount.rear !== true);
-      expect([card.model, front], card.model).toEqual([card.model, listed(LOADOUT[card.model] ?? [])]);
-      const rear = placesOf(mech, (mount) => mount.rear === true);
-      expect([card.model, rear], card.model).toEqual([card.model, listed(REAR[card.model] ?? [])]);
-    }
-    // The Archer's pair is in the centre torso, the Battlemaster's one in each side torso: no other sheet marks a rear mount.
-    expect(mechOf("ARC-2R").mounts.filter((mount) => mount.rear === true).map((mount) => mount.location)).toEqual(["CT", "CT"]);
-    expect(mechOf("BLR-1G").mounts.filter((mount) => mount.rear === true).map((mount) => mount.location).sort()).toEqual(["LT", "RT"]);
-  });
-
-  it("carries the arm actuators the audit reads on the sheets, and no other", () => {
-    for (const card of CARDS) expect([card.model, mechOf(card.model).arms], card.model).toEqual([card.model, ARMS[card.model]]);
-  });
-
-  it("adds every design up to its tonnage", () => {
-    for (const card of CARDS) {
-      const mech = mechOf(card.model);
-      expect([card.model, weights(mech, catalog.factsOf).total], card.model).toEqual([card.model, card.tons]);
-    }
-  });
-
-  it("is OFFICIAL as printed, the mark naming the sheet, and every finding still shows", () => {
-    for (const card of CARDS) {
-      const mech = mechOf(card.model);
-      expect([card.model, officialState(mech)], card.model).toEqual([card.model, { official: true, book: THIRD_EDITION_SHEET, page: card.sheet }]);
-      // The sheet's figures are kept even where our own checks have something to say: no error and no warning, and the armor note alone.
-      expect([card.model, nonNotes(mech).map((finding) => `${finding.check}: ${finding.message}`)], card.model).toEqual([card.model, []]);
-      expect([card.model, [...new Set(runChecks(mech, catalog).map((finding) => finding.check))]], card.model).toEqual([card.model, ["armor"]]);
-    }
-  });
-
-  it("stores each sheet's printed year and cost as figures to sort by, not as the design's date", () => {
-    expect(rulesetOf(EDITION).rules?.readyMade?.map((design) => [design.name, design.sheet, design.year, design.cost])).toEqual(
-      CARDS.map((card) => [`${card.model} ${card.chassis}`, card.sheet, card.year, card.cost]),
-    );
-    // The printed year is the sheet's "Technology Base": the list sorts by it and the availability check reads none of it (ruling 29).
-    expect(mechs.map((mech) => mech.year)).toEqual(CARDS.map(() => null));
-    expect(mechs.map((mech) => mech.source?.values.cost)).toEqual(CARDS.map((card) => card.cost));
-  });
-
-  it("counts the Stinger's and the Wasp's head armor at 4, as the page image shows", () => {
-    expect([mechOf("STG-3R").armor.HD?.front, mechOf("WSP-1A").armor.HD?.front]).toEqual([4, 4]);
-  });
-
-  it("keeps the printed cost where the borrowed Master Rules figures do not reproduce it, and records why", () => {
-    for (const card of CARDS) {
-      const design = rulesetOf(EDITION).rules?.readyMade?.find((row) => row.name.includes(card.model));
-      if (design === undefined) throw new Error(`${card.model} is not in the edition's list`);
-      const residual = RESIDUALS[card.model];
-      const ours = unitCost(mechOf(card.model), catalog).total;
-      if (residual === undefined) {
-        expect([card.model, design.slips], card.model).toEqual([card.model, undefined]);
-        // The ten the audit reproduces: the app's own total is the sheet's figure, to the C-bill (a third of a C-bill on three of them).
-        expect([card.model, Math.abs(ours - card.cost) <= 2], card.model).toEqual([card.model, true]);
-        continue;
+    {
+      // reads each sheet's tonnage, movement, engine, heat sinks and armor dot by dot
+      for (const card of CARDS) {
+        const mech = mechOf(card.model);
+        expect([card.model, mech.tons], card.model).toEqual([card.model, card.tons]);
+        // The engine rating is the tonnage times the Walking MP, and the Running MP follows at half again (p. 42, the sheet's own figures).
+        expect([card.model, mech.chassis.engine.rating], card.model).toEqual([card.model, card.tons * card.walk]);
+        expect([card.model, mech.chassis.engine.rating / mech.tons], card.model).toEqual([card.model, card.walk]);
+        const jets = mech.mounts.filter((mount) => mount.equipmentId === "jump-jet-is");
+        expect([card.model, jets.length], card.model).toEqual([card.model, card.jump]);
+        expect([card.model, mech.chassis.heatSinks.type, mech.chassis.heatSinks.count], card.model).toEqual([card.model, "single", card.sinks]);
+        // The armor is the dots on the page image, location by location.
+        expect([card.model, mech.armor], card.model).toEqual([card.model, card.armor]);
       }
-      // The sheet's own total is kept, and the note says in our words that our arithmetic comes out another way, by the audit's figure before
-      // its tonnage multiplier (the app's own total stands well apart from the sheet's, as the audit's check does).
-      expect([card.model, design.cost, mechOf(card.model).source?.values.cost], card.model).toEqual([card.model, card.cost, card.cost]);
-      const said = (design.slips ?? []).join(" ");
-      expect([card.model, said.includes(card.cost.toLocaleString("en-US"))], card.model).toEqual([card.model, true]);
-      expect([card.model, said.includes(Math.abs(residual).toLocaleString("en-US"))], card.model).toEqual([card.model, true]);
-      expect([card.model, said.includes("before the tonnage multiplier")], card.model).toEqual([card.model, true]);
-      expect([card.model, Math.abs(ours - card.cost) > 1_000], card.model).toEqual([card.model, true]);
     }
-    // The four the audit reads: the Crusader, Thunderbolt, Warhammer and Battlemaster (audit s. 6 and s. 12).
-    expect(Object.keys(RESIDUALS)).toEqual(["CRD-3R", "TDR-5S", "WHM-6R", "BLR-1G"]);
+    {
+      // places each sheet's weapons and ammunition where the Weapons Inventory prints them, with the (R) mounts to the rear
+      for (const card of CARDS) {
+        const mech = mechOf(card.model);
+        // The placed heat sinks and the jump jets are the chassis's, not the sheet's inventory; every other mount is the sheet's.
+        const front = placesOf(mech, (mount) => mount.equipmentId !== "heat-sink-is" && mount.equipmentId !== "jump-jet-is" && mount.rear !== true);
+        expect([card.model, front], card.model).toEqual([card.model, listed(LOADOUT[card.model] ?? [])]);
+        const rear = placesOf(mech, (mount) => mount.rear === true);
+        expect([card.model, rear], card.model).toEqual([card.model, listed(REAR[card.model] ?? [])]);
+      }
+      // The Archer's pair is in the centre torso, the Battlemaster's one in each side torso: no other sheet marks a rear mount.
+      expect(mechOf("ARC-2R").mounts.filter((mount) => mount.rear === true).map((mount) => mount.location)).toEqual(["CT", "CT"]);
+      expect(mechOf("BLR-1G").mounts.filter((mount) => mount.rear === true).map((mount) => mount.location).sort()).toEqual(["LT", "RT"]);
+    }
+    {
+      // carries the arm actuators the audit reads on the sheets, and no other
+      for (const card of CARDS) expect([card.model, mechOf(card.model).arms], card.model).toEqual([card.model, ARMS[card.model]]);
+    }
+    {
+      // adds every design up to its tonnage
+      for (const card of CARDS) {
+        const mech = mechOf(card.model);
+        expect([card.model, weights(mech, catalog.factsOf).total], card.model).toEqual([card.model, card.tons]);
+      }
+    }
   });
 
-  it("offers its own fourteen, and no other edition's, and builds one by the id its row names", () => {
-    expect(rulesetOf(EDITION).rules?.readyMade).toHaveLength(14);
-    expect(rulesetOf("master-rules-1998").rules?.readyMade).toBeUndefined();
-    expect(rulesetOf("master-rules-revised").rules?.readyMade).toBeUndefined();
-    const first = (rulesetOf(EDITION).rules?.readyMade ?? [])[0];
-    if (first === undefined) throw new Error("the edition offers no design");
-    const made = readyMadeOf(first.id, catalog);
-    expect([made.id, made.name.model, made.tons, made.source?.kind === "book" ? made.source.cite : undefined]).toEqual([first.id, "LCT-1V", 20, { book: THIRD_EDITION_SHEET, page: 1 }]);
+  it("marks, dates and costs the sheets as printed", () => {
+    {
+      // is OFFICIAL as printed, the mark naming the sheet, and every finding still shows
+      for (const card of CARDS) {
+        const mech = mechOf(card.model);
+        expect([card.model, officialState(mech)], card.model).toEqual([card.model, { official: true, book: THIRD_EDITION_SHEET, page: card.sheet }]);
+        // The sheet's figures are kept even where our own checks have something to say: no error and no warning, and the armor note alone.
+        expect([card.model, nonNotes(mech).map((finding) => `${finding.check}: ${finding.message}`)], card.model).toEqual([card.model, []]);
+        expect([card.model, [...new Set(runChecks(mech, catalog).map((finding) => finding.check))]], card.model).toEqual([card.model, ["armor"]]);
+      }
+    }
+    {
+      // stores each sheet's printed year and cost as figures to sort by, not as the design's date
+      expect(rulesetOf(EDITION).rules?.readyMade?.map((design) => [design.name, design.sheet, design.year, design.cost])).toEqual(
+        CARDS.map((card) => [`${card.model} ${card.chassis}`, card.sheet, card.year, card.cost]),
+      );
+      // The printed year is the sheet's "Technology Base": the list sorts by it and the availability check reads none of it (ruling 29).
+      expect(mechs.map((mech) => mech.year)).toEqual(CARDS.map(() => null));
+      expect(mechs.map((mech) => mech.source?.values.cost)).toEqual(CARDS.map((card) => card.cost));
+    }
+    {
+      // counts the Stinger's and the Wasp's head armor at 4, as the page image shows
+      expect([mechOf("STG-3R").armor.HD?.front, mechOf("WSP-1A").armor.HD?.front]).toEqual([4, 4]);
+    }
+    {
+      // keeps the printed cost where the borrowed Master Rules figures do not reproduce it, and records why
+      for (const card of CARDS) {
+        const design = rulesetOf(EDITION).rules?.readyMade?.find((row) => row.name.includes(card.model));
+        if (design === undefined) throw new Error(`${card.model} is not in the edition's list`);
+        const residual = RESIDUALS[card.model];
+        const ours = unitCost(mechOf(card.model), catalog).total;
+        if (residual === undefined) {
+          expect([card.model, design.slips], card.model).toEqual([card.model, undefined]);
+          // The ten the audit reproduces: the app's own total is the sheet's figure, to the C-bill (a third of a C-bill on three of them).
+          expect([card.model, Math.abs(ours - card.cost) <= 2], card.model).toEqual([card.model, true]);
+          continue;
+        }
+        // The sheet's own total is kept, and the note says in our words that our arithmetic comes out another way, by the audit's figure before
+        // its tonnage multiplier (the app's own total stands well apart from the sheet's, as the audit's check does).
+        expect([card.model, design.cost, mechOf(card.model).source?.values.cost], card.model).toEqual([card.model, card.cost, card.cost]);
+        const said = (design.slips ?? []).join(" ");
+        expect([card.model, said.includes(card.cost.toLocaleString("en-US"))], card.model).toEqual([card.model, true]);
+        expect([card.model, said.includes(Math.abs(residual).toLocaleString("en-US"))], card.model).toEqual([card.model, true]);
+        expect([card.model, said.includes("before the tonnage multiplier")], card.model).toEqual([card.model, true]);
+        expect([card.model, Math.abs(ours - card.cost) > 1_000], card.model).toEqual([card.model, true]);
+      }
+      // The four the audit reads: the Crusader, Thunderbolt, Warhammer and Battlemaster (audit s. 6 and s. 12).
+      expect(Object.keys(RESIDUALS)).toEqual(["CRD-3R", "TDR-5S", "WHM-6R", "BLR-1G"]);
+    }
+    {
+      // offers its own fourteen, and no other edition's, and builds one by the id its row names
+      expect(rulesetOf(EDITION).rules?.readyMade).toHaveLength(14);
+      expect(rulesetOf("master-rules-1998").rules?.readyMade).toBeUndefined();
+      expect(rulesetOf("master-rules-revised").rules?.readyMade).toBeUndefined();
+      const first = (rulesetOf(EDITION).rules?.readyMade ?? [])[0];
+      if (first === undefined) throw new Error("the edition offers no design");
+      const made = readyMadeOf(first.id, catalog);
+      expect([made.id, made.name.model, made.tons, made.source?.kind === "book" ? made.source.cite : undefined]).toEqual([first.id, "LCT-1V", 20, { book: THIRD_EDITION_SHEET, page: 1 }]);
+    }
   });
+
 });
