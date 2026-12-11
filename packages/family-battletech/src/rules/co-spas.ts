@@ -115,6 +115,14 @@ export function spaLabel(entry: PilotSpa): string {
   return parts.length > 0 ? `${def.name} (${parts.join(", ")})` : def.name;
 }
 
+/** The name for the sheet's block: Lucky carries its points; a choice (a weapon, a range band) stays off the block and goes in the sheet's text. */
+export function spaShort(entry: PilotSpa): string {
+  const def = coSpaById(entry.id);
+  if (!def) return entry.id;
+  if (def.choice?.kind === "points" && entry.points !== undefined) return `${def.name} ${String(entry.points)}`;
+  return def.name;
+}
+
 /** True of a stored value shaped as a list of pilot abilities. */
 export function isPilotSpas(v: unknown): v is PilotSpa[] {
   return (
