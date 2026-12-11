@@ -64,6 +64,17 @@ describe("the Compendium's heat scale", () => {
     const at = (level: number) => container.querySelector(`[data-heat="${String(level)}"]`)?.textContent ?? "";
     for (const [level, effect] of HEAT_SCALE) expect(at(level)).toContain(effect);
   });
+
+  it("prints the level-8 correction under the table, inside the Heat Data frame (the sheet itself prints -1 there; the text, p. 35, says +1)", () => {
+    const { container } = render(createElement(RecordSheet, { record: walker(), catalog }));
+    const note = [...container.querySelectorAll("svg.bt-sheet text")].find((text) => (text.textContent ?? "").startsWith("Corrected from the original print: "));
+    expect(note?.textContent).toContain("-1");
+    expect(note?.textContent).toContain("+1");
+    // The Heat Data frame ends at y 2131 (RECTS.heat); the note's baseline, and every heat row's, stay above it.
+    expect(Number(note?.getAttribute("y"))).toBeLessThan(2131);
+    const rows = [...container.querySelectorAll("[data-heat] text")].map((text) => Number(text.getAttribute("y")));
+    expect(Math.max(...rows)).toBeLessThan(Number(note?.getAttribute("y")));
+  });
 });
 
 describe("the Compendium's sheet", () => {

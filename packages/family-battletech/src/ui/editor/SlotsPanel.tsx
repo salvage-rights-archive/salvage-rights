@@ -240,7 +240,7 @@ export default function SlotsPanel({
   const sizeAndLink = (mount: Mount) => {
     const row = catalog.byId(mount.equipmentId ?? "");
     const size = row?.amount;
-    const rule = hostRule(row);
+    const rule = hostRule(row, record.editionId);
     const bay = LAM.bombBays.ids.includes(mount.equipmentId ?? "");
     if (!size && !rule && !bay) return null;
     const hosts = rule ? record.mounts.filter((m) => m.id !== mount.id && rule.host.test(m.equipmentId ?? "")) : [];

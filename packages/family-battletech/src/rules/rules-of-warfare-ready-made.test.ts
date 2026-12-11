@@ -80,9 +80,10 @@ describe("the ready-made units of the edition's two books", () => {
       // A pod-mounted double heat sink is a heat sink of the 'Mech: it is counted in the chassis's sink total, so it weighs once there and
       // nothing again in the pods. Three pages count theirs twice, in the fixed line and again in the pod space, and their parts therefore
       // weigh what every item on the page adds to, not the chassis's printed figure: the Black Hawk 46 of its 50, the Mad Cat 73 of 75 and
-      // the Daishi 93 of 100 (each slip says so). Every other design weighs what it prints, but two halves: the Bushwacker's 161 armor
-      // points are 9.5 t at this tool's ferro-fibrous rate where the page prints 9, and the Thor's own page adds to 69.5 against its 70.
-      const actual: Record<string, number> = { "Black Hawk": 46, "Mad Cat": 73, Daishi: 93, "BSW-X1": 55.5, Thor: 69.5 };
+      // the Daishi 93 of 100 (each slip says so). Every other design weighs what it prints, but the Thor, whose own page adds to 69.5
+      // against its 70. The Bushwacker's 161 points are 9 t at the book's own ferro-fibrous rounding (p. 116) and its machine-gun ammunition is
+      // the sheet's half ton (p. 126), so it weighs 55.
+      const actual: Record<string, number> = { "Black Hawk": 46, "Mad Cat": 73, Daishi: 93, Thor: 69.5 };
       expect(weights(mech, catalog.factsOf).total, card.name).toBe(actual[card.name] ?? card.tons);
       if (actual[card.name] !== undefined) expect(design(card.name).slips?.join(" "), card.name).toMatch(/twice|half a ton|half-ton|half ton/);
     }

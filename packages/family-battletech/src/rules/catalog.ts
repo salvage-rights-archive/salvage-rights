@@ -122,7 +122,7 @@ export interface EquipmentRow {
   /** Special munitions only: the launcher families the munition fits. A ton of it carries the shots a ton of that launcher's standard
    * ammunition does (Total Warfare p. 140: all of the slot's shots go to the special munition, except the half-count ones, which are
    * autocannon rounds), so it has no `shotsPerTon` of its own; see `ammoLines`. */
-  feeds?: ("lrm" | "srm" | "mml" | "atm" | "ac")[];
+  feeds?: ("lrm" | "srm" | "mml" | "atm" | "ac" | "elrm")[];
   /** Special munitions only: the share of the launcher's standard shots a ton carries, where the alternative munitions tables of TO:AUE (pp. 226-229) print an Ammo (per Ton) multiplier of x0.5. Absent: x1. */
   shotsFactor?: number;
   /** A multi-mode launcher (MML) only: what each mode fires, as its own line under the weapon on the record sheet. `range` is as above. */
@@ -576,10 +576,10 @@ type Feed = NonNullable<EquipmentRow["feeds"]>[number];
 /** A launcher a special munition can feed: the family its `feeds` names, the stem of its standard ammunition rows (`ammo-<stem>-<size>-<side>`)
  * and its size. The iATM fires the ATM's ER and HE rounds (IO:AE p. 59) and has standard ammunition of its own. */
 export function launcherFamily(id: string): { feed: Feed; stem: string; size: string; side: string } | undefined {
-  const match = /^(lrm|srm|mml|atm|ac|improved-atm)-(\d+)-(is|clan)$/.exec(id);
+  const match = /^(lrm|srm|mml|atm|ac|improved-atm|extended-lrm)-(\d+)-(is|clan)$/.exec(id);
   if (!match) return undefined;
   const stem = match[1] ?? "";
-  return { feed: (stem === "improved-atm" ? "atm" : stem) as Feed, stem, size: match[2] ?? "", side: match[3] ?? "" };
+  return { feed: (stem === "improved-atm" ? "atm" : stem === "extended-lrm" ? "elrm" : stem) as Feed, stem, size: match[2] ?? "", side: match[3] ?? "" };
 }
 
 /** The standard ammunition of each launcher on the unit that a special munition of these families fits: the launcher's name and its
