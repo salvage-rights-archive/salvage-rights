@@ -1,13 +1,17 @@
 /**
  * Units on a Classic map board.
  *
- * A unit is a 'Mech from the player's own library: it stands on one hex and faces one side of that hex. A flat-topped
- * hex has six sides, so a unit faces one of six ways: north (the top of the board), north-east, south-east, south,
- * south-west or north-west. A facing is kept as a number from 0 to 5, counted clockwise from north, so a turn to the
- * right is adding one.
+ * A unit stands on one hex and faces one side of that hex. A flat-topped hex has six sides, so a unit faces one of six
+ * ways: north (the top of the board), north-east, south-east, south, south-west or north-west. A facing is kept as a
+ * number from 0 to 5, counted clockwise from north, so a turn to the right is adding one.
+ *
+ * A unit also says what it is, because the board draws each kind with its own token:
+ * - a 'Mech, drawn by its weight class (light, medium, heavy or assault), with a mark for a quad, a tripod or a LAM;
+ * - a vehicle, a VTOL or an artillery piece;
+ * - infantry.
  *
  * This module holds the unit and the rules for putting it on the board: only in its own deployment zone, only on
- * ground a 'Mech can stand on, and one unit to a hex. It draws nothing and keeps nothing; the board draws a unit and
+ * ground the unit can stand on, and one unit to a hex. It draws nothing and keeps nothing; the board draws a unit and
  * the page keeps the list on the device.
  */
 import { inBounds, terrainAt, type MapFile } from "./format";
@@ -18,18 +22,37 @@ export const FACINGS = ["North", "North-east", "South-east", "South", "South-wes
 /** A facing as 0 (north) to 5 (north-west), clockwise. */
 export type Facing = 0 | 1 | 2 | 3 | 4 | 5;
 
+/** What a unit is, as far as the board's token goes. */
+export type UnitRole = "mech" | "vehicle" | "vtol" | "artillery" | "infantry";
+
+/** A 'Mech's weight class, in the Classic ranges: light to 35 tons, medium to 55, heavy to 75, assault above that. */
+export type WeightClass = "light" | "medium" | "heavy" | "assault";
+
+/** The four bodies a 'Mech may have. A LAM is a 'Mech that changes into a fighter. */
+export type MechBody = "biped" | "quad" | "tripod" | "lam";
+
+export const ROLES: readonly UnitRole[] = ["mech", "vehicle", "vtol", "artillery", "infantry"];
+export const WEIGHT_CLASSES: readonly WeightClass[] = ["light", "medium", "heavy", "assault"];
+export const BODIES: readonly MechBody[] = ["biped", "quad", "tripod", "lam"];
+
 export interface BoardUnit {
-  /** The saved 'Mech's id, so the page can point back at the library. */
+  /** The saved unit's id, so the page can point back at the library. */
   id: string;
-  /** The name the page writes: "Marauder MAD-3R". */
+  /** The name the page writes: "Marauder MAD-3R", "Foot platoon". */
   name: string;
-  /** The 'Mech's tonnage, kept so a later phase can weigh a force without reading the library. */
+  /** The unit's tonnage. Infantry has none, and says 0. */
   tons: number;
   /** 0 or 1: the place of the unit's side in the map's `deploy` list. */
   side: 0 | 1;
   column: number;
   row: number;
   facing: Facing;
+  /** What the unit is: a 'Mech, a vehicle, a VTOL, artillery or infantry. A unit saved before this was kept reads as a 'Mech. */
+  role: UnitRole;
+  /** A 'Mech's or vehicle's weight class; absent on infantry. */
+  weight?: WeightClass;
+  /** A 'Mech's body; absent on everything else. */
+  body?: MechBody;
 }
 
 /** Any number as a facing from 0 to 5, so a turn never leaves the six sides. */
@@ -47,6 +70,51 @@ export const facingLabel = (facing: number): string => FACINGS[normaliseFacing(f
  */
 export const facingAngle = (facing: number): number => (270 + 60 * normaliseFacing(facing)) % 360;
 
+/** The weight class of a tonnage, by the Classic ranges. */
+export function weightOf(tons: number): WeightClass {
+  if (!Number.isFinite(tons) || tons <= 35) return "light";
+  if (tons <= 55) return "medium";
+  if (tons <= 75) return "heavy";
+  return "assault";
+}
+
+/** The weight class an index counts from light: 0 light, 1 medium, 2 heavy, 3 assault. */
+export const weightRank = (weight: WeightClass | undefined): number => (weight === undefined ? 0 : WEIGHT_CLASSES.indexOf(weight));
+
+/** The body a record names, read from its configuration words. Anything else is a two-legged 'Mech. */
+export function bodyOf(configuration: string | undefined): MechBody {
+  const word = (configuration ?? "").toLowerCase();
+  if (word.includes("quad")) return "quad";
+  if (word.includes("tripod")) return "tripod";
+  if (word.includes("lam") || word.includes("land-air")) return "lam";
+  return "biped";
+}
+
+/** The words the page and the board use for a unit: "'Mech", "vehicle", "VTOL", "artillery", "infantry". */
+export function roleLabel(unit: Pick<BoardUnit, "role">): string {
+  switch (unit.role) {
+    case "vehicle":
+      return "vehicle";
+    case "vtol":
+      return "VTOL";
+    case "artillery":
+      return "artillery";
+    case "infantry":
+      return "infantry";
+    default:
+      return "'Mech";
+  }
+}
+
+/** The whole name of a unit: "Heavy quad 'Mech", "light VTOL", "infantry". */
+export function kindLabel(unit: Pick<BoardUnit, "role" | "weight" | "body">): string {
+  if (unit.role === "infantry") return "infantry";
+  const weight = unit.weight === undefined ? "" : `${unit.weight} `;
+  if (unit.role !== "mech") return `${weight}${roleLabel(unit)}`;
+  const body = unit.body === undefined || unit.body === "biped" ? "" : `${unit.body} `;
+  return `${weight}${body}'Mech`;
+}
+
 /** The unit on a hex, or undefined when the hex is empty. */
 export function unitAt(units: readonly BoardUnit[], column: number, row: number): BoardUnit | undefined {
   return units.find((unit) => unit.column === column && unit.row === row);
@@ -60,7 +128,7 @@ export function startsOnSide(map: MapFile, side: number, column: number, row: nu
 }
 
 /**
- * Why a 'Mech may not be placed on a hex, in one sentence, or null when it may. The page says the sentence.
+ * Why a unit may not be placed on a hex, in one sentence, or null when it may. The page says the sentence.
  */
 export function placementProblem(
   map: MapFile,
@@ -80,7 +148,7 @@ export function placementProblem(
   const ground = terrainAt(map, column, row);
   if (ground !== null && ground.impassable) {
     // A sound map never lists such a hex, but a map read from a file could, so the placement says no as well.
-    return `A 'Mech cannot start on ${ground.label.toLowerCase()} at column ${String(column)}, row ${String(row)}.`;
+    return `A unit cannot start on ${ground.label.toLowerCase()} at column ${String(column)}, row ${String(row)}.`;
   }
   return null;
 }
@@ -102,7 +170,7 @@ export function withoutUnit(units: readonly BoardUnit[], column: number, row: nu
 
 /** What a screen reader hears for one unit. */
 export function unitLabel(unit: BoardUnit, sideName: string): string {
-  return `${unit.name}, ${sideName}, column ${String(unit.column)}, row ${String(unit.row)}, facing ${facingLabel(unit.facing)}`;
+  return `${unit.name}, ${kindLabel(unit)}, ${sideName}, column ${String(unit.column)}, row ${String(unit.row)}, facing ${facingLabel(unit.facing)}`;
 }
 
 const isObject = (value: unknown): value is Record<string, unknown> =>
@@ -110,16 +178,29 @@ const isObject = (value: unknown): value is Record<string, unknown> =>
 
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
-  const { id, name, tons, side, column, row, facing } = value;
+  const { id, name, tons, side, column, row, facing, role, weight, body } = value;
   if (typeof id !== "string" || id === "") return null;
   if (typeof name !== "string" || name.trim() === "") return null;
-  if (typeof tons !== "number" || !Number.isFinite(tons) || tons <= 0) return null;
+  if (typeof tons !== "number" || !Number.isFinite(tons) || tons < 0) return null;
   if (side !== 0 && side !== 1) return null;
   if (typeof column !== "number" || typeof row !== "number") return null;
   if (!inBounds(map, column, row)) return null;
   if (terrainAt(map, column, row)?.impassable === true) return null;
   if (typeof facing !== "number" || !Number.isFinite(facing)) return null;
-  return { id, name: name.trim(), tons, side, column, row, facing: normaliseFacing(facing) };
+  const unit: BoardUnit = {
+    id,
+    name: name.trim(),
+    tons,
+    side,
+    column,
+    row,
+    facing: normaliseFacing(facing),
+    // A board kept before units had a kind is a board of 'Mechs.
+    role: typeof role === "string" && (ROLES as readonly string[]).includes(role) ? (role as UnitRole) : "mech",
+  };
+  if (typeof weight === "string" && (WEIGHT_CLASSES as readonly string[]).includes(weight)) unit.weight = weight as WeightClass;
+  if (typeof body === "string" && (BODIES as readonly string[]).includes(body)) unit.body = body as MechBody;
+  return unit;
 }
 
 /**

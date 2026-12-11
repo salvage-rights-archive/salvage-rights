@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 import { openStore } from "@salvage-rights/shared";
 import { haldenCrossing, ridgeLine } from "../../maps/sample-maps";
 import type { BoardUnit } from "../../maps/units";
-import { openBoardStorage } from "./boardStorage";
+import { openBoardStorage, openMapStorage } from "./boardStorage";
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
@@ -13,7 +13,7 @@ beforeEach(() => {
 const map = haldenCrossing();
 const other = ridgeLine();
 const red = map.deploy[0].hexes[0]!;
-const marauder: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2 };
+const marauder: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy" };
 
 describe("the board store", () => {
   it("keeps a board for a map and gives it back with its facings", async () => {
@@ -43,5 +43,32 @@ describe("the board store", () => {
     await storage.save(map, [marauder]);
     await storage.clear(map);
     expect((await storage.load(map)).units).toEqual([]);
+  });
+});
+
+describe("the map file store", () => {
+  it("keeps a map the player loaded, and reads it back whole", async () => {
+    const storage = await openMapStorage();
+    expect(await storage.list()).toEqual({ maps: [], dropped: 0 });
+    await storage.save(map);
+    const read = await (await openMapStorage()).list();
+    expect(read.maps.map((one) => one.name)).toEqual(["Crossing at Halden"]);
+    expect(read.maps[0]?.hexes).toHaveLength(map.hexes.length);
+    expect(read.maps[0]?.deploy).toEqual(map.deploy);
+  });
+
+  it("counts a map file it cannot read instead of throwing", async () => {
+    const store = await openStore("battletech");
+    await store.set("map:Broken", { name: "Broken", columns: 2, rows: 2, hexes: [], deploy: [] });
+    const read = await (await openMapStorage()).list();
+    expect(read.maps).toEqual([]);
+    expect(read.dropped).toBe(1);
+  });
+
+  it("takes a map off the device", async () => {
+    const storage = await openMapStorage();
+    await storage.save(map);
+    await storage.remove(map.name);
+    expect((await storage.list()).maps).toEqual([]);
   });
 });

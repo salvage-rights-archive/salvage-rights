@@ -140,7 +140,7 @@ describe("reading a map file", () => {
 
 describe("the maps the app offers", () => {
   it("are each sound: a name of their own, two zones with room to deploy, and a note", () => {
-    expect(SAMPLE_MAPS.length).toBeGreaterThanOrEqual(6);
+    expect(SAMPLE_MAPS.length).toBeGreaterThanOrEqual(11);
     const names = SAMPLE_MAPS.map((map) => map.name);
     expect(new Set(names).size).toBe(names.length);
     for (const map of SAMPLE_MAPS) {
@@ -168,6 +168,9 @@ describe("the ground", () => {
     expect(TERRAIN["depth-1"].impassable).toBe(false);
     expect(TERRAIN.woods.cover).toBe(1);
     expect(TERRAIN.woods.cost).toBeGreaterThan(TERRAIN.clear.cost);
-    expect(Object.keys(TERRAIN)).toHaveLength(15);
+    // Fifteen temperate kinds and five for airless rock, a city, a sea floor, a canyon wall and a cave.
+    expect(Object.keys(TERRAIN)).toHaveLength(20);
+    expect(TERRAIN.cliff.impassable).toBe(true);
+    expect(TERRAIN.cave.cover).toBe(2);
   });
 });

@@ -1,71 +1,120 @@
 import { useEffect, useState } from "react";
+import type { ChangeEvent } from "react";
 import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
-import { TERRAIN, TERRAIN_KINDS, hexAt, validateMap, type HexCoord } from "../../maps/format";
+import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
 import {
   FACINGS,
   addUnit,
+  bodyOf,
   facingLabel,
+  kindLabel,
   normaliseFacing,
   placementProblem,
   turnUnit,
+  weightOf,
   withoutUnit,
   type BoardUnit,
   type Facing,
+  type MechBody,
+  type UnitRole,
 } from "../../maps/units";
+import { openInfantryStorage, type InfantryEntry } from "../infantry/storage";
 import { openFamilyStorage, type SavedEntry } from "../storage";
-import { openBoardStorage } from "./boardStorage";
+import { openVehicleStorage, type VehicleEntry } from "../vehicle/storage";
+import { openBoardStorage, openMapStorage } from "./boardStorage";
 
 /** Shown if the list of maps is ever empty, so the page always has a board to draw. */
 const FALLBACK = haldenCrossing();
 
-/** A saved Classic 'Mech the page offers to put on the board. */
-interface MechChoice {
-  id: string;
+/** What the page needs to name a unit's kind: its role, weight, body and tonnage. */
+type UnitKind = Pick<BoardUnit, "role" | "weight" | "body" | "tons">;
+
+/** A saved unit the page offers to put on the board: a unit with its library key and name. */
+interface UnitChoice extends UnitKind {
+  /** The saved unit's key: "mech:<id>", "omni:<id>", "vehicle:<id>" or "infantry:<id>". */
+  key: string;
   name: string;
-  tons: number;
-  /** True for an OmniMech chassis, saved under one id with every configuration. */
-  omni?: true;
 }
 
-/**
- * The player's saved Classic 'Mechs and OmniMech chassis, by name. A chassis is named after its primary configuration,
- * because a unit on the board flies one set of pods. A Gothic or other edition's design is left to its own pages.
- */
-function classicMechs(entries: readonly SavedEntry[]): MechChoice[] {
-  const choices: MechChoice[] = [];
+/** A unit's tonnage and kind in words: "75 tons, heavy 'Mech", or "infantry" for a platoon. */
+const describe = (unit: UnitKind): string =>
+  unit.role === "infantry" ? kindLabel(unit) : `${String(unit.tons)} tons, ${kindLabel(unit)}`;
+
+/** The weapons that make a unit an artillery piece: the four towed pieces, the cannons, the missiles and a battle armor tube. */
+const ARTILLERY = /(^arrow-iv|^thumper|^sniper|^long-tom|^cruise-missile|^mortar|-artillery)/;
+const isArtillery = (equipmentId: string | null | undefined): boolean => equipmentId !== null && equipmentId !== undefined && ARTILLERY.test(equipmentId);
+
+/** A 'Mech choice: the body is left off a two-legged 'Mech, which is the usual one. */
+function mechChoice(key: string, name: string, tons: number, body: MechBody): UnitChoice {
+  return { key, name, tons, role: "mech", weight: weightOf(tons), ...(body === "biped" ? {} : { body }) };
+}
+
+/** The player's saved 'Mechs and OmniMech chassis, by name. A chassis is named after its primary configuration. */
+function mechChoices(entries: readonly SavedEntry[]): UnitChoice[] {
+  const choices: UnitChoice[] = [];
   for (const entry of entries) {
     if (entry.game !== "classic") continue;
     const record = entry.record;
     if (record !== undefined) {
-      choices.push({ id: entry.id, name: `${record.name.chassis} ${record.name.model}`.trim(), tons: record.tons });
+      choices.push(mechChoice(`mech:${entry.id}`, `${record.name.chassis} ${record.name.model}`.trim(), record.tons, bodyOf(record.configuration)));
       continue;
     }
     const chassis = entry.chassis;
     if (chassis === undefined) continue;
     const prime = chassis.configurations.find((configuration) => configuration.id === chassis.primaryId)?.code;
     const name = [chassis.name.chassis, prime].filter((part): part is string => part !== undefined && part.trim() !== "").join(" ");
-    choices.push({ id: entry.id, name, tons: chassis.tons, omni: true });
+    choices.push(mechChoice(`omni:${entry.id}`, name, chassis.tons, bodyOf(chassis.body)));
   }
-  return choices.sort((a, b) => a.name.localeCompare(b.name));
+  return choices;
+}
+
+/** The player's saved combat vehicles: a VTOL is its own token, and a vehicle with artillery is an artillery piece. */
+function vehicleChoices(entries: readonly VehicleEntry[]): UnitChoice[] {
+  const choices: UnitChoice[] = [];
+  for (const entry of entries) {
+    const record = entry.record;
+    if (record === undefined) continue;
+    const role: UnitRole = record.motive === "vtol" ? "vtol" : record.mounts.some((mount) => isArtillery(mount.equipmentId)) ? "artillery" : "vehicle";
+    choices.push({ key: `vehicle:${entry.id}`, name: `${record.name.chassis} ${record.name.model}`.trim(), tons: record.tons, role, weight: weightOf(record.tons) });
+  }
+  return choices;
+}
+
+/** The player's saved infantry platoons, and a platoon that carries artillery. */
+function infantryChoices(entries: readonly InfantryEntry[]): UnitChoice[] {
+  const choices: UnitChoice[] = [];
+  for (const entry of entries) {
+    const record = entry.record;
+    if (record === undefined) continue;
+    choices.push({ key: `infantry:${entry.id}`, name: `${record.name.chassis} ${record.name.model}`.trim(), tons: 0, role: isArtillery(record.primary) ? "artillery" : "infantry" });
+  }
+  return choices;
 }
 
 /**
- * Classic phase 2: units on the map board. The player takes a 'Mech from their own library — a saved design or a saved
- * OmniMech chassis — picks a side and a facing, and puts it on one of that side's starting hexes. The board draws each
- * 'Mech with an arrow for its facing, and the list under the board turns or removes it.
+ * Classic phase 2 and 3: units on the map board, and the player's own map files. The player takes a saved 'Mech, vehicle
+ * or platoon — a 'Mech may be a quad, a tripod or a LAM — picks a side and a facing, and puts it on one of that side's
+ * starting hexes. The board draws each unit as its kind and a 'Mech at its weight class, and the list under the board
+ * turns or removes it.
  *
- * The board is kept on this device, one entry for each map. Nothing is sent to a server, and nothing is rolled.
+ * The board is kept on this device, one entry for each map. A map file the player loads is kept too, so their own sheets
+ * work beside the maps the app ships. Nothing is sent to a server, and nothing is rolled.
  */
 export default function MapBoardPage() {
-  const [which, setWhich] = useState(0);
+  const [mapName, setMapName] = useState(SAMPLE_MAPS[0]?.name ?? FALLBACK.name);
+  const [ownMaps, setOwnMaps] = useState<MapFile[]>([]);
+  const [mapProblem, setMapProblem] = useState<string | null>(null);
   const [picked, setPicked] = useState<HexCoord | null>(null);
-  const map = SAMPLE_MAPS[which] ?? FALLBACK;
+
+  const maps = [...SAMPLE_MAPS, ...ownMaps];
+  const map = maps.find((sample) => sample.name === mapName) ?? FALLBACK;
+  const own = ownMaps.some((sample) => sample.name === map.name);
   const hex = picked === null ? null : hexAt(map, picked.column, picked.row);
   const rule = hex === null ? null : TERRAIN[hex.terrain];
   const problems = validateMap(map);
 
-  const [library, setLibrary] = useState<MechChoice[]>([]);
+  const [library, setLibrary] = useState<UnitChoice[]>([]);
   const [libraryProblem, setLibraryProblem] = useState<string | null>(null);
   const [chosen, setChosen] = useState("");
   const [side, setSide] = useState<0 | 1>(0);
@@ -74,21 +123,49 @@ export default function MapBoardPage() {
   const [boardProblem, setBoardProblem] = useState<string | null>(null);
   const [boardNotice, setBoardNotice] = useState<string | null>(null);
 
-  const mech = library.find((choice) => choice.id === chosen);
+  const unit = library.find((choice) => choice.key === chosen);
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
 
-  // The player's own 'Mechs are read once; the board of each map is read when that map is chosen.
+  // The player's own units are read once; the board of each map is read when that map is chosen.
+  useEffect(() => {
+    let live = true;
+    void (async () => {
+      const problems: string[] = [];
+      const read = async <T,>(what: string, open: () => Promise<{ list: () => Promise<T[]> }>): Promise<T[]> => {
+        try {
+          return await (await open()).list();
+        } catch {
+          problems.push(what);
+          return [];
+        }
+      };
+      const [mechs, vehicles, platoons] = await Promise.all([
+        read("your saved 'Mechs", openFamilyStorage),
+        read("your saved vehicles", openVehicleStorage),
+        read("your saved infantry", openInfantryStorage),
+      ]);
+      if (!live) return;
+      const choices = [...mechChoices(mechs), ...vehicleChoices(vehicles), ...infantryChoices(platoons)].sort((a, b) => a.name.localeCompare(b.name));
+      setLibrary(choices);
+      setLibraryProblem(problems.length === 0 ? null : `We could not read ${problems.join(" or ")} on this device.`);
+    })();
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  // The map files the player loaded on an earlier visit.
   useEffect(() => {
     let live = true;
     void (async () => {
       try {
-        const storage = await openFamilyStorage();
-        const entries = await storage.list();
+        const storage = await openMapStorage();
+        const read = await storage.list();
         if (!live) return;
-        setLibrary(classicMechs(entries));
-        setLibraryProblem(null);
+        setOwnMaps(read.maps);
+        if (read.dropped > 0) setMapProblem(`We could not read ${String(read.dropped)} of your map files.`);
       } catch {
-        if (live) setLibraryProblem("We could not read your saved 'Mechs on this device.");
+        if (live) setMapProblem("We could not read your map files on this device.");
       }
     })();
     return () => {
@@ -125,8 +202,8 @@ export default function MapBoardPage() {
       });
   };
 
-  const chooseMap = (index: number): void => {
-    setWhich(index);
+  const chooseMap = (name: string): void => {
+    setMapName(name);
     setPicked(null);
     setChosen("");
     setUnits([]);
@@ -134,9 +211,33 @@ export default function MapBoardPage() {
     setBoardNotice(null);
   };
 
+  /** Reads a map file the player picked, keeps it on the device, and shows it. */
+  const loadMapFile = async (file: File): Promise<void> => {
+    try {
+      const text = await file.text();
+      const loaded = parseMapFile(JSON.parse(text) as unknown);
+      const storage = await openMapStorage();
+      await storage.save(loaded);
+      setOwnMaps((now) => [...now.filter((sample) => sample.name !== loaded.name), loaded].sort((a, b) => a.name.localeCompare(b.name)));
+      chooseMap(loaded.name);
+      setMapProblem(`Loaded ${loaded.name}: ${String(loaded.columns)} by ${String(loaded.rows)} hexes.`);
+    } catch (error) {
+      setMapProblem(error instanceof Error ? error.message : "We could not read that file.");
+    }
+  };
+
+  const removeOwnMap = (): void => {
+    void openMapStorage()
+      .then((storage) => storage.remove(map.name))
+      .catch(() => undefined);
+    setOwnMaps((now) => now.filter((sample) => sample.name !== map.name));
+    chooseMap(SAMPLE_MAPS[0]?.name ?? FALLBACK.name);
+    setMapProblem(`Took ${map.name} off this device.`);
+  };
+
   const pickHex = (place: { column: number; row: number }): void => {
     setPicked({ column: place.column, row: place.row });
-    if (mech === undefined) return;
+    if (unit === undefined) return;
     const problem = placementProblem(map, units, side, place.column, place.row);
     if (problem !== null) {
       setBoardProblem(problem);
@@ -144,28 +245,28 @@ export default function MapBoardPage() {
     }
     setBoardProblem(null);
     setBoardNotice(null);
-    keep(addUnit(units, { id: mech.id, name: mech.name, tons: mech.tons, side, column: place.column, row: place.row, facing }));
+    keep(addUnit(units, { id: unit.key, name: unit.name, tons: unit.tons, side, column: place.column, row: place.row, facing, role: unit.role, ...(unit.weight === undefined ? {} : { weight: unit.weight }), ...(unit.body === undefined ? {} : { body: unit.body }) }));
   };
 
-  /** The hexes outlined on the board: the chosen hex, and the starting hexes of the side a 'Mech is chosen for. */
+  /** The hexes outlined on the board: the chosen hex, and the starting hexes of the side a unit is chosen for. */
   const outline: HexCoord[] = [
     ...(picked === null ? [] : [picked]),
-    ...(mech === undefined ? [] : (map.deploy[side]?.hexes ?? [])),
+    ...(unit === undefined ? [] : (map.deploy[side]?.hexes ?? [])),
   ];
 
   const message =
     boardProblem ??
     boardNotice ??
-    (mech === undefined
-      ? "Choose a 'Mech, then pick one of its side's starting hexes. A picked hex alone tells you its ground."
+    (unit === undefined
+      ? "Choose a unit, then pick one of its side's starting hexes. A picked hex alone tells you its ground."
       : `Pick a ${sideName(side)} starting hex. They are outlined on the board.`);
 
   return (
     <div className="sr-page">
       <h1>Classic map board</h1>
       <p className="bt-hint">
-        The map file, the board that draws it, and 'Mechs from your own library on it: our own online Classic game, one
-        step at a time. Pick a hex to read its ground, or put a 'Mech on a starting hex of its side.
+        The map file, the board that draws it, and your own units on it: our own online Classic game, one step at a time.
+        Pick a hex to read its ground, put a unit on a starting hex of its side, or load a map file of your own.
       </p>
 
       <section className="bt-section" aria-labelledby="map-choose">
@@ -174,13 +275,13 @@ export default function MapBoardPage() {
           <label htmlFor="map-name">Map</label>{" "}
           <select
             id="map-name"
-            value={String(which)}
+            value={map.name}
             onChange={(event) => {
-              chooseMap(Number(event.target.value));
+              chooseMap(event.target.value);
             }}
           >
-            {SAMPLE_MAPS.map((sample, index) => (
-              <option key={sample.name} value={String(index)}>
+            {maps.map((sample) => (
+              <option key={sample.name} value={sample.name}>
                 {`${sample.name} (${String(sample.columns)} × ${String(sample.rows)})`}
               </option>
             ))}
@@ -190,6 +291,31 @@ export default function MapBoardPage() {
         <p className="bt-hint">
           {`${String(map.deploy[0].hexes.length)} hexes for ${map.deploy[0].name}, ${String(map.deploy[1].hexes.length)} for ${map.deploy[1].name}.`}
         </p>
+        <p>
+          <label htmlFor="map-file">Load a map file</label>{" "}
+          <input
+            id="map-file"
+            type="file"
+            accept=".json,application/json"
+            onChange={(event: ChangeEvent<HTMLInputElement>) => {
+              const file = event.target.files?.[0];
+              event.target.value = "";
+              if (file !== undefined) void loadMapFile(file);
+            }}
+          />
+        </p>
+        <p className="bt-hint">
+          A map file in our own format: a name, its size, one entry for each hex, the two deployment zones and a note. A map
+          you load is kept on this device and offered here again.
+        </p>
+        {own && (
+          <p>
+            <button type="button" className="bt-button bt-button--secondary" onClick={removeOwnMap}>
+              {`Take ${map.name} off this device`}
+            </button>
+          </p>
+        )}
+        <p role="status">{mapProblem ?? ""}</p>
       </section>
 
       <section className="bt-section" aria-labelledby="map-board">
@@ -206,20 +332,23 @@ export default function MapBoardPage() {
                 hex.elevation === 0 ? "" : `, elevation ${String(hex.elevation)}`
               }. ${
                 rule.impassable
-                  ? "A 'Mech on foot may not enter."
-                  : `A 'Mech on foot spends ${String(rule.cost)} movement point${rule.cost === 1 ? "" : "s"}.`
+                  ? "A unit on foot may not enter."
+                  : `A unit on foot spends ${String(rule.cost)} movement point${rule.cost === 1 ? "" : "s"}.`
               } Cover ${String(rule.cover)}.${hex.note === undefined ? "" : ` ${hex.note}`}`}
         </p>
       </section>
 
       <section className="bt-section" aria-labelledby="map-place">
-        <h2 id="map-place">Put a 'Mech on the board</h2>
+        <h2 id="map-place">Put a unit on the board</h2>
         {libraryProblem !== null && <p className="bt-hint">{libraryProblem}</p>}
         {libraryProblem === null && library.length === 0 && (
-          <p className="bt-hint">You have no saved Classic 'Mechs on this device yet. Build one on the Classic home, then come back.</p>
+          <p className="bt-hint">
+            You have no saved Classic units on this device yet. Build a 'Mech, vehicle or platoon on the Classic home, then
+            come back.
+          </p>
         )}
         <p>
-          <label htmlFor="unit-choose">'Mech</label>{" "}
+          <label htmlFor="unit-choose">Unit</label>{" "}
           <select
             id="unit-choose"
             value={chosen}
@@ -228,10 +357,10 @@ export default function MapBoardPage() {
               setBoardProblem(null);
             }}
           >
-            <option value="">No 'Mech: read the ground only</option>
+            <option value="">No unit: read the ground only</option>
             {library.map((choice) => (
-              <option key={choice.id} value={choice.id}>
-                {`${choice.name} (${String(choice.tons)} tons${choice.omni === true ? ", OmniMech" : ""})`}
+              <option key={choice.key} value={choice.key}>
+                {`${choice.name} (${describe(choice)})`}
               </option>
             ))}
           </select>
@@ -271,22 +400,22 @@ export default function MapBoardPage() {
         </p>
         <p role="status">{message}</p>
 
-        <h3>The 'Mechs on this map</h3>
+        <h3>The units on this map</h3>
         {units.length === 0 ? (
-          <p>No 'Mech is on the board yet.</p>
+          <p>No unit is on the board yet.</p>
         ) : (
           <ol className="bt-list">
-            {units.map((unit, index) => {
-              const where = `column ${String(unit.column)}, row ${String(unit.row)}`;
+            {units.map((held, index) => {
+              const where = `column ${String(held.column)}, row ${String(held.row)}`;
               return (
-                <li key={`${String(unit.column)},${String(unit.row)}`}>
-                  {`${String(index + 1)}. ${unit.name} (${String(unit.tons)} tons), ${sideName(unit.side)}, ${where}, facing ${facingLabel(unit.facing)}.`}{" "}
+                <li key={`${String(held.column)},${String(held.row)}`}>
+                  {`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}.`}{" "}
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Turn ${unit.name} left`}
+                    aria-label={`Turn ${held.name} left`}
                     onClick={() => {
-                      keep(turnUnit(units, unit.column, unit.row, -1));
+                      keep(turnUnit(units, held.column, held.row, -1));
                     }}
                   >
                     Turn left
@@ -294,9 +423,9 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Turn ${unit.name} right`}
+                    aria-label={`Turn ${held.name} right`}
                     onClick={() => {
-                      keep(turnUnit(units, unit.column, unit.row, 1));
+                      keep(turnUnit(units, held.column, held.row, 1));
                     }}
                   >
                     Turn right
@@ -304,10 +433,9 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Remove ${unit.name}`}
+                    aria-label={`Remove ${held.name}`}
                     onClick={() => {
-                      const next = withoutUnit(units, unit.column, unit.row);
-                      keep(next);
+                      keep(withoutUnit(units, held.column, held.row));
                       setBoardProblem(null);
                     }}
                   >
@@ -352,7 +480,7 @@ export default function MapBoardPage() {
                     width: "0.9em",
                   }}
                 />
-                {`${ground.label}: ${ground.impassable ? "barred to a 'Mech on foot" : `${String(ground.cost)} movement point${ground.cost === 1 ? "" : "s"}`}, cover ${String(ground.cover)}`}
+                {`${ground.label}: ${ground.impassable ? "barred to a unit on foot" : `${String(ground.cost)} movement point${ground.cost === 1 ? "" : "s"}`}, cover ${String(ground.cover)}`}
               </li>
             );
           })}
