@@ -40,7 +40,7 @@ export default function PilotSpasPanel({ gunnery, piloting, unit, spas, onChange
     <section className="bt-spas" aria-labelledby="bt-spas-title" data-testid="pilot-spas">
       <h3 id="bt-spas-title">Pilot abilities</h3>
       <p className="bt-hint">
-        {`Campaign Operations, p. 71. Gunnery ${String(gunnery)}, Piloting ${String(piloting)} is a ${rating} pilot: ${limit.count === 0 ? "no abilities" : `up to ${String(limit.count)} abilities and ${points(limit.points)}`}. Optional rules: agree them with your group.`}
+        {`Campaign Operations, p. 71. Gunnery ${String(gunnery)}, Piloting ${String(piloting)} is a ${rating} pilot: ${limit.count === 0 ? "no abilities" : `up to ${String(limit.count)} ${limit.count === 1 ? "ability" : "abilities"} and ${points(limit.points)}`}. Optional rules: agree them with your group.`}
       </p>
       {spas.length > 0 && (
         <>
