@@ -8,6 +8,7 @@ import { heatSinkMixAllowed, heatSinkMixPossible } from "./levels";
 import { fromMordel } from "./mordel";
 import { weights, type MechRecord } from "./mech";
 import { heatSinkCapacity } from "./walk";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const ROW: Record<string, string> = { single: "heat-sink-is", double: "double-heat-sink-is", "double-clan": "double-heat-sink-clan", compact: "compact-heat-sink-is", laser: "laser-heat-sink-clan" };
@@ -35,7 +36,7 @@ describe("an Inner Sphere and a Clan double heat sink together", () => {
   });
 
   // The rule in one place (heatSinkMixAllowed), and what the rules check says of it.
-  it.each<[string, [string, number], [string, number][], Partial<MechRecord>, RegExp | null, number?]>([
+  eachRow<[string, [string, number], [string, number][], Partial<MechRecord>, RegExp | null, number?]>([
     ["a mixed record at Advanced", ["double", 10], [["double-clan", 4]], {}, null],
     ["an Inner Sphere record", ["double", 10], [["double-clan", 4]], { techBase: "inner-sphere" }, /mixed only on a mixed technology/, 53],
     ["an Inner Sphere record at Fan-made", ["double", 10], [["double-clan", 4]], { techBase: "inner-sphere", rulesLevel: "fan-made" }, null],
@@ -67,7 +68,7 @@ describe("an Inner Sphere and a Clan double heat sink together", () => {
 describe("importing a mixed Mordel unit that lists both kinds of double heat sink", () => {
   const sink = (id: number, tech: string) => ({ id, name: "Double Heat Sink", location: "LL", technology: tech, slots: tech === "Clan" ? 2 : 3, associated_id: null });
   const equipment = [sink(1, "Inner Sphere"), sink(2, "Inner Sphere"), sink(3, "Clan"), sink(4, "Clan"), sink(5, "Clan"), sink(6, "Clan")];
-  it.each<[string, number]>([
+  eachRow<[string, number]>([
     ["the count is the total of both", 14],
     ["the count is the main kind alone", 10],
   ])("reads %s into two groups", (_name, count) => {

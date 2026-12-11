@@ -9,6 +9,7 @@ import { suggestRole } from "./as-role";
 import { createCatalog, expand } from "./catalog";
 import { bipedRecord, mount } from "./fixtures";
 import type { MechRecord, Mount } from "./mech";
+import { eachRow } from "./each-row";
 
 const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER]));
 
@@ -30,7 +31,7 @@ describe("special abilities from equipment (ASC pp. 116-133, errata v1.6)", () =
     expect(convertClassicMech(mech(100, 3), catalog).findings.some((f) => f.code === "superheavy-lg")).toBe(false);
   });
 
-  it.each([
+  eachRow([
     ["an ECM suite, a TAG and a probe", mech(50, 4, [item("guardian-ecm-suite-is"), item("tag-is"), item("beagle-active-probe-is")]), "ECM"],
     ["hardened armor", mech(50, 4, [], { armorType: "hardened" }), "CR"],
     ["a 105-ton 'Mech is Large (p. 125)", mech(105, 3), "LG"],

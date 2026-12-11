@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { fromMordelAs } from "./as-mordel";
 import { formatSpecials } from "./as-unit";
 import { mordelAsBody } from "./fixtures";
+import { eachRow } from "./each-row";
 
 const NOW = "2026-11-25T10:00:00.000Z";
 const run = (body: unknown, requested = "bm") => fromMordelAs(body, NOW, () => "new-id", requested);
@@ -31,7 +32,7 @@ describe("Alpha Strike values from Mordel", () => {
     expect(result.unit.rulesLevel).toBeUndefined();
   });
 
-  it.each([
+  eachRow([
     ["a body that is not a unit", "nope", /nothing we can read/],
     ["a unit without the block", mordelAsBody({ alpha_strike: null }), /no Alpha Strike values for this unit/],
     ["a type with no card values", mordelAsBody({ unit_type_short: "ba" }), /only for BattleMechs/],

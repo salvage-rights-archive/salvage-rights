@@ -4,13 +4,14 @@ import { checkBa } from "./battlearmor/checks";
 import { build } from "./battlearmor/construct";
 import { newBaRecord } from "./battlearmor/record";
 import { priceOf } from "./cost";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const mount = (id: string, location = "body") => ({ id: `m-${id}-${location}`, equipmentId: id, name: id, location });
 
 // Battle armor items of fixed weight in the TechManual tables (printed pp. 346-348, prices and dates p. 298): id, tons, price, first year.
 describe("battle armor fixed-weight items (TechManual pp. 298, 346-348)", () => {
-  it.each([
+  eachRow([
     ["ba-parafoil-is", 0.035, 3_000, 1950],
     ["ba-power-pack-clan", 0.025, 1_000, 1950],
     ["ba-remote-sensor-dispenser-is", 0.04, 7_500, 3050],
@@ -30,7 +31,7 @@ describe("battle armor fixed-weight items (TechManual pp. 298, 346-348)", () => 
 
 // Battle armor versions of TO:AUE items (printed p. 225): id, tons, slots, price, first year, rules level.
 describe("battle armor versions of Tactical Operations items (TO:AUE p. 225)", () => {
-  it.each([
+  eachRow([
     ["ba-heavy-flamer-is", 0.35, 2, 11_250, 3073, "advanced"],
     ["ba-er-pulse-laser-medium-clan", 0.8, 4, 150_000, 3059, "experimental"],
     ["ba-variable-speed-laser-small-is", 0.5, 2, 60_000, 3071, "advanced"],
@@ -46,7 +47,7 @@ describe("battle armor versions of Tactical Operations items (TO:AUE p. 225)", (
 
 // Conventional infantry weapons where IO:AE (third printing, printed pp. 48-49, Production column) is later than the TechManual table (sixth printing): id, availability.
 describe("infantry weapon years follow the later printing (IO:AE pp. 48-49 over TechManual p. 299)", () => {
-  it.each([
+  eachRow([
     ["inf-whip-neural-lash-is", [{ from: 2320 }]],
     ["inf-whip-neural-whip-is", [{ from: 2325 }]],
     ["inf-whip-neural-whip-clan", [{ from: 2325, to: 2786 }]],

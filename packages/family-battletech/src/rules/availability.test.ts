@@ -86,48 +86,53 @@ describe("chassis parts and body types", () => {
 });
 
 describe("era and year", () => {
-  it("keep each other consistent: a year names its era, and old records read their era from the year", () => {
-    const draft = record({ year: 3025 });
-    expect(eraOfRecord(draft)?.id).toBe("late-succession-war-renaissance");
-    setYear(draft, 3067);
-    expect([draft.era, draft.year]).toEqual(["civil-war", 3067]);
-    expect(eraOfRecord({ year: 3067, era: "star-league" })?.id).toBe("civil-war");
-    expect(ERAS.map((e) => e.id)).toContain("civil-war");
-  });
-
-  it("takes the Clan sub-era for a Clan unit and the main era for an Inner Sphere unit when a year is in two, and leaves a Mixed one to choose", () => {
-    const resolved = (techBase: MechRecord["techBase"], year: number) => {
-      const draft = record({ techBase, year: null });
-      setYear(draft, year);
-      return draft.era;
-    };
-    expect([resolved("clan", 3100), resolved("inner-sphere", 3100), resolved("clan", 3040), resolved("inner-sphere", 3040), resolved("mixed", 3100)]).toEqual(["clan-post-reaving", "early-republic", "clan-golden-years", "late-succession-war-renaissance", undefined]);
-  });
-
-  it("re-resolves a year in two eras when the tech base changes, and offers a tech base only the eras it can use", () => {
-    const draft = record({ techBase: "inner-sphere", year: 3040 });
-    setYear(draft, 3040);
-    draft.techBase = "clan";
-    resolveEra(draft);
-    expect(draft.era).toBe("clan-golden-years");
-    expect(erasForTechBase(ERAS, "clan").map((e) => e.id)).not.toContain("age-of-war");
-  });
-
-  it("fills the year with the mean of a chosen era, an open-ended era with its first year, keeps a year inside the era, and clears only the era for Any era", () => {
-    const draft = record({ year: null });
-    setEra(draft, "jihad");
-    expect([draft.era, draft.year]).toEqual(["jihad", 3077]);
-    draft.year = 3070;
-    setEra(draft, "jihad");
-    expect(draft.year).toBe(3070);
-    setEra(draft, "civil-war");
-    expect([draft.era, draft.year]).toEqual(["civil-war", 3065]);
-    setEra(draft, "ilclan");
-    expect(draft.year).toBe(3151);
-    setEra(draft, "");
-    expect([draft.era, draft.year]).toEqual([undefined, 3151]);
+  it("keeps year and era consistent (a year names its era, and old records read their era from the year), takes the Clan sub-era for a Clan unit and the main era for an Inner Sphere unit when a year is in two, and leaves a Mixed one to choose", () => {
+    {
+      // keep each other consistent: a year names its era, and old records read their era from the year
+      const draft = record({ year: 3025 });
+      expect(eraOfRecord(draft)?.id).toBe("late-succession-war-renaissance");
+      setYear(draft, 3067);
+      expect([draft.era, draft.year]).toEqual(["civil-war", 3067]);
+      expect(eraOfRecord({ year: 3067, era: "star-league" })?.id).toBe("civil-war");
+      expect(ERAS.map((e) => e.id)).toContain("civil-war");
+    }
+    {
+      // takes the Clan sub-era for a Clan unit and the main era for an Inner Sphere unit when a year is in two, and leaves a Mixed one to choose
+      const resolved = (techBase: MechRecord["techBase"], year: number) => {
+        const draft = record({ techBase, year: null });
+        setYear(draft, year);
+        return draft.era;
+      };
+      expect([resolved("clan", 3100), resolved("inner-sphere", 3100), resolved("clan", 3040), resolved("inner-sphere", 3040), resolved("mixed", 3100)]).toEqual(["clan-post-reaving", "early-republic", "clan-golden-years", "late-succession-war-renaissance", undefined]);
+    }
   });
 });
+  it("re-resolves a year in two eras when the tech base changes, and offers a tech base only the eras it can use; fills the year with the mean of a chosen era, an open-ended era with its first year, keeps a year inside the era, and clears only the era for Any era", () => {
+    {
+      // re-resolves a year in two eras when the tech base changes, and offers a tech base only the eras it can use
+      const draft = record({ techBase: "inner-sphere", year: 3040 });
+      setYear(draft, 3040);
+      draft.techBase = "clan";
+      resolveEra(draft);
+      expect(draft.era).toBe("clan-golden-years");
+      expect(erasForTechBase(ERAS, "clan").map((e) => e.id)).not.toContain("age-of-war");
+    }
+    {
+      // fills the year with the mean of a chosen era, an open-ended era with its first year, keeps a year inside the era, and clears only the era for Any era
+      const draft = record({ year: null });
+      setEra(draft, "jihad");
+      expect([draft.era, draft.year]).toEqual(["jihad", 3077]);
+      draft.year = 3070;
+      setEra(draft, "jihad");
+      expect(draft.year).toBe(3070);
+      setEra(draft, "civil-war");
+      expect([draft.era, draft.year]).toEqual(["civil-war", 3065]);
+      setEra(draft, "ilclan");
+      expect(draft.year).toBe(3151);
+      setEra(draft, "");
+      expect([draft.era, draft.year]).toEqual([undefined, 3151]);
+    }
+  });
 
 describe("the rules check", () => {
   it("reports what the record uses that its era or year does not allow, and an era the year is not in", () => {
@@ -348,24 +353,27 @@ describe("every era the year is in, and what the picked one allows", () => {
 });
 
 describe("Clan sub-eras allow both bases, the book's own eras are choices, and a picked era decides with no year", () => {
-  it("lets an Inner Sphere record in a Clan sub-era use items built before 2781 and errors on later ones (IO:AE p.17)", () => {
-    const inner = (id: string) => runChecks(record({ year: 2850, era: "clan-golden-years", rulesLevel: "advanced", mounts: [mount("m", id, "RA", 0)] }), catalog).filter((f) => f.level === "error" && /introduced after 2780/.test(f.message));
-    expect([inner("medium-laser-is").length, inner("ultra-ac-20-is").length]).toEqual([0, 1]);
-    expect(techBaseChoices("advanced", "", { year: 2850, era: "clan-golden-years" }).map(([v]) => v)).toEqual(["inner-sphere", "clan"]);
-  });
-
-  it("follows the picked era with no year: the Star League in Exile offers Inner Sphere only", () => {
-    expect(techBaseChoices("fan-made", "", { year: null, era: "star-league-in-exile" }).map(([v]) => v)).toEqual(["inner-sphere"]);
-  });
-
-  it("a saved record naming a retired umbrella era loads with no era finding and the year picks the era", () => {
-    const old = { ...bipedRecord(), techBase: "inner-sphere" as const, year: 2400, era: "star-league-era" };
-    expect(eraOfRecord(old)?.id).toBe("age-of-war");
-    expect(runChecks(old, catalog).filter((f) => f.where?.field === "era")).toEqual([]);
-  });
-
-  it("labels an era with the other name the book gives it", () => {
-    expect([eraLabel(ERAS.find((e) => e.id === "civil-war")!), eraLabel(ERAS.find((e) => e.id === "jihad")!)]).toEqual(["Civil War (Late Invasion Era)", "Jihad (Wars of Reaving)"]);
+  it("lets an Inner Sphere record in a Clan sub-era use items built before 2781 and errors on later ones (IO:AE p.17), follows the picked era with no year, loads a saved record naming a retired umbrella era with no era finding, and labels an era with the other name the book gives it", () => {
+    {
+      // lets an Inner Sphere record in a Clan sub-era use items built before 2781 and errors on later ones (IO:AE p.17)
+      const inner = (id: string) => runChecks(record({ year: 2850, era: "clan-golden-years", rulesLevel: "advanced", mounts: [mount("m", id, "RA", 0)] }), catalog).filter((f) => f.level === "error" && /introduced after 2780/.test(f.message));
+      expect([inner("medium-laser-is").length, inner("ultra-ac-20-is").length]).toEqual([0, 1]);
+      expect(techBaseChoices("advanced", "", { year: 2850, era: "clan-golden-years" }).map(([v]) => v)).toEqual(["inner-sphere", "clan"]);
+    }
+    {
+      // follows the picked era with no year: the Star League in Exile offers Inner Sphere only
+      expect(techBaseChoices("fan-made", "", { year: null, era: "star-league-in-exile" }).map(([v]) => v)).toEqual(["inner-sphere"]);
+    }
+    {
+      // a saved record naming a retired umbrella era loads with no era finding and the year picks the era
+      const old = { ...bipedRecord(), techBase: "inner-sphere" as const, year: 2400, era: "star-league-era" };
+      expect(eraOfRecord(old)?.id).toBe("age-of-war");
+      expect(runChecks(old, catalog).filter((f) => f.where?.field === "era")).toEqual([]);
+    }
+    {
+      // labels an era with the other name the book gives it
+      expect([eraLabel(ERAS.find((e) => e.id === "civil-war")!), eraLabel(ERAS.find((e) => e.id === "jihad")!)]).toEqual(["Civil War (Late Invasion Era)", "Jihad (Wars of Reaving)"]);
+    }
   });
 });
 
@@ -373,28 +381,33 @@ describe("Unlimited lifts the faction, tech base and era limits and says what it
   const at = (rulesLevel: MechRecord["rulesLevel"], patch: Partial<MechRecord> = {}) => record({ year: 2000, rulesLevel, ...patch });
   const outside = (id: string, patch: Partial<MechRecord>) => equipmentOutside(catalog.byId(id)!, at("unlimited", patch), catalog);
 
-  it("offers a body type that Experimental still hides before it existed, marked with why", () => {
-    expect([configurationAvailable("tripod", at("experimental")), configurationAvailable("tripod", at("unlimited"))]).toEqual([false, true]);
-    expect(configurationChoices(at("unlimited"), "biped").find(([key]) => key === "tripod")?.[1]).toMatch(/\(not yet\)$/);
-    expect(configurationChoices(at("experimental"), "biped").some(([key]) => key === "tripod")).toBe(false);
+  it("offers a body type that Experimental still hides before it existed, marked with why, and names the reason: another tech base, not yet introduced, or outside the era", () => {
+    {
+      // offers a body type that Experimental still hides before it existed, marked with why
+      expect([configurationAvailable("tripod", at("experimental")), configurationAvailable("tripod", at("unlimited"))]).toEqual([false, true]);
+      expect(configurationChoices(at("unlimited"), "biped").find(([key]) => key === "tripod")?.[1]).toMatch(/\(not yet\)$/);
+      expect(configurationChoices(at("experimental"), "biped").some(([key]) => key === "tripod")).toBe(false);
+    }
+    {
+      // names the reason: another tech base, not yet introduced, or outside the era
+      expect(outside("lrm-5-clan", { year: 3060, techBase: "inner-sphere" })).toBe("other tech base");
+      expect(outside("medium-laser-is", { year: 2000 })).toBe("not yet introduced");
+      expect(outside("double-heat-sink-is", { year: 2900 })).toBe("outside era");
+      expect(partOutside("engine", "xl", at("unlimited", { year: 2300 }))).toBe("not yet introduced");
+    }
   });
-
-  it("names the reason: another tech base, not yet introduced, or outside the era", () => {
-    expect(outside("lrm-5-clan", { year: 3060, techBase: "inner-sphere" })).toBe("other tech base");
-    expect(outside("medium-laser-is", { year: 2000 })).toBe("not yet introduced");
-    expect(outside("double-heat-sink-is", { year: 2900 })).toBe("outside era");
-    expect(partOutside("engine", "xl", at("unlimited", { year: 2300 }))).toBe("not yet introduced");
-  });
-
-  it("marks nothing that would be offered anyway, nor at any other level", () => {
-    expect([outside("medium-laser-is", { year: 3025 }), partOutside("engine", "standard", at("unlimited", { year: 3025 })), configurationOutside("biped", at("unlimited", { year: 3025 }))]).toEqual([undefined, undefined, undefined]);
-    expect(equipmentOutside(catalog.byId("lrm-5-clan")!, record({ year: 3060, rulesLevel: "experimental" }), catalog)).toBeUndefined();
-    expect(offers("lrm-5-clan", { year: 3060, rulesLevel: "experimental" })).toBe(false);
-  });
-
-  it("offers every tech base with the reason marked, and every era a base leaves out", () => {
-    expect(techBaseChoices("unlimited", "inner-sphere", { year: 2400 }).map(([, label]) => label)).toEqual(["Inner Sphere", "Clan (not yet)", "Mixed (not yet)"]);
-    const era = ERAS.find((row) => row.techBases !== undefined && !row.techBases.includes("clan"))!;
-    expect([erasForTechBase(ERAS, "clan", "unlimited").some((row) => row.id === era.id), erasForTechBase(ERAS, "clan", "fan-made").some((row) => row.id === era.id)]).toEqual([true, false]);
+  it("marks nothing that would be offered anyway, nor at any other level, and offers every tech base with the reason marked, and every era a base leaves out", () => {
+    {
+      // marks nothing that would be offered anyway, nor at any other level
+      expect([outside("medium-laser-is", { year: 3025 }), partOutside("engine", "standard", at("unlimited", { year: 3025 })), configurationOutside("biped", at("unlimited", { year: 3025 }))]).toEqual([undefined, undefined, undefined]);
+      expect(equipmentOutside(catalog.byId("lrm-5-clan")!, record({ year: 3060, rulesLevel: "experimental" }), catalog)).toBeUndefined();
+      expect(offers("lrm-5-clan", { year: 3060, rulesLevel: "experimental" })).toBe(false);
+    }
+    {
+      // offers every tech base with the reason marked, and every era a base leaves out
+      expect(techBaseChoices("unlimited", "inner-sphere", { year: 2400 }).map(([, label]) => label)).toEqual(["Inner Sphere", "Clan (not yet)", "Mixed (not yet)"]);
+      const era = ERAS.find((row) => row.techBases !== undefined && !row.techBases.includes("clan"))!;
+      expect([erasForTechBase(ERAS, "clan", "unlimited").some((row) => row.id === era.id), erasForTechBase(ERAS, "clan", "fan-made").some((row) => row.id === era.id)]).toEqual([true, false]);
+    }
   });
 });

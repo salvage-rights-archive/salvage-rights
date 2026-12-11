@@ -125,146 +125,168 @@ describe("the book's worked examples", () => {
       { kit },
     );
 
-  it("Marauder, MAD-3R to MAD-5D, with a refit kit: the engine drops to Class D, 3,020 minutes at times 4 is 12,080", () => {
-    const r = marauder(true);
-    expect(r.cls).toBe("D");
-    expect(r.baseMinutes).toBe(3020);
-    expect(r.multiplier).toBe(4);
-    expect(r.minutes).toBe(12080);
+  it("reads the book's Marauder examples, with and without a refit kit", () => {
+    {
+      // Marauder, MAD-3R to MAD-5D, with a refit kit: the engine drops to Class D, 3,020 minutes at times 4 is 12,080
+      const r = marauder(true);
+      expect(r.cls).toBe("D");
+      expect(r.baseMinutes).toBe(3020);
+      expect(r.multiplier).toBe(4);
+      expect(r.minutes).toBe(12080);
+    }
+    {
+      // the same Marauder without a kit is Class E: 3,020 minutes at times 9
+      const r = marauder(false);
+      expect(r.cls).toBe("E");
+      expect(r.minutes).toBe(27180);
+      expect(r.type).toBe("Factory");
+    }
   });
 
-  it("the same Marauder without a kit is Class E: 3,020 minutes at times 9", () => {
-    const r = marauder(false);
-    expect(r.cls).toBe("E");
-    expect(r.minutes).toBe(27180);
-    expect(r.type).toBe("Factory");
-  });
 });
 
 describe("the class of each kind of change", () => {
-  it("Class A: armor changed, or something removed and nothing added", () => {
-    expect(refit([], [], {}, { armor: { CT: 120 } }).cls).toBe("A");
-    expect(classes(refit([item("medium-laser", "RA")], []))).toEqual(["Removed medium-laser from RA=A"]);
+  it("classes each kind of change A to C, and the exceptions (moves, put-backs, power amplifier errata)", () => {
+    {
+      // Class A: armor changed, or something removed and nothing added
+      expect(refit([], [], {}, { armor: { CT: 120 } }).cls).toBe("A");
+      expect(classes(refit([item("medium-laser", "RA")], []))).toEqual(["Removed medium-laser from RA=A"]);
+    }
+    {
+      // Class B: a component added where one was removed; a weapon turned to the other facing; an engine heat sink changed
+      expect(refit([item("ac-5", "RT")], [item("large-laser", "RT")]).cls).toBe("B");
+      const turned = refit([item("medium-laser", "CT")], [item("medium-laser", "CT", "weapon", { rear: true })]);
+      expect(turned.cls).toBe("B");
+      expect(turned.works).toHaveLength(1);
+      expect(refit([], [item("heat-sink:single", "ENG", "heat-sink")]).cls).toBe("B");
+    }
+    {
+      // Class C: added where nothing was removed; a move, which beats Class B
+      expect(refit([], [item("medium-laser", "LA")]).cls).toBe("C");
+      // The laser is moved while another item is removed from where it lands: still a move.
+      const r = refit([item("medium-laser", "LA"), item("machine-gun", "RA")], [item("medium-laser", "RA")]);
+      expect(r.cls).toBe("C");
+      expect(classes(r)).toContain("Moved medium-laser from LA to RA=C");
+    }
+    {
+      // an item taken out and put back in the same place is no change; a location only emptied by moves is not cleared
+      expect(refit([item("medium-laser", "LA")], [item("medium-laser", "LA")]).changed).toBe(false);
+      const r = refit([item("jump-jet", "LL", "jump-jet")], [item("jump-jet", "LT", "jump-jet"), item("heat-sink", "LL", "heat-sink")]);
+      expect(r.works.find((w) => w.id === "add:heat-sink:LL")?.cls).toBe("C");
+    }
+    {
+      // Class C: a first power amplifier is Class C even where something was removed (errata)
+      const r = refit([item("ac-5", "RT")], [item("power-amplifier", "RT", "other")]);
+      expect(r.cls).toBe("C");
+      expect(refit([item("power-amplifier", "LT", "other")], [item("power-amplifier", "LT", "other"), item("power-amplifier", "RT", "other")]).cls).toBe("C");
+    }
   });
 
-  it("Class B: a component added where one was removed; a weapon turned to the other facing; an engine heat sink changed", () => {
-    expect(refit([item("ac-5", "RT")], [item("large-laser", "RT")]).cls).toBe("B");
-    const turned = refit([item("medium-laser", "CT")], [item("medium-laser", "CT", "weapon", { rear: true })]);
-    expect(turned.cls).toBe("B");
-    expect(turned.works).toHaveLength(1);
-    expect(refit([], [item("heat-sink:single", "ENG", "heat-sink")]).cls).toBe("B");
+  it("classes the heavy changes D to F, and the highest class of the work is the refit's", () => {
+    {
+      // Class D: CASE where the location had none, not where it had CASE already; a 13-slot item; the null-signature system; a gyro
+      expect(refit([], [item("case-is", "RT", "case")]).cls).toBe("D");
+      expect(refit([item("case-ii-is", "RT", "case")], [item("case-ii-is", "RT", "case"), item("case-is", "RT", "case")]).cls).toBe("C");
+      expect(refit([], [item("big-gun", "RT", "weapon", { slots: 14 })]).cls).toBe("D");
+      expect(refit([], [item("null-signature-system-is", "CT", "other")]).cls).toBe("D");
+      expect(classifyRefit(base(), base({ gyro: "xl" })).cls).toBe("D");
+      // CASE moved to a location with none is Class D as well.
+      expect(refit([item("case-is", "LT", "case")], [item("case-is", "RT", "case")]).cls).toBe("D");
+    }
+    {
+      // Class E: cockpit or engine; with a refit kit the engine is Class D
+      expect(classifyRefit(base(), base({ cockpit: "small" })).cls).toBe("E");
+      const engine = base({ engine: { type: "xl", rating: 200 } });
+      expect(classifyRefit(base(), engine).cls).toBe("E");
+      expect(classifyRefit(base(), engine, { kit: true }).cls).toBe("D");
+      // The kit does not lower a cockpit change.
+      expect(classifyRefit(base(), base({ cockpit: "small" }), { kit: true }).cls).toBe("E");
+    }
+    {
+      // Class F: internal structure, myomer and fixed OmniMech equipment, which beats everything else
+      expect(classifyRefit(base(), base({ structure: "endo-steel" })).cls).toBe("F");
+      expect(classifyRefit(base(), base({ myomer: "triple-strength" })).cls).toBe("F");
+      const omniBefore = base({ omni: true, items: [item("medium-laser", "RA", "weapon", { fixed: true })] });
+      expect(classifyRefit(omniBefore, base({ omni: true, items: [] })).cls).toBe("F");
+      const pod = base({ omni: true, items: [item("medium-laser", "RA", "weapon")] });
+      expect(classifyRefit(pod, base({ omni: true, items: [] })).cls).toBe("A");
+    }
+    {
+      // the highest class of all the work is the class of the refit
+      const r = classifyRefit(base(), base({ structure: "endo-steel", armor: { CT: 110 }, items: [item("medium-laser", "LA")] }));
+      expect(r.cls).toBe("F");
+      expect(r.multiplier).toBe(10);
+    }
   });
 
-  it("Class C: added where nothing was removed; a move, which beats Class B", () => {
-    expect(refit([], [item("medium-laser", "LA")]).cls).toBe("C");
-    // The laser is moved while another item is removed from where it lands: still a move.
-    const r = refit([item("medium-laser", "LA"), item("machine-gun", "RA")], [item("medium-laser", "RA")]);
-    expect(r.cls).toBe("C");
-    expect(classes(r)).toContain("Moved medium-laser from LA to RA=C");
-  });
-
-  it("an item taken out and put back in the same place is no change; a location only emptied by moves is not cleared", () => {
-    expect(refit([item("medium-laser", "LA")], [item("medium-laser", "LA")]).changed).toBe(false);
-    const r = refit([item("jump-jet", "LL", "jump-jet")], [item("jump-jet", "LT", "jump-jet"), item("heat-sink", "LL", "heat-sink")]);
-    expect(r.works.find((w) => w.id === "add:heat-sink:LL")?.cls).toBe("C");
-  });
-
-  it("Class C: a first power amplifier is Class C even where something was removed (errata)", () => {
-    const r = refit([item("ac-5", "RT")], [item("power-amplifier", "RT", "other")]);
-    expect(r.cls).toBe("C");
-    expect(refit([item("power-amplifier", "LT", "other")], [item("power-amplifier", "LT", "other"), item("power-amplifier", "RT", "other")]).cls).toBe("C");
-  });
-
-  it("Class D: CASE where the location had none, not where it had CASE already; a 13-slot item; the null-signature system; a gyro", () => {
-    expect(refit([], [item("case-is", "RT", "case")]).cls).toBe("D");
-    expect(refit([item("case-ii-is", "RT", "case")], [item("case-ii-is", "RT", "case"), item("case-is", "RT", "case")]).cls).toBe("C");
-    expect(refit([], [item("big-gun", "RT", "weapon", { slots: 14 })]).cls).toBe("D");
-    expect(refit([], [item("null-signature-system-is", "CT", "other")]).cls).toBe("D");
-    expect(classifyRefit(base(), base({ gyro: "xl" })).cls).toBe("D");
-    // CASE moved to a location with none is Class D as well.
-    expect(refit([item("case-is", "LT", "case")], [item("case-is", "RT", "case")]).cls).toBe("D");
-  });
-
-  it("Class E: cockpit or engine; with a refit kit the engine is Class D", () => {
-    expect(classifyRefit(base(), base({ cockpit: "small" })).cls).toBe("E");
-    const engine = base({ engine: { type: "xl", rating: 200 } });
-    expect(classifyRefit(base(), engine).cls).toBe("E");
-    expect(classifyRefit(base(), engine, { kit: true }).cls).toBe("D");
-    // The kit does not lower a cockpit change.
-    expect(classifyRefit(base(), base({ cockpit: "small" }), { kit: true }).cls).toBe("E");
-  });
-
-  it("Class F: internal structure, myomer and fixed OmniMech equipment, which beats everything else", () => {
-    expect(classifyRefit(base(), base({ structure: "endo-steel" })).cls).toBe("F");
-    expect(classifyRefit(base(), base({ myomer: "triple-strength" })).cls).toBe("F");
-    const omniBefore = base({ omni: true, items: [item("medium-laser", "RA", "weapon", { fixed: true })] });
-    expect(classifyRefit(omniBefore, base({ omni: true, items: [] })).cls).toBe("F");
-    const pod = base({ omni: true, items: [item("medium-laser", "RA", "weapon")] });
-    expect(classifyRefit(pod, base({ omni: true, items: [] })).cls).toBe("A");
-  });
-
-  it("the highest class of all the work is the class of the refit", () => {
-    const r = classifyRefit(base(), base({ structure: "endo-steel", armor: { CT: 110 }, items: [item("medium-laser", "LA")] }));
-    expect(r.cls).toBe("F");
-    expect(r.multiplier).toBe(10);
-  });
 });
 
 describe("modifiers, quality and time", () => {
-  it("gives the table's skill modifier, with 2 off for a kit, and no quality drop up to Class B", () => {
-    const b = refit([item("ac-5", "RT")], [item("large-laser", "RT")]);
-    expect([b.cls, b.modifier, b.multiplier, b.qualityDrop]).toEqual(["B", 3, 3, 0]);
-    const c = refit([], [item("medium-laser", "LA")]);
-    expect([c.modifier, c.qualityDrop]).toEqual([3, 1]);
-    const kit = refit([], [item("medium-laser", "LA")], {}, {}, true);
-    expect([kit.modifier, kit.multiplier, kit.qualityDrop]).toEqual([1, 2.5, 0]);
+  it("gives the skill modifier, quality and time of a refit", () => {
+    {
+      // gives the table's skill modifier, with 2 off for a kit, and no quality drop up to Class B
+      const b = refit([item("ac-5", "RT")], [item("large-laser", "RT")]);
+      expect([b.cls, b.modifier, b.multiplier, b.qualityDrop]).toEqual(["B", 3, 3, 0]);
+      const c = refit([], [item("medium-laser", "LA")]);
+      expect([c.modifier, c.qualityDrop]).toEqual([3, 1]);
+      const kit = refit([], [item("medium-laser", "LA")], {}, {}, true);
+      expect([kit.modifier, kit.multiplier, kit.qualityDrop]).toEqual([1, 2.5, 0]);
+    }
+    {
+      // doubles the time when the skill check fails, and times a heat sink once per location however many
+      const r = refit([], many(3, () => item("heat-sink", "LL", "heat-sink")));
+      expect(r.baseMinutes).toBe(90);
+      expect(r.minutesOnFailure).toBe(2 * (r.minutes ?? 0));
+    }
+    {
+      // times armor at 5 minutes a point, every old and new point when the type changes
+      expect(classifyRefit(base({ armor: { CT: 10 } }), base({ armor: { CT: 14 } })).baseMinutes).toBe(20);
+      expect(classifyRefit(base({ armor: { CT: 10 } }), base({ armor: { CT: 14 }, armorTypes: { CT: "ferro-fibrous" } })).baseMinutes).toBe(120);
+    }
   });
 
-  it("doubles the time when the skill check fails, and times a heat sink once per location however many", () => {
-    const r = refit([], many(3, () => item("heat-sink", "LL", "heat-sink")));
-    expect(r.baseMinutes).toBe(90);
-    expect(r.minutesOnFailure).toBe(2 * (r.minutes ?? 0));
-  });
-
-  it("times armor at 5 minutes a point, every old and new point when the type changes", () => {
-    expect(classifyRefit(base({ armor: { CT: 10 } }), base({ armor: { CT: 14 } })).baseMinutes).toBe(20);
-    expect(classifyRefit(base({ armor: { CT: 10 } }), base({ armor: { CT: 14 }, armorTypes: { CT: "ferro-fibrous" } })).baseMinutes).toBe(120);
-  });
 });
 
 describe("what the book leaves to the players", () => {
-  it("says so for a change of tonnage or body instead of guessing, and notes the Mixed technology base", () => {
-    const r = classifyRefit(base(), base({ tons: 55, configuration: "quad", techBase: "mixed" }));
-    expect(r.changed).toBe(false);
-    expect(r.leftToPlayers).toHaveLength(2);
-    expect(r.leftToPlayers.join(" ")).toMatch(/leaves this to the players/);
-    const mixed = classifyRefit(base(), base({ techBase: "mixed", items: [item("medium-laser", "LA")] }));
-    expect(mixed.notes.join(" ")).toMatch(/Mixed/);
+  it("leaves tonnage and body to the players, and cites the page of each class", () => {
+    {
+      // says so for a change of tonnage or body instead of guessing, and notes the Mixed technology base
+      const r = classifyRefit(base(), base({ tons: 55, configuration: "quad", techBase: "mixed" }));
+      expect(r.changed).toBe(false);
+      expect(r.leftToPlayers).toHaveLength(2);
+      expect(r.leftToPlayers.join(" ")).toMatch(/leaves this to the players/);
+      const mixed = classifyRefit(base(), base({ techBase: "mixed", items: [item("medium-laser", "LA")] }));
+      expect(mixed.notes.join(" ")).toMatch(/Mixed/);
+    }
+    {
+      // cites the page of each class
+      const r = classifyRefit(base(), base({ gyro: "xl", items: [item("medium-laser", "LA")] }));
+      expect(r.works.map((w) => `${w.cls}:${w.cite.page}`).sort()).toEqual(["C:211", "D:212"]);
+      expect(r.works.every((w) => w.cite.book === "Campaign Operations")).toBe(true);
+    }
   });
 
-  it("cites the page of each class", () => {
-    const r = classifyRefit(base(), base({ gyro: "xl", items: [item("medium-laser", "LA")] }));
-    expect(r.works.map((w) => `${w.cls}:${w.cite.page}`).sort()).toEqual(["C:211", "D:212"]);
-    expect(r.works.every((w) => w.cite.book === "Campaign Operations")).toBe(true);
-  });
 });
 
 describe("reading a record", () => {
   const catalog = { byId: () => undefined, factsOf };
-  it("finds no refit between a record and itself", () => {
-    const record = bipedRecord();
-    expect(classifyRefit(refitSubjectOf(record, catalog), refitSubjectOf(record, catalog)).changed).toBe(false);
-  });
-
-  it("reads a moved weapon, a changed armor type and a removed jump jet from two versions of a record", () => {
-    const before = bipedRecord();
-    const after = bipedRecord({
-      chassis: { ...before.chassis, armorType: "ferro-fibrous" },
-      mounts: before.mounts.filter((m) => m.id !== "jj-1").map((m) => (m.id === "laser-l" ? mount("laser-l", "medium-laser", "LT", 4) : m)),
-    });
-    const r = classifyRefit(refitSubjectOf(before, catalog), refitSubjectOf(after, catalog));
-    expect(r.cls).toBe("C");
-    expect(classes(r).sort()).toEqual(["Armor type changed=A", "Moved laser-l from LA to LT=C", "Removed jj-1 from CT=A"].sort());
+  it("reads a record against itself and against a changed version", () => {
+    {
+      // finds no refit between a record and itself
+      const record = bipedRecord();
+      expect(classifyRefit(refitSubjectOf(record, catalog), refitSubjectOf(record, catalog)).changed).toBe(false);
+    }
+    {
+      // reads a moved weapon, a changed armor type and a removed jump jet from two versions of a record
+      const before = bipedRecord();
+      const after = bipedRecord({
+        chassis: { ...before.chassis, armorType: "ferro-fibrous" },
+        mounts: before.mounts.filter((m) => m.id !== "jj-1").map((m) => (m.id === "laser-l" ? mount("laser-l", "medium-laser", "LT", 4) : m)),
+      });
+      const r = classifyRefit(refitSubjectOf(before, catalog), refitSubjectOf(after, catalog));
+      expect(r.cls).toBe("C");
+      expect(classes(r).sort()).toEqual(["Armor type changed=A", "Moved laser-l from LA to LT=C", "Removed jj-1 from CT=A"].sort());
+    }
   });
 
   it("counts the engine-held heat sinks, so a lighter engine that holds fewer is a heat sink change", () => {

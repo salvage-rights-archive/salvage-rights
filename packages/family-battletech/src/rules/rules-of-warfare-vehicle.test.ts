@@ -63,110 +63,119 @@ const demolisher = () =>
   );
 
 describe("the Rules of Warfare's Vehicle Table (p. 108)", () => {
-  it("has the book's seven motive types and no WiGE", () => {
-    expect(rules()?.motives).toEqual(["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"]);
-    expect(rules()?.motives).not.toContain("wige");
-    expect((rules()?.motives ?? []).map((id) => motiveOf(id)?.maxTons)).toEqual([100, 80, 50, 100, 300, 300, 30]);
+  it("prints the Vehicle Table and rates its examples", () => {
+    {
+      // has the book's seven motive types and no WiGE
+      expect(rules()?.motives).toEqual(["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"]);
+      expect(rules()?.motives).not.toContain("wige");
+      expect((rules()?.motives ?? []).map((id) => motiveOf(id)?.maxTons)).toEqual([100, 80, 50, 100, 300, 300, 30]);
+    }
+    {
+      // prints the suspension factors the table prints, at the band each weight falls in
+      // Tracked has none; wheeled 20; hover 40, 85, 130, 175, 235 up to 10, 20, 30, 40 and 50 tons; hydrofoil 60 to 480; naval
+      // and submarine 30; VTOL 50, 95, 140.
+      const factor = (motive: string, tons: number) => suspensionFactor({ motive, tons });
+      expect([factor("tracked", 50), factor("wheeled", 50), factor("naval", 300), factor("submarine", 300)]).toEqual([0, 20, 30, 30]);
+      expect([factor("hover", 10), factor("hover", 20), factor("hover", 30), factor("hover", 40), factor("hover", 50)]).toEqual([40, 85, 130, 175, 235]);
+      expect([factor("hydrofoil", 10), factor("hydrofoil", 100), factor("vtol", 30)]).toEqual([60, 480, 140]);
+    }
+    {
+      // rates the book's own hover example at 120, with its printed 110 the slip
+      // p. 107: a 25-ton hovercraft at Cruising 10 is 250 less the 21-30 ton factor 130, so 120; the page prints 110 on the same line.
+      const hover = build({ motive: "hover", tons: 25, cruise: 10 });
+      expect(baseRating(hover)).toBe(120);
+      expect(engineRating(hover)).toBe(120);
+    }
+    {
+      // rates the four readout vehicles as their formulas do
+      expect([engineRating(vedette({ editionId: ROW })), engineRating(condor()), engineRating(hetzer()), engineRating(demolisher())]).toEqual([250, 165, 140, 240]);
+    }
+    {
+      // limits a vehicle to 5 items plus 1 for every 5 full tons
+      expect([baseSlots({ tons: 22 }), baseSlots({ tons: 75 })]).toEqual([9, 20]);
+    }
   });
 
-  it("prints the suspension factors the table prints, at the band each weight falls in", () => {
-    // Tracked has none; wheeled 20; hover 40, 85, 130, 175, 235 up to 10, 20, 30, 40 and 50 tons; hydrofoil 60 to 480; naval
-    // and submarine 30; VTOL 50, 95, 140.
-    const factor = (motive: string, tons: number) => suspensionFactor({ motive, tons });
-    expect([factor("tracked", 50), factor("wheeled", 50), factor("naval", 300), factor("submarine", 300)]).toEqual([0, 20, 30, 30]);
-    expect([factor("hover", 10), factor("hover", 20), factor("hover", 30), factor("hover", 40), factor("hover", 50)]).toEqual([40, 85, 130, 175, 235]);
-    expect([factor("hydrofoil", 10), factor("hydrofoil", 100), factor("vtol", 30)]).toEqual([60, 480, 140]);
-  });
-
-  it("rates the book's own hover example at 120, with its printed 110 the slip", () => {
-    // p. 107: a 25-ton hovercraft at Cruising 10 is 250 less the 21-30 ton factor 130, so 120; the page prints 110 on the same line.
-    const hover = build({ motive: "hover", tons: 25, cruise: 10 });
-    expect(baseRating(hover)).toBe(120);
-    expect(engineRating(hover)).toBe(120);
-  });
-
-  it("rates the four readout vehicles as their formulas do", () => {
-    expect([engineRating(vedette({ editionId: ROW })), engineRating(condor()), engineRating(hetzer()), engineRating(demolisher())]).toEqual([250, 165, 140, 240]);
-  });
-
-  it("limits a vehicle to 5 items plus 1 for every 5 full tons", () => {
-    expect([baseSlots({ tons: 22 }), baseSlots({ tons: 75 })]).toEqual([9, 20]);
-  });
 });
 
 describe("the Vedette of the book's own sheet (p. 109)", () => {
-  it("weighs 50 tons with the turret at the rule's 1.0 ton", () => {
-    const tank = vedette({ editionId: ROW });
-    expect(engineWeight(tank)).toBe(25);
-    expect([controlTons(tank), structureTons(tank), turretTons(tank, catalog)]).toEqual([2.5, 5, 1]);
-    expect(armorPointsFor("standard", 6, ROW)).toBe(96);
-    expect(vehicleTally(tank, catalog).total).toBe(50);
-    expect(errors(tank)).toEqual([]);
-  });
-});
-
-describe("the three CityTech vehicles (CT s.14.3)", () => {
-  it("builds the Condor to 49.7 tons, its printed 0.3 ton shortfall a note", () => {
-    const tank = condor();
-    expect(engineWeight(tank)).toBe(12);
-    expect(vehicleTally(tank, catalog).total).toBe(49.7);
-    expect(errors(tank)).toEqual([]);
-    // The book says only that the total may not exceed the tonnage (p. 107): the 0.3 tons are a note, never an error.
-    expect(said(tank, "weight").map((f) => f.level)).toEqual(["note"]);
-    expect(rules()?.checkPages.weight).toBe(107);
-  });
-
-  it("builds the Hetzer to 40 tons and the Demolisher to 80, both clean", () => {
-    expect(vehicleTally(hetzer(), catalog).total).toBe(40);
-    expect(vehicleTally(demolisher(), catalog).total).toBe(80);
-    expect(errors(hetzer())).toEqual([]);
-    expect(errors(demolisher())).toEqual([]);
+  it("builds the book's own vehicles", () => {
+    {
+      // weighs 50 tons with the turret at the rule's 1.0 ton
+      const tank = vedette({ editionId: ROW });
+      expect(engineWeight(tank)).toBe(25);
+      expect([controlTons(tank), structureTons(tank), turretTons(tank, catalog)]).toEqual([2.5, 5, 1]);
+      expect(armorPointsFor("standard", 6, ROW)).toBe(96);
+      expect(vehicleTally(tank, catalog).total).toBe(50);
+      expect(errors(tank)).toEqual([]);
+    }
+    {
+      // builds the Condor to 49.7 tons, its printed 0.3 ton shortfall a note
+      const tank = condor();
+      expect(engineWeight(tank)).toBe(12);
+      expect(vehicleTally(tank, catalog).total).toBe(49.7);
+      expect(errors(tank)).toEqual([]);
+      // The book says only that the total may not exceed the tonnage (p. 107): the 0.3 tons are a note, never an error.
+      expect(said(tank, "weight").map((f) => f.level)).toEqual(["note"]);
+      expect(rules()?.checkPages.weight).toBe(107);
+    }
+    {
+      // builds the Hetzer to 40 tons and the Demolisher to 80, both clean
+      expect(vehicleTally(hetzer(), catalog).total).toBe(40);
+      expect(vehicleTally(demolisher(), catalog).total).toBe(80);
+      expect(errors(hetzer())).toEqual([]);
+      expect(errors(demolisher())).toEqual([]);
+    }
   });
 });
 
 describe("the engines and armor the book builds vehicles with (pp. 108, 116, 122)", () => {
-  it("offers internal combustion and the standard, XL and Clan XL engines, and no Light engine", () => {
-    expect(rules()?.engines).toEqual(["ice", "standard", "xl", "xl-clan"]);
-    expect(rules()?.engineShare).toEqual({ xl: 0.5, "xl-clan": 0.5 });
-    expect(engineChoices(vedette({ editionId: ROW })).map(([id]) => id)).toEqual(["ice", "standard", "xl"]);
+  it("offers the engines and armor the book builds vehicles with, and its restrictions", () => {
+    {
+      // offers internal combustion and the standard, XL and Clan XL engines, and no Light engine
+      expect(rules()?.engines).toEqual(["ice", "standard", "xl", "xl-clan"]);
+      expect(rules()?.engineShare).toEqual({ xl: 0.5, "xl-clan": 0.5 });
+      expect(engineChoices(vedette({ editionId: ROW })).map(([id]) => id)).toEqual(["ice", "standard", "xl"]);
+    }
+    {
+      // offers standard and ferro-fibrous armor, the ferro taking 2 items for the Inner Sphere and 1 for the Clan
+      expect(rules()?.armor).toEqual(["standard", "ferro-fibrous", "ferro-fibrous-clan"]);
+    }
+    {
+      // counts the vehicle flamer as a ballistic weapon, so an ICE vehicle needs no sinks for it
+      expect(rules()?.ballistic).toEqual(["vehicle-flamer"]);
+      const flamer = build(
+        { motive: "tracked", tons: 20, cruise: 3, engine: { type: "ice" }, heatSinks: { count: 0 }, armor: { type: "standard", tons: 2, points: { f: 10, l: 5, r: 5, b: 5 } } },
+        [mountOf("vf", "vehicle-flamer-is", "f"), mountOf("vf-ammo", "ammo-vehicle-flamer-is", "body")],
+      );
+      expect(said(flamer, "heat").filter((f) => f.level === "error")).toEqual([]);
+    }
+    {
+      // bars the double heat sink from a vehicle (p. 117)
+      const tank = build(
+        { motive: "tracked", tons: 20, cruise: 3, engine: { type: "standard" }, heatSinks: { count: 10 }, armor: { type: "standard", tons: 2, points: { f: 10, l: 5, r: 5, b: 5 } } },
+        [mountOf("dhs", "double-heat-sink-is", "f")],
+      );
+      expect(errors(tank).map((f) => f.message).join(" ")).toMatch(/BattleMechs only/);
+    }
+    {
+      // counts an Artemis IV as one item, however many launchers it serves (ruling 33)
+      const tank = build(
+        { motive: "tracked", tons: 20, cruise: 3, engine: { type: "ice" }, heatSinks: { count: 0 }, armor: { type: "standard", tons: 2, points: { f: 10, l: 5, r: 5, b: 5 } } },
+        [mountOf("l1", "lrm-5-is", "f"), mountOf("l2", "lrm-5-is", "f"), mountOf("a", "artemis-iv-is", "f"), mountOf("ammo", "ammo-lrm-5-is", "body")],
+      );
+      // Two launchers, the Artemis and the one ammunition class: four items, none of them doubled.
+      expect(slotTally(tank, catalog).used).toBe(4);
+    }
+    {
+      // refuses an OmniVehicle: the book has no OmniVehicle rules
+      expect(rules()?.omni).toBeUndefined();
+      const refused = vehicleAllowed({ motive: "tracked", editionId: ROW });
+      expect(refused.ok).toBe(false);
+      expect(refused.ok ? {} : refused.why).toMatch(/OmniVehicle/);
+      // The Vehicle Table is where the book lists the types a vehicle may be; it has no OmniVehicle rule to cite.
+      expect(refused.ok ? {} : refused.cite).toEqual({ book: BOOK, page: 108 });
+    }
   });
 
-  it("offers standard and ferro-fibrous armor, the ferro taking 2 items for the Inner Sphere and 1 for the Clan", () => {
-    expect(rules()?.armor).toEqual(["standard", "ferro-fibrous", "ferro-fibrous-clan"]);
-  });
-
-  it("counts the vehicle flamer as a ballistic weapon, so an ICE vehicle needs no sinks for it", () => {
-    expect(rules()?.ballistic).toEqual(["vehicle-flamer"]);
-    const flamer = build(
-      { motive: "tracked", tons: 20, cruise: 3, engine: { type: "ice" }, heatSinks: { count: 0 }, armor: { type: "standard", tons: 2, points: { f: 10, l: 5, r: 5, b: 5 } } },
-      [mountOf("vf", "vehicle-flamer-is", "f"), mountOf("vf-ammo", "ammo-vehicle-flamer-is", "body")],
-    );
-    expect(said(flamer, "heat").filter((f) => f.level === "error")).toEqual([]);
-  });
-
-  it("bars the double heat sink from a vehicle (p. 117)", () => {
-    const tank = build(
-      { motive: "tracked", tons: 20, cruise: 3, engine: { type: "standard" }, heatSinks: { count: 10 }, armor: { type: "standard", tons: 2, points: { f: 10, l: 5, r: 5, b: 5 } } },
-      [mountOf("dhs", "double-heat-sink-is", "f")],
-    );
-    expect(errors(tank).map((f) => f.message).join(" ")).toMatch(/BattleMechs only/);
-  });
-
-  it("counts an Artemis IV as one item, however many launchers it serves (ruling 33)", () => {
-    const tank = build(
-      { motive: "tracked", tons: 20, cruise: 3, engine: { type: "ice" }, heatSinks: { count: 0 }, armor: { type: "standard", tons: 2, points: { f: 10, l: 5, r: 5, b: 5 } } },
-      [mountOf("l1", "lrm-5-is", "f"), mountOf("l2", "lrm-5-is", "f"), mountOf("a", "artemis-iv-is", "f"), mountOf("ammo", "ammo-lrm-5-is", "body")],
-    );
-    // Two launchers, the Artemis and the one ammunition class: four items, none of them doubled.
-    expect(slotTally(tank, catalog).used).toBe(4);
-  });
-
-  it("refuses an OmniVehicle: the book has no OmniVehicle rules", () => {
-    expect(rules()?.omni).toBeUndefined();
-    const refused = vehicleAllowed({ motive: "tracked", editionId: ROW });
-    expect(refused.ok).toBe(false);
-    expect(refused.ok ? {} : refused.why).toMatch(/OmniVehicle/);
-    // The Vehicle Table is where the book lists the types a vehicle may be; it has no OmniVehicle rule to cite.
-    expect(refused.ok ? {} : refused.cite).toEqual({ book: BOOK, page: 108 });
-  });
 });

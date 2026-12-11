@@ -25,20 +25,16 @@ describe("BattleSpace offers the fighter as a new unit", () => {
 });
 
 describe("Maximum Thrust (p. 78) and the figures that follow from it", () => {
-  it("is Safe Thrust times 1.5 rounded up, as the Sourcebook prints for its fighters", () => {
+  it("is Safe Thrust times 1.5 rounded up, as the Sourcebook prints for its fighters, with 15 fuel points a ton and one Armor Value", () => {
     expect([11, 12, 10, 7, 6, 5].map(bsFighterMaxThrust)).toEqual([17, 18, 15, 11, 9, 8]);
     for (const name of ["SABRE", "TRIDENT", "CENTURION", "SPD-502 SPAD", "EAGLE", "THUNDERBIRD"]) {
       const d = design(name === "TRIDENT" ? "TRN-3T TRIDENT" : name);
       expect(bsFighterMaxThrust(d.safeThrust ?? 0), name).toBe(d.maxThrust);
     }
-  });
-
-  it("gives 15 fuel points a ton, as every fighter of the Sourcebook prints", () => {
+    // 15 fuel points a ton, as every fighter of the Sourcebook prints.
     expect(BS_FIGHTER_FUEL_POINTS_PER_TON).toBe(15);
     for (const d of BS_CATALOG.filter((x) => x.kind === "fighter")) expect(d.fuelPoints, d.name).toBe(bsFighterFuelPoints(d.fuelTons ?? 0));
-  });
-
-  it("turns AeroTech armor points but the cockpit's into the one Armor Value (p. 79: divided by 4 and by ten)", () => {
+    // AeroTech armor points but the cockpit's turn into the one Armor Value (p. 79: divided by 4 and by ten).
     expect([bsArmorValueOfPoints(80), bsArmorValueOfPoints(160), bsArmorValueOfPoints(20), bsArmorValueOfPoints(0)]).toEqual([2, 4, 1, 0]);
   });
 });
@@ -60,15 +56,13 @@ describe("the rules check of a built fighter", () => {
     expect(checkBattleSpace(built())).toEqual([]);
   });
 
-  it("warns, as a rule, of a Maximum Thrust that does not follow from Safe Thrust", () => {
+  it("warns, as a rule, of a Maximum Thrust that does not follow from Safe Thrust, but not for the Sparrowhawk", () => {
     const record = built();
     if (record.bs !== undefined) record.bs.maxThrust = 15;
     const finding = checkBattleSpace(record).find((f) => f.check === "bs-thrust");
     expect([finding?.level, finding?.cite]).toEqual(["warning", "BattleSpace Rulebook, p. 78"]);
     expect(finding?.message).toContain("Maximum Thrust of 17");
-  });
-
-  it("has no thrust finding for the Sparrowhawk, corrected to Safe 10 against its printed Maximum 15 (p. 37)", () => {
+    // No thrust finding for the Sparrowhawk, corrected to Safe 10 against its printed Maximum 15 (p. 37).
     const sparrowhawk = bsRecordOf(design("SPR-H5 SPARROWHAWK"));
     const findings = checkBattleSpace(sparrowhawk).filter((f) => f.check === "bs-thrust");
     expect(findings).toHaveLength(0);
@@ -96,12 +90,9 @@ describe("the rules check of a built fighter", () => {
 });
 
 describe("copying a fighter to and from the current edition", () => {
-  it("offers the current edition a copy of a BattleSpace fighter", () => {
+  it("offers the current edition a copy of a BattleSpace fighter, and carries a fighter into BattleSpace with its Maximum Thrust, fuel points, heat sinks and Armor Value, and names the parts it has no place for", async () => {
     expect(aeroCopyTargets("battlespace", "aerospace-fighter").map((t) => t.id)).toContain("tw-tm-so");
     expect(aeroCopyTargets("tw-tm-so", "aerospace-fighter").map((t) => t.id)).toContain("battlespace");
-  });
-
-  it("carries a fighter into BattleSpace with its Maximum Thrust, fuel points, heat sinks and Armor Value, and names the parts it has no place for", async () => {
     const catalog = await loadCatalog();
     const source = newAeroRecord({ unitType: "aerospace-fighter", tons: 50, safeThrust: 6, techBase: "inner-sphere", year: 3060 }, "tw-tm-so");
     source.fuelTons = 5;

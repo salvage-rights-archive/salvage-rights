@@ -6,6 +6,7 @@ import { bipedRecord, gladiator, mount } from "./fixtures";
 import { frankenMechOffered, heatSinkMixAllowed, lowestLevelFor } from "./levels";
 import { structurePoints, walkMP, weights, type MechRecord } from "./mech";
 import { resolveConfiguration } from "./omni";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 
@@ -42,7 +43,7 @@ describe("FrankenMech", () => {
     expect(walkMP({ ...record, frankenmech: undefined, chassis: { ...record.chassis, engine: { type: "standard", rating: 250 } } })).toBeNull();
   });
 
-  it.each<[string, Partial<MechRecord>, RegExp | null]>([
+  eachRow<[string, Partial<MechRecord>, RegExp | null]>([
     ["the worked example", {}, null],
     ["a leg from a lighter donor", { frankenmech: { donors: { LL: 55 } } }, /Left Leg comes from a 55-ton donor.*60 tons or more/],
     ["legs of different tonnages", { frankenmech: { donors: { LL: 60, RL: 70 } } }, /different tonnages: \+2/],

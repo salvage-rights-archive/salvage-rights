@@ -215,7 +215,7 @@ describe("the ten ready-made Battledroids (pp. 16-17)", () => {
     for (const model of ["GRF-1N", "ARC-2R", "SHD-2H", "WHM-6R", "PXH-1K", "MAD-3R"]) expect([model, designOf(model)?.slips], model).toEqual([model, undefined]);
   });
 
-  it("marks each OFFICIAL as printed, names its page, and keeps the sheet's figures through its checks", () => {
+  it("marks each OFFICIAL as printed, names its page, and keeps the sheet's figures through its checks, and builds one design by the id its row names", () => {
     for (const card of CARDS) {
       const mech = mechOf(card.model);
       expect([card.model, officialState(mech)], card.model).toEqual([card.model, { official: true, book: BATTLEDROIDS_SHEETS, page: card.page }]);
@@ -227,9 +227,7 @@ describe("the ten ready-made Battledroids (pp. 16-17)", () => {
       const errors = runChecks(mech, catalog).filter((finding) => finding.level === "error").map((finding) => finding.check);
       expect([card.model, errors], card.model).toEqual([card.model, card.model === "STG-3R" || card.model === "WSP-1A" ? ["weight"] : []]);
     }
-  });
-
-  it("builds one design by the id its row names", () => {
+    // And one design by the id its row names.
     const first = (rulesetOf(EDITION).rules?.readyMade ?? [])[0];
     if (first === undefined) throw new Error("the edition offers no design");
     const made = readyMadeOf(first.id, catalog);
@@ -254,7 +252,7 @@ describe("the book's fixed units (pp. 22-23)", () => {
     expect(rulesetOf(EDITION).rules?.typePages.vehicle).toBeUndefined();
   });
 
-  it("keeps each tank's armor, movement and weapons as p. 22 prints them", () => {
+  it("keeps each tank's armor, movement and weapons as p. 22 prints them, and the jeeps' and the squad's", () => {
     const tank = (id: string) => {
       const unit = units().find((one) => one.id === id);
       if (unit === undefined) throw new Error(`${id} is not listed`);
@@ -270,9 +268,7 @@ describe("the book's fixed units (pp. 22-23)", () => {
     expect(tank("hunter").turret).toBeUndefined();
     expect(tank("vedette").loadouts).toEqual([[{ name: "Auto Cannon", shots: 40, arc: "turret" }, { name: "Machine Gun", shots: 200, arc: "turret" }]]);
     expect(tank("vedette").turret).toBe(true);
-  });
-
-  it("keeps the jeeps' and the squad's movement, weapons and the damage that kills them", () => {
+    // The jeeps and the squad: movement, weapons and the damage that kills them.
     const unit = (id: string) => {
       const found = units().find((one) => one.id === id);
       if (found === undefined) throw new Error(`${id} is not listed`);
