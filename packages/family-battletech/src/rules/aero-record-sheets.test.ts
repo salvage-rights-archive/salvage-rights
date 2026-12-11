@@ -11,6 +11,7 @@ import { aeroBattleValue, aeroCost } from "./aero-bv";
 import { aeroOfficialState, checkAero } from "./aero-checks";
 import { aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { loadCatalog } from "./catalog";
+import { isPrintCorrection } from "../data/print-correction";
 
 const catalog = await loadCatalog();
 const SHEETS = AERO_READY_MADE.filter((spec) => spec.book === AT2RS_BOOK);
@@ -142,7 +143,8 @@ describe("the fighters, one by one, against what each sheet prints", () => {
   it("says the sheet gives no area for its ammunition, and keeps the TR-11's unlisted weight as a slip", () => {
     expect(record("F-100").notes?.ammunition).toMatch(/names no area/);
     const slips = aeroReadyMadeList("aerotech2").find((row) => row.name === "TR-11 Transit")?.slips ?? [];
-    expect(slips.join(" ")).toMatch(/four tons|4 tons/);
+    expect(slips.join(" ")).toMatch(/four tons.*undetermined/);
+    expect(slips.some(isPrintCorrection)).toBe(false);
     const slipped = aeroReadyMadeList("aerotech2").filter((row) => row.slips !== undefined);
     expect(slipped.map((row) => row.name)).toEqual(["Boomerang Spotter Plane", "TR-11 Transit", "Leopard (Obsolete Version)", "Leopard CV (Obsolete Version)", "Union (Obsolete Version)", "Overlord (Obsolete Version)"]);
   });
@@ -186,7 +188,10 @@ describe("the four DropShips (the readout's Leopard, Leopard CV, Union and Overl
     const left = Object.fromEntries(SHIPS.map(([name]) => [name, craftTally(record(name), catalog).remaining]));
     // Left over once the quarters are in: near the spare parts the book asks for (about 1 percent of the mass, AeroTech 2 p. 48: 19, 19, 36 and 97 tons) but not equal to it.
     expect(left).toEqual({ "Leopard (Obsolete Version)": 19.26, "Leopard CV (Obsolete Version)": 18.26, "Union (Obsolete Version)": 40.5, "Overlord (Obsolete Version)": 114.055 });
-    for (const [name] of SHIPS) expect(aeroReadyMadeList("aerotech2").find((row) => row.name === name)?.slips?.join(" "), name).toMatch(/quarters/);
+    for (const [name] of SHIPS) {
+      expect(aeroReadyMadeList("aerotech2").find((row) => row.name === name)?.slips?.join(" "), name).toMatch(/undetermined/);
+      expect(record(name).notes?.quarters, name).toMatch(/prints no quarters/);
+    }
   });
 
   it("reads the sheet's Other as the bay personnel of the Bay Personnel Table (AeroTech 2 errata 1.2, 11 January 2003, to p. 48; AeroTech 2: Revised Edition p. 68): a person and a technician for each 'Mech or fighter cubicle", () => {
@@ -210,7 +215,11 @@ describe("the Boomerang Spotter Plane (the readout's vehicle, p. 3 of the sheets
     expect(r.mounts.map((m) => m.equipmentId)).toEqual(["recon-camera-is"]);
     // The one error is the weight band: AeroTech 2 builds a conventional fighter from 10 tons, the sheet (and the readout's vehicle) prints 5.
     expect(checkAero(r, catalog).filter((f) => f.level === "error").map((f) => [f.check, f.where])).toEqual([["type", { field: "tons" }]]);
-    expect(aeroReadyMadeList("aerotech2").find((row) => row.name === "Boomerang Spotter Plane")?.slips?.join(" ")).toMatch(/under the 10 tons/);
+    const slips = aeroReadyMadeList("aerotech2").find((row) => row.name === "Boomerang Spotter Plane")?.slips ?? [];
+    // The camera the readout lists is a correction (the weight settles it); the 5 tons stay as printed, undetermined.
+    expect(slips.filter(isPrintCorrection)).toHaveLength(1);
+    expect(slips.filter(isPrintCorrection)[0]).toMatch(/recon camera/);
+    expect(slips.filter((slip) => !isPrintCorrection(slip)).join(" ")).toMatch(/under the 10 tons.*undetermined/);
   });
 });
 

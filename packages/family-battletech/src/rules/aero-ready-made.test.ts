@@ -28,6 +28,7 @@ import type { AeroRecord } from "./aero";
 import { aeroOfficialState, checkAero } from "./aero-checks";
 import { AERO_READY_MADE_EDITIONS, aeroReadyMadeBuilder, aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { loadCatalog } from "./catalog";
+import { isPrintCorrection } from "../data/print-correction";
 
 const catalog = await loadCatalog();
 const record = (edition: string, chassis: string): AeroRecord => {
@@ -121,10 +122,13 @@ describe("AeroTech (1986) p. 34: the six fighters, with the armor divided as pri
     expect([count(bird.LW, "lrm-20-is"), count(bird.RW, "lrm-20-is"), count(bird.AF, "medium-laser-is"), bird.NO?.length, bird.LW?.length]).toEqual([1, 1, 2, 2, 4]);
   });
 
-  it("the Sabre's engine is the one slip of this page's fighters: the printed 250 is not what its thrust makes", () => {
+  it("the Sabre's engine is the one slip of this page's fighters: the printed 250 is not what its thrust makes, and the Engine Table settles it, so it is a correction", () => {
     const sabre = record("aerotech-1986", "Sabre");
     expect(engineRating(sabre)).toBe(225);
-    expect(aeroReadyMadeList("aerotech-1986").find((row) => row.name === "Sabre")?.slips?.join(" ")).toMatch(/250/);
+    const slips = aeroReadyMadeList("aerotech-1986").find((row) => row.name === "Sabre")?.slips ?? [];
+    expect(slips).toHaveLength(1);
+    expect(isPrintCorrection(slips[0] ?? "")).toBe(true);
+    expect(slips[0]).toMatch(/^Corrected from the original print: .*250/);
     for (const name of ["Centurion", "Lightning", "Hellcat", "Eagle", "Thunderbird"]) expect(aeroReadyMadeList("aerotech-1986").find((row) => row.name === name)?.slips, name).toBeUndefined();
   });
 });
@@ -139,7 +143,10 @@ describe("AeroTech (1986) pp. 32-33: the worked Vulcan", () => {
     expect(vulcan.armor.points).toEqual({ CP: 15, EN: 23, LW: 36, RW: 36, NO: 55, FU: 63 });
     const arcs = arcsOf(vulcan);
     expect([arcs.NO?.length, arcs.LW?.length, arcs.RW?.length, arcs.AF?.length]).toEqual([4, 2, 2, 1]);
-    expect(aeroReadyMadeList("aerotech-1986").find((row) => row.name === "Vulcan")?.slips?.join(" ")).toMatch(/228/);
+    // The rules do not say which area is two too high: the printed figures stay, called undetermined (a kept figure, not a correction).
+    const slips = aeroReadyMadeList("aerotech-1986").find((row) => row.name === "Vulcan")?.slips ?? [];
+    expect(slips.join(" ")).toMatch(/228.*undetermined/);
+    expect(slips.some(isPrintCorrection)).toBe(false);
   });
 });
 
@@ -176,10 +183,12 @@ describe("AeroTech (1986) pp. 29-31: the three DropShips", () => {
     expect([tons(overlord, "ammo-lrm-20-is"), tons(overlord, "ammo-ac-5-is"), tons(overlord, "ammo-ac-20-is")]).toEqual([16, 10, 6]);
   });
 
-  it("names the slips it keeps: the Leopard's missing ammunition and the Union's armor that adds to 660", () => {
-    const slips = (name: string) => aeroReadyMadeList("aerotech-1986").find((row) => row.name === name)?.slips?.join(" ");
-    expect(slips("Leopard")).toMatch(/no ammunition/);
-    expect(slips("Union")).toMatch(/660/);
+  it("names the slips it keeps as undetermined: the Leopard's missing ammunition and weapon tons and the Union's armor that adds to 660", () => {
+    const rows = aeroReadyMadeList("aerotech-1986");
+    const slips = (name: string) => rows.find((row) => row.name === name)?.slips?.join(" ");
+    expect(slips("Leopard")).toMatch(/no ammunition.*undetermined/);
+    expect(slips("Union")).toMatch(/660.*undetermined/);
+    for (const name of ["Leopard", "Union"]) expect(rows.find((row) => row.name === name)?.slips?.some(isPrintCorrection), name).toBe(false);
     expect(slips("Overlord")).toBeUndefined();
     const union = record("aerotech-1986", "Union");
     expect(Object.values(union.armor.points).reduce((a, b) => a + b, 0)).toBe(660);
@@ -218,10 +227,12 @@ describe("the Mjolnir of AeroTech 2: Revised Edition (p. 70)", () => {
     expect(checkAero(m, catalog).filter((f) => f.level === "error")).toEqual([]);
   });
 
-  it("names the Artemis and the missile mix it leaves out, and the SI range the page prints high", () => {
+  it("corrects the SI range the page prints high, and says in its notes (not as a slip of the print) what the record leaves out", () => {
     const slips = aeroReadyMadeList("aerotech2-revised").find((row) => row.name === "Mjolnir")?.slips ?? [];
-    expect(slips).toHaveLength(3);
-    expect(slips.join(" ")).toMatch(/Artemis/);
-    expect(slips.join(" ")).toMatch(/360/);
+    expect(slips).toHaveLength(1);
+    expect(slips[0]).toMatch(/^Corrected from the original print: .*360/);
+    expect(isPrintCorrection(slips[0] ?? "")).toBe(true);
+    expect(mjolnir().notes?.artemis).toMatch(/Artemis/);
+    expect(mjolnir().notes?.unbuilt).toMatch(/46,390/);
   });
 });
