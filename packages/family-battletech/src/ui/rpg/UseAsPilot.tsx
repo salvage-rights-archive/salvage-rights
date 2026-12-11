@@ -44,7 +44,7 @@ interface AlphaChoice {
 const mechName = (r: MechRecord) => `${r.name.chassis} ${r.name.model}`.trim();
 const pilotText = (p: { name?: string; gunnery: number; piloting: number } | undefined) => (p === undefined ? undefined : `${p.name?.trim() || "no name"}, Gunnery ${String(p.gunnery)}, Piloting ${String(p.piloting)}`);
 
-export default function UseAsPilot({ conversion }: { conversion: Conversion | undefined }) {
+export default function UseAsPilot({ conversion, character }: { conversion: Conversion | undefined; /** The saved character the figures came from: its name starts in the box, and the unit keeps where its pilot came from. */ character?: { id: string; name: string; from: string } | undefined }) {
   const ids = { kind: useId(), unit: useId(), name: useId(), nameHint: useId() };
   const [kind, setKind] = useState<"classic" | "alpha-strike">("classic");
   const [classicStorage, setClassicStorage] = useState<FamilyStorage>();
@@ -53,7 +53,13 @@ export default function UseAsPilot({ conversion }: { conversion: Conversion | un
   const [alpha, setAlpha] = useState<AlphaChoice[]>([]);
   const [loaded, setLoaded] = useState(false);
   const [picked, setPicked] = useState({ classic: "", "alpha-strike": "" });
-  const [name, setName] = useState("");
+  // What was typed as the name, for the character (or for none) it was typed over.
+  const [typedName, setTypedName] = useState({ for: "", text: "" });
+  const characterId = character?.id ?? "";
+  const name = typedName.for === characterId ? typedName.text : (character?.name ?? "");
+  const setName = (text: string) => {
+    setTypedName({ for: characterId, text });
+  };
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
 
@@ -104,7 +110,7 @@ export default function UseAsPilot({ conversion }: { conversion: Conversion | un
   const classicChoice = classic.find((c) => c.id === picked.classic);
   const alphaChoice = alpha.find((a) => a.key === picked["alpha-strike"]);
   // What the figures come to on the chosen unit, shown before the button is pressed.
-  const classicPlacement = useMemo(() => (conversion && classicChoice ? placeOnClassic(conversion, sourceOf(conversion.edition), classicChoice, name) : undefined), [conversion, classicChoice, name]);
+  const classicPlacement = useMemo(() => (conversion && classicChoice ? placeOnClassic(conversion, character?.from ?? sourceOf(conversion.edition), classicChoice, name, character?.id) : undefined), [conversion, classicChoice, name, character]);
   const alphaPlacement = useMemo(() => (conversion ? placeOnAlphaStrike(conversion) : undefined), [conversion]);
 
   const apply = async () => {

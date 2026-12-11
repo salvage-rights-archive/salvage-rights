@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
-import { FREE, expect, expectPage, test } from "./fixtures";
+import { DEV, expect, expectPage, test } from "./fixtures";
 
 const T = "/ten-thousand-fleets/tacticalis";
 const R = "/ten-thousand-fleets/rpg";
@@ -11,14 +11,14 @@ const ROLEPLAY = ["home", "create", "characters", "sheet", "campaign", "bestiary
 const ATLAS = [`${A}/home`, `${A}/system?id=terra`, `${A}/body?system=terra&body=earth`];
 
 async function chooseTheme(page: Page, theme: "Light" | "Dark") {
-  await page.goto(`${FREE}/settings`);
+  await page.goto(`${DEV}/settings`);
   await page.getByRole("radio", { name: theme }).check();
   await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
 }
 
 /** Lays out the first starter battle, so the map, the counters and the unit tracks are on the Play page. */
 async function loadStarter(page: Page) {
-  await page.goto(`${FREE}${T}/play`);
+  await page.goto(`${DEV}${T}/play`);
   await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
   await page.getByRole("button", { name: "Load starter battle" }).click();
   await expectPage(page.getByRole("group", { name: /battle map/ })).toBeVisible();
@@ -29,7 +29,7 @@ async function scanAll(page: Page, paths: readonly string[]) {
     await chooseTheme(page, theme);
     for (const path of paths) {
       if (path.endsWith("/play")) await loadStarter(page);
-      else await page.goto(`${FREE}${path}`);
+      else await page.goto(`${DEV}${path}`);
       await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
       const results = await new AxeBuilder({ page }).analyze();
       expect(results.violations.map((v) => `${v.id}: ${v.nodes[0]?.target.join(" ") ?? ""}`), `${theme} theme, ${path}`).toEqual([]);
@@ -51,7 +51,7 @@ test("no Ten Thousand Fleets page scrolls sideways at 320 px", async ({ page }) 
   test.setTimeout(120_000);
   await page.setViewportSize({ width: 320, height: 700 });
   for (const path of [...TACTICALIS, ...ROLEPLAY, ...ATLAS]) {
-    await page.goto(`${FREE}${path}`);
+    await page.goto(`${DEV}${path}`);
     await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
     const extra = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(extra, path).toBeLessThanOrEqual(1);

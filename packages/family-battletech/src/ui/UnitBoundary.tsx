@@ -42,7 +42,7 @@ function Failure({ id, unit, home, game = "Classic BattleTech", open, message }:
   return (
     <div className="sr-page">
       <h1>{`This ${unit} could not be shown`}</h1>
-      <p>Something in the saved unit stopped this page from drawing. Nothing has been changed or lost. You can keep a copy of exactly what is saved, or delete the record.</p>
+      <p>{`Something in the saved ${unit} stopped this page from drawing. Nothing has been changed or lost. You can keep a copy of exactly what is saved, or delete the record.`}</p>
       <p>
         Record id: <code>{id || "(none)"}</code>
       </p>
