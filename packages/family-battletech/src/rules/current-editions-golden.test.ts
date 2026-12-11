@@ -49,15 +49,15 @@ const LEVELS = ["introductory", "standard", "advanced", "experimental", "license
 // Per edition: count and hash of the inner-sphere offer, then of the clan offer, at every level below Unlimited and at Unlimited (Gothic lifts its list there).
 type Offer = [number, string, number, string];
 const OFFERED: Record<string, { below: Offer; unlimited: Offer }> = {
-  "total-warfare": { below: [521, "6fd6708d5462ebcb", 635, "1f60ef85b2bb43ba"], unlimited: [521, "6fd6708d5462ebcb", 635, "1f60ef85b2bb43ba"] },
-  "bcr-tm": { below: [521, "6fd6708d5462ebcb", 635, "1f60ef85b2bb43ba"], unlimited: [521, "6fd6708d5462ebcb", 635, "1f60ef85b2bb43ba"] },
-  gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [522, "c6e8125a912f57f6", 635, "1f60ef85b2bb43ba"] },
+  "total-warfare": { below: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"], unlimited: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"] },
+  "bcr-tm": { below: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"], unlimited: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"] },
+  gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [523, "25006600651f9e20", 635, "1f60ef85b2bb43ba"] },
 };
 // Total Warfare and BCR retaken on 2026-12-07 (lines diffed): the Remote Drone Command Console is Advanced, not Experimental (IO:AE p. 84), and nothing else moved.
 const ITEMS: Record<string, [number, string, number, string]> = {
-  "total-warfare": [1610, "fd8e01db8aefa226", 6440, "34ee297f95367187"],
-  "bcr-tm": [1610, "fd8e01db8aefa226", 6440, "34ee297f95367187"],
-  gothic: [1617, "63fb54e2b9410544", 6468, "5ed20101a854451a"],
+  "total-warfare": [1614, "6da67bac1855508f", 6456, "32d251324dfe3b39"],
+  "bcr-tm": [1614, "6da67bac1855508f", 6456, "32d251324dfe3b39"],
+  gothic: [1621, "225cf3b858180be3", 6484, "5b9899a8c3ba3862"],
 };
 
 describe("Master Rules, Revised at Level Two, as it was before the edition had levels", () => {
@@ -72,7 +72,7 @@ describe("Master Rules, Revised at Level Two, as it was before the edition had l
     }
     expect(seen).toEqual([
       "offered inner-sphere 154 ebf02432f633bd56",
-      "available inner-sphere 922 5bc90452dc0d938b 155",
+      "available inner-sphere 926 7d8e003f1a5a64de 155",
       "offered clan 123 d0b9b1094a1dbef4",
       "available clan 695 80011d4be51d3fc4 124",
     ]);

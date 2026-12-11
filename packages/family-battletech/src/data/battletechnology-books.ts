@@ -13,6 +13,12 @@ export const BATTLETECHNOLOGY_ISSUES = [
   { id: "0202", year: 1988, inUniverse: 3028 },
   { id: "0203", year: 1988, inUniverse: 3028 },
   { id: "0204", year: 1988, inUniverse: 3028 },
+  // Issues 07 to 11: the years are the owner's ruling of 2026-12-11 (07 to 10 in 1988, 11 in 1989); the masthead years are the in-universe ones.
+  { id: "07", year: 1988, inUniverse: 3028 },
+  { id: "08", year: 1988, inUniverse: 3029 },
+  { id: "09", year: 1988, inUniverse: 3030 },
+  { id: "10", year: 1988, inUniverse: 3035 },
+  { id: "11", year: 1989, inUniverse: 3040 },
 ] as const;
 
 /** The title an issue is cited under, as the book table (data/editions.ts `BOOKS`) names it. */
@@ -24,6 +30,14 @@ export const BATTLETECHNOLOGY_VEHICLE_ITEMS: readonly (readonly [id: string, pag
   ["gunnery-targeting-equipment-is", 35, battletechnologyBook("0204")],
   ["loading-equipment-is", 35, battletechnologyBook("0204")],
   ["passenger-compartment-is", 35, battletechnologyBook("0204")],
+  // Issues 08 and 09: the Athena's communications and fire direction gear, the Iroquois transport's passenger bay and the Lifesaver's medical bay.
+  ["communications-fire-direction-equipment-is", 51, battletechnologyBook("08")],
+  ["passenger-bay-is", 45, battletechnologyBook("09")],
+  ["medical-bay-is", 46, battletechnologyBook("09")],
+];
+/** The experimental double heat sink the Modified Rifleman's sheet carries (issue 08, p. 57): listed by the 'Mech books printed in 1988 or after, as the edition lists name it. */
+export const BATTLETECHNOLOGY_MECH_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [
+  ["experimental-double-heat-sink-is", 57, battletechnologyBook("08")],
 ];
 /** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
 export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];
