@@ -219,7 +219,7 @@ describe("Licensed non-canon under Master Rules, Revised is safe where nothing i
   it("offers what Level Three offers, and checks a unit at that level without a finding of its own", () => {
     const ids = (level: "experimental" | "licensed-noncanon") => catalog.offered(MR, { techBase: "inner-sphere", year: null, level }).map((r) => r.id).sort();
     // Licensed non-canon also offers the equipment an older book lists and this one lacks (the magazine's weapons and fittings, data/apocryphal.ts).
-    expect(ids("licensed-noncanon")).toEqual([...ids("experimental"), "ammo-srt-2-is", "communications-equipment-is", "dual-cockpit-seat-is", "experimental-double-heat-sink-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "light-laser-is", "myomer-whip-is", "ram-plate-is", "srt-2-is"].sort());
+    expect(ids("licensed-noncanon")).toEqual([...ids("experimental"), "ammo-srt-2-is", "communications-equipment-is", "dual-cockpit-seat-is", "experimental-double-heat-sink-is", "foot-infantry-carrier-is", "icewind-cooling-is", "jump-infantry-carrier-is", "light-laser-is", "lobster-claws-is", "myomer-whip-is", "ram-plate-is", "srt-2-is"].sort());
     const record = bipedRecord({ editionId: MR, year: null, techBase: "inner-sphere", rulesLevel: "licensed-noncanon" });
     expect(runChecks(record, catalog).filter((f) => f.level === "error" && /level/i.test(f.message))).toEqual([]);
   });
