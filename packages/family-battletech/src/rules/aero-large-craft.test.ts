@@ -4,7 +4,7 @@
 // table's arithmetic worked by hand.
 import { describe, expect, it } from "vitest";
 import { aeroLevelItems, aeroSystemOffered, checkAero } from "./aero-checks";
-import { capitalSystems, capitalTally, collarTotal, craftTally, kfDrive, newAeroRecord, vessel } from "./aero";
+import { capitalSystems, capitalTally, collarTotal, craftBayPersonnel, craftTally, kfDrive, newAeroRecord, vessel } from "./aero";
 import type { AeroRecord } from "./aero";
 import { aeroCost } from "./aero-bv";
 import { loadCatalog } from "./catalog";
@@ -39,15 +39,18 @@ describe("docking collar price (owner ruling, 2026-11-27)", () => {
 });
 
 describe("large craft cost", () => {
-  it("AeroTech 2: Revised Edition, the Mjolnir (pp. 79-80): every item, weapon and round of ammunition agrees with the book's subtotal of 3,692,054,200", () => {
+  it("AeroTech 2: Revised Edition, the Mjolnir (pp. 79-80): every item, weapon and round of ammunition agrees with the book's subtotal of 3,692,054,200, plus life support for its bay personnel (owner ruling 2026-12-10: p. 68 says to charge it, the worked cost leaves it out)", () => {
     const record = mjolnir(catalog, "aerotech2-revised", "cost");
     const cost = aeroCost(record, catalog);
     const kf = ["K-F drive coil", "K-F initiator", "K-F controller", "K-F tankage", "Jump sail", "K-F charging system", "K-F drive core (compact core)"].map((label) => line(record, label));
     expect(kf).toEqual([360_000_000, 45_000_000, 50_000_000, 1_300_000, 4_900_000, 1_300_000, 1_850_000_000]);
     expect(cost?.unpriced).toEqual([]);
-    expect(cost?.subtotal).toBe(3_692_054_200);
-    // The book prints 7,384,108,400; its own rule (p. 77) rounds a large craft to the nearest 1,000,000.
-    expect([cost?.multiplier, cost?.multiplierFor, cost?.total]).toEqual([2, "WarShip", 7_384_000_000]);
+    // The book's printed subtotal leaves out the bay personnel; p. 68 says life support for them is to be charged, and we follow the text: 72 people at 5,000 more.
+    const people = craftBayPersonnel(record).total;
+    expect(people).toBe(72);
+    expect(cost?.subtotal).toBe(3_692_054_200 + 5_000 * people);
+    // The book prints 7,384,108,400 (the subtotal twice); its own rule (p. 77) rounds a large craft to the nearest 1,000,000, so 7,384,000,000. With the bay personnel's life support ours is 7,385,000,000.
+    expect([cost?.multiplier, cost?.multiplierFor, cost?.total]).toEqual([2, "WarShip", 7_385_000_000]);
   });
 
   it("AeroTech 2: Revised Edition prices each arc of the Mjolnir's weapons as the book's list does (p. 80; the printed lines are for both sides)", () => {
