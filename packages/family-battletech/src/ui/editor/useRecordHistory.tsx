@@ -151,11 +151,11 @@ export function useRecordHistory<R extends { id: string }>(initial: R, store: (r
 }
 
 /** The offer shown at the top of an editor when unsaved changes from an earlier visit were found. */
-export function DraftOffer({ draft }: { draft: Draft | undefined }) {
+export function DraftOffer({ draft, noun = "unit" }: { draft: Draft | undefined; /** What the page calls the thing it edits. */ noun?: string }) {
   if (!draft) return null;
   return (
     <div className="bt-confirm" role="group" aria-label="Unsaved changes from an earlier visit">
-      <p>We kept changes to this unit that were not saved last time.</p>
+      <p>{`We kept changes to this ${noun} that were not saved last time.`}</p>
       <span className="bt-row__actions">
         <button type="button" className="bt-button" onClick={draft.restore}>
           Restore them

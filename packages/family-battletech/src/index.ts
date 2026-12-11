@@ -80,11 +80,16 @@ const aeroRoutes: FamilyRoute[] = [
 ];
 
 // MechWarrior RPG: a home with a card for each of the six books, and one page for each book at /battletech/mechwarrior-rpg/<rpg id> (ui/rpg/routes.ts).
-// Each page holds the converter from a character of that book to a pilot for a Classic or Alpha Strike unit (rpg/, ui/rpg/); the character builder joins it later.
+// Each page holds the converter from a character of that book to a pilot for a Classic or Alpha Strike unit (rpg/, ui/rpg/). Under each book are the
+// character builder and the record sheet; a book offers them once its rules module is in rpg/engine/registry.ts.
 // It lives in this family, not in a package of its own: it reads and writes the saved Classic and Alpha Strike units, and a family may not depend on another.
 const mechwarriorRoutes: FamilyRoute[] = [
   { path: "home", label: "MechWarrior RPG", section: "workshop", load: () => import("./ui/rpg/RpgHomePage") },
-  ...RPG_EDITIONS.map((edition): FamilyRoute => ({ path: edition.id, label: `${edition.title}, character to pilot`, section: "workshop", load: () => import("./ui/rpg/RpgBookPage") })),
+  ...RPG_EDITIONS.flatMap((edition): FamilyRoute[] => [
+    { path: edition.id, label: `${edition.title}, character to pilot`, section: "workshop", load: () => import("./ui/rpg/RpgBookPage") },
+    { path: `${edition.id}/character`, label: `${edition.title}, character builder`, section: "workshop", load: () => import("./ui/rpg/CharacterBuilderPage") },
+    { path: `${edition.id}/character-sheet`, label: `${edition.title}, character sheet`, section: "workshop", load: () => import("./ui/rpg/CharacterSheetPage") },
+  ]),
 ];
 
 const manifest: FamilyManifest = {
@@ -129,7 +134,7 @@ const manifest: FamilyManifest = {
       "The BattleTech: Gothic section (the editor and rules check, Abomination units, forces, the Abomination tracker, the rules reference and record sheets) was made by the Salvage Rights team.",
       "The Alpha Strike roster (unit entry, saving and unit files) was made by the Salvage Rights team.",
       "The AeroTech section (the editor, the rules check and the fighter record sheets) was made by the Salvage Rights team. Its record sheets are drawn by us, with no logos or art, following the blank sheets the publishers mark for personal reproduction: AeroTech 2, AeroTech 2: Revised Edition and the Catalyst blank record sheets. The AeroTech (1986) sheet is our own layout. \"OFFICIAL\" on an AeroTech unit is what the player states, and it turns off when the design is changed.",
-      "The MechWarrior RPG section (the character to pilot converter, with the page of each rule it follows) was made by the Salvage Rights team.",
+      "The MechWarrior RPG section (the character to pilot converter and the character builder, with the page of each rule they follow) was made by the Salvage Rights team. Its character sheets are drawn by us, with no logos or art, following the blank sheet the book allows to be photocopied for personal use.",
       "The Aces section (unit cards, command cards, automated units, games and campaigns) was made by the Salvage Rights team.",
       "\"Verified Standard Rules Compliant\" means only that our own rules check, against the rulebooks we cite, found nothing wrong with a Standard-level 'Mech; tournament organisers have the final word. \"OFFICIAL\" is what the player states about a Classic design, and it turns off when the design is changed. For Alpha Strike it depends only on the Master Unit List: a unit imported from the list and not changed is OFFICIAL, and every other unit is NOT OFFICIAL.",
       "The pictures on the BattleTech tile and for each game were generated with an AI image tool (DeviantArt DreamUp, creen.ai for Nova Combat, Campaign play and Succession Wars, and freegen.app for MechWarrior RPG); the picture shown on the Classic BattleTech page when no 'Mech is saved was generated with another (Nano Banana 2). We would rather show work made by a person. If you are an artist, or hold the rights to a piece, and can let us use it legally, we will gladly replace any AI-generated art here and credit you. To offer a piece, start a thread in Discussions on our GitHub repository (https://github.com/salvage-rights-archive/salvage-rights/discussions), or open an issue there.",
