@@ -157,24 +157,10 @@ test.describe("dev edition", () => {
 });
 
 test.describe("free edition", () => {
-  test("both families are openable, and the Ten Thousand Fleets tile opens Tacticalis", async ({ page }) => {
+  test("Ten Thousand Fleets is off the live site: one BattleTech tile and no route to it", async ({ page }) => {
     await page.goto(`${FREE}/`);
-    // Both families have a ready game now, so the page shows two tiles and no coming-soon card.
-    await expect(page.getByTestId("family-tile")).toHaveCount(2);
+    await expect(page.getByTestId("family-tile")).toHaveCount(1);
     await expect(page.getByTestId("family-coming")).toHaveCount(0);
-    await expect(page.getByText("The first game is on its way. There is nothing to open yet.")).toHaveCount(0);
-    // Ten Thousand Fleets now holds two games, so its tile is a box and Tacticalis is the link inside it.
-    const tile = page.locator('[data-testid="family-tile"]').filter({ hasText: "Ten Thousand Fleets" });
-    await expect(tile).toBeVisible();
-    const tacticalis = tile.getByRole("link", { name: "Tacticalis, Ten Thousand Fleets" });
-    await expect(tacticalis).toHaveAttribute("href", /\/ten-thousand-fleets\/tacticalis\/home$/);
-    await page.setViewportSize({ width: 320, height: 700 });
-    const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
-    expect(widths.scroll).toBe(widths.client);
-    await tacticalis.click();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ten Thousand Fleets: Tacticalis");
-    // The placeholder key art now lives on the game's own page, with its credit.
-    await expectPage(page.getByRole("img", { name: /jungle cliff/ }));
-    await expect(page.getByText(/DreamUp/)).toBeVisible();
+    await expect(page.getByText("Ten Thousand Fleets")).toHaveCount(0);
   });
 });
