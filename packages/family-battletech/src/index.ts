@@ -22,6 +22,7 @@ const classicRoutes: FamilyRoute[] = [
   { path: "battlearmor-editor", label: "Battle armor editor", section: "workshop", load: () => import("./ui/battlearmor/BaEditorPage") },
   { path: "battlearmor-sheet", label: "Battle armor record sheet", section: "workshop", load: () => import("./ui/battlearmor/BaSheetPage") },
   { path: "shared-table", label: "Classic BattleTech shared table", section: "play", load: () => import("./ui/table/ClassicTablePage") },
+  { path: "map-board", label: "Classic map board", section: "play", load: () => import("./ui/maps/MapBoardPage") },
 ];
 
 const alphaStrikeRoutes: FamilyRoute[] = [

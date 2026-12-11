@@ -1,5 +1,15 @@
 import type { TableActionRequest, TableGameId, TableStateBase } from "@salvage-rights/shared";
-import { forgetRemembered, readRemembered, serverLabel, serverOrder, writeRemembered } from "./servers";
+import {
+  clearCustomServer,
+  forgetRemembered,
+  readCustomServer,
+  readRemembered,
+  serverLabel,
+  serverOrder,
+  setCustomServer,
+  validOrigin,
+  writeRemembered,
+} from "./servers";
 
 /** The server's paths. A server may be at another site, so the address is built from the origin each time. */
 const API = "/api/table";
@@ -55,12 +65,36 @@ async function probe(origin: string): Promise<boolean> {
 }
 
 /**
- * The server to use: the one that answered last, then this site, then the ones the app knows. The app is published
- * on more than one site and only some of them keep tables, so it asks each in turn and remembers the answer.
+ * A player who runs a table server of their own names it once, with `?server=https://...` in the address. `?server=none`
+ * forgets it. The choice is kept on the device, so an ordinary visit uses it without the parameter.
+ */
+let appliedServerParam = false;
+function applyServerParam(): void {
+  if (appliedServerParam) return;
+  appliedServerParam = true;
+  let value: string | null;
+  try {
+    value = new URLSearchParams(window.location.search).get("server");
+  } catch {
+    return;
+  }
+  if (value === null) return;
+  if (value === "none") {
+    clearCustomServer();
+    return;
+  }
+  const origin = validOrigin(value);
+  if (origin !== null) setCustomServer(origin);
+}
+
+/**
+ * The server to use: the player's own server, the one that answered last, this site, then the ones the app knows.
+ * The app is published on more than one site and only some of them keep tables, so it asks each in turn.
  */
 async function chooseServer(): Promise<string | null> {
+  applyServerParam();
   if (chosen !== null) return chosen;
-  for (const server of serverOrder(readRemembered(), Date.now())) {
+  for (const server of serverOrder(readRemembered(), Date.now(), readCustomServer())) {
     if (await probe(server.origin)) {
       chosen = server.origin;
       writeRemembered(server.origin);
@@ -134,6 +168,15 @@ export function sendAction(code: string, token: string, version: number, action:
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ code, token, version, action, state: writable(state) }),
+  });
+}
+
+/** Puts the two players' names into the table. A write like a move, so the version must still match. */
+export function nameRoom(code: string, token: string, version: number, state: TableStateBase) {
+  return call<{ version: number }>("/name", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ code, token, version, state: writable(state) }),
   });
 }
 

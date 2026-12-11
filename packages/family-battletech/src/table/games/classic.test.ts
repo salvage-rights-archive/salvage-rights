@@ -156,3 +156,24 @@ describe("the table's record", () => {
     expect(classicTable.title).toBe("Classic BattleTech");
   });
 });
+
+describe("naming a table a second player has joined", () => {
+  it("puts the two names on the sides and leaves everything played alone", () => {
+    const played = run(open(), { seat: 0, id: "damage", target: "1:0:CT", value: 7 });
+    const renamed = classicTable.rename(played, ["Alice", "Bob"]);
+    expect(renamed.sides.map((side) => side.name)).toEqual(["Alice", "Bob"]);
+    expect(renamed.log).toEqual(played.log);
+    expect(renamed.turn).toBe(played.turn);
+    expect(renamed.active).toBe(played.active);
+    expect(renamed.seed).toBe(played.seed);
+    expect(armourLeft(mech(renamed, 1, 0))).toBe(armourLeft(mech(played, 1, 0)));
+    expect(mech(renamed, 0, 1).heat).toBe(mech(played, 0, 1).heat);
+  });
+
+  it("shows the new names, and the damage already taken still reads the same", () => {
+    const played = run(open(), { seat: 0, id: "damage", target: "1:0:CT", value: 7 });
+    const renamed = classicTable.rename(played, ["Alice", "Bob"]);
+    expect(view(renamed, 0).seats.map((seat) => seat.name)).toEqual(["Alice", "Bob"]);
+    expect(view(renamed, 0).seats[1]?.lines).toEqual(view(played, 0).seats[1]?.lines);
+  });
+});
