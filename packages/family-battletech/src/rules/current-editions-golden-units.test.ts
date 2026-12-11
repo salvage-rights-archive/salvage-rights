@@ -190,7 +190,8 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
   "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "ffd02ce0f24d2cf4"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "7052d4b4aada3d44"], units: [73, "c731d92fc77fa095"] },
+  // Rows retaken (bcr-tm only, same count, units unchanged): the Artemis-capable ammunition row feeds the Extended LRM under the Core Rulebook (errata v0.2 p. 5).
+  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "653c547e83956209"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.

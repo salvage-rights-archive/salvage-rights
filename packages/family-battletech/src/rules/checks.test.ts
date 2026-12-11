@@ -443,4 +443,19 @@ describe("myomer, stealth and Artemis rules", () => {
     expectFinding(forCheck(base, "artemis"), { level: "error", text: "LRM", where: { mountId: "l2" }, page: 207 });
     expect(forCheck(editRecord(base, (d) => void d.mounts.push(mount("a2", "artemis-iv-is", "RT", 1))), "artemis")).toEqual([]);
   });
+
+  // Core Rulebook printed pp. 186 and 197 (the FCS) and errata v0.2 p. 5 (Artemis IV missiles); TechManual p. 207 and TO:AUE p. 139 leave the Extended LRM out.
+  describe("an Extended LRM with Artemis IV", () => {
+    const elrm = (editionId: string, ...rest: Mount[]) =>
+      bipedRecord({ editionId, year: null, mounts: [mount("e1", "extended-lrm-5-is", "LT", 0), { ...mount("a1", "artemis-iv-is", "LT", 1), linkedTo: "e1" }, ...rest] });
+    it("is a launcher the Artemis may link to under the Core Rulebook, and an error under Total Warfare / TechManual", () => {
+      expect(forCheck(elrm("bcr-tm"), "placement")).toEqual([]);
+      expectFinding(forCheck(elrm("total-warfare"), "placement"), { level: "error", text: "attaches to a standard LRM, SRM or MML launcher", where: { mountId: "a1" }, page: 207 });
+    });
+    it("joins the all-or-none rule under the Core Rulebook only: a bare Extended LRM beside an Artemis LRM is an error there", () => {
+      const rest = [mount("l1", "lrm-5-is", "RT", 0), { ...mount("a2", "artemis-iv-is", "RT", 1), linkedTo: "l1" }];
+      expectFinding(forCheck(elrm("bcr-tm", mount("e2", "extended-lrm-5-is", "CT", 0), ...rest), "artemis"), { level: "error", text: "Extended LRM", where: { mountId: "e2" } });
+      expect(forCheck(elrm("bcr-tm", ...rest), "artemis")).toEqual([]);
+    });
+  });
 });

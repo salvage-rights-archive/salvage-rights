@@ -399,6 +399,14 @@ describe("missile munitions from TO:AUE pp. 226-229 and IO:AE p. 213", () => {
     expect([...ammoSlotLabels(none, real).values()]).toEqual(["Ammo (Swarm LRM)"]);
   });
 
+  it("an Extended LRM fires Artemis-capable rounds under the Core Rulebook (errata v0.2 p. 5) and takes its shots; under Total Warfare the bin has no launcher to name", async () => {
+    const real = await loadCatalog();
+    const under = (editionId: string) => bipedRecord({ editionId, year: null, mounts: [mount("l", "extended-lrm-10-is", "RT", 0), mount("a", "ammo-artemis-capable-is", "LT", 0)] });
+    expect([...ammoSlotLabels(under("bcr-tm"), real).values()]).toEqual(["Ammo (Extended LRM 10 Artemis-capable) 9"]);
+    expect(ammoLines(under("bcr-tm"), real).map((l) => l.shots)).toEqual([9]);
+    expect([...ammoSlotLabels(under("total-warfare"), real).values()]).toEqual(["Ammo (Artemis-Capable Missile)"]);
+  });
+
   it("an iATM fires ER and HE ATM rounds (IO:AE p. 59), so their bins take the iATM's shots", async () => {
     const real = await loadCatalog();
     const clan = bipedRecord({ techBase: "clan", mounts: [mount("l", "improved-atm-6-clan", "RT", 0), mount("e", "ammo-er-atm-clan", "LT", 0), mount("h", "ammo-he-atm-clan", "CT", 0)] });

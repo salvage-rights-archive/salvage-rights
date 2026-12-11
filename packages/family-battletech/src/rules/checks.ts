@@ -33,7 +33,7 @@ import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCa
 import { apocryphalAt, buildsUnitType, fanMadeOpen, lendsStarLeague, levelThreeFor, levelThreeRules, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { REAR_ARMOR_OWN_MAXIMUM, alternativeRule, alternativeRulesUsed, ruleCite } from "../data/alternative-rules";
-import { ALL_EDITIONS, editionName, RETIRED_ERA_IDS } from "../data/editions";
+import { ALL_EDITIONS, ARTEMIS_ON_ELRM, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, launcherFamily, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
 import { heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase, prototypeNote, raiseForPrototypes } from "./levels";
@@ -116,7 +116,12 @@ const HOSTS: Record<string, { host: RegExp; what: string; page: number; book?: s
   ppc: { host: /^(heavy-|light-|snub-nose-|er-)?ppc-is$/, what: "PPC", page: 149, book: "Tactical Operations: Advanced Units and Equipment" },
 };
 const hostCite = (rule: { page: number; book?: string }) => (rule.book === undefined ? tm(rule.page) : { book: rule.book, page: rule.page });
-export const hostRule = (row: EquipmentRow | undefined) => (row?.needs !== undefined && own(HOSTS, row.needs) ? HOSTS[row.needs] : undefined);
+/** The Core Rulebook lets an Extended LRM carry Artemis IV (printed pp. 186 and 197), so under it the launcher an Artemis pairs with takes the Extended LRM too. */
+const ELRM_ARTEMIS_HOST = { host: /^((lrm|srm|mml)|extended-lrm)-\d+-(is|clan)$/, what: "LRM, SRM, MML or Extended LRM launcher", page: 197, book: "BattleTech Core Rulebook" };
+export const hostRule = (row: EquipmentRow | undefined, editionId?: string) => {
+  if (row?.needs === undefined || !own(HOSTS, row.needs)) return undefined;
+  return row.needs === "launcher" && editionId !== undefined && ARTEMIS_ON_ELRM.includes(editionId) ? ELRM_ARTEMIS_HOST : HOSTS[row.needs];
+};
 const gunSize = (id: string | null) => /^(light|heavy)-/.exec(id ?? "")?.[1] ?? "standard";
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -514,7 +519,7 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
   // slots are always contiguous in this record model and the check could never fire.
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
-    const rule = hostRule(row);
+    const rule = hostRule(row, record.editionId);
     const where = { location: mount.location ?? undefined, mountId: mount.id };
     if (mount.rear && !mountCanFireRear(mount, edition)) {
       out.push(finding("placement", "error", `${mount.name} is set to fire to the rear, but an arm weapon takes the firing arc of its arm; only torso, leg and head mounts may fire rearward.`, { where, cite: tm(57), rule: "placement-rear" }));
@@ -1148,6 +1153,7 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
 }
 
 const LAUNCHER = /^(lrm|srm|mml)-\d+-(is|clan)$/;
+const LAUNCHER_WITH_ELRM = /^((lrm|srm|mml)|extended-lrm)-\d+-(is|clan)$/;
 const MASC_IDS = ["masc-is", "masc-clan"];
 const ARTEMIS_IV = /^(prototype-)?artemis-iv-/;
 const GUARDIAN = /guardian-ecm|angel-ecm|watchdog-cews/; // the Angel ECM (TO:AUE p.91) and the Watchdog CEWS (p.90) work in a stealth armor unit's Guardian's place
@@ -1207,7 +1213,8 @@ function artemisCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const rules = rulesetOf(record.editionId).rules;
   const cite = rules ? { book: rules.book, page: rules.artemis.page } : tm(PAGE.artemis);
-  const launchers = record.mounts.filter((m) => LAUNCHER.test(m.equipmentId ?? ""));
+  const elrm = ARTEMIS_ON_ELRM.includes(record.editionId);
+  const launchers = record.mounts.filter((m) => (elrm ? LAUNCHER_WITH_ELRM : LAUNCHER).test(m.equipmentId ?? ""));
   const artemis = record.mounts.filter((m) => rowOf(catalog, record, m)?.needs === "launcher");
   const hostOf = (a: Mount) => launchers.find((l) => l.id === a.linkedTo) ?? (a.linkedTo === undefined ? launchers.find((l) => l.location === a.location) : undefined);
   const isFixed = (m: Mount) => !m.pod;
@@ -1240,7 +1247,7 @@ function artemisCheck({ record, catalog }: CheckInput): Finding[] {
     return out;
   }
   for (const l of launchers.filter((x) => !artemis.some((a) => hostOf(a)?.id === x.id))) {
-    out.push(finding("artemis", "error", `${l.name}${l.location ? ` in the ${locationName(l.location)}` : ""} has no Artemis IV, but this 'Mech uses it; every standard LRM, SRM and MML launcher must have it.`, { where: { mountId: l.id, location: l.location ?? undefined }, cite }));
+    out.push(finding("artemis", "error", `${l.name}${l.location ? ` in the ${locationName(l.location)}` : ""} has no Artemis IV, but this 'Mech uses it; every standard LRM, SRM and MML ${elrm ? "(and Extended LRM) " : ""}launcher must have it.`, { where: { mountId: l.id, location: l.location ?? undefined }, cite }));
   }
   return out;
 }
