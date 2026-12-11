@@ -56,7 +56,7 @@ export const GAME_ART: Record<string, { artwork: Artwork; icon: string }> = {
     artwork: picture(gothic, "A spiked, skull-faced walking war machine standing over a fanged beast under a blood-red sky."),
     icon: gothicIcon,
   },
-  // Coming soon: these tiles have no pages yet.
+  // Coming soon: these tiles have no pages yet (the MechWarrior RPG tile has its first page now; it is listed here with its picture).
   "nova-combat": {
     artwork: picture(
       nova,

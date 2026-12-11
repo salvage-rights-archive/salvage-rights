@@ -4,6 +4,7 @@
 // the best answer available, with null (or supported: false) where it cannot know.
 import type { CustomQuirk, UnitQuirk } from "../data/quirks";
 import type { PilotSpa } from "../data/co-spas";
+import type { UnitPilot } from "./unit-pilot";
 import {
   ARMOR,
   COCKPITS,
@@ -248,6 +249,8 @@ export interface MechRecord {
   customQuirks?: CustomQuirk[];
   /** The pilot's Campaign Operations special pilot abilities (data/co-spas.ts). They go with the unit; the pilot's skills stay the player's question of the moment. An id this version does not know is kept. Absent: none. */
   pilotSpas?: PilotSpa[];
+  /** The pilot given to the unit (rules/unit-pilot.ts): the sheet's Warrior Data and the Battle Value calculator start from its skills. Absent: none, and the sheet's block stays blank. */
+  pilot?: UnitPilot;
   notes: { overview?: string; capabilities?: string; deployment?: string; variants?: string; notables?: string };
   /** Mordel's picture of the unit, as imported. */
   imageUrl?: string;
