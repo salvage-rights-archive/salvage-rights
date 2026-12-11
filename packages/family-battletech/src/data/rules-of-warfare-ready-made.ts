@@ -5,6 +5,7 @@
 // Value their record sheets print (pp. 159-166, audit C s.4). The Mad Cat is one design printed in both books. Neither book prints a Battle
 // Value on these pages, and CityTech prints no price anywhere (design s.4 item 10): its units get a price from our own formulas, labelled
 // computed. A mount is a catalog id at a location, its count and, for an ammunition bin, its tons.
+import { corrected } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
 
 /** What a design is: a plain BattleMech, an OmniMech (a chassis with a Prime configuration) or a combat vehicle. */
@@ -114,7 +115,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
       ["er-medium-laser-clan", "RA", 6], ["double-heat-sink-clan", "RA"], ["double-heat-sink-clan", "RT"],
     ],
     slips: [
-      "The sheet prints armor factor 160 and a torso structure of 16; the printed location values add to 156 armor (built here) and a 50-ton torso has 12 structure, so the printed factors are the slip and the locations are kept.",
+      corrected("The sheet prints armor factor 160 and a torso structure of 16; the printed location values add to 156 armor (built here) and a 50-ton torso has 12 structure, so the printed factors are the slip and the locations are kept."),
       "The box's own addition counts its four pod-mounted double heat sinks twice, in the fixed line and again in the pod space (31.5 + 2.5 jets + 16 = 50). Counted once, as a heat sink of the 'Mech is, the parts weigh 46, so the preset stands four tons under its 50-ton chassis and the underweight note shows (rulings 15 and 30).",
     ],
   },
@@ -130,7 +131,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
       ["machine-gun-clan", "RT"], ["ammo-machine-gun-clan", "RT"], ["lrm-20-clan", "RT"], ["ammo-lrm-20-clan", "RT"], ["case-clan", "RT"],
     ],
     slips: [
-      "Pod space 27.5 tons: the fixed 47.5 tons leave 27.5 and the pods add to 27.5, so the printed 28 is a slip (the same as the Compendium's p. 132).",
+      corrected("Pod space 27.5 tons: the fixed 47.5 tons leave 27.5 and the pods add to 27.5, so the printed 28 is a slip (the same as the Compendium's p. 132)."),
       "The Compendium's page prints no CASE rows; the box's sheet prints CASE in each side torso at no weight, which is kept here.",
       "Its two pod-mounted double heat sinks are counted twice by the book's own addition, in the fixed 47.5 tons and again in the 27.5 tons of pods, so the parts weigh 73 rather than the chassis's 75 and the underweight note shows (rulings 15 and 30).",
     ],
