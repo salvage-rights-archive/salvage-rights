@@ -92,3 +92,16 @@ describe("Point Value of a ground unit (ASC pp. 138-141, errata v1.6)", () => {
     expect(result.findings[0]?.code).toBe("pv-artillery");
   });
 });
+
+describe("Mimetic armor in the Defense Factor (ASC errata v1.6, p. 140 table and footnote **)", () => {
+  const target = (specials: string, move: string) => detail(card({ size: 1, move, armor: 3, structure: 3, damage: "1/1/0", specials }), "Defensive Interaction").match(/= (-?[\d.]+)\)/)?.[1];
+  it("MAS (+3) and LMAS (+2) replace the Movement Modifier only when higher, never added to it", () => {
+    expect(movementModifier(2)).toBeLessThan(2);
+    expect(target("MAS", `2"`)).toBe("3");
+    expect(target("LMAS", `2"`)).toBe("2");
+    // A Movement Modifier already above the mimetic value stays, and nothing is added.
+    expect(movementModifier(20)).toBeGreaterThan(2);
+    expect(target("LMAS", `20"`)).toBe(String(movementModifier(20)));
+    expect(target("", `20"`)).toBe(String(movementModifier(20)));
+  });
+});
