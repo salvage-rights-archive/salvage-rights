@@ -470,7 +470,10 @@ export const CO_SPAS: CoSpa[] = [
   spa("urban-guerrilla", "Urban Guerrilla", 1, 82, ["infantry", "battle-armor"], "Uses ambient cover in a town, and calls up armed locals once a scenario.", {
     group: "infantry",
     unitNote: "Conventional infantry and battle armor of any motive type that can use buildings.",
-    effects: [e("to-hit", "Weapon attacks on the squad, as the book prints it (a minus sign; see the owner questions in the report).", { delta: -1 })],
+    // p. 82 prints a "–1 roll modifier" for weapon attacks on the squad. In this book a roll modifier changes the dice result (Sandblaster's
+    // "+2 roll modifier" on the Cluster Hits Table is a bonus), unlike a To-Hit modifier, which changes the target number. So the attacker's roll
+    // drops by 1: a bonus to the squad, the same as +1 to the attacker's target number (owner review, 2026-12-10).
+    effects: [e("to-hit", "Weapon attacks on the squad: the book's –1 to the attacker's roll, which is +1 to the target number.", { delta: 1 })],
     alphaStrike: true,
   }),
 ];
