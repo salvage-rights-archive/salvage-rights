@@ -33,6 +33,23 @@ export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, tonsInferred: true, cite: { book: battletechnologyBook("08"), page: 57 } },
     items: [{ id: "experimental-double-heat-sink-is", name: "Experimental Double Heat Sink", aliases: ["Double Heat Sink (experimental)"], tons: 1, slots: 1, availability: [{ from: 3029 }] }],
   },
+  // Issues 12 and 13 (1990). The ram plate of the Rhino (issue 12, p. 57): a tenth of the weight of the unit (6 tons at 60) in two center torso slots. The infantry carriers and the myomer whip of the
+  // Brawler (issue 13, p. 55), each with the weight and slots its weapon table prints. No year, price or Battle Value is printed; the year is the masthead's, kept as a floor.
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, cite: { book: battletechnologyBook("13"), page: 55 } },
+    items: [
+      { id: "ram-plate-is", name: "Ram Plate", aliases: ["Ram Plate (BattleTechnology)"], tons: "tenth-tons", slots: 2, availability: [{ from: 3046 }], locations: ["CT"], cite: { book: battletechnologyBook("12"), page: 57 } },
+      { id: "foot-infantry-carrier-is", name: "Foot Infantry Carrier", tons: 3, slots: 3, availability: [{ from: 3049 }] },
+      { id: "jump-infantry-carrier-is", name: "Jump Infantry Carrier", tons: 4, slots: 4, availability: [{ from: 3049 }] },
+      { id: "myomer-whip-is", name: "Myomer Whip", tons: 0.75, slots: 1, availability: [{ from: 3049 }] },
+    ],
+  },
+  // The dual cockpit of the Ventilator (issue 15, p. 53) weighs 6 tons: the standard cockpit's 3, and this second seat for the other 3. The sheet gives it no slots of its own beside the head,
+  // so the row takes none. The text dates the design about 2780.
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, tonsInferred: true, cite: { book: battletechnologyBook("15"), page: 53 } },
+    items: [{ id: "dual-cockpit-seat-is", name: "Dual Cockpit (second seat)", aliases: ["Dual Cockpit"], tons: 3, slots: 0, availability: [{ from: 2780 }] }],
+  },
   // The vehicle gear of the Athena (issue 08, p. 51: a weight and nothing else), and the bays of the Iroquois transport (issue 09, p. 45: 7 tons) and the Lifesaver (p. 46: 3.5 tons),
   // each weighed by the size the sheet gives. The slot count is a placeholder; no year is printed, so the floor is the one every other vehicle item of the catalog has (1950), inferred.
   {
