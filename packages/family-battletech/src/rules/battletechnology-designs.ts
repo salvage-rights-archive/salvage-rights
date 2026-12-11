@@ -12,7 +12,7 @@ import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
 import { rulesetOf } from "../data/rulesets";
-import { MAGAZINE_DESIGNS, issueInUniverseYear, issueYear, magazineDesignId, magazineEditionsOf } from "../data/battletechnology-designs";
+import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, issueYear, magazineDesignId, magazineEditionsOf } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { battletechnologyBook } from "../data/battletechnology-books";
 
@@ -34,6 +34,7 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
     engine: { type: spec.engineType ?? "standard", rating: spec.engine },
     heatSinks: { type: spec.heatSinkType ?? "single", count: spec.heatSinks },
     ...(spec.structure === undefined ? {} : { structure: spec.structure }),
+    ...(spec.armorType === undefined ? {} : { armorType: spec.armorType }),
     ...arms,
     armor: spec.armor,
     mounts: placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: 0, heatSinks: spec.heatSinks - (spec.sinksUnplaced ?? 0), engine: spec.engine, sinkId: sinks, sideEngine: spec.engineType === "xl" ? 3 : 0, ...arms }),
@@ -43,7 +44,7 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
   if (spec.myomer !== undefined) record.chassis.myomer = spec.myomer;
   const nameOf = (id: string): string => catalog.rowFor(id, editionId)?.name ?? catalog.byId(id)?.name ?? id;
   const splitId = mountIds();
-  for (const [equipmentId, location, slot, other, otherSlot, otherSlots] of spec.split ?? []) {
+  for (const [equipmentId, location, slot, other, otherSlot, otherSlots, spread] of spec.split ?? []) {
     record.mounts.push({
       id: `${splitId(equipmentId)}-split`,
       equipmentId,
@@ -52,6 +53,7 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
       location: location as Mount["location"],
       slot,
       split: { location: other as NonNullable<Mount["location"]>, slot: otherSlot, slots: otherSlots },
+      ...(spread === undefined ? {} : { spread: spread.map((part) => ({ location: part.location as NonNullable<Mount["location"]>, slot: part.slot, slots: part.slots })) }),
     });
   }
   for (let i = 0; i < (spec.sinksUnplaced ?? 0); i++) {
@@ -72,10 +74,11 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
       });
     }
   }
-  // The structure type's slots go into what the sheet's items leave free (the sheet places none); what finds no slot stays unplaced.
-  if (spec.structure !== undefined) {
-    setPartType(record, "structure", spec.structure);
-    for (const mount of record.mounts.filter((one) => one.part === "structure")) {
+  // The structure's and the armor's slots go into what the sheet's items leave free (the sheet places none); what finds no slot stays unplaced.
+  for (const [part, type] of [["structure", spec.structure], ["armor", spec.armorType]] as const) {
+    if (type === undefined) continue;
+    setPartType(record, part, type);
+    for (const mount of record.mounts.filter((one) => one.part === part)) {
       const { slots } = layout(record, catalog.factsOf);
       for (const [location, cells] of Object.entries(slots) as [NonNullable<Mount["location"]>, { kind: string }[]][]) {
         const free = cells.findIndex((cell) => cell.kind === "empty");
@@ -114,7 +117,7 @@ const vehicleRecord = (spec: MagazineVehicleSpec, editionId: string, catalog: Ca
   });
   record.engine = { type: spec.engine };
   record.turret = spec.turret;
-  record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };
+  record.armor = { type: spec.armorType ?? "standard", tons: spec.armorTons, points: { ...spec.armor } };
   record.heatSinks = { count: spec.heatSinks };
   const idOf = mountIds();
   record.mounts = spec.mounts.map(([equipmentId, location, tons]) => ({
@@ -133,7 +136,7 @@ const vehicleRecord = (spec: MagazineVehicleSpec, editionId: string, catalog: Ca
 
 /** One of the magazine's designs, as a unit of `editionId`, found by the id the list offers. */
 export function magazineDesignOf(designId: string, editionId: string, catalog: Catalog): MechRecord | VehicleRecord {
-  const spec = MAGAZINE_DESIGNS.find((one) => magazineDesignId(one) === designId);
+  const spec = ALL_MAGAZINE_DESIGNS.find((one) => magazineDesignId(one) === designId);
   if (spec === undefined) throw new Error(`${designId}: not one of the magazine's designs`);
   return spec.family === "vehicle" ? vehicleRecord(spec, editionId, catalog) : mechRecord(spec, editionId, catalog);
 }
