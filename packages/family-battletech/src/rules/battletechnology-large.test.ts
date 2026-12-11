@@ -69,11 +69,15 @@ describe("the printed figures", () => {
 });
 
 describe("which editions offer them", () => {
-  it("is canon and OFFICIAL as printed in BattleSpace alone, apocryphal in every later edition that can hold it, and absent from the books before", () => {
+  it("is canon and OFFICIAL in the FASA-era books printed from the issue year (BattleSpace as printed, AeroTech 2 converted), apocryphal in the later ones, and absent from the books before", () => {
     for (const one of [lorelei, falconhurst]) {
       const { canon, apocryphal } = magazineLargeEditionsOf(one);
-      expect(canon).toEqual(["battlespace"]);
-      expect(apocryphal).toEqual(["aerotech2", "aerotech2-revised", "tw-tm-so"]);
+      expect(canon).toEqual(["battlespace", "aerotech2"]);
+      expect(apocryphal).toEqual(["aerotech2-revised", "tw-tm-so"]);
+      const at2 = build("aerotech2", one);
+      expect(aeroOfficialState(at2)).toMatchObject({ official: true, page: one.page });
+      expect(at2.rulesLevel).toBeUndefined();
+      expect(aeroMagazineList("aerotech2").find((design) => design.id === magazineDesignId(one))).not.toMatchObject({ apocryphal: true });
       const official = build("battlespace", one);
       expect(aeroOfficialState(official)).toMatchObject({ official: true, page: one.page });
       expect(official.official?.book).toContain("BattleTechnology");
@@ -82,7 +86,7 @@ describe("which editions offer them", () => {
         expect(row).toMatchObject({ official: false, apocryphal: true });
         const converted = build(edition, one);
         expect(converted.official).toBeUndefined();
-        expect(converted.rulesLevel).toBe(edition === "tw-tm-so" ? "licensed-noncanon" : undefined);
+        expect(converted.rulesLevel).toBe("licensed-noncanon");
         expect(converted.notes.notHeld).toContain("flagged as printed on the BattleSpace section");
       }
     }
@@ -129,9 +133,9 @@ describe("the later editions' conversion", () => {
       expect(jump.mounts.map((mount) => mount.arc)).not.toContain("RB");
       expect(jump.thrust.safe).toBe(0.2);
       const war = build(edition, falconhurst);
-      // (1000 + 800/3 + 80) / 10 and so on, fractions up; Right Side and Left Side are the Command sides, the Fore sides.
+      // (1000 + 800/3 + 80) / 10 and so on, fractions up; Right Side and Left Side are the broadsides.
       expect(war.armor.points).toEqual({ NO: 135, FR: 115, FL: 115, AR: 115, AL: 115, AF: 107 });
-      expect([...new Set(war.mounts.map((mount) => mount.arc))].sort()).toEqual(["FL", "FR", "NO"]);
+      expect([...new Set(war.mounts.map((mount) => mount.arc))].sort()).toEqual(["LB", "NO", "RB"]);
       expect(war.mounts.filter((mount) => mount.name.includes("45"))).toHaveLength(4);
       expect(war.si).toBe(80);
       for (const record of [jump, war]) {
@@ -156,5 +160,35 @@ describe("export", () => {
     const file = toAeroBlk(record, catalog);
     expect(file.text).not.toMatch(/laser|gauss|ppc|lrm/i);
     expect(file.text).toContain("<armor>\n0\n0\n0\n0\n0\n0\n</armor>");
+  });
+});
+
+describe("the Falconhurst sides", () => {
+  it("reads the Right Side and Left Side lists as broadsides: the page's 2 NAC/20, Barracuda, NL/45 and medium naval PPC on each side, in the RBS and LBS arcs", () => {
+    const bs = build("battlespace", falconhurst).bs!;
+    for (const arc of ["RBS", "LBS"]) {
+      const bays = bs.bays.filter((bay) => bay.arc === arc);
+      expect(bays.length, arc).toBeGreaterThan(0);
+    }
+    expect(bs.bays.some((bay) => bay.arc === "FR" || bay.arc === "FL")).toBe(false);
+    const sides = falconhurst.locations.filter((location) => location.arc === "RBS" || location.arc === "LBS");
+    expect(sides.map((location) => sum(location.weapons))).toEqual([5, 5]);
+  });
+});
+
+describe("the record year", () => {
+  it("is never null: every magazine aero design in every edition that offers it carries the in-universe year of its issue", () => {
+    const seen: string[] = [];
+    for (const edition of AERO_EDITIONS) {
+      const builder = aeroReadyMadeBuilder(edition.id);
+      for (const design of aeroMagazineList(edition.id)) {
+        const record = builder!(design.id, catalog);
+        expect(record.year, `${edition.id} ${design.id}`).not.toBeNull();
+        seen.push(`${edition.id}/${design.id}`);
+      }
+    }
+    expect(seen.some((id) => id.startsWith("aerotech2/") && id.endsWith("-12-stc-13"))).toBe(true);
+    expect(seen.some((id) => id.startsWith("battlespace/") && id.includes("-12-"))).toBe(true);
+    expect(build("battlespace", falconhurst).year).toBe(3046);
   });
 });
