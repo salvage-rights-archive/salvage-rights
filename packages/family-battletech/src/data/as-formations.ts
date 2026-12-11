@@ -95,6 +95,8 @@ export interface AsUnitTest {
   role?: string[];
   move?: number;
   ground?: number;
+  /** The best move of any mode is at most this many inches (a unit that cannot go faster than a Walk of 4 is 8). */
+  maxMove?: number;
   jump?: number;
   armor?: number;
   dmg?: { s?: number; m?: number; l?: number };
@@ -150,6 +152,15 @@ export interface AsFormationType {
   bonus: AsBonus;
   /** Unit type codes the formation is built of; absent means any. */
   types?: string[];
+  /**
+   * The book the formation is printed in when it is not Alpha Strike: Commander's Edition; `page` and `bonus.page` are then pages of this
+   * book. `note` is a short remark on the printing (an errata that changes the figure, or a conflict between books).
+   */
+  source?: { book: string; note?: string };
+  /** A faction, side or era the formation is printed for. The force does not record a faction or a year, so this is shown, never checked. */
+  limits?: { label: string };
+  /** Requirements the card cannot show (an armor total in Classic terms, a count of units, a model match): the player confirms them. */
+  confirm?: string[];
 }
 
 const t = (test: AsUnitTest): AsUnitTest => test;
@@ -160,12 +171,15 @@ const STRIKER_BONUS: AsBonus = { page: 118, names: ["Speed Demon"] };
 const ASSAULT_BONUS: AsBonus = { page: 118, names: ["Demoralizer", "Multi-Tasker"], choose: true };
 const RECON_BONUS: AsBonus = { page: 119, names: SPA_CHOICE_RECON, choose: true };
 const PURSUIT_BONUS: AsBonus = { page: 120, names: ["Blood Stalker"] };
+const CO = "Campaign Operations";
+const COND = { book: CO, note: "Errata v5.0 is the newest; it changes only the Light Fire Lance and the Pursuit Lance." } as const;
+const INFANTRY_TYPES = ["BA", "CI"];
 const GROUND = ["BM", "IM", "PM", "CV", "SV", "BA", "CI"];
 const FIGHTERS = ["AF", "CF"];
 const R = { sniper: "Sniper", brawler: "Brawler", skirmisher: "Skirmisher", missile: "Missile Boat", scout: "Scout", striker: "Striker", jugg: "Juggernaut" };
 
 /** The ground formation types of pp. 117-121 and the aerospace types of pp. 122-123, in the book's order. */
-export const AS_FORMATIONS: AsFormationType[] = [
+const ASCE_FORMATIONS: AsFormationType[] = [
   {
     id: "battle", name: "Battle Lance", line: "ground", page: 117, ideal: R.brawler, bonus: BATTLE_BONUS,
     requires: [
@@ -353,6 +367,103 @@ export const AS_FORMATIONS: AsFormationType[] = [
   },
 ];
 
+const MARIK = { label: "House Marik forces only" };
+const OTHER_BOOKS: AsFormationType[] = [
+  {
+    id: "anti-mech", name: "Anti-'Mech Lance", line: "ground", page: 61, source: COND, bonus: { page: 61, names: ["Distracting Swarm"] },
+    requires: [{ k: "all", test: t({ type: INFANTRY_TYPES }) }],
+  },
+  {
+    id: "assault-anvil", name: "Anvil Lance", line: "ground", page: 62, source: COND, ideal: R.jugg, limits: MARIK, bonus: { page: 62, names: ["Cluster Hitter", "Sandblaster"] },
+    confirm: ["Every unit has at least 105 points of armor in Classic terms; the book prints no Alpha Strike figure for it."],
+    requires: [
+      { k: "all", test: t({ size: { min: 2 } }) },
+      { k: "share", pct: 50, test: t({ special: ["AC", "LRM", "SRM"] }) },
+    ],
+  },
+  {
+    id: "assault-hunter", name: "Hunter Lance", line: "ground", page: 62, source: COND, ideal: "Ambusher", bonus: { page: 62, names: ["Combat Intuition"] },
+    requires: [{ k: "share", pct: 50, test: t({ role: ["Ambusher", R.jugg] }) }],
+  },
+  {
+    id: "battle-rifle", name: "Rifle Lance", line: "ground", page: 63, source: { book: CO, note: "Force Manual: Davion p. 82 words it in Alpha Strike terms (Size 2 or 3, AC or FLK, Move 8); the half with autocannon is read here of the whole lance." }, limits: { label: "House Davion forces only" },
+    bonus: { page: 63, names: ["Sandblaster", "Weapon Specialist"] },
+    requires: [
+      { k: "share", pct: 75, test: t({ size: { min: 2, max: 3 } }) },
+      { k: "share", pct: 50, test: t({ special: ["AC", "FLK"] }) },
+      { k: "all", test: t({ move: 8 }) },
+    ],
+  },
+  {
+    id: "battle-berserker", name: "Berserker/Close Combat Lance", line: "ground", page: 63, source: COND, adds: "battle", bonus: { page: 63, names: ["Swordsman", "Zweihander"], choose: true },
+    requires: [],
+  },
+  {
+    id: "command-order", name: "Order Lance", line: "ground", page: 63, source: COND, limits: { label: "House Kurita forces only" }, bonus: { page: 63, names: ["Tactical Genius", "Antagonizer", "Sniper", "Iron Will", "Speed Demon"] },
+    confirm: ["Every unit is the same Size and the same chassis and model (Force Manual: Kurita words it as the same Size and model)."],
+    requires: [{ k: "count", n: 1, test: t({ officer: true }) }],
+  },
+  {
+    id: "fire-light", name: "Light Fire Lance", line: "ground", page: 64, source: { book: CO, note: "Errata v5.0 sets the share at 50 percent; the printed book and errata v4.0 say 75 percent. Force Manual: Davion p. 82 already printed 50." }, bonus: { page: 64, names: ["Coordinated Fire Support"] },
+    requires: [
+      { k: "none", test: t({ size: { min: 3 } }) },
+      { k: "share", pct: 50, test: t({ role: [R.missile, R.sniper] }) },
+    ],
+  },
+  {
+    id: "security", name: "Security Lance", line: "ground", page: 65, source: COND, bonus: { page: 65, names: ["Environmental Specialist", "Terrain Master", "Speed Demon"] },
+    requires: [
+      { k: "count", n: 1, test: t({ role: [R.scout, R.striker] }) },
+      { k: "count", n: 1, test: t({ role: [R.sniper, R.missile] }) },
+      { k: "count", n: 0, max: 1, test: t({ size: { min: 4 } }) },
+    ],
+  },
+  {
+    id: "striker-hammer", name: "Hammer Lance", line: "ground", page: 66, source: COND, ideal: R.striker, limits: MARIK, bonus: { page: 66, names: ["Jumping Jack", "Speed Demon"] },
+    requires: [{ k: "all", test: t({ move: 10 }) }],
+  },
+  {
+    id: "striker-horde", name: "Horde", line: "ground", page: 66, source: { book: CO, note: "Force Manual: Kurita p. 87 words the damage cap in Alpha Strike terms (no figure above 2); its Classic bracket there says 20 where Campaign Operations says 10." },
+    bonus: { page: 66, names: ["Swarm"] },
+    confirm: ["The group holds 5 to 10 units."],
+    requires: [
+      { k: "all", test: t({ size: { min: 1, max: 1 } }) },
+      { k: "none", test: t({ or: [{ dmg: { s: 3 } }, { dmg: { m: 3 } }, { dmg: { l: 3 } }] }) },
+    ],
+  },
+  {
+    id: "striker-ranger", name: "Ranger Lance", line: "ground", page: 66, source: { book: CO, note: "The text sits on printed p. 66; the Formations Table gives p. 67." }, ideal: R.skirmisher, bonus: { page: 66, names: ["Terrain Master"] },
+    requires: [{ k: "none", test: t({ size: { min: 4 } }) }],
+  },
+  {
+    id: "urban-combat", name: "Urban Combat Lance", line: "ground", page: 67, source: COND, ideal: "Ambusher", bonus: { page: 67, names: ["Street Fighter", "Urban Guerrilla"] },
+    requires: [
+      { k: "share", pct: 50, test: t({ or: [{ jump: 1 }, { type: INFANTRY_TYPES }] }) },
+      { k: "share", pct: 50, test: t({ maxMove: 8 }) },
+    ],
+  },
+  {
+    id: "guard", name: "Guard Lance", line: "ground", page: 11, source: { book: "Turning Points: War of 3039 - Vega" }, limits: { label: "listed for House Steiner in the War of 3039 setting" }, bonus: { page: 11, names: ["Terrain Master"] },
+    requires: [
+      { k: "none", test: t({ size: { min: 4 } }) },
+      { k: "all", test: t({ maxMove: 8 }) },
+    ],
+  },
+  {
+    id: "phalanx-star", name: "Phalanx Star", line: "ground", page: 27, source: { book: "Battle of Tukayyid", note: "Errata v4.0 replaces the printed Float Like a Butterfly points with the units at setup plus 2." }, limits: { label: "Clan only (named for Diamond Shark, Ghost Bear and Steel Viper), Battle of Tukayyid era" },
+    bonus: { page: 27, names: ["Float Like a Butterfly"] },
+    confirm: ["At least two different unit types among the units (BM, CV, BA)."],
+    requires: [{ k: "count", n: 2, test: t({ type: ["BM", "CV"] }) }],
+  },
+  {
+    id: "rogue-star", name: "Rogue Star", line: "ground", page: 27, source: { book: "Battle of Tukayyid" }, limits: { label: "Clan only (Clan Wolf listed), Battle of Tukayyid era" }, bonus: { page: 27, names: ["Combat Intuition"] },
+    requires: [{ k: "same", n: 2, test: t({}) }],
+  },
+];
+
+/** The formation types of Commander's Edition first, then those other books print, each with its own book and page. */
+export const AS_FORMATIONS: AsFormationType[] = [...ASCE_FORMATIONS, ...OTHER_BOOKS];
+
 /**
  * The three formations that sit on top of another one (p. 121): a group meets one of these and its base formation at once. `excludes` are the
  * unit types left out when the base formation is checked, so the base formation is met by the other units alone. The Mechanized and Nova
@@ -367,16 +478,15 @@ export interface AsOverlay {
   bonus: AsBonus;
 }
 
-const INFANTRY = ["BA", "CI"];
-const COMBINED: AsReq[] = [{ k: "count", n: 1, test: t({ type: INFANTRY }) }, { k: "carry" }];
+const COMBINED: AsReq[] = [{ k: "count", n: 1, test: t({ type: INFANTRY_TYPES }) }, { k: "carry" }];
 
 export const AS_OVERLAYS: AsOverlay[] = [
-  { id: "mechanized", name: "Mechanized", page: 121, excludes: INFANTRY, requires: COMBINED, bonus: { page: 121, names: [] } },
-  { id: "nova", name: "Nova", page: 121, excludes: INFANTRY, requires: COMBINED, bonus: { page: 121, names: [] } },
+  { id: "mechanized", name: "Mechanized", page: 121, excludes: INFANTRY_TYPES, requires: COMBINED, bonus: { page: 121, names: [] } },
+  { id: "nova", name: "Nova", page: 121, excludes: INFANTRY_TYPES, requires: COMBINED, bonus: { page: 121, names: [] } },
   {
     id: "air-lance", name: "Air Lance", page: 121, excludes: FIGHTERS, bonus: { page: 121, names: [] },
     requires: [
-      { k: "none", test: t({ type: INFANTRY }) },
+      { k: "none", test: t({ type: INFANTRY_TYPES }) },
       { k: "count", n: 2, max: 2, test: t({ type: FIGHTERS }) },
       { k: "same", n: 2, test: t({ type: FIGHTERS }) },
     ],
