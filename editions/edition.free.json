@@ -1,8 +1,7 @@
 {
   "id": "free",
   "families": [
-    "battletech",
-    "ten-thousand-fleets"
+    "battletech"
   ],
   "allowLicenses": [
     "Apache-2.0",
