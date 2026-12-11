@@ -51,6 +51,7 @@ import CalculatorPanel from "./editor/CalculatorPanel";
 import LamModesPanel from "./editor/LamModesPanel";
 import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
+import RefitPanel from "./editor/RefitPanel";
 import { CompliancePanel, OfficialBadge, OfficialPanel } from "./editor/Marks";
 import { standardCompliance } from "../rules/official";
 import { printCorrectionsOf } from "../rules/ready-made-print-corrections";
@@ -927,6 +928,8 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
       <div className="bt-editor__side">
         <FindingsPanel findings={findings} targetOf={targetOf} onChoose={focusTarget} />
+        {/* What the changes since the last save would be as a refit of a built 'Mech. An OmniMech chassis has no single version to compare, so it shows none. */}
+        {savedDoc !== undefined && !isChassis(savedDoc) && !chassis && dirty && <RefitPanel before={savedDoc} after={record} catalog={catalog} />}
         {/* The Gothic books name no Official mark and no tournament check, so Gothic records show neither (hide, do not mark). */}
         {/* An edition whose book marks no levels has no Standard to verify against and no year to date the items by: the tournament check is of the current editions. */}
         {!gothic && asksLevels(ruleset) && namesEras(ruleset) && <CompliancePanel compliance={compliance} targetOf={targetOf} onChoose={focusTarget} />}
