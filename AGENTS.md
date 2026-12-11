@@ -61,6 +61,24 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
   mines, the cockpit, boarding, corridor and convoy layers, and the atlas — is on `main` too.
 - `npm run check` passes: typecheck, lint, the whole test suite, edition gates, and both builds.
 
+## Shared tables (11 December 2026)
+
+- `packages/shared/src/table.ts` is the contract: two seats, a view, an action and a result; the state carries a seed
+  so both devices roll the same dice. `table-room.ts` holds the code, the seat and the version rules.
+- Each game's rules are one module in `packages/family-battletech/src/table/games/` (`classic.ts`, `alpha-strike.ts`,
+  `rpg.ts`, `succession.ts`), with tests beside them. `games/index.ts` gives the page one shape for all four.
+- The app is published on FreeBuff Sites and on GitHub Pages, and only the FreeBuff site keeps tables. A page tries
+  the servers it knows in turn (`src/table/servers.ts`, saved for an hour), and `/api/table/health` tells it which
+  answer. The browser policy names the server too (`packages/host/vite/csp-plugin.ts`), and the Worker names the sites
+  that may call it (`OTHER_APP_ORIGINS`).
+- `ui/table/TablePage.tsx` is the one page: start or join a room with a five-character code, read the table every
+  2.5 s, take an action. `ui/table/*TablePage.tsx` are the four route entries, at `<game>/shared-table`.
+- `deploy/sites/worker.js` is the server: `/api/table/new|join|state|action|reset`, rooms in D1 (binding `DB`), a
+  seat's token kept as its SHA-256, and a write only on the version the device read. Publish steps:
+  `deploy/sites/README.md`.
+- Succession Wars is now a ready game with a home page and a shared table. Games are text tables, not maps: the
+  war-room game lists worlds and pays for attacks rather than drawing the Inner Sphere.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**
@@ -76,7 +94,9 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 ## Next task
 
 1. Playtest the four starter scenarios and tune Requisition, DR stress and the turn limits from actual games.
-2. Online multiplayer is the procedure still deliberately missing. Sight lines, arcs, three-dimensional space
+2. Online multiplayer exists for the BattleTech family: one shared table per game (Classic, Alpha Strike, the
+   MechWarrior RPG and Succession Wars), kept by the Worker in `deploy/sites/worker.js` with D1. The Ten Thousand
+   Fleets side still has none. Sight lines, arcs, three-dimensional space
    movement, boarding and the fleet layer are in code; the first-person layers are designed in
    `docs/ten-thousand-fleets/16-first-person.md`, the fleet in `18-fleet-combat.md`. The fleet layer's next step is
    vectors — a heading and a closing rate, so a shot can strike a side section and the ark can use its broadside.
