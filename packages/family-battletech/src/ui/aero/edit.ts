@@ -8,7 +8,7 @@ import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelRow, techBaseChoices 
 import { DEFAULT_AERO_EDITION, FIGHTER_FIGURES, aeroTechBases, aeroTypesFor, figureOf } from "../../data/aero";
 import type { AeroType, AeroTypeRow } from "../../data/aero";
 import { sheetProfileFor } from "../../data/aero-sheet";
-import { aeroWeaponOffered, ammoRowOf } from "../../data/aero-weapons";
+import { aeroOtherOffered, aeroWeaponOffered, ammoRowOf } from "../../data/aero-weapons";
 import type { UnitId } from "../../data/units";
 import { fighterKind, locationsOf, newAeroRecord, vesselGroup } from "../../rules/aero";
 import type { AeroMount, AeroRecord } from "../../rules/aero";
@@ -204,7 +204,7 @@ export function offeredEquipment(record: AeroRecord, catalog: Catalog, everythin
       // The AR10 fires the three standard capital missiles, each with a round of its own name.
       if (/^ar-10-launcher-/.test(base.id) && narrow(base)) for (const missile of ["killer-whale", "white-shark", "barracuda"]) ammoOf.add(`ammo-ar-10-${missile}-${base.techBase === "clan" ? "clan" : "is"}`);
       if (narrow(base)) out.push(seen(base));
-    } else if (base.kind === "other" && current && mountableOn(base, unit) && narrow(base)) out.push(seen(base));
+    } else if (base.kind === "other" && (current || aeroOtherOffered(edition, base.id)) && mountableOn(base, unit) && narrow(base)) out.push(seen(base));
   }
   for (const base of catalog.all()) if (base.kind === "ammunition" && (ammoOf.has(base.id) || base.id === keep)) out.push(seen(base));
   return out;
