@@ -147,7 +147,7 @@ export default function UseAsPilot({ conversion }: { conversion: Conversion | un
   const nothingSaved = loaded && choices.length === 0;
   return (
     <section className="bt-section" aria-labelledby="rpg-use">
-      <h2 id="rpg-use">Use as pilot</h2>
+      <h3 id="rpg-use">Use as pilot</h3>
       <fieldset className="rpg-kind">
         <legend>Put the figures on</legend>
         {(

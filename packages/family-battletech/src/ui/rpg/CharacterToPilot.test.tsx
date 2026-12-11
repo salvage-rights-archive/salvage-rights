@@ -2,48 +2,83 @@ import "fake-indexeddb/auto";
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
-import { MemoryRouter } from "react-router";
+import { MemoryRouter, Route, Routes } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { newAsForce } from "../../rules/as-force";
 import { newAsUnit } from "../../rules/as-unit";
 import { bipedRecord } from "../../rules/fixtures";
 import { openAsStorage } from "../as/storage";
 import { openFamilyStorage } from "../storage";
-import CharacterToPilotPage from "./CharacterToPilotPage";
+import RpgBookPage from "./RpgBookPage";
+import RpgHomePage from "./RpgHomePage";
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
 });
 afterEach(cleanup);
 
-const renderPage = () =>
+const renderPage = (book = "mw1") =>
   render(
-    <MemoryRouter>
-      <CharacterToPilotPage />
+    <MemoryRouter initialEntries={[`/battletech/mechwarrior-rpg/${book}`]}>
+      <Routes>
+        <Route path="/battletech/mechwarrior-rpg/home" element={<RpgHomePage />} />
+        <Route path="/battletech/mechwarrior-rpg/:id" element={<RpgBookPage />} />
+      </Routes>
     </MemoryRouter>,
   );
 const figure = (name: string) => screen.getByText(name, { selector: "dt" }).closest("div") as HTMLElement;
 
 describe("Character to pilot", () => {
-  it("works the figures of the book chosen, with the page of each, and follows a change of book", async () => {
-    const user = userEvent.setup();
+  it("shows the book's name, publisher, year and printing, and works its figures with the page of each", () => {
     renderPage();
-    expect(screen.getByRole("heading", { level: 1, name: "Character to pilot" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 1, name: "MechWarrior, First Edition" })).toBeTruthy();
+    const about = screen.getByRole("region", { name: "About this book" });
+    expect(about.textContent).toContain("FASA");
+    expect(about.textContent).toContain("1986");
+    expect(about.textContent).toContain("FASA 1607");
+    expect(screen.queryByLabelText("Which book is the character from?")).toBeNull();
     // MechWarrior 1st Edition, DEX 6 and LRN 6 with level 1: 9 - 1 = 8 for both, and the Alpha Strike rule gives (8 + 8) / 2 = 8.
     expect(within(figure("Gunnery")).getByText("8", { selector: "strong" })).toBeTruthy();
     expect(figure("Gunnery").textContent).toContain("MechWarrior, First Edition (FASA 1607, 1986), pp. 10, 11, 12, 90");
     expect(figure("Alpha Strike Skill").textContent).toContain("Alpha Strike: Commander's Edition (2024 printing), p. 29");
-    await user.selectOptions(screen.getByLabelText("Which book is the character from?"), "atow");
+  });
+
+  it("gives each of the other books its own page and figures", () => {
+    renderPage("atow");
+    expect(screen.getByRole("heading", { level: 1, name: "A Time of War" })).toBeTruthy();
+    expect(screen.getByRole("region", { name: "About this book" }).textContent).toContain("Catalyst Game Labs");
+    expect(screen.getByRole("region", { name: "About this book" }).textContent).toContain("2022 corrected third printing");
     expect(within(figure("Gunnery")).getByText("4", { selector: "strong" })).toBeTruthy();
     expect(figure("Gunnery").textContent).toContain("A Time of War");
-    await user.selectOptions(screen.getByLabelText("Which book is the character from?"), "destiny");
+    cleanup();
+    renderPage("destiny");
+    expect(screen.getByRole("heading", { level: 1, name: "MechWarrior: Destiny" })).toBeTruthy();
     expect(figure("Alpha Strike Skill").textContent).toContain("p. 175");
+  });
+
+  it("opens six cards from the RPG home, one page for each book, and says so for a book that is not one", async () => {
+    const user = userEvent.setup();
+    renderPage("home");
+    const cards = within(screen.getByRole("list")).getAllByRole("listitem");
+    expect(cards.map((card) => within(card).getByRole("heading", { level: 3 }).textContent)).toEqual([
+      "MechWarrior, First Edition",
+      "MechWarrior, Second Edition",
+      "MechWarrior, Third Edition",
+      "Classic BattleTech RPG",
+      "A Time of War",
+      "MechWarrior: Destiny",
+    ]);
+    expect(within(cards[3] as HTMLElement).getByRole("link", { name: "Open Classic BattleTech RPG" }).getAttribute("href")).toBe("/battletech/mechwarrior-rpg/classic-rpg");
+    await user.click(within(cards[2] as HTMLElement).getByRole("link", { name: "Open MechWarrior, Third Edition" }));
+    expect(screen.getByRole("heading", { level: 1, name: "MechWarrior, Third Edition" })).toBeTruthy();
+    cleanup();
+    renderPage("nonsense");
+    expect(screen.getByRole("alert").textContent).toContain("not one of the MechWarrior RPG books");
   });
 
   it("shows a Gunnery for each weapon type in the Third Edition, marks the one on the sheet and says where the book's example differs", async () => {
     const user = userEvent.setup();
-    renderPage();
-    await user.selectOptions(screen.getByLabelText("Which book is the character from?"), "mw3");
+    renderPage("mw3");
     await user.selectOptions(screen.getByLabelText("Gunnery/Laser/Humanoid skill bonus"), "6");
     await user.selectOptions(screen.getByLabelText("Gunnery/Ballistic/Humanoid skill bonus"), "3");
     const list = screen.getByRole("list", { name: "Gunnery for each weapon type" });
@@ -103,10 +138,9 @@ describe("Character to pilot", () => {
     await storage.save(unit);
     const force = { ...newAsForce("f1", "Red lance"), members: [{ unitId: "u1", skill: 4 }] };
     await storage.saveForce(force);
-    renderPage();
+    renderPage("atow");
     await user.click(screen.getByRole("radio", { name: "A saved Alpha Strike unit" }));
     // A Time of War, Gunnery level 4 and Piloting 3 is Gunnery 4 and Piloting 5: the average, rounded down, is 4; use level 6 and 6 for a 2.
-    await user.selectOptions(screen.getByLabelText("Which book is the character from?"), "atow");
     for (const label of ["Gunnery/'Mech skill level", "Piloting/'Mech skill level"]) {
       await user.clear(screen.getByLabelText(label));
       await user.type(screen.getByLabelText(label), "6");
