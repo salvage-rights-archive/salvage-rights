@@ -4,8 +4,10 @@ import { haldenCrossing } from "./sample-maps";
 import {
   FACINGS,
   addUnit,
+  bodyOf,
   facingAngle,
   facingLabel,
+  kindLabel,
   normaliseFacing,
   placementProblem,
   readBoard,
@@ -13,6 +15,7 @@ import {
   turn,
   turnUnit,
   unitAt,
+  weightOf,
   withoutUnit,
   type BoardUnit,
 } from "./units";
@@ -30,6 +33,7 @@ const unit = (patch: Partial<BoardUnit> = {}): BoardUnit => ({
   column: red.column,
   row: red.row,
   facing: 0,
+  role: "mech",
   ...patch,
 });
 
@@ -51,6 +55,45 @@ describe("a unit's facing", () => {
     expect(normaliseFacing(7)).toBe(1);
     expect(normaliseFacing(-1)).toBe(5);
     expect(normaliseFacing(2.7)).toBe(2);
+  });
+});
+
+describe("what a unit is", () => {
+  it("reads a 'Mech's weight class from its tonnage, by the Classic ranges", () => {
+    expect([20, 35, 40, 55, 60, 75, 80, 100].map(weightOf)).toEqual([
+      "light",
+      "light",
+      "medium",
+      "medium",
+      "heavy",
+      "heavy",
+      "assault",
+      "assault",
+    ]);
+  });
+
+  it("reads a quad, a tripod and a LAM from the record's own words", () => {
+    expect(bodyOf("quad")).toBe("quad");
+    expect(bodyOf("Tripod")).toBe("tripod");
+    expect(bodyOf("LAM")).toBe("lam");
+    expect(bodyOf("biped")).toBe("biped");
+    expect(bodyOf(undefined)).toBe("biped");
+  });
+
+  it("says a unit's kind in words, for the board and the list", () => {
+    expect(kindLabel({ role: "mech", weight: "heavy", body: "quad" })).toBe("heavy quad 'Mech");
+    expect(kindLabel({ role: "mech", weight: "light" })).toBe("light 'Mech");
+    expect(kindLabel({ role: "vtol", weight: "light" })).toBe("light VTOL");
+    expect(kindLabel({ role: "artillery", weight: "assault" })).toBe("assault artillery");
+    expect(kindLabel({ role: "infantry" })).toBe("infantry");
+  });
+
+  it("keeps the role, weight and body it was given, and reads an old board as 'Mechs", () => {
+    const kept = readBoard(map, { units: [{ ...unit(), role: "vehicle", weight: "assault", body: "lam" }] });
+    expect(kept.units[0]).toMatchObject({ role: "vehicle", weight: "assault", body: "lam" });
+    const old = { id: "m1", name: "Stinger STG-3R", tons: 20, side: 0, column: red.column, row: red.row, facing: 0 };
+    expect(readBoard(map, { units: [old] }).units[0]).toMatchObject({ role: "mech" });
+    expect(readBoard(map, { units: [{ ...unit(), role: "submarine" }] }).units[0]?.role).toBe("mech");
   });
 });
 

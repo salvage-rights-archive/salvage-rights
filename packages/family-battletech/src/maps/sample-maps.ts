@@ -265,5 +265,181 @@ export function dustBasin(): MapFile {
   };
 }
 
+/**
+ * Tycho Scarp: an airless field of dust and craters, cut by a scarp that is climbed at one break. 16 by 10. Red starts on
+ * the west edge, Blue on the east.
+ */
+export function tychoScarp(): MapFile {
+  let map = emptyMap("Tycho Scarp", 16, 10);
+  // The scarp, two levels high, with one break that climbs it.
+  map = paint(map, area(map, 9, 1, 9, 5), "cliff", 2);
+  map = paint(map, area(map, 9, 7, 9, 10), "cliff", 2);
+  map = paint(map, area(map, 8, 4, 10, 4), "cliff", 2);
+  map = paint(map, [{ column: 9, row: 6 }], "rough", 1);
+  // Craters on the open regolith.
+  map = paint(map, area(map, 3, 3, 4, 4), "crater");
+  map = paint(map, [{ column: 12, row: 2 }, { column: 13, row: 2 }, { column: 12, row: 3 }], "crater");
+  map = paint(map, area(map, 6, 7, 7, 8), "crater");
+  map = paint(map, [{ column: 13, row: 8 }], "crater");
+  // Broken rock at the scarp's foot.
+  map = paint(map, area(map, 7, 3, 7, 4), "rough", 1);
+  map = paint(map, area(map, 10, 6, 11, 7), "rough", 1);
+  map = paint(map, [{ column: 2, row: 7 }, { column: 3, row: 7 }], "rubble");
+  return {
+    ...map,
+    deploy: [
+      { name: "Red", hexes: startHexes(map, [1, 2, 3]) },
+      { name: "Blue", hexes: startHexes(map, [14, 15, 16]) },
+    ],
+    notes:
+      "An airless field of dust and craters: no water is on this map. The scarp is impassable except at the break at column 9, row 6, which climbs one level.",
+  };
+}
+
+/**
+ * Grid Nine: three avenues and three cross streets cut a city block into towers, low sheds, a park and rubble.
+ * 16 by 12. Red starts on the north edge, Blue on the south.
+ */
+export function gridNine(): MapFile {
+  let map = emptyMap("Grid Nine", 16, 12);
+  // The streets: three avenues down the map and three cross streets across it.
+  for (const at of [4, 9, 14]) map = paint(map, area(map, at, 1, at, 12), "road");
+  for (const row of [3, 6, 9]) map = paint(map, area(map, 1, row, 16, row), "road");
+  // The blocks: towers at three and four levels, sheds at two.
+  map = paint(map, area(map, 1, 1, 3, 2), "building", 3);
+  map = paint(map, area(map, 5, 1, 8, 2), "building", 4);
+  map = paint(map, area(map, 10, 1, 13, 2), "building", 3);
+  map = paint(map, area(map, 15, 1, 16, 2), "building", 2);
+  map = paint(map, area(map, 1, 4, 3, 5), "building", 2);
+  map = paint(map, area(map, 5, 4, 8, 5), "building", 3);
+  map = paint(map, area(map, 10, 4, 13, 5), "building", 3);
+  map = paint(map, area(map, 1, 7, 3, 8), "building", 2);
+  map = paint(map, area(map, 5, 7, 8, 8), "building", 4);
+  map = paint(map, area(map, 10, 7, 13, 8), "building", 2);
+  map = paint(map, area(map, 1, 10, 3, 12), "building", 3);
+  map = paint(map, area(map, 5, 10, 8, 12), "building", 2);
+  map = paint(map, area(map, 10, 10, 13, 12), "building", 3);
+  map = paint(map, area(map, 15, 7, 16, 8), "building", 2);
+  map = paint(map, area(map, 15, 10, 16, 12), "building", 2);
+  // A park, a yard, and the rubble of a block already fought over.
+  map = paint(map, area(map, 15, 4, 16, 5), "woods");
+  map = paint(map, [{ column: 6, row: 11 }, { column: 7, row: 11 }], "rubble");
+  map = paint(map, [{ column: 11, row: 6 }, { column: 12, row: 6 }], "rubble");
+  map = paint(map, [{ column: 15, row: 9 }, { column: 16, row: 9 }], "pavement");
+  return {
+    ...map,
+    deploy: [
+      { name: "Red", hexes: startRows(map, [1, 2]) },
+      { name: "Blue", hexes: startRows(map, [11, 12]) },
+    ],
+    notes:
+      "A city block: the buildings are three or four levels high and barred to a 'Mech on foot, and the avenues are the only clear run. Rubble in two blocks gives cover.",
+  };
+}
+
+/**
+ * The Drowned Yard: a sea floor under deep water, with a trench across it, a reef head for a crossing and the drowned
+ * walls of a yard. 14 by 10. Red starts on the north edge, Blue on the south.
+ */
+export function drownedYard(): MapFile {
+  let map = emptyMap("The Drowned Yard", 14, 10);
+  map = paint(map, area(map, 1, 1, 14, 10), "seafloor");
+  // The trench, and the reef head that crosses it.
+  map = paint(map, area(map, 6, 1, 8, 4), "depth-2");
+  map = paint(map, area(map, 6, 6, 8, 10), "depth-2");
+  map = paint(map, area(map, 6, 5, 8, 5), "reef");
+  // The drowned buildings, and the reef heads around them.
+  map = paint(map, [{ column: 2, row: 3 }, { column: 3, row: 3 }, { column: 2, row: 4 }], "rubble");
+  map = paint(map, area(map, 10, 6, 11, 7), "rubble");
+  map = paint(map, [{ column: 11, row: 2 }], "rubble");
+  map = paint(map, area(map, 4, 6, 5, 7), "reef");
+  map = paint(map, area(map, 12, 3, 13, 4), "reef");
+  map = paint(map, [{ column: 3, row: 7 }, { column: 4, row: 2 }], "reef");
+  // Silt in the still water at the corners.
+  map = paint(map, area(map, 1, 7, 2, 8), "mud");
+  map = paint(map, area(map, 10, 9, 11, 10), "mud");
+  return {
+    ...map,
+    deploy: [
+      { name: "Red", hexes: startRows(map, [1, 2]) },
+      { name: "Blue", hexes: startRows(map, [9, 10]) },
+    ],
+    notes:
+      "A sea floor under deep water. The trench is slow going and the reef head at column 7, row 5 is the only crossing that is not. The drowned walls give cover, and the silt is soft ground.",
+  };
+}
+
+/**
+ * Redstone Canyon: a canyon runs from the west rim to the east under walls three levels high, with one rock spur that
+ * turns the floor. 16 by 10. Red starts on the west edge, Blue on the east.
+ */
+export function redstoneCanyon(): MapFile {
+  let map = emptyMap("Redstone Canyon", 16, 10);
+  // The walls, and the rough rims beyond them.
+  map = paint(map, area(map, 3, 1, 14, 3), "cliff", 3);
+  map = paint(map, area(map, 3, 8, 14, 10), "cliff", 3);
+  map = paint(map, area(map, 1, 1, 2, 10), "rough", 1);
+  map = paint(map, area(map, 15, 1, 16, 10), "rough", 1);
+  // The canyon floor: sand and gravel, with one spur that has to be walked round.
+  map = paint(map, area(map, 3, 4, 14, 7), "sand");
+  map = paint(map, [{ column: 8, row: 5 }, { column: 8, row: 6 }], "cliff", 2);
+  map = paint(map, area(map, 11, 4, 12, 4), "mud");
+  map = paint(map, [{ column: 5, row: 7 }, { column: 6, row: 7 }], "rubble");
+  map = paint(map, area(map, 4, 4, 5, 4), "rough");
+  return {
+    ...map,
+    deploy: [
+      { name: "Red", hexes: startHexes(map, [1, 2]) },
+      { name: "Blue", hexes: startHexes(map, [15, 16]) },
+    ],
+    notes:
+      "The canyon walls are three levels high and impassable. One route runs from the west rim to the east, along the sand floor, round the rock spur at column 8. The gravel at the canyon mouth is slow ground.",
+  };
+}
+
+/**
+ * Hollow Deep: a cave complex, where every hex that is not cave floor is a wall. Chambers to the west, north and east
+ * are joined by two-wide tunnels, and a pool lies in the south gallery. 14 by 12. Red starts on the west edge, Blue on
+ * the east.
+ */
+export function hollowDeep(): MapFile {
+  let map = emptyMap("Hollow Deep", 14, 12);
+  // Solid rock first, then the chambers and tunnels cut through it.
+  map = paint(map, area(map, 1, 1, 14, 12), "cliff", 2);
+  // The floor of a cave is at the map's own level; the rock around it stands two levels high.
+  map = paint(map, area(map, 1, 5, 2, 8), "cave", 0);
+  map = paint(map, area(map, 3, 4, 4, 9), "cave", 0);
+  map = paint(map, area(map, 5, 6, 7, 7), "cave", 0);
+  map = paint(map, area(map, 6, 2, 8, 5), "cave", 0);
+  map = paint(map, area(map, 6, 8, 8, 10), "cave", 0);
+  map = paint(map, area(map, 8, 6, 9, 7), "cave", 0);
+  map = paint(map, area(map, 9, 3, 11, 8), "cave", 0);
+  map = paint(map, area(map, 12, 5, 14, 8), "cave", 0);
+  map = paint(map, area(map, 7, 9, 7, 10), "mud");
+  map = paint(map, [{ column: 10, row: 4 }, { column: 11, row: 5 }], "rubble");
+  map = paint(map, [{ column: 3, row: 5 }, { column: 4, row: 8 }], "rubble");
+  return {
+    ...map,
+    deploy: [
+      { name: "Red", hexes: startHexes(map, [1, 2]) },
+      { name: "Blue", hexes: startHexes(map, [13, 14]) },
+    ],
+    notes:
+      "A cave complex: every hex that is not cave floor is a wall a 'Mech cannot pass. The chambers are joined by tunnels two hexes wide, and a pool lies in the south gallery.",
+  };
+}
+
 /** The maps the app offers while a player has not made one of their own. */
-export const SAMPLE_MAPS: MapFile[] = [haldenCrossing(), ridgeLine(), fordsOfKess(), ashenWorks(), snowlinePass(), dustBasin()];
+export const SAMPLE_MAPS: MapFile[] = [
+  haldenCrossing(),
+  ridgeLine(),
+  fordsOfKess(),
+  ashenWorks(),
+  snowlinePass(),
+  dustBasin(),
+  tychoScarp(),
+  gridNine(),
+  drownedYard(),
+  redstoneCanyon(),
+  hollowDeep(),
+];
