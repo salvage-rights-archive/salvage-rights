@@ -43,19 +43,34 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
     // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from.
     const rows = within(at2.container).getAllByRole("listitem").map((row) => row.textContent);
-    expect(rows).toHaveLength(58);
+    expect(rows).toHaveLength(62);
     expect(rows[0]).toContain("EST-R3 Eisensturm, p. 49, OFFICIAL");
     expect(rows.find((row) => row?.startsWith("SYD Z1 Seydlitz"))).toContain("p. 18, OFFICIAL");
-    expect(within(at2.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "Record Sheets, from TRO 3025: Conventional fighters", "Record Sheets, from TRO 3025: Fighters", "Record Sheets, from TRO 3025: DropShips", "Record Sheets, from AeroTech 2: Conventional fighters", "Record Sheets, from TRO 3026: Conventional fighters", "Record Sheets, from AeroTech (1986): Fighters", "Record Sheets, from AeroTech 2: Fighters"]);
+    expect(within(at2.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "Record Sheets, from TRO 3025: Conventional fighters", "Record Sheets, from TRO 3025: Fighters", "Record Sheets, from TRO 3025: DropShips", "Record Sheets, from AeroTech 2: Conventional fighters", "Record Sheets, from TRO 3026: Conventional fighters", "Record Sheets, from AeroTech (1986): Fighters", "Record Sheets, from AeroTech 2: Fighters", "More designs for this edition"]);
     cleanup();
     const revised = render(<AeroReadyMadeList editionId="aerotech2-revised" catalog={catalog} onAdd={() => undefined} />);
-    expect(within(revised.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "WarShips"]);
+    expect(within(revised.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "WarShips", "More designs for this edition"]);
     cleanup();
-    for (const edition of ["tw-tm-so", "manual-1987", "compendium-1990"]) {
-      const none = render(<AeroReadyMadeList editionId={edition} catalog={catalog} onAdd={() => undefined} />);
-      expect(none.container.textContent, edition).toBe("");
+    const none = render(<AeroReadyMadeList editionId="manual-1987" catalog={catalog} onAdd={() => undefined} />);
+    expect(none.container.textContent).toBe("");
+  });
+
+  it("lists BattleTechnology's designs OFFICIAL in the FASA-era editions and Licensed non-canon, not OFFICIAL, in the later ones, with the slips said in words", () => {
+    const rowsOf = (edition: string) => {
+      const view = render(<AeroReadyMadeList editionId={edition} catalog={catalog} onAdd={() => undefined} />);
+      const rows = within(view.container).getAllByRole("listitem").map((row) => row.textContent ?? "");
       cleanup();
-    }
+      return rows;
+    };
+    const compendium = rowsOf("compendium-1990");
+    expect(compendium).toHaveLength(3);
+    for (const row of compendium) expect(row).toContain("OFFICIAL");
+    expect(compendium.find((row) => row.includes("Wildcat"))).toMatch(/Corrected from the original print/);
+    expect(compendium.find((row) => row.includes("Cerberus"))).toMatch(/Kept as printed: .*undetermined/);
+    const current = rowsOf("tw-tm-so");
+    expect(current).toHaveLength(4);
+    for (const row of current) expect(row).toContain("Licensed non-canon here, not OFFICIAL");
+    expect(rowsOf("aerotech2-revised").filter((row) => row.includes("Licensed non-canon"))).toHaveLength(4);
   });
 
   it("takes one into the player's units as a design of this edition under an id of its own, OFFICIAL as printed", async () => {
@@ -93,11 +108,12 @@ describe("the AeroTech home", () => {
     await user.click(within(list as HTMLElement).getByRole("button", { name: "Add Union" }));
     await waitFor(() => { expect(within(group).getByRole("link", { name: "Open Union" })).toBeTruthy(); });
     expect(within(group).queryByRole("link", { name: "Record sheet of Union" })).toBeNull();
-    // Another edition lists its own designs, and the current rules none.
+    // Another edition lists its own designs, and the current rules only the magazine's.
     await user.click(screen.getByRole("button", { name: "Build a unit under AeroTech 2 Revised (2004)" }));
     expect(await screen.findByRole("button", { name: "Add Mjolnir" })).toBeTruthy();
     expect(screen.queryByRole("button", { name: "Add Eagle" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Build a unit under Total Warfare / TechManual / Strategic Operations" }));
     await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
+    expect(screen.getAllByRole("button", { name: /^Add / })).toHaveLength(4);
   });
 });
