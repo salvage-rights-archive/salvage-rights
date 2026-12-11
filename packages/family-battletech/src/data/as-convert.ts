@@ -24,6 +24,8 @@ export const ASC_PAGES = {
   move: asc(92),
   moveRound: asc(93, "v1.6"),
   jump: asc(93),
+  lam: asc(125),
+  bim: asc(120),
   mascSupercharger: asc(94),
   penalties: asc(94),
   tmm: asc(95, "v1.6"),
@@ -129,10 +131,11 @@ export const ARMOR_RULES: ArmorRule[] = [
   same("primitive", ASC_PAGES.armorSpecial),
   { armorType: "hardened", multiplier: 2, round: "none", cite: ASC_PAGES.armorSpecial, checked: "page" },
   { armorType: "ferro-lamellor", multiplier: 1.2, round: "up", cite: ASC_PAGES.armorSpecial, checked: "page" },
-  { armorType: "laser-reflective", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
-  { armorType: "laser-reflective-clan", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
-  { armorType: "reactive", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
-  { armorType: "reactive-clan", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
+  // Errata v1.6 (p. 97) replaced the reflective and reactive paragraphs: no 0.75 multiplier any more, only the RFA and RCA specials.
+  same("laser-reflective", ASC_PAGES.armorSpecialMore),
+  same("laser-reflective-clan", ASC_PAGES.armorSpecialMore),
+  same("reactive", ASC_PAGES.armorSpecialMore),
+  same("reactive-clan", ASC_PAGES.armorSpecialMore),
   { armorType: "commercial", multiplier: 0.5, round: "normal", cite: ASC_PAGES.armorSpecial, checked: "page" },
 ];
 
@@ -699,7 +702,7 @@ export const WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string }[] 
  * Melee ability, whose list is on p. 127; the rest are abilities of their own (Narc, TSEMP, anti-missile systems, p. 117 and following). */
 export const WEAPONS_NOT_ADDED: { ids: string[]; why: "artillery" | "melee" | "ability"; ability: string; cite: AscCite }[] = [
   {
-    ids: ["arrow-iv-is", "arrow-iv-clan", "prototype-arrow-iv-is", "thumper-artillery-is", "thumper-artillery-clan", "sniper-artillery-is", "sniper-artillery-clan", "thumper-cannon-is", "thumper-cannon-clan", "sniper-cannon-is", "sniper-cannon-clan", "long-tom-cannon-is", "long-tom-cannon-clan"],
+    ids: ["arrow-iv-is", "arrow-iv-clan", "prototype-arrow-iv-is", "thumper-artillery-is", "thumper-artillery-clan", "sniper-artillery-is", "sniper-artillery-clan", "long-tom-artillery-is", "long-tom-artillery-clan", "thumper-cannon-is", "thumper-cannon-clan", "sniper-cannon-is", "sniper-cannon-clan", "long-tom-cannon-is", "long-tom-cannon-clan", "cruise-missile-50-is", "cruise-missile-70-is", "cruise-missile-90-is", "cruise-missile-120-is"],
     why: "artillery",
     ability: "the artillery abilities (ART)",
     cite: WEAPON_PAGES.artillery,
@@ -715,7 +718,7 @@ export const WEAPONS_NOT_ADDED: { ids: string[]; why: "artillery" | "melee" | "a
     cite: WEAPON_PAGES.mel,
   },
   {
-    ids: ["ams-is", "ams-clan", "laser-anti-missile-system-is", "laser-anti-missile-system-clan", "narc-missile-beacon-is", "narc-missile-beacon-clan", "prototype-narc-missile-beacon-is", "improved-narc-launcher-is", "tsemp-cannon-is", "tsemp-one-shot-is", "risc-repeating-tsemp-cannon-is"],
+    ids: ["ams-is", "ams-clan", "laser-anti-missile-system-is", "laser-anti-missile-system-clan", "narc-missile-beacon-is", "narc-missile-beacon-clan", "prototype-narc-missile-beacon-is", "improved-narc-launcher-is", "tsemp-cannon-is", "tsemp-one-shot-is", "risc-repeating-tsemp-cannon-is", "screen-launcher-is"],
     why: "ability",
     ability: "its own special unit ability",
     cite: WEAPON_PAGES.other,

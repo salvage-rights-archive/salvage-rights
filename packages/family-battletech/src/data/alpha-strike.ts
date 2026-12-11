@@ -44,6 +44,10 @@ export const AS_UNIT_TYPES: AsUnitType[] = [
   { code: "SC", name: "Small craft", heat: false, aerospace: true },
   { code: "DS", name: "Spheroid DropShip", heat: false, aerospace: true },
   { code: "DA", name: "Aerodyne DropShip", heat: false, aerospace: true },
+  // Alpha Strike Companion p. 91 (aero conversion): the three capital types.
+  { code: "JS", name: "JumpShip", heat: false, aerospace: true },
+  { code: "WS", name: "WarShip", heat: false, aerospace: true },
+  { code: "SS", name: "Space station", heat: false, aerospace: true },
   // PLAY-1: an armed building (a gun emplacement) as an opposing unit in Aces: Aces rulebook p. 6; buildings ASCE pp. 72-73.
   { code: "BD", name: "Building (emplacement)", heat: false, aerospace: false },
 ];
@@ -53,7 +57,7 @@ export const AS_GROUND_ROLES = ["Ambusher", "Brawler", "Juggernaut", "Missile Bo
 export const AS_AEROSPACE_ROLES = ["Attack Fighter", "Dogfighter", "Fast Dogfighter", "Fire Support", "Interceptor", "Transport"];
 
 /** Movement mode letters seen after a number of inches on p. 27 (jump) and p. 28 (the vehicle motive types). */
-export const AS_MOVE_MODES = ["j", "t", "h", "w", "v", "g", "n", "s"];
+export const AS_MOVE_MODES = ["j", "t", "h", "w", "v", "g", "n", "s", "a", "p", "k"]; // a, p, k: the aerospace movement codes (Alpha Strike Companion p. 93)
 
 /**
  * The special-ability codes, without their value marks: `IF#` is `IF`. They come from the one table in data/as-specials.ts (names, pages,
@@ -150,6 +154,8 @@ export const AS_AMMO_SAFE = ["CASEII", "ENE"] as const;
  * p. 6). The books we hold print the idea on those pages but not the code IMMOBILE itself, so it is kept as our identifier.
  */
 export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE"];
+/** Special-ability codes the Alpha Strike Companion's aerospace conversion prints (pp. 116-133) that the Commander's Edition table does not: kept as written, never reported unknown. */
+export const AS_AERO_SPECIAL_CODES = ["FUEL", "DT", "SPC", "KF", "LF", "ATMO", "SDS", "CAP", "SCAP", "MSL", "TELE", "NC3"];
 // ==== PLAY-2: attack core rows (own block; the table-state and Aces pieces add theirs elsewhere in this file) ==================
 // Figures and our own short labels, each row with its page, read against the page images: ASCE pp. 41-46 with the Attack Modifiers
 // Table (p. 44), the Multiple Attack Rolls option (pp. 174-175), the Aces rulebook pp. 3, 5, 6 and the Alpha Strike Quick-Start p. 21.
@@ -192,6 +198,8 @@ export const AS_TARGET_MOVE = {
   jumped: { label: "Target jumped", value: 1, cite: asceCite(44) },
   jumpSpecial: { label: "Target jump jets", cite: asceCite(44) },
   immobile: { label: "Target immobile", value: -4, cite: `${asceCite("42-43")}; ${acesCite(6)}` },
+  /** "Dropped by Airborne Unit +3" of the Target Movement Modifiers (Tables 7th printing p. 200, the p. 44 table, ASCE errata v7.02). */
+  dropped: { label: "Target dropped by an airborne unit", value: 3, cite: asceCite(44) },
 } as const;
 
 /** Stealth on a target (p. 44 note 11), by range: Short, Medium, Long. Battle armor takes one more at Short. The extreme value is not printed. */
@@ -208,6 +216,10 @@ export const AS_ATTACK_FLAGS = {
   indirect: { label: "Indirect fire", value: 1, cite: `${asceCite("41, 44")}; ${acesCite(3)}` },
   "also-spotting": { label: "Spotter also attacks", value: 1, cite: `${asceCite(44)}; ${acesCite(3)}` },
   "tag-spotter": { label: "Spotter has TAG in range", value: -1, cite: asceCite(44) },
+  // Note 4 of the p. 44 table (Tables 7th printing p. 200): a remote sensor as the spotter adds 3 more to an indirect attack.
+  "spotter-remote-sensor": { label: "Spotter is a remote sensor", value: 3, cite: asceCite(44) },
+  // Note 12: artillery attacks other than Artillery Cannons count as Long range (+4) from 0" to 42" (the range part is raised to Long).
+  "artillery-attack": { label: "Artillery attack, not a cannon (at least Long range)", value: 0, cite: asceCite(44) },
   secondary: { label: "Second target", value: 1, cite: `${asceCite(174)}; ${asceCite(44)}` },
   rear: { label: "Using REAR", value: 1, cite: asceCite(44) },
   "im-no-afc": { label: "IndustrialMech without AFC", value: 1, cite: asceCite(44) },
@@ -220,12 +232,15 @@ export const AS_ATTACK_FLAGS = {
   "target-dropship": { label: "Target airborne DropShip", value: -2, cite: asceCite(44) },
   "target-vtol": { label: "Target airborne VTOL or WiGE", value: 1, cite: asceCite(44) },
   "target-large": { label: "Target is large", value: -1, cite: asceCite(44) },
-  "target-hull-down": { label: "Target hull-down", value: 1, cite: asceCite(44) },
+  // Hull down (p. 38, errata v7.02): the target's TMM counts as +0 and the modifier is +1, unless the attack comes from the target's rear
+  // direction (p. 48), which the second flag records.
+  "target-hull-down": { label: "Target hull-down", value: 1, cite: asceCite("38, 44") },
+  "from-rear": { label: "Attack from the target's rear (cancels the hull-down modifier)", value: 0, cite: asceCite("38, 48") },
 } as const satisfies Record<string, AttackRow>;
 export type AsAttackFlag = keyof typeof AS_ATTACK_FLAGS;
 
 /** Flags a physical attack never takes: the shield applies to weapon attacks only (p. 44 note 6), the rest are weapon or spotting terms. */
-export const AS_WEAPON_ONLY_FLAGS: readonly AsAttackFlag[] = ["shield", "area-effect", "indirect", "also-spotting", "tag-spotter", "secondary", "airborne-artillery", "rear"];
+export const AS_WEAPON_ONLY_FLAGS: readonly AsAttackFlag[] = ["shield", "area-effect", "indirect", "also-spotting", "tag-spotter", "secondary", "airborne-artillery", "rear", "spotter-remote-sensor", "artillery-attack"];
 
 /** Target types that add a modifier by being that type (p. 44). */
 export const AS_TARGET_TYPE_ROWS: Record<string, AttackRow> = {
@@ -262,7 +277,7 @@ export type CardLayout = "mech" | "vehicle" | "infantry" | "fighter" | "proto" |
 
 export const AS_CARD_LAYOUT_OF: Record<string, CardLayout> = {
   BM: "mech", IM: "mech", PM: "proto", CV: "vehicle", SV: "vehicle", MS: "vehicle", BA: "infantry", CI: "infantry", BD: "infantry",
-  AF: "fighter", CF: "fighter", SC: "large-air", DS: "large-air", DA: "large-air",
+  AF: "fighter", CF: "fighter", SC: "large-air", DS: "large-air", DA: "large-air", JS: "large-air", WS: "large-air", SS: "large-air",
 };
 
 /** One row of the Critical Hits box: its label, the boxes in groups (a gap between groups) and a short effect after each group. */

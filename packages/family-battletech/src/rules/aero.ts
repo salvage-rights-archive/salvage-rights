@@ -7,9 +7,10 @@ import { controlSystemTons } from "../data/control-systems";
 import { ENGINE_TYPES, RULES_LEVELS } from "../data/chassis";
 import type { CustomQuirk, UnitQuirk } from "../data/quirks";
 import type { RulesLevel } from "../data/chassis";
+import { CURRENT_EDITIONS } from "../data/editions";
 import { SMALL_AEROSPACE_COCKPIT, AERO_LOCATION_NAMES, DEFAULT_AERO_EDITION, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, aeroFigures, aeroTypesFor, fighterArmorPointsPerTon, fighterArmorTypes, fighterPatchworkPointsPerTon, fighterPatchworkTypes, figureOf, kindFigureOf } from "../data/aero";
 import type { AeroShape, AeroType, FighterKind } from "../data/aero";
-import { CRAFT_FIGURES, craftArmorPointsPerTon, craftBayFigure } from "../data/aero";
+import { BAY_PERSONNEL, CRAFT_FIGURES, craftArmorPointsPerTon, craftBayFigure } from "../data/aero";
 import type { CraftKind, CraftRound, CraftUse } from "../data/aero";
 import { CAPITAL_ARMOR_TYPES, CAPITAL_FIGURES, CAPITAL_KINDS, CAPITAL_SYSTEMS, capitalArmorPointsPerTon, capitalFigureOf, capitalSystemFigure } from "../data/aero";
 import type { CapitalKind, CapitalRound } from "../data/aero";
@@ -19,6 +20,9 @@ import type { EquipmentRow } from "./catalog";
 import { groupOf } from "./catalog";
 import type { Catalog } from "./catalog";
 import { bvEntryOf } from "./bv";
+import { bsFighterMaxThrust } from "./battlespace-fighter";
+import { BATTLESPACE, bsKindOfUnitType, bsSectionOf, emptyBs } from "./battlespace-section";
+import type { BsSection } from "./battlespace-section";
 import { engineTons } from "./mech";
 import type { OfficialMark, TechBase } from "./mech";
 import { own, roundHalfUp, stemOf, tidy } from "./walk";
@@ -149,6 +153,8 @@ export interface AeroRecord {
   crew?: number;
   /** A fighter unit (BattleSpace) or squadron (Strategic Operations): the ids of the saved fighters in it. */
   fighterUnit?: { fighters: string[] };
+  /** BattleSpace (1993) craft: weapon classes per arc, armor per facing and the book's other figures (rules/battlespace-section.ts). Present on every unit of the BattleSpace edition; the AeroTech parts do not read it. */
+  bs?: BsSection;
   omni?: unknown;
   official?: OfficialMark;
   /** Design quirks (data/quirks.ts). */
@@ -230,7 +236,13 @@ export function newAeroRecord(fields: NewAeroFields, editionId: string): AeroRec
   if (fields.use !== undefined) record.use = fields.use;
   if (fields.era !== undefined) record.era = fields.era;
   if (fields.rulesLevel !== undefined && editionId === DEFAULT_AERO_EDITION) record.rulesLevel = fields.rulesLevel;
-  for (const loc of locationsOf(record).armor) record.armor.points[loc] = 0;
+  const bsKind = editionId === BATTLESPACE ? bsKindOfUnitType(fields.unitType) : undefined;
+  // A BattleSpace craft keeps its figures on its own section: the AeroTech armor locations are not its facings.
+  if (bsKind !== undefined) {
+    record.bs = emptyBs(bsKind);
+    // A BattleSpace fighter starts with the Maximum Thrust its Safe Thrust gives (Rulebook p. 78, our reading of the 1.5); the editor keeps the two together until the player sets one.
+    if (bsKind === "fighter" && record.thrust.safe > 0) record.bs.maxThrust = bsFighterMaxThrust(record.thrust.safe);
+  } else for (const loc of locationsOf(record).armor) record.armor.points[loc] = 0;
   return record;
 }
 
@@ -293,7 +305,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
 
 const RECORD_KEYS = [
   "schema", "id", "editionId", "name", "unitType", "shape", "use", "techBase", "year", "era", "rulesLevel", "tons", "thrust", "engine", "si", "fuelTons",
-  "armor", "heatSinks", "cockpit", "vstol", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "omni", "official", "notes", "picture",
+  "armor", "heatSinks", "cockpit", "vstol", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "bs", "omni", "official", "notes", "picture",
 ] as const;
 
 /**
@@ -340,6 +352,8 @@ export function withDefaults(value: unknown, fallbackId = ""): AeroRecord | unde
     record.fighterUnit = { ...unknownKeys(v.fighterUnit, ["fighters"]), fighters };
   }
   if (v.omni !== undefined) record.omni = v.omni;
+  // Every unit of the BattleSpace edition has the section, even one a file or an older save wrote without it.
+  if (v.bs !== undefined || record.editionId === BATTLESPACE) record.bs = bsSectionOf(v.bs, bsKindOfUnitType(record.unitType) ?? "dropship");
   const official = officialOf(v.official);
   if (official) record.official = official;
   if (isObject(v.picture) && isString(v.picture.dataUrl)) record.picture = { dataUrl: v.picture.dataUrl };
@@ -986,7 +1000,23 @@ function crewOf(record: AeroRecord, catalog: Catalog | undefined, rule: { base: 
   return { base, standardWeapons, capitalWeapons, gunners: count, minimum: base + count };
 }
 
-const QUARTERS_ROWS: Record<string, string> = { steerage: "quarters-steerage-is", "second-class": "quarters-second-class-is", "first-class": "quarters-first-class-is" };
+/** The people the bays need (the Bay Personnel Table of AeroTech 2: Revised Edition p. 68): each cubicle's unit personnel and technicians. Zero where the edition prints no table. */
+export function craftBayPersonnel(record: AeroRecord): { people: number; techs: number; total: number } {
+  const table = figureOf(BAY_PERSONNEL, record.editionId);
+  let people = 0;
+  let techs = 0;
+  for (const bay of record.bays ?? []) {
+    const row = table !== undefined && Object.hasOwn(table, bay.kind) ? table[bay.kind] : undefined;
+    if (row === undefined) continue;
+    people += bay.capacity * row.people;
+    techs += bay.capacity * row.techs;
+  }
+  return { people, techs, total: people + techs };
+}
+
+/** The quarters of the crew itself, kept apart from the passengers' (the cost counts the crew once, by its own figure): crew quarters weigh what second class do, officers' what first class do (AeroTech 2: Revised Edition p. 65). */
+export const CREW_QUARTERS: Record<string, string> = { "crew": "second-class", "officers": "first-class" };
+const QUARTERS_ROWS: Record<string, string> = { steerage: "quarters-steerage-is", "second-class": "quarters-second-class-is", "first-class": "quarters-first-class-is", crew: "quarters-second-class-is", officers: "quarters-first-class-is" };
 /** Quarters mass: each person in `quarters` (keys steerage, second-class, first-class) weighs what the catalog row for that class does (5, 7 and 10 tons, the same in all three editions). A key we do not know is returned in `unknown`. */
 export function craftQuarters(record: AeroRecord, catalog?: Catalog): { tons: number; unknown: string[] } {
   const unknown: string[] = [];
@@ -1536,14 +1566,23 @@ export function vessel(record: AeroRecord, catalog?: Catalog): Vessel | null {
  * Empty under the older editions, whose Artemis is part of the weapon.
  */
 export function artemisLinked(record: AeroRecord, catalog: Catalog): Set<string> {
+  return fireControlLinked(record, catalog, /^artemis-iv-(is|clan)$/, /^(lrm|srm|mml)-\d+-(is|clan)$/);
+}
+
+/**
+ * The launchers one kind of fire-control system raises, by the rule `artemisLinked` states: each such mount raises one launcher of its own arc (a wing that fires aft is its own
+ * arc), the most valuable first. `items` matches the fire-control mounts, `hosts` the launchers they can serve, and `taken` holds launchers another system already serves.
+ * Empty under the older editions.
+ */
+export function fireControlLinked(record: AeroRecord, catalog: Catalog, items: RegExp, hosts: RegExp, taken: ReadonlySet<string> = new Set()): Set<string> {
   const linked = new Set<string>();
-  if (record.editionId !== DEFAULT_AERO_EDITION) return linked;
+  if (record.editionId !== DEFAULT_AERO_EDITION && !CURRENT_EDITIONS.includes(record.editionId)) return linked;
   const arcKey = (m: AeroMount) => `${m.arc}${m.aft === true ? "*" : ""}`;
   const counts = new Map<string, number>();
-  for (const m of record.mounts) if (/^artemis-iv-(is|clan)$/.test(m.equipmentId ?? "")) counts.set(arcKey(m), (counts.get(arcKey(m)) ?? 0) + 1);
+  for (const m of record.mounts) if (items.test(m.equipmentId ?? "")) counts.set(arcKey(m), (counts.get(arcKey(m)) ?? 0) + 1);
   for (const [arc, n] of counts) {
     record.mounts
-      .filter((m) => arcKey(m) === arc && /^(lrm|srm|mml)-\d+-(is|clan)$/.test(m.equipmentId ?? "") && catalog.byId(m.equipmentId ?? "") !== undefined)
+      .filter((m) => arcKey(m) === arc && !taken.has(m.id) && hosts.test(m.equipmentId ?? "") && catalog.byId(m.equipmentId ?? "") !== undefined)
       .sort((a, b) => (bvEntryOf(b.equipmentId ?? "")?.bv ?? 0) - (bvEntryOf(a.equipmentId ?? "")?.bv ?? 0) || Number(/\d+/.exec(b.equipmentId ?? "")?.[0]) - Number(/\d+/.exec(a.equipmentId ?? "")?.[0]))
       .slice(0, n)
       .forEach((m) => linked.add(m.id));

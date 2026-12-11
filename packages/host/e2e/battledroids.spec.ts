@@ -94,3 +94,33 @@ test("the Goliath of the Crabgunner box back is offered with the designs outside
   await row.getByRole("button", { name: "Add GOL-1H Goliath" }).click();
   await expect(page.getByRole("status")).toHaveText("Added Goliath to your 'Mechs.");
 });
+
+test("a printed booklet design and a reconstruction of a kit label are offered apart, the second marked as our reconstruction and never OFFICIAL", async ({ page }) => {
+  await page.goto(HOME);
+  await page.getByLabel("Edition", { exact: true }).selectOption("battledroids");
+  // Printed: the Locust of the Set 2 booklet is among the designs printed outside the book, not OFFICIAL.
+  const more = page.getByRole("region", { name: "More designs for this edition" });
+  const printed = more.getByRole("listitem").filter({ hasText: "LCT-1V Locust" });
+  await expectPage(printed).toHaveCount(1);
+  await expect(printed).toContainText("TCI kit set booklets");
+  await expect(printed).not.toContainText("OFFICIAL");
+  await expect(printed).not.toContainText("reconstruction");
+  // Reconstructed: the Thunderbolt TDR-5S sits under its own heading, says it is not printed and names where each figure came from.
+  const rebuilt = page.getByRole("region", { name: "Our reconstructions of kit designs" });
+  const scorpion = rebuilt.locator(".bt-list > li").filter({ hasText: "TDR-5S Thunderbolt" });
+  await expectPage(scorpion).toHaveCount(1);
+  await expect(scorpion).toContainText("our reconstruction: not printed");
+  await expect(scorpion).not.toContainText("OFFICIAL");
+  await expect(more.getByRole("listitem").filter({ hasText: "TDR-5S Thunderbolt" })).toHaveCount(0);
+  // The Scorpion is printed on the Set 1 booklet sheet, so it is offered with the printed designs and not as a reconstruction.
+  const scp = more.getByRole("listitem").filter({ hasText: "SCP-1N Scorpion" });
+  await expectPage(scp).toHaveCount(1);
+  await expect(scp).toContainText("TCI kit set booklets");
+  await expect(scp).not.toContainText("reconstruction");
+  await scorpion.getByText("Where each figure came from").click();
+  await expect(scorpion).toContainText("kit label");
+  await expect(scorpion).toContainText("later book");
+  await expect(scorpion).toContainText("our choice");
+  await scorpion.getByRole("button", { name: "Add TDR-5S Thunderbolt" }).click();
+  await expect(page.getByRole("status")).toHaveText("Added Thunderbolt to your 'Mechs.");
+});

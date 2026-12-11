@@ -32,10 +32,11 @@ import {
   STEALTH_IDS,
   TURRET_IDS,
 } from "../data/as-convert-specials";
+import { ASC_PAGES } from "../data/as-convert";
 import type { AscCite } from "../data/as-convert";
 import { convertMovementHeat, finalAbilityDamage, heatModifiedDamage } from "./as-convert";
 import type { Finding, HeatRange, HeatState, MechConversion, RangeSet, Step, Working, WeaponLine } from "./as-convert";
-import { formatDamage, formatSpecial } from "./as-unit";
+import { formatDamage, formatSpecial, parseSpecials } from "./as-unit";
 import type { AsDamage, AsSpecial } from "./as-unit";
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
@@ -98,7 +99,12 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   const cockpit = Object.hasOwn(COCKPIT_SPECIALS, record.chassis.cockpit) ? COCKPIT_SPECIALS[record.chassis.cockpit] : undefined;
   if (cockpit && (industrial || cockpit.code === "DN")) add(make(cockpit.code), `${record.chassis.cockpit} cockpit`, cockpit.cite);
   if (industrial && !cockpit) add(make("BFC"), "an IndustrialMech without advanced fire control", COCKPIT_SPECIALS.industrial!.cite);
-  if (record.tons > LARGE.overTons) add(make(LARGE.code), `a 'Mech over ${String(LARGE.overTons)} tons`, LARGE.cite);
+  if (record.tons > LARGE.overTons) {
+    add(make(LARGE.code), `a 'Mech over ${String(LARGE.overTons)} tons`, LARGE.cite);
+    // ASC errata v1.6, p. 8 of the sheet (Size Class Table, p. 92, item 2) removes the asterisk, which marked the automatic LG, from the
+    // Superheavy row; the Companion errata says the latest AS:CE wins a contradiction, and AS:CE still shows a superheavy 'Mech as Size 4 with LG.
+    findings.push({ code: "superheavy-lg", part: "superheavy 'Mech", message: "The Companion errata (v1.6) removes the asterisk that gave a superheavy 'Mech the LG special, but Alpha Strike: Commander's Edition still shows one as Size 4 with LG and the errata says the Commander's Edition wins a contradiction, so we keep LG.", cite: LARGE.cite });
+  }
   if (record.omni !== undefined) add(make("OMNI"), "an OmniMech configuration", OMNI_CITE);
   if (industrial && hasAny(INDUSTRIAL_ENV.seal)) {
     add(make("SEAL"), "environmental sealing", INDUSTRIAL_ENV.cite);
@@ -119,6 +125,9 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   if (jump) add(make(jump.code, [String(jump.value)]), "a jump Move whose TMM differs from the ground TMM", JUMP_CITE);
   const sub = conversion.earned.submersible;
   if (sub) add(make(sub.code, [String(sub.value)]), "an underwater Move whose TMM is higher than the ground TMM", JUMP_CITE);
+  const lam = conversion.earned.lam;
+  if (lam?.code === "LAM") add(parseSpecials(`LAM(${String(lam.ground)}"g/${String(lam.thrust)}a)`)[0]!, "a Land-Air 'Mech: 2 inches for each AirMech Cruising MP, and the Safe Thrust", ASC_PAGES.lam);
+  if (lam?.code === "BIM") add(parseSpecials(`BIM(${String(lam.thrust)}a)`)[0]!, "a bimodal Land-Air 'Mech: the Safe Thrust", ASC_PAGES.bim);
   if (conversion.earned.ovl) add(make("OVL"), "the Long-range heat check", OVL_CITE);
 
   // Mobile headquarters: the points of the listed items, rounded down.

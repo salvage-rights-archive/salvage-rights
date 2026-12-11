@@ -6,6 +6,7 @@
 // sums. Part three (the end of this file) adds the heat steps: heat output, dissipation, heat-modified damage, the final whole-number
 // damage values, the Overheat Value and the Long-range check for the OVL ability, and `convertMech`, which runs all three parts.
 // Specials, role and Point Value are later pieces.
+import { lamModes } from "./lam-modes";
 import { ARMOR, ENGINE_TYPES, HEAT_SINKS, STRUCTURE_TYPES } from "../data/chassis";
 import {
   AES_ARM_IDS,
@@ -108,9 +109,11 @@ export interface MovementResult {
   jumpSpecial?: { code: "JMPS" | "JMPW"; value: number };
   /** The same for an underwater mode that is stronger than the ground TMM. */
   submersibleSpecial?: { code: "SUBS"; value: number };
+  /** A Land-Air 'Mech's special (ASC pp. 120, 125): LAM(#g/#a) with 2 inches for each AirMech Cruising MP and the Safe Thrust, or BIM(#a) for a bimodal one. */
+  lamSpecial?: LamSpecial;
 }
 
-const NO_ALPHA_MOVE = ["lam", "bimodal-lam"];
+export type LamSpecial = { code: "LAM"; ground: number; thrust: number } | { code: "BIM"; thrust: number };
 
 /** The Jumping MP the card's jump Move comes from: the jump jets less a shield's penalty, none when a large shield forbids jumping. */
 const jumpMPOf = (items: Item[], penalty: ReturnType<typeof movementPenalty>) => (penalty.noJump ? 0 : Math.max(0, jumpMP(items) - penalty.jump));
@@ -120,8 +123,8 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
   const findings: Finding[] = [];
   const fail = (finding: Finding): Step<MovementResult> => ({ value: null, working, findings: [...findings, finding] });
 
-  if (NO_ALPHA_MOVE.includes(record.configuration)) {
-    return fail({ code: "lam-movement", part: "Land-Air 'Mech", message: "The book gives no Move for a Land-Air 'Mech's AirMech and fighter modes in these pages.", cite: ASC_PAGES.move });
+  if ((record.configuration === "lam" || record.configuration === "bimodal-lam") && lamModes(record, catalog)?.twoSkills === false) {
+    return fail({ code: "edition", part: "edition", message: "The Alpha Strike conversion reads the current construction rules' figures. This Land-Air 'Mech is built under an older edition: copy it to the current edition first, check its parts, then convert it.", cite: ASC_PAGES.lam });
   }
   const walk = walkMP(record);
   if (walk === null) return fail({ code: "walk-mp", part: "engine", message: "The engine rating does not divide into whole Walking MP for this weight.", cite: ASC_PAGES.move });
@@ -198,6 +201,19 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
   const tmm = tmmOf(ground);
   working.push({ step: "tmm", rule: "TMM from the ground Move", detail: `${String(ground)} in gives +${String(tmm)}`, cite: ASC_PAGES.tmm });
   const result: MovementResult = { move, tmm };
+  if (record.configuration === "lam" || record.configuration === "bimodal-lam") {
+    const modes = lamModes(record, catalog);
+    if (modes !== undefined) {
+      const thrust = modes.fighter.safeThrust;
+      if (modes.airMech !== undefined) {
+        result.lamSpecial = { code: "LAM", ground: modes.airMech.cruise * 2, thrust };
+        working.push({ step: "movement", rule: "Land-Air 'Mech: 2 inches for each AirMech Cruising MP, then the Safe Thrust", detail: `${String(modes.airMech.cruise)} MP is ${String(modes.airMech.cruise * 2)}"g, Safe Thrust ${String(thrust)}a`, cite: ASC_PAGES.lam });
+      } else {
+        result.lamSpecial = { code: "BIM", thrust };
+        working.push({ step: "movement", rule: "Bimodal Land-Air 'Mech: the Safe Thrust", detail: `Safe Thrust ${String(thrust)}a`, cite: ASC_PAGES.bim });
+      }
+    }
+  }
   if (jump > 0 && jump !== ground) {
     const delta = tmmOf(jump) - tmm;
     if (delta !== 0) {
@@ -211,7 +227,7 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
       result.submersibleSpecial = { code: "SUBS", value: delta };
       working.push({ step: "tmm", rule: "underwater TMM against the ground TMM", detail: `+${String(tmmOf(umu))} against +${String(tmm)}: SUBS${String(delta)}`, cite: ASC_PAGES.tmm });
     } else if (delta < 0) {
-      findings.push({ code: "weak-submersible", part: "underwater movement", message: "The errata's rule for a weaker underwater TMM names the jump mode by mistake, so we do not pick the special.", cite: ASC_PAGES.tmm });
+      findings.push({ code: "weak-submersible", part: "underwater movement", message: "The errata's rule for a weaker underwater TMM (v1.6, sheet p. 8, page image read) names the jump mode and says \"higher\", copied from the Jump Jets paragraph; the intent is not settled by the printed text, so we do not pick the special.", cite: ASC_PAGES.tmm });
     }
   }
   return { value: result, working, findings };
@@ -290,6 +306,7 @@ export interface BodyConversion {
   card: Partial<BodyFields>;
   jumpSpecial?: MovementResult["jumpSpecial"];
   submersibleSpecial?: MovementResult["submersibleSpecial"];
+  lamSpecial?: LamSpecial;
   working: Working[];
   findings: Finding[];
 }
@@ -320,6 +337,7 @@ export function convertBody(record: MechRecord, catalog: Catalog): BodyConversio
   };
   if (movement.value?.jumpSpecial) out.jumpSpecial = movement.value.jumpSpecial;
   if (movement.value?.submersibleSpecial) out.submersibleSpecial = movement.value.submersibleSpecial;
+  if (movement.value?.lamSpecial) out.lamSpecial = movement.value.lamSpecial;
   return out;
 }
 
@@ -599,20 +617,14 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
   const front = lines.filter((l) => !l.rear);
   const rearLines = lines.filter((l) => l.rear);
   const frontSum = sum(front);
-  const rearSum = sum(rearLines);
-  let arc: "front" | "rear" = "front";
+  // Errata v1.6 (p. 100, General Firing Arc Restrictions, item 1) deletes the sentence that swapped in the rear weapons when they delivered
+  // more than the forward ones: only the forward weapons make the base values; the rear ones feed the REAR special.
+  const arc: "front" | "rear" = "front";
   if (rearLines.length > 0) {
-    const better = (["short", "medium", "long"] as const).map((r) => rearSum[r] > frontSum[r]);
-    if (better.every(Boolean)) {
-      arc = "rear";
-      working.push({ step: "weapons", rule: "the rear weapons deliver more at every range, so they are used", detail: `${rangesText(rearSum)} against ${rangesText(frontSum)}`, cite: WEAPON_PAGES.arcs });
-    } else {
-      if (better.some(Boolean)) findings.push({ code: "rear-arc", part: "rear-facing weapons", message: "The rear weapons deliver more at some ranges and not others; the book does not say how to compare, so we used the forward weapons.", cite: WEAPON_PAGES.arcs });
-      working.push({ step: "weapons", rule: "rear-facing weapons are not counted", detail: `${rangesText(frontSum)} forward; the rear ones may earn the rear-firing special`, cite: WEAPON_PAGES.arcs });
-    }
+    working.push({ step: "weapons", rule: "rear-facing weapons are not counted", detail: `${rangesText(frontSum)} forward; the rear ones may earn the rear-firing special`, cite: WEAPON_PAGES.arcs });
   }
-  const used = arc === "front" ? front : rearLines;
-  const subtotal = arc === "front" ? frontSum : rearSum;
+  const used = front;
+  const subtotal = frontSum;
   const roundedUp = zero();
   for (const range of RANGES) {
     roundedUp[range] = upToTenth(subtotal[range]);
@@ -676,7 +688,6 @@ export function convertMovementHeat(record: MechRecord, catalog: Catalog): Step<
   const fail = (finding: Finding): Step<number> => stuck(finding, working);
   const type = convertType(record).value;
   if (type === null) return fail({ code: "unit-type", part: mechTypeOf(record).id, message: "The book has no Alpha Strike type for this kind of 'Mech, so its movement heat is not known.", cite: HEAT_PAGES.output });
-  if (NO_ALPHA_MOVE.includes(record.configuration)) return fail({ code: "lam-movement", part: "Land-Air 'Mech", message: "The book gives no Move for a Land-Air 'Mech's AirMech and fighter modes, so its movement heat is not known.", cite: HEAT_PAGES.output });
   const { items } = equipmentItems(record, catalog);
   const unconverted = items.filter((i) => MOVE_EQUIPMENT.unconverted.includes(stemOf(i.row.id)));
   if (unconverted.length > 0) {
@@ -777,9 +788,8 @@ export function convertHeatOutput(record: MechRecord, catalog: Catalog, weapons:
     detail: `${fmt(all.used)}${hasRear ? ` (${all.arc})` : ""}`,
     cite: HEAT_PAGES.output,
   });
-  if (hasRear && all.arc !== weapons.arc) {
-    findings.push({ code: "arc-mismatch", part: "rear-facing weapons", message: `The damage step used the ${weapons.arc} weapons and the heat rule counts the ${all.arc} weapons' heat; the two rules each say so, and the book does not say to match them.`, cite: HEAT_PAGES.output });
-  }
+  // Damage always uses the forward weapons (ASC errata v1.6, p. 100) while heat counts the hotter arm (Converting Heat errata v1.3), so
+  // the two arcs may differ; both rules say so and no finding is raised.
 
   if (record.chassis.armorType === HEAT_SPECIAL.stealth.armorType || items.some((i) => HEAT_SPECIAL.stealth.ids.includes(i.row.id))) addSpecial("stealth armor or a stealth system, counted once", HEAT_SPECIAL.stealth.heat);
   if (items.some((i) => HEAT_SPECIAL.chameleon.ids.includes(i.row.id))) addSpecial("Chameleon Light Polarization Shield", HEAT_SPECIAL.chameleon.heat);
@@ -949,7 +959,7 @@ export interface MechConversion {
   /** What the later pieces (CONV-4 specials, CONV-5 role, CONV-6 Point Value) still have to set. */
   pending: ("specials" | "role" | "pv")[];
   /** The specials parts one to three already know the book gives (jump and underwater TMM, Overheat Long); CONV-4 adds them to `specials`. */
-  earned: { jump?: MovementResult["jumpSpecial"]; submersible?: MovementResult["submersibleSpecial"]; ovl?: boolean };
+  earned: { jump?: MovementResult["jumpSpecial"]; submersible?: MovementResult["submersibleSpecial"]; lam?: LamSpecial; ovl?: boolean };
   weapons: WeaponDamage | null;
   heat: HeatConversion | null;
   working: Working[];
@@ -972,6 +982,7 @@ export function convertMech(record: MechRecord, catalog: Catalog): MechConversio
   const result: MechConversion = { unit, pending: ["specials", "role", "pv"], earned: {}, weapons: null, heat: null, working: [...body.working], findings: [...body.findings] };
   if (body.jumpSpecial) result.earned.jump = body.jumpSpecial;
   if (body.submersibleSpecial) result.earned.submersible = body.submersibleSpecial;
+  if (body.lamSpecial) result.earned.lam = body.lamSpecial;
   if (record.omni?.isBase === true) return result;
 
   const weapons = convertWeapons(record, catalog);

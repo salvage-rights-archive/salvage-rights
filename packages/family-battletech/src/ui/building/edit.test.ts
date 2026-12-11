@@ -1,7 +1,7 @@
 // The editor's pure helpers for buildings of every classification: classifications, types, levels, hexes, doors, elevators and options. Made-up buildings.
 import { describe, expect, it } from "vitest";
 import { building } from "../../rules/building/fixtures";
-import { formatHex, neighbour } from "../../rules/building/layout";
+import { formatHex, hexDisc, neighbour } from "../../rules/building/layout";
 import { newBuilding } from "../../rules/building/make";
 import { addDoor, addElevator, mountFor, setArmorTons, setClassification, setCf, setLevels, setOption, setType, toggleHex, unspecifiedMount } from "./edit";
 import { sheetLines, sheetPages } from "./BuildingSheet";
@@ -123,6 +123,17 @@ describe("mounts and the sheet", () => {
     const m = mountFor(b, row, { hex: east, level: 1 });
     expect(m).toMatchObject({ location: east, level: 1 });
     expect(unspecifiedMount(b, 2.5, { hex: origin })).toMatchObject({ special: "unspecified", size: 2.5, level: 0 });
+  });
+
+  it("offers a landing deck the disc around the chosen hex and a flight deck a line of three (TO:AUE pp. 124, 130)", async () => {
+    const b = fresh("fortress", { cf: 150, levels: 2 });
+    if (b.structure) b.structure.hexes = hexDisc(2);
+    const catalog = await loadCatalog();
+    const deck = (id: string, radius?: number) => mountFor(b, catalog.byId(id)!, { hex: origin, radius });
+    expect(deck("landing-deck-is", 2).span).toHaveLength(18);
+    expect(deck("landing-deck-is").span).toHaveLength(6);
+    expect(deck("helipad-is").span).toBeUndefined();
+    expect(deck("flight-deck-is").span).toHaveLength(2);
   });
 
   it("merges identical items of one hex and level into one counted line, and pages a long list", async () => {

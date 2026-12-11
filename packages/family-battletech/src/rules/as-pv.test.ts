@@ -75,9 +75,33 @@ describe("Point Value of a ground unit (ASC pp. 138-141, errata v1.6)", () => {
     expect(pointValue(card({ size: 2, move: `8"`, armor: 4, structure: 4, damage: "2/2/0", specials: "MHQ6" })).value).toBe(base + 6);
   });
 
-  it("artillery needs the blast radius, which a card does not hold: no value, and a finding", () => {
-    const result = pointValue(card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-", specials: "ARTAIS-1" }));
+  it("artillery is damage x 6, with the slash rule of the new footnote (errata v1.6, pp. 17-18)", () => {
+    const plain = pointValue(card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-" }));
+    const arrow = pointValue(card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-", specials: "ARTAIS-1" }));
+    expect(arrow.value).not.toBeNull();
+    expect(detail(card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-", specials: "ARTAIS-1" }), "Artillery factor")).toContain("= 12"); // Arrow IV: 2 x 6
+    // the errata's own example: a Long Tom, damage 3/1, radius 6": 3 x 6 + 3 x 1 + 3 x 2 = 27
+    const tom = card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-", specials: "ARTLT-1" });
+    expect(detail(tom, "Artillery factor")).toContain("= 27");
+    expect((pointValue(tom).value ?? 0) > (plain.value ?? 0)).toBe(true);
+  });
+
+  it("an artillery weapon missing from the table leaves the value unset, with a finding", () => {
+    const result = pointValue(card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-", specials: "ARTLTC-1" }));
     expect(result.value).toBeNull();
     expect(result.findings[0]?.code).toBe("pv-artillery");
+  });
+});
+
+describe("Mimetic armor in the Defense Factor (ASC errata v1.6, p. 140 table and footnote **)", () => {
+  const target = (specials: string, move: string) => detail(card({ size: 1, move, armor: 3, structure: 3, damage: "1/1/0", specials }), "Defensive Interaction").match(/= (-?[\d.]+)\)/)?.[1];
+  it("MAS (+3) and LMAS (+2) replace the Movement Modifier only when higher, never added to it", () => {
+    expect(movementModifier(2)).toBeLessThan(2);
+    expect(target("MAS", `2"`)).toBe("3");
+    expect(target("LMAS", `2"`)).toBe("2");
+    // A Movement Modifier already above the mimetic value stays, and nothing is added.
+    expect(movementModifier(20)).toBeGreaterThan(2);
+    expect(target("LMAS", `20"`)).toBe(String(movementModifier(20)));
+    expect(target("", `20"`)).toBe(String(movementModifier(20)));
   });
 });

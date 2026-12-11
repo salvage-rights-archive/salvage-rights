@@ -6,7 +6,7 @@ import { AS_FAMILY_NAMES, AS_FORMATIONS, AS_ORGANISATIONS, AS_ORGANISATION_PAGE,
 import type { AsOrgFamily } from "../../data/as-formations";
 import { AS_FORMATION_GLOSSES } from "../../data/as-glosses";
 import { AS_EDITION } from "../../data/alpha-strike";
-import { bonusFigure, checkFormation, findFormation, findOrganisation, findOverlay, formationsMet, groupFindings, groupTotals, groupsOf, newGroup } from "../../rules/as-force";
+import { bonusFigure, checkFormation, citeFormation, findFormation, findOrganisation, findOverlay, formationsMet, groupFindings, groupTotals, groupsOf, newGroup } from "../../rules/as-force";
 import { baseLines, checkComposition, checkOverlay, commandOfficersOver, groupScale } from "../../rules/as-composition";
 import type { AsForce, AsGroup, ForceTotals, GroupTotals } from "../../rules/as-force";
 import { unitTitle } from "../../rules/as-unit";
@@ -143,7 +143,7 @@ function GroupCard({ entry, all, glosses, setGroup, remove }: { entry: GroupTota
           {(["ground", "aerospace"] as const).map((line) => (
             <optgroup key={line} label={line === "ground" ? "Ground formations" : "Aerospace formations"}>
               {AS_FORMATIONS.filter((f) => f.line === line).map((f) => (
-                <option key={f.id} value={f.id}>{f.name}</option>
+                <option key={f.id} value={f.id}>{f.source ? `${f.name} (${f.source.book})` : f.name}</option>
               ))}
             </optgroup>
           ))}
@@ -180,13 +180,13 @@ function GroupCard({ entry, all, glosses, setGroup, remove }: { entry: GroupTota
             <p>
               <strong>{`Meets the ${type.name} requirements`}</strong>
               {check.waivedBy ? ` (every unit has the ${check.waivedBy} role, which stands in for them, p. 116)` : ""}
-              {`, p. ${String(type.page)}.`}
+              {`, ${citeFormation(type)}.`}
             </p>
           ) : (
             <>
               <p>
                 <strong>{`Does not yet meet the ${type.name} requirements`}</strong>
-                {`, p. ${String(type.page)}. Missing:`}
+                {`, ${citeFormation(type)}. Missing:`}
               </p>
               <ul>
                 {check.missing.map((text) => (
@@ -195,8 +195,19 @@ function GroupCard({ entry, all, glosses, setGroup, remove }: { entry: GroupTota
               </ul>
             </>
           )}
+          {check.confirm.length > 0 && (
+            <>
+              <p>Confirm yourself:</p>
+              <ul>
+                {check.confirm.map((text) => (
+                  <li key={text}>{text}</li>
+                ))}
+              </ul>
+            </>
+          )}
+          {type.source?.note && <p className="bt-hint">{type.source.note}</p>}
           <p>
-            {`Bonus: ${type.bonus.names.length > 0 ? type.bonus.names.join(type.bonus.choose ? " or " : ", ") : "supports another formation"}${group.bonus ? ` (chosen: ${group.bonus})` : ""}, p. ${String(type.bonus.page)}.`}
+            {`Bonus: ${type.bonus.names.length > 0 ? type.bonus.names.join(type.bonus.choose ? " or " : ", ") : "supports another formation"}${group.bonus ? ` (chosen: ${group.bonus})` : ""}, ${citeFormation(type, type.bonus.page)}.`}
             {figure ? ` With ${String(count)} units: ${figure}.` : ""}
             {gloss && <span className="as-spec__note">{gloss}</span>}
           </p>

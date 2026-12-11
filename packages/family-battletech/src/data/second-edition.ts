@@ -205,5 +205,5 @@ export const SECOND_EDITION: EditionDiff = {
   },
   // The Manual's material this book does not have: its Land-Air 'Mech, its cost charts, its anti-'Mech attack table (CityTech prints none) and its
   // free actuators (the 1985 sheet prints the hand and lower arm and no rule takes them off, audit s. 1.3).
-  drop: ["lam", "cost", "units.antiMech", "armActuatorsFree"],
+  drop: ["lam", "cost", "units.antiMech", "armActuatorsFree", "fixedDropShips"],
 };

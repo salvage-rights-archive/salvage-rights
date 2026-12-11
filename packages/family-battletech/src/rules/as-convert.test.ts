@@ -25,6 +25,8 @@ import {
 } from "./as-convert";
 import type { Step, WeaponDamage, WeaponLine } from "./as-convert";
 import { createCatalog, expand } from "./catalog";
+import { convertClassicMech } from "./as-convert-all";
+import { formatSpecials } from "./as-unit";
 import { bipedRecord, mount } from "./fixtures";
 import type { MechRecord, Mount } from "./mech";
 
@@ -99,8 +101,8 @@ describe("armor (ASC pp. 95-97)", () => {
     [104, "ferro-fibrous", 3],
     [100, "hardened", 7], // doubled to 200, then 6.67
     [100, "ferro-lamellor", 4], // 120, then 4
-    [101, "laser-reflective", 3], // 75.75 rounds up to 76, then 2.53
-    [100, "reactive-clan", 3], // 75, then 2.5 rounds up
+    [110, "laser-reflective", 4], // errata v1.6 (p. 97) removed the 0.75 multiplier: 110 / 30 = 3.67 (the old rule gave 83, then 2.77)
+    [100, "reactive-clan", 3], // errata v1.6 (p. 97): unchanged, 100 / 30 = 3.33 (the old rule gave 75, then 2.5 rounded up)
     [100, "commercial", 2], // halved to 50 first, then 1.67
     [100, "industrial", 3], // Barrier Armor Rating 10: nothing changes
   ] as [number, string, number][])("%i points of %s armor is %i", (points, armorType, expected) => {
@@ -141,11 +143,44 @@ describe("structure (ASC pp. 97-99)", () => {
   });
 });
 
+describe("a Land-Air 'Mech converts as a BattleMech and earns the LAM or BIM special (ASC pp. 120, 125)", () => {
+  const jets = (n: number) => many(n, "jump-jet-is");
+  const lam = (configuration: "lam" | "bimodal-lam") => mech(50, 5, jets(5), {}, { configuration });
+  it("the Phoenix Hawk LAM: AirMech Cruise 15 gives 30 inches g, Safe Thrust 5 gives 5a, and the ground and jump Move are a BattleMech's", () => {
+    const body = convertBody(lam("lam"), catalog);
+    expect(body.findings.map((f) => f.code)).not.toContain("lam-movement");
+    expect(body.card.move).toEqual([{ inches: 10, mode: "j" }]);
+    expect(body.lamSpecial).toEqual({ code: "LAM", ground: 30, thrust: 5 });
+  });
+  it("a LAM under either current edition (Total Warfare or the Core Rulebook, both with the TechManual) converts", () => {
+    for (const editionId of ["total-warfare", "bcr-tm"]) {
+      const body = convertBody({ ...lam("lam"), editionId }, catalog);
+      expect(body.findings.map((f) => f.code)).not.toContain("edition");
+      expect(body.lamSpecial).toEqual({ code: "LAM", ground: 30, thrust: 5 });
+    }
+  });
+  it("an older edition's LAM is refused with a finding to copy it to the current edition first", () => {
+    for (const editionId of ["manual-1987", "compendium-1990", "fourth-edition"]) {
+      const body = convertBody({ ...lam("lam"), editionId }, catalog);
+      const finding = body.findings.find((f) => f.code === "edition");
+      expect(finding?.message).toContain("copy it to the current edition first");
+      expect(body.card.move).toBeUndefined();
+      expect(body.lamSpecial).toBeUndefined();
+    }
+  });
+  it("a bimodal LAM earns BIM with its Safe Thrust only (the Shadow Hawk, Safe Thrust 4, BIM(4a))", () => {
+    expect(convertBody(mech(55, 4, jets(4), {}, { configuration: "bimodal-lam" }), catalog).lamSpecial).toEqual({ code: "BIM", thrust: 4 });
+  });
+  it("names the specials on the card in the book's form", () => {
+    expect(formatSpecials(convertClassicMech(lam("lam"), catalog).unit.card.specials ?? [])).toContain('LAM(30"g/5a)');
+    expect(formatSpecials(convertClassicMech(lam("bimodal-lam"), catalog).unit.card.specials ?? [])).toContain("BIM(5a)");
+  });
+});
+
 describe("a part the book has no value for is a finding, not a guess", () => {
   const codes = (r: MechRecord) => convertBody(r, catalog).findings.map((f) => f.code);
   it.each([
     ["a mechanical jump booster", mech(50, 4, [item("mechanical-jump-booster-is")]), "jump-equipment", "move"],
-    ["a Land-Air 'Mech", mech(50, 4, [], {}, { configuration: "lam" }), "lam-movement", "move"],
     ["a shield with MASC", mech(50, 5, [item("shield-medium-is", "LA"), item("masc-is")]), "penalty-with-boost", "move"],
     ["an armor type with no rule", mech(50, 4, [], { armorType: "mystery" }), "armor-type", "armor"],
     ["a large Clan standard engine", mech(50, 10, [], { engine: { type: "standard", rating: 500 } }, { techBase: "clan" }), "engine-structure", "structure"],
@@ -257,12 +292,13 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
     expect(damage(mech(60, 4, [{ ...item("medium-laser-is"), equipmentId: null, name: "Mystery Cannon" }])).findings[0]?.code).toBe("unknown-mount");
   });
 
-  it("rear-firing weapons are used only when they deliver more at every range", () => {
+  it("rear-firing weapons never replace the forward ones (ASC errata v1.6, p. 100, deletes the swap)", () => {
     const rear = (id: string) => ({ ...item(id, "CT"), rear: true as const });
     expect(sums(mech(50, 4, [item("medium-laser-is", "LA"), rear("small-laser-is")]))?.slice(0, 3)).toEqual([0.5, 0.5, 0]);
-    expect(sums(mech(50, 4, [item("small-laser-is", "LA"), rear("ppc-is")]))?.slice(0, 3)).toEqual([0.75, 1, 1]);
+    // the rear PPC out-damages the forward small laser at every range, and still is not used
+    expect(sums(mech(50, 4, [item("small-laser-is", "LA"), rear("ppc-is")]))?.slice(0, 3)).toEqual([0.3, 0, 0]);
     const mixed = damage(mech(50, 4, [item("large-laser-is", "LA"), rear("ppc-is")]));
-    expect(mixed.findings.map((f) => f.code)).toEqual(["rear-arc"]);
+    expect(mixed.findings.map((f) => f.code)).toEqual([]);
   });
 
   it("the table has the errata's values and every weapon id we map has a row", () => {

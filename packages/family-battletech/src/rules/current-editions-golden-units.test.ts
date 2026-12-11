@@ -183,12 +183,13 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
   return out;
 }
 
+// Rows retaken on 2026-12-10: only the flight deck, helipad and landing deck rows (six, TO:AUE p. 219) were added.
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
 // Current editions' row checksums retaken on 2026-12-09 (checked: the only change is `ship` added to the capital missile launchers' unit types).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "e69e3ebff8fa01a6"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "9c16ba2e8a6b4801"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "6cf67828ec50729c"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "63d2f879eafceaaf"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
@@ -196,7 +197,7 @@ const GOLDEN: Golden = {
   // Parts retaken again the same day (lines diffed): the large engines and the laser heat sinks gained the page that prints their level, and nothing else moved.
   // jump jets (p. 160), the rows a combat vehicle may now mount with their one item slot (none for the Artemis IV; TechManual pp. 98, 342-343, TO:AUE p. 217, IO:AE p. 215), and the ammunition rows that take
   // their weapon's units (`withAmmoUnits`). Every sample unit's line is as it was. Later the same day the Core Rulebook rows again: the Beagle probe at 2 slots (owner ruling, as Mordel).
-  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "04902b34696b69e0"], units: [88, "e91849d9325a4347"] },
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "04902b34696b69e0"], units: [89, "9f52134be9eba5e2"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {

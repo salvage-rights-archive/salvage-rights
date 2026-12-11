@@ -30,6 +30,8 @@ export interface BuildingMount {
   pod?: boolean;
   /** A sized item's size (":SIZE:" in the file): a generator's tons, a cargo's tons. */
   size?: number;
+  /** The other hexes a multi-hex item covers besides `location` (a flight deck two, a landing deck the rest of its disc); its weight is shared among all of them (TO:AUE p. 84). Ours only. */
+  span?: string[];
   /** A power generator (an id of POWER_GENERATORS in data/building.ts): it has no catalog row and weighs `size`. */
   generator?: string;
   /** Unspecified equipment (TO:AR p. 129): filler of `size` tons with no game effect; it has no catalog row. */

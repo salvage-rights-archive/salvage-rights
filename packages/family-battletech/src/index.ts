@@ -29,6 +29,7 @@ const alphaStrikeRoutes: FamilyRoute[] = [
   { path: "table", label: "Alpha Strike table", section: "workshop", load: () => import("./ui/as/AsTablePage") },
   { path: "aids", label: "Alpha Strike play aids", section: "workshop", load: () => import("./ui/as/AsAidsPage") },
   { path: "print", label: "Print Alpha Strike cards", section: "workshop", load: () => import("./ui/as/AsPrintPage") },
+  { path: "packs", label: "Alpha Strike Force Packs", section: "workshop", load: () => import("./ui/as/AsPacksPage") },
 ];
 
 // Aces's own routes, under /battletech/aces (ui/aces/routes.ts builds every link from the same base).
@@ -74,6 +75,7 @@ const aeroRoutes: FamilyRoute[] = [
   { path: "editor", label: "AeroTech unit editor", section: "workshop", load: () => import("./ui/aero/AeroEditorPage") },
   { path: "sheet", label: "AeroTech record sheet", section: "workshop", load: () => import("./ui/aero/AeroSheetPage") },
   { path: "fighter", label: "Simplified fighter builder", section: "workshop", load: () => import("./ui/aero/fighter/FighterPage") },
+  { path: "dropship", label: "DropShip record sheet", section: "workshop", load: () => import("./ui/aero/DropShipSheetPage") },
 ];
 
 const manifest: FamilyManifest = {

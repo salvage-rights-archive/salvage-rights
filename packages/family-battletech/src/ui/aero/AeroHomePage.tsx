@@ -23,14 +23,16 @@ import { duplicateChassis } from "../../rules/omni-core";
 import { ConfigurationRows } from "../editor/ConfigurationRows";
 import LevelSelect from "../editor/LevelSelect";
 import { downloadForMegaMekLab } from "../editor/megamekDownload";
+import { aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-made";
 import { aeroBvName } from "./AeroBvPanel";
 import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
-import { draftMissing, newDraft, recordFromDraft, settle, techBaseOptionsFor, typeReady, typesAt, weightHint, yearErasOf } from "./edit";
+import { draftMissing, hasRecordSheet, newDraft, recordFromDraft, settle, techBaseOptionsFor, typeReady, typesAt, weightHint, yearErasOf } from "./edit";
 import type { AeroDraft } from "./edit";
+import AeroReadyMadeList from "./AeroReadyMadeList";
 import { NumberField, SelectField, TextField } from "./fields";
-import { sheetProfileFor } from "../../data/aero-sheet";
-import { AERO_EDITOR, AERO_FIGHTER, AERO_SHEET, editorHref, sheetHref } from "./routes";
+import { AERO_EDITOR, AERO_FIGHTER, AERO_SHEET, DROPSHIP_EDITION, editorHref, sheetHref } from "./routes";
+import ReadyMadeDropShips from "./ReadyMadeDropShips";
 import { downloadAero, fromAeroFile, openAeroStorage } from "./storage";
 import type { AeroEntry, AeroStorage } from "./storage";
 import "./aero.scss";
@@ -93,6 +95,11 @@ export default function AeroHomePage() {
   useEffect(() => {
     if (confirming) keepRef.current?.focus();
   }, [confirming]);
+  // The printed designs become records only with the catalog: it loads when the form is set to an edition that has a list.
+  useEffect(() => {
+    if (aeroReadyMadeBuilder(draft.editionId) === undefined || catalog !== undefined) return;
+    void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the printed designs cannot be listed. Try again."));
+  }, [draft.editionId, catalog]);
   useEffect(() => {
     if (!focusList.current) return;
     focusList.current = false;
@@ -116,6 +123,12 @@ export default function AeroHomePage() {
   const cancel = () => {
     setConfirming(undefined);
     openerRef.current?.focus();
+  };
+  /** Takes one of the edition's printed designs into the player's units: a design of this edition, under an id of its own. */
+  const addReadyMade = async (made: AeroRecord) => {
+    if (!storage) return;
+    if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(made)))) return;
+    if (await reload(storage)) say(`Added ${`${made.name.chassis} ${made.name.model}`.trim()} to your AeroTech units.`);
   };
   const duplicate = async (entry: AeroEntry) => {
     const record = entry.record;
@@ -229,6 +242,7 @@ export default function AeroHomePage() {
                 )}
                 <p className="bt-hint">{bookLines(edition).join("; ")}</p>
                 <p>{`Builds: ${edition.types.filter((t) => typeReady(edition.id, t.type)).map((t) => t.label).join(", ")}.`}</p>
+                {aeroReadyMadeList(edition.id).length > 0 && <p className="bt-hint">{`Ready-made: ${String(aeroReadyMadeList(edition.id).length)} designs the book prints, under Build a new unit.`}</p>}
                 <p className="bt-hint">{count === 0 ? "No units saved." : `${String(count)} ${count === 1 ? "unit" : "units"} saved.`}</p>
                 <button
                   type="button"
@@ -257,6 +271,8 @@ export default function AeroHomePage() {
           ))}
         </ul>
       </section>
+
+      <ReadyMadeDropShips editionId={DROPSHIP_EDITION} />
 
       <section className="bt-section" aria-labelledby="aero-saved">
         <h2 id="aero-saved" ref={headingRef} tabIndex={-1}>
@@ -306,7 +322,7 @@ export default function AeroHomePage() {
                           <Link className="bt-button" aria-label={`Open ${chassisName}`} to={editorHref(entry.id)}>
                             Open
                           </Link>
-                          {sheetProfileFor(chassis.editionId, chassis.base.unitType) && (
+                          {hasRecordSheet(chassis.editionId, chassis.base.unitType) && (
                             <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${chassisName}`} to={sheetHref(entry.id)}>
                               Sheet
                             </Link>
@@ -380,7 +396,7 @@ export default function AeroHomePage() {
                         <Link className="bt-button" aria-label={`Open ${name}`} to={editorHref(record.id)}>
                           Open
                         </Link>
-                        {sheetProfileFor(record.editionId, record.unitType) && (
+                        {hasRecordSheet(record.editionId, record.unitType) && (
                           <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${name}`} to={sheetHref(record.id)}>
                             Sheet
                           </Link>
@@ -479,6 +495,8 @@ export default function AeroHomePage() {
 
       <section className="bt-section" aria-labelledby="aero-add">
         <h2 id="aero-add">Build a new unit</h2>
+        {/* The designs the chosen edition's own books print are offered under that edition alone. */}
+        {catalog !== undefined && <AeroReadyMadeList editionId={draft.editionId} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />}
         <form
           className="bt-new"
           aria-label="Build a new unit"

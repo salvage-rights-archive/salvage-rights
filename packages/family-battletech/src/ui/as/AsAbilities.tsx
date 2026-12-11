@@ -41,6 +41,16 @@ export function MemberAbilities({ member, unit, index, setMember }: { member: As
                     />
                   </span>
                 )}
+                {spa.id === "range-master" && (
+                  <span className="bt-field">
+                    <label htmlFor={`as-spa-band-${id}`}>{`Range Master band for ${unitTitle(unit) || "this unit"}`}</label>
+                    <select id={`as-spa-band-${id}`} value={pick.choice ?? "M"} onChange={(e) => { write(check.picks.map((p) => (p.id === pick.id ? { ...p, choice: e.target.value } : p))); }}>
+                      <option value="M">Medium</option>
+                      <option value="L">Long</option>
+                      <option value="E">Extreme</option>
+                    </select>
+                  </span>
+                )}
                 <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${spa.name} from ${unitTitle(unit) || "this unit"}`} onClick={() => { write(check.picks.filter((p) => p.id !== pick.id)); }}>
                   Remove
                 </button>

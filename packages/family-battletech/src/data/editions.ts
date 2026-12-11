@@ -84,6 +84,9 @@ const UNIT_TYPES: Edition["unitTypes"] = [
 // tool was built on and the one every saved record and earlier citation names, and no figure the tool keeps differs between
 // the two play books except the Type column, so the choice costs nothing. The Core Rulebook is the newer book (see BOOKS).
 const TECHMANUAL = { role: "construction", title: "TechManual", printing: "corrected sixth printing", errata: "v8.0 (22 August 2024)" } as const;
+/** The current rules: both editions built with the TechManual. A player without the Core Rulebook yet plays Total Warfare, so both count as current. */
+export const CURRENT_EDITIONS: readonly string[] = ["total-warfare", "bcr-tm"];
+
 export const EDITIONS: Edition[] = [
   {
     id: "total-warfare",
@@ -234,7 +237,7 @@ export function bvHint(editionIds: readonly (string | undefined)[], unitType?: s
  * "Transferring Damage" rule (p. 35). The BattleTech Compendium's pages are its own, read on the page images: its heat scale is the sheet's
  * p. 140 and the text's p. 35, and its damage transfer is a diagram on the sheet with no page of its own, so that row leaves it off. */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
-  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45", "third-edition": "44", "rules-of-warfare": "104-106", "compendium-1990": "115-116", "manual-1987": "87", "second-edition": "27", battledroids: "20" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
+  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45", "third-edition": "44", "rules-of-warfare": "104-106", "compendium-1990": "115-116", "manual-1987": "87", "second-edition": "27", battledroids: "20" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides); the cluster size in the damage column is not kept (Core Rulebook errata v0.2, p. 252, moves it from 5 to 6 on the ATM rows)" },
   { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32", "third-edition": "20", "rules-of-warfare": "53", "compendium-1990": "35", "manual-1987": "29", "second-edition": "9", battledroids: "12" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
   { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33", "third-edition": "20-22", "rules-of-warfare": "53-55", "compendium-1990": "35 and 140", "manual-1987": "29 and 90", "second-edition": "9 and 27", battledroids: "12-13" } },
   { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22", "third-edition": "16", "rules-of-warfare": "37", "compendium-1990": "25", "second-edition": "12", battledroids: "5 and 9" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
@@ -315,7 +318,8 @@ export const BOOKS: Record<string, BookDates> = {
   "Tactical Operations: Advanced Units and Equipment": { printing: "corrected seventh printing", printed: "2024-06", approx: true, errata: "v7.0", errataDated: "2023-09-23" },
   "Interstellar Operations: Alternate Eras": { printing: "third corrected printing", printed: "2023-01", approx: true, errata: "v3.01", errataDated: "2023-01-17" },
   // Read for the Master Rules work: the corrected sixth printing is dated by its library copy (2022-10), the 3058 Upgrade by its CGL copyright year (2011).
-  "Tactical Operations: Advanced Rules": { printing: "corrected sixth printing", printed: "2022-10", approx: true },
+  // Its compiled errata (v7.0, dated 23 September 2023) covers the printings through the seventh; the library holds the sixth printing's copy.
+  "Tactical Operations: Advanced Rules": { printing: "corrected sixth printing", printed: "2022-10", approx: true, errata: "v7.0", errataDated: "2023-09-23" },
   "Technical Readout: 3058 Upgrade": { printing: "CGL corrected second printing", printed: "2011-01", approx: true },
   // The credits page (printed p. 4) reads "Version 1.0 (May 2005), based on the 1st printing (2005) published by FanPro LLC". It is not in PUBLISHERS: a row there would change existing cite strings.
   "Maximum Tech, Revised": { printing: "FanPro 35013, PDF version 1.0", printed: "2005-05" },
