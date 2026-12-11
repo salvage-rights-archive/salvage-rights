@@ -1,6 +1,6 @@
 // The critical table: each location's slots numbered 1 to 6 as on the published sheets, the hit boxes under the center torso
 // and the damage transfer diagram. Slot labels are the editor's own, from `layout`.
-import { criticalBoxes, EMPTY_SLOT, SHEET_COLUMNS } from "../../data/sheet";
+import { criticalBoxes, EMPTY_SLOT, lamCriticalBoxes, SHEET_COLUMNS } from "../../data/sheet";
 import type { SheetOwn } from "../../data/sheet";
 import { bodyOf, locationName } from "../../rules/mech";
 import type { LocationCode, Layout, MechRecord } from "../../rules/mech";
@@ -71,7 +71,7 @@ function Location({ code, layout, labels, fixed, x, y, width, marks }: { code: L
 /** The height a location takes: its name and its groups of six slots. */
 const heightOf = (code: LocationCode, layout: Layout) => 40 + Math.max(1, Math.ceil((layout.slots[code]?.length ?? 0) / 6)) * (6 * PITCH + 12) + 6;
 
-export default function CriticalTable({ rect, record, layout, labels, fixed, combat, own }: { rect: Rect; own?: SheetOwn; record: MechRecord; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; combat?: SheetFacts["combat"] }) {
+export default function CriticalTable({ rect, record, layout, labels, fixed, combat, own, lam }: { rect: Rect; own?: SheetOwn; /** A Land-Air Mech under the current rules: its extra boxes and the structural integrity points. */ lam?: { structuralIntegrity: number }; record: MechRecord; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; combat?: SheetFacts["combat"] }) {
   const body = bodyOf(record.configuration);
   const columns = Object.hasOwn(SHEET_COLUMNS, body) ? SHEET_COLUMNS[body] : undefined;
   if (!layout.supported || !columns) {
@@ -102,9 +102,12 @@ export default function CriticalTable({ rect, record, layout, labels, fixed, com
   const middleEnd = middle.reduce((y, code) => y + (layout.slots[code] ? heightOf(code, layout) + 8 : 0), top);
   const hitsTop = middleEnd + 6;
   const unit = dollUnitFromRecord(record);
-  const hitBoxes = own?.hitBoxes ?? criticalBoxes(record.chassis.gyro);
+  const hitBoxes = own?.hitBoxes ?? (lam ? lamCriticalBoxes(record.chassis.gyro) : criticalBoxes(record.chassis.gyro));
+  // The structural integrity points, in rows of twelve under the hit boxes (IO:AE LAM Record Sheet).
+  const siRows = lam ? Math.ceil(lam.structuralIntegrity / 12) : 0;
+  const siRoom = lam ? 34 + siRows * 24 : 0;
   // A book whose sheet carries a Combat Value and a Cost line puts them under the hit boxes (the Rules of Warfare, audit C s.7).
-  const linesTop = hitsTop + hitBoxes.length * 34 + 4;
+  const linesTop = hitsTop + hitBoxes.length * 34 + 4 + siRoom;
   const diagramTop = linesTop + (combat === undefined ? 10 : 76);
   const diagramRoom = { width: width - 40, height: rect.y + rect.h - 40 - diagramTop };
   const fit = unit ? fitDoll(unit, "transfer", diagramRoom.width, diagramRoom.height) : undefined;
@@ -124,6 +127,16 @@ export default function CriticalTable({ rect, record, layout, labels, fixed, com
           ))}
         </g>
       ))}
+      {lam && (
+        <g data-hits="Structural Integrity">
+          <text x={middleX + width / 2} y={hitsTop + hitBoxes.length * 34 + 24} fontSize={22} fontWeight={700} textAnchor="middle" fill={INK}>
+            Structural Integrity
+          </text>
+          {Array.from({ length: lam.structuralIntegrity }, (_, pip) => (
+            <circle key={pip} cx={middleX + 24 + (pip % 12) * 24} cy={hitsTop + hitBoxes.length * 34 + 44 + Math.floor(pip / 12) * 24} r={9} fill="#fff" stroke={INK} strokeWidth={2} />
+          ))}
+        </g>
+      )}
       {combat !== undefined && (
         <g data-combat-value="">
           <text x={middleX + 20} y={linesTop + 26} fontSize={22} fill={INK} {...squeeze(`${combat.label}: ${combat.value}`, 22, width - 40)}>

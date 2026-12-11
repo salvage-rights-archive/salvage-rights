@@ -4,6 +4,7 @@
 import {
   AUTO_SEALED,
   BUILDING_CLASS_RULES,
+  BUILDING_DECKS,
   BUILDING_DOOR,
   BUILDING_ELEVATOR,
   BUILDING_FUEL,
@@ -50,7 +51,8 @@ import {
   weaponLimit,
 } from "./construct";
 import { complexFindings, complexFuel, feedOf } from "./complex";
-import { connected, outerSides, sameHex, uniqueHexes } from "./layout";
+import { coveredHexes, deckKindOf, landingRadius } from "./decks";
+import { connected, inLine, outerSides, sameHex, uniqueHexes } from "./layout";
 import { isQuarter, mobileSystems } from "./mobile";
 
 export interface BuildingFinding {
@@ -199,6 +201,31 @@ const weaponsCheck: Check = (record, catalog) => {
     if (record.mounts.some((m) => sameHex(m.location, hex) && (m.turret === true || m.pintle === true))) out.push({ check: "weapons", level: "error", message: `${hexName(record, hex)} has a capital weapon, which keeps turrets and pintles out of its hex.`, where: { field: "weapons" }, cite: AUE(83) });
   }
   for (const f of facts) if (f.capital && f.capitalMissile === false && f.mount.turret === true) out.push({ check: "weapons", level: "error", message: `${f.row?.name ?? ""} is a capital weapon and cannot sit in a turret.`, where: { mountId: f.mount.id }, cite: AUE(83) });
+  return out;
+};
+
+/** Flight decks, helipads and landing decks (TO:AUE pp. 83, 124, 130): the hexes each covers, the line a flight deck needs, the disc of a landing deck (one to a structure, on a mobile structure), and no
+ * turret in a hex a deck occupies, since the decks take the turret space. */
+const decksCheck: Check = (record) => {
+  if (record.kind !== "building" || !record.structure) return [];
+  const s = record.structure;
+  const out: BuildingFinding[] = [];
+  const decks = record.mounts.filter((m) => deckKindOf(m.equipmentId) !== undefined);
+  if (decks.length === 0) return out;
+  const landing = decks.filter((m) => deckKindOf(m.equipmentId) === "landing-deck");
+  if (landing.length > 1) out.push({ check: "decks", level: "error", message: `A structure may carry only one landing deck; this one has ${String(landing.length)}.`, cite: AUE(130) });
+  for (const m of decks) {
+    const kind = deckKindOf(m.equipmentId);
+    const name = m.name || "A deck";
+    const covered = coveredHexes(m);
+    for (const h of covered) if (!s.hexes.some((x) => sameHex(x, h))) out.push({ check: "decks", level: "error", message: `${name} covers ${h}, which is not one of the structure's hexes.`, where: { mountId: m.id }, cite: AUE(84) });
+    if (kind === "flight-deck" && !(covered.length === BUILDING_DECKS.flightDeckHexes && inLine(covered))) out.push({ check: "decks", level: "error", message: `A flight deck needs three consecutive hexes in a line; ${name} covers ${String(covered.length)}${covered.length === BUILDING_DECKS.flightDeckHexes ? ", not in a line" : ""}.`, where: { mountId: m.id }, cite: AUE(124) });
+    if (kind === "landing-deck") {
+      if (landingRadius(covered) === undefined) out.push({ check: "decks", level: "error", message: `A landing deck is a centre hex and every hex around it out to a radius of ${String(BUILDING_DECKS.landingMinRadius)} to ${String(BUILDING_DECKS.landingMaxRadius)} hexes (7, 19 or 37 hexes); ${name} covers ${String(covered.length)} that are not such a disc.`, where: { mountId: m.id }, cite: AUE(130) });
+      if (s.mobile === undefined) out.push({ check: "decks", level: "warning", message: "A landing deck may be mounted only on a mobile structure (it is built on the roof of one); on a static building it is outside the printed rules.", where: { mountId: m.id }, cite: AUE(130) });
+    }
+    for (const t of record.mounts) if (t.turret === true && covered.some((h) => sameHex(h, t.location))) out.push({ check: "decks", level: "error", message: `${t.name} is in a turret in ${hexName(record, t.location)}, which ${name} occupies; a deck takes the turret space of its hexes.`, where: { mountId: t.id }, cite: page(BUILDING_DECKS.turretCite) });
+  }
   return out;
 };
 
@@ -421,6 +448,6 @@ const mobileCheck: Check = (record, catalog) => {
 
 /** Every finding for a gun emplacement or building. */
 export function checkBuilding(record: BuildingRecord, catalog: Catalog, mates: readonly BuildingRecord[] = []): BuildingFinding[] {
-  if (record.structure?.mobile !== undefined) return [mobileCheck, weightCheck, weaponsCheck, rooftopCheck, equipmentCheck].flatMap((check) => check(record, catalog, mates));
-  return [structureCheck, armorCheck, weightCheck, weaponsCheck, rooftopCheck, equipmentCheck, powerCheck, optionsCheck, doorsCheck, elevatorsCheck].flatMap((check) => check(record, catalog, mates)).concat(complexFindings(record, mates));
+  if (record.structure?.mobile !== undefined) return [mobileCheck, weightCheck, weaponsCheck, rooftopCheck, decksCheck, equipmentCheck].flatMap((check) => check(record, catalog, mates));
+  return [structureCheck, armorCheck, weightCheck, weaponsCheck, rooftopCheck, decksCheck, equipmentCheck, powerCheck, optionsCheck, doorsCheck, elevatorsCheck].flatMap((check) => check(record, catalog, mates)).concat(complexFindings(record, mates));
 }

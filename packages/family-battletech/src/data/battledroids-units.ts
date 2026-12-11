@@ -5,7 +5,7 @@
 // the printed figure it departs from. The tanks, jeeps and squad are fixed units: the book gives no construction rules for them and no record sheet, so
 // they are figures for a screen and a test, never a design the app builds.
 import type { MechRecord } from "../rules/mech";
-import type { FixedUnit, ReadyMadeDesign } from "./master-rules";
+import type { FixedUnit, ReadyMadeDesign, ReconstructionNote } from "./master-rules";
 
 /** The book that prints the ten listings (pp. 16-17), and the name a cite of them carries. */
 export const BATTLEDROIDS_SHEETS = "Battledroids";
@@ -160,6 +160,14 @@ export const BATTLEDROIDS_MAGAZINE = "Game News #3";
 /** The backs of the 1984 TCI Battledroids kit boxes: six biped stat sheets, and the Crabgunner back with the one four-legged sheet and its special rules; a box back has one side, cited as page 1. */
 export const BATTLEDROIDS_KIT_BACKS = "TCI Battledroids kit backs";
 
+/** The stat pages of the 1986 TCI twofer booklets (Sets 1-12): BattleTech-branded, TM 1985 FASA, (c) 1986 TCI. Only Set 2's page is readable (the Locust LCT-1V and the
+ * Griffin GRF-1N); it is cited as page 1, the booklet's one stat sheet, which prints no page number. */
+export const BATTLEDROIDS_KIT_BOOKLETS = "TCI kit set booklets";
+
+/** The assembly sheets of the kits: they name a design, its weapons and its parts (SCORPION SCP-1N, PPC, SRM 6-Pack, Flare Cannon) and print no figure.
+ * What is built from them is our reconstruction, never printed, so the name says so wherever the record is cited. */
+export const BATTLEDROIDS_KIT_LABELS = "TCI kit labels (our reconstruction: not printed)";
+
 /** A design of this edition printed outside the book's ten listings: the Merlin worked example, the magazine's Spider, and the box backs' six
  * bipeds. It keeps the listing layout plus the source it was read from; the Merlin alone is OFFICIAL, in the book. */
 export interface BattledroidOtherSpec extends BattledroidSpec {
@@ -171,6 +179,8 @@ export interface BattledroidOtherSpec extends BattledroidSpec {
   official: boolean;
   /** A four-legged droid (the Goliath of the Crabgunner box back): its armor boxes are the quad's, front and rear legs. */
   quad?: true;
+  /** Present only on a reconstruction: a design the kits only label, built by us under the edition's rules. Says where each figure came from and what was dropped. */
+  reconstruction?: { sources: readonly ReconstructionNote[]; dropped: readonly string[] };
 }
 
 /** An other design's record id: stable, distinct from the book's `battledroids-listing-*` ids. */
@@ -312,6 +322,111 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
       "It places 8 equipment boxes in the center torso (the PPC's 3, two tons of rounds 2, two machine guns 2 and their ton 1); the center torso of the chart has 2 open once the engine and the gyro are in, so the rest stands past its last cell.",
     ],
   },
+  {
+    // TCI Set 2 booklet stat page (left column): a medium laser in the center torso, a machine gun in each arm, a ton of machine gun rounds.
+    id: otherDesignId("locust-lct-1v"), book: BATTLEDROIDS_KIT_BOOKLETS, page: 1, official: false,
+    chassis: "Locust", model: "LCT-1V", tons: 20, walk: 8, jump: 0, heatSinks: 10,
+    engine: { maker: "LTV", rating: 160, tons: 6 },
+    armor: {
+      factor: 64, tons: 4,
+      boxes: { HD: { front: 8 }, CT: { front: 10, rear: 2 }, LT: { front: 8, rear: 2 }, RT: { front: 8, rear: 2 }, LA: { front: 4 }, RA: { front: 4 }, LL: { front: 8 }, RL: { front: 8 } },
+    },
+    mounts: [["medium-laser-is", "CT"], ["machine-gun-is", "RA"], ["machine-gun-is", "LA"], ["ammo-machine-gun-is", "CT"]],
+    slips: [
+      "The set is branded BattleTech (TM 1985 FASA, (c) 1986 TCI), not Battledroids: it is a later booklet than the 1984 box backs.",
+      "The page's tons (structure 2.0, engine 6, gyro 2, cockpit 3, armor 4, and the weapons) add to exactly 20 with no slip.",
+    ],
+  },
+  {
+    // TCI Set 2 booklet stat page (right column): PPC in the right arm, LRM 10 and its two tons of rounds in the right torso; five jump jets.
+    id: otherDesignId("griffin-grf-1n-set-2"), book: BATTLEDROIDS_KIT_BOOKLETS, page: 1, official: false,
+    chassis: "Griffin", model: "GRF-1N", tons: 55, walk: 5, jump: 5, heatSinks: 12,
+    engine: { maker: "CoreTek", rating: 275, tons: 15.5 },
+    armor: {
+      factor: 152, tons: 9.5,
+      boxes: { HD: { front: 9 }, CT: { front: 20, rear: 7 }, LT: { front: 20, rear: 7 }, RT: { front: 20, rear: 7 }, LA: { front: 14 }, RA: { front: 14 }, LL: { front: 17 }, RL: { front: 17 } },
+    },
+    mounts: [["ppc-is", "RA"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2]],
+    slips: [
+      "This is the Set 2 booklet's GRF-1N: 5 jump, 152 armor and the LRM 10 in the right torso. It is not the book's own GRF-1N listing (p. 16: 6 jump, 144 armor), and it differs from the box back's GRF-2N (6 jump, 144 armor, the LRM 10 in the right arm).",
+      "The set is branded BattleTech (TM 1985 FASA, (c) 1986 TCI), not Battledroids.",
+    ],
+  },
+  {
+    // TCI Set 1 booklet stat sheet (left column, photographed at an angle): a four-legged droid with a PPC and an SRM 6 in the right torso and a ton of rounds in the left.
+    // Its "Rt/Lt Arm" is the front pair of legs and its "Rt/Lt Leg" the rear pair, as on the Crabgunner back.
+    id: otherDesignId("scorpion-scp-1n"), book: BATTLEDROIDS_KIT_BOOKLETS, page: 1, official: false, quad: true,
+    chassis: "Scorpion", model: "SCP-1N", tons: 55, walk: 6, jump: 0, heatSinks: 10,
+    engine: { maker: "VOX", rating: 330, tons: 24.5 },
+    armor: {
+      factor: 112, tons: 7,
+      boxes: { HD: { front: 8 }, CT: { front: 24, rear: 8 }, LT: { front: 11, rear: 5 }, RT: { front: 11, rear: 5 }, FLL: { front: 10 }, FRL: { front: 10 }, RLL: { front: 10 }, RRL: { front: 10 } },
+    },
+    mounts: [["ppc-is", "RT"], ["srm-6-is", "RT"], ["ammo-srm-6-is", "LT"]],
+    slips: [
+      "The set is branded BattleTech (TM 1985 FASA, (c) 1986 TCI), not Battledroids. Its sheet is cut off at the left edge in the photograph, and the middle column of figures sits one line below its labels: read in order, they are heat sinks 10, gyro 4, cockpit 3, armor 112 (7 tons), head 8, center torso 24/8, side torsos 11/5, front legs 10, rear legs 10.",
+      "Every figure is printed, and the parts add to exactly 55 tons. The kit's flare cannon, I.R. spot and tow bar (assembly sheet callouts) have no figures and no Battledroids equipment, so they are not on the record.",
+      "The sheet prints its own four-legged rules, worded more fully than the Crabgunner back's: see the quad rules on the sheet.",
+    ],
+  },
+  {
+    // TCI Set 1 booklet stat sheet (right column): the same Shadow Hawk as the book's p. 16 listing and the Jakt box sticker, with the rounds elsewhere.
+    id: otherDesignId("shadow-hawk-shd-2h-set-1"), book: BATTLEDROIDS_KIT_BOOKLETS, page: 1, official: false,
+    chassis: "Shadow Hawk", model: "SHD-2H", tons: 55, walk: 5, jump: 3, heatSinks: 12,
+    engine: { maker: "CoreTek", rating: 275, tons: 15.5 },
+    armor: {
+      factor: 152, tons: 9.5,
+      boxes: { HD: { front: 9 }, CT: { front: 23, rear: 8 }, LT: { front: 18, rear: 6 }, RT: { front: 18, rear: 6 }, LA: { front: 16 }, RA: { front: 16 }, LL: { front: 16 }, RL: { front: 16 } },
+    },
+    mounts: [["ac-5-is", "LT"], ["ammo-ac-5-is", "LT"], ["lrm-5-is", "RT"], ["ammo-lrm-5-is", "RT"], ["srm-2-is", "HD"], ["ammo-srm-2-is", "CT"], ["medium-laser-is", "RA"]],
+    slips: [
+      "The Set 1 sheet is a second printing of the SHD-2H: it follows the booklet's own columns (autocannon LT 4, its rounds LT, LRM 5 RT, its rounds RT, SRM 2 in the head, SRM rounds CT, medium laser RA; each rounds line 1 box). The Jakt box sticker and the book's p. 16 listing (offered as the book's SHD-2H) put the LRM rounds and the SRM rounds in the left torso and give the LRM 5 two critical boxes; the record keeps the booklet's places and one box, which the catalog's own LRM 5 also takes.",
+      "The set is branded BattleTech (TM 1985 FASA, (c) 1986 TCI), not Battledroids.",
+    ],
+  },
+  {
+    // RECONSTRUCTION. The Set 3 assembly sheet labels THUNDERBOLT TDR-5S; the box back's THN-8T carries a near-identical loadout.
+    id: otherDesignId("thunderbolt-tdr-5s"), book: BATTLEDROIDS_KIT_LABELS, page: 1, official: false,
+    chassis: "Thunderbolt", model: "TDR-5S", tons: 65, walk: 4, jump: 0, heatSinks: 15,
+    engine: { maker: "Magna", rating: 260, tons: 13.5 },
+    armor: {
+      factor: 208, tons: 13,
+      boxes: { HD: { front: 9 }, CT: { front: 30, rear: 11 }, LT: { front: 25, rear: 6 }, RT: { front: 25, rear: 6 }, LA: { front: 20 }, RA: { front: 20 }, LL: { front: 28 }, RL: { front: 28 } },
+    },
+    mounts: [["large-laser-is", "RA"], ["medium-laser-is", "LT", 3], ["lrm-15-is", "RT"], ["srm-2-is", "RT"], ["ammo-srm-2-is", "RT"], ["ammo-lrm-15-is", "CT", 2],
+      ["machine-gun-is", "LA", 2], ["ammo-machine-gun-is", "LA"]],
+    reconstruction: {
+      sources: [
+        { figure: "The design and its name, THUNDERBOLT TDR-5S", from: "kit label", detail: "Set 3 assembly sheet; no figure is printed on it." },
+        { figure: "65 tons, engine 260, walking 4, 15 heat sinks, armor 208 and its boxes", from: "later book", detail: "The design's readout entry as MegaMek's data records it (source line TR:3039); no page was checked. The tonnage, engine, sinks and 208 total also equal the box back's THN-8T." },
+        { figure: "Large laser, three medium lasers, LRM 15, SRM 2, two machine guns", from: "later book", detail: "The same entry; the kit sheet labels no weapon, and the box back's THN-8T carries two medium lasers instead of three." },
+        { figure: "Legs 28 each and side torsos 25 front (the later entry has legs 29 and torsos 24)", from: "our choice", detail: "A Battledroids leg of a 65-ton droid holds at most 28 armor (twice its 14 structure boxes, p. 25), so the two extra points go to the side torsos: the 208 total and the 13 tons are kept." },
+        { figure: "Placement and the tons of rounds (LRM 15: 2, SRM 2: 1, machine gun: 1)", from: "our choice", detail: "The entry's layout, with the round counts taken from its critical slots; Battledroids sells ammunition by the ton. The parts add to exactly 65 tons." },
+      ],
+      dropped: [],
+    },
+  },
+  {
+    // RECONSTRUCTION. The Set 3 assembly sheet labels BATTLEMASTER BLR-1G; the box back's BTL-5R carries a different loadout.
+    id: otherDesignId("battlemaster-blr-1g"), book: BATTLEDROIDS_KIT_LABELS, page: 1, official: false,
+    chassis: "Battlemaster", model: "BLR-1G", tons: 85, walk: 4, jump: 0, heatSinks: 18,
+    engine: { maker: "VOX", rating: 340, tons: 27 },
+    armor: {
+      factor: 232, tons: 14.5,
+      boxes: { HD: { front: 9 }, CT: { front: 40, rear: 11 }, LT: { front: 28, rear: 8 }, RT: { front: 28, rear: 8 }, LA: { front: 24 }, RA: { front: 24 }, LL: { front: 26 }, RL: { front: 26 } },
+    },
+    mounts: [["ppc-is", "RA"], ["srm-6-is", "LT"], ["ammo-srm-6-is", "LT", 2], ["medium-laser-is", "LT", 2], ["medium-laser-is", "LT", 1, true],
+      ["medium-laser-is", "RT", 2], ["medium-laser-is", "RT", 1, true], ["machine-gun-is", "LA", 2], ["ammo-machine-gun-is", "LT"]],
+    reconstruction: {
+      sources: [
+        { figure: "The design and its name, BATTLEMASTER BLR-1G", from: "kit label", detail: "Set 3 assembly sheet; no figure is printed on it." },
+        { figure: "85 tons, engine 340, walking 4, 18 heat sinks, armor 232 and its boxes", from: "later book", detail: "The design's readout entry as MegaMek's data records it (source line TR:3039); no page was checked. The armor equals the box back's BTL-5R." },
+        { figure: "PPC, SRM 6, six medium lasers (one rear in each side torso), two machine guns", from: "later book", detail: "The same entry; the box back's BTL-5R carries three SRM 2 racks and four front medium lasers instead." },
+        { figure: "Placement and the tons of rounds (SRM 6: 2, machine gun: 1)", from: "our choice", detail: "The entry's layout; Battledroids sells ammunition by the ton. The parts add to exactly 85 tons." },
+      ],
+      dropped: [],
+    },
+  },
 ];
 
 /** The other designs as a screen lists them apart from the book's ten: id, name, page, book, slip and whether it is OFFICIAL. */
@@ -322,6 +437,7 @@ export const BATTLEDROIDS_OTHER_DESIGNS_LIST: readonly ReadyMadeDesign[] = BATTL
   book: spec.book,
   slips: spec.slips,
   official: spec.official,
+  ...(spec.reconstruction === undefined ? {} : { reconstruction: spec.reconstruction }),
 }));
 
 /** The ten listings as a screen sorts and prints them: id, name, page and any slip (figures only). */

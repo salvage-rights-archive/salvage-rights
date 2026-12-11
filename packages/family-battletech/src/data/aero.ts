@@ -60,6 +60,13 @@ export interface AeroEdition {
 /** The edition a record without one is read under: the current rules, the AeroTech default. */
 export const DEFAULT_AERO_EDITION = "tw-tm-so";
 
+/**
+ * The current-rules edition ids (data/editions.ts CURRENT_EDITIONS) build aerospace units with the TechManual and Strategic Operations,
+ * as `tw-tm-so` does, so their construction figures are the `tw-tm-so` rows. Any other id reads its own rows.
+ */
+export const AERO_FIGURES_EDITION_OF: Readonly<Record<string, string>> = { "total-warfare": DEFAULT_AERO_EDITION, "bcr-tm": DEFAULT_AERO_EDITION };
+export const aeroFiguresEdition = (editionId: string): string => (Object.hasOwn(AERO_FIGURES_EDITION_OF, editionId) ? AERO_FIGURES_EDITION_OF[editionId]! : editionId);
+
 export const AERO_LOCATION_NAMES: Record<string, string> = {
   CP: "Cockpit",
   NO: "Nose",
@@ -93,6 +100,8 @@ const cite = (book: string, pages: string): string => `${book}, ${/[-,]/.test(pa
 // Location sets. AeroTech's fighter has six armor areas and four equipment areas; later fighters and aerodyne craft have four
 // facings and arcs; a spheroid craft has side facings and six arcs; large craft have six facings and the arcs below.
 const AT1_ARMOR = ["CP", "NO", "LW", "RW", "FU", "EN"];
+/** AeroTech (1986) p. 30-31: a sphere's DropShip sheet names its nose, right and left sides, fuselage and engine. */
+const AT1_DROPSHIP_SIDE_ARMOR = ["NO", "LS", "RS", "FU", "EN"];
 const WING_ARMOR = ["NO", "LW", "RW", "AF"];
 const SIDE_ARMOR = ["NO", "LS", "RS", "AF"];
 const WING_ARCS = ["NO", "LW", "RW", "AF"];
@@ -195,6 +204,23 @@ export const AERO_EDITIONS: AeroEdition[] = [
     ],
     types: [
       { type: "aerospace-fighter", label: "Aerospace fighter", weight: band(10, 100, 5), sheet: "fighter", armor: AT1_ARMOR, arcs: WING_ARCS, cite: cite(AT1, "32-33"), checked: "page" },
+      // The book prints the statistics of three DropShips and no way to build one: the row says where their armor and arcs sit (a winged hull's wings, a sphere's sides), and
+      // nothing builds one (`typeReady` needs the construction figures no AeroTech (1986) page prints).
+      {
+        type: "dropship",
+        label: "DropShip",
+        weight: band(undefined, undefined, undefined),
+        sheet: "dropship",
+        armor: AT1_DROPSHIP_SIDE_ARMOR,
+        arcs: SIX_ARCS,
+        shapes: {
+          aerodyne: { weight: band(undefined, undefined, undefined), sheet: "dropship", armor: AT1_ARMOR.filter((loc) => loc !== "CP"), arcs: WING_ARCS },
+          spheroid: { weight: band(undefined, undefined, undefined), sheet: "dropship", armor: AT1_DROPSHIP_SIDE_ARMOR, arcs: SIX_ARCS },
+        },
+        note: "statistics only: the book prints three DropShips and no construction rules for them",
+        cite: cite(AT1, "29-31"),
+        checked: "page",
+      },
     ],
   },
   {
@@ -230,6 +256,17 @@ export const AERO_EDITIONS: AeroEdition[] = [
       { role: "construction", title: BS, printing: "FASA 1680" },
     ],
     types: [
+      {
+        type: "aerospace-fighter",
+        label: "Aerospace fighter",
+        weight: band(20, 100, undefined),
+        sheet: "battlespace",
+        armor: [],
+        arcs: WING_ARCS,
+        note: "the book prints no fighter construction, only each fighter's figures (pp. 36-41) and the AeroTech conversion (pp. 78-79): a fighter is built from those figures, with one Armor Value, Maximum Thrust from Safe Thrust (our reading of the 1.5) and bays built from the Master Weapons Table in the nose, wing and aft arcs",
+        cite: cite(BS, "36-41, 69-71, 78-79"),
+        checked: "page",
+      },
       {
         type: "dropship",
         label: "DropShip",
@@ -356,7 +393,7 @@ export function aeroFigures(row: AeroTypeRow, shape?: AeroShape): AeroFigures {
 
 export type FighterKind = "aerospace" | "conventional";
 
-/** The edition ids of the editions that build fighters (BattleSpace builds none). */
+/** The edition ids of the editions that build fighters by the AeroTech system (BattleSpace builds its own from the Sourcebook's figures: rules/battlespace-fighter.ts). */
 export const FIGHTER_EDITIONS = { at1: "aerotech-1986", m87: "manual-1987", c90: "compendium-1990", at2: "aerotech2", at2r: "aerotech2-revised", current: "tw-tm-so" } as const;
 const E = FIGHTER_EDITIONS;
 
@@ -875,6 +912,17 @@ export const CRAFT_BAYS: CraftBayRow[] = [
   BAY("battle-armor-is", "Battle armor bay (Inner Sphere)", [share({ [E.current]: "239" }, { tons: 8, carries: 4 })]),
   BAY("battle-armor-clan", "Battle armor bay (Clan)", [share({ [E.current]: "239" }, { tons: 10, carries: 5 })]),
   BAY("battle-armor-6", "Battle armor bay (6 troopers)", [share({ [E.current]: "239" }, { tons: 12, carries: 6 })]),
+];
+
+/** The Bay Personnel Table: the people a cubicle of a bay kind needs, the unit's own personnel and its technicians. AeroTech 2 errata 1.2 (11 January 2003, to p. 48) adds it as the
+ * Minimum Crew Table (Expanded), with the rule that the mass of the bays includes the Spartan quarters of these people and that life support costs must be included for them; AeroTech 2:
+ * Revised Edition p. 68 prints the same table. The mechanized infantry row is left out: the table's squad of 5 is not the 7 our bay row carries. */
+export const BAY_PERSONNEL: FigureGroup<Record<string, { people: number; techs: number }>> = [
+  share({ [E.at2]: "48, errata 1.2 (11 January 2003)", [E.at2r]: "68" }, {
+    mech: { people: 1, techs: 1 }, fighter: { people: 1, techs: 1 }, "small-craft": { people: 4, techs: 1 }, protomech: { people: 5, techs: 1 },
+    "vehicle-light": { people: 4, techs: 1 }, "vehicle-heavy": { people: 7, techs: 1 }, "battle-armor": { people: 5, techs: 1 },
+    "infantry-foot": { people: 28, techs: 0 }, "infantry-jump": { people: 21, techs: 0 }, "infantry-motorized": { people: 28, techs: 0 },
+  }),
 ];
 
 /** The bay kinds an edition prints. */

@@ -3,9 +3,11 @@
 // check says so); what cannot stay (the Omni structure, the year or level a book does not use) is said here. A copy is never a new design: the OFFICIAL mark does not follow it.
 import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroTechBases, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, figureOf, kindFigureOf } from "../data/aero";
 import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
-import { fighterKind } from "./aero";
+import { fighterHeat, fighterKind } from "./aero";
 import type { AeroRecord } from "./aero";
 import { fighterAllowed } from "./aero-omni";
+import { bsFromAero, bsLacksIn, bsLacksOut, bsOutOf } from "./battlespace-copy";
+import { BATTLESPACE } from "./battlespace-section";
 import type { Catalog } from "./catalog";
 import type { Lack } from "./copy-edition";
 import { copyName, unclaim } from "./edition-fit";
@@ -43,8 +45,21 @@ export function aeroLacks(record: AeroRecord, target: string, catalog: Catalog):
   if (!aeroTechBases(target).includes(record.techBase)) {
     lacks.push({ what: `${record.techBase === "clan" ? "Clan" : record.techBase === "mixed" ? "Mixed" : "Inner Sphere"} technology`, why: `${name} does not build with it; the copy keeps it, and the rules check names it.` });
   }
-  if (record.omni !== undefined) lacks.push({ what: "The OmniFighter chassis", why: `the copy is an ordinary fighter with this configuration's parts${fighterAllowed({ unitType: record.unitType, editionId: target, techBase: record.techBase }).ok ? "; use Make Omni to build a chassis again" : ""}.` });
-  if (record.official !== undefined) lacks.push({ what: "The OFFICIAL mark", why: "a copy is not the official design." });
+  // BattleSpace holds weapon classes per arc, not single weapons: what a copy into or out of it leaves behind is named by its own rule (rules/battlespace-copy.ts).
+  if (record.bs !== undefined && target !== BATTLESPACE)
+    lacks.push(...bsLacksOut(record, target, catalog));
+  if (record.bs === undefined && target === BATTLESPACE)
+    lacks.push(...bsLacksIn(record, catalog));
+  if (record.omni !== undefined)
+    lacks.push({
+      what: "The OmniFighter chassis",
+      why: `the copy is an ordinary fighter with this configuration's parts${fighterAllowed({ unitType: record.unitType, editionId: target, techBase: record.techBase }).ok ? "; use Make Omni to build a chassis again" : ""}.`,
+    });
+  if (record.official !== undefined)
+    lacks.push({
+      what: "The OFFICIAL mark",
+      why: "a copy is not the official design.",
+    });
   return lacks;
 }
 
@@ -53,6 +68,19 @@ export function copyAeroToEdition(record: AeroRecord, target: string, catalog: C
   const lacks = aeroLacks(record, target, catalog);
   const copy: AeroRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: target, name: { ...record.name, model: copyName(record.name.model) } };
   delete copy.omni;
+  // Into BattleSpace the unit gets its own section and bays worked out from the AeroTech weapons (Master Weapons Table) and, for a fighter, an armor value; out of it the section goes (the lacks name what it held).
+  if (target === BATTLESPACE && record.bs === undefined) {
+    copy.bs = bsFromAero(record, catalog);
+    copy.mounts = [];
+    copy.armor = { type: "standard", tons: 0, points: {} };
+  } else if (target !== BATTLESPACE && record.bs !== undefined) {
+    // The bays built from single weapons become those weapons again; a printed class line has no weapons to give (the lacks say so).
+    copy.mounts = bsOutOf(record, target, catalog).mounts;
+    // A fighter's heat sinks (a count, p. 79) become the sinks the target adds beyond those its engine gives free.
+    if (record.bs.kind === "fighter" && record.bs.heatSinks !== undefined) copy.heatSinks = { type: "single", count: Math.max(0, record.bs.heatSinks - fighterHeat({ ...copy, heatSinks: { type: "single", count: 0 } }).free) };
+    delete copy.bs;
+    copy.armor = { type: "standard", tons: 0, points: {} };
+  }
   unclaim(copy);
   // Rules levels belong to the current edition only (AeroRecord.rulesLevel): the other editions have none.
   if (target === DEFAULT_AERO_EDITION) copy.rulesLevel = copy.rulesLevel ?? "standard";

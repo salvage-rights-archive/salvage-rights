@@ -51,9 +51,9 @@ const OFFERED: Record<string, { below: Offer; unlimited: Offer }> = {
 };
 // Total Warfare and BCR retaken on 2026-12-07 (lines diffed): the Remote Drone Command Console is Advanced, not Experimental (IO:AE p. 84), and nothing else moved.
 const ITEMS: Record<string, [number, string, number, string]> = {
-  "total-warfare": [1604, "587061fac431b684", 6416, "a2f39a304d905b00"],
-  "bcr-tm": [1604, "587061fac431b684", 6416, "a2f39a304d905b00"],
-  gothic: [1611, "e4ba321b832039cf", 6444, "ca31ab2688382304"],
+  "total-warfare": [1610, "fd8e01db8aefa226", 6440, "34ee297f95367187"],
+  "bcr-tm": [1610, "fd8e01db8aefa226", 6440, "34ee297f95367187"],
+  gothic: [1617, "63fb54e2b9410544", 6468, "5ed20101a854451a"],
 };
 
 describe("Master Rules, Revised at Level Two, as it was before the edition had levels", () => {
@@ -68,9 +68,9 @@ describe("Master Rules, Revised at Level Two, as it was before the edition had l
     }
     expect(seen).toEqual([
       "offered inner-sphere 154 ebf02432f633bd56",
-      "available inner-sphere 919 21a460719c971ab1 155",
+      "available inner-sphere 922 5bc90452dc0d938b 155",
       "offered clan 123 d0b9b1094a1dbef4",
-      "available clan 692 b224e51a348be104 124",
+      "available clan 695 80011d4be51d3fc4 124",
     ]);
   });
 });

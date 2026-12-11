@@ -139,6 +139,15 @@ describe("The record sheet", () => {
     expect(await withPicture(undefined)).toEqual(["empty", undefined]);
   });
 
+  it("gives the picture a text alternative: the unit's name and 'unit picture', as a role and a label and as a title", async () => {
+    const record = await recordOf(mordelWith(mordelBiped(), { image_url: "https://mordel.net/a.png" }));
+    const { svg } = await drawn(record);
+    const image = svg.querySelector("[data-picture] image");
+    expect(image?.getAttribute("role")).toBe("img");
+    expect(image?.getAttribute("aria-label")).toMatch(/, unit picture$/);
+    expect(image?.querySelector("title")?.textContent).toBe(image?.getAttribute("aria-label"));
+  });
+
   it("draws a bounded number of heat sink circles however many heat sinks the record says, and still prints the count", async () => {
     const circles = async (count: number) => {
       const record = editRecord(await recordOf(mordelBiped()), (d) => void (d.chassis.heatSinks.count = count));

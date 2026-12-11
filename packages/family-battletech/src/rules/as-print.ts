@@ -34,6 +34,27 @@ export interface PrintCard {
   specials: string;
   specialsFit: SpecialsFit;
   crits: CardCritRow[];
+  /** The firing arcs of a Small Craft, DropShip, JumpShip, WarShip or space station, as the card's back prints them; empty for every other unit. */
+  arcs: PrintArc[];
+}
+
+/** One arc of the card's back: a row for each weapon class the arc has (STD, CAP, SCAP, MSL), each with its S, M, L and E damage as text. */
+export interface PrintArc {
+  name: string;
+  rows: { cls: string; s: string; m: string; l: string; e: string }[];
+  specials: string;
+}
+
+/** The arcs of a card as text, in the book's class order. */
+export function printArcs(card: AsUnit["card"]): PrintArc[] {
+  return (card.arcs ?? []).map((arc) => ({
+    name: arc.name,
+    rows: (["std", "cap", "scap", "msl"] as const).flatMap((cls) => {
+      const v = arc.classes[cls];
+      return v ? [{ cls: cls.toUpperCase(), s: formatDamage(v.s), m: formatDamage(v.m), l: formatDamage(v.l), e: formatDamage(v.e) }] : [];
+    }),
+    specials: formatSpecials(arc.specials ?? []),
+  }));
 }
 
 /** The blank cards with no OV line: infantry (p. 214), ProtoMech and the large unit (p. 215). */
@@ -76,6 +97,7 @@ export function printCard(unit: AsUnit, skill: number, pilot = ""): PrintCard {
     specials: formatSpecials(card.specials),
     specialsFit: fitSpecials(formatSpecials(card.specials)),
     crits: AS_CARD_CRITS[layout],
+    arcs: printArcs(card),
   };
 }
 

@@ -158,7 +158,7 @@ const POSITIVE: QuirkRow[] = [
   plus("low_profile", "Narrow/Low Profile", 3, "MV", BMM, 85, "A weapon hit by a margin of 0 or 1 is a glancing blow.", { excludes: ["oversized"] }),
   plus("multi_trac", "Multi-Trac", 2, "M", BMM, 85, "No secondary-target modifier for targets in the front and arm arcs."),
   plus("nimble_jumper", "Nimble Jumper", 3, "M", BMM, 85, "A jump may stray one hex from the direct path; both sides then take +1 more."),
-  plus("overhead_arms", "Overhead Arms", 2, "M", BMM, 85, "Arm weapons fire from one level higher while standing; +2 to hit with punches and arm physical weapons.", { excludes: ["low_arms"] }),
+  plus("overhead_arms", "Overhead Arms", 2, "M", BMM, 85, "While standing and with line of sight to its target, its arm weapons count as one level higher for the effect of terrain; +2 to hit with punches and arm physical weapons (BattleMech Manual errata v7.01, p. 85; Campaign Operations errata v5.0, p. 229).", { excludes: ["low_arms"] }),
   plus("power_reverse", "Power Reverse", 3, "V", CO, 229, "Tracked or wheeled: may use Flank MP in reverse, at +1 on any Driving roll.", { combatOnly: COMBAT_TABLE }),
   plus("pro_actuator", "Protected Actuators", 1, "M", BMM, 85, "+1 to infantry's Leg and Swarm attack rolls."),
   plus("reinforced_legs", "Reinforced Legs", 1, "M", BMM, 85, "A successful Death From Above does half damage to its own legs, rounded up."),
@@ -217,7 +217,7 @@ const NEGATIVE: QuirkRow[] = [
   minus("unbalanced", "Unbalanced", 1, "M", BMM, 89, "+1 to Piloting rolls forced by buildings, terrain or planetary conditions."),
   minus("unstreamlined", "Un-streamlined", 2, "", CO, 235, "Cannot enter or operate in an atmosphere."),
   ...HEADS.map((id, i) => minus(id, `Weak Head Armor (${i + 1})`, i + 1, "M", BMM, 89, `${i + 1} less head armor in play.`, { excludes: others(HEADS, id) })),
-  minus("weak_legs", "Weak Legs", 1, "M", BMM, 89, "A kick to a leg, or its own Death From Above, checks for criticals even through armor."),
+  minus("weak_legs", "Weak Legs", 1, "M", BMM, 89, "Its own Death From Above checks both legs for criticals; a kick checks only the leg it hits. Either way, even through armor. (BattleMech Manual errata v7.01, p. 89.)"),
   minus("weak_undercarriage", "Weak Undercarriage", 1, "", CO, 235, "A badly failed landing collapses the gear."),
 ];
 

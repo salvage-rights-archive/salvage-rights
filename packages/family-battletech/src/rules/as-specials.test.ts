@@ -49,7 +49,9 @@ const FROM_RULES = [
 
 describe("special abilities table", () => {
   it("covers every code the conversion can produce, and every artillery type", () => {
-    const missing = [...new Set([...FROM_TABLES, ...FROM_RULES])].filter((code) => !findSpecial(code));
+    // Screen Launchers (SCR#) is a large-craft ability of the Companion (p. 130) that ASCE does not print, so the ASCE table has no row for it.
+    const companionOnly = ["SCR"];
+    const missing = [...new Set([...FROM_TABLES, ...FROM_RULES])].filter((code) => !findSpecial(code) && !companionOnly.includes(code));
     expect(missing).toEqual([]);
     for (const code of Object.values(ARTILLERY_CODES)) expect(findSpecial(`ART${code}`)?.code).toBe("ARTX");
   });
@@ -101,5 +103,15 @@ describe("special abilities table", () => {
       "TAG",
       "TSM",
     ]);
+  });
+});
+
+describe("glosses follow ASCE errata v7.02", () => {
+  it("Large no longer claims a 2-inch area (p. 86), the jump jets reach Death from Above (p. 78), and the armors are lost at 0 Armor (p. 88)", () => {
+    expect(AS_GLOSSES.LG).not.toContain("2-inch");
+    expect(AS_GLOSSES.LG).toContain("p. 64");
+    expect(AS_GLOSSES.JMPS).toContain("Death from Above");
+    expect(AS_GLOSSES.JMPW).toContain("Death from Above");
+    for (const code of ["BRA", "IRA", "RCA", "RFA"]) expect(AS_GLOSSES[code]).toContain("Armor reaches 0");
   });
 });

@@ -17,6 +17,7 @@ import type { AeroRecord } from "./aero";
 import { baseFits, ownSpans, partAvailable, partPhase, pastEraCap } from "./availability";
 import type { Catalog } from "./catalog";
 import { VESSEL_CHECKS } from "./aero-vessel-checks";
+import { checkBattleSpace } from "./battlespace-checks";
 import { DEFAULT_LEVEL, LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, mixedPhase, partLevel, partLevelCite, patchworkPhase, prototypeNote, raiseForPrototypes } from "./levels";
 import type { PrototypeMark } from "./levels";
 import { canon, officialLabel } from "./official";
@@ -615,6 +616,8 @@ export function checkAero(record: AeroRecord, catalog: Catalog): AeroFinding[] {
 }
 
 function checksOf(record: AeroRecord, catalog: Catalog): AeroFinding[] {
+  // A BattleSpace craft is read by its own checks (its figures are not the AeroTech parts the others weigh); only the OFFICIAL mark check is shared.
+  if (record.bs !== undefined) return [...checkBattleSpace(record), ...officialCheck.run({ record, catalog })];
   return AERO_CHECKS.flatMap((check) => {
     try {
       return check.run({ record, catalog });

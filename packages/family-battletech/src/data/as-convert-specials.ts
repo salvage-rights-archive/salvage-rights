@@ -55,6 +55,7 @@ export const EQUIPMENT_SPECIALS: EquipmentSpecial[] = [
   { code: "PRB", because: "an active probe (Beagle or Clan), or a Nova or Watchdog system's", ids: ["beagle-active-probe-is", "prototype-beagle-active-probe-is", "active-probe-clan"], cite: sp(117) },
   { code: "RHS", because: "a radical heat sink system", ids: ["radical-heat-sink-is"], cite: sp(129) },
   { code: "RSD", because: "remote sensor dispensers", ids: both(["remote-sensor-dispenser"]).concat(["prototype-remote-sensors-is"]), count: "always", cite: sp(130) },
+  { code: "SCR", because: "screen launchers, however they face", ids: ["screen-launcher-is"], count: "always", cite: sp(130) },
   { code: "SAW", because: "a chainsaw, dual saw or retractable blade", ids: both(["chainsaw", "dual-saw", "retractable-blade"]), cite: sp(130) },
   { code: "SHLD", because: "a BattleMech shield", ids: ["shield-small-is", "shield-medium-is", "shield-large-is"], cite: sp(120) },
   { code: "SNARC", because: "a standard Narc launcher", ids: ["narc-missile-beacon-is", "narc-missile-beacon-clan", "prototype-narc-missile-beacon-is"], count: "numberFromTwo", cite: sp(128, true) },
@@ -74,7 +75,8 @@ export const ALSO_EARNS: { from: string[]; adds: string[]; cite: AscCite }[] = [
   { from: ["watchdog-cews-clan"], adds: ["WAT", "LPRB", "ECM", "RCN"], cite: sp(133) },
   { from: ["electronic-warfare-equipment-is"], adds: ["LPRB", "RCN"], cite: sp(126, true) },
   { from: ["beagle-active-probe-is", "prototype-beagle-active-probe-is", "active-probe-clan", "light-active-probe-clan"], adds: ["RCN"], cite: sp(130) },
-  { from: both(["remote-sensor-dispenser"]), adds: ["RCN"], cite: sp(130, true) },
+  // ASC errata v1.6, p. 130: a unit with RSD also receives RCN by default (the prototype remote sensors give RSD, line above).
+  { from: both(["remote-sensor-dispenser"]).concat(["prototype-remote-sensors-is"]), adds: ["RCN"], cite: sp(130, true) },
   { from: ["look-down-radar-is", "look-down-radar-clan", "recon-camera-is", "recon-camera-clan"], adds: ["RCN"], cite: sp(130) },
 ];
 
@@ -180,6 +182,10 @@ export const ARTILLERY_CODES: Record<string, string> = {
   "sniper-cannon-clan": "SC",
   "long-tom-cannon-is": "LTC",
   "long-tom-cannon-clan": "LTC",
+  "cruise-missile-50-is": "CM5",
+  "cruise-missile-70-is": "CM7",
+  "cruise-missile-90-is": "CM9",
+  "cruise-missile-120-is": "CM12",
 };
 export const ARTILLERY_CITE = sp(120);
 

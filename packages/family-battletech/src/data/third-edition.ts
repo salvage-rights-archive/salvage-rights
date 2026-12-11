@@ -116,7 +116,7 @@ export const THIRD_EDITION: EditionDiff = {
     splitOnly: ["ac-20"],
     // What the book has no rules for. `level` is here because it marks no item with one; `omni`, `myomer`, `artemis`, `clan-case`,
     // `pairing` and the rest test parts the book does not list (design 2.1).
-    checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
+    checksOff: ["era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
     // The page of each finding, on the book's own pages (design 2.4).
     checkPages: CHECK_PAGES,
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 44), a column the other books' tables do not have.

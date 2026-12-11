@@ -11,15 +11,16 @@ describe("the AeroTech editions", () => {
   });
 
   it.each([
-    ["aerotech-1986", ["aerospace-fighter"]],
-    ["battlespace", ["dropship", "jumpship", "warship", "space-station"]],
+    // AeroTech (1986) prints three DropShips as statistics (pp. 29-31) and no rules to build one: the row says where their armor and arcs sit, `typeReady` keeps it off the new-unit form.
+    ["aerotech-1986", ["aerospace-fighter", "dropship"]],
+    ["battlespace", ["aerospace-fighter", "dropship", "jumpship", "warship", "space-station"]],
     ["aerotech2", ["conventional-fighter", "aerospace-fighter", "small-craft", "dropship", "jumpship", "warship", "space-station"]],
     ["aerotech2-revised", ["conventional-fighter", "aerospace-fighter", "small-craft", "dropship", "jumpship", "warship", "space-station"]],
     ["tw-tm-so", ["conventional-fighter", "aerospace-fighter", "small-craft", "dropship", "jumpship", "warship", "space-station"]],
   ])("%s builds these unit types, each with a cite and a level only in the current edition", (id, types) => {
     const rows = aeroTypesFor(id);
     expect(rows.map((r) => r.type)).toEqual(types);
-    expect(rows.every((r) => r.cite !== "" && r.armor.length > 0 && r.arcs.length > 0)).toBe(true);
+    expect(rows.every((r) => r.cite !== "" && (r.armor.length > 0 || id === "battlespace") && r.arcs.length > 0)).toBe(true);
     expect(rows.map((r) => r.level)).toEqual(id === "tw-tm-so" ? ["standard", "standard", "standard", "standard", "advanced", "advanced", "advanced"] : rows.map(() => undefined));
     expect(aeroEditionName(id)).not.toBe(id);
   });

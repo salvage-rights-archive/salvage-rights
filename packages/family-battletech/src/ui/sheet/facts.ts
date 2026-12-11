@@ -22,6 +22,7 @@ import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchwork
 import { configurationLevel } from "../../rules/omni";
 import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tidy, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
+import { lamModes, lamMovementLines } from "../../rules/lam-modes";
 import { quirkedHeat } from "../../rules/quirks";
 import { HEAT_KEY, sheetQuirks } from "./quirks";
 import type { SheetQuirks } from "./quirks";
@@ -72,6 +73,10 @@ export interface SheetFacts {
   runBest: string | undefined;
   /** What armor or a shield takes off the movement above, in a few words; absent when nothing does. */
   movementNote: string | undefined;
+  /** A Land-Air Mech: the AirMech and fighter movement lines (absent for another Mech). */
+  lamMovement?: { airMech?: string; fighter: string };
+  /** A Land-Air Mech under the current rules: the second skill set and the sheet's extra boxes, with the structural integrity points to draw. */
+  lamSheet?: { structuralIntegrity: number };
   tons: string;
   /** True for a FrankenMech: the sheet says so beside the rules level. */
   frankenmech: boolean;
@@ -248,6 +253,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
       "Arm hits and arm critical hits count as leg hits and leg critical hits.",
       "It may not jump or punch.",
       `It takes a bonus of ${String(quadRules.fallingBonus)} on the Falling and Standing Table.`,
+      ...(quadRules.booklet === undefined ? [] : [`More in ${quadRules.booklet.cite.book}, p. ${String(quadRules.booklet.cite.page)}:`, ...quadRules.booklet.lines]),
     ],
   };
   const tiers = ruleset.rules?.tiers;
@@ -270,6 +276,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     runBest: moved !== null && runMost > moved.run ? String(runMost) : undefined,
     jump: `${penalty.noJump ? "0" : taken(jumpJets, jumpJets > 0 ? penalty.jump : 0)}${jumpPackMP(record, catalog) > 0 ? ` (${String(jumpPackMP(record, catalog))} with the jump pack)` : ""}`,
     movementNote: [...(moved === null || record.configuration !== "quadvee" ? [] : [quadveeVehicleMode(record, moved.walk, moved.run)]), ...penalty.short].join("; ") || undefined,
+    ...lamMovementFact(record, catalog),
     tons: String(record.tons),
     frankenmech: record.frankenmech !== undefined,
     ...(ruleset.rules?.sheetTechBase === false ? {} : { techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase }),
@@ -313,6 +320,12 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     })),
     designer: record.source?.kind === "mordel" ? record.source.designer || "an unnamed designer" : undefined,
   };
+}
+
+function lamMovementFact(record: MechRecord, catalog: Catalog): { lamMovement?: { airMech?: string; fighter: string }; lamSheet?: { structuralIntegrity: number } } {
+  const modes = lamModes(record, catalog);
+  if (modes === undefined) return {};
+  return { lamMovement: lamMovementLines(modes), ...(modes.twoSkills ? { lamSheet: { structuralIntegrity: modes.fighter.structuralIntegrity } } : {}) };
 }
 
 /** A QuadVee's vehicle mode movement (IO:AE printed p.127): tracks turn Walking and Running MP into Cruising and Flank, wheels add 1 Cruising MP and take Flank as normal. */

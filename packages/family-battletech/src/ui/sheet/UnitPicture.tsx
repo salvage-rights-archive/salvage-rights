@@ -24,6 +24,9 @@ export default function UnitPicture({ rect, record, label }: { rect: Rect; recor
           width={rect.w - 32}
           height={rect.h - 32}
           preserveAspectRatio="xMidYMid meet"
+          // The picture shows the unit, so it is not decorative: it has a name of its own. The title child alone is read by some browsers and not others, so the name is also set here.
+          role="img"
+          aria-label={label}
           // Mordel is not told which page asks. React's SVG typings lack the attribute.
           {...{ referrerPolicy: "no-referrer" }}
         >

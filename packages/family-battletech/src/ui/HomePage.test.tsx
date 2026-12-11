@@ -313,6 +313,14 @@ describe("Classic BattleTech home", () => {
     expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
   });
 
+  it("shows the Fourth Edition tonnage total and limit badge on the saved list, apart from the Battle Value hint", async () => {
+    await (await openFamilyStorage()).save(saved("a", "4E-1", { editionId: "fourth-edition" }));
+    renderHome();
+    const box = await screen.findByTestId("tonnage-limit");
+    expect(box.textContent).toMatch(/p\. 38/);
+    expect(box.textContent).toMatch(/Listed: 50 tons/);
+  });
+
   it("lists a Fourth Edition 'Mech with no Battle Value figure and no label hint, since that book prints none", async () => {
     await (await openFamilyStorage()).save(saved("a", "4E-1", { editionId: "fourth-edition" }));
     renderHome();

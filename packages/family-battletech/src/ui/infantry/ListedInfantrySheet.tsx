@@ -2,6 +2,7 @@
 // drawing in the arrangement of the book's Infantry Record Sheet, 1700 by 2200 units like the other Classic sheets. One strip of 28 boxes with the damage the platoon deals at each number of troopers
 // left (p. 62), the book's two marks for where a Clan platoon and an Inner Sphere jump platoon start, the boxes beyond the platoon's own count crossed out, the whole range row (the book's printed
 // sheet truncates it), the leg and swarm tables and the swarm hit location table. Pure: it reads nothing but its props. Paper: white, black ink.
+import { bookFormsOf } from "../../data/book-forms";
 import { bvLabel } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { asksLevels, listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
@@ -10,11 +11,12 @@ import type { EditionUnits, PlatoonEntry } from "../../data/master-rules-units";
 import type { Catalog } from "../../rules/catalog";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { costCiteText, listedInfantryBv1, listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { costCiteText, damageColumnOf, listedInfantryBv1, listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import SheetTable from "../sheet/SheetTable";
 import { INK, squeeze } from "../sheet/text";
 import WrappedText from "../sheet/WrappedText";
+import BookInfantryForm from "./BookInfantryForm";
 
 const W = 1700;
 const H = 2200;
@@ -84,6 +86,17 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
         <text x={40} y={90} fontSize={64} fill={INK}>{title}</text>
         <text x={40} y={150} fontSize={30} fill={INK}>{facts[0]}</text>
       </svg>
+    );
+  }
+  // The Manual and the Compendium print an Infantry Record Form of their own: those editions draw it, from the same entry and facts.
+  const forms = bookFormsOf(record.editionId);
+  if (forms !== undefined) {
+    return (
+      <BookInfantryForm
+        form={forms.infantry} title={title} facts={facts} column={damageColumnOf(entry.weapon)} start={startingTroopers(entry, record.techBase)} notes={record.notes ?? ""}
+        source={`${forms.book}: the form is on PDF page ${String(forms.infantry.page)}, the platoon types on p. ${String(units.platoons.unitsPage)}.`}
+        aria={`Record sheet of ${title}. ${facts.join(". ")}.`}
+      />
     );
   }
   const start = startingTroopers(entry, record.techBase);

@@ -42,6 +42,12 @@ describe("the Battledroids printed outside the book's ten listings", () => {
       [otherDesignId("wolverine-wlv-3nb"), "WLV-3Nb", "TCI Battledroids kit backs", 1],
       [otherDesignId("wolverine-wlv-3nc"), "WLV-3Nc", "TCI Battledroids kit backs", 1],
       [otherDesignId("goliath-gol-1h"), "GOL-1H", "TCI Battledroids kit backs", 1],
+      [otherDesignId("locust-lct-1v"), "LCT-1V", "TCI kit set booklets", 1],
+      [otherDesignId("griffin-grf-1n-set-2"), "GRF-1N", "TCI kit set booklets", 1],
+      [otherDesignId("scorpion-scp-1n"), "SCP-1N", "TCI kit set booklets", 1],
+      [otherDesignId("shadow-hawk-shd-2h-set-1"), "SHD-2H", "TCI kit set booklets", 1],
+      [otherDesignId("thunderbolt-tdr-5s"), "TDR-5S", "TCI kit labels (our reconstruction: not printed)", 1],
+      [otherDesignId("battlemaster-blr-1g"), "BLR-1G", "TCI kit labels (our reconstruction: not printed)", 1],
     ]);
     // The book's own ready-made list stays the ten of pp. 16-17, and no other edition offers these.
     expect(rulesetOf(EDITION).rules?.readyMade).toHaveLength(10);
@@ -62,6 +68,12 @@ describe("the Battledroids printed outside the book's ten listings", () => {
       [otherDesignId("wolverine-wlv-3nb"), "WLV-3Nb Wolverine", "TCI Battledroids kit backs", 1, false],
       [otherDesignId("wolverine-wlv-3nc"), "WLV-3Nc Wolverine", "TCI Battledroids kit backs", 1, false],
       [otherDesignId("goliath-gol-1h"), "GOL-1H Goliath", "TCI Battledroids kit backs", 1, false],
+      [otherDesignId("locust-lct-1v"), "LCT-1V Locust", "TCI kit set booklets", 1, false],
+      [otherDesignId("griffin-grf-1n-set-2"), "GRF-1N Griffin", "TCI kit set booklets", 1, false],
+      [otherDesignId("scorpion-scp-1n"), "SCP-1N Scorpion", "TCI kit set booklets", 1, false],
+      [otherDesignId("shadow-hawk-shd-2h-set-1"), "SHD-2H Shadow Hawk", "TCI kit set booklets", 1, false],
+      [otherDesignId("thunderbolt-tdr-5s"), "TDR-5S Thunderbolt", "TCI kit labels (our reconstruction: not printed)", 1, false],
+      [otherDesignId("battlemaster-blr-1g"), "BLR-1G Battlemaster", "TCI kit labels (our reconstruction: not printed)", 1, false],
     ]);
     // No year and no price on any of them, and no other edition lists them.
     for (const row of rows) expect([row.id, row.year, row.cost]).toEqual([row.id, undefined, undefined]);
@@ -74,7 +86,7 @@ describe("the Battledroids printed outside the book's ten listings", () => {
     const mech = (id: string): MechRecord => build(id, catalog) as MechRecord;
     expect([mech(otherDesignId("spider")).editionId, mech("battledroids-listing-stg-3r").name.model]).toEqual([EDITION, "STG-3R"]);
     expect((rulesetOf(EDITION).rules?.otherDesigns ?? []).map((row) => mech(row.id).name.model)).toEqual(
-      ["Merlin", "SPI-5R", "GRF-2N", "SHD-3H", "THN-8T", "BTL-5R", "WLV-3Nb", "WLV-3Nc", "GOL-1H"],
+      ["Merlin", "SPI-5R", "GRF-2N", "SHD-3H", "THN-8T", "BTL-5R", "WLV-3Nb", "WLV-3Nc", "GOL-1H", "LCT-1V", "GRF-1N", "SCP-1N", "SHD-2H", "TDR-5S", "BLR-1G"],
     );
   });
 
@@ -96,6 +108,12 @@ describe("the Battledroids printed outside the book's ten listings", () => {
       ["WLV-3Nb", 55, 275, 5, 5, 12, 15.5],
       ["WLV-3Nc", 55, 275, 5, 5, 12, 15.5],
       ["GOL-1H", 80, 320, 4, 0, 13, 22.5],
+      ["LCT-1V", 20, 160, 8, 0, 10, 6],
+      ["GRF-1N", 55, 275, 5, 5, 12, 15.5],
+      ["SCP-1N", 55, 330, 6, 0, 10, 24.5],
+      ["SHD-2H", 55, 275, 5, 3, 12, 15.5],
+      ["TDR-5S", 65, 260, 4, 0, 15, 13.5],
+      ["BLR-1G", 85, 340, 4, 0, 18, 27],
     ]);
   });
 
@@ -121,6 +139,12 @@ describe("the Battledroids printed outside the book's ten listings", () => {
     expect(row("WLV-3Nb").slice(0, 2)).toEqual([156, 168]);
     expect(row("WLV-3Nc").slice(0, 2)).toEqual([160, 188]);
     expect(row("GOL-1H").slice(0, 2)).toEqual([296, 296]);
+    expect(row("LCT-1V").slice(0, 2)).toEqual([64, 64]);
+    expect(row("GRF-1N").slice(0, 2)).toEqual([152, 152]);
+    expect(row("SCP-1N").slice(0, 2)).toEqual([112, 112]);
+    expect(row("SHD-2H").slice(0, 2)).toEqual([152, 152]);
+    expect(row("TDR-5S").slice(0, 2)).toEqual([208, 208]);
+    expect(row("BLR-1G").slice(0, 2)).toEqual([232, 232]);
     expect(row("Merlin")[2]).toEqual({
       HD: { front: 9 }, CT: { front: 26, rear: 13 }, LT: { front: 19, rear: 9 }, RT: { front: 19, rear: 9 },
       LA: { front: 20 }, RA: { front: 20 }, LL: { front: 24 }, RL: { front: 24 },
@@ -152,6 +176,12 @@ describe("the Battledroids printed outside the book's ten listings", () => {
       "srm-2-is@LT", "srm-2-is@LT", "srm-2-is@LT"].sort());
     expect(carried["WLV-3Nb"]).toEqual(["ac-5-is@RA", "ammo-ac-5-is@RT", "ammo-srm-2-is@LT", "medium-laser-is@HD", "srm-2-is@LT", "srm-2-is@LT", "srm-2-is@LT"].sort());
     expect(carried["WLV-3Nc"]).toEqual(carried["WLV-3Nb"]);
+    expect(carried["LCT-1V"]).toEqual(["ammo-machine-gun-is@CT", "machine-gun-is@LA", "machine-gun-is@RA", "medium-laser-is@CT"].sort());
+    expect(carried["GRF-1N"]).toEqual(["ammo-lrm-10-is@RT", "ammo-lrm-10-is@RT", "lrm-10-is@RT", "ppc-is@RA"].sort());
+    expect(carried["SCP-1N"]).toEqual(["ammo-srm-6-is@LT", "ppc-is@RT", "srm-6-is@RT"].sort());
+    expect(carried["SHD-2H"]).toEqual(["ac-5-is@LT", "ammo-ac-5-is@LT", "ammo-lrm-5-is@RT", "ammo-srm-2-is@CT", "lrm-5-is@RT", "medium-laser-is@RA", "srm-2-is@HD"].sort());
+    expect(carried["TDR-5S"]?.length).toBe(12);
+    expect(carried["BLR-1G"]?.length).toBe(13);
     expect(carried["GOL-1H"]).toEqual(["ammo-lrm-10-is@CT", "ammo-lrm-10-is@CT", "ammo-machine-gun-is@CT", "lrm-10-is@LT", "lrm-10-is@RT", "machine-gun-is@CT", "machine-gun-is@CT", "ppc-is@CT"].sort());
   });
 
@@ -165,6 +195,8 @@ describe("the Battledroids printed outside the book's ten listings", () => {
       "GRF-2N": 56, "SHD-3H": 58.5, "THN-8T": 64, "BTL-5R": 84, "WLV-3Nb": 55.5, "WLV-3Nc": 55.5,
       // The Goliath's own figures add to its 80 tons; its slips are the head's armor and the center torso's boxes.
       "GOL-1H": 80,
+      // The booklet's two add to their tonnage, and so do the three reconstructions (built to).
+      "LCT-1V": 20, "GRF-1N": 55, "SCP-1N": 55, "SHD-2H": 55, "TDR-5S": 65, "BLR-1G": 85,
     });
     const slip = (model: string) => (BATTLEDROIDS_OTHER_DESIGNS.find((design) => design.model === model)?.slips ?? []).join(" ");
     expect(slip("Merlin")).toContain("28");
