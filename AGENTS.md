@@ -2,6 +2,15 @@
 
 This repository is the Salvage Rights tabletop-tools app. The active work is **Ten Thousand Fleets: Tacticalis**.
 
+## Where the work goes (every agent, every time)
+
+- **Commit to both hosts.** A commit is not done until it is on GitHub (`salvage-rights-archive/salvage-rights`) and on
+  the GitLab mirror. Push both remotes in the same turn as the commit.
+- **Deploy to both sites.** A deploy is not done until it is on GitHub Pages and on FreeBuff Sites. The app is
+  published on both, and only the FreeBuff site runs the shared-table server, so a Pages-only deploy leaves the two
+  copies out of step.
+- Say in the final message which of the two got the commit or the deploy, and which did not.
+
 ## Read first
 
 1. `docs/ten-thousand-fleets/HANDOFF.md` — detailed state, rules summary, file map, verification, and next steps.
