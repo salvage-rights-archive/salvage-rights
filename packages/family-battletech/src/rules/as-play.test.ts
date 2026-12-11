@@ -47,6 +47,30 @@ describe("table state", () => {
     expect(currentSpecials(two, c).map((s) => s.raw)).toEqual(["LRM0/0/0", "IF0*", "FLK0/0/-", "CASE"]);
   });
 
+  it("pilot abilities in the table: Speed Demon, Hopper and Hot Dog (ASCE pp. 97, 99)", () => {
+    const c = card({ move: [{ inches: 8, mode: "" }, { inches: 6, mode: "j" }], tmm: 2 });
+    const move = (s: PlayState, spas: string[] = []) => currentMove(s, c, "asce", spas).map((m) => m.inches);
+    expect(move(newPlayState(c), ["speed-demon"])).toEqual([10, 8]);
+    expect(currentTmm(newPlayState(c), c, "asce", false, ["speed-demon"])).toBe(2); // no change to TMM
+    // Hopper: the first MP hit does nothing, the second halves
+    const one = applyCrit(newPlayState(c), c, "mp").state;
+    expect(move(one)).toEqual([4, 3]);
+    expect(move(one, ["hopper"])).toEqual([8, 6]);
+    expect(move(applyCrit(one, c, "mp").state, ["hopper"])).toEqual([4, 3]);
+    // Hot Dog: heat counts one level lower for Move and TMM, and shutdown comes at heat 5
+    const hot = withState(c, { heat: 3 });
+    expect(move(hot)).toEqual([2, 6]);
+    expect(move(hot, ["hot-dog"])).toEqual([4, 6]);
+    const warm = withState(c, { heat: 2 });
+    expect([currentTmm(warm, c), currentTmm(warm, c, "asce", false, ["hot-dog"])]).toEqual([1, 2]);
+    const four = withState(c, { heat: 3 });
+    expect(applyEndPhase(four, c, { roll: rolls(), attacked: true, overheat: 1 }).state.shutdown).toBe(true);
+    const spared = applyEndPhase(four, c, { roll: rolls(), attacked: true, overheat: 1, hotDog: true }).state;
+    expect([spared.heat, spared.shutdown]).toEqual([4, false]);
+    expect(move(spared, ["hot-dog"])).toEqual([2, 6]); // heat 4 acts as level 3: 6 inches off
+    expect(applyEndPhase(spared, c, { roll: rolls(), attacked: true, overheat: 1, hotDog: true }).state.shutdown).toBe(true);
+  });
+
   it("a critical check needs at least one point of damage (natural 12, ASCE errata v7.02, p. 45)", () => {
     const c = card();
     const none = applyEndPhase(stage(newPlayState(c), { damage: 0, critCheck: true }), c, { roll: rolls(6) }).state;
