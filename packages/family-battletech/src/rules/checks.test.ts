@@ -5,6 +5,7 @@ import { createCatalog, expand, type EquipmentGroup } from "./catalog";
 import { CHECKS, runChecks, type Finding } from "./checks";
 import { bipedRecord, lamRecord, mount, quadRecord, tripodRecord } from "./fixtures";
 import { editRecord, newRecord, setMyomer, type LocationCode, type MechRecord, type Mount } from "./mech";
+import { eachRow } from "./each-row";
 
 // The stub items the fixtures name, a few launchers and guns, and an item that is only weight, beside the real "other" table.
 const TM = { book: "TechManual", page: 341 };
@@ -52,7 +53,7 @@ const tsm = (d: MechRecord, count: number) => {
 };
 
 describe("the shared fixtures", () => {
-  it.each([
+  eachRow([
     ["biped", bipedRecord()],
     ["quad", quadRecord()],
     ["tripod", tripodRecord()],
@@ -70,7 +71,7 @@ describe("the shared fixtures", () => {
 });
 
 describe("weight", () => {
-  it.each<Row>([
+  eachRow<Row>([
     ["over the tonnage", (d) => void d.mounts.push(mount("b", "ballast", "CT", 11)), { level: "error", text: "55 tons, over the 50 tons", where: { field: "tons" }, page: 46 }],
     ["under the tonnage", () => undefined, { level: "warning", text: "10 tons is unused", page: 46 }],
     ["a tonnage the book does not allow", (d) => void (d.tons = 52), { level: "error", text: "52 is not allowed", where: { field: "tons" }, page: 46 }],
@@ -123,7 +124,7 @@ describe("slots", () => {
 });
 
 describe("armor", () => {
-  it.each<Row>([
+  eachRow<Row>([
     ["a limb over its maximum", (d) => void (d.armor.LA = { front: 22 }), { level: "error", text: "Left Arm armor is 22; the most it can carry is 16.", where: { location: "LA", field: "armor.LA" }, page: 54 }],
     ["a torso over its maximum counts front and rear", (d) => void (d.armor.CT = { front: 30, rear: 10 }), { level: "error", text: "(30 front, 10 rear); the most it can carry is 32", where: { location: "CT" } }],
     ["the head over 9", (d) => void (d.armor.HD = { front: 10 }), { level: "error", text: "Head armor is 10; the most it can carry is 9", page: 54 }],
@@ -139,7 +140,7 @@ describe("armor", () => {
 });
 
 describe("engine", () => {
-  it.each<Row>([
+  eachRow<Row>([
     ["a rating giving a fractional walking speed", (d) => void (d.chassis.engine.rating = 205), { level: "error", text: "walking speed of 4.1; it must be a whole number", where: { field: "chassis.engine" }, page: 48 }],
     ["a rating not in the engine table", (d) => void (d.chassis.engine.rating = 202), { level: "error", text: "rated 202 is not in the engine table", page: 49 }],
     ["an unknown type", (d) => void (d.chassis.engine.type = "gas-turbine"), { level: "error", text: '"gas-turbine" is not one we know', page: 50 }],
@@ -153,7 +154,7 @@ describe("engine", () => {
 
 describe("heat-sinks", () => {
   const sinkless: Edit = (d) => void (d.mounts = d.mounts.filter((m) => !m.id.startsWith("hs-")));
-  it.each<Row>([
+  eachRow<Row>([
     ["below the ten the engine provides", (d) => void (d.chassis.heatSinks.count = 8), { level: "error", text: "at least the 10 heat sinks its engine provides", page: 53 }],
     ["placed sinks plus engine-held do not make the count", sinkless, { level: "error", text: "0 heat sinks are placed and the engine can hold 8, which makes 8; the chassis lists 10", page: 53 }],
     ["a count that is not a number", (d) => void (d.chassis.heatSinks.count = Number.NaN), { level: "error", text: "count is (not a number)", where: { field: "chassis.heatSinks" } }],
@@ -164,7 +165,7 @@ describe("heat-sinks", () => {
 });
 
 describe("jump", () => {
-  it.each<Row>([
+  eachRow<Row>([
     [
       "more jets than the walking speed",
       (d) => void d.mounts.push(mount("jj-4", "jump-jet", "LT", 5), mount("jj-5", "jump-jet", "RT", 5)),
@@ -179,7 +180,7 @@ describe("jump", () => {
 describe("placement", () => {
   const link = (d: MechRecord, id: string, equipmentId: string, location: LocationCode, slot: number, linkedTo: string) =>
     void d.mounts.push({ ...mount(id, equipmentId, location, slot), linkedTo });
-  it.each<Row>([
+  eachRow<Row>([
     ["a location the row forbids", (d) => void d.mounts.push(mount("bl", "bridgelayer-light-is", "CT", 11)), { level: "error", text: "bl cannot be mounted on a biped", where: { location: "CT", mountId: "bl" }, page: 344 }],
     ["the quad rule on a quad", (d) => void d.mounts.push(mount("wb", "wrecking-ball-is", "LT", 8)), { level: "error", text: "wb cannot be mounted on a quad", page: 345 }, quadRecord()],
     [
@@ -215,7 +216,7 @@ describe("availability", () => {
     d.year = 2900;
     d.mounts.splice(-1, 1, mount("hs-2", "double-heat-sink-is", "RL", 5));
   };
-  it.each<Row>([
+  eachRow<Row>([
     ["before the item is introduced", (d) => void (d.year = 2400), { level: "error", text: "ac is not yet introduced in 2400; it first appears in 2460", where: { mountId: "ac" }, page: 290 }],
     ["in the gap between extinction and reintroduction", withDoubleSink, { level: "error", text: "gone after 2865, and not reintroduced until 3040", where: { mountId: "hs-2" }, page: 290 }],
     ["another tech base", (d) => void d.mounts.push({ ...mount("cj", "jump-jet-clan", "LT", 5), techBase: "clan" }), { level: "error", text: "cj is Clan equipment, which an Inner Sphere 'Mech may not use", where: { mountId: "cj" }, page: 57 }],
@@ -265,7 +266,7 @@ describe("Land-Air 'Mech", () => {
     expect(forCheck(bipedRecord(), "level")).toEqual([]);
   });
 
-  it.each<Row>([
+  eachRow<Row>([
     ["Mixed technology", (d) => void (d.techBase = "mixed"), { level: "error", text: "Inner Sphere technology only; this one is Mixed", where: { field: "techBase" }, page: 108 }],
     ["over 55 tons", (d) => void (d.tons = 60), { level: "error", text: "at most 55 tons; this one is 60 tons", where: { field: "tons" } }],
     ["an XL engine", (d) => void (d.chassis.engine.type = "xl"), { level: "error", text: "standard or compact fusion engine; XL Fusion is not allowed", where: { field: "chassis.engine" } }],
@@ -314,7 +315,7 @@ describe("hostile records", () => {
     (d.armor as Record<string, { front: number }>)["ZZ"] = { front: 5 };
     d.mounts.push({ ...mount("odd", "backhoe-is", "LA", 5), location: "ZZ" as LocationCode });
   };
-  it.each<[string, Edit]>([
+  eachRow<[string, Edit]>([
     ["zero tonnage", (d) => void (d.tons = 0)],
     ["an infinite tonnage", (d) => void (d.tons = Number.POSITIVE_INFINITY)],
     ["a NaN engine rating", (d) => void (d.chassis.engine.rating = Number.NaN)],
@@ -330,7 +331,7 @@ describe("hostile records", () => {
 });
 
 describe("runChecks", () => {
-  it.each([
+  eachRow([
     ["a check that throws", { ...catalog, available: () => { throw new Error("boom"); } }, "availability", "The availability check could not be completed"],
     ["a layout that cannot be built", { ...catalog, factsOf: () => { throw new Error("boom"); } }, "unsupported", "layout could not be worked out"],
   ])("reports %s as a plain note and still runs the rest", (_name, broken, id, text) => {

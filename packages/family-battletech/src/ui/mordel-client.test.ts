@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { createMordelClient, MORDEL_BASE } from "./mordel-client";
+import { eachRow } from "../rules/each-row";
 
 const KEY = "test-key-not-real-1234";
 const json = (body: unknown, init: ResponseInit = {}) => new Response(JSON.stringify(body), { status: 200, ...init });
@@ -28,7 +29,7 @@ describe("mordel client", () => {
     }
   });
 
-  it.each([
+  eachRow([
     ["401", status(401), "bad-key"],
     ["404", status(404), "not-found"],
     ["400", status(400), "bad-request"],
@@ -80,7 +81,7 @@ describe("mordel client", () => {
     expect(await createMordelClient({ key: KEY, fetch: recovering, wait }).unit("bm", 3)).toEqual({ ok: true, value: { id: 3 } });
   });
 
-  it.each([
+  eachRow([
     ["90", 60000],
     ["Wed, 21 Oct 2026 07:28:00 GMT", 5000],
     ["-1", 5000],

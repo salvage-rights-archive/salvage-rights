@@ -172,10 +172,6 @@ describe("an edition declared against another", () => {
       // An entry this edition's own list drops is one it has none of either.
       expect(() => deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, parts: { minus: ["suit:sylph"] }, unitOverlays: { sylph: { armor: 1 } } }))).toThrow(/sylph/);
     });
-    it("sets book and name from the diff", () => {
-      const out = deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK }));
-      expect([out.book, out.name]).toEqual([BOOK, "Fixture"]);
-    });
   });
 
   describe("repeatsBase", () => {

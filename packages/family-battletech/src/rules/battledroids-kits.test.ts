@@ -165,7 +165,7 @@ describe("the reconstructions from the kits' labels", () => {
     expect(BATTLEDROIDS_OTHER_DESIGNS.find((design) => design.model === "TDR-5S")?.reconstruction?.sources.map((one) => one.figure).join(" ")).toContain("Legs 29");
   });
 
-  it("builds the Thunderbolt TDR-5S: 65 tons, engine 260, 15 sinks, armor 208", () => {
+  it("builds the Thunderbolt TDR-5S (65 tons, engine 260, 15 sinks, armor 208) and the Battlemaster BLR-1G, and follows the edition's rules", () => {
     const mech = mechOf("TDR-5S");
     expect([mech.configuration ?? "biped", mech.tons, mech.chassis.engine.rating, mech.chassis.heatSinks?.count]).toEqual(["biped", 65, 260, 15]);
     // The later entry's 29 on each leg fits a 65-ton leg (15 structure boxes once the table's swapped rows are read right, so up to 30).
@@ -179,20 +179,16 @@ describe("the reconstructions from the kits' labels", () => {
       "machine-gun-is@LA", "machine-gun-is@LA", "medium-laser-is@LT", "medium-laser-is@LT", "medium-laser-is@LT", "srm-2-is@RT",
     ]);
     expect(weights(mech, catalog.factsOf).total).toBe(65);
-  });
-
-  it("builds the Battlemaster BLR-1G: 85 tons, engine 340, 18 sinks, armor 232, six medium lasers", () => {
-    const mech = mechOf("BLR-1G");
-    expect([mech.tons, mech.chassis.engine.rating, mech.chassis.heatSinks?.count]).toEqual([85, 340, 18]);
-    expect(points(mech)).toBe(232);
-    expect(mountsOf(mech)).toEqual([
+    // The Battlemaster BLR-1G: 85 tons, engine 340, 18 sinks, armor 232, six medium lasers.
+    const blr = mechOf("BLR-1G");
+    expect([blr.tons, blr.chassis.engine.rating, blr.chassis.heatSinks?.count]).toEqual([85, 340, 18]);
+    expect(points(blr)).toBe(232);
+    expect(mountsOf(blr)).toEqual([
       "ammo-machine-gun-is@LT", "ammo-srm-6-is@LT", "ammo-srm-6-is@LT", "machine-gun-is@LA", "machine-gun-is@LA", "medium-laser-is@LT", "medium-laser-is@LT",
       "medium-laser-is@LT-rear", "medium-laser-is@RT", "medium-laser-is@RT", "medium-laser-is@RT-rear", "ppc-is@RA", "srm-6-is@LT",
     ]);
-    expect(weights(mech, catalog.factsOf).total).toBe(85);
-  });
-
-  it("follows the edition's rules: no error on any reconstruction", () => {
+    expect(weights(blr, catalog.factsOf).total).toBe(85);
+    // And both follow the edition's rules: no error on any reconstruction.
     for (const model of RECONSTRUCTED) {
       expect(runChecks(mechOf(model), catalog).filter((finding) => finding.level === "error"), model).toEqual([]);
     }
