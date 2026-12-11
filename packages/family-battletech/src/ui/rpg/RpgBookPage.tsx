@@ -1,14 +1,19 @@
 // One RPG's own page, at /battletech/mechwarrior-rpg/<rpg id>: the book's name, year, publisher and the printing the figures come from, then what
-// the page holds. So far that is the Character to pilot converter; a later piece adds the character builder as another section below it.
+// the page holds: the saved characters and the builder, where the book has one, and the Character to pilot converter.
 import { Link, useLocation } from "react-router";
 import { RPG_EDITIONS } from "../../rpg/convert";
+import { moduleOf } from "../../rpg/engine/registry";
+import CharacterList from "./CharacterList";
 import CharacterToPilot from "./CharacterToPilot";
 import { RPG_HOME } from "./routes";
+import { useCharacters } from "./useCharacters";
 import "./rpg.scss";
 
 export default function RpgBookPage() {
   const last = useLocation().pathname.replace(/\/+$/, "").split("/").pop();
   const edition = RPG_EDITIONS.find((e) => e.id === last);
+  const module = edition ? moduleOf(edition.id) : undefined;
+  const characters = useCharacters(module?.id);
   if (!edition) {
     return (
       <div className="sr-page rpg-pilot">
@@ -43,7 +48,8 @@ export default function RpgBookPage() {
           </div>
         </dl>
       </section>
-      <CharacterToPilot edition={edition.id} />
+      {module && <CharacterList module={module} characters={characters} />}
+      <CharacterToPilot edition={edition.id} characters={module ? characters : undefined} />
     </div>
   );
 }

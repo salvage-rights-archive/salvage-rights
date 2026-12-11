@@ -1,6 +1,6 @@
-// The unit designs BattleTechnology magazine (Pacific Rim Publishing Company, FASA-licensed) prints with full stats, issues 0101 to 0204 (1987-1988),
-// as figures only: nothing of the magazine's text or art is kept. Every figure was read on the page image (PDF index = printed page + 1), against
-// the stat block and weapon table of each design.
+// The unit designs BattleTechnology magazine (Pacific Rim Publishing Company, FASA-licensed) prints with full stats, issues 0101 to 15 (1987-1991),
+// as figures only: nothing of the magazine's text or art is kept. Every figure was read on the page image, against the stat block and weapon table of
+// each design. Pages cited are the printed ones.
 //
 // Owner ruling 2026-12-11: the magazine is canon from the year each issue was published to the end of FASA's licence (2001), so a design is offered,
 // as printed, by every FASA-era book printed in or after the issue's year; in the FanPro and Catalyst books (the Master Rules Revised, Total Warfare and
@@ -12,12 +12,14 @@
 // undetermined. The magazine prints no price, no Battle Value and no year of manufacture for any of these.
 import { BOOKS, EDITIONS, LEGACY_EDITIONS, offeredEditions } from "./editions";
 import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES } from "./battletechnology-books";
-import { buildsUnitType, partOffered, rulesetOf } from "./rulesets";
+import { apocryphalIn, buildsUnitType, partOffered, rulesetOf } from "./rulesets";
 import { corrected } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
 import type { PlacedItem, PrintedPlate } from "../rules/ready-made-mech";
 
-type Armor = Readonly<Record<"HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL", PrintedPlate>>;
+type Torso = "HD" | "CT" | "LT" | "RT";
+/** A biped's eight plates, or a four-legged design's (its front legs where the arms are). */
+type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate>> | Readonly<Record<Torso | "FLL" | "FRL" | "RLL" | "RRL", PrintedPlate>>;
 
 export interface MagazineMechSpec {
   family: "mech";
@@ -28,12 +30,26 @@ export interface MagazineMechSpec {
   chassis: string;
   model: string;
   tons: number;
-  /** The engine rating the sheet prints (a standard fusion engine). */
+  /** The engine rating the sheet prints (a standard fusion engine unless `engineType` says otherwise). */
   engine: number;
+  /** "xl": an extralight fusion engine. Absent: standard. */
+  engineType?: "xl";
+  /** The internal structure the sheet prints (its slots are laid into the free ones, what does not fit staying unplaced). Absent: standard. */
+  structure?: "endo-steel" | "reinforced";
+  /** "double": every sink the sheet counts is a double heat sink. Absent: single. */
+  heatSinkType?: "double";
+  /** "masc": the sheet mounts MASC. Absent: standard myomer. */
+  myomer?: "masc";
+  /** The arm actuators the sheet leaves out, or that its slot counts leave no room for. Absent: both arms whole. */
+  arms?: Readonly<Partial<Record<"LA" | "RA", { lowerArm: boolean; hand: boolean }>>>;
+  /** Items laid over two locations as the sheet's slot counts ask: [catalog id, location, first slot, second location, its first slot, slots there]. */
+  split?: readonly (readonly [id: string, location: string, slot: number, other: string, otherSlot: number, otherSlots: number])[];
+  /** How many of the sheet's heat sinks have no room outside the engine and stay unplaced. */
+  sinksUnplaced?: number;
   /** Every heat sink the sheet counts. */
   heatSinks: number;
-  /** "lam": a Land-Air 'Mech (the conversion equipment is the rules' own, a tenth of the tonnage), offered only by the editions that print Land-Air 'Mech rules. Absent: a BattleMech. */
-  configuration?: "lam";
+  /** "lam": a Land-Air 'Mech (the conversion equipment is the rules' own, a tenth of the tonnage), offered only by the editions that print Land-Air 'Mech rules. "quad": four-legged. Absent: a biped. */
+  configuration?: "lam" | "quad";
   /** The armor factor the sheet prints, which its locations sometimes do not add up to. */
   armorFactor: number;
   armor: Armor;
@@ -57,7 +73,7 @@ export interface MagazineVehicleSpec {
   /** "" where the issue names the vehicle by its chassis alone. */
   model: string;
   tons: number;
-  motive: "tracked" | "wheeled" | "hover" | "hydrofoil" | "vtol";
+  motive: "tracked" | "wheeled" | "hover" | "hydrofoil" | "vtol" | "submarine";
   /** The cruising MP the sheet prints; the engine rating follows from it. */
   cruise: number;
   /** The engine type the sheet prints: "standard" (fusion) or "ice". */
@@ -453,6 +469,213 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       "The armament line lists three small lasers and thirteen weapon systems; the sheet has two small laser rows (left side and rear). No facing is printed for a third, so none is invented: the record weighs a ton under the 80 tons (a third laser would still leave half a ton), which the 1998 and Revised books, that bar a total under the tonnage, report. The rules do not say which part is the slip, so it is undetermined.",
     ],
   },
+  // ---- Issues 12 to 15 ----------------------------------------------------------------------------------------------------------------------------------------------------
+  {
+    // Issue 12, p. 55, as its corrected reprint in issue 18 (p. 45) gives it: a Gauss rifle in the right torso with its rounds in the left behind CASE, an LRM 10 in the centre torso, two medium
+    // lasers in the left arm and one in the right, a jump jet in each arm and leg, ten double sinks, no lower arm or hand actuators (the reprint says so).
+    family: "mech", issue: "12", page: 55, chassis: "Osprey", model: "OSP-15", tons: 55, engine: 220, engineType: "xl", structure: "endo-steel", heatSinkType: "double", heatSinks: 10,
+    arms: { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } }, armorFactor: 184,
+    armor: { HD: 9, CT: { front: 30, rear: 6 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: 18, RA: 17, LL: 26, RL: 26 },
+    mounts: [
+      ["gauss-rifle-is", "RT"], ["ammo-gauss-rifle-is", "LT", 2], ["lrm-10-is", "CT"], ["ammo-lrm-10-is", "LT", 2], ["case-is", "LT"], ["medium-laser-is", "LA", 2], ["medium-laser-is", "RA"],
+      ["jump-jet-is", "LL"], ["jump-jet-is", "RL"], ["jump-jet-is", "LA"], ["jump-jet-is", "RA"],
+    ],
+    slips: [
+      corrected("the issue 12 sheet prints an armor factor of 207, jets in the legs alone and 20 Gauss rounds; the magazine reprinted the design in issue 18 (p. 45) saying the first print was incomplete and its armor wrong, and the record carries the reprint: 184 points, the jets split between arms and legs, 16 Gauss rounds"),
+      corrected("the sheet names the armor Ferro-Fibrous, but its 11.5 tons and the reprint's 184 points are standard armor exactly (ferro-fibrous would carry the 184 points on 10.5 tons, a ton short of the 55 the sheet adds to), so the record carries standard armor"),
+      corrected("the sheet weighs the endo steel structure at 2.75 tons; the rules take it up to the half ton, 3.0, which makes the parts add up to the 55 tons (the print adds to 54.75)"),
+      "The reprint puts a jump jet in each arm, which swivels to fire downward; the rules allow jets only in the torsos and legs, and the check says so. The print is kept.",
+    ],
+  },
+  {
+    // Issue 12, p. 57. The four-legged charger: a reinforced structure (twice the standard weight, as the text says), a ram plate in the centre torso, two medium lasers in each front leg, one in the
+    // head and one in the left torso facing the rear.
+    family: "mech", issue: "12", page: 57, chassis: "Rhino", model: "RHN-10", tons: 60, engine: 240, configuration: "quad", structure: "reinforced", heatSinks: 17, armorFactor: 184,
+    armor: { HD: 9, CT: { front: 27, rear: 10 }, LT: { front: 25, rear: 8 }, RT: { front: 25, rear: 8 }, FLL: 18, FRL: 18, RLL: 18, RRL: 18 },
+    mounts: [["ram-plate-is", "CT"], ["medium-laser-is", "FRL", 2], ["medium-laser-is", "FLL", 2], ["medium-laser-is", "HD"], ["medium-laser-is", "LT", 1, true]],
+    slips: [
+      corrected("the armament line lists seven medium lasers; the weapon table lists six, the text speaks of five and one to the rear, and only six make the parts add up to the 60 tons"),
+      corrected("the sheet prints 10 points of structure in each front leg and 15 in each hind leg; the rules give each leg of a 60-ton four-legged Mech the same structure, which the record carries"),
+      "The sheet prints each side torso as 25 front and 8 rear, 33 points over 14 structure boxes; the limit of twice the structure is 28. The armor factor of 184 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept.",
+      "Reinforced structure comes into the rules after the issue: Level Three in the 1998 Master Rules, and dated from 3057 by the current books. Their checks say so, and the Compendium books, which have no such structure, do not offer the design.",
+    ],
+  },
+  {
+    // Issue 13, p. 52. The security Mech: five machine guns (arms and all three torsos) and two and a half tons of rounds in the right torso.
+    family: "mech", issue: "13", page: 52, chassis: "Guardian", model: "GRD-1N", tons: 15, engine: 60, heatSinks: 10, armorFactor: 48,
+    armor: { HD: 4, CT: { front: 6, rear: 4 }, LT: { front: 6, rear: 2 }, RT: { front: 6, rear: 2 }, LA: 4, RA: 4, LL: 5, RL: 5 },
+    mounts: [
+      ["machine-gun-is", "RA"], ["machine-gun-is", "LA"], ["machine-gun-is", "CT"], ["machine-gun-is", "RT"], ["machine-gun-is", "LT"], ["ammo-machine-gun-is", "RT", 2],
+      ["ammo-machine-gun-half-is", "RT"],
+    ],
+    slips: ["A 15 ton design is Level Three in the 1998 Master Rules, whose check says so; the print is kept."],
+  },
+  {
+    // Issue 13, p. 55. The infantry carrier: a medium pulse laser, three foot infantry carriers and the myomer whip in the arms, a Streak SRM 2 in the left arm with its rounds in the left torso,
+    // a large laser, a one-shot LRM 5, a jump infantry carrier in the right torso, MASC across the legs.
+    family: "mech", issue: "13", page: 55, chassis: "Brawler", model: "BLR-1A", tons: 80, engine: 400, engineType: "xl", structure: "endo-steel", heatSinkType: "double", heatSinks: 10, myomer: "masc", armorFactor: 208,
+    armor: { HD: 9, CT: { front: 30, rear: 11 }, LT: { front: 22, rear: 8 }, RT: { front: 22, rear: 8 }, LA: 24, RA: 24, LL: 25, RL: 25 },
+    mounts: [
+      ["medium-pulse-laser-is", "RA"], ["streak-srm-2-is", "LA"], ["ammo-streak-srm-2-is", "LT"], ["large-laser-is", "LT"], ["lrm-5-os-is", "CT"], ["foot-infantry-carrier-is", "RA", 2],
+      ["foot-infantry-carrier-is", "LA"], ["jump-infantry-carrier-is", "RT"], ["myomer-whip-is", "RA"],
+    ],
+    split: [["masc-is", "RL", 4, "LL", 4, 2]],
+    slips: [
+      corrected("the armament line lists a small laser that the weapon table does not; the table's weights make the 80 tons without it, so the record carries none"),
+      corrected("the weapon table gives the large laser three slots and the one-shot LRM 5 two; they take two and one, which the record carries"),
+      "The sheet splits the MASC between the two legs, two slots each, and the record keeps it so; the rules do not split MASC, and the check says so.",
+      corrected("the sheet weighs the 400 XL engine at 26.25 tons; the rules take it up to the half ton, 26.5, which the record carries"),
+      "With that engine the parts come to a quarter ton over the 80 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined.",
+    ],
+  },
+  {
+    // Issue 13, p. 59. The Cossack rebuild of the Charger: a PPC, a large laser and three medium lasers.
+    family: "mech", issue: "13", page: 59, chassis: "Charger-KH", model: "CGR-1A2", tons: 80, engine: 320, heatSinks: 22, armorFactor: 248,
+    armor: { HD: 9, CT: { front: 30, rear: 20 }, LT: { front: 20, rear: 14 }, RT: { front: 20, rear: 14 }, LA: 26, RA: 26, LL: 34, RL: 34 },
+    mounts: [["ppc-is", "LA"], ["large-laser-is", "RA"], ["medium-laser-is", "RT"], ["medium-laser-is", "LT"], ["medium-laser-is", "CT"]],
+    slips: ["The sheet prints an armor factor of 248 (15.5 tons); its locations add to 247. The rules do not say which point is the slip, so it is undetermined and the print is kept."],
+  },
+  {
+    // Issue 13, p. 45. The Mech a stranded agent builds from Star League parts in the scenario: no slot counts are printed. Twelve double sinks (the sheet's "24", two tons beyond the engine's ten).
+    family: "mech", issue: "13", page: 45, chassis: "Monster", model: "", tons: 55, engine: 275, heatSinkType: "double", heatSinks: 12, armorFactor: 152,
+    armor: { HD: 8, CT: { front: 23, rear: 7 }, LT: { front: 20, rear: 7 }, RT: { front: 20, rear: 7 }, LA: 12, RA: 12, LL: 16, RL: 16 },
+    mounts: [["ppc-is", "RA"], ["srm-6-is", "LT"], ["ammo-srm-6-is", "CT"], ["small-laser-is", "HD"], ["large-laser-is", "LA"]],
+    slips: [
+      "The sheet prints an armor factor of 152 (9.5 tons); its locations add to 148. The rules do not say which points are the slip, so it is undetermined and the print is kept.",
+      "The sheet prints each side torso as 20 front and 7 rear, 27 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The rules do not say which point is the slip, so it is undetermined and the print is kept.",
+    ],
+  },
+  {
+    // Issue 13, p. 49. The garrison commander's Mech of the same scenario: no slot counts are printed. Nineteen double sinks (the sheet's "38").
+    family: "mech", issue: "13", page: 49, chassis: "Brian", model: "BRN-1", tons: 90, engine: 270, heatSinkType: "double", heatSinks: 19, armorFactor: 312,
+    armor: { HD: 9, CT: { front: 50, rear: 22 }, LT: { front: 44, rear: 20 }, RT: { front: 44, rear: 20 }, LA: 30, RA: 30, LL: 42, RL: 42 },
+    mounts: [
+      ["lrm-15-is", "LT"], ["ammo-swarm-is", "CT", 2], ["lrm-15-is", "RT"], ["large-laser-is", "RA"], ["srm-6-is", "RL"], ["medium-pulse-laser-is", "RA"], ["medium-pulse-laser-is", "LA"],
+      ["medium-laser-is", "LL"], ["ams-is", "LL"],
+    ],
+    unplaced: [["ammo-srm-6-is", "RL"], ["ammo-ams-is", "LL"]],
+    slips: [
+      corrected("the sheet prints a 250 engine; 3 walking MP at 90 tons is a 270, whose 14.5 tons are the weight the sheet prints"),
+      corrected("the sheet weighs the medium laser in the left leg at 2 tons; it weighs 1, which the record carries"),
+      corrected("the sheet weighs the anti-missile ammunition at half a ton (6 shots); ammunition is carried by the whole ton, so the record carries one ton, 12 shots"),
+      "The sheet prints an armor factor of 312 (19.5 tons); its locations add to 353, and the centre and side torsos each exceed twice their structure. The rules do not say which figures are the slip, so it is undetermined and the print is kept: the record carries the 353 points, and the armor and weight checks report them.",
+      "The Swarm missiles are Star League stock: the current books call them extinct in 3049, the year the issue is dated, and their check says so.",
+      "The sheet prints no slot counts, and each leg is given more than its two free slots hold: the SRM ammunition and the anti-missile ammunition stay unplaced in the legs the sheet names.",
+    ],
+  },
+  {
+    // Issue 14, p. 50. The Star League assault prototype: two large lasers in each side torso, six medium lasers in each arm, three jump jets, eighteen double sinks.
+    family: "mech", issue: "14", page: 50, chassis: "Omega", model: "137-A", tons: 100, engine: 300, heatSinkType: "double", heatSinks: 18, sinksUnplaced: 2, armorFactor: 304,
+    armor: { HD: 9, CT: { front: 47, rear: 14 }, LT: { front: 32, rear: 10 }, RT: { front: 32, rear: 10 }, LA: 34, RA: 34, LL: 41, RL: 41 },
+    mounts: [["large-laser-is", "RT", 2], ["large-laser-is", "LT", 2], ["medium-laser-is", "RA", 6], ["medium-laser-is", "LA", 6], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LL"]],
+    slips: [
+      corrected("the weapon table lists an LRM 10 in the left arm that the armament line does not name, with no rounds; its 5 tons take the parts over the 100 tons the sheet prints, which they make exactly without it, so the record carries none"),
+      corrected("the weapon table gives the jump jets two slots in each leg; 3 jumping MP are three jets, which with their 6 tons the record carries (two in one leg, one in the other)"),
+      "The sheet places no heat sinks, and its weapons leave room for four of the six double sinks the engine does not hold: the other two stay unplaced.",
+    ],
+  },
+  {
+    // Issue 14, p. 52. The artillery carrier: two Thumper pieces, each 15 slots over a side torso and its arm, forty rounds, two LRM 10 and two medium lasers.
+    family: "mech", issue: "14", page: 52, chassis: "Huntress", model: "HNT-1S", tons: 100, engine: 300, heatSinks: 14, armorFactor: 240,
+    armor: { HD: 9, CT: { front: 40, rear: 15 }, LT: { front: 33, rear: 10 }, RT: { front: 33, rear: 10 }, LA: 20, RA: 20, LL: 25, RL: 25 },
+    mounts: [["ammo-thumper-artillery-is", "CT", 2], ["lrm-10-is", "RA"], ["lrm-10-is", "LA"], ["ammo-lrm-10-is", "RA"], ["ammo-lrm-10-is", "LA"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"]],
+    split: [["thumper-artillery-is", "RT", 0, "RA", 8, 3], ["thumper-artillery-is", "LT", 0, "LA", 8, 3]],
+    slips: [
+      "The sheet gives each Thumper 15 slots in a side torso, which has 12; the record lays the other three in the arm beside it.",
+      "The text cuts three points of structure from each side torso (18, not 21) to fit the guns; the app builds the structure the rules give the tonnage.",
+      "The sheet prints each side torso as 33 front and 10 rear, 43 points, one over twice the structure of a 100 ton design; the armor factor of 240 adds up with them, so it is undetermined and the print is kept.",
+      "A book that holds artillery to a higher rules level says so of the two Thumpers.",
+    ],
+  },
+  {
+    // Issue 15, p. 51. The recovered-technology heavy: an LRM 10 in each arm with a ton of rounds in each side torso, an SRM 6 in each leg, CASE in all three torsos, four jump jets.
+    family: "mech", issue: "15", page: 51, chassis: "Templar", model: "TMPL-1R", tons: 65, engine: 325, engineType: "xl", structure: "endo-steel", heatSinkType: "double", heatSinks: 16, armorFactor: 192,
+    armor: { HD: 9, CT: { front: 33, rear: 8 }, LT: { front: 24, rear: 6 }, RT: { front: 24, rear: 6 }, LA: 20, RA: 20, LL: 21, RL: 21 },
+    mounts: [
+      ["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["small-laser-is", "CT"], ["lrm-10-is", "LA"], ["lrm-10-is", "RA"], ["ammo-lrm-10-is", "RT"], ["case-is", "RT"],
+      ["ammo-lrm-10-is", "LT"], ["case-is", "LT"], ["srm-6-is", "LL"], ["srm-6-is", "RL"], ["ammo-srm-6-is", "CT"], ["jump-jet-is", "RT", 2], ["jump-jet-is", "LT", 2],
+    ],
+    unplaced: [["case-is", "CT"]],
+    slips: [
+      corrected("the sheet weighs the endo steel structure at 3.25 tons and the 325 XL engine at 11.75; the rules take each up to the half ton, 3.5 and 12, which the record carries"),
+      corrected("the sheet weighs the four jump jets (4 jumping MP, two in each side torso) at 2 tons in all; each weighs a ton at 65 tons, 4 in all, which the record carries"),
+      "With the rules' weights the parts come to two and a half tons over the 65 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined.",
+      "The sheet puts a small laser, a ton of SRM rounds and CASE in the centre torso, which has two free slots: the CASE stays unplaced there. The endo steel's slots the other items leave no room for stay unplaced too.",
+    ],
+  },
+  {
+    // Issue 15, p. 53. The two-seat assault: a Gauss rifle with sixteen rounds in each arm, two medium lasers in each side torso, TAG in the centre torso, and a second crewman's seat (the sheet's 6 ton dual cockpit).
+    family: "mech", issue: "15", page: 53, chassis: "Ventilator", model: "VNT-1A", tons: 80, engine: 320, engineType: "xl", structure: "endo-steel", heatSinks: 10,
+    arms: { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } }, armorFactor: 247,
+    armor: { HD: 9, CT: { front: 40, rear: 10 }, LT: { front: 30, rear: 4 }, RT: { front: 30, rear: 4 }, LA: 26, RA: 26, LL: 34, RL: 34 },
+    mounts: [
+      ["gauss-rifle-is", "LA"], ["gauss-rifle-is", "RA"], ["ammo-gauss-rifle-is", "LA", 2], ["ammo-gauss-rifle-is", "RA", 2], ["medium-laser-is", "RT", 2], ["medium-laser-is", "LT", 2], ["tag-is", "CT"],
+    ],
+    unplaced: [["dual-cockpit-seat-is", "HD"]],
+    slips: [
+      corrected("the stat table calls the engine a Pitban 320 and weighs it at 11 tons; the text and the power plant line call it XL, which weighs 11.5, and with it the parts add up to the 80 tons (the print adds to 79.5)"),
+      corrected("the sheet names the armor Ferro-Fibrous, but its 247 points on 15.5 tons are standard armor exactly, and ferro-fibrous would leave no room for its slots, so the record carries standard armor"),
+      "The sheet gives each arm a 7-slot Gauss rifle and 2 slots of rounds, one more than an arm with a hand holds, so the record builds both arms without hands.",
+    ],
+  },
+  {
+    // Issue 15, p. 55. The rebuilt Centurion: a Gauss rifle with sixteen rounds in the right arm, CASE in each side torso, two medium pulse lasers in the left arm and two in the centre torso (one facing
+    // the rear), an LRM 10 with Artemis IV and rounds in the left torso.
+    family: "mech", issue: "15", page: 55, chassis: "Centurion Maximus", model: "CN-9-MAX", tons: 75, engine: 300, engineType: "xl", heatSinks: 14,
+    arms: { RA: { lowerArm: true, hand: false } }, armorFactor: 240,
+    armor: { HD: 9, CT: { front: 37, rear: 12 }, LT: { front: 25, rear: 9 }, RT: { front: 25, rear: 9 }, LA: 24, RA: 24, LL: 32, RL: 32 },
+    mounts: [
+      ["gauss-rifle-is", "RA"], ["ammo-gauss-rifle-is", "RA", 2], ["case-is", "RT"], ["medium-pulse-laser-is", "CT"], ["medium-pulse-laser-is", "CT", 1, true], ["medium-pulse-laser-is", "LA", 2],
+      ["lrm-10-is", "LT"], ["artemis-iv-is", "LT"], ["ammo-lrm-10-is", "LT"], ["case-is", "LT"],
+    ],
+    slips: [
+      "The sheet prints an armor factor of 240 (15 tons); its locations add to 238, and the centre and side torsos each exceed twice their structure. The rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it).",
+      "The heading prints the model as CNT-9; the stat block and the text call it CN-9-MAX, which is taken.",
+      "The sheet gives the right arm a 7-slot Gauss rifle and 2 slots of rounds, one more than an arm with a hand holds, so the record builds it without one.",
+    ],
+  },
+  // ---- Issues 12 and 14 vehicles --------------------------------------------------------------------------------------------------------------------------------------------
+  {
+    // Issue 14, p. 45. The jumping scout hover tank: two medium pulse lasers and a medium laser to the front, a machine gun with a half ton of rounds to the rear, six jumping MP of vehicle jump jets.
+    family: "vehicle", issue: "14", page: 45, chassis: "Roo Scout", model: "RO-2A", tons: 20, motive: "hover", cruise: 8, engine: "standard", turret: false,
+    armor: { f: 16, l: 10, r: 10, b: 12 }, armorTons: 3, heatSinks: 10,
+    mounts: [
+      ["medium-pulse-laser-is", "f"], ["medium-pulse-laser-is", "f"], ["medium-laser-is", "f"], ["machine-gun-is", "b"], ["ammo-machine-gun-is", "body", 0.5], ["vehicular-jump-jets-is", "body", 6],
+    ],
+    slips: [
+      corrected("the sheet prints an engine of 3 tons; a hover vehicle's engine weighs at least a fifth of its tonnage, 4 tons, which the record carries"),
+      "With that engine the parts come to a ton over the 20 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined.",
+      "The sheet counts 10 heat sinks and energy weapons that make 11 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept.",
+      "The Total Warfare and Core Rulebook dates have Inner Sphere vehicle jump jets extinct in 3050, and their check says so.",
+    ],
+  },
+  {
+    // Issue 12, p. 44. The two-seat scout submarine of the underwater rules: no weapons, a cargo space of 0.35 tons.
+    family: "vehicle", issue: "12", page: 44, chassis: "Guppy Scout Submarine", model: "GU-2P", tons: 2, motive: "submarine", cruise: 25, engine: "standard", turret: false,
+    armor: { f: 2, l: 2, r: 2, b: 2 }, armorTons: 0.5, heatSinks: 0,
+    mounts: [["cargo-standard-is", "body", 0.35]],
+    slips: [
+      "The sheet's parts add to 2.1 tons, a tenth over the 2 it prints, and it weighs the engine, structure, controls and diving gear in fractions the rules take up to the half ton. The record carries the rules' weights, which come to well over 2 tons, and the weight check reports it. The sheet is kept as printed: no figure of it can be changed to make the rules agree.",
+    ],
+  },
+  ...(
+    [
+      ["A", [["medium-laser-is", "f"], ["medium-laser-is", "f"]]],
+      ["B", [["srt-2-is", "f"], ["ammo-srt-2-is", "b", 1]]],
+      ["C", [["small-laser-is", "l"], ["small-laser-is", "r"], ["medium-laser-is", "f"]]],
+      ["D", [["cargo-standard-is", "body", 2]]],
+    ] as const
+  ).map(
+    // Issue 12, p. 44. The five-ton submarine in its four fits: two medium lasers; an SRT 2 with fifty rounds aft; a small laser to each side and a medium laser forward; a two-ton cargo pod.
+    ([fit, mounts]): MagazineVehicleSpec => ({
+      family: "vehicle", issue: "12", page: 44, chassis: "Minnow Submarine", model: `MNO-5W Type ${fit}`, tons: 5, motive: "submarine", cruise: 11, engine: "standard", turret: false,
+      armor: { f: 4, l: 4, r: 4, b: 4 }, armorTons: 1, heatSinks: fit === "A" || fit === "C" ? 10 : 0,
+      mounts,
+      slips: [
+        "The sheet weighs the engine at three quarters of a ton and the controls at a quarter, and its parts make the 5 tons with those figures; the rules take each up to the half ton, so the record weighs more than 5 tons and the weight check reports it. The sheet is kept as printed.",
+      ],
+    }),
+  ),
 ];
 
 /** Whether an edition builds combat vehicles of the motive type: its book has vehicle rules and its Vehicle Table names the type (the Second Edition's CityTech has no hydrofoil; the Third and Fourth Edition boxes have no vehicles at all). */
@@ -485,6 +708,21 @@ export function magazineEditionsOf(year: number): { canon: string[]; apocryphal:
   return { canon, apocryphal };
 }
 
+/** Whether a book can build the design's body: every chassis part past the standard biped's, and every item its list does not lack. A design is hidden, not flagged, where it cannot. */
+const buildsMech = (spec: MagazineMechSpec, editionId: string, level: "standard" | "licensed-noncanon"): boolean => {
+  const parts: [string, string | undefined][] = [
+    ["configuration", spec.configuration === "quad" ? "quad" : undefined],
+    ["engine", spec.engineType],
+    ["structure", spec.structure],
+    ["heatSink", spec.heatSinkType],
+    ["myomer", spec.myomer],
+  ];
+  if (!parts.every(([kind, key]) => key === undefined || partOffered(kind, key, editionId, level))) return false;
+  const listed = rulesetOf(editionId).equipment;
+  const items = [...spec.mounts.map(([id]) => id), ...(spec.split ?? []).map(([id]) => id)];
+  return listed === undefined || items.every((id) => listed.has(id) || (level === "licensed-noncanon" && apocryphalIn(editionId).has(id)));
+};
+
 /** The designs a book of the edition offers: each with its issue and page, OFFICIAL where the edition's book is FASA-era and Licensed non-canon where it is not. */
 export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
   const out: ReadyMadeDesign[] = [];
@@ -494,6 +732,7 @@ export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
     const isCanon = canon.includes(editionId);
     if (!isCanon && !apocryphal.includes(editionId)) continue;
     if (spec.family === "vehicle" && !buildsMotive(editionId, spec.motive)) continue;
+    if (spec.family === "mech" && !buildsMech(spec, editionId, isCanon ? "standard" : "licensed-noncanon")) continue;
     // The Land-Air Mech is offered only where its book builds one clean as printed: the Compendium. Revised refuses the body at Licensed non-canon, and the Total Warfare and BCR/TM rules ask a different build (three jump jets, other conversion weights).
     if (spec.family === "mech" && spec.configuration === "lam" && !(isCanon && partOffered("configuration", "lam", editionId, "standard"))) continue;
     out.push({

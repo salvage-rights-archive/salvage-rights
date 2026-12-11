@@ -14,7 +14,7 @@ const GROUPS: { level: ListedFinding["level"]; title: string }[] = [
   { level: "note", title: "Notes" },
 ];
 
-export default function ListedFindings({ id, findings }: { id: string; findings: ListedFinding[] }) {
+export default function ListedFindings({ id, findings, onChoose }: { id: string; findings: ListedFinding[]; /** For a page whose field may not be on screen yet: it brings the field up and focuses it. */ onChoose?: (field: string) => void }) {
   const count = (level: ListedFinding["level"]) => findings.filter((f) => f.level === level).length;
   return (
     <section className="bt-panel bt-findings" aria-labelledby={id}>
@@ -32,7 +32,7 @@ export default function ListedFindings({ id, findings }: { id: string; findings:
                 return (
                   <li key={`${finding.check}-${String(index)}`} className="bt-finding">
                     {target ? (
-                      <button type="button" className="bt-finding__text" onClick={() => { document.getElementById(target)?.focus(); }}>
+                      <button type="button" className="bt-finding__text" onClick={() => { if (onChoose && finding.where?.field !== undefined) onChoose(finding.where.field); else document.getElementById(target)?.focus(); }}>
                         {finding.message}
                       </button>
                     ) : (

@@ -19,6 +19,11 @@ export const BATTLETECHNOLOGY_ISSUES = [
   { id: "09", year: 1988, inUniverse: 3030 },
   { id: "10", year: 1988, inUniverse: 3035 },
   { id: "11", year: 1989, inUniverse: 3040 },
+  // Issues 12 to 15: the years of their copyright lines (owner ruling 2026-12-11: 12 and 13 are 1990, 14 and 15 are 1991).
+  { id: "12", year: 1990, inUniverse: 3046 },
+  { id: "13", year: 1990, inUniverse: 3049 },
+  { id: "14", year: 1991, inUniverse: 3050 },
+  { id: "15", year: 1991, inUniverse: 3050 },
 ] as const;
 
 /** The title an issue is cited under, as the book table (data/editions.ts `BOOKS`) names it. */
@@ -39,5 +44,23 @@ export const BATTLETECHNOLOGY_VEHICLE_ITEMS: readonly (readonly [id: string, pag
 export const BATTLETECHNOLOGY_MECH_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [
   ["experimental-double-heat-sink-is", 57, battletechnologyBook("08")],
 ];
+/** The 'Mech equipment issues 12 and 13 (1990) print: the Rhino's ram plate, and the Brawler's infantry carriers and myomer whip. Listed by the books printed in 1990 or after. */
+export const BATTLETECHNOLOGY_1990_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [
+  ["ram-plate-is", 57, battletechnologyBook("12")],
+  ["foot-infantry-carrier-is", 55, battletechnologyBook("13")],
+  ["jump-infantry-carrier-is", 55, battletechnologyBook("13")],
+  ["myomer-whip-is", 55, battletechnologyBook("13")],
+];
+/** The Minnow submarine's short range torpedo and its rounds (issue 12, p. 44, 1990), which the FASA-era vehicle books do not list. */
+export const BATTLETECHNOLOGY_TORPEDOES: readonly (readonly [id: string, page: number, book: string])[] = [
+  ["srt-2-is", 44, battletechnologyBook("12")],
+  ["ammo-srt-2-is", 44, battletechnologyBook("12")],
+];
+/** The Brawler's one-shot LRM 5 (issue 13, p. 55), which the Compendium of 1990 does not list. */
+export const BATTLETECHNOLOGY_ONE_SHOT: readonly [id: string, page: number, book: string] = ["lrm-5-os-is", 55, battletechnologyBook("13")];
+/** The Ventilator's second seat (issue 15, 1991): listed by the 'Mech books printed in 1991 or after, so not the Compendium of 1990. */
+export const BATTLETECHNOLOGY_1991_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [["dual-cockpit-seat-is", 53, battletechnologyBook("15")]];
+/** The Roo Scout's vehicle jump jets (issue 14, p. 45, 1991), as the edition lists of the vehicle books of 1991 and after name them. */
+export const BATTLETECHNOLOGY_VEHICLE_JETS: readonly [id: string, page: number, book: string] = ["vehicular-jump-jets-is", 45, battletechnologyBook("14")];
 /** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
 export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];

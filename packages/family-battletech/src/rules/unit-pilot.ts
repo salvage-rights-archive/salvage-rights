@@ -10,6 +10,8 @@ export interface UnitPilot {
   piloting: number;
   /** Where the figures came from, in words: "A Time of War, Gunnery/'Mech 4". Shown beside the skills. */
   from?: string;
+  /** The saved RPG character the figures came from, where they came from one. */
+  characterId?: string;
 }
 
 const isWhole = (v: unknown): v is number => typeof v === "number" && Number.isInteger(v) && v >= 0 && v <= 8;
@@ -17,7 +19,7 @@ const isWhole = (v: unknown): v is number => typeof v === "number" && Number.isI
 export function isUnitPilot(v: unknown): v is UnitPilot {
   if (typeof v !== "object" || v === null || Array.isArray(v)) return false;
   const r = v as Record<string, unknown>;
-  return isWhole(r.gunnery) && isWhole(r.piloting) && (r.name === undefined || typeof r.name === "string") && (r.from === undefined || typeof r.from === "string");
+  return isWhole(r.gunnery) && isWhole(r.piloting) && (r.name === undefined || typeof r.name === "string") && (r.from === undefined || typeof r.from === "string") && (r.characterId === undefined || typeof r.characterId === "string");
 }
 
 /** A stored pilot with the shape, copied; anything else is no pilot. */
