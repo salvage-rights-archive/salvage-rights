@@ -86,6 +86,8 @@ const ADDED_SINCE = new Set([
   "light-laser-is",
   // The vehicle equipment of BattleTechnology issues 0202 and 0204 (the Sniper and Viking sheets), held by rules/battletechnology-designs.test.ts.
   "gunnery-targeting-equipment-is", "loading-equipment-is", "passenger-compartment-is",
+  // The fittings of BattleTechnology issues 12, 13 and 15.
+  "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is",
 ]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];

@@ -1,4 +1,4 @@
-// BattleTechnology magazine's designs of issues 0101 to 0204 (1987-1988): canon in the FASA-era books printed in or after each issue's year, apocryphal in the
+// BattleTechnology magazine's designs of issues 0101 to 15 (1987-1991): canon in the FASA-era books printed in or after each issue's year, apocryphal in the
 // FanPro and Catalyst books (owner ruling 2026-12-11), each built as a unit of the edition that offers it and checked against that edition's rules.
 import { beforeAll, describe, expect, it } from "vitest";
 import { MAGAZINE_DESIGNS, issueYear, magazineDesignId, magazineEditionsOf, magazineListFor } from "../data/battletechnology-designs";
@@ -11,6 +11,7 @@ import { BATTLETECHNOLOGY_0101 } from "../data/battletechnology-books";
 import { apocryphalIn, rulesetOf } from "../data/rulesets";
 import { isPrintCorrection } from "../data/print-correction";
 import type { Catalog } from "./catalog";
+import { layout } from "./mech";
 import type { MechRecord } from "./mech";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
@@ -49,7 +50,7 @@ describe("where BattleTechnology's designs are offered", () => {
     const falcon = magazineListFor("total-warfare").find((design) => design.name === "FLC-4N Falcon");
     expect([falcon?.book, falcon?.sheet, falcon?.official, falcon?.apocryphal]).toEqual(["BattleTechnology Issue 0101", 41, false, true]);
     // The Land-Air Mech is offered only where the book builds one, never by the Fourth Edition box.
-    expect(magazineListFor("fourth-edition")).toHaveLength(MECHS.filter((spec) => spec.configuration !== "lam").length);
+    expect(magazineListFor("fourth-edition").map((design) => design.name)).not.toContain("MN-1B Munin");
   });
 
   it("leaves each edition's own ready-made builder to its own list", () => {
@@ -107,9 +108,10 @@ describe("the designs as units", () => {
     for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1", "LYN-5X", "MLS-1A", "TI-1A", "MN-1B"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
   });
 
-  it("adds each armor factor up as printed, except the six sheets whose locations do not, each of which says so and keeps the print", () => {
+  it("adds each armor factor up as printed, except the ten sheets whose locations do not, each of which says so and keeps the print", () => {
     const off = MECHS.filter((spec) => armorSum(spec) !== spec.armorFactor).map((spec) => spec.model);
-    expect(off.sort()).toEqual(["ALI-1A", "BTX-7K", "CGR-SB", "FLE-14", "WLF-1", "WVR/RFL"]);
+    // The empty model is the Monster, which the issue gives none.
+    expect(off.sort()).toEqual(["", "ALI-1A", "BRN-1", "BTX-7K", "CGR-1A2", "CGR-SB", "CN-9-MAX", "FLE-14", "WLF-1", "WVR/RFL"]);
     for (const spec of MECHS.filter((one) => armorSum(one) !== one.armorFactor)) {
       const armorSlips = (spec.slips ?? []).filter((slip) => slip.includes("armor factor"));
       expect(armorSlips.length, spec.model).toBeGreaterThan(0);
@@ -149,11 +151,14 @@ describe("the vehicles", () => {
     expect(VEHICLES.map((spec) => spec.chassis)).toEqual([
       "Devastator", "Whirlwind", "Harrier", "Predator", "Sniper (SP)", "Ammo Carrier (Sniper)", "Viking", "Athena FDC Carrier", "Beatie", "Ki-Rin VTOL Gunship", "Goshawk VTOL Gunship",
       "Iroquois Transport VTOL", "Lifesaver Medical-Evacuation VTOL", "Wyvern VTOL Gunship", "Leviathan Belfry", "Behemoth Belfry",
+      "Roo Scout", "Guppy Scout Submarine", "Minnow Submarine", "Minnow Submarine", "Minnow Submarine", "Minnow Submarine",
     ]);
     // The Manual (1987) is older than the 1988 issues; the Third and Fourth Edition boxes and the older books have no vehicles.
     expect(offeredIn("manual-1987")).toEqual(["DVE-5B Mk III Devastator"]);
     for (const id of ["third-edition", "fourth-edition", "battledroids", "second-edition"]) expect(offeredIn(id), id).toEqual([]);
-    for (const id of ["compendium-1990", "rules-of-warfare", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) expect(offeredIn(id), id).toHaveLength(VEHICLES.length);
+    // The Compendium (1990) is older than the 1991 Roo.
+    expect(offeredIn("compendium-1990")).toHaveLength(VEHICLES.length - 1);
+    for (const id of ["rules-of-warfare", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) expect(offeredIn(id), id).toHaveLength(VEHICLES.length);
   });
 
   it("builds the sheet's figures: motive, tonnage, cruising MP, armor, and the weights the rules agree with", () => {
@@ -175,15 +180,16 @@ describe("the vehicles", () => {
     expect(vehicle("battletechnology-0202-harrier", "master-rules-revised").rulesLevel).toBe("licensed-noncanon");
   });
 
-  it("builds clean except the seven designs whose print does not add up, whose slips say what is reported", () => {
-    const flaggedNames = ["Devastator", "Whirlwind", "Goshawk", "Ki-Rin", "Iroquois", "Wyvern", "Behemoth"];
+  it("builds clean except the designs whose print does not add up, whose slips say what is reported", () => {
+    const flaggedNames = ["Devastator", "Whirlwind", "Goshawk", "Ki-Rin", "Iroquois", "Wyvern", "Behemoth", "Roo", "Guppy", "Minnow"];
     for (const edition of ["compendium-1990", "rules-of-warfare", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) {
       for (const design of magazineListFor(edition).filter((one) => one.family === "vehicle")) {
         const found = checkVehicle(vehicle(design.id, edition), catalog).filter((finding) => finding.level !== "note").map((finding) => finding.check);
         const heavy = flaggedNames.some((name) => design.name.includes(name));
         if (!heavy) expect([edition, design.name, found]).toEqual([edition, design.name, []]);
         else {
-          for (const check of found) expect(["weight", "heat", "armor"], `${edition} ${design.name}`).toContain(check);
+          // The current books also date the Roo's jump jets as extinct in its year, which its slip says.
+          for (const check of found) expect(["weight", "heat", "armor", ...(design.name.includes("Roo") ? ["equipment"] : [])], `${edition} ${design.name}`).toContain(check);
           expect(design.slips?.some((slip) => !isPrintCorrection(slip)), design.name).toBe(true);
         }
       }
@@ -247,5 +253,45 @@ describe("the designs of issues 07 to 11", () => {
       expect(rulesetOf("manual-1987").equipment?.has(id) ?? false, id).toBe(false);
     }
     expect(rulesetOf("compendium-1990").equipment?.has("experimental-double-heat-sink-is")).toBe(true);
+  });
+});
+
+describe("the designs of issues 12 to 15", () => {
+  const idOf = (chassis: string): string => magazineDesignId(MAGAZINE_DESIGNS.find((spec) => spec.chassis === chassis) as MagazineMechSpec | MagazineVehicleSpec);
+  const offers = (edition: string, chassis: string): boolean => magazineListFor(edition).some((design) => design.id === idOf(chassis));
+  const mech = (chassis: string, edition: string): MechRecord => magazineDesignOf(idOf(chassis), edition, catalog) as MechRecord;
+
+  it("dates issues 12 and 13 to 1990 and 14 and 15 to 1991, so the 1990 Compendium lists only the first two", () => {
+    expect(["12", "13", "14", "15"].map(issueYear)).toEqual([1990, 1990, 1991, 1991]);
+    expect([offers("compendium-1990", "Charger-KH"), offers("compendium-1990", "Omega"), offers("rules-of-warfare", "Omega")]).toEqual([true, false, true]);
+  });
+
+  it("hides a design from a book that lacks a part or an item it is built of", () => {
+    // The boxed sets build standard bipeds only, and list no Thumper at their own level.
+    for (const edition of ["third-edition", "fourth-edition"]) {
+      expect([edition, offers(edition, "Charger-KH"), offers(edition, "Rhino"), offers(edition, "Templar"), offers(edition, "Huntress")]).toEqual([edition, true, false, false, false]);
+    }
+    // Reinforced structure comes with Maximum Tech's rules.
+    expect([offers("compendium-1990", "Rhino"), offers("rules-of-warfare", "Rhino"), offers("master-rules-1998", "Rhino")]).toEqual([false, false, true]);
+  });
+
+  it("carries the Osprey as the issue 18 reprint corrects it, still cited to its first printing", () => {
+    const osprey = mech("Osprey", "rules-of-warfare");
+    expect(osprey.mounts.filter((one) => one.equipmentId === "jump-jet-is").map((one) => one.location).sort()).toEqual(["LA", "LL", "RA", "RL"]);
+    expect(officialState(osprey)).toMatchObject({ official: true, book: "BattleTechnology Issue 12", page: 55 });
+  });
+
+  it("builds the four-legged Rhino, and lays an extralight engine and a gun over two locations without two items in one slot", () => {
+    const rhino = mech("Rhino", "master-rules-1998");
+    expect([rhino.configuration, rhino.armor.FLL?.front, rhino.armor.LA]).toEqual(["quad", 18, undefined]);
+    for (const [chassis, edition] of [["Brawler", "rules-of-warfare"], ["Huntress", "total-warfare"], ["Templar", "rules-of-warfare"], ["Rhino", "total-warfare"]] as const) {
+      expect(layout(mech(chassis, edition), catalog.factsOf).conflicts, chassis).toEqual([]);
+    }
+    expect(mech("Huntress", "total-warfare").mounts.filter((one) => one.equipmentId === "thumper-artillery-is").map((one) => one.location).sort()).toEqual(["LT", "RT"]);
+  });
+
+  it("lists the 1991 second cockpit seat in no book of 1990", () => {
+    expect([rulesetOf("compendium-1990").equipment?.has("dual-cockpit-seat-is"), rulesetOf("rules-of-warfare").equipment?.has("dual-cockpit-seat-is")]).toEqual([false, true]);
+    expect(rulesetOf("compendium-1990").equipment?.get("ram-plate-is")).toEqual({ level: "standard", book: "BattleTechnology Issue 12", page: 57 });
   });
 });

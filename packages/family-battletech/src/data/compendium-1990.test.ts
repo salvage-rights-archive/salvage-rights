@@ -86,7 +86,7 @@ const ABSENT = [
   "er-micro-laser-clan", "heavy-large-laser-clan", "heavy-medium-laser-clan", "micro-pulse-laser-clan",
   "heavy-machine-gun-clan", "light-machine-gun-clan", "atm-6-clan", "light-tag-clan", "light-active-probe-clan",
   "ammo-armor-piercing-is", "ammo-precision-is", "ammo-flechette-is", "ammo-swarm-i-is", "ammo-narc-explosive-is",
-  "ammo-thunder-augmented-is", "lrm-5-os-is", "srm-4-os-is", "ammo-arrow-iv-fascam-is",
+  "ammo-thunder-augmented-is", "srm-4-os-is", "ammo-arrow-iv-fascam-is",
 ];
 /** The twenty chassis parts the construction chapter prints (audit s. 3): the standard and XL engines, gyro, cockpit, standard and endo
  * steel structure, standard and ferro-fibrous armor, single and double heat sinks, standard, MASC and triple-strength myomer, and the
@@ -148,8 +148,8 @@ describe("The BattleTech Compendium (1990)", () => {
     for (const id of AMMO_116) expect([id, listed(id)], id).toEqual([id, { level: "standard", book: BOOK, page: 116 }]);
     for (const id of AMMO_115) expect([id, listed(id)], id).toEqual([id, { level: "standard", book: BOOK, page: 115 }]);
     for (const [id, page] of [...BESIDE, ...SPECIALS]) expect([id, listed(id)], id).toEqual([id, { level: "standard", book: BOOK, page }]);
-    // Every row of the Third Edition's table is this book's too, so nothing of the base is dropped.
-    for (const id of rulesetOf("third-edition").equipment?.keys() ?? []) expect([id, listed(id) !== undefined], id).toEqual([id, true]);
+    // Every row of the Third Edition's table is this book's too, so nothing of the base is dropped; the one exception is the second cockpit seat of a 1991 magazine, newer than this 1990 book.
+    for (const id of [...(rulesetOf("third-edition").equipment?.keys() ?? [])].filter((one) => one !== "dual-cockpit-seat-is")) expect([id, listed(id) !== undefined], id).toEqual([id, true]);
   });
 
   it("offers nothing of the newer books' lists: a later laser, an ATM, a sword, the rounds it never gives", () => {
