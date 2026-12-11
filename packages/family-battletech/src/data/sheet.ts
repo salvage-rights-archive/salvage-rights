@@ -44,6 +44,8 @@ export interface SheetHeat {
   /** Whether the sheet draws an Overflow box above the top level: the Fourth Edition's scale stops at 30 (r.p32), so its does not. */
   overflow: boolean;
   rows: { level: number; effect: string }[];
+  /** A line the sheet prints under the table where the book's own sheet and text disagree and the scale follows one. */
+  note?: string;
 }
 
 /** The heat scale the current editions' sheets print: the Core Rulebook's, with an Overflow box above the top level. */

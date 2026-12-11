@@ -202,4 +202,10 @@ describe("The BattleTech Compendium (1990)", () => {
     // Nothing of this book is apocryphal under itself: every row and part it prints is its own.
     for (const entry of apocryphalIn(EDITION).values()) expect(entry.from).not.toBe(EDITION);
   });
+
+  it("keeps the heat scale's level 8 at +1 (text p. 35) and says on the sheet that the sheet's own print is -1", () => {
+    const heat = rulesetOf(EDITION).rules?.heat;
+    expect(heat?.rows.find((row) => row.level === 8)?.effect).toBe("+1 Modifier to Fire");
+    expect(heat?.note).toBe("Level 8: the sheet prints -1, the text +1; +1 is used.");
+  });
 });
