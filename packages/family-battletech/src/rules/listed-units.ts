@@ -417,12 +417,13 @@ const MOTIVE_WORDS: Record<string, string> = { foot: "Foot", motorized: "Motoriz
 export const platoonName = (entry: PlatoonEntry): string => (entry.engineers === true ? "Combat engineer platoon" : `${MOTIVE_WORDS[entry.motive] ?? entry.motive} platoon, ${WEAPON_WORDS[entry.weapon]}`);
 
 /** A platoon's movement as the Infantry Units Table prints it (p. 61): "3 Jump / 1 Ground". */
-export const platoonMoveText = (entry: PlatoonEntry): string => (entry.mp.jump === undefined ? `${String(entry.mp.ground)} Ground` : `${String(entry.mp.jump)} Jump / ${String(entry.mp.ground)} Ground`);
+export const platoonMoveText = (entry: PlatoonEntry): string => entry.moveText ?? (entry.mp.jump === undefined ? `${String(entry.mp.ground)} Ground` : `${String(entry.mp.jump)} Jump / ${String(entry.mp.ground)} Ground`);
 
 /** A suit's movement: the standard row of the Infantry Units Table where its entry gives none (p. 61), what the entry prints, or that the book prints no figure. */
-export function suitMoveText(suit: SuitEntry): string {
+export function suitMoveText(suit: SuitEntry, editionId?: string): string {
   const move = suit.move;
-  if (move === undefined) return "3 Jump / 1 Ground";
+  // The standard suit's row: Revised prints "3 Jump / 1 Ground" (FanPro errata, p. 61); the 1998 book's table reads "3 Jump" alone (Master Rules errata, FASA printings, as of 1 October 2000, p. 59).
+  if (move === undefined) return editionId === "master-rules-1998" ? "3 Jump" : "3 Jump / 1 Ground";
   // A suit that jumps and prints no ground figure still has the standard 1 Ground of p. 61.
   const ground = move.ground ?? (move.jump !== undefined ? 1 : undefined);
   const parts: string[] = [];

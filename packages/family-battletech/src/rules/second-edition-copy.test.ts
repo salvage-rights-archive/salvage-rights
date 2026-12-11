@@ -54,11 +54,11 @@ describe("a 'Mech copied into the Second Edition", () => {
     expect(whats(copyToEdition(gun, EDITION, catalog).lacks)).toContain("Long Tom Artillery");
   });
 
-  it("keeps the 1985 structure: a 60-ton copy takes 15 leg boxes, not the shared table's 14", () => {
+  it("reads the 1985 structure table's swapped 60 and 65 rows as the shared ones: a 60-ton copy takes 14 leg boxes", () => {
     const copy = copyToEdition(biped(TW, { tons: 60 }), EDITION, catalog);
     expect(copy.record.tons).toBe(60);
-    // The 1985 Internal Structure Table (p. 38) prints 15 leg boxes at 60 tons, where the shared table prints 14.
-    expect(structurePoints(copy.record).LL).toBe(15);
+    // The 1985 Internal Structure Table (p. 38) prints 15 leg boxes at 60 tons, a misprint of the 14 the other tables and its own Merlin example give.
+    expect(structurePoints(copy.record).LL).toBe(14);
   });
 
   it("offers the 'Mech, the vehicle and the infantry as targets, and not battle armor", () => {

@@ -49,14 +49,14 @@ describe("a 'Mech under BattleTech, Second Edition", () => {
     expect(findings(shell(30)).filter((finding) => finding.check === "weight")).toEqual([]);
   });
 
-  it("prints the Internal Structure Table's own 60 and 65 ton legs (p. 38), and only its own", () => {
-    expect(structurePoints(shell(60)).LL).toBe(15);
-    expect(structurePoints(shell(65)).LL).toBe(14);
-    // The 1987 Manual prints the other way round, and every other row is shared.
+  it("reads the Internal Structure Table's 60 and 65 ton legs (p. 38, printed 15 and 14, swapped) as the shared 14 and 15", () => {
+    expect(structurePoints(shell(60)).LL).toBe(14);
+    expect(structurePoints(shell(65)).LL).toBe(15);
+    // The 1987 Manual and the Second Edition now read the same, and every other row is shared.
     const manual = (tons: number) => structurePoints({ ...shell(tons), editionId: MANUAL });
     expect([manual(60).LL, manual(65).LL]).toEqual([14, 15]);
     expect([structurePoints(shell(55)).LL, manual(55).LL]).toEqual([INTERNAL_STRUCTURE.rows[55]?.leg, INTERNAL_STRUCTURE.rows[55]?.leg]);
-    expect(rules()?.structure).toEqual({ page: 38, rows: { 60: { leg: 15 }, 65: { leg: 14 } } });
+    expect(rules()?.structure).toEqual({ page: 38, rows: {} });
   });
 
   it("holds all ten of the engine's sinks, where the Manual's 240-engine holds nine (p. 39)", () => {
