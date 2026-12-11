@@ -154,7 +154,8 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Inner Sphere): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
+      // Fighters and conventional aircraft may mount it: TechManual p. 238 bars only ProtoMechs, small craft and DropShips, and the AeroTech 2 errata adds it to the Fighters/Conventional Aircraft construction list.
+      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle", "aero"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
@@ -262,7 +263,7 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "clan", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Clan): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
+      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850, units: ["mech", "industrialmech", "vehicle", "aero"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
