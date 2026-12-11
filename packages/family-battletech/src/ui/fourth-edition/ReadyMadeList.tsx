@@ -143,6 +143,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
+                {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
                 {correctionsOfDesign(design).map((line) => (
                   <p key={line} className="bt-hint">
                     {line}

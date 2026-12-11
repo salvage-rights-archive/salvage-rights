@@ -49,7 +49,9 @@ describe("which editions list printed designs", () => {
     const counts = Object.fromEntries(AERO_EDITIONS.map((edition) => [edition.id, aeroReadyMadeList(edition.id).length]));
     expect(counts).toEqual({ "aerotech-1986": 10, "manual-1987": 0, "compendium-1990": 0, battlespace: 90, aerotech2: 58, "aerotech2-revised": 2, "tw-tm-so": 0 });
     expect(AERO_READY_MADE_EDITIONS).toEqual(["aerotech-1986", "aerotech2", "aerotech2-revised"]);
-    expect(aeroReadyMadeBuilder("tw-tm-so")).toBeUndefined();
+    // An edition whose own books print none still builds the magazine's designs; one with neither has no builder.
+    expect(aeroReadyMadeBuilder("tw-tm-so")).toBeDefined();
+    expect(aeroReadyMadeBuilder("manual-1987")).toBeUndefined();
     expect(aeroReadyMadeBuilder("aerotech2")).toBeDefined();
   });
 
