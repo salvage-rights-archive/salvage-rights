@@ -130,6 +130,11 @@ describe("unitCost", () => {
     expect(line(handless, "Actuators")).toBe((150 + 100 + 700) * 25);
   });
 
+  it("prices a Primitive BattleMech cockpit as a standard one, 200,000, though the IO:AE p. 215 table prints 100,000 (owner ruling 2026-12-03: match Mordel and MegaMek)", () => {
+    const primitive = mongoose({ chassis: { ...mongoose().chassis, cockpit: "primitive" } });
+    expect(line(primitive, "Cockpit")).toBe(200_000);
+  });
+
   it("makes a tripod's structure 1.2 times a biped's and its cockpit 400,000 (IO:AE pp.183, 217)", () => {
     const tripod = mongoose({ configuration: "tripod", tons: 50, chassis: { ...mongoose().chassis, structure: "standard", cockpit: "tripod", engine: { type: "standard", rating: 200 } } });
     expect(line(tripod, "Internal structure")).toBe(24_000); // the book's 50-ton example: 400 x 50 x 1.2
@@ -189,7 +194,7 @@ describe("unitCost", () => {
     // The items the book prints no price for: combat-crew seating is in no cost table (TM pp.292-293); the Ram Plate is a scenario rule with no price (Operational Turning Points: Hanseatic Crusade p.30). Tracks and environmental sealing are priced by rule (TM p.278).
     // The battle armor items priced by the suit (a jump jet of its class, twice a drop chute) have no figure of their own either; the battle armor cost module prices them.
     // The chain drape: PseudoTech Expansion Pack: UrbanFest (p. 16) prints no price.
-    expect(unitCost(record, catalog).unpriced.map((u) => u.id).sort()).toEqual(["advanced-fire-control-clan", "advanced-fire-control-is", "armored-chassis-clan", "armored-chassis-is", "ba-drop-chute-reusable-clan", "ba-drop-chute-reusable-is", "ba-mechanical-jump-booster-is", "chain-drape-is", "light-plasma-rifle-is", "off-road-chassis-clan", "off-road-chassis-is", "ram-plate-clan", "seating-combat-crew-clan", "seating-combat-crew-is", "trailer-hitch-clan", "trailer-hitch-is"]);
+    expect(unitCost(record, catalog).unpriced.map((u) => u.id).sort()).toEqual(["advanced-fire-control-clan", "advanced-fire-control-is", "armored-chassis-clan", "armored-chassis-is", "ba-drop-chute-reusable-clan", "ba-drop-chute-reusable-is", "ba-mechanical-jump-booster-is", "chain-drape-is", "light-plasma-rifle-is", "off-road-chassis-clan", "off-road-chassis-is", "prototype-improved-jump-jet-is", "ram-plate-clan", "seating-combat-crew-clan", "seating-combat-crew-is", "trailer-hitch-clan", "trailer-hitch-is"]);
   });
 
   it("prices items the later books print: an XXL engine, spikes at 50 x tonnage, a retractable blade, an Enhanced LRM (TO:AUE pp.217-221, TM p.293)", () => {

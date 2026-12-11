@@ -118,7 +118,7 @@ export const MANUAL_1987: EditionDiff = {
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
-  // The Weapons Table of p. 87 and its bins, the vehicle flamer of p. 45 (printed at 5 tons, a probable slip for .5), and the two
+  // The Weapons Table of p. 87 and its bins, the vehicle flamer of p. 45 (printed at 5 tons on the page image, corrected to .5: see the row in data/equipment/weapons.ts), and the two
   // construction items the design text gives outside the table: the single heat sink and the jump jet (p. 79).
   equipment: {
     only: [],
