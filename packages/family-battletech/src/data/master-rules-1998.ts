@@ -6,6 +6,7 @@
 import { MASTER_RULES_REVISED_COST } from "./cost-master-rules";
 import type { EditionDiff, PageMap } from "./edition-diff";
 import { BATTLETECHNOLOGY_0101, BATTLETECHNOLOGY_1990_ITEMS, BATTLETECHNOLOGY_1991_ITEMS, BATTLETECHNOLOGY_MECH_ITEMS, BATTLETECHNOLOGY_TORPEDOES, BATTLETECHNOLOGY_VEHICLE_ITEMS, BATTLETECHNOLOGY_VEHICLE_JETS } from "./battletechnology-books";
+import { battletechnologyNewItemsFor } from "./battletechnology-16-21";
 
 /** The 1999 printing numbers every page as the Revised companion does (maximum-tech-1999-audit.md section 0: construction 57-71, equipment
  * 72-86, costs 87-89, Level Three Battle Value 90-93, master tables 94-118), so its page map is the identity; it is declared page by page so
@@ -252,7 +253,7 @@ export const MASTER_RULES_1998: EditionDiff = {
     },
   },
   // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
-  equipment: { minus: [...MINUS], plus: [["light-laser-is", 41, BATTLETECHNOLOGY_0101], ...BATTLETECHNOLOGY_VEHICLE_ITEMS, ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, ...BATTLETECHNOLOGY_1991_ITEMS, BATTLETECHNOLOGY_VEHICLE_JETS, ...BATTLETECHNOLOGY_TORPEDOES] },
+  equipment: { minus: [...MINUS], plus: [["light-laser-is", 41, BATTLETECHNOLOGY_0101], ...BATTLETECHNOLOGY_VEHICLE_ITEMS, ...BATTLETECHNOLOGY_MECH_ITEMS, ...BATTLETECHNOLOGY_1990_ITEMS, ...BATTLETECHNOLOGY_1991_ITEMS, ...battletechnologyNewItemsFor(1998), BATTLETECHNOLOGY_VEHICLE_JETS, ...BATTLETECHNOLOGY_TORPEDOES] },
   // The 1998 book prints 11 battle armor entries where Revised prints 20: the Sylph, Undine, Cavalier, Fa Shih, Fenrir, Gray Death Standard, Infiltrator Mk. II,
   // Raiden and Purifier are the later book's, and its text names the Raiden and the Gray Death Legion's standard suit as examples of the one standard suit it
   // prints (audit-gaps Q13). An entry whose part the list drops goes with it (data/edition-diff.ts).
