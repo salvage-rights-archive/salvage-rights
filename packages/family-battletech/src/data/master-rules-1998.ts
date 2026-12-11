@@ -272,6 +272,13 @@ export const MASTER_RULES_1998: EditionDiff = {
   unitTypes: { minus: ["protomech"] },
   // The entries the 1998 book prints on another page than the map gives them, and the one note it words differently (read for this task, pp.59-68).
   unitOverlays: {
+    // Master Rules errata, FASA printings, as of 1 October 2000, p. 59 (Infantry Units Table, one and three daggers): the Movement Points of the jump rows read "3 Jump" and
+    // "2 Jump" alone. The "/ 1 Ground" form is the FanPro errata's (2004), for a later printing, so this edition's rows do not carry it.
+    "jump-rifle": { moveText: "3 Jump" },
+    "jump-machine-gun": { moveText: "3 Jump" },
+    "jump-flamer": { moveText: "3 Jump" },
+    "jump-laser": { moveText: "2 Jump" },
+    "jump-srm": { moveText: "2 Jump" },
     // pp.65-66: the suit and its armor rules, where Revised prints them on p.67.
     achileus: {
       pages: [65, 66],
