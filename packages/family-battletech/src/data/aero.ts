@@ -263,8 +263,8 @@ export const AERO_EDITIONS: AeroEdition[] = [
         sheet: "battlespace",
         armor: [],
         arcs: WING_ARCS,
-        note: "catalog only: the book prints no fighter construction, only each fighter's figures (and the AeroTech conversion, p. 78); one Armor Value, and weapon classes in the nose, wing and aft arcs",
-        cite: cite(BS, "36, 78-79"),
+        note: "the book prints no fighter construction, only each fighter's figures (pp. 36-41) and the AeroTech conversion (pp. 78-79): a fighter is built from those figures, with one Armor Value, Maximum Thrust from Safe Thrust (our reading of the 1.5) and bays built from the Master Weapons Table in the nose, wing and aft arcs",
+        cite: cite(BS, "36-41, 69-71, 78-79"),
         checked: "page",
       },
       {
@@ -393,7 +393,7 @@ export function aeroFigures(row: AeroTypeRow, shape?: AeroShape): AeroFigures {
 
 export type FighterKind = "aerospace" | "conventional";
 
-/** The edition ids of the editions that build fighters (BattleSpace builds none). */
+/** The edition ids of the editions that build fighters by the AeroTech system (BattleSpace builds its own from the Sourcebook's figures: rules/battlespace-fighter.ts). */
 export const FIGHTER_EDITIONS = { at1: "aerotech-1986", m87: "manual-1987", c90: "compendium-1990", at2: "aerotech2", at2r: "aerotech2-revised", current: "tw-tm-so" } as const;
 const E = FIGHTER_EDITIONS;
 

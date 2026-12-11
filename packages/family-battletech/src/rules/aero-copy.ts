@@ -3,7 +3,7 @@
 // check says so); what cannot stay (the Omni structure, the year or level a book does not use) is said here. A copy is never a new design: the OFFICIAL mark does not follow it.
 import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroTechBases, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, figureOf, kindFigureOf } from "../data/aero";
 import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
-import { fighterKind } from "./aero";
+import { fighterHeat, fighterKind } from "./aero";
 import type { AeroRecord } from "./aero";
 import { fighterAllowed } from "./aero-omni";
 import { bsFromAero, bsLacksIn, bsLacksOut, bsOutOf } from "./battlespace-copy";
@@ -76,6 +76,8 @@ export function copyAeroToEdition(record: AeroRecord, target: string, catalog: C
   } else if (target !== BATTLESPACE && record.bs !== undefined) {
     // The bays built from single weapons become those weapons again; a printed class line has no weapons to give (the lacks say so).
     copy.mounts = bsOutOf(record, target, catalog).mounts;
+    // A fighter's heat sinks (a count, p. 79) become the sinks the target adds beyond those its engine gives free.
+    if (record.bs.kind === "fighter" && record.bs.heatSinks !== undefined) copy.heatSinks = { type: "single", count: Math.max(0, record.bs.heatSinks - fighterHeat({ ...copy, heatSinks: { type: "single", count: 0 } }).free) };
     delete copy.bs;
     copy.armor = { type: "standard", tons: 0, points: {} };
   }
