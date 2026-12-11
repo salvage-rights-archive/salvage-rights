@@ -647,7 +647,8 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
       out.push(finding("availability", "error", `${mount.name} is ${owners} equipment, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
     }
     // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
-    if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel)) {
+    // What an older book lists and this one does not is offered at Licensed non-canon (data/apocryphal.ts), so a unit at that level may carry it.
+    if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel) && apocryphalAt(row.id, record.editionId, record.rulesLevel) === undefined) {
       // A row the book deliberately does not list for this base names its reason (the 1998 Inner Sphere targeting computer is Clan only).
       const why = edition.unlistedWhy?.[stemOf(row.id)];
       out.push(

@@ -7,6 +7,7 @@ import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { ENGINE_MAKERS, HEAT_EFFECTS } from "./sheet";
 import { THIRD_EDITION_READY_MADE_LIST } from "./third-edition-ready-made";
+import { BATTLETECHNOLOGY_0101 } from "./battletechnology-books";
 
 /** The seventeen rows of the Inner Sphere Weapons Table, p. 44 (audit s. 5). Every figure equals the 1998 catalog row's. */
 const ROWS = [
@@ -79,6 +80,8 @@ export const THIRD_EDITION: EditionDiff = {
       ...AMMO.map((id) => [id, 44] as const),
       ["heat-sink-is", 43],
       ["jump-jet-is", 43],
+      // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
+      ["light-laser-is", 41, BATTLETECHNOLOGY_0101],
     ],
   },
   // The construction chapter prints the standard engine (its table p. 44), gyro, cockpit, structure, armor, single heat sink, myomer and

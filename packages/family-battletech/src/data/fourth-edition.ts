@@ -5,6 +5,7 @@
 import type { EditionDiff } from "./edition-diff";
 import { FOURTH_EDITION_READY_MADE_LIST } from "./fourth-edition-ready-made";
 import { ENGINE_MAKERS, HEAT_EFFECTS } from "./sheet";
+import { BATTLETECHNOLOGY_0101 } from "./battletechnology-books";
 
 /** The Weapons and Equipment Table's rows, r.p45. */
 const ROWS = [
@@ -85,6 +86,8 @@ export const FOURTH_EDITION: EditionDiff = {
       ...AMMO.map((id) => [id, 45] as const),
       ["jump-jet-is", 43],
       ...ONESHOT.map((id) => [id, 46] as const),
+      // The Falcon's Light Laser (BattleTechnology issue 0101, p. 41): canon in the books printed in or after 1987, apocryphal in the later ones (data/apocryphal.ts).
+      ["light-laser-is", 41, BATTLETECHNOLOGY_0101],
     ],
   },
   // The construction chapter prints the standard engine, gyro, cockpit, structure, armor, single heat sink, myomer and biped body, on the

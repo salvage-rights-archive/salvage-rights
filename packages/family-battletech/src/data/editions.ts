@@ -331,6 +331,14 @@ export const BOOKS: Record<string, BookDates> = {
   "Quick-Strike: Introductory 'Mech Cards": { printing: "2012 cards", printed: "2012-01", approx: true },
   "BattleTech Quick-Start Rules": { printing: "2021 rules", printed: "2021-01", approx: true },
   "Alpha Strike Companion": { printing: "first and only printing", printed: "2014-01", approx: true, errata: "v1.6", errataDated: "2022-12-06" },
+  // BattleTechnology magazine (Pacific Rim Publishing Company, FASA-licensed). The masthead dates are in-universe (3027-3028); the real dating is the copyright year, so the month is a placeholder (approx).
+  // Issue 0101 gives its subscription rates "in effect from July 1, 1987"; the later issues print only their year.
+  "BattleTechnology Issue 0101": { printing: "Pacific Rim Publishing, 1987", printed: "1987-07", approx: true },
+  "BattleTechnology Issue 0102": { printing: "Pacific Rim Publishing, 1987", printed: "1987-10", approx: true },
+  "BattleTechnology Issue 0201": { printing: "Pacific Rim Publishing, 1988", printed: "1988-02", approx: true },
+  "BattleTechnology Issue 0202": { printing: "Pacific Rim Publishing, 1988", printed: "1988-04", approx: true },
+  "BattleTechnology Issue 0203": { printing: "Pacific Rim Publishing, 1988", printed: "1988-06", approx: true },
+  "BattleTechnology Issue 0204": { printing: "Pacific Rim Publishing, 1988", printed: "1988-09", approx: true },
   // The AeroTech line. Each of these prints only a year, so the month is a placeholder (approx).
   AeroTech: { printing: "FASA 1609", printed: "1986-01", approx: true },
   BattleSpace: { printing: "FASA 1680", printed: "1993-01", approx: true },
@@ -421,6 +429,12 @@ const PUBLISHERS: Record<string, string> = {
   "A Time of War Companion": "Catalyst Game Labs",
   "Handbook: House Liao": "Catalyst Game Labs",
   "BattleTech: Gothic": "Catalyst Game Labs",
+  "BattleTechnology Issue 0101": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 0102": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 0201": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 0202": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 0203": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 0204": "Pacific Rim Publishing Company",
   // The sheets print no page numbers: a cite to them gives the PDF page index (index 0 is the cover).
   "BattleTech: Gothic Deluxe Record Sheets": "Catalyst Game Labs",
   "BattleTech: Gothic Primer": "Catalyst Game Labs",
