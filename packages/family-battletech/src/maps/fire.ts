@@ -1,20 +1,18 @@
 /**
  * Firing on the map board.
  *
- * A shot needs three things: a target on the other side, a range of six hexes or less, and a line of sight that no
- * high ground blocks. A shot that lands does five points of damage. A unit is out of the fight when the damage it has
- * taken is as much as its armour.
+ * A shot needs a target on the other side, a weapon that reaches that far, a clear line of sight, and a shooter that has
+ * not fired this turn. The weapon's own range bands decide the reach, so a medium laser reaches nine hexes and an LRM 20
+ * reaches twenty-one. A single-shot weapon puts its damage on the target; a missile launcher fires all its missiles, two
+ * dice decide how many land, and the damage arrives in clusters of five, each cluster on a place of its own.
  *
  * The range is counted in hexes, the way a map counts them. The line of sight is found by walking a line between the
  * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line.
  */
+import { rollDice, rollValue } from "@salvage-rights/shared";
 import { centreOf, terrainAt, type HexCoord, type MapFile } from "./format";
 import { armourFor, damageOf, type BoardUnit } from "./units";
-
-/** How far a shot reaches, in hexes. */
-export const SHOT_RANGE = 6;
-/** The points one shot puts on a unit. */
-export const SHOT_DAMAGE = 5;
+import { HIT_LOCATIONS, bestWeapon, clusters, missileHits, rangeBand, type BoardWeapon } from "./weapons";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -63,14 +61,21 @@ export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord): LineOfS
   return { clear: true };
 }
 
+/** The weapon a shooter would use at this distance, or null when none reaches it. */
+export const weaponAt = (unit: BoardUnit, distance: number): BoardWeapon | null => bestWeapon(unit.weapons ?? [], distance);
+
 /** Why a shot cannot be taken, in a sentence, or null when it can. */
 export function shotProblem(map: MapFile, units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit): string | null {
   if (shooter.side === target.side) return `${target.name} is on your own side.`;
   if (isOut(shooter)) return `${shooter.name} is out of the fight and cannot fire.`;
   if (isOut(target)) return `${target.name} is already out of the fight.`;
+  if (shooter.fired === true) return `${shooter.name} has fired this turn.`;
+  const weapons = shooter.weapons ?? [];
+  if (weapons.length === 0) return `${shooter.name} carries no weapon the board can read.`;
   const range = hexDistance(shooter, target);
-  if (range > SHOT_RANGE) {
-    return `${target.name} is ${String(range)} hexes away. A shot reaches ${String(SHOT_RANGE)} hexes.`;
+  if (weaponAt(shooter, range) === null) {
+    const reach = Math.max(...weapons.map((weapon) => weapon.long));
+    return `${target.name} is ${String(range)} hexes away. The longest weapon on ${shooter.name} reaches ${String(reach)} hexes.`;
   }
   const seen = lineOfSight(map, shooter, target);
   if (!seen.clear) return seen.why;
@@ -88,14 +93,71 @@ export const armourLeft = (unit: BoardUnit): number => Math.max(0, (unit.armour 
 /** True when the damage it has taken is as much as its armour. */
 export const isOut = (unit: BoardUnit): boolean => damageOf(unit) >= (unit.armour ?? armourFor(unit.tons));
 
-/** The list with the shot's damage on the target, and a sentence saying what happened. */
-export function fireAt(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, damage = SHOT_DAMAGE): { units: BoardUnit[]; line: string } {
+/** The list with the damage on the target, and the target with its new damage. */
+function hurt(units: readonly BoardUnit[], target: BoardUnit, points: number): { units: BoardUnit[]; after: BoardUnit } {
   const next = units.map((unit) =>
-    unit.column === target.column && unit.row === target.row ? { ...unit, damage: damageOf(unit) + damage } : unit,
+    unit.column === target.column && unit.row === target.row ? { ...unit, damage: damageOf(unit) + points } : unit,
   );
   const after = next.find((unit) => unit.column === target.column && unit.row === target.row) ?? target;
-  const line = isOut(after)
-    ? `${shooter.name} fires at ${target.name}: ${String(damage)} points. ${target.name} is out of the fight.`
-    : `${shooter.name} fires at ${target.name}: ${String(damage)} points. ${target.name} has ${String(armourLeft(after))} of ${String(after.armour ?? armourFor(after.tons))} armour left.`;
-  return { units: next, line };
+  return { units: next, after };
+}
+
+/** How the shot leaves the target: its armour left, or that it is out. */
+function endLine(target: BoardUnit, after: BoardUnit): string {
+  return isOut(after)
+    ? `${target.name} is out of the fight.`
+    : `${target.name} has ${String(armourLeft(after))} of ${String(after.armour ?? armourFor(after.tons))} armour left.`;
+}
+
+/** The mark on the shooter that it has fired this turn. */
+const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit): BoardUnit[] =>
+  units.map((unit) => (unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true } : unit));
+
+export interface Shot {
+  units: BoardUnit[];
+  /** The seed after the dice, so the next roll differs. */
+  seed: number;
+  /** The sentence the page reads out. */
+  line: string;
+}
+
+/**
+ * Fires the shooter's best weapon at the target. A launcher's missiles are rolled for, and their damage arrives in
+ * clusters of five, each on a place of its own. The caller checks `shotProblem` first, so the shot always lands.
+ */
+export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number): Shot {
+  const range = hexDistance(shooter, target);
+  const weapon = weaponAt(shooter, range);
+  if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name}.` };
+  const band = rangeBand(weapon, range) ?? "long";
+  const where = `${band} range, ${String(range)} hexes`;
+  let nextSeed = seed;
+
+  if (weapon.missiles !== undefined) {
+    const roll = rollDice(nextSeed);
+    nextSeed = roll.seed;
+    const hits = missileHits(roll.total, weapon.missiles);
+    const points = hits * weapon.damage;
+    const blocks = clusters(points);
+    const places: string[] = [];
+    for (const block of blocks) {
+      const pick = rollValue(nextSeed, HIT_LOCATIONS.length);
+      nextSeed = pick.seed;
+      places.push(`${HIT_LOCATIONS[pick.value] ?? "CT"} ${String(block)}`);
+    }
+    const result = hurt(units, target, points);
+    const spread = places.length === 0 ? "no missile lands" : places.join(", ");
+    return {
+      units: spentShot(result.units, shooter),
+      seed: nextSeed,
+      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${String(hits)} of ${String(weapon.missiles)} missiles land, ${String(points)} points in clusters of five, ${spread}. ${endLine(target, result.after)}`,
+    };
+  }
+
+  const result = hurt(units, target, weapon.damage);
+  return {
+    units: spentShot(result.units, shooter),
+    seed: nextSeed,
+    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${String(weapon.damage)} points. ${endLine(target, result.after)}`,
+  };
 }
