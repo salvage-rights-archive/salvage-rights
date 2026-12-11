@@ -110,7 +110,7 @@ describe("the 1998 edition as Revised with differences", () => {
     // The three FASA errata emptied Revised's walk: the Long Tom in the split list (p. 114), "and smoke" (p. 130), and the
     // infantry LRM rows (p. 142). What each gains is the Fourth Edition's 10- and 15-ton 'Mechs (r.p40), Battledroids' 5-ton one (p. 23) and the Rules
     // of Warfare's one-page fighter (p. 70), all at Licensed non-canon (ruling 12), and the equipment of BattleTechnology magazine's designs (ruling 2026-12-11).
-    expect(apocryphalIn("master-rules-revised").size).toBe(22);
+    expect(apocryphalIn("master-rules-revised").size).toBe(25);
     expect(apocryphalIn(EDITION).size).toBe(5);
     expect(apocryphalIn("total-warfare").size).toBe(30);
   });
