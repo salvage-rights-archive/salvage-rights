@@ -45,6 +45,8 @@ const ADDED_SINCE = new Set([
   "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is",
   // The fittings of BattleTechnology issues 16 to 21 and the two Special Editions, held by rules/bt16-21-*.test.ts.
   "structural-bracing-is", "dual-combat-cockpit-is", "hospital-equipment-is", "sensor-comm-gear-is", "drone-carrying-bay-is", "scout-sensors-is", "battleclaw-mk4-is", "rescue-pod-is",
+  // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.
+  "chin-turret-is", "lobster-claws-is", "icewind-cooling-is",
 ]);
 const baseline = (edition?: string) => catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
