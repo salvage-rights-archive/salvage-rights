@@ -34,6 +34,8 @@ const unit = (patch: Partial<BoardUnit> = {}): BoardUnit => ({
   row: red.row,
   facing: 0,
   role: "mech",
+  move: 5,
+  spent: 0,
   ...patch,
 });
 

@@ -13,7 +13,7 @@ beforeEach(() => {
 const map = haldenCrossing();
 const other = ridgeLine();
 const red = map.deploy[0].hexes[0]!;
-const marauder: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy" };
+const marauder: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0 };
 
 describe("the board store", () => {
   it("keeps a board for a map and gives it back with its facings", async () => {

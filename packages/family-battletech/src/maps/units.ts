@@ -53,6 +53,10 @@ export interface BoardUnit {
   weight?: WeightClass;
   /** A 'Mech's body; absent on everything else. */
   body?: MechBody;
+  /** The movement points the unit has for a turn. */
+  move: number;
+  /** The movement points it has spent this turn. */
+  spent: number;
 }
 
 /** Any number as a facing from 0 to 5, so a turn never leaves the six sides. */
@@ -178,7 +182,7 @@ const isObject = (value: unknown): value is Record<string, unknown> =>
 
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
-  const { id, name, tons, side, column, row, facing, role, weight, body } = value;
+  const { id, name, tons, side, column, row, facing, role, weight, body, move, spent } = value;
   if (typeof id !== "string" || id === "") return null;
   if (typeof name !== "string" || name.trim() === "") return null;
   if (typeof tons !== "number" || !Number.isFinite(tons) || tons < 0) return null;
@@ -197,6 +201,9 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
     facing: normaliseFacing(facing),
     // A board kept before units had a kind is a board of 'Mechs.
     role: typeof role === "string" && (ROLES as readonly string[]).includes(role) ? (role as UnitRole) : "mech",
+    // A board kept before units moved has no allowance: four points is the usual walk of a medium 'Mech.
+    move: typeof move === "number" && Number.isFinite(move) && move >= 0 ? move : 4,
+    spent: typeof spent === "number" && Number.isFinite(spent) && spent >= 0 ? spent : 0,
   };
   if (typeof weight === "string" && (WEIGHT_CLASSES as readonly string[]).includes(weight)) unit.weight = weight as WeightClass;
   if (typeof body === "string" && (BODIES as readonly string[]).includes(body)) unit.body = body as MechBody;
