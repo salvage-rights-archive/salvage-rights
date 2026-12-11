@@ -1,10 +1,20 @@
 import { describe, expect, it } from "vitest";
-import { hexDistance, lineOfSight, pointToHex, shotProblem, shotsOpen, armourLeft, fireAt, isOut, SHOT_DAMAGE } from "./fire";
+import { hexDistance, lineOfSight, pointToHex, shotProblem, shotsOpen, armourLeft, shoot, isOut } from "./fire";
 import { centreOf, emptyMap, setHex } from "./format";
 import type { BoardUnit } from "./units";
+import type { BoardWeapon } from "./weapons";
 
 /** A flat 8 by 8 map of clear ground, so a shot test is about the shot and not the ground. */
 const map = emptyMap("Test ground", 8, 8);
+
+/** A medium laser: 5 points, and nine hexes of reach. */
+const laser: BoardWeapon = { name: "Medium Laser", short: 3, medium: 6, long: 9, damage: 5 };
+
+/** A small laser: 3 points, and three hexes of reach. */
+const small: BoardWeapon = { name: "Small Laser", short: 1, medium: 2, long: 3, damage: 3 };
+
+/** An LRM 20: twenty missiles of 1 point, in clusters of five. */
+const lrm: BoardWeapon = { name: "LRM 20", short: 7, medium: 14, long: 21, damage: 1, missiles: 20 };
 
 const unit = (patch: Partial<BoardUnit> = {}): BoardUnit => ({
   id: "m1",
@@ -20,6 +30,7 @@ const unit = (patch: Partial<BoardUnit> = {}): BoardUnit => ({
   spent: 0,
   armour: 45,
   damage: 0,
+  weapons: [laser],
   ...patch,
 });
 
@@ -68,7 +79,7 @@ describe("the line of sight", () => {
 });
 
 describe("whether a shot may be taken", () => {
-  it("lets a unit fire at an enemy in range with a clear line", () => {
+  it("lets a unit fire at an enemy its weapon reaches, with a clear line", () => {
     expect(shotProblem(map, [unit(), scout()], unit(), scout())).toBeNull();
   });
 
@@ -78,9 +89,20 @@ describe("whether a shot may be taken", () => {
     expect(shotProblem(map, [unit(), scout({ damage: 12 })], unit(), scout({ damage: 12 }))).toBe("Stinger STG-3R is already out of the fight.");
   });
 
-  it("refuses a target beyond six hexes, and says how far it is", () => {
+  it("refuses a target beyond the reach of every weapon on the unit, and says how far each goes", () => {
     const far = scout({ column: 1, row: 8 });
-    expect(shotProblem(map, [unit(), far], unit(), far)).toBe("Stinger STG-3R is 7 hexes away. A shot reaches 6 hexes.");
+    expect(shotProblem(map, [unit({ weapons: [small] }), far], unit({ weapons: [small] }), far)).toBe(
+      "Stinger STG-3R is 7 hexes away. The longest weapon on Marauder MAD-3R reaches 3 hexes.",
+    );
+    // The medium laser reaches nine hexes, so the same target is a shot for that unit.
+    expect(shotProblem(map, [unit(), far], unit(), far)).toBeNull();
+  });
+
+  it("refuses a unit with no weapon the board can read, and a unit that has fired", () => {
+    expect(shotProblem(map, [unit({ weapons: [] }), scout()], unit({ weapons: [] }), scout())).toBe(
+      "Marauder MAD-3R carries no weapon the board can read.",
+    );
+    expect(shotProblem(map, [unit({ fired: true }), scout()], unit({ fired: true }), scout())).toBe("Marauder MAD-3R has fired this turn.");
   });
 
   it("refuses a shot through a building, and says what stops it", () => {
@@ -92,25 +114,39 @@ describe("whether a shot may be taken", () => {
   it("lists the enemies a unit may fire at now", () => {
     const near = scout({ column: 2, row: 2 });
     const far = scout({ id: "s2", column: 1, row: 8 });
-    expect(shotsOpen(map, [unit(), near, far], unit()).map((target) => target.id)).toEqual(["s1"]);
+    expect(shotsOpen(map, [unit({ weapons: [small] }), near, far], unit({ weapons: [small] })).map((target) => target.id)).toEqual(["s1"]);
   });
 });
 
 describe("a shot that lands", () => {
-  it("takes five points from the target's armour, and adds up over shots", () => {
-    const first = fireAt([unit(), scout()], unit(), scout());
-    expect(first.units[1]).toMatchObject({ damage: SHOT_DAMAGE });
-    expect(first.line).toBe("Marauder MAD-3R fires at Stinger STG-3R: 5 points. Stinger STG-3R has 7 of 12 armour left.");
+  it("takes the weapon's damage from the target, names the weapon and the band, and adds up over shots", () => {
+    const first = shoot([unit(), scout()], unit(), scout(), 11);
+    expect(first.units[1]).toMatchObject({ damage: 5 });
+    expect(first.units[0]).toMatchObject({ fired: true });
+    expect(first.line).toBe(
+      "Marauder MAD-3R fires its Medium Laser at Stinger STG-3R (short range, 2 hexes): 5 points. Stinger STG-3R has 7 of 12 armour left.",
+    );
     const hurt = first.units[1]!;
-    const second = fireAt(first.units, unit(), hurt);
+    const second = shoot(first.units, unit(), hurt, 11);
     expect(armourLeft(second.units[1]!)).toBe(2);
   });
 
   it("takes a unit out when its damage reaches its armour", () => {
     const hurt = scout({ damage: 9 });
-    const shot = fireAt([unit(), hurt], unit(), hurt);
+    const shot = shoot([unit(), hurt], unit(), hurt, 11);
     expect(isOut(shot.units[1]!)).toBe(true);
-    expect(shot.line).toBe("Marauder MAD-3R fires at Stinger STG-3R: 5 points. Stinger STG-3R is out of the fight.");
+    expect(shot.line).toBe(
+      "Marauder MAD-3R fires its Medium Laser at Stinger STG-3R (short range, 2 hexes): 5 points. Stinger STG-3R is out of the fight.",
+    );
+  });
+
+  it("rolls a launcher's missiles, and puts the damage in clusters of five", () => {
+    const shot = shoot([unit({ weapons: [lrm] }), scout()], unit({ weapons: [lrm] }), scout(), 11);
+    const line = shot.line;
+    // Twenty missiles, so the roll decides how many land; the rest of the sentence names the clusters.
+    expect(line).toContain("Marauder MAD-3R fires its LRM 20 at Stinger STG-3R (short range, 2 hexes):");
+    expect(line).toMatch(/\d+ of 20 missiles land, \d+ points in clusters of five, (CT|LT|RT|LA|RA|LL|RL) \d+/);
+    expect(shot.seed).not.toBe(11);
   });
 
   it("reads a board kept before damage was tracked as unhurt", () => {

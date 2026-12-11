@@ -3,6 +3,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { beforeEach, describe, expect, it } from "vitest";
 import { openStore } from "@salvage-rights/shared";
 import { haldenCrossing, ridgeLine } from "../../maps/sample-maps";
+import { startTurn } from "../../maps/turn";
 import type { BoardUnit } from "../../maps/units";
 import { openBoardStorage, openMapStorage } from "./boardStorage";
 
@@ -18,15 +19,17 @@ const marauder: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side:
 describe("the board store", () => {
   it("keeps a board for a map and gives it back with its facings", async () => {
     const storage = await openBoardStorage();
-    expect(await storage.load(map)).toEqual({ units: [] });
-    await storage.save(map, [marauder]);
+    expect((await storage.load(map)).units).toEqual([]);
+    await storage.save(map, { units: [marauder], turn: startTurn(7) });
     const reopened = await openBoardStorage();
-    expect((await reopened.load(map)).units).toEqual([marauder]);
+    const read = await reopened.load(map);
+    expect(read.units).toEqual([marauder]);
+    expect(read.turn).toEqual(startTurn(7));
   });
 
   it("keeps each map's board apart", async () => {
     const storage = await openBoardStorage();
-    await storage.save(map, [marauder]);
+    await storage.save(map, { units: [marauder], turn: startTurn(7) });
     expect((await storage.load(other)).units).toEqual([]);
   });
 
@@ -40,7 +43,7 @@ describe("the board store", () => {
 
   it("clears one map's board", async () => {
     const storage = await openBoardStorage();
-    await storage.save(map, [marauder]);
+    await storage.save(map, { units: [marauder], turn: startTurn(7) });
     await storage.clear(map);
     expect((await storage.load(map)).units).toEqual([]);
   });
