@@ -120,47 +120,53 @@ describe("editing", () => {
 });
 
 describe("configurations", () => {
-  it("copies with the next free letter and no Mordel source, renames, reorders and adds an empty one", () => {
-    const withSource = { ...gladiator(), configurations: gladiator().configurations.map((c) => ({ ...c, source: { kind: "mordel" as const, unitType: "bm", id: 1, designer: "d", fetchedAt: "", original: null, values: {} } })) };
-    const copied = copyConfiguration(withSource, "prime", ids);
-    const copy = copied.configurations[2];
-    expect(copy).toMatchObject({ code: "B", name: "(copy)" });
-    expect(copy?.source).toBeUndefined();
-    expect(copy?.mounts).toEqual(withSource.configurations[0]?.mounts);
-    expect(copyConfiguration(copied, "a", ids).configurations[3]?.code).toBe("C");
-    const renamed = renameConfiguration(copied, copy?.id ?? "", { code: "MS1-OA", name: "Dominus" });
-    expect(resolveConfiguration(renamed, copy?.id ?? "")?.name.model).toBe("MS1-OA Dominus");
-    expect(moveConfiguration(renamed, copy?.id ?? "", -1).configurations.map((c) => c.id)[1]).toBe(copy?.id);
-    expect(addConfiguration(gladiator(), ids).configurations[2]).toMatchObject({ code: "B", mounts: [] });
-  });
-
-  it("deletes any but the last, and gives the Primary to the one named or the first left", () => {
-    const chassis = gladiator();
-    expect(deleteConfiguration(chassis, "prime").primaryId).toBe("a");
-    expect(deleteConfiguration(chassis, "a").primaryId).toBe("prime");
-    expect(deleteConfiguration(deleteConfiguration(chassis, "prime"), "a").configurations).toHaveLength(1);
+  it("copies with the next free letter and no Mordel source, renames, reorders and adds an empty one (and 1 more checks, each labelled in the body)", () => {
+    // copies with the next free letter and no Mordel source, renames, reorders and adds an empty one
+    {
+      const withSource = { ...gladiator(), configurations: gladiator().configurations.map((c) => ({ ...c, source: { kind: "mordel" as const, unitType: "bm", id: 1, designer: "d", fetchedAt: "", original: null, values: {} } })) };
+      const copied = copyConfiguration(withSource, "prime", ids);
+      const copy = copied.configurations[2];
+      expect(copy).toMatchObject({ code: "B", name: "(copy)" });
+      expect(copy?.source).toBeUndefined();
+      expect(copy?.mounts).toEqual(withSource.configurations[0]?.mounts);
+      expect(copyConfiguration(copied, "a", ids).configurations[3]?.code).toBe("C");
+      const renamed = renameConfiguration(copied, copy?.id ?? "", { code: "MS1-OA", name: "Dominus" });
+      expect(resolveConfiguration(renamed, copy?.id ?? "")?.name.model).toBe("MS1-OA Dominus");
+      expect(moveConfiguration(renamed, copy?.id ?? "", -1).configurations.map((c) => c.id)[1]).toBe(copy?.id);
+      expect(addConfiguration(gladiator(), ids).configurations[2]).toMatchObject({ code: "B", mounts: [] });
+    }
+    // deletes any but the last, and gives the Primary to the one named or the first left
+    {
+      const chassis = gladiator();
+      expect(deleteConfiguration(chassis, "prime").primaryId).toBe("a");
+      expect(deleteConfiguration(chassis, "a").primaryId).toBe("prime");
+      expect(deleteConfiguration(deleteConfiguration(chassis, "prime"), "a").configurations).toHaveLength(1);
+    }
   });
 });
 
 describe("making a chassis", () => {
-  it("builds a new one with standard parts, the ten sinks, an empty base and one empty Prime", () => {
-    const chassis = newOmniChassis({ chassis: "Fire Falcon", model: "", tons: 20, walk: 8, techBase: "clan", configuration: "biped", year: null }, "classic", "ff", ids);
-    expect(chassis.configurations).toHaveLength(1);
-    expect(chassis.configurations[0]).toMatchObject({ code: "Prime", mounts: [] });
-    expect(chassis.primaryId).toBe(chassis.configurations[0]?.id);
-    expect(chassis.base.chassis.heatSinks.count).toBe(10);
-    expect(chassis.base.mounts.every((m) => m.id.startsWith("heat-sink"))).toBe(true);
-    expect(resolveConfiguration(chassis, BASE)?.omni?.isBase).toBe(true);
-  });
-
-  it("splits a plain record into a base and a Prime, taking the pod sinks off the base's count", () => {
-    const plain = bipedRecord();
-    const chassis = splitRecord(plain, ["jj-1", "jj-2", "jj-3", "hs-1"], ids);
-    expect(chassis.base.mounts.map((m) => m.id)).toEqual(["jj-1", "jj-2", "jj-3", "hs-1"]);
-    expect(chassis.configurations[0]?.mounts.map((m) => m.id)).toEqual(["ac", "ammo", "laser-l", "laser-r", "hs-2"]);
-    expect(chassis.base.chassis.heatSinks.count).toBe(9);
-    expect(chassis.configurations[0]?.name).toBe("TW-1");
-    expect(resolveConfiguration(chassis, chassis.primaryId)?.chassis.heatSinks.count).toBe(10);
+  it("builds a new one with standard parts, the ten sinks, an empty base and one empty Prime (and 1 more checks, each labelled in the body)", () => {
+    // builds a new one with standard parts, the ten sinks, an empty base and one empty Prime
+    {
+      const chassis = newOmniChassis({ chassis: "Fire Falcon", model: "", tons: 20, walk: 8, techBase: "clan", configuration: "biped", year: null }, "classic", "ff", ids);
+      expect(chassis.configurations).toHaveLength(1);
+      expect(chassis.configurations[0]).toMatchObject({ code: "Prime", mounts: [] });
+      expect(chassis.primaryId).toBe(chassis.configurations[0]?.id);
+      expect(chassis.base.chassis.heatSinks.count).toBe(10);
+      expect(chassis.base.mounts.every((m) => m.id.startsWith("heat-sink"))).toBe(true);
+      expect(resolveConfiguration(chassis, BASE)?.omni?.isBase).toBe(true);
+    }
+    // splits a plain record into a base and a Prime, taking the pod sinks off the base's count
+    {
+      const plain = bipedRecord();
+      const chassis = splitRecord(plain, ["jj-1", "jj-2", "jj-3", "hs-1"], ids);
+      expect(chassis.base.mounts.map((m) => m.id)).toEqual(["jj-1", "jj-2", "jj-3", "hs-1"]);
+      expect(chassis.configurations[0]?.mounts.map((m) => m.id)).toEqual(["ac", "ammo", "laser-l", "laser-r", "hs-2"]);
+      expect(chassis.base.chassis.heatSinks.count).toBe(9);
+      expect(chassis.configurations[0]?.name).toBe("TW-1");
+      expect(resolveConfiguration(chassis, chassis.primaryId)?.chassis.heatSinks.count).toBe(10);
+    }
   });
 });
 
@@ -219,50 +225,53 @@ describe("the Omni checks (TechManual pp.19-20, 44-58)", () => {
     expect(build([launcher("fl", "RT", 9), artemis("fa", "RT", 10, "fl")], [launcher("pl", "LT", 8), artemis("pa", "LT", 9, "pl")])).toEqual([]);
   });
 
-  it("finds the chassis faults: one configuration, a missing Primary, a repeated code, a configuration older than its chassis, an advanced base", () => {
-    const chassis = gladiator();
-    const messages = (c: typeof chassis) => omniChassisFindings(c, catalog).map((f) => `${f.check}:${f.level}`);
-    expect(messages(chassis)).toEqual([]);
-    expect(messages({ ...chassis, configurations: [chassis.configurations[0] as OmniConfiguration] })).toEqual(["omni-configurations:note"]);
-    expect(messages({ ...chassis, primaryId: "x" })).toEqual(["omni-primary:error"]);
-    expect(messages({ ...chassis, configurations: chassis.configurations.map((c) => ({ ...c, code: "A" })) })).toEqual(["omni-primary:error"]);
-    expect(messages({ ...chassis, configurations: [{ ...(chassis.configurations[0] as OmniConfiguration), year: 3000 }, chassis.configurations[1] as OmniConfiguration] })).toEqual(["omni-era:error"]);
-    const advanced = { ...chassis, base: { ...chassis.base, mounts: [...chassis.base.mounts, clanMount("case2", "case-ii-clan", "RT", 9)] } };
-    expect(omniChassisFindings(advanced, catalog).map((f) => f.check)).toEqual(["omni-base-level"]);
-  });
-
-  it("under Master Rules, Revised, makes no era or Alternate finding, names the level its lists give the base, and cites no other book", () => {
-    const base = gladiator();
-    const chassis = { ...base, editionId: "master-rules-revised", year: 3050, base: { ...base.base, mounts: [...base.base.mounts, clanMount("case2", "case-ii-clan", "RT", 9)] } };
-    const one = { ...chassis, configurations: [{ ...(chassis.configurations[0] as OmniConfiguration), year: 3000 }] };
-    // The edition has levels of its own now (plan 9): CASE II is Maximum Tech's (p. 85), so the base is at Level Three, and the note says so in the edition's words.
-    expect(omniChassisFindings(one, catalog).map((f) => [f.check, f.message])).toEqual([["omni-base-level", "The base holds CASE II, which is Level Three; every configuration is at least that level."]]);
-    const noPrimary = omniChassisFindings({ ...one, primaryId: "x" }, catalog);
-    expect(noPrimary.map((f) => f.check)).toEqual(["omni-primary", "omni-base-level"]);
-    expect(noPrimary.every((f) => f.cite === undefined || ["BattleTech Master Rules, Revised Edition", "Maximum Tech, Revised"].includes(f.cite.book))).toBe(true);
-    expect(noPrimary.some((f) => /Alternate/i.test(f.message))).toBe(false);
-    // The current edition still makes them.
-    expect(omniChassisFindings({ ...one, editionId: "total-warfare" }, catalog).map((f) => f.check)).toEqual(["omni-configurations", "omni-era", "omni-base-level"]);
-  });
-
-  it("makes a configuration's level the highest of the base and its pods, never below Standard, and refuses the type before its dates", () => {
-    expect(configurationLevel(prime(), catalog)).toBe("standard");
-    const raised = withPods((pods) => [...pods, clanMount("case2", "case-ii-clan", "LT", 10)]);
-    expect(configurationLevel(raised, catalog)).toBe("experimental");
-    expect(found(raised, "level").some((f) => f.message.includes("Experimental"))).toBe(true);
-    const early = (year: number, rulesLevel: "standard" | "experimental") => editRecord(prime(), (d) => void Object.assign(d, { year, rulesLevel }));
-    // The shared dates logic (rules/time.ts): the Clan prototype year 2854 is in time but is Experimental level; production 2856 is Standard.
-    const problems = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.level === "error" && (f.where?.field === "unitType" || f.check === "level")).length;
-    expect([problems(early(2853, "experimental")), problems(early(2855, "standard")), problems(early(2855, "experimental")), problems(early(2856, "standard"))]).toEqual([1, 1, 0, 0]);
-  });
-
-  it("names what a base edit breaks in each configuration and changes nothing itself", () => {
-    const chassis = gladiator();
-    const after = applyBaseEdit(chassis, editRecord(resolveBase(chassis), (d) => void (d.chassis.engine.rating = 285)));
-    const broken = brokenBy(chassis, after, catalog);
-    expect(broken.map((b) => b.code)).toEqual(["Prime", "A"]);
-    expect(broken[0]?.added.length).toBeGreaterThan(0);
-    expect(brokenBy(chassis, chassis, catalog)).toEqual([]);
+  it("finds the chassis faults: one configuration, a missing Primary, a repeated code, a configuration older than its chassis, an advanced base (and 3 more checks, each labelled in the body)", () => {
+    // finds the chassis faults: one configuration, a missing Primary, a repeated code, a configuration older than its chassis, an advanced base
+    {
+      const chassis = gladiator();
+      const messages = (c: typeof chassis) => omniChassisFindings(c, catalog).map((f) => `${f.check}:${f.level}`);
+      expect(messages(chassis)).toEqual([]);
+      expect(messages({ ...chassis, configurations: [chassis.configurations[0] as OmniConfiguration] })).toEqual(["omni-configurations:note"]);
+      expect(messages({ ...chassis, primaryId: "x" })).toEqual(["omni-primary:error"]);
+      expect(messages({ ...chassis, configurations: chassis.configurations.map((c) => ({ ...c, code: "A" })) })).toEqual(["omni-primary:error"]);
+      expect(messages({ ...chassis, configurations: [{ ...(chassis.configurations[0] as OmniConfiguration), year: 3000 }, chassis.configurations[1] as OmniConfiguration] })).toEqual(["omni-era:error"]);
+      const advanced = { ...chassis, base: { ...chassis.base, mounts: [...chassis.base.mounts, clanMount("case2", "case-ii-clan", "RT", 9)] } };
+      expect(omniChassisFindings(advanced, catalog).map((f) => f.check)).toEqual(["omni-base-level"]);
+    }
+    // under Master Rules, Revised, makes no era or Alternate finding, names the level its lists give the base, and cites no other book
+    {
+      const base = gladiator();
+      const chassis = { ...base, editionId: "master-rules-revised", year: 3050, base: { ...base.base, mounts: [...base.base.mounts, clanMount("case2", "case-ii-clan", "RT", 9)] } };
+      const one = { ...chassis, configurations: [{ ...(chassis.configurations[0] as OmniConfiguration), year: 3000 }] };
+      // The edition has levels of its own now (plan 9): CASE II is Maximum Tech's (p. 85), so the base is at Level Three, and the note says so in the edition's words.
+      expect(omniChassisFindings(one, catalog).map((f) => [f.check, f.message])).toEqual([["omni-base-level", "The base holds CASE II, which is Level Three; every configuration is at least that level."]]);
+      const noPrimary = omniChassisFindings({ ...one, primaryId: "x" }, catalog);
+      expect(noPrimary.map((f) => f.check)).toEqual(["omni-primary", "omni-base-level"]);
+      expect(noPrimary.every((f) => f.cite === undefined || ["BattleTech Master Rules, Revised Edition", "Maximum Tech, Revised"].includes(f.cite.book))).toBe(true);
+      expect(noPrimary.some((f) => /Alternate/i.test(f.message))).toBe(false);
+      // The current edition still makes them.
+      expect(omniChassisFindings({ ...one, editionId: "total-warfare" }, catalog).map((f) => f.check)).toEqual(["omni-configurations", "omni-era", "omni-base-level"]);
+    }
+    // makes a configuration's level the highest of the base and its pods, never below Standard, and refuses the type before its dates
+    {
+      expect(configurationLevel(prime(), catalog)).toBe("standard");
+      const raised = withPods((pods) => [...pods, clanMount("case2", "case-ii-clan", "LT", 10)]);
+      expect(configurationLevel(raised, catalog)).toBe("experimental");
+      expect(found(raised, "level").some((f) => f.message.includes("Experimental"))).toBe(true);
+      const early = (year: number, rulesLevel: "standard" | "experimental") => editRecord(prime(), (d) => void Object.assign(d, { year, rulesLevel }));
+      // The shared dates logic (rules/time.ts): the Clan prototype year 2854 is in time but is Experimental level; production 2856 is Standard.
+      const problems = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.level === "error" && (f.where?.field === "unitType" || f.check === "level")).length;
+      expect([problems(early(2853, "experimental")), problems(early(2855, "standard")), problems(early(2855, "experimental")), problems(early(2856, "standard"))]).toEqual([1, 1, 0, 0]);
+    }
+    // names what a base edit breaks in each configuration and changes nothing itself
+    {
+      const chassis = gladiator();
+      const after = applyBaseEdit(chassis, editRecord(resolveBase(chassis), (d) => void (d.chassis.engine.rating = 285)));
+      const broken = brokenBy(chassis, after, catalog);
+      expect(broken.map((b) => b.code)).toEqual(["Prime", "A"]);
+      expect(broken[0]?.added.length).toBeGreaterThan(0);
+      expect(brokenBy(chassis, chassis, catalog)).toEqual([]);
+    }
   });
 });
 
@@ -275,26 +284,27 @@ describe("cost and Battle Value of a configuration (TechManual pp.282, 285)", ()
     return copy;
   };
 
-  it("multiplies the whole sum, base and pods together, by 1.25 and (1 + tons / 100); the book's worked pair 627,500 and 997,500 gives 1,255,000 and 1,995,000", () => {
-    expect(627_500 * finalMultiplier(30, true, 50)).toBe(1_255_000);
-    expect(997_500 * finalMultiplier(30, true, 50)).toBe(1_995_000);
-    const cost = unitCost(prime, catalog);
-    expect(cost.multiplier).toBe(1.25 * 1.95);
-    expect(cost.total).toBeCloseTo((cost.structural + cost.equipment) * 1.25 * 1.95, 1);
-    expect(unitCost(plain(prime), catalog).total).toBeCloseTo(cost.total / 1.25, 1); // the record alone does not make an Omni
-  });
-
-  it("prices the base on its own, less than any configuration, with the jump jets counted once for the whole unit", () => {
-    const base = unitCost(resolveBase(gladiator()), catalog);
-    const loaded = unitCost(prime, catalog);
-    expect(base.multiplier).toBe(loaded.multiplier);
-    expect(base.total).toBeLessThan(loaded.total);
-    const jets = (c: typeof base) => c.lines.find((l) => l.label.startsWith("Jump jets"))?.cost;
-    expect(jets(base)).toBeGreaterThan(0);
-    expect(jets(base)).toBe(jets(loaded));
-  });
-
-  it("values each configuration as an ordinary 'Mech: the Omni link changes nothing, and the configurations differ", () => {
+  it("multiplies the whole sum, base and pods together, by 1.25 and (1 + tons / 100); the book's worked pair 627,500 and 997,500 gives 1,255,000 and 1,995,000 (and 2 more checks, each labelled in the body)", () => {
+    // multiplies the whole sum, base and pods together, by 1.25 and (1 + tons / 100); the book's worked pair 627,500 and 997,500 gives 1,255,000 and 1,995,000
+    {
+      expect(627_500 * finalMultiplier(30, true, 50)).toBe(1_255_000);
+      expect(997_500 * finalMultiplier(30, true, 50)).toBe(1_995_000);
+      const cost = unitCost(prime, catalog);
+      expect(cost.multiplier).toBe(1.25 * 1.95);
+      expect(cost.total).toBeCloseTo((cost.structural + cost.equipment) * 1.25 * 1.95, 1);
+      expect(unitCost(plain(prime), catalog).total).toBeCloseTo(cost.total / 1.25, 1); // the record alone does not make an Omni
+    }
+    // prices the base on its own, less than any configuration, with the jump jets counted once for the whole unit
+    {
+      const base = unitCost(resolveBase(gladiator()), catalog);
+      const loaded = unitCost(prime, catalog);
+      expect(base.multiplier).toBe(loaded.multiplier);
+      expect(base.total).toBeLessThan(loaded.total);
+      const jets = (c: typeof base) => c.lines.find((l) => l.label.startsWith("Jump jets"))?.cost;
+      expect(jets(base)).toBeGreaterThan(0);
+      expect(jets(base)).toBe(jets(loaded));
+    }
+    // values each configuration as an ordinary 'Mech: the Omni link changes nothing, and the configurations differ
     expect(battleValue(prime, catalog)).toEqual(battleValue(plain(prime), catalog));
     expect(battleValue(prime, catalog).total).not.toBe(battleValue(resolveConfiguration(gladiator(), "a") as MechRecord, catalog).total);
   });
