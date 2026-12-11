@@ -31,6 +31,8 @@ const table = vi.hoisted(() => ({
   created: [] as unknown[],
   sent: [] as { code: string; action: { id: string; target?: string; value?: number }; state: { board?: { map: string; units: BoardUnit[] } } }[],
   saved: [] as string[],
+  /** How many sends the table refuses, so a test can make one fail. */
+  failNext: 0,
 }));
 
 vi.mock("../../table/api", () => ({
@@ -41,6 +43,10 @@ vi.mock("../../table/api", () => ({
   joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", state: {}, version: 3 } }),
   readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: 1, state: {}, seats: [], updatedAt: 0, seat: 0 } }),
   sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[] } }) => {
+    if (table.failNext > 0) {
+      table.failNext -= 1;
+      return Promise.resolve({ ok: false, error: "The table server cannot be reached just now.", status: 0 });
+    }
     table.sent.push({ code, action, state });
     return Promise.resolve({ ok: true, value: { version: version + 1 } });
   },
@@ -145,6 +151,7 @@ beforeEach(() => {
   table.created = [];
   table.sent = [];
   table.saved = [];
+  table.failNext = 0;
 });
 
 afterEach(cleanup);
@@ -434,6 +441,34 @@ describe("the Classic map board page", () => {
     expect(table.sent[1]?.action).toMatchObject({ target: `${String(red.column)},${String(red.row)}`, value: 1 });
     expect(table.sent[2]?.state.board?.units).toEqual([]);
     expect(table.sent[4]?.state.board?.units).toEqual([]);
+  });
+
+  it("keeps a change the table did not take, says so, and sends it again", async () => {
+    table.failNext = 1;
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+
+    // The board keeps the change, and the page says it did not reach the table.
+    expect(
+      await within(container).findByText(/That change did not reach the table\. It is kept on this device and will be sent again\./),
+    ).toBeTruthy();
+    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
+    expect(within(container).getByText("A change is waiting to reach the table. It is kept on this device.")).toBeTruthy();
+    expect(table.sent).toHaveLength(0);
+
+    // The next read from the table sends it again, and the board still has it.
+    await new Promise((resolve) => {
+      setTimeout(resolve, 3200);
+    });
+    expect(table.sent).toHaveLength(1);
+    expect(table.sent[0]?.action.id).toBe("place");
+    expect(within(container).getByText("The change reached the table.")).toBeTruthy();
+    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
   });
 
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
