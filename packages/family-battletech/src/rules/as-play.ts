@@ -3,6 +3,7 @@
 // needs a die gives us the roll (`roll` below), so the app can roll for the player or take what the player typed.
 import { AS_AMMO_SAFE, AS_CRIT_TABLES, AS_CRIT_TABLE_OF, AS_HEAT, AS_MOTIVE_MODIFIER, AS_MOTIVE_ROWS, AS_UNIT_TYPES } from "../data/alpha-strike";
 import type { CritKind, PlayVariant } from "../data/alpha-strike";
+import { formatSpecial } from "./as-unit";
 import type { AsCard, AsDamage, AsMove } from "./as-unit";
 
 export type { CritKind, PlayVariant };
@@ -28,6 +29,9 @@ export interface PlayState {
   /** Critical hits that stack by count. Move impairments are in `moveHits`, in the order they came. */
   crits: { engine: number; fireControl: number; weapon: number };
   moveHits: MoveHit[];
+  /** Where a vehicle's first engine hit came among the others, so its halving is applied in the order received (ASCE errata v7.02, p. 51
+   * "Multiple Modifiers"): how many Weapon Hits and how many move hits had landed before it. Absent: it comes after all of them. */
+  engineAfter?: { weapon: number; move: number };
   /** A stunned crew: no move or attack next turn, and an immobile target meanwhile. */
   stunned: boolean;
   /** What the unit did in this turn's Movement Phase. `tmm` is the number a shooter reads off it. */
@@ -85,11 +89,14 @@ function oneLess(d: AsDamage): AsDamage {
 
 const halved = (d: AsDamage): AsDamage => (d === null ? null : { value: d.minimal ? 0 : Math.floor(d.value / 2) });
 
-/** The damage values now: Weapon Hits first, then a vehicle's engine hit halves them (ASCE p. 50). */
+/** The damage values now: the Weapon Hits and a vehicle's engine hit (which halves them), in the order they were received (ASCE p. 50; errata v7.02, p. 51). */
 export function currentDamage(state: PlayState, card: AsCard): AsCard["damage"] {
   let d = { ...card.damage };
-  for (let i = 0; i < state.crits.weapon; i += 1) d = { s: oneLess(d.s), m: oneLess(d.m), l: oneLess(d.l), ...(d.e !== undefined ? { e: oneLess(d.e) } : {}) };
-  if (isVehicle(card) && state.crits.engine >= 1) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l), ...(d.e !== undefined ? { e: halved(d.e) } : {}) };
+  const engineAt = isVehicle(card) && state.crits.engine >= 1 ? Math.min(state.engineAfter?.weapon ?? state.crits.weapon, state.crits.weapon) : -1;
+  for (let i = 0; i <= state.crits.weapon; i += 1) {
+    if (i === engineAt) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l), ...(d.e !== undefined ? { e: halved(d.e) } : {}) };
+    if (i < state.crits.weapon) d = { s: oneLess(d.s), m: oneLess(d.m), l: oneLess(d.l), ...(d.e !== undefined ? { e: oneLess(d.e) } : {}) };
+  }
   return d;
 }
 
@@ -100,6 +107,35 @@ export function currentIf(state: PlayState, card: AsCard): AsDamage {
   let d: AsDamage = raw.trim().endsWith("*") ? { value: 0, minimal: true } : { value: Number.parseInt(raw, 10) || 0 };
   for (let i = 0; i < state.crits.weapon; i += 1) d = oneLess(d);
   return d;
+}
+
+/** The specials whose figures are damage values and so lose 1 to a Weapon Hit (ASCE errata v7.02, p. 50: AC, FLK, HT, IF, LRM, SRM, TOR, TUR).
+ * ARTX is on the book's list but its number on a card is a count of weapons, not a damage value, so it is left alone. */
+const WEAPON_HIT_SPECIALS = ["AC", "FLK", "HT", "IF", "LRM", "SRM", "TOR", "TUR"];
+
+/** One damage figure of a special as typed ("2", "0*", "-"), after one Weapon Hit: 1 becomes 0*, 0* becomes 0, the rest lose 1. */
+function oneLessText(v: string): string {
+  const t = v.trim();
+  if (t === "0*") return "0";
+  const n = Number(t);
+  if (!Number.isInteger(n) || n <= 0 || t === "") return t;
+  return n === 1 ? "0*" : String(n - 1);
+}
+
+/** The card's specials with each Weapon Hit taken off the damage values of the specials that have them (ASCE errata v7.02, p. 50). A TUR's
+ * own inner specials lose the same. Everything else is returned as it is. */
+export function currentSpecials(state: PlayState, card: AsCard): AsCard["specials"] {
+  const hits = state.crits.weapon;
+  if (hits === 0) return card.specials;
+  const reduce = (s: AsCard["specials"][number]): AsCard["specials"][number] => {
+    if (!WEAPON_HIT_SPECIALS.includes(s.code)) return s;
+    let values = s.values;
+    for (let i = 0; i < hits; i += 1) values = values.map(oneLessText);
+    const inner = s.inner?.map(reduce);
+    const next = { ...s, values, ...(inner ? { inner } : {}) };
+    return { ...next, raw: formatSpecial(next) };
+  };
+  return card.specials.map(reduce);
 }
 
 /** The target number added to every weapon attack by Fire Control Hits: +2 each, not on physical attacks (ASCE p. 50). */
@@ -129,16 +165,37 @@ function afterHits(value: number, hits: MoveHit[], variant: PlayVariant, unit: "
 
 /** A value after critical hits only: the order received, then a vehicle's first engine hit halves it (ASCE pp. 50-51). */
 function afterCrits(value: number, state: PlayState, card: AsCard, variant: PlayVariant, unit: "move" | "tmm"): number {
-  const v = afterHits(value, state.moveHits, variant, unit);
-  return isVehicle(card) && state.crits.engine >= 1 ? Math.floor(v / 2) : v;
+  if (!(isVehicle(card) && state.crits.engine >= 1)) return afterHits(value, state.moveHits, variant, unit);
+  // The engine hit halves the value at the point it was received among the move hits (errata v7.02, p. 51).
+  const at = Math.min(state.engineAfter?.move ?? state.moveHits.length, state.moveHits.length);
+  const before = afterHits(value, state.moveHits.slice(0, at), variant, unit);
+  return afterHits(Math.floor(before / 2), state.moveHits.slice(at), variant, unit);
 }
 
-/** Each movement mode of the card as it is now. Heat is temporary, so it is taken off last, and not from a jump (ASCE pp. 51-52). */
-export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce"): AsMove[] {
+/** The state as the pilot's abilities leave it: a Hopper ignores the effects of the first MP hit (ASCE p. 97). */
+function withSpaHits(state: PlayState, spas: readonly string[]): PlayState {
+  if (!spas.includes("hopper")) return state;
+  const first = state.moveHits.indexOf("mp");
+  if (first < 0) return state;
+  const engineAfter = state.engineAfter && first < state.engineAfter.move ? { ...state.engineAfter, move: state.engineAfter.move - 1 } : state.engineAfter;
+  return { ...state, moveHits: state.moveHits.filter((_, i) => i !== first), ...(engineAfter ? { engineAfter } : {}) };
+}
+
+/** The heat level that counts for Move, TMM and attacks: a Hot Dog counts as one level lower (ASCE p. 97). */
+export const effectiveHeat = (state: PlayState, spas: readonly string[] = []): number => (spas.includes("hot-dog") ? Math.max(0, state.heat - 1) : state.heat);
+
+/**
+ * Each movement mode of the card as it is now. Heat is temporary, so it is taken off last, and not from a jump (ASCE pp. 51-52). `spas`
+ * are the pilot's abilities (ASCE pp. 97-99): Speed Demon adds 2 inches to a ground unit's Move, Hopper ignores the first MP hit, and
+ * Hot Dog counts heat one level lower.
+ */
+export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = []): AsMove[] {
+  const used = withSpaHits(state, spas);
+  const demon = spas.includes("speed-demon") && !AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace);
   return card.move.map((m) => {
-    const hit = afterCrits(m.inches, state, card, variant, "move");
+    const hit = afterCrits(m.inches + (demon && m.inches > 0 ? 2 : 0), used, card, variant, "move");
     if (state.shutdown) return { ...m, inches: 0 };
-    const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * state.heat : 0;
+    const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * effectiveHeat(state, spas) : 0;
     return { ...m, inches: Math.max(0, hit - heat) };
   });
 }
@@ -154,17 +211,17 @@ export function isImmobile(state: PlayState, card: AsCard, variant: PlayVariant 
  * The TMM a shooter uses against this unit (ASCE p. 42): -4 when immobile, otherwise the card's number after critical hits and
  * then heat (1 off from heat 2, not for a jump). Null for a card with no TMM, such as an aerospace unit.
  */
-export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant = "asce", jumping = false): number | null {
+export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant = "asce", jumping = false, spas: readonly string[] = []): number | null {
   if (isImmobile(state, card, variant)) return -4;
   if (card.tmm === null) return null;
-  const hit = afterCrits(card.tmm, state, card, variant, "tmm");
-  const heat = tracksHeat(card) && !jumping && state.heat >= AS_HEAT.tmmFromLevel ? 1 : 0;
+  const hit = afterCrits(card.tmm, withSpaHits(state, spas), card, variant, "tmm");
+  const heat = tracksHeat(card) && !jumping && effectiveHeat(state, spas) >= AS_HEAT.tmmFromLevel ? 1 : 0;
   return Math.max(0, hit - heat);
 }
 
 /** Records how the unit moved: standing still is TMM 0 and a jump adds 1 (ASCE p. 42); the strong and weak jump jets are for the attack piece. */
-export function recordMove(state: PlayState, card: AsCard, mode: MoveMode, variant: PlayVariant = "asce"): PlayState {
-  const base = currentTmm(state, card, variant, mode === "jump");
+export function recordMove(state: PlayState, card: AsCard, mode: MoveMode, variant: PlayVariant = "asce", spas: readonly string[] = []): PlayState {
+  const base = currentTmm(state, card, variant, mode === "jump", spas);
   const tmm = base !== null && base < 0 ? base : base === null || mode === "standstill" ? 0 : mode === "jump" ? base + 1 : base;
   return { ...state, moved: { mode, tmm } };
 }
@@ -242,6 +299,7 @@ function critEffect(w: Work, kind: CritKind): void {
       return;
     case "engine":
       s.crits.engine += 1;
+      if (s.crits.engine === 1) s.engineAfter = { weapon: s.crits.weapon, move: s.moveHits.length };
       if (s.crits.engine >= 2) s.destroyed = true;
       note(w, "engine", s.destroyed ? "A second engine hit: the unit is destroyed." : "An engine hit.", "p. 50");
       return;
@@ -288,7 +346,8 @@ function critRolls(card: AsCard, damaged: boolean, structureHit: boolean, forced
 /** Armor, then structure (ASCE p. 49); roll criticals and, for a vehicle, motive damage when `follow` is set. */
 function applyDamage(w: Work, points: number, follow: boolean, forced = false): void {
   const { s, card } = w;
-  if (s.destroyed || (points <= 0 && !forced)) return;
+  // A hit that deals no damage forces no critical: the natural 12 needs at least one point of damage (ASCE errata v7.02, p. 45).
+  if (s.destroyed || points <= 0) return;
   let left = points;
   const toArmor = Math.min(s.armor, left);
   s.armor -= toArmor;
@@ -328,6 +387,8 @@ export interface EndPhaseInput {
   overheat?: number;
   /** It deliberately overheats ('Mechs only, ASCE p. 53). */
   deliberate?: boolean;
+  /** The unit's pilot has Hot Dog: heat 4 does not shut it down, 5 does (ASCE p. 97). */
+  hotDog?: boolean;
   /** It stood in water of depth 1 or more. */
   inWater?: boolean;
 }
@@ -370,8 +431,9 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   }
   h += external;
   if (input.deliberate) h += 1;
-  s.heat = Math.min(AS_HEAT.max, Math.max(0, h));
-  if (s.heat >= AS_HEAT.max) {
+  const top = AS_HEAT.max + (input.hotDog === true ? 1 : 0);
+  s.heat = Math.min(top, Math.max(0, h));
+  if (s.heat >= top) {
     s.shutdown = true;
     note(w, "shutdown", "The unit shuts down.", "p. 53");
   }

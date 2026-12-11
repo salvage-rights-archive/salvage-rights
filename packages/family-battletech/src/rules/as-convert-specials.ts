@@ -99,7 +99,12 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   const cockpit = Object.hasOwn(COCKPIT_SPECIALS, record.chassis.cockpit) ? COCKPIT_SPECIALS[record.chassis.cockpit] : undefined;
   if (cockpit && (industrial || cockpit.code === "DN")) add(make(cockpit.code), `${record.chassis.cockpit} cockpit`, cockpit.cite);
   if (industrial && !cockpit) add(make("BFC"), "an IndustrialMech without advanced fire control", COCKPIT_SPECIALS.industrial!.cite);
-  if (record.tons > LARGE.overTons) add(make(LARGE.code), `a 'Mech over ${String(LARGE.overTons)} tons`, LARGE.cite);
+  if (record.tons > LARGE.overTons) {
+    add(make(LARGE.code), `a 'Mech over ${String(LARGE.overTons)} tons`, LARGE.cite);
+    // ASC errata v1.6, p. 8 of the sheet (Size Class Table, p. 92, item 2) removes the asterisk, which marked the automatic LG, from the
+    // Superheavy row; the Companion errata says the latest AS:CE wins a contradiction, and AS:CE still shows a superheavy 'Mech as Size 4 with LG.
+    findings.push({ code: "superheavy-lg", part: "superheavy 'Mech", message: "The Companion errata (v1.6) removes the asterisk that gave a superheavy 'Mech the LG special, but Alpha Strike: Commander's Edition still shows one as Size 4 with LG and the errata says the Commander's Edition wins a contradiction, so we keep LG.", cite: LARGE.cite });
+  }
   if (record.omni !== undefined) add(make("OMNI"), "an OmniMech configuration", OMNI_CITE);
   if (industrial && hasAny(INDUSTRIAL_ENV.seal)) {
     add(make("SEAL"), "environmental sealing", INDUSTRIAL_ENV.cite);

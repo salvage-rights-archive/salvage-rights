@@ -24,7 +24,21 @@ describe("target number", () => {
   it("gives partial cover to 'Mechs only, never to vehicles, infantry or a hull-down unit", () => {
     const covered = (targetType: string, more: AttackInput["flags"] = []) => tn({ targetType, flags: ["partial-cover", ...(more ?? [])] });
     expect(covered("BM")).toBe(4 + 2 + 1);
-    expect([covered("CV"), covered("CI"), covered("BM", ["target-hull-down"])]).toEqual([6, 6, 4 + 2 + 1]);
+    expect([covered("CV"), covered("CI"), covered("BM", ["target-hull-down"])]).toEqual([6, 6, 4 + 0 + 1]);
+  });
+
+  it("has the p. 44 rows the Tables 7th printing shows: dropped target +3, remote-sensor spotter +3, artillery at least Long", () => {
+    expect(tn({ targetTmm: 2, targetMove: "dropped" })).toBe(4 + 3);
+    expect(tn({ flags: ["indirect", "spotter-remote-sensor"], spotterMove: "ground" })).toBe(tn({ flags: ["indirect"], spotterMove: "ground" }) + 3);
+    expect(tn({ distance: 3, flags: ["artillery-attack"] })).toBe(tn({ distance: 30 })); // Long, +4
+    expect(tn({ distance: 30, flags: ["artillery-attack"] })).toBe(tn({ distance: 30 }));
+  });
+
+  it("a hull-down target has +0 TMM and +1 to be hit, but no hull-down modifier from its rear (ASCE p. 38, errata v7.02)", () => {
+    expect(tn({ targetTmm: 3, flags: ["target-hull-down"] })).toBe(4 + 0 + 1); // TMM 3 counts as +0
+    expect(tn({ targetTmm: 3, flags: ["target-hull-down", "from-rear"] })).toBe(4 + 0);
+    expect(tn({ targetTmm: 3, flags: ["from-rear"] })).toBe(4 + 3); // the rear flag alone changes nothing
+    expect(tn({ targetTmm: 3, targetMove: "immobile", flags: ["target-hull-down"] })).toBe(4 - 4 + 1);
   });
 
   it("treats target and attacker types: battle armor +1, infantry ignore standstill, a jumping target with strong jets, no attack after a sprint", () => {
