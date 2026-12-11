@@ -3,7 +3,9 @@
 // printed, naming the issue and its page (owner ruling 2026-12-11: the licensed magazine is canon there); in a later book it is a Licensed non-canon design
 // with no OFFICIAL mark. The magazine prints no price and no year of manufacture, so the unit has no price and, in an undated book, no year.
 import type { Catalog } from "./catalog";
-import type { MechRecord } from "./mech";
+import { layout } from "./mech";
+import type { MechRecord, Mount } from "./mech";
+import { setPartType } from "./part-mounts";
 import { markOfficial, unmarkOfficial } from "./official";
 import { mountIds, placedMounts, readyMadeMech } from "./ready-made-mech";
 import { markVehicleOfficial } from "./vehicle/checks";
@@ -19,6 +21,8 @@ const isApocryphalIn = (spec: { issue: string }, editionId: string): boolean => 
 
 const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const book = battletechnologyBook(spec.issue);
+  const sinks = spec.heatSinkType === "double" ? "double-heat-sink-is" : "heat-sink-is";
+  const arms = spec.arms === undefined ? {} : { arms: structuredClone(spec.arms) as NonNullable<MechRecord["arms"]> };
   const record = readyMadeMech({
     id: magazineDesignId(spec),
     editionId,
@@ -27,13 +31,32 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
     techBase: "inner-sphere",
     ...(spec.configuration === undefined ? {} : { configuration: spec.configuration }),
     tons: spec.tons,
-    engine: { type: "standard", rating: spec.engine },
-    heatSinks: { type: "single", count: spec.heatSinks },
+    engine: { type: spec.engineType ?? "standard", rating: spec.engine },
+    heatSinks: { type: spec.heatSinkType ?? "single", count: spec.heatSinks },
+    ...(spec.structure === undefined ? {} : { structure: spec.structure }),
+    ...arms,
     armor: spec.armor,
-    mounts: placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: 0, heatSinks: spec.heatSinks, engine: spec.engine }),
+    mounts: placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: 0, heatSinks: spec.heatSinks - (spec.sinksUnplaced ?? 0), engine: spec.engine, sinkId: sinks, sideEngine: spec.engineType === "xl" ? 3 : 0, ...arms }),
     cite: { book, page: spec.page },
     official: { book, page: spec.page },
   });
+  if (spec.myomer !== undefined) record.chassis.myomer = spec.myomer;
+  const nameOf = (id: string): string => catalog.rowFor(id, editionId)?.name ?? catalog.byId(id)?.name ?? id;
+  const splitId = mountIds();
+  for (const [equipmentId, location, slot, other, otherSlot, otherSlots] of spec.split ?? []) {
+    record.mounts.push({
+      id: `${splitId(equipmentId)}-split`,
+      equipmentId,
+      name: nameOf(equipmentId),
+      techBase: "inner-sphere",
+      location: location as Mount["location"],
+      slot,
+      split: { location: other as NonNullable<Mount["location"]>, slot: otherSlot, slots: otherSlots },
+    });
+  }
+  for (let i = 0; i < (spec.sinksUnplaced ?? 0); i++) {
+    record.mounts.push({ id: `${sinks}-unplaced-${String(i + 1)}`, equipmentId: sinks, name: nameOf(sinks), techBase: "inner-sphere", location: null, slot: null });
+  }
   // What the sheet lists but gives no slot for stays on the record as a mount with no slot (the checks and the sheet show it as unplaced).
   const unplacedId = mountIds();
   for (const [equipmentId, location, count = 1, rear] of spec.unplaced ?? []) {
@@ -49,8 +72,22 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
       });
     }
   }
-  // The mark names the design as it now stands, the unplaced mounts included.
-  if (spec.unplaced !== undefined) markOfficial(record, book, spec.page);
+  // The structure type's slots go into what the sheet's items leave free (the sheet places none); what finds no slot stays unplaced.
+  if (spec.structure !== undefined) {
+    setPartType(record, "structure", spec.structure);
+    for (const mount of record.mounts.filter((one) => one.part === "structure")) {
+      const { slots } = layout(record, catalog.factsOf);
+      for (const [location, cells] of Object.entries(slots) as [NonNullable<Mount["location"]>, { kind: string }[]][]) {
+        const free = cells.findIndex((cell) => cell.kind === "empty");
+        if (free < 0) continue;
+        mount.location = location;
+        mount.slot = free;
+        break;
+      }
+    }
+  }
+  // The mark names the design as it now stands, every mount added above included.
+  markOfficial(record, book, spec.page);
   if (isApocryphalIn(spec, editionId)) {
     record.rulesLevel = "licensed-noncanon";
     unmarkOfficial(record);

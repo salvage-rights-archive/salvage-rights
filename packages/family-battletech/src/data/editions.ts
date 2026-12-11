@@ -345,6 +345,11 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTechnology Issue 09": { printing: "Pacific Rim Publishing, 1988", printed: "1988-12", approx: true },
   "BattleTechnology Issue 10": { printing: "Pacific Rim Publishing, 1988", printed: "1988-12", approx: true },
   "BattleTechnology Issue 11": { printing: "Pacific Rim Publishing, 1989", printed: "1989-01", approx: true },
+  // Issues 12 to 15 (12 and 13 are 1990, 14 and 15 are 1991); the months are placeholders.
+  "BattleTechnology Issue 12": { printing: "Pacific Rim Publishing, 1990", printed: "1990-02", approx: true },
+  "BattleTechnology Issue 13": { printing: "Pacific Rim Publishing, 1990", printed: "1990-12", approx: true },
+  "BattleTechnology Issue 14": { printing: "Pacific Rim Publishing, 1991", printed: "1991-05", approx: true },
+  "BattleTechnology Issue 15": { printing: "Pacific Rim Publishing, 1991", printed: "1991-08", approx: true },
   // The AeroTech line. Each of these prints only a year, so the month is a placeholder (approx).
   AeroTech: { printing: "FASA 1609", printed: "1986-01", approx: true },
   BattleSpace: { printing: "FASA 1680", printed: "1993-01", approx: true },
@@ -446,6 +451,10 @@ const PUBLISHERS: Record<string, string> = {
   "BattleTechnology Issue 09": "Pacific Rim Publishing Company",
   "BattleTechnology Issue 10": "Pacific Rim Publishing Company",
   "BattleTechnology Issue 11": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 12": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 13": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 14": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 15": "Pacific Rim Publishing Company",
   // The sheets print no page numbers: a cite to them gives the PDF page index (index 0 is the cover).
   "BattleTech: Gothic Deluxe Record Sheets": "Catalyst Game Labs",
   "BattleTech: Gothic Primer": "Catalyst Game Labs",
