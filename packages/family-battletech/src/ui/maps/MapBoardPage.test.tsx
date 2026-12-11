@@ -16,7 +16,8 @@ const held = vi.hoisted(() => ({
 }));
 
 vi.mock("../storage", () => ({
-  openFamilyStorage: () => Promise.resolve({ list: () => Promise.resolve(held.entries) }),
+  openFamilyStorage: () =>
+    Promise.resolve({ list: () => Promise.resolve(held.entries), getEdition: () => Promise.resolve("total-warfare") }),
 }));
 
 vi.mock("../vehicle/storage", () => ({
@@ -525,12 +526,10 @@ describe("the Classic map board page", () => {
     expect(within(container).getByText(/Marauder MAD-3R fires\. Pick an outlined enemy unit/)).toBeTruthy();
     fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
 
+    // The board rolls the dice, so the shot lands or misses; the sentence names the weapon, the band and the roll.
     expect(
-      within(container).getByText(
-        "Marauder MAD-3R fires its Medium Laser at Stinger STG-3R (short range, 2 hexes): 5 points. Stinger STG-3R has 7 of 12 armour left.",
-      ),
+      within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes\): rolled \d+ against \d+, a (hit|miss)/),
     ).toBeTruthy();
-    expect(within(container).getByText("Armour 7 of 12.")).toBeTruthy();
     expect(within(container).getByText(/Has fired this turn\. Weapons: Medium Laser \(3\/6\/9\)\./)).toBeTruthy();
     await vi.waitFor(() => {
       expect(table.sent).toHaveLength(1);
