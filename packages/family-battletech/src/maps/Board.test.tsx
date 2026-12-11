@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { Board } from "./Board";
 import { hexAt } from "./format";
 import { haldenCrossing, ridgeLine } from "./sample-maps";
+import type { BoardUnit } from "./units";
 
 afterEach(cleanup);
 
@@ -30,6 +31,25 @@ describe("the board", () => {
     render(<Board map={haldenCrossing()} />);
     expect(screen.queryAllByRole("button")).toHaveLength(0);
     expect(screen.getByRole("img")).toBeTruthy();
+  });
+
+  it("draws a unit in its side's colour, numbered, with an arrow for its facing", () => {
+    const map = haldenCrossing();
+    const place = map.deploy[1].hexes[0]!;
+    const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 1, column: place.column, row: place.row, facing: 2 };
+    const { container } = render(<Board map={map} units={[unit]} onPick={vi.fn()} />);
+    const token = container.querySelector(`[data-unit="${String(place.column)},${String(place.row)}"]`);
+    expect(token?.getAttribute("data-facing")).toBe("South-east");
+    expect(token?.querySelector("text")?.textContent).toBe("1");
+    // The hex it stands on says so, so the ground and the unit are read together.
+    const hex = screen.getByRole("button", { name: new RegExp(`holds Marauder MAD-3R facing South-east`) });
+    expect(hex.getAttribute("data-hex")).toBe(`${String(place.column)},${String(place.row)}`);
+  });
+
+  it("draws no token for a unit that stands off the map", () => {
+    const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 99, row: 99, facing: 0 };
+    const { container } = render(<Board map={haldenCrossing()} units={[unit]} />);
+    expect(container.querySelectorAll("[data-unit]")).toHaveLength(0);
   });
 
   it("calls onPick with the hex that was clicked, and with the hex chosen by keyboard", () => {
