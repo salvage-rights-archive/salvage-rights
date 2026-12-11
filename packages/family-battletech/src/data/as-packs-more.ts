@@ -1,0 +1,98 @@
+// Alpha Strike Force Pack cards, as printed (named House and ComStar packs). Card figures only, each read from the card image of the pack named;
+// no card art, text or layout is kept. The loading code is in rules/as-pack.ts.
+import type { AsPack } from "./as-packs";
+
+export const AS_PACKS_MORE: AsPack[] = [
+  {
+    id: "house-davion-cavalry", name: "House Davion Cavalry Lance", product: "Force Pack - House Davion Cavalry Lance (Alpha Strike cards)", side: "is", org: "is-lance", formation: "striker",
+    findings: ["The printed Skill line is blank; the unit takes the default Skill 4."],
+    cards: [
+    { chassis: "Hellspawn", model: "HSN-7D", type: "BM", size: 2, tmm: 2, move: "12\"j", role: "Missile Boat", dmg: ["3", "3", "2"], ov: 1, armor: 3, structure: 2, specials: "ECM, IF1, LRM1/1/1", pv: 31 },
+    { chassis: "Hellspawn", model: "HSN-10SR", type: "BM", size: 2, tmm: 2, move: "12\"/16\"j", role: "Striker", dmg: ["2", "2", "1"], ov: 0, armor: 5, structure: 2, specials: "ECM, ENE, JMPS1, PRB, RCN, TAG", pv: 39 },
+    { chassis: "Gunsmith", model: "CH11-NG", type: "BM", size: 1, tmm: 4, move: "26\"", role: "Striker", dmg: ["3", "3", "0"], ov: 0, armor: 3, structure: 1, specials: "ENE, RFA", pv: 36 },
+    { chassis: "Gunsmith", model: "CH11-NG-A", type: "BM", size: 1, tmm: 4, move: "26\"", role: "Striker", dmg: ["3", "3", "0"], ov: 0, armor: 3, structure: 1, specials: "ENE, RFA", pv: 36 },
+    { chassis: "Legionnaire", model: "LGN-2D", type: "BM", size: 2, tmm: 3, move: "14\"", role: "Striker", dmg: ["3", "3", "0"], ov: 0, armor: 5, structure: 2, specials: "", pv: 39 },
+    { chassis: "Legionnaire", model: "LGN-2K", type: "BM", size: 2, tmm: 3, move: "18\"/14\"j", role: "Striker", dmg: ["2", "2", "2"], ov: 0, armor: 5, structure: 2, specials: "ENE", pv: 37 },
+    { chassis: "Enforcer", model: "ENF-5D", type: "BM", size: 2, tmm: 2, move: "10\"j", role: "Skirmisher", dmg: ["2", "2", "2"], ov: 0, armor: 5, structure: 2, specials: "CASE, FLK1/1/1", pv: 27 },
+    { chassis: "Enforcer", model: "ENF-5R", type: "BM", size: 2, tmm: 1, move: "8\"j", role: "Brawler", dmg: ["2", "2", "1"], ov: 0, armor: 5, structure: 3, specials: "CASEII, FLK1/1/1, REL", pv: 24 },
+    ],
+  },
+  {
+    id: "house-davion-heavy-battle", name: "House Davion Heavy Battle Lance", product: "Force Pack - House Davion Heavy Battle Lance (Alpha Strike cards)", side: "is", org: "is-lance", formation: "battle-heavy",
+    findings: ["Templar TLR1-O (Tancred): the model line prints a pilot's name in brackets; it is kept as printed. The card prints no pilot Skill, so the unit takes the default Skill 4.", "The printed Skill line is blank; the unit takes the default Skill 4."],
+    cards: [
+    { chassis: "Templar", model: "TLR1-O", type: "BM", size: 4, tmm: 1, move: "8\"", role: "Brawler", dmg: ["6", "6", "2"], ov: 0, armor: 9, structure: 4, specials: "CASE, OMNI", pv: 47 },
+    { chassis: "Templar", model: "TLR1-O (Tancred)", type: "BM", size: 4, tmm: 1, move: "8\"", role: "Brawler", dmg: ["5", "5", "1"], ov: 1, armor: 9, structure: 4, specials: "CASE, OMNI", pv: 44 },
+    { chassis: "Falconer", model: "FLC-8R", type: "BM", size: 3, tmm: 2, move: "10\"j", role: "Skirmisher", dmg: ["3", "4", "3"], ov: 1, armor: 6, structure: 3, specials: "", pv: 40 },
+    { chassis: "Falconer", model: "FLC-9R", type: "BM", size: 3, tmm: 2, move: "10\"j", role: "Skirmisher", dmg: ["3", "4", "3"], ov: 1, armor: 6, structure: 3, specials: "FLK1/1/1", pv: 40 },
+    { chassis: "Thanatos", model: "TNS-4S", type: "BM", size: 3, tmm: 2, move: "10\"j", role: "Skirmisher", dmg: ["4", "4", "1"], ov: 0, armor: 7, structure: 3, specials: "C3S, ECM, MHQ1", pv: 46 },
+    { chassis: "Thanatos", model: "TNS-6S", type: "BM", size: 3, tmm: 1, move: "8\"/12\"j", role: "Skirmisher", dmg: ["3", "4", "3"], ov: 1, armor: 7, structure: 4, specials: "C3S, IF1, JMPS1, MHQ1", pv: 45 },
+    { chassis: "Thunderbolt", model: "TDR-9NAIS", type: "BM", size: 3, tmm: 2, move: "10\"", role: "Skirmisher", dmg: ["6", "6", "0"], ov: 0, armor: 6, structure: 3, specials: "CASE, ECM", pv: 47 },
+    { chassis: "Thunderbolt", model: "TDR-11S", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Juggernaut", dmg: ["4", "3", "1"], ov: 1, armor: 7, structure: 5, specials: "AMS, CASE", pv: 37 },
+    ],
+  },
+  {
+    id: "house-kurita-command", name: "House Kurita Command Lance", product: "Force Pack - House Kurita Command Lance (Alpha Strike cards)", side: "is", org: "is-lance", formation: "command",
+    findings: ["Shiro SH-1V: the card prints the LRM special with a space (LRM 2/2/2); it is read as LRM2/2/2.", "The printed Skill line is blank; the unit takes the default Skill 4."],
+    cards: [
+    { chassis: "Akuma", model: "AKU-1X", type: "BM", size: 4, tmm: 1, move: "6\"", role: "Juggernaut", dmg: ["5", "5", "2"], ov: 2, armor: 9, structure: 7, specials: "FLK1/1/1", pv: 49 },
+    { chassis: "Akuma", model: "AKU-2XC", type: "BM", size: 4, tmm: 1, move: "6\"", role: "Juggernaut", dmg: ["5", "5", "1"], ov: 0, armor: 9, structure: 7, specials: "AECM, C3BSS, CASE, FLK1/1/1, MHQ2", pv: 54 },
+    { chassis: "Shiro", model: "SH-1V", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Missile Boat", dmg: ["2", "2", "2"], ov: 0, armor: 11, structure: 3, specials: "CR, ECM, FLK0*/0*/0*, IF2, LRM 2/2/2, MEL", pv: 43 },
+    { chassis: "Shiro", model: "SH-2P", type: "BM", size: 3, tmm: 2, move: "10\"", role: "Missile Boat", dmg: ["4", "4", "4"], ov: 0, armor: 8, structure: 3, specials: "BRA, IF2, LRM2/2/2, MEL", pv: 50 },
+    { chassis: "Rokurokubi", model: "RK-4T", type: "BM", size: 1, tmm: 2, move: "12\"", role: "Striker", dmg: ["1", "1", "0"], ov: 0, armor: 7, structure: 2, specials: "CR, MEL", pv: 26 },
+    { chassis: "Rokurokubi", model: "RK-4X", type: "BM", size: 1, tmm: 4, move: "20\"", role: "Striker", dmg: ["2", "2", "2"], ov: 0, armor: 4, structure: 2, specials: "BRA, ECM, ENE, MEL", pv: 40 },
+    { chassis: "Grand Dragon", model: "DRG-5K", type: "BM", size: 3, tmm: 2, move: "12\"", role: "Skirmisher", dmg: ["2", "3", "2"], ov: 0, armor: 5, structure: 3, specials: "CASE, IF1, REAR1/1/-", pv: 33 },
+    { chassis: "Grand Dragon", model: "DRG-10K", type: "BM", size: 3, tmm: 2, move: "12\"", role: "Skirmisher", dmg: ["3", "3", "0"], ov: 0, armor: 6, structure: 3, specials: "ABA, CASE", pv: 34 },
+    ],
+  },
+  {
+    id: "house-kurita-ranger", name: "House Kurita Ranger Lance", product: "Force Pack - House Kurita Ranger Lance (Alpha Strike cards)", side: "is", org: "is-lance", formation: "striker-ranger",
+    findings: ["The printed Skill line is blank; the unit takes the default Skill 4."],
+    cards: [
+    { chassis: "Venom", model: "SDR-9K", type: "BM", size: 1, tmm: 3, move: "16\"j", role: "Striker", dmg: ["2", "2", "0"], ov: 1, armor: 2, structure: 2, specials: "ENE", pv: 25 },
+    { chassis: "Venom", model: "SDR-9KC", type: "BM", size: 1, tmm: 3, move: "16\"j", role: "Striker", dmg: ["2", "2", "0"], ov: 0, armor: 4, structure: 2, specials: "C3S, ENE, MHQ1", pv: 33 },
+    { chassis: "Avatar", model: "AV1-O", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Brawler", dmg: ["4", "5", "3"], ov: 0, armor: 6, structure: 3, specials: "CASE, FLK1/1/1, IF1, OMNI", pv: 37 },
+    { chassis: "Avatar", model: "AV1-OJ", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Sniper", dmg: ["5", "5", "4"], ov: 0, armor: 6, structure: 3, specials: "CASE, FLK4/4/4, OMNI", pv: 38 },
+    { chassis: "Chimera", model: "CMA-1S", type: "BM", size: 2, tmm: 2, move: "12\"j", role: "Striker", dmg: ["3", "2", "1"], ov: 1, armor: 4, structure: 2, specials: "", pv: 26 },
+    { chassis: "Chimera", model: "CMA-2K", type: "BM", size: 2, tmm: 3, move: "14\"j", role: "Striker", dmg: ["3", "2", "0"], ov: 1, armor: 4, structure: 2, specials: "C3S, ENE, MEL, MHQ1, TSM", pv: 37 },
+    { chassis: "Panther", model: "PNT-10K2", type: "BM", size: 1, tmm: 1, move: "8\"j", role: "Brawler", dmg: ["3", "3", "1"], ov: 0, armor: 3, structure: 3, specials: "CASE, SRM1/1", pv: 22 },
+    { chassis: "Panther", model: "PNT-9R", type: "BM", size: 1, tmm: 1, move: "8\"j", role: "Brawler", dmg: ["2", "2", "1"], ov: 0, armor: 3, structure: 3, specials: "", pv: 19 },
+    ],
+  },
+  {
+    id: "comstar-level-ii-battle", name: "ComStar Level II Battle", product: "Force Pack - ComStar Level II Battle (Alpha Strike cards)", side: "is", org: "cs-level-2", formation: "battle",
+    findings: ["The printed Skill line is blank; the unit takes the default Skill 4."],
+    cards: [
+    { chassis: "Crockett", model: "CRK-5003-1", type: "BM", size: 4, tmm: 1, move: "6\"j", role: "Sniper", dmg: ["4", "4", "3"], ov: 0, armor: 9, structure: 7, specials: "FLK1/1/1, SRM1/1", pv: 46 },
+    { chassis: "Crockett", model: "CRK-5003-0", type: "BM", size: 4, tmm: 1, move: "6\"j", role: "Juggernaut", dmg: ["3", "3", "0"], ov: 2, armor: 9, structure: 7, specials: "", pv: 41 },
+    { chassis: "Flashman", model: "FLS-8K", type: "BM", size: 3, tmm: 2, move: "10\"", role: "Skirmisher", dmg: ["4", "4", "0"], ov: 1, armor: 7, structure: 3, specials: "AMS, REAR1/1/-", pv: 41 },
+    { chassis: "Flashman", model: "FLS-7K", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Brawler", dmg: ["4", "3", "0"], ov: 1, armor: 7, structure: 6, specials: "ENE, REAR1/1/-", pv: 36 },
+    { chassis: "Guillotine", model: "GLT-3N", type: "BM", size: 3, tmm: 1, move: "8\"j", role: "Skirmisher", dmg: ["4", "4", "0"], ov: 0, armor: 6, structure: 6, specials: "CASE", pv: 35 },
+    { chassis: "Guillotine", model: "GLT-4L", type: "BM", size: 3, tmm: 1, move: "8\"j", role: "Skirmisher", dmg: ["4", "4", "0"], ov: 0, armor: 6, structure: 6, specials: "", pv: 35 },
+    { chassis: "Lancelot", model: "LNC25-01", type: "BM", size: 3, tmm: 2, move: "12\"", role: "Skirmisher", dmg: ["3", "3", "1"], ov: 1, armor: 5, structure: 3, specials: "ENE", pv: 33 },
+    { chassis: "Lancelot", model: "LNC25-02", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Brawler", dmg: ["3", "3", "1"], ov: 1, armor: 5, structure: 5, specials: "ENE", pv: 30 },
+    { chassis: "Crab", model: "CRB-27", type: "BM", size: 2, tmm: 2, move: "10\"", role: "Skirmisher", dmg: ["3", "2", "0"], ov: 1, armor: 5, structure: 4, specials: "ENE", pv: 29 },
+    { chassis: "Crab", model: "CRB-20", type: "BM", size: 2, tmm: 2, move: "10\"", role: "Skirmisher", dmg: ["3", "2", "0"], ov: 1, armor: 5, structure: 4, specials: "ENE", pv: 29 },
+    { chassis: "Mongoose", model: "MON-66", type: "BM", size: 1, tmm: 3, move: "16\"", role: "Scout", dmg: ["2", "2", "0"], ov: 0, armor: 3, structure: 2, specials: "ENE, PRB, RCN", pv: 30 },
+    { chassis: "Mongoose", model: "MON-67", type: "BM", size: 1, tmm: 3, move: "16\"", role: "Striker", dmg: ["2", "2", "0"], ov: 0, armor: 3, structure: 2, specials: "ENE", pv: 27 },
+    ],
+  },
+  {
+    id: "comstar-level-ii-command", name: "ComStar Level II Command", product: "Force Pack - ComStar Level II Command (Alpha Strike cards)", side: "is", org: "cs-level-2", formation: "command",
+    findings: ["The printed Skill line is blank; the unit takes the default Skill 4."],
+    cards: [
+    { chassis: "King Crab", model: "KGC-000", type: "BM", size: 4, tmm: 1, move: "6\"", role: "Juggernaut", dmg: ["3", "3", "1"], ov: 2, armor: 10, structure: 8, specials: "AC2/2/-, CASE, IF1", pv: 46 },
+    { chassis: "King Crab", model: "KGC-0000", type: "BM", size: 4, tmm: 1, move: "6\"", role: "Juggernaut", dmg: ["3", "3", "1"], ov: 2, armor: 9, structure: 8, specials: "AC2/2/-, IF1", pv: 44 },
+    { chassis: "Highlander", model: "HGN-732", type: "BM", size: 4, tmm: 1, move: "6\"j", role: "Sniper", dmg: ["3", "4", "3"], ov: 1, armor: 9, structure: 7, specials: "CASE, IF2", pv: 48 },
+    { chassis: "Highlander", model: "HGN-733", type: "BM", size: 4, tmm: 1, move: "6\"j", role: "Juggernaut", dmg: ["3", "3", "2"], ov: 1, armor: 9, structure: 7, specials: "IF1", pv: 44 },
+    { chassis: "Black Knight", model: "BL-6-KNT", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Brawler", dmg: ["3", "3", "1"], ov: 2, armor: 7, structure: 6, specials: "ENE, PRB, RCN", pv: 39 },
+    { chassis: "Black Knight", model: "BL-7-KNT", type: "BM", size: 3, tmm: 1, move: "8\"", role: "Brawler", dmg: ["3", "3", "1"], ov: 2, armor: 6, structure: 6, specials: "ENE", pv: 34 },
+    { chassis: "Exterminator", model: "EXT-4D", type: "BM", size: 3, tmm: 2, move: "12\"j", role: "Skirmisher", dmg: ["3", "3", "1"], ov: 0, armor: 6, structure: 3, specials: "AMS, IF1", pv: 37 },
+    { chassis: "Exterminator", model: "EXT-4A", type: "BM", size: 3, tmm: 2, move: "10\"j", role: "Skirmisher", dmg: ["2", "2", "1"], ov: 1, armor: 6, structure: 5, specials: "IF1", pv: 35 },
+    { chassis: "Sentinel", model: "STN-3L", type: "BM", size: 2, tmm: 2, move: "12\"", role: "Striker", dmg: ["2", "2", "1"], ov: 0, armor: 3, structure: 3, specials: "", pv: 23 },
+    { chassis: "Sentinel", model: "STN-3K", type: "BM", size: 2, tmm: 2, move: "12\"", role: "Scout", dmg: ["1", "1", "1"], ov: 0, armor: 3, structure: 3, specials: "", pv: 19 },
+    { chassis: "Mercury", model: "MCY-99", type: "BM", size: 1, tmm: 4, move: "20\"", role: "Scout", dmg: ["2", "1", "0"], ov: 0, armor: 2, structure: 2, specials: "ENE", pv: 22 },
+    { chassis: "Mercury", model: "MCY-98", type: "BM", size: 1, tmm: 3, move: "16\"", role: "Scout", dmg: ["2", "1", "0"], ov: 0, armor: 2, structure: 2, specials: "ENE", pv: 19 },
+    ],
+  },
+];

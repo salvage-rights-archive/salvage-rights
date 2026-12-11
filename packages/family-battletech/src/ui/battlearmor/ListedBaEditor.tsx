@@ -100,7 +100,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
             <>
               <ul className="bt-list bt-readout">
                 <li>{`${suit.name}: ${String(record.troopers)} of ${String(suit.troopers)} troopers`}</li>
-                <li>{`Movement ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`}</li>
+                <li>{`Movement ${suitMoveText(suit, record.editionId)}${suit.quad === true ? ", four-legged" : ""}`}</li>
                 <li>{`Armor ${String(suit.armor)} points, plus 1 for the trooper (${page(units.suits!.tablesPage)})`}</li>
                 {lines.map((line) => (
                   <li key={`${line.name}-${String(line.count)}`}>{`${line.count > 1 ? `${String(line.count)} x ` : ""}${line.name}: damage ${line.damage}${line.range === "" ? "" : `, range ${line.range}`}${line.page === undefined ? "" : ` (${page(line.page)})`}`}</li>

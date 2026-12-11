@@ -39,7 +39,7 @@ describe("the Long Tom artillery piece under the current editions (TO:AUE pp. 21
   it("is a combat vehicle's one item, and a support vehicle's 15 slots (the table's CV and SV columns), and no 'Mech's (its M column is NA)", () => {
     for (const editionId of CURRENT) {
       const gun = row("long-tom-artillery-is", editionId);
-      expect([gun.units, gun.by?.vehicle?.slots, gun.by?.vehicle?.note]).toEqual([["vehicle"], 1, "Support vehicle: 15 slots"]);
+      expect([gun.units, gun.by?.vehicle?.slots, gun.by?.vehicle?.note]).toEqual([["vehicle", "smallcraft", "dropship", "building"], 1, "Support vehicle: 15 slots"]);
       for (const base of ["inner-sphere", "clan"] as const) {
         const id = base === "clan" ? "long-tom-artillery-clan" : "long-tom-artillery-is";
         expect(offeredTo(editionId, base, "vehicle")).toContain(id);
@@ -83,7 +83,7 @@ describe("the Long Tom artillery piece under Master Rules, Revised (printed pp. 
   it("keeps the book's own figures: damage 20 in the target hex and 10 beside it, 20 mapsheets, 30 slots", () => {
     for (const base of ["is", "clan"]) {
       const gun = row(`long-tom-artillery-${base}`, EDITION);
-      expect([gun.damage, gun.mapsheets, gun.slots, gun.tons, gun.heat, gun.units]).toEqual(["20/10", 20, 30, 30, 20, ["vehicle"]]);
+      expect([gun.damage, gun.mapsheets, gun.slots, gun.tons, gun.heat, gun.units]).toEqual(["20/10", 20, 30, 30, 20, ["vehicle", "smallcraft", "dropship", "building"]]);
     }
     expect(row("long-tom-artillery-is", EDITION).by?.vehicle?.slots).toBe(1);
   });

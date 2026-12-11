@@ -157,8 +157,11 @@ export interface AsFormationType {
    * book. `note` is a short remark on the printing (an errata that changes the figure, or a conflict between books).
    */
   source?: { book: string; note?: string };
-  /** A faction, side or era the formation is printed for. The force does not record a faction or a year, so this is shown, never checked. */
-  limits?: { label: string };
+  /**
+   * A faction, side or era the formation is printed for. `names` are lower-case words any one of which in the force faction meets the limit;
+   * `fromYear` is the first year of the setting it is printed for. A force that sets neither a faction nor a year only shows the label.
+   */
+  limits?: { label: string; names?: string[]; fromYear?: number };
   /** Requirements the card cannot show (an armor total in Classic terms, a count of units, a model match): the player confirms them. */
   confirm?: string[];
 }
@@ -367,7 +370,7 @@ const ASCE_FORMATIONS: AsFormationType[] = [
   },
 ];
 
-const MARIK = { label: "House Marik forces only" };
+const MARIK = { label: "House Marik forces only", names: ["marik", "free worlds"] };
 const OTHER_BOOKS: AsFormationType[] = [
   {
     id: "anti-mech", name: "Anti-'Mech Lance", line: "ground", page: 61, source: COND, bonus: { page: 61, names: ["Distracting Swarm"] },
@@ -382,11 +385,11 @@ const OTHER_BOOKS: AsFormationType[] = [
     ],
   },
   {
-    id: "assault-hunter", name: "Hunter Lance", line: "ground", page: 62, source: COND, ideal: "Ambusher", bonus: { page: 62, names: ["Combat Intuition"] },
+    id: "assault-hunter", name: "Hunter Lance", line: "ground", page: 62, source: { book: CO, note: "Commander's Edition p. 195 (the Red Hunter sample force) labels a Hunter Lance and says the Probe Lance rules apply; the role-based text of Campaign Operations p. 62, whose errata v5.0 (2024) is the newest material, is used here." }, ideal: "Ambusher", bonus: { page: 62, names: ["Combat Intuition"] },
     requires: [{ k: "share", pct: 50, test: t({ role: ["Ambusher", R.jugg] }) }],
   },
   {
-    id: "battle-rifle", name: "Rifle Lance", line: "ground", page: 63, source: { book: CO, note: "Force Manual: Davion p. 82 words it in Alpha Strike terms (Size 2 or 3, AC or FLK, Move 8); the half with autocannon is read here of the whole lance." }, limits: { label: "House Davion forces only" },
+    id: "battle-rifle", name: "Rifle Lance", line: "ground", page: 63, source: { book: CO, note: "Force Manual: Davion p. 82 words it in Alpha Strike terms (Size 2 or 3, AC or FLK, Move 8); the half with autocannon is read here of the whole lance." }, limits: { label: "House Davion forces only", names: ["davion", "federated suns"] },
     bonus: { page: 63, names: ["Sandblaster", "Weapon Specialist"] },
     requires: [
       { k: "share", pct: 75, test: t({ size: { min: 2, max: 3 } }) },
@@ -399,7 +402,7 @@ const OTHER_BOOKS: AsFormationType[] = [
     requires: [],
   },
   {
-    id: "command-order", name: "Order Lance", line: "ground", page: 63, source: COND, limits: { label: "House Kurita forces only" }, bonus: { page: 63, names: ["Tactical Genius", "Antagonizer", "Sniper", "Iron Will", "Speed Demon"] },
+    id: "command-order", name: "Order Lance", line: "ground", page: 63, source: COND, limits: { label: "House Kurita forces only", names: ["kurita", "draconis combine"] }, bonus: { page: 63, names: ["Tactical Genius", "Antagonizer", "Sniper", "Iron Will", "Speed Demon"] },
     confirm: ["Every unit is the same Size and the same chassis and model (Force Manual: Kurita words it as the same Size and model)."],
     requires: [{ k: "count", n: 1, test: t({ officer: true }) }],
   },
@@ -432,7 +435,7 @@ const OTHER_BOOKS: AsFormationType[] = [
     ],
   },
   {
-    id: "striker-ranger", name: "Ranger Lance", line: "ground", page: 66, source: { book: CO, note: "The text sits on printed p. 66; the Formations Table gives p. 67." }, ideal: R.skirmisher, bonus: { page: 66, names: ["Terrain Master"] },
+    id: "striker-ranger", name: "Ranger Lance", line: "ground", page: 66, source: { book: CO, note: "The text is on printed p. 66 (checked on the page image); the Formations Table cross-reference says 67. The text page is used." }, ideal: R.skirmisher, bonus: { page: 66, names: ["Terrain Master"] },
     requires: [{ k: "none", test: t({ size: { min: 4 } }) }],
   },
   {
@@ -443,20 +446,20 @@ const OTHER_BOOKS: AsFormationType[] = [
     ],
   },
   {
-    id: "guard", name: "Guard Lance", line: "ground", page: 11, source: { book: "Turning Points: War of 3039 - Vega" }, limits: { label: "listed for House Steiner in the War of 3039 setting" }, bonus: { page: 11, names: ["Terrain Master"] },
+    id: "guard", name: "Guard Lance", line: "ground", page: 11, source: { book: "Turning Points: War of 3039 - Vega" }, limits: { label: "listed for House Steiner in the War of 3039 setting", names: ["steiner", "lyran"] }, bonus: { page: 11, names: ["Terrain Master"] },
     requires: [
       { k: "none", test: t({ size: { min: 4 } }) },
       { k: "all", test: t({ maxMove: 8 }) },
     ],
   },
   {
-    id: "phalanx-star", name: "Phalanx Star", line: "ground", page: 27, source: { book: "Battle of Tukayyid", note: "Errata v4.0 replaces the printed Float Like a Butterfly points with the units at setup plus 2." }, limits: { label: "Clan only (named for Diamond Shark, Ghost Bear and Steel Viper), Battle of Tukayyid era" },
+    id: "phalanx-star", name: "Phalanx Star", line: "ground", page: 27, source: { book: "Battle of Tukayyid", note: "Errata v4.0 replaces the printed Float Like a Butterfly points with the units at setup plus 2." }, limits: { label: "Clan only (named for Diamond Shark, Ghost Bear and Steel Viper), Battle of Tukayyid era", names: ["diamond shark", "ghost bear", "steel viper", "clan"], fromYear: 3052 },
     bonus: { page: 27, names: ["Float Like a Butterfly"] },
     confirm: ["At least two different unit types among the units (BM, CV, BA)."],
     requires: [{ k: "count", n: 2, test: t({ type: ["BM", "CV"] }) }],
   },
   {
-    id: "rogue-star", name: "Rogue Star", line: "ground", page: 27, source: { book: "Battle of Tukayyid" }, limits: { label: "Clan only (Clan Wolf listed), Battle of Tukayyid era" }, bonus: { page: 27, names: ["Combat Intuition"] },
+    id: "rogue-star", name: "Rogue Star", line: "ground", page: 27, source: { book: "Battle of Tukayyid" }, limits: { label: "Clan only (Clan Wolf listed), Battle of Tukayyid era", names: ["wolf", "clan"], fromYear: 3052 }, bonus: { page: 27, names: ["Combat Intuition"] },
     requires: [{ k: "same", n: 2, test: t({}) }],
   },
 ];

@@ -2,12 +2,14 @@
 // (pp. 139-145), read against the page images (audit C sections 4 and 5). Plan 1998, task 10.
 import { beforeAll, describe, expect, it } from "vitest";
 import { BOOKS, editionName, offeredEditions, bvLabel } from "../data/editions";
+import { rulesetOf } from "../data/rulesets";
 import { battleValue1, speedFactor1 } from "./bv1";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { ammoPriceOf, priceOf, unitCost } from "./cost";
 import { bipedRecord, mount } from "./fixtures";
 import { MASTER_RULES_1998 as EDITION, goshawk, wasp, wyvern } from "./master-rules-1998-fixtures";
+import { maySplitRow } from "./mech";
 import type { MechRecord, Mount } from "./mech";
 
 const BOOK = "BattleTech Master Rules";
@@ -99,6 +101,38 @@ describe("price and BV1 under the 1998 book", () => {
     // table keeps for both books so one figure serves them.
     expect(speedFactor1(0)).toBe(0.44);
     expect(speedFactor1(1)).toBe(0.54);
+  });
+
+  it("takes 20 a ton for explosive ammunition by the lines of p. 140 as the FASA errata words them: standard and XL engines, and the next location inward for an arm", () => {
+    // Master Rules errata, FASA printings, as of 1 October 2000, p. 140 (three daggers): the center torso, legs and head line, and the arm line (CASE in the arm's location or the next
+    // location inward on the Damage Transfer Diagram), read "Inner Sphere 'Mechs with standard engines"; the XL line (anywhere) and the Clan line (center torso, legs, head) are the
+    // book's own. The 1998 book has no Light engine, so the standard-engine lines are the only ones left for a non-XL Inner Sphere 'Mech.
+    const inner = (engine: string, mounts: Mount[]): MechRecord => {
+      const base = bipedRecord({ editionId: EDITION, techBase: "inner-sphere", year: null, rulesLevel: "standard", tons: 50 });
+      return { ...base, chassis: { ...base.chassis, engine: { type: engine, rating: 200 }, heatSinks: { type: "single", count: 10 } }, mounts };
+    };
+    const ammo = (loc: Mount["location"]): Mount => mount("ammo", "ammo-ac-10-is", loc, null);
+    const case1 = (loc: Mount["location"]): Mount => mount("case", "case-is", loc, null);
+    const lost = (record: MechRecord) => battleValue1(record, catalog).defensive.explosiveAmmo;
+    for (const loc of ["CT", "HD", "LL"] as const) expect(lost(inner("standard", [ammo(loc), case1(loc)])), loc).toBe(20);
+    expect(lost(inner("standard", [ammo("LT")]))).toBe(20);
+    expect(lost(inner("standard", [ammo("LT"), case1("LT")]))).toBe(0);
+    expect(lost(inner("standard", [ammo("LA"), case1("LT")]))).toBe(0); // the next location inward from the left arm is the left torso
+    expect(lost(inner("standard", [ammo("LA"), case1("RT")]))).toBe(20);
+    expect(lost(inner("xl", [ammo("LT"), case1("LT")]))).toBe(20); // the XL line: anywhere
+    expect(lost(inner("xl", [ammo("LA"), case1("LT")]))).toBe(20);
+    expect(catalog.rowFor("ammo-ac-10-is", EDITION)).toBeDefined();
+    expect(rulesetOf(EDITION).parts?.has("engine:light")).toBe(false); // no Light engine in this book
+  });
+
+  it("does not let a Long Tom split between two locations, and cites the Critical Space Table on p. 109", () => {
+    // Master Rules errata, FASA printings, as of 1 October 2000, p. 114 (one dagger) cuts the Long Tom from the pieces the Criticals rule lets split, and p. 75 (one dagger)
+    // says the Critical Space Table is on p. 109, which is the page this edition cites for the slots check (map 115 to 109).
+    const rules = rulesetOf(EDITION).rules;
+    expect(rules?.splitExtra ?? []).not.toContain("long-tom-artillery");
+    expect(maySplitRow(row("long-tom-artillery-is"), rules)).toBe(false);
+    expect(maySplitRow(row("arrow-iv-is"), rules)).toBe(true);
+    expect(rules?.checkPages.slots).toBe(109);
   });
 
   it("leaves a Heavy Gauss Rifle unpriced at Unlimited, naming the 1998 tables and pp. 143-144", () => {

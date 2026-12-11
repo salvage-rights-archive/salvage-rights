@@ -138,8 +138,10 @@ export const BATTLEDROIDS: EditionDiff = {
     engineWeight: { 170: 6.5 },
     // Jump jets weigh half a ton for each Jumping MP at every tonnage, and the book puts no cap on them: the Griffin walks 5 and jumps 6 (p. 24).
     jumpJet: { tonsPerMp: 0.5, cap: "none", page: 24 },
-    // The Internal Structure Table prints a 5-ton row the shared table has not, and its 60 and 65 ton legs as the Second Edition's table does (p. 24).
-    structure: { page: 24, rows: { 5: { ct: 3, side: 2, arm: 1, leg: 1 }, 60: { leg: 15 }, 65: { leg: 14 } } },
+    // The Internal Structure Table prints a 5-ton row the shared table has not (p. 24). It also prints 15 boxes for a 60-ton leg and 14 for a 65-ton
+    // leg, the two rows swapped: the 1987 Manual, the Compendium, CityTech and the later tables read 14 and 15, the legs would never fall as the
+    // weight rises, and this book's own Merlin text (p. 24) reads a 60-ton leg as 14. The shared 14 and 15 stand, noted on the designs they touch.
+    structure: { page: 24, rows: { 5: { ct: 3, side: 2, arm: 1, leg: 1 } } },
     // Every heat sink takes a critical slot, the ten free ones too: the engine holds none (pp. 24-25).
     sinksInEngine: 0,
     // A ton of ammunition for each kind of missile launcher or ballistic weapon, not each launcher (p. 25: the Crusader's two SRM 6 racks share

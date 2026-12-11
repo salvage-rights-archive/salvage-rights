@@ -68,6 +68,11 @@ describe("vehicle chassis modifications and items", () => {
     expect(fine.filter((m) => /hitch|escape pod|amphibious|flotation/i.test(m))).toEqual([]);
   });
 
+  it("allows one Supercharger and flags a second (TO:AUE errata v7.0, p. 156)", () => {
+    expect(messages(withItems({ Body: ["IS Super Charger"] }))).not.toContain("A vehicle may mount only one Supercharger.");
+    expect(messages(withItems({ Body: ["IS Super Charger", "IS Super Charger"] }))).toContain("A vehicle may mount only one Supercharger.");
+  });
+
   it("weighs a smart robotic control system at 5 percent of a vehicle of 10 tons or more, nothing under, and prices it at 5,000 + 10,000 a ton", () => {
     const { record } = read(withItems({ Body: ["SmartRoboticControlSystem"] }));
     const srcs = record.mounts.find((m) => m.equipmentId === "smart-robotic-control-system-is");

@@ -43,7 +43,7 @@ export function listedBaFacts(record: BaRecord, catalog: Catalog): string[] {
   const bvName = bvLabel(record.editionId, "battlearmor");
   return [
     `${suit.name}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} technology, ${String(record.troopers)} of ${String(suit.troopers)} troopers`,
-    `Movement ${suitMoveText(suit)}; armor ${String(suit.armor)} points and the trooper's own; Gunnery ${String(record.skills.gunnery)}`,
+    `Movement ${suitMoveText(suit, record.editionId)}; armor ${String(suit.armor)} points and the trooper's own; Gunnery ${String(record.skills.gunnery)}`,
     lines.length === 0 ? "No weapon set is chosen." : `Weapons: ${lines.map((l) => `${l.count > 1 ? `${String(l.count)} x ` : ""}${l.name} (damage ${l.damage}${l.range === "" ? "" : `, range ${l.range}`})`).join("; ")}`,
     `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.unvalued.length > 0 ? "not printed" : `${String(bv.total)} (${bvAt})`}`}`,
     ...(bv.notes ?? []),
@@ -149,7 +149,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
       <text x={left} y={300} fontSize={30} fill={INK}>{`Type: ${suit.name} (${record.techBase === "clan" ? "Clan Point" : "Inner Sphere squad"})`}</text>
       <text x={left} y={346} fontSize={28} fill={INK}>{`Gunnery skill: ${String(record.skills.gunnery)}`}</text>
       <text x={left + 330} y={346} fontSize={28} fill={INK}>{`Troopers: ${String(record.troopers)} of ${String(suit.troopers)}`}</text>
-      <text x={left} y={392} fontSize={28} fill={INK} {...squeeze(`Movement: ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`, 28, 1080)}>{`Movement: ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`}</text>
+      <text x={left} y={392} fontSize={28} fill={INK} {...squeeze(`Movement: ${suitMoveText(suit, record.editionId)}${suit.quad === true ? ", four-legged" : ""}`, 28, 1080)}>{`Movement: ${suitMoveText(suit, record.editionId)}${suit.quad === true ? ", four-legged" : ""}`}</text>
       <text x={left} y={438} fontSize={28} fill={INK}>{`${option === undefined ? "Weapon set: not chosen" : `Weapon set: ${option.name}`}`}</text>
 
       <text x={COLS.name.x} y={500} fontSize={26} fontWeight={700} fill={INK}>Weapon A and B</text>

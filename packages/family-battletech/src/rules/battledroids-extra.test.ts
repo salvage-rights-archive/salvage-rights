@@ -138,7 +138,7 @@ describe("the Battledroids printed outside the book's ten listings", () => {
     expect(row("BTL-5R").slice(0, 2)).toEqual([232, 232]);
     expect(row("WLV-3Nb").slice(0, 2)).toEqual([156, 168]);
     expect(row("WLV-3Nc").slice(0, 2)).toEqual([160, 188]);
-    expect(row("GOL-1H").slice(0, 2)).toEqual([296, 296]);
+    expect(row("GOL-1H").slice(0, 2)).toEqual([293, 293]); // printed 296 with a head of 12; the head is corrected to 9
     expect(row("LCT-1V").slice(0, 2)).toEqual([64, 64]);
     expect(row("GRF-1N").slice(0, 2)).toEqual([152, 152]);
     expect(row("SCP-1N").slice(0, 2)).toEqual([112, 112]);

@@ -1364,6 +1364,16 @@ function onePerUnitCheck({ record }: CheckInput): Finding[] {
   return out;
 }
 
+/**
+ * A unit mounts one Supercharger (Tactical Operations: Advanced Units and Equipment, errata v7.0, p. 156, Construction Rules). The older books name no such
+ * limit, so an edition with rules of its own (`Ruleset.rules`) keeps its own reading and only the current editions are held to it.
+ */
+function superchargerCheck({ record }: CheckInput): Finding[] {
+  if (rulesetOf(record.editionId).rules) return [];
+  const found = record.mounts.filter((m) => stemOf(m.equipmentId ?? "") === "supercharger");
+  return found.slice(1).map((extra) => finding("supercharger", "error", `${extra.name} is one Supercharger too many; a unit may mount only one.`, { where: { mountId: extra.id }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 156 } }));
+}
+
 /** MASC and Triple-Strength Myomer may not share a BattleMech (TechManual p.52, p.232). Either may be named by the chassis or mounted. */
 function myomerCheck({ record, catalog }: CheckInput): Finding[] {
   const items = equipmentItems(record, catalog).items;
@@ -1494,6 +1504,7 @@ function frankenCheck({ record, catalog }: CheckInput): Finding[] {
 
 // Arm checks (hatchet, sword and the industrial tools): the printed page for each item's construction rules (TechManual).
 const BLADE_PAGES: Record<string, number> = { hatchet: 220, sword: 237 };
+const RETRACTABLE_BLADE = "retractable-blade";
 const TOOL_PAGES: Record<string, number> = {
   backhoe: 241,
   chainsaw: 242,
@@ -1522,7 +1533,7 @@ function armCheck({ record, catalog }: CheckInput): Finding[] {
     const row = rowOf(catalog, record, mount);
     if (!row || !mount.location) continue;
     const stem = stemOf(row.id);
-    if (!own(BLADE_PAGES, stem) && row.armRemoves === undefined) continue;
+    if (!own(BLADE_PAGES, stem) && row.armRemoves === undefined && stem !== RETRACTABLE_BLADE) continue;
     byPlace.set(mount.location, [...(byPlace.get(mount.location) ?? []), { mount, row, stem }]);
   }
   for (const [location, items] of byPlace) {
@@ -1534,6 +1545,14 @@ function armCheck({ record, catalog }: CheckInput): Finding[] {
     const most = superheavyOf(record) ? 2 : 1;
     for (const { mount, row, stem } of items) {
       const where = { location, mountId: mount.id };
+      // Retractable Blade (TechManual errata v8.0, p. 237, the Construction Rules paragraph added there): arms only, and the arm needs its shoulder, upper arm and lower arm actuators; the hand is
+      // not asked for. The app keeps the lower arm and the hand only, so the lower arm is what it can warn about. The older books print no such paragraph: only the current editions are held to it.
+      if (stem === RETRACTABLE_BLADE) {
+        if (rules) continue;
+        if (!arm) out.push(finding("arms", "error", `${mount.name} may only be mounted in a 'Mech's arms.`, { where, cite: tm(237) }));
+        else if (!has.lowerArm) out.push(finding("arms", "warning", `${mount.name} in the ${place} needs the arm's shoulder, upper arm and lower arm actuators; the lower arm actuator is removed.`, { where, cite: tm(237) }));
+        continue;
+      }
       const blade = own(BLADE_PAGES, stem);
       // Master Rules, Revised names the hand actuator alone for a hatchet or a sword (pp. 138, 147); a hand cannot stay without the lower arm.
       const bladePage = rules && own(rules.bladePages, stem) ? rules.bladePages[stem] : undefined;
@@ -1839,6 +1858,7 @@ export const CHECKS: Check[] = [
   { id: "pairing", editions: "all", run: pairingCheck },
   { id: "artemis", editions: "all", run: artemisCheck },
   { id: "myomer", editions: "all", run: myomerCheck },
+  { id: "supercharger", editions: "all", run: superchargerCheck },
   { id: "stealth", editions: "all", run: stealthCheck },
   { id: "patchwork", editions: "all", run: patchworkCheck },
   { id: "aes", editions: "all", run: aesCheck },

@@ -191,6 +191,8 @@ export function isAsForce(value: unknown): value is AsForce {
     isString(value.editionId) &&
     isString(value.name) &&
     optional(value.pvLimit, isNumber) &&
+    optional(value.faction, isString) &&
+    optional(value.year, isNumber) &&
     optional(value.notes, isString) &&
     Array.isArray(value.members) &&
     value.members.every((m) => isObject(m) && isString(m.unitId) && isNumber(m.skill) && optional(m.pilot, isString) && optional(m.formation, isString))

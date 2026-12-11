@@ -283,6 +283,14 @@ describe("what a screen or a sheet says of an entry", () => {
     // The Mk. II has the standard row (our reading of pp. 66 and 69).
     expect(suitMoveText(suit("infiltrator-mk-ii"))).toBe("3 Jump / 1 Ground");
   });
+
+  it("words the standard suit's row as the 1998 book's errata do (3 Jump) and leaves every other row and edition alone", () => {
+    // Master Rules errata, FASA printings, as of 1 October 2000, p. 59: Battle Armor, Standard, 3 Jump.
+    expect(suitMoveText(suit("elemental"), "master-rules-1998")).toBe("3 Jump");
+    expect(suitMoveText(suit("elemental"), "master-rules-revised")).toBe("3 Jump / 1 Ground");
+    expect(suitMoveText(suit("kage"), "master-rules-1998")).toBe("4 Jump / 1 Ground");
+    expect(suitMoveText(suit("kanazuchi"), "master-rules-1998")).toBe("1 Ground");
+  });
   it("lists a suit's weapons with the catalog row's figures under the edition, or the entry's own, with every range in the book's bands", async () => {
     const catalog = await loadCatalog();
     const lines = suitWeaponLines(suit("elemental"), suit("elemental").options[1], catalog, EDITION);
