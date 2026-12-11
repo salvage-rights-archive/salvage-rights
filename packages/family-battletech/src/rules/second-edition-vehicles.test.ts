@@ -119,7 +119,7 @@ describe("CityTech, the Second Edition's second book", () => {
     }
   });
 
-  it("weighs the vehicle flamer at the half ton CityTech prints, where the 1987 Manual prints 5 tons", () => {
-    expect([catalog.rowFor("vehicle-flamer-is", EDITION)?.tons, catalog.rowFor("vehicle-flamer-is", "manual-1987")?.tons]).toEqual([0.5, 5]);
+  it("weighs the vehicle flamer at the half ton CityTech prints, and the 1987 Manual too (its 5 is a misprint, corrected from the original print)", () => {
+    expect([catalog.rowFor("vehicle-flamer-is", EDITION)?.tons, catalog.rowFor("vehicle-flamer-is", "manual-1987")?.tons]).toEqual([0.5, 0.5]);
   });
 });

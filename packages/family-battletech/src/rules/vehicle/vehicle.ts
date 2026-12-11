@@ -639,6 +639,8 @@ export function energyHeat(record: VehicleRecord, catalog: Catalog): number {
   for (const m of record.mounts) if (LASER_INSULATOR_IDS.includes(m.equipmentId ?? "")) insulators.set(m.location, (insulators.get(m.location) ?? 0) + 1);
   return record.mounts.reduce((sum, m) => {
     const facts = itemFacts(m, record, catalog);
+    // A vehicle does not track heat, so the Nova CEWS's heat is held against its heat sinks like an energy weapon's (IO errata v1.21, p. 66).
+    if (VEHICLE_RULES.heatCarriers.stems.includes(stemOf(m.equipmentId ?? ""))) return sum + facts.heat;
     if (!facts.energy || sinkFree(m)) return sum;
     const spare = insulators.get(m.location) ?? 0;
     if (spare > 0 && facts.heat > 1 && /laser/.test(m.equipmentId ?? "")) {

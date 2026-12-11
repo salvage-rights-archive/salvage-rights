@@ -87,7 +87,8 @@ export const INDUSTRIAL_BV: Sourced & { offensiveFactor: number; tsmTonnage: num
   checked: "page",
   offensiveFactor: 0.9,
   tsmTonnage: 1.15,
-  noMovementHeatEngines: ["ice"],
+  // Fuel cell joins ICE: Total Warfare errata v11.01 p. 158 (these units make no walking or running heat); newer than the v4.1 BV text, which names ICE only.
+  noMovementHeatEngines: ["ice", "fuel-cell"],
   fireControlCockpit: "industrial-afc",
 };
 
@@ -463,12 +464,14 @@ export const UNLISTED_IS_ZERO: Sourced & { books: string[] } = { cite: { book: T
 export const MACHINE_GUN_ARRAY_IDS = ["machine-gun-array-is", "machine-gun-array-clan"];
 export const IMPROVED_JUMP_JET_IDS = ["improved-jump-jet-is", "improved-jump-jet-clan"];
 /** Prototype improved jump jets make 2 heat for each hex jumped, at least 6 (IO:AE p. 97). No BV rule names them, so the jumping heat of the method is that figure. */
-export const PROTOTYPE_IMPROVED_JUMP_JET: Sourced & { ids: string[]; heatPerMP: number; minimumHeat: number } = {
+export const PROTOTYPE_IMPROVED_JUMP_JET: Sourced & { ids: string[]; heatPerMP: number; minimumHeat: number; explosivePerSlot: number } = {
   cite: { book: IO, page: 97 },
   checked: "page",
   ids: ["prototype-improved-jump-jet-is"],
   heatPerMP: 2,
   minimumHeat: 6,
+  // Errata v1.21 to Interstellar Operations (p. 103 of the first printing, the added entry's notes): for BV they count as explosive equipment, 1 point a slot.
+  explosivePerSlot: 1,
 };
 /** BattleMech Mechanical Jump Boosters: BV as normal with the maximum jump distance (TO:AUE p. 192). The boosters make no heat, and a unit with jump jets
  * as well uses one system in a turn (p. 105), so the longer of the two jumps counts and only the jets make jumping heat. */
