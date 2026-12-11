@@ -12,6 +12,7 @@ import {
   bsBayWeaponCount,
   bsPartRows,
 } from "./battlespace-bays";
+import { BS_FIGHTER_MASS, bsFighterFuelPoints, bsFighterThrust } from "./battlespace-fighter";
 import { BS_KIND_NAME, bsArmorFacings } from "./battlespace-section";
 import type { BsSection } from "./battlespace-section";
 import {
@@ -157,6 +158,29 @@ export function checkBattleSpace(record: AeroRecord): AeroFinding[] {
       where: { field: "thrust" },
       cite: `${BOOK}, p. 64`,
     });
+  }
+  // A fighter's Maximum Thrust is its AeroTech Overthrust (p. 78); the 1.5 behind it is our reading. A printed design that differs is a printed slip, kept as printed (the Sparrowhawk's Safe 1 and Maximum 15, p. 37).
+  if (bs.kind === "fighter") {
+    const thrust = bsFighterThrust(record, bs);
+    if (thrust.differs) {
+      const printed = record.official !== undefined;
+      out.push({
+        check: "bs-thrust",
+        level: printed ? "note" : "warning",
+        message: printed
+          ? `Safe Thrust ${num(record.thrust.safe)} would give a Maximum Thrust of ${num(thrust.derived)} (Safe Thrust times 1.5, rounded up); the book prints ${num(thrust.held ?? 0)}, which differs; it is kept as printed, a printed difference and not a rule.`
+          : `Safe Thrust ${num(record.thrust.safe)} gives a Maximum Thrust of ${num(thrust.derived)} (the AeroTech Overthrust becomes the Maximum Thrust, p. 78; Safe Thrust times 1.5, rounded up, is our reading), not ${num(thrust.held ?? 0)}.`,
+        where: { field: "thrust" },
+        cite: `${BOOK}, p. 78`,
+      });
+    }
+    if (record.tons > 0 && (record.tons < BS_FIGHTER_MASS.min || record.tons > BS_FIGHTER_MASS.max)) {
+      out.push({ check: "bs-mass", level: "note", message: `The Sourcebook's fighters mass ${num(BS_FIGHTER_MASS.min)} to ${num(BS_FIGHTER_MASS.max)} tons; the Rulebook names no limit, and this one is ${num(record.tons)}.`, where: { field: "tons" }, cite: `${BOOK}, pp. 36-41` });
+    }
+    if (bs.fuelPoints !== undefined && bs.fuelPoints !== bsFighterFuelPoints(record.fuelTons)) {
+      out.push({ check: "bs-fuel", level: "note", message: `${num(record.fuelTons)} tons of fuel give ${num(bsFighterFuelPoints(record.fuelTons))} Thrust Points at the 15 a ton every Sourcebook fighter prints (the Rulebook keeps AeroTech's points a ton, p. 78); this one has ${num(bs.fuelPoints)}.`, where: { field: "fuelTons" }, cite: `${BOOK}, p. 78` });
+    }
+    if (bs.heatSinks === undefined) out.push({ check: "bs-heat", level: "note", message: "No heat sinks are set.", where: { field: "heatSinks" } });
   }
   if (bs.maxThrust !== undefined && bs.maxThrust < record.thrust.safe) {
     out.push({ check: "bs-thrust", level: "error", message: `Maximum Thrust ${num(bs.maxThrust)} is below Safe Thrust ${num(record.thrust.safe)}.`, where: { field: "thrust" }, cite: `${BOOK}, p. 64` });

@@ -70,9 +70,9 @@ describe("AeroTech pages", () => {
     expect((screen.getByLabelText("Type") as HTMLSelectElement).value).toBe("aerospace-fighter");
     expect((screen.getByLabelText("Name") as HTMLInputElement).value).toBe("Wasp");
     expect((screen.getByLabelText("Tons") as HTMLInputElement).value).toBe("30");
-    // BattleSpace builds its large craft (a DropShip, JumpShip, WarShip or station) and no fighter: its fighters are the catalog's.
+    // BattleSpace builds its fighter (from the figures the Sourcebook prints, pp. 36-41 and 78-79) and its large craft (a DropShip, JumpShip, WarShip or station).
     await user.selectOptions(screen.getByLabelText("Edition"), "battlespace");
-    expect(optionsOf("Type")).toEqual(["DropShip", "JumpShip", "WarShip", "Space station"]);
+    expect(optionsOf("Type")).toEqual(["Aerospace fighter", "DropShip", "JumpShip", "WarShip", "Space station"]);
   });
 
   it("the new-unit form reads rules level, year, era (when two), tech base in that order, takes the era from the year and the tech base, and needs the year until the level is Introductory", async () => {

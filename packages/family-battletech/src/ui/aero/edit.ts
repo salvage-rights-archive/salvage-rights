@@ -25,8 +25,8 @@ import { BATTLESPACE, bsKindOfUnitType } from "../../rules/battlespace-section";
  * new-unit list; a saved record of one still opens.
  */
 export function typeReady(editionId: string, unitType: string): boolean {
-  // BattleSpace builds its DropShips, JumpShips, WarShips and stations on a section of their own (rules/battlespace-section.ts); its fighters are catalog designs only.
-  if (editionId === BATTLESPACE) return unitType !== "aerospace-fighter" && bsKindOfUnitType(unitType) !== undefined;
+  // BattleSpace builds its fighters, DropShips, JumpShips, WarShips and stations on a section of their own (rules/battlespace-section.ts); the fighter from the figures the Sourcebook prints for one (rules/battlespace-fighter.ts).
+  if (editionId === BATTLESPACE) return bsKindOfUnitType(unitType) !== undefined;
   if (fighterKind({ unitType }) !== undefined) return figureOf(FIGHTER_FIGURES.maxThrustFactor, editionId) !== undefined;
   return vesselGroup({ unitType, editionId }) !== undefined;
 }

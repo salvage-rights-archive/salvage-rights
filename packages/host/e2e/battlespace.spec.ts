@@ -39,3 +39,50 @@ test("BattleSpace lists its printed designs; a DropShip is added, its sheet and 
   await expect(page.getByText("Built under: BattleSpace (1993)")).toBeVisible();
   await expect(page.getByRole("textbox", { name: "Line 2 heat" })).toHaveValue("10");
 });
+
+test("a BattleSpace fighter is built from scratch, saved, its sheet opened and scanned with axe in both themes", async ({ page }) => {
+  test.setTimeout(240_000);
+  await page.goto(HOME);
+  await expect(page.getByLabel("Import a file")).toBeEnabled();
+  const form = page.getByRole("form", { name: "Build a new unit" });
+  await form.getByLabel("Name").fill("Test Sabre");
+  await form.getByLabel("Edition").selectOption("battlespace");
+  await form.getByLabel("Type").selectOption("aerospace-fighter");
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expectPage(page.getByRole("heading", { level: 1, name: "Test Sabre" })).toBeVisible();
+  await expect(page.getByText("Built under: BattleSpace (1993)")).toBeVisible();
+
+  await page.getByRole("textbox", { name: "Mass (tons)" }).fill("25");
+  await page.getByRole("textbox", { name: "Safe Thrust" }).fill("11");
+  // Maximum Thrust follows Safe Thrust as the AeroTech Overthrust (p. 78): 11 times 1.5, rounded up.
+  await expect(page.getByRole("textbox", { name: "Maximum Thrust" })).toHaveValue("17");
+  await page.getByRole("textbox", { name: "Fuel (tons)" }).fill("5");
+  await expect(page.getByRole("textbox", { name: "Fuel (thrust points)" })).toHaveValue("75");
+  await page.getByRole("textbox", { name: "AeroTech armor points (all but the cockpit)" }).fill("80");
+  await page.getByRole("button", { name: "Set the Armor Value from these points" }).click();
+  await expect(page.getByRole("textbox", { name: "Armor Value" })).toHaveValue("2");
+  await page.getByRole("textbox", { name: "Heat sinks" }).fill("10");
+
+  await page.getByRole("button", { name: "Add a bay built from weapons" }).click();
+  await page.getByRole("textbox", { name: "Line 1 arc" }).fill("Nose");
+  await page.getByLabel("Add a weapon to line 1").selectOption({ label: "Medium Laser (Inner Sphere, p. 69)" });
+  await expect(page.getByText(/built from the Master Weapons Table.*heat 3; Short 1/)).toBeVisible();
+
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expectPage(page.getByRole("heading", { level: 1, name: "Test Sabre record sheet" })).toBeVisible();
+  const sheet = page.getByRole("article", { name: "BattleSpace record sheet of Test Sabre" });
+  await expect(sheet.getByRole("row", { name: /Nose Laser 3/ })).toBeVisible();
+  const path = new URL(page.url()).pathname.replace(/^\/salvage-rights/, "") + new URL(page.url()).search;
+
+  for (const theme of ["Light", "Dark"] as const) {
+    await page.goto(`${DEV}/settings`);
+    await page.getByRole("radio", { name: theme }).check();
+    await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1, name: "Test Sabre record sheet" })).toBeVisible();
+    const results = await new AxeBuilder({ page }).analyze();
+    expect(results.violations, `${theme} theme, the sheet`).toEqual([]);
+  }
+});
