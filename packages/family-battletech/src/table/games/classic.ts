@@ -3,6 +3,7 @@
 // keeps the numbers straight. Everything here is pure, and every roll comes from the state's seed, so the two devices
 // show the same dice.
 import { addLog, randomSeed, rollDice } from "@salvage-rights/shared";
+import type { BoardTurn } from "../../maps/turn";
 import type { BoardUnit } from "../../maps/units";
 import type { TableAction, TableActionRequest, TableGame, TableResult, TableStateBase, TableView } from "@salvage-rights/shared";
 
@@ -66,10 +67,11 @@ export interface ClassicState extends TableStateBase {
   board?: ClassicBoard;
 }
 
-/** The map board a table plays on: the map's name, and the units on it with their places and movement. */
+/** The map board a table plays on: the map's name, the units on it, and whose turn it is. */
 export interface ClassicBoard {
   map: string;
   units: BoardUnit[];
+  turn?: BoardTurn;
 }
 
 interface Blueprint {

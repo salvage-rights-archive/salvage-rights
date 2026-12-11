@@ -2,6 +2,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { MapFile } from "../../maps/format";
 import { haldenCrossing } from "../../maps/sample-maps";
+import { startTurn } from "../../maps/turn";
 import type { BoardUnit } from "../../maps/units";
 import MapBoardPage from "./MapBoardPage";
 
@@ -29,7 +30,7 @@ vi.mock("../infantry/storage", () => ({
 /** The shared table the page talks to, held out here so a test can read what the page sent. */
 const table = vi.hoisted(() => ({
   created: [] as unknown[],
-  sent: [] as { code: string; action: { id: string; target?: string; value?: number }; state: { board?: { map: string; units: BoardUnit[] } } }[],
+  sent: [] as { code: string; action: { id: string; target?: string; value?: number }; state: { board?: { map: string; units: BoardUnit[]; turn?: unknown } } }[],
   saved: [] as string[],
   /** How many sends the table refuses, so a test can make one fail. */
   failNext: 0,
@@ -42,7 +43,7 @@ vi.mock("../../table/api", () => ({
   },
   joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", state: {}, version: 3 } }),
   readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: 1, state: {}, seats: [], updatedAt: 0, seat: 0 } }),
-  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[] } }) => {
+  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[]; turn?: unknown } }) => {
     if (table.failNext > 0) {
       table.failNext -= 1;
       return Promise.resolve({ ok: false, error: "The table server cannot be reached just now.", status: 0 });
@@ -59,15 +60,17 @@ vi.mock("../../table/api", () => ({
   },
 }));
 
+vi.mock("../../rules/catalog", () => ({ loadCatalog: () => Promise.resolve(null) }));
+
 vi.mock("./boardStorage", () => ({
   openBoardStorage: () =>
     Promise.resolve({
       persistent: true,
-      load: (map: MapFile) => Promise.resolve({ units: held.boards.get(map.name) ?? [] }),
-      save: (map: MapFile, units: BoardUnit[]) => {
+      load: (map: MapFile) => Promise.resolve({ units: held.boards.get(map.name) ?? [], turn: startTurn() }),
+      save: (map: MapFile, board: { units: BoardUnit[] }) => {
         held.boards.set(
           map.name,
-          units.map((unit) => ({ ...unit })),
+          board.units.map((unit) => ({ ...unit })),
         );
         return Promise.resolve();
       },
@@ -92,6 +95,10 @@ vi.mock("./boardStorage", () => ({
 }));
 
 const map = haldenCrossing();
+
+/** The weapons a seeded unit carries: a medium laser, and a small laser for a shot out of reach. */
+const laser = { name: "Medium Laser", short: 3, medium: 6, long: 9, damage: 5 };
+const smallLaser = { name: "Small Laser", short: 1, medium: 2, long: 3, damage: 3 };
 const red = map.deploy[0].hexes[0]!;
 const blue = map.deploy[1].hexes[0]!;
 
@@ -325,7 +332,7 @@ describe("the Classic map board page", () => {
     });
 
     // A new turn gives the points back.
-    fireEvent.click(within(container).getByRole("button", { name: "New turn: give every unit its movement points" }));
+    fireEvent.click(within(container).getByRole("button", { name: "End turn: pass it to the other side" }));
     expect(within(container).getByText(/, movement 4\/4\.$/)).toBeTruthy();
   });
 
@@ -397,12 +404,29 @@ describe("the Classic map board page", () => {
       expect(table.sent).toHaveLength(2);
     });
 
-    fireEvent.click(within(container).getByRole("button", { name: "New turn: give every unit its movement points" }));
+    fireEvent.click(within(container).getByRole("button", { name: "End turn: pass it to the other side" }));
     await vi.waitFor(() => {
       expect(table.sent).toHaveLength(3);
     });
-    expect(table.sent[2]?.action).toEqual({ seat: 0, id: "newTurn" });
+    expect(table.sent[2]?.action).toEqual({ seat: 0, id: "endTurn" });
     expect(table.sent[2]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 0 });
+    expect(table.sent[2]?.state.board?.turn).toMatchObject({ turn: 2, active: 1 });
+  });
+
+  it("keeps a side to its own turn, and passes the turn on with End turn", async () => {
+    held.boards.set(map.name, [
+      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0, weapons: [laser] },
+    ]);
+    const container = await open();
+    expect(within(container).getByText("Red's turn, turn 1.")).toBeTruthy();
+    expect(within(container).getByText("Initiative has not been rolled this turn.")).toBeTruthy();
+
+    // The turn moves to Blue, so the Red unit waits.
+    fireEvent.click(within(container).getByRole("button", { name: "End turn: pass it to the other side" }));
+    expect(within(container).getByText("Blue's turn, turn 2.")).toBeTruthy();
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    expect(within(container).getByText("It is Blue's turn.")).toBeTruthy();
+    expect(within(container).queryByRole("button", { name: "Move Marauder MAD-3R" })).toBeTruthy();
   });
 
   it("sends every board change to the shared table: place, turn, remove and clear", async () => {
@@ -476,7 +500,20 @@ describe("the Classic map board page", () => {
 
   it("fires at an enemy in range, keeps the damage on the board and sends the shot to the table", async () => {
     held.boards.set(map.name, [
-      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 1, row: 1, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 },
+      {
+        id: "mech:m1",
+        name: "Marauder MAD-3R",
+        tons: 75,
+        side: 0,
+        column: 1,
+        row: 1,
+        facing: 0,
+        role: "mech",
+        weight: "heavy",
+        move: 4,
+        spent: 0,
+        weapons: [laser],
+      },
       { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: 3, row: 1, facing: 0, role: "mech", weight: "light", move: 4, spent: 0 },
     ]);
     const container = await open();
@@ -485,31 +522,37 @@ describe("the Classic map board page", () => {
     expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
 
     fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
-    expect(within(container).getByText(/Marauder MAD-3R fires\. Pick an outlined enemy unit within 6 hexes/)).toBeTruthy();
+    expect(within(container).getByText(/Marauder MAD-3R fires\. Pick an outlined enemy unit/)).toBeTruthy();
     fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
 
     expect(
-      within(container).getByText("Marauder MAD-3R fires at Stinger STG-3R: 5 points. Stinger STG-3R has 7 of 12 armour left."),
+      within(container).getByText(
+        "Marauder MAD-3R fires its Medium Laser at Stinger STG-3R (short range, 2 hexes): 5 points. Stinger STG-3R has 7 of 12 armour left.",
+      ),
     ).toBeTruthy();
     expect(within(container).getByText("Armour 7 of 12.")).toBeTruthy();
+    expect(within(container).getByText(/Has fired this turn\. Weapons: Medium Laser \(3\/6\/9\)\./)).toBeTruthy();
     await vi.waitFor(() => {
       expect(table.sent).toHaveLength(1);
     });
-    expect(table.sent[0]?.action).toEqual({ seat: 0, id: "fire", target: "1,1>3,1", value: 5 });
+    expect(table.sent[0]?.action).toEqual({ seat: 0, id: "fire", target: "1,1>3,1" });
     expect(table.sent[0]?.state.board?.units[1]).toMatchObject({ damage: 5 });
+    expect(table.sent[0]?.state.board?.units[0]).toMatchObject({ fired: true });
   });
 
   it("refuses a shot at an enemy beyond six hexes, and says how far it is", async () => {
     const blue = map.deploy[1].hexes[0]!;
     held.boards.set(map.name, [
-      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 },
+      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0, weapons: [smallLaser] },
       { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: blue.column, row: blue.row, facing: 0, role: "mech", weight: "light", move: 4, spent: 0 },
     ]);
     const container = await open();
     fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
     fireEvent.click(container.querySelector(`[data-hex="${String(blue.column)},${String(blue.row)}"]`) as Element);
 
-    expect(within(container).getByText(/Stinger STG-3R is \d+ hexes away\. A shot reaches 6 hexes\./)).toBeTruthy();
+    expect(
+      within(container).getByText(/Stinger STG-3R is \d+ hexes away\. The longest weapon on Marauder MAD-3R reaches 3 hexes\./),
+    ).toBeTruthy();
     expect(within(container).getByText("Armour 12 of 12.")).toBeTruthy();
     expect(table.sent).toHaveLength(0);
   });

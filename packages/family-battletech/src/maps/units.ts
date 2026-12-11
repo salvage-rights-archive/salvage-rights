@@ -15,6 +15,7 @@
  * the page keeps the list on the device.
  */
 import { inBounds, terrainAt, type MapFile } from "./format";
+import type { BoardWeapon } from "./weapons";
 
 /** The six sides a unit may face, clockwise from the top of the board. */
 export const FACINGS = ["North", "North-east", "South-east", "South", "South-west", "North-west"] as const;
@@ -61,6 +62,25 @@ export interface BoardUnit {
   armour?: number;
   /** The points of damage it has taken. */
   damage?: number;
+  /** The weapons its record carries, with the range bands the equipment table prints. */
+  weapons?: BoardWeapon[];
+  /** True once the unit has fired this turn. */
+  fired?: boolean;
+}
+
+/** One weapon as a saved board carries it, checked before it is kept. */
+function isWeapon(value: unknown): value is BoardWeapon {
+  if (typeof value !== "object" || value === null) return false;
+  const { name, short, medium, long, damage, missiles } = value as Record<string, unknown>;
+  const number = (one: unknown): boolean => typeof one === "number" && Number.isFinite(one) && one >= 0;
+  return (
+    typeof name === "string" &&
+    number(short) &&
+    number(medium) &&
+    number(long) &&
+    number(damage) &&
+    (missiles === undefined || number(missiles))
+  );
 }
 
 /** A unit's armour from its tonnage, for a board that carries no record: six points for every ten tons, at least ten. */
@@ -192,7 +212,7 @@ const isObject = (value: unknown): value is Record<string, unknown> =>
 
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
-  const { id, name, tons, side, column, row, facing, role, weight, body, move, spent, armour, damage } = value;
+  const { id, name, tons, side, column, row, facing, role, weight, body, move, spent, armour, damage, weapons, fired } = value;
   if (typeof id !== "string" || id === "") return null;
   if (typeof name !== "string" || name.trim() === "") return null;
   if (typeof tons !== "number" || !Number.isFinite(tons) || tons < 0) return null;
@@ -219,6 +239,11 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   };
   if (typeof weight === "string" && (WEIGHT_CLASSES as readonly string[]).includes(weight)) unit.weight = weight as WeightClass;
   if (typeof body === "string" && (BODIES as readonly string[]).includes(body)) unit.body = body as MechBody;
+  if (Array.isArray(weapons)) {
+    const kept = weapons.filter(isWeapon);
+    if (kept.length > 0) unit.weapons = kept;
+  }
+  if (fired === true) unit.fired = true;
   return unit;
 }
 
