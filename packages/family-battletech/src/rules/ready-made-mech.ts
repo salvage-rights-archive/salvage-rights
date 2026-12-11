@@ -14,10 +14,10 @@ export type PlacedItem = readonly [id: string, location: string, count?: number,
 
 /** The free slots of one location on a standard biped's sheet: the head's one open cell, a leg's last two, an arm's eight from its fourth slot
  * (from its third with no hand, its second with neither), a side torso's full twelve and the centre torso's last two beside the engine and gyro. */
-function freeSlots(location: LocationCode, arms: MechRecord["arms"]): number[] {
+function freeSlots(location: LocationCode, arms: MechRecord["arms"], sideEngine: number): number[] {
   const side = location === "LA" || location === "RA" ? arms?.[location] : undefined;
   if (location === "HD") return [3];
-  if (location === "LL" || location === "RL") return [4, 5];
+  if (["LL", "RL", "FLL", "FRL", "RLL", "RRL"].includes(location)) return [4, 5];
   if (location === "LA" || location === "RA") {
     const lowerArm = side?.lowerArm ?? true;
     const hand = side?.hand ?? true;
@@ -25,17 +25,20 @@ function freeSlots(location: LocationCode, arms: MechRecord["arms"]): number[] {
     return Array.from({ length: 12 - first }, (_, i) => first + i);
   }
   if (location === "CT") return [10, 11];
-  return Array.from({ length: 12 }, (_, i) => i);
+  return Array.from({ length: 12 - sideEngine }, (_, i) => sideEngine + i);
 }
 
 /** The free slots of a design, taken as its sheet lists its items: the first free run of a location, never a fixed actuator's cell. */
 class Slots {
   private readonly free = new Map<LocationCode, number[]>();
-  constructor(private readonly arms: MechRecord["arms"]) {}
+  constructor(
+    private readonly arms: MechRecord["arms"],
+    private readonly sideEngine = 0,
+  ) {}
   private cells(location: LocationCode): number[] {
     const free = this.free.get(location);
     if (free !== undefined) return free;
-    const made = freeSlots(location, this.arms);
+    const made = freeSlots(location, this.arms, this.sideEngine);
     this.free.set(location, made);
     return made;
   }
@@ -66,12 +69,16 @@ export interface PlacedMounts {
   heatSinks: number;
   /** The engine's rating: a sink for each 25 of it sits in the engine. */
   engine: number;
+  /** The heat sink the sinks outside the engine are. Absent: the single one. */
+  sinkId?: string;
+  /** The engine's slots at the top of each side torso (an XL engine's three). Absent: none. */
+  sideEngine?: number;
 }
 
 /** Every mount of a design: the sheet's weapons and rounds, then its unplaced jump jets, then the heat sinks the engine does not hold. */
 export function placedMounts(spec: PlacedMounts): Mount[] {
-  const { catalog, editionId } = spec;
-  const slots = new Slots(spec.arms);
+  const { catalog, editionId, sinkId = "heat-sink-is" } = spec;
+  const slots = new Slots(spec.arms, spec.sideEngine);
   const mounts: Mount[] = [];
   const idOf = mountIds();
   const rowOf = (equipmentId: string) => catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
@@ -95,9 +102,11 @@ export function placedMounts(spec: PlacedMounts): Mount[] {
   // The sinks the engine does not hold, the sheets placing none: the legs, the side torsos, the arms, the centre torso and the head.
   const held = Math.min(spec.heatSinks, Math.floor(spec.engine / 25));
   let placed = 0;
-  for (const location of ["LL", "RL", "LT", "RT", "LA", "RA", "CT", "HD"] as LocationCode[]) {
-    while (placed < spec.heatSinks - held && slots.find(location, slotsOf("heat-sink-is")) !== undefined) {
-      put("heat-sink-is", location);
+  // A four-legged design (one with an item in a front leg) has four legs where a biped has its legs and arms.
+  const quad = spec.items.some(([, location]) => location === "FLL" || location === "FRL");
+  for (const location of (quad ? ["FLL", "FRL", "RLL", "RRL", "LT", "RT", "CT", "HD"] : ["LL", "RL", "LT", "RT", "LA", "RA", "CT", "HD"]) as LocationCode[]) {
+    while (placed < spec.heatSinks - held && slots.find(location, slotsOf(sinkId)) !== undefined) {
+      put(sinkId, location);
       placed += 1;
     }
   }

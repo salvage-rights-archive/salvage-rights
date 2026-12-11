@@ -256,42 +256,25 @@ export const PACKAGE_OPTIONS: OptionDef[] = [
 
 /** The Handedness Chart (p. 16). */
 export const HANDEDNESS_OPTIONS: OptionDef[] = [
-  { id: "natural", name: "Natural hand", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 0 }] },
-  { id: "other", name: "Natural Right/Left (the other hand)", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 5 }] },
-  { id: "either", name: "Ambidextrous/Either", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 20 }] },
-  { id: "both", name: "Ambidextrous/Both", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 40 }] },
+  { id: "natural", name: "Natural hand", effect: "Uses the hand the character was born to.", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 0 }] },
+  { id: "other", name: "Natural Right/Left (the other hand)", effect: "Uses the other hand in place of the natural one, and the natural hand at +2 to the target.", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 5 }] },
+  { id: "either", name: "Ambidextrous/Either", effect: "Uses either hand equally well, with no modifier.", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 20 }] },
+  { id: "both", name: "Ambidextrous/Both", effect: "Uses both hands at once, a weapon in each, with no modifier.", group: "handedness", cite: c("p. 16"), cost: [{ currency: "cp", amount: 40 }] },
 ];
-export const HANDEDNESS_EFFECT: Readonly<Record<string, string>> = {
-  natural: "Uses the hand the character was born to.",
-  other: "Uses the other hand in place of the natural one, and the natural hand at +2 to the target.",
-  either: "Uses either hand equally well, with no modifier.",
-  both: "Uses both hands at once, a weapon in each, with no modifier.",
-};
-
-const ability = (id: string, name: string, cp: number): OptionDef => ({ id, name, group: "inborn", cite: c("p. 16"), cost: [{ currency: "cp", amount: cp }] });
+const ability = (id: string, name: string, cp: number, effect: string): OptionDef => ({ id, name, effect, group: "inborn", cite: c("p. 16"), cost: [{ currency: "cp", amount: cp }] });
 /** The Inborn Abilities Chart (p. 16). */
 export const ABILITY_OPTIONS: OptionDef[] = [
-  ability("thick-skin", "Thick Skin", 20),
-  ability("glass-jaw", "Glass Jaw", -15),
-  ability("peripheral-vision", "Peripheral Vision", 15),
-  ability("sixth-sense", "Sixth Sense", 20),
-  ability("family-friend", "Family Friend", 25),
-  ability("family-feud", "Family Feud", -15),
+  ability("thick-skin", "Thick Skin", 20, "Counts as BODY 2 higher when working out how much personal combat damage the character can take."),
+  ability("glass-jaw", "Glass Jaw", -15, "Adds 2 to every Consciousness Roll Target after damage."),
+  ability("peripheral-vision", "Peripheral Vision", 15, "Sight reaches into the two flanking hexes, adding possible targets in personal combat."),
+  ability("sixth-sense", "Sixth Sense", 20, "Takes 2 off the die roll targets for noticing danger and off initiative rolls."),
+  ability("family-friend", "Family Friend", 25, "A close friend in an influential House government or military post."),
+  ability("family-feud", "Family Feud", -15, "The family is in a long vendetta with a rival MechWarrior clan."),
   {
-    ...ability("natural-aptitude", "Natural Aptitude", 10),
+    ...ability("natural-aptitude", "Natural Aptitude", 10, "One skill, found by rolling at random among the 25, costs half to train. Once only."),
     choose: [{ id: "skill", label: "Skill it fell on", options: [...TOP_SKILL_IDS], grants: {}, optional: true }],
   },
 ];
-export const ABILITY_EFFECT: Readonly<Record<string, string>> = {
-  "thick-skin": "Counts as BODY 2 higher when working out how much personal combat damage the character can take.",
-  "glass-jaw": "Adds 2 to every Consciousness Roll Target after damage.",
-  "peripheral-vision": "Sight reaches into the two flanking hexes, adding possible targets in personal combat.",
-  "sixth-sense": "Takes 2 off the die roll targets for noticing danger and off initiative rolls.",
-  "family-friend": "A close friend in an influential House government or military post.",
-  "family-feud": "The family is in a long vendetta with a rival MechWarrior clan.",
-  "natural-aptitude": "One skill, found by rolling at random among the 25, costs half to train. Once only.",
-};
-
 /** 'Mech roll limits (p. 17): +1 for each 20 cp spent before the roll, and -1 for each 15 cp taken. */
 export const MECH_PLUS = { perPoint: 20, max: 8 };
 export const MECH_MINUS = { perPoint: 15, max: 6 };
