@@ -167,10 +167,10 @@ describe("the Falconhurst sides", () => {
   it("reads the Right Side and Left Side lists as broadsides: the page's 2 NAC/20, Barracuda, NL/45 and medium naval PPC on each side, in the RBS and LBS arcs", () => {
     const bs = build("battlespace", falconhurst).bs!;
     for (const arc of ["RBS", "LBS"]) {
-      const bays = bs.bays.filter((bay) => bay.arc === arc);
+      const bays = bs.weapons.filter((bay) => bay.arc === arc);
       expect(bays.length, arc).toBeGreaterThan(0);
     }
-    expect(bs.bays.some((bay) => bay.arc === "FR" || bay.arc === "FL")).toBe(false);
+    expect(bs.weapons.some((bay) => bay.arc === "FR" || bay.arc === "FL")).toBe(false);
     const sides = falconhurst.locations.filter((location) => location.arc === "RBS" || location.arc === "LBS");
     expect(sides.map((location) => sum(location.weapons))).toEqual([5, 5]);
   });
