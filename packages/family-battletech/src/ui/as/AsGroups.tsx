@@ -8,7 +8,7 @@ import { AS_FORMATION_GLOSSES } from "../../data/as-glosses";
 import { AS_EDITION } from "../../data/alpha-strike";
 import { bonusFigure, checkFormation, citeFormation, findFormation, findOrganisation, findOverlay, formationsMet, groupFindings, groupTotals, groupsOf, newGroup } from "../../rules/as-force";
 import { baseLines, checkComposition, checkOverlay, commandOfficersOver, groupScale } from "../../rules/as-composition";
-import type { AsForce, AsGroup, ForceTotals, GroupTotals } from "../../rules/as-force";
+import type { AsForce, AsGroup, ForceSetting, ForceTotals, GroupTotals } from "../../rules/as-force";
 import { unitTitle } from "../../rules/as-unit";
 import { GlossSwitch } from "./AsSpecials";
 import { useSpecialSettings } from "./specialSettings";
@@ -55,7 +55,7 @@ export function GroupsSection({ force, totals, change, headingRef }: Props) {
       {groups.length === 0 ? <p>No groups yet.</p> : (
         <ul className="bt-list">
           {by.groups.map((entry) => (
-            <GroupCard key={entry.group.id} entry={entry} all={by.groups} glosses={glosses} setGroup={setGroup} remove={remove} />
+            <GroupCard key={entry.group.id} setting={{ faction: force.faction, year: force.year }} entry={entry} all={by.groups} glosses={glosses} setGroup={setGroup} remove={remove} />
           ))}
         </ul>
       )}
@@ -84,7 +84,7 @@ const insideOf = (all: GroupTotals[], id: string): Set<string> => {
   return found;
 };
 
-function GroupCard({ entry, all, glosses, setGroup, remove }: { entry: GroupTotals; all: GroupTotals[]; glosses: boolean; setGroup: (id: string, patch: Partial<AsGroup>) => Promise<void>; remove: (group: AsGroup) => void }) {
+function GroupCard({ entry, all, glosses, setGroup, remove, setting }: { setting: ForceSetting; entry: GroupTotals; all: GroupTotals[]; glosses: boolean; setGroup: (id: string, patch: Partial<AsGroup>) => Promise<void>; remove: (group: AsGroup) => void }) {
   const { group, lines, total } = entry;
   const n = group.id;
   const type = findFormation(group.formation);
@@ -95,7 +95,7 @@ function GroupCard({ entry, all, glosses, setGroup, remove }: { entry: GroupTota
   const scale = groupScale(org, type, base);
   const held = insideOf(all, n);
   const extraOfficers = commandOfficersOver(org, type, scale, all.filter((e) => held.has(e.group.id)).flatMap((e) => (e.group.org ? [e.group.org] : [])));
-  const check = type ? checkFormation(type, base, scale, extraOfficers) : undefined;
+  const check = type ? checkFormation(type, base, scale, extraOfficers, setting) : undefined;
   const met = formationsMet(base, scale);
   const notes = groupFindings(group, count);
   const gloss = type && glosses ? AS_FORMATION_GLOSSES[type.id] : undefined;
@@ -195,6 +195,12 @@ function GroupCard({ entry, all, glosses, setGroup, remove }: { entry: GroupTota
               </ul>
             </>
           )}
+          {check.limitFindings.map((text) => (
+            <p key={text} role="note">
+              <strong>Finding: </strong>
+              {text}
+            </p>
+          ))}
           {check.confirm.length > 0 && (
             <>
               <p>Confirm yourself:</p>

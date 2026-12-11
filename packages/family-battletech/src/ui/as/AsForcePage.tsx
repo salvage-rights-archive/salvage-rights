@@ -75,6 +75,7 @@ function ForceEditor({ initial, roster, filter, storage }: { initial: AsForce; r
   const navigate = useNavigate();
   // Every change is saved as it is made, so there is no unsaved state to guard.
   const [force, setForce] = useState(initial);
+  const [yearText, setYearText] = useState(initial.year === undefined ? "" : String(initial.year));
   const [limitText, setLimitText] = useState(initial.pvLimit === undefined ? "" : String(initial.pvLimit));
   const [choice, setChoice] = useState("");
   const [status, setStatus] = useState("");
@@ -227,6 +228,28 @@ function ForceEditor({ initial, roster, filter, storage }: { initial: AsForce; r
           <p id="as-force-limit-note" className={`as-field-note ${limitBad ? "bt-problem" : "bt-hint"}`}>
             {limitBad ? "Write the limit as a whole number, or leave it blank for none." : "The total the players agree on before they build forces (about 400 for a company-sized game). Blank means no limit."}
           </p>
+        </div>
+        <div className="bt-field">
+          <label htmlFor="as-force-faction">Faction (optional)</label>
+          <input id="as-force-faction" value={force.faction ?? ""} aria-describedby="as-force-faction-note" onChange={(e) => void change({ ...force, faction: e.target.value === "" ? undefined : e.target.value })} />
+          <p id="as-force-faction-note" className="as-field-note bt-hint">A formation printed for one faction, such as a House Marik Hammer Lance, is checked against this. Blank means it is not checked.</p>
+        </div>
+        <div className="bt-field">
+          <label htmlFor="as-force-year">Year (optional)</label>
+          <input
+            id="as-force-year"
+            inputMode="numeric"
+            value={yearText}
+            aria-describedby="as-force-year-note"
+            onChange={(e) => {
+              const text = e.target.value;
+              setYearText(text);
+              const trimmed = text.trim();
+              if (trimmed === "") void change({ ...force, year: undefined });
+              else if (/^\d{4}$/.test(trimmed)) void change({ ...force, year: Number(trimmed) });
+            }}
+          />
+          <p id="as-force-year-note" className="as-field-note bt-hint">Four digits. A formation printed for a later setting is checked against it. Blank means it is not checked.</p>
         </div>
         <div className="as-totals" role="region" aria-label="Totals" aria-live="polite">
           <p className="as-totals__main">
