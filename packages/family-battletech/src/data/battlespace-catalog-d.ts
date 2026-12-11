@@ -115,7 +115,7 @@ export const BS_CATALOG_D: readonly BsDesign[] = [
     marinePoints: 50,
     notes: "Fighters can launch through the small-craft bay door.",
     slips: [
-      "The weapons table header sits one column to the right of its figures: the type appears under 'Heat', the heat under 'S', and so on. Each line is read as heat followed by four damage values, with no FTR figure on the non-fighter lines.",
+      "Corrected from the original print: the weapons table header sits one column to the right of its figures: the type appears under 'Heat', the heat under 'S', and so on. The figures are right and the header is read one column over: each line is heat followed by four damage values, with no FTR figure on the non-fighter lines.",
     ],
   },
   {
@@ -185,8 +185,8 @@ export const BS_CATALOG_D: readonly BsDesign[] = [
     },
     notes: "Fighters can launch through the small-craft bay door. Footnote: the class was designed in 2372, every ship was refitted in 2582, and it carries a lithium-fusion battery system.",
     slips: [
-      "The weapons table header sits one column to the right of its figures. Lines are read as heat followed by four damage values.",
-      "The 240-heat NAC lines show damage only at Short and Medium (70, 70) with dashes at Long and Extreme, whereas the 180-heat NAC lines show three damage values.",
+      "Corrected from the original print: the weapons table header sits one column to the right of its figures. The figures are right and the header is read one column over: lines are heat followed by four damage values.",
+      "Not a slip: the 240-heat NAC lines show damage only at Short and Medium (70, 70) with dashes at Long and Extreme, whereas the 180-heat NAC lines show three damage values. Checked against the Master Weapons Table: 240 heat at 70 is two NAC/35, which that table gives Medium range, so the dashes are right.",
     ],
   },
   {
@@ -238,7 +238,7 @@ export const BS_CATALOG_D: readonly BsDesign[] = [
     passengers: 55,
     marinePoints: 85,
     slips: [
-      "The weapons table header sits one column to the right of its figures. Lines are read as heat followed by four damage values.",
+      "Corrected from the original print: the weapons table header sits one column to the right of its figures. The figures are right and the header is read one column over: lines are heat followed by four damage values.",
     ],
   },
   {
@@ -617,7 +617,7 @@ export const BS_CATALOG_D: readonly BsDesign[] = [
     marinePoints: 50,
     notes: "Has two pressurized repair bays, each taking vessels of up to 50,000 tons; a third pressurized bay takes JumpShips or DropShips of up to 150,000 tons.",
     slips: [
-      "The weapons table header (Arc, Type, Heat, S, M, L, Extreme) sits one column left of its figures: the class is in the Arc column and the heat under 'Type'. Lines are read as heat followed by four damage values; the AC line prints its heat figure (9) beside the class name, and the SRM, Point and AC lines leave trailing cells blank or dashed.",
+      "Corrected from the original print: the weapons table header (Arc, Type, Heat, S, M, L, Extreme) sits one column left of its figures: the class is in the Arc column and the heat under 'Type'. The figures are right and the header is read one column over: lines are heat followed by four damage values; the AC line prints its heat figure (9) beside the class name, and the SRM, Point and AC lines leave trailing cells blank or dashed.",
     ],
   },
   {
@@ -656,7 +656,7 @@ export const BS_CATALOG_D: readonly BsDesign[] = [
     extras: { "Sail Diameter": "None" },
     notes: "Has two pressurized repair bays for vessels of up to 30,000 tons, and can detect approaching craft out to 200,000 km.",
     slips: [
-      "Same one-column header offset as Olympus: lines are read as heat followed by four damage values; the AC line prints its heat figure (4) beside the class name.",
+      "Corrected from the original print: the same one-column header offset as Olympus. The figures are right and the header is read one column over: lines are heat followed by four damage values; the AC line prints its heat figure (4) beside the class name.",
     ],
   },
   {

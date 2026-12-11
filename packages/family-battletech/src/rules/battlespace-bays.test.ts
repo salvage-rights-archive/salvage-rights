@@ -160,7 +160,7 @@ describe("the Carrier's two lasers", () => {
         (w) => w.weaponClass === "Laser" && w.heat === 60,
       ) ?? [];
     expect(lasers.map((w) => w.e)).toEqual([5, 5]);
-    expect(JSON.stringify(carrier)).toContain("Settled as 5");
+    expect(JSON.stringify(carrier)).toContain("set to 5");
   });
 });
 
