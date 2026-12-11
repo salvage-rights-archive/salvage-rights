@@ -117,6 +117,7 @@ export function magazineBsConvertedRecord(spec: MagazineAeroSpec, catalog: Catal
     record.notes.armor = "BattleSpace has three armor values for a DropShip: the sheet's nose, each wing and engine armor with a quarter of its Structural Integrity, over ten (p. 79). The fuselage armor has no BattleSpace facing and is not carried.";
   }
   record.notes.conversion = `Converted by BattleSpace pp. 78-79, from the AeroTech statistics the page prints. ${lacks.map((lack) => `${lack.what}${lack.why === undefined ? "" : ` (${lack.why})`}`).join("; ")}`;
+  record.year = issueInUniverseYear(spec.issue);
   markAeroOfficial(record, book, spec.page);
   return record;
 }
@@ -132,7 +133,7 @@ export function fourFacings(six: Readonly<Record<string, number>>): Record<strin
 /** One of the magazine's designs as a unit of `editionId`: OFFICIAL as printed, naming the issue and its page, where the edition's book is FASA-era; at Licensed non-canon with no mark where it
  * is not; the current edition, which has levels and asks a year of such a unit, gets the level and the masthead's in-universe year, the date its stats are given as of. */
 export function magazineAeroRecord(spec: MagazineAeroSpec, editionId: string, catalog: Catalog): AeroRecord {
-  const record = recordOf({ ...spec, edition: editionId, book: battletechnologyBook(spec.issue) }, catalog);
+  const record = recordOf({ ...spec, year: spec.year ?? issueInUniverseYear(spec.issue), edition: editionId, book: battletechnologyBook(spec.issue) }, catalog);
   record.id = magazineDesignId(spec);
   // The sheets print AeroTech's six armor areas; an edition with four facings takes them by AeroTech 2's own conversion.
   if ("FU" in record.armor.points && !locationsOf(record).armor.includes("FU")) {
@@ -144,10 +145,7 @@ export function magazineAeroRecord(spec: MagazineAeroSpec, editionId: string, ca
   if (aeroApocryphalIn(spec, editionId)) {
     delete record.official;
     // Levels belong to the current edition alone (AeroRecord.rulesLevel): AeroTech 2: Revised has none, so there the unit is simply not marked OFFICIAL.
-    if (editionId === DEFAULT_AERO_EDITION) {
-      record.rulesLevel = "licensed-noncanon";
-      record.year = issueInUniverseYear(spec.issue);
-    }
+    if (editionId === DEFAULT_AERO_EDITION) record.rulesLevel = "licensed-noncanon";
   }
   return record;
 }
