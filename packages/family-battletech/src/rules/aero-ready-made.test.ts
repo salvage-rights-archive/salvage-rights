@@ -43,9 +43,9 @@ const arcsOf = (r: AeroRecord): Record<string, string[]> => {
 const count = (items: string[] | undefined, id: string): number => (items ?? []).filter((one) => one === id).length;
 
 describe("which editions list printed designs", () => {
-  it("AeroTech 1986 lists ten, AeroTech 2 forty-four (its Eisensturm and the Record Sheets designs so far), AeroTech 2 Revised two; no other aero edition lists any", () => {
+  it("AeroTech 1986 lists ten, AeroTech 2 fifty-eight (its Eisensturm and the Record Sheets designs so far), AeroTech 2 Revised two; no other aero edition lists any", () => {
     const counts = Object.fromEntries(AERO_EDITIONS.map((edition) => [edition.id, aeroReadyMadeList(edition.id).length]));
-    expect(counts).toEqual({ "aerotech-1986": 10, "manual-1987": 0, "compendium-1990": 0, battlespace: 90, aerotech2: 44, "aerotech2-revised": 2, "tw-tm-so": 0 });
+    expect(counts).toEqual({ "aerotech-1986": 10, "manual-1987": 0, "compendium-1990": 0, battlespace: 90, aerotech2: 58, "aerotech2-revised": 2, "tw-tm-so": 0 });
     expect(AERO_READY_MADE_EDITIONS).toEqual(["aerotech-1986", "aerotech2", "aerotech2-revised"]);
     expect(aeroReadyMadeBuilder("tw-tm-so")).toBeUndefined();
     expect(aeroReadyMadeBuilder("aerotech2")).toBeDefined();
