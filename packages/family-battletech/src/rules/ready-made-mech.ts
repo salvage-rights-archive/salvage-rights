@@ -10,7 +10,7 @@ import { markOfficial } from "./official";
 // slots are the app's own, each item taking the first free run of its location. (The Fourth Edition's sheets print their slots: `explicitMounts`.)
 
 /** [catalog id, location, how many (default 1), rear (default false)]. Each item takes the next free slots of its location. */
-export type PlacedItem = readonly [id: string, location: string, count?: number, rear?: true];
+export type PlacedItem = readonly [id: string, location: string, count?: number, rear?: true, amount?: number];
 
 /** The free slots of one location on a standard biped's sheet: the head's one open cell, a leg's last two, an arm's eight from its fourth slot
  * (from its third with no hand, its second with neither), a side torso's full twelve and the centre torso's last two beside the engine and gyro. */
@@ -82,16 +82,17 @@ export function placedMounts(spec: PlacedMounts): Mount[] {
   const mounts: Mount[] = [];
   const idOf = mountIds();
   const rowOf = (equipmentId: string) => catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
-  // An item the book gives no slot (a Clan CASE) takes none; any other takes at least one.
-  const slotsOf = (equipmentId: string): number => (rowOf(equipmentId)?.slots === 0 ? 0 : Math.max(1, Number(rowOf(equipmentId)?.slots ?? 1) || 1));
-  const put = (equipmentId: string, location: LocationCode, rear = false): void => {
-    const needed = slotsOf(equipmentId);
+  // An item the book gives no slot (a Clan CASE) takes none; an item sold by size (a claw weighed by the sheet's own tons) takes a slot for each ton; any other takes at least one.
+  const slotsOf = (equipmentId: string, amount?: number): number =>
+    rowOf(equipmentId)?.slots === 0 ? 0 : Math.max(1, amount !== undefined && typeof rowOf(equipmentId)?.slots === "string" ? Math.ceil(amount) : Number(rowOf(equipmentId)?.slots ?? 1) || 1);
+  const put = (equipmentId: string, location: LocationCode, rear = false, amount?: number): void => {
+    const needed = slotsOf(equipmentId, amount);
     const slot = needed === 0 ? (slots.find(location, 0) ?? 0) : slots.take(location, needed);
     if (slot === undefined) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
-    mounts.push({ id: idOf(equipmentId), equipmentId, name: rowOf(equipmentId)?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}) });
+    mounts.push({ id: idOf(equipmentId), equipmentId, name: rowOf(equipmentId)?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}), ...(amount === undefined ? {} : { amount }) });
   };
-  for (const [id, location, count = 1, rear] of spec.items) {
-    for (let i = 0; i < count; i++) put(id, location as LocationCode, rear === true);
+  for (const [id, location, count = 1, rear, amount] of spec.items) {
+    for (let i = 0; i < count; i++) put(id, location as LocationCode, rear === true, amount);
   }
   let jets = 0;
   for (const location of ["LL", "RL", "LT", "RT"] as LocationCode[]) {
