@@ -9,10 +9,11 @@
  * The range is counted in hexes, the way a map counts them. The line of sight is found by walking a line between the
  * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line.
  */
-import { rollDice, rollValue } from "@salvage-rights/shared";
+import { rollDice } from "@salvage-rights/shared";
 import { centreOf, terrainAt, type HexCoord, type MapFile } from "./format";
 import { armourFor, damageOf, type BoardUnit } from "./units";
-import { HIT_LOCATIONS, bestWeapon, clusters, missileHits, rangeBand, type BoardWeapon } from "./weapons";
+import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
+import { clustersFor, clustersLanded, lands, locationFor, movementFor, splitDamage, targetNumber } from "./attack";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -131,33 +132,47 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name}.` };
   const band = rangeBand(weapon, range) ?? "long";
   const where = `${band} range, ${String(range)} hexes`;
-  let nextSeed = seed;
+  const number = targetNumber(band, movementFor(target.spent), 0);
+  const hit = rollDice(seed);
+  let nextSeed = hit.seed;
+  if (!lands(hit.total, number)) {
+    return {
+      units: spentShot(units, shooter),
+      seed: nextSeed,
+      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): rolled ${String(hit.total)} against ${String(number)}, a miss.`,
+    };
+  }
+  const hitNote = `rolled ${String(hit.total)} against ${String(number)}, a hit`;
 
   if (weapon.missiles !== undefined) {
-    const roll = rollDice(nextSeed);
-    nextSeed = roll.seed;
-    const hits = missileHits(roll.total, weapon.missiles);
-    const points = hits * weapon.damage;
-    const blocks = clusters(points);
+    const clusters = clustersFor(weapon.missiles);
+    const table = rollDice(nextSeed);
+    nextSeed = table.seed;
+    const landed = clustersLanded(table.total, clusters);
+    const blocks = splitDamage(weapon.missiles * weapon.damage, landed);
     const places: string[] = [];
     for (const block of blocks) {
-      const pick = rollValue(nextSeed, HIT_LOCATIONS.length);
+      const pick = rollDice(nextSeed);
       nextSeed = pick.seed;
-      places.push(`${HIT_LOCATIONS[pick.value] ?? "CT"} ${String(block)}`);
+      places.push(`${locationFor(pick.total)} ${String(block)}`);
     }
+    const points = blocks.reduce((sum, block) => sum + block, 0);
     const result = hurt(units, target, points);
-    const spread = places.length === 0 ? "no missile lands" : places.join(", ");
+    const spread = places.length === 0 ? "no cluster lands" : places.join(", ");
     return {
       units: spentShot(result.units, shooter),
       seed: nextSeed,
-      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${String(hits)} of ${String(weapon.missiles)} missiles land, ${String(points)} points in clusters of five, ${spread}. ${endLine(target, result.after)}`,
+      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${hitNote}. ${String(landed)} of ${String(clusters)} clusters land on the salvo table, ${String(points)} points: ${spread}. ${endLine(target, result.after)}`,
     };
   }
 
+  const pick = rollDice(nextSeed);
+  nextSeed = pick.seed;
+  const place = locationFor(pick.total);
   const result = hurt(units, target, weapon.damage);
   return {
     units: spentShot(result.units, shooter),
     seed: nextSeed,
-    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${String(weapon.damage)} points. ${endLine(target, result.after)}`,
+    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${hitNote}, ${String(weapon.damage)} points on the ${place}. ${endLine(target, result.after)}`,
   };
 }
