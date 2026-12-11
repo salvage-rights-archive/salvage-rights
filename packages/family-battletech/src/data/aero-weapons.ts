@@ -25,6 +25,9 @@
 // "attack" is the table's single Attack Value (a missile or autocannon value is for the whole weapon), kept as the book prints it ("25/20/10"
 // for the heavy Gauss rifle). "maxRange" is the table's maximum range class. "ammoPerTon" is the Ammo per Ton column (Ammo (tons) in Revised).
 import type { Catalog, AeroRange, EquipmentRow } from "../rules/catalog";
+import { AERO_EDITIONS } from "./aero";
+import { BATTLETECHNOLOGY_AERO_ITEMS } from "./battletechnology-books";
+import { issueYear, magazineEditionsOf } from "./battletechnology-designs";
 import { rowListed, rulesetOf } from "./rulesets";
 
 export interface AeroWeaponRow {
@@ -229,9 +232,11 @@ const layer = (figures: AeroWeaponFigures, row: AeroWeaponRow | undefined): Aero
  * for the Clans and so no catalog row to offer). The table's Targeting Computer ("See p. 148, BMR", the errata adds it to AeroTech 2) has no aerospace row in the catalog yet and is not offered. */
 export const AT2_OTHER_OFFERED: string[] = ["case-is"];
 
-/** Whether an edition's books list the item, which is no weapon, for a unit (the current edition offers the catalog's own; this is for the AeroTech 2 books). */
+/** Whether an edition's books list the item, which is no weapon, for a unit (the current edition offers the catalog's own; this is for the older AeroTech books): the AeroTech 2 books' own list, and
+ * what BattleTechnology prints, which the AeroTech editions of the FASA years printed in or after the issue's year take as canon (owner ruling 2026-12-11). Later books hide it, and keep it on a unit that holds it. */
 export function aeroOtherOffered(editionId: string, id: string): boolean {
-  return (editionId === AERO_WEAPON_EDITIONS.at2 || editionId === AERO_WEAPON_EDITIONS.at2r) && AT2_OTHER_OFFERED.includes(id);
+  if ((editionId === AERO_WEAPON_EDITIONS.at2 || editionId === AERO_WEAPON_EDITIONS.at2r) && AT2_OTHER_OFFERED.includes(id)) return true;
+  return BATTLETECHNOLOGY_AERO_ITEMS.some(([item, , issue]) => item === id && magazineEditionsOf(issueYear(issue), AERO_EDITIONS).canon.includes(editionId));
 }
 
 /** Whether an edition lists the item. AeroTech (1986) lists 17 weapons and BattleSpace (Fire Factors, a later piece) none yet. */
