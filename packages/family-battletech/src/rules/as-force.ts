@@ -31,6 +31,8 @@ export interface AsMember {
 export interface AsSpaPick {
   id: string;
   points?: number;
+  /** A choice the ability asks for: the range band of a Range Master (M, L or E). */
+  choice?: string;
 }
 
 /** A group inside a force: a lance, Star or Level II and the rest of the p. 113 table, with the formation type the player designates (p. 116). */

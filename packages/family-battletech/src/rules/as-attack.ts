@@ -21,6 +21,7 @@ import {
   type AsAttackFlag,
   type AsPhysicalType,
 } from "../data/alpha-strike";
+import { spaHas, spaRangeModifier, SPA_RANGE_CITE } from "./as-spa";
 
 export type AttackerMove = "standstill" | "immobile" | "ground" | "jump" | "sprint";
 export type TargetMove = "standstill" | "ground" | "jump" | "immobile" | "dropped";
@@ -61,6 +62,28 @@ export interface AttackInput {
   targetCarriesBa?: boolean;
   /** Extreme range is an option and off by default. */
   extreme?: boolean;
+  /** Special pilot abilities (ASCE pp. 92-101, errata v7.02) that change the Target Number. */
+  spas?: AttackSpas;
+}
+
+/** The pilot abilities and choices that bear on one attack's Target Number. */
+export interface AttackSpas {
+  /** The attacker's abilities, by id in `AS_SPAS`. */
+  attacker?: readonly string[];
+  /** The target's abilities (Dodge, Urban Guerrilla, the Terrain Masters). */
+  target?: readonly string[];
+  /** The spotter's abilities (Forward Observer). */
+  spotter?: readonly string[];
+  /** The band a Range Master chose. */
+  rangeMaster?: "M" | "L" | "E";
+  /** The target is the Blood Stalker's chosen enemy. */
+  chosenEnemy?: boolean;
+  /** An Oblique Attacker's indirect IF attack made with no spotter. */
+  noSpotter?: boolean;
+  /** The indirect attack uses the IF special (Oblique Attacker); Sniper does nothing for IF or ART. */
+  usingIf?: boolean;
+  /** Where the target stands: woods or jungle, water 1 to 2 inches deep, or mud or swamp (the Terrain Masters). */
+  targetTerrain?: "woods" | "water" | "swamp";
 }
 
 export interface AttackBlock {
@@ -102,9 +125,14 @@ export function targetNumber(input: AttackInput): AttackResult {
   const parts: AttackPart[] = [{ id: "skill", label: "Skill", value: input.skill, cite: asceCite(42) }];
   let range: RangeId | null = null;
 
-  const mover = movementPart("attacker-move", input.attackerType, input.attackerMove);
+  const spa = input.spas;
+  const mine = spa?.attacker;
+  const obliqueNoSpotter = spaHas(mine, "oblique-attacker") && spa?.noSpotter === true && flags.has("indirect");
+  let mover = movementPart("attacker-move", input.attackerType, input.attackerMove);
+  // Jumping Jack: a +1 attacker movement modifier for jumping instead of +2 (ASCE errata v7.02, p. 97).
+  if (mover && input.attackerMove === "jump" && spaHas(mine, "jumping-jack") && mover.value === 2) mover = { ...mover, label: "Attacker jumped (Jumping Jack)", value: 1, cite: asceCite(97) };
   if (mover) parts.push(mover);
-  const spotter = flags.has("indirect") && input.spotterMove !== undefined ? movementPart("spotter-move", input.spotterType ?? "", input.spotterMove) : null;
+  const spotter = flags.has("indirect") && input.spotterMove !== undefined && !obliqueNoSpotter ? movementPart("spotter-move", input.spotterType ?? "", input.spotterMove) : null;
   if (spotter) parts.push({ ...spotter, label: "Spotter movement" });
 
   // Target speed: an immobile target (or an emplacement) is -4, a standstill target 0, otherwise its TMM, one more when it jumped.
@@ -126,13 +154,20 @@ export function targetNumber(input: AttackInput): AttackResult {
     if ((range === "S" || range === "M") && flags.has("artillery-attack")) range = "L";
     if (range === null) return { total: 0, parts: [], range: null, blocked: { id: "out-of-range", cite: AS_RANGE_CITE } };
     const bracket = AS_RANGE_BRACKETS.find((b) => b.id === range);
-    parts.push({ id: "range", label: bracket?.label ?? "Range", value: bracket?.value ?? 0, cite: AS_RANGE_CITE });
+    const sniper = spaHas(mine, "sniper") && !flags.has("indirect") && !flags.has("artillery-attack") && spa?.usingIf !== true;
+    const master = spaHas(mine, "range-master") ? spa?.rangeMaster : undefined;
+    parts.push(sniper || master !== undefined
+      ? { id: "range", label: `${bracket?.label ?? "Range"} (Sniper or Range Master)`, value: spaRangeModifier(range, { sniper, rangeMaster: master }), cite: SPA_RANGE_CITE }
+      : { id: "range", label: bracket?.label ?? "Range", value: bracket?.value ?? 0, cite: AS_RANGE_CITE });
     if (input.stealth) {
       const table = input.targetType === "BA" ? AS_STEALTH.ba : AS_STEALTH.standard;
       const stealth = table[range === "E" ? "L" : range];
       if (stealth) parts.push({ id: "stealth", label: "Target stealth", value: stealth, cite: AS_STEALTH.cite });
     }
-    if (input.heat) parts.push({ id: "heat", label: "Attacker heat", value: input.heat, cite: AS_HEAT_CITE });
+    // Hot Dog counts as one heat level lower, and at heat 4 takes +3 instead of shutting down (ASCE p. 97).
+    const hotDog = spaHas(mine, "hot-dog");
+    const heat = hotDog ? Math.max(0, (input.heat ?? 0) - 1) : (input.heat ?? 0);
+    if (heat) parts.push({ id: "heat", label: hotDog ? "Attacker heat (Hot Dog)" : "Attacker heat", value: heat, cite: hotDog ? asceCite(97) : AS_HEAT_CITE });
     if (input.fireControlHits) parts.push({ id: "fire-control", label: "Fire control hits", value: input.fireControlHits * AS_FIRE_CONTROL.perHit, cite: AS_FIRE_CONTROL.cite });
   } else {
     const kind = AS_PHYSICAL_TYPES[physical];
@@ -151,12 +186,51 @@ export function targetNumber(input: AttackInput): AttackResult {
     if (physical !== undefined && AS_WEAPON_ONLY_FLAGS.includes(flag)) continue;
     // From the target's rear there is no hull-down modifier; the flag itself adds nothing (p. 38, errata v7.02).
     if (flag === "from-rear" || (flag === "target-hull-down" && flags.has("from-rear"))) continue;
+    // A Forward Observer that also attacks spots without the +1; an Oblique Attacker with no spotter replaces every spotter term (pp. 96, 98).
+    if (flag === "also-spotting" && spaHas(spa?.spotter, "forward-observer")) continue;
+    if (obliqueNoSpotter && (flag === "also-spotting" || flag === "tag-spotter" || flag === "spotter-remote-sensor")) continue;
+    // A Sea Monster ignores the underwater attacker modifier (p. 101).
+    if (flag === "underwater" && spaHas(mine, "terrain-master-sea-monster")) continue;
     // A hull-down unit cannot also have partial cover (p. 38).
     if (flag === "partial-cover" && (!AS_PARTIAL_COVER_TYPES.includes(input.targetType) || flags.has("target-hull-down"))) continue;
     parts.push(part(flag, AS_ATTACK_FLAGS[flag], AS_ATTACK_FLAGS[flag].value));
   }
 
+  if (spa) addSpaParts(parts, spa, flags, physical, input.targetType);
+
   return { total: parts.reduce((sum, p) => sum + p.value, 0), parts, range };
+}
+
+/** The Target Number terms the pilot abilities add (ASCE pp. 92-101, errata v7.02). */
+function addSpaParts(parts: AttackPart[], spa: AttackSpas, flags: ReadonlySet<AsAttackFlag>, physical: AsPhysicalType | undefined, targetType: string): void {
+  const mine = spa.attacker;
+  const theirs = spa.target;
+  const add = (id: string, label: string, value: number, page: number) => { parts.push({ id, label, value, cite: asceCite(page) }); };
+  // Blood Stalker: -1 on the chosen enemy, +2 on any other (p. 93).
+  if (spaHas(mine, "blood-stalker")) {
+    if (spa.chosenEnemy === true) add("blood-stalker", "Blood Stalker: chosen enemy", -1, 93);
+    else add("blood-stalker", "Blood Stalker: not the chosen enemy", 2, 93);
+  }
+  if (physical !== undefined) {
+    if (spaHas(mine, "melee-specialist")) add("melee-specialist", "Melee Specialist", -1, 98);
+    if (spaHas(theirs, "dodge")) add("dodge", "Target has Dodge", 2, 95);
+  } else if (flags.has("indirect")) {
+    // Oblique Attacker: -1 for an indirect IF attack, or +2 with no spotter in place of the spotter terms (p. 98).
+    if (spaHas(mine, "oblique-attacker") && spa.usingIf !== false) {
+      if (spa.noSpotter === true) add("oblique-attacker", "Oblique Attacker with no spotter", 2, 98);
+      else add("oblique-attacker", "Oblique Attacker", -1, 98);
+    }
+    if (spaHas(mine, "oblique-artilleryman") && flags.has("artillery-attack")) add("oblique-artilleryman", "Oblique Artilleryman", -1, 98);
+  }
+  // The Terrain Masters: attacks on them take +1 while they stand in their terrain (pp. 100-101).
+  const terrainMaster: Record<string, { id: string; label: string; page: number }> = {
+    woods: { id: "terrain-master-forest-ranger", label: "Target is a Forest Ranger in woods or jungle", page: 100 },
+    water: { id: "terrain-master-sea-monster", label: "Target is a Sea Monster in water", page: 101 },
+    swamp: { id: "terrain-master-swamp-beast", label: "Target is a Swamp Beast in mud or swamp", page: 101 },
+  };
+  const tm = spa.targetTerrain === undefined ? undefined : terrainMaster[spa.targetTerrain];
+  if (tm && spaHas(theirs, tm.id)) add(tm.id, tm.label, 1, tm.page);
+  if (spaHas(theirs, "urban-guerrilla") && (targetType === "CI" || targetType === "BA")) add("urban-guerrilla", "Target has Urban Guerrilla", 1, 101);
 }
 
 // ---- Odds -------------------------------------------------------------------------------------------------------------------
