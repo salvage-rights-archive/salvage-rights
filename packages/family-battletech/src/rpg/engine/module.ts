@@ -82,6 +82,8 @@ export interface OptionDef {
   /** Archetypes: the picks it writes, which the player may then change. */
   template?: Pick[];
   choose?: ChooseDef[];
+  /** What it does, in our words. */
+  effect?: string;
   /** A misprint ruling on this row, made with `corrected` or `undetermined` (data/print-correction.ts). */
   slip?: string;
 }
