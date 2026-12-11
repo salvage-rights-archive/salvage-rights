@@ -88,6 +88,8 @@ const ADDED_SINCE = new Set([
   "gunnery-targeting-equipment-is", "loading-equipment-is", "passenger-compartment-is",
   // The fittings of BattleTechnology issues 12, 13 and 15.
   "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is",
+  // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.
+  "chin-turret-is", "lobster-claws-is", "icewind-cooling-is",
 ]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];
