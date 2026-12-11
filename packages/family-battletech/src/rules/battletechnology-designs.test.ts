@@ -4,7 +4,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { MAGAZINE_DESIGNS, magazineDesignId, magazineEditionsOf, magazineListFor } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { checkVehicle } from "./vehicle/checks";
-import { vehicleTally } from "./vehicle/vehicle";
+import { engineWeight, vehicleTally } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
 import { vehicleOfficialState } from "./vehicle/checks";
 import { BATTLETECHNOLOGY_0101 } from "../data/battletechnology-books";
@@ -178,6 +178,18 @@ describe("the vehicles", () => {
         if (heavy) expect(design.slips?.some((slip) => !isPrintCorrection(slip))).toBe(true);
       }
     }
+  });
+
+  it("holds the Whirlwind's engine at the 9 tons every book's hover minimum gives (a fifth of 45), at the page each book prints it", () => {
+    const pages: Record<string, number> = { "compendium-1990": 124, "rules-of-warfare": 108, "master-rules-1998": 118, "master-rules-revised": 127 };
+    for (const [edition, page] of Object.entries(pages)) {
+      expect(rulesetOf(edition).rules?.vehicle?.hoverEngine, edition).toEqual({ share: 0.2, page });
+      expect(engineWeight(vehicle("battletechnology-0202-whirlwind", edition)), edition).toBe(9);
+    }
+    // The earlier books print it too (the Manual p. 80, CityTech p. 31), and TechManual (p. 101) governs the editions with no vehicle rules of their own.
+    expect(rulesetOf("manual-1987").rules?.vehicle?.hoverEngine).toEqual({ share: 0.2, page: 80 });
+    expect(rulesetOf("second-edition").rules?.vehicle?.hoverEngine).toEqual({ share: 0.2, page: 31 });
+    for (const edition of ["total-warfare", "bcr-tm"]) expect(engineWeight(vehicle("battletechnology-0202-whirlwind", edition)), edition).toBe(9);
   });
 
   it("says what the print had where it corrects it, and keeps the Whirlwind's 45 tons against the scenario's 40", () => {

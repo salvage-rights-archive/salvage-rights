@@ -447,6 +447,14 @@ export const isFusion = (engineType: string): boolean => !["ice", "large-ice", "
 /** Whether energy weapons need power amplifiers: with an internal combustion or fuel cell engine (TechManual p. 107; TO:AUE p. 118). */
 export const needsAmplifiers = (engineType: string): boolean => vehicleEngineOf(engineType)?.amplifiers ?? !isFusion(engineType);
 
+/** A hover vehicle's least engine weight: the share of its tons that its edition's book prints (`hoverEngine` in the ruleset: CityTech p. 31, the Manual p. 80, the Compendium p. 124, the Rules of Warfare
+ * p. 108, the Master Rules p. 118, the Revised p. 127), or TechManual's fifth (p. 101) for an edition with no vehicle rules of its own. A ruleset without the field has no minimum. */
+const hoverMinimum = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "editionId">>): number => {
+  const book = record.editionId === undefined ? undefined : vehicleRulesOf({ editionId: record.editionId });
+  const share = book === undefined ? VEHICLE_RULES.fusionShield.hoverMinShare : (book as Partial<EditionVehicleRules>).hoverEngine?.share;
+  return share === undefined ? 0 : ceilHalf(record.tons * share);
+};
+
 /** Engine weight: the Master Engine Table's, times 1.5 for a fusion engine (up to the half ton), and for a hover vehicle no less than a fifth of the tons (pp. 101-102). null for a rating or type the table lacks. */
 export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cruise" | "engine"> & Partial<Pick<VehicleRecord, "editionId" | "mounts">>): number | null {
   if (unpowered(record)) return 0;
@@ -458,7 +466,7 @@ export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cr
     const table = rating === null ? undefined : own(level3.large ? LARGE_ENGINE_WEIGHTS : ENGINE_WEIGHTS.rows, String(rating));
     if (table === undefined) return null;
     const weight = ceilHalf(level3.fusion ? table * VEHICLE_RULES.fusionShield.factor * level3.share : table * level3.share);
-    return record.motive === "hover" ? Math.max(weight, ceilHalf(record.tons * VEHICLE_RULES.fusionShield.hoverMinShare)) : weight;
+    return record.motive === "hover" ? Math.max(weight, hoverMinimum(record)) : weight;
   }
   // Master Rules, Revised p. 128, our reading: the book has the XL engine cut "the total weight of the engine plus shielding" in half and the Light engine's by three-quarters, so the weight is that share
   // of (the standard table weight x 1.5), rounded up to the half ton once. TechManual rounds the XL or Light engine to the half ton first and then shields it.
@@ -468,7 +476,7 @@ export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cr
   // Shielding: every fusion engine and the fission engine (TO:AUE p. 118), not an internal combustion or fuel cell one.
   const shield = vehicleEngineOf(record.engine.type)?.shielded ?? isFusion(record.engine.type);
   const shielded = share !== undefined ? ceilHalf(table * VEHICLE_RULES.fusionShield.factor * share) : shield ? ceilHalf(table * VEHICLE_RULES.fusionShield.factor) : table;
-  return record.motive === "hover" ? Math.max(shielded, ceilHalf(record.tons * VEHICLE_RULES.fusionShield.hoverMinShare)) : shielded;
+  return record.motive === "hover" ? Math.max(shielded, hoverMinimum(record)) : shielded;
 }
 
 /** The slots the engine type costs (a negative number is a slot gained), p. 101. 0 for a type the table does not list. */

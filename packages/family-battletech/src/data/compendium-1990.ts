@@ -171,6 +171,7 @@ export const COMPENDIUM_1990: EditionDiff = {
       "unlistedWhy.a-pods.page": 117,
       // The vehicle rules (pp. 123-125): its ammunition and heat sink rules, the items a vehicle may not carry, and each check's own page.
       "vehicle.ammoLot.page": 112,
+      "vehicle.hoverEngine.page": 124,
       "vehicle.heatSinkField.page": 123,
       "vehicle.mechOnly.0.page": 112,
       "vehicle.mechOnly.1.page": 117,
@@ -284,6 +285,8 @@ export const COMPENDIUM_1990: EditionDiff = {
       engines: ["ice", "standard", "xl", "xl-clan"],
       armor: ["standard", "ferro-fibrous", "ferro-fibrous-clan"],
       engineShare: { xl: 0.5, "xl-clan": 0.5 },
+      // The Vehicle Table prints the hovercraft's Minimum Engine Weight, 20 percent of total vehicle weight (p. 124).
+      hoverEngine: { share: 0.2, page: 124 },
       // Power amplifiers round up to a whole ton, one for each 10 tons of energy weapons (p. 124).
       amplifierStep: 1,
       armorCap: false,

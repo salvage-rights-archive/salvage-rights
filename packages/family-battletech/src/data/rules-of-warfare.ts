@@ -305,6 +305,7 @@ export const RULES_OF_WARFARE: EditionDiff = {
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
       // The vehicle rules' own pages (design 2.4), settled one by one so the walk does not look for them in the (empty) page map.
       "vehicle.ammoLot.page": 109,
+      "vehicle.hoverEngine.page": 108,
       "vehicle.heatSinkField.page": 109,
       "vehicle.mechOnly.0.page": 101,
       "vehicle.mechOnly.1.page": 112,
@@ -378,6 +379,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
       engines: ["ice", "standard", "xl", "xl-clan"],
       armor: ["standard", "ferro-fibrous", "ferro-fibrous-clan"],
       engineShare: { xl: 0.5, "xl-clan": 0.5 },
+      // The Vehicle Table prints the hovercraft's Minimum Engine Weight, 20 % of hovercraft tonnage (p. 108).
+      hoverEngine: { share: 0.2, page: 108 },
       amplifierStep: 0.1,
       armorCap: false,
       ballistic: ["vehicle-flamer"],

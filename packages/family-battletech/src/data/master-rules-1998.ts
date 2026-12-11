@@ -237,6 +237,8 @@ export const MASTER_RULES_1998: EditionDiff = {
       "vehicle.checkPages.turret": 120,
       "vehicle.checkPages.type-vtol-turret": 120,
       "vehicle.heatSinkField.page": 120,
+      // The Vehicle Table (p. 118) prints the hovercraft's Minimum Engine Weight; Revised prints its Vehicle Table on p. 127.
+      "vehicle.hoverEngine.page": 118,
       // The nine suits the Revised book adds have no price row in the 1998 book's Infantry Costs Table (p.137), so they have none here either.
       "cost.units.suits.sylph": "absent",
       "cost.units.suits.undine": "absent",
