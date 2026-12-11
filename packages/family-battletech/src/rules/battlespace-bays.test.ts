@@ -25,13 +25,11 @@ const figures = (parts: ReturnType<typeof part>[]) => {
 };
 
 describe("the Master Weapons Table as data", () => {
-  it("holds the three printed pages", () => {
+  it("holds the three printed pages, keeps rows read on both scans, and points every bay weapon at a row of the equipment catalog", async () => {
     const count = (page: number) =>
       BS_WEAPONS.filter((w) => w.page === page).length;
     expect([count(69), count(70), count(71)]).toEqual([35, 45, 19]);
-  });
-
-  it("keeps rows read on both scans", () => {
+    // Rows read on both scans.
     expect(bsWeaponById("clan-er-large-laser")).toMatchObject({
       heat: 12,
       fireFactor: 1,
@@ -47,9 +45,7 @@ describe("the Master Weapons Table as data", () => {
       maxRange: "long",
       capital: true,
     });
-  });
-
-  it("points every bay weapon at a row of the equipment catalog", async () => {
+    // Every bay weapon points at a row of the equipment catalog.
     const catalog = await loadCatalog();
     const ids = new Set(
       Object.values(catalog).flatMap((list) =>
@@ -84,13 +80,11 @@ describe("a bay built from weapons: the Rulebook's Carrier example", () => {
     expect(figures(parts)).toBe(expected);
   });
 
-  it("adds 75 percent for a weapon marked as firing fewer than 10 shots, rounding halves up", () => {
+  it("adds 75 percent for a weapon marked as firing fewer than 10 shots, rounding halves up, and builds a line with the printed figures", () => {
     expect(figures([part("clan-er-large-laser", 2, true)])).toBe("24 2/2/2/2");
     expect(figures([part("clan-er-large-laser", 2)])).toBe("24 2/2/2/2");
     expect(figures([part("clan-ultra-ac-20", 1, true)])).toBe("14 2/2/-/-");
-  });
-
-  it("builds a line with the printed figures", () => {
+    // A built line carries the printed figures.
     const line = bsBuiltBay("Nose", [part("clan-er-large-laser", 5)]);
     expect([line.arc, line.weaponClass, line.heat, line.s, line.e]).toEqual([
       "Nose",
@@ -111,7 +105,7 @@ describe("the checks of a built bay", () => {
     return record;
   };
 
-  it("names an unknown weapon, and a mix of classes, and a ninth weapon", () => {
+  it("names an unknown weapon, and a mix of classes, and a ninth weapon, and leaves a bay copied from the Sourcebook alone", () => {
     const record = dropship();
     const bs = record.bs;
     if (bs === undefined) throw new Error("no section");
@@ -130,9 +124,7 @@ describe("the checks of a built bay", () => {
     expect(text).toMatch(/no-such/);
     expect(text).toMatch(/class/i);
     expect(text).toMatch(/8/);
-  });
-
-  it("leaves a bay copied from the Sourcebook alone", () => {
+    // A bay copied from the Sourcebook is left alone.
     expect(
       checkBattleSpace(dropship()).filter((f) => f.check === "bs-bay"),
     ).toEqual([]);
@@ -166,12 +158,10 @@ describe("the Carrier's two lasers", () => {
 });
 
 describe("the cost steps", () => {
-  it("holds the 37 rows of the Construction Cost Table and the five labor kinds", () => {
+  it("holds the 37 rows of the Construction Cost Table and the five labor kinds, and prices a ready-made DropShip", () => {
     expect(BS_COST_ROWS).toHaveLength(37);
     expect(Object.keys(BS_LABOR)).toHaveLength(5);
-  });
-
-  it("prices a ready-made DropShip", () => {
+    // A ready-made DropShip is priced.
     const record = bsRecordOf(
       BS_CATALOG.find((d) => d.name === "Fury") ?? BS_CATALOG[0]!,
     );
