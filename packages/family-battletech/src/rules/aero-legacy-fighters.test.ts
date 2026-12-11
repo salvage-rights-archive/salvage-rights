@@ -54,6 +54,14 @@ describe("Manual 1987 and Compendium 1990 fighters: figures", () => {
     expect(vstolTons(fighter(MANUAL))).toBe(0);
   });
 
+  it.each(["aerotech2", "aerotech2-revised"])("%s: VSTOL equipment is 5 percent of the mass (errata v1.2, Revised p. 65), on a conventional fighter only, and costs 5,000 a ton", (id) => {
+    const conv = fighter(id, { unitType: "conventional-fighter", tons: 25, safeThrust: 4, vstol: true } as Partial<AeroRecord>);
+    expect(vstolTons(conv)).toBe(1.5);
+    expect(lineOf(conv, "VSTOL equipment")).toBe(7_500);
+    expect(vstolTons(fighter(id, { vstol: true } as Partial<AeroRecord>))).toBe(0);
+    expect(aeroCost(conv, catalog)?.unpriced.map((u) => u.name)).not.toContain("VSTOL equipment");
+  });
+
   it("the weapon lists: the Manual has AeroTech's 17 weapons, the Compendium its own", () => {
     expect(aeroWeaponOffered(MANUAL, "medium-laser-is")).toBe(true);
     expect(aeroWeaponOffered(MANUAL, "gauss-rifle-is")).toBe(false);
