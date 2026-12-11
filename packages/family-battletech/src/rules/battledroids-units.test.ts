@@ -5,6 +5,7 @@
 // listing text ships. Figures from `edition-battledroids-1984-audit.md` sections 2 and 4; plan `battledroids-plan.md`, task 3.
 import { beforeAll, describe, expect, it } from "vitest";
 import { BATTLEDROIDS_SHEETS } from "../data/battledroids-units";
+import { isPrintCorrection } from "../data/print-correction";
 import { rulesetOf } from "../data/rulesets";
 import { battledroidsReadyMechs, readyMadeOf } from "./battledroids-ready-made";
 import type { Catalog } from "./catalog";
@@ -91,7 +92,8 @@ const CARDS: readonly Card[] = [
   CARD(17, "Marauder", "MAD-3R", 75, 4, 6, 0, 0, 16, 6, ["Vlar", 300, 19], 184, 11.5,
     { HD: { front: 9 }, CT: { front: 35, rear: 16 }, LT: { front: 16, rear: 8 }, RT: { front: 16, rear: 8 }, LA: { front: 22 }, RA: { front: 22 }, LL: { front: 16 }, RL: { front: 16 } },
     ["ppc-is@RA", "ppc-is@LA", "medium-laser-is@RA", "medium-laser-is@LA", "ac-5-is@RT", "ammo-ac-5-is@LT"]),
-  CARD(17, "Rifleman", "RFL-3N", 60, 4, 6, 0, 0, 10, 0, ["VOX", 260, 13.5], 120, 7.5,
+  // The listing prints "VOX 260" at 13.5 tons; the stored engine is the 240 the rule gives (p. 3), the Pitban of 11.5 tons (p. 23): see the corrections below.
+  CARD(17, "Rifleman", "RFL-3N", 60, 4, 6, 0, 0, 10, 0, ["Pitban", 240, 11.5], 120, 7.5,
     { HD: { front: 6 }, CT: { front: 22, rear: 4 }, LT: { front: 15, rear: 2 }, RT: { front: 15, rear: 2 }, LA: { front: 15 }, RA: { front: 15 }, LL: { front: 12 }, RL: { front: 12 } },
     ["large-laser-is@RA", "large-laser-is@LA", "ac-5-is@RA", "ac-5-is@LA", "ammo-ac-5-is@CT"]),
 ];
@@ -134,15 +136,16 @@ describe("the ten ready-made Battledroids (pp. 16-17)", () => {
     for (const card of CARDS) {
       const mech = mechOf(card.model);
       const [maker, printed, tons] = card.engine;
-      // Sixty tons at four walking MP needs a 240 engine, so the Rifleman's printed 260 is the one figure the rule cannot keep (see the slips below).
-      const rating = card.model === "RFL-3N" ? 240 : printed;
+      // Sixty tons at four walking MP needs a 240 engine: the Rifleman's printed 260 is corrected to it (see the corrections below), so every card's
+      // engine is the stored one.
+      const rating = printed;
       expect([card.model, mech.tons, mech.chassis.engine.type, mech.chassis.engine.rating, mech.chassis.heatSinks], card.model).toEqual([
         card.model, card.tons, "standard", rating, { type: "single", count: card.sinks },
       ]);
-      // The engine name is the Engine Table's for the rating, and its tons are the listing's, but for the Rifleman's slip.
-      if (card.model !== "RFL-3N") expect([card.model, rulesetOf(EDITION).rules?.engineMakers?.[rating]], card.model).toEqual([card.model, maker]);
+      // The engine name is the Engine Table's for the rating, and its tons are the listing's.
+      expect([card.model, rulesetOf(EDITION).rules?.engineMakers?.[rating]], card.model).toEqual([card.model, maker]);
       const engineLine = weights(mech, catalog.factsOf).lines.find((row) => row.label === "Engine");
-      expect([card.model, engineLine?.tons], card.model).toEqual([card.model, card.model === "RFL-3N" ? 11.5 : tons]);
+      expect([card.model, engineLine?.tons], card.model).toEqual([card.model, tons]);
       // Walking MP is the rating over the tonnage; running is one and a half times it, rounded up; the jets weigh a half ton each.
       const line = weights(mech, catalog.factsOf).lines;
       const jets = mech.mounts.filter((mount) => mount.equipmentId === "jump-jet-is");
@@ -189,7 +192,7 @@ describe("the ten ready-made Battledroids (pp. 16-17)", () => {
       "GRF-1N": 55, "ARC-2R": 70, "SHD-2H": 55, "WHM-6R": 70, "PXH-1K": 45, "MAD-3R": 75,
       // The Stinger's 69 printed boxes need 4.5 tons, not the 4 it prints; it and the Wasp add to 21 tons against 20; the Crusader to 64.5 against 65.
       "STG-3R": 21.5, "WSP-1A": 21, "CRD-3R": 64.5,
-      // The Rifleman's listing adds to 60 with the 260 engine it names; 60 tons at four walking MP takes a 240, which weighs 2 tons less.
+      // The Rifleman's listing adds to 60 with the 260 engine it names; 60 tons at four walking MP takes a 240 (corrected), which weighs 2 tons less.
       "RFL-3N": 58,
     });
     // The slips are our words, each naming the figure the sheet prints and the figure its own sum gives.
@@ -205,6 +208,9 @@ describe("the ten ready-made Battledroids (pp. 16-17)", () => {
     expect(slip("RFL-3N")).toContain("13.5");
     expect(slip("RFL-3N")).toContain("240");
     expect(slip("RFL-3N")).toContain("Magna");
+    // The Rifleman's engine is a correction (it carries the note); the Stinger, the Wasp and the Crusader are undetermined or allowed and stay as printed.
+    expect(designOf("RFL-3N")?.slips?.every(isPrintCorrection)).toBe(true);
+    for (const model of ["STG-3R", "WSP-1A", "CRD-3R"]) expect(designOf(model)?.slips?.some(isPrintCorrection), model).toBe(false);
     // A design whose figures add up has no slip.
     for (const model of ["GRF-1N", "ARC-2R", "SHD-2H", "WHM-6R", "PXH-1K", "MAD-3R"]) expect([model, designOf(model)?.slips], model).toEqual([model, undefined]);
   });

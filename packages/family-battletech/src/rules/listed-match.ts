@@ -86,13 +86,14 @@ export function matchListedSuit(record: BaRecord, editionId: string, catalog: Ca
   else differs.push(`Armor: the file has ${String(record.armor.points)} points; the book's suit has ${String(suit.armor)}.`);
   if (record.armor.type !== "standard" && suit.stealth === undefined) differs.push("Armor type: the file's armor is not standard; the book's suit has no special armor.");
 
-  const listedMove = suitMoveText(suit);
+  const listedMove = suitMoveText(suit, editionId);
   const { kind, mp } = record.motive;
   const fileMove = suitMoveText({
     ...suit,
     move: { ground: record.ground, ...(kind === "jump" ? { jump: mp } : {}), ...(kind === "umu" ? { submerged: mp, mode: "underwater" as const } : {}), ...(kind === "vtol" ? { mode: "vtol" as const } : {}) },
   });
-  if (fileMove === listedMove) matched.push(`Movement: ${listedMove}.`);
+  // Compared as the figures are: the 1998 wording of the standard row drops the ground 1, and is only how the figure is shown.
+  if (fileMove === suitMoveText(suit)) matched.push(`Movement: ${listedMove}.`);
   else differs.push(`Movement: the file has ${fileMove}; the book's suit has ${listedMove}.`);
 
   // The weapon set: the suit's only one, or the one the file carries whole (the largest, where it carries more than one).

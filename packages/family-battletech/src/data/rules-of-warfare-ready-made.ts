@@ -161,7 +161,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     tons: 50, motive: "tracked", cruise: 5, turret: true, turretTons: 1, engine: { type: "ice", rating: 0 }, structure: "standard", armorType: "standard", heatSinks: { type: "single", count: 0 },
     armor: { f: 20, l: 18, r: 18, b: 20, t: 20 },
     mounts: [["ac-5-is", "t"], ["ammo-ac-5-is", "body"], ["machine-gun-is", "f"], ["ammo-machine-gun-is", "body", 1, 0.5]],
-    slips: ["A turret of 1.0 ton: the sample sheet in the Compendium (p. 109) prints 0.8, the unrounded tenth of the 8-ton autocannon, and the readout page prints 1."],
+    slips: [corrected("The Compendium's sample sheet (p. 109) prints the turret at 0.8 ton, the unrounded tenth of the 8-ton autocannon; the rule (p. 108) takes a tenth of the turret's weapon tons and rounds it up to the half ton, which gives 1.0, and only 1.0 makes the parts add to 50. The record stores 1.0, as CityTech's readout page (p. 85) prints it.")],
   },
   {
     id: idOf("Hetzer"), family: "vehicle", book: CT, page: 86, chassis: "Hetzer", model: "", techBase: "inner-sphere",
@@ -238,7 +238,10 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     armor: { HD: 9, CT: { front: 27, rear: 8 }, LT: { front: 22, rear: 7 }, RT: { front: 22, rear: 7 }, LA: 17, RA: 17, LL: 23, RL: 23 },
     mounts: [["jump-jet-clan", "CT"], ["jump-jet-clan", "RL", 2], ["jump-jet-clan", "LL", 2]],
     pods: [["lb-10-x-ac-clan", "LA"], ["ammo-lb-10-x-clan", "LA"], ["streak-srm-6-clan", "LT"], ["ammo-streak-srm-6-clan", "RT", 2], ["er-ppc-clan", "RA"]],
-    slips: ["The fixed 42.5 tons and five jump jets (5 tons) leave 22.5 tons, and the pod list adds to 22; the page prints 22.75 tons of pod space. The design comes to 69.5 tons against its 70: the pod list is kept and the half ton is a note, not an error."],
+    slips: [
+      corrected("The page prints 22.75 tons of pod space; the fixed 42.5 tons and the five jump jets (5 tons) leave 22.5 of the chassis's 70, so 22.5 is the pod space the record carries."),
+      "The pod list adds to 22 tons, half a ton under that pod space, so the design comes to 69.5 tons against its 70. The rules do not say which pod is the missing half ton, so the pod list is kept as printed and the half ton is a note, not an error.",
+    ],
   },
 ];
 

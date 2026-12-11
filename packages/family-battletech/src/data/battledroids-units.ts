@@ -49,7 +49,7 @@ export const BATTLEDROIDS_READY_MADE: readonly BattledroidSpec[] = [
       boxes: { HD: { front: 9 }, CT: { front: 10, rear: 4 }, LT: { front: 7, rear: 2 }, RT: { front: 7, rear: 2 }, LA: { front: 6 }, RA: { front: 6 }, LL: { front: 8 }, RL: { front: 8 } },
     },
     mounts: [["medium-laser-is", "RA"], ["machine-gun-is", "RA"], ["machine-gun-is", "LA"], ["ammo-machine-gun-is", "CT"]],
-    slips: ["The listing prints 20 tons, but its own figures add to 21: its 69 armor boxes are more than the 64 points its 4 tons of armor prints, and the rest of the sheet comes to 20 tons with 1 ton to spare (audit s. 3.6)."],
+    slips: ["The listing prints 20 tons, but its own figures add to 21: its 69 armor boxes are more than the 64 points its 4 tons of armor prints, and the rest of the sheet comes to 20 tons with 1 ton to spare (audit s. 3.6). The rules do not say which figure is the slip (the boxes, the armor tons or a part), so it is undetermined and the print is kept."],
   },
   {
     // A PPC in the right arm, an LRM 10 and its two tons of rounds in the right torso; six jump jets.
@@ -116,7 +116,7 @@ export const BATTLEDROIDS_READY_MADE: readonly BattledroidSpec[] = [
       boxes: { HD: { front: 6 }, CT: { front: 10, rear: 4 }, LT: { front: 7, rear: 2 }, RT: { front: 7, rear: 2 }, LA: { front: 6 }, RA: { front: 6 }, LL: { front: 7 }, RL: { front: 7 } },
     },
     mounts: [["medium-laser-is", "RA"], ["srm-2-is", "LL"], ["ammo-srm-2-is", "CT"]],
-    slips: ["The listing prints 20 tons, but its own figures add to 21, as the Stinger's do (audit s. 3.6)."],
+    slips: ["The listing prints 20 tons, but its own figures add to 21, as the Stinger's do (audit s. 3.6). The rules do not say which part is the slip, so it is undetermined and the print is kept."],
   },
   {
     // An LRM 15 in each arm with a ton of rounds each in the side torsos, an SRM 6 in each leg, a medium laser and a machine gun in each arm.
@@ -130,7 +130,7 @@ export const BATTLEDROIDS_READY_MADE: readonly BattledroidSpec[] = [
       ["lrm-15-is", "RA"], ["lrm-15-is", "LA"], ["ammo-lrm-15-is", "RT"], ["ammo-lrm-15-is", "LT"], ["srm-6-is", "RL"], ["srm-6-is", "LL"], ["ammo-srm-6-is", "CT"],
       ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["machine-gun-is", "RA"], ["machine-gun-is", "LA"], ["ammo-machine-gun-is", "CT"],
     ],
-    slips: ["The listing prints 65 tons, but its own figures add to 64.5: its parts come to half a ton less than the tonnage it prints (audit s. 3.6)."],
+    slips: ["The listing prints 65 tons, but its own figures add to 64.5: its parts come to half a ton less than the tonnage it prints (audit s. 3.6). The book bars only a total over the tonnage, so this is no error and the print stands."],
   },
   {
     // A PPC and a medium laser in each arm, the autocannon in the right torso and its rounds in the left.
@@ -145,13 +145,13 @@ export const BATTLEDROIDS_READY_MADE: readonly BattledroidSpec[] = [
   {
     // A large laser and an autocannon in each arm, the rounds in the centre torso.
     page: 17, chassis: "Rifleman", model: "RFL-3N", tons: 60, walk: 4, jump: 0, heatSinks: 10,
-    engine: { maker: "VOX", rating: 260, tons: 13.5 },
+    engine: { maker: "Pitban", rating: 240, tons: 11.5 },
     armor: {
       factor: 120, tons: 7.5,
       boxes: { HD: { front: 6 }, CT: { front: 22, rear: 4 }, LT: { front: 15, rear: 2 }, RT: { front: 15, rear: 2 }, LA: { front: 15 }, RA: { front: 15 }, LL: { front: 12 }, RL: { front: 12 } },
     },
     mounts: [["large-laser-is", "RA"], ["large-laser-is", "LA"], ["ac-5-is", "RA"], ["ac-5-is", "LA"], ["ammo-ac-5-is", "CT"]],
-    slips: ["The listing names a VOX 260 engine at 13.5 tons, but 60 tons at 4 walking MP takes a 240 engine, which weighs 11.5 tons, and the book's Engine Table has no VOX 260: 260 is a Magna. The listing's own figures add to 60 tons only with the 260 it prints (audit s. 3.3 and 3.6)."],
+    slips: [corrected("The listing names a VOX 260 engine at 13.5 tons. A droid's engine rating is its tonnage times its walking MP (p. 3), so 60 tons at 4 MP takes a 240, the Pitban of 11.5 tons in the Engine Table (p. 23), which has no VOX 260 (260 is a Magna). The record stores the 240, so its parts come to 58 of the 60 tons; the book bars only a total over the tonnage (audit s. 3.3 and 3.6).")],
   },
 ];
 
@@ -202,7 +202,7 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
       ["ammo-lrm-5-is", "RT"], ["ammo-machine-gun-is", "LT"]],
     slips: [
       corrected("The page's armor split puts 28 on each arm and 0 on the head: 28 is more than the 20 its 10 boxes allow, and the sheet's own diagram leaves the head's 9 open. The record uses 20 and 9, which with the page's other figures give the 192 points and 12 tons it allots (audit s. 3.6)."),
-      "The page gives the machine gun 1 ton for 100 shots; the Weapons Table gives 200 shots a ton (audit s. 3.6). The record keeps the ton.",
+      corrected("The page gives the machine gun 1 ton of rounds for 100 shots; the Weapons Table (p. 20) gives 200 shots a ton, and only the full ton makes the parts add to the 60 tons. The record stores the ton, which holds 200 shots (audit s. 3.6)."),
     ],
   },
   {
@@ -259,7 +259,7 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
       ["ammo-srm-2-is", "RT"], ["machine-gun-is", "RT", 2, true], ["ammo-machine-gun-is", "RT"]],
     slips: [
       "The sheet prints 65 tons, but its own figures add to 64: its parts come to one ton less than the tonnage it prints.",
-      "Its 29 armor boxes on each leg are one more than twice the 14 structure boxes of a 65-ton leg allow.",
+      "Its 29 armor boxes on each leg are one more than twice the 14 structure boxes the printed table gives a 65-ton leg. The book's own Merlin text reads a 60-ton leg as 14 where the table says 15, so the table's 60 and 65 rows may be swapped (a 65-ton leg of 15 would allow 30); the rules do not settle which, so this is undetermined and the print is kept.",
     ],
   },
   {
@@ -314,13 +314,13 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
     chassis: "Goliath", model: "GOL-1H", tons: 80, walk: 4, jump: 0, heatSinks: 13,
     engine: { maker: "Pitban", rating: 320, tons: 22.5 },
     armor: {
-      factor: 296, tons: 18.5,
-      boxes: { HD: { front: 12 }, CT: { front: 50, rear: 40 }, LT: { front: 30, rear: 27 }, RT: { front: 30, rear: 27 }, FLL: { front: 20 }, FRL: { front: 20 }, RLL: { front: 20 }, RRL: { front: 20 } },
+      factor: 293, tons: 18.5,
+      boxes: { HD: { front: 9 }, CT: { front: 50, rear: 40 }, LT: { front: 30, rear: 27 }, RT: { front: 30, rear: 27 }, FLL: { front: 20 }, FRL: { front: 20 }, RLL: { front: 20 }, RRL: { front: 20 } },
     },
     mounts: [["ppc-is", "CT"], ["lrm-10-is", "RT"], ["lrm-10-is", "LT"], ["ammo-lrm-10-is", "CT", 2], ["machine-gun-is", "CT", 2], ["ammo-machine-gun-is", "CT"]],
     slips: [
-      "The sheet gives the head 12 armor points; a head holds at most 9, twice its 3 structure boxes plus three (p. 25).",
-      "It places 8 equipment boxes in the center torso (the PPC's 3, two tons of rounds 2, two machine guns 2 and their ton 1); the center torso of the chart has 2 open once the engine and the gyro are in, so the rest stands past its last cell.",
+      corrected("The sheet gives the head 12 armor points and prints an armor factor of 296; a head holds at most 9, twice its 3 structure boxes plus three (p. 25). The record stores 9 on the head, so its boxes add to 293, which its 18.5 tons of armor hold. The 3 points are not moved to another location, because the sheet does not say where they would go."),
+      "It places 8 equipment boxes in the center torso (the PPC's 3, two tons of rounds 2, two machine guns 2 and their ton 1); the center torso of the chart has 2 open once the engine and the gyro are in, so the rest stands past its last cell. The rules do not say which items belong elsewhere, so this slip is undetermined and the print is kept.",
     ],
   },
   {
