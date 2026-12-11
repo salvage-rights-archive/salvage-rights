@@ -796,6 +796,16 @@ export function magazineEditionsOf(year: number): { canon: string[]; apocryphal:
   return { canon, apocryphal };
 }
 
+/** Where a design is canon and where it is apocryphal. A Land-Air 'Mech printed after every FASA-era book that builds one (the Compendium of 1990 is the last, the Total Warfare and BCR/TM rules the next) is
+ * offered as canon by the nearest FASA-era books that build it, going back from its year (owner ruling 2026-12-11), and as apocryphal by the newer books that build it. Any other design follows its year. */
+export function magazineEditionsFor(spec: MagazineSpec): { canon: string[]; apocryphal: string[] } {
+  const base = magazineEditionsOf(issueYear(spec.issue));
+  if (spec.family !== "mech" || spec.configuration !== "lam" || base.canon.some((id) => partOffered("configuration", "lam", id, "standard"))) return base;
+  const all = magazineEditionsOf(0);
+  const builds = (id: string): boolean => partOffered("configuration", "lam", id, "standard");
+  return { canon: all.canon.filter(builds), apocryphal: all.apocryphal.filter(builds) };
+}
+
 /** Whether a book can build the design's body: every chassis part past the standard biped's, and every item its list does not lack. A design is hidden, not flagged, where it cannot. */
 const buildsMech = (spec: MagazineMechSpec, editionId: string, level: "standard" | "licensed-noncanon"): boolean => {
   const parts: [string, string | undefined][] = [
@@ -820,8 +830,7 @@ const buildsVehicleParts = (spec: MagazineVehicleSpec, editionId: string, level:
 export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
   const out: ReadyMadeDesign[] = [];
   for (const spec of ALL_MAGAZINE_DESIGNS) {
-    const year = issueYear(spec.issue);
-    const { canon, apocryphal } = magazineEditionsOf(year);
+    const { canon, apocryphal } = magazineEditionsFor(spec);
     const reached = canon.includes(editionId);
     const isCanon = reached && !(spec.family === "mech" && spec.apocryphal === true);
     if (!reached && !apocryphal.includes(editionId)) continue;

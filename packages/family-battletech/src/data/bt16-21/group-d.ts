@@ -4,7 +4,7 @@
 import type { EquipmentGroup } from "../../rules/catalog";
 import type { MagazineSpec } from "../battletechnology-designs";
 import { battletechnologyBook } from "../battletechnology-books";
-import { corrected } from "../print-correction";
+import { corrected, undetermined } from "../print-correction";
 
 /** The designs of this slice, as the stat blocks print them. */
 export const DESIGNS: readonly MagazineSpec[] = [
@@ -60,8 +60,9 @@ export const DESIGNS: readonly MagazineSpec[] = [
     slips: [
       corrected("the record sheet ticks the internal combustion engine box; the stat block, the engine's name and its weight say an extralight fusion engine, which the record carries (a combustion engine has no extralight kind)"),
       corrected("the sheet prints no heat sinks; a fusion engine carries ten free, which the record carries"),
-      "The print gives an engine rating of 140 and a cruising speed of 9 (97 kph) with a flank of 14; a hover vehicle of 35 tons needs a far larger engine for 9, and the 140 gives about 2. The rules do not say which figure is the slip, so it is undetermined: the speed is kept as printed, the engine follows from it, and the weight check reports the parts over the 35 tons (the print's own parts add to 34.4).",
-      "The sheet prints an armor factor of 104 (116) for 6.5 tons of ferro-fibrous armor, which holds 116 points; its locations add to 110. The rules do not say which is the slip, so it is undetermined and the printed locations are kept.",
+      corrected("the sheet prints an engine rating of 140 with a cruising speed of 9 (97 kph) and a flank of 14, and the rating is right: 9 MP of a 35-ton hover vehicle need 9 x 35 less the hover suspension factor of 175, which is 140, and the record derives it. The sheet weighs that extralight fusion engine at 3.75 tons; the rules give a hover vehicle an engine of at least a fifth of its weight, 7.0 tons, which the record carries"),
+      undetermined("with the rules' engine the parts come to over the 35 tons the sheet prints (its own lines add to 34.4). The rules do not say which other part is the slip, so no figure is invented to make up the weight, and the weight check reports it."),
+      undetermined("the sheet prints an armor factor of 104 (116) for 6.5 tons of armor: 104 is what 6.5 tons of standard armor hold and 116 what the same tons of ferro-fibrous armor hold, so the pair is the rules' own. Its locations add to 110, six short of the 116. The rules do not say where the six points go, so the printed locations are kept."),
     ],
   },
   {
@@ -73,8 +74,9 @@ export const DESIGNS: readonly MagazineSpec[] = [
       "The record sheet's movement type reads Track while its lift equipment (3.0 tons), the text and the A5 say hover; the rules do not say which is the slip, so it is undetermined and hover is taken.",
       corrected("the record sheet ticks the internal combustion engine box; the stat block, the engine's name and its weight say an extralight fusion engine, which the record carries"),
       corrected("the sheet prints no heat sinks; a fusion engine carries ten free, which the record carries"),
-      "The print gives an engine rating of 140 and a cruising speed of 9 (flank 14); a hover vehicle of 35 tons needs a far larger engine for 9, and the 140 gives about 2. The rules do not say which figure is the slip, so it is undetermined: the speed is kept as printed, the engine follows from it, and the weight check reports the parts over the 35 tons (the print's own parts add to 33.4).",
-      "The sheet prints an armor factor of 104 (116) for 6.5 tons of ferro-fibrous armor, which holds 116 points; its locations add to 110. The rules do not say which is the slip, so it is undetermined and the printed locations are kept.",
+      corrected("the sheet prints an engine rating of 140 with a cruising speed of 9 and a flank of 14, and the rating is right: 9 MP of a 35-ton hover vehicle need 9 x 35 less the hover suspension factor of 175, which is 140, and the record derives it. The sheet weighs that extralight fusion engine at 3.75 tons; the rules give a hover vehicle an engine of at least a fifth of its weight, 7.0 tons, which the record carries"),
+      undetermined("with the rules' engine the parts come to over the 35 tons the sheet prints (its own lines add to 33.4). The rules do not say which other part is the slip, so no figure is invented to make up the weight, and the weight check reports it."),
+      undetermined("the sheet prints an armor factor of 104 (116) for 6.5 tons of armor: 104 is what 6.5 tons of standard armor hold and 116 what the same tons of ferro-fibrous armor hold, so the pair is the rules' own. Its locations add to 110, six short of the 116. The rules do not say where the six points go, so the printed locations are kept."),
     ],
   },
   {

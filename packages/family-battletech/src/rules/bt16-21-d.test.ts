@@ -88,13 +88,19 @@ describe("the Early Years and Lost Issues designs, as printed", () => {
     expect(ragnarok.mounts.filter((mount) => mount.equipmentId === "srm-6-is")).toHaveLength(10);
   });
 
-  it("offers each design from its book's year: the Lost Issues' four from 1992, the Early Years' from 1995, the Sandmans in no list (the Compendium that builds them is older)", () => {
+  it("offers each design from its book's year: the Lost Issues' four from 1992, the Early Years' from 1995, the Sandmans canon in the Compendium (the last FASA-era book that builds a Land-Air 'Mech) and Licensed non-canon in Total Warfare and BCR/TM", () => {
     const names = (edition: string): string[] => magazineListFor(edition).filter((design) => DESIGNS.some((spec) => magazineDesignId(spec) === design.id)).map((design) => design.name);
     expect(names("fourth-edition")).toEqual(["New Gladiator", "Trooper", "Cobra", "Lumberer"]);
-    for (const edition of ["compendium-1990", "manual-1987", "battledroids", "second-edition"]) expect(names(edition), edition).toEqual([]);
+    for (const edition of ["manual-1987", "battledroids", "second-edition"]) expect(names(edition), edition).toEqual([]);
+    expect(names("compendium-1990")).toEqual(["SND-01 Sandman", "SND-02 Sandman"]);
     // The Wisp, Chimera and vehicles come with the books of 1995 and after.
     expect(names("rules-of-warfare")).toEqual(expect.arrayContaining(["CH-1M Chimera", "WS-2P Wisp", "SYH-A5 Sylph", "HLF-M5 Hellfire"]));
-    for (const edition of ALL_EDITIONS) for (const model of ["SND-01", "SND-02"]) expect(names(edition).some((name) => name.startsWith(model)), `${edition} ${model}`).toBe(false);
+    for (const edition of ALL_EDITIONS) {
+      for (const model of ["SND-01", "SND-02"]) expect(names(edition).some((name) => name.startsWith(model)), `${edition} ${model}`).toBe(["compendium-1990", "total-warfare", "bcr-tm"].includes(edition));
+    }
+    const sandman = magazineListFor("total-warfare").find((design) => design.name.startsWith("SND-01"));
+    expect([sandman?.official, sandman?.apocryphal]).toEqual([false, true]);
+    expect(magazineListFor("compendium-1990").find((design) => design.name.startsWith("SND-01"))?.official).not.toBe(false);
   });
 
   it("is OFFICIAL as printed in a FASA-era book that offers it, naming the book and page, and Licensed non-canon with the masthead's year in the current books", () => {
@@ -143,10 +149,10 @@ describe("the Early Years and Lost Issues designs, as printed", () => {
         expect(runChecks(unit, catalog).filter((finding) => finding.level !== "note"), `${edition} ${design.name}`).toEqual([]);
       }
     }
-    // The Sandmans, built under the Compendium, report only that the book of 1990 does not list their rescue pod.
+    // The Sandmans, built under the Compendium, report nothing (the Compendium lists their rescue pod as the Early Years print it).
     for (const model of ["SND-01", "SND-02"]) {
       const found = runChecks(unitOf(model, "Sandman", "compendium-1990") as MechRecord, catalog).filter((finding) => finding.level !== "note");
-      expect(found.map((finding) => [finding.check, finding.message.startsWith("Rescue Pod is not in")]), model).toEqual(found.map(() => ["availability", true]));
+      expect(found, model).toEqual([]);
     }
     // Every slip is a correction or says it is undetermined, where it names a figure (the sheet-level notes are plain).
     const corrections = DESIGNS.flatMap((spec) => spec.slips ?? []).filter(isPrintCorrection);
@@ -167,7 +173,9 @@ describe("the Rescue Pod row", () => {
     for (const id of canon) expect([id, rulesetOf(id).equipment?.get("rescue-pod-is")], id).toEqual([id, { level: "standard", book, page: 65 }]);
     expect(apocryphal).toContain("master-rules-revised");
     expect(apocryphalIn("master-rules-revised").get("rescue-pod-is")?.listed).toEqual({ level: "licensed-noncanon", book, page: 65 });
-    for (const id of ["third-edition", "compendium-1990", "manual-1987"]) expect(rulesetOf(id).equipment?.has("rescue-pod-is") ?? false, id).toBe(false);
+    // The Compendium lists it too, for the Sandmans it carries as canon (the last FASA-era book that builds a Land-Air Mech).
+    for (const id of ["third-edition", "manual-1987"]) expect(rulesetOf(id).equipment?.has("rescue-pod-is") ?? false, id).toBe(false);
+    expect(rulesetOf("compendium-1990").equipment?.get("rescue-pod-is")).toEqual({ level: "standard", book, page: 65 });
     expect(idsOf("battledroids")).toEqual([]);
   });
 });

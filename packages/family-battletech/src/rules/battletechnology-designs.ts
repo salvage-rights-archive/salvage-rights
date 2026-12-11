@@ -12,12 +12,12 @@ import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
 import { rulesetOf } from "../data/rulesets";
-import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, issueYear, magazineDesignId, magazineEditionsOf } from "../data/battletechnology-designs";
-import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
+import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, magazineDesignId, magazineEditionsFor } from "../data/battletechnology-designs";
+import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { battletechnologyBook } from "../data/battletechnology-books";
 
 /** Apocryphal where the edition's book was printed after FASA's licence ended: Licensed non-canon, never OFFICIAL. */
-const isApocryphalIn = (spec: { issue: string; apocryphal?: true }, editionId: string): boolean => spec.apocryphal === true || !magazineEditionsOf(issueYear(spec.issue)).canon.includes(editionId);
+const isApocryphalIn = (spec: MagazineSpec, editionId: string): boolean => spec.apocryphal === true || !magazineEditionsFor(spec).canon.includes(editionId);
 
 const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const book = battletechnologyBook(spec.issue);

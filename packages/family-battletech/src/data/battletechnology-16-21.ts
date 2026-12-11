@@ -27,6 +27,9 @@ export const BATTLETECHNOLOGY_NEW_BOOKS: Record<string, { printing: string; prin
 export const BATTLETECHNOLOGY_NEW_DESIGNS: readonly MagazineSpec[] = [...a.DESIGNS, ...b.DESIGNS, ...c.DESIGNS, ...d.DESIGNS];
 export const BATTLETECHNOLOGY_NEW_ROWS: EquipmentGroup[] = [...a.ROWS, ...b.ROWS, ...c.ROWS, ...d.ROWS];
 
+/** The Sandmans' rescue pod (Early Years p. 65, 1995), listed by the Compendium of 1990 as well: the Sandmans are offered as canon by the last FASA-era book that builds a Land-Air 'Mech (owner ruling 2026-12-11). */
+export const BATTLETECHNOLOGY_BACKDATED_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [["rescue-pod-is", 65, "BattleTechnology: The Early Years"]];
+
 const titleOf = (issue: string): string => BATTLETECHNOLOGY_NEW_ISSUES.find((one) => one.id === issue)?.title ?? `BattleTechnology Issue ${issue}`;
 
 /** The ids of the new rows a 'Mech mounts (a book without vehicle rules lists only these). */

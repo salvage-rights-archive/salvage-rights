@@ -162,7 +162,7 @@ const VEHICLES: readonly MagazineVehicleSpec[] = [
       ["ammo-machine-gun-is", "body", 1.5], ["structural-bracing-is", "body"],
     ],
     slips: [
-      "The article heads the design UBS-1C Interloper; its sheet and the model are URS-12A, which is taken, the heading's UBS-1C being its alias. The text speaks of seven machine guns and eight tons of StarSlab armor; the sheet has six and names the armor Valiant Buckler, and the sheet is taken.",
+      "The article's heading prints UBS-1C for the design; its sheet prints URS-12A, which is the model code; the heading's UBS-1C is printed text of that page, not a second model code. The text speaks of seven machine guns and eight tons of StarSlab armor; the sheet has six and names the armor Valiant Buckler, and the sheet is taken.",
       corrected("the power plant line names an Interstar 175; the sheet's rating is 120, which the 4 cruising MP of a 35-ton wheeled vehicle give, and which weighs the 8.0 tons the sheet prints"),
       corrected("the sheet weighs the controls at 1.75 tons and the turret at 0.75; the rules take each up to the half ton, 2.0 and 1.0, which the record carries"),
       undetermined("with those weights the parts come to half a ton over the 35 tons the sheet prints (its own lines add to exactly 35.0), and the weight check reports it. The rules do not say which other part is the slip, so no figure is invented to make up the half ton."),
