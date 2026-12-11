@@ -173,6 +173,8 @@ export default function MapBoardPage() {
   const unit = library.find((choice) => choice.key === chosen);
   const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
+  /** The side this seat moves, on a shared table. Null when the board is only on this device. */
+  const ownSide: 0 | 1 | null = room === null ? null : room.seat === 1 ? 1 : 0;
 
   // The poll reads the newest board, so it needs the newest map and units without being restarted for each move.
   const unitsRef = useRef(units);
@@ -263,12 +265,12 @@ export default function MapBoardPage() {
       });
   };
 
-  /** Sends the board to the shared table, so the other player sees the move. */
-  const share = (from: HexCoord, to: HexCoord, next: BoardUnit[]): void => {
+  /** Sends the board to the shared table, so the other player sees what changed. */
+  const send = (action: { id: string; target?: string }, next: BoardUnit[]): void => {
     const now = room;
     if (now === null) return;
     const state: ClassicState = { ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])), board: { map: mapRef.current.name, units: next } };
-    void sendAction(now.code, now.token, now.version, { seat: now.seat, id: "move", target: `${String(from.column)},${String(from.row)}>${String(to.column)},${String(to.row)}` }, state)
+    void sendAction(now.code, now.token, now.version, { seat: now.seat, ...action }, state)
       .then((result) => {
         if (result.ok) {
           roomState.current = state;
@@ -329,6 +331,7 @@ export default function MapBoardPage() {
     seatStore.save(result.value.code, result.value.seat, result.value.token);
     roomState.current = state;
     setRoom({ code: result.value.code, seat: result.value.seat, token: result.value.token, version: 1 });
+    setSide(result.value.seat === 1 ? 1 : 0);
     setRoomNote(`Table ${result.value.code} is open. Give the code to the other player.`);
   };
 
@@ -348,6 +351,7 @@ export default function MapBoardPage() {
     seatStore.save(code, result.value.seat, result.value.token);
     roomState.current = result.value.state as ClassicState;
     setRoom({ code, seat: result.value.seat, token: result.value.token, version: result.value.version });
+    setSide(result.value.seat === 1 ? 1 : 0);
     const board = (result.value.state as ClassicState).board;
     if (board !== undefined) {
       const known = maps.find((sample) => sample.name === board.map);
@@ -411,7 +415,16 @@ export default function MapBoardPage() {
       }
       const walker = unitAt(units, moving.column, moving.row);
       if (walker !== undefined) {
+        if (ownSide !== null && walker.side !== ownSide) {
+          setMoving(null);
+          setMoveProblem(`${walker.name} belongs to ${sideName(walker.side)}. Your seat moves ${sideName(ownSide)}.`);
+          return;
+        }
         if (held !== undefined) {
+          if (ownSide !== null && held.side !== ownSide) {
+            setMoveProblem(`${held.name} belongs to ${sideName(held.side)}. Your seat moves ${sideName(ownSide)}.`);
+            return;
+          }
           setMoving({ column: held.column, row: held.row });
           setMoveProblem(null);
           return;
@@ -423,7 +436,7 @@ export default function MapBoardPage() {
         }
         const next = moveUnit(units, walker, place, step);
         keep(next);
-        share(moving, place, next);
+        send({ id: "move", target: `${String(moving.column)},${String(moving.row)}>${String(place.column)},${String(place.row)}` }, next);
         setMoving(null);
         setMoveProblem(null);
         return;
@@ -459,8 +472,13 @@ export default function MapBoardPage() {
       return;
     }
 
-    // With nothing chosen, a hex that holds a unit picks it for a move.
+    // With nothing chosen, a hex that holds a unit picks it for a move. A seat moves only its own side.
     if (held !== undefined) {
+      if (ownSide !== null && held.side !== ownSide) {
+        setMoving(null);
+        setMoveProblem(`${held.name} belongs to ${sideName(held.side)}. Your seat moves ${sideName(ownSide)}.`);
+        return;
+      }
       setMoving({ column: held.column, row: held.row });
       setMoveProblem(null);
     }
@@ -594,16 +612,19 @@ export default function MapBoardPage() {
           <select
             id="unit-side"
             value={String(side)}
+            disabled={ownSide !== null}
             onChange={(event) => {
               setSide(Number(event.target.value) === 1 ? 1 : 0);
               setBoardProblem(null);
             }}
           >
-            {map.deploy.map((zone, index) => (
-              <option key={zone.name} value={String(index)}>
-                {zone.name}
-              </option>
-            ))}
+            {map.deploy.map((zone, index) =>
+              ownSide === null || index === ownSide ? (
+                <option key={zone.name} value={String(index)}>
+                  {zone.name}
+                </option>
+              ) : null,
+            )}
           </select>
         </p>
         <p>
@@ -632,9 +653,13 @@ export default function MapBoardPage() {
             {units.map((held, index) => {
               const where = `column ${String(held.column)}, row ${String(held.row)}`;
               const pickedUnit = moving !== null && moving.column === held.column && moving.row === held.row;
+              const mine = ownSide === null || held.side === ownSide;
               return (
                 <li key={`${String(held.column)},${String(held.row)}`}>
                   {`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held))}/${String(held.move)}.`}{" "}
+                  {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
+                  {mine && (
+                  <>
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
@@ -679,6 +704,8 @@ export default function MapBoardPage() {
                   >
                     Remove
                   </button>
+                  </>
+                  )}
                 </li>
               );
             })}
@@ -690,7 +717,9 @@ export default function MapBoardPage() {
               type="button"
               className="bt-button bt-button--secondary"
               onClick={() => {
-                keep(resetMovement(units));
+                const next = resetMovement(units);
+                keep(next);
+                send({ id: "newTurn" }, next);
                 setMoveProblem(null);
               }}
             >

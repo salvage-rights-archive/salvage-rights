@@ -355,6 +355,47 @@ describe("the Classic map board page", () => {
     expect(table.sent[0]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 1 });
   });
 
+  it("lets a seat move only its own side on a shared table", async () => {
+    const blue = map.deploy[1].hexes[0]!;
+    held.boards.set(map.name, [
+      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 1, column: blue.column, row: blue.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 },
+    ]);
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+
+    // The seat is Red, so the Blue unit is not this player's to move.
+    fireEvent.click(container.querySelector(`[data-hex="${String(blue.column)},${String(blue.row)}"]`) as Element);
+    expect(within(container).getByText("Marauder MAD-3R belongs to Blue. Your seat moves Red.")).toBeTruthy();
+    expect(within(container).getByText(/The other side's unit: your seat moves Red\./)).toBeTruthy();
+    expect(within(container).queryByRole("button", { name: "Move Marauder MAD-3R" })).toBeNull();
+    expect(table.sent).toHaveLength(0);
+  });
+
+  it("sends a new turn to the shared table, so both boards get the points back", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row + 1)}"]`) as Element);
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(1);
+    });
+
+    fireEvent.click(within(container).getByRole("button", { name: "New turn: give every unit its movement points" }));
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(2);
+    });
+    expect(table.sent[1]?.action).toEqual({ seat: 0, id: "newTurn" });
+    expect(table.sent[1]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 0 });
+  });
+
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
     held.boards.set(map.name, [
       { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0 },
