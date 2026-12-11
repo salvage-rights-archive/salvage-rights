@@ -1,4 +1,5 @@
 import { beforeAll, describe, expect, it } from "vitest";
+import { eachRow } from "./each-row";
 import { ABOM_TYPES } from "../data/gothic";
 import { loadCatalog, mountableOn, type Catalog } from "./catalog";
 import { checkAbomination, checkForce, clusterColumn, conditionEffect, creatureFor, damageModifier, initiativeModifiers, launcherTubes, mobHobbleModifier, newAbominationUnit, newForceMech, newForceUnit, stackCheck, stumbleTarget, unitStats, withDefaults } from "./abomination";
@@ -24,7 +25,7 @@ describe("Abomination weapons in the catalog", () => {
 
 describe("the ten types", () => {
   // Typed from the sheets (PDF index 33 and 34), not from the data: id, class, creatures, pips each, ground, jump, VTOL, Mob, Hobble, Melee.
-  it.each([
+  eachRow([
     ["gnat", "swarmer", 6, 3, 1, 0, 6, 1, 1, 1],
     ["werebeast", "swarmer", 5, 6, 3, 2, 0, 4, 4, 2],
     ["devil", "swarmer", 4, 8, 1, 4, 0, 4, 4, 2],
@@ -56,7 +57,7 @@ describe("play helpers", () => {
     expect([clusterColumn(tubes, 3), clusterColumn(tubes, 2), clusterColumn(undefined, 3)]).toEqual([15, 10, 3]);
   });
 
-  it.each([
+  eachRow([
     [6, 1, 0],
     [4, 1, 0],
     [3, 2, 1],
@@ -99,7 +100,7 @@ describe("forces", () => {
   const unit = (id: string, over: Partial<ReturnType<typeof newForceUnit>> = {}) => ({ ...newForceUnit(`u-${id}`, id), ...over });
   const lookup = { mech: (r: string) => ({ name: r, tons: r === "rec-light" ? 35 : 50 }), unit: (u: string) => u };
 
-  it.each([
+  eachRow([
     { name: "a Handler on a 35-ton 'Mech", mechs: [mech("light", { handler: true })], units: [], expected: ["handler-weight"] },
     { name: "a Handler on a 40-ton 'Mech is fine, three units are fine", mechs: [mech("m", { handler: true })], units: ["a", "b", "c"].map((i) => unit(i, { handlerOf: "m" })), expected: [] },
     { name: "a fourth unit on one Handler", mechs: [mech("m", { handler: true })], units: ["a", "b", "c", "d"].map((i) => unit(i, { handlerOf: "m" })), expected: ["handler-count"] },
@@ -109,7 +110,7 @@ describe("forces", () => {
     expect(checkForce({ mechs, units }, lookup).map((f) => f.check)).toEqual(expected);
   });
 
-  it.each([
+  eachRow([
     { name: "Abominations only", mechs: [], units: [unit("a")], expected: [-4] },
     { name: "an empty force", mechs: [], units: [], expected: [] },
     { name: "a 'Mech beside Abominations lifts the -4", mechs: [mech("m")], units: [unit("a")], expected: [] },
@@ -122,7 +123,7 @@ describe("forces", () => {
 });
 describe("stacking (rulebook pp. 64 and 69, with the owner's ruling for an enemy 'Mech)", () => {
   const ids = ["swarmer", "hulk", "giant", "titan"] as const;
-  it.each([
+  eachRow([
     ["none", [6, 3, 2, 1]],
     ["friendly", [4, 1, 0, 0]],
     ["enemy", [2, 0, 0, 0]],
@@ -149,7 +150,7 @@ describe("stacking (rulebook pp. 64 and 69, with the owner's ruling for an enemy
 });
 
 describe("planetary conditions for a unit with ultraviolet sensitivity (p. 90)", () => {
-  it.each([
+  eachRow([
     ["full-moon-night", "abomination", { mp: 0, weapon: 0, physical: 0 }],
     ["moonless-night", "abomination", { mp: 0, weapon: 1, physical: 0 }],
     ["pitch-black", "frayed", { mp: 1, weapon: 2, physical: 0 }],
