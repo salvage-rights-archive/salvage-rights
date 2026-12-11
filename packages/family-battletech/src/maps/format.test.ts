@@ -13,7 +13,7 @@ import {
   validateMap,
   type MapFile,
 } from "./format";
-import { haldenCrossing, ridgeLine } from "./sample-maps";
+import { SAMPLE_MAPS, haldenCrossing, ridgeLine } from "./sample-maps";
 
 /** A small map with a building and two zones, for the checks that need something to be wrong about. */
 const small = (): MapFile => {
@@ -138,6 +138,29 @@ describe("reading a map file", () => {
   });
 });
 
+describe("the maps the app offers", () => {
+  it("are each sound: a name of their own, two zones with room to deploy, and a note", () => {
+    expect(SAMPLE_MAPS.length).toBeGreaterThanOrEqual(11);
+    const names = SAMPLE_MAPS.map((map) => map.name);
+    expect(new Set(names).size).toBe(names.length);
+    for (const map of SAMPLE_MAPS) {
+      expect(validateMap(map)).toEqual([]);
+      expect(map.notes.trim()).not.toBe("");
+      expect(map.deploy[0].hexes.length).toBeGreaterThanOrEqual(4);
+      expect(map.deploy[1].hexes.length).toBeGreaterThanOrEqual(4);
+    }
+  });
+
+  it("writes each one out as a file and reads it back whole", () => {
+    for (const map of SAMPLE_MAPS) {
+      const read = parseMapFile(toMapFileJson(map));
+      expect(read.name).toBe(map.name);
+      expect(read.hexes).toHaveLength(map.hexes.length);
+      expect(read.deploy).toEqual(map.deploy);
+    }
+  });
+});
+
 describe("the ground", () => {
   it("keeps water and buildings out of a 'Mech's reach, and gives woods cover", () => {
     expect(TERRAIN.water.impassable).toBe(true);
@@ -145,6 +168,9 @@ describe("the ground", () => {
     expect(TERRAIN["depth-1"].impassable).toBe(false);
     expect(TERRAIN.woods.cover).toBe(1);
     expect(TERRAIN.woods.cost).toBeGreaterThan(TERRAIN.clear.cost);
-    expect(Object.keys(TERRAIN)).toHaveLength(15);
+    // Fifteen temperate kinds and five for airless rock, a city, a sea floor, a canyon wall and a cave.
+    expect(Object.keys(TERRAIN)).toHaveLength(20);
+    expect(TERRAIN.cliff.impassable).toBe(true);
+    expect(TERRAIN.cave.cover).toBe(2);
   });
 });

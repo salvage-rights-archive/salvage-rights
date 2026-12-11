@@ -3,6 +3,7 @@
 import { useId, useState } from "react";
 import type { Built } from "../../rpg/engine/build";
 import type { Advance, Pick } from "../../rpg/engine/character";
+import type { PoolDef } from "../../rpg/engine/module";
 import { splitStat, statLabel } from "../../rpg/engine/state";
 import { addAdvance, removeAdvance } from "./picks";
 import type { Edit } from "./steps/common";
@@ -47,16 +48,50 @@ function describe(built: Built, advance: Advance): string {
   }
 }
 
+/** The form that adds what was earned to one pool. A book with several pools that are earned names the pool on each label. */
+function EarnBox({ pool, many, add }: { pool: PoolDef; many: boolean; add: (advance: Advance) => void }) {
+  const amountId = useId();
+  const whyId = useId();
+  const [amount, setAmount] = useState("");
+  const [why, setWhy] = useState("");
+  const number = whole(amount);
+  return (
+    <fieldset className="rpg-fields">
+      <legend>{`Earn ${pool.name}`}</legend>
+      <div className="bt-field">
+        <label htmlFor={amountId}>{many ? `Amount of ${pool.name} earned` : "Amount earned"}</label>
+        <input id={amountId} type="number" inputMode="numeric" value={amount} onChange={(e) => { setAmount(e.target.value); }} />
+      </div>
+      <div className="bt-field">
+        <label htmlFor={whyId}>{many ? `What the ${pool.name} was for (optional)` : "What it was for (optional)"}</label>
+        <input id={whyId} type="text" maxLength={120} value={why} onChange={(e) => { setWhy(e.target.value); }} />
+      </div>
+      <button
+        type="button"
+        className="bt-button"
+        disabled={number === undefined || number === 0}
+        onClick={() => {
+          add({ kind: "earn", id: crypto.randomUUID(), date: today(), currency: pool.currency, amount: number ?? 0, why: why.trim() });
+          setAmount("");
+          setWhy("");
+        }}
+      >
+        {many ? `Add the ${pool.name} earned` : "Add what was earned"}
+      </button>
+    </fieldset>
+  );
+}
+
 export default function AdvancePanel({ built, edit }: { built: Built; edit: Edit }) {
   const { module } = built;
-  const earnPool = module.pools.find((p) => p.total !== undefined) ?? module.pools[0];
+  const earned = module.pools.filter((p) => p.total !== undefined || p.earn === true);
+  const earnPools = earned.length > 0 ? earned : module.pools.slice(0, 1);
   const convertPool = module.pools.find((p) => p.convertTo !== undefined);
-  const ids = { earned: useId(), why: useId(), convert: useId(), buy: useId(), price: useId(), adjust: useId(), amount: useId(), reason: useId() };
-  const [earned, setEarned] = useState("");
-  const [why, setWhy] = useState("");
+  const ids = { convert: useId(), buy: useId(), price: useId(), adjust: useId(), amount: useId(), reason: useId() };
   const [turned, setTurned] = useState("");
   const [target, setTarget] = useState("");
   const [free, setFree] = useState(false);
+  const [marks, setMarks] = useState<Record<string, boolean>>({});
   const [adjusted, setAdjusted] = useState("");
   const [amount, setAmount] = useState("");
   const [reason, setReason] = useState("");
@@ -68,8 +103,8 @@ export default function AdvancePanel({ built, edit }: { built: Built; edit: Edit
   };
   const newId = () => crypto.randomUUID();
   const pick = pickFor(target);
-  const price = pick ? module.rules.advancePrice(pick, built) : [];
-  const earnedNumber = whole(earned);
+  const marked = Object.fromEntries((module.advanceMarks ?? []).filter((m) => marks[m.id]).map((m) => [m.id, true as const]));
+  const price = pick ? module.rules.advancePrice(pick, built, marked) : [];
   const turnedNumber = whole(turned);
   const amountNumber = whole(amount);
 
@@ -108,31 +143,9 @@ export default function AdvancePanel({ built, edit }: { built: Built; edit: Edit
           <p key={d.id} data-testid="rpg-class">{`${d.label}: ${String(d.value)}. ${citeText(d.cite)}`}</p>
         ))}
 
-      {earnPool && (
-        <fieldset className="rpg-fields">
-          <legend>{`Earn ${earnPool.name}`}</legend>
-          <div className="bt-field">
-            <label htmlFor={ids.earned}>Amount earned</label>
-            <input id={ids.earned} type="number" inputMode="numeric" value={earned} onChange={(e) => { setEarned(e.target.value); }} />
-          </div>
-          <div className="bt-field">
-            <label htmlFor={ids.why}>What it was for (optional)</label>
-            <input id={ids.why} type="text" maxLength={120} value={why} onChange={(e) => { setWhy(e.target.value); }} />
-          </div>
-          <button
-            type="button"
-            className="bt-button"
-            disabled={earnedNumber === undefined || earnedNumber === 0}
-            onClick={() => {
-              add({ kind: "earn", id: newId(), date: today(), currency: earnPool.currency, amount: earnedNumber ?? 0, why: why.trim() });
-              setEarned("");
-              setWhy("");
-            }}
-          >
-            Add what was earned
-          </button>
-        </fieldset>
-      )}
+      {earnPools.map((pool) => (
+        <EarnBox key={pool.currency} pool={pool} many={earnPools.length > 1} add={add} />
+      ))}
 
       {convertPool?.convertTo && (
         <fieldset className="rpg-fields">
@@ -162,7 +175,7 @@ export default function AdvancePanel({ built, edit }: { built: Built; edit: Edit
           <select id={ids.buy} value={target} aria-describedby={ids.price} onChange={(e) => { setTarget(e.target.value); }}>
             <option value="">Choose one</option>
             {statOptions}
-            <optgroup label="Contacts and titles">
+            <optgroup label="Contacts, titles and other things to buy">
               {(module.items ?? []).map((i) => (
                 <option key={i.id} value={`item:${i.id}`}>
                   {i.name}
@@ -174,6 +187,12 @@ export default function AdvancePanel({ built, edit }: { built: Built; edit: Edit
         <p id={ids.price} className="bt-hint" data-testid="rpg-price">
           {!pick ? "The price is shown once something is chosen." : free ? "No price: marked free." : price.length === 0 ? "The book gives this no price of its own." : price.map((l) => `${l.working}`).join(" ")}
         </p>
+        {(module.advanceMarks ?? []).map((m) => (
+          <label key={m.id} className="bt-check">
+            <input type="checkbox" checked={marks[m.id] === true} onChange={(e) => { setMarks((x) => ({ ...x, [m.id]: e.target.checked })); }} />
+            {m.label}
+          </label>
+        ))}
         <label className="bt-check">
           <input type="checkbox" checked={free} onChange={(e) => { setFree(e.target.checked); }} />
           Free (a bonus the rules give, such as reaching a new experience class)
@@ -184,9 +203,10 @@ export default function AdvancePanel({ built, edit }: { built: Built; edit: Edit
           disabled={!pick}
           onClick={() => {
             if (!pick) return;
-            add({ kind: "spend", id: newId(), date: today(), pick, ...(free ? { free: true as const } : {}) });
+            add({ kind: "spend", id: newId(), date: today(), pick, ...(free ? { free: true as const } : {}), ...(Object.keys(marked).length > 0 ? { marks: marked } : {}) });
             setTarget("");
             setFree(false);
+            setMarks({});
           }}
         >
           Buy it

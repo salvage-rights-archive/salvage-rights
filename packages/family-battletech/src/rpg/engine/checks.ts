@@ -26,8 +26,8 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     if ((def.min !== undefined && budget.available < def.min) || (def.max !== undefined && budget.available > def.max)) {
       add("error", "budget-allotment", `${def.name} may be ${String(def.min ?? "any")} to ${String(def.max ?? "any")} here; this character has ${String(budget.available)}.`, def.cite, field);
     }
-    if (budget.left < 0) add("error", "budget-over", `${String(-budget.left)} ${def.currency} more has been spent than the character has (${String(budget.spent)} of ${String(budget.available)}).`, def.cite, field);
-    else if (budget.left > 0) add(def.mustSpendAll ? "warning" : "note", def.mustSpendAll ? "budget-spend-all" : "budget-left", `${String(budget.left)} ${def.currency} is still unspent${def.mustSpendAll ? "; the book wants every point spent" : ""}.`, def.cite, field);
+    if (budget.left < 0) add("error", "budget-over", `${String(-budget.left)} ${def.unit ?? def.currency} more has been spent than the character has (${String(budget.spent)} of ${String(budget.available)}).`, def.cite, field);
+    else if (budget.left > 0) add(def.mustSpendAll ? "warning" : "note", def.mustSpendAll ? "budget-spend-all" : "budget-left", `${String(budget.left)} ${def.unit ?? def.currency} is still unspent${def.mustSpendAll ? "; the book wants every point spent" : ""}.`, def.cite, field);
   }
   for (const l of b.budgets) {
     if (!procedure.budgets.some((d) => d.currency === l.currency) && l.left < 0) add("error", "budget-over", `${String(-l.left)} ${l.currency} more has been spent than the character has earned (${String(l.spent)} of ${String(l.available)}).`, undefined, `budget-${l.currency}`);
@@ -41,7 +41,7 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     const s = b.attributes[def.id];
     if (!s) continue;
     if (s.score < s.min && s.minFrom !== undefined) add("error", "attribute-minimum", `A ${s.minFrom} may not have ${def.abbr} under ${String(s.min)}; this one has ${String(s.score)}.`, def.cite, `attr-${def.id}`);
-    else if (s.score < def.min || s.score > def.max) add("warning", "attribute-scale", `${def.abbr} is ${String(s.score)}; the book's scale runs ${String(def.min)} to ${String(def.max)}.`, def.cite, `attr-${def.id}`);
+    else if (s.score < def.min || s.score > Math.max(def.max, s.max)) add("warning", "attribute-scale", `${def.abbr} is ${String(s.score)}; the book's scale runs ${String(def.min)} to ${String(def.max)}.`, def.cite, `attr-${def.id}`);
     else if (s.score > s.max) add("warning", "attribute-maximum", `${def.abbr} is ${String(s.score)}; the most allowed here is ${String(s.max)}.`, def.cite, `attr-${def.id}`);
   }
   const top = module.scale.levels.max;
@@ -57,6 +57,8 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     const title = step?.title ?? pick.step;
     if (step === undefined && !(pick.kind === "roll" && requirementRolls.has(pick.step))) add("note", "unknown-id", `A choice for "${pick.step}" is kept, but this edition has no such step.`, undefined, `step-${pick.step}`);
     if (!a.applicable) {
+      // A default the player never picked is not theirs to be told about.
+      if (a.index < 0) continue;
       add("warning", "step-not-applicable", `${title} does not apply to this character; what was entered there is not counted.`, step?.cite, `step-${pick.step}`);
       continue;
     }
@@ -96,7 +98,7 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
         add("warning", "roll-invalid", `${title}: enter ${diceText(table.dice)} as ${String(table.dice.count)} dice, each from 1 to ${String(table.dice.sides)}.`, step?.cite, `step-${pick.step}`);
       }
     } else if (pick.kind === "priority") {
-      add("note", "unsupported-pick", `${title}: this engine version does not work priority picks; the choice is kept.`, step?.cite, `step-${pick.step}`);
+      if (!a.known) add("warning", "priority-unknown", `${title}: level ${String(pick.priority)} of "${pick.column}" is not on the table; it is kept as chosen.`, step?.cite, `step-${pick.step}`);
     } else if (pick.kind !== "text") {
       add("note", "unknown-id", `A choice of an unknown kind for "${(pick as { step: string }).step}" is kept as read.`);
     }

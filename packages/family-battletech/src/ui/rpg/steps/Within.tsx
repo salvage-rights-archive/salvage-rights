@@ -11,7 +11,7 @@ import type { Edit } from "./common";
 /** "mechanical" reads as the skill's name; a value that names no skill reads as it is. */
 const choiceName = (built: Built, value: string): string => statLabel(built.module, `skill:${value}`);
 
-function Choice({ label, value, options, built, empty, onChange }: { label: string; value: string; options: string[]; built: Built; empty: boolean; onChange: (next: string) => void }) {
+function Choice({ label, value, options, built, empty, names, onChange }: { label: string; value: string; options: string[]; built: Built; empty: boolean; names?: Record<string, string>; onChange: (next: string) => void }) {
   const id = useId();
   return (
     <div className="bt-field">
@@ -20,7 +20,7 @@ function Choice({ label, value, options, built, empty, onChange }: { label: stri
         {empty && <option value="">Not chosen yet</option>}
         {options.map((o) => (
           <option key={o} value={o}>
-            {choiceName(built, o)}
+            {names?.[o] ?? choiceName(built, o)}
           </option>
         ))}
       </select>
@@ -34,7 +34,7 @@ export default function Within({ built, option, edit, onChoose }: { built: Built
   return (
     <div className="rpg-option__within">
       {(option.choose ?? []).map((c) => (
-        <Choice key={c.id} label={`${option.name}: ${c.label}`} built={built} options={c.options} empty={c.optional === true} value={built.chosen[`${option.id}.${c.id}`] ?? ""} onChange={(value) => { onChoose(c.id, value); }} />
+        <Choice key={c.id} label={`${option.name}: ${c.label}`} built={built} options={c.options} empty={c.optional === true} {...(c.names ? { names: c.names } : {})} value={built.chosen[`${option.id}.${c.id}`] ?? ""} onChange={(value) => { onChoose(c.id, value); }} />
       ))}
       {rolls.map((r) => {
         const pick = built.character.build.find((p) => p.kind === "roll" && p.step === r.roll);

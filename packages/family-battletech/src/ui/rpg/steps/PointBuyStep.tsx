@@ -46,11 +46,19 @@ function Attributes({ built, step, edit }: StepProps<"point-buy">) {
       {built.module.attributes.map((def) => {
         const stat = `attr:${def.id}`;
         const state = built.attributes[def.id];
-        const value = state?.created ?? def.default;
+        // What the player buys is the base; a race's change (an add grant) comes on top and is shown, not bought.
+        const added = (state?.sources ?? []).filter((s) => s.mode === "add").reduce((sum, s) => sum + s.amount, 0);
+        const value = (state?.created ?? def.default) - added;
+        const top = Math.max(def.max, (state?.max ?? def.max) - added);
         const cost = costOf(built, stat, step.currency);
         const figures = built.derived.filter((d) => d.id === `save-${def.id}` || d.id === `target-${def.id}`).map((d) => `${d.label} ${String(d.value)}`);
-        const hint = [cost === 0 ? "Costs nothing." : `${cost < 0 ? "Gives" : "Costs"} ${String(Math.abs(cost))} ${step.currency}.`, state?.minFrom ? `A ${state.minFrom} needs ${String(state.min)} or more.` : "", ...figures.map((f) => `${f}.`)].filter(Boolean).join(" ");
-        return <Stepper key={def.id} id={`field-${"attr-"}${def.id}`} label={def.label} value={value} min={def.min} max={def.max} hint={hint} error={errorOn(built, `attr-${def.id}`)} onChange={(next) => { edit((c) => { setValue(c, step.id, stat, next === def.default ? undefined : next); }, stat); }} />;
+        const hint = [
+          cost === 0 ? "Costs nothing." : `${cost < 0 ? "Gives" : "Costs"} ${String(Math.abs(cost))} ${step.currency}.`,
+          added !== 0 ? `The score is ${String(state?.score ?? value)}: ${String(added > 0 ? "+" : "")}${String(added)} from the character's race.` : "",
+          state?.minFrom ? `A ${state.minFrom} needs ${String(state.min)} or more.` : "",
+          ...figures.map((f) => `${f}.`),
+        ].filter(Boolean).join(" ");
+        return <Stepper key={def.id} id={`field-${"attr-"}${def.id}`} label={def.label} value={value} min={def.min} max={top} hint={hint} error={errorOn(built, `attr-${def.id}`)} onChange={(next) => { edit((c) => { setValue(c, step.id, stat, next === def.default ? undefined : next); }, stat); }} />;
       })}
     </div>
   );
