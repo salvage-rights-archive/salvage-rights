@@ -72,6 +72,8 @@ export interface ClassicBoard {
   map: string;
   units: BoardUnit[];
   turn?: BoardTurn;
+  /** The edition the board plays under (data/editions.ts): both seats follow its play rules. */
+  edition?: string;
 }
 
 interface Blueprint {
