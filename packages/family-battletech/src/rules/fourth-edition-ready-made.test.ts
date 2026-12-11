@@ -3,7 +3,7 @@
 // them; OFFICIAL as printed even where our checks find a slip (owner ruling 15); the printed year a sortable field, not a date the
 // availability check reads (ruling 29); and the printed price kept (ruling 28). The five designs whose sheets put jump jets in the center
 // torso run the placement check (design 2.6). Figures from `edition-4th-1996-audit.md`; plan `fourth-edition-plan.md`, task 3.
-import { beforeAll, describe, expect, it } from "vitest";
+import { beforeAll, describe, expect } from "vitest";
 import { rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { loadCatalog } from "./catalog";
@@ -12,6 +12,7 @@ import { fourthEditionReadyMechs } from "./fourth-edition-ready-made";
 import { officialLabel, officialState } from "./official";
 import type { MechRecord } from "./mech";
 import { weights } from "./mech";
+import { eachRow } from "./each-row";
 
 const EDITION = "fourth-edition";
 /** The engine-held sinks audit 3.4 reads from three sheets (rating / 25, down), pinned by name. */
@@ -82,91 +83,93 @@ const armorPoints = (mech: MechRecord) => Object.values(mech.armor).reduce((sum,
 const nonNotes = (mech: MechRecord) => runChecks(mech, catalog).filter((finding) => finding.level !== "note");
 
 describe("the Fourth Edition box's ready-made 'Mechs", () => {
-  it("offers the twenty-four designs, each with the sheet the box prints it on", () => {
-    expect(mechs.map((mech) => [mech.name.model, mech.name.chassis])).toEqual(CARDS.map((card) => [card.model, card.chassis]));
-    expect(new Set(mechs.map((mech) => mech.id)).size).toBe(24);
-    expect(mechs.every((mech) => mech.editionId === EDITION && mech.configuration === "biped" && mech.techBase === "inner-sphere")).toBe(true);
-    expect(mechs.map((mech) => (mech.source?.kind === "book" ? mech.source.cite : undefined))).toEqual(CARDS.map((card) => ({ book: SHEETS, page: card.sheet })));
-  });
+  eachRow<[string, () => void | Promise<void>]>([
+    ["offers the twenty-four designs, each with the sheet the box prints it on", () => {
+      expect(mechs.map((mech) => [mech.name.model, mech.name.chassis])).toEqual(CARDS.map((card) => [card.model, card.chassis]));
+      expect(new Set(mechs.map((mech) => mech.id)).size).toBe(24);
+      expect(mechs.every((mech) => mech.editionId === EDITION && mech.configuration === "biped" && mech.techBase === "inner-sphere")).toBe(true);
+      expect(mechs.map((mech) => (mech.source?.kind === "book" ? mech.source.cite : undefined))).toEqual(CARDS.map((card) => ({ book: SHEETS, page: card.sheet })));
+    }],
 
-  it("stores each sheet's printed year and price as figures to sort by, not as the design's date", () => {
-    expect(rulesetOf(EDITION).rules?.readyMade?.map((design) => [design.name, design.sheet, design.year, design.cost])).toEqual(
-      CARDS.map((card) => [`${card.model} ${card.chassis}`, card.sheet, card.year, card.cost]),
-    );
-    // The printed year is the Technology Base: it sorts the list, and the availability check reads none of it (ruling 29).
-    expect(mechs.map((mech) => mech.year)).toEqual(CARDS.map(() => null));
-    expect(mechs.map((mech) => mech.source?.values.cost)).toEqual(CARDS.map((card) => card.cost));
-  });
+    ["stores each sheet's printed year and price as figures to sort by, not as the design's date", () => {
+      expect(rulesetOf(EDITION).rules?.readyMade?.map((design) => [design.name, design.sheet, design.year, design.cost])).toEqual(
+        CARDS.map((card) => [`${card.model} ${card.chassis}`, card.sheet, card.year, card.cost]),
+      );
+      // The printed year is the Technology Base: it sorts the list, and the availability check reads none of it (ruling 29).
+      expect(mechs.map((mech) => mech.year)).toEqual(CARDS.map(() => null));
+      expect(mechs.map((mech) => mech.source?.values.cost)).toEqual(CARDS.map((card) => card.cost));
+    }],
 
-  it("keeps the name variants the cards and scenarios print", () => {
-    const aliases = Object.fromEntries((rulesetOf(EDITION).rules?.readyMade ?? []).map((design) => [design.name, design.aliases ?? []]));
-    expect(aliases["WTH-1 Whitworth"]).toEqual(["WHT-1"]);
-    expect(aliases["QKD-4G Quickdraw"]).toEqual(["QKG-4D"]);
-    expect(aliases["JM6-S Jagermech"]).toEqual(["JagerMech"]);
-  });
+    ["keeps the name variants the cards and scenarios print", () => {
+      const aliases = Object.fromEntries((rulesetOf(EDITION).rules?.readyMade ?? []).map((design) => [design.name, design.aliases ?? []]));
+      expect(aliases["WTH-1 Whitworth"]).toEqual(["WHT-1"]);
+      expect(aliases["QKD-4G Quickdraw"]).toEqual(["QKG-4D"]);
+      expect(aliases["JM6-S Jagermech"]).toEqual(["JagerMech"]);
+    }],
 
-  it("adds up each card: tonnage, armor factor, engine rating and heat sinks", () => {
-    for (const card of CARDS) {
-      const mech = mechOf(card.model);
-      expect([card.model, weights(mech, catalog.factsOf).total], card.model).toEqual([card.model, card.tons]);
-      expect([card.model, armorPoints(mech)], card.model).toEqual([card.model, card.armor]);
-      // The engine rating is the tonnage times the Walking MP each sheet prints.
-      const walk = card.engine / card.tons;
-      expect([card.model, Number.isInteger(walk), walk * card.tons], card.model).toEqual([card.model, true, card.engine]);
-      expect([card.model, mech.chassis.engine.rating, mech.chassis.heatSinks.count], card.model).toEqual([card.model, card.engine, card.sinks]);
-      // The engine holds a sink for each 25 rating, down, and no more than the chassis has (r.p43, audit 3.4); every other sink is placed in a slot.
-      const held = Math.min(card.sinks, Math.floor(card.engine / 25));
-      const placed = mech.mounts.filter((mount) => mount.equipmentId === "heat-sink-is").length;
-      expect([card.model, held, placed, held + placed], card.model).toEqual([card.model, held, card.sinks - held, card.sinks]);
-      // The audit's own examples: the Commando 150 holds 6, the Panther 140 holds 5, the Atlas 300 holds 12.
-      expect([card.model, held], card.model).toEqual([card.model, HELD_IN_ENGINE[card.model] ?? held]);
-    }
-  });
+    ["adds up each card: tonnage, armor factor, engine rating and heat sinks", () => {
+      for (const card of CARDS) {
+        const mech = mechOf(card.model);
+        expect([card.model, weights(mech, catalog.factsOf).total], card.model).toEqual([card.model, card.tons]);
+        expect([card.model, armorPoints(mech)], card.model).toEqual([card.model, card.armor]);
+        // The engine rating is the tonnage times the Walking MP each sheet prints.
+        const walk = card.engine / card.tons;
+        expect([card.model, Number.isInteger(walk), walk * card.tons], card.model).toEqual([card.model, true, card.engine]);
+        expect([card.model, mech.chassis.engine.rating, mech.chassis.heatSinks.count], card.model).toEqual([card.model, card.engine, card.sinks]);
+        // The engine holds a sink for each 25 rating, down, and no more than the chassis has (r.p43, audit 3.4); every other sink is placed in a slot.
+        const held = Math.min(card.sinks, Math.floor(card.engine / 25));
+        const placed = mech.mounts.filter((mount) => mount.equipmentId === "heat-sink-is").length;
+        expect([card.model, held, placed, held + placed], card.model).toEqual([card.model, held, card.sinks - held, card.sinks]);
+        // The audit's own examples: the Commando 150 holds 6, the Panther 140 holds 5, the Atlas 300 holds 12.
+        expect([card.model, held], card.model).toEqual([card.model, HELD_IN_ENGINE[card.model] ?? held]);
+      }
+    }],
 
-  it("is OFFICIAL as printed, the mark naming the sheet", () => {
-    for (const card of CARDS) {
-      const mech = mechOf(card.model);
-      expect([card.model, officialState(mech)], card.model).toEqual([card.model, { official: true, book: sheetNote(card.sheet) }]);
-      expect([card.model, officialLabel(officialState(mech)).badge], card.model).toEqual([card.model, "OFFICIAL"]);
-    }
-  });
+    ["is OFFICIAL as printed, the mark naming the sheet", () => {
+      for (const card of CARDS) {
+        const mech = mechOf(card.model);
+        expect([card.model, officialState(mech)], card.model).toEqual([card.model, { official: true, book: sheetNote(card.sheet) }]);
+        expect([card.model, officialLabel(officialState(mech)).badge], card.model).toEqual([card.model, "OFFICIAL"]);
+      }
+    }],
 
-  it("passes every check as a design of the box: no error and no warning, and the armor note alone", () => {
-    for (const card of CARDS) {
-      const found = runChecks(mechOf(card.model), catalog);
-      expect([card.model, nonNotes(mechOf(card.model)).map((finding) => `${finding.check}: ${finding.message}`)], card.model).toEqual([card.model, []]);
-      expect([card.model, [...new Set(found.map((finding) => finding.check))]], card.model).toEqual([card.model, ["armor"]]);
-    }
-  });
+    ["passes every check as a design of the box: no error and no warning, and the armor note alone", () => {
+      for (const card of CARDS) {
+        const found = runChecks(mechOf(card.model), catalog);
+        expect([card.model, nonNotes(mechOf(card.model)).map((finding) => `${finding.check}: ${finding.message}`)], card.model).toEqual([card.model, []]);
+        expect([card.model, [...new Set(found.map((finding) => finding.check))]], card.model).toEqual([card.model, ["armor"]]);
+      }
+    }],
 
-  it("places the five center-torso jump jets without a finding (design 2.6)", () => {
-    for (const model of CENTER_TORSO_JETS) {
-      const mech = mechOf(model);
-      const jets = mech.mounts.filter((mount) => mount.equipmentId === "jump-jet-is");
-      expect([model, jets.some((jet) => jet.location === "CT")], model).toEqual([model, true]);
-      expect([model, runChecks(mech, catalog).filter((finding) => finding.check === "placement")], model).toEqual([model, []]);
-    }
-    // The other nineteen sheets put every jet in a leg or a side torso.
-    for (const card of CARDS.filter((entry) => !CENTER_TORSO_JETS.includes(entry.model))) {
-      const jets = mechOf(card.model).mounts.filter((mount) => mount.equipmentId === "jump-jet-is");
-      expect([card.model, jets.every((jet) => jet.location !== "CT")], card.model).toEqual([card.model, true]);
-    }
-  });
+    ["places the five center-torso jump jets without a finding (design 2.6)", () => {
+      for (const model of CENTER_TORSO_JETS) {
+        const mech = mechOf(model);
+        const jets = mech.mounts.filter((mount) => mount.equipmentId === "jump-jet-is");
+        expect([model, jets.some((jet) => jet.location === "CT")], model).toEqual([model, true]);
+        expect([model, runChecks(mech, catalog).filter((finding) => finding.check === "placement")], model).toEqual([model, []]);
+      }
+      // The other nineteen sheets put every jet in a leg or a side torso.
+      for (const card of CARDS.filter((entry) => !CENTER_TORSO_JETS.includes(entry.model))) {
+        const jets = mechOf(card.model).mounts.filter((mount) => mount.equipmentId === "jump-jet-is");
+        expect([card.model, jets.every((jet) => jet.location !== "CT")], card.model).toEqual([card.model, true]);
+      }
+    }],
 
-  it("keeps the table's figure where a sheet prints a slip, and records the slip", () => {
-    const slips = (model: string) => rulesetOf(EDITION).rules?.readyMade?.find((design) => design.name.includes(model))?.slips ?? [];
-    // The Panther's legs print "Endo Steel", a structure this book does not have; its card gives 3.5 tons of plain structure.
-    expect([mechOf("PNT-9R").chassis.structure, slips("PNT-9R").some((slip) => /Endo Steel/.test(slip))]).toEqual(["standard", true]);
-    // The Hermes II prints its autocannon at "RI"; the right torso is where it is recorded and where the quick-start sheet has it.
-    expect([mechOf("HER-2S").mounts.find((mount) => mount.equipmentId === "ac-5-is")?.location, slips("HER-2S").some((slip) => /"RI"/.test(slip))]).toEqual(["RT", true]);
-    // The Enforcer prints the large laser's short range as 6 where its table (p. 45) says 5; the table's figure is the one kept.
-    expect([catalog.byId("large-laser-is")?.range?.[1], slips("ENF-4R").some((slip) => /short range as 6/.test(slip))]).toEqual([5, true]);
-    // The Jenner card prints the second pair of jump jets in the right torso twice; the sheet has them in the left torso.
-    expect([mechOf("JR7-D").mounts.filter((mount) => mount.equipmentId === "jump-jet-is" && mount.location === "LT").length, slips("JR7-D").some((slip) => /right torso twice/.test(slip))]).toEqual([2, true]);
-  });
+    ["keeps the table's figure where a sheet prints a slip, and records the slip", () => {
+      const slips = (model: string) => rulesetOf(EDITION).rules?.readyMade?.find((design) => design.name.includes(model))?.slips ?? [];
+      // The Panther's legs print "Endo Steel", a structure this book does not have; its card gives 3.5 tons of plain structure.
+      expect([mechOf("PNT-9R").chassis.structure, slips("PNT-9R").some((slip) => /Endo Steel/.test(slip))]).toEqual(["standard", true]);
+      // The Hermes II prints its autocannon at "RI"; the right torso is where it is recorded and where the quick-start sheet has it.
+      expect([mechOf("HER-2S").mounts.find((mount) => mount.equipmentId === "ac-5-is")?.location, slips("HER-2S").some((slip) => /"RI"/.test(slip))]).toEqual(["RT", true]);
+      // The Enforcer prints the large laser's short range as 6 where its table (p. 45) says 5; the table's figure is the one kept.
+      expect([catalog.byId("large-laser-is")?.range?.[1], slips("ENF-4R").some((slip) => /short range as 6/.test(slip))]).toEqual([5, true]);
+      // The Jenner card prints the second pair of jump jets in the right torso twice; the sheet has them in the left torso.
+      expect([mechOf("JR7-D").mounts.filter((mount) => mount.equipmentId === "jump-jet-is" && mount.location === "LT").length, slips("JR7-D").some((slip) => /right torso twice/.test(slip))]).toEqual([2, true]);
+    }],
 
-  it("offers a design under the edition's ruleset alone", () => {
-    expect(rulesetOf(EDITION).rules?.readyMade).toHaveLength(24);
-    expect(rulesetOf("master-rules-1998").rules?.readyMade).toBeUndefined();
-  });
+    ["offers a design under the edition's ruleset alone", () => {
+      expect(rulesetOf(EDITION).rules?.readyMade).toHaveLength(24);
+      expect(rulesetOf("master-rules-1998").rules?.readyMade).toBeUndefined();
+    }],
+  ])("the Fourth Edition box's ready-made 'Mechs: %s", (_name, run) => run());
 });
