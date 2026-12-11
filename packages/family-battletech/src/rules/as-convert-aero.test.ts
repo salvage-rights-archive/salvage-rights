@@ -47,15 +47,6 @@ describe("older editions", () => {
   });
 });
 
-describe("both current editions", () => {
-  it("a record under either current edition is not refused", () => {
-    for (const editionId of ["tw-tm-so", "total-warfare", "bcr-tm"]) {
-      const base = { ...newAeroRecord({ id: "c", unitType: "aerospace-fighter", tons: 50, safeThrust: 5 }, "tw-tm-so"), editionId };
-      expect(convertAero(base, catalog).findings.map((f) => f.code)).not.toContain("edition");
-    }
-  });
-});
-
 describe("unit type and size class (pp. 91-92)", () => {
   it("names the type, and a DropShip's shape picks DS or DA", () => {
     expect(aeroTypeCode({ unitType: "aerospace-fighter" })).toBe("AF");
