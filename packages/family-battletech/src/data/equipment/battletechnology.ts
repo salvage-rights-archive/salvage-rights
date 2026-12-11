@@ -60,4 +60,16 @@ export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
       { id: "medical-bay-is", name: "Medical Bay", tons: "chosen-tons", amount: { unit: "tons", min: 0.5, step: 0.5 }, cite: { book: battletechnologyBook("09"), page: 46 } },
     ],
   },
+  // Issue 09's chin turret (p. 49: 1 ton, on a VTOL of 20 tons or more, one weapon of half a ton or less, 300 degrees of fire) and lobster claws (p. 59: 20 percent of the 'Mech's weight, no slot
+  // count printed), and issue 11's Icewind cooling unit (p. 20: 0.5 ton, 500 C-bills, 4 points of heat once, on a heat point the pilot sets). The issues print no year; the floor is the masthead's,
+  // marked inferred. The slot counts are placeholders (the issues print none for the claws and Icewind). The limits on the weapon, the +2 melee damage and the one-shot cooling are
+  // rules text the row does not model: the unit's heat and damage figures are unchanged by them.
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", yearsInferred: true },
+    items: [
+      { id: "chin-turret-is", name: "Chin Turret", tons: 1, slots: 1, units: ["vehicle"], availability: [{ from: 3030 }], cite: { book: battletechnologyBook("09"), page: 49 } },
+      { id: "lobster-claws-is", name: "Lobster Claws", tons: "lobster-claws", slots: 0, units: ["mech"], availability: [{ from: 3030 }], cite: { book: battletechnologyBook("09"), page: 59 } },
+      { id: "icewind-cooling-is", name: "Icewind Cooling Unit", aliases: ["Icewind BattleMech Cooling System"], tons: 0.5, slots: 1, units: ["mech"], availability: [{ from: 3040 }], cite: { book: battletechnologyBook("11"), page: 20 } },
+    ],
+  },
 ];
