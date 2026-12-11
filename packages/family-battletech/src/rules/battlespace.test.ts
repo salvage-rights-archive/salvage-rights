@@ -62,11 +62,11 @@ describe("the Sourcebook catalog as printed", () => {
     expect([bastion.armorEachSide, bastion.heatSinks, bastion.mass, bastion.weaponsEachArc]).toEqual([20, 1000, 150000, 6]);
   });
 
-  it("keeps a printed slip as printed, and says so in the list row", () => {
+  it("corrects a misprint the rules settle, and says so in the list row", () => {
     const sparrowhawk = design("SPR-H5 SPARROWHAWK");
-    expect([sparrowhawk.safeThrust, sparrowhawk.maxThrust]).toEqual([1, 15]);
+    expect([sparrowhawk.safeThrust, sparrowhawk.maxThrust]).toEqual([10, 15]);
     const row = bsReadyMadeList.find((r) => r.name === "SPR-H5 SPARROWHAWK");
-    expect(row?.slips?.join(" ")).toMatch(/misprint/);
+    expect(row?.slips?.join(" ")).toMatch(/^Corrected from the original print: .*printed as 1/);
     expect(row?.sheet).toBe(37);
   });
 });

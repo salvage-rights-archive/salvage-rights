@@ -52,6 +52,14 @@ export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ru
   return source === undefined ? null : <ReadyMadeRows source={source} catalog={catalog} onAdd={onAdd} />;
 }
 
+/** A slip that starts with one of these says what it is itself (BattleSpace's corrections of a misprint, a figure checked and found right); the rest are kept as printed. */
+const SELF_LABELLED = /^(Corrected from the original print|Not a slip)/;
+const slipsText = (slips: readonly string[]): string => {
+  const said = slips.filter((slip) => SELF_LABELLED.test(slip));
+  const kept = slips.filter((slip) => !SELF_LABELLED.test(slip));
+  return [...said, ...(kept.length > 0 ? [`Kept as printed: ${kept.join(" ")}`] : [])].join(" ");
+};
+
 /** The list itself, for any family: each row is OFFICIAL as printed with its page, with the slips it keeps said in words, and takes one design into the player's units. */
 export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd }: { source: ReadyMadeSource<T>; catalog: Catalog; onAdd: (made: T) => void }) {
   const { designs, build, edition } = source;
@@ -88,7 +96,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
-                {design.slips !== undefined && design.slips.length > 0 && <p className="bt-hint">{`Kept as printed: ${design.slips.join(" ")}`}</p>}
+                {design.slips !== undefined && design.slips.length > 0 && <p className="bt-hint">{slipsText(design.slips)}</p>}
               </li>
             ))}
           </ul>

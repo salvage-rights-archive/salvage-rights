@@ -49,7 +49,10 @@ describe("BattleSpace's list of printed designs", () => {
     expect(fury?.textContent).toContain("p. 42");
     expect(fury?.textContent).not.toContain("Kept as printed");
     const sparrowhawk = rows.find((row) => row.textContent?.startsWith("SPR-H5 SPARROWHAWK"));
-    expect(sparrowhawk?.textContent).toMatch(/Kept as printed: .*misprint/);
+    expect(sparrowhawk?.textContent).toMatch(/Corrected from the original print: .*printed as 1/);
+    expect(sparrowhawk?.textContent).not.toContain("Kept as printed");
+    const vengeance = rows.find((row) => row.textContent?.startsWith("Vengeance"));
+    expect(vengeance?.textContent).toMatch(/Kept as printed: .*undetermined/i);
     expect(new Set(within(view.container).getAllByRole("button", { name: /^Add / }).map((b) => b.textContent)).size).toBe(90);
   });
 

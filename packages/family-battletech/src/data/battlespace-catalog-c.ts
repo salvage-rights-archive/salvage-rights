@@ -43,7 +43,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     cost: 100000000,
     revenuePerMission: 256000,
     slips: [
-      "The weapons table header names its columns ArcType, Heat, S, M, L, Extreme, but each row has the weapon class under the Heat heading and five figures after it, so the figures were read as heat, S, M, L, Extreme.",
+      "Corrected from the original print: the weapons table header names its columns ArcType, Heat, S, M, L, Extreme, but each row has the weapon class under the Heat heading and five figures after it, one column to the right of the header. The figures are right; the header is read one column over (heat, S, M, L, Extreme).",
     ],
   },
   {
@@ -87,7 +87,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     cost: 300000000,
     revenuePerMission: 854000,
     slips: [
-      "Same header misalignment as the Buccaneer: the weapon class sits under the Heat heading and each row carries five figures (heat, S, M, L, Extreme).",
+      "Corrected from the original print: the same header offset as the Buccaneer. The weapon class sits under the Heat heading and each row carries five figures (heat, S, M, L, Extreme); the figures are right and the header is read one column over.",
     ],
   },
   {
@@ -268,7 +268,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     passengers: 22,
     marinePoints: 8,
     slips: [
-      "In the LW Laser row the arc and class run together (\"LWLaser\") and the figures sit one column to the left; read as heat 44, S 5, M 3, matching the RW Laser row.",
+      "Corrected from the original print: in the LW Laser row the arc and class run together (\"LWLaser\") and the figures sit one column to the left of their headings. Read as heat 44, S 5, M 3 from the matching RW Laser row.",
     ],
   },
   {
@@ -361,8 +361,8 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
         "Nose SRM —6; Nose Point —6; Nose Laser 55; RW Pulse —3; RW Point —; RW Laser —5; RW AC —2; LW Pulse —3; LW Point —; LW Laser —5; LW AC —2; RW (Aft) AC —4; RW (Aft) Laser —3; LW (Aft) AC —4; LW (Aft) Laser —3; Aft AC —2; Aft Laser 55",
     },
     slips: [
-      'The Extreme column prints a dash run into a digit ("—6", "—3", "—5", "—2", "—4") on most rows and "55" on the two 60-heat lasers; the data keeps the digit (6, 3, 5, 2, 4), and the exact strings are in extras. Checked at 600 dpi: the dash is dark print of the same weight as the other dashes (not bleed-through), sits just left of the digit, and the blank cells print a double-length dash; so the leading mark is printed and its meaning is unexplained (an extra sub-cell or a typesetting slip). The Spanish edition (Battlespace-Ocr.pdf, printed p. 51) prints the same Extreme digits without the leading mark.',
-      "The two 60-heat lasers print 55 in the Extreme column. Settled as 5: the Rulebook's own Carrier example (p. 67-68) builds each as five Clan ER Large Lasers, and the Master Weapons Table (p. 70) gives that laser 12 heat and Fire Factor 1 out to Extreme range, so the bay is 60 heat and 5 at every range, Extreme included; a 55 would need eleven times the weapons. The Spanish edition prints 5 for the Nose laser. It prints a dash for the Aft laser's Extreme, against the English 55 and the table's 5; the data follows the table and the English digit, and the Spanish dash is noted here.",
+      "Corrected from the original print: the Extreme column prints a dash run into a digit (\"—6\", \"—3\", \"—5\", \"—2\", \"—4\") on most rows; the leading dash is a stray mark, and the digit (6, 3, 5, 2, 4) is the figure. The exact printed strings are in extras. Checked at 600 dpi: the dash is dark print of the same weight as the other dashes, and the blank cells print a double-length dash. The Spanish edition (Battlespace-Ocr.pdf, printed p. 51) prints the same Extreme digits without the leading mark.",
+      "Corrected from the original print: the two 60-heat lasers print 55 in the Extreme column; set to 5. The Rulebook's own Carrier example (p. 67-68) builds each as five Clan ER Large Lasers, and the Master Weapons Table (p. 70) gives that laser 12 heat and Fire Factor 1 out to Extreme range, so the bay is 60 heat and 5 at every range, Extreme included; a 55 would need eleven times the weapons. The page printed 55. The Spanish edition prints 5 for the Nose laser, and a dash for the Aft laser's Extreme (against the English 55 and the table's 5); the data follows the table, and the Spanish dash is noted here.",
     ],
   },
   {
@@ -395,7 +395,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     marinePoints: 6,
     cost: 300000000,
     slips: [
-      "The crew figure prints as \"18|\" (a stray vertical mark after 18); read as 18.",
+      "Corrected from the original print: the crew figure prints as \"18|\", a stray vertical mark after the 18. The figure is 18.",
     ],
   },
   {
@@ -515,7 +515,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     fuelPoints: 50,
     tonsPerBurnDay: 39.52,
     stationKeeping: "0.1G (0.2 Thrust)",
-    armor: { Nose: 6, "Fore-Side": 6, "Aft-Side": 5, Aft: 4 },
+    armor: { Fore: 6, "Fore-Side": 6, "Aft-Side": 5, Aft: 4 },
     heatSinks: 130,
     sailIntegrity: 4,
     kfDriveIntegrity: 5,
@@ -533,7 +533,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     marinePoints: 12,
     cost: 750000000,
     slips: [
-      "The forward armor line is labelled Nose instead of Fore, unlike every other ship on these pages; kept under Nose.",
+      "Corrected from the original print: the forward armor line is printed as Nose. A JumpShip's facings are Fore, Side and Aft, as on every other ship on these pages; set to Fore. The page printed Nose.",
     ],
   },
   {
@@ -648,8 +648,8 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     extras: { Availability: "NA" },
     notes: "Its jumpsail can be detached.",
     slips: [
-      "Table is on printed p.54. The S, M and L cells of every NAC row print as \"1—\" (a one with a dash after it); recorded as 1 with Extreme as a dash.",
-      "No Cost line is printed for this design (only Availability: NA).",
+      "Undetermined, kept as printed: the table is on printed p.54. The S, M and L cells of every NAC row print as \"1-\" (a one with a dash after it); the rules cannot settle what the dash means, so they are recorded as 1 with Extreme as a dash.",
+      "Cost: not printed. No Cost line is printed for this design (only Availability: NA).",
     ],
   },
 ];

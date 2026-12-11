@@ -179,7 +179,7 @@ export const BS_CATALOG_A: readonly BsDesign[] = [
     mass: 30,
     fuelTons: 5,
     fuelPoints: 75,
-    safeThrust: 1,
+    safeThrust: 10,
     maxThrust: 15,
     armorValue: 1,
     heatSinks: 10,
@@ -188,7 +188,7 @@ export const BS_CATALOG_A: readonly BsDesign[] = [
       b("LW", "Laser", 1, 1, 0, 0, 0, 1),
       b("RW", "Laser", 1, 1, 0, 0, 0, 1),
     ],
-    slips: ["Safe Thrust is printed as 1 against a Maximum Thrust of 15, far out of line with every other fighter; likely a misprint, kept as printed."],
+    slips: ["Corrected from the original print: Safe Thrust is printed as 1 against a Maximum Thrust of 15. Maximum Thrust is Safe Thrust times 1.5, rounded up (Rulebook p. 78), so a Maximum of 15 gives a Safe Thrust of 10, as the Centurion and the Sholagar print (10 and 15); set to 10. The page printed 1."],
   },
   {
     page: 37,
