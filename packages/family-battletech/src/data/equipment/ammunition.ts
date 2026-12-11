@@ -89,7 +89,7 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-narc-missile-beacon-is", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo", "Narc Pods"], shotsPerTon: 6, availability: [{ from: 2587, to: 2795 }, { from: 3035 }], prototypeYear: 2580, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-improved-narc-launcher-is", name: "Improved Narc Launcher Ammo", aliases: ["iNarc Ammo", "iNarc Pods"], shotsPerTon: 4, availability: [{ from: 3062 }], prototypeYear: 3054, units: ["mech", "industrialmech", "vehicle"] },
       // Special munitions (Inner Sphere)
-      { id: "ammo-artemis-capable-is", feeds: ["lrm", "srm", "mml"], name: "Artemis-Capable Missile Ammo", availability: [{ from: 2598, to: 2855 }, { from: 3035 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-artemis-capable-is", feeds: ["lrm", "srm", "mml"], editions: { "bcr-tm": { feeds: ["lrm", "srm", "mml", "elrm"] } }, name: "Artemis-Capable Missile Ammo", availability: [{ from: 2598, to: 2855 }, { from: 3035 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-narc-capable-is", feeds: ["lrm", "srm", "mml"], name: "Narc-Capable Missile Ammo", availability: [{ from: 2597, to: 2795 }, { from: 3035 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-fragmentation-is", feeds: ["lrm", "srm", "mml"], name: "Fragmentation Missile Ammo", availability: [{ from: 2385, to: 2810 }, { from: 3050 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-harpoon-is", feeds: ["srm"], name: "Harpoon SRM Ammo", availability: [{ from: 2400 }], prototypeYear: 2395, units: ["mech", "industrialmech", "vehicle"] },
