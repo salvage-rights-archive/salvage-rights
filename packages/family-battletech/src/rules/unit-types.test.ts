@@ -13,6 +13,7 @@ import { mordelBiped, mordelWith, mount } from "./fixtures";
 import { editRecord, mechTypeOf, newRecord, weights } from "./mech";
 import type { MechRecord } from "./mech";
 import { fromMordel } from "./mordel";
+import { eachRow } from "./each-row";
 
 const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER]));
 
@@ -95,7 +96,7 @@ describe("an IndustrialMech", () => {
     expect(lines.find((l) => l.label === "Heat sinks")?.tons).toBe(1); // an ICE gives no free heat sink
   });
 
-  it.each<[string, (r: MechRecord) => MechRecord, string, number]>([
+  eachRow<[string, (r: MechRecord) => MechRecord, string, number]>([
     ["a tonnage a BattleMech may have but not in steps of 5", (r) => editRecord(r, (d) => void (d.tons = 7)), "An IndustrialMech weighs 10 to 100 tons in steps of 5", 64],
     ["a Land-Air 'Mech", (r) => editRecord(r, (d) => void (d.configuration = "lam")), "biped or a quad or a tripod", 65],
     ["standard structure", withChassis({ structure: "standard" }), "Standard structure is not allowed", 67],

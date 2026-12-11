@@ -11,6 +11,7 @@ import {
 import type { MotiveId, VehicleRecord } from "./vehicle";
 import { targetModifier, vehicleBv } from "./bv";
 import { vehicleCost } from "./cost";
+import { eachRow } from "../each-row";
 
 const catalog = await loadCatalog();
 const build = (fields: Partial<VehicleRecord> & Pick<VehicleRecord, "motive" | "tons">, mounts: [string, string, number?][] = []): VehicleRecord => {
@@ -57,7 +58,7 @@ describe("weight and slots with equipment", () => {
 
 describe("the rules check", () => {
   const sound = { motive: "tracked" as const, tons: 20, cruise: 5, armor: { type: "standard", tons: 2, points: { f: 12, l: 8, r: 8, b: 4 } } };
-  it.each([
+  eachRow([
     ["weight over the vehicle's tons", build({ ...sound, tons: 10, armor: { type: "standard", tons: 8, points: {} } }), "weight:error"],
     ["over the motive type's top weight, super-heavy included (TO:AUE p. 190)", build({ motive: "vtol", tons: 70, cruise: 3 }), "type:error"],
     ["a VTOL turret", build({ ...sound, motive: "vtol", turret: true, tons: 20 }), "type:error"],

@@ -2,10 +2,11 @@ import { describe, expect, it } from "vitest";
 import { WEAPON_BV } from "../data/bv";
 import { MUNITION_PRICE } from "../data/cost";
 import { groupOf, loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 // Alternative munitions of TO:AUE pp. 164-175 and 224-227 added in round 4: id, availability, prototype year, rules level.
 describe("autocannon, artillery and fluid munitions (TO:AUE pp. 164-175, 225-227)", () => {
-  it.each([
+  eachRow([
     ["ammo-caseless-ac-is", [{ from: 3079 }], 3056, "experimental", "ammo-ballistic"],
     ["ammo-tracer-ac-clan", [{ from: 2300 }], undefined, "advanced", "ammo-ballistic"],
     ["ammo-air-defense-arrow-is", [{ from: 3080 }], 3068, "experimental", "ammo-artillery"],
@@ -25,7 +26,7 @@ describe("autocannon, artillery and fluid munitions (TO:AUE pp. 164-175, 225-227
 });
 
 describe("the other bombs and air-launched missiles (TO:AUE pp. 169-172, 226-227, 197)", () => {
-  it.each([
+  eachRow([
     ["bomb-air-to-air-arrow-is", 1, [{ from: 3072 }], 57],
     ["bomb-anti-ship-missile-is", 2, [{ from: 3075 }], 114],
     ["bomb-light-air-to-air-clan", 0.5, [{ from: 3074 }], 17],

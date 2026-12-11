@@ -8,6 +8,7 @@ import { mount, bipedRecord, quadRecord } from "./fixtures";
 import type { Mount } from "./mech";
 import { runChecks } from "./checks";
 import { unitCost } from "./cost";
+import { eachRow } from "./each-row";
 
 const rows = expand([...WEAPONS, ...AMMUNITION, ...OTHER]);
 const catalog = createCatalog(rows);
@@ -41,7 +42,7 @@ describe("formula rows", () => {
     ["extended-fuel-tank-is", 50, { engine: 400 }, 5.5, 6], // a tenth of a 400 engine (52.5 tons), up to 5.5, and a slot for each ton or part of one
     ["ladder-is", 50, { amount: 30 }, 0.2, 1], // 100 kg for each 20 meters or part of 20; one slot whatever the length
   ];
-  it.each(cases)("%s on a %d-ton 'Mech", (id, tons, options, expectedTons, expectedSlots) => {
+  eachRow(cases)("%s on a %d-ton 'Mech", (id, tons, options, expectedTons, expectedSlots) => {
     expect(facts(id, tons, options)).toEqual({ tons: expectedTons, slots: expectedSlots });
   });
 });
@@ -103,7 +104,7 @@ describe("sheet names", () => {
     ["Cargo (11 tons)", "clan", "cargo-standard-clan"],
     ["Radical Heat Sink", "inner-sphere", "radical-heat-sink-is"],
   ];
-  it.each(names)("%s", (sheet, techBase, id) => {
+  eachRow(names)("%s", (sheet, techBase, id) => {
     expect(catalog.match(sheet, techBase as "inner-sphere" | "clan")?.id).toBe(id);
   });
   it("every alias table entry names a row", () => {

@@ -15,6 +15,7 @@ import { bsOutOf } from "./battlespace-copy";
 import { bsCostSheet } from "./battlespace-cost";
 import { bsRecordOf } from "./battlespace-ready-made";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const part = (weapon: string, count: number, fewShots?: true) =>
   fewShots === true ? { weapon, count, fewShots } : { weapon, count };
@@ -68,7 +69,7 @@ describe("the Master Weapons Table as data", () => {
 });
 
 describe("a bay built from weapons: the Rulebook's Carrier example", () => {
-  it.each([
+  eachRow([
     ["Streak SRM-6 x6", [part("clan-streak-srm-6", 6)], "24 7/7/-/-"],
     ["Anti-Missile System x6", [part("clan-ams", 6)], "6 3/-/-/-"],
     ["ER Large Laser x5", [part("clan-er-large-laser", 5)], "60 5/5/5/5"],

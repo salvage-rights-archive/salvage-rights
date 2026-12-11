@@ -9,6 +9,7 @@ import { bipedRecord, mount, tripodRecord } from "./fixtures";
 import { equipmentLevel, levelAtLeast, levelOf, lowestLevelFor, techBaseChoices, withLevel } from "./levels";
 import { editRecord } from "./mech";
 import type { MechRecord } from "./mech";
+import { eachRow } from "./each-row";
 
 const TM = { book: "TechManual", page: 341 };
 const STUBS: EquipmentGroup[] = [
@@ -41,7 +42,7 @@ describe("rules levels", () => {
     ]);
   });
 
-  it.each<[RulesLevel, RulesLevel, boolean]>([
+  eachRow<[RulesLevel, RulesLevel, boolean]>([
     ["standard", "introductory", true],
     ["standard", "standard", true],
     ["introductory", "standard", false],
@@ -58,7 +59,7 @@ describe("rules levels", () => {
     expect([row("medium-laser"), row("late-gun"), row("prototype"), row("double-heat-sink-is")].map(equipmentLevel)).toEqual(["introductory", "standard", "experimental", "standard"]);
   });
 
-  it.each<[string, MechRecord, RulesLevel]>([
+  eachRow<[string, MechRecord, RulesLevel]>([
     ["a plain biped", bipedRecord(), "introductory"],
     ["a tripod", tripodRecord(), "advanced"],
     ["a biped with an experimental item", editRecord(bipedRecord(), withMount("prototype")), "experimental"],

@@ -4,6 +4,7 @@ import type { AsForce, AsGroup, AsMember } from "./as-force";
 import { baseLines, checkComposition, checkOverlay, commandOfficersOver, groupScale } from "./as-composition";
 import { newAsUnit, parseMove } from "./as-unit";
 import type { AsUnit } from "./as-unit";
+import { eachRow } from "./each-row";
 
 const unitWithPv = (id: string, pv: number): AsUnit => {
   const unit = newAsUnit(id);
@@ -50,7 +51,7 @@ describe("Alpha Strike force rules", () => {
 
 describe("the play filter", () => {
   const unit = (year: number | null | undefined, techBase?: AsUnit["techBase"]): AsUnit => ({ ...newAsUnit("u"), year, techBase });
-  it.each([
+  eachRow([
     [unit(3050), { year: 3025 }, false],
     [unit(3025), { year: 3025 }, true],
     [unit(undefined), { year: 3025 }, true],

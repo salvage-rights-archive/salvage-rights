@@ -7,6 +7,7 @@ import { capitalArcs, capitalArcsUnmatched, capitalArmor, capitalControlTons, ca
 import { capitalArmorPointsPerTon } from "../data/aero";
 import { loadCatalog } from "./catalog";
 import { engineTons } from "./mech";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 
@@ -14,7 +15,7 @@ const WINGS = ["NO", "LW", "RW", "AF"];
 const QUARTERS = ["NO", "FL", "FR", "AL", "AR", "AF"];
 
 describe("aerospace locations", () => {
-  it.each([
+  eachRow([
     ["aerotech-1986", ["CP", "NO", "LW", "RW", "FU", "EN"], WINGS, false],
     ["battlespace", [], WINGS, false],
     ["aerotech2", WINGS, WINGS, false],
@@ -26,14 +27,14 @@ describe("aerospace locations", () => {
     expect(locationsOf(record)).toEqual({ armor, arcs, wingsFireAft });
   });
 
-  it.each(["aerotech2", "aerotech2-revised", "tw-tm-so"])("a spheroid DropShip under %s has side facings and six quarter arcs", (editionId) => {
+  eachRow(["aerotech2", "aerotech2-revised", "tw-tm-so"])("a spheroid DropShip under %s has side facings and six quarter arcs", (editionId) => {
     const spheroid = newAeroRecord({ id: "d", unitType: "dropship", shape: "spheroid", tons: 3000 }, editionId);
     expect(locationsOf(spheroid)).toEqual({ armor: ["NO", "LS", "RS", "AF"], arcs: QUARTERS, wingsFireAft: false });
     // Without a shape a DropShip is aerodyne, with wing arcs that may fire aft.
     expect(locationsOf({ ...spheroid, shape: undefined })).toMatchObject({ arcs: WINGS, wingsFireAft: true });
   });
 
-  it.each([
+  eachRow([
     ["aerotech2", "small-craft", "spheroid", ["NO", "LS", "RS", "AF"]],
     ["aerotech2-revised", "small-craft", "spheroid", WINGS],
     ["aerotech2", "dropship", "aerodyne", WINGS],
@@ -125,7 +126,7 @@ describe("fighter construction", () => {
     expect([tally.lines.find((l) => l.label === "Power amplifiers")?.tons, tally.total, tally.remaining]).toEqual([0.5, 50, 0]);
   });
 
-  it.each([
+  eachRow([
     ["aerotech-1986", "aerospace-fighter", 80, 5, 8],
     ["aerotech2", "aerospace-fighter", 95, 6, 9],
     ["aerotech2-revised", "conventional-fighter", 50, 7, 7],
@@ -136,7 +137,7 @@ describe("fighter construction", () => {
     expect(fighterSI(fighter("no-such-edition", { tons, safe, unitType }, {}))).toBeNull();
   });
 
-  it.each([
+  eachRow([
     ["aerotech-1986", "aerospace-fighter", 80, "standard", undefined],
     ["aerotech2", "aerospace-fighter", 95, "ferro-aluminum", undefined],
     ["aerotech2", "conventional-fighter", 50, "standard", { points: 48, tons: 3 }],
@@ -149,7 +150,7 @@ describe("fighter construction", () => {
     expect(fighterArmorLimit(record)).toEqual(limit);
   });
 
-  it.each([
+  eachRow([
     ["aerotech2", "ferro-aluminum", [["NO", 5], ["LW", 4], ["RW", 4], ["AF", 5]], false],
     ["aerotech2-revised", "standard", [["NO", 5], ["LW", 5], ["RW", 5], ["AF", 5]], false],
     ["tw-tm-so", "light-ferro-aluminum", [["NO", 5], ["LW", 5], ["RW", 5], ["AF", 4]], false],
@@ -229,7 +230,7 @@ describe("small craft and DropShip construction", () => {
     expect(craftTally(arcadia, catalog).remaining).toBe(1300.5);
   });
 
-  it.each([
+  eachRow([
     ["aerotech2", { engine: 204.75, si: 12.6, controls: 7.875, pumps: 0.2, limit: 21.6, bought: 260, offered: ["engine", "armor"] }],
     ["aerotech2-revised", { engine: 204.75, si: 12.6, controls: 7.875, pumps: 0.2, limit: 21.6, bought: 260, offered: ["engine", "armor"] }],
     ["tw-tm-so", { engine: 205, si: 13, controls: 8, pumps: 0.5, limit: 21.5, bought: 259, offered: ["engine"] }],
@@ -242,7 +243,7 @@ describe("small craft and DropShip construction", () => {
     expect(craftPartsNotOffered({ ...dropship, unitType: "aerospace-fighter" })).toEqual([]);
   });
 
-  it.each([
+  eachRow([
     ["aerodyne", "civilian", "dropship", 19],
     ["aerodyne", "military", "dropship", 58],
     ["spheroid", "civilian", "dropship", 43],
@@ -251,7 +252,7 @@ describe("small craft and DropShip construction", () => {
     for (const editionId of ["aerotech2", "aerotech2-revised", "tw-tm-so"]) expect(craftHeat(craft(editionId, { unitType, shape, use, tons: 3000, safe: 6 }))?.free).toBe(free);
   });
 
-  it.each([
+  eachRow([
     [13, 133, "tw-tm-so", 13.5],
     [36, 276, "tw-tm-so", 83],
     [12, 100, "tw-tm-so", 0],
@@ -263,7 +264,7 @@ describe("small craft and DropShip construction", () => {
     expect(arcs.find((a) => a.arc === "NO")).toMatchObject({ weapons: 13, limit: 12, weaponTons: 13, fireControlTons: editionId === "tw-tm-so" ? 1.5 : 1.3 });
   });
 
-  it.each([
+  eachRow([
     ["aerotech2", false, []],
     ["aerotech2-revised", true, ["LW|RW"]],
     ["tw-tm-so", true, ["LW|RW"]],
@@ -328,7 +329,7 @@ describe("JumpShip, WarShip and space station construction", () => {
     expect(capitalArcsUnmatched(mjolnir, catalog)).toEqual([]);
   });
 
-  it.each([
+  eachRow([
     ["aerotech2", 237500, 5.158333, 63.333333, 4.166667],
     ["aerotech2-revised", 237500, 5, 63, 4],
     ["tw-tm-so", 237500, 6, 64, 5],
@@ -354,7 +355,7 @@ describe("JumpShip, WarShip and space station construction", () => {
     expect(capitalDoors({ ...alliance, bays: [{ kind: "cargo", capacity: 10, doors: 0 }] })?.withoutDoor).toEqual(["cargo"]);
   });
 
-  it.each([
+  eachRow([
     ["tw-tm-so", 149999, "inner-sphere", "standard", 0.8],
     ["tw-tm-so", 150000, "inner-sphere", "standard", 0.6],
     ["tw-tm-so", 249999, "clan", "standard", 0.7],
@@ -369,7 +370,7 @@ describe("JumpShip, WarShip and space station construction", () => {
     expect(capitalArmorPointsPerTon(type, editionId, tons, techBase)).toBe(perTon);
   });
 
-  it.each([
+  eachRow([
     ["aerotech2-revised", 345000, 6],
     ["tw-tm-so", 345000, 7],
     ["aerotech2", 1930000, 38],
@@ -424,7 +425,7 @@ describe("JumpShip, WarShip and space station construction", () => {
 });
 
 describe("the most launch-capable bay doors", () => {
-  it.each(["aerotech2", "aerotech2-revised"])("%s allows 8, counting only the doors of bays for launching units (AeroTech 2 errata v1.2 FAQ; Revised p. 69)", (editionId) => {
+  eachRow(["aerotech2", "aerotech2-revised"])("%s allows 8, counting only the doors of bays for launching units (AeroTech 2 errata v1.2 FAQ; Revised p. 69)", (editionId) => {
     const ship = { ...newAeroRecord({ id: "d", unitType: "dropship", shape: "aerodyne", tons: 3000 }, editionId), bays: [{ kind: "fighter", capacity: 6, doors: 5 }, { kind: "cargo", capacity: 100, doors: 4 }] };
     expect(craftDoors(ship)).toMatchObject({ doors: 9, counted: 5, limit: 8 });
   });

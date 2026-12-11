@@ -29,6 +29,7 @@ import { aeroOfficialState, checkAero } from "./aero-checks";
 import { AERO_READY_MADE_EDITIONS, aeroReadyMadeBuilder, aeroReadyMadeList, aeroReadyMadeOf } from "./aero-ready-made";
 import { loadCatalog } from "./catalog";
 import { isPrintCorrection } from "../data/print-correction";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const record = (edition: string, chassis: string): AeroRecord => {
@@ -93,7 +94,7 @@ describe("which editions list printed designs", () => {
 
 describe("AeroTech (1986) p. 34: the six fighters, with the armor divided as printed (the cockpit's 10 free points included)", () => {
   // [chassis, tons, safe, overthrust, SI, engine rating, engine tons, fuel points, armor tons, armor points, free, heat total, heat added]
-  it.each([
+  eachRow([
     ["Sabre", 25, 11, 17, 11, 225, 10, 75, 4, 74, 10, 10, 0],
     ["Centurion", 30, 10, 15, 10, 240, 11.5, 75, 7.5, 130, 10, 10, 0],
     ["Lightning", 50, 6, 9, 6, 200, 8.5, 75, 10.5, 178, 10, 13, 3],
@@ -156,7 +157,7 @@ describe("AeroTech (1986) pp. 29-31: the three DropShips", () => {
     Union: { tons: 3500, safe: 3, si: 11, fuel: 209, sinks: 27, armor: { NO: 140, RS: 140, LS: 140, FU: 180, EN: 60 }, weapons: { "ac-5-is": 6, "lrm-20-is": 6, "medium-laser-is": 12, "large-laser-is": 5, "ppc-is": 3 } },
     Overlord: { tons: 9700, safe: 3, si: 18, fuel: 306, sinks: 0, armor: { NO: 170, RS: 160, LS: 160, FU: 210, EN: 100 }, weapons: { "ppc-is": 6, "ac-5-is": 6, "ac-20-is": 2, "lrm-20-is": 3, "medium-laser-is": 12, "large-laser-is": 6 } },
   } as const;
-  it.each(Object.entries(book))("%s: the page's totals", (name, figures) => {
+  eachRow(Object.entries(book))("%s: the page's totals", (name, figures) => {
     const r = record("aerotech-1986", name);
     expect([r.unitType, r.tons, r.thrust.safe, r.si, r.fuelTons, r.heatSinks.count]).toEqual(["dropship", figures.tons, figures.safe, figures.si, figures.fuel, figures.sinks]);
     expect(r.armor.points).toEqual(figures.armor);
@@ -196,7 +197,7 @@ describe("AeroTech (1986) pp. 29-31: the three DropShips", () => {
 });
 
 describe("the Eisensturm of AeroTech 2 (pp. 42-49) and AeroTech 2: Revised Edition (pp. 61-70)", () => {
-  it.each(["aerotech2", "aerotech2-revised"])("%s: Doug's 95-ton fighter by value", (edition) => {
+  eachRow(["aerotech2", "aerotech2-revised"])("%s: Doug's 95-ton fighter by value", (edition) => {
     const doug = record(edition, "Eisensturm");
     expect([doug.name.model, doug.year, doug.engine.type]).toEqual(["EST-R3", 3061, "xl"]);
     expect([engineRating(doug), fighterEngineTons(doug), maxThrust(doug), fighterSI(doug), fuelPoints(doug)]).toEqual([380, 20.5, 9, 9, 400]);

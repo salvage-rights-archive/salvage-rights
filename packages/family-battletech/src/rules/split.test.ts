@@ -7,6 +7,7 @@ import { layout, newRecord, weights } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { fromMordel } from "./mordel";
 import { fromMtf } from "./mordel-files";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const NOW = "2026-11-25T10:00:00.000Z";
@@ -70,7 +71,7 @@ describe("split weapons", () => {
 
   // Which rows may split is each row's own entry against the slot rule: the later books' autocannons of 8 or more slots may (IO:AE pp.90-92,
   // TO:AUE p.96), and the standard AC/10 (7 slots) never can.
-  it.each([
+  eachRow([
     ["rotary-ac-5-clan", true],
     ["prototype-ultra-ac-10-clan", true],
     ["improved-ac-20-clan", true],

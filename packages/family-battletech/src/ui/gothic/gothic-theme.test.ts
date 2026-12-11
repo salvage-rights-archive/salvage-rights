@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
+import { eachRow } from "../../rules/each-row";
 
 const scss = readFileSync(join(import.meta.dirname, "gothic-theme.scss"), "utf8");
 const hostScss = readFileSync(join(import.meta.dirname, "../../../../host/src/styles/tokens.scss"), "utf8");
@@ -67,7 +68,7 @@ const MOODS = [
 ] as const;
 
 describe("Gothic theme", () => {
-  it.each(MOODS)("every listed text pair in the %s mood is at least 4.5:1", (_mood, _host, mixin) => {
+  eachRow(MOODS)("every listed text pair in the %s mood is at least 4.5:1", (_mood, _host, mixin) => {
     const tokens = new Map([...colors(blockAfter(hostScss, ":root")), ...colors(blockAfter(scss, mixin))]);
     const failing = PAIRS.flatMap(([fg, bg]) => {
       const fgHex = tokens.get(fg);
@@ -79,7 +80,7 @@ describe("Gothic theme", () => {
     expect(failing).toEqual([]);
   });
 
-  it.each(MOODS)("the %s mood sets every token the shell's matching theme sets, and the glow and ornament colours", (_mood, hostMixin, mixin) => {
+  eachRow(MOODS)("the %s mood sets every token the shell's matching theme sets, and the glow and ornament colours", (_mood, hostMixin, mixin) => {
     const ours = names(blockAfter(scss, mixin));
     expect(names(blockAfter(hostScss, hostMixin)).filter((name) => !ours.includes(name))).toEqual([]);
     const own = colors(blockAfter(scss, mixin));

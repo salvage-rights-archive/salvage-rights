@@ -5,6 +5,7 @@ import { checkBa } from "./checks";
 import { build, squadShareKg } from "./construct";
 import { newBaRecord } from "./record";
 import type { BaMount, BaRecord, BaTechBase } from "./record";
+import { eachRow } from "../each-row";
 
 const catalog = await loadCatalog();
 let n = 0;
@@ -60,7 +61,7 @@ describe("what a squad support mount may not be", () => {
     expect(build(two, catalog).totalKg).toBe(bareKg() + 100 + 75);
   });
 
-  it.each(["ba-camo-system-is", "ba-extended-life-support-is", "ba-jump-booster-is", "ba-magnetic-clamps-is", "ba-mission-equipment-is", "ba-space-operations-adaptation-is"])("may not hold %s", (id) => {
+  eachRow(["ba-camo-system-is", "ba-extended-life-support-is", "ba-jump-booster-is", "ba-magnetic-clamps-is", "ba-mission-equipment-is", "ba-space-operations-adaptation-is"])("may not hold %s", (id) => {
     expect(errors(suit([item(id, { squadSupport: true })])).some((f) => f.message.includes("squad support mount may not hold"))).toBe(true);
   });
 

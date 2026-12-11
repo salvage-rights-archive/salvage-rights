@@ -4,6 +4,7 @@ import type { AeroRecord } from "./aero";
 import type { AeroType } from "../data/aero";
 import { checkAero } from "./aero-checks";
 import { loadCatalog } from "./catalog";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 
@@ -20,7 +21,7 @@ const kinds = (record: AeroRecord) => checkAero(record, catalog).map((f) => `${f
 const lasers: Mounts = [["NO", "medium-laser-is"], ["NO", "large-laser-is"]];
 
 describe("small craft and DropShip rules check", () => {
-  it.each([
+  eachRow([
     ["structural integrity under the range", "tw-tm-so", { unitType: "dropship", tons: 3000, si: 2 }, [], "si:error"],
     ["structural integrity over the range", "tw-tm-so", { unitType: "dropship", tons: 3000, si: 400 }, [], "si:error"],
     ["armor points over what the armor and free points give", "aerotech2", { unitType: "dropship", tons: 3000, armor: { type: "standard", tons: 1, points: { NO: 900 } } }, [], "vessel-armor:error"],
@@ -108,7 +109,7 @@ describe("WarShip drive", () => {
     expect(checkAero(ship, catalog).find((f) => f.check === "si")).toMatchObject({ level: "note", cite: "Strategic Operations: Advanced Aerospace Rules, p. 135" });
   });
 
-  it.each([
+  eachRow([
     ["aerotech2", "AeroTech 2, p. 44"],
     ["aerotech2-revised", "AeroTech 2: Revised Edition, p. 61"],
   ])("%s refuses it with the page: choose a Safe Thrust of 1 or more", (editionId, cite) => {
