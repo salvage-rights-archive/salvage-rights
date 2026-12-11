@@ -29,7 +29,7 @@ vi.mock("../infantry/storage", () => ({
 /** The shared table the page talks to, held out here so a test can read what the page sent. */
 const table = vi.hoisted(() => ({
   created: [] as unknown[],
-  sent: [] as { code: string; action: { id: string; target?: string }; state: { board?: { map: string; units: BoardUnit[] } } }[],
+  sent: [] as { code: string; action: { id: string; target?: string; value?: number }; state: { board?: { map: string; units: BoardUnit[] } } }[],
   saved: [] as string[],
 }));
 
@@ -40,7 +40,7 @@ vi.mock("../../table/api", () => ({
   },
   joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", state: {}, version: 3 } }),
   readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: 1, state: {}, seats: [], updatedAt: 0, seat: 0 } }),
-  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string }, state: { board?: { map: string; units: BoardUnit[] } }) => {
+  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[] } }) => {
     table.sent.push({ code, action, state });
     return Promise.resolve({ ok: true, value: { version: version + 1 } });
   },
@@ -347,12 +347,13 @@ describe("the Classic map board page", () => {
     fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
     fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row + 1)}"]`) as Element);
 
+    // The place went first, then the move.
     await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(1);
+      expect(table.sent).toHaveLength(2);
     });
-    expect(table.sent[0]?.action).toEqual({ seat: 0, id: "move", target: `${String(red.column)},${String(red.row)}>${String(red.column)},${String(red.row + 1)}` });
-    expect(table.sent[0]?.state.board?.map).toBe(map.name);
-    expect(table.sent[0]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 1 });
+    expect(table.sent[1]?.action).toEqual({ seat: 0, id: "move", target: `${String(red.column)},${String(red.row)}>${String(red.column)},${String(red.row + 1)}` });
+    expect(table.sent[1]?.state.board?.map).toBe(map.name);
+    expect(table.sent[1]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 1 });
   });
 
   it("lets a seat move only its own side on a shared table", async () => {
@@ -384,16 +385,55 @@ describe("the Classic map board page", () => {
     fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
     fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
     fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row + 1)}"]`) as Element);
+    // The place and the move went first.
     await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(1);
+      expect(table.sent).toHaveLength(2);
     });
 
     fireEvent.click(within(container).getByRole("button", { name: "New turn: give every unit its movement points" }));
     await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(3);
+    });
+    expect(table.sent[2]?.action).toEqual({ seat: 0, id: "newTurn" });
+    expect(table.sent[2]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 0 });
+  });
+
+  it("sends every board change to the shared table: place, turn, remove and clear", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+
+    const place = (): void => {
+      fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+      fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    };
+    place();
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(1);
+    });
+    fireEvent.click(within(container).getByRole("button", { name: "Turn Marauder MAD-3R right" }));
+    await vi.waitFor(() => {
       expect(table.sent).toHaveLength(2);
     });
-    expect(table.sent[1]?.action).toEqual({ seat: 0, id: "newTurn" });
-    expect(table.sent[1]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 0 });
+    fireEvent.click(within(container).getByRole("button", { name: "Remove Marauder MAD-3R" }));
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(3);
+    });
+    place();
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(4);
+    });
+    fireEvent.click(within(container).getByRole("button", { name: "Clear this map" }));
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(5);
+    });
+
+    expect(table.sent.map((one) => one.action.id)).toEqual(["place", "turn", "remove", "place", "clear"]);
+    expect(table.sent[0]?.action.target).toBe(`${String(red.column)},${String(red.row)}`);
+    expect(table.sent[1]?.action).toMatchObject({ target: `${String(red.column)},${String(red.row)}`, value: 1 });
+    expect(table.sent[2]?.state.board?.units).toEqual([]);
+    expect(table.sent[4]?.state.board?.units).toEqual([]);
   });
 
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
