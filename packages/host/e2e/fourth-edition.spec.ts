@@ -48,7 +48,8 @@ test("the box's ready-made 'Mechs are listed under the Fourth Edition alone; one
   const sheets = ready.locator("section").filter({ hasNot: page.getByRole("heading", { name: "More designs for this edition" }) });
   await expectPage(sheets.getByRole("listitem")).toHaveCount(24);
   await expect(sheets.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
-  await expect(more.getByRole("listitem")).toHaveCount(7);
+  // The count grows with each BattleTechnology tranche, so the list is held to being there and all OFFICIAL, not to a number.
+  await expect(more.getByRole("listitem").first()).toBeVisible();
   await expect(more.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
   const years = (await sheets.getByRole("heading", { level: 4 }).allTextContents()).map(Number);
   expect(years).toEqual([...years].sort((a, b) => a - b));
