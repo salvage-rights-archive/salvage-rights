@@ -24,6 +24,12 @@ function mech(tons: number, walk: number, mounts: Mount[] = [], chassis: Partial
 const specialsOf = (record: MechRecord) => formatSpecials(convertClassicMech(record, catalog).unit.card.specials ?? []);
 
 describe("special abilities from equipment (ASC pp. 116-133, errata v1.6)", () => {
+  it("a 'Mech over 100 tons keeps LG and says why the errata's removed asterisk does not apply", () => {
+    const result = convertClassicMech(mech(105, 3), catalog);
+    expect(result.findings.some((f) => f.code === "superheavy-lg")).toBe(true);
+    expect(convertClassicMech(mech(100, 3), catalog).findings.some((f) => f.code === "superheavy-lg")).toBe(false);
+  });
+
   it.each([
     ["an ECM suite, a TAG and a probe", mech(50, 4, [item("guardian-ecm-suite-is"), item("tag-is"), item("beagle-active-probe-is")]), "ECM"],
     ["hardened armor", mech(50, 4, [], { armorType: "hardened" }), "CR"],
@@ -42,6 +48,8 @@ describe("special abilities from equipment (ASC pp. 116-133, errata v1.6)", () =
   it("a probe or a Watchdog also earns the specials the book adds, and one mounted twice counts once", () => {
     expect(specialsOf(mech(50, 4, [item("bloodhound-active-probe-is"), item("medium-laser-is")]))).toBe("BH, ENE, RCN");
     expect(specialsOf(mech(50, 4, [item("tag-is"), item("tag-is")]))).toBe("ENE, TAG");
+    // ASC errata v1.6, p. 130: RSD also gives RCN, for the prototype remote sensors too
+    expect(specialsOf(mech(50, 4, [item("prototype-remote-sensors-is"), item("medium-laser-is")]))).toMatch(/RCN.*RSD|RSD.*RCN/);
   });
 
   it("C3 slaves carry no number; two boosted masters do (p. 121)", () => {
@@ -67,11 +75,11 @@ describe("special abilities from equipment (ASC pp. 116-133, errata v1.6)", () =
     expect(boat).toMatch(/IF2/);
   });
 
-  it("an artillery weapon earns ARTX-# and leaves the Point Value unset, with a finding", () => {
+  it("an artillery weapon earns ARTX-# and, with errata v1.6 (pp. 17-18), a Point Value that counts it", () => {
     const result = convertClassicMech(mech(60, 4, [item("arrow-iv-is"), item("ammo-arrow-iv-is")]), catalog);
     expect(formatSpecials(result.unit.card.specials ?? [])).toContain("ARTAIS-1");
-    expect(result.unit.card.pv).toBeUndefined();
-    expect(result.findings.some((f) => f.code === "pv-artillery")).toBe(true);
+    expect(result.unit.card.pv).toBeGreaterThan(0);
+    expect(result.findings.some((f) => f.code === "pv-artillery")).toBe(false);
   });
 });
 

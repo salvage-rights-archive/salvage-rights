@@ -31,6 +31,8 @@ export interface AsMember {
 export interface AsSpaPick {
   id: string;
   points?: number;
+  /** A choice the ability asks for: the range band of a Range Master (M, L or E). */
+  choice?: string;
 }
 
 /** A group inside a force: a lance, Star or Level II and the rest of the p. 113 table, with the formation type the player designates (p. 116). */
@@ -447,11 +449,15 @@ export function groupFindings(group: AsGroup, count: number): string[] {
 
 // ---- Pilot and command abilities (ASCE pp. 92-94, 102-109, steps 6 and 7 on p. 112) --------------------------------------------
 
-/** Whether a unit is of an ability's kind: a type code, or `vtol`, `airborne` (the aerospace types and VTOLs) or `ground` (not airborne). */
+/** Whether a unit is of an ability's kind: a type code, or `vtol`, `airborne` (the aerospace types and VTOLs), `ground` (not airborne) or `non-aero` (not an aerospace type; VTOLs count). */
 export function unitIsKind(unit: AsUnit, kind: string): boolean {
   const { type, move } = unit.card;
   const vtol = (type === "CV" || type === "SV") && move.some((m) => m.mode === "v");
-  const airborne = vtol || AS_UNIT_TYPES.some((t) => t.code === type && t.aerospace);
+  const aero = AS_UNIT_TYPES.some((t) => t.code === type && t.aerospace);
+  const airborne = vtol || aero;
+  if (kind === "non-aero") return !aero;
+  // Ground vehicles: combat and support vehicles that do not use the VTOL or WiGE movement types (ASCE errata v7.02, p. 20 of the sheet, Cross-Country).
+  if (kind === "ground-vehicle") return (type === "CV" || type === "SV") && !move.some((m) => m.mode === "v" || m.mode === "g");
   if (kind === "vtol") return vtol;
   if (kind === "airborne") return airborne;
   if (kind === "ground") return !airborne;

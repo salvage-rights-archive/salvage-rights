@@ -1,10 +1,13 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
+import { AS_SPAS } from "../../data/as-abilities";
+import { AS_SPA_INFO } from "../../data/as-spa-info";
 import { AS_ATTACK_FLAGS, AS_PHYSICAL_TYPES, AS_RANGE_BRACKETS, AS_UNIT_TYPES, AS_WEAPON_ONLY_FLAGS } from "../../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../../data/alpha-strike";
 import { oddsByRange, offersOptional } from "../../rules/as-aids";
 import { odds2d6, targetNumber } from "../../rules/as-attack";
-import type { AttackerMove, TargetMove } from "../../rules/as-attack";
+import type { AttackerMove, AttackSpas, TargetMove } from "../../rules/as-attack";
+import { SPA_ATTACK_IDS, spaDamage } from "../../rules/as-spa";
 import { inPlay, playLevel } from "../../rules/as-force";
 import { formatDamage, parseDamage, unitTitle } from "../../rules/as-unit";
 import type { AsDamage, AsUnit } from "../../rules/as-unit";
@@ -26,10 +29,14 @@ const TARGET_MOVES: [TargetMove, string][] = [
   ["standstill", "Stood still"],
   ["jump", "Jumped"],
   ["immobile", "Immobile"],
+  ["dropped", "Dropped by an airborne unit"],
 ];
 const FLAGS = Object.keys(AS_ATTACK_FLAGS) as AsAttackFlag[];
 /** Terms that belong to optional rules (Multiple Attack Rolls, ASCE p. 174): left out below the level that offers them. */
 const OPTIONAL_FLAGS: readonly AsAttackFlag[] = ["secondary"];
+const ATTACK_SPAS = AS_SPAS.filter((spa) => SPA_ATTACK_IDS.includes(spa.id));
+const TARGET_ONLY = ["dodge", "urban-guerrilla", "terrain-master-forest-ranger", "terrain-master-sea-monster", "terrain-master-swamp-beast"];
+const toggled = (list: string[], id: string, on: boolean): string[] => (on ? [...list, id] : list.filter((x) => x !== id));
 const whole = (text: string, min: number, max: number): number => Math.min(max, Math.max(min, Number.parseInt(text, 10) || 0));
 const percent = (chance: number) => `${String(Math.round(chance * 100))}% (${String(Math.round(chance * 36))} in 36)`;
 
@@ -56,6 +63,16 @@ export default function AsAidsPage() {
   const [picked, setPicked] = useState<AsAttackFlag[]>([]);
   const [extremeOn, setExtremeOn] = useState(false);
   const [damage, setDamage] = useState({ S: "", M: "", L: "" });
+  const [attackerSpas, setAttackerSpas] = useState<string[]>([]);
+  const [targetSpas, setTargetSpas] = useState<string[]>([]);
+  const [rangeMaster, setRangeMaster] = useState<"M" | "L" | "E">("M");
+  const [chosenEnemy, setChosenEnemy] = useState(false);
+  const [noSpotter, setNoSpotter] = useState(false);
+  const [targetTerrain, setTargetTerrain] = useState<"" | "woods" | "water" | "swamp">("");
+  const [ammoAttack, setAmmoAttack] = useState(false);
+  const [clusterAttack, setClusterAttack] = useState(false);
+  const [missedByOne, setMissedByOne] = useState(false);
+  const [divided, setDivided] = useState(false);
   const [roster, setRoster] = useState<AsUnit[]>([]);
 
   useEffect(() => {
@@ -75,7 +92,17 @@ export default function AsAidsPage() {
 
   const flags = optional ? picked : picked.filter((f) => !OPTIONAL_FLAGS.includes(f));
   const extreme = extremeOn && optional;
+  const spas: AttackSpas = {
+    attacker: attackerSpas,
+    target: targetSpas,
+    rangeMaster: attackerSpas.includes("range-master") ? rangeMaster : undefined,
+    chosenEnemy,
+    noSpotter,
+    ...(targetTerrain === "" ? {} : { targetTerrain }),
+  };
+  const spaSpecials = clusterAttack ? ["LRM"] : ammoAttack ? ["AC"] : [];
   const base = {
+    spas,
     skill: whole(skill, 0, 7),
     attackerType,
     attackerMove,
@@ -97,6 +124,22 @@ export default function AsAidsPage() {
   };
   const invalid = (text: string): boolean => text.trim() !== "" && !parseDamage(text).ok;
   const ranges = physical === "" ? oddsByRange(base, { S: typed(damage.S), M: typed(damage.M), L: typed(damage.L) }, extreme) : [];
+  const withSpas = (r: { id: string; damage?: number | undefined }) => {
+    if (r.damage === undefined || r.id === "H") return undefined;
+    const out = spaDamage({
+      attacker: attackerSpas,
+      target: targetSpas,
+      attack: "weapon",
+      range: r.id as "S" | "M" | "L" | "E",
+      base: r.damage,
+      stoodStill: attackerMove === "standstill",
+      specials: spaSpecials,
+      divided,
+      missedByOne,
+      targetInCover: targetTerrain === "woods",
+    });
+    return out.notes.length === 0 ? undefined : out;
+  };
   const toggle = (flag: AsAttackFlag, on: boolean) => { setPicked(on ? [...picked, flag] : picked.filter((f) => f !== flag)); };
   const select = (id: string, label: string, value: string, set: (v: string) => void, options: [string, string][]) => (
     <div className="bt-field">
@@ -174,6 +217,49 @@ export default function AsAidsPage() {
           )}
         </div>
         <fieldset className="as-aids__flags">
+          <legend>Pilot abilities (ASCE pp. 92-101)</legend>
+          <p className="bt-hint">Tick the abilities the attacker and the target have; each one that changes the Target Number or the damage shows in the list above and below. The others are listed with a summary.</p>
+          <div className="as-aids__spa-columns">
+            <div role="group" aria-label="Attacker abilities">
+              <strong>Attacker</strong>
+              {ATTACK_SPAS.filter((spa) => !TARGET_ONLY.includes(spa.id)).map((spa) => (
+                <label key={`a-${spa.id}`} className="as-aids__flag">
+                  <input type="checkbox" checked={attackerSpas.includes(spa.id)} onChange={(event) => { setAttackerSpas(toggled(attackerSpas, spa.id, event.target.checked)); }} />
+                  {`Attacker: ${spa.name}`}
+                </label>
+              ))}
+            </div>
+            <div role="group" aria-label="Target abilities">
+              <strong>Target</strong>
+              {ATTACK_SPAS.filter((spa) => TARGET_ONLY.includes(spa.id)).map((spa) => (
+                <label key={`t-${spa.id}`} className="as-aids__flag">
+                  <input type="checkbox" checked={targetSpas.includes(spa.id)} onChange={(event) => { setTargetSpas(toggled(targetSpas, spa.id, event.target.checked)); }} />
+                  {`Target: ${spa.name}`}
+                </label>
+              ))}
+            </div>
+          </div>
+          {attackerSpas.includes("range-master") && select("aid-rm", "Range Master band", rangeMaster, (v) => { setRangeMaster(v as "M" | "L" | "E"); }, [["M", "Medium"], ["L", "Long"], ["E", "Extreme"]])}
+          {select("aid-terrain", "Where the target stands", targetTerrain, (v) => { setTargetTerrain(v as "" | "woods" | "water" | "swamp"); }, [["", "Open ground"], ["woods", "Woods or jungle"], ["water", "Water 1 to 2 inches deep"], ["swamp", "Mud or swamp"]])}
+          {attackerSpas.includes("blood-stalker") && (
+            <label className="as-aids__flag"><input type="checkbox" checked={chosenEnemy} onChange={(event) => { setChosenEnemy(event.target.checked); }} />The target is the chosen enemy</label>
+          )}
+          {attackerSpas.includes("oblique-attacker") && (
+            <label className="as-aids__flag"><input type="checkbox" checked={noSpotter} onChange={(event) => { setNoSpotter(event.target.checked); }} />Indirect IF attack with no spotter</label>
+          )}
+          <label className="as-aids__flag"><input type="checkbox" checked={ammoAttack} onChange={(event) => { setAmmoAttack(event.target.checked); }} />The attack uses AC, FLK, IATM, LRM, SRM or TOR</label>
+          <label className="as-aids__flag"><input type="checkbox" checked={clusterAttack} onChange={(event) => { setClusterAttack(event.target.checked); }} />The attack uses FLK, LRM or SRM</label>
+          <label className="as-aids__flag"><input type="checkbox" checked={divided} onChange={(event) => { setDivided(event.target.checked); }} />One of two targets of a divided attack</label>
+          <label className="as-aids__flag"><input type="checkbox" checked={missedByOne} onChange={(event) => { setMissedByOne(event.target.checked); }} />The attack missed by exactly 1</label>
+          {attackerSpas.length > 0 && (
+            <ul>
+              {attackerSpas.map((id) => (
+                <li key={id}>{`${AS_SPAS.find((x) => x.id === id)?.name ?? id}: ${AS_SPA_INFO[id]?.summary ?? ""}`}</li>
+              ))}
+            </ul>
+          )}
+        </fieldset>
+        <fieldset className="as-aids__flags">
           <legend>Terrain and situation</legend>
           {shown.map((flag) => (
             <label key={flag} className="as-aids__flag">
@@ -225,6 +311,10 @@ export default function AsAidsPage() {
                   )}
                   {r.id !== "E" && invalid(damage[r.id as "S" | "M" | "L"]) && <span id={`aid-dmg-${r.id}-problem`} className="bt-problem">Use a whole number, 0* or a dash.</span>}
                   {r.none && r.id !== "E" && <span>No attack at this range.</span>}
+                  {(() => {
+                    const adjusted = withSpas(r);
+                    return adjusted ? <span>{`With pilot abilities: damage ${String(adjusted.damage)} (${adjusted.notes.join("; ")}).`}</span> : null;
+                  })()}
                   {r.expected !== undefined && <span>{`Expected damage ${r.expected.toFixed(2)} (the chance to hit times ${r.minimal ? "0.5 for 0*" : String(r.damage)}).`}</span>}
                 </li>
               ))}

@@ -2,14 +2,16 @@
 import { useState } from "react";
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLES, AS_CRIT_TABLE_OF } from "../../data/alpha-strike";
 import type { CritKind } from "../../data/alpha-strike";
-import { applyCrit, crippled, currentDamage, currentOv, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
+import { applyCrit, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
 import { applyMotive, attackModifier, crippleChecks, critRow, motiveRow, setPlay, setUnit, stageHit, unstageHit } from "../../rules/as-table";
 import type { TableState } from "../../rules/as-table";
-import { formatDamage, formatMove, unitTitle } from "../../rules/as-unit";
+import { formatDamage, formatMove, formatSpecials, unitTitle } from "../../rules/as-unit";
 import type { AsUnit } from "../../rules/as-unit";
+import { AS_SPA_INFO } from "../../data/as-spa-info";
+import { findSpa } from "../../rules/as-force";
 import { Bubbles, Stepper } from "./AsTableParts";
 
 const MOVES: [MoveMode, string][] = [
@@ -41,6 +43,35 @@ interface Props {
   change: (next: TableState) => void;
 }
 
+/** The unit's pilot abilities with what each does in our own words; the numbers the table applies are listed first (ASCE pp. 92-101). */
+function PilotAbilityNotes({ member }: { member: AsMember }) {
+  const picks = member.spas ?? [];
+  if (picks.length === 0) return null;
+  return (
+    <div className="as-table__spas">
+      <h3>Pilot abilities</h3>
+      <ul>
+        {picks.map((pick) => {
+          const spa = findSpa(pick.id);
+          const info = AS_SPA_INFO[pick.id];
+          if (!spa || !info) return <li key={pick.id}>{pick.id}</li>;
+          const choice = pick.choice ? ` (${pick.choice === "M" ? "Medium" : pick.choice === "L" ? "Long" : "Extreme"})` : "";
+          return (
+            <li key={pick.id}>
+              <strong>{`${spa.name}${choice}, p. ${String(spa.page)}`}</strong>
+              {info.applied.length > 0 && <span>{` Applied here: ${info.applied.join("; ")}.`}</span>}
+              <details>
+                <summary>What it does</summary>
+                <p>{info.summary}</p>
+              </details>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
 export default function AsTableUnit({ index, unit, member, table, change }: Props) {
   const entry = table.units[index];
   const [draft, setDraft] = useState(0);
@@ -51,8 +82,9 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
   const { play } = entry;
   const card = unit.card;
   const name = unitTitle(unit) || "Unnamed unit";
+  const spas = (member.spas ?? []).map((p) => p.id);
   const dmg = currentDamage(play, card);
-  const tmm = currentTmm(play, card);
+  const tmm = currentTmm(play, card, "asce", false, spas);
   const checks = crippleChecks(play, card);
   const isCrippled = crippled(play, card, "asce");
   const out = play.destroyed || play.escaped;
@@ -74,10 +106,11 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
 
   const rows: [string, string][] = [
     ...(heat ? [["Heat", play.heat >= 4 ? "S (shut down)" : `${String(play.heat)} of 4, S at 4`] as [string, string]] : []),
-    ["Move", formatMove(currentMove(play, card)) || "-"],
+    ["Move", formatMove(currentMove(play, card, "asce", spas)) || "-"],
     ["TMM", tmm === null ? "-" : String(tmm)],
     ["Damage S/M/L", `${formatDamage(dmg.s)}/${formatDamage(dmg.m)}/${formatDamage(dmg.l)}`],
-    ...(play.shutdown || out ? [] : [["To-hit added, weapon attacks (pp. 50, 52)", `+${String(attackModifier(play, card))}`] as [string, string]]),
+    ...(play.crits.weapon > 0 && card.specials.length > 0 ? [["Abilities after Weapon Hits (p. 50)", formatSpecials(currentSpecials(play, card))] as [string, string]] : []),
+    ...(play.shutdown || out ? [] : [["To-hit added, weapon attacks (pp. 50, 52)", `+${String(attackModifier(play, card, spas))}`] as [string, string]]),
     ...(play.moved ? [["Target TMM this turn", String(play.moved.tmm)] as [string, string]] : []),
     ...(motiveHits.length > 0 ? [["Motive damage", motiveHits.join(", ")] as [string, string]] : []),
     ...(play.stunned ? [["Crew", "stunned until the End Phase"] as [string, string]] : []),
@@ -102,6 +135,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
           </div>
         ))}
       </dl>
+      <PilotAbilityNotes member={member} />
       {!play.destroyed && (
         <details className="as-table__cripple" open={isCrippled}>
           <summary>{isCrippled ? "Crippled: yes" : "Crippled: not yet"}</summary>
@@ -123,7 +157,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
             </label>
           </div>
           <p className="bt-row__actions">
-            <button type="button" className="bt-button bt-button--secondary" disabled={draft < 1 && !critCheck} onClick={stageDraft}>
+            <button type="button" className="bt-button bt-button--secondary" disabled={draft < 1} onClick={stageDraft}>
               Stage the hit
             </button>
             <button type="button" className="bt-button bt-button--secondary" disabled={staged.length === 0} onClick={() => { change(unstageHit(table, index)); }}>
@@ -133,7 +167,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
           {staged.length > 0 && <p role="status">{`Waiting for the End Phase: ${staged.join(" + ")} = ${String(stagedTotal)}.`}</p>}
           <div className="bt-field">
             <label htmlFor={id("move")}>This turn it</label>
-            <select id={id("move")} value={play.moved?.mode ?? ""} onChange={(event) => { if (event.target.value) change(setPlay(table, index, recordMove(play, card, event.target.value as MoveMode))); }}>
+            <select id={id("move")} value={play.moved?.mode ?? ""} onChange={(event) => { if (event.target.value) change(setPlay(table, index, recordMove(play, card, event.target.value as MoveMode, "asce", spas))); }}>
               <option value="">Has not moved yet</option>
               {MOVES.map(([v, text]) => (
                 <option key={v} value={v}>

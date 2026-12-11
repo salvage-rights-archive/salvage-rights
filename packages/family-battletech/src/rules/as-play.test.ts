@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
-import { applyCrit, applyEndPhase, crippled, critKind, currentDamage, currentMove, currentTmm, fireControlModifier, isImmobile, motiveResult, newPlayState, stage, withdraws } from "./as-play";
+import { applyCrit, applyEndPhase, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, fireControlModifier, isImmobile, motiveResult, newPlayState, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
 
 // Invented cards only.
@@ -24,6 +24,59 @@ describe("table state", () => {
     expect([s.armor, s.structure, s.staged.length, s.crits.weapon]).toEqual([0, 3, 0, 1]);
     expect(currentDamage(s, c)).toEqual({ s: { value: 2 }, m: { value: 2 }, l: { value: 0, minimal: true } });
     expect(applyEndPhase(stage(s, { damage: 9 }), c, { roll: rolls() }).state.destroyed).toBe(true);
+  });
+
+  it("a vehicle's engine hit halves in the order received among Weapon Hits and MP hits (ASCE errata v7.02, p. 51)", () => {
+    const v = card({ type: "CV", move: [{ inches: 5, mode: "h" }], damage: { s: { value: 3 }, m: { value: 3 }, l: { value: 1 } } });
+    const hit = (kinds: ("weapon" | "engine" | "mp")[]) => kinds.reduce((s, k) => applyCrit(s, v, k).state, newPlayState(v));
+    // damage 3: weapon then engine 3 -> 2 -> 1; engine then weapon 3 -> 1 -> 0*
+    expect(currentDamage(hit(["weapon", "engine"]), v).s).toEqual({ value: 1 });
+    expect(currentDamage(hit(["engine", "weapon"]), v).s).toEqual({ value: 0, minimal: true });
+    // Move 5: MP then engine 5 -> 2 -> 1; engine then MP 5 -> 2 -> 0
+    expect(currentMove(hit(["mp", "engine"]), v)[0]?.inches).toBe(1);
+    expect(currentMove(hit(["engine", "mp"]), v)[0]?.inches).toBe(0);
+  });
+
+  it("a Weapon Hit lowers the damage figures of the specials too, 1 to 0* and 0* to 0 (ASCE errata v7.02, p. 50)", () => {
+    const c = card({ specials: parseSpecials("LRM1/1/0*, IF2, FLK1/1/-, CASE") });
+    const none = newPlayState(c);
+    expect(currentSpecials(none, c)).toBe(c.specials);
+    const one = applyCrit(none, c, "weapon").state;
+    expect(currentSpecials(one, c).map((s) => s.raw)).toEqual(["LRM0*/0*/0", "IF1", "FLK0*/0*/-", "CASE"]);
+    const two = applyCrit(one, c, "weapon").state;
+    expect(currentSpecials(two, c).map((s) => s.raw)).toEqual(["LRM0/0/0", "IF0*", "FLK0/0/-", "CASE"]);
+  });
+
+  it("pilot abilities in the table: Speed Demon, Hopper and Hot Dog (ASCE pp. 97, 99)", () => {
+    const c = card({ move: [{ inches: 8, mode: "" }, { inches: 6, mode: "j" }], tmm: 2 });
+    const move = (s: PlayState, spas: string[] = []) => currentMove(s, c, "asce", spas).map((m) => m.inches);
+    expect(move(newPlayState(c), ["speed-demon"])).toEqual([10, 8]);
+    expect(currentTmm(newPlayState(c), c, "asce", false, ["speed-demon"])).toBe(2); // no change to TMM
+    // Hopper: the first MP hit does nothing, the second halves
+    const one = applyCrit(newPlayState(c), c, "mp").state;
+    expect(move(one)).toEqual([4, 3]);
+    expect(move(one, ["hopper"])).toEqual([8, 6]);
+    expect(move(applyCrit(one, c, "mp").state, ["hopper"])).toEqual([4, 3]);
+    // Hot Dog: heat counts one level lower for Move and TMM, and shutdown comes at heat 5
+    const hot = withState(c, { heat: 3 });
+    expect(move(hot)).toEqual([2, 6]);
+    expect(move(hot, ["hot-dog"])).toEqual([4, 6]);
+    const warm = withState(c, { heat: 2 });
+    expect([currentTmm(warm, c), currentTmm(warm, c, "asce", false, ["hot-dog"])]).toEqual([1, 2]);
+    const four = withState(c, { heat: 3 });
+    expect(applyEndPhase(four, c, { roll: rolls(), attacked: true, overheat: 1 }).state.shutdown).toBe(true);
+    const spared = applyEndPhase(four, c, { roll: rolls(), attacked: true, overheat: 1, hotDog: true }).state;
+    expect([spared.heat, spared.shutdown]).toEqual([4, false]);
+    expect(move(spared, ["hot-dog"])).toEqual([2, 6]); // heat 4 acts as level 3: 6 inches off
+    expect(applyEndPhase(spared, c, { roll: rolls(), attacked: true, overheat: 1, hotDog: true }).state.shutdown).toBe(true);
+  });
+
+  it("a critical check needs at least one point of damage (natural 12, ASCE errata v7.02, p. 45)", () => {
+    const c = card();
+    const none = applyEndPhase(stage(newPlayState(c), { damage: 0, critCheck: true }), c, { roll: rolls(6) }).state;
+    expect([none.armor, none.structure, none.crits.weapon]).toEqual([newPlayState(c).armor, newPlayState(c).structure, 0]);
+    const one = applyEndPhase(stage(newPlayState(c), { damage: 1, critCheck: true }), c, { roll: rolls(6) }).state;
+    expect([one.armor, one.crits.weapon]).toEqual([newPlayState(c).armor - 1, 1]);
   });
 
   it("heat slows the unit, a fourth level shuts it down, and the next End Phase restarts it cold", () => {

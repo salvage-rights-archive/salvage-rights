@@ -116,7 +116,7 @@ function Table({ store, force, units, table: initial }: { store: Store; force: A
       </p>
       {awake.on && !awake.supported && <p className="bt-hint">This browser cannot keep the screen on for us.</p>}
       <p className="bt-row__actions">
-        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, roll2d6)); }}>
+        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, roll2d6, force.members.map((m) => (m.spas ?? []).map((p) => p.id)))); }}>
           End the turn
         </button>
         <button type="button" className="bt-button bt-button--secondary" disabled={undo.length === 0} onClick={undoLast}>
