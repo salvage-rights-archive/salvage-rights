@@ -25,4 +25,22 @@ export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
       { id: "passenger-compartment-is", name: "Passenger Compartment", aliases: ["Passenger Cmpt"], tons: 1 },
     ],
   },
+  // Issue 08's Modified Rifleman (p. 57): "2 are double", twelve sinks weighing two tons in all, the engine's ten riding free. The issue prints no slot count, no heat dissipation, no
+  // price and no year for the experimental double heat sink, and the app keeps none of those. Its ton is worked out from the sheet (two tons for the two sinks beyond the engine's ten)
+  // and marked inferred; the slot count of 1 is only the placeholder every row needs (the record carries the sinks as unplaced mounts), and the item dissipates nothing in the app's
+  // heat figures, so the unit reports ten sinks of dissipation, not twelve, until a book prints the figure. The year is the masthead's (3029), the issue that tests them, kept as a floor.
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, tonsInferred: true, cite: { book: battletechnologyBook("08"), page: 57 } },
+    items: [{ id: "experimental-double-heat-sink-is", name: "Experimental Double Heat Sink", aliases: ["Double Heat Sink (experimental)"], tons: 1, slots: 1, availability: [{ from: 3029 }] }],
+  },
+  // The vehicle gear of the Athena (issue 08, p. 51: a weight and nothing else), and the bays of the Iroquois transport (issue 09, p. 45: 7 tons) and the Lifesaver (p. 46: 3.5 tons),
+  // each weighed by the size the sheet gives. The slot count is a placeholder; no year is printed, so the floor is the one every other vehicle item of the catalog has (1950), inferred.
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["vehicle"], yearsInferred: true, availability: [{ from: 1950 }], slots: 1 },
+    items: [
+      { id: "communications-fire-direction-equipment-is", name: "Communications and Fire Direction Equipment", tons: 3, cite: { book: battletechnologyBook("08"), page: 51 } },
+      { id: "passenger-bay-is", name: "Passenger Bay", tons: "chosen-tons", amount: { unit: "tons", min: 0.5, step: 0.5 }, cite: { book: battletechnologyBook("09"), page: 45 } },
+      { id: "medical-bay-is", name: "Medical Bay", tons: "chosen-tons", amount: { unit: "tons", min: 0.5, step: 0.5 }, cite: { book: battletechnologyBook("09"), page: 46 } },
+    ],
+  },
 ];

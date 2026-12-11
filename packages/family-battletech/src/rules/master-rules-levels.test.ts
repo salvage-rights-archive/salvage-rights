@@ -196,7 +196,7 @@ describe("Licensed non-canon under Master Rules, Revised is safe where nothing i
   it("offers what Level Three offers, and checks a unit at that level without a finding of its own", () => {
     const ids = (level: "experimental" | "licensed-noncanon") => catalog.offered(MR, { techBase: "inner-sphere", year: null, level }).map((r) => r.id).sort();
     // Licensed non-canon also offers the equipment an older book lists and this one lacks (the magazine's Light Laser and vehicle items, data/apocryphal.ts).
-    expect(ids("licensed-noncanon")).toEqual([...ids("experimental"), "communications-equipment-is", "light-laser-is"].sort());
+    expect(ids("licensed-noncanon")).toEqual([...ids("experimental"), "communications-equipment-is", "experimental-double-heat-sink-is", "light-laser-is"].sort());
     const record = bipedRecord({ editionId: MR, year: null, techBase: "inner-sphere", rulesLevel: "licensed-noncanon" });
     expect(runChecks(record, catalog).filter((f) => f.level === "error" && /level/i.test(f.message))).toEqual([]);
   });
