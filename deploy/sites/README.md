@@ -1,0 +1,61 @@
+# Publishing on FreeBuff Sites
+
+The site ID is `3c9a6f42-8b1d-4e57-a7c2-5f0d94b8e2a6`. Production: https://salvage-rights-08xnrt.freebuff.site
+Preview: https://salvage-rights-08xnrt-preview.freebuff.site
+
+## The build
+
+FreeBuff Sites serves the site from the root, not from `/salvage-rights/`, so the build must be made with
+`SITE_BASE=/`. GitHub Pages keeps the subfolder from `site.config.json`.
+
+```
+SITE_BASE=/ npm run build:free
+rm -f dist/free/.nojekyll          # a hidden file; Sites refuses to upload it
+```
+
+Then deploy `deploy/sites/manifest.json` (the Worker is `deploy/sites/worker.js`; it answers a deep link with
+the app shell). Do not put the realtime helper in `freebuff-realtime/` in this manifest: it is for local tests only.
+
+## The shared tables
+
+`deploy/sites/worker.js` is the table server. It needs the D1 binding `DB` in **both** environments:
+
+```
+sites_setup { action: "add_storage", kind: "d1", name: "DB", environment: "preview" | "production" }
+```
+
+The server makes its own `tables` table on first use. The routes are:
+
+| Route | What it does |
+| --- | --- |
+| `POST /api/table/new` | `{game, name, state}` → `{code, seat: 0, token}` |
+| `POST /api/table/join` | `{code, name}` → `{code, seat, token, state, version}` |
+| `GET /api/table/state` | `?code=&token=` → the table, the seats and this device's seat |
+| `POST /api/table/action` | `{code, token, version, action, state}`; a stale version answer is 409 |
+| `POST /api/table/reset` | `{code, token, version, state}` |
+| `GET /api/table/health` | `{ok, tables}`; 503 when the database is missing |
+
+A seat's token is kept as its SHA-256. The rules live on the device, in
+`packages/family-battletech/src/table/games/`; the server keeps the room, the seats and the version.
+
+## Two sites, one server
+
+The app is published twice: here and on GitHub Pages. Only this site keeps tables. A page on either site asks
+`GET /api/table/health` at each place in turn (`packages/family-battletech/src/table/servers.ts`), keeps the first
+that answers for an hour, and prints the host it is using.
+
+Two lists must agree when a server is added:
+
+- the page: `TABLE_SERVERS` in `packages/family-battletech/src/table/servers.ts`;
+- the browser policy: `TABLE_SERVER` in `packages/host/vite/csp-plugin.ts` (`connect-src`);
+- the server: `OTHER_APP_ORIGINS` in `deploy/sites/worker.js` (which site may call it).
+
+A server without the `DB` binding answers 503 on `/api/table/health`, so pages skip it and use the next one.
+
+## Checking it
+
+The table routes answer without a browser:
+
+```
+node -e 'const r = await fetch("https://salvage-rights-08xnrt-preview.freebuff.site/api/table/new", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({game: "classic", name: "Alice", state: {seed: 1, log: []}})}); console.log(r.status, await r.json())' --input-type=module
+```
