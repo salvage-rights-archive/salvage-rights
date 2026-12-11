@@ -2,7 +2,8 @@
 // seven fighters AeroTech (FASA 1609, 1986) prints (pp. 29-31, p. 34 and the worked Vulcan of pp. 32-33), the EST-R3 Eisensturm of AeroTech 2 (FASA 1718,
 // worked through pp. 42-49) and the Eisensturm and the Mjolnir of AeroTech 2: Revised Edition (FanPro 35011, pp. 69-70). Every figure was read on the page
 // images; nothing of a book's text or art is kept, and what a record cannot hold (an overthrust rating, a component table, the fire factors) is in
-// our own words on the record's notes. A design whose printed figures disagree with each other keeps them, and `slips` says so in our words.
+// our own words on the record's notes. Where a page's print is wrong and no errata covers it, the figure the rules need is stored and `slips` says so as "Corrected from the original print: ..."
+// (`corrected`, data/print-correction.ts); where the rules cannot settle it the printed figure is kept and the slip says "undetermined". What the record cannot hold is a note, not a slip.
 //
 // Left out on purpose (the list says so on the owner's decisions): the BattleTech Manual (1987) prints three DropShip sheets that another branch builds as
 // fixed units; its fighter chapter and the Compendium's (1990) print rules, no design; BattleSpace's catalog is held on its own section (data/battlespace-catalog.ts: weapon classes
@@ -11,6 +12,7 @@
 import { AT2RS_BOOK, TRO3025_SHEETS } from "./aero-record-sheets";
 import type { SheetFigures } from "./aero-record-sheets";
 import type { ReadyMadeDesign } from "./master-rules";
+import { corrected } from "./print-correction";
 
 export const AT1_BOOK = "AeroTech";
 export const AT2_BOOK = "AeroTech 2";
@@ -55,7 +57,7 @@ export interface AeroReadyMadeSpec {
   figures?: SheetFigures;
   /** What the record has no field for, in our words. */
   notes?: Readonly<Record<string, string>>;
-  /** What the page prints where the app's figure comes out another way, in our words. */
+  /** What the page prints where the app's figure comes out another way, in our words: a line made with `corrected` where the rules settle it, else the printed figure kept and called undetermined. */
   slips?: readonly string[];
 }
 
@@ -76,7 +78,7 @@ export const AERO_READY_MADE: readonly AeroReadyMadeSpec[] = [
     heatSinks: { type: "single", count: 0 },
     mounts: [["NO", ML], ["LW", ML], ["RW", ML]],
     notes: { printed: "Overthrust 17. The sheet gives the engine as rated 250; the rating its thrust needs is 225 (25 tons times 9), and the 10 tons it prints are the 225's." },
-    slips: ["The page prints the engine as rated 250, but 25 tons at Thrust 11 needs a 225, and the 10 tons it gives the engine are the 225's; the record keeps the thrust and the weight (a misprint)."],
+    slips: [corrected("the page prints the engine as rated 250, but 25 tons at Thrust 11 needs a 225 (the Engine Table, p. 33, gives a 225 the 10 tons the sheet prints; a 250 would weigh 12.5), so the record stores the 225.")],
   },
   {
     edition: "aerotech-1986", book: AT1_BOOK, page: 34, chassis: "Centurion", model: "", unitType: "aerospace-fighter", tons: 30, safe: 10, fuelTons: 5,
@@ -119,7 +121,7 @@ export const AERO_READY_MADE: readonly AeroReadyMadeSpec[] = [
     heatSinks: { type: "single", count: 10 },
     mounts: [["NO", ML], ["NO", LL], ["NO", "srm-6-is"], ["NO", "ammo-srm-6-is"], ["LW", "ac-10-is"], ["LW", "ammo-ac-10-is"], ["RW", "ac-10-is"], ["RW", "ammo-ac-10-is"], ["AF", ML]],
     notes: { printed: "Overthrust 8. The book's worked example: the Vulcan of the design chapter, with the sheet's armor divided as the text gives it." },
-    slips: ["The text buys 13.5 tons of armor (216 points) and divides it into 228 points over the six areas, the cockpit's 10 free points included; the record keeps the divided figures, two over what the tons and the cockpit give."],
+    slips: ["The text buys 13.5 tons of armor (216 points) and divides it into 228 points over the six areas, the cockpit's 10 free points included, two over the 226 the tons and the cockpit give. The rules cannot say which area is two too high (undetermined), so the record keeps the printed figures."],
   },
   // ---- AeroTech (1986): the three DropShips ----------------------------------------------------------------------------------------
   {
@@ -136,7 +138,7 @@ export const AERO_READY_MADE: readonly AeroReadyMadeSpec[] = [
       printed:
         "Overthrust 6. Carries four 'Mechs (600 tons of cocoons) and two fighters (300), 15 people (150 tons), four doors, a 13-ton bridge and 360 tons of engines; fuel at 10 thrust points a ton. Fire factors: nose 5, wings 3, aft 2. A CV version carries six fighters. The wing group is read as each wing's, which is what brings the list to the printed totals.",
     },
-    slips: ["The list of weapons prints no ammunition for its three LRM-20 racks; the record carries none, as the page does."],
+    slips: ["The list of weapons prints no ammunition for its three LRM-20 racks, and the 60 tons it gives the weapons are 16 under what the Weapons Table makes of the list (76), with nothing left in the 1,700 tons for ammunition. The rules cannot say which figure is wrong (undetermined), so the record keeps the list and carries no ammunition, as the page does."],
   },
   {
     edition: "aerotech-1986", book: AT1_BOOK, page: 30, chassis: "Union", model: "", unitType: "dropship", shape: "spheroid", use: "military", tons: 3500, safe: 3, si: 11, fuelTons: 209,
@@ -156,7 +158,7 @@ export const AERO_READY_MADE: readonly AeroReadyMadeSpec[] = [
       printed:
         "Overthrust 5. Carries twelve 'Mechs (1,800 tons of cocoons) and two fighters (300), 28 people (280 tons), four doors, a 27-ton bridge and 630 tons of engines; fuel at 6 thrust points a ton. Fire factors: nose 7, sides 6, rear sides 2, aft 2. The page groups the weapons as nose, sides, rear sides and aft; the sides and rear sides are read as each side's. The nine tons of missile and twelve of autocannon ammunition are kept in the nose group, the page naming no place.",
     },
-    slips: ["The five armor values add to 660 points; the other two DropShips' values equal 16 points to the ton of their armor tons, which 40 tons would make 640. The record keeps the printed values."],
+    slips: ["The five armor values add to 660 points; the other two DropShips' values equal 16 points to the ton of their armor tons, which the 40 tons the page prints (and its 3,500-ton sum) would make 640. The rules cannot say which area is 20 points too high (undetermined), so the record keeps the printed values."],
   },
   {
     edition: "aerotech-1986", book: AT1_BOOK, page: 31, chassis: "Overlord", model: "", unitType: "dropship", shape: "spheroid", use: "military", tons: 9700, safe: 3, si: 18, fuelTons: 306,
@@ -209,12 +211,10 @@ export const AERO_READY_MADE: readonly AeroReadyMadeSpec[] = [
     notes: {
       printed:
         "A battlecruiser; Star League tech. Fighters 36, DropShips 4, life boats 10, escape pods 35, cargo 15,400.5 tons; K-F core integrity 26, sail integrity 6; Max Thrust 6. The page lists each arc's weapons as a group of the same kind, with the fore and aft sides as one line each and the broadsides as one.",
+      artemis: "The record holds the LRM-20 and SRM-6 racks without the Artemis systems the page names, and the AR10 launchers without their missile mix (9 KW, 9 WS, 9 B in the nose and aft, 8 of each in the fore and aft sides): the catalog has no linked row for either.",
+      unbuilt: "The record carries no crew, quarters, fighter bays, life boats, escape pods or ammunition bins (the page prints counts and rounds, the catalog tons), so its weight tally leaves 46,390 tons over where the page prints 15,400.5 tons of cargo.",
     },
-    slips: [
-      "The record holds the LRM-20 and SRM-6 racks without the Artemis systems the page names, and the AR10 launchers without their missile mix (9 KW, 9 WS, 9 B in the nose and aft, 8 of each in the fore and aft sides): the catalog has no linked row for either.",
-      "The page's SI range tops at 360 where thirty times the Max Thrust gives 180; the Mjolnir's own SI of 140 is inside both.",
-      "The record carries no crew, quarters, fighter bays, life boats, escape pods or ammunition bins (the page prints counts and rounds, the catalog tons), so its weight tally leaves 46,390 tons over where the page prints 15,400.5 tons of cargo.",
-    ],
+    slips: [corrected("the page's SI range (p. 62, the construction text) tops at 360 where thirty times the Max Thrust of 6 gives 180; the rules' thirty times is what the record's checks use, and the Mjolnir's own SI of 140 is inside both.")],
   },
   // ---- AeroTech 2: Record Sheets, by the book each design was first printed in --------------------------------------------------------
   ...TRO3025_SHEETS,
