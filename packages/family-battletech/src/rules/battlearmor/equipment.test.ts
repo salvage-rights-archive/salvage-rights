@@ -46,14 +46,26 @@ describe("new battle armor rows", () => {
     ["ba-srm-5-os-clan", 0.1, 3, 12_500, 2868, 9],
     ["ba-lrm-2-os-clan", 0.05, 2, 6_000, 3060, 5],
     ["ba-lrm-5-os-clan", 0.125, 4, 15_000, 3060, 11],
-    ["ba-advanced-srm-2-os-clan", 0.07, 3, 15_000, 3056, 6],
-    ["ba-advanced-srm-4-os-clan", 0.135, 4, 30_000, 3056, 12],
+    ["ba-advanced-srm-2-os-clan", 0.06, 3, 15_000, 3056, 6],
+    ["ba-advanced-srm-4-os-clan", 0.1, 4, 30_000, 3056, 12],
   ])("%s weighs, costs, dates and values as the tables print", (id, tons, slots, price, from, bv) => {
     const row = catalog.byId(id);
     expect(row).toMatchObject({ tons, slots, units: ["battlearmor"] });
     expect(row?.availability[0]?.from).toBe(from);
     expect(row && priceOf(row)?.price).toBe(price);
     expect(bvOf(id)).toBe(bv);
+  });
+});
+
+describe("TechManual errata v8.0 equipment dates", () => {
+  it.each(["ba-cutting-torch-is", "ba-cutting-torch-clan"])("%s is introduced in early spaceflight (2200), not pre-spaceflight (errata p. 27, entry p. 254)", (id) => {
+    expect(catalog.byId(id)?.availability[0]?.from).toBe(2200);
+  });
+});
+
+describe("Total Warfare errata v11.01 p. 228", () => {
+  it.each(["ba-improved-sensors-is", "ba-improved-sensors-clan"])("%s has a 2-hex range for either tech base", (id) => {
+    expect(catalog.byId(id)?.range).toEqual([0, 0, 0, 2]);
   });
 });
 

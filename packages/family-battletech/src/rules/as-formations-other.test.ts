@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { AS_FORMATIONS } from "../data/as-formations";
-import { checkFormation, citeFormation, confirmationsOf, describeReq } from "./as-force";
+import { checkFormation, citeFormation, confirmationsOf, describeReq, limitFindings } from "./as-force";
 import type { ForceLine } from "./as-force";
 import { newAsUnit, parseMove, parseSpecials } from "./as-unit";
 
@@ -55,6 +55,22 @@ describe("formation types printed outside Commander's Edition", () => {
     expect(confirmationsOf(type("command-order")).join(" ")).toContain("House Kurita");
     expect(confirmationsOf(type("rogue-star")).join(" ")).toContain("Clan Wolf");
     expect(confirmationsOf(type("battle"))).toEqual([]);
+  });
+
+  it("checks a formation limit against the faction and year a force sets, and only shows it when the force sets neither", () => {
+    expect(limitFindings(type("striker-hammer"), {})).toEqual([]);
+    expect(confirmationsOf(type("striker-hammer"), {}).join(" ")).toContain("House Marik");
+    expect(limitFindings(type("striker-hammer"), { faction: "House Marik" })).toEqual([]);
+    expect(confirmationsOf(type("striker-hammer"), { faction: "Free Worlds League (Marik)" })).toEqual([]);
+    expect(limitFindings(type("striker-hammer"), { faction: "House Davion" })[0]).toContain("does not fit");
+    expect(limitFindings(type("battle-rifle"), { faction: "Federated Suns" })).toEqual([]);
+    expect(limitFindings(type("rogue-star"), { year: 3050 })[0]).toContain("before 3052");
+    expect(limitFindings(type("rogue-star"), { year: 3060, faction: "Clan Wolf" })).toEqual([]);
+    expect(limitFindings(type("battle"), { faction: "anyone", year: 2000 })).toEqual([]);
+    const lines = lance([{ move: "10\"" }, { move: "10\"" }, { move: "12\"" }, { move: "10\"" }]);
+    const result = checkFormation(type("striker-hammer"), lines, 1, 0, { faction: "House Liao" });
+    expect(result.met).toBe(true);
+    expect(result.limitFindings).toHaveLength(1);
   });
 
   it("checks the Light Fire Lance at the errata v5.0 share of 50 percent, with no heavy unit", () => {

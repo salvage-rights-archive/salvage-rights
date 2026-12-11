@@ -62,6 +62,10 @@ export interface AsForce {
   groups?: AsGroup[];
   /** Special command abilities chosen for the force (pp. 102-109), by id in `AS_SCAS`. */
   commands?: string[];
+  /** The faction the force fights for, as the player types it; a formation printed for one faction or era is checked against it. */
+  faction?: string;
+  /** The year the force is set in; a formation printed for a later setting is checked against it. */
+  year?: number;
   notes?: string;
 }
 
@@ -413,15 +417,39 @@ export interface FormationCheck {
   /** The unit role of the formation that, held by every unit, stands in for the requirements (p. 116). */
   waivedBy?: string;
   missing: string[];
-  /** What the player confirms: the formation's faction or era limit and the requirements a card cannot show. */
+  /** What the player confirms: the formation's faction or era limit (when the force sets none) and the requirements a card cannot show. */
   confirm: string[];
+  /** Where the force's own faction or year does not fit the formation's printed limit. */
+  limitFindings: string[];
 }
 
 /** Where a formation is printed, for a sentence: the page alone for Commander's Edition, the book and page for another book. */
 export const citeFormation = (type: AsFormationType, page: number = type.page): string => (type.source ? `${type.source.book}, p. ${String(page)}` : `p. ${String(page)}`);
 
-/** The limit and the requirements of a formation that the card figures cannot settle. */
-export const confirmationsOf = (type: AsFormationType): string[] => [...(type.limits ? [`Printed for ${type.limits.label}; the force does not record a faction or a year, so confirm it.`] : []), ...(type.confirm ?? [])];
+/** The faction and year a force sets, for the limits of a formation. */
+export interface ForceSetting {
+  faction?: string;
+  year?: number;
+}
+
+/** Where the force's faction or year does not fit the printed limit of a formation; nothing for what the force leaves unset. */
+export function limitFindings(type: AsFormationType, setting: ForceSetting = {}): string[] {
+  const limit = type.limits;
+  if (!limit) return [];
+  const out: string[] = [];
+  const faction = setting.faction?.trim().toLowerCase() ?? "";
+  if (limit.names && faction !== "" && !limit.names.some((name) => faction.includes(name))) out.push(`The force faction (${setting.faction?.trim() ?? ""}) does not fit this formation, printed for ${limit.label}.`);
+  if (limit.fromYear !== undefined && setting.year !== undefined && setting.year < limit.fromYear) out.push(`The force year (${String(setting.year)}) is before ${String(limit.fromYear)}, the setting this formation is printed for (${limit.label}).`);
+  return out;
+}
+
+/** The limit, where the force does not set what it needs to be checked, and the requirements of a formation that the card figures cannot settle. */
+export function confirmationsOf(type: AsFormationType, setting: ForceSetting = {}): string[] {
+  const limit = type.limits;
+  const checkable = limit !== undefined && ((limit.names !== undefined && (setting.faction?.trim() ?? "") !== "") || (limit.fromYear !== undefined && setting.year !== undefined));
+  const unset = limit !== undefined && !checkable;
+  return [...(unset ? [`Printed for ${limit.label}; the force does not record a faction or a year, so confirm it.`] : []), ...(type.confirm ?? [])];
+}
 
 /** What of these requirements the members do not meet, in our words with the group's own figures; none when all are met. */
 export function checkRequirements(reqs: readonly AsReq[], lines: readonly ForceLine[], scale = 1, extraOfficers = 0): string[] {
@@ -433,12 +461,12 @@ export function checkRequirements(reqs: readonly AsReq[], lines: readonly ForceL
  * Whether the members meet a formation type. A group with no unit in the roster meets nothing. `scale` is how many lances, Stars or
  * Level IIs the group holds above the first level: counts and pair counts are multiplied by it, shares already follow the group's size.
  */
-export function checkFormation(type: AsFormationType, lines: readonly ForceLine[], scale = 1, extraOfficers = 0): FormationCheck {
+export function checkFormation(type: AsFormationType, lines: readonly ForceLine[], scale = 1, extraOfficers = 0, setting: ForceSetting = {}): FormationCheck {
   const entries = lines.flatMap((l) => (l.unit ? [{ unit: l.unit, member: l.member }] : []));
-  if (entries.length === 0) return { type, met: false, missing: ["The group has no units."], confirm: confirmationsOf(type) };
-  if (type.ideal && entries.every((e) => (e.unit.card.role ?? "").toLowerCase() === type.ideal?.toLowerCase())) return { type, met: true, waivedBy: type.ideal, missing: [], confirm: confirmationsOf(type) };
+  if (entries.length === 0) return { type, met: false, missing: ["The group has no units."], confirm: confirmationsOf(type, setting), limitFindings: limitFindings(type, setting) };
+  if (type.ideal && entries.every((e) => (e.unit.card.role ?? "").toLowerCase() === type.ideal?.toLowerCase())) return { type, met: true, waivedBy: type.ideal, missing: [], confirm: confirmationsOf(type, setting), limitFindings: limitFindings(type, setting) };
   const missing = checkRequirements(requirementsOf(type), lines, scale, extraOfficers);
-  return { type, met: missing.length === 0, missing, confirm: confirmationsOf(type) };
+  return { type, met: missing.length === 0, missing, confirm: confirmationsOf(type, setting), limitFindings: limitFindings(type, setting) };
 }
 
 /** Every formation type the group meets, in the book's order. */

@@ -3,7 +3,7 @@ import { CONSCIOUSNESS } from "../../data/sheet";
 import type { SheetOwn } from "../../data/sheet";
 import Frame from "./Frame";
 import type { Rect } from "./Frame";
-import { INK, MIN_SIZE, squeeze } from "./text";
+import { INK, MIN_SIZE, squeeze, wrap } from "./text";
 
 /** A pilot filled in by the force page. Skills are as the pilot's card gives them; `carries` names the Abomination units a Handler serves. */
 export interface SheetPilot {
@@ -19,8 +19,22 @@ export interface SheetPilot {
   carries?: string;
 }
 
+const SPA_SIZE = 20;
+const SPA_STEP = 24;
+
+/** The lines the pilot's abilities are written on, short names after "Abilities:", wrapped to the width of a warrior block. */
+export function spaLines(names: readonly string[], width: number): string[] {
+  return names.length === 0 ? [] : wrap(`Abilities: ${names.join(", ")}`, SPA_SIZE, width - 48, false);
+}
+
+/** How much taller the block is made to carry the abilities line or lines: nothing without any. */
+export function spaExtra(names: readonly string[], width: number): number {
+  const lines = spaLines(names, width).length;
+  return lines === 0 ? 0 : 12 + SPA_STEP * lines;
+}
+
 /** With `gothic`, Gothic's check boxes: Frayed always, Handler only where the unit may carry one. */
-export default function WarriorData({ rect, gothic, pilot, gunner, own, lam }: { rect: Rect; /** A Land-Air Mech: two sets of Gunnery and Piloting, BattleMech and aerospace (IO:AE p. 100). */ lam?: boolean; /** A book's own warrior block (Battledroids): its title, skill lines and one line of hit boxes. */ own?: SheetOwn; gothic?: { handler: boolean }; pilot?: SheetPilot; /** A second warrior, the gunner (a QuadVee's crew): the block holds two compact ones. */ gunner?: boolean }) {
+export default function WarriorData({ rect, gothic, pilot, gunner, own, lam, spas = [] }: { rect: Rect; /** The pilot's special pilot abilities as short names (Campaign Operations); one line or more at the foot of the block, with the block made taller by `spaExtra`. A QuadVee's block has the room for one. */ spas?: readonly string[];/** A Land-Air Mech: two sets of Gunnery and Piloting, BattleMech and aerospace (IO:AE p. 100). */ lam?: boolean; /** A book's own warrior block (Battledroids): its title, skill lines and one line of hit boxes. */ own?: SheetOwn; gothic?: { handler: boolean }; pilot?: SheetPilot; /** A second warrior, the gunner (a QuadVee's crew): the block holds two compact ones. */ gunner?: boolean }) {
   const { x, y } = rect;
   const rule = (x1: number, x2: number, ry: number) => <line x1={x1} x2={x2} y1={ry} y2={ry} stroke={INK} strokeWidth={2} />;
   const cells = CONSCIOUSNESS.length;
@@ -76,6 +90,20 @@ export default function WarriorData({ rect, gothic, pilot, gunner, own, lam }: {
       {piloting !== undefined && filled(String(piloting), x + 338, top - 4, 30, `${prefix}piloting`)}
     </g>
   );
+  /** The abilities text from `top` down; `single` squeezes it onto one line (the QuadVee's block has the room for no more). */
+  const abilities = (top: number, single: boolean) => {
+    if (spas.length === 0) return null;
+    const lines = single ? [`Abilities: ${spas.join(", ")}`] : spaLines(spas, rect.w);
+    return (
+      <g data-pilot-spas="">
+        {lines.map((line, index) => (
+          <text key={index} x={x + 24} y={top + index * SPA_STEP} fontSize={SPA_SIZE} fill={INK} {...squeeze(line, SPA_SIZE, rect.w - 48)}>
+            {line}
+          </text>
+        ))}
+      </g>
+    );
+  };
   if (gunner) {
     const crew = (who: string, top: number, filled: SheetPilot | undefined) => (
       <g data-warrior={who.toLowerCase()}>
@@ -94,6 +122,7 @@ export default function WarriorData({ rect, gothic, pilot, gunner, own, lam }: {
       <Frame rect={rect} title="WARRIOR DATA">
         {crew("Pilot", y + 84, pilot)}
         {crew("Gunner", y + 84 + 190, undefined)}
+        {abilities(y + 456, true)}
       </Frame>
     );
   }
@@ -132,6 +161,7 @@ export default function WarriorData({ rect, gothic, pilot, gunner, own, lam }: {
       )}
       {own ? row(own.warrior.hits, CONSCIOUSNESS, y + 250) : row("Hits Taken", ["1", "2", "3", "4", "5", "6"], y + 232)}
       {!own && row("Consciousness #", CONSCIOUSNESS, y + 296)}
+      {abilities(y + (own ? 330 : 372), false)}
     </Frame>
   );
 }

@@ -257,6 +257,8 @@ export const AERO_COST: FigureGroup<AeroCostFigures> = [
     editions: [AT2, AT2R],
     value: {
       ...SHARED,
+      // VSTOL: 5,000 a ton of its equipment (AeroTech 2 by its errata v1.2, Costs pp. 51-52; Revised p. 77).
+      vstolPerTon: 5_000,
       armorPerTon: { standard: 10_000, "ferro-aluminum": 20_000, "ferro-aluminum-clan": 20_000, ...CAPITAL_ARMOR_PRICE },
       // A DropShip's collar: AeroTech 2 p. 51 and AeroTech 2: Revised Edition p. 77 print 10,000 (a hardpoint on a JumpShip, WarShip or station is 100,000, see AERO_CAPITAL_COST).
       dockingCollar: 10_000,
@@ -265,7 +267,7 @@ export const AERO_COST: FigureGroup<AeroCostFigures> = [
       buysAmmunition: true,
       roundLargeToMillion: true,
     },
-    cite: { [AT2]: "AeroTech 2 pp. 51-52", [AT2R]: "AeroTech 2: Revised Edition pp. 77-78" },
+    cite: { [AT2]: "AeroTech 2 pp. 51-52, errata v1.2", [AT2R]: "AeroTech 2: Revised Edition pp. 77-78" },
     checked: "page",
   },
   {
@@ -424,7 +426,7 @@ export const AERO_CAPITAL_COST: FigureGroup<CapitalCostFigures> = [
       multiplier: { jumpship: 1.25, warship: 2, "space-station": 5 },
       systems: { ...SHIP_SYSTEMS, "towing-adapter": { each: 100_000 }, hpg: { each: 1_000_000_000 } },
     },
-    cite: { [AT2]: "AeroTech 2 pp. 51-52", [AT2R]: "AeroTech 2: Revised Edition pp. 77-78" },
+    cite: { [AT2]: "AeroTech 2 pp. 51-52, errata v1.2", [AT2R]: "AeroTech 2: Revised Edition pp. 77-78" },
     checked: "page",
   },
   {
@@ -485,7 +487,7 @@ export const AERO_BAY_PRICES: FigureGroup<BayPrices> = [
       door: 1_000,
       free: [],
     },
-    cite: { [AT2]: "AeroTech 2 pp. 51-52", [AT2R]: "AeroTech 2: Revised Edition pp. 77-78" },
+    cite: { [AT2]: "AeroTech 2 pp. 51-52, errata v1.2", [AT2R]: "AeroTech 2: Revised Edition pp. 77-78" },
     checked: "page",
   },
   {

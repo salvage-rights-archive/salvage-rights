@@ -102,6 +102,12 @@ describe("heat a vehicle's sinks must take", () => {
     expect(heat(["f", "medium-laser-is"], ["t", "laser-insulator-is"])).toBe(3);
     expect(heat(["f", "small-laser-is"], ["f", "laser-insulator-is"])).toBe(1);
   });
+
+  it("holds a Nova CEWS's 2 heat against the sinks, as the unit does not track heat (IO errata v1.21, p. 66)", () => {
+    const heat = (...list: [string, string][]) => energyHeat(vehicle({ techBase: "clan", mounts: mounts(...list) }), catalog);
+    expect(heat(["f", "nova-cews-clan"])).toBe(2);
+    expect(heat(["f", "nova-cews-clan"], ["f", "er-medium-laser-clan"])).toBe(7);
+  });
   it("leaves out the vehicle flamer (TechManual p. 218) and the chemical lasers (TO:AUE p. 131)", () => {
     const heat = (id: string) => energyHeat(vehicle({ engine: { type: "ice" }, techBase: "clan", mounts: mounts(["f", id]) }), catalog);
     expect([heat("vehicle-flamer-is"), heat("chemical-laser-medium-clan")]).toEqual([0, 0]);

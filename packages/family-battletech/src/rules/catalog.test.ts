@@ -479,3 +479,32 @@ describe("newer: the book whose printing or errata is latest wins a disagreement
     expect(newer(b, a)).toBe(expected);
   });
 });
+
+describe("artillery and the targeting computer on aerospace units (TO:AUE p. 217 Space table, TechManual p. 238, AeroTech 2 errata)", () => {
+  it.each(["thumper-artillery-is", "sniper-artillery-is", "thumper-artillery-clan", "sniper-artillery-clan", "arrow-iv-is", "arrow-iv-clan"])("%s is offered to a fighter, small craft, DropShip and mobile structure", async (id) => {
+    expect((await loadCatalog()).byId(id)?.units).toEqual(expect.arrayContaining(["aero", "smallcraft", "dropship", "building"]));
+  });
+  it.each(["long-tom-artillery-is", "long-tom-artillery-clan"])("%s is offered to a small craft, DropShip and mobile structure, and not to a fighter (its fighter column is NA)", async (id) => {
+    const units = (await loadCatalog()).byId(id)?.units;
+    expect(units).toEqual(expect.arrayContaining(["vehicle", "smallcraft", "dropship", "building"]));
+    expect(units).not.toContain("aero");
+  });
+  it.each(["targeting-computer-is", "targeting-computer-clan"])("%s may be mounted on a fighter, but not on a small craft or DropShip", async (id) => {
+    const units = (await loadCatalog()).byId(id)?.units;
+    expect(units).toContain("aero");
+    expect(units).not.toContain("smallcraft");
+    expect(units).not.toContain("dropship");
+  });
+});
+
+describe("per-unit-type slots of the MASH (TechManual errata v8.0, equipment table, Space for SC and DS)", () => {
+  it.each(["is", "clan"])("a %s core unit takes 1 space on a small craft or a DropShip and the added theatre takes none", async (side) => {
+    const real = await loadCatalog();
+    for (const unit of ["smallcraft", "dropship"] as const) {
+      expect(real.byId(`mash-core-unit-${side}`)?.by?.[unit]?.slots).toBe(1);
+      expect(real.byId(`mash-added-theater-${side}`)?.by?.[unit]?.slots).toBe(0);
+    }
+    // A combat vehicle keeps the row's own figure, one space each.
+    expect(real.byId(`mash-added-theater-${side}`)?.slots).toBe(1);
+  });
+});

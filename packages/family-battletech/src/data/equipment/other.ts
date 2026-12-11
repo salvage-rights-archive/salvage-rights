@@ -123,6 +123,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Electronics, CASE and fire control (Inner Sphere)
       // The Core Rulebook's table prints 1 slot (p. 250); errata v0.2 does not change it, but the CGL errata thread reports it as 2, as TechManual has it. Owner ruling 2026-12-07: 2 under every edition, as Mordel does.
+      // Compendium Weapons and Equipment table (p. 116, page image read): range 4, 1.5 tons, 2 slots, aligned to its columns; the text extract shifts the row one column right, the print does not.
       { id: "beagle-active-probe-is", name: "Beagle Active Probe", aliases: ["Active Probe (Beagle)"], tons: 1.5, slots: 2, type: "E", heat: 0, range: [0, 0, 0, 4], availability: [{ from: 2576, to: 2835 }, { from: 3045 }], prototypeYear: 2560, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 } } },
       { id: "case-is", name: "CASE", tons: 0.5, slots: 1, heat: 0, availability: [{ from: 2476, to: 2840 }, { from: 3036 }], prototypeYear: 2452, locations: ["CT", "LT", "RT"], units: ["mech", "industrialmech", "vehicle", "aero"], by: { aero: { slots: 0 } } },
       { id: "c3-computer-master-is", name: "C3 Computer (Master)", tons: 5, slots: 5, heat: 0, availability: [{ from: 3050 }], prototypeYear: 3039, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1, note: "Support vehicle: 1* slots" } } },
@@ -132,6 +133,7 @@ export const OTHER: EquipmentGroup[] = [
       { id: "machine-gun-array-is", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.5, slots: 1, availability: [{ from: 3068 }], prototypeYear: 3066, needs: "machine-gun", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "tag-is", bayClass: "Laser", name: "TAG", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 5, 9, 15], availability: [{ from: 2600, to: 2835 }, { from: 3044 }], prototypeYear: 2593, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"] },
       // Artemis IV (Inner Sphere); weight and slots are derived, see the file header
+      // Compendium Weapons and Equipment table (p. 116, page image read): 1 ton, 1 slot, aligned to its columns; the text extract shifts the row one column right, the print does not.
       { id: "artemis-iv-is", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2598, to: 2855 }, { from: 3035 }], prototypeYear: 2592, needs: "launcher", checked: "text", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 0 } } },
     ],
   },
@@ -152,7 +154,8 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Inner Sphere): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
+      // Fighters and conventional aircraft may mount it: TechManual p. 238 bars only ProtoMechs, small craft and DropShips, and the AeroTech 2 errata adds it to the Fighters/Conventional Aircraft construction list.
+      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle", "aero"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
@@ -260,7 +263,7 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "clan", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Clan): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
+      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850, units: ["mech", "industrialmech", "vehicle", "aero"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
@@ -680,8 +683,8 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "bulldozer-is", name: "Bulldozer", aliases: [], tons: 2, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
       { id: "field-kitchen-is", name: "Field Kitchen", aliases: [], tons: 3, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
-      { id: "mash-core-unit-is", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
-      { id: "mash-added-theater-is", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
+      { id: "mash-core-unit-is", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 1 }, dropship: { slots: 1 } } },
+      { id: "mash-added-theater-is", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
       { id: "quarters-steerage-is", name: "Quarters (Steerage)", aliases: ["Steerage"], tons: 5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-second-class-is", name: "Quarters (Crew/2nd Class)", aliases: ["Crew/2nd Class"], tons: 7, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-first-class-is", name: "Quarters (Officer/1st Class)", aliases: ["Officer/1st Class"], tons: 10, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
@@ -700,8 +703,8 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "bulldozer-clan", name: "Bulldozer", aliases: [], tons: 2, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
       { id: "field-kitchen-clan", name: "Field Kitchen", aliases: [], tons: 3, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
-      { id: "mash-core-unit-clan", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
-      { id: "mash-added-theater-clan", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
+      { id: "mash-core-unit-clan", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 1 }, dropship: { slots: 1 } } },
+      { id: "mash-added-theater-clan", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
       { id: "quarters-steerage-clan", name: "Quarters (Steerage)", aliases: ["Steerage"], tons: 5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-second-class-clan", name: "Quarters (Crew/2nd Class)", aliases: ["Crew/2nd Class"], tons: 7, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-first-class-clan", name: "Quarters (Officer/1st Class)", aliases: ["Officer/1st Class"], tons: 10, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
@@ -784,7 +787,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-pop-up-mine-is", name: "Pop-Up Mine (Battle Armor)", tons: 0.2, slots: 1, availability: [{ from: 3050 }], kind: "weapon", damage: "4", range: [0, 0, 0, 0], cite: { book: "TechManual", page: 347 } },
       { id: "ba-active-probe-is", name: "Active Probe (Battle Armor)", tons: 0.25, slots: 2, availability: [{ from: 3050 }], kind: "other", range: [0, 0, 0, 4], cite: { book: "TechManual", page: 347 } },
       { id: "ba-camo-system-is", name: "Camo System (Battle Armor)", tons: 0.2, slots: 2, availability: [{ from: 2800 }], prototypeYear: 2790, kind: "other", cite: { book: "TechManual", page: 347 } },
-      { id: "ba-cutting-torch-is", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 1950 }], kind: "other", cite: { book: "TechManual", page: 347 } },
+      // Cutting torch introduced in early spaceflight (2200): TechManual errata v8.0, errata p. 27 (entry p. 254); the printing said pre-spaceflight.
+      { id: "ba-cutting-torch-is", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 2200 }], kind: "other", cite: { book: "TechManual", page: 347 } },
       { id: "ba-ecm-suite-is", name: "ECM Suite (Battle Armor)", tons: 0.1, slots: 1, availability: [{ from: 2720, to: 2788 }, { from: 3057 }], prototypeYear: 2718, kind: "other", range: [0, 0, 0, 0], cite: { book: "TechManual", page: 347 } },
       { id: "ba-extended-life-support-is", name: "Extended Life Support (Battle Armor)", tons: 0.025, slots: 1, availability: [{ from: 2715 }], prototypeYear: 2712, kind: "other", cite: { book: "TechManual", page: 347 } },
       { id: "ba-fuel-tank-is", name: "Fuel Tank (Battle Armor)", tons: 0.05, slots: 1, availability: [{ from: 2744, to: 2781 }, { from: 3051 }], prototypeYear: 2740, kind: "other", cite: { book: "TechManual", page: 347 } },
@@ -847,12 +851,12 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-compact-narc-clan", name: "Compact Narc (Battle Armor)", tons: 0.15, slots: 1, availability: [{ from: 2875 }], prototypeYear: 2870, kind: "weapon", ammoKgPerShot: 10, damage: "0", range: [0, 2, 4, 5] },
       { id: "ba-bomb-rack-clan", name: "Bomb Rack (Battle Armor)", tons: 0.1, slots: 2, availability: [{ from: 3060 }], prototypeYear: 3055, kind: "weapon", damage: "2", range: [0, 0, 0, 0] },
       { id: "ba-active-probe-clan", name: "Active Probe (Battle Armor)", tons: 0.15, slots: 2, availability: [{ from: 2900 }], prototypeYear: 2898, kind: "other", range: [0, 0, 0, 5] },
-      { id: "ba-cutting-torch-clan", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 1950 }], kind: "other", yearsInferred: true },
+      { id: "ba-cutting-torch-clan", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 2200 }], kind: "other", yearsInferred: true },
       { id: "ba-ecm-suite-clan", name: "ECM Suite (Battle Armor)", tons: 0.075, slots: 1, availability: [{ from: 2720, to: 2788 }, { from: 3057 }], kind: "other", range: [0, 0, 0, 0], yearsInferred: true },
       { id: "ba-extended-life-support-clan", name: "Extended Life Support (Battle Armor)", tons: 0.025, slots: 1, availability: [{ from: 2715 }], kind: "other", yearsInferred: true },
       { id: "ba-fuel-tank-clan", name: "Fuel Tank (Battle Armor)", tons: 0.05, slots: 1, availability: [{ from: 2744, to: 2781 }, { from: 3051 }], kind: "other", yearsInferred: true },
       { id: "ba-heat-sensor-clan", name: "Heat Sensor (Battle Armor)", tons: 0.02, slots: 1, availability: [{ from: 2880 }], prototypeYear: 2879, kind: "other", range: [0, 11, 23, 34] },
-      { id: "ba-improved-sensors-clan", name: "Improved Sensors (Battle Armor)", tons: 0.045, slots: 1, availability: [{ from: 2890 }], prototypeYear: 2887, kind: "other", range: [0, 0, 0, 3] },
+      { id: "ba-improved-sensors-clan", name: "Improved Sensors (Battle Armor)", tons: 0.045, slots: 1, availability: [{ from: 2890 }], prototypeYear: 2887, kind: "other", range: [0, 0, 0, 2], cite: { book: "Total Warfare", page: 228 } }, // 2 hexes for both bases: Total Warfare errata v11.01 p. 228
       { id: "ba-jump-booster-clan", name: "Jump Booster (Battle Armor)", tons: 0.125, slots: 2, availability: [{ from: 3062 }], kind: "other" },
       { id: "ba-laser-microphone-clan", name: "Laser Microphone (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 2200 }], kind: "other", range: [0, 0, 0, 34], yearsInferred: true },
       { id: "ba-lrm-1-clan", name: "LRM 1 (Battle Armor)", tons: 0.035, slots: 2, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", ammoKgPerShot: 8.3, damage: "1/Msl", range: [0, 7, 14, 21] },
@@ -948,6 +952,7 @@ export const OTHER: EquipmentGroup[] = [
     // Battle armor one-shot launchers: the bracketed weight and slot figures of the two battle armor equipment tables (TechManual printed pp. 347-348),
     // read against the page images; the dates and combat figures are the launcher's, and the price half of it (p. 297, "One-Shot"). Only the sizes that
     // are in use are rows; the tables also print bracketed figures for the other LRM and SRM sizes and for the MRMs.
+    // The Advanced SRM 2 and 4 weights are TechManual errata v8.0 (errata p. 39, Clan Battle Armor Equipment Table, p. 348): the bracketed (one-shot) figures are 60 and 100 kg.
     defaults: { kind: "weapon", checked: "page", units: ["battlearmor"] },
     items: [
       { id: "ba-srm-1-os-is", techBase: "inner-sphere", name: "SRM 1 (OS) (Battle Armor)", tons: 0.05, slots: 2, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-1-is" }, cite: { book: "TechManual", page: 347 } },
@@ -963,8 +968,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-srm-5-os-clan", techBase: "clan", name: "SRM 5 (OS) (Battle Armor)", tons: 0.1, slots: 3, availability: [{ from: 2868 }], prototypeYear: 2865, kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-5-clan" }, cite: { book: "TechManual", page: 348 } },
       { id: "ba-lrm-2-os-clan", techBase: "clan", name: "LRM 2 (OS) (Battle Armor)", tons: 0.05, slots: 2, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", damage: "1/Msl", range: [0, 7, 14, 21], oneShot: { of: "ba-lrm-2-clan" }, cite: { book: "TechManual", page: 348 } },
       { id: "ba-lrm-5-os-clan", techBase: "clan", name: "LRM 5 (OS) (Battle Armor)", tons: 0.125, slots: 4, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", damage: "1/Msl", range: [0, 7, 14, 21], oneShot: { of: "ba-lrm-5-clan" }, cite: { book: "TechManual", page: 348 } },
-      { id: "ba-advanced-srm-2-os-clan", techBase: "clan", name: "Advanced SRM 2 (OS) (Battle Armor)", tons: 0.07, slots: 3, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-2-clan" }, cite: { book: "TechManual", page: 348 } },
-      { id: "ba-advanced-srm-4-os-clan", techBase: "clan", name: "Advanced SRM 4 (OS) (Battle Armor)", tons: 0.135, slots: 4, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-4-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-advanced-srm-2-os-clan", techBase: "clan", name: "Advanced SRM 2 (OS) (Battle Armor)", tons: 0.06, slots: 3, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-2-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-advanced-srm-4-os-clan", techBase: "clan", name: "Advanced SRM 4 (OS) (Battle Armor)", tons: 0.1, slots: 4, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-4-clan" }, cite: { book: "TechManual", page: 348 } },
     ],
   },
   {
