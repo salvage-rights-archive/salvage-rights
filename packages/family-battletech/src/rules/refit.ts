@@ -3,7 +3,7 @@
 // DESIGN NOTE
 // The book: Campaign Operations printed pp. 211-212 (corrected fourth printing, errata v5.0), with the Master Repair Table on pp. 205-207 for the replacement
 // times. Strategic Operations (original) pp. 188-189 and its revised "Refitting" sheet hold the same rules in earlier words; Campaign Operations is the later
-// book and wins where they differ (it adds engine-mounted heat sink changes to Class B, and its errata adds a first power amplifier to Class C).
+// book and wins where they differ (it adds engine-mounted heat sink changes to Class B, and the corrected fourth printing, with errata v5.0, adds a first power amplifier to Class C).
 //
 // What this module does. It takes two versions of one 'Mech (the saved original and the version being edited, or two designs) and reads each change as one
 // piece of work: an item added, removed or moved, a weapon turned to the other facing, armor changed, a chassis part swapped. Each piece gets its class, the
@@ -381,7 +381,7 @@ function addWork(
   else if (isMultiLocation(item)) cls = "D";
   else if (POWER_AMPLIFIER.test(item.key) && !before.items.some((i) => POWER_AMPLIFIER.test(i.key))) {
     cls = "C";
-    reason = "A power amplifier added to a unit without one is Class C whatever else was removed (Campaign Operations errata v5.0 to p. 211).";
+    reason = "A power amplifier added to a unit without one is Class C whatever else was removed (Campaign Operations p. 211, fourth printing and errata v5.0).";
   }
   if (omniFixed(after, item) || omniFixed(before, item)) cls = "F";
   return {
