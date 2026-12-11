@@ -10,6 +10,7 @@
 // Technology Base is 3025 and the readout names the model or the kind of change (the prose of its Variants paragraph); the sheets of the same
 // chassis with a later date (the 3054 refits) belong to the books that printed them.
 import type { AeroPlace, AeroReadyMadeSpec } from "./aero-ready-made";
+import { corrected } from "./print-correction";
 
 export const AT2RS_BOOK = "AeroTech 2: Record Sheets";
 export const AT2RS_EDITION = "aerotech2";
@@ -124,10 +125,11 @@ const dropship = (s: Ship): AeroReadyMadeSpec => ({
   notes: {
     sheet: `Max Thrust ${String(s.figures.max)}, structural integrity ${String(s.si)}, ${s.figures.fuelPoints.toLocaleString("en-US")} fuel points, ${String(s.figures.sinks)} single heat sinks in all, weapon heat ${String(s.figures.weaponHeat)}. Crew ${String(s.figures.crew)}, passengers 0, other ${String(s.figures.other)}; ${String(s.figures.boats)} life boats and ${String(s.figures.pods)} escape pods; launch rate ${String(s.figures.launch)} a turn. The sheet prints a Battle Value of ${s.figures.bv.toLocaleString("en-US")} and a cost of ${s.figures.cost.toLocaleString("en-US")} C-bills, as the book's own software worked them out; the AeroTech 2 method here gives the same Battle Value and, for most designs, the same cost.`,
     ammunition: "The sheet lists its ammunition in rounds and names no area for it; the bins carry no arc, so each counts against all the weapons of its model in the Battle Value.",
+    quarters: `The sheet prints no quarters. The record weighs the crew's as AeroTech 2: Revised Edition pp. 65 and 68 give them (7 tons for each of the crew and gunners, 10 for an officer, one officer for each five regular crew: that ratio is our reading), and counts the ${String(s.figures.other)} others as the bay personnel, whom the bays' own mass quarters (p. 68).`,
+    ...(s.bays.some((b) => b.kind === "mech") ? { launch: "The sheet's launch rate counts only the fighter doors (two a turn for each); the app's rule also counts the doors of the 'Mech bays, so it works out a higher rate." } : {}),
   },
   slips: [
-    `The sheet prints no quarters. The record weighs the crew's as AeroTech 2: Revised Edition pp. 65 and 68 give them (7 tons for each of the crew and gunners, 10 for an officer, one officer for each five regular crew: that ratio is our reading), and counts the ${String(s.figures.other)} others as the bay personnel, whom the bays' own mass quarters (p. 68). The tally then still leaves ${String(s.left)} tons over beyond the cargo the sheet lists, a shortfall of the sheet's own figures that is kept as printed.`,
-    ...(s.bays.some((b) => b.kind === "mech") ? ["The sheet's launch rate counts only the fighter doors (two a turn for each); the app's rule also counts the doors of the 'Mech bays, so it works out a higher rate."] : []),
+    `With the quarters weighed, the tally still leaves ${String(s.left)} tons over beyond the cargo the sheet lists. The rules cannot say which of the sheet's figures is short (undetermined), so the record keeps them as printed.`,
     ...(s.slips ?? []),
   ],
 });
@@ -162,7 +164,10 @@ export const TRO3025_SHEETS: readonly AeroReadyMadeSpec[] = [
     mounts: [["NO", "recon-camera-is"]],
     figures: { max: 14, si: 9, fuelPoints: 320, weaponHeat: 0, sinks: 0, bv: 28, cost: 68880 },
     notes: { printed: "Unarmored, unarmed and without heat sinks; the sheet's weapon list is empty. The half-ton recon camera in the nose is the readout's (TRO 3025 p. 125): the sheet leaves it off its list, and the plane's weight needs it." },
-    slips: ["The sheet lists no equipment, but the readout's 2-ton turbine, 2 tons of fuel and half-ton cockpit leave half a ton that only the nose camera fills; the record carries the camera.", "The sheet prints 5 tons, under the 10 tons AeroTech 2 allows a conventional fighter, so the record opens with a weight error; the sheet is kept as printed."],
+    slips: [
+      corrected("the sheet lists no equipment, but its 2-ton turbine, 2 tons of fuel and half-ton cockpit leave half a ton, and the readout (TRO 3025 p. 125) lists a half-ton recon camera in the nose; the record carries the camera."),
+      "The sheet prints 5 tons, as the readout does, under the 10 tons AeroTech 2 allows a conventional fighter, and its thrust, fuel, Battle Value and cost are all those of the 5-ton plane. The rules cannot say what the plane should weigh (undetermined), so the record keeps the printed 5 tons and opens with a weight error.",
+    ],
   },
   // ---- Seydlitz ---------------------------------------------------------------------------------------------------------------------
   fighter({ page: 18, chassis: "Seydlitz", model: "SYD Z1", tons: 20, safe: 11, figures: sheet(17, 11, 240, 8, 10, 472, 1370380), armor: [10, 6, 6, 10], mounts: [["NO", LL]] }),
@@ -187,7 +192,7 @@ export const TRO3025_SHEETS: readonly AeroReadyMadeSpec[] = [
   fighter({ page: 80, chassis: "Corsair", model: "CSR-V12M", tons: 50, safe: 6, figures: sheet(9, 6, 480, 16, 19, 1039, 2173583), armor: [73, 56, 56, 63], mounts: [["NO", LL], ...at("NO", [2, SL]), ["LW", ML], ["RW", ML]] }),
   // ---- Transit ----------------------------------------------------------------------------------------------------------------------
   fighter({ page: 86, chassis: "Transit", model: "TR-10", tons: 50, safe: 6, figures: sheet(9, 6, 400, 19, 13, 919, 2442708), armor: [65, 35, 35, 33], mounts: [["NO", AC20], ...at("NO", [2, ML]), ["LW", ML], ["RW", ML], bin("NO", AC20, 10)] }),
-  fighter({ page: 87, chassis: "Transit", model: "TR-11", tons: 50, safe: 6, figures: sheet(9, 6, 400, 7, 13, 774, 2242708), armor: [65, 35, 35, 33], mounts: [["NO", AC20], bin("NO", AC20, 10)], slips: ["The sheet lists only the autocannon and its ammunition, and the readout (p. 159) says an enlarged cockpit with a sensor suite replaces the four medium lasers; neither prints a weight, so the record leaves the four tons the lasers weighed unassigned."] }),
+  fighter({ page: 87, chassis: "Transit", model: "TR-11", tons: 50, safe: 6, figures: sheet(9, 6, 400, 7, 13, 774, 2242708), armor: [65, 35, 35, 33], mounts: [["NO", AC20], bin("NO", AC20, 10)], slips: ["The sheet lists only the autocannon and its ammunition, and the readout (TRO 3025 p. 158, Variants) says an enlarged cockpit with a sensor suite replaces the four medium lasers; neither prints a weight for them. The rules cannot say what the four tons the lasers weighed now hold (undetermined), so the record keeps what the sheet lists and leaves them unassigned."] }),
   // ---- Stingray ---------------------------------------------------------------------------------------------------------------------
   fighter({ page: 101, chassis: "Stingray", model: "F-90", tons: 60, safe: 6, figures: sheet(9, 6, 400, 32, 20, 1105, 2979080), armor: [60, 45, 45, 34], mounts: [["NO", PPC], ["LW", ML], ["RW", ML], ["LW", LL], ["RW", LL]] }),
   fighter({ page: 102, chassis: "Stingray", model: "F-90S", tons: 60, safe: 6, figures: sheet(9, 6, 400, 23, 19, 1036, 2871830), armor: [50, 42, 42, 34], mounts: [["NO", AC5], ["LW", ML], ["RW", ML], ["LW", LL], ["RW", LL], bin("NO", AC5, 20)] }),
@@ -239,7 +244,7 @@ export const TRO3025_SHEETS: readonly AeroReadyMadeSpec[] = [
       bin("", LRM20, 72), bin("", AC5, 100), ...times(7, ["", POD]),
     ],
     bays: [{ kind: "mech", capacity: 4, doors: 2 }, { kind: "mech", capacity: 8, doors: 2 }, { kind: "fighter", capacity: 2, doors: 2 }, { kind: "cargo", capacity: 32, doors: 2 }],
-    left: 40.5, slips: ["The sheet gives the Union 40 tons of armor (640 points), over the 39.6 tons the structure of a 3600-ton DropShip allows, so the record opens with an armor error."], figures: ship({ max: 5, si: 11, fuelPoints: 6450, weaponHeat: 148, sinks: 90, bv: 3259, cost: 222554080, arcHeat: { NO: 30, FL: 38, FR: 38, AL: 14, AR: 14, AF: 14 }, crew: 14, other: 28, boats: 0, pods: 7, launch: 4 }),
+    left: 40.5, slips: ["The sheet gives the Union 40 tons of armor (640 points), over the 39.6 tons the structure of a 3600-ton DropShip allows. The rules cannot say which area's value is too high (undetermined), so the record keeps the printed values and opens with an armor error."], figures: ship({ max: 5, si: 11, fuelPoints: 6450, weaponHeat: 148, sinks: 90, bv: 3259, cost: 222554080, arcHeat: { NO: 30, FL: 38, FR: 38, AL: 14, AR: 14, AF: 14 }, crew: 14, other: 28, boats: 0, pods: 7, launch: 4 }),
   }),
   dropship({
     page: 247, chassis: "Overlord (Obsolete Version)", shape: "spheroid", year: 2762, tons: 9700, safe: 3, si: 18, fuelTons: 306, sinks: 7, armorTons: 49.375, armor: { NO: 220, LS: 210, RS: 210, AF: 150 },

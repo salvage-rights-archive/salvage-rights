@@ -16,12 +16,12 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await form.getByLabel("Edition").selectOption("aerotech-1986");
   const ready = page.locator(".bt-ready");
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
-  // Ten designs under two headings, each OFFICIAL with its page; the Sabre says what it keeps as printed.
+  // Ten designs under two headings, each OFFICIAL with its page; the Sabre says what the print had wrong (a correction).
   await expect(ready.getByRole("listitem")).toHaveCount(10);
   await expect(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
   await expect(ready.getByRole("region", { name: "Fighters" }).getByRole("listitem")).toHaveCount(7);
   await expect(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem")).toHaveCount(3);
-  await expect(ready.getByRole("listitem").filter({ hasText: "Sabre, p. 34, OFFICIAL" })).toContainText("Kept as printed");
+  await expect(ready.getByRole("listitem").filter({ hasText: "Sabre, p. 34, OFFICIAL" })).toContainText("Corrected from the original print");
   const axe = await new AxeBuilder({ page }).analyze();
   expect(axe.violations).toEqual([]);
 
