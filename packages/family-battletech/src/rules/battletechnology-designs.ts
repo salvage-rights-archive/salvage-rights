@@ -4,7 +4,7 @@
 // with no OFFICIAL mark. The magazine prints no price and no year of manufacture, so the unit has no price and, in an undated book, no year.
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
-import { unmarkOfficial } from "./official";
+import { markOfficial, unmarkOfficial } from "./official";
 import { mountIds, placedMounts, readyMadeMech } from "./ready-made-mech";
 import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
@@ -25,6 +25,7 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
     chassis: spec.chassis,
     model: spec.model,
     techBase: "inner-sphere",
+    ...(spec.configuration === undefined ? {} : { configuration: spec.configuration }),
     tons: spec.tons,
     engine: { type: "standard", rating: spec.engine },
     heatSinks: { type: "single", count: spec.heatSinks },
@@ -33,6 +34,23 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
     cite: { book, page: spec.page },
     official: { book, page: spec.page },
   });
+  // What the sheet lists but gives no slot for stays on the record as a mount with no slot (the checks and the sheet show it as unplaced).
+  const unplacedId = mountIds();
+  for (const [equipmentId, location, count = 1, rear] of spec.unplaced ?? []) {
+    for (let i = 0; i < count; i++) {
+      record.mounts.push({
+        id: `${unplacedId(equipmentId)}-unplaced`,
+        equipmentId,
+        name: catalog.rowFor(equipmentId, editionId)?.name ?? catalog.byId(equipmentId)?.name ?? equipmentId,
+        techBase: "inner-sphere",
+        location: location as MechRecord["mounts"][number]["location"],
+        slot: null,
+        ...(rear === true ? { rear: true as const } : {}),
+      });
+    }
+  }
+  // The mark names the design as it now stands, the unplaced mounts included.
+  if (spec.unplaced !== undefined) markOfficial(record, book, spec.page);
   if (isApocryphalIn(spec, editionId)) {
     record.rulesLevel = "licensed-noncanon";
     unmarkOfficial(record);

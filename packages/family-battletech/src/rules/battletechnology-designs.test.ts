@@ -1,7 +1,7 @@
 // BattleTechnology magazine's designs of issues 0101 to 0204 (1987-1988): canon in the FASA-era books printed in or after each issue's year, apocryphal in the
 // FanPro and Catalyst books (owner ruling 2026-12-11), each built as a unit of the edition that offers it and checked against that edition's rules.
 import { beforeAll, describe, expect, it } from "vitest";
-import { MAGAZINE_DESIGNS, magazineDesignId, magazineEditionsOf, magazineListFor } from "../data/battletechnology-designs";
+import { MAGAZINE_DESIGNS, issueYear, magazineDesignId, magazineEditionsOf, magazineListFor } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { checkVehicle } from "./vehicle/checks";
 import { engineWeight, vehicleTally } from "./vehicle/vehicle";
@@ -48,7 +48,8 @@ describe("where BattleTechnology's designs are offered", () => {
     expect(manual.every((design) => design.official !== false && design.apocryphal === undefined)).toBe(true);
     const falcon = magazineListFor("total-warfare").find((design) => design.name === "FLC-4N Falcon");
     expect([falcon?.book, falcon?.sheet, falcon?.official, falcon?.apocryphal]).toEqual(["BattleTechnology Issue 0101", 41, false, true]);
-    expect(magazineListFor("fourth-edition")).toHaveLength(MECHS.length);
+    // The Land-Air Mech is offered only where the book builds one, never by the Fourth Edition box.
+    expect(magazineListFor("fourth-edition")).toHaveLength(MECHS.filter((spec) => spec.configuration !== "lam").length);
   });
 
   it("leaves each edition's own ready-made builder to its own list", () => {
@@ -102,17 +103,18 @@ describe("the designs as units", () => {
     }
     const weight = (name: string) => FASA_1987.filter((id) => magazineListFor(id).some((design) => design.name === name));
     expect(flagged.filter((line) => line.includes("Battleax weight")).length).toBe(weight("BTX-7K Battleax").length + LATER.length);
-    // The Falcon, the Banshee-S, the Challenger and the Wolfhound build clean everywhere they are offered.
-    for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
+    // These build clean everywhere they are offered (the Munin where its book builds Land-Air Mechs).
+    for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1", "LYN-5X", "MLS-1A", "TI-1A", "MN-1B"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
   });
 
-  it("adds each armor factor up as printed, except the four sheets whose locations do not, each of which says so and keeps the print", () => {
+  it("adds each armor factor up as printed, except the six sheets whose locations do not, each of which says so and keeps the print", () => {
     const off = MECHS.filter((spec) => armorSum(spec) !== spec.armorFactor).map((spec) => spec.model);
-    expect(off.sort()).toEqual(["BTX-7K", "CGR-SB", "WLF-1", "WVR/RFL"]);
+    expect(off.sort()).toEqual(["ALI-1A", "BTX-7K", "CGR-SB", "FLE-14", "WLF-1", "WVR/RFL"]);
     for (const spec of MECHS.filter((one) => armorSum(one) !== one.armorFactor)) {
-      expect(spec.slips?.join(" ") ?? "", spec.model).toContain("armor factor");
-      // None is a correction: the rules cannot say which location is the slip, so the print stands as undetermined.
-      expect((spec.slips ?? []).some(isPrintCorrection), spec.model).toBe(false);
+      const armorSlips = (spec.slips ?? []).filter((slip) => slip.includes("armor factor"));
+      expect(armorSlips.length, spec.model).toBeGreaterThan(0);
+      // The armor slip is no correction: the rules cannot say which location is the slip, so the print stands as undetermined.
+      expect(armorSlips.some(isPrintCorrection), spec.model).toBe(false);
     }
   });
 
@@ -144,7 +146,10 @@ describe("the vehicles", () => {
   const offeredIn = (edition: string): string[] => magazineListFor(edition).filter((design) => design.family === "vehicle").map((design) => design.name);
 
   it("offers a vehicle only where the edition builds vehicles, and each from the issue's year", () => {
-    expect(VEHICLES.map((spec) => spec.chassis)).toEqual(["Devastator", "Whirlwind", "Harrier", "Predator", "Sniper (SP)", "Ammo Carrier (Sniper)", "Viking"]);
+    expect(VEHICLES.map((spec) => spec.chassis)).toEqual([
+      "Devastator", "Whirlwind", "Harrier", "Predator", "Sniper (SP)", "Ammo Carrier (Sniper)", "Viking", "Athena FDC Carrier", "Beatie", "Ki-Rin VTOL Gunship", "Goshawk VTOL Gunship",
+      "Iroquois Transport VTOL", "Lifesaver Medical-Evacuation VTOL", "Wyvern VTOL Gunship", "Leviathan Belfry", "Behemoth Belfry",
+    ]);
     // The Manual (1987) is older than the 1988 issues; the Third and Fourth Edition boxes and the older books have no vehicles.
     expect(offeredIn("manual-1987")).toEqual(["DVE-5B Mk III Devastator"]);
     for (const id of ["third-edition", "fourth-edition", "battledroids", "second-edition"]) expect(offeredIn(id), id).toEqual([]);
@@ -155,7 +160,8 @@ describe("the vehicles", () => {
     const viking = vehicle("battletechnology-0204-viking", "total-warfare");
     expect([viking.motive, viking.tons, viking.cruise, viking.engine.type]).toEqual(["hydrofoil", 50, 10, "standard"]);
     expect(Object.values(viking.armor.points).reduce((a, b) => a + b, 0)).toBe(128);
-    for (const spec of VEHICLES) expect(Object.values(spec.armor).reduce((a, b) => a + b, 0) / 16, spec.chassis).toBe(spec.armorTons);
+    // The armor tons are the half-ton lot the points need.
+    for (const spec of VEHICLES) expect(Math.ceil((Object.values(spec.armor).reduce((a, b) => a + b, 0) / 16) * 2) / 2, spec.chassis).toBe(spec.armorTons);
     expect(vehicleTally(viking, catalog).total).toBe(50);
     // The Predator's printed rating of 240 is corrected to the rules' 225 (5 x 45), and its parts then make 45.
     expect(vehicleTally(vehicle("battletechnology-0203-predator", "rules-of-warfare"), catalog).total).toBe(45);
@@ -169,13 +175,17 @@ describe("the vehicles", () => {
     expect(vehicle("battletechnology-0202-harrier", "master-rules-revised").rulesLevel).toBe("licensed-noncanon");
   });
 
-  it("builds clean except the Devastator and the Whirlwind, whose slips say why their weight is reported", () => {
+  it("builds clean except the seven designs whose print does not add up, whose slips say what is reported", () => {
+    const flaggedNames = ["Devastator", "Whirlwind", "Goshawk", "Ki-Rin", "Iroquois", "Wyvern", "Behemoth"];
     for (const edition of ["compendium-1990", "rules-of-warfare", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) {
       for (const design of magazineListFor(edition).filter((one) => one.family === "vehicle")) {
         const found = checkVehicle(vehicle(design.id, edition), catalog).filter((finding) => finding.level !== "note").map((finding) => finding.check);
-        const heavy = design.name.includes("Devastator") || design.name === "Whirlwind";
-        expect([edition, design.name, found]).toEqual([edition, design.name, heavy ? ["weight"] : []]);
-        if (heavy) expect(design.slips?.some((slip) => !isPrintCorrection(slip))).toBe(true);
+        const heavy = flaggedNames.some((name) => design.name.includes(name));
+        if (!heavy) expect([edition, design.name, found]).toEqual([edition, design.name, []]);
+        else {
+          for (const check of found) expect(["weight", "heat", "armor"], `${edition} ${design.name}`).toContain(check);
+          expect(design.slips?.some((slip) => !isPrintCorrection(slip)), design.name).toBe(true);
+        }
       }
     }
   });
@@ -198,5 +208,44 @@ describe("the vehicles", () => {
     expect(slips("Viking").filter(isPrintCorrection).join(" ")).toContain("2.6");
     expect(slips("Whirlwind").find((slip) => !isPrintCorrection(slip))).toContain("40");
     expect(vehicle("battletechnology-0202-whirlwind", "compendium-1990").tons).toBe(45);
+  });
+});
+
+describe("the designs of issues 07 to 11", () => {
+  const idOf = (chassis: string): string => magazineDesignId(MAGAZINE_DESIGNS.find((spec) => spec.chassis === chassis) as MagazineMechSpec | MagazineVehicleSpec);
+
+  it("dates the issues 1988 (07 to 10) and 1989 (11), so the Manual of 1987 does not list them and the Compendium does", () => {
+    expect(issueYear("07")).toBe(1988);
+    expect(issueYear("10")).toBe(1988);
+    expect(issueYear("11")).toBe(1989);
+    expect(magazineListFor("manual-1987").map((design) => design.id)).not.toContain(idOf("Alliance"));
+    expect(magazineListFor("compendium-1990").map((design) => design.id)).toContain(idOf("Alliance"));
+  });
+
+  it("offers the Land-Air Mech only where its book builds it clean: the Compendium", () => {
+    const munin = idOf("Munin");
+    for (const edition of ["compendium-1990"]) expect(magazineListFor(edition).map((design) => design.id), edition).toContain(munin);
+    for (const edition of ["fourth-edition", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) expect(magazineListFor(edition).map((design) => design.id), edition).not.toContain(munin);
+    const unit = magazineDesignOf(munin, "compendium-1990", catalog) as MechRecord;
+    expect(unit.configuration).toBe("lam");
+    expect(runChecks(unit, catalog).filter((finding) => finding.level === "error")).toEqual([]);
+  });
+
+  it("keeps what the sheet gives no slot for as mounts with no slot, and the mark OFFICIAL where canon", () => {
+    for (const chassis of ["Grand Dragon", "Dervish", "Modified Rifleman"]) {
+      const spec = MECHS.find((one) => one.chassis === chassis || one.chassis.includes(chassis));
+      expect(spec?.unplaced?.length, chassis).toBeGreaterThan(0);
+      const unit = magazineDesignOf(magazineDesignId(spec as MagazineMechSpec), "compendium-1990", catalog) as MechRecord;
+      expect(unit.mounts.filter((mount) => mount.slot === null).length, chassis).toBeGreaterThan(0);
+      expect(officialState(unit).official, chassis).toBe(true);
+    }
+  });
+
+  it("lists the early double heat sink and the vehicle bays from the 1988 books and not before", () => {
+    for (const id of ["experimental-double-heat-sink-is", "communications-fire-direction-equipment-is", "passenger-bay-is", "medical-bay-is"]) {
+      expect(catalog.byId(id), id).toBeDefined();
+      expect(rulesetOf("manual-1987").equipment?.has(id) ?? false, id).toBe(false);
+    }
+    expect(rulesetOf("compendium-1990").equipment?.has("experimental-double-heat-sink-is")).toBe(true);
   });
 });

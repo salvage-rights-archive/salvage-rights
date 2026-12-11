@@ -339,6 +339,12 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTechnology Issue 0202": { printing: "Pacific Rim Publishing, 1988", printed: "1988-04", approx: true },
   "BattleTechnology Issue 0203": { printing: "Pacific Rim Publishing, 1988", printed: "1988-06", approx: true },
   "BattleTechnology Issue 0204": { printing: "Pacific Rim Publishing, 1988", printed: "1988-09", approx: true },
+  // Issues 07 to 11 (owner ruling 2026-12-11: 07 to 10 are 1988, 11 is 1989); the masthead dates are in-universe, so the months are placeholders.
+  "BattleTechnology Issue 07": { printing: "Pacific Rim Publishing, 1988", printed: "1988-10", approx: true },
+  "BattleTechnology Issue 08": { printing: "Pacific Rim Publishing, 1988", printed: "1988-11", approx: true },
+  "BattleTechnology Issue 09": { printing: "Pacific Rim Publishing, 1988", printed: "1988-12", approx: true },
+  "BattleTechnology Issue 10": { printing: "Pacific Rim Publishing, 1988", printed: "1988-12", approx: true },
+  "BattleTechnology Issue 11": { printing: "Pacific Rim Publishing, 1989", printed: "1989-01", approx: true },
   // The AeroTech line. Each of these prints only a year, so the month is a placeholder (approx).
   AeroTech: { printing: "FASA 1609", printed: "1986-01", approx: true },
   BattleSpace: { printing: "FASA 1680", printed: "1993-01", approx: true },
@@ -435,6 +441,11 @@ const PUBLISHERS: Record<string, string> = {
   "BattleTechnology Issue 0202": "Pacific Rim Publishing Company",
   "BattleTechnology Issue 0203": "Pacific Rim Publishing Company",
   "BattleTechnology Issue 0204": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 07": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 08": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 09": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 10": "Pacific Rim Publishing Company",
+  "BattleTechnology Issue 11": "Pacific Rim Publishing Company",
   // The sheets print no page numbers: a cite to them gives the PDF page index (index 0 is the cover).
   "BattleTech: Gothic Deluxe Record Sheets": "Catalyst Game Labs",
   "BattleTech: Gothic Primer": "Catalyst Game Labs",
