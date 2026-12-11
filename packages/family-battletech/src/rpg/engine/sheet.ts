@@ -6,7 +6,7 @@ export type SheetBlock =
   | { kind: "identity"; fields: string[] }
   | { kind: "attributes"; columns: ("score" | "link" | "target" | "save" | "xp" | "min" | "max")[] }
   | { kind: "skills"; columns: string[]; order: "book" | "taken"; fixed?: string[]; split?: number }
-  | { kind: "traits"; columns: string[] }
+  | { kind: "traits"; columns: string[]; /** The heading the book gives the list (MW2 calls them advantages). */ title?: string }
   | { kind: "derived"; ids: string[] }
   | { kind: "track"; id: string; label: string; boxes: string; rows?: number }
   /** Body locations, each a derived figure; a figure that counts for two (each arm) is listed twice, with its own label each time. */
@@ -70,7 +70,7 @@ export function sheetModel(b: Built, layout: SheetLayout = b.module.sheet): Shee
         return { kind: "skills", header: ["Skill", ...block.columns], rows, ...(block.split !== undefined ? { split: block.split } : {}) };
       }
       case "traits":
-        return { kind: "traits", header: ["Trait", ...block.columns], rows: Object.values(b.traits).map((t) => ({ cells: [b.module.traits.find((d) => d.id === t.id)?.name ?? t.id, String(t.points), t.active ? "" : "cancelled"] })) };
+        return { kind: "traits", ...(block.title ? { title: block.title } : {}), header: ["Trait", ...block.columns], rows: Object.values(b.traits).map((t) => ({ cells: [b.module.traits.find((d) => d.id === t.id)?.name ?? t.id, String(t.points), t.active ? "" : "cancelled"] })) };
       case "derived":
         // A figure the character does not have (a fighter, for a MechWarrior) has no line.
         return { kind: "derived", rows: block.ids.flatMap((id) => { const d = derived(id); return d ? [{ cells: [d.label, String(d.value)] }] : []; }) };
