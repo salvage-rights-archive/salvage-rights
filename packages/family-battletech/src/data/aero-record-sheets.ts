@@ -66,6 +66,9 @@ interface Fighter {
   mounts: readonly AeroPlace[];
   notes?: string;
   slips?: readonly string[];
+  /** The book the design was first printed in where it is not Technical Readout: 3025 (the heading its row is listed under), and the year the sheet's Technology Base line gives. */
+  source?: string;
+  year?: number;
 }
 
 /** What a DropShip sheet prints beside the design, over a fighter's. */
@@ -143,7 +146,7 @@ const hasAmmo =(mounts: readonly AeroPlace[]): boolean => mounts.some(([, id]) =
 const fighter = (f: Fighter): AeroReadyMadeSpec => {
   const [NO, LW, RW, AF] = f.armor;
   return {
-    edition: AT2RS_EDITION, book: AT2RS_BOOK, source: TRO3025, page: f.page, chassis: f.chassis, model: f.model, unitType: "aerospace-fighter", year: 3025, tons: f.tons, safe: f.safe,
+    edition: AT2RS_EDITION, book: AT2RS_BOOK, source: f.source ?? TRO3025, page: f.page, chassis: f.chassis, model: f.model, unitType: "aerospace-fighter", year: f.year ?? 3025, tons: f.tons, safe: f.safe,
     fuelTons: f.figures.fuelPoints / 80,
     armor: { type: "standard", tons: (NO + LW + RW + AF) / 16, points: { NO, LW, RW, AF } },
     heatSinks: { type: "single", count: f.figures.sinks - 10 },
@@ -258,4 +261,70 @@ export const TRO3025_SHEETS: readonly AeroReadyMadeSpec[] = [
     bays: [{ kind: "mech", capacity: 36, doors: 6 }, { kind: "cargo", capacity: 15, doors: 1 }, { kind: "fighter", capacity: 6, doors: 2 }],
     left: 114.055, figures: ship({ max: 5, si: 18, fuelPoints: 9180, weaponHeat: 182, sinks: 120, bv: 4164, cost: 334275872, arcHeat: { NO: 42, FL: 31, FR: 31, AL: 24, AR: 24, AF: 30 }, crew: 43, other: 84, boats: 3, pods: 3, launch: 4 }),
   }),
+];
+
+// ---- Tranche 2: the designs of the vehicle book, the fighters of the first AeroTech and two of AeroTech 2's own pages ------------------------------
+// The Technology Base line is Inner Sphere / Level 1 with the year the sheet prints (3026 for the conventional fighters, 3025 for the aerospace ones).
+// Sources, from the books' own contents and tables: Technical Readout: 3026 (FASA 8606, 1987, contents p. 3) for the Guardian, the 'MechBuster and the
+// Planetlifter, the Guardian B in the Guardian's Variants paragraph and the 'MechBuster's laser and SRM versions in its Variants paragraph;
+// AeroTech (1986) p. 34 for the Sabre, Centurion, Lightning, Hellcat, Eagle and Thunderbird; the Boeing Jump Bomber (its Conventional Fighter Table names
+// McCarron's Armored Cavalry as its origin) and the Samurai (AeroTech 2's errata v1.2 prints its statistics and says its record sheet is in this book) are
+// AeroTech 2's own. The sheets are older than that errata (the sheets 2002, the errata 11 January 2003), which is why the sheets' energy-weapon fighters
+// carry no heat sinks or power amplifier.
+const TRO3026 = "TRO 3026";
+const AT1 = "AeroTech (1986)";
+const AT2 = "AeroTech 2";
+
+/** What the sheets of the VSTOL conventional fighters print against the method: the Battle Value reads higher. */
+const VSTOL_BV =
+  "The Battle Value the sheet prints is higher than the method of AeroTech 2 p. 53 (Revised Edition p. 81) gives for this fighter, as it is for each of the four VSTOL conventional fighters on the sheets (all four fit a defensive multiplier of about 1.26, where the book's is 1.1, and the 'MechBusters without VSTOL fit 1.1): no book text says why, so the sheet's figure is kept and which is right is undetermined.";
+/** The energy-weapon fighters of the vehicle book carry no sinks or amplifier on their sheets. */
+const NO_SINKS = (heat: number): string =>
+  `The sheet prints no heat sinks and no power amplifier for energy weapons that make ${String(heat)} heat, which AeroTech 2's errata v1.2 (p. 46) asks of a turbine conventional fighter, and its armor is over the weight the book allows a craft of this size (p. 46). The same book's appendix (p. 328) prints other figures for the design, so what the sheet should show is undetermined; the sheet is kept as printed.`;
+
+interface Conventional {
+  page: number;
+  chassis: string;
+  tons: number;
+  safe: number;
+  vstol: boolean;
+  figures: SheetFigures;
+  armor: readonly [number, number, number, number];
+  mounts: readonly AeroPlace[];
+  source: string;
+  notes?: string;
+  slips?: readonly string[];
+}
+
+const conventional = (f: Conventional): AeroReadyMadeSpec => {
+  const [NO, LW, RW, AF] = f.armor;
+  return {
+    edition: AT2RS_EDITION, book: AT2RS_BOOK, source: f.source, page: f.page, chassis: f.chassis, model: "", unitType: "conventional-fighter", year: 3026, tons: f.tons, safe: f.safe, engine: "ice",
+    ...(f.vstol ? { vstol: true } : {}),
+    fuelTons: f.figures.fuelPoints / 160,
+    armor: { type: "standard", tons: (NO + LW + RW + AF) / 16, points: { NO, LW, RW, AF } },
+    heatSinks: { type: "single", count: f.figures.sinks },
+    mounts: f.mounts, figures: f.figures,
+    notes: { ...(f.notes === undefined ? {} : { printed: f.notes }), sheet: sheetNote(f.figures), ...(hasAmmo(f.mounts) ? { ammunition: AMMO_NOTE } : {}) },
+    ...(f.slips === undefined ? {} : { slips: f.slips }),
+  };
+};
+
+export const TRANCHE2_SHEETS: readonly AeroReadyMadeSpec[] = [
+  // ---- the conventional fighters ------------------------------------------------------------------------------------------------------
+  conventional({ page: 5, chassis: "Boeing Jump Bomber", tons: 20, safe: 9, vstol: true, source: AT2, figures: sheet(14, 9, 320, 0, 0, 103, 159060), armor: [7, 3, 3, 3], mounts: [], notes: "The sheet lists no weapon or equipment.", slips: [VSTOL_BV] }),
+  conventional({ page: 6, chassis: "Guardian Fighter", tons: 20, safe: 7, vstol: true, source: TRO3026, figures: sheet(11, 7, 320, 0, 0, 182, 253293), armor: [6, 3, 3, 4], mounts: [["NO", SRM6], bin("NO", SRM6, 15)], slips: [VSTOL_BV] }),
+  conventional({ page: 7, chassis: "Guardian B Fighter", tons: 20, safe: 6, vstol: true, source: TRO3026, figures: sheet(9, 6, 320, 3, 0, 110, 175560), armor: [5, 5, 5, 5], mounts: [["NO", ML]], slips: [NO_SINKS(3), VSTOL_BV, "The sheet prints a cost of 175,560 C-bills; the appendix prints 193,160 and a Battle Value of 164."] }),
+  conventional({ page: 10, chassis: "'Mechbuster", tons: 50, safe: 5, vstol: false, source: TRO3026, figures: sheet(8, 5, 320, 0, 0, 434, 767792), armor: [18, 10, 10, 10], mounts: [["NO", AC20], bin("NO", AC20, 5)] }),
+  conventional({ page: 11, chassis: "'MechBuster (Laser Variant)", tons: 50, safe: 5, vstol: false, source: TRO3026, figures: sheet(8, 5, 320, 9, 0, 234, 544042), armor: [18, 11, 11, 10], mounts: at("NO", [3, ML]), slips: [NO_SINKS(9), "The sheet prints a Battle Value of 234 and a cost of 544,042 C-bills; the appendix prints 378 and 576,542."] }),
+  conventional({ page: 12, chassis: "'MechBuster (SRM Variant)", tons: 50, safe: 5, vstol: false, source: TRO3026, figures: sheet(8, 5, 480, 0, 0, 484, 848042), armor: [18, 10, 10, 10], mounts: [...at("NO", [4, SRM6]), bin("NO", SRM6, 30)] }),
+  conventional({ page: 13, chassis: "Planetlifter Air Tansport", tons: 50, safe: 4, vstol: true, source: TRO3026, figures: sheet(6, 5, 320, 0, 0, 189, 343833), armor: [22, 7, 7, 12], mounts: [], notes: "The sheet lists no weapon or cargo: what the weight tally leaves over (20.5 tons) is the transport's cargo space.", slips: [VSTOL_BV] }),
+  // ---- the six fighters of AeroTech (1986) p. 34 and the Samurai ------------------------------------------------------------------------
+  fighter({ page: 33, chassis: "Sabre", model: "", tons: 25, safe: 11, source: AT1, figures: sheet(17, 11, 400, 9, 10, 600, 1610156), armor: [19, 15, 15, 15], mounts: [["NO", ML], ["LW", ML], ["RW", ML]] }),
+  fighter({ page: 36, chassis: "Centurion", model: "", tons: 30, safe: 10, source: AT1, figures: sheet(15, 10, 400, 9, 10, 698, 1760995), armor: [40, 26, 26, 28], mounts: [["NO", ML], ["LW", ML], ["RW", ML]] }),
+  fighter({ page: 84, chassis: "Lightning", model: "", tons: 50, safe: 6, source: AT1, figures: sheet(9, 6, 400, 19, 13, 919, 2442708), armor: [65, 35, 35, 33], mounts: [["NO", AC20], ["NO", ML], ["LW", ML], ["RW", ML], ["AF", ML], bin("NO", AC20, 10)] }),
+  fighter({ page: 85, chassis: "Samurai", model: "SL-25", tons: 50, safe: 7, source: AT2, figures: sheet(11, 7, 640, 22, 19, 969, 2473042), armor: [53, 33, 33, 33], mounts: [...at("NO", [3, ML], [1, SL]), ["LW", ML], ["RW", ML], ["LW", SL], ["RW", SL], ["AF", ML], ["AF", SL]] }),
+  fighter({ page: 100, chassis: "Hellcat", model: "HCT-213", tons: 60, safe: 6, source: AT1, figures: sheet(9, 6, 400, 39, 20, 1079, 2992080), armor: [55, 40, 40, 33], mounts: [["NO", LL], ...at("NO", [2, ML]), ["LW", LL], ["RW", LL], ["LW", ML], ["RW", ML], ["AF", ML]] }),
+  fighter({ page: 129, chassis: "Eagle", model: "", tons: 75, safe: 6, source: AT1, figures: sheet(9, 7, 400, 36, 25, 1309, 4024281), armor: [80, 52, 52, 40], mounts: [["NO", LL], ["NO", ML], ["LW", LL], ["RW", LL], ["LW", ML], ["RW", ML], ["AF", ML]] }),
+  fighter({ page: 187, chassis: "Thunderbird", model: "", tons: 100, safe: 5, source: AT1, figures: sheet(8, 10, 400, 51, 25, 1525, 6610500), armor: [80, 52, 52, 40], mounts: [["NO", LL], ["NO", ML], ["LW", LL], ["RW", LL], ["LW", ML], ["RW", ML], ["LW", LRM20], ["RW", LRM20], ...at("AF", [2, ML]), bin("LW", LRM20, 12), bin("RW", LRM20, 12)] }),
 ];

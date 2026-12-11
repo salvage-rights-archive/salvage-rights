@@ -517,6 +517,12 @@ export function energyWeaponHeat(record: AeroRecord, catalog: Catalog): number {
   );
 }
 
+/** Whether a mount makes heat. Every weapon does, but a conventional fighter's weapons that are not energy ones make none (AeroTech 2 p. 46 as its errata v1.2 rewrites it, and the sheets print their heat as 0; TechManual p. 193). */
+export function mountMakesHeat(record: AeroRecord, mount: AeroMount, catalog: Catalog): boolean {
+  if (fighterKind(record) !== "conventional" || figureOf(FIGHTER_FIGURES.energyHeatSinks, record.editionId) === undefined) return true;
+  return mount.equipmentId === null ? true : (mountFacts(mount, record, catalog)?.energy ?? true);
+}
+
 export interface FighterHeat {
   /** Sinks the engine gives free; none with an internal combustion engine. */
   free: number;
@@ -933,7 +939,7 @@ export function heatByArc(record: AeroRecord, catalog?: Catalog): { arc: string;
         .reduce((sum, m) => {
           const id = m.equipmentId ?? "";
           const figures = catalog ? (aeroWeaponFigures(catalog, id, record.editionId) ?? aeroCatalogFigures(catalog, id)) : undefined;
-          return sum + (figures?.heat ?? 0);
+          return sum + (catalog === undefined || mountMakesHeat(record, m, catalog) ? (figures?.heat ?? 0) : 0);
         }, 0),
     ),
   }));

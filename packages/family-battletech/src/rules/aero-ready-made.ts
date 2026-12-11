@@ -35,6 +35,7 @@ function recordOf(spec: AeroReadyMadeSpec, catalog: Catalog): AeroRecord {
   );
   if (spec.si !== undefined) record.si = spec.si;
   if (spec.engine !== undefined) record.engine = { type: spec.engine };
+  if (spec.vstol === true) record.vstol = true;
   record.fuelTons = spec.fuelTons;
   record.armor = { type: spec.armor.type, tons: spec.armor.tons, points: { ...spec.armor.points } };
   record.heatSinks = { ...spec.heatSinks };
