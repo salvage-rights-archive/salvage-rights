@@ -567,9 +567,9 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
   } else {
     // The crew and the passengers in quarters; the crew's own quarters (CREW_QUARTERS) are not counted a second time.
     const passengers = Object.entries(record.quarters ?? {}).filter(([kind]) => !Object.hasOwn(CREW_QUARTERS, kind)).reduce((sum, [, people]) => sum + people, 0);
-    // AeroTech 2's newest errata (1.2, 11 January 2003, to p. 48) says life support costs must be included for the bay personnel. AeroTech 2: Revised Edition prints the same sentence (p. 68) but its
-    // worked Mjolnir cost (pp. 79-80) leaves them out, and has no later errata here, so only AeroTech 2 charges them.
-    const bayPeople = record.editionId === "aerotech2" ? craftBayPersonnel(record).total : 0;
+    // AeroTech 2's newest errata (1.2, 11 January 2003, to p. 48) says life support costs must be included for the bay personnel. AeroTech 2: Revised Edition prints the same sentence (p. 68), and both
+    // books charge them (owner ruling, 2026-12-10), although Revised's worked Mjolnir cost (pp. 79-80) leaves them out: 7,384,108,400 printed, 7,385,000,000 here.
+    const bayPeople = craftBayPersonnel(record).total;
     const crew = (record.crew ?? v?.crew?.minimum ?? 0) + passengers + bayPeople;
     const arcs = new Set(record.mounts.filter((m) => catalog.byId(m.equipmentId ?? "")?.kind === "weapon").map((m) => m.arc)).size;
     add("Bridge", costs.bridge.base + costs.bridge.perTon * t, `${n(costs.bridge.base)} + ${n(costs.bridge.perTon)} x ${n(t)}`);
@@ -643,7 +643,10 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
     const structure = tidy(lines.reduce((sum, line) => sum + line.cost, 0));
     add("Omni capability", structure * costs.omniCapability, `${n(costs.omniCapability)} x ${n(structure)} of the other structural costs`);
   }
-  if (fighter === "conventional" && vstolTons(record) > 0) unpriced.push({ id: null, name: "VSTOL equipment", why: "the cost chart prints no line for it" });
+  if (fighter === "conventional" && vstolTons(record) > 0) {
+    if (costs.vstolPerTon === undefined) unpriced.push({ id: null, name: "VSTOL equipment", why: "the cost chart prints no line for it" });
+    else add("VSTOL equipment", costs.vstolPerTon * vstolTons(record), `${n(costs.vstolPerTon)} x ${n(vstolTons(record))} t`);
+  }
   const ammoClasses = new Set<string>();
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId.replace(ARTEMIS, ""));

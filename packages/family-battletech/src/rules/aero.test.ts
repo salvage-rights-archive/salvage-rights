@@ -422,3 +422,10 @@ describe("JumpShip, WarShip and space station construction", () => {
     expect(capitalHeat(mckenna)).toEqual({ free: 878, added: 5447, total: 6325, capacity: 12650 });
   });
 });
+
+describe("the most launch-capable bay doors", () => {
+  it.each(["aerotech2", "aerotech2-revised"])("%s allows 8, counting only the doors of bays for launching units (AeroTech 2 errata v1.2 FAQ; Revised p. 69)", (editionId) => {
+    const ship = { ...newAeroRecord({ id: "d", unitType: "dropship", shape: "aerodyne", tons: 3000 }, editionId), bays: [{ kind: "fighter", capacity: 6, doors: 5 }, { kind: "cargo", capacity: 100, doors: 4 }] };
+    expect(craftDoors(ship)).toMatchObject({ doors: 9, counted: 5, limit: 8 });
+  });
+});

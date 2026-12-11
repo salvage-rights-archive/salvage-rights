@@ -248,10 +248,10 @@ describe("the sheets' Battle Values and costs, against what the AeroTech 2 metho
     expect(different).toEqual(off);
   });
 
-  it("charges life support for the bay personnel in AeroTech 2, as its newest errata says; AeroTech 2: Revised keeps its worked Mjolnir cost, which leaves them out", () => {
+  it("charges life support for the bay personnel in AeroTech 2 (its errata 1.2) and in AeroTech 2: Revised (its p. 68 text; the worked Mjolnir cost, pp. 79-80, leaves them out: owner ruling 2026-12-10)", () => {
     const r = record("Leopard (Obsolete Version)");
     const line = (edition: string) => aeroCost({ ...r, editionId: edition }, catalog)?.lines.find((l) => l.label === "Life support");
     expect(line("aerotech2")?.cost).toBe(5_000 * (9 + 12));
-    expect(line("aerotech2-revised")?.cost).toBe(5_000 * 9);
+    expect(line("aerotech2-revised")?.cost).toBe(5_000 * (9 + 12));
   });
 });

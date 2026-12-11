@@ -77,10 +77,10 @@ export function DataBlock({ rect, facts, profile }: Props) {
       </text>
       <Check x={x + 150} y={y + 204} on={clan} label="Clan" />
       <Check x={x + 270} y={y + 204} on={inner} label="Inner Sphere" />
-      {profile.kind === "conventional" && !current && <Check x={x + 440} y={y + 204} on={false} label="VSTOL" />}
+      {profile.kind === "conventional" && !current && <Check x={x + 440} y={y + 204} on={facts.vstol === true} label="VSTOL" />}
       {profile.kind === "conventional" && current && (
         <g>
-          <Check x={x + 450} y={y + 204} on={false} label="VSTOL" />
+          <Check x={x + 450} y={y + 204} on={facts.vstol === true} label="VSTOL" />
           <Check x={x + 570} y={y + 204} on={false} label="STOL" />
         </g>
       )}
