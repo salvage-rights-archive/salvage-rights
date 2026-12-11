@@ -103,7 +103,6 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     armor: { HD: 9, CT: { front: 9, rear: 5 }, LT: { front: 8, rear: 4 }, RT: { front: 8, rear: 4 }, LA: 7, RA: 7, LL: 8, RL: 8 },
     mounts: [],
     pods: [["er-large-laser-clan", "LA"], ["small-pulse-laser-clan", "LA"], ["streak-srm-4-clan", "RA"], ["ammo-streak-srm-4-clan", "RA"], ["lb-5-x-ac-clan", "RA"], ["ammo-lb-5-x-clan", "RA"]],
-    slips: ["Armor 77 points at the printed 4 tons; our half-ton rounding gives 4.5 tons for those points, so this preset runs half a ton over 30."],
   },
   {
     id: idOf("Black Hawk"), family: "omni", book: CT, page: 80, chassis: "Black Hawk", model: "", techBase: "clan",
@@ -191,9 +190,8 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     armor: { HD: 9, CT: { front: 26, rear: 8 }, LT: { front: 22, rear: 4 }, RT: { front: 22, rear: 4 }, LA: 11, RA: 11, LL: 22, RL: 22 },
     mounts: [
       ["ac-10-is", "RA"], ["ammo-ac-10-is", "RT"], ["lrm-5-is", "LA"], ["er-large-laser-is", "CT"], ["machine-gun-is", "RT"], ["machine-gun-is", "LT"],
-      ["ammo-machine-gun-is", "RT"], ["case-is", "RT"], ["lrm-5-is", "LT"], ["ammo-lrm-5-is", "LT"], ["case-is", "LT"],
+      ["ammo-machine-gun-half-is", "RT"], ["case-is", "RT"], ["lrm-5-is", "LT"], ["ammo-lrm-5-is", "LT"], ["case-is", "LT"],
     ],
-    slips: ["Its 161 armor points are 9 tons on the page; at this tool's ferro-fibrous rate they round to 9.5, so the preset runs half a ton over its 55 and the over-weight note shows (rulings 15 and 30)."],
   },
   {
     id: idOf("AXM-2N"), family: "mech", book: ROW, page: 127, chassis: "Axman", model: "AXM-2N", techBase: "inner-sphere",
