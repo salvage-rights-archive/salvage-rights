@@ -29,7 +29,7 @@ export const DESIGNS: readonly MagazineSpec[] = [
     mounts: [["rescue-pod-is", "RA"], ["rescue-pod-is", "LA"], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LL", 2], ["jump-jet-is", "RT"], ["jump-jet-is", "LT"], ["jump-jet-is", "CT"]],
     slips: [
       "The sheet shows a heat sink in a centre torso slot, but its weights (35.0 tons in all) hold only with all ten sinks in the engine, where a fusion engine carries them free. The record keeps the ten in the engine and leaves that slot empty; the rules do not say which of the two readings the print meant, so it is undetermined.",
-      "The Compendium, the one book of ours that builds a Land-Air Mech clean, is older than this book and does not list the rescue pod; no book printed in or after the book's year builds one, so no edition offers the design in its list. It builds as a unit under the Compendium for the check.",
+      "No FASA-era book printed in or after the book's year builds a Land-Air 'Mech, so the Compendium of 1990, the last FASA-era book that does, offers the design as canon (the owner's ruling of 2026-12-11), and Total Warfare and the Core Rulebook, which build one, offer it at Licensed non-canon. Those two weigh and slot the conversion equipment differently, and their checks report it; the print is kept.",
     ],
   },
   {
@@ -39,7 +39,7 @@ export const DESIGNS: readonly MagazineSpec[] = [
     mounts: [["medium-laser-is", "RA"], ["small-laser-is", "HD"], ["rescue-pod-is", "LA", 3], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LL", 2], ["jump-jet-is", "CT", 2]],
     slips: [
       "The armament line names a light laser; the weapon table and the sheet both name a small laser, which weighs and takes the same half ton and slot, so the table's is taken. The rules do not say which the print meant, so it is undetermined.",
-      "The Compendium, the one book of ours that builds a Land-Air Mech clean, is older than this book and does not list the rescue pod; no book printed in or after the book's year builds one, so no edition offers the design in its list. It builds as a unit under the Compendium for the check.",
+      "No FASA-era book printed in or after the book's year builds a Land-Air 'Mech, so the Compendium of 1990, the last FASA-era book that does, offers the design as canon (the owner's ruling of 2026-12-11), and Total Warfare and the Core Rulebook, which build one, offer it at Licensed non-canon. Those two weigh and slot the conversion equipment differently, and their checks report it; the print is kept.",
     ],
   },
   {

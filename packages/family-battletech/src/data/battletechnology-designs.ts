@@ -810,12 +810,12 @@ export function magazineEditionsOf(year: number, among: readonly PrintedEdition[
 
 /** Where a design is canon and where it is apocryphal. A Land-Air 'Mech printed after every FASA-era book that builds one (the Compendium of 1990 is the last, the Total Warfare and BCR/TM rules the next) is
  * offered as canon by the nearest FASA-era books that build it, going back from its year (owner ruling 2026-12-11), and as apocryphal by the newer books that build it. Any other design follows its year. */
-export function magazineEditionsFor(spec: MagazineSpec): { canon: string[]; apocryphal: string[] } {
+export function magazineEditionsFor(spec: MagazineSpec): { canon: string[]; apocryphal: string[]; backdated?: true } {
   const base = magazineEditionsOf(issueYear(spec.issue));
   if (spec.family !== "mech" || spec.configuration !== "lam" || base.canon.some((id) => partOffered("configuration", "lam", id, "standard"))) return base;
   const all = magazineEditionsOf(0);
   const builds = (id: string): boolean => partOffered("configuration", "lam", id, "standard");
-  return { canon: all.canon.filter(builds), apocryphal: all.apocryphal.filter(builds) };
+  return { canon: all.canon.filter(builds), apocryphal: all.apocryphal.filter(builds), backdated: true };
 }
 
 /** Whether a book can build the design's body: every chassis part past the standard biped's, and every item its list does not lack. A design is hidden, not flagged, where it cannot. */
@@ -842,7 +842,7 @@ const buildsVehicleParts = (spec: MagazineVehicleSpec, editionId: string, level:
 export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
   const out: ReadyMadeDesign[] = [];
   for (const spec of ALL_MAGAZINE_DESIGNS) {
-    const { canon, apocryphal } = magazineEditionsFor(spec);
+    const { canon, apocryphal, backdated } = magazineEditionsFor(spec);
     const reached = canon.includes(editionId);
     const isCanon = reached && !(spec.family === "mech" && spec.apocryphal === true);
     if (!reached && !apocryphal.includes(editionId)) continue;
@@ -850,7 +850,7 @@ export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
     if (spec.family === "vehicle" && !buildsVehicleParts(spec, editionId, isCanon ? "standard" : "licensed-noncanon")) continue;
     if (spec.family === "mech" && !buildsMech(spec, editionId, isCanon ? "standard" : "licensed-noncanon")) continue;
     // The Land-Air Mech is offered only where its book builds one clean as printed: the Compendium. Revised refuses the body at Licensed non-canon, and the Total Warfare and BCR/TM rules ask a different build (three jump jets, other conversion weights).
-    if (spec.family === "mech" && spec.configuration === "lam" && !(isCanon && partOffered("configuration", "lam", editionId, "standard"))) continue;
+    if (spec.family === "mech" && spec.configuration === "lam" && !((isCanon || backdated === true) && partOffered("configuration", "lam", editionId, "standard"))) continue;
     out.push({
       id: magazineDesignId(spec),
       name: spec.model === "" ? spec.chassis : `${spec.model} ${spec.chassis}`,

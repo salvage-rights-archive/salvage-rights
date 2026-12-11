@@ -17,7 +17,7 @@ import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "../dat
 import { battletechnologyBook } from "../data/battletechnology-books";
 
 /** Apocryphal where the edition's book was printed after FASA's licence ended: Licensed non-canon, never OFFICIAL. */
-const isApocryphalIn = (spec: MagazineSpec, editionId: string): boolean => spec.apocryphal === true || !magazineEditionsFor(spec).canon.includes(editionId);
+const isApocryphalIn = (spec: MagazineSpec, editionId: string): boolean => (spec.family === "mech" && spec.apocryphal === true) || !magazineEditionsFor(spec).canon.includes(editionId);
 
 const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const book = battletechnologyBook(spec.issue);

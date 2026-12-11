@@ -129,6 +129,7 @@ describe("the Early Years and Lost Issues designs, as printed", () => {
       Wisp: ["level"],
       Trooper: ["slots"],
       Cobra: ["armor"],
+      Sandman: ["weight", "slots"],
       Lumberer: ["weight", "slots", "armor"],
     };
     for (const edition of ALL_EDITIONS) {
