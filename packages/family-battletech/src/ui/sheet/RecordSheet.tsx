@@ -47,7 +47,9 @@ export const TRADEMARK_LINE =
 
 /** `checkedOn` is the date the verified line names (year-month-day); it defaults to today on this device. */
 /** `quirksInPlay` marks the heat a quirk changes and adds the page of quirk effects. `dazzle` (Gothic only) adds the Dazzle Mode lines under each laser. `pilot` (the force page) fills in the Warrior Data; without it they stay blank. */
-export default function RecordSheet({ record, catalog, checkedOn, dazzle = false, quirksInPlay = false, pilot, textHeading }: { record: MechRecord; catalog: Catalog; checkedOn?: string; dazzle?: boolean; quirksInPlay?: boolean; pilot?: SheetPilot; textHeading?: string }) {
+export default function RecordSheet({ record, catalog, checkedOn, dazzle = false, quirksInPlay = false, pilot: given, textHeading }: { record: MechRecord; catalog: Catalog; checkedOn?: string; dazzle?: boolean; quirksInPlay?: boolean; pilot?: SheetPilot; textHeading?: string }) {
+  // A pilot handed in (the force page) wins; else the one saved with the unit (the Character to pilot page), skills only; else the block stays blank.
+  const pilot: SheetPilot | undefined = given ?? (record.pilot ? { name: record.pilot.name ?? "", gunnery: record.pilot.gunnery, piloting: record.pilot.piloting, frayed: false, handler: false } : undefined);
   const facts = sheetFacts(record, catalog, { dazzle, quirksInPlay });
   const subtitle = facts.quirks ? 148 : 170;
   // The heat scale the record's edition prints: the Fourth Edition's stops at 30 with no Overflow box (r.p32).

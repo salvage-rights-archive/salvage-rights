@@ -1,0 +1,138 @@
+// Styles for the MechWarrior RPG page. Theme tokens only; every class starts with rpg-. The fields, buttons and sections are the Classic pages' (classic.scss).
+
+.rpg-pilot {
+  max-width: 48rem;
+}
+
+// One card for each book on the home page.
+.rpg-books {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sr-space-2);
+  padding: 0;
+  list-style: none;
+
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  > li {
+    margin: 0;
+    padding: var(--sr-space-3);
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+    min-width: 0;
+  }
+
+  h3,
+  p {
+    margin: 0 0 var(--sr-space-1);
+  }
+}
+
+.rpg-about {
+  margin: 0 0 var(--sr-space-3);
+
+  > div {
+    margin: 0 0 var(--sr-space-1);
+  }
+
+  dt {
+    font-weight: 700;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  &__line {
+    display: block;
+  }
+}
+
+.rpg-fields,
+.rpg-kind {
+  margin: 0 0 var(--sr-space-3);
+  padding: var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line);
+  border-radius: var(--sr-radius);
+
+  legend {
+    padding: 0 var(--sr-space-2);
+    font-weight: 700;
+  }
+}
+
+.rpg-note {
+  flex: 1 1 100%;
+  margin: 0;
+  font-size: .9rem;
+}
+
+.rpg-figures {
+  display: grid;
+  gap: var(--sr-space-2);
+  margin: 0 0 var(--sr-space-3);
+}
+
+.rpg-figure {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sr-space-1);
+  padding: var(--sr-space-2) var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  border-radius: var(--sr-radius);
+
+  dt {
+    font-weight: 700;
+  }
+
+  dd {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sr-space-1);
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  @media (min-width: 40rem) {
+    grid-template-columns: 11rem minmax(0, 1fr);
+  }
+}
+
+.rpg-figure__value {
+  font-family: var(--sr-font-stencil);
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.rpg-figure__cite {
+  font-size: .9rem;
+}
+
+.rpg-weapons li,
+.rpg-notes li {
+  margin-bottom: var(--sr-space-1);
+  overflow-wrap: anywhere;
+}
+
+.rpg-preview {
+  margin: 0 0 var(--sr-space-2);
+  padding: var(--sr-space-2) var(--sr-space-3);
+  background: var(--sr-surface-alt);
+  border: var(--sr-border) solid var(--sr-line);
+  border-radius: var(--sr-radius);
+  overflow-wrap: anywhere;
+
+  p {
+    margin: 0;
+  }
+}
+
+.rpg-status {
+  color: var(--sr-ok);
+  overflow-wrap: anywhere;
+}
