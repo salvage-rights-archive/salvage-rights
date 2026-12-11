@@ -3,8 +3,11 @@ import type { ChangeEvent } from "react";
 import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
-import { SHOT_DAMAGE, SHOT_RANGE, armourLeft, fireAt, isOut, shotProblem, shotsOpen } from "../../maps/fire";
+import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
 import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
+import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
+import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
+import { loadCatalog, type Catalog } from "../../rules/catalog";
 import {
   FACINGS,
   addUnit,
@@ -43,11 +46,21 @@ interface UnitChoice extends UnitKind {
   name: string;
   /** The movement points the unit has for a turn. */
   move: number;
+  /** The weapons its record carries, with the range bands of the equipment table. */
+  weapons?: BoardWeapon[];
 }
 
 /** A unit's tonnage and kind in words: "75 tons, heavy 'Mech", or "infantry" for a platoon. */
 const describe = (unit: UnitKind): string =>
   unit.role === "infantry" ? kindLabel(unit) : `${String(unit.tons)} tons, ${kindLabel(unit)}`;
+
+/** A unit's weapons with their range bands, in a line: "Weapons: Medium Laser (3/6/9), LRM 20 (7/14/21)." */
+const weaponsLine = (unit: BoardUnit): string =>
+  unit.weapons === undefined || unit.weapons.length === 0
+    ? "The board cannot read a weapon on this unit."
+    : `Weapons: ${unit.weapons
+        .map((weapon) => `${weapon.name} (${String(weapon.short)}/${String(weapon.medium)}/${String(weapon.long)})`)
+        .join(", ")}.`;
 
 /** The weapons that make a unit an artillery piece: the four towed pieces, the cannons, the missiles and a battle armor tube. */
 const ARTILLERY = /(^arrow-iv|^thumper|^sniper|^long-tom|^cruise-missile|^mortar|-artillery)/;
@@ -67,19 +80,27 @@ const engineRating = (record: unknown): number | undefined => {
 const platoonMove = (motive: string): number => (motive === "jump" ? 3 : motive === "motorized" ? 2 : 1);
 
 /** A 'Mech choice: the body is left off a two-legged 'Mech, which is the usual one. */
-function mechChoice(key: string, name: string, tons: number, body: MechBody, move: number): UnitChoice {
-  return { key, name, tons, role: "mech", weight: weightOf(tons), move, ...(body === "biped" ? {} : { body }) };
+function mechChoice(key: string, name: string, tons: number, body: MechBody, move: number, weapons: BoardWeapon[]): UnitChoice {
+  return { key, name, tons, role: "mech", weight: weightOf(tons), move, ...(body === "biped" ? {} : { body }), ...(weapons.length === 0 ? {} : { weapons }) };
+}
+
+/** The weapons a unit's record carries, read from the equipment table. A table that cannot be read leaves none. */
+function weaponsFor(mounts: unknown, catalog: Catalog | null): BoardWeapon[] {
+  if (catalog === null || !Array.isArray(mounts)) return [];
+  return readWeapons(mounts as WeaponMount[], (id) => catalog.byId(id));
 }
 
 /** The player's saved 'Mechs and OmniMech chassis, by name. A chassis is named after its primary configuration. */
-function mechChoices(entries: readonly SavedEntry[]): UnitChoice[] {
+function mechChoices(entries: readonly SavedEntry[], catalog: Catalog | null): UnitChoice[] {
   const choices: UnitChoice[] = [];
   for (const entry of entries) {
     if (entry.game !== "classic") continue;
     const record = entry.record;
     if (record !== undefined) {
       const name = `${record.name.chassis} ${record.name.model}`.trim();
-      choices.push(mechChoice(`mech:${entry.id}`, name, record.tons, bodyOf(record.configuration), walkOf(engineRating(record.chassis), record.tons)));
+      choices.push(
+        mechChoice(`mech:${entry.id}`, name, record.tons, bodyOf(record.configuration), walkOf(engineRating(record.chassis), record.tons), weaponsFor(record.mounts, catalog)),
+      );
       continue;
     }
     const chassis = entry.chassis;
@@ -87,13 +108,16 @@ function mechChoices(entries: readonly SavedEntry[]): UnitChoice[] {
     const prime = chassis.configurations.find((configuration) => configuration.id === chassis.primaryId)?.code;
     const name = [chassis.name.chassis, prime].filter((part): part is string => part !== undefined && part.trim() !== "").join(" ");
     const base = (chassis as { base?: { chassis?: unknown } }).base;
-    choices.push(mechChoice(`omni:${entry.id}`, name, chassis.tons, bodyOf(chassis.body), walkOf(engineRating(base?.chassis), chassis.tons)));
+    const omni = chassis.configurations.find((configuration) => configuration.id === chassis.primaryId);
+    choices.push(
+      mechChoice(`omni:${entry.id}`, name, chassis.tons, bodyOf(chassis.body), walkOf(engineRating(base?.chassis), chassis.tons), weaponsFor(omni?.mounts ?? [], catalog)),
+    );
   }
   return choices;
 }
 
 /** The player's saved combat vehicles: a VTOL is its own token, and a vehicle with artillery is an artillery piece. */
-function vehicleChoices(entries: readonly VehicleEntry[]): UnitChoice[] {
+function vehicleChoices(entries: readonly VehicleEntry[], catalog: Catalog | null): UnitChoice[] {
   const choices: UnitChoice[] = [];
   for (const entry of entries) {
     const record = entry.record;
@@ -106,6 +130,7 @@ function vehicleChoices(entries: readonly VehicleEntry[]): UnitChoice[] {
       role,
       weight: weightOf(record.tons),
       move: Math.max(1, Number.isFinite(record.cruise) ? record.cruise : 4),
+      ...(weaponsFor(record.mounts, catalog).length === 0 ? {} : { weapons: weaponsFor(record.mounts, catalog) }),
     });
   }
   return choices;
@@ -169,6 +194,8 @@ export default function MapBoardPage() {
   /** The unit picked to fire, and the sentence about the last shot. */
   const [firing, setFiring] = useState<HexCoord | null>(null);
   const [fireNote, setFireNote] = useState<string | null>(null);
+  /** Whose turn it is, and the seed the dice come from. */
+  const [turnState, setTurnState] = useState<BoardTurn>(() => startTurn());
 
   const [room, setRoom] = useState<Room | null>(null);
   const [roomName, setRoomName] = useState("");
@@ -190,6 +217,10 @@ export default function MapBoardPage() {
   const mapRef = useRef(map);
   const mapsRef = useRef(maps);
   const roomState = useRef<ClassicState | null>(null);
+  const turnRef = useRef(turnState);
+  useEffect(() => {
+    turnRef.current = turnState;
+  }, [turnState]);
   /** The change the table did not take, so the next read can send it again. */
   const lastAction = useRef<{ id: string; target?: string; value?: number } | null>(null);
   const unsentRef = useRef(false);
@@ -214,13 +245,14 @@ export default function MapBoardPage() {
           return [];
         }
       };
-      const [mechs, vehicles, platoons] = await Promise.all([
+      const [mechs, vehicles, platoons, catalog] = await Promise.all([
         read("your saved 'Mechs", openFamilyStorage),
         read("your saved vehicles", openVehicleStorage),
         read("your saved infantry", openInfantryStorage),
+        loadCatalog().catch(() => null),
       ]);
       if (!live) return;
-      const choices = [...mechChoices(mechs), ...vehicleChoices(vehicles), ...infantryChoices(platoons)].sort((a, b) => a.name.localeCompare(b.name));
+      const choices = [...mechChoices(mechs, catalog), ...vehicleChoices(vehicles, catalog), ...infantryChoices(platoons)].sort((a, b) => a.name.localeCompare(b.name));
       setLibrary(choices);
       setLibraryProblem(problems.length === 0 ? null : `We could not read ${problems.join(" or ")} on this device.`);
     })();
@@ -257,6 +289,7 @@ export default function MapBoardPage() {
         const read = await storage.load(map);
         if (!live) return;
         setUnits(read.units);
+        setTurnState(read.turn);
         setBoardNotice(read.problem ?? null);
       } catch {
         if (live) setBoardNotice("We could not read the units saved on this device.");
@@ -268,14 +301,14 @@ export default function MapBoardPage() {
   }, [map]);
 
   /** Shows the new list on the board, writes it on the device and sends it to the shared table. */
-  const keep = (next: BoardUnit[], action: { id: string; target?: string; value?: number }): void => {
+  const keep = (next: BoardUnit[], action: { id: string; target?: string; value?: number }, turn: BoardTurn = turnRef.current): void => {
     setUnits(next);
     void openBoardStorage()
-      .then((storage) => storage.save(mapRef.current, next))
+      .then((storage) => storage.save(mapRef.current, { units: next, turn }))
       .catch(() => {
         setBoardNotice("We could not save the units on this device.");
       });
-    send(action, next);
+    send(action, next, turn);
   };
 
   /** Says a change did not reach the table. The board keeps it, and the next read sends it again. */
@@ -294,11 +327,11 @@ export default function MapBoardPage() {
   };
 
   /** Sends the board to the shared table, so the other player sees what changed. */
-  const send = (action: { id: string; target?: string; value?: number }, next: BoardUnit[]): void => {
+  const send = (action: { id: string; target?: string; value?: number }, next: BoardUnit[], turn: BoardTurn = turnRef.current): void => {
     const now = room;
     if (now === null) return;
     lastAction.current = action;
-    const state: ClassicState = { ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])), board: { map: mapRef.current.name, units: next } };
+    const state: ClassicState = { ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])), board: { map: mapRef.current.name, units: next, turn } };
     void sendAction(now.code, now.token, now.version, { seat: now.seat, ...action }, state)
       .then((result) => {
         if (result.ok) {
@@ -443,8 +476,11 @@ export default function MapBoardPage() {
       const known = mapsRef.current.find((sample) => sample.name === board.map);
       if (known !== undefined) setMapName(known.name);
       setUnits(board.units);
+      const turn = readTurn(board.turn);
+      setTurnState(turn);
+      turnRef.current = turn;
       void openBoardStorage()
-        .then((storage) => storage.save(known ?? mapRef.current, board.units))
+        .then((storage) => storage.save(known ?? mapRef.current, { units: board.units, turn }))
         .catch(() => undefined);
     };
     void tick();
@@ -485,12 +521,19 @@ export default function MapBoardPage() {
           setFireNote(problem);
           return;
         }
-        const shot = fireAt(units, gunner, held);
-        keep(shot.units, {
-          id: "fire",
-          target: `${String(gunner.column)},${String(gunner.row)}>${String(held.column)},${String(held.row)}`,
-          value: SHOT_DAMAGE,
-        });
+        if (gunner.side !== turnState.active) {
+          setFireNote(`It is ${sideName(turnState.active)}'s turn.`);
+          return;
+        }
+        const shot = shoot(units, gunner, held, turnRef.current.seed);
+        const shotTurn: BoardTurn = { ...turnRef.current, seed: shot.seed };
+        setTurnState(shotTurn);
+        turnRef.current = shotTurn;
+        keep(
+          shot.units,
+          { id: "fire", target: `${String(gunner.column)},${String(gunner.row)}>${String(held.column)},${String(held.row)}` },
+          shotTurn,
+        );
         setFireNote(shot.line);
         setFiring(null);
         return;
@@ -514,9 +557,18 @@ export default function MapBoardPage() {
           setMoveProblem(`${walker.name} belongs to ${sideName(walker.side)}. Your seat moves ${sideName(ownSide)}.`);
           return;
         }
+        if (walker.side !== turnState.active) {
+          setMoving(null);
+          setMoveProblem(`It is ${sideName(turnState.active)}'s turn.`);
+          return;
+        }
         if (held !== undefined) {
           if (ownSide !== null && held.side !== ownSide) {
             setMoveProblem(`${held.name} belongs to ${sideName(held.side)}. Your seat moves ${sideName(ownSide)}.`);
+            return;
+          }
+          if (held.side !== turnState.active) {
+            setMoveProblem(`It is ${sideName(turnState.active)}'s turn.`);
             return;
           }
           setMoving({ column: held.column, row: held.row });
@@ -539,6 +591,10 @@ export default function MapBoardPage() {
 
     // A unit from the library goes on a starting hex of its side.
     if (unit !== undefined) {
+      if (side !== turnState.active) {
+        setBoardProblem(`It is ${sideName(turnState.active)}'s turn.`);
+        return;
+      }
       const problem = placementProblem(map, units, side, place.column, place.row);
       if (problem !== null) {
         setBoardProblem(problem);
@@ -560,6 +616,7 @@ export default function MapBoardPage() {
           spent: 0,
           armour: armourFor(unit.tons),
           damage: 0,
+          ...(unit.weapons === undefined ? {} : { weapons: unit.weapons }),
           ...(unit.weight === undefined ? {} : { weight: unit.weight }),
           ...(unit.body === undefined ? {} : { body: unit.body }),
         }),
@@ -568,11 +625,17 @@ export default function MapBoardPage() {
       return;
     }
 
-    // With nothing chosen, a hex that holds a unit picks it for a move. A seat moves only its own side.
+    // With nothing chosen, a hex that holds a unit picks it for a move. A seat moves only its own side, and only on that
+    // side's turn.
     if (held !== undefined) {
       if (ownSide !== null && held.side !== ownSide) {
         setMoving(null);
         setMoveProblem(`${held.name} belongs to ${sideName(held.side)}. Your seat moves ${sideName(ownSide)}.`);
+        return;
+      }
+      if (held.side !== turnState.active) {
+        setMoving(null);
+        setMoveProblem(`It is ${sideName(turnState.active)}'s turn.`);
         return;
       }
       setMoving({ column: held.column, row: held.row });
@@ -594,7 +657,7 @@ export default function MapBoardPage() {
     boardProblem ??
     boardNotice ??
     (shooter !== undefined
-      ? `${shooter.name} fires. Pick an outlined enemy unit within ${String(SHOT_RANGE)} hexes, or the unit's own hex to hold fire.`
+      ? `${shooter.name} fires. Pick an outlined enemy unit, or the unit's own hex to hold fire.`
       : mover !== undefined
         ? `${mover.name} has ${String(remaining(mover))} of ${String(mover.move)} movement points left. Pick an outlined hex to move there, or the unit's own hex to let it go.`
         : unit === undefined
@@ -661,7 +724,28 @@ export default function MapBoardPage() {
 
       <section className="bt-section" aria-labelledby="map-board">
         <h2 id="map-board">The board</h2>
+        <p role="status">{turnLabel(turnState, [sideName(0), sideName(1)])}</p>
+        <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
+        <p>
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const next = rollInitiative(turnState);
+              setTurnState(next);
+              turnRef.current = next;
+              keep(units, { id: "initiative" }, next);
+            }}
+          >
+            Roll initiative
+          </button>
+        </p>
         <Board map={map} units={units} highlight={outline} onPick={pickHex} />
+        <p className="bt-hint">
+          A turn belongs to one side: that side moves and fires, and a unit fires once in a turn. Weapons come from the
+          unit's record, and each shot uses the weapon that reaches with the most damage. A missile launcher fires all
+          its missiles: two dice decide how many land, and the damage arrives in clusters of five.
+        </p>
       </section>
 
       <section className="bt-section" aria-labelledby="map-hex">
@@ -763,6 +847,7 @@ export default function MapBoardPage() {
                 <li key={`${String(held.column)},${String(held.row)}`}>
                   <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held))}/${String(held.move)}.`}</span>{" "}
                   <span className="bt-hint">{`Armour ${String(armourLeft(held))} of ${String(held.armour ?? armourFor(held.tons))}${isOut(held) ? ", out of the fight" : ""}.`}</span>{" "}
+                  <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
                   {mine && (
                   <>
@@ -837,11 +922,16 @@ export default function MapBoardPage() {
               type="button"
               className="bt-button bt-button--secondary"
               onClick={() => {
-                keep(resetMovement(units), { id: "newTurn" });
+                const next = endTurn(turnState);
+                const cleared = resetMovement(units).map((held) => ({ ...held, fired: false }));
+                setTurnState(next);
+                turnRef.current = next;
+                keep(cleared, { id: "endTurn" }, next);
                 setMoveProblem(null);
+                setFireNote(null);
               }}
             >
-              New turn: give every unit its movement points
+              End turn: pass it to the other side
             </button>{" "}
             <button
               type="button"
