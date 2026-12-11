@@ -130,7 +130,7 @@ describe("unitCost", () => {
     expect(line(handless, "Actuators")).toBe((150 + 100 + 700) * 25);
   });
 
-  it("prices a Primitive BattleMech cockpit as a standard one, 200,000, though the IO:AE p. 215 table prints 100,000 (corrected from the original print; owner ruling 2026-12-03)", () => {
+  it("prices a Primitive BattleMech cockpit as a standard one, 200,000, though the IO:AE p. 215 table prints 100,000 (owner ruling 2026-12-03: match Mordel and MegaMek)", () => {
     const primitive = mongoose({ chassis: { ...mongoose().chassis, cockpit: "primitive" } });
     expect(line(primitive, "Cockpit")).toBe(200_000);
   });
