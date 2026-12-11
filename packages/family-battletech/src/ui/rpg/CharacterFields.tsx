@@ -142,6 +142,13 @@ function BonusSelect({ label, hint, value, onChange }: { label: string; hint?: s
   );
 }
 
+/** The boxes filled from a saved character's own figures: the converter's input written back as what would be typed. Only the
+ * editions with a character builder are here. */
+export function valuesFor(input: RpgInput): Values {
+  if (input.edition !== "mw1") return {};
+  return { "mw1.dex": String(input.dex), "mw1.lrn": String(input.lrn), "mw1.gunnery": String(input.gunneryLevel), "mw1.piloting": String(input.pilotingLevel) };
+}
+
 /** What each edition's boxes are, and their problems, for the form and for the reading of it. */
 function boxesOf(edition: RpgEditionId, values: Values): Box[] {
   switch (edition) {

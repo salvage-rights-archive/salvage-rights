@@ -45,6 +45,7 @@ export const MW1: RpgModule = {
     { id: "rank", label: "Rank" },
     { id: "affiliation", label: "Affiliation" },
     { id: "home", label: "Home planet" },
+    { id: "mech", label: "'Mech type" },
   ],
   attributes: ATTRIBUTES,
   scale: { skill: "level", levels: { min: 0, max: 8 } },
@@ -65,11 +66,21 @@ export const MW1: RpgModule = {
     pages: [
       {
         blocks: [
-          { kind: "identity", fields: ["name", "age", "rank", "affiliation", "home"] },
+          { kind: "identity", fields: ["name", "age", "rank", "affiliation", "home", "mech"] },
           { kind: "attributes", columns: ["score", "save", "target"] },
-          { kind: "derived", ids: ["pib", "htk", "experience-class"] },
+          { kind: "derived", ids: ["pib", "htk", "experience-class", "mech-roll", "fighter-roll", "backup-roll"] },
           { kind: "xp", pools: ["xp-total", "xp"] },
-          { kind: "locations", ids: ["damage-head", "damage-torso", "damage-arm", "damage-leg"] },
+          {
+            kind: "locations",
+            ids: [
+              "damage-head",
+              "damage-torso",
+              { id: "damage-arm", label: "Left arm" },
+              { id: "damage-arm", label: "Right arm" },
+              { id: "damage-leg", label: "Left leg" },
+              { id: "damage-leg", label: "Right leg" },
+            ],
+          },
           { kind: "track", id: "lethal", label: "Lethal HTK", boxes: "htk" },
           { kind: "track", id: "non-lethal", label: "Non-lethal HTK", boxes: "htk" },
           { kind: "skills", columns: ["level", "attribute-target", "modified-target"], order: "book", split: 2 },
