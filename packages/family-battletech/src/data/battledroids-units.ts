@@ -4,6 +4,7 @@
 // the armor factor, tons and boxes, and each weapon's location and number of boxes. No listing text ships, and the slips are in our own words, each with
 // the printed figure it departs from. The tanks, jeeps and squad are fixed units: the book gives no construction rules for them and no record sheet, so
 // they are figures for a screen and a test, never a design the app builds.
+import { corrected } from "./print-correction";
 import type { MechRecord } from "../rules/mech";
 import type { FixedUnit, ReadyMadeDesign, ReconstructionNote } from "./master-rules";
 
@@ -200,7 +201,7 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
     mounts: [["ppc-is", "RT"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["lrm-5-is", "RT"], ["flamer-is", "LT"], ["machine-gun-is", "LT"],
       ["ammo-lrm-5-is", "RT"], ["ammo-machine-gun-is", "LT"]],
     slips: [
-      "The page's armor split puts 28 on each arm and 0 on the head: 28 is more than the 20 its 10 boxes allow, and the sheet's own diagram leaves the head's 9 open. The record uses 20 and 9, which with the page's other figures give the 192 points and 12 tons it allots (audit s. 3.6).",
+      corrected("The page's armor split puts 28 on each arm and 0 on the head: 28 is more than the 20 its 10 boxes allow, and the sheet's own diagram leaves the head's 9 open. The record uses 20 and 9, which with the page's other figures give the 192 points and 12 tons it allots (audit s. 3.6)."),
       "The page gives the machine gun 1 ton for 100 shots; the Weapons Table gives 200 shots a ton (audit s. 3.6). The record keeps the ton.",
     ],
   },

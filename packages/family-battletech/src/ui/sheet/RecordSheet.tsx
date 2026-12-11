@@ -6,7 +6,7 @@ import type { Catalog } from "../../rules/catalog";
 import { SHEET_HEAT } from "../../data/sheet";
 import { rulesetOf } from "../../data/rulesets";
 import { officialLabel, officialState, standardCompliance, verifiedLine } from "../../rules/official";
-import { printCorrectionsOf } from "../../rules/fourth-edition-ready-made";
+import { printCorrectionsOf } from "../../rules/ready-made-print-corrections";
 import { mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 import { ArmorDiagram, StructureDiagram } from "./Diagrams";

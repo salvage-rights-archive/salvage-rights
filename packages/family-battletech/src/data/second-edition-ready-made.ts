@@ -14,6 +14,7 @@
 // - **A vehicle sheet prints no weapon location** except the Condor's forward and aft flamers: weapons go in the turret where there is one and
 //   the front where not, and a bin goes in the body. The printed armor and turret weights are kept as printed.
 // - **Where the printed figures do not add up they are kept**, and `slips` says in our words how they come out (as the Battledroids list does).
+import { corrected } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
 import type { PrintedPlate } from "../rules/ready-made-mech";
 import type { PlacedItem } from "../rules/ready-made-mech";
@@ -97,7 +98,7 @@ export const SECOND_EDITION_READY_MADE: readonly SecondEditionSpec[] = [
     family: "mech", book: B, page: 37, also: 44, chassis: "Marauder", model: "MAD-3R", tons: 75, engine: 300, jump: 0, heatSinks: 16, armorFactor: 184,
     armor: { HD: 9, CT: { front: 34, rear: 12 }, LT: { front: 16, rear: 8 }, RT: { front: 16, rear: 8 }, LA: 22, RA: 22, LL: 16, RL: 16 },
     mounts: [["ppc-is", "RA"], ["ppc-is", "LA"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["ac-5-is", "RT"], ["ammo-ac-5-is", "LT"]],
-    slips: ["The sheet prints an armor factor of 184; its locations add to 179.", "CityTech's copy of the sheet prints the left PPC as 1 ton; the 1985 sheet and the weapon's own weight say 7, which is kept."],
+    slips: ["The sheet prints an armor factor of 184; its locations add to 179.", corrected("CityTech's copy of the sheet prints the left PPC as 1 ton; the 1985 sheet and the weapon's own weight say 7, which is kept.")],
   },
   {
     family: "mech", book: B, page: 37, chassis: "Thunderbolt", model: "TDR-5S", tons: 65, engine: 260, jump: 0, heatSinks: 15, armorFactor: 208,
@@ -106,13 +107,13 @@ export const SECOND_EDITION_READY_MADE: readonly SecondEditionSpec[] = [
       ["large-laser-is", "RA"], ["lrm-15-is", "RT"], ["ammo-lrm-15-is", "CT"], ["ammo-lrm-15-is", "RT"], ["medium-laser-is", "LT", 3], ["srm-2-is", "RT"], ["ammo-srm-2-is", "CT"],
       ["machine-gun-is", "LA", 2], ["ammo-machine-gun-is", "LA"],
     ],
-    slips: ["The sheet puts all three tons of its centre-torso ammunition (two of LRM rounds, one of SRM) in the centre torso, which has two free slots here; one ton of the LRM rounds sits in the right torso."],
+    slips: [corrected("The sheet puts all three tons of its centre-torso ammunition (two of LRM rounds, one of SRM) in the centre torso, which has two free slots here; one ton of the LRM rounds sits in the right torso.")],
   },
   {
     family: "mech", book: B, page: 38, chassis: "Wasp", model: "WSP-1A", tons: 20, engine: 120, jump: 6, heatSinks: 10, armorFactor: 48,
     armor: { HD: 4, CT: { front: 6, rear: 4 }, LT: { front: 6, rear: 2 }, RT: { front: 6, rear: 2 }, LA: 4, RA: 4, LL: 5, RL: 5 },
     mounts: [["medium-laser-is", "RA"], ["srm-2-is", "LL"], ["ammo-srm-2-is", "CT"]],
-    slips: ["The sheet lists three slots and three tons of jump jets in each leg for six jets, which weigh three tons in all and need six slots; a leg has two free. The six jets are kept, two to a leg and two in a side torso."],
+    slips: [corrected("The sheet lists three slots and three tons of jump jets in each leg for six jets, which weigh three tons in all and need six slots; a leg has two free. The six jets are kept, two to a leg and two in a side torso.")],
   },
   {
     family: "mech", book: B, page: 38, chassis: "Wolverine", model: "WVR-6R", tons: 55, engine: 275, jump: 0, heatSinks: 12, armorFactor: 152,
@@ -177,7 +178,7 @@ export const SECOND_EDITION_READY_MADE: readonly SecondEditionSpec[] = [
       ["lrm-10-is", "RA"], ["lrm-10-is", "LA"], ["large-laser-is", "LT"], ["large-laser-is", "RT"], ["medium-laser-is", "RA", 2], ["medium-laser-is", "LA", 2],
       ["srm-6-is", "LT"], ["srm-6-is", "RT"], ["ammo-lrm-10-is", "LA"], ["ammo-lrm-10-is", "RA"], ["ammo-srm-6-is", "LT"], ["ammo-srm-6-is", "RT"],
     ],
-    slips: ["The sheet prints an armor factor of 216; its locations add to 217.", "The sheet gives the two tons of LRM rounds (left and right arm) three slots; they weigh and are placed as two."],
+    slips: ["The sheet prints an armor factor of 216; its locations add to 217.", corrected("The sheet gives the two tons of LRM rounds (left and right arm) three slots; they weigh and are placed as two.")],
   },
   {
     family: "mech", book: C, page: 43, chassis: "Hunchback", model: "HBK-4G", tons: 50, engine: 200, jump: 0, heatSinks: 13, armorFactor: 160,
@@ -217,7 +218,7 @@ export const SECOND_EDITION_READY_MADE: readonly SecondEditionSpec[] = [
     family: "vehicle", book: C, page: 43, name: "J. Edgar", tons: 25, motive: "hover", cruise: 11, engine: "standard", turretTons: 1, armorTons: 5.5, heatSinks: 0,
     armor: { f: 26, l: 20, r: 20, b: 12, t: 20 },
     mounts: [["srm-2-is", "t", 2], ["ammo-srm-2-is", "body", 1, 1], ["medium-laser-is", "t"]],
-    slips: ["The sheet prints the side armor as 20/02, a misprint kept here as 20 on each side; its parts then add to 24.25 of the 25 tons, and its armor points to 98 where 5.5 tons give 88."],
+    slips: [corrected("The sheet prints the side armor as 20/02, a misprint kept here as 20 on each side; its parts then add to 24.25 of the 25 tons, and its armor points to 98 where 5.5 tons give 88.")],
   },
   {
     family: "vehicle", book: C, page: 43, name: "Hunter", tons: 35, motive: "tracked", cruise: 5, engine: "standard", turretTons: 0, armorTons: 5.5, heatSinks: 10,
