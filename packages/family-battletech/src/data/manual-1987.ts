@@ -86,6 +86,7 @@ export const MANUAL_1987: EditionDiff = {
       "typePages.mech": 78,
       "typePages.vehicle": 80,
       "vehicle.ammoLot.page": 79,
+      "vehicle.hoverEngine.page": 80,
       "vehicle.heatSinkField.page": 80,
       "vehicle.mechOnly.0.page": 79,
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
@@ -183,6 +184,8 @@ export const MANUAL_1987: EditionDiff = {
       engines: ["ice", "standard"],
       armor: ["standard"],
       engineShare: {},
+      // The Vehicle Table prints the hovercraft's Minimum Engine Weight, 20% of total Vehicle Weight (p. 80).
+      hoverEngine: { share: 0.2, page: 80 },
       // Power amplifiers round up to a whole ton, one for each 10 tons of energy weapons (p. 81).
       amplifierStep: 1,
       armorCap: false,
