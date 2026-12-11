@@ -56,12 +56,12 @@ describe("a 'Mech copied into Battledroids", () => {
     expect(whats(copyToEdition(gun, EDITION, catalog).lacks)).toContain("Long Tom Artillery");
   });
 
-  it("keeps its structure: a 5-ton copy exists, and a 60-ton copy takes 15 leg boxes", () => {
+  it("keeps its structure: a 5-ton copy exists, and a 60-ton copy takes 14 leg boxes (the printed 15 is a swapped row)", () => {
     const small = copyToEdition(biped(TW, { tons: 20 }), EDITION, catalog);
     expect(small.record.tons).toBe(20);
     const copy = copyToEdition(biped(TW, { tons: 60 }), EDITION, catalog);
-    // The Internal Structure Table (p. 24) prints 15 leg boxes at 60 tons, where the shared table prints 14.
-    expect(structurePoints(copy.record).LL).toBe(15);
+    // The Internal Structure Table (p. 24) prints 15 leg boxes at 60 tons, a misprint of the 14 the other tables and its own Merlin text give.
+    expect(structurePoints(copy.record).LL).toBe(14);
   });
 
   it("offers the 'Mech alone as a target: no vehicle, no infantry, no battle armor", () => {
