@@ -1,7 +1,7 @@
 // BattleTechnology's designs as units of an edition (data/battletechnology-designs.ts): an ordinary standard biped whose slots are the app's own
 // (`placedMounts`), or a combat vehicle laid out as its stat block prints it, in the edition the player asks for. In a FASA-era book the unit is OFFICIAL as
 // printed, naming the issue and its page (owner ruling 2026-12-11: the licensed magazine is canon there); in a later book it is a Licensed non-canon design
-// with no OFFICIAL mark. The magazine prints no price and no year of manufacture, so the unit has no price and, in an undated book, no year.
+// with no OFFICIAL mark. The magazine prints no price, and a year of manufacture for the Wolfman alone, so a unit has no price and, in an undated book, no year unless the text prints one.
 import type { Catalog } from "./catalog";
 import { layout } from "./mech";
 import type { MechRecord, Mount } from "./mech";
@@ -17,26 +17,28 @@ import type { MagazineMechSpec, MagazineVehicleSpec } from "../data/battletechno
 import { battletechnologyBook } from "../data/battletechnology-books";
 
 /** Apocryphal where the edition's book was printed after FASA's licence ended: Licensed non-canon, never OFFICIAL. */
-const isApocryphalIn = (spec: { issue: string }, editionId: string): boolean => !magazineEditionsOf(issueYear(spec.issue)).canon.includes(editionId);
+const isApocryphalIn = (spec: { issue: string; apocryphal?: true }, editionId: string): boolean => spec.apocryphal === true || !magazineEditionsOf(issueYear(spec.issue)).canon.includes(editionId);
 
 const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog): MechRecord => {
   const book = battletechnologyBook(spec.issue);
-  const sinks = spec.heatSinkType === "double" ? "double-heat-sink-is" : "heat-sink-is";
+  const clan = spec.clan === true;
+  const sinks = spec.heatSinkType === "double-clan" ? "double-heat-sink-clan" : spec.heatSinkType === "double" ? "double-heat-sink-is" : clan ? "heat-sink-clan" : "heat-sink-is";
   const arms = spec.arms === undefined ? {} : { arms: structuredClone(spec.arms) as NonNullable<MechRecord["arms"]> };
   const record = readyMadeMech({
     id: magazineDesignId(spec),
     editionId,
     chassis: spec.chassis,
     model: spec.model,
-    techBase: "inner-sphere",
+    techBase: clan ? "clan" : "inner-sphere",
     ...(spec.configuration === undefined ? {} : { configuration: spec.configuration }),
     tons: spec.tons,
     engine: { type: spec.engineType ?? "standard", rating: spec.engine },
     heatSinks: { type: spec.heatSinkType ?? "single", count: spec.heatSinks },
     ...(spec.structure === undefined ? {} : { structure: spec.structure }),
+    ...(spec.armorType === undefined ? {} : { armorType: spec.armorType }),
     ...arms,
     armor: spec.armor,
-    mounts: placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: 0, heatSinks: spec.heatSinks - (spec.sinksUnplaced ?? 0), engine: spec.engine, sinkId: sinks, sideEngine: spec.engineType === "xl" ? 3 : 0, ...arms }),
+    mounts: placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: 0, heatSinks: spec.heatSinks - (spec.sinksUnplaced ?? 0), engine: spec.engine, sinkId: sinks, sideEngine: spec.engineType === "xl" ? 3 : spec.engineType === "xl-clan" ? 2 : 0, ...arms }),
     cite: { book, page: spec.page },
     official: { book, page: spec.page },
   });
@@ -72,10 +74,12 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
       });
     }
   }
-  // The structure type's slots go into what the sheet's items leave free (the sheet places none); what finds no slot stays unplaced.
-  if (spec.structure !== undefined) {
-    setPartType(record, "structure", spec.structure);
-    for (const mount of record.mounts.filter((one) => one.part === "structure")) {
+  if (clan) for (const mount of record.mounts) mount.techBase = "clan";
+  // The structure and armor types' slots go into what the sheet's items leave free (the sheet places none); what finds no slot stays unplaced.
+  if (spec.structure !== undefined) setPartType(record, "structure", spec.structure);
+  if (spec.armorType !== undefined) setPartType(record, "armor", spec.armorType);
+  if (spec.structure !== undefined || spec.armorType !== undefined) {
+    for (const mount of record.mounts.filter((one) => one.part !== undefined)) {
       const { slots } = layout(record, catalog.factsOf);
       for (const [location, cells] of Object.entries(slots) as [NonNullable<Mount["location"]>, { kind: string }[]][]) {
         const free = cells.findIndex((cell) => cell.kind === "empty");
@@ -87,12 +91,13 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
     }
   }
   // The mark names the design as it now stands, every mount added above included.
+  if (spec.printedYear !== undefined) record.year = spec.printedYear;
   markOfficial(record, book, spec.page);
   if (isApocryphalIn(spec, editionId)) {
     record.rulesLevel = "licensed-noncanon";
     unmarkOfficial(record);
     // A dated edition (the current books) asks a Licensed non-canon unit for a year: the masthead's, the date its stats are given as of.
-    if (rulesetOf(editionId).dated) record.year = issueInUniverseYear(spec.issue);
+    if (rulesetOf(editionId).dated && spec.printedYear === undefined) record.year = issueInUniverseYear(spec.issue);
   }
   return record;
 };

@@ -82,9 +82,11 @@ export function placedMounts(spec: PlacedMounts): Mount[] {
   const mounts: Mount[] = [];
   const idOf = mountIds();
   const rowOf = (equipmentId: string) => catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
-  const slotsOf = (equipmentId: string): number => Math.max(1, Number(rowOf(equipmentId)?.slots ?? 1) || 1);
+  // An item the book gives no slot (a Clan CASE) takes none; any other takes at least one.
+  const slotsOf = (equipmentId: string): number => (rowOf(equipmentId)?.slots === 0 ? 0 : Math.max(1, Number(rowOf(equipmentId)?.slots ?? 1) || 1));
   const put = (equipmentId: string, location: LocationCode, rear = false): void => {
-    const slot = slots.take(location, slotsOf(equipmentId));
+    const needed = slotsOf(equipmentId);
+    const slot = needed === 0 ? (slots.find(location, 0) ?? 0) : slots.take(location, needed);
     if (slot === undefined) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
     mounts.push({ id: idOf(equipmentId), equipmentId, name: rowOf(equipmentId)?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}) });
   };

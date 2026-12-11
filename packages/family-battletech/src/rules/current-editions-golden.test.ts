@@ -43,6 +43,8 @@ const ADDED_SINCE = new Set([
   "gunnery-targeting-equipment-is", "loading-equipment-is", "passenger-compartment-is",
   // The fittings of BattleTechnology issues 12, 13 and 15 (ram plate, infantry carriers, myomer whip, second cockpit seat), held by rules/battletechnology-designs.test.ts.
   "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is",
+  // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.
+  "chin-turret-is", "lobster-claws-is", "icewind-cooling-is",
 ]);
 const baseline = (edition?: string) => catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
