@@ -80,16 +80,46 @@ two players in a browser. Our rules package already has those pieces (`rules/mov
   the only one that fits the app's "play in the browser" promise.
 - Recommendation: keep it as the long-term aim, and only after A or B has players.
 
-## 4. What this repository should do next
+## 4. The decision: our own game, not a MegaMek host
 
-1. **A "find a game" page** in the BattleTech family: the servers we know, their version, their port, and a copy
-   button for the connection string. Data in one table, so a new host is one row. This is small and it uses the
-   server-discovery work we just added for shared tables.
-2. **Host one dedicated server ourselves** when there is a reason to (a scheduled game night, or a campaign test).
-   Pin a version, keep the password off the page, publish the version players must install, and decide the save
-   exposure before anyone plays a hidden-unit game.
-3. **Do not build C yet.** Do not build a second MekWars either. If the campaign idea pulls, run MekWars (GPLv2) and
-   feed it our unit data, then judge.
+We build Classic play ourselves. Maps, units, turns and the server are ours, so a player needs only a browser: no
+Java, no client install, no version hash to match. The MegaMek notes above stay as background and as a warning about
+what a hosted service costs to keep alive.
+
+### Phases
+
+1. **The board.** A hex map with terrain (elevation, woods, water, buildings, roads), deployment zones, and a map
+   file the app can read. Data first: a map is a file, not code. The terrain types already exist in
+   `rules/` and `data/`; the work is a map format and a board that draws it.
+2. **The units.** A compact match record for a Classic unit: per-location armour and structure, heat sinks, walk and
+   run, weapons with range bands and heat, a pilot with Gunnery and Piloting. The builder already produces the full
+   record; the match needs a small form of it that fits a room.
+3. **The turn.** Initiative, movement with facing and movement points, line of sight, weapon attack with range and
+   cover, heat, criticals, end phase. The rules are in `rules/movement.ts`, `los.ts`, `combat.ts`, `critical.ts`.
+   The new work is one match state both players share, and one module that turns an action into the next state.
+4. **The server.** One match per room, the same rules module on both devices, a version check on every write (the
+   shared tables already do this), and a match that survives a reload.
+5. **The table.** The board on screen, tap or drag to move, a fire console, the log, and a view for a spectator.
+
+Phases 1 to 3 are the same whatever hosts the server, so they can start now.
+
+### Hosting, and the one decision that waits
+
+The table server today is a Cloudflare Worker with D1. **Mochahost shared hosting cannot run a Worker.** Two ways
+forward:
+
+- **Keep the Worker for the server** (it is free at this size) and put only the static site on Mochahost. The app
+already finds its server from any site, so this works today.
+- **Write the match server in PHP with MySQL**, which shared hosting does run. That is a second server to keep, and
+the rules module would have to run on the server as well as in the browser.
+
+Decide before phase 4. Phases 1 to 3 do not depend on it.
+
+### Not doing
+
+- Not hosting MegaMek, and not writing a second MekWars. The campaign layer is a later question, and it can sit on
+  our own match server once the match works.
+- No "find a game" page for other people's servers until our own game is playable.
 
 ## 5. Licence and notice rules for anything hosted
 
