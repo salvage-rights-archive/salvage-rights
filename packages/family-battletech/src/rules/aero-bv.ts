@@ -11,7 +11,7 @@ import { modularPoints } from "./advanced-armor";
 import type { BvOptions } from "../data/bv";
 import { ARMOR_COST, ENGINE_COST } from "../data/cost";
 import { aeroCatalogFigures, aeroWeaponFigures } from "../data/aero-weapons";
-import { aeroItemTons, vstolTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel, CREW_QUARTERS, craftBayPersonnel } from "./aero";
+import { aeroItemTons, mountMakesHeat, vstolTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel, CREW_QUARTERS, craftBayPersonnel } from "./aero";
 import type { AeroMount, AeroRecord } from "./aero";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, speedFactor } from "./bv";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -188,7 +188,7 @@ function partsOf(record: AeroRecord, catalog: Catalog): Parts {
     }
     if (value.options.none === true) continue;
     if (row.kind === "weapon" && value.options.defensive !== true) {
-      parts.weapons.push({ mount, id, bv: value.bv, heat: heatOf(id, record.editionId, catalog, value.options), defensive: false, gauss: value.options.gauss === true });
+      parts.weapons.push({ mount, id, bv: value.bv, heat: mountMakesHeat(record, mount, catalog) ? heatOf(id, record.editionId, catalog, value.options) : 0, defensive: false, gauss: value.options.gauss === true });
     } else if (value.options.defensive === true) {
       parts.defensiveEquipment += value.bv;
       parts.weapons.push({ mount, id, bv: value.bv, heat: 0, defensive: true, gauss: value.options.gauss === true });
