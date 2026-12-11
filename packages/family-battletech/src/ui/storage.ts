@@ -2,6 +2,7 @@
 // of key. Nothing here logs, and a stored 'Mech that cannot be read is reported, never thrown or dropped.
 import { isCustomQuirk, isCustomQuirks, isUnitQuirks, isWeaponQuirks } from "../rules/quirk-shape";
 import { isPilotSpas, readPilotSpas } from "../rules/co-spas";
+import { isUnitPilot } from "../rules/unit-pilot";
 import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { DEFAULT_EDITION, currentEditionId, offeredEditions } from "../data/editions";
@@ -258,8 +259,17 @@ export function isOmniChassis(value: unknown): value is OmniChassis {
 /** A record saved under an edition id an earlier version used is read as the edition that id means now. */
 export function migrated<T extends { editionId: string }>(record: T): T {
   const editionId = currentEditionId(record.editionId);
-  const read = readablePilotSpas(readableQuirks(record));
+  const read = readablePilot(readablePilotSpas(readableQuirks(record)));
   return editionId === read.editionId ? read : { ...read, editionId };
+}
+
+/** A pilot that is not Gunnery and Piloting from 0 to 8 (and a name, if any) is left off: the unit is still read. */
+function readablePilot<T>(unit: T): T {
+  const stored = (unit as { pilot?: unknown }).pilot;
+  if (stored === undefined || isUnitPilot(stored)) return unit;
+  const copy = structuredClone(unit) as { pilot?: unknown };
+  delete copy.pilot;
+  return copy as T;
 }
 
 /** Pilot abilities that are not a list of ids are left off: an entry with the wrong shape goes, the rest and the unit are still read. */
