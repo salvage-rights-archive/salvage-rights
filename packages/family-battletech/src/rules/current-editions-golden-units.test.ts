@@ -199,9 +199,9 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 // Current editions' row checksums retaken on 2026-12-09 (checked: the only change is `ship` added to the capital missile launchers' unit types).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1616, "74234a97804e0b77"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1617, "bbce6d0a2747850e"], units: [73, "c731d92fc77fa095"] },
   // Rows retaken (bcr-tm only, same count, units unchanged): the Artemis-capable ammunition row feeds the Extended LRM under the Core Rulebook (errata v0.2 p. 5).
-  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1616, "71b8d68d50460f37"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1617, "71b684ad18dd6bda"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.

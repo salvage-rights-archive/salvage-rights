@@ -53,6 +53,14 @@ export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, tonsInferred: true, cite: { book: battletechnologyBook("15"), page: 53 } },
     items: [{ id: "dual-cockpit-seat-is", name: "Dual Cockpit (second seat)", aliases: ["Dual Cockpit"], tons: 3, slots: 0, availability: [{ from: 2780 }] }],
   },
+  // The service refueling arms of the Wildcat tanker (issue 10, p. 29): one ton each, housed one in each wing, ten meters of reach, usable in space and on a world's surface but not in flight. The issue
+  // prints no slot count, heat, price, Battle Value or year: the slot count is the placeholder every row needs (an aerospace item takes none), and the year is the earliest the issue's own text
+  // supports (the Fourth Succession War ended in 3030, and the tanker is made after it), kept as a floor and marked inferred. The issue prints no level; as a licensed magazine's item it is Licensed non-canon
+  // to the books printed after FASA's licence, and the AeroTech books of the FASA years list it (data/aero-weapons.ts `aeroOtherOffered`).
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["aero"], yearsInferred: true, rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: battletechnologyBook("10"), page: 29 } },
+    items: [{ id: "service-refueling-arm-is", name: "Service Refueling Arm", aliases: ["Service Refueling Arms"], tons: 1, slots: 0, availability: [{ from: 3030 }] }],
+  },
   // The vehicle gear of the Athena (issue 08, p. 51: a weight and nothing else), and the bays of the Iroquois transport (issue 09, p. 45: 7 tons) and the Lifesaver (p. 46: 3.5 tons),
   // each weighed by the size the sheet gives. The slot count is a placeholder; no year is printed, so the floor is the one every other vehicle item of the catalog has (1950), inferred.
   {
