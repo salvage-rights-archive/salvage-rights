@@ -70,66 +70,86 @@ describe("toBlk", () => {
     expect(block(text, "tonnage")).toEqual(["50.0"]);
   });
 
-  it("writes each item in its location's block, ammunition as a line a ton and a half-ton line, and reads back the same", () => {
-    const record = tank({
-      mounts: [mount("medium-laser-is", "f"), mount("srm-2-is", "r"), mount("machine-gun-is", "t"), mount("ammo-srm-2-is", "body", { amount: 2 }), mount("ammo-machine-gun-is", "body", { amount: 1.5 }), mount("communications-equipment-is", "body", { amount: 3 })],
-    });
-    const text = written(record);
-    expect(block(text, "Front Equipment")).toEqual(["IS Medium Laser"]);
-    expect(block(text, "Turret Equipment")).toEqual(["IS Machine Gun"]);
-    expect(block(text, "Body Equipment")).toEqual(["IS Ammo SRM-2", "IS Ammo SRM-2", "IS Ammo MG - Full", "IS Machine Gun Ammo - Half", "Communications Equipment:SIZE:3.0"]);
-    // The heat sinks are not in the file: the reader works them out.
-    expect(shape(again(record))).toEqual(shape(record));
-  });
-
-  it("writes the vehicle's own items as MegaMek names them, with no tech prefix, a line for each jump jet", () => {
-    const record = tank({
-      mounts: [mount("vehicular-jump-jets-is", "body", { amount: 2 }), mount("trailer-hitch-is", "b"), mount("smart-robotic-control-system-is", "body"), mount("armored-chassis-is", "body"), mount("advanced-fire-control-is", "body")],
-    });
-    const text = written(record);
-    expect(block(text, "Rear Equipment")).toEqual(["Hitch"]);
-    expect(block(text, "Body Equipment")).toEqual(["VehicleJumpJet", "VehicleJumpJet", "SmartRoboticControlSystem", "Armored Chassis", "Advanced Fire Control"]);
-    expect(shape(again(record))).toEqual(shape(record));
-  });
-
-  it("writes infantry compartments and cargo bays as transporters, a bay at the cargo it holds", () => {
-    const record = tank({ mounts: [mount("compartment-infantry-is", "body", { amount: 3 }), mount("cargo-standard-is", "body", { amount: 2 }), mount("cargo-insulated-is", "body", { amount: 5 })] });
-    const text = written(record);
-    expect(block(text, "transporters")).toEqual(["troopspace:3.0", "cargobay:2.0:1:1::-1:0", "insulatedcargobay:4.35:1:2::-1:0"]);
-    expect(block(text, "Body Equipment")).toEqual([]);
-    expect(shape(again(record))).toEqual(shape(record));
-  });
-
-  it("writes a dual turret's rear turret first, a sponson's items on their side marked (ST), and leaves the dual turret to the blocks", () => {
-    const record = tank({
-      armor: { type: "standard", tons: 8, points: { f: 20, r: 18, l: 17, b: 12, t: 22, t2: 15 } },
-      mounts: [mount("dual-turret-is", "body"), mount("sponson-turret-is", "body"), mount("medium-laser-is", "t"), mount("srm-2-is", "t2"), mount("machine-gun-is", "sl")],
-    });
-    const text = written(record);
-    expect(block(text, "armor")).toEqual(["20", "18", "17", "12", "15", "22"]);
-    expect(block(text, "Front Turret Equipment")).toEqual(["IS Medium Laser"]);
-    expect(block(text, "Rear Turret Equipment")).toEqual(["IS SRM-2"]);
-    expect(block(text, "Left Equipment")).toEqual(["IS Machine Gun(ST)"]);
-    expect(block(text, "Body Equipment")).toEqual(["SponsonTurret"]);
-    expect(shape(again(record))).toEqual(shape(record));
-  });
-
-  it("writes a VTOL with its rotor armor and a chin turret's after it", () => {
-    const record = tank({ motive: "vtol", turret: false, tons: 20, cruise: 8, armor: { type: "standard", tons: 3, points: { f: 10, r: 9, l: 8, b: 7, rot: 2, ch: 6 } }, mounts: [mount("vtol-chin-turret-is", "body"), mount("medium-laser-is", "ch")] });
-    const text = written(record);
-    expect(block(text, "UnitType")).toEqual(["VTOL"]);
-    expect(block(text, "armor")).toEqual(["10", "9", "8", "7", "2", "6"]);
-    expect(block(text, "Turret Equipment")).toEqual(["IS Medium Laser"]);
-    expect(shape(again(record))).toEqual(shape(record));
-  });
-
-  it("writes a Clan vehicle with its Clan engine and armor", () => {
-    const record = tank({ techBase: "clan", engine: { type: "xl-clan" }, armor: { type: "ferro-fibrous-clan", tons: 5, points: { f: 20, r: 18, l: 17, b: 12, t: 22 } }, mounts: [mount("er-small-laser-clan", "t")] });
-    const text = written(record);
-    expect(block(text, "type")).toEqual(["Clan Level 2"]);
-    expect(block(text, "clan_engine")).toEqual(["true"]);
-    expect(block(text, "armor_tech_level")).toEqual(["2"]);
-    expect(shape(again(record))).toEqual(shape(record));
+  it("toBlk", () => {
+    // writes each item in its location's block, ammunition as a line a ton and a half-ton line, and reads back the same
+    {
+      const record = tank({
+        mounts: [mount("medium-laser-is", "f"), mount("srm-2-is", "r"), mount("machine-gun-is", "t"), mount("ammo-srm-2-is", "body", { amount: 2 }), mount("ammo-machine-gun-is", "body", { amount: 1.5 }), mount("communications-equipment-is", "body", { amount: 3 })],
+      });
+      const text = written(record);
+      expect(block(text, "Front Equipment")).toEqual(["IS Medium Laser"]);
+      expect(block(text, "Turret Equipment")).toEqual(["IS Machine Gun"]);
+      expect(block(text, "Body Equipment")).toEqual(["IS Ammo SRM-2", "IS Ammo SRM-2", "IS Ammo MG - Full", "IS Machine Gun Ammo - Half", "Communications Equipment:SIZE:3.0"]);
+      // The heat sinks are not in the file: the reader works them out.
+      expect(shape(again(record))).toEqual(shape(record));
+    }
+    // writes the vehicle's own items as MegaMek names them, with no tech prefix, a line for each jump jet
+    {
+      const record = tank({
+        mounts: [mount("vehicular-jump-jets-is", "body", { amount: 2 }), mount("trailer-hitch-is", "b"), mount("smart-robotic-control-system-is", "body"), mount("armored-chassis-is", "body"), mount("advanced-fire-control-is", "body")],
+      });
+      const text = written(record);
+      expect(block(text, "Rear Equipment")).toEqual(["Hitch"]);
+      expect(block(text, "Body Equipment")).toEqual(["VehicleJumpJet", "VehicleJumpJet", "SmartRoboticControlSystem", "Armored Chassis", "Advanced Fire Control"]);
+      expect(shape(again(record))).toEqual(shape(record));
+    }
+    // writes infantry compartments and cargo bays as transporters, a bay at the cargo it holds
+    {
+      const record = tank({ mounts: [mount("compartment-infantry-is", "body", { amount: 3 }), mount("cargo-standard-is", "body", { amount: 2 }), mount("cargo-insulated-is", "body", { amount: 5 })] });
+      const text = written(record);
+      expect(block(text, "transporters")).toEqual(["troopspace:3.0", "cargobay:2.0:1:1::-1:0", "insulatedcargobay:4.35:1:2::-1:0"]);
+      expect(block(text, "Body Equipment")).toEqual([]);
+      expect(shape(again(record))).toEqual(shape(record));
+    }
+    // writes a dual turret's rear turret first, a sponson's items on their side marked (ST), and leaves the dual turret to the blocks
+    {
+      const record = tank({
+        armor: { type: "standard", tons: 8, points: { f: 20, r: 18, l: 17, b: 12, t: 22, t2: 15 } },
+        mounts: [mount("dual-turret-is", "body"), mount("sponson-turret-is", "body"), mount("medium-laser-is", "t"), mount("srm-2-is", "t2"), mount("machine-gun-is", "sl")],
+      });
+      const text = written(record);
+      expect(block(text, "armor")).toEqual(["20", "18", "17", "12", "15", "22"]);
+      expect(block(text, "Front Turret Equipment")).toEqual(["IS Medium Laser"]);
+      expect(block(text, "Rear Turret Equipment")).toEqual(["IS SRM-2"]);
+      expect(block(text, "Left Equipment")).toEqual(["IS Machine Gun(ST)"]);
+      expect(block(text, "Body Equipment")).toEqual(["SponsonTurret"]);
+      expect(shape(again(record))).toEqual(shape(record));
+    }
+    // writes a VTOL with its rotor armor and a chin turret's after it
+    {
+      const record = tank({ motive: "vtol", turret: false, tons: 20, cruise: 8, armor: { type: "standard", tons: 3, points: { f: 10, r: 9, l: 8, b: 7, rot: 2, ch: 6 } }, mounts: [mount("vtol-chin-turret-is", "body"), mount("medium-laser-is", "ch")] });
+      const text = written(record);
+      expect(block(text, "UnitType")).toEqual(["VTOL"]);
+      expect(block(text, "armor")).toEqual(["10", "9", "8", "7", "2", "6"]);
+      expect(block(text, "Turret Equipment")).toEqual(["IS Medium Laser"]);
+      expect(shape(again(record))).toEqual(shape(record));
+    }
+    // writes a Clan vehicle with its Clan engine and armor
+    {
+      const record = tank({ techBase: "clan", engine: { type: "xl-clan" }, armor: { type: "ferro-fibrous-clan", tons: 5, points: { f: 20, r: 18, l: 17, b: 12, t: 22 } }, mounts: [mount("er-small-laser-clan", "t")] });
+      const text = written(record);
+      expect(block(text, "type")).toEqual(["Clan Level 2"]);
+      expect(block(text, "clan_engine")).toEqual(["true"]);
+      expect(block(text, "armor_tech_level")).toEqual(["2"]);
+      expect(shape(again(record))).toEqual(shape(record));
+    }
+    // writes a year for a vehicle that has none, since MegaMek opens no file without one
+    {
+      expect(block(written(tank({ year: null })), "year")).toEqual(["3150"]);
+    }
+    // writes a vehicle of ordinary weight with four sides, whatever corner armor its record still holds
+    {
+      const record = tank({ armor: { type: "standard", tons: 6, points: { f: 20, r: 18, l: 17, b: 12, t: 22, fl: 9, fr: 9, bl: 9, br: 9 } } });
+      const text = written(record);
+      expect(block(text, "armor")).toEqual(["20", "18", "17", "12", "22"]);
+      expect(block(text, "Front Left Equipment")).toBeUndefined();
+    }
+    // writes an item that is not in our table under its own words
+    {
+      const record = tank({ mounts: [{ id: "x", equipmentId: null, name: "Frobnicator 9000", location: "t" }] });
+      expect(block(written(record), "Turret Equipment")).toEqual(["Frobnicator 9000"]);
+      expect(shape(again(record))).toEqual(shape(record));
+    }
   });
 
   it("writes an OmniVehicle configuration's pods as :OMNI, its turret's fixed weight and the battle armor handles", () => {
@@ -149,42 +169,28 @@ describe("toBlk", () => {
     expect(block(out, "baseChassisTurretWeight")).toEqual(["1.5"]);
     expect(shape(resolve(read(out)))).toEqual(shape(record));
   });
-
-  it("writes a year for a vehicle that has none, since MegaMek opens no file without one", () => {
-    expect(block(written(tank({ year: null })), "year")).toEqual(["3150"]);
-  });
-
-  it("writes a vehicle of ordinary weight with four sides, whatever corner armor its record still holds", () => {
-    const record = tank({ armor: { type: "standard", tons: 6, points: { f: 20, r: 18, l: 17, b: 12, t: 22, fl: 9, fr: 9, bl: 9, br: 9 } } });
-    const text = written(record);
-    expect(block(text, "armor")).toEqual(["20", "18", "17", "12", "22"]);
-    expect(block(text, "Front Left Equipment")).toBeUndefined();
-  });
-
-  it("writes an item that is not in our table under its own words", () => {
-    const record = tank({ mounts: [{ id: "x", equipmentId: null, name: "Frobnicator 9000", location: "t" }] });
-    expect(block(written(record), "Turret Equipment")).toEqual(["Frobnicator 9000"]);
-    expect(shape(again(record))).toEqual(shape(record));
-  });
 });
 
 describe("what MegaMekLab read differently from the file it came from", () => {
-  it("writes a vehicle's environmental sealing as the chassis modification", () => {
-    const record = tank({ mounts: [mount("environmental-sealing-is", "body")] });
-    expect(block(written(record), "Body Equipment")).toEqual(["Environmental Sealed Chassis"]);
-    expect(again(record).mounts.map((m) => m.equipmentId)).toEqual(["environmental-sealing-is"]);
-  });
-
-  it("names two arrays in one turret each by its own size of gun", () => {
-    const guns = (id: string) => [mount(id, "t"), mount(id, "t")];
-    const record = tank({ mounts: [...guns("light-machine-gun-is"), mount("machine-gun-array-is", "t"), ...guns("machine-gun-is"), mount("machine-gun-array-is", "t")] });
-    expect(block(written(record), "Turret Equipment")?.filter((line) => line.endsWith("MGA"))).toEqual(["ISLMGA", "ISMGA"]);
-  });
-
-  it("names a machine gun array by the machine guns it fires", () => {
-    for (const [gun, array] of [["light-machine-gun-clan", "CLLMGA"], ["machine-gun-clan", "CLMGA"], ["heavy-machine-gun-clan", "CLHMGA"]] as const) {
-      const record = tank({ techBase: "clan", mounts: [mount(gun, "f"), mount(gun, "f"), mount("machine-gun-array-clan", "f")] });
-      expect(block(written(record), "Front Equipment")?.at(-1)).toBe(array);
+  it("what MegaMekLab read differently from the file it came from", () => {
+    // writes a vehicle's environmental sealing as the chassis modification
+    {
+      const record = tank({ mounts: [mount("environmental-sealing-is", "body")] });
+      expect(block(written(record), "Body Equipment")).toEqual(["Environmental Sealed Chassis"]);
+      expect(again(record).mounts.map((m) => m.equipmentId)).toEqual(["environmental-sealing-is"]);
+    }
+    // names two arrays in one turret each by its own size of gun
+    {
+      const guns = (id: string) => [mount(id, "t"), mount(id, "t")];
+      const record = tank({ mounts: [...guns("light-machine-gun-is"), mount("machine-gun-array-is", "t"), ...guns("machine-gun-is"), mount("machine-gun-array-is", "t")] });
+      expect(block(written(record), "Turret Equipment")?.filter((line) => line.endsWith("MGA"))).toEqual(["ISLMGA", "ISMGA"]);
+    }
+    // names a machine gun array by the machine guns it fires
+    {
+      for (const [gun, array] of [["light-machine-gun-clan", "CLLMGA"], ["machine-gun-clan", "CLMGA"], ["heavy-machine-gun-clan", "CLHMGA"]] as const) {
+        const record = tank({ techBase: "clan", mounts: [mount(gun, "f"), mount(gun, "f"), mount("machine-gun-array-clan", "f")] });
+        expect(block(written(record), "Front Equipment")?.at(-1)).toBe(array);
+      }
     }
   });
 });
@@ -197,55 +203,58 @@ describe("design quirks in a .blk file", () => {
     });
   const weaponsOf = (r: VehicleRecord) => r.mounts.map((m) => `${String(m.equipmentId)}@${m.location}:${(m.quirks ?? []).join("+")}`).sort();
 
-  it("writes both blocks, naming the location, the place in it and the weapon", () => {
-    const text = written(quirked());
-    expect(block(text, "quirks")).toEqual(["easy_maintain", "obsolete:2950", "not_a_real_quirk"]);
-    const lines = block(text, "weaponQuirks") ?? [];
-    expect(lines).toHaveLength(3);
-    expect(lines.some((l) => l.startsWith("accurate:TU:1:"))).toBe(true);
-    expect(lines.some((l) => l.startsWith("static_feed:FR:0:"))).toBe(true);
-  });
-
-  it("reads them back onto the same weapons", () => {
-    const back = again(quirked());
-    expect(back.quirks).toEqual(quirked().quirks);
-    expect(weaponsOf(back)).toEqual(["ac-5-is@f:static_feed", "medium-laser-is@t:", "medium-laser-is@t:accurate+mod_weapons"]);
-  });
-
-  it("names a dual turret's turrets as MegaMek does", () => {
-    const record = tank({ levelThree: { turrets: { second: true } }, editionId: "master-rules-revised", mounts: [mount("medium-laser-is", "t", { quirks: ["accurate"] }), mount("medium-laser-is", "t2", { quirks: ["inaccurate"] })] });
-    const lines = block(toBlk(record, catalog).text, "weaponQuirks") ?? [];
-    expect(lines.map((l) => l.split(":").slice(0, 2).join(":")).sort()).toEqual(["accurate:FT", "inaccurate:RT"]);
-    expect(weaponsOf(read(toBlk(record, catalog).text).record).filter((w) => !w.startsWith("dual-turret"))).toEqual(["medium-laser-is@t2:inaccurate", "medium-laser-is@t:accurate"]);
-  });
-
-  it("leaves out, and says so, a weapon quirk that names no weapon of the file", () => {
-    const text = `${written(tank({ mounts: [mount("ac-5-is", "f")] }))}\n<weaponQuirks>\naccurate:RR:0:PPC\n</weaponQuirks>\n`;
-    const made = read(text);
-    expect(made.record.mounts.some((m) => m.quirks)).toBe(false);
-    expect(made.notes).toContain("A weapon quirk (accurate) names PPC in RR slot 0, where the file has no such weapon; it is left out.");
-  });
-
-  it("says so where a weapon quirk's slot does not hold the weapon it names, and gives it to the first one there", () => {
-    const base = written(tank({ mounts: [mount("medium-laser-is", "t"), mount("ac-5-is", "t")] }));
-    const lines = block(base, "Turret Equipment") ?? [];
-    const laser = lines[0] ?? "";
-    const made = read(`${base}\n<weaponQuirks>\naccurate:TU:1:${laser}\ninaccurate:TU:7:${laser}\n</weaponQuirks>\n`);
-    expect(made.record.mounts.find((m) => m.equipmentId === "medium-laser-is")?.quirks).toEqual(["accurate", "inaccurate"]);
-    for (const slot of ["1", "7"]) {
-      const id = slot === "1" ? "accurate" : "inaccurate";
-      expect(made.notes).toContain(`A weapon quirk (${id}) names ${laser} in TU slot ${slot}, but that slot does not hold it; it went to the first ${laser} in TU. Check it.`);
+  it("design quirks in a .blk file", () => {
+    // writes both blocks, naming the location, the place in it and the weapon
+    {
+      const text = written(quirked());
+      expect(block(text, "quirks")).toEqual(["easy_maintain", "obsolete:2950", "not_a_real_quirk"]);
+      const lines = block(text, "weaponQuirks") ?? [];
+      expect(lines).toHaveLength(3);
+      expect(lines.some((l) => l.startsWith("accurate:TU:1:"))).toBe(true);
+      expect(lines.some((l) => l.startsWith("static_feed:FR:0:"))).toBe(true);
     }
-  });
-
-  it("says nothing of the slot where it holds the weapon", () => {
-    expect(read(written(quirked())).notes.filter((note) => note.includes("weapon quirk"))).toEqual([]);
-  });
-
-  it("writes nothing for a quirk MegaMek has no code for, and warns", () => {
-    const { text, warnings } = toBlk(tank({ quirks: [{ id: "slow_traverse" }] }), catalog);
-    expect(text).not.toContain("slow_traverse");
-    expect(warnings).toContain("Slow Traverse has no MegaMek code, so it is not in the file.");
+    // reads them back onto the same weapons
+    {
+      const back = again(quirked());
+      expect(back.quirks).toEqual(quirked().quirks);
+      expect(weaponsOf(back)).toEqual(["ac-5-is@f:static_feed", "medium-laser-is@t:", "medium-laser-is@t:accurate+mod_weapons"]);
+    }
+    // names a dual turret's turrets as MegaMek does
+    {
+      const record = tank({ levelThree: { turrets: { second: true } }, editionId: "master-rules-revised", mounts: [mount("medium-laser-is", "t", { quirks: ["accurate"] }), mount("medium-laser-is", "t2", { quirks: ["inaccurate"] })] });
+      const lines = block(toBlk(record, catalog).text, "weaponQuirks") ?? [];
+      expect(lines.map((l) => l.split(":").slice(0, 2).join(":")).sort()).toEqual(["accurate:FT", "inaccurate:RT"]);
+      expect(weaponsOf(read(toBlk(record, catalog).text).record).filter((w) => !w.startsWith("dual-turret"))).toEqual(["medium-laser-is@t2:inaccurate", "medium-laser-is@t:accurate"]);
+    }
+    // leaves out, and says so, a weapon quirk that names no weapon of the file
+    {
+      const text = `${written(tank({ mounts: [mount("ac-5-is", "f")] }))}\n<weaponQuirks>\naccurate:RR:0:PPC\n</weaponQuirks>\n`;
+      const made = read(text);
+      expect(made.record.mounts.some((m) => m.quirks)).toBe(false);
+      expect(made.notes).toContain("A weapon quirk (accurate) names PPC in RR slot 0, where the file has no such weapon; it is left out.");
+    }
+    // says so where a weapon quirk's slot does not hold the weapon it names, and gives it to the first one there
+    {
+      const base = written(tank({ mounts: [mount("medium-laser-is", "t"), mount("ac-5-is", "t")] }));
+      const lines = block(base, "Turret Equipment") ?? [];
+      const laser = lines[0] ?? "";
+      const made = read(`${base}\n<weaponQuirks>\naccurate:TU:1:${laser}\ninaccurate:TU:7:${laser}\n</weaponQuirks>\n`);
+      expect(made.record.mounts.find((m) => m.equipmentId === "medium-laser-is")?.quirks).toEqual(["accurate", "inaccurate"]);
+      for (const slot of ["1", "7"]) {
+        const id = slot === "1" ? "accurate" : "inaccurate";
+        expect(made.notes).toContain(`A weapon quirk (${id}) names ${laser} in TU slot ${slot}, but that slot does not hold it; it went to the first ${laser} in TU. Check it.`);
+      }
+    }
+    // says nothing of the slot where it holds the weapon
+    {
+      expect(read(written(quirked())).notes.filter((note) => note.includes("weapon quirk"))).toEqual([]);
+    }
+    // writes nothing for a quirk MegaMek has no code for, and warns
+    {
+      const { text, warnings } = toBlk(tank({ quirks: [{ id: "slow_traverse" }] }), catalog);
+      expect(text).not.toContain("slow_traverse");
+      expect(warnings).toContain("Slow Traverse has no MegaMek code, so it is not in the file.");
+    }
   });
 });
 

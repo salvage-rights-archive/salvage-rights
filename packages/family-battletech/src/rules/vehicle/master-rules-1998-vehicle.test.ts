@@ -55,84 +55,93 @@ describe("the Vedette of the book's example (printed p. 120)", () => {
     expect(vehicleTally(tank, catalog).total).toBe(50);
   });
 
-  it("is clean, and weighs exactly what it weighs under Revised", () => {
-    const tank = vedette();
-    expect(errors(tank)).toEqual([]);
-    expect(findings(tank).map((f) => f.check)).not.toContain("weight");
-    const revised = { ...tank, editionId: MR };
-    expect([
-      engineWeight(revised),
-      controlTons(revised),
-      structureTons(revised),
-      turretTons(revised, catalog),
-      vehicleTally(revised, catalog).total,
-    ]).toEqual([engineWeight(tank), controlTons(tank), structureTons(tank), turretTons(tank, catalog), vehicleTally(tank, catalog).total]);
-  });
-
-  it("prices the Vedette from the book's own vehicle cost table and price list (pp. 137-138)", () => {
-    const cost = vehicleCost(vedette(), catalog);
-    expect(cost.lines.every((line) => line.cite.book === BOOK)).toBe(true);
-    // The structural lines are the vehicle cost table's page; the weapons and their rounds are priced from the price list.
-    expect(cost.lines.map((line) => line.cite.page)).toEqual(expect.arrayContaining([137, 138]));
-    expect(cost.lines.filter((line) => line.cite.page === 138).map((line) => line.label)).toEqual(["Autocannon/5", "Autocannon/5 Ammo", "Machine Gun", "Machine Gun Ammo"]);
+  it("the Vedette of the book's example (printed p. 120)", () => {
+    // is clean, and weighs exactly what it weighs under Revised
+    {
+      const tank = vedette();
+      expect(errors(tank)).toEqual([]);
+      expect(findings(tank).map((f) => f.check)).not.toContain("weight");
+      const revised = { ...tank, editionId: MR };
+      expect([
+        engineWeight(revised),
+        controlTons(revised),
+        structureTons(revised),
+        turretTons(revised, catalog),
+        vehicleTally(revised, catalog).total,
+      ]).toEqual([engineWeight(tank), controlTons(tank), structureTons(tank), turretTons(tank, catalog), vehicleTally(tank, catalog).total]);
+    }
+    // prices the Vedette from the book's own vehicle cost table and price list (pp. 137-138)
+    {
+      const cost = vehicleCost(vedette(), catalog);
+      expect(cost.lines.every((line) => line.cite.book === BOOK)).toBe(true);
+      // The structural lines are the vehicle cost table's page; the weapons and their rounds are priced from the price list.
+      expect(cost.lines.map((line) => line.cite.page)).toEqual(expect.arrayContaining([137, 138]));
+      expect(cost.lines.filter((line) => line.cite.page === 138).map((line) => line.label)).toEqual(["Autocannon/5", "Autocannon/5 Ammo", "Machine Gun", "Machine Gun Ammo"]);
+    }
   });
 });
 
 describe("the engines the book builds a vehicle with (p. 119)", () => {
-  it("offers internal combustion and the standard, XL and Clan XL fusion engines, and no Light engine", () => {
-    const rules = rulesetOf(MR98).rules;
-    expect(rules?.vehicle?.engines).toEqual(["ice", "standard", "xl", "xl-clan"]);
-    // The XL engine is half the shielded weight; the Light engine's three-quarters is not the book's (the part is not in it).
-    expect(rules?.vehicle?.engineShare).toEqual({ xl: 0.5, "xl-clan": 0.5 });
-    // Each tech base gets its own XL: the Inner Sphere vehicle the Inner Sphere engine (2 items), the Clan one its own (1 item).
-    expect(engineChoices(vedette()).map(([id]) => id)).toEqual(["ice", "standard", "xl"]);
-    expect(engineChoices(vedette({ techBase: "clan", engine: { type: "standard" } })).map(([id]) => id)).toEqual(["ice", "standard", "xl-clan"]);
-  });
-
-  it("is no XL internal combustion engine, as the page says", () => {
-    // 50 t at Cruising 5 with an ICE is rated 250 and weighs 25; under the edition no ICE variant beyond the plain one is offered.
-    expect(engineChoices(vedette()).map(([id]) => id)).not.toContain("ice-xl");
-    expect(engineWeight(vedette({ engine: { type: "ice" } }))).toBe(25);
+  it("the engines the book builds a vehicle with (p. 119)", () => {
+    // offers internal combustion and the standard, XL and Clan XL fusion engines, and no Light engine
+    {
+      const rules = rulesetOf(MR98).rules;
+      expect(rules?.vehicle?.engines).toEqual(["ice", "standard", "xl", "xl-clan"]);
+      // The XL engine is half the shielded weight; the Light engine's three-quarters is not the book's (the part is not in it).
+      expect(rules?.vehicle?.engineShare).toEqual({ xl: 0.5, "xl-clan": 0.5 });
+      // Each tech base gets its own XL: the Inner Sphere vehicle the Inner Sphere engine (2 items), the Clan one its own (1 item).
+      expect(engineChoices(vedette()).map(([id]) => id)).toEqual(["ice", "standard", "xl"]);
+      expect(engineChoices(vedette({ techBase: "clan", engine: { type: "standard" } })).map(([id]) => id)).toEqual(["ice", "standard", "xl-clan"]);
+    }
+    // is no XL internal combustion engine, as the page says
+    {
+      // 50 t at Cruising 5 with an ICE is rated 250 and weighs 25; under the edition no ICE variant beyond the plain one is offered.
+      expect(engineChoices(vedette()).map(([id]) => id)).not.toContain("ice-xl");
+      expect(engineWeight(vedette({ engine: { type: "ice" } }))).toBe(25);
+    }
   });
 });
 
 describe("the cites under the 1998 book", () => {
-  it("cites the under-weight rule p. 119 and the Vehicle Table p. 118", () => {
-    // 50 tons with only the controls and structure: 42.5 tons are not used.
-    const bare = build(MR98, { motive: "tracked", tons: 50, cruise: 5, engine: { type: "ice" } });
-    const weight = said(bare, "weight", "error");
-    expect(weight).toHaveLength(1);
-    expect(weight[0]?.cite).toEqual({ book: BOOK, page: 119 });
-    // A WiGE is not one of the book's seven types: the Vehicle Table is where that is said.
-    const wige = said(build(MR98, { motive: "wige", tons: 20, cruise: 5 }), "type", "error");
-    expect(wige).toHaveLength(1);
-    expect(wige[0]?.cite).toEqual({ book: BOOK, page: 118 });
-  });
-
-  it("cites the heat sink and turret rules p. 120", () => {
-    // An ICE engine gives no free sinks: four medium lasers make 12 heat and the unit has 10.
-    const hot = build(MR98, { motive: "tracked", tons: 20, cruise: 5, engine: { type: "ice" }, heatSinks: { count: 10 } }, [
-      mountOf("l1", "medium-laser-is", "f"), mountOf("l2", "medium-laser-is", "f"), mountOf("l3", "medium-laser-is", "f"), mountOf("l4", "medium-laser-is", "f"),
-    ]);
-    const heat = said(hot, "heat", "error");
-    expect(heat).toHaveLength(1);
-    expect(heat[0]?.cite).toEqual({ book: BOOK, page: 120 });
-    const vtol = said(build(MR98, { motive: "vtol", tons: 20, cruise: 5, turret: true }), "type", "error");
-    expect(vtol.map((f) => f.message)).toEqual(["A VTOL may not carry a turret."]);
-    expect(vtol[0]?.cite).toEqual({ book: BOOK, page: 120 });
-  });
-
-  it("cites the Omni rules p. 120, as the book prints them with the construction chapter's second page", () => {
-    const rules = rulesetOf(MR98).rules;
-    expect(rules?.vehicle?.omni?.page).toBe(120);
-    expect(rules?.vehicle?.checkPages["omni-turret-capacity"]).toBe(120);
-    expect(rules?.vehicle?.checkPages["omni-overweight"]).toBe(120);
-  });
-
-  it("maps the VTOL movement rule the Battle Value's jumping bonus rests on (Revised p. 59, the book's p. 57)", () => {
-    const vtol = build(MR98, { motive: "vtol", tons: 20, cruise: 5, armor: { type: "standard", tons: 2, points: { f: 10, l: 6, r: 6, b: 4, rot: 2 } } });
-    const line = vehicleBattleValue1(vtol, catalog).lines.find((l) => l.label === "Defensive movement factor");
-    expect(line?.note).toContain("a VTOL's, with the jumping bonus, p. 57");
+  it("the cites under the 1998 book", () => {
+    // cites the under-weight rule p. 119 and the Vehicle Table p. 118
+    {
+      // 50 tons with only the controls and structure: 42.5 tons are not used.
+      const bare = build(MR98, { motive: "tracked", tons: 50, cruise: 5, engine: { type: "ice" } });
+      const weight = said(bare, "weight", "error");
+      expect(weight).toHaveLength(1);
+      expect(weight[0]?.cite).toEqual({ book: BOOK, page: 119 });
+      // A WiGE is not one of the book's seven types: the Vehicle Table is where that is said.
+      const wige = said(build(MR98, { motive: "wige", tons: 20, cruise: 5 }), "type", "error");
+      expect(wige).toHaveLength(1);
+      expect(wige[0]?.cite).toEqual({ book: BOOK, page: 118 });
+    }
+    // cites the heat sink and turret rules p. 120
+    {
+      // An ICE engine gives no free sinks: four medium lasers make 12 heat and the unit has 10.
+      const hot = build(MR98, { motive: "tracked", tons: 20, cruise: 5, engine: { type: "ice" }, heatSinks: { count: 10 } }, [
+        mountOf("l1", "medium-laser-is", "f"), mountOf("l2", "medium-laser-is", "f"), mountOf("l3", "medium-laser-is", "f"), mountOf("l4", "medium-laser-is", "f"),
+      ]);
+      const heat = said(hot, "heat", "error");
+      expect(heat).toHaveLength(1);
+      expect(heat[0]?.cite).toEqual({ book: BOOK, page: 120 });
+      const vtol = said(build(MR98, { motive: "vtol", tons: 20, cruise: 5, turret: true }), "type", "error");
+      expect(vtol.map((f) => f.message)).toEqual(["A VTOL may not carry a turret."]);
+      expect(vtol[0]?.cite).toEqual({ book: BOOK, page: 120 });
+    }
+    // cites the Omni rules p. 120, as the book prints them with the construction chapter's second page
+    {
+      const rules = rulesetOf(MR98).rules;
+      expect(rules?.vehicle?.omni?.page).toBe(120);
+      expect(rules?.vehicle?.checkPages["omni-turret-capacity"]).toBe(120);
+      expect(rules?.vehicle?.checkPages["omni-overweight"]).toBe(120);
+    }
+    // maps the VTOL movement rule the Battle Value's jumping bonus rests on (Revised p. 59, the book's p. 57)
+    {
+      const vtol = build(MR98, { motive: "vtol", tons: 20, cruise: 5, armor: { type: "standard", tons: 2, points: { f: 10, l: 6, r: 6, b: 4, rot: 2 } } });
+      const line = vehicleBattleValue1(vtol, catalog).lines.find((l) => l.label === "Defensive movement factor");
+      expect(line?.note).toContain("a VTOL's, with the jumping bonus, p. 57");
+    }
   });
 });
 
@@ -154,16 +163,19 @@ describe("an Unlimited vehicle with a heavy Gauss rifle", () => {
 });
 
 describe("labels and the offer", () => {
-  it("calls a vehicle's Battle Value BV1 and offers the edition as a copy target for vehicles", () => {
-    expect(bvLabel(MR98, "vehicle")).toBe("BV1");
-    expect(bvLabel(MR, "vehicle")).toBe("BV1");
-    expect(copyTargets(MR, "vehicle").map((e) => e.id)).toContain(MR98);
-    expect(copyTargets(MR98, "vehicle").map((e) => e.id)).toContain(MR);
-  });
-
-  it("calls infantry's and battle armor's Battle Value BV1 too", () => {
-    // Both families come to the edition with its own Battle Value (Task 12): every family the 1998 book builds is BV1 under it.
-    expect(bvLabel(MR98, "infantry")).toBe("BV1");
-    expect(bvLabel(MR98, "battlearmor")).toBe("BV1");
+  it("labels and the offer", () => {
+    // calls a vehicle's Battle Value BV1 and offers the edition as a copy target for vehicles
+    {
+      expect(bvLabel(MR98, "vehicle")).toBe("BV1");
+      expect(bvLabel(MR, "vehicle")).toBe("BV1");
+      expect(copyTargets(MR, "vehicle").map((e) => e.id)).toContain(MR98);
+      expect(copyTargets(MR98, "vehicle").map((e) => e.id)).toContain(MR);
+    }
+    // calls infantry's and battle armor's Battle Value BV1 too
+    {
+      // Both families come to the edition with its own Battle Value (Task 12): every family the 1998 book builds is BV1 under it.
+      expect(bvLabel(MR98, "infantry")).toBe("BV1");
+      expect(bvLabel(MR98, "battlearmor")).toBe("BV1");
+    }
   });
 });
