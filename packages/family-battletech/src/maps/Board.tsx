@@ -1,5 +1,6 @@
 import type { JSX, KeyboardEvent as ReactKeyboardEvent } from "react";
-import { DEPLOY_FILL, TERRAIN, boardSize, centreOf, cornersOf, type HexCoord, type MapFile, type MapHex } from "./format";
+import { DEPLOY_FILL, TERRAIN, boardSize, centreOf, cornersOf, hexAt, type HexCoord, type MapFile, type MapHex } from "./format";
+import { facingAngle, facingLabel, unitAt, unitLabel, type BoardUnit } from "./units";
 
 /**
  * The board: a map drawn as one SVG of flat-topped hexes. It is a drawing and nothing else — no storage, no timers,
@@ -8,10 +9,15 @@ import { DEPLOY_FILL, TERRAIN, boardSize, centreOf, cornersOf, type HexCoord, ty
  * Each hex is filled with its ground's colour, carries a small mark for the ground (trees, water lines, a building
  * outline), shows its elevation when it stands above the map's level, and is tinted when a side deploys there. A
  * pickable hex is a button, so the board works from a keyboard as well as a finger.
+ *
+ * A unit on the board is a token in its side's colour, with an arrow that points out of the hex side it faces and the
+ * number the list under the board gives it. The tokens are drawn last, so they sit over the ground.
  */
 
 export interface BoardProps {
   map: MapFile;
+  /** The units on the board, in the order the page lists them. */
+  units?: readonly BoardUnit[];
   /** The hexes to outline, such as a path or a chosen hex. */
   highlight?: HexCoord[];
   /** Called with the hex that was picked. Without it the board is a picture, not a control. */
@@ -23,6 +29,9 @@ export interface BoardProps {
 const INK = "#4a443c";
 const HIGHLIGHT = "#b8860b";
 const DEPLOY_EDGE = ["#b23a26", "#2e58a4"] as const;
+/** The token of a unit in each side's colour, and the pale ink that numbers it. */
+const UNIT_FILL = ["#c8503a", "#3d6fbf"] as const;
+const UNIT_INK = "#fdfbf3";
 
 const key = (column: number, row: number): string => `${String(column)},${String(row)}`;
 
@@ -81,17 +90,45 @@ function GroundMark({ kind, x, y, size }: { kind: MapHex["terrain"]; x: number; 
   }
 }
 
-/** What a screen reader hears for one hex. */
-export function hexLabel(column: number, row: number, hex: MapHex): string {
+/** What a screen reader hears for one hex, and for the unit that stands there. */
+export function hexLabel(column: number, row: number, hex: MapHex, unit?: BoardUnit): string {
   const ground = TERRAIN[hex.terrain].label;
   const height = hex.elevation === 0 ? "" : `, elevation ${String(hex.elevation)}`;
   const note = hex.note === undefined ? "" : `, ${hex.note}`;
-  return `Column ${String(column)}, row ${String(row)}: ${ground}${height}${note}`;
+  const held = unit === undefined ? "" : `, holds ${unit.name} facing ${facingLabel(unit.facing)}`;
+  return `Column ${String(column)}, row ${String(row)}: ${ground}${height}${note}${held}`;
 }
 
-export function Board({ map, highlight = [], onPick, size = 24 }: BoardProps): JSX.Element {
+/** One unit's token: a disc in its side's colour, an arrow out of the side it faces, and the number the list gives it. */
+function UnitToken({ unit, number, sideName, size }: { unit: BoardUnit; number: number; sideName: string; size: number }): JSX.Element {
+  const { x, y } = centreOf(unit.column, unit.row, size);
+  const angle = (Math.PI / 180) * facingAngle(unit.facing);
+  const tip = { x: x + Math.cos(angle) * size * 0.98, y: y + Math.sin(angle) * size * 0.98 };
+  const back = { x: x + Math.cos(angle) * size * 0.34, y: y + Math.sin(angle) * size * 0.34 };
+  const wing = { x: Math.cos(angle + Math.PI / 2) * size * 0.26, y: Math.sin(angle + Math.PI / 2) * size * 0.26 };
+  const arrow = [
+    `${tip.x.toFixed(2)},${tip.y.toFixed(2)}`,
+    `${(back.x + wing.x).toFixed(2)},${(back.y + wing.y).toFixed(2)}`,
+    `${(back.x - wing.x).toFixed(2)},${(back.y - wing.y).toFixed(2)}`,
+  ].join(" ");
+  const label = unitLabel(unit, sideName);
+  return (
+    <g data-unit={`${String(unit.column)},${String(unit.row)}`} data-facing={facingLabel(unit.facing)} data-side={sideName} aria-label={label}>
+      <title>{label}</title>
+      <circle cx={x} cy={y} r={size * 0.5} fill={UNIT_FILL[unit.side]} stroke={INK} strokeWidth={size * 0.08} />
+      {/* The arrow is pale, so it reads against the token and against the ground beyond it. */}
+      <polygon points={arrow} fill={UNIT_INK} stroke={INK} strokeWidth={size * 0.07} />
+      <text x={x} y={y + size * 0.16} textAnchor="middle" fontSize={size * 0.42} fontWeight="bold" fill={UNIT_INK} style={{ pointerEvents: "none" }}>
+        {String(number)}
+      </text>
+    </g>
+  );
+}
+
+export function Board({ map, units = [], highlight = [], onPick, size = 24 }: BoardProps): JSX.Element {
   const { width, height } = boardSize(map, size);
   const outlines = new Set(highlight.map((place) => key(place.column, place.row)));
+  const sideName = (side: number): string => map.deploy[side]?.name ?? `Side ${String(side + 1)}`;
   const deployAt = new Map<string, number>();
   map.deploy.forEach((zone, side) => {
     zone.hexes.forEach((place) => deployAt.set(key(place.column, place.row), side));
@@ -109,7 +146,7 @@ export function Board({ map, highlight = [], onPick, size = 24 }: BoardProps): J
       const sides = deployAt.get(key(column, row));
       const deployTint = sides === undefined ? undefined : DEPLOY_FILL[sides] ?? DEPLOY_FILL[0];
       const deployEdge = sides === undefined ? undefined : DEPLOY_EDGE[sides] ?? DEPLOY_EDGE[0];
-      const label = hexLabel(column, row, hex);
+      const label = hexLabel(column, row, hex, unitAt(units, column, row));
       const pick: JSX.IntrinsicElements["g"] = onPick === undefined ? {} : {
         role: "button",
         tabIndex: 0,
@@ -146,6 +183,12 @@ export function Board({ map, highlight = [], onPick, size = 24 }: BoardProps): J
     }
   }
 
+  const tokens = units.map((unit, index) =>
+    hexAt(map, unit.column, unit.row) === null ? null : (
+      <UnitToken key={`${String(unit.column)},${String(unit.row)}`} unit={unit} number={index + 1} sideName={sideName(unit.side)} size={size} />
+    ),
+  );
+
   const description = `Map of ${map.name}: ${String(map.columns)} columns by ${String(map.rows)} rows.`;
   return (
     <svg
@@ -158,6 +201,7 @@ export function Board({ map, highlight = [], onPick, size = 24 }: BoardProps): J
     >
       {onPick === undefined ? <title>{description}</title> : null}
       {hexes}
+      {tokens}
     </svg>
   );
 }
