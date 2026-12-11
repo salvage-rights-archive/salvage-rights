@@ -208,7 +208,7 @@ describe("the Classic map board page", () => {
     // The write is the page's, and it lands after the render.
     await vi.waitFor(() => {
       expect(held.boards.get(map.name)).toEqual([
-        { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0 },
+        { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0, armour: 45, damage: 0 },
       ]);
     });
   });
@@ -461,14 +461,57 @@ describe("the Classic map board page", () => {
     expect(within(container).getByText("A change is waiting to reach the table. It is kept on this device.")).toBeTruthy();
     expect(table.sent).toHaveLength(0);
 
-    // The next read from the table sends it again, and the board still has it.
-    await new Promise((resolve) => {
-      setTimeout(resolve, 3200);
-    });
-    expect(table.sent).toHaveLength(1);
+    // The next read from the table sends it again, and the board still has it. The page reads the table every 2.5
+    // seconds, so the wait is generous: a slow machine must not make the test fail.
+    await vi.waitFor(
+      () => {
+        expect(table.sent).toHaveLength(1);
+      },
+      { timeout: 15000, interval: 250 },
+    );
     expect(table.sent[0]?.action.id).toBe("place");
     expect(within(container).getByText("The change reached the table.")).toBeTruthy();
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
+  });
+
+  it("fires at an enemy in range, keeps the damage on the board and sends the shot to the table", async () => {
+    held.boards.set(map.name, [
+      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 1, row: 1, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 },
+      { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: 3, row: 1, facing: 0, role: "mech", weight: "light", move: 4, spent: 0 },
+    ]);
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+
+    fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
+    expect(within(container).getByText(/Marauder MAD-3R fires\. Pick an outlined enemy unit within 6 hexes/)).toBeTruthy();
+    fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
+
+    expect(
+      within(container).getByText("Marauder MAD-3R fires at Stinger STG-3R: 5 points. Stinger STG-3R has 7 of 12 armour left."),
+    ).toBeTruthy();
+    expect(within(container).getByText("Armour 7 of 12.")).toBeTruthy();
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(1);
+    });
+    expect(table.sent[0]?.action).toEqual({ seat: 0, id: "fire", target: "1,1>3,1", value: 5 });
+    expect(table.sent[0]?.state.board?.units[1]).toMatchObject({ damage: 5 });
+  });
+
+  it("refuses a shot at an enemy beyond six hexes, and says how far it is", async () => {
+    const blue = map.deploy[1].hexes[0]!;
+    held.boards.set(map.name, [
+      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 },
+      { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: blue.column, row: blue.row, facing: 0, role: "mech", weight: "light", move: 4, spent: 0 },
+    ]);
+    const container = await open();
+    fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
+    fireEvent.click(container.querySelector(`[data-hex="${String(blue.column)},${String(blue.row)}"]`) as Element);
+
+    expect(within(container).getByText(/Stinger STG-3R is \d+ hexes away\. A shot reaches 6 hexes\./)).toBeTruthy();
+    expect(within(container).getByText("Armour 12 of 12.")).toBeTruthy();
+    expect(table.sent).toHaveLength(0);
   });
 
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
