@@ -9,6 +9,7 @@ import { loadCatalog } from "../../../rules/catalog";
 import type { Catalog } from "../../../rules/catalog";
 import { newAeroRecord } from "../../../rules/aero";
 import type { AeroRecord } from "../../../rules/aero";
+import { aeroReadyMadeBuilder } from "../../../rules/aero-ready-made";
 import { bsRecordOf } from "../../../rules/battlespace-ready-made";
 import { typeReady } from "../edit";
 import AeroEditorPage from "../AeroEditorPage";
@@ -39,11 +40,11 @@ const savedFury = async (): Promise<AeroRecord> => {
 };
 
 describe("BattleSpace's list of printed designs", () => {
-  it("lists the 90 under six headings, each OFFICIAL with its Sourcebook page, the slips said in words", () => {
+  it("lists the 90 under five headings and the magazine's five under another, each OFFICIAL with its Sourcebook page, the slips said in words", () => {
     const view = render(<AeroReadyMadeList editionId="battlespace" catalog={catalog} onAdd={() => undefined} />);
-    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "DropShips", "JumpShips", "WarShips", "Space stations"]);
+    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "DropShips", "JumpShips", "WarShips", "Space stations", "More designs for this edition"]);
     const rows = within(view.container).getAllByRole("listitem");
-    expect(rows).toHaveLength(90);
+    expect(rows).toHaveLength(95);
     for (const row of rows) expect(row.textContent, row.textContent ?? "").toContain("OFFICIAL");
     const fury = rows.find((row) => row.textContent?.startsWith("Fury"));
     expect(fury?.textContent).toContain("p. 42");
@@ -53,7 +54,7 @@ describe("BattleSpace's list of printed designs", () => {
     expect(sparrowhawk?.textContent).not.toContain("Kept as printed");
     const vengeance = rows.find((row) => row.textContent?.startsWith("Vengeance"));
     expect(vengeance?.textContent).toMatch(/Kept as printed: .*undetermined/i);
-    expect(new Set(within(view.container).getAllByRole("button", { name: /^Add / }).map((b) => b.textContent)).size).toBe(90);
+    expect(new Set(within(view.container).getAllByRole("button", { name: /^Add / }).map((b) => b.textContent)).size).toBe(95);
   });
 
   it("takes one into the player's units under an id of its own, as the design with its section", async () => {
@@ -178,5 +179,30 @@ describe("a new BattleSpace fighter in the editor", () => {
       const saved = (await (await openAeroStorage()).get("ftr"))?.record;
       expect([saved?.bs?.weapons[0]?.heat, saved?.bs?.weapons[0]?.mounts, saved?.bs?.armorValue, saved?.bs?.maxThrust, saved?.bs?.fuelPoints]).toEqual([3, 1, 2, 9, 60]);
     });
+  });
+});
+
+describe("a magazine craft with eight armor sections", () => {
+  it("shows one row for each section the page prints, edits the eighth, and the check asks for no facing the book would", async () => {
+    const user = userEvent.setup();
+    const record = { ...aeroReadyMadeBuilder("battlespace")?.("battletechnology-12-fst", catalog), id: "fst" } as AeroRecord;
+    await (await openAeroStorage()).save(record);
+    const sheetRouter = createMemoryRouter([{ path: AERO_SHEET, element: <AeroSheetPage /> }, { path: AERO_HOME, element: <h1>home</h1> }], { initialEntries: [`${AERO_SHEET}?id=fst`] });
+    render(<RouterProvider router={sheetRouter} />);
+    const sheet = await screen.findByRole("article", { name: /BattleSpace record sheet of Falconhurst/ });
+    expect(within(sheet).getAllByRole("group", { name: /armor, \d+(, the first 400)? boxes( drawn)?$/ })).toHaveLength(8);
+    expect(within(sheet).getByRole("group", { name: "Engine (Aft) armor, 720, the first 400 boxes drawn" })).toBeTruthy();
+    cleanup();
+    const editorRouter = createMemoryRouter([{ path: AERO_EDITOR, element: <AeroEditorPage /> }, { path: AERO_HOME, element: <h1>home</h1> }], { initialEntries: [`${AERO_EDITOR}?id=fst`] });
+    render(<RouterProvider router={editorRouter} />);
+    const aft = (await screen.findByLabelText("Armor, Engine (Aft)")) as HTMLInputElement;
+    expect(aft.value).toBe("720");
+    await user.clear(aft);
+    await user.type(aft, "700");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    await waitFor(async () => {
+      expect((await (await openAeroStorage()).get("fst"))?.record.bs?.armor?.["Engine (Aft)"]).toBe(700);
+    });
+    expect(screen.queryByText(/No armor value is set/)).toBeNull();
   });
 });
