@@ -261,6 +261,9 @@ function UnitToken({ unit, number, sideName, size }: { unit: BoardUnit; number: 
       data-weight={unit.weight ?? "none"}
       data-body={unit.body ?? "none"}
       aria-label={label}
+      // The token sits over its hex. A click belongs to the hex under it, so the page can read the ground and pick the
+      // unit on it; the token itself takes no pointer.
+      style={{ pointerEvents: "none" }}
     >
       <title>{label}</title>
       {hull()}

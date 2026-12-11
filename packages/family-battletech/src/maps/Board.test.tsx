@@ -88,6 +88,15 @@ describe("the board", () => {
     expect(token(4)?.querySelector("rect")).not.toBeNull();
   });
 
+  it("lets a click fall through a token to the hex under it", () => {
+    const map = haldenCrossing();
+    const place = map.deploy[0].hexes[0]!;
+    const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: place.column, row: place.row, facing: 0, role: "mech", move: 4, spent: 0 };
+    const { container } = render(<Board map={map} units={[unit]} onPick={vi.fn()} />);
+    const token = container.querySelector(`[data-unit="${String(place.column)},${String(place.row)}"]`);
+    expect(token?.getAttribute("style")).toContain("pointer-events: none");
+  });
+
   it("draws no token for a unit that stands off the map", () => {
     const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 99, row: 99, facing: 0, role: "mech", move: 4, spent: 0 };
     const { container } = render(<Board map={haldenCrossing()} units={[unit]} />);
