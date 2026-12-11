@@ -247,6 +247,15 @@ export default function AsHomePage() {
         </div>
       </section>
 
+      <section className="bt-section" aria-labelledby="as-packs">
+        <h2 id="as-packs">Force Packs</h2>
+        <p>
+          <Link className="bt-button bt-button--secondary" to="/battletech/alpha-strike/packs">
+            Force Packs: the printed cards and ready-made forces
+          </Link>
+        </p>
+      </section>
+
       <section className="bt-section" aria-labelledby="as-aids">
         <h2 id="as-aids">Play aids</h2>
         <p>
