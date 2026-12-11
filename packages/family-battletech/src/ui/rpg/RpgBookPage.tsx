@@ -6,6 +6,7 @@ import { moduleOf } from "../../rpg/engine/registry";
 import CharacterList from "./CharacterList";
 import CharacterToPilot from "./CharacterToPilot";
 import { RPG_HOME } from "./routes";
+import { citeText } from "./steps/common";
 import { useCharacters } from "./useCharacters";
 import "./rpg.scss";
 
@@ -49,6 +50,19 @@ export default function RpgBookPage() {
         </dl>
       </section>
       {module && <CharacterList module={module} characters={characters} />}
+      {module && module.printNotes.length > 0 && (
+        <section className="bt-section" aria-labelledby="rpg-print-notes">
+          <h2 id="rpg-print-notes">Where the book needed a ruling</h2>
+          <p>Where the print is wrong or the books disagree, this is what the builder does.</p>
+          <ul>
+            {module.printNotes.map((note) => (
+              <li key={note.text}>
+                {note.text} <span className="bt-hint">{citeText(note.cite)}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <CharacterToPilot edition={edition.id} characters={module ? characters : undefined} />
     </div>
   );
