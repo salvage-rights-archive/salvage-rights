@@ -84,6 +84,8 @@ const ADDED_SINCE = new Set([
   "autonomous-tactical-analysis-computer-is", "direct-tactical-analysis-control-system-is",
   // The Light Laser of BattleTechnology issue 0101 p. 41, held by rules/battletechnology-designs.test.ts.
   "light-laser-is",
+  // The vehicle equipment of BattleTechnology issues 0202 and 0204 (the Sniper and Viking sheets), held by rules/battletechnology-designs.test.ts.
+  "gunnery-targeting-equipment-is", "loading-equipment-is", "passenger-compartment-is",
 ]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];

@@ -181,10 +181,10 @@ describe("the designs of BattleTechnology magazine", () => {
   it("are offered by a FASA-era book as OFFICIAL and by a current book as Licensed non-canon, each taken as a unit of that edition", async () => {
     const user = userEvent.setup();
     const add = vi.fn<(made: ReadyMadeUnit) => void>();
-    // The Manual (1987) has no list of its own: the magazine's two 1987 designs are all it shows, under their own heading.
+    // The Manual (1987) has no list of its own: the magazine's 1987 designs (two 'Mechs and the Devastator, the only vehicle it can build) are all it shows, under their own heading.
     const manual = render(<ReadyMadeList ruleset={rulesetOf("manual-1987")} editionId="manual-1987" catalog={catalog} onAdd={add} />);
     const rows = within(manual.container).getAllByRole("listitem");
-    expect(rows).toHaveLength(2);
+    expect(rows).toHaveLength(3);
     for (const item of rows) expect(item.textContent, item.textContent ?? "").toContain("OFFICIAL");
     expect(rows[0]?.textContent).toContain("BattleTechnology Issue 0101, p. 41");
     manual.unmount();
@@ -195,5 +195,9 @@ describe("the designs of BattleTechnology magazine", () => {
     await user.click(within(current.container).getByRole("button", { name: "Add FLC-4N Falcon" }));
     const falcon = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([falcon?.editionId, falcon?.rulesLevel, falcon?.official]).toEqual(["total-warfare", "licensed-noncanon", undefined]);
+    // A vehicle is taken as a vehicle: the Viking is a hydrofoil, which Total Warfare builds.
+    await user.click(within(current.container).getByRole("button", { name: "Add Viking" }));
+    const viking = add.mock.calls[1]?.[0] as VehicleRecord | undefined;
+    expect([viking?.editionId, viking?.motive, viking?.rulesLevel, viking?.official]).toEqual(["total-warfare", "hydrofoil", "licensed-noncanon", undefined]);
   });
 });

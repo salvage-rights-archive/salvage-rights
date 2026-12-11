@@ -17,3 +17,13 @@ export const BATTLETECHNOLOGY_ISSUES = [
 
 /** The title an issue is cited under, as the book table (data/editions.ts `BOOKS`) names it. */
 export const battletechnologyBook = (issue: string): string => `BattleTechnology Issue ${issue}`;
+
+/** The vehicle equipment issues 0202 and 0204 print and the vehicle chapters of the older books do not list, as the edition lists name it: [catalog id, printed page, issue]. */
+export const BATTLETECHNOLOGY_VEHICLE_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [
+  ["communications-equipment-is", 37, battletechnologyBook("0204")],
+  ["gunnery-targeting-equipment-is", 35, battletechnologyBook("0204")],
+  ["loading-equipment-is", 35, battletechnologyBook("0204")],
+  ["passenger-compartment-is", 35, battletechnologyBook("0204")],
+];
+/** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
+export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];
