@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { rollDice } from "@salvage-rights/shared";
-import { act, newTable, view } from "./alpha-strike";
+import { act, alphaStrikeTable, newTable, view } from "./alpha-strike";
 import type { AlphaStrikeState, AsTableUnit } from "./alpha-strike";
 
 /** Applies an action the table must accept. */
@@ -164,5 +164,26 @@ describe("the table as a page shows it", () => {
     expect(shown.seats[1]?.lines[1]).toBe("Light Vehicle: ARM 1/3, S 2/2, skill 4");
     expect(shown.log[0]).toMatch(/Blue's Light Vehicle takes 2 damage/);
     expect(JSON.stringify(state).length).toBeLessThan(64 * 1024);
+  });
+});
+
+describe("naming a table a second player has joined", () => {
+  it("puts the two names on the sides and leaves everything played alone", () => {
+    const played = run(start(), 0, "damage", "1:0", 8);
+    const renamed = alphaStrikeTable.rename(played, ["Alice", "Bob"]);
+    expect(renamed.sides.map((side) => side.name)).toEqual(["Alice", "Bob"]);
+    expect(renamed.sides.map((side) => side.units)).toEqual(played.sides.map((side) => side.units));
+    expect(renamed.log).toEqual(played.log);
+    expect(renamed.turn).toBe(played.turn);
+    expect(renamed.active).toBe(played.active);
+    expect(renamed.seed).toBe(played.seed);
+  });
+
+  it("shows the new names, and the unit lines still read the same", () => {
+    const played = run(start(), 0, "damage", "1:0", 8);
+    const renamed = alphaStrikeTable.rename(played, ["Alice", "Bob"]);
+    // The view marks the side whose turn it is, so the moving side's name carries that word.
+    expect(view(renamed, 0).seats.map((seat) => seat.name)).toEqual(["Alice (moving)", "Bob"]);
+    expect(view(renamed, 0).seats.map((seat) => seat.lines)).toEqual(view(played, 0).seats.map((seat) => seat.lines));
   });
 });

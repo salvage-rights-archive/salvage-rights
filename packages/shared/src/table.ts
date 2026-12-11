@@ -74,6 +74,12 @@ export interface TableGame<S extends TableStateBase = TableStateBase> {
   view(state: S, seat: number): TableView;
   /** The next state, or why the action cannot be taken. */
   act(state: S, action: TableActionRequest): TableResult<S>;
+  /**
+   * The same table carrying the two seats' names, so a player who joins late is named on the table without a new
+   * game. Only the names change: the log, the turn and every number stay as they were. A game that does not name
+   * its seats may leave it out.
+   */
+  rename?(state: S, seats: [string, string]): S;
 }
 
 export function isTableGameId(value: unknown): value is TableGameId {

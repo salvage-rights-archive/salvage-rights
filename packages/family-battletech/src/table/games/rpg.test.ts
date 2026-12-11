@@ -186,3 +186,26 @@ describe("the table's log and size", () => {
     expect(size).toBeLessThan(2048);
   });
 });
+
+describe("naming a scene a second player has joined", () => {
+  it("puts the two names on the characters and leaves everything played alone", () => {
+    const played = act(scene(), { seat: 0, id: "check", target: "int", value: 8 });
+    if (typeof played === "string") throw new Error(played);
+    const renamed = rpgTable.rename(played, ["Alice", "Bob"]);
+    expect(renamed.characters.map((character) => character.name)).toEqual(["Alice", "Bob"]);
+    expect(renamed.characters.map((character) => character.condition)).toEqual(played.characters.map((character) => character.condition));
+    expect(renamed.characters.map((character) => character.attributes)).toEqual(played.characters.map((character) => character.attributes));
+    expect(renamed.log).toEqual(played.log);
+    expect(renamed.turn).toBe(played.turn);
+    expect(renamed.active).toBe(played.active);
+    expect(renamed.seed).toBe(played.seed);
+  });
+
+  it("shows the new names, and a marked box still reads the same", () => {
+    const hurt = act(scene(), { seat: 0, id: "damage", target: "0", value: 1 });
+    if (typeof hurt === "string") throw new Error(hurt);
+    const renamed = rpgTable.rename(hurt, ["Alice", "Bob"]);
+    expect(rpgTable.view(renamed, 0).seats.map((seat) => seat.name)).toEqual(["Alice", "Bob"]);
+    expect(rpgTable.view(renamed, 0).seats[0]?.lines).toEqual(rpgTable.view(hurt, 0).seats[0]?.lines);
+  });
+});

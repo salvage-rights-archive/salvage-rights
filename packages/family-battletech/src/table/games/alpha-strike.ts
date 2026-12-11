@@ -284,11 +284,21 @@ export function view(state: AlphaStrikeState, seat: number): TableView {
   };
 }
 
-export const alphaStrikeTable: TableGame<AlphaStrikeState> = {
+/**
+ * The same table with the two sides named. A join calls this, so the players' names appear without a new game:
+ * the units, their armour, their heat, the turn and the log stay as they are.
+ */
+export function rename(state: AlphaStrikeState, seats: [string, string]): AlphaStrikeState {
+  const sides = state.sides.map((side, index) => ({ ...side, name: seats[index] ?? side.name })) as [AsTableSide, AsTableSide];
+  return { ...state, sides };
+}
+
+export const alphaStrikeTable: TableGame<AlphaStrikeState> & { rename: typeof rename } = {
   id: "alpha-strike",
   title: "Alpha Strike",
   blurb: "Two sides of two units: armor, structure, heat and pilots on one shared table.",
   create: newTable,
   view,
   act,
+  rename,
 };

@@ -113,7 +113,7 @@ function actionsFor(state: RpgState, seat: number): TableView["actions"] {
   ];
 }
 
-export const rpgTable: TableGame<RpgState> = {
+export const rpgTable: TableGame<RpgState> & { rename(state: RpgState, seats: [string, string]): RpgState } = {
   id: "mechwarrior-rpg",
   title: "MechWarrior RPG table",
   blurb:
@@ -133,6 +133,17 @@ export const rpgTable: TableGame<RpgState> = {
       turn: 1,
       active: 0,
       characters,
+    };
+  },
+
+  /**
+   * The same scene with each character named for its seat. A join calls this, so the players' names appear without a
+   * new scene: the condition boxes, the characteristics, the turn and the log stay as they are.
+   */
+  rename(state, seats): RpgState {
+    return {
+      ...state,
+      characters: state.characters.map((character, index) => ({ ...character, name: seats[index] ?? character.name })),
     };
   },
 

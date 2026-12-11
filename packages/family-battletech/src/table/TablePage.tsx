@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import { daysLeft } from "@salvage-rights/shared";
 import type { TableActionRequest, TableGameId, TableStateBase } from "@salvage-rights/shared";
-import { createRoom, joinRoom, readRoom, resetRoom, seatStore, sendAction, tableServerName } from "./api";
+import { createRoom, joinRoom, nameRoom, readRoom, resetRoom, seatStore, sendAction, tableServerName } from "./api";
 import type { RoomSnapshot } from "./api";
 import { TABLE_GAMES } from "./games";
 
@@ -121,14 +121,16 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     seatStore.save(result.value.code, result.value.seat, result.value.token);
     setSeated({ code: result.value.code, seat: result.value.seat, token: result.value.token });
     setStatus("You are at the table.");
-    // A table nobody has played yet still carries the name the first player gave the free seat. Both seats are
-    // named now, so the game is made again with the real names. A table that has moved is left alone.
-    const snapshot = await readRoom(result.value.code, result.value.token);
-    if (snapshot.ok && snapshot.value.version === 1) {
+    // Both seats are named now. The game is told the two names, so the table reads "Alice" and "Bob" without a new
+    // game: it is a write like a move, so a move made before the join is kept. If the table moved in the meantime the
+    // write is refused, and the names wait for the next join.
+    const at = { code: result.value.code, seat: result.value.seat, token: result.value.token };
+    const snapshot = await readRoom(at.code, at.token);
+    if (snapshot.ok && game.rename !== undefined) {
       const seats: [string, string] = [snapshot.value.seats[0]?.name ?? "Player 1", player];
-      const named = JSON.parse(JSON.stringify(game.create(seats))) as TableStateBase;
-      await resetRoom(result.value.code, result.value.token, snapshot.value.version, named);
-      await refresh({ code: result.value.code, seat: result.value.seat, token: result.value.token });
+      const renamed = JSON.parse(JSON.stringify(game.rename(snapshot.value.state, seats))) as TableStateBase;
+      const written = await nameRoom(at.code, at.token, snapshot.value.version, renamed);
+      if (written.ok) await refresh(at);
     }
   };
 
