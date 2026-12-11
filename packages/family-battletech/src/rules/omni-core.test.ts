@@ -48,12 +48,14 @@ const toyFamily = (over: Partial<OmniFamily<Toy, ToyChassis>> = {}): OmniFamily<
 });
 
 describe("nextCode", () => {
-  it("takes the first letter no configuration uses", () => {
+  it("takes the first letter no configuration uses (and 1 more checks, each labelled in the body)", () => {
+    // takes the first letter no configuration uses
     expect(nextCode([{ code: "Prime" }, { code: "A" }, { code: "B" }])).toBe("C");
-  });
-  it("names a code past Z from the source code", () => {
-    const all = Array.from({ length: 26 }, (_, i) => ({ code: String.fromCharCode(65 + i) }));
-    expect(nextCode(all, "Q")).toBe("Q 2");
+    // names a code past Z from the source code
+    {
+      const all = Array.from({ length: 26 }, (_, i) => ({ code: String.fromCharCode(65 + i) }));
+      expect(nextCode(all, "Q")).toBe("Q 2");
+    }
   });
 });
 
@@ -67,51 +69,60 @@ describe("deleteConfiguration", () => {
 
 describe("applyEditToDoc", () => {
   const edited = { id: "e", editionId: DEFAULT_EDITION, tons: 20, weight: 12 };
-  it("sends an edit made on the base to applyBaseEdit alone", () => {
-    const applyBaseEdit = vi.fn((chassis: ToyChassis) => chassis);
-    const applyConfigurationEdit = vi.fn<OmniFamily<Toy, ToyChassis>["applyConfigurationEdit"]>((chassis) => chassis);
-    applyEditToDoc(toyFamily({ applyBaseEdit, applyConfigurationEdit }), chassisOf(10, { Prime: [], A: [1] }), BASE, () => edited, catalog);
-    expect(applyBaseEdit).toHaveBeenCalledTimes(1);
-    expect(applyConfigurationEdit).not.toHaveBeenCalled();
-  });
-  it("sends an edit made on a configuration to applyConfigurationEdit alone", () => {
-    const applyBaseEdit = vi.fn((chassis: ToyChassis) => chassis);
-    const applyConfigurationEdit = vi.fn<OmniFamily<Toy, ToyChassis>["applyConfigurationEdit"]>((chassis) => chassis);
-    applyEditToDoc(toyFamily({ applyBaseEdit, applyConfigurationEdit }), chassisOf(10, { Prime: [], A: [1] }), "A", () => edited, catalog);
-    expect(applyConfigurationEdit).toHaveBeenCalledTimes(1);
-    expect(applyConfigurationEdit.mock.calls[0]?.[1]).toBe("A");
-    expect(applyBaseEdit).not.toHaveBeenCalled();
-  });
-  it("applies the change to a plain record as it is", () => {
-    const plain: Toy = { id: "p", editionId: DEFAULT_EDITION, tons: 20, weight: 1 };
-    expect(applyEditToDoc(toyFamily(), plain, "", (r) => ({ ...r, weight: 2 }), catalog)).toEqual({ ...plain, weight: 2 });
+  it("sends an edit made on the base to applyBaseEdit alone (and 2 more checks, each labelled in the body)", () => {
+    // sends an edit made on the base to applyBaseEdit alone
+    {
+      const applyBaseEdit = vi.fn((chassis: ToyChassis) => chassis);
+      const applyConfigurationEdit = vi.fn<OmniFamily<Toy, ToyChassis>["applyConfigurationEdit"]>((chassis) => chassis);
+      applyEditToDoc(toyFamily({ applyBaseEdit, applyConfigurationEdit }), chassisOf(10, { Prime: [], A: [1] }), BASE, () => edited, catalog);
+      expect(applyBaseEdit).toHaveBeenCalledTimes(1);
+      expect(applyConfigurationEdit).not.toHaveBeenCalled();
+    }
+    // sends an edit made on a configuration to applyConfigurationEdit alone
+    {
+      const applyBaseEdit = vi.fn((chassis: ToyChassis) => chassis);
+      const applyConfigurationEdit = vi.fn<OmniFamily<Toy, ToyChassis>["applyConfigurationEdit"]>((chassis) => chassis);
+      applyEditToDoc(toyFamily({ applyBaseEdit, applyConfigurationEdit }), chassisOf(10, { Prime: [], A: [1] }), "A", () => edited, catalog);
+      expect(applyConfigurationEdit).toHaveBeenCalledTimes(1);
+      expect(applyConfigurationEdit.mock.calls[0]?.[1]).toBe("A");
+      expect(applyBaseEdit).not.toHaveBeenCalled();
+    }
+    // applies the change to a plain record as it is
+    {
+      const plain: Toy = { id: "p", editionId: DEFAULT_EDITION, tons: 20, weight: 1 };
+      expect(applyEditToDoc(toyFamily(), plain, "", (r) => ({ ...r, weight: 2 }), catalog)).toEqual({ ...plain, weight: 2 });
+    }
   });
 });
 
 describe("copyChassisToEdition", () => {
   const source = { ...chassisOf(10, { Prime: [], A: [1] }), official: {} as never };
   source.configurations.forEach((c) => void (c.official = {} as never));
-  it("gives a new id, the name with (copy) and no OFFICIAL mark", () => {
-    const { chassis } = copyChassisToEdition(toyFamily(), source, DEFAULT_EDITION, catalog, () => "fresh");
-    expect(chassis.id).toBe("fresh");
-    expect(chassis.name.chassis).toBe("Toy (copy)");
-    expect(chassis.official).toBeUndefined();
-    expect(chassis.configurations.every((c) => c.official === undefined)).toBe(true);
-    expect(source.official).toBeDefined();
-  });
-  it("says what the base and every configuration lack once", () => {
+  it("gives a new id, the name with (copy) and no OFFICIAL mark (and 1 more checks, each labelled in the body)", () => {
+    // gives a new id, the name with (copy) and no OFFICIAL mark
+    {
+      const { chassis } = copyChassisToEdition(toyFamily(), source, DEFAULT_EDITION, catalog, () => "fresh");
+      expect(chassis.id).toBe("fresh");
+      expect(chassis.name.chassis).toBe("Toy (copy)");
+      expect(chassis.official).toBeUndefined();
+      expect(chassis.configurations.every((c) => c.official === undefined)).toBe(true);
+      expect(source.official).toBeDefined();
+    }
+    // says what the base and every configuration lack once
     expect(copyChassisToEdition(toyFamily(), source, DEFAULT_EDITION, catalog, () => "fresh").lacks).toEqual(["x"]);
   });
 });
 
 describe("omniLinkOf", () => {
-  it("reads nothing from an empty object", () => {
+  it("reads nothing from an empty object (and 1 more checks, each labelled in the body)", () => {
+    // reads nothing from an empty object
     expect(omniLinkOf({})).toBeUndefined();
     expect(omniLinkOf(undefined)).toBeUndefined();
-  });
-  it("returns a full link", () => {
-    const link = { chassisId: "c", configurationId: "p", code: "Prime", baseMountIds: ["a"], baseHeatSinks: 10 };
-    expect(omniLinkOf(link)).toEqual(link);
+    // returns a full link
+    {
+      const link = { chassisId: "c", configurationId: "p", code: "Prime", baseMountIds: ["a"], baseHeatSinks: 10 };
+      expect(omniLinkOf(link)).toEqual(link);
+    }
   });
 });
 

@@ -103,53 +103,56 @@ describe("layout", () => {
     expect(l.slots.LA).toHaveLength(12);
   });
 
-  it("lists mounts that take slots but have no slot as unplaced, and not zero-slot items", () => {
-    const facts: FactsOf = (m, r) => (m.id === "zero" ? { tons: 0, slots: 0 } : factsOf(m, r));
-    const record = bipedRecord({
-      mounts: [mount("loose", "ac-10", null, null), mount("zero", "ac-10", null, null), mount("unknown", null, null, null)],
-    });
-    expect(layout(record, facts).unplaced.map((m) => m.id)).toEqual(["loose", "unknown"]);
-  });
-
-  it("counts the slots a structure type needs and the part mounts present", () => {
-    const part = (id: string, slot: number) => ({ ...mount(id, null, "LT", slot), part: "structure" as const });
-    const record = chassis({ structure: "endo-steel" }, { mounts: [part("e1", 3), part("e2", 4), part("e3", 5)] });
-    const l = layout(record, factsOf);
-    expect(l.partSlots).toContainEqual({ part: "structure", needed: 14, present: 3 });
-    expect(l.partSlots).toContainEqual({ part: "armor", needed: 0, present: 0 });
-    expect(l.slots.LT?.[3]).toMatchObject({ kind: "mount", mountId: "e1" });
-  });
-
-  it("frees the hand slot, or the lower arm and hand slots, of an arm that lacks them, and nothing else", () => {
-    const arm = (arms: MechRecord["arms"]) => labels(layout(bipedRecord({ mounts: [], arms }), factsOf), "LA").slice(0, 5);
-    expect(arm(undefined)).toEqual(["Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "Hand Actuator", ""]);
-    expect(arm({ LA: { lowerArm: true, hand: false } })).toEqual(["Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "", ""]);
-    // No lower arm takes the hand with it, whatever `hand` says; the other arm is untouched.
-    const bare = layout(bipedRecord({ mounts: [], arms: { LA: { lowerArm: false, hand: true } } }), factsOf);
-    expect(labels(bare, "LA").slice(0, 4)).toEqual(["Shoulder", "Upper Arm Actuator", "", ""]);
-    expect(labels(bare, "RA")[3]).toBe("Hand Actuator");
-    expect(weights(bipedRecord({ arms: { LA: { lowerArm: false, hand: false } } }), factsOf).total).toBe(40);
-  });
-
-  it("lays a tripod out as a biped with a center leg of six slots and the leg's four actuators, the head as on any 'Mech", () => {
-    const l = layout(tripodRecord(), factsOf);
-    expect(l.locations).toEqual(["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL", "CL"]);
-    expect(l.slots.CL).toHaveLength(6);
-    expect(labels(l, "CL").slice(0, 5)).toEqual(["Hip", "Upper Leg Actuator", "Lower Leg Actuator", "Foot Actuator", "jj-4"]);
-    expect(labels(l, "HD")).toEqual(labels(layout(bipedRecord(), factsOf), "HD"));
-    expect(l.conflicts).toEqual([]);
-  });
-
-  it("does not throw for an unknown configuration or unknown chassis keys", () => {
-    const l = layout(bipedRecord({ configuration: "hexapod" }), factsOf);
-    expect(l).toMatchObject({ supported: false, locations: [], slots: {} });
-    const odd = chassis({ engine: { type: "quantum", rating: 7 }, gyro: "?", cockpit: "?", structure: "?", armorType: "?" }, { tons: 77 });
-    expect(() => [layout(odd, factsOf), weights(odd, factsOf), structurePoints(odd), maxArmor(odd), walkMP(odd)]).not.toThrow();
-    const w = weights(odd, factsOf);
-    expect(w.lines.slice(0, 6).map((x) => x.tons)).toEqual([null, null, null, null, 0, null]);
-    expect(w.total).toBeNull();
-    expect(structurePoints(odd)).toEqual({});
-    expect(maxArmor(odd)).toEqual({});
+  it("lists mounts that take slots but have no slot as unplaced, and not zero-slot items (and 4 more checks, each labelled in the body)", () => {
+    // lists mounts that take slots but have no slot as unplaced, and not zero-slot items
+    {
+      const facts: FactsOf = (m, r) => (m.id === "zero" ? { tons: 0, slots: 0 } : factsOf(m, r));
+      const record = bipedRecord({
+        mounts: [mount("loose", "ac-10", null, null), mount("zero", "ac-10", null, null), mount("unknown", null, null, null)],
+      });
+      expect(layout(record, facts).unplaced.map((m) => m.id)).toEqual(["loose", "unknown"]);
+    }
+    // counts the slots a structure type needs and the part mounts present
+    {
+      const part = (id: string, slot: number) => ({ ...mount(id, null, "LT", slot), part: "structure" as const });
+      const record = chassis({ structure: "endo-steel" }, { mounts: [part("e1", 3), part("e2", 4), part("e3", 5)] });
+      const l = layout(record, factsOf);
+      expect(l.partSlots).toContainEqual({ part: "structure", needed: 14, present: 3 });
+      expect(l.partSlots).toContainEqual({ part: "armor", needed: 0, present: 0 });
+      expect(l.slots.LT?.[3]).toMatchObject({ kind: "mount", mountId: "e1" });
+    }
+    // frees the hand slot, or the lower arm and hand slots, of an arm that lacks them, and nothing else
+    {
+      const arm = (arms: MechRecord["arms"]) => labels(layout(bipedRecord({ mounts: [], arms }), factsOf), "LA").slice(0, 5);
+      expect(arm(undefined)).toEqual(["Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "Hand Actuator", ""]);
+      expect(arm({ LA: { lowerArm: true, hand: false } })).toEqual(["Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "", ""]);
+      // No lower arm takes the hand with it, whatever `hand` says; the other arm is untouched.
+      const bare = layout(bipedRecord({ mounts: [], arms: { LA: { lowerArm: false, hand: true } } }), factsOf);
+      expect(labels(bare, "LA").slice(0, 4)).toEqual(["Shoulder", "Upper Arm Actuator", "", ""]);
+      expect(labels(bare, "RA")[3]).toBe("Hand Actuator");
+      expect(weights(bipedRecord({ arms: { LA: { lowerArm: false, hand: false } } }), factsOf).total).toBe(40);
+    }
+    // lays a tripod out as a biped with a center leg of six slots and the leg's four actuators, the head as on any 'Mech
+    {
+      const l = layout(tripodRecord(), factsOf);
+      expect(l.locations).toEqual(["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL", "CL"]);
+      expect(l.slots.CL).toHaveLength(6);
+      expect(labels(l, "CL").slice(0, 5)).toEqual(["Hip", "Upper Leg Actuator", "Lower Leg Actuator", "Foot Actuator", "jj-4"]);
+      expect(labels(l, "HD")).toEqual(labels(layout(bipedRecord(), factsOf), "HD"));
+      expect(l.conflicts).toEqual([]);
+    }
+    // does not throw for an unknown configuration or unknown chassis keys
+    {
+      const l = layout(bipedRecord({ configuration: "hexapod" }), factsOf);
+      expect(l).toMatchObject({ supported: false, locations: [], slots: {} });
+      const odd = chassis({ engine: { type: "quantum", rating: 7 }, gyro: "?", cockpit: "?", structure: "?", armorType: "?" }, { tons: 77 });
+      expect(() => [layout(odd, factsOf), weights(odd, factsOf), structurePoints(odd), maxArmor(odd), walkMP(odd)]).not.toThrow();
+      const w = weights(odd, factsOf);
+      expect(w.lines.slice(0, 6).map((x) => x.tons)).toEqual([null, null, null, null, 0, null]);
+      expect(w.total).toBeNull();
+      expect(structurePoints(odd)).toEqual({});
+      expect(maxArmor(odd)).toEqual({});
+    }
   });
 });
 
@@ -221,51 +224,52 @@ describe("structure points, armor limits and speed", () => {
     expect(structureTons(type, tons, configuration)).toBe(expected);
   });
 
-  it("works out walking MP as rating over tonnage, null when it is not a whole number", () => {
+  it("works out walking MP as rating over tonnage, null when it is not a whole number (and 2 more checks, each labelled in the body)", () => {
+    // works out walking MP as rating over tonnage, null when it is not a whole number
     expect(walkMP(bipedRecord())).toBe(4);
     expect(walkMP(chassis({ engine: { type: "standard", rating: 200 } }, { tons: 60 }))).toBeNull();
     expect(walkMP(bipedRecord({ tons: 0 }))).toBeNull();
-  });
-
-  it("starts a new design bare: engine sized for the walk, ten heat sinks, zero armor in each location of its configuration", () => {
-    const options = { chassis: "Digger", model: "", tons: 55, walk: 5, techBase: "clan", year: null } as const;
-    const biped = newRecord({ ...options, configuration: "biped" }, "total-warfare", "new-1");
-    expect(biped.chassis.engine).toEqual({ type: "standard", rating: 275 });
-    expect(walkMP(biped)).toBe(5);
-    expect(biped.chassis.heatSinks).toEqual({ type: "single", count: 10 });
-    expect(biped.armor).toEqual({
-      HD: { front: 0 }, CT: { front: 0, rear: 0 }, LT: { front: 0, rear: 0 }, RT: { front: 0, rear: 0 },
-      LA: { front: 0 }, RA: { front: 0 }, LL: { front: 0 }, RL: { front: 0 },
-    });
-    expect([biped.source, biped.techBase, biped.editionId]).toEqual([undefined, "clan", "total-warfare"]);
-    // A 275 engine holds eleven sinks, so none wait; a 200 holds eight, so two wait unplaced.
-    expect(biped.mounts).toEqual([]);
-    const slow = newRecord({ ...options, tons: 50, walk: 4, techBase: "inner-sphere", configuration: "biped" }, "total-warfare", "new-3");
-    expect(slow.mounts.map((m) => [m.equipmentId, m.location, m.slot])).toEqual([
-      ["heat-sink-is", null, null],
-      ["heat-sink-is", null, null],
-    ]);
-    expect(Object.keys(newRecord({ ...options, configuration: "quad" }, "total-warfare", "new-2").armor)).toEqual(
-      ["HD", "CT", "LT", "RT", "FLL", "FRL", "RLL", "RRL"],
-    );
-    // A tripod starts with its own cockpit and a center leg.
-    const tripod = newRecord({ ...options, configuration: "tripod" }, "total-warfare", "new-4");
-    expect(Object.keys(tripod.armor)).toEqual(["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL", "CL"]);
-    expect(tripod.chassis.cockpit).toBe("tripod");
-  });
-
-  it("edits a copy and leaves the original and its nested parts alone", () => {
-    const original = bipedRecord();
-    const snapshot = structuredClone(original);
-    const next = editRecord(original, (draft) => {
-      draft.chassis.engine.rating = 250;
-      draft.mounts.push(mount("new", "medium-laser", "HD", 3));
-      draft.armor.HD = { front: 1 };
-    });
-    expect(next).not.toBe(original);
-    expect(next.chassis.engine.rating).toBe(250);
-    expect(next.mounts).toHaveLength(original.mounts.length + 1);
-    expect(original).toEqual(snapshot);
+    // starts a new design bare: engine sized for the walk, ten heat sinks, zero armor in each location of its configuration
+    {
+      const options = { chassis: "Digger", model: "", tons: 55, walk: 5, techBase: "clan", year: null } as const;
+      const biped = newRecord({ ...options, configuration: "biped" }, "total-warfare", "new-1");
+      expect(biped.chassis.engine).toEqual({ type: "standard", rating: 275 });
+      expect(walkMP(biped)).toBe(5);
+      expect(biped.chassis.heatSinks).toEqual({ type: "single", count: 10 });
+      expect(biped.armor).toEqual({
+        HD: { front: 0 }, CT: { front: 0, rear: 0 }, LT: { front: 0, rear: 0 }, RT: { front: 0, rear: 0 },
+        LA: { front: 0 }, RA: { front: 0 }, LL: { front: 0 }, RL: { front: 0 },
+      });
+      expect([biped.source, biped.techBase, biped.editionId]).toEqual([undefined, "clan", "total-warfare"]);
+      // A 275 engine holds eleven sinks, so none wait; a 200 holds eight, so two wait unplaced.
+      expect(biped.mounts).toEqual([]);
+      const slow = newRecord({ ...options, tons: 50, walk: 4, techBase: "inner-sphere", configuration: "biped" }, "total-warfare", "new-3");
+      expect(slow.mounts.map((m) => [m.equipmentId, m.location, m.slot])).toEqual([
+        ["heat-sink-is", null, null],
+        ["heat-sink-is", null, null],
+      ]);
+      expect(Object.keys(newRecord({ ...options, configuration: "quad" }, "total-warfare", "new-2").armor)).toEqual(
+        ["HD", "CT", "LT", "RT", "FLL", "FRL", "RLL", "RRL"],
+      );
+      // A tripod starts with its own cockpit and a center leg.
+      const tripod = newRecord({ ...options, configuration: "tripod" }, "total-warfare", "new-4");
+      expect(Object.keys(tripod.armor)).toEqual(["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL", "CL"]);
+      expect(tripod.chassis.cockpit).toBe("tripod");
+    }
+    // edits a copy and leaves the original and its nested parts alone
+    {
+      const original = bipedRecord();
+      const snapshot = structuredClone(original);
+      const next = editRecord(original, (draft) => {
+        draft.chassis.engine.rating = 250;
+        draft.mounts.push(mount("new", "medium-laser", "HD", 3));
+        draft.armor.HD = { front: 1 };
+      });
+      expect(next).not.toBe(original);
+      expect(next.chassis.engine.rating).toBe(250);
+      expect(next.mounts).toHaveLength(original.mounts.length + 1);
+      expect(original).toEqual(snapshot);
+    }
   });
 });
 
@@ -302,17 +306,18 @@ describe("a mount the catalog does not know", () => {
 describe("arm actuator settings", () => {
   const arms = { LA: { lowerArm: false, hand: false } };
 
-  it("are dropped when the configuration changes to a body without arms, and kept for a body with them", () => {
-    const to = (configuration: string) =>
-      editRecord(bipedRecord({ arms }), (d) => {
-        setConfiguration(d, configuration);
-      });
-    expect(to("quad").configuration).toBe("quad");
-    expect(to("quad").arms).toBeUndefined();
-    expect(to("tripod").arms).toEqual(arms);
-  });
-
-  it("are ignored when a record already saved with them has no arms", () => {
+  it("are dropped when the configuration changes to a body without arms, and kept for a body with them (and 1 more checks, each labelled in the body)", () => {
+    // are dropped when the configuration changes to a body without arms, and kept for a body with them
+    {
+      const to = (configuration: string) =>
+        editRecord(bipedRecord({ arms }), (d) => {
+          setConfiguration(d, configuration);
+        });
+      expect(to("quad").configuration).toBe("quad");
+      expect(to("quad").arms).toBeUndefined();
+      expect(to("tripod").arms).toEqual(arms);
+    }
+    // are ignored when a record already saved with them has no arms
     expect(armsOf(quadRecord({ arms }))).toBeUndefined();
     expect(armsOf(lamRecord({ arms }))).toEqual(arms);
     expect(armsOf(bipedRecord({ configuration: "hexapod", arms }))).toEqual(arms); // a body we do not know: nothing is dropped
@@ -324,35 +329,34 @@ describe("armor allocation (our own helper, after TechManual pp.54-55)", () => {
   const total = (armor: MechRecord["armor"]) => Object.values(armor).reduce((sum, a) => sum + (a ? a.front + (a.rear ?? 0) : 0), 0);
   const at = (armor: MechRecord["armor"], loc: LocationCode) => (armor[loc]?.front ?? 0) + (armor[loc]?.rear ?? 0);
 
-  it("never passes a location's maximum and gives the points asked for, or every maximum when they are too many", () => {
-    const record = bipedRecord();
-    const max = maxArmor(record);
-    for (const points of [0, 1, 50, 100, 169, 500]) {
-      const armor = allocateArmor(record, points);
-      expect(total(armor)).toBe(Math.min(points, 169));
-      for (const [loc, cap] of Object.entries(max) as [LocationCode, number][]) expect(at(armor, loc)).toBeLessThanOrEqual(cap);
+  it("never passes a location's maximum and gives the points asked for, or every maximum when they are too many (and 3 more checks, each labelled in the body)", () => {
+    // never passes a location's maximum and gives the points asked for, or every maximum when they are too many
+    {
+      const record = bipedRecord();
+      const max = maxArmor(record);
+      for (const points of [0, 1, 50, 100, 169, 500]) {
+        const armor = allocateArmor(record, points);
+        expect(total(armor)).toBe(Math.min(points, 169));
+        for (const [loc, cap] of Object.entries(max) as [LocationCode, number][]) expect(at(armor, loc)).toBeLessThanOrEqual(cap);
+      }
     }
-  });
-
-  it("puts the head at 9, splits torsos 3 to 1 and gives the leftover to the center torso, then the side torsos", () => {
-    // 91 points for the rest, in proportion to 32, 24, 24, 16, 16, 24, 24: 18, 13, 13, 9, 9, 13, 13 and 3 over.
-    const armor = allocateArmor(bipedRecord(), 100);
-    expect(armor.HD).toEqual({ front: 9 });
-    expect(armor.CT).toEqual({ front: 14, rear: 5 });
-    expect(armor.LT).toEqual({ front: 11, rear: 3 });
-    expect(armor.RT).toEqual({ front: 11, rear: 3 });
-    expect([armor.LA, armor.RA, armor.LL, armor.RL]).toEqual([{ front: 9 }, { front: 9 }, { front: 13 }, { front: 13 }]);
-  });
-
-  it("fills every location to its maximum for the maximum total, a quad's legs to their own", () => {
+    // puts the head at 9, splits torsos 3 to 1 and gives the leftover to the center torso, then the side torsos
+    {
+      // 91 points for the rest, in proportion to 32, 24, 24, 16, 16, 24, 24: 18, 13, 13, 9, 9, 13, 13 and 3 over.
+      const armor = allocateArmor(bipedRecord(), 100);
+      expect(armor.HD).toEqual({ front: 9 });
+      expect(armor.CT).toEqual({ front: 14, rear: 5 });
+      expect(armor.LT).toEqual({ front: 11, rear: 3 });
+      expect(armor.RT).toEqual({ front: 11, rear: 3 });
+      expect([armor.LA, armor.RA, armor.LL, armor.RL]).toEqual([{ front: 9 }, { front: 9 }, { front: 13 }, { front: 13 }]);
+    }
+    // fills every location to its maximum for the maximum total, a quad's legs to their own
     for (const record of [bipedRecord(), quadRecord()]) {
       const armor = allocateArmor(record, Number.MAX_SAFE_INTEGER);
       for (const [loc, cap] of Object.entries(maxArmor(record)) as [LocationCode, number][]) expect(at(armor, loc)).toBe(cap);
     }
     expect(at(allocateArmor(quadRecord(), 9999), "FLL")).toBe(28);
-  });
-
-  it("turns tons into points by the armor type's points per ton", () => {
+    // turns tons into points by the armor type's points per ton
     expect(armorPointsForTons(bipedRecord(), 14)).toBe(224);
     // The TechManual example: 13.5 tons of Clan ferro-fibrous armor is 259 points.
     expect(armorPointsForTons(chassis({ armorType: "ferro-fibrous-clan" }), 13.5)).toBe(259);
