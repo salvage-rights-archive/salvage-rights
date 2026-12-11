@@ -14,7 +14,8 @@ import { loadCatalog } from "./catalog";
 import { isPrintCorrection } from "../data/print-correction";
 
 const catalog = await loadCatalog();
-const SHEETS = AERO_READY_MADE.filter((spec) => spec.book === AT2RS_BOOK);
+// Tranche 1 only: the later tranches are held to their sheets in aero-record-sheets-2.test.ts.
+const SHEETS = AERO_READY_MADE.filter((spec) => spec.book === AT2RS_BOOK && spec.source === "TRO 3025");
 const nameOf = (spec: { model: string; chassis: string }) => `${spec.model} ${spec.chassis}`.trim();
 const record = (model: string): AeroRecord => {
   const spec = SHEETS.find((one) => nameOf(one) === model || one.model === model);
@@ -145,7 +146,7 @@ describe("the fighters, one by one, against what each sheet prints", () => {
     const slips = aeroReadyMadeList("aerotech2").find((row) => row.name === "TR-11 Transit")?.slips ?? [];
     expect(slips.join(" ")).toMatch(/four tons.*undetermined/);
     expect(slips.some(isPrintCorrection)).toBe(false);
-    const slipped = aeroReadyMadeList("aerotech2").filter((row) => row.slips !== undefined);
+    const slipped = aeroReadyMadeList("aerotech2").filter((row) => row.slips !== undefined && SHEETS.some((spec) => nameOf(spec) === row.name));
     expect(slipped.map((row) => row.name)).toEqual(["Boomerang Spotter Plane", "TR-11 Transit", "Leopard (Obsolete Version)", "Leopard CV (Obsolete Version)", "Union (Obsolete Version)", "Overlord (Obsolete Version)"]);
   });
 });
