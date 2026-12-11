@@ -251,11 +251,20 @@ function view(state: SuccessionState, seat: number): TableView {
   };
 }
 
-export const successionTable: TableGame<SuccessionState> = {
+/**
+ * The same war with the two seats named. A join calls this, so the players' names appear without a new game: the
+ * Houses, the worlds, the resource points, the turn and the log stay as they are.
+ */
+export function rename(state: SuccessionState, seats: [string, string]): SuccessionState {
+  return { ...state, seats };
+}
+
+export const successionTable: TableGame<SuccessionState> & { rename: typeof rename } = {
   id: "succession-wars",
   title: "Succession Wars",
   blurb: "Two Great Houses fight for the worlds of the Inner Sphere, one border at a time.",
   create,
   view,
   act,
+  rename,
 };

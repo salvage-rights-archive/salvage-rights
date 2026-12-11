@@ -204,3 +204,24 @@ describe("the end of the war", () => {
     expect(JSON.stringify(newTable()).length).toBeLessThan(64 * 1024);
   });
 });
+
+describe("naming a war a second player has joined", () => {
+  it("puts the two names on the seats and leaves the war alone", () => {
+    const state = stateOf(attack(newTable(seedWhere(true)), "benjamin"));
+    const renamed = successionTable.rename(state, ["Alice", "Bob"]);
+    expect(renamed.seats).toEqual(["Alice", "Bob"]);
+    expect(renamed.worlds).toEqual(state.worlds);
+    expect(renamed.points).toEqual(state.points);
+    expect(renamed.log).toEqual(state.log);
+    expect(renamed.turn).toBe(state.turn);
+    expect(renamed.active).toBe(state.active);
+    expect(renamed.winner).toBe(state.winner);
+  });
+
+  it("keeps the House names, which belong to the game and not to the players", () => {
+    const state = newTable();
+    const renamed = successionTable.rename(state, ["Alice", "Bob"]);
+    expect(successionTable.view(renamed, 0).seats[0]?.lines.join(" ")).toContain("Federated Suns");
+    expect(successionTable.view(renamed, 0).seats[0]?.lines).toEqual(successionTable.view(state, 0).seats[0]?.lines);
+  });
+});

@@ -346,11 +346,23 @@ export function view(state: ClassicState, seat: number): TableView {
   return table;
 }
 
-export const classicTable: TableGame<ClassicState> = {
+/**
+ * The same table with the two seats named. The second player joining calls this, so both names appear without a new
+ * game: the 'Mechs, their damage, their heat, the turn and the log are left as they are.
+ */
+export function rename(state: ClassicState, seats: [string, string]): ClassicState {
+  return {
+    ...state,
+    sides: state.sides.map((side, index) => ({ ...side, name: seats[index] ?? side.name })),
+  };
+}
+
+export const classicTable: TableGame<ClassicState> & { rename: typeof rename } = {
   id: "classic",
   title: "Classic BattleTech",
   blurb: "Two 'Mechs a side, with armour, structure, heat and movement on one shared table.",
   create,
   view,
   act,
+  rename,
 };

@@ -13,6 +13,8 @@ export interface TableRuntime {
   title: string;
   blurb: string;
   create(seats: [string, string]): TableStateBase;
+  /** The same table with the two seats named, for a player who has just joined. */
+  rename(state: TableStateBase, seats: [string, string]): TableStateBase;
   view(state: TableStateBase, seat: number): TableView;
   act(state: TableStateBase, action: TableActionRequest): TableResult<TableStateBase>;
 }
@@ -22,6 +24,7 @@ const classic: TableRuntime = {
   title: classicTable.title,
   blurb: classicTable.blurb,
   create: (seats) => classicTable.create(seats),
+  rename: (state, seats) => classicTable.rename(state as ClassicState, seats),
   view: (state, seat) => classicTable.view(state as ClassicState, seat),
   act: (state, action) => classicTable.act(state as ClassicState, action),
 };
@@ -31,6 +34,7 @@ const alphaStrike: TableRuntime = {
   title: alphaStrikeTable.title,
   blurb: alphaStrikeTable.blurb,
   create: (seats) => alphaStrikeTable.create(seats),
+  rename: (state, seats) => alphaStrikeTable.rename(state as unknown as AlphaStrikeState, seats),
   view: (state, seat) => alphaStrikeTable.view(state as unknown as AlphaStrikeState, seat),
   act: (state, action) => alphaStrikeTable.act(state as unknown as AlphaStrikeState, action),
 };
@@ -40,6 +44,7 @@ const rpg: TableRuntime = {
   title: rpgTable.title,
   blurb: rpgTable.blurb,
   create: (seats) => rpgTable.create(seats),
+  rename: (state, seats) => rpgTable.rename(state as unknown as RpgState, seats),
   view: (state, seat) => rpgTable.view(state as unknown as RpgState, seat),
   act: (state, action) => rpgTable.act(state as unknown as RpgState, action),
 };
@@ -49,6 +54,7 @@ const succession: TableRuntime = {
   title: successionTable.title,
   blurb: successionTable.blurb,
   create: (seats) => successionTable.create(seats),
+  rename: (state, seats) => successionTable.rename(state as unknown as SuccessionState, seats),
   view: (state, seat) => successionTable.view(state as unknown as SuccessionState, seat),
   act: (state, action) => successionTable.act(state as unknown as SuccessionState, action),
 };

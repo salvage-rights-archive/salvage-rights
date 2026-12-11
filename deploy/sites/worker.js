@@ -361,6 +361,9 @@ async function api(request, env, url) {
   if (url.pathname === "/api/table/state" && request.method === "GET") return readTable(env, url);
   if (url.pathname === "/api/table/action" && request.method === "POST") return act(env, request, false);
   if (url.pathname === "/api/table/reset" && request.method === "POST") return act(env, request, true);
+  // A seat's name is written into the table the same way a move is: checked against the version the device read,
+  // so a join that arrives after play has started cannot wipe a move.
+  if (url.pathname === "/api/table/name" && request.method === "POST") return act(env, request, true);
   return fail("There is no such address.", 404);
 }
 
