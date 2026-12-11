@@ -10,7 +10,8 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.setViewportSize({ width: 320, height: 900 });
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
-  await expect(page.locator(".bt-ready")).toHaveCount(0);
+  // The current rules, chosen at first, list only the magazine's four.
+  await expect(page.locator(".bt-ready").getByRole("listitem")).toHaveCount(4);
 
   const form = page.getByRole("form", { name: "Build a new unit" });
   await form.getByLabel("Edition").selectOption("aerotech-1986");
@@ -37,7 +38,7 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2-revised");
-  await expect(ready.getByRole("listitem")).toHaveCount(2);
+  await expect(ready.getByRole("listitem")).toHaveCount(6);
   await expect(ready.getByRole("button", { name: "Add Eagle" })).toHaveCount(0);
   await ready.getByRole("button", { name: "Add EST-R3 Eisensturm" }).click();
   await expect(page.getByRole("status")).toHaveText("Added Eisensturm EST-R3 to your AeroTech units.");
@@ -45,11 +46,11 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await revised.getByRole("link", { name: "Record sheet of Eisensturm EST-R3" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: "Eisensturm EST-R3 record sheet" })).toBeVisible();
 
-  // AeroTech 2 lists its own Eisensturm and, under a heading that names the readout, the Record Sheets designs taken so far (the Boomerang, 38 fighters and 4 DropShips of TRO 3025, then 14 more).
+  // AeroTech 2 lists its own Eisensturm and, under a heading that names the readout, the Record Sheets designs taken so far (the Boomerang, 38 fighters and 4 DropShips of TRO 3025, then 14 more, and four from BattleTechnology).
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2");
-  await expect(ready.getByRole("listitem")).toHaveCount(58);
+  await expect(ready.getByRole("listitem")).toHaveCount(62);
   await expect(ready.getByRole("region", { name: "Record Sheets, from TRO 3025: Fighters" }).getByRole("listitem")).toHaveCount(38);
   await expect(ready.getByRole("listitem").filter({ hasText: "SYD Z1 Seydlitz, p. 18, OFFICIAL" })).toBeVisible();
   await expect(ready.getByRole("listitem").filter({ hasText: "TR-11 Transit" })).toContainText("Kept as printed");
@@ -59,11 +60,29 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await second.getByRole("link", { name: "Record sheet of Seydlitz SYD Z1" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: "Seydlitz SYD Z1 record sheet" })).toBeVisible();
 
-  // The current rules list none.
+  // The current rules list only BattleTechnology's four, Licensed non-canon and none OFFICIAL; one is taken, opened in the editor, and both pages are scanned in each theme.
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await expect(form.getByLabel("Edition")).toHaveValue("tw-tm-so");
-  await expect(page.locator(".bt-ready")).toHaveCount(0);
+  await expect(ready.getByRole("listitem")).toHaveCount(4);
+  await expect(ready.getByRole("listitem").filter({ hasText: "Licensed non-canon here, not OFFICIAL" })).toHaveCount(4);
+  await expect(ready.getByRole("listitem").filter({ hasText: /^OFFICIAL/ })).toHaveCount(0);
+  await ready.getByRole("button", { name: /^Add CBR-6S/ }).click();
+  await expect(page.getByRole("status")).toContainText("Added");
+  const editorLink = page.getByRole("link", { name: /^Open .*Cerberus/ });
+  await expect(editorLink).toBeVisible();
+  const editorHref = (await editorLink.getAttribute("href")) ?? "";
+  for (const theme of ["Light", "Dark"] as const) {
+    await page.goto(`${DEV}/settings`);
+    await page.getByRole("radio", { name: theme }).check();
+    await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
+    for (const path of [HOME, `${DEV}${editorHref.replace(/^\/salvage-rights/, "")}`]) {
+      await page.goto(path);
+      await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+      const results = await new AxeBuilder({ page }).analyze();
+      expect(results.violations, `${theme} ${path}`).toEqual([]);
+    }
+  }
 
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
   expect(widths.scroll).toBe(widths.client);
