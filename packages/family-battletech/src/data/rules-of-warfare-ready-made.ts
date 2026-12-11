@@ -5,6 +5,7 @@
 // Value their record sheets print (pp. 159-166, audit C s.4). The Mad Cat is one design printed in both books. Neither book prints a Battle
 // Value on these pages, and CityTech prints no price anywhere (design s.4 item 10): its units get a price from our own formulas, labelled
 // computed. A mount is a catalog id at a location, its count and, for an ammunition bin, its tons.
+import { corrected } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
 
 /** What a design is: a plain BattleMech, an OmniMech (a chassis with a Prime configuration) or a combat vehicle. */
@@ -114,7 +115,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
       ["er-medium-laser-clan", "RA", 6], ["double-heat-sink-clan", "RA"], ["double-heat-sink-clan", "RT"],
     ],
     slips: [
-      "The sheet prints armor factor 160 and a torso structure of 16; the printed location values add to 156 armor (built here) and a 50-ton torso has 12 structure, so the printed factors are the slip and the locations are kept.",
+      corrected("The sheet prints armor factor 160 and a torso structure of 16; the printed location values add to 156 armor (built here) and a 50-ton torso has 12 structure, so the printed factors are the slip and the locations are kept."),
       "The box's own addition counts its four pod-mounted double heat sinks twice, in the fixed line and again in the pod space (31.5 + 2.5 jets + 16 = 50). Counted once, as a heat sink of the 'Mech is, the parts weigh 46, so the preset stands four tons under its 50-ton chassis and the underweight note shows (rulings 15 and 30).",
     ],
   },
@@ -130,7 +131,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
       ["machine-gun-clan", "RT"], ["ammo-machine-gun-clan", "RT"], ["lrm-20-clan", "RT"], ["ammo-lrm-20-clan", "RT"], ["case-clan", "RT"],
     ],
     slips: [
-      "Pod space 27.5 tons: the fixed 47.5 tons leave 27.5 and the pods add to 27.5, so the printed 28 is a slip (the same as the Compendium's p. 132).",
+      corrected("Pod space 27.5 tons: the fixed 47.5 tons leave 27.5 and the pods add to 27.5, so the printed 28 is a slip (the same as the Compendium's p. 132)."),
       "The Compendium's page prints no CASE rows; the box's sheet prints CASE in each side torso at no weight, which is kept here.",
       "Its two pod-mounted double heat sinks are counted twice by the book's own addition, in the fixed 47.5 tons and again in the 27.5 tons of pods, so the parts weigh 73 rather than the chassis's 75 and the underweight note shows (rulings 15 and 30).",
     ],
@@ -160,7 +161,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     tons: 50, motive: "tracked", cruise: 5, turret: true, turretTons: 1, engine: { type: "ice", rating: 0 }, structure: "standard", armorType: "standard", heatSinks: { type: "single", count: 0 },
     armor: { f: 20, l: 18, r: 18, b: 20, t: 20 },
     mounts: [["ac-5-is", "t"], ["ammo-ac-5-is", "body"], ["machine-gun-is", "f"], ["ammo-machine-gun-is", "body", 1, 0.5]],
-    slips: ["A turret of 1.0 ton: the sample sheet in the Compendium (p. 109) prints 0.8, the unrounded tenth of the 8-ton autocannon, and the readout page prints 1."],
+    slips: [corrected("The Compendium's sample sheet (p. 109) prints the turret at 0.8 ton, the unrounded tenth of the 8-ton autocannon; the rule (p. 108) takes a tenth of the turret's weapon tons and rounds it up to the half ton, which gives 1.0, and only 1.0 makes the parts add to 50. The record stores 1.0, as CityTech's readout page (p. 85) prints it.")],
   },
   {
     id: idOf("Hetzer"), family: "vehicle", book: CT, page: 86, chassis: "Hetzer", model: "", techBase: "inner-sphere",
@@ -237,7 +238,10 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     armor: { HD: 9, CT: { front: 27, rear: 8 }, LT: { front: 22, rear: 7 }, RT: { front: 22, rear: 7 }, LA: 17, RA: 17, LL: 23, RL: 23 },
     mounts: [["jump-jet-clan", "CT"], ["jump-jet-clan", "RL", 2], ["jump-jet-clan", "LL", 2]],
     pods: [["lb-10-x-ac-clan", "LA"], ["ammo-lb-10-x-clan", "LA"], ["streak-srm-6-clan", "LT"], ["ammo-streak-srm-6-clan", "RT", 2], ["er-ppc-clan", "RA"]],
-    slips: ["The fixed 42.5 tons and five jump jets (5 tons) leave 22.5 tons, and the pod list adds to 22; the page prints 22.75 tons of pod space. The design comes to 69.5 tons against its 70: the pod list is kept and the half ton is a note, not an error."],
+    slips: [
+      corrected("Page 131 prints 22.75 tons of pod space; the same page's equipment list (structure 7, engine 15, heat sinks 4, gyro 4, cockpit 3, armor 9.5) adds to 42.5 tons fixed, and with the five jump jets (5 tons) that leaves 22.5 of the chassis's 70, so 22.5 is the pod space the record carries."),
+      "The pod list adds to 22 tons, half a ton under that pod space, so the design comes to 69.5 tons against its 70. The rules do not say which pod is the missing half ton, so the pod list is kept as printed and the half ton is a note, not an error.",
+    ],
   },
 ];
 

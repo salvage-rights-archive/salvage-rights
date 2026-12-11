@@ -61,6 +61,11 @@ export function HeatData({ rect, facts, heat, own }: { rect: Rect; facts: SheetF
       <text x={x + 24} y={tableTop + step * heat.rows.length + 22} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, rect.w - 48)}>
         {HEAT_NOTE}
       </text>
+      {heat.note !== undefined && (
+        <text x={x + 24} y={tableTop + step * heat.rows.length + (facts.engineHeatNote === undefined ? 44 : 66)} fontSize={16} fill={INK} {...squeeze(heat.note, 16, rect.w - 48)}>
+          {heat.note}
+        </text>
+      )}
       {facts.engineHeatNote !== undefined && (
         <text x={x + 24} y={tableTop + step * heat.rows.length + 44} fontSize={16} fill={INK} {...squeeze(facts.engineHeatNote, 16, rect.w - 48)}>
           {facts.engineHeatNote}

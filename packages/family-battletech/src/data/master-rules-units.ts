@@ -19,6 +19,8 @@ export interface PlatoonEntry {
   /** The combat engineer platoon (Maximum Tech p. 41): standard motorized rifle infantry that may carry no special equipment. */
   engineers?: true;
   mp: { ground: number; jump?: number };
+  /** The movement as the edition's own table words it, where that is not "jump / ground" from `mp` (the 1998 book's table, as its FASA errata corrects it, gives a jump platoon the jump figure alone). Absent: built from `mp`. */
+  moveText?: string;
   /** The troopers a platoon of the type starts with, by tech base (p. 61): the Clan platoon is 25 in every row. */
   troopers: { "inner-sphere": number; clan: number };
   /** The book's relative cost, which it names as the unit's theoretical tonnage when balancing a scenario (CityTech's Infantry Units Table, p. 36,

@@ -7,6 +7,7 @@ import { cleanup, render } from "@testing-library/react";
 import { createElement } from "react";
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import { BATTLEDROIDS_KIT_BACKS, BATTLEDROIDS_OTHER_DESIGNS, otherDesignId } from "../data/battledroids-units";
+import { isPrintCorrection } from "../data/print-correction";
 import { rulesetOf } from "../data/rulesets";
 import { dollUnitFromRecord } from "./doll/layouts";
 import RecordSheet from "./sheet/RecordSheet";
@@ -76,13 +77,14 @@ describe("the quad rules the kit back prints", () => {
 describe("the Goliath GOL-1H of the Crabgunner box back", () => {
   const spec = () => BATTLEDROIDS_OTHER_DESIGNS.find((one) => one.id === GOLIATH);
 
-  it("is read figure for figure: 80 tons, Pitban 320 at 22.5, 4/6/0, 13 sinks, armor 296", () => {
+  it("is read figure for figure: 80 tons, Pitban 320 at 22.5, 4/6/0, 13 sinks, armor 293 (296 printed, head corrected)", () => {
     const goliath = spec();
     expect(goliath).toMatchObject({ chassis: "Goliath", model: "GOL-1H", tons: 80, walk: 4, jump: 0, heatSinks: 13, book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false });
     expect(goliath?.engine).toEqual({ maker: "Pitban", rating: 320, tons: 22.5 });
-    expect(goliath?.armor.factor).toBe(296);
+    // The sheet prints a factor of 296 with a head of 12; the head is corrected to the 9 it can hold, so the stored factor is the 293 the boxes add to.
+    expect(goliath?.armor.factor).toBe(293);
     expect(goliath?.armor.boxes).toEqual({
-      HD: { front: 12 }, CT: { front: 50, rear: 40 }, LT: { front: 30, rear: 27 }, RT: { front: 30, rear: 27 },
+      HD: { front: 9 }, CT: { front: 50, rear: 40 }, LT: { front: 30, rear: 27 }, RT: { front: 30, rear: 27 },
       FLL: { front: 20 }, FRL: { front: 20 }, RLL: { front: 20 }, RRL: { front: 20 },
     });
   });
@@ -95,7 +97,7 @@ describe("the Goliath GOL-1H of the Crabgunner box back", () => {
     expect(record.year).toBeNull();
     expect(record.source).toMatchObject({ kind: "book", cite: { book: BATTLEDROIDS_KIT_BACKS, page: 1 } });
     expect(record.chassis.engine).toEqual({ type: "standard", rating: 320 });
-    expect(Object.values(record.armor).reduce((sum, one) => sum + (one?.front ?? 0) + (one?.rear ?? 0), 0)).toBe(296);
+    expect(Object.values(record.armor).reduce((sum, one) => sum + (one?.front ?? 0) + (one?.rear ?? 0), 0)).toBe(293);
   });
 
   it("carries the printed weapons: a PPC in the center torso, an LRM 10 in each side torso, two tons of rounds, two machine guns and their ton", () => {
@@ -116,17 +118,18 @@ describe("the Goliath GOL-1H of the Crabgunner box back", () => {
     expect(messages(record, "weight")).toEqual([]);
   });
 
-  it("keeps its two printed slips and says so: a head of 12 armor against the 9 a head holds, and eight equipment boxes in a center torso with two open", () => {
+  it("corrects the head of 12 armor to the 9 a head holds (with the note), and keeps the eight equipment boxes in a center torso with two open as an undetermined slip", () => {
     const goliath = spec();
     expect(goliath?.slips).toHaveLength(2);
-    expect(goliath?.slips?.[0]).toMatch(/head/);
+    expect(goliath?.slips?.[0]).toMatch(/^Corrected from the original print: .*head 12 armor points.*296/);
     expect(goliath?.slips?.[1]).toMatch(/center torso/);
+    expect(isPrintCorrection(goliath?.slips?.[1] ?? "")).toBe(false);
     const record = battledroidDesignOf(GOLIATH, catalog);
     expect(structurePoints(record).HD).toBe(3);
-    expect(messages(record, "armor").some((finding) => finding.where?.location === "HD")).toBe(true);
+    expect(record.armor.HD).toEqual({ front: 9 });
+    // No armor finding is left: the head is at its 9, and the four legs hold what the back prints.
+    expect(messages(record, "armor")).toEqual([]);
     expect(messages(record, "slots").length).toBeGreaterThan(0);
-    // Nothing else is wrong with it: the four legs hold what the back prints, and the rear torsos hold more than a shared maximum would allow.
-    expect(messages(record, "armor").filter((finding) => finding.where?.location !== "HD")).toEqual([]);
     expect(messages(record, "quad-rules")).toEqual([]);
   });
 

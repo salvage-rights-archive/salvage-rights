@@ -9,6 +9,8 @@ import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { readyMadeBuilder } from "../../rules/ready-made";
 import type { ReadyMadeUnit } from "../../rules/ready-made";
+import { correctionsOfDesign } from "../../rules/ready-made-print-corrections";
+import { isPrintCorrection } from "../../data/print-correction";
 
 export type { ReadyMadeUnit };
 
@@ -52,6 +54,9 @@ export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ru
   return source === undefined ? null : <ReadyMadeRows source={source} catalog={catalog} onAdd={onAdd} />;
 }
 
+/** The slips that keep the printed figure: the corrections have their own lines. */
+const kept = (design: ReadyMadeDesign): string[] => (design.slips ?? []).filter((slip) => !isPrintCorrection(slip));
+
 /** The list itself, for any family: each row is OFFICIAL as printed with its page, with the slips it keeps said in words, and takes one design into the player's units. */
 export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd }: { source: ReadyMadeSource<T>; catalog: Catalog; onAdd: (made: T) => void }) {
   const { designs, build, edition } = source;
@@ -88,7 +93,12 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
-                {design.slips !== undefined && design.slips.length > 0 && <p className="bt-hint">{`Kept as printed: ${design.slips.join(" ")}`}</p>}
+                {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
+                {correctionsOfDesign(design).map((line) => (
+                  <p key={line} className="bt-hint">
+                    {line}
+                  </p>
+                ))}
               </li>
             ))}
           </ul>
@@ -111,6 +121,11 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
+                {correctionsOfDesign(design).map((line) => (
+                  <p key={line} className="bt-hint">
+                    {line}
+                  </p>
+                ))}
               </li>
             ))}
           </ul>
