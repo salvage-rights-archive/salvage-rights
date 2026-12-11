@@ -247,6 +247,7 @@ export function unitPasses(unit: AsUnit, member: AsMember, test: AsUnitTest): bo
   if (test.size?.max !== undefined && c.size > test.size.max) return false;
   if (test.role && !test.role.some((r) => r.toLowerCase() === (c.role ?? "").toLowerCase())) return false;
   if (test.move !== undefined && best(c.move, () => true) < test.move) return false;
+  if (test.maxMove !== undefined && best(c.move, () => true) > test.maxMove) return false;
   if (test.ground !== undefined && best(c.move, (m) => m.mode !== "j") < test.ground) return false;
   if (test.jump !== undefined && best(c.move, (m) => m.mode === "j") < test.jump) return false;
   if (test.armor !== undefined && c.armor < test.armor) return false;
@@ -276,6 +277,7 @@ export function describeTest(test: AsUnitTest): string {
   if (size) parts.push(size.min !== undefined && size.max !== undefined ? (size.min === size.max ? `Size ${String(size.min)}` : `Size ${String(size.min)} to ${String(size.max)}`) : size.min !== undefined ? `Size ${String(size.min)} or more` : `Size ${String(size.max)} or less`);
   if (test.role) parts.push(`role ${joinOr(test.role)}`);
   if (test.move !== undefined) parts.push(`Move ${String(test.move)}" or more, jumping or not`);
+  if (test.maxMove !== undefined) parts.push(`Move ${String(test.maxMove)}" or less`);
   if (test.ground !== undefined) parts.push(`ground Move ${String(test.ground)}" or more`);
   if (test.jump !== undefined) parts.push(test.jump <= 1 ? "can jump" : `jump Move ${String(test.jump)}" or more`);
   if (test.armor !== undefined) parts.push(`Armor ${String(test.armor)} or more`);
@@ -297,6 +299,7 @@ export function describeReq(req: AsReq, scale = 1): string {
     case "share": return `${req.over ? "More than" : "At least"} ${String(req.pct)}% of the units: ${describeTest(req.test)}`;
     case "count": {
       const n = req.n * scale;
+      if (n === 0 && req.max !== undefined) return `No more than ${String(req.max * scale)} ${req.max * scale === 1 ? "unit" : "units"}: ${describeTest(req.test)}`;
       return `${req.max !== undefined && req.max === req.n ? "Exactly" : "At least"} ${String(n)} ${n === 1 ? "unit" : "units"}: ${describeTest(req.test)}`;
     }
     case "none": return `No unit: ${describeTest(req.test)}`;
@@ -410,7 +413,15 @@ export interface FormationCheck {
   /** The unit role of the formation that, held by every unit, stands in for the requirements (p. 116). */
   waivedBy?: string;
   missing: string[];
+  /** What the player confirms: the formation's faction or era limit and the requirements a card cannot show. */
+  confirm: string[];
 }
+
+/** Where a formation is printed, for a sentence: the page alone for Commander's Edition, the book and page for another book. */
+export const citeFormation = (type: AsFormationType, page: number = type.page): string => (type.source ? `${type.source.book}, p. ${String(page)}` : `p. ${String(page)}`);
+
+/** The limit and the requirements of a formation that the card figures cannot settle. */
+export const confirmationsOf = (type: AsFormationType): string[] => [...(type.limits ? [`Printed for ${type.limits.label}; the force does not record a faction or a year, so confirm it.`] : []), ...(type.confirm ?? [])];
 
 /** What of these requirements the members do not meet, in our words with the group's own figures; none when all are met. */
 export function checkRequirements(reqs: readonly AsReq[], lines: readonly ForceLine[], scale = 1, extraOfficers = 0): string[] {
@@ -424,10 +435,10 @@ export function checkRequirements(reqs: readonly AsReq[], lines: readonly ForceL
  */
 export function checkFormation(type: AsFormationType, lines: readonly ForceLine[], scale = 1, extraOfficers = 0): FormationCheck {
   const entries = lines.flatMap((l) => (l.unit ? [{ unit: l.unit, member: l.member }] : []));
-  if (entries.length === 0) return { type, met: false, missing: ["The group has no units."] };
-  if (type.ideal && entries.every((e) => (e.unit.card.role ?? "").toLowerCase() === type.ideal?.toLowerCase())) return { type, met: true, waivedBy: type.ideal, missing: [] };
+  if (entries.length === 0) return { type, met: false, missing: ["The group has no units."], confirm: confirmationsOf(type) };
+  if (type.ideal && entries.every((e) => (e.unit.card.role ?? "").toLowerCase() === type.ideal?.toLowerCase())) return { type, met: true, waivedBy: type.ideal, missing: [], confirm: confirmationsOf(type) };
   const missing = checkRequirements(requirementsOf(type), lines, scale, extraOfficers);
-  return { type, met: missing.length === 0, missing };
+  return { type, met: missing.length === 0, missing, confirm: confirmationsOf(type) };
 }
 
 /** Every formation type the group meets, in the book's order. */
