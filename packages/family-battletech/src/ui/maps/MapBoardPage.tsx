@@ -3,10 +3,12 @@ import type { ChangeEvent } from "react";
 import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
+import { SHOT_DAMAGE, SHOT_RANGE, armourLeft, fireAt, isOut, shotProblem, shotsOpen } from "../../maps/fire";
 import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
 import {
   FACINGS,
   addUnit,
+  armourFor,
   bodyOf,
   facingLabel,
   kindLabel,
@@ -164,6 +166,9 @@ export default function MapBoardPage() {
   const [boardNotice, setBoardNotice] = useState<string | null>(null);
   const [moving, setMoving] = useState<HexCoord | null>(null);
   const [moveProblem, setMoveProblem] = useState<string | null>(null);
+  /** The unit picked to fire, and the sentence about the last shot. */
+  const [firing, setFiring] = useState<HexCoord | null>(null);
+  const [fireNote, setFireNote] = useState<string | null>(null);
 
   const [room, setRoom] = useState<Room | null>(null);
   const [roomName, setRoomName] = useState("");
@@ -174,6 +179,8 @@ export default function MapBoardPage() {
 
   const unit = library.find((choice) => choice.key === chosen);
   const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
+  const shooter = firing === null ? undefined : unitAt(units, firing.column, firing.row);
+  const targets = shooter === undefined ? [] : shotsOpen(map, units, shooter);
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
   /** The side this seat moves, on a shared table. Null when the board is only on this device. */
   const ownSide: 0 | 1 | null = room === null ? null : room.seat === 1 ? 1 : 0;
@@ -454,6 +461,45 @@ export default function MapBoardPage() {
     setPicked({ column: place.column, row: place.row });
     const held = unitAt(units, place.column, place.row);
 
+    // A unit that is picked to fire shoots the enemy unit on the hex that was picked.
+    if (firing !== null) {
+      const gunner = unitAt(units, firing.column, firing.row);
+      if (gunner === undefined) {
+        setFiring(null);
+      } else if (place.column === firing.column && place.row === firing.row) {
+        setFiring(null);
+        setFireNote(null);
+        return;
+      } else if (held !== undefined) {
+        if (held.side === gunner.side) {
+          if (ownSide !== null && held.side !== ownSide) {
+            setFireNote(`${held.name} belongs to ${sideName(held.side)}. Your seat moves ${sideName(ownSide)}.`);
+            return;
+          }
+          setFiring({ column: held.column, row: held.row });
+          setFireNote(null);
+          return;
+        }
+        const problem = shotProblem(map, units, gunner, held);
+        if (problem !== null) {
+          setFireNote(problem);
+          return;
+        }
+        const shot = fireAt(units, gunner, held);
+        keep(shot.units, {
+          id: "fire",
+          target: `${String(gunner.column)},${String(gunner.row)}>${String(held.column)},${String(held.row)}`,
+          value: SHOT_DAMAGE,
+        });
+        setFireNote(shot.line);
+        setFiring(null);
+        return;
+      } else {
+        setFiring(null);
+        setFireNote(null);
+      }
+    }
+
     // A unit that is picked for a move goes to the hex that was picked, if it may.
     if (moving !== null) {
       if (place.column === moving.column && place.row === moving.row) {
@@ -512,6 +558,8 @@ export default function MapBoardPage() {
           role: unit.role,
           move: unit.move,
           spent: 0,
+          armour: armourFor(unit.tons),
+          damage: 0,
           ...(unit.weight === undefined ? {} : { weight: unit.weight }),
           ...(unit.body === undefined ? {} : { body: unit.body }),
         }),
@@ -537,25 +585,29 @@ export default function MapBoardPage() {
     ...(picked === null ? [] : [picked]),
     ...(unit === undefined ? [] : (map.deploy[side]?.hexes ?? [])),
     ...(mover === undefined ? [] : legalSteps(map, units, mover).map((step) => step.place)),
+    ...targets.map((target) => ({ column: target.column, row: target.row })),
   ];
 
   const message =
+    fireNote ??
     moveProblem ??
     boardProblem ??
     boardNotice ??
-    (mover !== undefined
-      ? `${mover.name} has ${String(remaining(mover))} of ${String(mover.move)} movement points left. Pick an outlined hex to move there, or the unit's own hex to let it go.`
-      : unit === undefined
-        ? "Choose a unit to place, or pick a unit on the board to move it. A picked hex alone tells you its ground."
-        : `Pick a ${sideName(side)} starting hex. They are outlined on the board.`);
+    (shooter !== undefined
+      ? `${shooter.name} fires. Pick an outlined enemy unit within ${String(SHOT_RANGE)} hexes, or the unit's own hex to hold fire.`
+      : mover !== undefined
+        ? `${mover.name} has ${String(remaining(mover))} of ${String(mover.move)} movement points left. Pick an outlined hex to move there, or the unit's own hex to let it go.`
+        : unit === undefined
+          ? "Choose a unit to place, or pick a unit on the board to move or fire it. A picked hex alone tells you its ground."
+          : `Pick a ${sideName(side)} starting hex. They are outlined on the board.`);
 
   return (
     <div className="sr-page">
       <h1>Classic map board</h1>
       <p className="bt-hint">
         The map file, the board that draws it, and your own units on it: our own online Classic game, one step at a time.
-        Pick a hex to read its ground, put a unit on a starting hex, move a unit one hex at a time, or load a map file of
-        your own.
+        Pick a hex to read its ground, put a unit on a starting hex, move a unit one hex at a time, fire at an enemy within
+        six hexes, or load a map file of your own.
       </p>
 
       <section className="bt-section" aria-labelledby="map-choose">
@@ -693,6 +745,11 @@ export default function MapBoardPage() {
         </p>
         <p role="status">{message}</p>
 
+        <p className="bt-hint">
+          A shot needs an enemy unit within 6 hexes and a clear line of sight: a building or a cliff on the way stops it.
+          Each shot does 5 points of damage, and a unit whose damage reaches its armour is out of the fight.
+        </p>
+
         <h3>The units on this map</h3>
         {units.length === 0 ? (
           <p>No unit is on the board yet.</p>
@@ -704,7 +761,8 @@ export default function MapBoardPage() {
               const mine = ownSide === null || held.side === ownSide;
               return (
                 <li key={`${String(held.column)},${String(held.row)}`}>
-                  {`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held))}/${String(held.move)}.`}{" "}
+                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held))}/${String(held.move)}.`}</span>{" "}
+                  <span className="bt-hint">{`Armour ${String(armourLeft(held))} of ${String(held.armour ?? armourFor(held.tons))}${isOut(held) ? ", out of the fight" : ""}.`}</span>{" "}
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
                   {mine && (
                   <>
@@ -719,6 +777,20 @@ export default function MapBoardPage() {
                     }}
                   >
                     {pickedUnit ? "Stop moving" : "Move"}
+                  </button>{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    aria-label={`Fire ${held.name}`}
+                    onClick={() => {
+                      setFiring({ column: held.column, row: held.row });
+                      setChosen("");
+                      setMoving(null);
+                      setMoveProblem(null);
+                      setFireNote(null);
+                    }}
+                  >
+                    Fire
                   </button>{" "}
                   <button
                     type="button"
@@ -789,7 +861,7 @@ export default function MapBoardPage() {
       <section className="bt-section" aria-labelledby="map-share">
         <h2 id="map-share">Share this table</h2>
         <p className="bt-hint">
-          A shared table shows your moves to the other player, and theirs to you. The board is kept on this device as well.
+          A shared table shows your moves and shots to the other player, and theirs to you. The board is kept on this device as well.
         </p>
         {room === null ? (
           <>
