@@ -169,6 +169,8 @@ export default function MapBoardPage() {
   const [roomName, setRoomName] = useState("");
   const [joinCode, setJoinCode] = useState("");
   const [roomNote, setRoomNote] = useState<string | null>(null);
+  /** True while a change is kept on this device because the table did not take it. */
+  const [unsent, setUnsent] = useState(false);
 
   const unit = library.find((choice) => choice.key === chosen);
   const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
@@ -181,6 +183,9 @@ export default function MapBoardPage() {
   const mapRef = useRef(map);
   const mapsRef = useRef(maps);
   const roomState = useRef<ClassicState | null>(null);
+  /** The change the table did not take, so the next read can send it again. */
+  const lastAction = useRef<{ id: string; target?: string; value?: number } | null>(null);
+  const unsentRef = useRef(false);
   useEffect(() => {
     unitsRef.current = units;
   }, [units]);
@@ -266,22 +271,39 @@ export default function MapBoardPage() {
     send(action, next);
   };
 
+  /** Says a change did not reach the table. The board keeps it, and the next read sends it again. */
+  const markUnsent = (why: string): void => {
+    unsentRef.current = true;
+    setUnsent(true);
+    setRoomNote(`${why} That change did not reach the table. It is kept on this device and will be sent again.`);
+  };
+
+  /** Says a change that was waiting has reached the table. */
+  const markSent = (): void => {
+    if (!unsentRef.current) return;
+    unsentRef.current = false;
+    setUnsent(false);
+    setRoomNote("The change reached the table.");
+  };
+
   /** Sends the board to the shared table, so the other player sees what changed. */
   const send = (action: { id: string; target?: string; value?: number }, next: BoardUnit[]): void => {
     const now = room;
     if (now === null) return;
+    lastAction.current = action;
     const state: ClassicState = { ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])), board: { map: mapRef.current.name, units: next } };
     void sendAction(now.code, now.token, now.version, { seat: now.seat, ...action }, state)
       .then((result) => {
         if (result.ok) {
           roomState.current = state;
           setRoom((held) => (held === null ? held : { ...held, version: result.value.version }));
+          markSent();
         } else {
-          setRoomNote(result.error);
+          markUnsent(result.error);
         }
       })
       .catch(() => {
-        setRoomNote("We could not send that move to the shared table.");
+        markUnsent("We could not reach the shared table.");
       });
   };
 
@@ -365,14 +387,18 @@ export default function MapBoardPage() {
   const leaveRoom = (): void => {
     setRoom(null);
     roomState.current = null;
+    lastAction.current = null;
+    unsentRef.current = false;
+    setUnsent(false);
     setRoomNote("Left the shared table. The board stays on this device.");
   };
 
   // While the page is at a shared table, it reads the table every 2.5 seconds and shows the other player's board.
   const roomCode = room?.code ?? null;
   const roomToken = room?.token ?? null;
+  const roomSeat = room?.seat ?? null;
   useEffect(() => {
-    if (roomCode === null || roomToken === null) return;
+    if (roomCode === null || roomToken === null || roomSeat === null) return;
     let live = true;
     const tick = async (): Promise<void> => {
       const result = await readRoom(roomCode, roomToken);
@@ -381,9 +407,30 @@ export default function MapBoardPage() {
         setRoomNote(result.error);
         return;
       }
-      roomState.current = result.value.state as ClassicState;
-      setRoom((held) => (held === null ? held : { ...held, version: result.value.version }));
-      const board = (result.value.state as ClassicState).board;
+      const snapshot = result.value;
+      roomState.current = snapshot.state as ClassicState;
+      setRoom((held) => (held === null ? held : { ...held, version: snapshot.version }));
+
+      // A change the table did not take is sent again on the newest version. The table's board is not taken until it
+      // lands, so the change stays on this device.
+      const waiting = lastAction.current;
+      if (unsentRef.current && waiting !== null) {
+        const state: ClassicState = { ...(snapshot.state as ClassicState), board: { map: mapRef.current.name, units: unitsRef.current } };
+        const again = await sendAction(roomCode, roomToken, snapshot.version, { seat: roomSeat, ...waiting }, state);
+        if (!live) return;
+        if (again.ok) {
+          roomState.current = state;
+          setRoom((held) => (held === null ? held : { ...held, version: again.value.version }));
+          unsentRef.current = false;
+          setUnsent(false);
+          setRoomNote("The change reached the table.");
+        } else {
+          setRoomNote(`${again.error} That change did not reach the table. It is kept on this device and will be sent again.`);
+        }
+        return;
+      }
+
+      const board = (snapshot.state as ClassicState).board;
       if (board === undefined) return;
       if (board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current)) return;
       const known = mapsRef.current.find((sample) => sample.name === board.map);
@@ -401,7 +448,7 @@ export default function MapBoardPage() {
       live = false;
       clearInterval(timer);
     };
-  }, [roomCode, roomToken]);
+  }, [roomCode, roomToken, roomSeat]);
 
   const pickHex = (place: { column: number; row: number }): void => {
     setPicked({ column: place.column, row: place.row });
@@ -779,6 +826,7 @@ export default function MapBoardPage() {
         ) : (
           <>
             <p role="status">{`Table ${room.code}, seat ${String(room.seat + 1)}.`}</p>
+            {unsent && <p className="bt-hint">A change is waiting to reach the table. It is kept on this device.</p>}
             <p>
               <button type="button" className="bt-button bt-button--secondary" onClick={leaveRoom}>
                 Leave this table
