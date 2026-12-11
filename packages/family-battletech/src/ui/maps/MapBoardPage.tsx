@@ -255,18 +255,19 @@ export default function MapBoardPage() {
     };
   }, [map]);
 
-  /** Shows the new list on the board and writes it on the device. */
-  const keep = (next: BoardUnit[]): void => {
+  /** Shows the new list on the board, writes it on the device and sends it to the shared table. */
+  const keep = (next: BoardUnit[], action: { id: string; target?: string; value?: number }): void => {
     setUnits(next);
     void openBoardStorage()
       .then((storage) => storage.save(mapRef.current, next))
       .catch(() => {
         setBoardNotice("We could not save the units on this device.");
       });
+    send(action, next);
   };
 
   /** Sends the board to the shared table, so the other player sees what changed. */
-  const send = (action: { id: string; target?: string }, next: BoardUnit[]): void => {
+  const send = (action: { id: string; target?: string; value?: number }, next: BoardUnit[]): void => {
     const now = room;
     if (now === null) return;
     const state: ClassicState = { ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])), board: { map: mapRef.current.name, units: next } };
@@ -435,8 +436,7 @@ export default function MapBoardPage() {
           return;
         }
         const next = moveUnit(units, walker, place, step);
-        keep(next);
-        send({ id: "move", target: `${String(moving.column)},${String(moving.row)}>${String(place.column)},${String(place.row)}` }, next);
+        keep(next, { id: "move", target: `${String(moving.column)},${String(moving.row)}>${String(place.column)},${String(place.row)}` });
         setMoving(null);
         setMoveProblem(null);
         return;
@@ -468,6 +468,7 @@ export default function MapBoardPage() {
           ...(unit.weight === undefined ? {} : { weight: unit.weight }),
           ...(unit.body === undefined ? {} : { body: unit.body }),
         }),
+        { id: "place", target: `${String(place.column)},${String(place.row)}` },
       );
       return;
     }
@@ -677,7 +678,7 @@ export default function MapBoardPage() {
                     className="bt-button bt-button--secondary"
                     aria-label={`Turn ${held.name} left`}
                     onClick={() => {
-                      keep(turnUnit(units, held.column, held.row, -1));
+                      keep(turnUnit(units, held.column, held.row, -1), { id: "turn", target: `${String(held.column)},${String(held.row)}`, value: -1 });
                     }}
                   >
                     Turn left
@@ -687,7 +688,7 @@ export default function MapBoardPage() {
                     className="bt-button bt-button--secondary"
                     aria-label={`Turn ${held.name} right`}
                     onClick={() => {
-                      keep(turnUnit(units, held.column, held.row, 1));
+                      keep(turnUnit(units, held.column, held.row, 1), { id: "turn", target: `${String(held.column)},${String(held.row)}`, value: 1 });
                     }}
                   >
                     Turn right
@@ -697,7 +698,7 @@ export default function MapBoardPage() {
                     className="bt-button bt-button--secondary"
                     aria-label={`Remove ${held.name}`}
                     onClick={() => {
-                      keep(withoutUnit(units, held.column, held.row));
+                      keep(withoutUnit(units, held.column, held.row), { id: "remove", target: `${String(held.column)},${String(held.row)}` });
                       setBoardProblem(null);
                       setMoving(null);
                     }}
@@ -717,9 +718,7 @@ export default function MapBoardPage() {
               type="button"
               className="bt-button bt-button--secondary"
               onClick={() => {
-                const next = resetMovement(units);
-                keep(next);
-                send({ id: "newTurn" }, next);
+                keep(resetMovement(units), { id: "newTurn" });
                 setMoveProblem(null);
               }}
             >
@@ -729,7 +728,7 @@ export default function MapBoardPage() {
               type="button"
               className="bt-button bt-button--secondary"
               onClick={() => {
-                keep([]);
+                keep([], { id: "clear" });
                 setBoardProblem(null);
                 setMoving(null);
               }}
