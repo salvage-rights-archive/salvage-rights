@@ -1,7 +1,7 @@
 // What a fighter's record sheet prints, worked out once from the record: the data block, the weapons and equipment lines, the armor of each
 // area with its Damage Threshold, the heat sinks. Pure; nothing here throws on a record it does not understand (a figure we cannot work out
 // is an empty string, never a made-up one).
-import { aeroLocationName, armorTypeAt, artemisLinked, fighterHeat, fighterPatchworkActive, fighterSI, fuelPoints, maxThrust } from "../../../rules/aero";
+import { aeroLocationName, armorTypeAt, artemisLinked, fighterHeat, fighterPatchworkActive, fighterSI, fuelPoints, maxThrust, vstolTons } from "../../../rules/aero";
 import type { AeroMount, AeroRecord } from "../../../rules/aero";
 import { aeroOfficialState } from "../../../rules/aero-checks";
 import { aeroArtemisAttack, aeroCatalogFigures, aeroMmlSrm, aeroToHit, aeroWeaponFigures } from "../../../data/aero-weapons";
@@ -70,6 +70,8 @@ export interface FighterFacts {
    * "at least" never goes on paper. */
   bv: string;
   cost: string;
+  /** A conventional fighter built with VSTOL equipment: its box on the sheet is ticked. */
+  vstol?: boolean;
   /** Set on a configuration or the base of an OmniFighter chassis (TechManual p. 181; AeroTech 2 p. 46; AeroTech 2: Revised p. 64). */
   /** An OmniFighter base only: what it leaves for pods, as the two lines the data block prints where a configuration has its Battle Value (the base has none). One sentence, worked out once (`fighterPodSpaceText`). */
   podSpace?: { tons: string; slots: string };
@@ -210,6 +212,7 @@ export function fighterFacts(record: AeroRecord, catalog: Catalog, profile: Shee
     official: { ...mark, line: mark.badge === "OFFICIAL" ? `OFFICIAL: ${mark.detail}` : mark.badge },
     bv: bv && bv.unvalued.length === 0 ? whole(bv.total) : "",
     cost: cost && cost.unpriced.length === 0 ? whole(cost.total) : "",
+    ...(vstolTons(record) > 0 ? { vstol: true } : {}),
     ...(omni === undefined ? {} : { omni }),
     ...(podSpace === undefined ? {} : { podSpace }),
   };
