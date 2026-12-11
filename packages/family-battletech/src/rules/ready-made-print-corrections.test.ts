@@ -92,8 +92,15 @@ describe("print corrections of the older editions' designs", () => {
     expect(isPrintCorrection(spec("Thor")?.slips?.[1] ?? "")).toBe(false);
   });
 
+  it("corrects the Thunderbolt's legs where the Internal Structure Table's 60 and 65 rows are swapped", () => {
+    const tdr = SECOND_EDITION_READY_MADE_LIST.find((one) => one.name === "TDR-5S Thunderbolt");
+    expect(tdr?.slips?.[0]).toMatch(/^Corrected from the original print: .*p\. 38.*swapped.*record uses 15/);
+    const thn = BATTLEDROIDS_OTHER_DESIGNS.find((design) => design.model === "THN-8T");
+    expect(thn?.slips?.some((slip) => isPrintCorrection(slip) && /p\. 24.*swapped/.test(slip))).toBe(true);
+  });
+
   it("keeps the slips no rule settles as plain lines that say so, and corrects none of them", () => {
-    for (const name of ["ARC-2R Archer", "CRD-3R Crusader", "HBK-4G Hunchback", "STK-3F Stalker", "OSR-2C Ostroc", "Hunter", "Vedette", "TDR-5S Thunderbolt"]) {
+    for (const name of ["ARC-2R Archer", "CRD-3R Crusader", "HBK-4G Hunchback", "STK-3F Stalker", "OSR-2C Ostroc", "Hunter", "Vedette"]) {
       const design = SECOND_EDITION_READY_MADE_LIST.find((one) => one.name === name);
       expect(design?.slips?.some((slip) => !isPrintCorrection(slip) && /undetermined/.test(slip)), name).toBe(true);
     }

@@ -259,7 +259,7 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
       ["ammo-srm-2-is", "RT"], ["machine-gun-is", "RT", 2, true], ["ammo-machine-gun-is", "RT"]],
     slips: [
       "The sheet prints 65 tons, but its own figures add to 64: its parts come to one ton less than the tonnage it prints.",
-      "Its 29 armor boxes on each leg are one more than twice the 14 structure boxes the printed table gives a 65-ton leg. The book's own Merlin text reads a 60-ton leg as 14 where the table says 15, so the table's 60 and 65 rows may be swapped (a 65-ton leg of 15 would allow 30); the rules do not settle which, so this is undetermined and the print is kept.",
+      corrected("The Internal Structure Table (p. 24) prints 14 leg boxes for a 65-ton droid and 15 for a 60-ton droid, which would cap a leg's armor at 28 and put this sheet's 29 on each leg over it. The table's 60 and 65 rows are swapped: the book's own Merlin text (p. 24) reads a 60-ton leg as 14, and the 1987 Manual, the Compendium, CityTech and the later tables print 14 for 60 tons and 15 for 65. The record uses 15, which allows 30, so the sheet's 29 stands."),
     ],
   },
   {
@@ -392,7 +392,7 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
     engine: { maker: "Magna", rating: 260, tons: 13.5 },
     armor: {
       factor: 208, tons: 13,
-      boxes: { HD: { front: 9 }, CT: { front: 30, rear: 11 }, LT: { front: 25, rear: 6 }, RT: { front: 25, rear: 6 }, LA: { front: 20 }, RA: { front: 20 }, LL: { front: 28 }, RL: { front: 28 } },
+      boxes: { HD: { front: 9 }, CT: { front: 30, rear: 11 }, LT: { front: 24, rear: 6 }, RT: { front: 24, rear: 6 }, LA: { front: 20 }, RA: { front: 20 }, LL: { front: 29 }, RL: { front: 29 } },
     },
     mounts: [["large-laser-is", "RA"], ["medium-laser-is", "LT", 3], ["lrm-15-is", "RT"], ["srm-2-is", "RT"], ["ammo-srm-2-is", "RT"], ["ammo-lrm-15-is", "CT", 2],
       ["machine-gun-is", "LA", 2], ["ammo-machine-gun-is", "LA"]],
@@ -401,7 +401,7 @@ export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
         { figure: "The design and its name, THUNDERBOLT TDR-5S", from: "kit label", detail: "Set 3 assembly sheet; no figure is printed on it." },
         { figure: "65 tons, engine 260, walking 4, 15 heat sinks, armor 208 and its boxes", from: "later book", detail: "The design's readout entry as MegaMek's data records it (source line TR:3039); no page was checked. The tonnage, engine, sinks and 208 total also equal the box back's THN-8T." },
         { figure: "Large laser, three medium lasers, LRM 15, SRM 2, two machine guns", from: "later book", detail: "The same entry; the kit sheet labels no weapon, and the box back's THN-8T carries two medium lasers instead of three." },
-        { figure: "Legs 28 each and side torsos 25 front (the later entry has legs 29 and torsos 24)", from: "our choice", detail: "A Battledroids leg of a 65-ton droid holds at most 28 armor (twice its 14 structure boxes, p. 25), so the two extra points go to the side torsos: the 208 total and the 13 tons are kept." },
+        { figure: "Legs 29 each and side torsos 24 front", from: "later book", detail: "The same entry's split, which the box back's THN-8T also prints. A 65-ton leg has 15 structure boxes and holds 30 armor once the Internal Structure Table's swapped 60 and 65 rows (p. 24) are read the right way round, so the 208 total and the 13 tons stand." },
         { figure: "Placement and the tons of rounds (LRM 15: 2, SRM 2: 1, machine gun: 1)", from: "our choice", detail: "The entry's layout, with the round counts taken from its critical slots; Battledroids sells ammunition by the ton. The parts add to exactly 65 tons." },
       ],
       dropped: [],

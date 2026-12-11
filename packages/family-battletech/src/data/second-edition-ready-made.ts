@@ -108,7 +108,7 @@ export const SECOND_EDITION_READY_MADE: readonly SecondEditionSpec[] = [
       ["large-laser-is", "RA"], ["lrm-15-is", "RT"], ["ammo-lrm-15-is", "CT"], ["ammo-lrm-15-is", "RT"], ["medium-laser-is", "LT", 3], ["srm-2-is", "RT"], ["ammo-srm-2-is", "CT"],
       ["machine-gun-is", "LA", 2], ["ammo-machine-gun-is", "LA"],
     ],
-    slips: ["The sheet gives each leg 29 armor points, one over twice the 14 structure boxes the printed table gives a 65-ton leg. The book's own Merlin example reads the 60- and 65-ton legs the other way round from the table, so the table may be the slip; the rules do not settle which, so it is undetermined and the print is kept.", corrected("The sheet puts all three tons of its centre-torso ammunition (two of LRM rounds, one of SRM) in the centre torso, which has two free slots here; one ton of the LRM rounds sits in the right torso.")],
+    slips: [corrected("The Internal Structure Table (p. 38) prints 14 leg boxes for a 65-ton 'Mech and 15 for a 60-ton one, which would cap a leg's armor at 28 and put this sheet's 29 on each leg over it. The table's 60 and 65 rows are swapped: the book's own Merlin example (p. 38) reads a 60-ton leg as 14, and the 1987 Manual, the Compendium, CityTech and the later tables print 14 for 60 tons and 15 for 65. The record uses 15, which allows 30, so the sheet's 29 stands."), corrected("The sheet puts all three tons of its centre-torso ammunition (two of LRM rounds, one of SRM) in the centre torso, which has two free slots here; one ton of the LRM rounds sits in the right torso.")],
   },
   {
     family: "mech", book: B, page: 38, chassis: "Wasp", model: "WSP-1A", tons: 20, engine: 120, jump: 6, heatSinks: 10, armorFactor: 48,

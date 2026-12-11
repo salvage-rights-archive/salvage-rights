@@ -161,18 +161,18 @@ describe("the reconstructions from the kits' labels", () => {
       expect(sources.some((one) => one.from === "our choice"), design.model).toBe(true);
       for (const one of sources) expect([one.figure, one.detail].every((text) => text.length > 10), `${design.model}: ${one.figure}`).toBe(true);
     }
-    // The Thunderbolt's one forced departure (legs over their limit) is said, not hidden.
-    expect(BATTLEDROIDS_OTHER_DESIGNS.find((design) => design.model === "TDR-5S")?.reconstruction?.sources.map((one) => one.figure).join(" ")).toContain("Legs 28");
+    // The Thunderbolt's legs follow the later entry now that the swapped table rows are read right, and the source line says why they fit.
+    expect(BATTLEDROIDS_OTHER_DESIGNS.find((design) => design.model === "TDR-5S")?.reconstruction?.sources.map((one) => one.figure).join(" ")).toContain("Legs 29");
   });
 
   it("builds the Thunderbolt TDR-5S: 65 tons, engine 260, 15 sinks, armor 208", () => {
     const mech = mechOf("TDR-5S");
     expect([mech.configuration ?? "biped", mech.tons, mech.chassis.engine.rating, mech.chassis.heatSinks?.count]).toEqual(["biped", 65, 260, 15]);
-    // The later entry's 29 on each leg is over a 65-ton leg's limit of 28 (twice 14 structure): the extra 2 points sit on the side torsos.
+    // The later entry's 29 on each leg fits a 65-ton leg (15 structure boxes once the table's swapped rows are read right, so up to 30).
     expect(points(mech)).toBe(208);
     expect(mech.armor).toEqual({
-      HD: { front: 9 }, CT: { front: 30, rear: 11 }, LT: { front: 25, rear: 6 }, RT: { front: 25, rear: 6 },
-      LA: { front: 20 }, RA: { front: 20 }, LL: { front: 28 }, RL: { front: 28 },
+      HD: { front: 9 }, CT: { front: 30, rear: 11 }, LT: { front: 24, rear: 6 }, RT: { front: 24, rear: 6 },
+      LA: { front: 20 }, RA: { front: 20 }, LL: { front: 29 }, RL: { front: 29 },
     });
     expect(mountsOf(mech)).toEqual([
       "ammo-lrm-15-is@CT", "ammo-lrm-15-is@CT", "ammo-machine-gun-is@LA", "ammo-srm-2-is@RT", "large-laser-is@RA", "lrm-15-is@RT",
