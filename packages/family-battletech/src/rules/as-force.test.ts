@@ -319,7 +319,7 @@ describe("pilot and command abilities", () => {
     expect(memberSpas({ unitId: "a0", skill: 2, spas: [{ id: "zweihander" }] }, foot).problems[0]).toContain("not for this unit type");
   });
 
-  it("keeps Sandblaster to non-aero units (Campaign Operations errata v5.0, p. 79)", () => {
+  it("keeps Sandblaster to non-aero units (Campaign Operations errata v5.0, p. 79) and Cross-Country to ground vehicles: not 'Mechs, VTOLs or WiGEs (ASCE errata v7.02, Cross-Country)", () => {
     const mech = roster(1)[0]!;
     const as = (type: string, move: (typeof mech)["card"]["move"]) => ({ ...mech, card: { ...mech.card, type, move } });
     const sandblaster = findSpa("sandblaster")!;
@@ -327,16 +327,12 @@ describe("pilot and command abilities", () => {
     expect(unitAllowsSpa(as("CV", [{ inches: 8, mode: "v" }]), sandblaster)).toBe(true); // a VTOL is not aero
     expect(unitAllowsSpa(as("AF", [{ inches: 6, mode: "a" }]), sandblaster)).toBe(false);
     expect(unitAllowsSpa(as("DS", [{ inches: 2, mode: "a" }]), sandblaster)).toBe(false);
-  });
-
-  it("keeps Cross-Country to ground vehicles: not 'Mechs, VTOLs or WiGEs (ASCE errata v7.02, Cross-Country)", () => {
-    const mech = roster(1)[0]!;
-    const as = (type: string, mode: string) => ({ ...mech, card: { ...mech.card, type, move: [{ inches: 8, mode }] } });
+    const ground = (type: string, mode: string) => as(type, [{ inches: 8, mode }]);
     const crossCountry = findSpa("cross-country")!;
-    expect(unitAllowsSpa(as("CV", "t"), crossCountry)).toBe(true);
-    expect(unitAllowsSpa(as("SV", "w"), crossCountry)).toBe(true);
-    expect(unitAllowsSpa(as("CV", "v"), crossCountry)).toBe(false);
-    expect(unitAllowsSpa(as("CV", "g"), crossCountry)).toBe(false);
+    expect(unitAllowsSpa(ground("CV", "t"), crossCountry)).toBe(true);
+    expect(unitAllowsSpa(ground("SV", "w"), crossCountry)).toBe(true);
+    expect(unitAllowsSpa(ground("CV", "v"), crossCountry)).toBe(false);
+    expect(unitAllowsSpa(ground("CV", "g"), crossCountry)).toBe(false);
     expect(unitAllowsSpa(mech, crossCountry)).toBe(false);
   });
 

@@ -9,6 +9,7 @@ import type { FighterChassis } from "./aero-omni";
 import { SABUTAI_FIXED, aeroMount, sabutaiChassis, sabutaiPrime } from "./aero-omni-fixtures";
 import { loadCatalog } from "./catalog";
 import { BASE, applyEditToDoc, brokenBy, copyChassisToEdition, omniLinkOf } from "./omni-core";
+import { eachRow } from "./each-row";
 
 const catalog = await loadCatalog();
 const AT2 = "aerotech2";
@@ -50,8 +51,10 @@ describe("the book's Sabutai as an OmniFighter (TechManual pp. 183-196, 285)", (
     expect(chassis.configurations[0]?.name).toBeUndefined();
     expect(chassis.configurations[0]?.mounts).toHaveLength(10);
   });
-  it("the Prime weighs the full 75 tons with no weight finding, with 21 double heat sinks (11 added)", () => {
+  it("the Prime weighs the full 75 tons with no weight finding, with 21 double heat sinks (11 added); our figures for the Primary and the base agree with the book's: 75 t, 44.5 t of pod space, 192 armor points", () => {
     const prime = primeOf(sabutai());
+    expect(fighterPodSpace(sabutai(), catalog).tons).toBe(44.5);
+    expect(said(prime, "armor")).toEqual([]);
     expect(fighterTally(prime, catalog).total).toBe(75);
     expect(said(prime, "weight")).toEqual([]);
     expect(prime.heatSinks).toEqual({ type: "double", count: 11 });
@@ -86,28 +89,25 @@ describe("the book's Sabutai as an OmniFighter (TechManual pp. 183-196, 285)", (
     withCase.base.mounts = [aeroMount("fixed-case", "case-clan", "AF")];
     expect(fighterPodSpace(withCase, catalog).arcs).toEqual(open);
   });
-  it("our figures for the Primary and the base agree with the book's: 75 t, 44.5 t of pod space, 192 armor points", () => {
-    const chassis = sabutai();
-    expect(fighterPodSpace(chassis, catalog).tons).toBe(44.5);
-    expect(said(primeOf(chassis), "armor")).toEqual([]);
-  });
 });
 
 describe("cost and Battle Value", () => {
-  for (const [name, edition] of [["the current rules", "tw-tm-so"], ["AeroTech 2", AT2], ["AeroTech 2: Revised Edition", AT2R]] as const) {
-    it(`${name}: an OmniFighter costs 1.25 times the same record unmarked`, () => {
-      const chassis = sabutai(edition);
-      const prime = primeOf(chassis);
-      const plain = { ...prime };
-      delete plain.omni;
-      const marked = aeroCost(prime, catalog);
-      const unmarked = aeroCost(plain, catalog);
-      expect(marked).not.toBeNull();
-      expect(marked?.total).toBe(Math.round((unmarked?.subtotal ?? 0) * 1.25 * (1 + 75 / 200)));
-      expect(marked?.multiplier).toBeCloseTo(1.25 * (1 + 75 / 200), 5);
-      expect(unmarked?.multiplier).toBeCloseTo(1 + 75 / 200, 5);
-    });
-  }
+  eachRow([
+    ["the current rules", "tw-tm-so"],
+    ["AeroTech 2", AT2],
+    ["AeroTech 2: Revised Edition", AT2R],
+  ] as const)("%s: an OmniFighter costs 1.25 times the same record unmarked", (_name, edition) => {
+    const chassis = sabutai(edition);
+    const prime = primeOf(chassis);
+    const plain = { ...prime };
+    delete plain.omni;
+    const marked = aeroCost(prime, catalog);
+    const unmarked = aeroCost(plain, catalog);
+    expect(marked).not.toBeNull();
+    expect(marked?.total).toBe(Math.round((unmarked?.subtotal ?? 0) * 1.25 * (1 + 75 / 200)));
+    expect(marked?.multiplier).toBeCloseTo(1.25 * (1 + 75 / 200), 5);
+    expect(unmarked?.multiplier).toBeCloseTo(1 + 75 / 200, 5);
+  });
   it("the base is priced with the Omni factor and is marked as the base, which is no unit", () => {
     const base = fighterOmni.resolve(sabutai(), BASE)!;
     expect(aeroCost(base, catalog)?.multiplier).toBeCloseTo(1.25 * (1 + 75 / 200), 5);
@@ -126,10 +126,8 @@ describe("cost and Battle Value", () => {
 });
 
 describe("where OmniFighters are allowed (TechManual pp. 20, 181, 183; AeroTech 2 p. 46; AeroTech 2: Revised Edition p. 64)", () => {
-  it("is allowed for an aerospace fighter in the current rules, AeroTech 2 and AeroTech 2: Revised", () => {
+  it("is allowed for an aerospace fighter in the current rules, AeroTech 2 and AeroTech 2: Revised, and refused under AeroTech (1986) and BattleSpace, which have no OmniFighter rules", () => {
     for (const edition of ["tw-tm-so", AT2, AT2R]) expect(fighterOmni.allowed(sabutaiPrime(edition))).toEqual({ ok: true });
-  });
-  it("is refused under AeroTech (1986) and BattleSpace, which have no OmniFighter rules", () => {
     for (const edition of [AT1, BS]) expect(fighterOmni.allowed(sabutaiPrime(edition)).ok).toBe(false);
     expect(figureOf(FIGHTER_FIGURES.omni, AT1)).toBeUndefined();
     expect(figureOf(FIGHTER_FIGURES.omni, BS)).toBeUndefined();
@@ -138,13 +136,10 @@ describe("where OmniFighters are allowed (TechManual pp. 20, 181, 183; AeroTech 
     const conventional = newAeroRecord({ id: "c", unitType: "conventional-fighter", tons: 20, safeThrust: 5, year: 3060 }, "tw-tm-so");
     expect(fighterOmni.allowed(conventional)).toMatchObject({ ok: false, cite: { book: "TechManual", page: 181 } });
   });
-  it("a conventional fighter marked Omni gives omni-unit-type", () => {
+  it("a conventional fighter, or an aerospace fighter under AeroTech (1986), marked Omni gives omni-unit-type", () => {
     const record = { ...newAeroRecord({ id: "c", unitType: "conventional-fighter", tons: 20, safeThrust: 5, year: 3060 }, "tw-tm-so"), omni: {} };
     expect(said(record, "omni-unit-type")).toMatchObject([{ level: "error", cite: "TechManual, p. 181" }]);
-  });
-  it("an aerospace fighter marked Omni under AeroTech (1986) gives omni-unit-type", () => {
-    const record = { ...sabutaiPrime(AT1), omni: {} };
-    expect(said(record, "omni-unit-type")).toHaveLength(1);
+    expect(said({ ...sabutaiPrime(AT1), omni: {} }, "omni-unit-type")).toHaveLength(1);
   });
   it("says only that for a fighter the books do not allow, and points at the action that clears it: no note that Make Omni keeps the factor", () => {
     const omniSaid = (record: AeroRecord) => checkAero(record, catalog).filter((f) => f.check.startsWith("omni"));
@@ -167,14 +162,11 @@ describe("heat sinks, fuel and pods", () => {
     ...chassis,
     configurations: chassis.configurations.map((c, i) => (i === 0 ? { ...c, ...change } : c)),
   });
-  it("a pod heat sink of the other type gives omni-heat-sink-type (TechManual p. 193)", () => {
+  it("a pod heat sink of the other type gives omni-heat-sink-type (TechManual p. 193); a configuration with fewer sinks than its base gives omni-heat-sinks", () => {
     const prime = primeOf(sabutai());
     const wrong = { ...prime, heatSinks: { ...prime.heatSinks, type: "single" } };
     expect(said(wrong, "omni-heat-sink-type")).toMatchObject([{ level: "error", cite: "TechManual, p. 193" }]);
     expect(said(prime, "omni-heat-sink-type")).toEqual([]);
-  });
-  it("a configuration with fewer sinks than its base gives omni-heat-sinks", () => {
-    const prime = primeOf(sabutai());
     expect(said({ ...prime, heatSinks: { ...prime.heatSinks, count: 4 } }, "omni-heat-sinks")).toHaveLength(1);
   });
   it("pod fuel of 1 t gives 4 t of fuel under the current rules, and no finding", () => {

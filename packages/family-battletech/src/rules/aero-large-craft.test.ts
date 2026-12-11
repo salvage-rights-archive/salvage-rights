@@ -24,17 +24,14 @@ const kinds2 = (record: AeroRecord) => checkAero(record, catalog).map((f) => `${
 const line = (record: AeroRecord, label: string) => aeroCost(record, catalog)?.lines.find((l) => l.label === label)?.cost;
 
 describe("docking collar price (owner ruling, 2026-11-27)", () => {
-  it("a DropShip's collar is 100,000 in the current rules and 10,000 in the AeroTech 2 books", () => {
+  it("a DropShip's collar is 100,000 in the current rules and 10,000 in the AeroTech 2 books; a current DropShip's collar follows its year: the pre-boom collar before 2458, the prototype boom in 2458-2469, 100,000 from 2470 and with no year (IO:AE p. 113)", () => {
     const collar = (editionId: string) => line(ship(editionId, { unitType: "dropship", tons: 3000, safe: 5, shape: "spheroid" }), "Docking collar");
     expect([collar("tw-tm-so"), collar("aerotech2-revised"), collar("aerotech2")]).toEqual([100_000, 10_000, 10_000]);
-  });
-
-  it("a current DropShip's collar follows its year: the pre-boom collar before 2458, the prototype boom in 2458-2469, 100,000 from 2470 and with no year (IO:AE p. 113)", () => {
-    const collar = (year: number | null) => {
+    const byYear = (year: number | null) => {
       const record = ship("tw-tm-so", { unitType: "dropship", tons: 3000, safe: 5, shape: "spheroid" });
       return aeroCost({ ...record, year }, catalog)?.lines.find((l) => l.label.startsWith("Docking collar"))?.cost;
     };
-    expect([collar(2400), collar(2457), collar(2458), collar(2469), collar(2470), collar(null)]).toEqual([500_000, 500_000, 1_010_000, 1_010_000, 100_000, 100_000]);
+    expect([byYear(2400), byYear(2457), byYear(2458), byYear(2469), byYear(2470), byYear(null)]).toEqual([500_000, 500_000, 1_010_000, 1_010_000, 100_000, 100_000]);
   });
 });
 
@@ -147,16 +144,13 @@ describe("large craft cost", () => {
     expect(craftTally(dropship({ "docking-hardpoint": 1 }), catalog).lines.some((l) => l.label === "Ship systems")).toBe(false);
   });
 
-  it("a cargo bay is not printed in either AeroTech 2 table (pp. 52, 78), so it is listed rather than counted free; the current rules count it free", () => {
-    const bays = [{ kind: "cargo", capacity: 100, doors: 0 }];
+  it("a cargo bay is not printed in either AeroTech 2 table (pp. 52, 78), so it is listed rather than counted free; both books (pp. 52, 78) price BattleMech, fighter, small craft and vehicle cubicles only, so an infantry bay is listed as not printed too; the current rules count both free", () => {
+    const cargo = [{ kind: "cargo", capacity: 100, doors: 0 }];
     for (const edition of ["aerotech2", "aerotech2-revised"]) {
-      const found = aeroCost(ship(edition, { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced;
+      const found = aeroCost(ship(edition, { unitType: "dropship", tons: 3000, safe: 5 }, { bays: cargo }), catalog)?.unpriced;
       expect(found?.[0]?.why, edition).toMatch(/^not printed/);
     }
-    expect(aeroCost(ship("tw-tm-so", { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced).toEqual([]);
-  });
-
-  it("both AeroTech 2 books (pp. 52, 78) price BattleMech, fighter, small craft and vehicle cubicles only, so an infantry bay is listed as not printed, while the current rules count it free", () => {
+    expect(aeroCost(ship("tw-tm-so", { unitType: "dropship", tons: 3000, safe: 5 }, { bays: cargo }), catalog)?.unpriced).toEqual([]);
     const bays = [{ kind: "infantry-foot", capacity: 4, doors: 0 }];
     for (const edition of ["aerotech2", "aerotech2-revised"]) {
       const found = aeroCost(ship(edition, { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced;
