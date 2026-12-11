@@ -72,6 +72,12 @@ interface UnitSpec<R, K extends string, Ch extends AnyChassis = never> {
   /** The file name when the unit has no name, and the part before `.json`. */
   fileName: string;
   extension: string;
+  /** The file's `kind` where it differs from the prefix of the saved keys (a character is saved under `rpg:` in a file of kind `rpg-character`). */
+  fileKind?: string;
+  /** The file's field that holds the record; `record` unless the type's own file format says otherwise. */
+  fileField?: string;
+  /** The words of the file name, for a record with no `name.chassis` and `name.model`. */
+  nameOf?: (record: R) => string;
   /** False for a type that holds no picture; otherwise a picture that is not one the app makes (`isPicture`) is left out. */
   pictures?: boolean;
   /** Present for a unit type with Omni units. */
@@ -83,7 +89,9 @@ export type FromFile<R, Ch> = { ok: true; record: R } | ([Ch] extends [never] ? 
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
 
-export function unitStore<R extends { id: string; name: { chassis: string; model: string }; picture?: unknown }, K extends string, Ch extends AnyChassis = never>(spec: UnitSpec<R, K, Ch>) {
+export function unitStore<R extends { id: string; picture?: unknown }, K extends string, Ch extends AnyChassis = never>(spec: UnitSpec<R, K, Ch>) {
+  const fileKind = spec.fileKind ?? spec.kind;
+  const fileField = spec.fileField ?? "record";
   const prefix = `${spec.kind}:`;
   const chassisSpec = spec.chassis;
   const chassisPrefix = chassisSpec ? `${chassisSpec.kind}:` : undefined;
@@ -105,7 +113,7 @@ export function unitStore<R extends { id: string; name: { chassis: string; model
   function toFile(chassis: Ch): ChassisFile<Ch>;
   function toFile(unit: R | Ch): UnitFile<R, K> | ChassisFile<Ch> {
     if (chassisSpec && isChassisOf(unit)) return { app: "salvage-rights", kind: chassisSpec.fileKind, version: 1, chassis: structuredClone(unit) };
-    return { app: "salvage-rights", kind: spec.kind, version: 1, record: structuredClone(unit as R) };
+    return { app: "salvage-rights", kind: fileKind, version: 1, [fileField]: structuredClone(unit as R) } as unknown as UnitFile<R, K>;
   }
 
   /** Reads a unit file. A record without an id gets a fresh one. */
@@ -113,20 +121,25 @@ export function unitStore<R extends { id: string; name: { chassis: string; model
     if (!isObject(file)) return { ok: false, message: "This is not a Salvage Rights file." };
     if (file.app !== "salvage-rights") return { ok: false, message: "This file was not made by Salvage Rights." };
     const isChassisFile = chassisSpec !== undefined && file.kind === chassisSpec.fileKind;
-    if (file.kind !== spec.kind && !isChassisFile) return { ok: false, message: `This file does not hold ${spec.aUnit}.` };
+    if (file.kind !== fileKind && !isChassisFile) return { ok: false, message: `This file does not hold ${spec.aUnit}.` };
     if (file.version !== 1) return { ok: false, message: "This file is from a version this app cannot read." };
     if (isChassisFile) {
       const chassis = readChassis(file.chassis, newId());
       return (chassis ? { ok: true, chassis } : { ok: false, message: `The ${theUnit} in this file is damaged or from a later version.` }) as FromFile<R, Ch>;
     }
-    const record = read(file.record, newId());
+    const record = read(file[fileField], newId());
     return record ? { ok: true, record } : { ok: false, message: `The ${theUnit} in this file is damaged or from a later version.` };
   };
 
   /** Hands the unit (or the chassis) to the browser as a file. */
   const download = (unit: R | Ch): void => {
-    const name = isChassisOf(unit) ? { chassis: unit.name.chassis, model: "" } : unit.name;
-    const base = `${name.chassis}-${name.model}`.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    const named = (): string => {
+      if (isChassisOf(unit)) return `${unit.name.chassis}-`;
+      if (spec.nameOf) return spec.nameOf(unit as R);
+      const { name } = unit as unknown as { name: { chassis: string; model: string } };
+      return `${name.chassis}-${name.model}`;
+    };
+    const base = named().replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
     downloadJson(`${base || spec.fileName}.${isChassisOf(unit) && chassisSpec ? chassisSpec.fileKind : spec.extension}.json`, isChassisOf(unit) ? toFile(unit) : toFile(unit));
   };
 
