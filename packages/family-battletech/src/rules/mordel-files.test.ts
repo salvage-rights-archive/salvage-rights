@@ -43,18 +43,21 @@ describe("a 'Mech file from Mordel", () => {
     expect(notes.join(" ")).not.toMatch(/armored\)/);
   });
 
-  it("reads MegaMek's names for ammunition (IS Ammo AC/5, a half-ton machine gun bin) as the table's rows", () => {
-    const { record: r, notes } = record(STRIDER.replace("AC/5 Ammo", "IS Ammo AC/5").replace("Center Torso:\n", "Center Torso:\nIS Machine Gun Ammo - Half\n"));
-    expect(r.mounts.find((m) => m.location === "RT" && m.slot === 6)?.equipmentId).toBe("ammo-ac-5-is");
-    expect(r.mounts.some((m) => m.equipmentId === "ammo-machine-gun-half-is")).toBe(true);
-    expect(notes.join(" ")).not.toMatch(/IS Ammo|Ammo - Half/);
-  });
-
-  it("reads a slot line ending in (R) as the same item firing to the rear", () => {
-    const { record: r, notes } = record(STRIDER.replace("Left Torso:\nHeat Sink\nHeat Sink", "Left Torso:\nHeat Sink\nMedium Laser (R)"));
-    expect(r.mounts.find((m) => m.location === "LT" && m.slot === 1)).toMatchObject({ name: "Medium Laser", equipmentId: "medium-laser-is", rear: true });
-    expect(r.mounts.filter((m) => m.rear)).toHaveLength(1);
-    expect(notes.join(" ")).not.toContain("(R)");
+  it("reads MegaMek's names for ammunition (IS Ammo AC/5, a half-ton machine gun bin) as the table's rows (and 1 more checks, each labelled in the body)", () => {
+    // reads MegaMek's names for ammunition (IS Ammo AC/5, a half-ton machine gun bin) as the table's rows
+    {
+      const { record: r, notes } = record(STRIDER.replace("AC/5 Ammo", "IS Ammo AC/5").replace("Center Torso:\n", "Center Torso:\nIS Machine Gun Ammo - Half\n"));
+      expect(r.mounts.find((m) => m.location === "RT" && m.slot === 6)?.equipmentId).toBe("ammo-ac-5-is");
+      expect(r.mounts.some((m) => m.equipmentId === "ammo-machine-gun-half-is")).toBe(true);
+      expect(notes.join(" ")).not.toMatch(/IS Ammo|Ammo - Half/);
+    }
+    // reads a slot line ending in (R) as the same item firing to the rear
+    {
+      const { record: r, notes } = record(STRIDER.replace("Left Torso:\nHeat Sink\nHeat Sink", "Left Torso:\nHeat Sink\nMedium Laser (R)"));
+      expect(r.mounts.find((m) => m.location === "LT" && m.slot === 1)).toMatchObject({ name: "Medium Laser", equipmentId: "medium-laser-is", rear: true });
+      expect(r.mounts.filter((m) => m.rear)).toHaveLength(1);
+      expect(notes.join(" ")).not.toContain("(R)");
+    }
   });
 
   it("reads a mixed technology file: prefixes pick the tech base, structure and armor slots go where the file puts them, and the member is credited", () => {
@@ -86,25 +89,28 @@ describe("a 'Mech file from Mordel", () => {
     expect(notes.join(" ")).not.toContain("does not name its designer");
   });
 
-  it("keeps an item it cannot name, reads an OmniMech file as a plain 'Mech with a note, and takes the gyro and cockpit from the slots", () => {
-    const text = STRIDER.replace("Config:Biped", "Config:Biped Omnimech").replace("AC/5, Right Torso", "ISFictionalGun, Right Torso");
-    const lists = { RA: ARM, RT: ["ISFictionalGun", "ISFictionalGun"], CT: CENTER.filter((l) => l !== "Gyro").concat(["Gyro", "Gyro"]), HD: HEAD };
-    const { record: r, notes } = record(text.slice(0, text.indexOf("Left Arm:")) + sections(lists));
-    expect(r.chassis.gyro).toBe("compact");
-    expect(r.mounts.filter((m) => m.name === "FictionalGun")).toHaveLength(1);
-    expect(r.mounts.find((m) => m.name === "FictionalGun")).toMatchObject({ equipmentId: null, slots: 2, location: "RT", slot: 0 });
-    expect(notes.join(" ")).toContain("FictionalGun");
-    expect(notes.join(" ")).toContain("OmniMech");
-  });
-
-  it("answers a plain message, and throws nothing, for a file that is damaged or is not a 'Mech file", () => {
-    const withoutMass = STRIDER.replace("Mass:40", "Mass:lots");
-    const noEngine = STRIDER.replace("Engine:160 Fusion Engine(IS)", "Engine:big");
-    const noLists = STRIDER.slice(0, STRIDER.indexOf("Weapons:")).replace(/^Medium Laser.*$/m, "");
-    for (const bad of [withoutMass, noEngine, noLists, "", "\u0000\u0001 not a file", "{}"]) {
-      const result = read(bad);
-      expect(result.ok).toBe(false);
-      if (!result.ok) expect(result.message.length).toBeGreaterThan(10);
+  it("keeps an item it cannot name, reads an OmniMech file as a plain 'Mech with a note, and takes the gyro and cockpit from the slots (and 1 more checks, each labelled in the body)", () => {
+    // keeps an item it cannot name, reads an OmniMech file as a plain 'Mech with a note, and takes the gyro and cockpit from the slots
+    {
+      const text = STRIDER.replace("Config:Biped", "Config:Biped Omnimech").replace("AC/5, Right Torso", "ISFictionalGun, Right Torso");
+      const lists = { RA: ARM, RT: ["ISFictionalGun", "ISFictionalGun"], CT: CENTER.filter((l) => l !== "Gyro").concat(["Gyro", "Gyro"]), HD: HEAD };
+      const { record: r, notes } = record(text.slice(0, text.indexOf("Left Arm:")) + sections(lists));
+      expect(r.chassis.gyro).toBe("compact");
+      expect(r.mounts.filter((m) => m.name === "FictionalGun")).toHaveLength(1);
+      expect(r.mounts.find((m) => m.name === "FictionalGun")).toMatchObject({ equipmentId: null, slots: 2, location: "RT", slot: 0 });
+      expect(notes.join(" ")).toContain("FictionalGun");
+      expect(notes.join(" ")).toContain("OmniMech");
+    }
+    // answers a plain message, and throws nothing, for a file that is damaged or is not a 'Mech file
+    {
+      const withoutMass = STRIDER.replace("Mass:40", "Mass:lots");
+      const noEngine = STRIDER.replace("Engine:160 Fusion Engine(IS)", "Engine:big");
+      const noLists = STRIDER.slice(0, STRIDER.indexOf("Weapons:")).replace(/^Medium Laser.*$/m, "");
+      for (const bad of [withoutMass, noEngine, noLists, "", "\u0000\u0001 not a file", "{}"]) {
+        const result = read(bad);
+        expect(result.ok).toBe(false);
+        if (!result.ok) expect(result.message.length).toBeGreaterThan(10);
+      }
     }
   });
 });
@@ -130,27 +136,30 @@ describe("an Alpha Strike Conversion text from Mordel", () => {
     return result.unit;
   };
 
-  it("reads a vehicle from its Final lines, with its specials, and credits the unnamed member", () => {
-    const unit = read(CRAWLER);
-    expect(unit.name).toEqual({ chassis: '"Test" Crawler', model: "" });
-    expect(unit.card).toMatchObject({ type: "CV", size: 1, tmm: 2, pv: 14, ov: 0, armor: 3, structure: 2, move: [{ inches: 12, mode: "w" }], role: null });
-    expect(unit.card.damage).toEqual({ s: { value: 2 }, m: { value: 1 }, l: { value: 0, minimal: true } });
-    expect(unit.card.specials.map((s) => s.raw)).toEqual(["SRCH", "IF1"]);
-    expect(unit.techBase).toBe("inner-sphere");
-    expect(unit.source).toMatchObject({ kind: "mordel", at: NOW });
-    expect(unit.source.credit).toContain("Designed by a mordel.net member");
-    expect(unit.source.values).toEqual(unit.card);
-  });
-
-  it("splits a model code off the name, reads jump movement, overheat and extreme damage, credits the designer the file names, and refuses a text with a Final line missing", () => {
-    const unit = read(SPRINTER);
-    expect(unit.name).toEqual({ chassis: "Test Sprinter", model: "TSP-2A" });
-    expect(unit.card).toMatchObject({ type: "BM", ov: 2, move: [{ inches: 8, mode: "" }, { inches: 6, mode: "j" }] });
-    expect(unit.card.damage.e).toEqual({ value: 0 });
-    expect(unit.source.credit).toContain("Designed by Test Designer");
-    // and a plain message, nothing thrown, when a Final line is missing or the text is not a conversion
-    const result = fromAsConversion(CRAWLER.replace(/^Final Point Value.*$/m, ""), NOW, () => "x");
-    expect(result).toEqual({ ok: false, message: expect.stringContaining("Point Value") as unknown });
-    expect(fromAsConversion("nothing here", NOW, () => "x").ok).toBe(false);
+  it("reads a vehicle from its Final lines, with its specials, and credits the unnamed member (and 1 more checks, each labelled in the body)", () => {
+    // reads a vehicle from its Final lines, with its specials, and credits the unnamed member
+    {
+      const unit = read(CRAWLER);
+      expect(unit.name).toEqual({ chassis: '"Test" Crawler', model: "" });
+      expect(unit.card).toMatchObject({ type: "CV", size: 1, tmm: 2, pv: 14, ov: 0, armor: 3, structure: 2, move: [{ inches: 12, mode: "w" }], role: null });
+      expect(unit.card.damage).toEqual({ s: { value: 2 }, m: { value: 1 }, l: { value: 0, minimal: true } });
+      expect(unit.card.specials.map((s) => s.raw)).toEqual(["SRCH", "IF1"]);
+      expect(unit.techBase).toBe("inner-sphere");
+      expect(unit.source).toMatchObject({ kind: "mordel", at: NOW });
+      expect(unit.source.credit).toContain("Designed by a mordel.net member");
+      expect(unit.source.values).toEqual(unit.card);
+    }
+    // splits a model code off the name, reads jump movement, overheat and extreme damage, credits the designer the file names, and refuses a text with a Final line missing
+    {
+      const unit = read(SPRINTER);
+      expect(unit.name).toEqual({ chassis: "Test Sprinter", model: "TSP-2A" });
+      expect(unit.card).toMatchObject({ type: "BM", ov: 2, move: [{ inches: 8, mode: "" }, { inches: 6, mode: "j" }] });
+      expect(unit.card.damage.e).toEqual({ value: 0 });
+      expect(unit.source.credit).toContain("Designed by Test Designer");
+      // and a plain message, nothing thrown, when a Final line is missing or the text is not a conversion
+      const result = fromAsConversion(CRAWLER.replace(/^Final Point Value.*$/m, ""), NOW, () => "x");
+      expect(result).toEqual({ ok: false, message: expect.stringContaining("Point Value") as unknown });
+      expect(fromAsConversion("nothing here", NOW, () => "x").ok).toBe(false);
+    }
   });
 });

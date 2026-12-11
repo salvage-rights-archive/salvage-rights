@@ -48,67 +48,78 @@ const chassis = (over: Partial<ToyChassis> = {}): ToyChassis => ({
 });
 
 describe("the small helpers", () => {
-  it("tell a plain object from an array, null and a scalar", () => {
+  it("tell a plain object from an array, null and a scalar (and 2 more checks, each labelled in the body)", () => {
+    // tell a plain object from an array, null and a scalar
     expect([isObject({}), isObject([]), isObject(null), isObject("x")]).toEqual([true, false, false, false]);
-  });
-  it("compare by value, so equal notes are the same and a changed one is not", () => {
+    // compare by value, so equal notes are the same and a changed one is not
     expect([same({ a: [1] }, { a: [1] }), same({ a: 1 }, { a: 2 })]).toEqual([true, false]);
-  });
-  it("strip the pod mark from a mount and leave the original alone", () => {
-    const pod = mount("m", { pod: true });
-    expect(stripPod(pod)).toEqual({ id: "m", weight: 1 });
-    expect("pod" in stripPod(pod)).toBe(false);
-    expect(pod.pod).toBe(true);
+    // strip the pod mark from a mount and leave the original alone
+    {
+      const pod = mount("m", { pod: true });
+      expect(stripPod(pod)).toEqual({ id: "m", weight: 1 });
+      expect("pod" in stripPod(pod)).toBe(false);
+      expect(pod.pod).toBe(true);
+    }
   });
 });
 
 describe("what a configuration has of its own and what it takes from the chassis", () => {
-  it("is the chassis's year, level, notes and picture unless the configuration has its own, and its own OFFICIAL mark only", () => {
-    const base = chassis({ rulesLevel: "standard", picture: { dataUrl: "data:chassis" }, official: { status: "official", book: "B", design: "d" } });
-    expect(overlayOf(base, undefined)).toMatchObject({ year: 3050, rulesLevel: "standard", notes: { overview: "base notes" }, picture: { dataUrl: "data:chassis" }, official: { book: "B" } });
-    const plain = overlayOf(base, base.configurations[1]);
-    expect(plain).toMatchObject({ year: 3050, rulesLevel: "standard", picture: { dataUrl: "data:chassis" } });
-    expect(plain.official).toBeUndefined(); // the base's mark is the base's alone
-    const own = overlayOf(base, { id: "x", code: "X", mounts: [], year: null, rulesLevel: "advanced", notes: { overview: "mine" }, picture: { dataUrl: "data:own" }, official: { status: "official", book: "C", design: "e" } });
-    expect(own).toMatchObject({ year: null, rulesLevel: "advanced", notes: { overview: "mine" }, picture: { dataUrl: "data:own" }, official: { book: "C" } });
-  });
-  it("hands back copies, so changing the overlay never changes the chassis", () => {
-    const base = chassis();
-    overlayOf(base, undefined).notes["overview"] = "changed";
-    expect(base.notes["overview"]).toBe("base notes");
-  });
-  it("is written back only where it differs from what the chassis would give, so a configuration that agrees keeps none of its own", () => {
-    const base = chassis({ rulesLevel: "standard" });
-    const configuration: ToyConfiguration = { id: "x", code: "X", mounts: [], year: 3060, rulesLevel: "advanced", notes: { overview: "mine" }, picture: { dataUrl: "d" }, official: { status: "official", book: "C", design: "e" } };
-    // An edit that restores the chassis's own values drops the configuration's.
-    writeConfigurationEdit(base, configuration, { year: 3050, rulesLevel: "standard", notes: { overview: "base notes" }, picture: undefined });
-    expect(configuration).toEqual({ id: "x", code: "X", mounts: [], year: 3050, notes: { overview: "base notes" } });
-  });
-  it("keeps a year, level, notes, picture and mark that differ, and never the chassis's own values twice", () => {
-    const base = chassis({ rulesLevel: "standard" });
-    const configuration: ToyConfiguration = { id: "x", code: "X", mounts: [] };
-    writeConfigurationEdit(base, configuration, { year: 3055, rulesLevel: "advanced", notes: { overview: "edited" }, picture: { dataUrl: "p" }, official: { status: "official", book: "B", design: "d" } });
-    expect(configuration).toMatchObject({ year: 3055, rulesLevel: "advanced", notes: { overview: "edited" }, picture: { dataUrl: "p" }, official: { book: "B" } });
-    const same3050: ToyConfiguration = { id: "y", code: "Y", mounts: [] };
-    writeConfigurationEdit(base, same3050, { year: 3050, rulesLevel: "standard", notes: base.notes });
-    expect(same3050).toEqual({ id: "y", code: "Y", mounts: [] });
+  it("is the chassis's year, level, notes and picture unless the configuration has its own, and its own OFFICIAL mark only (and 3 more checks, each labelled in the body)", () => {
+    // is the chassis's year, level, notes and picture unless the configuration has its own, and its own OFFICIAL mark only
+    {
+      const base = chassis({ rulesLevel: "standard", picture: { dataUrl: "data:chassis" }, official: { status: "official", book: "B", design: "d" } });
+      expect(overlayOf(base, undefined)).toMatchObject({ year: 3050, rulesLevel: "standard", notes: { overview: "base notes" }, picture: { dataUrl: "data:chassis" }, official: { book: "B" } });
+      const plain = overlayOf(base, base.configurations[1]);
+      expect(plain).toMatchObject({ year: 3050, rulesLevel: "standard", picture: { dataUrl: "data:chassis" } });
+      expect(plain.official).toBeUndefined(); // the base's mark is the base's alone
+      const own = overlayOf(base, { id: "x", code: "X", mounts: [], year: null, rulesLevel: "advanced", notes: { overview: "mine" }, picture: { dataUrl: "data:own" }, official: { status: "official", book: "C", design: "e" } });
+      expect(own).toMatchObject({ year: null, rulesLevel: "advanced", notes: { overview: "mine" }, picture: { dataUrl: "data:own" }, official: { book: "C" } });
+    }
+    // hands back copies, so changing the overlay never changes the chassis
+    {
+      const base = chassis();
+      overlayOf(base, undefined).notes["overview"] = "changed";
+      expect(base.notes["overview"]).toBe("base notes");
+    }
+    // is written back only where it differs from what the chassis would give, so a configuration that agrees keeps none of its own
+    {
+      const base = chassis({ rulesLevel: "standard" });
+      const configuration: ToyConfiguration = { id: "x", code: "X", mounts: [], year: 3060, rulesLevel: "advanced", notes: { overview: "mine" }, picture: { dataUrl: "d" }, official: { status: "official", book: "C", design: "e" } };
+      // An edit that restores the chassis's own values drops the configuration's.
+      writeConfigurationEdit(base, configuration, { year: 3050, rulesLevel: "standard", notes: { overview: "base notes" }, picture: undefined });
+      expect(configuration).toEqual({ id: "x", code: "X", mounts: [], year: 3050, notes: { overview: "base notes" } });
+    }
+    // keeps a year, level, notes, picture and mark that differ, and never the chassis's own values twice
+    {
+      const base = chassis({ rulesLevel: "standard" });
+      const configuration: ToyConfiguration = { id: "x", code: "X", mounts: [] };
+      writeConfigurationEdit(base, configuration, { year: 3055, rulesLevel: "advanced", notes: { overview: "edited" }, picture: { dataUrl: "p" }, official: { status: "official", book: "B", design: "d" } });
+      expect(configuration).toMatchObject({ year: 3055, rulesLevel: "advanced", notes: { overview: "edited" }, picture: { dataUrl: "p" }, official: { book: "B" } });
+      const same3050: ToyConfiguration = { id: "y", code: "Y", mounts: [] };
+      writeConfigurationEdit(base, same3050, { year: 3050, rulesLevel: "standard", notes: base.notes });
+      expect(same3050).toEqual({ id: "y", code: "Y", mounts: [] });
+    }
   });
 });
 
 describe("the chassis's own identity, read from a record and written back", () => {
   const record: ToyRecord = { id: "rec", editionId: DEFAULT_EDITION, name: { chassis: "Edited", model: "Prime" }, techBase: "clan", year: 3070, era: "clan-invasion", rulesLevel: "advanced", tons: 35, notes: { overview: "n" }, picture: { dataUrl: "p" }, official: { status: "official", book: "B", design: "d" }, mounts: [] };
-  it("reads the identity fields of a record, leaving off an era, level or picture it has none of", () => {
-    expect(identityOf(record)).toEqual({ id: "rec", editionId: DEFAULT_EDITION, name: { chassis: "Edited" }, techBase: "clan", year: 3070, era: "clan-invasion", rulesLevel: "advanced", tons: 35, notes: { overview: "n" }, picture: { dataUrl: "p" } });
-    const bare = identityOf({ ...record, era: undefined, rulesLevel: undefined, picture: undefined });
-    expect(Object.keys(bare).sort()).toEqual(["editionId", "id", "name", "notes", "techBase", "tons", "year"]);
-  });
-  it("writes the identity back into a chassis, deleting what the record no longer has and keeping the chassis's other name part", () => {
-    const next = chassis({ era: "star-league", rulesLevel: "standard", picture: { dataUrl: "old" }, official: { status: "official", book: "B", design: "d" }, name: { chassis: "Toy", alternate: "Alt" } });
-    writeIdentity(next, { ...record, era: undefined, rulesLevel: undefined, picture: undefined, official: undefined });
-    expect(next).toMatchObject({ name: { chassis: "Edited", alternate: "Alt" }, techBase: "clan", year: 3070, tons: 35, notes: { overview: "n" } });
-    expect(["era", "rulesLevel", "picture", "official"].filter((k) => k in next)).toEqual([]);
-    writeIdentity(next, record);
-    expect(next).toMatchObject({ era: "clan-invasion", rulesLevel: "advanced", picture: { dataUrl: "p" }, official: { book: "B" } });
+  it("reads the identity fields of a record, leaving off an era, level or picture it has none of (and 1 more checks, each labelled in the body)", () => {
+    // reads the identity fields of a record, leaving off an era, level or picture it has none of
+    {
+      expect(identityOf(record)).toEqual({ id: "rec", editionId: DEFAULT_EDITION, name: { chassis: "Edited" }, techBase: "clan", year: 3070, era: "clan-invasion", rulesLevel: "advanced", tons: 35, notes: { overview: "n" }, picture: { dataUrl: "p" } });
+      const bare = identityOf({ ...record, era: undefined, rulesLevel: undefined, picture: undefined });
+      expect(Object.keys(bare).sort()).toEqual(["editionId", "id", "name", "notes", "techBase", "tons", "year"]);
+    }
+    // writes the identity back into a chassis, deleting what the record no longer has and keeping the chassis's other name part
+    {
+      const next = chassis({ era: "star-league", rulesLevel: "standard", picture: { dataUrl: "old" }, official: { status: "official", book: "B", design: "d" }, name: { chassis: "Toy", alternate: "Alt" } });
+      writeIdentity(next, { ...record, era: undefined, rulesLevel: undefined, picture: undefined, official: undefined });
+      expect(next).toMatchObject({ name: { chassis: "Edited", alternate: "Alt" }, techBase: "clan", year: 3070, tons: 35, notes: { overview: "n" } });
+      expect(["era", "rulesLevel", "picture", "official"].filter((k) => k in next)).toEqual([]);
+      writeIdentity(next, record);
+      expect(next).toMatchObject({ era: "clan-invasion", rulesLevel: "advanced", picture: { dataUrl: "p" }, official: { book: "B" } });
+    }
   });
 });
 
@@ -154,59 +165,60 @@ describe("reading a stored chassis leniently", () => {
       if (typeof stored.sinks === "number") into.sinks = stored.sinks;
     },
   };
-  it("is undefined for what is not a chassis", () => {
+  it("is undefined for what is not a chassis (and 1 more checks, each labelled in the body)", () => {
+    // is undefined for what is not a chassis
     expect([readChassis(null, reading), readChassis({}, reading), readChassis({ schema: 1, id: "x" }, reading)]).toEqual([undefined, undefined, undefined]);
-  });
-  it("fills what is missing, keeps unknown keys on the chassis, the base, each configuration and the name, and keeps what the family reads", () => {
-    const read = readChassis(
-      {
+    // fills what is missing, keeps unknown keys on the chassis, the base, each configuration and the name, and keeps what the family reads
+    {
+      const read = readChassis(
+        {
+          schema: 1,
+          id: "toy",
+          primaryId: "p",
+          name: { chassis: "Toy", x: 1 },
+          future: "kept",
+          tons: 30,
+          year: "not a year",
+          base: { fixed: 4, extra: true, mounts: [{ id: "f1", weight: 2 }, "junk"] },
+          configurations: [{ id: "p", code: "Prime", note: "kept", mounts: [{ id: "m1", weight: 1, pod: true }], sinks: 3, name: "Name", year: null, rulesLevel: "advanced", notes: { overview: "n", bad: 2 } }, 7, { code: "Q" }],
+          notes: { overview: "top" },
+          picture: { dataUrl: "pic" },
+        },
+        reading,
+      );
+      expect(read).toMatchObject({
         schema: 1,
         id: "toy",
-        primaryId: "p",
+        editionId: DEFAULT_EDITION,
         name: { chassis: "Toy", x: 1 },
         future: "kept",
+        techBase: "inner-sphere",
+        year: null,
         tons: 30,
-        year: "not a year",
-        base: { fixed: 4, extra: true, mounts: [{ id: "f1", weight: 2 }, "junk"] },
-        configurations: [{ id: "p", code: "Prime", note: "kept", mounts: [{ id: "m1", weight: 1, pod: true }], sinks: 3, name: "Name", year: null, rulesLevel: "advanced", notes: { overview: "n", bad: 2 } }, 7, { code: "Q" }],
+        primaryId: "p",
         notes: { overview: "top" },
         picture: { dataUrl: "pic" },
-      },
-      reading,
-    );
-    expect(read).toMatchObject({
-      schema: 1,
-      id: "toy",
-      editionId: DEFAULT_EDITION,
-      name: { chassis: "Toy", x: 1 },
-      future: "kept",
-      techBase: "inner-sphere",
-      year: null,
-      tons: 30,
-      primaryId: "p",
-      notes: { overview: "top" },
-      picture: { dataUrl: "pic" },
-      base: { fixed: 4, extra: true, mounts: [{ id: "f1", weight: 2 }] },
-    });
-    // The non-object configuration is dropped; the one with no id gets a numbered one and the one with no code an empty code; extra keys, the family's own fields and the shared ones all read.
-    expect(read?.configurations).toEqual([
-      { id: "p", code: "Prime", note: "kept", mounts: [{ id: "m1", weight: 1, pod: true }], sinks: 3, name: "Name", year: null, rulesLevel: "advanced", notes: { overview: "n" } },
-      { id: "configuration-2", code: "Q", mounts: [] },
-    ]);
+        base: { fixed: 4, extra: true, mounts: [{ id: "f1", weight: 2 }] },
+      });
+      // The non-object configuration is dropped; the one with no id gets a numbered one and the one with no code an empty code; extra keys, the family's own fields and the shared ones all read.
+      expect(read?.configurations).toEqual([
+        { id: "p", code: "Prime", note: "kept", mounts: [{ id: "m1", weight: 1, pod: true }], sinks: 3, name: "Name", year: null, rulesLevel: "advanced", notes: { overview: "n" } },
+        { id: "configuration-2", code: "Q", mounts: [] },
+      ]);
+    }
   });
 });
 
 describe("the Omni technology date, said once for every family", () => {
   const unit = (over: Record<string, unknown> = {}) => ({ editionId: DEFAULT_EDITION, techBase: "inner-sphere", year: 3060 as number | null, rulesLevel: "standard" as const, ...over });
-  it("is nothing from the year Inner Sphere Omni technology is produced (3052), and when no year is set", () => {
+  it("is nothing from the year Inner Sphere Omni technology is produced (3052), and when no year is set (and 2 more checks, each labelled in the body)", () => {
+    // is nothing from the year Inner Sphere Omni technology is produced (3052), and when no year is set
     expect(omniTechnologyMessage(unit({ year: 3052 }))).toBeUndefined();
     expect(omniTechnologyMessage(unit({ year: null }))).toBeUndefined();
-  });
-  it("says Omni technology is not available before it, with its dates", () => {
+    // says Omni technology is not available before it, with its dates
     expect(omniTechnologyMessage(unit({ year: 3040 }))).toBe("Omni technology is not available in this year (Inner Sphere 3052).");
     expect(omniTechnologyMessage(unit({ year: 2800, techBase: "clan" }))).toBe("Omni technology is not available in this year (Clan 2856, prototypes about 2854).");
-  });
-  it("calls the Clan years before production a prototype, which needs Experimental rules, and not at Experimental", () => {
+    // calls the Clan years before production a prototype, which needs Experimental rules, and not at Experimental
     expect(omniTechnologyMessage(unit({ year: 2855, techBase: "clan" }))).toBe("Before production Omni technology is a prototype, which needs Experimental rules (Clan 2856, prototypes about 2854).");
     expect(omniTechnologyMessage(unit({ year: 2855, techBase: "clan", rulesLevel: "experimental" }))).toBeUndefined();
   });
