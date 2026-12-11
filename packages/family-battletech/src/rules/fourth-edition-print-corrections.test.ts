@@ -3,7 +3,8 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
-import { fourthEditionReadyMechs, printCorrectionsOf } from "./fourth-edition-ready-made";
+import { fourthEditionReadyMechs } from "./fourth-edition-ready-made";
+import { printCorrectionsOf } from "./ready-made-print-corrections";
 
 let catalog: Catalog;
 beforeAll(async () => {

@@ -316,7 +316,7 @@ export interface EditionRules {
    * derives the least of each weapon from the base and its own book shares one ton among the launchers (Battledroids p. 25). */
   minimumAmmo: { tons: number; machineGunTons: number; page: number; perWeapon?: boolean };
   /** The rows of the Internal Structure Table this book prints differently from the shared one, with its page (BattleTech, Second Edition
-   * prints 15 boxes for a 60 ton 'Mech's legs and 14 for a 65 tonner, its passing table p. 38). Absent: the shared table holds. */
+   * Battledroids prints a 5-ton row the shared table has not, p. 24). Absent: the shared table holds. */
   structure?: { page: number; rows: Record<number, Partial<StructureRow>> };
   /** How many of its free heat sinks the engine holds, where the book prints a count rather than the rating / 25 rule of the later books:
    * the Second Edition's engine holds all ten (p. 39), and Battledroids' engine holds none, so each sink takes a slot (pp. 24-25). Absent: the

@@ -53,7 +53,7 @@ import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
 import { CompliancePanel, OfficialBadge, OfficialPanel } from "./editor/Marks";
 import { standardCompliance } from "../rules/official";
-import { printCorrectionsOf } from "../rules/fourth-edition-ready-made";
+import { printCorrectionsOf } from "../rules/ready-made-print-corrections";
 import SlotsPanel from "./editor/SlotsPanel";
 import { mordelPicture, readPicture } from "./picture";
 import RecordBoundary from "./RecordBoundary";
