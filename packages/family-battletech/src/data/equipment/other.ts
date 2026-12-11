@@ -123,6 +123,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Electronics, CASE and fire control (Inner Sphere)
       // The Core Rulebook's table prints 1 slot (p. 250); errata v0.2 does not change it, but the CGL errata thread reports it as 2, as TechManual has it. Owner ruling 2026-12-07: 2 under every edition, as Mordel does.
+      // Compendium Weapons and Equipment table (p. 116, page image read): range 4, 1.5 tons, 2 slots, aligned to its columns; the text extract shifts the row one column right, the print does not.
       { id: "beagle-active-probe-is", name: "Beagle Active Probe", aliases: ["Active Probe (Beagle)"], tons: 1.5, slots: 2, type: "E", heat: 0, range: [0, 0, 0, 4], availability: [{ from: 2576, to: 2835 }, { from: 3045 }], prototypeYear: 2560, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 } } },
       { id: "case-is", name: "CASE", tons: 0.5, slots: 1, heat: 0, availability: [{ from: 2476, to: 2840 }, { from: 3036 }], prototypeYear: 2452, locations: ["CT", "LT", "RT"], units: ["mech", "industrialmech", "vehicle", "aero"], by: { aero: { slots: 0 } } },
       { id: "c3-computer-master-is", name: "C3 Computer (Master)", tons: 5, slots: 5, heat: 0, availability: [{ from: 3050 }], prototypeYear: 3039, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1, note: "Support vehicle: 1* slots" } } },
@@ -132,6 +133,7 @@ export const OTHER: EquipmentGroup[] = [
       { id: "machine-gun-array-is", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.5, slots: 1, availability: [{ from: 3068 }], prototypeYear: 3066, needs: "machine-gun", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "tag-is", bayClass: "Laser", name: "TAG", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 5, 9, 15], availability: [{ from: 2600, to: 2835 }, { from: 3044 }], prototypeYear: 2593, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"] },
       // Artemis IV (Inner Sphere); weight and slots are derived, see the file header
+      // Compendium Weapons and Equipment table (p. 116, page image read): 1 ton, 1 slot, aligned to its columns; the text extract shifts the row one column right, the print does not.
       { id: "artemis-iv-is", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2598, to: 2855 }, { from: 3035 }], prototypeYear: 2592, needs: "launcher", checked: "text", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 0 } } },
     ],
   },

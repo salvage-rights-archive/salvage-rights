@@ -480,6 +480,12 @@ describe("newer: the book whose printing or errata is latest wins a disagreement
   });
 });
 
+describe("Thumper and Sniper artillery on DropShips (AeroTech 2 errata, weapons list)", () => {
+  it.each(["thumper-artillery-is", "sniper-artillery-is", "thumper-artillery-clan", "sniper-artillery-clan"])("%s may be mounted on a DropShip", async (id) => {
+    expect((await loadCatalog()).byId(id)?.units).toContain("dropship");
+  });
+});
+
 describe("per-unit-type slots of the MASH (TechManual errata v8.0, equipment table, Space for SC and DS)", () => {
   it.each(["is", "clan"])("a %s core unit takes 1 space on a small craft or a DropShip and the added theatre takes none", async (side) => {
     const real = await loadCatalog();
