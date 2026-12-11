@@ -7,6 +7,9 @@
 // give them either). The year is the one the Falcon's text gives for its design (2536), kept as a floor and marked inferred.
 import type { EquipmentGroup } from "../../rules/catalog";
 import { BATTLETECHNOLOGY_0101, battletechnologyBook } from "../battletechnology-books";
+import { BATTLETECHNOLOGY_NEW_ROWS } from "../battletechnology-16-21";
+
+export { BATTLETECHNOLOGY_NEW_ROWS };
 
 export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
   {
