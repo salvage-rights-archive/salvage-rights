@@ -57,7 +57,7 @@ test("give a 'Mech's pilot two special pilot abilities, see them on the sheet, a
   await page.getByRole("link", { name: "Record sheet" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(`${MECH_NAME} record sheet`);
   const sheet = page.getByRole("img", { name: `${MECH_NAME} record sheet` });
-  await expect(sheet.locator("[data-pilot-spas]")).toContainText("Abilities: Weapon Specialist, Hopper");
+  await expect(sheet.locator("[data-pilot-spas]")).toContainText(/Abilities:\s*Weapon Specialist,\s*Hopper/);
   const sheetPath = `${new URL(page.url()).pathname.replace(/^\/salvage-rights/, "")}${new URL(page.url()).search}`;
 
   for (const theme of ["Light", "Dark"] as const) {
@@ -89,5 +89,5 @@ test("the editor offers each ability its choice and Lucky its points", async ({ 
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
   await page.getByRole("link", { name: "Record sheet" }).click();
-  await expect(page.getByRole("img", { name: `${MECH_NAME} record sheet` }).locator("[data-pilot-spas]")).toContainText("Lucky 3, Range Master");
+  await expect(page.getByRole("img", { name: `${MECH_NAME} record sheet` }).locator("[data-pilot-spas]")).toContainText(/Lucky 3,\s*Range\s*Master/);
 });
