@@ -4,8 +4,8 @@
 // arc the Weapon Location Table (BattleSpace p. 78) gives the location (nose, nose sides, sides, engine sides, engine become Nose, Fore sides, broadsides, Aft sides, Aft); a bay is
 // built from the Master Weapons Table, so its heat and Fire Factors are the table's. CANON there, OFFICIAL as printed.
 //
-// A later AeroTech edition (AeroTech 2, its Revised edition, the current rules) holds each only as far as its own rules allow, and where it does the unit is apocryphal (Licensed non-canon,
-// never OFFICIAL): the armor is converted by the Armor Facing Table (AeroTech 2 p. 50; Revised p. 71), the weapons are placed in the arcs of the Weapon Location Table there and grouped into
+// A later AeroTech edition (AeroTech 2, its Revised edition, the current rules) holds each only as far as its own rules allow, and where it does the unit is canon in a FASA-era book (AeroTech 2) and apocryphal (Licensed non-canon,
+// never OFFICIAL) in the later ones: the armor is converted by the Armor Facing Table (AeroTech 2 p. 50; Revised p. 71), the weapons are placed in the arcs of the Weapon Location Table there and grouped into
 // bays by that edition's own bay rules, and what the edition cannot hold (a JumpShip has no broadside arcs and no maneuvering drive) stays on the page's figures and is named in the
 // record's notes, the design flagged as printed on the BattleSpace section.
 import { DEFAULT_AERO_EDITION, CAPITAL_FIGURES, CRAFT_FIGURES, aeroTypesFor, capitalFigureOf, aeroFigures } from "../data/aero";
@@ -97,17 +97,12 @@ function holds(editionId: string, spec: Pick<MagazineLargeSpec, "kind" | "tons">
   return (min === undefined || spec.tons >= min) && (max === undefined || spec.tons <= max);
 }
 
-/** The editions that offer the craft: BattleSpace as canon (its printing year is not before the issue's), every later edition that can hold it as apocryphal (Licensed non-canon, never OFFICIAL).
- * The FASA-era AeroTech 2 is among the later ones: its figures are the converted ones, not the page's. */
+/** The editions that offer the craft, by the one ruling of the magazine designs: canon in the FASA-era books printed in or after the issue year (BattleSpace, 1993, and AeroTech 2, 2000, among
+ * them), apocryphal (Licensed non-canon, never OFFICIAL) in every later book. BattleSpace always holds the craft as printed; another book holds it only where its type row and weight band allow. */
 export function magazineLargeEditionsOf(spec: Pick<MagazineLargeSpec, "issue" | "kind" | "tons">): { canon: string[]; apocryphal: string[] } {
-  const year = issueYear(spec.issue);
-  const canon = magazineEditionsOf(year, AERO_EDITIONS.filter((edition) => edition.id === BATTLESPACE)).canon;
-  const printedInOrAfter = (id: string): boolean => {
-    const { canon: c, apocryphal: a } = magazineEditionsOf(year, AERO_EDITIONS.filter((edition) => edition.id === id));
-    return c.length + a.length > 0;
-  };
-  const apocryphal = AERO_EDITIONS.filter((edition) => edition.id !== BATTLESPACE && printedInOrAfter(edition.id) && holds(edition.id, spec)).map((edition) => edition.id);
-  return { canon, apocryphal };
+  const split = magazineEditionsOf(issueYear(spec.issue), AERO_EDITIONS);
+  const offered = (id: string): boolean => id === BATTLESPACE || holds(id, spec);
+  return { canon: split.canon.filter(offered), apocryphal: split.apocryphal.filter(offered) };
 }
 
 const SECTIONS = { jumpship: "JumpShips", warship: "WarShips" } as const;
@@ -153,7 +148,7 @@ export function convertedFacings(spec: MagazineLargeSpec, si: number): Record<st
 
 const sizeOf = (name: string): string => /\d+/.exec(name)?.[0] ?? /small|medium|large|light|heavy/i.exec(name)?.[0].toLowerCase() ?? name.toLowerCase();
 
-/** The unit an edition other than BattleSpace holds: converted by that edition's rules, apocryphal, with what it cannot hold named in its notes. */
+/** The unit an edition other than BattleSpace holds: converted by that edition's rules (OFFICIAL in a FASA-era book, Licensed non-canon after), with what it cannot hold named in its notes. */
 export function magazineLargeRecord(spec: MagazineLargeSpec, editionId: string, catalog: Catalog): AeroRecord {
   const record = newAeroRecord(
     { id: magazineDesignId(spec), chassis: spec.chassis, model: spec.model, unitType: spec.kind, techBase: "inner-sphere", year: null, tons: spec.tons, safeThrust: spec.kind === "warship" ? (spec.safeThrust ?? 0) : 0.2 },
@@ -220,9 +215,12 @@ export function magazineLargeRecord(spec: MagazineLargeSpec, editionId: string, 
   }
   if (lost.length > 0) held.unshift(`the weapons in arcs this edition's ${spec.kind === "jumpship" ? "JumpShip" : "WarShip"} lacks: ${lost.join("; ")}`);
   record.notes.notHeld = `${editionId === DEFAULT_AERO_EDITION ? "The current rules" : "This edition"} cannot hold the craft as printed. It is flagged as printed on the BattleSpace section; here it is converted, and what it cannot hold is left out: ${held.join("; ")}.`;
-  if (editionId === DEFAULT_AERO_EDITION) {
+  // Never undated: the issue's masthead year, in every edition (owner ruling 2026-12-11); set before the mark, which names the unit as it stands.
+  record.year = issueInUniverseYear(spec.issue);
+  if (magazineLargeEditionsOf(spec).canon.includes(editionId)) {
+    markAeroOfficial(record, battletechnologyBook(spec.issue), spec.page);
+  } else {
     record.rulesLevel = "licensed-noncanon";
-    record.year = issueInUniverseYear(spec.issue);
   }
   return record;
 }

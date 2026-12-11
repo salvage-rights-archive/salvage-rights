@@ -114,15 +114,15 @@ export const MAGAZINE_LARGE_DESIGNS: readonly MagazineLargeSpec[] = [
   },
   {
     // Issue 12, p. 29 (the stat block is on the right of the page and the side box under it): the mother ship of the vid "Star Vengeance", printed as if it existed. The page's weapon lists
-    // name only the Nose, a Right Side and a Left Side, headings that match the three entries of the Command Section's armor; the Middle and Engine sections list none.
+    // name only the Nose, a Right Side and a Left Side, read as the broadsides (owner ruling 2026-12-11); the Middle and Engine sections list none.
     family: "large", issue: "12", page: 29, chassis: "Falconhurst (armed merchantman, Q-ship)", model: "FST", kind: "warship", tons: 811_000, introduced: 3045, length: 792, sailDiameter: 1352,
     fuelTons: 650, fuelPointsPerTon: 0.5, tonsPerBurnDay: 39.52, safeThrust: 3, overthrust: 5, si: 80, kfDriveIntegrity: 20, sailIntegrity: 5, dockingCollars: 4, dropShips: 4, gravDecks: 2, crew: 205,
     armor: [["Command Nose", 1000], ["Command Right", 800], ["Command Left", 800], ["Middle Right", 800], ["Middle Left", 800], ["Engine Right", 800], ["Engine Left", 800], ["Engine (Aft)", 720]],
     armorTons: 652, armorPointsPerTon: 10,
     locations: [
       { printed: "Nose", arc: "Nose", weapons: [["naval-nac-20", 2], ["naval-white-shark", 1], ["naval-nl-45", 2], ["naval-nac-30", 1], ["naval-medium-n-ppc", 1]] },
-      { printed: "Right Side", arc: "FR", weapons: [["naval-nac-20", 2], ["naval-barracuda", 1], ["naval-nl-45", 1], ["naval-medium-n-ppc", 1]] },
-      { printed: "Left Side", arc: "FL", weapons: [["naval-nac-20", 2], ["naval-barracuda", 1], ["naval-nl-45", 1], ["naval-medium-n-ppc", 1]] },
+      { printed: "Right Side", arc: "RBS", weapons: [["naval-nac-20", 2], ["naval-barracuda", 1], ["naval-nl-45", 1], ["naval-medium-n-ppc", 1]] },
+      { printed: "Left Side", arc: "LBS", weapons: [["naval-nac-20", 2], ["naval-barracuda", 1], ["naval-nl-45", 1], ["naval-medium-n-ppc", 1]] },
     ],
     extras: {
       Engine: "Amer/Kerensky Star Drive",
@@ -139,7 +139,7 @@ export const MAGAZINE_LARGE_DESIGNS: readonly MagazineLargeSpec[] = [
       "Aerospace fighter capacity": "18",
       "Small craft complement": "9",
       Manufacturer: "Jesselan Shipyards",
-      "Weapon locations": "Nose = Nose; FR and FL = the Right and Left Side (the page names no section; its headings match the Command Section's armor entries, so the Fore Sides)",
+      "Weapon locations": "Nose = Nose; RBS and LBS = the Right and Left Side, read as broadsides (owner ruling 2026-12-11): weapons on both sides of the ship",
     },
     armamentTotals: "22 autocannons type 20, 5 Barracuda missile tubes, 4 White Shark missile tubes, 10 Star Devil naval lasers, 9 Guardian naval autocannons class 30, 4 Nova naval particle projection cannons",
     notes: "An armed JumpShip as the page names it: an armed merchantman (a Q-ship), not a rules-built WarShip, so its armor is light for its mass and no WarShip armor is added. The record is WarShip-kind only because it prints Thrust, Overthrust and a Structural Integrity of 80, which only a WarShip has. The page prints no heat sinks, no fire factors, no Battle Value and no price.",
