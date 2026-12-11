@@ -31,15 +31,15 @@ async function scan(page: Page, theme: string, where: string, heading: string) {
 
 test("the tile opens six book cards and each opens its own page with the book's facts and its converter", async ({ page }) => {
   test.setTimeout(150_000);
-  await page.goto(`${BASE}/home`);
   const cards = page.locator("main").getByRole("list").getByRole("listitem");
-  await expect(cards).toHaveCount(6);
   for (const [i, book] of BOOKS.entries()) {
-    await expect(cards.nth(i).getByRole("heading", { level: 3 })).toHaveText(book.title);
+    // Each pass starts on the tile page: the cards are looked up there, since the last pass left on a book's page.
     await page.goto(`${BASE}/home`);
+    await expect(cards).toHaveCount(6);
+    await expect(cards.nth(i).getByRole("heading", { level: 3 })).toHaveText(book.title);
     await page.getByRole("link", { name: `Open ${book.title}` }).click();
     await expect(page).toHaveURL(new RegExp(`/battletech/mechwarrior-rpg/${book.id}$`));
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText(book.title);
+    await expectPage(page.getByRole("heading", { level: 1 })).toHaveText(book.title);
     const about = page.getByRole("region", { name: "About this book" });
     await expect(about).toContainText(book.publisher);
     await expect(about).toContainText(book.year);

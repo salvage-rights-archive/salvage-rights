@@ -42,9 +42,15 @@ test("the box's ready-made 'Mechs are listed under the Fourth Edition alone; one
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made 'Mechs/ })).toBeVisible();
 
   // The twenty-four sheets, each OFFICIAL, grouped under the year its sheet prints (ruling 29) in ascending order.
-  await expectPage(ready.getByRole("listitem")).toHaveCount(24);
-  await expect(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
-  const years = (await ready.getByRole("heading", { level: 4 }).allTextContents()).map(Number);
+  // The box's own year sections are taken apart from "More designs for this edition", where the FASA-era BattleTechnology designs follow
+  // (canon in the Fourth Edition, so OFFICIAL too).
+  const more = ready.getByRole("region", { name: "More designs for this edition" });
+  const sheets = ready.locator("section").filter({ hasNot: page.getByRole("heading", { name: "More designs for this edition" }) });
+  await expectPage(sheets.getByRole("listitem")).toHaveCount(24);
+  await expect(sheets.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
+  await expect(more.getByRole("listitem")).toHaveCount(7);
+  await expect(more.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
+  const years = (await sheets.getByRole("heading", { level: 4 }).allTextContents()).map(Number);
   expect(years).toEqual([...years].sort((a, b) => a - b));
   expect(new Set(years).size).toBe(years.length);
   // The Commando's sheet prints 2463, and its row carries the sheet's number and the box's mark.
