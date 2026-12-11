@@ -86,6 +86,9 @@ const UNIT_TYPES: Edition["unitTypes"] = [
 const TECHMANUAL = { role: "construction", title: "TechManual", printing: "corrected sixth printing", errata: "v8.0 (22 August 2024)" } as const;
 /** The current rules: both editions built with the TechManual. A player without the Core Rulebook yet plays Total Warfare, so both count as current. */
 export const CURRENT_EDITIONS: readonly string[] = ["total-warfare", "bcr-tm"];
+/** The editions whose play book lets the Extended LRM carry Artemis IV and fire Artemis IV missiles: the Core Rulebook lists the Artemis IV FCS among the launcher's fire controls (printed p. 186,
+ * the FCS p. 197), and its errata v0.2 (p. 5) allows Artemis IV missiles. TechManual (p. 207) and Tactical Operations: Advanced Units and Equipment (p. 139) leave the Extended LRM out, as Total Warfare does. */
+export const ARTEMIS_ON_ELRM: readonly string[] = ["bcr-tm"];
 
 export const EDITIONS: Edition[] = [
   {

@@ -8,6 +8,7 @@ import { COMPENDIUM_1990_COST } from "./cost-master-rules";
 import type { EditionDiff } from "./edition-diff";
 import { COMPENDIUM_LAM } from "./lam-books";
 import type { SheetHeat } from "./sheet";
+import { corrected } from "./print-correction";
 import { COMPENDIUM_1990_UNITS } from "./compendium-1990-units";
 import { unitListing } from "./master-rules-units";
 
@@ -98,12 +99,12 @@ const CHECK_PAGES = {
 
 /** The heat scale its record sheet prints (p. 140) and its text explains (p. 35, read on the page images): boxes 00 to 30 with no Overflow box
  * above the top, each level that has an effect in the sheet's own wording. The thresholds equal every edition's table (audit s. 8). Level 8 takes the
- * text's "+1" (p. 35): the sheet prints "-1" there, a print slip, since heat never helps a shot. */
+ * text's "+1" (p. 35): the sheet prints "-1" there, a print slip with no errata (owner rule: corrected, saying what the print had). */
 const HEAT: SheetHeat = {
   cite: { book: BOOK, page: 140 },
   top: 30,
   overflow: false,
-  note: "Level 8: the sheet prints -1, the text +1; +1 is used.",
+  note: corrected("level 8 prints -1 on the sheet; +1 is used (text, p. 35)."),
   rows: [
     { level: 30, effect: "Shutdown" },
     { level: 28, effect: "Ammo Explosion, avoid on 8+" },
