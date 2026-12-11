@@ -9,6 +9,24 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 3. `LICENSING.md` — wrapper/component licensing map.
 4. `THIRD_PARTY.md` — register for third-party creative content.
 
+## Shared tables (11 December 2026)
+
+- `packages/shared/src/table.ts` is the contract: two seats, a view, an action and a result; the state carries a seed
+  so both devices roll the same dice. `table-room.ts` holds the code, the seat and the version rules.
+- Each game's rules are one module in `packages/family-battletech/src/table/games/` (`classic.ts`, `alpha-strike.ts`,
+  `rpg.ts`, `succession.ts`), with tests beside them. `games/index.ts` gives the page one shape for all four.
+- The app is published on FreeBuff Sites and on GitHub Pages, and only the FreeBuff site keeps tables. A page tries
+  the servers it knows in turn (`src/table/servers.ts`, saved for an hour), and `/api/table/health` tells it which
+  answer. The browser policy names the server too (`packages/host/vite/csp-plugin.ts`), and the Worker names the sites
+  that may call it (`OTHER_APP_ORIGINS`).
+- `ui/table/TablePage.tsx` is the one page: start or join a room with a five-character code, read the table every
+  2.5 s, take an action. `ui/table/*TablePage.tsx` are the four route entries, at `<game>/shared-table`.
+- `deploy/sites/worker.js` is the server: `/api/table/new|join|state|action|reset`, rooms in D1 (binding `DB`), a
+  seat's token kept as its SHA-256, and a write only on the version the device read. Publish steps:
+  `deploy/sites/README.md`.
+- Succession Wars is now a ready game with a home page and a shared table. Games are text tables, not maps: the
+  war-room game lists worlds and pays for attacks rather than drawing the Inner Sphere.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**

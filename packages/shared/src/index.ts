@@ -5,3 +5,6 @@ export * from "./store-transfer";
 export * from "./settings";
 export * from "./visibility";
 export * from "./scan";
+export * from "./table";
+export * from "./table-limits";
+export * from "./table-room";
