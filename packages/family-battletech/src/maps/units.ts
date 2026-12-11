@@ -57,7 +57,17 @@ export interface BoardUnit {
   move: number;
   /** The movement points it has spent this turn. */
   spent: number;
+  /** The points of damage its armour takes before it is out of the fight. */
+  armour?: number;
+  /** The points of damage it has taken. */
+  damage?: number;
 }
+
+/** A unit's armour from its tonnage, for a board that carries no record: six points for every ten tons, at least ten. */
+export const armourFor = (tons: number): number => Math.max(10, Math.round(tons * 0.6));
+
+/** The damage a unit has taken. A board kept before damage was tracked has taken none. */
+export const damageOf = (unit: Pick<BoardUnit, "damage">): number => (typeof unit.damage === "number" && unit.damage > 0 ? unit.damage : 0);
 
 /** Any number as a facing from 0 to 5, so a turn never leaves the six sides. */
 export const normaliseFacing = (facing: number): Facing => (((Math.trunc(facing) % 6) + 6) % 6) as Facing;
@@ -182,7 +192,7 @@ const isObject = (value: unknown): value is Record<string, unknown> =>
 
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
-  const { id, name, tons, side, column, row, facing, role, weight, body, move, spent } = value;
+  const { id, name, tons, side, column, row, facing, role, weight, body, move, spent, armour, damage } = value;
   if (typeof id !== "string" || id === "") return null;
   if (typeof name !== "string" || name.trim() === "") return null;
   if (typeof tons !== "number" || !Number.isFinite(tons) || tons < 0) return null;
@@ -204,6 +214,8 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
     // A board kept before units moved has no allowance: four points is the usual walk of a medium 'Mech.
     move: typeof move === "number" && Number.isFinite(move) && move >= 0 ? move : 4,
     spent: typeof spent === "number" && Number.isFinite(spent) && spent >= 0 ? spent : 0,
+    armour: typeof armour === "number" && Number.isFinite(armour) && armour > 0 ? armour : armourFor(tons),
+    damage: typeof damage === "number" && Number.isFinite(damage) && damage > 0 ? damage : 0,
   };
   if (typeof weight === "string" && (WEIGHT_CLASSES as readonly string[]).includes(weight)) unit.weight = weight as WeightClass;
   if (typeof body === "string" && (BODIES as readonly string[]).includes(body)) unit.body = body as MechBody;
