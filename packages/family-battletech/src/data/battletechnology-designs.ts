@@ -9,11 +9,11 @@
 //
 // Where the printed figures do not add up, the owner's ruling of 2026-12-10 holds: the figure the rules need is stored and the slip starts "Corrected from
 // the original print: " (data/print-correction.ts), or, where the rules cannot say which figure is the slip, the print is kept and the slip says it is
-// undetermined. The magazine prints no price, no Battle Value and no year of manufacture for any of these.
+// undetermined. The magazine prints no price and no Battle Value for any of these, and a year of manufacture for one only (the Wolfman, 2986).
 import { BOOKS, EDITIONS, LEGACY_EDITIONS, offeredEditions } from "./editions";
 import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES } from "./battletechnology-books";
 import { apocryphalIn, buildsUnitType, partOffered, rulesetOf } from "./rulesets";
-import { corrected } from "./print-correction";
+import { corrected, undetermined } from "./print-correction";
 import type { ReadyMadeDesign } from "./master-rules";
 import type { PlacedItem, PrintedPlate } from "../rules/ready-made-mech";
 
@@ -33,11 +33,17 @@ export interface MagazineMechSpec {
   /** The engine rating the sheet prints (a standard fusion engine unless `engineType` says otherwise). */
   engine: number;
   /** "xl": an extralight fusion engine. Absent: standard. */
-  engineType?: "xl";
+  engineType?: "xl" | "xl-clan";
   /** The internal structure the sheet prints (its slots are laid into the free ones, what does not fit staying unplaced). Absent: standard. */
-  structure?: "endo-steel" | "reinforced";
+  structure?: "endo-steel" | "endo-steel-clan" | "reinforced";
+  /** The armor type the sheet prints. Absent: standard. */
+  armorType?: "ferro-fibrous-clan";
+  /** A Clan design: every item id is the Clan row and the record is Clan tech. Absent: Inner Sphere. */
+  clan?: true;
+  /** Never OFFICIAL, in any edition: the magazine prints no sheet for the design, the record is built from the base design and what the magazine says of it, and says so in its slips. */
+  apocryphal?: true;
   /** "double": every sink the sheet counts is a double heat sink. Absent: single. */
-  heatSinkType?: "double";
+  heatSinkType?: "double" | "double-clan";
   /** "masc": the sheet mounts MASC. Absent: standard myomer. */
   myomer?: "masc";
   /** The arm actuators the sheet leaves out, or that its slot counts leave no room for. Absent: both arms whole. */
@@ -48,6 +54,8 @@ export interface MagazineMechSpec {
   sinksUnplaced?: number;
   /** Every heat sink the sheet counts. */
   heatSinks: number;
+  /** The year of manufacture the text prints, where it prints one (the Wolfman's 2986). Absent: the record takes the masthead year in a dated book. */
+  printedYear?: number;
   /** "lam": a Land-Air 'Mech (the conversion equipment is the rules' own, a tenth of the tonnage), offered only by the editions that print Land-Air 'Mech rules. "quad": four-legged. Absent: a biped. */
   configuration?: "lam" | "quad";
   /** The armor factor the sheet prints, which its locations sometimes do not add up to. */
@@ -106,11 +114,11 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   },
   {
     // Issue 0102, p. 39. The hybrid built in the field (a Wolverine and a Rifleman): two autocannon and two medium lasers, no jump jets.
-    family: "mech", issue: "0102", page: 39, chassis: "Wolfman", model: "WVR/RFL", tons: 55, engine: 275, heatSinks: 11, armorFactor: 112,
+    family: "mech", issue: "0102", page: 39, chassis: "Wolfman", model: "WVR/RFL", tons: 55, engine: 275, heatSinks: 11, printedYear: 2986, armorFactor: 112,
     armor: { HD: 5, CT: { front: 19, rear: 4 }, LT: { front: 15, rear: 2 }, RT: { front: 15, rear: 2 }, LA: 12, RA: 12, LL: 12, RL: 12 },
     mounts: [["ac-5-is", "RA"], ["ac-5-is", "LA"], ["ammo-ac-5-is", "CT"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"]],
     slips: [
-      "The sheet prints an armor factor of 112 (7 tons); its locations add to 110. The rules do not say which points are the slip, so it is undetermined and the print is kept.",
+      undetermined("the sheet prints an armor factor of 112 (7 tons); its locations add to 110. The rules do not say which points are the slip, so it is undetermined and the print is kept."),
       "The sheet prints 55 tons, but its own figures add to 54: its parts come to a ton less than the tonnage it prints. The Fourth, Third and Rules of Warfare books and the Manual and Compendium bar only a total over the tonnage, so no rule is broken there; the 1998 and Revised books bar a total under it too, and the unit is flagged under them. The ton is not printed anywhere, so no figure is invented to fill it.",
     ],
   },
@@ -123,7 +131,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       ["jump-jet-is", "RT", 2], ["jump-jet-is", "LT", 2],
     ],
     slips: [
-      "The sheet prints each side torso as 24 front and 6 rear, 30 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The armor factor of 160 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it).",
+      undetermined("the sheet prints each side torso as 24 front and 6 rear, 30 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The armor factor of 160 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it)."),
     ],
   },
   {
@@ -136,13 +144,14 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       ["ac-10-is", "LT"], ["ammo-ac-10-is", "LT"], ["ppc-is", "RT"], ["ppc-is", "LA"], ["srm-6-is", "RT"], ["ammo-srm-6-is", "RT"], ["medium-laser-is", "RA", 2],
       ["medium-laser-is", "CT", 2, true], ["small-laser-is", "HD"], ["small-laser-is", "RT"],
     ],
+    slips: [corrected("the sheet prints the AC/10 as 8 critical slots; every book gives it 7 (its 12 tons are right), which the record carries")],
   },
   {
     // Issue 0202, p. 45. The Charger refitted by a battalion in the field: four large lasers (arms and side torsos) and a medium laser in the head.
     family: "mech", issue: "0202", page: 45, chassis: "Challenger", model: "CGR-SB", tons: 80, engine: 240, heatSinks: 28, armorFactor: 248,
     armor: { HD: 9, CT: { front: 40, rear: 10 }, LT: { front: 24, rear: 10 }, RT: { front: 24, rear: 10 }, LA: 26, RA: 26, LL: 34, RL: 34 },
     mounts: [["large-laser-is", "RA"], ["large-laser-is", "LA"], ["large-laser-is", "RT"], ["large-laser-is", "LT"], ["medium-laser-is", "HD"]],
-    slips: ["The sheet prints an armor factor of 248 (15.5 tons); its locations add to 247. The rules do not say which point is the slip, so it is undetermined and the print is kept."],
+    slips: [undetermined("the sheet prints an armor factor of 248 (15.5 tons); its locations add to 247. The rules do not say which point is the slip, so it is undetermined and the print is kept.")],
   },
   {
     // Issue 0203, p. 41. Two PPCs, an SRM 6 and its rounds and an LRM 5 with a ton of rounds on each side torso, four jump jets in the legs (two to a leg).
@@ -153,29 +162,29 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       ["ammo-lrm-5-is", "LT"], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LL", 2],
     ],
     slips: [
-      "The sheet prints an armor factor of 128 (8 tons), which with its other parts makes the 70 tons it prints; its locations add to 144, which is 9 tons. The rules do not say which locations are the slip, so it is undetermined and the print is kept: the record carries the 144 points and weighs a ton over its tonnage, which the weight check reports.",
+      undetermined("the sheet prints an armor factor of 128 (8 tons), which with its other parts makes the 70 tons it prints; its locations add to 144, which is 9 tons. The rules do not say which locations are the slip, so it is undetermined and the print is kept: the record carries the 144 points and weighs a ton over its tonnage, which the weight check reports."),
     ],
   },
   {
     // Issue 0204, p. 33. A large laser in the right arm and four medium lasers (one a side torso, two in the centre torso, one of them facing the rear).
-    family: "mech", issue: "0204", page: 33, chassis: "Wolfhound", model: "WLF-1", tons: 35, engine: 210, heatSinks: 10, armorFactor: 120,
+    family: "mech", issue: "0204", page: 33, chassis: "Wolfhound", model: "WLF-1", tons: 35, engine: 210, heatSinks: 10, arms: { RA: { lowerArm: true, hand: false } }, armorFactor: 120,
     armor: { HD: 9, CT: { front: 16, rear: 6 }, LT: { front: 11, rear: 5 }, RT: { front: 11, rear: 5 }, LA: 12, RA: 12, LL: 16, RL: 16 },
     mounts: [["large-laser-is", "RA"], ["medium-laser-is", "CT"], ["medium-laser-is", "CT", 1, true], ["medium-laser-is", "RT"], ["medium-laser-is", "LT"]],
-    slips: ["The sheet prints an armor factor of 120 (7.5 tons); its locations add to 119, which the same 7.5 tons hold. The rules do not say which point is the slip, so it is undetermined and the print is kept."],
+    slips: [undetermined("the sheet prints an armor factor of 120 (7.5 tons); its locations add to 119, which the same 7.5 tons hold. The rules do not say which point is the slip, so it is undetermined and the print is kept.")],
   },
   {
     // Issue 0102, p. 37. The tracked assault tank: two AC/20 with two bins of ten rounds, an SRM 4 with its rounds and a flamer in the turret (the sheet says every
-    // weapon but the three lasers fires all round), a medium laser and two small lasers in the front.
+    // weapon but the three lasers fires all round), a medium laser in the front and a small laser to port and one to starboard (the text puts them on the forward hull; the sheet has no location column).
     family: "vehicle", issue: "0102", page: 37, chassis: "Devastator", model: "DVE-5B Mk III", tons: 80, motive: "tracked", cruise: 3, engine: "standard", turret: true,
     armor: { f: 40, l: 30, r: 30, b: 20, t: 40 }, armorTons: 10, heatSinks: 10,
     mounts: [
       ["ac-20-is", "t"], ["ac-20-is", "t"], ["ammo-ac-20-is", "body", 2], ["ammo-ac-20-is", "body", 2], ["srm-4-is", "t"], ["ammo-srm-4-is", "body", 1], ["flamer-is", "t"],
-      ["medium-laser-is", "f"], ["small-laser-is", "f"], ["small-laser-is", "f"],
+      ["medium-laser-is", "f"], ["small-laser-is", "l"], ["small-laser-is", "r"],
     ],
     slips: [
       corrected("the sheet prints an engine of 17 tons; the 240 engine the rules give (3 MP x 80 tons) weighs 11.5 tons, shielded one and a half times and taken up to the half ton, 17.5, which the record carries"),
       corrected("the sheet prints a turret of 3 tons; a tenth of the 31 tons of weapons it holds (both AC/20, the SRM 4 and the flamer: the sheet says every weapon but the three lasers fires all round), up to the half ton, is 3.5, which the record carries"),
-      "The sheet's parts add to 80 tons with its own engine and turret; with the rules' weights for them the record weighs 81, and the weight check reports a ton over. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the ton.",
+      undetermined("the sheet's parts add to 80 tons with its own engine and turret; with the rules' weights for them the record weighs 81, and the weight check reports a ton over. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the ton."),
     ],
   },
   {
@@ -187,7 +196,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       "The stat block prints 45 tons and the scenario text of the same issue calls the vehicle 40-ton. The stat block's own engine (rating 125 at 8 MP) needs the suspension factor of the 41 to 50 ton band (8 x 45 - 235 = 125; at 40 tons it would be 145), so the 45 tons stand and the scenario's 40 is the slip.",
       corrected("the sheet prints an engine of 6.0 tons; a hover vehicle's engine weighs at least a fifth of its tonnage, 9 tons (every book that builds vehicles prints this minimum: CityTech p. 31, the Manual p. 80, the Compendium p. 124, the Rules of Warfare p. 108, the Master Rules p. 118, the Revised Master Rules p. 127, TechManual p. 101), which the record carries"),
       corrected("the sheet prints control systems of 2.25 tons and a turret of 1.4; the rules take each up to the half ton, 2.5 and 1.5, which the record carries"),
-      "The sheet's parts add to 44.15 of its 45 tons (with the three tons of cargo space its note allots), not to 45; with the rules' weights the record weighs 47.5, and the weight check reports 2.5 tons over. The rules do not say which part is the slip, so it is undetermined.",
+      undetermined("the sheet's parts add to 44.15 of its 45 tons (with the three tons of cargo space its note allots), not to 45; with the rules' weights the record weighs 47.5, and the weight check reports 2.5 tons over. The rules do not say which part is the slip, so it is undetermined."),
     ],
   },
   {
@@ -244,9 +253,9 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       ["medium-laser-is", "HD"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"],
     ],
     slips: [
-      "The sheet prints an armor factor of 320 (20 tons); its locations add to 304, which is 19 tons. The rules do not say which locations are the slip, so it is undetermined and the print is kept: the record carries the 304 points.",
+      undetermined("the sheet prints an armor factor of 320 (20 tons); its locations add to 304, which is 19 tons. The rules do not say which locations are the slip, so it is undetermined and the print is kept: the record carries the 304 points."),
       corrected("the sheet weighs its 22 heat sinks at 10 tons, as if the engine held twelve of them free; a 300 engine gives ten free sinks, so the other twelve weigh 12 tons, which the record carries"),
-      "With the rules' heat sink weight and the 304 armor points the parts come to a ton over the 100 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the ton.",
+      undetermined("with the rules' heat sink weight and the 304 armor points the parts come to a ton over the 100 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the ton."),
       "The sheet's third ammunition row prints a stray 2 beside its location (the left torso). It is read as one ton of LRM 10 rounds, the only reading that leaves the parts within a ton of the 100 tons.",
     ],
   },
@@ -260,7 +269,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     slips: [
       "The sheet prints the right torso pack as an LRM 5 rack or an SRM 4 pack, one module that takes either, with a single bin of 12 rounds or 25. The record carries the LRM 5 rack, the one the sheet names first; the SRM 4 pack is the same design with the other module, not a second one.",
       corrected("the sheet prints the missile ammunition as half a ton in one slot (12 rounds of LRM 5, or 25 of SRM 4); missiles are carried by the whole ton (a half-ton bin is the machine gun's alone), so the record carries one ton, 24 rounds of LRM 5"),
-      "With that ton the parts come to half a ton over the 55 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the half ton.",
+      undetermined("with that ton the parts come to half a ton over the 55 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the half ton."),
     ],
   },
   {
@@ -280,10 +289,10 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     armor: { HD: 2, CT: { front: 3, rear: 1 }, LT: { front: 2, rear: 1 }, RT: { front: 2, rear: 1 }, LA: 1, RA: 1, LL: 3, RL: 3 },
     mounts: [["medium-laser-is", "RT"], ["jump-jet-is", "LL", 2], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LT", 4]],
     slips: [
-      "The sheet prints an armor factor of 16 (1 ton); its locations add to 20. The rules do not say which points are the slip, so it is undetermined and the print is kept.",
+      undetermined("the sheet prints an armor factor of 16 (1 ton); its locations add to 20. The rules do not say which points are the slip, so it is undetermined and the print is kept."),
       "The sheet prints eight jumping MP and two tons of jump jets for each leg, but two slots a leg, room for two jets of half a ton. Eight jets of half a ton are the four tons it prints, so the record carries eight; the two slots a leg hold four, and the other four sit in the left torso, a place the sheet does not print.",
       corrected("the sheet prints a gyro of 0.2 tons; the rules give a 135 engine a gyro of 2 tons (a hundredth of its rating, rounded up)"),
-      "The sheet's parts add to 15.2 tons with its own gyro; with the rules' gyro the record weighs well over 15 tons, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the difference.",
+      undetermined("the sheet's parts add to 15.2 tons with its own gyro; with the rules' gyro the record weighs 17.0 tons, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the difference."),
     ],
   },
   {
@@ -307,7 +316,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
     slips: [
       "The model prints as GFN followed by a glyph that reads as a 1 or a capital I, then RG; the 1 is taken. The sheet is the Archon's guard 'Mech of an essay on the 2867 attempt on her life, not a design of the magazine's own day.",
-      "The sheet prints each side torso as 20 front and 8 rear, 28 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The armor factor of 160 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it).",
+      undetermined("the sheet prints each side torso as 20 front and 8 rear, 28 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The armor factor of 160 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it)."),
     ],
   },
   {
@@ -328,7 +337,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["lrm-5-is", "RT"], ["ammo-lrm-5-is", "LT"], ["medium-laser-is", "RA"], ["small-laser-is", "LA"], ["medium-laser-is", "LT"], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LL", 2], ["jump-jet-is", "CT"]],
     slips: [
       corrected("the sheet prints the small laser at 1 ton and the medium laser in the left torso at half a ton; the weights are the other way about, half a ton for the small laser and one for the medium, which the record carries"),
-      "With those weights the parts come to a ton over the 20 tons the sheet prints (its other figures add to the 20 only as the print has them), and the weight check reports it. The rules do not say which part is the slip, so it is undetermined and no figure is invented to make up the ton.",
+      undetermined("the sheet's own figures add to 21 tons, a ton over the 20 it prints, and the swap of the two lasers' weights changes nothing in that total; the weight check reports it. The rules do not say which part is the slip, so it is undetermined and no figure is invented to make up the ton."),
     ],
   },
   {
@@ -403,9 +412,9 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["ppc-is", "f"], ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["medium-laser-is", "b"], ["srm-2-is", "f"], ["ammo-srm-2-is", "body", 1]],
     slips: [
       corrected("the sheet prints control systems of 5 tons; the rules give a twentieth of the tonnage, 1.5, which the record carries"),
-      "The sheet prints an armor of 104 points (6.5 tons); its locations add to 102. The rules do not say which points are the slip, so it is undetermined and the print is kept: the record carries the 102 points and the 6.5 tons.",
-      "The sheet counts 12 heat sinks and weapons that make 19 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept.",
-      "With the rules' weights the record weighs half a ton under its 30 tons, which the 1998 and Revised books, that bar a total under the tonnage, report. The rules do not say which part is the slip, so it is undetermined and no figure is invented to fill the half ton.",
+      undetermined("the sheet prints an armor of 104 points (6.5 tons); its locations add to 102. The rules do not say which points are the slip, so it is undetermined and the print is kept: the record carries the 102 points and the 6.5 tons."),
+      undetermined("the sheet counts 12 heat sinks and weapons that make 19 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept."),
+      undetermined("with the rules' weights the record weighs half a ton under its 30 tons, which the 1998 and Revised books, that bar a total under the tonnage, report. The rules do not say which part is the slip, so it is undetermined and no figure is invented to fill the half ton."),
     ],
   },
   {
@@ -414,7 +423,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     armor: { f: 25, l: 23, r: 23, b: 23, rot: 2 }, armorTons: 6, heatSinks: 11,
     mounts: [["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-2-is", "f"], ["ammo-srm-2-is", "body", 1], ["small-laser-is", "b"]],
     slips: [
-      "The parts as printed come to a ton and a half under the 25 tons. The 1998 and Revised books ask every ton to be used, so their weight check reports it; the Compendium does not. The rules do not say which part is the slip, so it is undetermined and the print stands.",
+      undetermined("the parts as printed add to 23 tons, 2 under the 25 tons the sheet prints (the rules' weights give 23.5, a ton and a half under). The 1998 and Revised books ask every ton to be used, so their weight check reports it; the Compendium does not. The rules do not say which part is the slip, so it is undetermined and the print stands."),
     ],
   },
   {
@@ -424,7 +433,8 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["passenger-bay-is", "body", 7], ["machine-gun-is", "f"], ["ammo-machine-gun-is", "body", 0.5]],
     slips: [
       corrected("the sheet prints an armor of 100 points (6.25 tons), which is no lot (armor comes by the half ton) and which its five locations, adding to 28 points, do not hold; the record carries the locations' 28 points and the 2 tons they need, taken up to the half ton"),
-      "With the locations' armor the parts still come to more than the 15 tons the sheet prints (its other figures add to 15 only with the armor of 100 points), and the weight check reports it. The rules do not say which part is the slip, so it is undetermined and no figure is invented to make up the weight.",
+      undetermined("the sheet's own figures add to 20 tons (its armor of 100 points weighed at 6.25), not to the 15 it prints; with the locations' armor, taken up to 2 tons, the parts still come to more than 15, and the weight check reports it. The rules do not say which part is the slip, so it is undetermined and no figure is invented to make up the weight."),
+      "The sheet counts 10 heat sinks and weighs them at nothing on an internal combustion engine; the record carries none.",
     ],
   },
   {
@@ -432,6 +442,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     family: "vehicle", issue: "09", page: 46, chassis: "Lifesaver Medical-Evacuation VTOL", model: "", tons: 10, motive: "vtol", cruise: 10, engine: "ice", turret: false,
     armor: { f: 5, l: 3, r: 3, b: 3, rot: 2 }, armorTons: 1, heatSinks: 0,
     mounts: [["medical-bay-is", "body", 3.5]],
+    slips: ["The sheet counts 10 heat sinks and weighs them at nothing on an internal combustion engine; the record carries none."],
   },
   {
     // Issue 09, p. 49. The Davion gunship: a large laser, a medium laser and an SRM 4 with its rounds in the front, a small laser facing the rear.
@@ -440,8 +451,8 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["large-laser-is", "f"], ["medium-laser-is", "f"], ["srm-4-is", "f"], ["ammo-srm-4-is", "body", 1], ["small-laser-is", "b"]],
     slips: [
       corrected("the sheet prints an armor of 6.25 tons for its 100 points, which is no lot (armor comes by the half ton); the record carries the 6.5 tons the 100 points need, taken up to the half ton"),
-      "With the armor at 6.5 tons the parts come to half a ton over the 30 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined and no figure is invented to make up the half ton.",
-      "The sheet counts 10 heat sinks and weapons that make 12 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept.",
+      "The sheet's own figures add to exactly 30 tons with its armor of 6.25; the half ton over in the record comes from the armor lot (6.5) and the rules' rounding of the engine, not from a slip of the sheet, and the weight check reports it. No figure is invented to take it away.",
+      undetermined("the sheet counts 10 heat sinks and weapons that make 12 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept."),
     ],
   },
   {
@@ -454,6 +465,9 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
     slips: [
       "The armament line lists four machine guns; the sheet has three rows (front, left, right) and no facing for a fourth, so none is invented. With the rules' weights the three rows already make the 80 tons.",
+      corrected("the sheet prints an engine of 2.25 tons; the rules give 2.5 (the 60 engine, shielded, taken up to the half ton), which the record carries"),
+      corrected("the sheet prints a turret of 2.75 tons; a tenth of the 28 tons of weapons it holds, taken up to the half ton, is 3.0, which the record carries"),
+      "The sheet prints a flank speed of 1; the rules give 2 for a cruising speed of 1 (flank is worked out, not stored), so the print is a slip that changes nothing in the record.",
     ],
   },
   {
@@ -463,10 +477,12 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [
       ["ac-20-is", "t"], ["ammo-ac-20-is", "t", 6], ["srm-6-is", "l"], ["ammo-srm-6-is", "l", 2], ["srm-6-is", "r"], ["ammo-srm-6-is", "r", 2],
       ["machine-gun-is", "f"], ["machine-gun-is", "f"], ["machine-gun-is", "r"], ["machine-gun-is", "r"], ["machine-gun-is", "l"], ["machine-gun-is", "l"],
-      ["ammo-machine-gun-is", "body", 1], ["small-laser-is", "l"], ["small-laser-is", "b"], ["flamer-is", "b"],
+      ["ammo-machine-gun-is", "body", 1], ["small-laser-is", "l"], ["small-laser-is", "b"], ["vehicle-flamer-is", "b"],
     ],
     slips: [
-      "The armament line lists three small lasers and thirteen weapon systems; the sheet has two small laser rows (left side and rear). No facing is printed for a third, so none is invented: the record weighs a ton under the 80 tons (a third laser would still leave half a ton), which the 1998 and Revised books, that bar a total under the tonnage, report. The rules do not say which part is the slip, so it is undetermined.",
+      undetermined("the armament line lists three small lasers and thirteen weapon systems; the sheet has two small laser rows (left side and rear). No facing is printed for a third, so none is invented: the record weighs 78.5 tons, a ton and a half under the 80 (a third small laser would still leave a ton), which the 1998 and Revised books, that bar a total under the tonnage, report. The rules do not say which part is the slip, so it is undetermined."),
+      corrected("the sheet prints a turret of 2.0 tons; a tenth of the 14 tons of weapons it holds (the AC/20, its ammunition left out), taken up to the half ton, is 1.5, which the record carries"),
+      "The sheet lists a flamer and no rounds for it; the vehicle flamer of the books carries ammunition, so the ammunition check reports it. The rules do not say which figure is the slip, so it is undetermined and no ammunition is invented.",
     ],
   },
   // ---- Issues 12 to 15 ----------------------------------------------------------------------------------------------------------------------------------------------------
@@ -482,6 +498,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
     slips: [
       corrected("the issue 12 sheet prints an armor factor of 207, jets in the legs alone and 20 Gauss rounds; the magazine reprinted the design in issue 18 (p. 45) saying the first print was incomplete and its armor wrong, and the record carries the reprint: 184 points, the jets split between arms and legs, 16 Gauss rounds"),
+      "Issue 14 (p. 55) printed an errata notice between the two: head 9, centre torso 30 front and 6 rear, side torsos 20 and 6, arms 17 and 18, legs 25 (182 points). Issue 18's reprint, the latest print, gives the legs 26, and the record carries the later book's figures.",
       corrected("the sheet names the armor Ferro-Fibrous, but its 11.5 tons and the reprint's 184 points are standard armor exactly (ferro-fibrous would carry the 184 points on 10.5 tons, a ton short of the 55 the sheet adds to), so the record carries standard armor"),
       corrected("the sheet weighs the endo steel structure at 2.75 tons; the rules take it up to the half ton, 3.0, which makes the parts add up to the 55 tons (the print adds to 54.75)"),
       "The reprint puts a jump jet in each arm, which swivels to fire downward; the rules allow jets only in the torsos and legs, and the check says so. The print is kept.",
@@ -496,7 +513,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     slips: [
       corrected("the armament line lists seven medium lasers; the weapon table lists six, the text speaks of five and one to the rear, and only six make the parts add up to the 60 tons"),
       corrected("the sheet prints 10 points of structure in each front leg and 15 in each hind leg; the rules give each leg of a 60-ton four-legged Mech the same structure, which the record carries"),
-      "The sheet prints each side torso as 25 front and 8 rear, 33 points over 14 structure boxes; the limit of twice the structure is 28. The armor factor of 184 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept.",
+      undetermined("the sheet prints each side torso as 25 front and 8 rear, 33 points over 14 structure boxes; the limit of twice the structure is 28. The armor factor of 184 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept."),
       "Reinforced structure comes into the rules after the issue: Level Three in the 1998 Master Rules, and dated from 3057 by the current books. Their checks say so, and the Compendium books, which have no such structure, do not offer the design.",
     ],
   },
@@ -525,7 +542,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       corrected("the weapon table gives the large laser three slots and the one-shot LRM 5 two; they take two and one, which the record carries"),
       "The sheet splits the MASC between the two legs, two slots each, and the record keeps it so; the rules do not split MASC, and the check says so.",
       corrected("the sheet weighs the 400 XL engine at 26.25 tons; the rules take it up to the half ton, 26.5, which the record carries"),
-      "With that engine the parts come to a quarter ton over the 80 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined.",
+      undetermined("with that engine the parts come to a quarter ton over the 80 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined."),
     ],
   },
   {
@@ -533,7 +550,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     family: "mech", issue: "13", page: 59, chassis: "Charger-KH", model: "CGR-1A2", tons: 80, engine: 320, heatSinks: 22, armorFactor: 248,
     armor: { HD: 9, CT: { front: 30, rear: 20 }, LT: { front: 20, rear: 14 }, RT: { front: 20, rear: 14 }, LA: 26, RA: 26, LL: 34, RL: 34 },
     mounts: [["ppc-is", "LA"], ["large-laser-is", "RA"], ["medium-laser-is", "RT"], ["medium-laser-is", "LT"], ["medium-laser-is", "CT"]],
-    slips: ["The sheet prints an armor factor of 248 (15.5 tons); its locations add to 247. The rules do not say which point is the slip, so it is undetermined and the print is kept."],
+    slips: [undetermined("the sheet prints an armor factor of 248 (15.5 tons); its locations add to 247. The rules do not say which point is the slip, so it is undetermined and the print is kept.")],
   },
   {
     // Issue 13, p. 45. The Mech a stranded agent builds from Star League parts in the scenario: no slot counts are printed. Twelve double sinks (the sheet's "24", two tons beyond the engine's ten).
@@ -541,8 +558,8 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     armor: { HD: 8, CT: { front: 23, rear: 7 }, LT: { front: 20, rear: 7 }, RT: { front: 20, rear: 7 }, LA: 12, RA: 12, LL: 16, RL: 16 },
     mounts: [["ppc-is", "RA"], ["srm-6-is", "LT"], ["ammo-srm-6-is", "CT"], ["small-laser-is", "HD"], ["large-laser-is", "LA"]],
     slips: [
-      "The sheet prints an armor factor of 152 (9.5 tons); its locations add to 148. The rules do not say which points are the slip, so it is undetermined and the print is kept.",
-      "The sheet prints each side torso as 20 front and 7 rear, 27 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The rules do not say which point is the slip, so it is undetermined and the print is kept.",
+      undetermined("the sheet prints an armor factor of 152 (9.5 tons); its locations add to 148. The rules do not say which points are the slip, so it is undetermined and the print is kept."),
+      undetermined("the sheet prints each side torso as 20 front and 7 rear, 27 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The rules do not say which point is the slip, so it is undetermined and the print is kept."),
     ],
   },
   {
@@ -558,7 +575,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       corrected("the sheet prints a 250 engine; 3 walking MP at 90 tons is a 270, whose 14.5 tons are the weight the sheet prints"),
       corrected("the sheet weighs the medium laser in the left leg at 2 tons; it weighs 1, which the record carries"),
       corrected("the sheet weighs the anti-missile ammunition at half a ton (6 shots); ammunition is carried by the whole ton, so the record carries one ton, 12 shots"),
-      "The sheet prints an armor factor of 312 (19.5 tons); its locations add to 353, and the centre and side torsos each exceed twice their structure. The rules do not say which figures are the slip, so it is undetermined and the print is kept: the record carries the 353 points, and the armor and weight checks report them.",
+      undetermined("the sheet prints an armor factor of 312 (19.5 tons); its locations add to 353, and the centre and side torsos each exceed twice their structure. The rules do not say which figures are the slip, so it is undetermined and the print is kept: the record carries the 353 points, and the armor and weight checks report them."),
       "The Swarm missiles are Star League stock: the current books call them extinct in 3049, the year the issue is dated, and their check says so.",
       "The sheet prints no slot counts, and each leg is given more than its two free slots hold: the SRM ammunition and the anti-missile ammunition stay unplaced in the legs the sheet names.",
     ],
@@ -583,7 +600,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     slips: [
       "The sheet gives each Thumper 15 slots in a side torso, which has 12; the record lays the other three in the arm beside it.",
       "The text cuts three points of structure from each side torso (18, not 21) to fit the guns; the app builds the structure the rules give the tonnage.",
-      "The sheet prints each side torso as 33 front and 10 rear, 43 points, one over twice the structure of a 100 ton design; the armor factor of 240 adds up with them, so it is undetermined and the print is kept.",
+      undetermined("the sheet prints each side torso as 33 front and 10 rear, 43 points, one over twice the structure of a 100 ton design; the armor factor of 240 adds up with them, so it is undetermined and the print is kept."),
       "A book that holds artillery to a higher rules level says so of the two Thumpers.",
     ],
   },
@@ -599,7 +616,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     slips: [
       corrected("the sheet weighs the endo steel structure at 3.25 tons and the 325 XL engine at 11.75; the rules take each up to the half ton, 3.5 and 12, which the record carries"),
       corrected("the sheet weighs the four jump jets (4 jumping MP, two in each side torso) at 2 tons in all; each weighs a ton at 65 tons, 4 in all, which the record carries"),
-      "With the rules' weights the parts come to two and a half tons over the 65 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined.",
+      "The sheet's own weights add to exactly 65.0 tons, so the print is sound as arithmetic: the 2.5 tons the record carries over come from the three corrections above alone (the rules' endo steel, engine and jump jet weights), and the weight check reports it.",
       "The sheet puts a small laser, a ton of SRM rounds and CASE in the centre torso, which has two free slots: the CASE stays unplaced there. The endo steel's slots the other items leave no room for stay unplaced too.",
     ],
   },
@@ -629,11 +646,76 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       ["lrm-10-is", "LT"], ["artemis-iv-is", "LT"], ["ammo-lrm-10-is", "LT"], ["case-is", "LT"],
     ],
     slips: [
-      "The sheet prints an armor factor of 240 (15 tons); its locations add to 238, and the centre and side torsos each exceed twice their structure. The rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it).",
+      undetermined("the sheet prints an armor factor of 240 (15 tons); its locations add to 238, and the centre and side torsos each exceed twice their structure. The rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it)."),
       "The heading prints the model as CNT-9; the stat block and the text call it CN-9-MAX, which is taken.",
       "The sheet gives the right arm a 7-slot Gauss rifle and 2 slots of rounds, one more than an arm with a hand holds, so the record builds it without one.",
     ],
   },
+  // ---- Left-out items of issues 13 to 15, built from the magazine's text and the books that print the base designs --------------------------------------------------------------
+  {
+    // Issue 13, p. 52 (the Variants paragraph): the Guardian with one machine gun and half a ton of its rounds taken out for a medium laser. No designation and no sheet are printed.
+    family: "mech", issue: "13", page: 52, chassis: "Guardian", model: "GRD-1N, medium laser", tons: 15, engine: 60, heatSinks: 10, armorFactor: 48, apocryphal: true,
+    armor: { HD: 4, CT: { front: 6, rear: 4 }, LT: { front: 6, rear: 2 }, RT: { front: 6, rear: 2 }, LA: 4, RA: 4, LL: 5, RL: 5 },
+    mounts: [
+      ["machine-gun-is", "RA"], ["machine-gun-is", "LA"], ["medium-laser-is", "CT"], ["machine-gun-is", "RT"], ["machine-gun-is", "LT"], ["ammo-machine-gun-is", "RT", 2],
+    ],
+    slips: [
+      "Completed from the rules; not printed in the magazine: the text names the change (a machine gun and half a ton of rounds out, a medium laser in) and no sheet, so every other figure is the issue's own Guardian (p. 52). The text does not say which machine gun comes out, so the record takes the centre torso's and puts the laser there; that location is ours.",
+      "A 15 ton design is Level Three in the 1998 Master Rules, whose check says so; the print is kept.",
+    ],
+  },
+  {
+    // Issue 14, p. 32 (a scenario's forces line): "Shadow Hawk-K (Replace the AC 5 and ammo with a PPC and 5 heat sinks)", on the standard SHD-2H of Technical Readout: 3025 (FASA, 1986), p. 67.
+    family: "mech", issue: "14", page: 32, chassis: "Shadow Hawk-K", model: "", tons: 55, engine: 275, heatSinks: 17, armorFactor: 152, apocryphal: true,
+    armor: { HD: 9, CT: { front: 23, rear: 8 }, LT: { front: 18, rear: 6 }, RT: { front: 18, rear: 6 }, LA: 16, RA: 16, LL: 16, RL: 16 },
+    mounts: [
+      ["ppc-is", "LT"], ["lrm-5-is", "RT"], ["srm-2-is", "HD"], ["medium-laser-is", "RA"], ["ammo-lrm-5-is", "RT"], ["ammo-srm-2-is", "CT"],
+      ["jump-jet-is", "LT"], ["jump-jet-is", "RT"], ["jump-jet-is", "CT"],
+    ],
+    slips: [
+      "Completed from the rules and the standard design; not printed in the magazine: the scenario line names only the change, so every other figure is the SHD-2H sheet of Technical Readout: 3025 (FASA, 1986, p. 67), with the PPC in the left torso where the autocannon sat and the five sinks added to the sheet's twelve.",
+      undetermined("the autocannon and its ton of rounds weigh 9 tons and the PPC and five sinks 12, so the line the scenario prints leaves the design 3 tons over the 55 of the standard Shadow Hawk, and the weight check reports it. The rules do not say which part is the slip, so the print is kept and no figure is invented to take the 3 tons away."),
+    ],
+  },
+  {
+    // Issue 15, p. 46 (the defenders' list): "Yamato Jiri, Marauder ... Modified: Autocannon replaced by large laser and 2 heat sinks", on the MAD-3R of Technical Readout: 3025 (FASA, 1986), p. 99.
+    family: "mech", issue: "15", page: 46, chassis: "Modified Marauder", model: "", tons: 75, engine: 300, heatSinks: 18, armorFactor: 184, apocryphal: true,
+    armor: { HD: 9, CT: { front: 35, rear: 10 }, LT: { front: 17, rear: 8 }, RT: { front: 17, rear: 8 }, LA: 22, RA: 22, LL: 18, RL: 18 },
+    mounts: [["ppc-is", "RA"], ["ppc-is", "LA"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["large-laser-is", "RT"]],
+    slips: [
+      "Completed from the rules and the standard design; not printed in the magazine: the scenario line names only the change, so every other figure is the MAD-3R sheet of Technical Readout: 3025 (FASA, 1986, p. 99), with the large laser in the right torso where the autocannon sat and two sinks added to the sheet's sixteen. The line says nothing of the autocannon's ton of rounds; the record carries none for a gun it no longer has. The damage the line gives (5 armor off the centre torso, 4 off the right leg) is the scenario's state, not the design's, and is not carried.",
+      undetermined("the autocannon (8 tons) is replaced by a large laser (5) and two sinks (2), a ton less, and its ton of rounds is gone, so the design is 2 tons under the 75 of the standard Marauder, which the 1998 and Revised books, that bar a total under the tonnage, report. The rules do not say which part is the slip, so the print is kept and no figure is invented to fill the 2 tons."),
+    ],
+  },
+  ...(
+    [
+      ["A", [["srm-6-clan", "LA"], ["ammo-srm-6-clan", "LA"], ["case-clan", "LA"], ["artemis-iv-clan", "LA"], ["er-medium-laser-clan", "RA"], ["er-medium-laser-clan", "RT", 2], ["er-medium-laser-clan", "LT", 2]]],
+      ["B", [["small-pulse-laser-clan", "LT"], ["er-ppc-clan", "LA"], ["small-pulse-laser-clan", "RA"], ["flamer-clan", "RT"]]],
+      [
+        "C",
+        [
+          ["er-medium-laser-clan", "LA", 2], ["active-probe-clan", "LA"], ["machine-gun-clan", "LT", 2], ["ammo-machine-gun-clan", "LT", 2], ["case-clan", "LT"], ["machine-gun-clan", "RT", 3],
+          ["ammo-machine-gun-clan", "RT"], ["case-clan", "RT"], ["flamer-clan", "CT"], ["flamer-clan", "RA", 2],
+        ],
+      ],
+      ["D", [["streak-srm-6-clan", "LA"], ["ammo-streak-srm-6-clan", "LA"], ["case-clan", "LA"], ["er-medium-laser-clan", "RA", 2], ["lrm-5-clan", "RT"], ["ammo-lrm-5-clan", "RT"], ["case-clan", "RT"], ["er-small-laser-clan", "LT"]]],
+    ] as const
+  ).map(
+    // Issue 14, pp. 42-43 (the Alamut scenario's attacker lance: one chassis block and four weapon packages), on the Dragonfly of Technical Readout: 3050 (FASA, 1990), pp. 20-21, which prints the
+    // same chassis (320 XL, endo steel, ferro-fibrous armor, eight fixed jump jets, ten double heat sinks) and the same four packages. Eight jets sit two to each torso and leg.
+    ([config, pods]): MagazineMechSpec => ({
+      family: "mech", issue: "14", page: 43, chassis: "Dragonfly", model: `Configuration ${config}`, tons: 40, engine: 320, engineType: "xl-clan", structure: "endo-steel-clan", armorType: "ferro-fibrous-clan",
+      heatSinkType: "double-clan", heatSinks: 10, clan: true, armorFactor: 134,
+      armor: { HD: 9, CT: { front: 16, rear: 7 }, LT: { front: 13, rear: 7 }, RT: { front: 13, rear: 7 }, LA: 12, RA: 12, LL: 19, RL: 19 },
+      mounts: [["jump-jet-clan", "RT", 2], ["jump-jet-clan", "LT", 2], ["jump-jet-clan", "RL", 2], ["jump-jet-clan", "LL", 2], ...pods],
+      slips: [
+        "The magazine prints the chassis once and the four packages as the weapons of 'Alternate Configurations' of one 'Mech, and names none of its engine type, structure, armor, jump jet or heat sink placement. Those are the Dragonfly's of Technical Readout: 3050 (FASA, 1990, p. 20), which the magazine's walking, running and jumping MP, ten double sinks and armor of 134 agree with: a 320 XL engine, endo steel, ferro-fibrous armor, eight jump jets. The record is the configuration as one 'Mech: the pods are its equipment, and no pod space is tracked.",
+        corrected("Technical Readout: 3050 (p. 20) weighs the 320 XL engine at 11.25 tons; the rules take an engine's weight up to the half ton, 11.5, which the record carries"),
+        ...(config === "C" ? [corrected("the sheet prints the machine gun ammunition of the left torso as 200 rounds in 2 slots and 2 tons; a ton holds 200, and Technical Readout: 3050 (p. 21) prints 400 rounds there, which the record carries")] : []),
+        ...(config === "C" ? [undetermined("with the engine at 11.5 the pods of this configuration (8.75 tons, the whole of the pod space the readout gives) bring the record to 40.25 tons, a quarter over the 40, and the weight check reports it. The rules do not say which part is the slip, so the print is kept and no figure is invented to take the quarter ton away.")] : []),
+      ],
+    }),
+  ),
   // ---- Issues 12 and 14 vehicles --------------------------------------------------------------------------------------------------------------------------------------------
   {
     // Issue 14, p. 45. The jumping scout hover tank: two medium pulse lasers and a medium laser to the front, a machine gun with a half ton of rounds to the rear, six jumping MP of vehicle jump jets.
@@ -644,8 +726,8 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
     slips: [
       corrected("the sheet prints an engine of 3 tons; a hover vehicle's engine weighs at least a fifth of its tonnage, 4 tons, which the record carries"),
-      "With that engine the parts come to a ton over the 20 tons the sheet prints, and the weight check reports it. The rules do not say which other part is the slip, so it is undetermined.",
-      "The sheet counts 10 heat sinks and energy weapons that make 11 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept.",
+      "The sheet's own parts add to exactly 20.0 tons with its engine of 3 tons, so the print is sound as arithmetic: the ton the record carries over comes from the engine correction alone (the rules' minimum is 4 tons), and the weight check reports it.",
+      undetermined("the sheet counts 10 heat sinks and energy weapons that make 11 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept."),
       "The Total Warfare and Core Rulebook dates have Inner Sphere vehicle jump jets extinct in 3050, and their check says so.",
     ],
   },
@@ -727,6 +809,7 @@ const buildsMech = (spec: MagazineMechSpec, editionId: string, level: "standard"
     ["engine", spec.engineType],
     ["structure", spec.structure],
     ["heatSink", spec.heatSinkType],
+    ["armor", spec.armorType],
     ["myomer", spec.myomer],
   ];
   if (!parts.every(([kind, key]) => key === undefined || partOffered(kind, key, editionId, level))) return false;
@@ -741,8 +824,9 @@ export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
   for (const spec of MAGAZINE_DESIGNS) {
     const year = issueYear(spec.issue);
     const { canon, apocryphal } = magazineEditionsOf(year);
-    const isCanon = canon.includes(editionId);
-    if (!isCanon && !apocryphal.includes(editionId)) continue;
+    const reached = canon.includes(editionId);
+    const isCanon = reached && !(spec.family === "mech" && spec.apocryphal === true);
+    if (!reached && !apocryphal.includes(editionId)) continue;
     if (spec.family === "vehicle" && !buildsMotive(editionId, spec.motive)) continue;
     if (spec.family === "mech" && !buildsMech(spec, editionId, isCanon ? "standard" : "licensed-noncanon")) continue;
     // The Land-Air Mech is offered only where its book builds one clean as printed: the Compendium. Revised refuses the body at Licensed non-canon, and the Total Warfare and BCR/TM rules ask a different build (three jump jets, other conversion weights).
