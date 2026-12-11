@@ -669,8 +669,8 @@ export default function MapBoardPage() {
       <h1>Classic map board</h1>
       <p className="bt-hint">
         The map file, the board that draws it, and your own units on it: our own online Classic game, one step at a time.
-        Pick a hex to read its ground, put a unit on a starting hex, move a unit one hex at a time, fire at an enemy within
-        six hexes, or load a map file of your own.
+        Pick a hex to read its ground, put a unit on a starting hex, move a unit one hex at a time, fire at an enemy a
+        weapon reaches, or load a map file of your own. A turn belongs to one side, and the initiative decides who acts.
       </p>
 
       <section className="bt-section" aria-labelledby="map-choose">
