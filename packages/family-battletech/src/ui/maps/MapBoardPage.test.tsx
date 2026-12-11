@@ -26,6 +26,33 @@ vi.mock("../infantry/storage", () => ({
   openInfantryStorage: () => Promise.resolve({ list: () => Promise.resolve(held.platoons) }),
 }));
 
+/** The shared table the page talks to, held out here so a test can read what the page sent. */
+const table = vi.hoisted(() => ({
+  created: [] as unknown[],
+  sent: [] as { code: string; action: { id: string; target?: string }; state: { board?: { map: string; units: BoardUnit[] } } }[],
+  saved: [] as string[],
+}));
+
+vi.mock("../../table/api", () => ({
+  createRoom: (_game: string, _name: string, state: unknown) => {
+    table.created.push(state);
+    return Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 0, token: "token-a" } });
+  },
+  joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", state: {}, version: 3 } }),
+  readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: 1, state: {}, seats: [], updatedAt: 0, seat: 0 } }),
+  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string }, state: { board?: { map: string; units: BoardUnit[] } }) => {
+    table.sent.push({ code, action, state });
+    return Promise.resolve({ ok: true, value: { version: version + 1 } });
+  },
+  seatStore: {
+    save: (code: string) => {
+      table.saved.push(code);
+    },
+    load: () => null,
+    clear: () => undefined,
+  },
+}));
+
 vi.mock("./boardStorage", () => ({
   openBoardStorage: () =>
     Promise.resolve({
@@ -115,6 +142,9 @@ beforeEach(() => {
   held.platoons = [platoon()];
   held.boards.clear();
   held.maps = [];
+  table.created = [];
+  table.sent = [];
+  table.saved = [];
 });
 
 afterEach(cleanup);
@@ -165,13 +195,13 @@ describe("the Classic map board page", () => {
     expect(token?.getAttribute("data-weight")).toBe("heavy");
     expect(
       within(container).getByText(
-        `1. Marauder MAD-3R (75 tons, heavy 'Mech), Red, column ${String(red.column)}, row ${String(red.row)}, facing South-east.`,
+        `1. Marauder MAD-3R (75 tons, heavy 'Mech), Red, column ${String(red.column)}, row ${String(red.row)}, facing South-east, movement 4/4.`,
       ),
     ).toBeTruthy();
     // The write is the page's, and it lands after the render.
     await vi.waitFor(() => {
       expect(held.boards.get(map.name)).toEqual([
-        { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy" },
+        { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0 },
       ]);
     });
   });
@@ -214,7 +244,7 @@ describe("the Classic map board page", () => {
 
     fireEvent.click(within(container).getByRole("button", { name: "Turn Marauder MAD-3R right" }));
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)?.getAttribute("data-facing")).toBe("North-east");
-    expect(within(container).getByText(/, facing North-east\.$/)).toBeTruthy();
+    expect(within(container).getByText(/, facing North-east, movement 4\/4\.$/)).toBeTruthy();
 
     fireEvent.click(within(container).getByRole("button", { name: "Remove Marauder MAD-3R" }));
     expect(container.querySelectorAll("[data-unit]")).toHaveLength(0);
@@ -264,12 +294,73 @@ describe("the Classic map board page", () => {
     expect(container.querySelectorAll("[data-hex]")).toHaveLength(12 * 9);
   });
 
+  it("moves a unit one hex, spends the ground's cost and keeps the move on the device", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    // Facing south, so the step south costs the ground's own point and no turn.
+    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+
+    const south = { column: red.column, row: red.row + 1 };
+    fireEvent.click(container.querySelector(`[data-hex="${String(south.column)},${String(south.row)}"]`) as Element);
+
+    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).toBeNull();
+    const token = container.querySelector(`[data-unit="${String(south.column)},${String(south.row)}"]`);
+    expect(token?.getAttribute("data-facing")).toBe("South");
+    expect(
+      within(container).getByText(
+        `1. Marauder MAD-3R (75 tons, heavy 'Mech), Red, column ${String(south.column)}, row ${String(south.row)}, facing South, movement 3/4.`,
+      ),
+    ).toBeTruthy();
+    await vi.waitFor(() => {
+      expect(held.boards.get(map.name)?.[0]).toMatchObject({ column: south.column, row: south.row, facing: 3, spent: 1 });
+    });
+
+    // A new turn gives the points back.
+    fireEvent.click(within(container).getByRole("button", { name: "New turn: give every unit its movement points" }));
+    expect(within(container).getByText(/, movement 4\/4\.$/)).toBeTruthy();
+  });
+
+  it("refuses a step that is not beside the unit, and says why", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(container.querySelector(`[data-hex="3,3"]`) as Element);
+
+    expect(within(container).getByText("A unit moves one hex at a time, to a hex that shares an edge.")).toBeTruthy();
+    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
+  });
+
+  it("shows a move on a shared table, so the other player sees it", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+    expect(table.created).toHaveLength(1);
+    expect(table.saved).toEqual(["ABCDE"]);
+
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row + 1)}"]`) as Element);
+
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(1);
+    });
+    expect(table.sent[0]?.action).toEqual({ seat: 0, id: "move", target: `${String(red.column)},${String(red.row)}>${String(red.column)},${String(red.row + 1)}` });
+    expect(table.sent[0]?.state.board?.map).toBe(map.name);
+    expect(table.sent[0]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 1 });
+  });
+
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
     held.boards.set(map.name, [
-      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy" },
+      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0 },
     ]);
     const container = await open();
-    expect(await within(container).findByText(/, facing South-east\.$/)).toBeTruthy();
+    expect(await within(container).findByText(/, facing South-east, movement 4\/4\.$/)).toBeTruthy();
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
   });
 });

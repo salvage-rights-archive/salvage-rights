@@ -36,7 +36,7 @@ describe("the board", () => {
   it("draws a unit in its side's colour, numbered, with an arrow for its facing", () => {
     const map = haldenCrossing();
     const place = map.deploy[1].hexes[0]!;
-    const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 1, column: place.column, row: place.row, facing: 2, role: "mech", weight: "heavy" };
+    const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 1, column: place.column, row: place.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0 };
     const { container } = render(<Board map={map} units={[unit]} onPick={vi.fn()} />);
     const token = container.querySelector(`[data-unit="${String(place.column)},${String(place.row)}"]`);
     expect(token?.getAttribute("data-facing")).toBe("South-east");
@@ -58,6 +58,8 @@ describe("the board", () => {
       row: places[at]!.row,
       facing: 0,
       role: "mech",
+      move: 4,
+      spent: 0,
       ...patch,
     });
     const units = [
@@ -87,7 +89,7 @@ describe("the board", () => {
   });
 
   it("draws no token for a unit that stands off the map", () => {
-    const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 99, row: 99, facing: 0, role: "mech" };
+    const unit: BoardUnit = { id: "m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 99, row: 99, facing: 0, role: "mech", move: 4, spent: 0 };
     const { container } = render(<Board map={haldenCrossing()} units={[unit]} />);
     expect(container.querySelectorAll("[data-unit]")).toHaveLength(0);
   });
