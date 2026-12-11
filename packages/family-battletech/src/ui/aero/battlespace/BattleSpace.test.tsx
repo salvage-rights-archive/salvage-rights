@@ -201,7 +201,7 @@ describe("a magazine craft with eight armor sections", () => {
     await user.type(aft, "700");
     await user.click(screen.getByRole("button", { name: "Save" }));
     await waitFor(async () => {
-      expect((await (await openAeroStorage()).get("fst"))?.record.bs?.armor?.["Engine (Aft)"]).toBe(700);
+      expect((await (await openAeroStorage()).get("fst"))?.record?.bs?.armor?.["Engine (Aft)"]).toBe(700);
     });
     expect(screen.queryByText(/No armor value is set/)).toBeNull();
   });
