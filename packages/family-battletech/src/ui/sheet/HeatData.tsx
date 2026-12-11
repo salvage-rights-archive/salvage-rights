@@ -6,6 +6,9 @@ import type { SheetFacts } from "./facts";
 import { INK, squeeze } from "./text";
 
 const ROW = 24;
+/** The least a heat row may be squeezed to (its type is 21 high), and the height of a note line under the table. */
+const MIN_ROW = 21;
+const NOTE_LINE = 22;
 export const HEAT_NOTE = "* The levels starred on the Heat Scale have an effect.";
 /** Most circles in a column of heat sinks. */
 const COLUMN = 10;
@@ -35,7 +38,11 @@ export function HeatData({ rect, facts, heat, own }: { rect: Rect; facts: SheetF
   const columns = Math.max(1, Math.ceil(drawn / COLUMN));
   const pitch = Math.min(28, (rect.w - 340 - 24) / columns);
   const tableTop = y + (own === undefined ? 130 : 196);
-  const step = own === undefined ? ROW : 20;
+  // The notes under the table (the asterisk line, the scale's own note, the engine's) take a line each; a long table with notes squeezes its
+  // rows until the last note's baseline stays inside the frame (the Compendium's 17 rows and its level-8 note ran over the border).
+  const noteLines = 1 + (heat.note === undefined ? 0 : 1) + (facts.engineHeatNote === undefined ? 0 : 1);
+  const fit = Math.floor((rect.y + rect.h - 8 - tableTop - NOTE_LINE * noteLines) / Math.max(1, heat.rows.length));
+  const step = Math.min(own === undefined ? ROW : 20, Math.max(MIN_ROW, fit));
   return (
     <Frame rect={rect} title="HEAT DATA">
       <text x={x + 24} y={y + 78} fontSize={25} fontWeight={700} fill={INK} {...squeeze(sinks.line, 25, rect.w - 48, true)}>
