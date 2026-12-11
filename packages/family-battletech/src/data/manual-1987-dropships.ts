@@ -113,7 +113,7 @@ export const MANUAL_1987_DROPSHIPS: readonly FixedDropShip[] = [
     ],
     notPrinted: NOT_PRINTED,
     notes: [
-      { text: "The sheet prints 120 total heat sinks, but its grid of boxes beside the figure has 220 boxes (two blocks of 100 and a row of 20). The figure is the one given here, and the drawing shows 120 boxes.", page: 97 },
+      { text: "The sheet prints 120 total heat sinks, but its grid of boxes beside the figure has 220 boxes (two blocks of 100 and a row of 20). The figure is the one given here, and the drawing shows 120 boxes. Undetermined: the book gives no tonnage or weight totals for the ship and its heat rules only say how a sink is counted, so nothing in the book settles 120 against 220 (the Leopard's and Union's printed figures do match their grids, 80 and 90; the print is kept).", page: 97 },
       { text: "The two stepped blocks beside the nose block are counted box by box as 35 each, and read as nose, as the key points at the whole top group.", page: 97 },
     ],
   },

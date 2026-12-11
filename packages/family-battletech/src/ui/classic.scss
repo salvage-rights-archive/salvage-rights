@@ -1553,6 +1553,27 @@ a.bt-button {
   margin-top: var(--sr-space-2);
 }
 
+// A Classic pilot's special pilot abilities (in the cost panel): the chosen ones reuse the quirk rows; the findings are plain lines.
+.bt-spas {
+  margin-top: var(--sr-space-3);
+
+  select,
+  input[type="text"] {
+    min-height: 44px;
+    max-width: 100%;
+  }
+
+  &__total {
+    margin: var(--sr-space-1) 0;
+    font-weight: 700;
+  }
+
+  &__found {
+    margin: var(--sr-space-2) 0 0;
+    padding-left: var(--sr-space-3);
+  }
+}
+
 .bt-quirks__search,
 .bt-quirks__detail {
   display: flex;

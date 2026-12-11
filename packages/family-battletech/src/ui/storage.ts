@@ -1,6 +1,7 @@
 // What the family keeps on the device: the Mordel key, the chosen edition and the saved 'Mechs. One store, three kinds
 // of key. Nothing here logs, and a stored 'Mech that cannot be read is reported, never thrown or dropped.
 import { isCustomQuirk, isCustomQuirks, isUnitQuirks, isWeaponQuirks } from "../rules/quirk-shape";
+import { isPilotSpas, readPilotSpas } from "../rules/co-spas";
 import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { DEFAULT_EDITION, currentEditionId, offeredEditions } from "../data/editions";
@@ -257,8 +258,19 @@ export function isOmniChassis(value: unknown): value is OmniChassis {
 /** A record saved under an edition id an earlier version used is read as the edition that id means now. */
 export function migrated<T extends { editionId: string }>(record: T): T {
   const editionId = currentEditionId(record.editionId);
-  const read = readableQuirks(record);
+  const read = readablePilotSpas(readableQuirks(record));
   return editionId === read.editionId ? read : { ...read, editionId };
+}
+
+/** Pilot abilities that are not a list of ids are left off: an entry with the wrong shape goes, the rest and the unit are still read. */
+function readablePilotSpas<T>(unit: T): T {
+  const stored = (unit as { pilotSpas?: unknown }).pilotSpas;
+  if (stored === undefined || isPilotSpas(stored)) return unit;
+  const copy = structuredClone(unit) as { pilotSpas?: unknown };
+  const kept = readPilotSpas(stored);
+  if (kept.length > 0) copy.pilotSpas = kept;
+  else delete copy.pilotSpas;
+  return copy as T;
 }
 
 /** A weapon's quirks that are not a list of codes are left off it: the weapon and the unit are still read. */

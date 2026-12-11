@@ -13,6 +13,8 @@ import type { UnitCost } from "../../rules/cost";
 import { changedSinceImport } from "../../rules/mordel";
 import { industrialRulesOf, mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
+import type { PilotSpa } from "../../data/co-spas";
+import PilotSpasPanel from "./PilotSpasPanel";
 
 export const DEFAULT_PILOT = { gunnery: 4, piloting: 5 };
 const SKILLS = [0, 1, 2, 3, 4, 5, 6, 7, 8];
@@ -171,7 +173,7 @@ export function useScrolls() {
   return { box, scrolls };
 }
 
-export default function CalculatorPanel({ record, catalog, onCombatValue }: { record: MechRecord; catalog: Catalog; onCombatValue?: (value: number | undefined) => void }) {
+export default function CalculatorPanel({ record, catalog, onCombatValue, onPilotSpas }: { record: MechRecord; catalog: Catalog; onCombatValue?: (value: number | undefined) => void; /** Given, the pilot's special pilot abilities (Campaign Operations) are offered under the skills. */ onPilotSpas?: (next: PilotSpa[]) => void }) {
   const [pilot, setPilot] = useState(DEFAULT_PILOT);
   const [omniChoice, setOmni] = useState(false);
   // A configuration of an OmniMech chassis is an Omni by what it is; the box is for trying the 1.25 on any other 'Mech.
@@ -249,6 +251,7 @@ export default function CalculatorPanel({ record, catalog, onCombatValue }: { re
         ))}
       </div>
       )}
+      {bv !== undefined && name === "BV2" && onPilotSpas !== undefined && <PilotSpasPanel gunnery={pilot.gunnery} piloting={pilot.piloting} unit="mech" spas={record.pilotSpas ?? []} onChange={onPilotSpas} />}
 
       {/* A book whose sheet carries a Combat Value and no Battle Value takes the figure the player types; nothing is worked out for it. */}
       {balance?.kind === "combat-value" && onCombatValue !== undefined && (

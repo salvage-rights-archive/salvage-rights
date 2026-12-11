@@ -42,8 +42,10 @@ describe("a Battledroid under Battledroids", () => {
     // The shared table still starts at 10 tons, and a 5-ton 'Mech of a later book has no structure.
     expect(INTERNAL_STRUCTURE.rows[5]).toBeUndefined();
     expect(structurePoints({ ...droid(5, 4), editionId: SECOND })).toEqual({});
-    // The table's 60 and 65 ton legs are as printed (60: 15 boxes, 65: 14), the same as the Second Edition's (p. 38).
-    expect([structurePoints(droid(60, 4)).LL, structurePoints(droid(65, 4)).LL]).toEqual([15, 14]);
+    // The table's 60 and 65 ton legs print 15 and 14 (p. 24), the two rows swapped (the book's Merlin text reads 14 for 60 tons): the shared 14 and 15 stand.
+    expect([structurePoints(droid(60, 4)).LL, structurePoints(droid(65, 4)).LL]).toEqual([14, 15]);
+    expect(rules()?.structure?.rows[60]).toBeUndefined();
+    expect(rules()?.structure?.rows[65]).toBeUndefined();
   });
 
   it("pays half a ton a jet at every tonnage, and puts no cap on the jets (p. 24)", () => {

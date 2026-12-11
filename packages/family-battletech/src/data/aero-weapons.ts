@@ -16,8 +16,11 @@
 //
 // The Capital Weapons tables of both AeroTech 2 books print what the catalog's capital rows already hold (heat, attack value at capital scale, range
 // class, tons: the same in both books and in Total Warfare, archive note for conflict 151), so those rows have no overlay; only the ammunition per shot
-// and the class names are new, and they are catalog fields. The Long Tom artillery piece (AeroTech 2: Revised pp. 72 and 74) has a catalog row now (TO:AUE p. 217, for vehicles only: the aerospace
-// columns are not offered), but this table has no entry for it yet, and the catalog's Long Tom Cannon is a different item.
+// and the class names are new, and they are catalog fields. The Long Tom artillery piece (AeroTech 2: Revised pp. 72 and 74) and the AeroTech 2 errata FAQ has a catalog row (TO:AUE p. 217, for vehicles
+// only), whose figures already equal both books; the two editions list it here. The catalog's Long Tom Cannon is a different item.
+//
+// The AeroTech 2 errata (v1.2, 11 January 2003) outranks the print: its corrected rows and its FAQ list of newer weapons are the AeroTech 2 rows marked "errata v1.2".
+// Revised folds them in, so its rows restate only where its own print differs.
 //
 // "attack" is the table's single Attack Value (a missile or autocannon value is for the whole weapon), kept as the book prints it ("25/20/10"
 // for the heavy Gauss rifle). "maxRange" is the table's maximum range class. "ammoPerTon" is the Ammo per Ton column (Ammo (tons) in Revised).
@@ -25,8 +28,8 @@ import type { Catalog, AeroRange, EquipmentRow } from "../rules/catalog";
 import { rowListed, rulesetOf } from "./rulesets";
 
 export interface AeroWeaponRow {
-  /** The printed page of the edition's table that every field here was read from. */
-  page: number;
+  /** The printed page of the edition's table that every field here was read from; "errata v1.2" for a row read from the AeroTech 2 errata (11 January 2003), which outranks the print. */
+  page: number | string;
   bayClass?: string;
   heat?: number;
   attack?: number | string;
@@ -101,22 +104,22 @@ export const AT2_OFFERED: string[] = [
   "white-shark-clan", "barracuda-is", "barracuda-clan", "ar-10-launcher-is",
   "ar-10-launcher-clan", "kraken-t-is", "killer-whale-t-is", "white-shark-t-is",
   "barracuda-t-is", "screen-launcher-is",
+  // The weapons made since AeroTech 2 that its errata (v1.2, FAQ) lists, Inner Sphere then Clan; AeroTech 2: Revised lists the same.
+  "heavy-gauss-rifle-is", "rotary-ac-2-is", "rotary-ac-5-is", "rocket-launcher-10-is",
+  "rocket-launcher-15-is", "rocket-launcher-20-is", "arrow-iv-is", "thumper-artillery-is",
+  "sniper-artillery-is", "long-tom-artillery-is", "tag-is", "beagle-active-probe-is",
+  "guardian-ecm-suite-is", "light-machine-gun-clan", "heavy-machine-gun-clan", "er-micro-laser-clan",
+  "micro-pulse-laser-clan", "arrow-iv-clan", "thumper-artillery-clan", "sniper-artillery-clan",
+  "long-tom-artillery-clan", "tag-clan", "light-tag-clan", "active-probe-clan",
+  "light-active-probe-clan", "ecm-suite-clan",
 ];
 
-/** What AeroTech 2: Revised lists that AeroTech 2 does not (printed pp. 72-75). It drops nothing. */
-export const AT2R_ADDED: string[] = [
-  "arrow-iv-is", "thumper-artillery-is", "sniper-artillery-is", "heavy-gauss-rifle-is",
-  "rotary-ac-2-is", "rotary-ac-5-is", "rocket-launcher-10-is", "rocket-launcher-15-is",
-  "rocket-launcher-20-is", "tag-is", "beagle-active-probe-is", "guardian-ecm-suite-is",
-  "er-micro-laser-clan", "micro-pulse-laser-clan", "light-machine-gun-clan", "heavy-machine-gun-clan",
-  "arrow-iv-clan", "thumper-artillery-clan", "sniper-artillery-clan", "tag-clan",
-  "light-tag-clan", "active-probe-clan", "light-active-probe-clan", "ecm-suite-clan",
-];
+const ARTILLERY_NOTE = "DropShips only, fired only while grounded against ground targets (footnote).";
 
 /** AeroTech 2, printed pp. 99-101: the rows where it prints something the catalog does not. */
 export const AT2_WEAPONS: Record<string, AeroWeaponRow> = {
   "ams-is": { page: 99, bayClass: "AMS", attack: 3, note: "Only against missiles (footnote, p. 99)." },
-  "ultra-ac-10-is": { page: 99, maxRange: "Long" },
+  "ultra-ac-10-is": { page: "errata v1.2", heat: 6 },
   "lrm-5-is+artemis": { page: 99, attack: 4, tons: 3 },
   "lrm-10-is+artemis": { page: 99, attack: 8, tons: 6 },
   "lrm-15-is+artemis": { page: 99, attack: 12, tons: 8 },
@@ -124,9 +127,10 @@ export const AT2_WEAPONS: Record<string, AeroWeaponRow> = {
   "narc-missile-beacon-is": { page: 99, maxRange: "Short", note: "Works only against ground units (footnote)." },
   "improved-narc-launcher-is": { page: 99, maxRange: "Medium", ammoPerTon: 3 },
   "srm-4-is": { page: 99, attack: 6 },
-  "srm-2-is+artemis": { page: 99, attack: 4, tons: 2 },
-  "srm-4-is+artemis": { page: 100, attack: 12, tons: 3 },
-  "srm-6-is+artemis": { page: 100, attack: 1, tons: 4, note: "Printed 1: an evident misprint (the same row in AeroTech 2 Revised reads 8); kept as printed. Conflict 53." },
+  // The errata reprints the Artemis pairs (SRM 2, 4 and 6, Inner Sphere and Clan) where the print has misprints. Its Inner Sphere rows equal its Clan rows, and the page image shows them so.
+  "srm-2-is+artemis": { page: "errata v1.2", tons: 1.5 },
+  "srm-4-is+artemis": { page: "errata v1.2", attack: 6 },
+  "srm-6-is+artemis": { page: "errata v1.2", tons: 4 },
   "heavy-large-laser-clan": { page: 100, maxRange: "Long" },
   "heavy-medium-laser-clan": { page: 100, maxRange: "Medium" },
   "flamer-clan": { page: 100, heat: 2 },
@@ -138,39 +142,43 @@ export const AT2_WEAPONS: Record<string, AeroWeaponRow> = {
   "lrm-15-clan+artemis": { page: 100, attack: 12, tons: 4.5 },
   "lrm-20-clan+artemis": { page: 100, attack: 16, tons: 6 },
   "srm-4-clan": { page: 101, attack: 6 },
-  "srm-2-clan+artemis": { page: 101, attack: 4, tons: 1.5 },
-  "srm-4-clan+artemis": { page: 101, attack: 6, tons: 2 },
-  "srm-6-clan+artemis": { page: 101, attack: 10, tons: 2.5 },
+  "srm-2-clan+artemis": { page: "errata v1.2", tons: 1.5 },
+  "srm-4-clan+artemis": { page: "errata v1.2", attack: 6, tons: 2 },
+  "srm-6-clan+artemis": { page: "errata v1.2", tons: 4 },
   "ar-10-launcher-is": { page: 101, bayClass: "AR10" },
   "ar-10-launcher-clan": { page: 101, bayClass: "AR10" },
   "screen-launcher-is": { page: 101, bayClass: "Screen" },
+  // The errata FAQ list of weapons made since AeroTech 2 (AeroTech 2: Revised prints the same figures, pp. 72-75, except where its own row below says otherwise).
+  "arrow-iv-is": { page: "errata v1.2", bayClass: "Artillery", attack: 20, maxRange: "Extreme", note: ARTILLERY_NOTE },
+  "thumper-artillery-is": { page: "errata v1.2", bayClass: "Artillery", attack: 5, maxRange: "Extreme", note: ARTILLERY_NOTE },
+  "sniper-artillery-is": { page: "errata v1.2", bayClass: "Artillery", attack: 10, maxRange: "Extreme", note: ARTILLERY_NOTE },
+  "long-tom-artillery-is": { page: "errata v1.2", bayClass: "Artillery", attack: 20, maxRange: "Extreme", note: ARTILLERY_NOTE },
+  "arrow-iv-clan": { page: "errata v1.2", bayClass: "Artillery", attack: 20, maxRange: "Extreme", tons: 15, note: ARTILLERY_NOTE },
+  "thumper-artillery-clan": { page: "errata v1.2", bayClass: "Artillery", attack: 5, maxRange: "Extreme", note: ARTILLERY_NOTE },
+  "sniper-artillery-clan": { page: "errata v1.2", bayClass: "Artillery", attack: 10, maxRange: "Extreme", note: ARTILLERY_NOTE },
+  "long-tom-artillery-clan": { page: "errata v1.2", bayClass: "Artillery", attack: 20, maxRange: "Extreme", note: ARTILLERY_NOTE },
+  "rocket-launcher-10-is": { page: "errata v1.2", heat: 0 },
+  "rocket-launcher-15-is": { page: "errata v1.2", heat: 0 },
+  "rocket-launcher-20-is": { page: "errata v1.2", heat: 0 },
+  "tag-is": { page: "errata v1.2", bayClass: "Point Defense", attack: 0, maxRange: "Medium" },
+  "beagle-active-probe-is": { page: "errata v1.2", bayClass: "Point Defense", attack: 0 },
+  "guardian-ecm-suite-is": { page: "errata v1.2", bayClass: "Point Defense", attack: 0 },
+  "tag-clan": { page: "errata v1.2", bayClass: "Point Defense", attack: 0, maxRange: "Medium" },
+  "light-tag-clan": { page: "errata v1.2", bayClass: "Point Defense", attack: 0, maxRange: "Short" },
+  "active-probe-clan": { page: "errata v1.2", bayClass: "Point Defense", attack: 0 },
+  "light-active-probe-clan": { page: "errata v1.2", bayClass: "Point Defense", attack: 0 },
+  "ecm-suite-clan": { page: "errata v1.2", bayClass: "Point Defense", attack: 0 },
+  "heavy-machine-gun-clan": { page: "errata v1.2", bayClass: "Autocannon" },
 };
 
 /** AeroTech 2: Revised Edition, printed pp. 72-75: the rows where it prints something other than the catalog with AeroTech 2 beneath it. */
 export const AT2R_WEAPONS: Record<string, AeroWeaponRow> = {
-  "arrow-iv-is": { page: 72, bayClass: "Artillery", attack: 20, maxRange: "Extreme", note: "DropShips only, fired only while grounded against ground targets (footnote)." },
-  "thumper-artillery-is": { page: 72, bayClass: "Artillery", attack: 5, maxRange: "Extreme", note: "DropShips only, fired only while grounded against ground targets (footnote)." },
-  "sniper-artillery-is": { page: 72, bayClass: "Artillery", attack: 10, maxRange: "Extreme", note: "DropShips only, fired only while grounded against ground targets (footnote)." },
-  "ultra-ac-10-is": { page: 72, maxRange: "Medium" },
-  "rocket-launcher-10-is": { page: 73, heat: 0 },
-  "rocket-launcher-15-is": { page: 73, heat: 0 },
-  "rocket-launcher-20-is": { page: 73, heat: 0 },
-  "srm-2-is+artemis": { page: 73, attack: 2 },
-  "srm-4-is+artemis": { page: 73, attack: 6 },
-  "srm-6-is+artemis": { page: 73, attack: 8 },
-  "tag-is": { page: 73, bayClass: "Point Defense", attack: 0, maxRange: "Medium" },
-  "beagle-active-probe-is": { page: 73, bayClass: "Point Defense", attack: 0 },
-  "guardian-ecm-suite-is": { page: 73, bayClass: "Point Defense", attack: 0 },
-  "arrow-iv-clan": { page: 74, bayClass: "Artillery", attack: 20, maxRange: "Extreme", note: "DropShips only, fired only while grounded against ground targets (footnote)." },
-  "thumper-artillery-clan": { page: 74, bayClass: "Artillery", attack: 5, maxRange: "Extreme", note: "DropShips only, fired only while grounded against ground targets (footnote)." },
-  "sniper-artillery-clan": { page: 74, bayClass: "Artillery", attack: 10, maxRange: "Extreme", note: "DropShips only, fired only while grounded against ground targets (footnote)." },
-  "srm-2-clan+artemis": { page: 74, attack: 2 },
-  "srm-6-clan+artemis": { page: 74, attack: 8, tons: 4, note: "Printed 4 tons; the weapon and the Artemis system come to 2.5, which AeroTech 2 prints. Conflict 54." },
-  "tag-clan": { page: 75, bayClass: "Point Defense", attack: 0, maxRange: "Medium" },
-  "light-tag-clan": { page: 75, bayClass: "Point Defense", attack: 0, maxRange: "Short" },
-  "active-probe-clan": { page: 75, bayClass: "Point Defense", attack: 0 },
-  "light-active-probe-clan": { page: 75, bayClass: "Point Defense", attack: 0 },
-  "ecm-suite-clan": { page: 75, bayClass: "Point Defense", attack: 0 },
+  // Revised folds the errata in, so with the errata laid beneath it these rows restate only what Revised prints otherwise.
+  "ultra-ac-10-is": { page: 72, heat: 8 },
+  "srm-2-is+artemis": { page: 73, tons: 2 },
+  "srm-4-is+artemis": { page: 73, tons: 3 },
+  "arrow-iv-clan": { page: 74, tons: 12 },
+  "heavy-machine-gun-clan": { page: 74, bayClass: "Point Defense" },
 };
 
 /** Fields the overlays may hold (everything but the page and the note). */
@@ -217,6 +225,15 @@ const layer = (figures: AeroWeaponFigures, row: AeroWeaponRow | undefined): Aero
   return { ...figures, ...fields };
 };
 
+/** The equipment that is no weapon that the two AeroTech 2 books list for a fighter: CASE (Aerospace Equipment Table, AeroTech 2 p. 47 and Revised p. 65: .5 ton a class of ammunition for the Inner Sphere, built in
+ * for the Clans and so no catalog row to offer). The table's Targeting Computer ("See p. 148, BMR", the errata adds it to AeroTech 2) has no aerospace row in the catalog yet and is not offered. */
+export const AT2_OTHER_OFFERED: string[] = ["case-is"];
+
+/** Whether an edition's books list the item, which is no weapon, for a unit (the current edition offers the catalog's own; this is for the AeroTech 2 books). */
+export function aeroOtherOffered(editionId: string, id: string): boolean {
+  return (editionId === AERO_WEAPON_EDITIONS.at2 || editionId === AERO_WEAPON_EDITIONS.at2r) && AT2_OTHER_OFFERED.includes(id);
+}
+
 /** Whether an edition lists the item. AeroTech (1986) lists 17 weapons and BattleSpace (Fire Factors, a later piece) none yet. */
 export function aeroWeaponOffered(editionId: string, id: string): boolean {
   switch (editionId) {
@@ -227,9 +244,8 @@ export function aeroWeaponOffered(editionId: string, id: string): boolean {
       // The Compendium has no Artemis pairs here: its own list names the launcher and the Artemis system apart.
       return !id.includes("+") && rowListed(id, rulesetOf(editionId));
     case AERO_WEAPON_EDITIONS.at2:
-      return AT2_OFFERED.includes(id);
     case AERO_WEAPON_EDITIONS.at2r:
-      return AT2_OFFERED.includes(id) || AT2R_ADDED.includes(id);
+      return AT2_OFFERED.includes(id);
     case AERO_WEAPON_EDITIONS.current:
       return !id.includes("+");
     default:

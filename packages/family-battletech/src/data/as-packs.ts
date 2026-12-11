@@ -4,6 +4,7 @@
 // into units and a force.
 import { AS_PACKS_CLAN } from "./as-packs-clan";
 import { AS_PACKS_IS } from "./as-packs-is";
+import { AS_PACKS_MORE } from "./as-packs-more";
 
 export const AS_PACK_PUBLISHER = "Catalyst Game Labs";
 
@@ -44,4 +45,4 @@ export interface AsPack {
 }
 
 /** Every pack we have, the Inner Sphere lances first and then the Clan Stars. */
-export const AS_PACKS: AsPack[] = [...AS_PACKS_IS, ...AS_PACKS_CLAN];
+export const AS_PACKS: AsPack[] = [...AS_PACKS_IS, ...AS_PACKS_CLAN, ...AS_PACKS_MORE];

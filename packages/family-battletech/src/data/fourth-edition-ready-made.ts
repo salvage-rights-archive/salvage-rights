@@ -5,6 +5,7 @@
 // are those the engine does not hold (engine sinks = rating / 25, down, audit 3.4); a standard biped's engine, gyro, cockpit, actuators
 // and frame are the layout's, not mounts. Where the app cannot hold what a sheet prints (a structure this book has no rule for, a
 // location code that is a slip), the table's figure is stored and `slips` says what the sheet prints in our words (owner ruling 15).
+import { corrected } from "./print-correction";
 import type { MechRecord } from "../rules/mech";
 import type { ReadyMadeDesign } from "./master-rules";
 
@@ -77,7 +78,7 @@ export const FOURTH_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       RA: [["medium-laser-is", 2, 2]],
       CT: [["jump-jet-is", 10], ["srm-4-is", 11]],
     },
-    slips: ["The summary card prints the second pair of jump jets in the right torso twice; the sheet has them in the left torso, and the sheet's place is kept."],
+    slips: [corrected("The summary card prints the second pair of jump jets in the right torso twice; the sheet has them in the left torso, and the sheet's place is kept.")],
   },
   {
     // S5: PPC in the right arm, SRM 4 in the center torso, eleven heat sinks in the legs and torsos.
@@ -92,7 +93,7 @@ export const FOURTH_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       RL: [["jump-jet-is", 4, 2]],
     },
     slips: [
-      "The sheet prints \"Endo Steel\" in both legs' fifth and sixth slots, where its card puts two jump jets each and its four Jumping MP need them; the jets are recorded there, and the structure is plain 3.5 tons (the card's figure), as the box has no Endo Steel rule.",
+      corrected("The sheet prints \"Endo Steel\" in both legs' fifth and sixth slots, where its card puts two jump jets each and its four Jumping MP need them; the jets are recorded there, and the structure is plain 3.5 tons (the card's figure), as the box has no Endo Steel rule."),
     ],
   },
   {
@@ -139,7 +140,7 @@ export const FOURTH_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       RT: [["ac-5-is", 0]],
       RA: [["medium-laser-is", 4]],
     },
-    slips: ["The sheet prints the autocannon in \"RI\", which is no location; it is recorded in the right torso, where the quick-start sheet has it."],
+    slips: [corrected("The sheet prints the autocannon in \"RI\", which is no location; it is recorded in the right torso, where the quick-start sheet has it.")],
   },
   {
     // S10: two LRM 10s (a bin each), a laser in the head and each arm, jets in both legs.
@@ -186,7 +187,7 @@ export const FOURTH_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       LL: [["jump-jet-is", 4, 2]],
       RL: [["jump-jet-is", 4, 2]],
     },
-    slips: ["The sheet prints the large laser's short range as 6; the table (p. 45) and the other sheets give 5, and the table's figure is kept."],
+    slips: [corrected("The sheet prints the large laser's short range as 6; the table (p. 45) and the other sheets give 5, and the table's figure is kept.")],
   },
   {
     // S13: the AC/20 across the torso's ten cells, two bins in the left.

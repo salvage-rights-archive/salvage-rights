@@ -471,7 +471,7 @@ export interface FighterFigures {
   /** "nearest-half-down": the Compendium's wording for ferro-aluminum, the nearest whole number with .5 rounded down (p. 119). */
   armorRounding: FigureGroup<"nearest" | "down" | "nearest-half-down">;
   armorLimit: KindGroup<ArmorLimitFigure>;
-  /** What a conventional fighter adds for vertical or short takeoff: this share of its tonnage in conversion equipment (the Manual p. 82: 10 percent; the Compendium p. 127: 5 percent, rounded up to a half ton). Only these two books print it. */
+  /** What a conventional fighter adds for vertical or short takeoff: this share of its tonnage in conversion equipment (the Manual p. 82: 10 percent; the Compendium p. 127: 5 percent, rounded up to a half ton). The AeroTech 2 books print 5 percent too (AeroTech 2 by its errata v1.2, Equipment Table p. 47; Revised p. 65); rounding to a half ton is our reading. */
   vstol: FigureGroup<number>;
   /** The least ammunition a weapon that uses any must carry: tons for each class of launcher or ballistic weapon, and for a machine gun (the Manual p. 82, the Compendium p. 127). */
   minAmmo: FigureGroup<{ tons: number; machineGunTons: number }>;
@@ -578,7 +578,7 @@ export const FIGHTER_FIGURES: FighterFigures = {
     aerospace: [share({ [E.current]: "191" }, { pointsPerTon: 8, unit: "points" })],
     conventional: [share({ [E.at2]: "46", [E.at2r]: "63" }, { pointsPerTon: 1, unit: "tons" }), share({ [E.current]: "191", ...LEG("82", "127") }, { pointsPerTon: 1, unit: "points" })],
   },
-  vstol: [share({ [E.m87]: "82" }, 0.1), share({ [E.c90]: "127" }, 0.05)],
+  vstol: [share({ [E.m87]: "82" }, 0.1), share({ [E.c90]: "127", [E.at2]: "47; errata v1.2", [E.at2r]: "65" }, 0.05)],
   minAmmo: [share(LEG("82", "127"), { tons: 1, machineGunTons: 0.5 })],
   /** Heat sinks that come free with the engine: with any fusion engine, none with an internal combustion (turbine) one. */
   freeHeatSinks: [share({ ...ALL("33", "48", "67", "193"), ...LEG("83", "127") }, { fusion: 10, ice: 0 })],
@@ -593,10 +593,10 @@ export const FIGHTER_FIGURES: FighterFigures = {
   arms: [
     share({ [E.at1]: "33", [E.m87]: "83" }, { items: 6, countsAmmo: true, aftTons: 2 }),
     share({ [E.c90]: "127" }, { items: 6, countsAmmo: true, aftItems: 2 }),
-    share(LATER("47", "66", "196"), { items: 5, noSlot: ["case"] }),
+    share(LATER("47; errata v1.2", "66", "196"), { items: 5, noSlot: ["case"] }),
   ],
   /** The left and right wing arcs must hold the same weapons (AeroTech lets them differ). */
-  wingsMatch: [share(LATER("46", "66", "195"), true)],
+  wingsMatch: [share(LATER("46; errata v1.2", "66", "195"), true)],
   /** A fighter has one external stores hardpoint for each this many tons, rounded down. */
   hardpointTons: [share({ [E.current]: "196" }, 5)],
   /** A turbine (internal combustion) conventional fighter with energy weapons carries power amplifiers of this share of their tons, rounded up to a half ton. */
@@ -884,7 +884,7 @@ export const CRAFT_FIGURES: CraftFigures = {
     share(AT2_AT2R("44-48", "61-68"), { engine: "exact", si: "exact", controlsSmallCraft: "exact", controlsDropship: "exact", pumps: "exact", fireControl: "exact", armorLimit: "exact" }, "neither AeroTech 2 book prints a rounding for these masses"),
     share({ [E.current]: "185-196" }, { engine: "up-half", si: "up-half", controlsSmallCraft: "up-half", controlsDropship: "up-whole", pumps: "up-half", fireControl: "up-half", armorLimit: "down-half" }),
   ],
-  doors: [share({ [E.at2r]: "69" }, { fixed: 8, launchCapableOnly: true }, "AeroTech 2 prints no limit"), share({ [E.current]: "196" }, { base: 7, perTons: 50000, smallCraft: { aerodyne: 2, spheroid: 4 }, minPerBay: 1 })],
+  doors: [share({ [E.at2]: "errata v1.2 (FAQ)", [E.at2r]: "69" }, { fixed: 8, launchCapableOnly: true }, "AeroTech 2 prints no limit; its errata FAQ gives 8 launch-capable doors, as Revised does"), share({ [E.current]: "196" }, { base: 7, perTons: 50000, smallCraft: { aerodyne: 2, spheroid: 4 }, minPerBay: 1 })],
   launch: [
     share(AT2_AT2R("39", "55"), { perDoor: 2, kinds: ["mech", "fighter", "small-craft"] }),
     share({ [E.current]: "196" }, { perDoor: 2, kinds: ["mech", "fighter", "small-craft", "protomech"] }),

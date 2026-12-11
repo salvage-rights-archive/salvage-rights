@@ -25,6 +25,13 @@ const amplifiers = (record: MechRecord) => weights(record, catalog.factsOf).line
 const supportVehicle = (...ids: string[]) =>
   ({ editionId: "total-warfare", tons: 50, motive: "wheeled", engine: { type: "ice" }, mounts: ids.map((equipmentId, i) => ({ id: `m${String(i)}`, equipmentId, name: equipmentId, location: "f" })) }) as unknown as SupportVehicleRecord;
 
+describe("Nova CEWS heat on a support vehicle", () => {
+  it("is 2 points the heat sinks must take (IO errata v1.21, p. 66)", () => {
+    expect(energyHeat(supportVehicle("nova-cews-clan"), catalog)).toBe(2);
+    expect(energyHeat(supportVehicle("nova-cews-clan", "er-medium-laser-clan"), catalog)).toBe(7);
+  });
+});
+
 describe("vehicle flamers", () => {
   it("add no power amplifiers to an IndustrialMech with an internal combustion engine, where a laser does", () => {
     expect(amplifiers(industrial("vehicle-flamer-is", "vehicle-flamer-is", "vehicle-flamer-is", "vehicle-flamer-is"))).toBeUndefined();

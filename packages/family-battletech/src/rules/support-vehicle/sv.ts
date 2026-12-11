@@ -14,7 +14,8 @@ import { needsEnergy } from "../catalog";
 import { isCustomQuirk, isUnitQuirks, isWeaponQuirks } from "../quirk-shape";
 import type { Catalog, EquipmentRow } from "../catalog";
 import type { MechRecord, Mount, OfficialMark, TechBase } from "../mech";
-import { own, roundHalfUp, tidy } from "../walk";
+import { VEHICLE_RULES } from "../../data/vehicle";
+import { own, roundHalfUp, stemOf, tidy } from "../walk";
 
 export { SMALL_BIN, ammoIdOf } from "../vehicle-shared";
 
@@ -587,6 +588,8 @@ export function needsGunner(facts: SvItemFacts): boolean {
 export function energyHeat(record: SupportVehicleRecord, catalog: Catalog): number {
   return record.mounts.reduce((sum, m) => {
     const facts = itemFacts(m, record, catalog);
+    // The Nova CEWS makes heat on a unit that does not track it, which the heat sinks must cover (IO errata v1.21, p. 66).
+    if (VEHICLE_RULES.heatCarriers.stems.includes(stemOf(m.equipmentId ?? ""))) return sum + facts.heat * facts.qty;
     return facts.energy && !facts.infantry ? sum + facts.heat * facts.qty : sum;
   }, 0);
 }

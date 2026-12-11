@@ -148,9 +148,10 @@ export const SECOND_EDITION: EditionDiff = {
     // At least a ton of ammunition for each missile launcher or ballistic weapon, and the machine gun's ton holds 200 shots (p. 39). The book
     // asks it of each weapon, so two launchers need two tons, and it prints no half-ton machine-gun lot.
     minimumAmmo: { tons: 1, machineGunTons: 1, perWeapon: true, page: 39 },
-    // The Internal Structure Table of p. 38 prints 15 boxes for a 60 ton 'Mech's legs and 14 for a 65 tonner, where the shared table (and the
-    // worked example of p. 38) say the reverse. The printed table is the construction rule the chapter gives.
-    structure: { page: 38, rows: { 60: { leg: 15 }, 65: { leg: 14 } } },
+    // The Internal Structure Table of p. 38 prints 15 boxes for a 60 ton 'Mech's legs and 14 for a 65 tonner: the two rows swapped. The worked
+    // example of p. 38 reads a 60-ton leg as 14, the 1987 Manual, the Compendium, CityTech and the later tables read 14 and 15, and the legs would
+    // otherwise fall as the weight rises. The shared table stands (no row is overridden, the page is kept for the cite), noted on the designs it touches.
+    structure: { page: 38, rows: {} },
     // The engine holds all ten of its free heat sinks (p. 39): the book prints no rating / 25 rule, so none of them waits for a slot.
     sinksInEngine: 10,
     // The heat scale of the book's own pull-out sheet (PDF index 1, unnumbered), read on the page image: boxes 00 to 30 with no Overflow box, in

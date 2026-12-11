@@ -53,7 +53,7 @@ import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
 import { CompliancePanel, OfficialBadge, OfficialPanel } from "./editor/Marks";
 import { standardCompliance } from "../rules/official";
-import { printCorrectionsOf } from "../rules/fourth-edition-ready-made";
+import { printCorrectionsOf } from "../rules/ready-made-print-corrections";
 import SlotsPanel from "./editor/SlotsPanel";
 import { mordelPicture, readPicture } from "./picture";
 import RecordBoundary from "./RecordBoundary";
@@ -931,7 +931,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         {/* An edition whose book marks no levels has no Standard to verify against and no year to date the items by: the tournament check is of the current editions. */}
         {!gothic && asksLevels(ruleset) && namesEras(ruleset) && <CompliancePanel compliance={compliance} targetOf={targetOf} onChoose={focusTarget} />}
         <LamModesPanel record={record} catalog={catalog} />
-        <CalculatorPanel record={record} catalog={catalog} onCombatValue={(value) => { edit((d) => { if (value === undefined) delete d.combatValue; else d.combatValue = value; }, "combat-value"); }} />
+        <CalculatorPanel record={record} catalog={catalog} onCombatValue={(value) => { edit((d) => { if (value === undefined) delete d.combatValue; else d.combatValue = value; }, "combat-value"); }} onPilotSpas={(next) => { edit((d) => { if (next.length === 0) delete d.pilotSpas; else d.pilotSpas = next; }, "pilotSpas"); }} />
       </div>
 
       <div className="bt-editor__body" {...(chassis ? { role: "tabpanel", id: OMNI_PANEL_ID, "aria-labelledby": omniTabId(activeId) } : {})}>

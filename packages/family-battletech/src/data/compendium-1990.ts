@@ -103,6 +103,7 @@ const HEAT: SheetHeat = {
   cite: { book: BOOK, page: 140 },
   top: 30,
   overflow: false,
+  note: "Level 8: the sheet prints -1, the text +1; +1 is used.",
   rows: [
     { level: 30, effect: "Shutdown" },
     { level: 28, effect: "Ammo Explosion, avoid on 8+" },

@@ -86,11 +86,24 @@ describe("the platoons the 1998 book prints (p. 137, p. 142)", () => {
   });
 
   it("records a jump platoon's jump MP, and the book's foot figure of 1", () => {
-    // p. 59 prints a bare "3" in the MP column of the jump rows; the FASA erratum (second printing) reads "3 Jump". The book's foot platoons walk 1, and
-    // jump infantry move by the BattleMech jumping rules, so the platoon walks 1 as well: the errata the Revised book prints say "3 Jump / 1 Ground".
+    // p. 59 prints a bare "3" in the MP column of the jump rows; the FASA erratum (one and three daggers) reads "3 Jump" and "2 Jump". The book's foot platoons walk 1, and
+    // jump infantry move by the BattleMech jumping rules, so the platoon walks 1 as well (the figure kept in `mp`), but this edition words it as its errata do.
     const entry = platoonEntryOf(platoon("jump-rifle"));
     expect(entry?.mp).toEqual({ ground: 1, jump: 3 });
-    expect(entry === undefined ? "" : platoonMoveText(entry)).toBe("3 Jump / 1 Ground");
+    expect(entry === undefined ? "" : platoonMoveText(entry)).toBe("3 Jump");
+  });
+
+  it("words every jump row of the Infantry Units Table as Master Rules errata, FASA printings, as of 1 October 2000, p. 59 gives it, and leaves Revised its FanPro wording", () => {
+    // The "3 Jump / 1 Ground" form is the later FanPro errata's (2004, p. 61), made for the Revised book, not for this one.
+    const wording = (entries: readonly { id: string }[], id: string) => {
+      const found = entries.find((e) => e.id === id);
+      return found === undefined ? "" : platoonMoveText(found as Parameters<typeof platoonMoveText>[0]);
+    };
+    for (const [id, text] of [["jump-rifle", "3 Jump"], ["jump-machine-gun", "3 Jump"], ["jump-flamer", "3 Jump"], ["jump-laser", "2 Jump"], ["jump-srm", "2 Jump"]] as const) {
+      expect(wording(units().platoons.entries, id), id).toBe(text);
+    }
+    expect(wording(MASTER_RULES_REVISED_UNITS.platoons.entries, "jump-laser")).toBe("2 Jump / 1 Ground");
+    expect(wording(units().platoons.entries, "foot-rifle")).toBe("1 Ground");
   });
 
   it("has no LRM platoon and no LRM row on its Battle Value table", () => {
@@ -239,12 +252,13 @@ describe("infantry and battle armor as a unit of the edition", () => {
   it("declares no entry that repeats the Revised book's", () => {
     // An overlay holds only what the 1998 book puts elsewhere (the Achileus's, Kanazuchi's and Infiltrator's pages, the standard suit's note).
     const overlays = DIFF.unitOverlays ?? {};
-    expect(Object.keys(overlays).sort()).toEqual(["achileus", "infiltrator-stealth", "kanazuchi", "standard-is"]);
+    expect(Object.keys(overlays).sort()).toEqual(["achileus", "infiltrator-stealth", "jump-flamer", "jump-laser", "jump-machine-gun", "jump-rifle", "jump-srm", "kanazuchi", "standard-is"]);
+    // (The five jump rows word their movement as the FASA errata do, p. 59; the rest are the suits' pages and notes.)
     for (const [id, patch] of Object.entries(overlays)) {
-      const base = MASTER_RULES_REVISED_UNITS.suits!.entries.find((e) => e.id === id);
-      const derived = units().suits!.entries.find((e) => e.id === id);
+      const base = [...MASTER_RULES_REVISED_UNITS.suits!.entries, ...MASTER_RULES_REVISED_UNITS.platoons.entries].find((e) => e.id === id) as Record<string, unknown> | undefined;
+      const derived = [...units().suits!.entries, ...units().platoons.entries].find((e) => e.id === id) as Record<string, unknown> | undefined;
       expect(Object.keys(patch).length, id).toBeGreaterThan(0);
-      for (const key of Object.keys(patch)) expect(derived?.[key as keyof typeof derived], `${id}.${key}`).not.toEqual(base?.[key as keyof typeof base]);
+      for (const key of Object.keys(patch)) expect(derived?.[key], `${id}.${key}`).not.toEqual(base?.[key]);
     }
   });
 });

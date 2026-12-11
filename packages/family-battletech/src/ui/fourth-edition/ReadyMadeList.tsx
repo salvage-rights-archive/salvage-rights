@@ -9,6 +9,8 @@ import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { readyMadeBuilder } from "../../rules/ready-made";
 import type { ReadyMadeUnit } from "../../rules/ready-made";
+import { correctionsOfDesign } from "../../rules/ready-made-print-corrections";
+import { isPrintCorrection } from "../../data/print-correction";
 
 export type { ReadyMadeUnit };
 
@@ -52,13 +54,11 @@ export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ru
   return source === undefined ? null : <ReadyMadeRows source={source} catalog={catalog} onAdd={onAdd} />;
 }
 
-/** A slip that starts with one of these says what it is itself (BattleSpace's corrections of a misprint, a figure checked and found right); the rest are kept as printed. */
-const SELF_LABELLED = /^(Corrected from the original print|Not a slip)/;
-const slipsText = (slips: readonly string[]): string => {
-  const said = slips.filter((slip) => SELF_LABELLED.test(slip));
-  const kept = slips.filter((slip) => !SELF_LABELLED.test(slip));
-  return [...said, ...(kept.length > 0 ? [`Kept as printed: ${kept.join(" ")}`] : [])].join(" ");
-};
+/** A note on a figure that was checked and found right (BattleSpace's Aegis NAC dashes): said on its own line, never "kept as printed". */
+const isCheckedNote = (slip: string): boolean => slip.startsWith("Not a slip");
+/** The slips that keep the printed figure: the corrections and the checked notes have their own lines. */
+const kept = (design: ReadyMadeDesign): string[] => (design.slips ?? []).filter((slip) => !isPrintCorrection(slip) && !isCheckedNote(slip));
+const checked = (design: ReadyMadeDesign): string[] => (design.slips ?? []).filter(isCheckedNote);
 
 /** The list itself, for any family: each row is OFFICIAL as printed with its page, with the slips it keeps said in words, and takes one design into the player's units. */
 export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd }: { source: ReadyMadeSource<T>; catalog: Catalog; onAdd: (made: T) => void }) {
@@ -96,7 +96,12 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
-                {design.slips !== undefined && design.slips.length > 0 && <p className="bt-hint">{slipsText(design.slips)}</p>}
+                {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
+                {[...correctionsOfDesign(design), ...checked(design)].map((line) => (
+                  <p key={line} className="bt-hint">
+                    {line}
+                  </p>
+                ))}
               </li>
             ))}
           </ul>
@@ -119,6 +124,11 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
+                {correctionsOfDesign(design).map((line) => (
+                  <p key={line} className="bt-hint">
+                    {line}
+                  </p>
+                ))}
               </li>
             ))}
           </ul>

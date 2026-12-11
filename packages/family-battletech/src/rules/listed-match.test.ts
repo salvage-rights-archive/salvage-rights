@@ -38,6 +38,14 @@ describe("matchListedSuit", () => {
     expect(found?.differs).toEqual([]);
   });
 
+  it("matches the standard suit under the 1998 edition with its errata wording of the movement, and still sees a different jump figure", () => {
+    const same = matchListedSuit(suit(), "master-rules-1998", catalog);
+    expect(same?.matched).toContain("Movement: 3 Jump.");
+    expect(same?.differs.some((line) => line.startsWith("Movement"))).toBe(false);
+    const other = matchListedSuit(suit({ motive: { kind: "jump", mp: 2 } }), "master-rules-1998", catalog);
+    expect(other?.differs.some((line) => line.startsWith("Movement: the file has 2 Jump / 1 Ground; the book's suit has 3 Jump."))).toBe(true);
+  });
+
   it("says what differs: armor, movement, troopers, weapons and extra items", () => {
     const found = matchListedSuit(suit({ troopers: 6, armor: { type: "standard", points: 7 }, motive: { kind: "jump", mp: 2 }, mounts: [mount("ba-er-small-laser-clan", "ER Small Laser")] }), REVISED, catalog);
     expect(found?.record).toMatchObject({ troopers: 5, listed: { entry: "elemental" } });
