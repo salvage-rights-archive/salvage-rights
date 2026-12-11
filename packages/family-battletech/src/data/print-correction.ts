@@ -8,3 +8,13 @@ export const corrected = (text: string): string => `${PRINT_CORRECTION_NOTE}: ${
 
 /** Whether a slip line was made with `corrected`. */
 export const isPrintCorrection = (slip: string): boolean => slip.startsWith(`${PRINT_CORRECTION_NOTE}: `);
+
+// Where the rules do not settle a misprint, the printed figure stays and the slip says so: the figure is kept as printed, with the open
+// question stated ("Undetermined: ...").
+export const UNDETERMINED_NOTE = "Undetermined";
+
+/** A slip line for a figure kept as printed because the rules do not say which reading is right. */
+export const undetermined = (text: string): string => `${UNDETERMINED_NOTE}: ${text}`;
+
+/** Whether a slip line was made with `undetermined`. */
+export const isUndetermined = (slip: string): boolean => slip.startsWith(`${UNDETERMINED_NOTE}: `);
