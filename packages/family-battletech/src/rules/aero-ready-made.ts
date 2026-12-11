@@ -133,7 +133,7 @@ export function fourFacings(six: Readonly<Record<string, number>>): Record<strin
 /** One of the magazine's designs as a unit of `editionId`: OFFICIAL as printed, naming the issue and its page, where the edition's book is FASA-era; at Licensed non-canon with no mark where it
  * is not; the current edition, which has levels and asks a year of such a unit, gets the level and the masthead's in-universe year, the date its stats are given as of. */
 export function magazineAeroRecord(spec: MagazineAeroSpec, editionId: string, catalog: Catalog): AeroRecord {
-  const record = recordOf({ ...spec, year: spec.year ?? issueInUniverseYear(spec.issue), edition: editionId, book: battletechnologyBook(spec.issue) }, catalog);
+  const record = recordOf({ ...spec, year: issueInUniverseYear(spec.issue), edition: editionId, book: battletechnologyBook(spec.issue) }, catalog);
   record.id = magazineDesignId(spec);
   // The sheets print AeroTech's six armor areas; an edition with four facings takes them by AeroTech 2's own conversion.
   if ("FU" in record.armor.points && !locationsOf(record).armor.includes("FU")) {
