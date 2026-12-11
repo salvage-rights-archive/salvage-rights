@@ -2,6 +2,8 @@
 // own here, so a list is never built by another edition's builder. An edition with a list and no builder offers no list (ui/fourth-edition/ReadyMadeList.tsx),
 // and a test holds every edition with a list to having one.
 import { battledroidDesignOf as battledroidsReadyMadeOf } from "./battledroids-extra";
+import { magazineDesignOf } from "./battletechnology-designs";
+import { magazineListFor } from "../data/battletechnology-designs";
 import type { Catalog } from "./catalog";
 import { readyMadeOf as fourthEditionReadyMadeOf } from "./fourth-edition-ready-made";
 import type { MechRecord } from "./mech";
@@ -24,3 +26,8 @@ const BUILDERS: Readonly<Record<string, (designId: string, catalog: Catalog) => 
 /** The builder of an edition's ready-made designs, or undefined for an edition that has none. */
 export const readyMadeBuilder = (editionId: string | undefined): ((designId: string, catalog: Catalog) => ReadyMadeUnit) | undefined =>
   editionId === undefined || !Object.hasOwn(BUILDERS, editionId) ? undefined : BUILDERS[editionId];
+
+/** The builder of the designs an edition takes from BattleTechnology magazine (data/battletechnology-designs.ts), or undefined where the edition offers none.
+ * It is no edition's own list (the magazine is not the edition's book), so it is kept apart from `readyMadeBuilder`. */
+export const magazineBuilder = (editionId: string | undefined): ((designId: string, catalog: Catalog) => ReadyMadeUnit) | undefined =>
+  editionId === undefined || magazineListFor(editionId).length === 0 ? undefined : (designId, catalog) => magazineDesignOf(designId, editionId, catalog);

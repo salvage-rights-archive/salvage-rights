@@ -1,0 +1,29 @@
+// The BattleTechnology issues the app cites (Pacific Rim Publishing Company, FASA-licensed magazine). A leaf module, so the edition lists, the book table
+// and the equipment rows can all name an issue without importing one another.
+
+/** The issue that prints the Falcon FLC-4N and the Light Laser (its weapon table, p. 41): the book the editions list that weapon under. */
+export const BATTLETECHNOLOGY_0101 = "BattleTechnology Issue 0101";
+
+/** Every issue the designs of data/battletechnology-designs.ts are printed in, with the year the copyright line gives and the in-universe year of its masthead
+ * (the date the stats are given as of: the magazine prints no year for a design itself). */
+export const BATTLETECHNOLOGY_ISSUES = [
+  { id: "0101", year: 1987, inUniverse: 3027 },
+  { id: "0102", year: 1987, inUniverse: 3027 },
+  { id: "0201", year: 1988, inUniverse: 3028 },
+  { id: "0202", year: 1988, inUniverse: 3028 },
+  { id: "0203", year: 1988, inUniverse: 3028 },
+  { id: "0204", year: 1988, inUniverse: 3028 },
+] as const;
+
+/** The title an issue is cited under, as the book table (data/editions.ts `BOOKS`) names it. */
+export const battletechnologyBook = (issue: string): string => `BattleTechnology Issue ${issue}`;
+
+/** The vehicle equipment issues 0202 and 0204 print and the vehicle chapters of the older books do not list, as the edition lists name it: [catalog id, printed page, issue]. */
+export const BATTLETECHNOLOGY_VEHICLE_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [
+  ["communications-equipment-is", 37, battletechnologyBook("0204")],
+  ["gunnery-targeting-equipment-is", 35, battletechnologyBook("0204")],
+  ["loading-equipment-is", 35, battletechnologyBook("0204")],
+  ["passenger-compartment-is", 35, battletechnologyBook("0204")],
+];
+/** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
+export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];
