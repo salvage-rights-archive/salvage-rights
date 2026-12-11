@@ -417,7 +417,7 @@ const MOTIVE_WORDS: Record<string, string> = { foot: "Foot", motorized: "Motoriz
 export const platoonName = (entry: PlatoonEntry): string => (entry.engineers === true ? "Combat engineer platoon" : `${MOTIVE_WORDS[entry.motive] ?? entry.motive} platoon, ${WEAPON_WORDS[entry.weapon]}`);
 
 /** A platoon's movement as the Infantry Units Table prints it (p. 61): "3 Jump / 1 Ground". */
-export const platoonMoveText = (entry: PlatoonEntry): string => (entry.mp.jump === undefined ? `${String(entry.mp.ground)} Ground` : `${String(entry.mp.jump)} Jump / ${String(entry.mp.ground)} Ground`);
+export const platoonMoveText = (entry: PlatoonEntry): string => entry.moveText ?? (entry.mp.jump === undefined ? `${String(entry.mp.ground)} Ground` : `${String(entry.mp.jump)} Jump / ${String(entry.mp.ground)} Ground`);
 
 /** A suit's movement: the standard row of the Infantry Units Table where its entry gives none (p. 61), what the entry prints, or that the book prints no figure. */
 export function suitMoveText(suit: SuitEntry): string {
