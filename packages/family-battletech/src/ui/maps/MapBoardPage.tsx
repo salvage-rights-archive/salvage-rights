@@ -1,8 +1,9 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
+import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
 import {
   FACINGS,
   addUnit,
@@ -12,6 +13,7 @@ import {
   normaliseFacing,
   placementProblem,
   turnUnit,
+  unitAt,
   weightOf,
   withoutUnit,
   type BoardUnit,
@@ -19,6 +21,8 @@ import {
   type MechBody,
   type UnitRole,
 } from "../../maps/units";
+import { createRoom, joinRoom, readRoom, seatStore, sendAction } from "../../table/api";
+import { classicTable, type ClassicState } from "../../table/games/classic";
 import { openInfantryStorage, type InfantryEntry } from "../infantry/storage";
 import { openFamilyStorage, type SavedEntry } from "../storage";
 import { openVehicleStorage, type VehicleEntry } from "../vehicle/storage";
@@ -30,11 +34,13 @@ const FALLBACK = haldenCrossing();
 /** What the page needs to name a unit's kind: its role, weight, body and tonnage. */
 type UnitKind = Pick<BoardUnit, "role" | "weight" | "body" | "tons">;
 
-/** A saved unit the page offers to put on the board: a unit with its library key and name. */
+/** A saved unit the page offers to put on the board: a unit with its library key, name and movement points. */
 interface UnitChoice extends UnitKind {
   /** The saved unit's key: "mech:<id>", "omni:<id>", "vehicle:<id>" or "infantry:<id>". */
   key: string;
   name: string;
+  /** The movement points the unit has for a turn. */
+  move: number;
 }
 
 /** A unit's tonnage and kind in words: "75 tons, heavy 'Mech", or "infantry" for a platoon. */
@@ -45,9 +51,22 @@ const describe = (unit: UnitKind): string =>
 const ARTILLERY = /(^arrow-iv|^thumper|^sniper|^long-tom|^cruise-missile|^mortar|-artillery)/;
 const isArtillery = (equipmentId: string | null | undefined): boolean => equipmentId !== null && equipmentId !== undefined && ARTILLERY.test(equipmentId);
 
+/** A 'Mech walks as many hexes as its engine rating divided by its tonnage, rounded down. */
+const walkOf = (rating: number | undefined, tons: number): number =>
+  rating !== undefined && Number.isFinite(rating) && tons > 0 ? Math.max(1, Math.floor(rating / tons)) : 4;
+
+/** The engine rating of a saved 'Mech or OmniMech chassis, when the record carries one. */
+const engineRating = (record: unknown): number | undefined => {
+  const rating = (record as { engine?: { rating?: unknown } } | null | undefined)?.engine?.rating;
+  return typeof rating === "number" ? rating : undefined;
+};
+
+/** A platoon's movement points by how it gets about. */
+const platoonMove = (motive: string): number => (motive === "jump" ? 3 : motive === "motorized" ? 2 : 1);
+
 /** A 'Mech choice: the body is left off a two-legged 'Mech, which is the usual one. */
-function mechChoice(key: string, name: string, tons: number, body: MechBody): UnitChoice {
-  return { key, name, tons, role: "mech", weight: weightOf(tons), ...(body === "biped" ? {} : { body }) };
+function mechChoice(key: string, name: string, tons: number, body: MechBody, move: number): UnitChoice {
+  return { key, name, tons, role: "mech", weight: weightOf(tons), move, ...(body === "biped" ? {} : { body }) };
 }
 
 /** The player's saved 'Mechs and OmniMech chassis, by name. A chassis is named after its primary configuration. */
@@ -57,14 +76,16 @@ function mechChoices(entries: readonly SavedEntry[]): UnitChoice[] {
     if (entry.game !== "classic") continue;
     const record = entry.record;
     if (record !== undefined) {
-      choices.push(mechChoice(`mech:${entry.id}`, `${record.name.chassis} ${record.name.model}`.trim(), record.tons, bodyOf(record.configuration)));
+      const name = `${record.name.chassis} ${record.name.model}`.trim();
+      choices.push(mechChoice(`mech:${entry.id}`, name, record.tons, bodyOf(record.configuration), walkOf(engineRating(record.chassis), record.tons)));
       continue;
     }
     const chassis = entry.chassis;
     if (chassis === undefined) continue;
     const prime = chassis.configurations.find((configuration) => configuration.id === chassis.primaryId)?.code;
     const name = [chassis.name.chassis, prime].filter((part): part is string => part !== undefined && part.trim() !== "").join(" ");
-    choices.push(mechChoice(`omni:${entry.id}`, name, chassis.tons, bodyOf(chassis.body)));
+    const base = (chassis as { base?: { chassis?: unknown } }).base;
+    choices.push(mechChoice(`omni:${entry.id}`, name, chassis.tons, bodyOf(chassis.body), walkOf(engineRating(base?.chassis), chassis.tons)));
   }
   return choices;
 }
@@ -76,7 +97,14 @@ function vehicleChoices(entries: readonly VehicleEntry[]): UnitChoice[] {
     const record = entry.record;
     if (record === undefined) continue;
     const role: UnitRole = record.motive === "vtol" ? "vtol" : record.mounts.some((mount) => isArtillery(mount.equipmentId)) ? "artillery" : "vehicle";
-    choices.push({ key: `vehicle:${entry.id}`, name: `${record.name.chassis} ${record.name.model}`.trim(), tons: record.tons, role, weight: weightOf(record.tons) });
+    choices.push({
+      key: `vehicle:${entry.id}`,
+      name: `${record.name.chassis} ${record.name.model}`.trim(),
+      tons: record.tons,
+      role,
+      weight: weightOf(record.tons),
+      move: Math.max(1, Number.isFinite(record.cruise) ? record.cruise : 4),
+    });
   }
   return choices;
 }
@@ -87,19 +115,31 @@ function infantryChoices(entries: readonly InfantryEntry[]): UnitChoice[] {
   for (const entry of entries) {
     const record = entry.record;
     if (record === undefined) continue;
-    choices.push({ key: `infantry:${entry.id}`, name: `${record.name.chassis} ${record.name.model}`.trim(), tons: 0, role: isArtillery(record.primary) ? "artillery" : "infantry" });
+    choices.push({
+      key: `infantry:${entry.id}`,
+      name: `${record.name.chassis} ${record.name.model}`.trim(),
+      tons: 0,
+      role: isArtillery(record.primary) ? "artillery" : "infantry",
+      move: platoonMove(record.motive),
+    });
   }
   return choices;
 }
 
+/** A shared table this page is at. */
+interface Room {
+  code: string;
+  seat: number;
+  token: string;
+  version: number;
+}
+
 /**
- * Classic phase 2 and 3: units on the map board, and the player's own map files. The player takes a saved 'Mech, vehicle
- * or platoon — a 'Mech may be a quad, a tripod or a LAM — picks a side and a facing, and puts it on one of that side's
- * starting hexes. The board draws each unit as its kind and a 'Mech at its weight class, and the list under the board
- * turns or removes it.
+ * Classic phase 3: units that move, and a shared table that shows the move to the other player.
  *
- * The board is kept on this device, one entry for each map. A map file the player loads is kept too, so their own sheets
- * work beside the maps the app ships. Nothing is sent to a server, and nothing is rolled.
+ * A player puts a saved unit on a starting hex, then picks it and picks a hex beside it. The move costs the ground's
+ * own cost, one point for each level climbed and one for each side turned, and the unit faces the way it went. The
+ * board is kept on this device, and a shared table carries the same board to the other player.
  */
 export default function MapBoardPage() {
   const [mapName, setMapName] = useState(SAMPLE_MAPS[0]?.name ?? FALLBACK.name);
@@ -107,7 +147,7 @@ export default function MapBoardPage() {
   const [mapProblem, setMapProblem] = useState<string | null>(null);
   const [picked, setPicked] = useState<HexCoord | null>(null);
 
-  const maps = [...SAMPLE_MAPS, ...ownMaps];
+  const maps = useMemo(() => [...SAMPLE_MAPS, ...ownMaps], [ownMaps]);
   const map = maps.find((sample) => sample.name === mapName) ?? FALLBACK;
   const own = ownMaps.some((sample) => sample.name === map.name);
   const hex = picked === null ? null : hexAt(map, picked.column, picked.row);
@@ -122,9 +162,30 @@ export default function MapBoardPage() {
   const [units, setUnits] = useState<BoardUnit[]>([]);
   const [boardProblem, setBoardProblem] = useState<string | null>(null);
   const [boardNotice, setBoardNotice] = useState<string | null>(null);
+  const [moving, setMoving] = useState<HexCoord | null>(null);
+  const [moveProblem, setMoveProblem] = useState<string | null>(null);
+
+  const [room, setRoom] = useState<Room | null>(null);
+  const [roomName, setRoomName] = useState("");
+  const [joinCode, setJoinCode] = useState("");
+  const [roomNote, setRoomNote] = useState<string | null>(null);
 
   const unit = library.find((choice) => choice.key === chosen);
+  const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
+
+  // The poll reads the newest board, so it needs the newest map and units without being restarted for each move.
+  const unitsRef = useRef(units);
+  const mapRef = useRef(map);
+  const mapsRef = useRef(maps);
+  const roomState = useRef<ClassicState | null>(null);
+  useEffect(() => {
+    unitsRef.current = units;
+  }, [units]);
+  useEffect(() => {
+    mapRef.current = map;
+    mapsRef.current = maps;
+  }, [map, maps]);
 
   // The player's own units are read once; the board of each map is read when that map is chosen.
   useEffect(() => {
@@ -196,9 +257,28 @@ export default function MapBoardPage() {
   const keep = (next: BoardUnit[]): void => {
     setUnits(next);
     void openBoardStorage()
-      .then((storage) => storage.save(map, next))
+      .then((storage) => storage.save(mapRef.current, next))
       .catch(() => {
         setBoardNotice("We could not save the units on this device.");
+      });
+  };
+
+  /** Sends the board to the shared table, so the other player sees the move. */
+  const share = (from: HexCoord, to: HexCoord, next: BoardUnit[]): void => {
+    const now = room;
+    if (now === null) return;
+    const state: ClassicState = { ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])), board: { map: mapRef.current.name, units: next } };
+    void sendAction(now.code, now.token, now.version, { seat: now.seat, id: "move", target: `${String(from.column)},${String(from.row)}>${String(to.column)},${String(to.row)}` }, state)
+      .then((result) => {
+        if (result.ok) {
+          roomState.current = state;
+          setRoom((held) => (held === null ? held : { ...held, version: result.value.version }));
+        } else {
+          setRoomNote(result.error);
+        }
+      })
+      .catch(() => {
+        setRoomNote("We could not send that move to the shared table.");
       });
   };
 
@@ -207,8 +287,10 @@ export default function MapBoardPage() {
     setPicked(null);
     setChosen("");
     setUnits([]);
+    setMoving(null);
     setBoardProblem(null);
     setBoardNotice(null);
+    setMoveProblem(null);
   };
 
   /** Reads a map file the player picked, keeps it on the device, and shows it. */
@@ -235,38 +317,179 @@ export default function MapBoardPage() {
     setMapProblem(`Took ${map.name} off this device.`);
   };
 
-  const pickHex = (place: { column: number; row: number }): void => {
-    setPicked({ column: place.column, row: place.row });
-    if (unit === undefined) return;
-    const problem = placementProblem(map, units, side, place.column, place.row);
-    if (problem !== null) {
-      setBoardProblem(problem);
+  /** Starts a shared table with this board on it. */
+  const startRoom = async (): Promise<void> => {
+    const name = roomName.trim() === "" ? "Player 1" : roomName.trim();
+    const state: ClassicState = { ...classicTable.create([name, "Player 2"]), board: { map: map.name, units } };
+    const result = await createRoom("classic", name, state);
+    if (!result.ok) {
+      setRoomNote(result.error);
       return;
     }
-    setBoardProblem(null);
-    setBoardNotice(null);
-    keep(addUnit(units, { id: unit.key, name: unit.name, tons: unit.tons, side, column: place.column, row: place.row, facing, role: unit.role, ...(unit.weight === undefined ? {} : { weight: unit.weight }), ...(unit.body === undefined ? {} : { body: unit.body }) }));
+    seatStore.save(result.value.code, result.value.seat, result.value.token);
+    roomState.current = state;
+    setRoom({ code: result.value.code, seat: result.value.seat, token: result.value.token, version: 1 });
+    setRoomNote(`Table ${result.value.code} is open. Give the code to the other player.`);
   };
 
-  /** The hexes outlined on the board: the chosen hex, and the starting hexes of the side a unit is chosen for. */
+  /** Joins the shared table whose code the other player gave. */
+  const joinSharedRoom = async (): Promise<void> => {
+    const code = joinCode.trim().toUpperCase();
+    if (code === "") {
+      setRoomNote("Type the five-character room code.");
+      return;
+    }
+    const name = roomName.trim() === "" ? "Player 2" : roomName.trim();
+    const result = await joinRoom(code, name);
+    if (!result.ok) {
+      setRoomNote(result.error);
+      return;
+    }
+    seatStore.save(code, result.value.seat, result.value.token);
+    roomState.current = result.value.state as ClassicState;
+    setRoom({ code, seat: result.value.seat, token: result.value.token, version: result.value.version });
+    const board = (result.value.state as ClassicState).board;
+    if (board !== undefined) {
+      const known = maps.find((sample) => sample.name === board.map);
+      if (known !== undefined) setMapName(known.name);
+      setUnits(board.units);
+    }
+    setRoomNote(`Joined table ${code}, seat ${String(result.value.seat + 1)}.`);
+  };
+
+  const leaveRoom = (): void => {
+    setRoom(null);
+    roomState.current = null;
+    setRoomNote("Left the shared table. The board stays on this device.");
+  };
+
+  // While the page is at a shared table, it reads the table every 2.5 seconds and shows the other player's board.
+  const roomCode = room?.code ?? null;
+  const roomToken = room?.token ?? null;
+  useEffect(() => {
+    if (roomCode === null || roomToken === null) return;
+    let live = true;
+    const tick = async (): Promise<void> => {
+      const result = await readRoom(roomCode, roomToken);
+      if (!live) return;
+      if (!result.ok) {
+        setRoomNote(result.error);
+        return;
+      }
+      roomState.current = result.value.state as ClassicState;
+      setRoom((held) => (held === null ? held : { ...held, version: result.value.version }));
+      const board = (result.value.state as ClassicState).board;
+      if (board === undefined) return;
+      if (board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current)) return;
+      const known = mapsRef.current.find((sample) => sample.name === board.map);
+      if (known !== undefined) setMapName(known.name);
+      setUnits(board.units);
+      void openBoardStorage()
+        .then((storage) => storage.save(known ?? mapRef.current, board.units))
+        .catch(() => undefined);
+    };
+    void tick();
+    const timer = setInterval(() => {
+      void tick();
+    }, 2500);
+    return () => {
+      live = false;
+      clearInterval(timer);
+    };
+  }, [roomCode, roomToken]);
+
+  const pickHex = (place: { column: number; row: number }): void => {
+    setPicked({ column: place.column, row: place.row });
+    const held = unitAt(units, place.column, place.row);
+
+    // A unit that is picked for a move goes to the hex that was picked, if it may.
+    if (moving !== null) {
+      if (place.column === moving.column && place.row === moving.row) {
+        setMoving(null);
+        setMoveProblem(null);
+        return;
+      }
+      const walker = unitAt(units, moving.column, moving.row);
+      if (walker !== undefined) {
+        if (held !== undefined) {
+          setMoving({ column: held.column, row: held.row });
+          setMoveProblem(null);
+          return;
+        }
+        const step = stepCost(map, units, walker, place);
+        if (!step.ok) {
+          setMoveProblem(step.problem);
+          return;
+        }
+        const next = moveUnit(units, walker, place, step);
+        keep(next);
+        share(moving, place, next);
+        setMoving(null);
+        setMoveProblem(null);
+        return;
+      }
+      setMoving(null);
+    }
+
+    // A unit from the library goes on a starting hex of its side.
+    if (unit !== undefined) {
+      const problem = placementProblem(map, units, side, place.column, place.row);
+      if (problem !== null) {
+        setBoardProblem(problem);
+        return;
+      }
+      setBoardProblem(null);
+      setBoardNotice(null);
+      keep(
+        addUnit(units, {
+          id: unit.key,
+          name: unit.name,
+          tons: unit.tons,
+          side,
+          column: place.column,
+          row: place.row,
+          facing,
+          role: unit.role,
+          move: unit.move,
+          spent: 0,
+          ...(unit.weight === undefined ? {} : { weight: unit.weight }),
+          ...(unit.body === undefined ? {} : { body: unit.body }),
+        }),
+      );
+      return;
+    }
+
+    // With nothing chosen, a hex that holds a unit picks it for a move.
+    if (held !== undefined) {
+      setMoving({ column: held.column, row: held.row });
+      setMoveProblem(null);
+    }
+  };
+
+  /** The hexes outlined on the board: the chosen hex, the starting hexes of a side, and the steps a picked unit may take. */
   const outline: HexCoord[] = [
     ...(picked === null ? [] : [picked]),
     ...(unit === undefined ? [] : (map.deploy[side]?.hexes ?? [])),
+    ...(mover === undefined ? [] : legalSteps(map, units, mover).map((step) => step.place)),
   ];
 
   const message =
+    moveProblem ??
     boardProblem ??
     boardNotice ??
-    (unit === undefined
-      ? "Choose a unit, then pick one of its side's starting hexes. A picked hex alone tells you its ground."
-      : `Pick a ${sideName(side)} starting hex. They are outlined on the board.`);
+    (mover !== undefined
+      ? `${mover.name} has ${String(remaining(mover))} of ${String(mover.move)} movement points left. Pick an outlined hex to move there, or the unit's own hex to let it go.`
+      : unit === undefined
+        ? "Choose a unit to place, or pick a unit on the board to move it. A picked hex alone tells you its ground."
+        : `Pick a ${sideName(side)} starting hex. They are outlined on the board.`);
 
   return (
     <div className="sr-page">
       <h1>Classic map board</h1>
       <p className="bt-hint">
         The map file, the board that draws it, and your own units on it: our own online Classic game, one step at a time.
-        Pick a hex to read its ground, put a unit on a starting hex of its side, or load a map file of your own.
+        Pick a hex to read its ground, put a unit on a starting hex, move a unit one hex at a time, or load a map file of
+        your own.
       </p>
 
       <section className="bt-section" aria-labelledby="map-choose">
@@ -355,6 +578,7 @@ export default function MapBoardPage() {
             onChange={(event) => {
               setChosen(event.target.value);
               setBoardProblem(null);
+              setMoving(null);
             }}
           >
             <option value="">No unit: read the ground only</option>
@@ -407,9 +631,22 @@ export default function MapBoardPage() {
           <ol className="bt-list">
             {units.map((held, index) => {
               const where = `column ${String(held.column)}, row ${String(held.row)}`;
+              const pickedUnit = moving !== null && moving.column === held.column && moving.row === held.row;
               return (
                 <li key={`${String(held.column)},${String(held.row)}`}>
-                  {`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}.`}{" "}
+                  {`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held))}/${String(held.move)}.`}{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    aria-label={`${pickedUnit ? "Stop moving" : "Move"} ${held.name}`}
+                    onClick={() => {
+                      setMoving(pickedUnit ? null : { column: held.column, row: held.row });
+                      setMoveProblem(null);
+                      setChosen("");
+                    }}
+                  >
+                    {pickedUnit ? "Stop moving" : "Move"}
+                  </button>{" "}
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
@@ -437,6 +674,7 @@ export default function MapBoardPage() {
                     onClick={() => {
                       keep(withoutUnit(units, held.column, held.row));
                       setBoardProblem(null);
+                      setMoving(null);
                     }}
                   >
                     Remove
@@ -452,14 +690,75 @@ export default function MapBoardPage() {
               type="button"
               className="bt-button bt-button--secondary"
               onClick={() => {
+                keep(resetMovement(units));
+                setMoveProblem(null);
+              }}
+            >
+              New turn: give every unit its movement points
+            </button>{" "}
+            <button
+              type="button"
+              className="bt-button bt-button--secondary"
+              onClick={() => {
                 keep([]);
                 setBoardProblem(null);
+                setMoving(null);
               }}
             >
               Clear this map
             </button>
           </p>
         )}
+      </section>
+
+      <section className="bt-section" aria-labelledby="map-share">
+        <h2 id="map-share">Share this table</h2>
+        <p className="bt-hint">
+          A shared table shows your moves to the other player, and theirs to you. The board is kept on this device as well.
+        </p>
+        {room === null ? (
+          <>
+            <p>
+              <label htmlFor="room-name">Your name</label>{" "}
+              <input
+                id="room-name"
+                value={roomName}
+                onChange={(event) => {
+                  setRoomName(event.target.value);
+                }}
+              />
+            </p>
+            <p>
+              <button type="button" className="bt-button" onClick={() => void startRoom()}>
+                Start a shared table
+              </button>
+            </p>
+            <p>
+              <label htmlFor="room-code">Room code</label>{" "}
+              <input
+                id="room-code"
+                value={joinCode}
+                maxLength={5}
+                onChange={(event) => {
+                  setJoinCode(event.target.value.toUpperCase());
+                }}
+              />{" "}
+              <button type="button" className="bt-button bt-button--secondary" onClick={() => void joinSharedRoom()}>
+                Join a table
+              </button>
+            </p>
+          </>
+        ) : (
+          <>
+            <p role="status">{`Table ${room.code}, seat ${String(room.seat + 1)}.`}</p>
+            <p>
+              <button type="button" className="bt-button bt-button--secondary" onClick={leaveRoom}>
+                Leave this table
+              </button>
+            </p>
+          </>
+        )}
+        <p role="status">{roomNote ?? ""}</p>
       </section>
 
       <section className="bt-section" aria-labelledby="map-ground">
