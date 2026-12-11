@@ -21,6 +21,7 @@ const classicRoutes: FamilyRoute[] = [
   { path: "building-sheet", label: "Gun emplacement record sheet", section: "workshop", load: () => import("./ui/building/BuildingSheetPage") },
   { path: "battlearmor-editor", label: "Battle armor editor", section: "workshop", load: () => import("./ui/battlearmor/BaEditorPage") },
   { path: "battlearmor-sheet", label: "Battle armor record sheet", section: "workshop", load: () => import("./ui/battlearmor/BaSheetPage") },
+  { path: "shared-table", label: "Classic BattleTech shared table", section: "play", load: () => import("./ui/table/ClassicTablePage") },
 ];
 
 const alphaStrikeRoutes: FamilyRoute[] = [
@@ -31,6 +32,7 @@ const alphaStrikeRoutes: FamilyRoute[] = [
   { path: "aids", label: "Alpha Strike play aids", section: "workshop", load: () => import("./ui/as/AsAidsPage") },
   { path: "print", label: "Print Alpha Strike cards", section: "workshop", load: () => import("./ui/as/AsPrintPage") },
   { path: "packs", label: "Alpha Strike Force Packs", section: "workshop", load: () => import("./ui/as/AsPacksPage") },
+  { path: "shared-table", label: "Alpha Strike shared table", section: "play", load: () => import("./ui/table/AlphaStrikeTablePage") },
 ];
 
 // Aces's own routes, under /battletech/aces (ui/aces/routes.ts builds every link from the same base).
@@ -90,6 +92,14 @@ const mechwarriorRoutes: FamilyRoute[] = [
     { path: `${edition.id}/character`, label: `${edition.title}, character builder`, section: "workshop", load: () => import("./ui/rpg/CharacterBuilderPage") },
     { path: `${edition.id}/character-sheet`, label: `${edition.title}, character sheet`, section: "workshop", load: () => import("./ui/rpg/CharacterSheetPage") },
   ]),
+  { path: "shared-table", label: "MechWarrior RPG shared table", section: "play", load: () => import("./ui/table/RpgTablePage") },
+];
+
+// Succession Wars is the war-room game: a home and a shared table. Its numbers are our own small game, not a
+// published board's. The route list stays short, so the tile opens the home.
+const successionRoutes: FamilyRoute[] = [
+  { path: "home", label: "BattleTech: Succession Wars", section: "workshop", load: () => import("./ui/succession/SuccessionHomePage") },
+  { path: "shared-table", label: "Succession Wars shared table", section: "play", load: () => import("./ui/table/SuccessionTablePage") },
 ];
 
 const manifest: FamilyManifest = {
@@ -109,7 +119,7 @@ const manifest: FamilyManifest = {
     { id: "nova-combat", shortName: "Nova Combat", fullName: "BattleTech: Nova Combat", ready: false, routes: [], ...GAME_ART["nova-combat"] },
     { id: "mechwarrior-rpg", shortName: "MechWarrior RPG", fullName: "BattleTech: MechWarrior Role-Playing", ready: true, routes: mechwarriorRoutes, ...GAME_ART["mechwarrior-rpg"] },
     { id: "campaign-play", shortName: "Campaign play", fullName: "BattleTech: Campaign Play", ready: false, routes: [], ...GAME_ART["campaign-play"] },
-    { id: "succession-wars", shortName: "Succession Wars", fullName: "BattleTech: Succession Wars", ready: false, routes: [], ...GAME_ART["succession-wars"] },
+    { id: "succession-wars", shortName: "Succession Wars", fullName: "BattleTech: Succession Wars", ready: true, routes: successionRoutes, ...GAME_ART["succession-wars"] },
   ],
   unitTypes: (EDITIONS[0]?.unitTypes ?? []).filter((unit) => unit.ready), // the types the edition can build (data/editions.ts)
   eras: ERAS, // the Master Unit List's twelve (data/editions.ts)
@@ -136,6 +146,8 @@ const manifest: FamilyManifest = {
       "The AeroTech section (the editor, the rules check and the fighter record sheets) was made by the Salvage Rights team. Its record sheets are drawn by us, with no logos or art, following the blank sheets the publishers mark for personal reproduction: AeroTech 2, AeroTech 2: Revised Edition and the Catalyst blank record sheets. The AeroTech (1986) sheet is our own layout. \"OFFICIAL\" on an AeroTech unit is what the player states, and it turns off when the design is changed.",
       "The MechWarrior RPG section (the character to pilot converter and the character builder, with the page of each rule they follow) was made by the Salvage Rights team. Its character sheets are drawn by us, with no logos or art, following the blank sheet the book allows to be photocopied for personal use.",
       "The Aces section (unit cards, command cards, automated units, games and campaigns) was made by the Salvage Rights team.",
+      "The shared tables (Classic BattleTech, Alpha Strike, the MechWarrior RPG and Succession Wars) were made by the Salvage Rights team. A table's state is kept on the server so both players see the same one; the dice and the rules are the same module on both devices.",
+      "The Succession Wars war-room game (its worlds, its resource points, its attacks and its win condition) is our own small game and our own expression, built for this family. It is not the published board game by that name, and its numbers are not taken from it.",
       "\"Verified Standard Rules Compliant\" means only that our own rules check, against the rulebooks we cite, found nothing wrong with a Standard-level 'Mech; tournament organisers have the final word. \"OFFICIAL\" is what the player states about a Classic design, and it turns off when the design is changed. For Alpha Strike it depends only on the Master Unit List: a unit imported from the list and not changed is OFFICIAL, and every other unit is NOT OFFICIAL.",
       "The pictures on the BattleTech tile and for each game were generated with an AI image tool (DeviantArt DreamUp, creen.ai for Nova Combat, Campaign play and Succession Wars, and freegen.app for MechWarrior RPG); the picture shown on the Classic BattleTech page when no 'Mech is saved was generated with another (Nano Banana 2). We would rather show work made by a person. If you are an artist, or hold the rights to a piece, and can let us use it legally, we will gladly replace any AI-generated art here and credit you. To offer a piece, start a thread in Discussions on our GitHub repository (https://github.com/salvage-rights-archive/salvage-rights/discussions), or open an issue there.",
     ],

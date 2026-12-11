@@ -29,11 +29,16 @@ Five BattleTech games work today, in the `free` and `dev` editions:
 - **Aces**: unit and command cards, automated opponents, games at the table and campaigns.
 - **AeroTech**: fighters, small craft and large craft in three rules editions, with record sheets.
 - **Gothic**: 'Mechs, Abomination units, forces, a tracker for play and a rules reference.
+- **Succession Wars**: a war-room game over eighteen Inner Sphere worlds, with resource points and two players.
 
 More games are listed on the BattleTech tile as coming soon.
 
 Everything you make is saved on your device (the app works offline once installed) and can be exported to a file and
-imported back. You can also import a design from [mordel.net](https://www.mordel.net/) by its number or address,
+imported back.
+
+Classic BattleTech, Alpha Strike, the MechWarrior RPG and Succession Wars each have a **shared table**: one player
+starts a table, reads out a five-character code, and both players take their turns from their own device. A table is
+kept on the site's server, so it needs the hosted site and a connection. Everything else stays on your device. You can also import a design from [mordel.net](https://www.mordel.net/) by its number or address,
 using your own Mordel key; the key stays on your device and is sent only to mordel.net.
 
 The live check against mordel.net is `npm run mordel:smoke`. It reads a test key from `.env.mordel` in the repository
@@ -71,7 +76,9 @@ Build one with `npm run build:free`, `npm run build:tkf` or `npm run build:dev`.
 
 ## Security and privacy
 
-The app is a static site with no server of ours and no accounts. What you make stays in your browser's storage. The
+The app has no accounts. What you make stays in your browser's storage. The one exception is a shared table: to keep
+two devices at one table, its state is stored on the site's server under a five-character code, and a device's seat
+token stays in that tab. Anyone with the code can join a table, so share it only with the other player. The
 built pages carry a Content Security Policy (`packages/host/vite/csp-plugin.ts`) that allows only the site's own
 files, pictures you load yourself, and requests to mordel.net when you ask for an import. To report a security
 problem, open an [issue](https://github.com/salvage-rights-archive/salvage-rights/issues) without the details and we

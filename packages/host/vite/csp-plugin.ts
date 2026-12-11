@@ -6,6 +6,12 @@ import type { Plugin } from "vite";
 /** The one outside service the app talks to (the Mordel import). Pictures of imported units come from it too. */
 const MORDEL = "https://mordel.net";
 const MORDEL_PICTURES = `${MORDEL} https://www.mordel.net`;
+/**
+ * The server that keeps shared tables. The app is published on GitHub Pages as well as on FreeBuff Sites, and a copy
+ * on Pages sends its tables to the server here. No other address is allowed: see deploy/sites/worker.js for the
+ * matching list on the server.
+ */
+const TABLE_SERVER = "https://salvage-rights-08xnrt.freebuff.site";
 
 /**
  * The Content Security Policy of a built page. Static hosting sends no headers of ours, so it travels as a meta tag
@@ -21,7 +27,7 @@ export function contentSecurityPolicy(options: { ocr: boolean }): string {
     "style-src 'self' 'unsafe-inline'",
     `img-src 'self' data: blob: ${MORDEL_PICTURES}`,
     "font-src 'self'",
-    `connect-src 'self' ${MORDEL}`,
+    `connect-src 'self' ${MORDEL} ${TABLE_SERVER}`,
     "worker-src 'self'",
     "manifest-src 'self'",
     "object-src 'none'",
