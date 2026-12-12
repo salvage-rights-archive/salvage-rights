@@ -95,21 +95,29 @@ describe("issue 12, pp. 43-45: underwater infantry", () => {
     expect(table.map(([name]) => name)).toEqual(UNDERWATER_WEAPONS.map((one) => one.name));
   });
 
-  it("carries the VLAW-T BattleTroops range as printed, 4/44, claims no slip and leaves the question to the owner", () => {
+  it("carries the VLAW-T BattleTroops range as printed, 4/44, with no slip claimed and nothing waiting on the owner (owner ruling 2026-12-12)", () => {
     const vlaw = UNDERWATER_WEAPONS.find((one) => one.name === "VLAW-T");
     expect(vlaw?.battleTroops.range).toEqual([4, 44]);
-    expect(vlaw?.open).toMatch(/^Awaits the owner/);
-    expect(vlaw?.note).toBe("BattleTroops range as printed, 4/44. No slip is claimed.");
-    expect(`${vlaw?.note ?? ""}${vlaw?.open ?? ""}`).not.toMatch(/ruled|corrected|4\/14/i);
-    // Only the VLAW-T has an open question.
-    expect(UNDERWATER_WEAPONS.filter((one) => one.open !== undefined).map((one) => one.name)).toEqual(["VLAW-T"]);
+    expect(vlaw).not.toHaveProperty("open");
+    expect(vlaw?.note).toBe("BattleTroops range as printed, 4/44; no slip is claimed (owner ruling 2026-12-12).");
+    expect(vlaw?.note).not.toMatch(/await|corrected|4\/14/i);
+    expect(UNDERWATER_WEAPONS.filter((one) => "open" in one)).toEqual([]);
     // The Dagger's print slip and minimum are the MechWarrior column's: see rpg/gear/bt-12-underwater-weapons.test.ts.
   });
 
-  it("lists the gear as canon in the FASA-era books of 1990 and after, leaves the converted weapons to Licensed non-canon, and offers them there in the current books", () => {
+  it("lists the gear and the weapons as canon in the FASA-era books of 1990 and after, marks the converted Classic figures reconstructed, and offers it all at Licensed non-canon in the current books (owner ruling 2026-12-12)", () => {
     for (const edition of FASA) expect(rulesetOf(edition).equipment?.get("underwater-scuba-is"), edition).toMatchObject({ level: "standard", book: ISSUE_12, page: 45 });
-    // The weapons' Classic figures are converted, not printed: no book lists them, so they are Licensed non-canon in every edition.
-    for (const edition of FASA) for (const id of ["underwater-law-t-is", "underwater-light-spear-gun-is", "underwater-bang-stick-is"]) expect(rulesetOf(edition).equipment?.get(id), `${edition} ${id}`).toBeUndefined();
+    for (const edition of FASA) {
+      for (const [id, page] of [["underwater-law-t-is", 43], ["underwater-light-spear-gun-is", 43], ["underwater-vlaw-t-is", 43], ["underwater-bang-stick-is", 44]] as const) {
+        expect(rulesetOf(edition).equipment?.get(id), `${edition} ${id}`).toEqual({ level: "standard", book: ISSUE_12, page });
+      }
+    }
+    // The Compendium of 1990 is the first book printed in or after the issue; none of the earlier ones lists them.
+    for (const edition of ["manual-1987", "third-edition"]) expect(rulesetOf(edition).equipment?.has("underwater-law-t-is"), edition).toBeFalsy();
+    // The Classic figure is converted, so each row and each conversion says so.
+    for (const weapon of UNDERWATER_WEAPONS) expect([weapon.name, classicOf(weapon).reconstructed]).toEqual([weapon.name, true]);
+    for (const weapon of UNDERWATER_WEAPONS.filter((one) => one.introduced === true)) expect(catalog.byId(weapon.row ?? "")?.printedNote, weapon.name).toMatch(/^Reconstructed: .*BattleTroops p\. 24/);
+    expect(catalog.byId("underwater-bang-stick-is")?.printedNote).toMatch(/^Reconstructed: /);
     const row = catalog.byId("underwater-heavy-srt-pack-is");
     expect(row?.rulesLevel).toBe("licensed-noncanon");
     expect(catalog.offered("total-warfare", { techBase: "inner-sphere", year: 3050, unit: "infantry", level: "licensed-noncanon" }).some((one) => one.id === "underwater-heavy-srt-pack-is")).toBe(true);

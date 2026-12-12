@@ -3,13 +3,13 @@
 // roleplaying game: three ranges and a dice expression). Neither is a Classic BattleTech figure, and this file holds only the first. Every figure below is read on the page image.
 //
 // Three homes, one scale each:
-//   - BattleTroops: here (`battleTroops`), as printed. VLAW-T 4/44 is as printed, no slip claimed; `open` records the question that awaits the owner.
+//   - BattleTroops: here (`battleTroops`), as printed. VLAW-T 4/44 is as printed, no slip claimed (owner ruling 2026-12-12).
 //   - MechWarrior: the shared RPG gear (rpg/gear/bt-12-underwater-weapons.ts), canon by year like the other magazine gear.
 //   - Classic BattleTech: the infantry rows of the catalog (data/equipment/battletechnology.ts) read `classicOf` below. The printed rule is BattleTroops p. 24 ('Mech Weapon Table):
 //     a BattleTech range is multiplied by 12 to give dots, a BattleTech point of damage is 4 BattleTroops "L" (Small Laser 3 is 12L, PPC 10 is 40L), so the conversion back is
 //     dots / 12 (whole hexes, rounded down) and L / 4. The article's own Chart 2 (p. 43) is the printed Classic rule for infantry underwater: Laser platoons reach hex 0 to 2 (to-hit
 //     2, 5, 7), SMT Launchers hex 0 to 6 (3, 4, 4, 6, 6, 8, 8), Rifle, Machine Gun and Flamer are illegal; a converted range never passes the cap of its class. The infantry of Classic BattleTech
-//     are rated by platoon class, not by weapon, so a per-weapon figure is our reconstruction and is marked so: it is never listed as canon in any edition.
+//     are rated by platoon class, not by weapon, so a per-weapon figure is our reconstruction and is marked so (`reconstructed`, and the row's note). The gear itself is printed in the issue, so the books of 1990 and after list it as canon (owner ruling 2026-12-12) and the later books reach it at Licensed non-canon.
 //
 // Print slips, named here: the Dagger's damage reads "21D6-3 (min of 1)" in the MechWarrior column (in the RPG gear). The article prints no weight, price or year for any weapon.
 import { battletechnologyBook } from "./battletechnology-books";
@@ -37,8 +37,6 @@ export interface UnderwaterWeapon {
   fires?: UnderwaterClass;
   /** A line printed beside the figures. */
   note?: string;
-  /** A question about the printed figures that awaits the owner. Nothing is decided in the data. */
-  open?: string;
   page: number;
   /** True where the article introduces the weapon (it is a catalog row of its own). */
   introduced?: true;
@@ -68,8 +66,7 @@ export const UNDERWATER_WEAPONS: readonly UnderwaterWeapon[] = [
     row: "underwater-vlaw-t-is",
     introduced: true,
     fires: "smt",
-    note: "BattleTroops range as printed, 4/44. No slip is claimed.",
-    open: "Awaits the owner: the long range is eleven times the short, the widest spread of the chart, and above the LAW-T's 24 although the weapon is the lighter. Nothing is decided in the data.",
+    note: "BattleTroops range as printed, 4/44; no slip is claimed (owner ruling 2026-12-12).",
   }),
   w("Heavy SRT-Pack", [26, 80], "12,6,3,1L", { row: "underwater-heavy-srt-pack-is", introduced: true, fires: "smt" }),
 ];
@@ -94,6 +91,8 @@ export interface ClassicFigures {
   hexes: readonly [short: number, long: number];
   /** The longest range, in hexes: the converted long range, held to the cap of the Chart 2 type (laser 2, SMT launcher 6) where the weapon has one. 0 is its own hex only. */
   maxHexes: number;
+  /** Always true: no edition prints a Classic BattleTech figure for these weapons, so every figure here is converted from the BattleTroops ones. */
+  reconstructed: true;
   /** Chart 2's base to-hit number at hex 0 up to the longest range, where the weapon is fired as one of its two types. Classic infantry have no short, medium and long bands
    * (the Compendium, p. 23, sends infantry to its per-hex chart, p. 45), so this is the row's range. */
   toHit?: readonly number[];
@@ -106,7 +105,7 @@ export function classicOf(weapon: UnderwaterWeapon): ClassicFigures {
   const cap = weapon.fires === undefined ? Infinity : UNDERWATER_TO_HIT[weapon.fires].length - 1;
   const maxHexes = Math.min(hexes[1], cap);
   const damage = damageDots(weapon.battleTroops.damage).map((l) => l / BATTLETROOPS_L_PER_POINT);
-  return { damage, hexes, maxHexes, ...(weapon.fires === undefined ? {} : { toHit: UNDERWATER_TO_HIT[weapon.fires].slice(0, maxHexes + 1) }) };
+  return { reconstructed: true, damage, hexes, maxHexes, ...(weapon.fires === undefined ? {} : { toHit: UNDERWATER_TO_HIT[weapon.fires].slice(0, maxHexes + 1) }) };
 }
 
 /** The Classic conversion of a printed BattleTroops damage, impact dot first, as the catalog row prints it ("1.75"); "special" where the chart prints no figure. */
@@ -115,6 +114,9 @@ export const classicDamageOfPrinted = (printed: string): string => {
   return lethal === undefined ? "special" : String(lethal / BATTLETROOPS_L_PER_POINT);
 };
 export const classicDamageText = (weapon: UnderwaterWeapon): string => classicDamageOfPrinted(weapon.battleTroops.damage);
+/** What a catalog row says of its Classic damage: it is converted, not printed. `printed` is the BattleTroops damage the chart prints. */
+export const reconstructedNote = (printed: string): string =>
+  `Reconstructed: the issue prints this item in BattleTroops terms (${printed}) and MechWarrior terms only, no Classic BattleTech figure. The damage here is the BattleTroops damage in BattleTech points (L / 4, BattleTroops p. 24).`;
 
 /** The equipment text of p. 45: figures the article prints for the gear. Prices are in C-bills. */
 export const UNDERWATER_EQUIPMENT = {
@@ -125,7 +127,7 @@ export const UNDERWATER_EQUIPMENT = {
   mammal: { row: "underwater-aquatic-mammal-is", cost: 2_500_000, monthly: 7_500, battleTroopsHexes: 3, mechWarriorMps: 16, biteTarget: 8, biteMechWarrior: "2D6", biteBattleTroops: "2L" },
 } as const;
 
-/** The catalog ids the article introduces, with the printed page of each. The weapons are reconstructed in the Classic scale, so they are rows of every edition at Licensed non-canon and no book lists them (`BATTLETECHNOLOGY_UNDERWATER`). */
+/** The catalog ids the article introduces, with the printed page of each. */
 export const UNDERWATER_ROWS: readonly (readonly [id: string, page: number])[] = [
   ...UNDERWATER_WEAPONS.flatMap((weapon): [string, number][] => (weapon.introduced === true && weapon.row !== undefined ? [[weapon.row, weapon.page]] : [])),
   ["underwater-bang-stick-is", UNDERWATER_PAGES.chart6],
@@ -135,10 +137,9 @@ export const UNDERWATER_ROWS: readonly (readonly [id: string, page: number])[] =
   ["underwater-aquatic-mammal-is", UNDERWATER_PAGES.equipment],
 ];
 
-const UNDERWATER_GEAR_IDS: ReadonlySet<string> = new Set([UNDERWATER_EQUIPMENT.scuba.row, UNDERWATER_EQUIPMENT.wetSuit.row, UNDERWATER_EQUIPMENT.jumpPack.row, UNDERWATER_EQUIPMENT.mammal.row]);
-/** The gear the books list (`equipment.plus`): the books printed in 1990 or after list the SCUBA gear, wet suit, jump pack and dolphin as canon, the later ones reach them at Licensed non-canon.
- * The weapons are left out: their Classic figures are converted from the BattleTroops ones, not printed. */
-export const BATTLETECHNOLOGY_UNDERWATER: readonly (readonly [id: string, page: number, book: string])[] = UNDERWATER_ROWS.filter(([id]) => UNDERWATER_GEAR_IDS.has(id)).map(([id, page]) => [id, page, BOOK]);
+/** The same rows as the books list them (`equipment.plus`): the books printed in 1990 or after, to the end of FASA's licence, list the gear as canon, the later ones reach it at Licensed non-canon (owner ruling 2026-12-12).
+ * The Classic damage of a weapon is reconstructed (see `classicOf`), though the weapon is printed. */
+export const BATTLETECHNOLOGY_UNDERWATER: readonly (readonly [id: string, page: number, book: string])[] = UNDERWATER_ROWS.map(([id, page]) => [id, page, BOOK]);
 
 /** The article's own title and book, for citing the figures above. */
 export const UNDERWATER_BOOK = BOOK;
