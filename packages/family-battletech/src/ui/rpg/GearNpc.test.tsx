@@ -79,7 +79,7 @@ describe("the NPC adder", () => {
   it("adds a printed block to the saved NPCs in the First Edition's own scheme, and nothing for the Second", async () => {
     const user = userEvent.setup();
     open("mw1");
-    await user.click(await ready("Add Hanzo Lee to my NPCs"));
+    await user.click(await ready("Add to my NPCs: Hanzo Lee"));
     expect(await screen.findByRole("heading", { level: 3, name: "Hanzo Lee, Typical Nekekami Warrior" })).toBeTruthy();
     const [npc] = await savedNpcs();
     expect(npc).toMatchObject({ name: "Hanzo Lee", edition: "mw1", attributes: { dex: 10 } });

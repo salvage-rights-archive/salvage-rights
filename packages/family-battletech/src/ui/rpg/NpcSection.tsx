@@ -303,7 +303,7 @@ export default function NpcSection({ module }: { module: RpgModule }) {
                 <p>
                   <strong>{block.name}</strong>, {block.role}. <span className="bt-hint">{[npcStanding(block) === "apocryphal" ? LICENSED_NON_CANON : "", block.source ? citeText(block.source.cite ?? { book: block.source.book, page: block.source.page }) : ""].filter(Boolean).join(". ")}</span>
                 </p>
-                <button type="button" className="bt-button bt-button--secondary" disabled={!storage} aria-label={`Add ${block.name} to my NPCs`} onClick={() => { void attempt(() => saveAll([{ ...structuredClone(block), id: crypto.randomUUID() }]), `${block.name} added to your NPCs.`); }}>
+                <button type="button" className="bt-button bt-button--secondary" disabled={!storage} aria-label={`Add to my NPCs: ${block.name}`} onClick={() => { void attempt(() => saveAll([{ ...structuredClone(block), id: crypto.randomUUID() }]), `${block.name} added to your NPCs.`); }}>
                   Add to my NPCs
                 </button>
               </li>
