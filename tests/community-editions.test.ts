@@ -34,3 +34,14 @@ describe("which real editions talk about table servers", () => {
     expect(hasSharedTable(editionFamilies("ten-thousand-fleets"))).toBe(false);
   });
 });
+
+describe("the browser policy follows the same fact as the Table server box", () => {
+  it("is set in a family's package.json exactly when its routes keep a shared table", () => {
+    for (const [id, manifest] of Object.entries(families)) {
+      const pkg = JSON.parse(readFileSync(resolve(process.cwd(), "packages", `family-${id}`, "package.json"), "utf8")) as {
+        salvageRights?: { sharedTables?: unknown };
+      };
+      expect(pkg.salvageRights?.sharedTables === true, id).toBe(hasSharedTable([manifest]));
+    }
+  });
+});
