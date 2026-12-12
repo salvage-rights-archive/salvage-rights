@@ -65,7 +65,9 @@ export const TERRAIN: Record<TerrainKind, TerrainRule> = {
   rubble: { label: "Rubble", fill: "#ab9b8c", cost: 2, impassable: false, cover: 1 },
   building: { label: "Building", fill: "#7a7d8a", cost: 1, impassable: true, cover: 2 },
   water: { label: "Water", fill: "#74a5c8", cost: 0, impassable: true, cover: 0 },
-  "depth-1": { label: "Shallow water", fill: "#5789af", cost: 3, impassable: false, cover: 1 },
+  // Water costs the base 1 MP plus +1 at Depth 1 and +3 at Depth 2 or more (Movement Cost Table, p. 52); the depth is a
+  // level change, which the move counts on its own (pp. 48-49), so it is not in these costs.
+  "depth-1": { label: "Shallow water", fill: "#5789af", cost: 2, impassable: false, cover: 1 },
   "depth-2": { label: "Deep water", fill: "#3f6d92", cost: 4, impassable: false, cover: 1 },
   // Ground for the maps away from a temperate field: airless rock, a city's height, a sea floor, a canyon wall and a cave.
   crater: { label: "Crater", fill: "#b9b1a4", cost: 2, impassable: false, cover: 1 },

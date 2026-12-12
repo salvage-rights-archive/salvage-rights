@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { MapFile } from "../../maps/format";
+import { emptyMap, setHex, type MapFile } from "../../maps/format";
 import { haldenCrossing } from "../../maps/sample-maps";
 import { startTurn } from "../../maps/turn";
 import type { BoardUnit } from "../../maps/units";
@@ -13,6 +13,8 @@ const held = vi.hoisted(() => ({
   platoons: [] as unknown[],
   boards: new Map<string, BoardUnit[]>(),
   maps: [] as MapFile[],
+  /** The dice seed of the board this device kept, so a shot rolls the same dice on every run. */
+  seed: 1,
 }));
 
 vi.mock("../storage", () => ({
@@ -35,6 +37,9 @@ const table = vi.hoisted(() => ({
   saved: [] as string[],
   /** How many sends the table refuses, so a test can make one fail. */
   failNext: 0,
+  /** What a read of the table answers: its version and its state. */
+  version: 1,
+  state: {} as unknown,
 }));
 
 vi.mock("../../table/api", () => ({
@@ -43,7 +48,7 @@ vi.mock("../../table/api", () => ({
     return Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 0, token: "token-a" } });
   },
   joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", state: {}, version: 3 } }),
-  readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: 1, state: {}, seats: [], updatedAt: 0, seat: 0 } }),
+  readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: table.version, state: table.state, seats: [], updatedAt: 0, seat: 0 } }),
   sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[]; turn?: unknown } }) => {
     if (table.failNext > 0) {
       table.failNext -= 1;
@@ -67,7 +72,7 @@ vi.mock("./boardStorage", () => ({
   openBoardStorage: () =>
     Promise.resolve({
       persistent: true,
-      load: (map: MapFile) => Promise.resolve({ units: held.boards.get(map.name) ?? [], turn: startTurn() }),
+      load: (map: MapFile) => Promise.resolve({ units: held.boards.get(map.name) ?? [], turn: startTurn(held.seed) }),
       save: (map: MapFile, board: { units: BoardUnit[] }) => {
         held.boards.set(
           map.name,
@@ -160,6 +165,9 @@ beforeEach(() => {
   table.sent = [];
   table.saved = [];
   table.failNext = 0;
+  table.version = 1;
+  table.state = {};
+  held.seed = 1;
 });
 
 afterEach(cleanup);
@@ -210,7 +218,7 @@ describe("the Classic map board page", () => {
     expect(token?.getAttribute("data-weight")).toBe("heavy");
     expect(
       within(container).getByText(
-        `1. Marauder MAD-3R (75 tons, heavy 'Mech), Red, column ${String(red.column)}, row ${String(red.row)}, facing South-east, movement 4/4.`,
+        `1. Marauder MAD-3R (75 tons, heavy 'Mech), Red, column ${String(red.column)}, row ${String(red.row)}, facing South-east, movement 6 left (walk 4, run 6; has not moved this turn), heat 0.`,
       ),
     ).toBeTruthy();
     // The write is the page's, and it lands after the render.
@@ -259,7 +267,8 @@ describe("the Classic map board page", () => {
 
     fireEvent.click(within(container).getByRole("button", { name: "Turn Marauder MAD-3R right" }));
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)?.getAttribute("data-facing")).toBe("North-east");
-    expect(within(container).getByText(/, facing North-east, movement 4\/4\.$/)).toBeTruthy();
+    // A turn in the hex costs 1 MP a hexside (p. 50).
+    expect(within(container).getByText(/, facing North-east, movement 5 left \(walk 4, run 6; walked 1 MP this turn\), heat 0\.$/)).toBeTruthy();
 
     fireEvent.click(within(container).getByRole("button", { name: "Remove Marauder MAD-3R" }));
     expect(container.querySelectorAll("[data-unit]")).toHaveLength(0);
@@ -325,33 +334,60 @@ describe("the Classic map board page", () => {
     expect(token?.getAttribute("data-facing")).toBe("South");
     expect(
       within(container).getByText(
-        `1. Marauder MAD-3R (75 tons, heavy 'Mech), Red, column ${String(south.column)}, row ${String(south.row)}, facing South, movement 3/4.`,
+        `1. Marauder MAD-3R (75 tons, heavy 'Mech), Red, column ${String(south.column)}, row ${String(south.row)}, facing South, movement 5 left (walk 4, run 6; walked 1 MP this turn), heat 0.`,
       ),
     ).toBeTruthy();
     await vi.waitFor(() => {
       expect(held.boards.get(map.name)?.[0]).toMatchObject({ column: south.column, row: south.row, facing: 3, spent: 1 });
     });
 
-    // A new turn gives the points back.
+    // The move stands through Blue's turn, so Blue's shots read it (p. 107); Red's next turn gives the points back.
     fireEvent.click(within(container).getByRole("button", { name: "End turn: pass it to the other side" }));
-    expect(within(container).getByText(/, movement 4\/4\.$/)).toBeTruthy();
+    expect(within(container).getByText(/, movement 5 left \(walk 4, run 6; walked 1 MP this turn\), heat 0\.$/)).toBeTruthy();
+    fireEvent.click(within(container).getByRole("button", { name: "End turn: pass it to the other side" }));
+    expect(within(container).getByText(/, movement 6 left \(walk 4, run 6; has not moved this turn\), heat 0\.$/)).toBeTruthy();
   });
 
-  it("takes a move as a jump, so the piloting skill roll is a jump's", async () => {
+  it("jumps a 'Mech with Jumping MP 1 MP a hex, with no piloting skill roll, and offers no jump to one without", async () => {
+    held.boards.set(map.name, [
+      { id: "mech:p1", name: "Phoenix Hawk PXH-1", tons: 45, side: 0, column: red.column, row: red.row, facing: 3, role: "mech", weight: "medium", move: 6, jump: 6, spent: 0 },
+    ]);
     const container = await open();
-    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
-    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
-    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
-    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
-    fireEvent.click(within(container).getByRole("button", { name: "Jump the move of Marauder MAD-3R" }));
-
+    fireEvent.click(await within(container).findByRole("button", { name: "Move Phoenix Hawk PXH-1" }));
+    fireEvent.click(within(container).getByRole("button", { name: "Jump the move of Phoenix Hawk PXH-1" }));
     const south = { column: red.column, row: red.row + 1 };
     fireEvent.click(container.querySelector(`[data-hex="${String(south.column)},${String(south.row)}"]`) as Element);
 
-    // The roll comes from the move itself, and its +2 is the jump's.
-    expect(await within(container).findByText(/makes a piloting skill roll for the jumped move: Piloting \d \+ 2 =/)).toBeTruthy();
     await vi.waitFor(() => {
-      expect(held.boards.get(map.name)?.[0]).toMatchObject({ column: south.column, row: south.row, jumped: true, spent: 1 });
+      expect(held.boards.get(map.name)?.[0]).toMatchObject({ column: south.column, row: south.row, jumped: true, spent: 1, hexes: 1 });
+    });
+    // Walking, running and jumping need no roll on their own (p. 53).
+    expect(within(container).queryByText(/makes a piloting skill roll/)).toBeNull();
+    expect(within(container).getByText(/movement 5 left \(walk 6, run 9, jump 6; jumped 1 MP this turn\)/)).toBeTruthy();
+
+    held.boards.set(map.name, [{ id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 3, role: "mech", weight: "heavy", move: 4, spent: 0 }]);
+    cleanup();
+    const again = await open();
+    fireEvent.click(await within(again).findByRole("button", { name: "Move Marauder MAD-3R" }));
+    expect(within(again).queryByRole("button", { name: "Jump the move of Marauder MAD-3R" })).toBeNull();
+  });
+
+  it("rolls a piloting skill roll for a 'Mech that walks into water, from the turn's dice (p. 60)", async () => {
+    const pond = setHex(setHex(emptyMap("Pond", 3, 3), 1, 2, { terrain: "depth-1" }), 1, 1, { terrain: "clear" });
+    held.maps = [pond];
+    held.boards.set("Pond", [{ id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 1, row: 1, facing: 3, role: "mech", weight: "heavy", move: 4, spent: 0 }]);
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Map"), { target: { value: "Pond" } });
+    expect(await within(container).findByText(/1\. Marauder MAD-3R/)).toBeTruthy();
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(container.querySelector('[data-hex="1,2"]') as Element);
+
+    expect(
+      await within(container).findByText(/Marauder MAD-3R makes a piloting skill roll for entering Depth 1 water \(p\. 60\): Piloting 5 - 1 = 4; rolled \d+, (and keeps its feet|and falls)/),
+    ).toBeTruthy();
+    // 1 MP to enter, +1 for Depth 1 water and +1 for the level down (pp. 48, 52).
+    await vi.waitFor(() => {
+      expect(held.boards.get("Pond")?.[0]).toMatchObject({ column: 1, row: 2, spent: 3 });
     });
   });
 
@@ -428,7 +464,8 @@ describe("the Classic map board page", () => {
       expect(table.sent).toHaveLength(3);
     });
     expect(table.sent[2]?.action).toEqual({ seat: 0, id: "endTurn" });
-    expect(table.sent[2]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 0 });
+    // Red's move stands until Red's next turn starts, so Blue's shots read it (p. 107).
+    expect(table.sent[2]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 1, hexes: 1 });
     expect(table.sent[2]?.state.board?.turn).toMatchObject({ turn: 2, active: 1 });
   });
 
@@ -513,6 +550,8 @@ describe("the Classic map board page", () => {
       { timeout: 15000, interval: 250 },
     );
     expect(table.sent[0]?.action.id).toBe("place");
+    // The change goes again with the turn it was made in, so the other seat is not sent back to a new turn one.
+    expect(table.sent[0]?.state.board?.turn).toMatchObject({ turn: 1, active: 0, seed: 1 });
     expect(within(container).getByText("The change reached the table.")).toBeTruthy();
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
   });
@@ -548,7 +587,7 @@ describe("the Classic map board page", () => {
     // The sentence comes after the dice, so the page is given a moment to draw it.
     await vi.waitFor(() => {
       expect(
-        within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes, (front|left|right|rear) arc\): Gunnery 4 \+ short range 0 \(p\. 118\) \+ movement 0 \(p\. 117\)( \+ woods 1 \(p\. 117\))?( \+ partial cover 1 \(p\. 117\))? = \d+; rolled \d+/),
+        within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes, (front|left|right|rear) arc\): Gunnery 4( \+ (woods|partial cover|\d woods between) \d \(p\. 117\))* \+ short range 0 \(p\. 118\) = \d+; rolled \d+/),
       ).toBeTruthy();
     });
     expect(within(container).getByText(/Has fired this turn\. Weapons: Medium Laser \(3\/6\/9\)\./)).toBeTruthy();
@@ -577,12 +616,75 @@ describe("the Classic map board page", () => {
     expect(table.sent).toHaveLength(0);
   });
 
+  it("takes the turn from the shared table even when no unit moved", async () => {
+    const container = await open();
+    table.version = 5;
+    table.state = { board: { map: map.name, units: [], turn: { turn: 2, active: 1, seed: 3, initiative: { red: 4, blue: 9 } } } };
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Blue's turn, turn 2.")).toBeTruthy();
+    expect(within(container).getByText("Red rolled 4, Blue rolled 9. Blue won the initiative.")).toBeTruthy();
+  });
+
+  it("lets only the seat whose side has the turn end it or roll initiative, and initiative once a turn", async () => {
+    const unit: BoardUnit = { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 };
+    held.boards.set(map.name, [unit]);
+    const container = await open();
+    table.version = 5;
+    table.state = { board: { map: map.name, units: [unit], turn: { turn: 2, active: 1, seed: 3, initiative: null } } };
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Blue's turn, turn 2.")).toBeTruthy();
+    // This seat moves Red, so on Blue's turn both buttons wait.
+    expect((within(container).getByRole("button", { name: "Roll initiative" }) as HTMLButtonElement).disabled).toBe(true);
+    expect((within(container).getByRole("button", { name: "End turn: pass it to the other side" }) as HTMLButtonElement).disabled).toBe(true);
+    expect(within(container).getByText("Your seat moves Red. Wait for Blue to end the turn.")).toBeTruthy();
+  });
+
+  it("rolls initiative once a turn on a board kept on the device", async () => {
+    held.boards.set(map.name, [
+      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 },
+    ]);
+    const container = await open();
+    const roll = within(container).getByRole("button", { name: "Roll initiative" }) as HTMLButtonElement;
+    expect(roll.disabled).toBe(false);
+    fireEvent.click(roll);
+    expect(roll.disabled).toBe(true);
+    expect(within(container).queryByText("Initiative has not been rolled this turn.")).toBeNull();
+  });
+
+  it("drops a waiting change when the other seat changed the table first, and shows the table's board", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+
+    table.failNext = 1;
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    // Meanwhile the other seat put its own unit on the table.
+    const theirs: BoardUnit = { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: blue.column, row: blue.row, facing: 0, role: "mech", weight: "light", move: 6, spent: 0 };
+    table.version = 2;
+    table.state = { board: { map: map.name, units: [theirs], turn: { turn: 1, active: 0, seed: 1, initiative: null } } };
+
+    expect(
+      await within(container).findByText(
+        "The other player changed the table first, so your change was not kept. The board shows the table.",
+        undefined,
+        { timeout: 15000, interval: 250 },
+      ),
+    ).toBeTruthy();
+    expect(table.sent).toHaveLength(0);
+    expect(container.querySelector(`[data-unit="${String(blue.column)},${String(blue.row)}"]`)).not.toBeNull();
+    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).toBeNull();
+  });
+
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
     held.boards.set(map.name, [
       { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 2, role: "mech", weight: "heavy", move: 4, spent: 0 },
     ]);
     const container = await open();
-    expect(await within(container).findByText(/, facing South-east, movement 4\/4\.$/)).toBeTruthy();
+    expect(await within(container).findByText(/, facing South-east, movement 6 left \(walk 4, run 6; has not moved this turn\), heat 0\.$/)).toBeTruthy();
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
   });
 });

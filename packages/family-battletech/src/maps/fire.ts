@@ -1,22 +1,44 @@
 /**
  * Firing on the map board.
  *
- * A shot needs a target on the other side, a weapon that reaches that far, a clear line of sight, and a shooter that has
- * not fired this turn. The weapon's own range bands decide the reach, so a medium laser reaches nine hexes and an LRM 20
- * reaches twenty-one. A single-shot weapon puts its damage on the target; a missile launcher fires all its missiles, two
- * dice decide how many land, and the damage arrives in clusters of five, each cluster on a place of its own.
+ * A shot needs a target on the other side, a weapon that reaches that far and whose firing arc covers the target
+ * (pp. 105-106), a clear line of sight, and a shooter that has not fired this turn. The weapon's own range bands decide
+ * the reach. The to-hit number is the Attack Modifiers Table (pp. 117-118) in GATOR order (p. 106): Gunnery, the
+ * attacker's movement, the target's movement, other modifiers (woods, partial cover, prone, immobile, heat, minimum
+ * range) and the range.
+ *
+ * A hit is resolved on the side of the target the shot strikes (p. 119). A single weapon puts its whole damage on one
+ * hit location; a missile launcher rolls a fresh 2D6 on the Cluster Hits Table (p. 116), a Streak launcher hits with
+ * every missile (p. 138), and the damage arrives in the launcher's own Damage Value groupings (pp. 303-304), each on a
+ * hit location of its own (p. 120).
  *
  * The range is counted in hexes, the way a map counts them. The line of sight is found by walking a line between the
- * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line.
+ * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line, and so do three
+ * hexes of woods (p. 100).
  */
 import { centreOf, terrainAt, type HexCoord, type MapFile } from "./format";
-import { armourFor, damageOf, type BoardUnit } from "./units";
+import { isImmobile, type BoardUnit } from "./units";
 import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
 import { rollDice } from "@salvage-rights/shared";
-import { clusterHits, hitLocation } from "../data/tw-tables";
-import { TW_ATTACKER_MOVEMENT, TW_RANGE_MODIFIER, TW_TERRAIN_MODIFIER, heatModifier, targetMovementModifier } from "../data/tw-attack-modifiers";
-import { arcLabel, arcOf, hitColumn } from "./arcs";
+import { TW_CLUSTER_PAGE, clusterHits } from "../data/tw-tables";
+import {
+  TW_ATTACKER_MOVEMENT,
+  TW_RANGE_MODIFIER,
+  TW_TARGET_STATE,
+  TW_TERRAIN_MODIFIER,
+  heatModifier,
+  minimumRangeModifier,
+  targetMovementModifier,
+} from "../data/tw-attack-modifiers";
+import { arcLabel, attackDirection, vehicleAttackDirection, weaponCovers } from "./arcs";
+import { armModifier, hitsOn, locationGone, mountLost } from "./critical";
+import { armourLeft, groupings, isOut, strike } from "./damage";
+import { hitPlatoon } from "./infantry";
+import { moveMode } from "./move";
 import { pilotGunnery } from "./pilot";
+import { stabilizerHit, strikeVehicle, vehicleFireModifier, vehicleFireProblem, vehicleWeaponWorks } from "./vehicles";
+
+export { armourLeft, isOut } from "./damage";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -40,15 +62,22 @@ export function pointToHex(x: number, y: number): HexCoord {
   return { column, row: Math.round((y - step / 2 - shift) / step) + 1 };
 }
 
-/** Whether a line between two hexes is clear, and what stops it when it is not. */
-export type LineOfSight = { clear: true } | { clear: false; blocker: HexCoord; why: string };
+/** Whether a line between two hexes is clear, and what stops it when it is not. A clear line counts its woods. */
+export type LineOfSight = { clear: true; woods: number } | { clear: false; blocker: HexCoord; why: string };
 
-/** The line of sight between two hexes: a building or a cliff on the way stops it. Both ends are left out. */
+/** True for the board's woods. Our reading: the board's one kind of woods is light woods. */
+const isWoods = (label: string): boolean => /woods/i.test(label);
+
+/**
+ * The line of sight between two hexes (p. 99): a building or a cliff on the way stops it, and so do three hexes of light
+ * woods (p. 100). Both ends are left out. Our reading: the board's flat line ignores the levels of the ground.
+ */
 export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord): LineOfSight {
   const a = centreOf(from.column, from.row, 1);
   const b = centreOf(to.column, to.row, 1);
   const steps = Math.max(8, Math.round(Math.hypot(b.x - a.x, b.y - a.y) * 6));
   const seen = new Set<string>();
+  let woods = 0;
   for (let step = 1; step < steps; step += 1) {
     const t = step / steps;
     const place = pointToHex(a.x + (b.x - a.x) * t, a.y + (b.y - a.y) * t);
@@ -61,41 +90,68 @@ export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord): LineOfS
     if (ground.cover >= 2) {
       return { clear: false, blocker: place, why: `${ground.label} at column ${String(place.column)}, row ${String(place.row)} blocks the line of sight.` };
     }
+    if (isWoods(ground.label)) {
+      woods += 1;
+      if (woods >= 3) {
+        return { clear: false, blocker: place, why: "Three hexes of woods on the way block the line of sight (p. 100)." };
+      }
+    }
   }
-  return { clear: true };
+  return { clear: true, woods };
 }
 
 /**
- * The partial cover modifier for the ground a target stands on (p. 117): +1 when the ground hides its legs, such as a
- * depth 1 water hex. Any other ground gives none.
+ * The partial cover modifier for the ground a target stands on (p. 107): +1 for a standing 'Mech in Depth 1 water.
+ * Our reading: the board does not work out cover from a hill or building beside the target, only the water's.
  */
-export function partialCoverOf(ground: { label: string } | null): number {
-  return ground !== null && /partial cover|depth 1/i.test(ground.label) ? TW_TERRAIN_MODIFIER.partialCover : 0;
+export function partialCoverOf(ground: { label: string } | null, target?: Pick<BoardUnit, "role" | "prone">): number {
+  if (target !== undefined && (target.role !== "mech" || target.prone === true)) return 0;
+  return ground !== null && /partial cover|depth 1|shallow water/i.test(ground.label) ? TW_TERRAIN_MODIFIER.partialCover : 0;
 }
 
-/** The weapon a shooter would use at this distance, or null when none reaches it. */
-export const weaponAt = (unit: BoardUnit, distance: number): BoardWeapon | null => bestWeapon(unit.weapons ?? [], distance);
+/**
+ * True when a weapon can still fire: on a 'Mech, not knocked out by a critical hit (p. 128) nor in a destroyed location;
+ * on a vehicle, not destroyed, jammed or stopped by an engine hit (p. 195).
+ */
+export function weaponWorks(unit: BoardUnit, weapon: BoardWeapon): boolean {
+  if (unit.vehicle !== undefined) return vehicleWeaponWorks(unit, weapon);
+  if (weapon.mounts !== undefined && weapon.mounts.length > 0 && unit.slots !== undefined) return weapon.mounts.some((mount) => !mountLost(unit, mount));
+  return weapon.location === undefined || unit.locations === undefined || !locationGone(unit, weapon.location);
+}
+
+/** The weapon a shooter would use at this distance against this target, or null when none reaches and covers it. */
+export function weaponAt(unit: BoardUnit, distance: number, target?: HexCoord): BoardWeapon | null {
+  return bestWeapon(unit.weapons ?? [], distance, (weapon) => weaponWorks(unit, weapon) && (target === undefined || weaponCovers(unit, weapon, target)));
+}
+
+/** Why the unit cannot fire at all now, or null (pp. 41, 128, 160, 194-195). */
+export function fireProblem(unit: BoardUnit): string | null {
+  if (unit.shutdown === true) return `${unit.name} is shut down and cannot fire (p. 160).`;
+  if (unit.unconscious === true) return `The warrior of ${unit.name} is unconscious, so it cannot fire (p. 41).`;
+  if (unit.role === "mech" && hitsOn(unit, "sensors") >= 2) return `${unit.name} has lost both sensors and cannot fire (p. 128).`;
+  return vehicleFireProblem(unit);
+}
 
 /** Why a shot cannot be taken, in a sentence, or null when it can. */
-export function shotProblem(map: MapFile, units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit): string | null {
+export function shotProblem(map: MapFile, _units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit): string | null {
   if (shooter.side === target.side) return `${target.name} is on your own side.`;
   if (isOut(shooter)) return `${shooter.name} is out of the fight and cannot fire.`;
   if (isOut(target)) return `${target.name} is already out of the fight.`;
   if (shooter.fired === true) return `${shooter.name} has fired this turn.`;
-  const weapons = shooter.weapons ?? [];
+  const stopped = fireProblem(shooter);
+  if (stopped !== null) return stopped;
+  const weapons = (shooter.weapons ?? []).filter((weapon) => weaponWorks(shooter, weapon));
+  if (weapons.length === 0 && (shooter.weapons ?? []).length > 0) return `Every weapon on ${shooter.name} is out of action.`;
   if (weapons.length === 0) return `${shooter.name} carries no weapon the board can read.`;
   const range = hexDistance(shooter, target);
-  if (weaponAt(shooter, range) === null) {
+  if (bestWeapon(weapons, range) === null) {
     const reach = Math.max(...weapons.map((weapon) => weapon.long));
     return `${target.name} is ${String(range)} hexes away. The longest weapon on ${shooter.name} reaches ${String(reach)} hexes.`;
   }
   const seen = lineOfSight(map, shooter, target);
   if (!seen.clear) return seen.why;
-  // A 'Mech cannot fire into its rear arc, unless its arms are flipped, which puts the arc in front of its arms (p. 98).
-  // A turret fires along its own facing, so it treats that side as its forward arc (p. 98).
-  const aim = shooter.turret === undefined ? shooter : { ...shooter, facing: shooter.turret, twist: 0 as const };
-  if (arcOf(aim, target) === "rear" && shooter.armsFlipped !== true) {
-    return `${target.name} is behind ${shooter.name}. A 'Mech fires into its rear arc only with flipped arms.`;
+  if (weaponAt(shooter, range, target) === null) {
+    return `${target.name} lies outside the firing arc of every weapon on ${shooter.name} that reaches it (pp. 105-106).`;
   }
   return null;
 }
@@ -105,31 +161,62 @@ export function shotsOpen(map: MapFile, units: readonly BoardUnit[], shooter: Bo
   return units.filter((unit) => shotProblem(map, units, shooter, unit) === null);
 }
 
-/** The armour a unit has left: its own, less the damage it has taken. */
-export const armourLeft = (unit: BoardUnit): number => Math.max(0, (unit.armour ?? armourFor(unit.tons)) - damageOf(unit));
-
-/** True when the damage it has taken is as much as its armour. */
-export const isOut = (unit: BoardUnit): boolean => damageOf(unit) >= (unit.armour ?? armourFor(unit.tons));
-
-/** The list with the damage on the target, and the target with its new damage. */
-function hurt(units: readonly BoardUnit[], target: BoardUnit, points: number): { units: BoardUnit[]; after: BoardUnit } {
-  const next = units.map((unit) =>
-    unit.column === target.column && unit.row === target.row ? { ...unit, damage: damageOf(unit) + points } : unit,
-  );
-  const after = next.find((unit) => unit.column === target.column && unit.row === target.row) ?? target;
-  return { units: next, after };
-}
-
-/** How the shot leaves the target: its armour left, or that it is out. */
+/** How the shot leaves the target: its armour or troopers left, or that it is out. */
 function endLine(target: BoardUnit, after: BoardUnit): string {
-  return isOut(after)
-    ? `${target.name} is out of the fight.`
-    : `${target.name} has ${String(armourLeft(after))} of ${String(after.armour ?? armourFor(after.tons))} armour left.`;
+  if (isOut(after)) return `${target.name} is out of the fight.`;
+  return after.troopers !== undefined ? `${target.name} has ${String(after.troopers.left)} troopers left.` : `${target.name} has ${String(armourLeft(after))} armour left.`;
 }
 
-/** The mark on the shooter that it has fired this turn. */
-const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit, heat = 0): BoardUnit[] =>
-  units.map((unit) => (unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true, heat: (unit.heat ?? 0) + heat } : unit));
+/** The mark on the shooter that it has fired this turn, and the heat it built (p. 159). */
+const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit, heat: number): BoardUnit[] =>
+  units.map((unit) => (unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true, heatBuilt: (unit.heatBuilt ?? 0) + heat } : unit));
+
+/** One term of the to-hit number, with its page. */
+interface Term {
+  label: string;
+  value: number;
+  page: number;
+}
+
+/** The terms of the to-hit number for this weapon at this target, in GATOR order (p. 106). Zero terms are left out but for range. */
+export function toHitTerms(shooter: BoardUnit, target: BoardUnit, weapon: BoardWeapon, range: number, woodsBetween: number, map?: MapFile): { gunnery: number; terms: Term[] } {
+  const terms: Term[] = [];
+  // A: the attacker's movement mode, not its MP or hexes (p. 106); none for infantry. Prone +2, not for a quad (p. 117).
+  if (shooter.role !== "infantry") {
+    const mode = moveMode(shooter);
+    if (mode !== "stationary") terms.push({ label: mode, value: TW_ATTACKER_MOVEMENT[mode], page: 117 });
+    // A stabilizer hit in the weapon's location doubles the attacker movement modifier (p. 195).
+    if (mode !== "stationary" && stabilizerHit(shooter, weapon)) terms.push({ label: "stabilizer hit doubles it", value: TW_ATTACKER_MOVEMENT[mode], page: 195 });
+    if (shooter.prone === true && shooter.body !== "quad") terms.push({ label: "prone", value: TW_ATTACKER_MOVEMENT.prone, page: 117 });
+  }
+  // T: the hexes the target moved this turn, not its MP (p. 107), +1 more if it jumped (p. 117).
+  const moved = targetMovementModifier(target.hexes ?? 0);
+  if (moved !== 0) terms.push({ label: `target moved ${String(target.hexes ?? 0)} hexes`, value: moved, page: 117 });
+  if (target.jumped === true) terms.push({ label: "target jumped", value: TW_TARGET_STATE.jumpedOrAirborne, page: 117 });
+  // O: woods between and in the target's hex, partial cover, a prone or immobile target, heat, minimum range.
+  if (woodsBetween > 0) terms.push({ label: `${String(woodsBetween)} woods between`, value: woodsBetween * TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
+  const ground = map === undefined ? null : terrainAt(map, target.column, target.row);
+  if (ground !== null && isWoods(ground.label)) terms.push({ label: "woods", value: TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
+  const cover = partialCoverOf(ground, target);
+  if (cover !== 0) terms.push({ label: "partial cover", value: cover, page: 117 });
+  if (target.prone === true) terms.push({ label: range <= 1 ? "prone target, adjacent" : "prone target", value: range <= 1 ? -2 : 1, page: 117 });
+  if (isImmobile(target)) terms.push({ label: "immobile target", value: TW_TARGET_STATE.immobile, page: 117 });
+  const heat = heatModifier(shooter.heat ?? 0);
+  if (heat !== 0) terms.push({ label: `heat ${String(shooter.heat ?? 0)}`, value: heat, page: 118 });
+  // Damage to the shooter: a sensor hit (+2, p. 128), arm actuators for an arm weapon (pp. 127-128), a vehicle's crew and sensors (pp. 195-198).
+  if (shooter.role === "mech" && hitsOn(shooter, "sensors") === 1) terms.push({ label: "sensor hit", value: 2, page: 128 });
+  const arm = shooter.role === "mech" ? armModifier(shooter, weapon.location) : 0;
+  if (arm !== 0) terms.push({ label: arm === 4 ? "shoulder hit" : "arm actuators hit", value: arm, page: 128 });
+  const crew = shooter.vehicle === undefined ? 0 : vehicleFireModifier(shooter.vehicle);
+  if (crew !== 0) terms.push({ label: "crew and sensor hits", value: crew, page: 195 });
+  if ((weapon.minimum ?? 0) > 0 && range <= (weapon.minimum ?? 0)) {
+    terms.push({ label: `minimum range ${String(weapon.minimum ?? 0)}`, value: minimumRangeModifier(weapon.minimum ?? 0, range), page: 118 });
+  }
+  // R: the range band.
+  const band = rangeBand(weapon, range) ?? "long";
+  terms.push({ label: `${band} range`, value: TW_RANGE_MODIFIER[band], page: 118 });
+  return { gunnery: pilotGunnery(shooter), terms };
+}
 
 export interface Shot {
   units: BoardUnit[];
@@ -140,73 +227,86 @@ export interface Shot {
 }
 
 /**
- * Fires the shooter's best weapon at the target. A launcher's missiles are rolled for, and their damage arrives in
- * clusters of five, each on a place of its own. The caller checks `shotProblem` first, so the shot always lands.
+ * Fires the shooter's best weapon that reaches and covers the target. The caller checks `shotProblem` first.
  */
 export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number, map?: MapFile): Shot {
   const range = hexDistance(shooter, target);
-  const weapon = weaponAt(shooter, range);
-  if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name}.` };
+  const weapon = weaponAt(shooter, range, target);
+  if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name} in its arc.` };
   const band = rangeBand(weapon, range) ?? "long";
-  const where = `${band} range, ${String(range)} hexes`;
-  // A rack whose column is not entered stops the shot with a sentence, rather than a guess at the missiles that land.
-  if (weapon.missiles !== undefined && clusterHits(7, weapon.missiles) === null) {
+  const direction = target.vehicle !== undefined ? vehicleAttackDirection(target, shooter) : attackDirection(target, shooter);
+  const where = `${band} range, ${String(range)} hexes, ${arcLabel(direction)}`;
+  // A rack the table prints no column for stops the shot with a sentence, rather than a guess at the missiles that land.
+  if (weapon.missiles !== undefined && weapon.streak !== true && clusterHits(7, weapon.missiles) === null) {
     return {
       units: [...units],
       seed,
-      line: `${weapon.name} carries ${String(weapon.missiles)} tubes, and the board has no column for that rack on the Cluster Hits Table (p. 113). Entered racks: 2, 4, 5, 6, 8, 10, 15, 20, 30 and 40.`,
+      line: `${weapon.name} carries ${String(weapon.missiles)} tubes, and the Cluster Hits Table prints no column for that rack (p. ${String(TW_CLUSTER_PAGE)}). It prints 2 to 30, and 40.`,
     };
   }
 
-  // The attack, from the Total Warfare tables: Gunnery 4, the range row (p. 118), the target's movement (p. 117) and the
-  // woods of the target's hex (p. 117). Heat and the pilot's own Gunnery are not tracked, so both are fixed.
-  const gunnery = pilotGunnery(shooter);
-  const ground = map === undefined ? null : terrainAt(map, target.column, target.row);
-  const woods =
-    ground === null
-      ? 0
-      : /heavy woods/i.test(ground.label)
-        ? TW_TERRAIN_MODIFIER.heavyWoods
-        : /woods/i.test(ground.label)
-          ? TW_TERRAIN_MODIFIER.lightWoods
-          : 0;
-  // Partial cover (p. 117): +1 when the target stands behind cover that hides its legs, such as depth 1 water.
-  const cover = partialCoverOf(ground);
-  // The arc the shot comes from, read from the target's facing and its torso twist (p. 119, p. 98).
-  const arc = arcOf(target, shooter);
-  const movement = targetMovementModifier(target.spent);
-  const heat = shooter.heat ?? 0;
-  const heatPart = heatModifier(heat);
-  const heatAfter = heat + (weapon.heat ?? 0);
-  // A prone shooter adds +2 to its own shots (p. 117).
-  const prone = shooter.prone === true ? TW_ATTACKER_MOVEMENT.prone : 0;
-  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods + cover + prone + heatPart;
+  const seen = map === undefined ? { clear: true as const, woods: 0 } : lineOfSight(map, shooter, target);
+  const { gunnery, terms } = toHitTerms(shooter, target, weapon, range, seen.clear ? seen.woods : 0, map);
+  const number = gunnery + terms.reduce((sum, term) => sum + term.value, 0);
+  const attack = `Gunnery ${String(gunnery)}${terms.map((term) => ` ${term.value < 0 ? "-" : "+"} ${term.label} ${String(Math.abs(term.value))} (p. ${String(term.page)})`).join("")} = ${String(number)}`;
+  // Over 12 the shot misses without a roll, and the player may hold it (p. 106). The board holds it.
+  if (number > 12) {
+    return { units: [...units], seed, line: `${shooter.name} holds its ${weapon.name}: ${attack}, more than 12, so the shot cannot hit (p. 106).` };
+  }
   const roll = rollDice(seed);
-  const landed = roll.total === 12 || (roll.total !== 2 && roll.total >= number);
-  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`}${cover === 0 ? "" : ` + partial cover ${String(cover)} (p. 117)`}${prone === 0 ? "" : ` + prone ${String(prone)} (p. 117)`}${heatPart === 0 ? "" : ` + heat ${String(heat)} ${String(heatPart)} (p. 118)`} = ${String(number)}; rolled ${String(roll.total)}`;
+  const landed = number <= 2 || roll.total >= number;
+  const heat = weapon.heat ?? 0;
   if (!landed) {
-    return { units: spentShot(units, shooter, weapon.heat ?? 0), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss. The shot comes from the ${arcLabel(arc)} of ${target.name}.` };
+    // A Streak launcher that fails to lock does not fire, and builds no heat (p. 138).
+    const built = weapon.streak === true ? 0 : heat;
+    return {
+      units: spentShot(units, shooter, built),
+      seed: roll.seed,
+      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a miss.${weapon.streak === true ? " The Streak does not lock on, so it does not fire (p. 138)." : ""}`,
+    };
   }
 
-  // The damage in groups of no more than five points, each group on a place of its own from the 'Mech Hit Location Table
-  // (p. 119), in the column of the arc the shot comes from. The front and the rear share one column.
-  // The shot's own heat goes on the shooter for its next shot, where the heat row of p. 118 counts it.
-  const salvo = weapon.missiles === undefined ? weapon.damage : (clusterHits(roll.total, weapon.missiles) ?? 0) * weapon.damage;
-  const groups: number[] = [];
-  for (let left = salvo; left > 0; left -= 5) groups.push(Math.min(5, left));
-  const places: string[] = [];
-  let nextSeed = roll.seed;
-  for (const group of groups) {
-    const pick = rollDice(nextSeed);
-    nextSeed = pick.seed;
-    places.push(`${hitLocation(pick.total, hitColumn(arc)) ?? "Center Torso"} ${String(group)}`);
+  // A platoon takes the weapon's whole damage as troopers (pp. 215-217).
+  if (target.troopers !== undefined) {
+    const ground = map === undefined ? null : terrainAt(map, target.column, target.row);
+    const clear = ground === null || (!isWoods(ground.label) && partialCoverOf(ground) === 0 && !/building/i.test(ground.label));
+    const hit = hitPlatoon(target, weapon, roll.seed, clear);
+    const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? hit.unit : unit));
+    return {
+      units: spentShot(after, shooter, heat),
+      seed: hit.seed,
+      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a hit. ${hit.line} ${endLine(target, hit.unit)}`,
+    };
   }
-  const points = groups.reduce((sum, group) => sum + group, 0);
-  const result = hurt(units, target, points);
-  const notes = `${weapon.missiles === undefined ? "" : ` ${String(clusterHits(roll.total, weapon.missiles) ?? 0)} of ${String(weapon.missiles)} tubes hit (p. 113).`}${(weapon.heat ?? 0) === 0 ? "" : ` Heat rises to ${String(heatAfter)}.`}`;
+
+  // The damage: a fresh 2D6 on the Cluster Hits Table for a launcher (p. 116), all missiles for a Streak (p. 138), then
+  // its groupings (pp. 303-304), each on its own hit location (p. 120). A single weapon hits one location whole.
+  let next = roll.seed;
+  let groups: number[];
+  let clusterNote = "";
+  if (weapon.missiles !== undefined) {
+    let hits = weapon.missiles;
+    if (weapon.streak !== true) {
+      const cluster = rollDice(next);
+      next = cluster.seed;
+      hits = clusterHits(cluster.total, weapon.missiles) ?? 0;
+      clusterNote = ` Cluster roll ${String(cluster.total)}: ${String(hits)} of ${String(weapon.missiles)} missiles hit (p. ${String(TW_CLUSTER_PAGE)}).`;
+    } else {
+      clusterNote = ` All ${String(hits)} Streak missiles hit (p. 138).`;
+    }
+    // Our reading: a launcher whose grouping is not entered puts each missile on a location of its own.
+    groups = groupings(hits * weapon.damage, weapon.group ?? weapon.damage);
+  } else {
+    groups = [weapon.damage];
+  }
+  const cover = partialCoverOf(map === undefined ? null : terrainAt(map, target.column, target.row), target) > 0;
+  const struck = target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next) : strike(target, groups, direction, next, cover);
+  next = struck.seed;
+  const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? struck.unit : unit));
+  const total = groups.reduce((sum, group) => sum + group, 0);
   return {
-    units: spentShot(result.units, shooter, weapon.heat ?? 0),
-    seed: nextSeed,
-    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}, ${arcLabel(arc)}): ${attack}, a hit.${notes} ${String(points)} points in groups of five: ${places.join(", ")}. ${endLine(target, result.after)}`,
+    units: spentShot(after, shooter, heat),
+    seed: next,
+    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}; rolled ${String(roll.total)}, a hit.${clusterNote} ${String(total)} points: ${struck.places.join("; ")}.${struck.notes.length === 0 ? "" : ` ${struck.notes.join(" ")}`} ${endLine(target, struck.unit)}`,
   };
 }
