@@ -75,6 +75,7 @@ describe("the major-change rule", () => {
       "packages/host/playwright.config.ts",
       "eslint.config.mjs",
       "tests/setup.ts",
+      "tests/setup-user-event.ts",
       "scripts/test-lock.sh",
       ".github/workflows/pages.yml",
       "editions/edition.free.json",
@@ -121,7 +122,7 @@ describe("the major-change rule", () => {
 
 describe("the full-unit-suite triggers", () => {
   it("name the files that change how every test runs, and not an ordinary test or source file", () => {
-    for (const file of ["package.json", "package-lock.json", "packages/host/tsconfig.json", "vitest.config.mts", "vitest.live.config.mts", "packages/host/vite.config.mts", "tests/setup.ts"]) {
+    for (const file of ["package.json", "package-lock.json", "packages/host/tsconfig.json", "vitest.config.mts", "vitest.live.config.mts", "packages/host/vite.config.mts", "tests/setup.ts", "tests/setup-user-event.ts"]) {
       expect(rules.matchesAny(file, rules.FULL_UNIT_TRIGGERS), file).toBe(true);
     }
     for (const file of ["packages/shared/src/table.ts", "packages/family-battletech/src/ui/EditorPage.test.tsx", "docs/x.md", "eslint.config.mjs"]) {

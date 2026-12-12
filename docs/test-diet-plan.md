@@ -32,6 +32,38 @@ bodies are 27 % of run 2.
 
 67 of the test files use `userEvent` (326 `userEvent.setup()` calls) and carry 138.5 s of the 222 s.
 
+## Applied (12 December, owner approved steps 1 and 3)
+
+| Run | What | Result |
+|---|---|---|
+| Before | `npm test`, fresh baseline the same afternoon | 585 files, 4,929 tests, **121.1 s** (the 125.6 s above is the first measurement) |
+| After | `npm test`, run A and run B, through the gate | **51.3 s** and **50.9 s**, 4,921 passed and 8 skipped both times |
+
+`vitest.config.mts` now has three projects: `logic` (every `*.test.ts`, `isolate: false`), `isolated` (the `*.test.ts` files that
+call `vi.mock`, found by scanning, each in a worker of its own) and `ui` (every `*.test.tsx`, isolated as before, with
+`tests/setup-user-event.ts`). `vitest related` and `npm test` both read that file, so `check:quick` respects it. The
+`userEvent` change is one setup file that gives every `userEvent.setup()` `delay: null`, not 326 edits.
+
+What it took to make that clean (nothing skipped, no assertion weakened):
+
+- **One real leak.** `unitStorage.test.ts` replaces `openStore` with `vi.mock`. In a worker that keeps its modules, a file that
+  ran earlier had already loaded `unitStorage.ts` with the real `openStore`, so the mock never applied and the test
+  failed depending on file order (reproduced with `--sequence.shuffle.files --sequence.seed=1` and `=4` in one worker). Files that mock a
+  module now run in the `isolated` project automatically. After the fix, four shuffled orders of all 457 logic files in
+  one worker passed, and the two seeds above passed on the new config.
+- **Six React tests that had relied on the timer wait** between user actions to let the page's async work finish. They
+  now wait for what they need: `Mobile` and `AsMordelImport` wait for the button that the page keeps disabled until its
+  storage is open; `CharacterToPilot` waits for the saved 'Mechs to fill the list; `AsMordelImport` waits for the key to
+  be written; `AeroReadyMadeList` and `BattleSpace` open the same store inside `act` first (the page ignores a click until its own open
+  has finished, and shows nothing while it waits). `PlayPage` "issues a contact" keeps `userEvent.setup({ delay: 0 })` with a
+  comment: after "Load starter battle" the page re-reads its play record from storage and sets it over the state, and a
+  click that lands before that read returns is overwritten by it. There is nothing on screen to wait for, so the test keeps
+  the old timer wait. It is a small real race in `PlayPage` (a stale read overwriting a newer state); a person clicking at
+  human speed does not hit it.
+- **One load flake, older than the change.** `MapBoardPage` "fires at an enemy in range" waits for the shot sentence with
+  `vi.waitFor` and its default one second; it failed under load before the `userEvent` change (E4) and again after it. Its
+  two waits are now 15 s, as the test above it already had. The other `vi.waitFor` calls in that file still use the default.
+
 ## The 30 slowest files (run 1, test time)
 
 The top 30 are 60 % of all test time; the top 5 alone are 24 % (53.7 s).
@@ -162,9 +194,9 @@ Ordered by saving per unit of risk. "Suite" is run 2's 125.6 s. Estimates are ma
 | Step | What | Tests | Time | Touches UI tests? |
 |---|---|---|---|---|
 | 0 | **Done on this branch:** per-change check (`check:quick`), nightly full run, major-change rule | 0 removed | one changed source file: about 50 s instead of 195 s; Markdown only: about 15 s; the whole suite runs nightly and on a major change | no |
-| 1 | `isolate: false` for the 456 `*.test.ts` files (a second Vitest project in `vitest.config.mts`; keep `*.test.tsx` isolated; keep `rules/as-mul` on happy-dom) | 0 | measured 72 s to 7 s on that set; suite 125 s to about 65 s (est: the 129 render files, 54.6 s in E4, are then the whole critical path) | no (the render tests stay isolated) |
-| 2 | Find and fix the leaks that stop the render tests from sharing a worker (`unitStorage`, `QuirksPanel`, `VehicleCopyFailure`: storage-failure mocks are not restored; `Landing`, `DropShipSheet`: a leaked global or DOM). Then `isolate: false` for them too | 0 | suite to about 35 s (E5 measured 32.5 s, with four failures) | yes: restores mocks in 5+ files, no assertion changes. Ask first |
-| 3 | `userEvent.setup({ delay: null })` in the 67 files / 326 call sites (a one-line mechanical change, or one shared `setupUser()` helper) | 0 | measured -18 % and -43 % on two files; est 25 to 60 s of test time over the 67 files (138.5 s), about 5 to 10 s of suite time | yes, mechanical. Ask first |
+| 1 | **Done.** `isolate: false` for the `*.test.ts` files (a second Vitest project in `vitest.config.mts`; keep `*.test.tsx` isolated; keep `rules/as-mul` on happy-dom); files that `vi.mock` stay isolated | 0 | measured 72 s to 7 s on that set; suite 125 s to about 65 s (est: the 129 render files, 54.6 s in E4, are then the whole critical path) | no (the render tests stay isolated) |
+| 2 | Find and fix the leaks that stop the render tests from sharing a worker (`QuirksPanel`, `VehicleCopyFailure`: storage-failure mocks are not restored; `Landing`, `DropShipSheet`: a leaked global or DOM; `unitStorage` is fixed, see above). Then `isolate: false` for them too | 0 | suite to about 35 s (E5 measured 32.5 s, with four failures) | yes: restores mocks in 5+ files, no assertion changes. Ask first |
+| 3 | **Done.** `userEvent.setup({ delay: null })` for the 67 files / 326 call sites, through one setup file (`tests/setup-user-event.ts`); six tests needed an explicit wait | 0 | measured -18 % and -43 % on two files; est 25 to 60 s of test time over the 67 files (138.5 s), about 5 to 10 s of suite time | yes, mechanical. Ask first |
 | 4 | Merge the five magazine-design sweeps (group A) into one sweep over all designs with one findings table, the per-issue tables staying beside each issue's data | -4 tests (the sweeps; their other assertions stay) | est -3 s test time (the sweeps are 4.4 s; one remains, about 1.4 s) | no |
 | 5 | Table-drive the per-edition rules families (group B): one file per concern, a row per edition, each row keeping its page numbers and expected strings | 0 removed; 37 files to about 7 | test time about -0.2 s; startup of 30 fewer files: about 25 s of CPU while isolated (nothing once step 1 is in); mainly a maintenance gain | no |
 | 6 | Per-edition sheets (group C): one table-driven file, one render per edition, heat-scale and BV-line checks as rows | est 63 to 35 | est 7.3 s to 3.5 s | yes. Ask first |
