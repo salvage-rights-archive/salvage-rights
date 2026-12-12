@@ -73,6 +73,14 @@ export interface BoardUnit {
    * A four-legged 'Mech cannot twist, so it never carries one.
    */
   twist?: -1 | 0 | 1;
+  /** The pilot in the seat. A board with none reads a regular pilot: Gunnery 4, Piloting 5. */
+  pilot?: { gunnery: number; piloting: number };
+  /** True when the unit is on the ground (p. 43): it cannot twist, and a shot at it is easier, a shot by it harder. */
+  prone?: boolean;
+  /** The hexside a vehicle's turret points at, 0 to 5. A turret fires along its own facing (p. 98). */
+  turret?: Facing;
+  /** True when a 'Mech has flipped its arms to fire behind it (p. 98); this takes the place of a torso twist. */
+  armsFlipped?: boolean;
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -211,8 +219,31 @@ export function turnUnit(units: readonly BoardUnit[], column: number, row: numbe
 export function twistUnit(units: readonly BoardUnit[], column: number, row: number, side: -1 | 0 | 1): BoardUnit[] {
   return units.map((unit) => {
     if (unit.column !== column || unit.row !== row) return unit;
-    if (unit.body === "quad") return unit;
-    return { ...unit, twist: side };
+    if (unit.body === "quad" || unit.prone === true) return unit;
+    // A twist and a flipped arm cannot be held at once (p. 98): the twist puts the arms back.
+    return { ...unit, twist: side, ...(side === 0 ? {} : { armsFlipped: false }) };
+  });
+}
+
+/**
+ * The list with a 'Mech's arms flipped over its back, so its arm weapons fire into the rear arc (p. 98). A four-legged
+ * 'Mech, a prone 'Mech and a unit that is not a 'Mech keep their arms where they are. Flipping takes the place of a
+ * torso twist, so the twist goes back to forward.
+ */
+export function flipArms(units: readonly BoardUnit[], column: number, row: number, flipped: boolean): BoardUnit[] {
+  return units.map((unit) => {
+    if (unit.column !== column || unit.row !== row) return unit;
+    if (unit.role !== "mech" || unit.body === "quad" || unit.prone === true) return unit;
+    return { ...unit, armsFlipped: flipped, twist: 0 };
+  });
+}
+
+/** The list with a vehicle's turret turned some sides. A unit without a turret keeps its facing. */
+export function rotateTurret(units: readonly BoardUnit[], column: number, row: number, sides: number): BoardUnit[] {
+  return units.map((unit) => {
+    if (unit.column !== column || unit.row !== row) return unit;
+    if (unit.turret === undefined) return unit;
+    return { ...unit, turret: turn(unit.turret, sides) };
   });
 }
 
@@ -267,6 +298,14 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (typeof heat === "number" && Number.isFinite(heat) && heat >= 0) unit.heat = heat;
   const twist = value.twist;
   if ((twist === -1 || twist === 1) && unit.body !== "quad") unit.twist = twist;
+  if (value.prone === true) unit.prone = true;
+  if (value.armsFlipped === true && unit.role === "mech") unit.armsFlipped = true;
+  const turret = value.turret;
+  if (typeof turret === "number" && Number.isFinite(turret)) unit.turret = normaliseFacing(turret);
+  const pilot = value.pilot;
+  if (isObject(pilot) && typeof pilot.gunnery === "number" && typeof pilot.piloting === "number") {
+    unit.pilot = { gunnery: pilot.gunnery, piloting: pilot.piloting };
+  }
   return unit;
 }
 
