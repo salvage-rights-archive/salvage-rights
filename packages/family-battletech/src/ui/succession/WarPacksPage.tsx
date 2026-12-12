@@ -10,7 +10,7 @@ import {
   type WarPackAction,
   type WarPackState,
 } from "../../table/games/war-packs";
-import { SUCCESSION_HOME } from "./SuccessionHomePage";
+import { SUCCESSION_HOME, SUCCESSION_WAR_PACK_COUNTERS } from "./SuccessionHomePage";
 import WarPackMap from "./WarPackMap";
 
 export const WAR_PACKS_PATH = "/battletech/succession-wars/war-packs";
@@ -72,7 +72,8 @@ export default function WarPacksPage() {
           </ul>
         </section>
         <p>
-          <Link to={SUCCESSION_HOME}>Back to Succession Wars</Link>
+          <Link to={SUCCESSION_HOME}>Back to Succession Wars</Link>{" "}
+          <Link to={SUCCESSION_WAR_PACK_COUNTERS}>Counters and tokens</Link>
         </p>
       </div>
     );
@@ -283,7 +284,10 @@ export default function WarPacksPage() {
           }}
         >
           Choose another pack
-        </button>
+        </button>{" "}
+        <Link className="bt-button bt-button--secondary" to={SUCCESSION_WAR_PACK_COUNTERS}>
+          Counters and tokens
+        </Link>
       </p>
     </div>
   );

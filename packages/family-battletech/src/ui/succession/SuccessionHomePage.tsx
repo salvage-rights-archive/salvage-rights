@@ -3,6 +3,7 @@ import { Link } from "react-router";
 export const SUCCESSION_HOME = "/battletech/succession-wars/home";
 export const SUCCESSION_TABLE = "/battletech/succession-wars/shared-table";
 export const SUCCESSION_WAR_PACKS = "/battletech/succession-wars/war-packs";
+export const SUCCESSION_WAR_PACK_COUNTERS = "/battletech/succession-wars/war-pack-counters";
 
 /** The Succession Wars tile's home: what the war-room game is, and the way into a shared table. */
 export default function SuccessionHomePage() {
@@ -48,6 +49,9 @@ export default function SuccessionHomePage() {
         <p>
           <Link className="bt-button" to={SUCCESSION_WAR_PACKS}>
             Choose a war pack
+          </Link>{" "}
+          <Link className="bt-button bt-button--secondary" to={SUCCESSION_WAR_PACK_COUNTERS}>
+            Counters and tokens
           </Link>
         </p>
       </section>
