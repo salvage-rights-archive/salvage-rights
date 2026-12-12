@@ -152,6 +152,129 @@ h1:focus {
   }
 }
 
+// A link drawn as a button, for the chrome and for parts shared by every game (the families have their own bt-button). The same two
+// faces as everywhere else: rust for the main action, verdigris for the rest, both with the theme's text colour on them.
+.sr-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: var(--sr-space-2) var(--sr-space-3);
+  background: var(--sr-accent-bg);
+  color: var(--sr-on-accent);
+  border: 0;
+  border-radius: var(--sr-radius);
+  font: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+
+  // The site's a:hover link colour must not reach a link drawn as a button.
+  &:hover {
+    background: var(--sr-accent-bg-hover);
+    color: var(--sr-on-accent);
+  }
+
+  &--secondary {
+    background: var(--sr-secondary-bg);
+    color: var(--sr-on-secondary);
+
+    &:hover {
+      background: var(--sr-secondary-bg-hover);
+      color: var(--sr-on-secondary);
+    }
+  }
+}
+
+// A short note on a page, set apart by the hazard stripe: the same look as a settings warning. Not a modal, and nothing to dismiss.
+.sr-notice {
+  margin: var(--sr-space-3) 0;
+  padding: var(--sr-space-1) var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  border-left: 6px solid var(--sr-hazard);
+  border-radius: var(--sr-radius);
+  overflow-wrap: anywhere;
+
+  p {
+    margin: var(--sr-space-2) 0;
+  }
+}
+
+// The feedback and community links (shared/community): a card with a button for each on a page, one plain row in the footer.
+.sr-community {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &--buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: var(--sr-space-3);
+    margin-bottom: var(--sr-space-3);
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--sr-space-2);
+    min-width: 0;
+    padding: var(--sr-space-3);
+    background: var(--sr-surface);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+  }
+
+  &__hint {
+    color: var(--sr-ink-muted);
+    overflow-wrap: anywhere;
+  }
+
+  &__browse,
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  &--links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 var(--sr-space-4);
+    margin-top: var(--sr-space-2);
+  }
+}
+
+// "Host your own table": commands to copy, in a box that scrolls rather than widening the page on a narrow screen.
+.sr-code {
+  max-width: 100%;
+  margin: var(--sr-space-2) 0;
+  padding: var(--sr-space-2) var(--sr-space-3);
+  overflow-x: auto;
+  background: var(--sr-surface-sunk);
+  color: var(--sr-ink);
+  border: var(--sr-border) solid var(--sr-line);
+  border-radius: var(--sr-radius);
+  font-family: var(--sr-font-mono);
+  font-size: .9rem;
+}
+
+.sr-host {
+  code {
+    overflow-wrap: anywhere;
+  }
+
+  &__hint {
+    display: block;
+    color: var(--sr-ink-muted);
+  }
+
+  li:not(.sr-community__item) {
+    margin-bottom: var(--sr-space-2);
+  }
+}
+
 .sr-credits {
   margin-bottom: var(--sr-space-3);
   padding: var(--sr-space-2) var(--sr-space-3);
