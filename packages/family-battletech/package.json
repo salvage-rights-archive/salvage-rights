@@ -15,6 +15,7 @@
   },
   "salvageRights": {
     "familyId": "battletech",
-    "familyName": "BattleTech"
+    "familyName": "BattleTech",
+    "sharedTables": true
   }
 }
