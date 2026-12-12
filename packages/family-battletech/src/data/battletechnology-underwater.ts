@@ -3,9 +3,9 @@
 // expression). Every figure below is read on the page image. Charts 5 and 6 name weapons the catalog already holds (the laser pistol, the PPC pack, the dagger); their underwater
 // figures are kept here, keyed by the printed name, and only the gear the article introduces is a catalog row (data/equipment/battletechnology.ts).
 //
-// Print slips, kept as printed and named here: the Dagger's damage reads "21D6-3 (min of 1)" (the minimum of 1 and the other lines make it 1D6-3, which the record keeps, with
-// the print noted); the VLAW-T's BattleTroops range reads "4/44" (a long range ten times the short one and larger than the LAW-T's 24; kept as printed, undetermined); the
-// Light Spear Gun and Heavy Spear Gun ranges are as printed. The article prints no weight, price or year for any weapon.
+// Print slips, named here: the Dagger's damage reads "21D6-3 (min of 1)" (the minimum of 1 and the other lines make it 1D6-3, which the record keeps, with the print noted and the
+// minimum of 1 held as a figure of its own); the VLAW-T's BattleTroops range reads "4/44" (a long range eleven times the short one and larger than the LAW-T's 24): the owner ruled
+// 4/14 (2026-12-12), which the record keeps, with the printed 44 held as `printedBattleTroopsRange`; the Light Spear Gun and Heavy Spear Gun ranges are as printed. The article prints no weight, price or year for any weapon.
 import { battletechnologyBook } from "./battletechnology-books";
 
 const BOOK = battletechnologyBook("12");
@@ -19,6 +19,8 @@ export interface UnderwaterWeapon {
   row?: string;
   /** BattleTroops: short and long range, then damage as printed. */
   battleTroops: { range: readonly [number, number]; damage: string };
+  /** Set where the chart's BattleTroops range is a print slip: `battleTroops.range` then holds the corrected figure and this what the page prints. */
+  printedBattleTroopsRange?: readonly [number, number];
   /** MechWarrior: short, medium and long range, then damage as printed. Absent where the chart only points to another book (the tranquilizer gun). */
   mechWarrior?: { range: readonly [number, number, number]; damage: string };
   /** A line printed beside the figures. */
@@ -49,13 +51,18 @@ export const UNDERWATER_WEAPONS: readonly UnderwaterWeapon[] = [
   w("Semi Portable Laser", [20, 80], "11L", [10, 30, 60], "7D6 + 12"),
   w("Semi Portable Heavy Laser", [30, 100], "14L", [15, 40, 70], "10D6 +12"),
   w("LAW-T", [6, 24], "7,3,1L", [3, 9, 20], "4D6 +6", { row: "underwater-law-t-is", introduced: true }),
-  w("VLAW-T", [4, 44], "3/2/1L", [2, 6, 13], "2D6 +3", { row: "underwater-vlaw-t-is", introduced: true, note: "The BattleTroops long range prints 44, as printed; the LAW-T's is 24." }),
+  w("VLAW-T", [4, 14], "3/2/1L", [2, 6, 13], "2D6 +3", {
+    row: "underwater-vlaw-t-is",
+    introduced: true,
+    printedBattleTroopsRange: [4, 44],
+    note: "The BattleTroops long range prints 44, a slip (the LAW-T's is 24, and every other row's long range is under five times its short one); the owner ruled 14 (2026-12-12), so the range is 4/14.",
+  }),
   w("Heavy SRT-Pack", [26, 80], "12,6,3,1L", [13, 40, 48], "10D6 +6", { row: "underwater-heavy-srt-pack-is", introduced: true }),
 ];
 
 /** Chart 6, Hand-to-Hand Weapons Underwater (p. 44): close range only. */
-export const UNDERWATER_MELEE: readonly { name: string; row?: string; battleTroops: string; mechWarrior: string; note?: string }[] = [
-  { name: "Dagger", battleTroops: "1L", mechWarrior: "1D6-3", note: "Printed 21D6-3 (min of 1); the minimum of 1 fits only a 1D6-3 and the print is read as that." },
+export const UNDERWATER_MELEE: readonly { name: string; row?: string; battleTroops: string; mechWarrior: string; /** The least a hit does where the chart prints a minimum (the Dagger's "min of 1"); the dice expression does not hold it. */ mechWarriorMinimum?: number; /** The damage as the chart prints it where that is a slip. */ printedMechWarrior?: string; note?: string }[] = [
+  { name: "Dagger", battleTroops: "1L", mechWarrior: "1D6-3", mechWarriorMinimum: 1, printedMechWarrior: "21D6-3 (min of 1)", note: "Printed 21D6-3 (min of 1); the minimum of 1 fits only a 1D6-3 and the print is read as that." },
   { name: "Sword", battleTroops: "2L", mechWarrior: "1D6 +1" },
   { name: "Vibrodagger", battleTroops: "2L", mechWarrior: "2D6" },
   { name: "Vibroblade", battleTroops: "3L", mechWarrior: "3D6" },

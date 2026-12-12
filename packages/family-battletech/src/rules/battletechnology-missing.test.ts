@@ -59,6 +59,15 @@ describe("issue 12, pp. 43-45: underwater infantry", () => {
     expect(catalog.byId("underwater-aquatic-mammal-is")?.cite.page).toBe(45);
   });
 
+  it("holds the two print slips of issue 12 as ruled (VLAW-T BattleTroops range 4/14, Dagger 1D6-3 with a minimum of 1) and keeps the print beside them", () => {
+    const vlaw = UNDERWATER_WEAPONS.find((one) => one.name === "VLAW-T");
+    expect([vlaw?.battleTroops.range, vlaw?.printedBattleTroopsRange, vlaw?.mechWarrior?.range]).toEqual([[4, 14], [4, 44], [2, 6, 13]]);
+    const dagger = UNDERWATER_MELEE.find((one) => one.name === "Dagger");
+    expect([dagger?.mechWarrior, dagger?.mechWarriorMinimum, dagger?.printedMechWarrior]).toEqual(["1D6-3", 1, "21D6-3 (min of 1)"]);
+    // Every other weapon's BattleTroops range is as printed.
+    expect(UNDERWATER_WEAPONS.filter((one) => one.printedBattleTroopsRange !== undefined).map((one) => one.name)).toEqual(["VLAW-T"]);
+  });
+
   it("is canon in the FASA-era books of 1990 and after (Standard-listed) and Licensed non-canon in the current ones", () => {
     for (const edition of FASA) expect(rulesetOf(edition).equipment?.get("underwater-scuba-is"), edition).toMatchObject({ level: "standard", book: ISSUE_12, page: 45 });
     const row = catalog.byId("underwater-heavy-srt-pack-is");
