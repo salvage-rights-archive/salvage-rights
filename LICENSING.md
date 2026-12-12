@@ -33,6 +33,18 @@ The Ten Thousand Fleets package is **not** Apache-2.0. See
 `packages/family-ten-thousand-fleets/LICENSE` and `content/NOTICE.md`. It stays proprietary until David
 Niemitz authorises an open release in writing.
 
+### The BattleTech family: free, non-commercial, and Microsoft's Game Content Usage Rules
+
+The BattleTech family is free and non-commercial. It is not sold, it has no paid access or paywalled feature, and
+it carries no advertising. Its `NOTICE` names the owners of BattleTech's intellectual property and says it is
+unofficial and not affiliated with, endorsed by or licensed by them, Microsoft among them.
+
+As project policy the team follows the conditions of Microsoft's Game Content Usage Rules
+(<https://www.xbox.com/en-US/developers/rules>): no selling, no paid access, no advertising, and no use of
+Microsoft's logos or names to suggest endorsement. The family does **not** claim to be made under those Rules,
+because it uses no Microsoft game assets (no game files, art, audio or logos), so it carries none of the notice the
+Rules ask for.
+
 ## 3. Builds and license compatibility
 
 A build must not mix licenses in a way that removes a component's protections.

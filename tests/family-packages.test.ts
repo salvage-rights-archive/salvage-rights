@@ -68,7 +68,7 @@ describe("licence notices", () => {
     }
   });
 
-  it("carry MegaMek's non-profit volunteers wording and Microsoft's Game Content Usage Rules sentence in the BattleTech credits, NOTICE and README", () => {
+  it("carry MegaMek's non-profit volunteers wording, and name Microsoft among those who have not endorsed, affiliated with or licensed the BattleTech family", () => {
     for (const [where, raw] of [
       ["About credits", battletech.credits.owner],
       ["NOTICE", read("packages/family-battletech/NOTICE")],
@@ -76,26 +76,39 @@ describe("licence notices", () => {
     ] as const) {
       const text = raw.replace(/\s+/g, " ");
       expect(text, where).toContain("The Salvage Rights Archive Team is a non-profit group of volunteers creating free software for the BattleTech community.");
-      // Microsoft's own sentence (https://www.xbox.com/en-US/developers/rules): the game and its copyright, the title of the
-      // Item, "created under Microsoft's "Game Content Usage Rules" using assets from", and the non-endorsement.
       expect(text, where).toContain(
-        "MechWarrior © Microsoft Corporation. The BattleTech family of Salvage Rights was created under Microsoft's \"Game Content Usage Rules\" using assets from MechWarrior, and it is not endorsed by or affiliated with Microsoft.",
+        "not affiliated with, endorsed by, or licensed by Microsoft Corporation, The Topps Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.",
       );
-      expect(text, where).toContain("https://www.xbox.com/en-US/developers/rules");
     }
   });
 
-  it("keep the Microsoft sentence to the BattleTech family: the wrapper and Ten Thousand Fleets do not carry it", () => {
-    const files = [
-      "NOTICE",
-      "README.md",
-      "LICENSING.md",
-      "packages/host/CREDITS.md",
-      "packages/family-ten-thousand-fleets/LICENSE",
-      "packages/family-ten-thousand-fleets/content/NOTICE.md",
-    ];
-    for (const file of files) expect(read(file), file).not.toMatch(/Game Content Usage Rules|xbox\.com/);
-    expect(tenThousandFleets.credits.owner).not.toMatch(/Game Content Usage Rules|Microsoft/);
+  it("do not claim the BattleTech family was made under Microsoft's Game Content Usage Rules: it uses no Microsoft game assets", () => {
+    for (const [where, raw] of [
+      ["About credits", battletech.credits.owner],
+      ["About credits notes", battletech.credits.notes.join(" ")],
+      ["NOTICE", read("packages/family-battletech/NOTICE")],
+      ["README", read("packages/family-battletech/README.md")],
+      ["wrapper NOTICE", read("NOTICE")],
+      ["wrapper README", read("README.md")],
+      ["host CREDITS", read("packages/host/CREDITS.md")],
+      ["Ten Thousand Fleets LICENSE", read("packages/family-ten-thousand-fleets/LICENSE")],
+      ["Ten Thousand Fleets NOTICE", read("packages/family-ten-thousand-fleets/content/NOTICE.md")],
+      ["Ten Thousand Fleets credits", tenThousandFleets.credits.owner],
+    ] as const) {
+      const text = raw.replace(/\s+/g, " ");
+      expect(text, where).not.toMatch(/Game Content Usage Rules|xbox\.com|created under Microsoft|using assets from/i);
+    }
+    expect(tenThousandFleets.credits.owner).not.toMatch(/Microsoft/);
+  });
+
+  it("say in LICENSING.md that the BattleTech family is free and non-commercial and follows Microsoft's Rules as policy without claiming to be made under them", () => {
+    const text = read("LICENSING.md").replace(/\s+/g, " ");
+    expect(text).toContain("The BattleTech family is free and non-commercial.");
+    expect(text).toMatch(/As project policy the team follows the conditions of Microsoft's Game Content Usage Rules/);
+    expect(text).toMatch(/no selling, no paid access/);
+    expect(text).toMatch(/does \*\*not\*\* claim to be made under those Rules, because it uses no Microsoft game assets/);
+    // No grant to Microsoft arises, since nothing is distributed under the Rules: there is no licence-tension note to keep.
+    expect(text).not.toMatch(/section 10|irrevocable|licence it grants Microsoft/i);
   });
 
   it("name only the team and David Niemitz as rights holders and credited people in the Ten Thousand Fleets notices", () => {
