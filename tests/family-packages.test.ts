@@ -44,6 +44,55 @@ describe("family packages", () => {
   }
 });
 
+const read = (path: string): string => readFileSync(resolve(root, path), "utf8");
+
+describe("licence notices", () => {
+  const owners = [
+    "The Topps Company, Inc.",
+    "InMediaRes Productions, LLC",
+    "Catalyst Game Labs",
+    "Microsoft Corporation",
+    "Harebrained Schemes",
+    "Piranha Games",
+  ];
+
+  it("name every owner of BattleTech's intellectual property in the About credits, the package NOTICE and the package README", () => {
+    for (const [where, text] of [
+      ["About credits", battletech.credits.owner],
+      ["NOTICE", read("packages/family-battletech/NOTICE")],
+      ["README", read("packages/family-battletech/README.md")],
+    ] as const) {
+      for (const owner of owners) expect(text, `${where}: ${owner}`).toContain(owner);
+      expect(text, where).toContain("Salvage Rights Archive Team");
+      expect(text, where).toMatch(/unofficial, non-commercial fan project/);
+    }
+  });
+
+  it("give the code's copyright to the team alone, with no personal name, in the wrapper, the packages and the app's credits", () => {
+    const files = [
+      "NOTICE",
+      "LICENSING.md",
+      "README.md",
+      "packages/family-battletech/NOTICE",
+      "packages/family-ten-thousand-fleets/LICENSE",
+      "packages/family-ten-thousand-fleets/content/NOTICE.md",
+    ];
+    for (const file of files) expect(read(file), file).not.toMatch(/Chris Fells|@gmail\.com/);
+    expect(tenThousandFleets.credits.owner).not.toMatch(/Chris Fells/);
+    expect(read("NOTICE")).toContain("Copyright © 2026 Salvage Rights Archive Team.");
+    for (const file of ["LICENSE", "packages/host/LICENSE", "packages/shared/LICENSE", "packages/family-example/LICENSE"]) {
+      expect(read(file), file).toContain("Copyright © 2026 Salvage Rights Archive Team");
+    }
+  });
+
+  it("keep the Ten Thousand Fleets code and content as two parts with their own rights holders", () => {
+    const licence = read("packages/family-ten-thousand-fleets/LICENSE");
+    expect(licence).toMatch(/PART A — CODE\s+Copyright © 2026 Salvage Rights Archive Team\. All rights reserved\./);
+    expect(licence).toMatch(/PART B — CONTENT\s+Copyright © 2026 David Niemitz\. All rights reserved\./);
+    expect(licence).toContain("NO LICENCE GRANTED");
+  });
+});
+
 describe("AeroTech", () => {
   it("is one game in the BattleTech family, with its editions inside", () => {
     expect(battletech.games.filter((game) => game.id.startsWith("aerotech")).map((game) => game.id)).toEqual(["aerotech"]);
