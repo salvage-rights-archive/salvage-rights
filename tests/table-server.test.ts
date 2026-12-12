@@ -14,7 +14,7 @@ const ALLOWED_ORIGIN = "https://salvage-rights-archive.github.io";
 /** The database's own columns, so a test can age a table or fill the store without going through a route. */
 let db: DatabaseSync;
 let env: TableServerEnv;
-let server: { fetch(request: Request, env: TableServerEnv): Promise<Response> };
+let server: { fetch(request: Request, env: TableServerEnv): Promise<Response>; scheduled(controller: unknown, env: TableServerEnv): Promise<void> };
 let addressCount = 0;
 
 /** A fresh caller address per test, so the per-address counters start at nothing. */
@@ -180,6 +180,27 @@ describe("a table", () => {
 });
 
 describe("the limits", () => {
+  it("sweeps stale counters when any caller opens a fresh window, not only when a room is made", async () => {
+    const made = await create();
+    const stale = Date.now() - 60_000;
+    const insert = db.prepare("INSERT INTO limits (key, count, reset_at) VALUES (?, 1, ?)");
+    for (let i = 0; i < 30; i += 1) insert.run(`join:stale${String(i)}`, stale);
+    const before = rowsIn("limits");
+    // A read from a new address opens that address's state window, which sweeps the stale counters on the way.
+    expect((await stateOf(made.code, made.token)).status).toBe(200);
+    expect(Number((db.prepare("SELECT COUNT(*) AS n FROM limits WHERE reset_at < ?").get(Date.now()) as { n: number }).n)).toBe(0);
+    expect(rowsIn("limits")).toBeLessThan(before);
+  });
+
+  it("sweeps old tables and counters on a scheduled run", async () => {
+    const made = await create();
+    db.prepare("UPDATE tables SET updated_at = ? WHERE code = ?").run(Date.now() - 15 * 24 * 60 * 60 * 1000, made.code);
+    db.prepare("INSERT INTO limits (key, count, reset_at) VALUES ('join:old', 1, ?)").run(Date.now() - 1000);
+    await server.scheduled({}, env);
+    expect(rowsIn("tables")).toBe(0);
+    expect(Number((db.prepare("SELECT COUNT(*) AS n FROM limits WHERE key = 'join:old'").get() as { n: number }).n)).toBe(0);
+  });
+
   it("stops an address at ten new tables an hour, and does not stop another address", async () => {
     const from = address();
     for (let i = 0; i < 10; i += 1) {
