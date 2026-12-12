@@ -15,7 +15,7 @@ const words = (list: string): RegExp => new RegExp(`(^|-)(${list})(-|$)`);
 /** The groups for everything that is not ammunition, in the order the picker lists them (and the order the patterns are tried,
  * except that the picker lists weapons first: see GROUP_ORDER). */
 export const EQUIPMENT_GROUPS: GroupRule[] = [
-  { id: "infantry", label: "Conventional infantry weapons", match: words("inf") },
+  { id: "infantry", label: "Conventional infantry weapons", match: words("inf|underwater") },
   { id: "mech-turret", label: "BattleMech turrets", match: words("battlemech-turret-shoulder|battlemech-turret-head|battlemech-turret-quad") },
   { id: "vehicle", label: "Vehicle equipment", match: words("turret|vehicular-jump-jets|mast-mount|flotation-hull|limited-amphibious|fully-amphibious|drone-carrier-control-system|combat-vehicle-escape-pod|trailer-hitch|smart-robotic-control-system|off-road-chassis|armored-chassis|advanced-fire-control|vtol-jet-booster|mobile-field-base|minesweeper|additional-crew|amphibious-equipment|dune-buggy-equipment|snowmobile-equipment|coolant-system|vehicle-jump-jets|mobile-hq|drone-carrier-package|drone-remote-equipment|drone-sensor-equipment") },
   { id: "capital", label: "Capital weapons", match: words("nac|nl|n-ppc|n-gauss|mass-driver|killer-whale|killer-whale-t|white-shark|white-shark-t|barracuda|barracuda-t|ar-10-launcher|kraken-t|screen-launcher|light-scc|medium-scc|heavy-scc|scl-1|scl-2|scl-3|piranha|stingray|swordfish|manta-ray") },

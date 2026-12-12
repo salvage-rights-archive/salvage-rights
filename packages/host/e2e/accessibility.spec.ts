@@ -39,11 +39,11 @@ async function importForScan(page: Page): Promise<string> {
 }
 
 test("dev edition has no axe violations in either theme", async ({ page }) => {
-  // Twelve axe scans, about three seconds each on the editor in Firefox: the default 30 seconds is too short.
+  // Thirteen axe scans, about three seconds each on the editor in Firefox: the default 30 seconds is too short.
   test.setTimeout(150_000);
   const editorPath = await importForScan(page);
   const sheetPath = editorPath.replace("/editor", "/sheet");
-  await expectNoViolations(page, DEV, ["/", "/about", "/settings", `${CLASSIC}/home`, `${CLASSIC}/home?type=vehicle`, `${CLASSIC}/home?type=infantry`, `${CLASSIC}/home?type=building`, `${CLASSIC}/import`, `${CLASSIC}/import?type=vehicle`, `${CLASSIC}/import?type=battle-armor`, editorPath, sheetPath]);
+  await expectNoViolations(page, DEV, ["/", "/about", "/about/images", "/settings", `${CLASSIC}/home`, `${CLASSIC}/home?type=vehicle`, `${CLASSIC}/home?type=infantry`, `${CLASSIC}/home?type=building`, `${CLASSIC}/import`, `${CLASSIC}/import?type=vehicle`, `${CLASSIC}/import?type=battle-armor`, editorPath, sheetPath]);
 });
 
 
@@ -143,7 +143,7 @@ test("the 404 page has no axe violations in either theme", async ({ page }) => {
 });
 
 test("free edition has no axe violations in either theme", async ({ page }) => {
-  await expectNoViolations(page, FREE, ["/", "/about", "/settings"]);
+  await expectNoViolations(page, FREE, ["/", "/about", "/about/images", "/settings"]);
 });
 
 test("the Alpha Strike home and unit pages have no axe violations in either theme", async ({ page }) => {

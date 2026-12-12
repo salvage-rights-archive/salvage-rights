@@ -8,6 +8,7 @@
 import type { EquipmentGroup } from "../../rules/catalog";
 import { BATTLETECHNOLOGY_0101, battletechnologyBook } from "../battletechnology-books";
 import { BATTLETECHNOLOGY_NEW_ROWS } from "../battletechnology-16-21";
+import { UNDERWATER_BOOK, UNDERWATER_PAGES, UNDERWATER_WEAPONS } from "../battletechnology-underwater";
 
 export { BATTLETECHNOLOGY_NEW_ROWS };
 
@@ -81,6 +82,30 @@ export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
       { id: "chin-turret-is", name: "Chin Turret", tons: 1, slots: 1, units: ["vehicle"], availability: [{ from: 3030 }], cite: { book: battletechnologyBook("09"), page: 49 } },
       { id: "lobster-claws-is", name: "Lobster Claws", tons: "lobster-claws", slots: 0, units: ["mech"], availability: [{ from: 3030 }], cite: { book: battletechnologyBook("09"), page: 59 } },
       { id: "icewind-cooling-is", name: "Icewind Cooling Unit", aliases: ["Icewind BattleMech Cooling System"], tons: 0.5, slots: 1, units: ["mech"], availability: [{ from: 3040 }], cite: { book: battletechnologyBook("11"), page: 20 } },
+    ],
+  },
+  // The underwater gear of issue 12 (pp. 43-45, 1990): the weapons and equipment the article introduces for BattleTroops and MechWarrior, as rows for infantry. The article prints no weight, price or
+  // year for a weapon, so a weapon weighs nothing here (the infantry builder takes no weight from it) and its year is the masthead's (3046), kept as a floor and marked inferred. The MechWarrior
+  // figures sit in `range` (short, medium, long) and `damage`; the BattleTroops figures, the prices and the article's other lines are in data/battletechnology-underwater.ts. Licensed non-canon in the
+  // current books; the FASA-era books printed in or after 1990 list them (data/battletechnology-books.ts).
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", checked: "page", units: ["infantry"], yearsInferred: true, slots: 0, availability: [{ from: 3046 }], rulesLevel: "licensed-noncanon", levelInferred: true },
+    items: [
+      ...UNDERWATER_WEAPONS.flatMap((weapon) =>
+        weapon.introduced === true && weapon.row !== undefined && weapon.mechWarrior !== undefined
+          ? [{ id: weapon.row, name: weapon.name, tons: 0, damage: weapon.mechWarrior.damage, range: [0, ...weapon.mechWarrior.range] as [number, number, number, number], cite: { book: UNDERWATER_BOOK, page: weapon.page } }]
+          : [],
+      ),
+      { id: "underwater-bang-stick-is", name: "Bang Stick", tons: 0, damage: "3D6 +2", range: [0, 0, 0, 0] as [number, number, number, number], cite: { book: UNDERWATER_BOOK, page: UNDERWATER_PAGES.chart6 } },
+    ],
+  },
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["infantry"], yearsInferred: true, tons: 0, slots: 0, availability: [{ from: 3046 }], rulesLevel: "licensed-noncanon", levelInferred: true, cite: { book: UNDERWATER_BOOK, page: UNDERWATER_PAGES.equipment } },
+    items: [
+      { id: "underwater-scuba-is", name: "SCUBA (underwater breathing apparatus)", aliases: ["SCUBA Gear"], tons: 0.008 },
+      { id: "underwater-wet-suit-is", name: "Wet Suit" },
+      { id: "underwater-jump-pack-is", name: "Underwater Jump Pack", aliases: ["Modified Jump Pack"] },
+      { id: "underwater-aquatic-mammal-is", name: "Trained Aquatic Mammal", aliases: ["Terran Dolphin"] },
     ],
   },
 ];

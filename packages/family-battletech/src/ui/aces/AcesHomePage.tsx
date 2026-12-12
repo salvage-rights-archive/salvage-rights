@@ -1,7 +1,8 @@
 // The Aces home: four doors. The cards, games and campaigns doors open; the rules reference is not ready yet.
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import quartermaster from "../../artwork/aces-empty-quartermaster.jpg";
+import { imageAlt } from "@salvage-rights/shared";
+import { ACES_QUARTERMASTER } from "../../artwork/games";
 import GamePicture from "../GamePicture";
 import { isSample } from "../../rules/aces-card";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -43,14 +44,8 @@ export default function AcesHomePage() {
       )}
       {cards === 0 && campaigns === 0 && (
         <div className="bt-empty">
-          {/* Terms: ../../artwork/NOTICE.md. */}
-          <img
-            src={quartermaster}
-            alt="A weary quartermaster in grease-stained coveralls checking a lit clipboard beside a workbench of tagged salvaged parts, while mechanics with torches strip a battered walking war machine next to a round dropship in a dusty hangar."
-            width={1200}
-            height={670}
-          />
-          <p className="bt-hint">Picture: AI-generated image (creen.ai), made by the Salvage Rights team.</p>
+          {/* Its alt text is made from its entry in ../../artwork/images.ts; terms: ../../artwork/NOTICE.md. */}
+          <img src={ACES_QUARTERMASTER.src} alt={imageAlt(ACES_QUARTERMASTER)} width={1200} height={670} />
         </div>
       )}
       <ul className="bt-list aces-doors">

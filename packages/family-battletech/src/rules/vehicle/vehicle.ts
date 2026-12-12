@@ -58,7 +58,7 @@ export interface VehicleRecord {
   /** Cruising MP; the engine rating, the flank MP and the weight follow from it. */
   cruise: number;
   /** The engine type id (ENGINE_TYPES in data/chassis.ts); the rating and weight are derived. */
-  engine: { type: string };
+  engine: { type: string; /** The engine weight a book prints, kept as printed where it is not the rules' (a design of the BattleTechnology magazine); absent: the weight follows from the rating. */ tons?: number };
   turret: boolean;
   /** The weight of the turret, fixed: set on an OmniVehicle's base and its configurations, never worked out from what the turret holds (TechManual p. 108). Absent on every other vehicle. */
   turretTons?: number;
@@ -449,7 +449,7 @@ export const needsAmplifiers = (engineType: string): boolean => vehicleEngineOf(
 
 /** A hover vehicle's least engine weight: the share of its tons that its edition's book prints (`hoverEngine` in the ruleset: CityTech p. 31, the Manual p. 80, the Compendium p. 124, the Rules of Warfare
  * p. 108, the Master Rules p. 118, the Revised p. 127), or TechManual's fifth (p. 101) for an edition with no vehicle rules of its own. A ruleset without the field has no minimum. */
-const hoverMinimum = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "editionId">>): number => {
+export const hoverMinimum = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "editionId">>): number => {
   const book = record.editionId === undefined ? undefined : vehicleRulesOf({ editionId: record.editionId });
   const share = book === undefined ? VEHICLE_RULES.fusionShield.hoverMinShare : (book as Partial<EditionVehicleRules>).hoverEngine?.share;
   return share === undefined ? 0 : ceilHalf(record.tons * share);
@@ -458,6 +458,7 @@ const hoverMinimum = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<Vehicle
 /** Engine weight: the Master Engine Table's, times 1.5 for a fusion engine (up to the half ton), and for a hover vehicle no less than a fifth of the tons (pp. 101-102). null for a rating or type the table lacks. */
 export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cruise" | "engine"> & Partial<Pick<VehicleRecord, "editionId" | "mounts">>): number | null {
   if (unpowered(record)) return 0;
+  if (typeof record.engine.tons === "number" && Number.isFinite(record.engine.tons)) return record.engine.tons;
   const rating = engineRating(record);
   // Maximum Tech, Revised p. 58, the Combined Engines Table: a large engine reads the Large Fusion Engine Table (ratings above 400), the XXL engine the standard table, and each weighs its share of that weight; a fusion engine is
   // shielded as the book's other vehicle engines are (x 1.5, p. 128), an internal combustion one is not (our reading of pp. 58 and 128).

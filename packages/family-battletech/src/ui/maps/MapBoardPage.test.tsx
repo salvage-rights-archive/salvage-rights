@@ -337,6 +337,24 @@ describe("the Classic map board page", () => {
     expect(within(container).getByText(/, movement 4\/4\.$/)).toBeTruthy();
   });
 
+  it("takes a move as a jump, so the piloting skill roll is a jump's", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(within(container).getByRole("button", { name: "Jump the move of Marauder MAD-3R" }));
+
+    const south = { column: red.column, row: red.row + 1 };
+    fireEvent.click(container.querySelector(`[data-hex="${String(south.column)},${String(south.row)}"]`) as Element);
+
+    // The roll comes from the move itself, and its +2 is the jump's.
+    expect(await within(container).findByText(/makes a piloting skill roll for the jumped move: Piloting \d \+ 2 =/)).toBeTruthy();
+    await vi.waitFor(() => {
+      expect(held.boards.get(map.name)?.[0]).toMatchObject({ column: south.column, row: south.row, jumped: true, spent: 1 });
+    });
+  });
+
   it("refuses a step that is not beside the unit, and says why", async () => {
     const container = await open();
     fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
@@ -527,9 +545,12 @@ describe("the Classic map board page", () => {
     fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
 
     // The board rolls the attack from the Total Warfare tables, so the shot lands or misses; the sentence names the terms.
-    expect(
-      within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes, (front|left|right|rear) arc\): Gunnery 4 \+ short range 0 \(p\. 118\) \+ movement 0 \(p\. 117\)( \+ woods 1 \(p\. 117\))?( \+ partial cover 1 \(p\. 117\))? = \d+; rolled \d+/),
-    ).toBeTruthy();
+    // The sentence comes after the dice, so the page is given a moment to draw it.
+    await vi.waitFor(() => {
+      expect(
+        within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes, (front|left|right|rear) arc\): Gunnery 4 \+ short range 0 \(p\. 118\) \+ movement 0 \(p\. 117\)( \+ woods 1 \(p\. 117\))?( \+ partial cover 1 \(p\. 117\))? = \d+; rolled \d+/),
+      ).toBeTruthy();
+    });
     expect(within(container).getByText(/Has fired this turn\. Weapons: Medium Laser \(3\/6\/9\)\./)).toBeTruthy();
     await vi.waitFor(() => {
       expect(table.sent).toHaveLength(1);

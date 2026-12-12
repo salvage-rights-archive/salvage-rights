@@ -17,6 +17,7 @@ import type { Cite } from "../types";
 import type { RpgInput } from "../convert";
 import type { Character, Pick, StatKey } from "./character";
 import { applyAdvances } from "./advance";
+import { findItem } from "./catalog";
 import { runChecks } from "./checks";
 import { emptyModule } from "./module";
 import type { Grant, ItemDef, LimitChange, ModuleDef, OptionDef, ProcedureDef, RollRow, RollTable, RpgModule, SkillDef, StepDef } from "./module";
@@ -223,7 +224,7 @@ export function build(character: Character, moduleArg?: RpgModule): Built {
     const applicable = stepApplies(step, flags);
     const options = optionsOf(module, step, pick);
     const cell = priorityCell(module, step, pick);
-    const known = pick.kind === "priority" ? cell.value !== undefined : pick.kind === "item" ? (module.items ?? []).some((i) => i.id === pick.item) : pick.kind === "option" || pick.kind === "options" || pick.kind === "module" ? options.length === idsOf(pick).length : true;
+    const known = pick.kind === "priority" ? cell.value !== undefined : pick.kind === "item" ? findItem(module, pick.item) !== undefined : pick.kind === "option" || pick.kind === "options" || pick.kind === "module" ? options.length === idsOf(pick).length : true;
     b.applied.push({ index, pick, ...(step ? { step } : {}), applicable, known, options });
     if (!applicable) continue;
     if (pick.kind === "option" || pick.kind === "options") {
@@ -249,7 +250,7 @@ export function build(character: Character, moduleArg?: RpgModule): Built {
     } else if (pick.kind === "set") {
       sets.set(pick.stat, pick.value);
     } else if (pick.kind === "item") {
-      const def = (module.items ?? []).find((i) => i.id === pick.item);
+      const def = findItem(module, pick.item);
       const have = itemMap.get(pick.item);
       if (have) have.count += pick.count;
       else itemMap.set(pick.item, { item: pick.item, name: pick.name ?? def?.name ?? pick.item, count: pick.count, ...(def ? { def } : {}) });

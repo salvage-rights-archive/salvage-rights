@@ -13,7 +13,7 @@ import type { AeroReadyMadeSpec } from "./aero-ready-made";
 import { battletechnologyBook } from "./battletechnology-books";
 import { issueYear, magazineDesignId, magazineEditionsOf } from "./battletechnology-designs";
 import type { ReadyMadeDesign } from "./master-rules";
-import { corrected } from "./print-correction";
+import { corrected, undetermined } from "./print-correction";
 
 /** An aerospace design of an issue, as its stat block prints it: the figures of an AeroTech ready-made design, named by the issue and page instead of an edition and a book. */
 export interface MagazineAeroSpec extends Omit<AeroReadyMadeSpec, "edition" | "book" | "page" | "pages" | "source" | "year"> {
@@ -40,7 +40,8 @@ export const MAGAZINE_AERO_DESIGNS: readonly MagazineAeroSpec[] = [
     notes: { printed: "Overthrust 7. The fuel is frozen hydrogen: the page says it does not change how the simulator game plays the fighter, so the record holds it as the fighter's fuel tons at the rules' points a ton. The arms work in space and on the ground, not in flight, and reach ten meters; one is lost with its wing's armor." },
     slips: [
       corrected("the page prints Overthrust 7, but Safe Thrust 5 times the rules' 1.5 is 7.5, which they round up (AeroTech p. 7; the Compendium p. 80), so the record's Max Thrust is 8."),
-      "The sheet weighs its 300 engine at 38 tons, and its parts add to the 100 tons only with that figure; the Engine Table (AeroTech p. 33, the Compendium p. 127) weighs a 300 engine at 19 tons, which the record uses, so 19 tons are left unused. The rules cannot say which figure is the slip (undetermined), so the sheet is kept as printed and the weight check reports the 19 tons.",
+      corrected("the sheet weighs its 300 engine at 38 tons (read again on the page image: the weight column prints 38 beside the engine, and the column adds to the 100 tons only with it); the Engine Table (AeroTech p. 33, the Compendium p. 127) weighs a 300 engine at 19 tons, which the record carries"),
+      undetermined("with the engine at the table's 19 tons the parts come to 81 of the 100 tons the sheet prints, and the weight check reports the 19 left over. The rules do not say which other part (the 45 tons of fuel, for one) is the slip, so no figure is invented to fill them."),
     ],
   },
   {

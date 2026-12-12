@@ -45,6 +45,8 @@ const ADDED_SINCE = new Set([
   "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is",
   // The fittings of BattleTechnology issues 16 to 21 and the two Special Editions, held by rules/bt16-21-*.test.ts.
   "structural-bracing-is", "dual-combat-cockpit-is", "hospital-equipment-is", "sensor-comm-gear-is", "drone-carrying-bay-is", "scout-sensors-is", "battleclaw-mk4-is", "rescue-pod-is",
+  // The underwater infantry gear of BattleTechnology issue 12 (pp. 43-45), held by rules/battletechnology-missing.test.ts.
+  "underwater-light-spear-gun-is", "underwater-heavy-spear-gun-is", "underwater-srt-pack-is", "underwater-law-t-is", "underwater-vlaw-t-is", "underwater-heavy-srt-pack-is", "underwater-bang-stick-is", "underwater-scuba-is", "underwater-wet-suit-is", "underwater-jump-pack-is", "underwater-aquatic-mammal-is",
   // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.
   "chin-turret-is", "lobster-claws-is", "icewind-cooling-is",
 ]);
@@ -55,15 +57,15 @@ const LEVELS = ["introductory", "standard", "advanced", "experimental", "license
 // Per edition: count and hash of the inner-sphere offer, then of the clan offer, at every level below Unlimited and at Unlimited (Gothic lifts its list there).
 type Offer = [number, string, number, string];
 const OFFERED: Record<string, { below: Offer; unlimited: Offer }> = {
-  "total-warfare": { below: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"], unlimited: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"] },
-  "bcr-tm": { below: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"], unlimited: [522, "bf44c17275a81150", 635, "1f60ef85b2bb43ba"] },
-  gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [523, "25006600651f9e20", 635, "1f60ef85b2bb43ba"] },
+  "total-warfare": { below: [524, "8cc693c5f97ab738", 635, "1f60ef85b2bb43ba"], unlimited: [524, "8cc693c5f97ab738", 635, "1f60ef85b2bb43ba"] },
+  "bcr-tm": { below: [524, "8cc693c5f97ab738", 635, "1f60ef85b2bb43ba"], unlimited: [524, "8cc693c5f97ab738", 635, "1f60ef85b2bb43ba"] },
+  gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [525, "5f8c75cdc6a98a52", 635, "1f60ef85b2bb43ba"] },
 };
 // Total Warfare and BCR retaken on 2026-12-07 (lines diffed): the Remote Drone Command Console is Advanced, not Experimental (IO:AE p. 84), and nothing else moved.
 const ITEMS: Record<string, [number, string, number, string]> = {
-  "total-warfare": [1615, "79b657016273c029", 6460, "de9a2b2ec935b960"],
-  "bcr-tm": [1615, "79b657016273c029", 6460, "de9a2b2ec935b960"],
-  gothic: [1622, "7563073f26eb6a1c", 6488, "9cf06628b88854cb"],
+  "total-warfare": [1617, "51b186c751174b1c", 6468, "4d07944de7b366e9"],
+  "bcr-tm": [1617, "51b186c751174b1c", 6468, "4d07944de7b366e9"],
+  gothic: [1624, "718830622192e8d2", 6496, "e696d89c40d610d1"],
 };
 
 describe("Master Rules, Revised at Level Two, as it was before the edition had levels", () => {
@@ -78,7 +80,7 @@ describe("Master Rules, Revised at Level Two, as it was before the edition had l
     }
     expect(seen).toEqual([
       "offered inner-sphere 154 ebf02432f633bd56",
-      "available inner-sphere 927 aa05038343b98365 155",
+      "available inner-sphere 929 ed816fe89b8b290b 155",
       "offered clan 123 d0b9b1094a1dbef4",
       "available clan 695 80011d4be51d3fc4 124",
     ]);

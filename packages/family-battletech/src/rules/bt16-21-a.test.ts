@@ -65,7 +65,7 @@ describe("BattleTechnology issues 16 and 17", () => {
     }
     // The armor locations of the three sheets whose factor the locations do not reach keep the print (undetermined) or carry the corrected figure.
     const off = DESIGNS.filter((spec): spec is MagazineMechSpec => spec.family === "mech" && sumOf(spec) !== spec.armorFactor).map((spec) => spec.model);
-    expect(off.sort()).toEqual(["LDR-1A", "WS3-L", "WS3-L2"]);
+    expect(off.sort()).toEqual(["LDR-1A", "WS-3-1A", "WS3-L", "WS3-L2"]);
   });
 
   it("is canon (OFFICIAL, Standard, cited to the issue and page) in the FASA-era books of 1992 and after, Licensed non-canon with the masthead's year in the later ones, and offered by none of the older books", () => {
