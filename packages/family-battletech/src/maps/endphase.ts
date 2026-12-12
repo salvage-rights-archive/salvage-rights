@@ -24,6 +24,7 @@ import { explode, isOut } from "./damage";
 import { terrainAt, type MapFile } from "./format";
 import { endOfTurn } from "./move";
 import { fall, resolvePending } from "./pilot";
+import { NO_RULES, groundAt, turnHeatParts, type PlayRules } from "./play-options";
 import type { BoardUnit } from "./units";
 import { hurtWarrior, wakeRoll } from "./warrior";
 
@@ -108,8 +109,25 @@ function heatEffects(unit: BoardUnit, seed: number, map: MapFile | undefined): {
   return { unit: after.unit, seed: after.seed, lines };
 }
 
-/** The end of `ending`'s turn, on the turn's seed. */
-export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: number, map?: MapFile): EndPhase {
+/**
+ * The heat the rules in force add to a 'Mech of the side whose turn ends (vacuum, for one), put with the heat it built
+ * this turn so its heat sinks work on it as on any other (pp. 158-159). Each 'Mech that gains some gets a line.
+ */
+function rulesHeat(units: readonly BoardUnit[], ending: 0 | 1, map: MapFile | undefined, rules: PlayRules, lines: string[]): BoardUnit[] {
+  if (rules.length === 0) return [...units];
+  return units.map((unit) => {
+    if (unit.side !== ending || unit.role !== "mech" || isOut(unit)) return unit;
+    const ground = map === undefined ? null : groundAt(map, unit.column, unit.row, rules);
+    const parts = turnHeatParts(unit, ground, rules).filter((part) => part.value > 0);
+    const heat = parts.reduce((sum, part) => sum + part.value, 0);
+    if (heat <= 0) return unit;
+    lines.push(`${unit.name} gains ${String(heat)} heat: ${parts.map((part) => `${part.label} ${String(part.value)}${part.cite === undefined ? "" : ` (${part.cite})`}`).join(", ")}.`);
+    return { ...unit, heatBuilt: (unit.heatBuilt ?? 0) + heat };
+  });
+}
+
+/** The end of `ending`'s turn, on the turn's seed, with the rules in force. */
+export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: number, map?: MapFile, rules: PlayRules = NO_RULES): EndPhase {
   let next = seed;
   const lines: string[] = [];
   // 1. The rolls the phase left waiting, for every unit (p. 60).
@@ -127,7 +145,7 @@ export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: numbe
   });
   const sleepers = new Set(settled.filter((unit) => unit.side === ending && unit.unconscious === true).map((unit) => unit.id + String(unit.column) + "," + String(unit.row)));
   // 2. Heat (pp. 158-160).
-  const heated = endOfTurn(settled, ending).map((unit) => {
+  const heated = endOfTurn(rulesHeat(settled, ending, map, rules, lines), ending).map((unit) => {
     if (unit.side !== ending || unit.role !== "mech" || isOut(unit)) return unit;
     const effects = heatEffects(unit, next, map);
     next = effects.seed;

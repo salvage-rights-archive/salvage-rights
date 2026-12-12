@@ -6,21 +6,15 @@ import { RULES_LEVELS } from "./chassis";
 import type { RulesLevel } from "./chassis";
 import type { EditionRules } from "./master-rules";
 import type { Ruleset } from "./rulesets";
+import type { OptionalRule } from "./optional-rules";
 
-export interface AlternativeRule {
+/** An alternative rule is an optional rule (data/optional-rules.ts) a player switches on for one design. `level` is the level a unit needs to use it in an edition whose book does not print it,
+ * and `book` and `page` name the newest earlier book that prints it: the source the choice and the sheet name. */
+export interface AlternativeRule extends OptionalRule {
   /** The key a record saves (`MechRecord.alternativeRules`). */
   id: string;
-  /** The checkbox's words. */
-  label: string;
   /** The short form the record sheet prints. */
   short: string;
-  /** What the rule changes, for the hint beside the checkbox. */
-  note: string;
-  /** The level a unit needs to use it in an edition whose book does not print it. */
-  level: RulesLevel;
-  /** The newest earlier book that prints it, and the printed page: the source the choice and the sheet name. */
-  book: string;
-  page: number;
   /** The books that print it, oldest first, in words. */
   printedIn: string;
   /** The unit families it applies to. */

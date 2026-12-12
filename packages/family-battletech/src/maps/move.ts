@@ -14,8 +14,10 @@
  * walking until it has spent more than its Walking MP, and as running after that.
  *
  * A unit's movement points are its Walking MP (`move`), its Jumping MP (`jump`) and the points it has spent (`spent`).
+ * The rules in force (maps/play-options.ts) may change the points of each mode, the cost of a step and the ground itself.
  */
-import { centreOf, hexAt, neighbours, terrainAt, type HexCoord, type MapFile } from "./format";
+import { centreOf, hexAt, neighbours, type HexCoord, type MapFile } from "./format";
+import { NO_RULES, allowanceWith, groundAt, stepCostWith, type MoveMode, type PlayRules } from "./play-options";
 import { normaliseFacing, unitAt, type BoardUnit, type Facing } from "./units";
 import { engineHits, jumpLeft, legState, legsOf, sinksLost } from "./critical";
 import { engineHeat, heatMovementLoss } from "../data/tw-damage-tables";
@@ -106,11 +108,27 @@ export function stuckProblem(unit: Movable): string | null {
 /** The Jumping MP the unit has now: its jump jets less those hit (p. 127). */
 export const jumpingMP = (unit: BoardUnit): number => (unit.role === "mech" ? jumpLeft(unit) : (unit.jump ?? 0));
 
-/** The movement points a unit may spend this turn: its Jumping MP once it has jumped, its Running MP otherwise. */
-export const allowance = (unit: BoardUnit): number => (stuckProblem(unit) !== null ? 0 : unit.jumped === true ? jumpingMP(unit) : runningMP(unit));
+/** The Jumping MP with the rules in force (low gravity adds to it). */
+export const jumpAllowance = (unit: BoardUnit, rules: PlayRules = NO_RULES): number => {
+  const base = jumpingMP(unit);
+  return base > 0 ? allowanceWith(unit, "jump", base, rules) : 0;
+};
+
+/**
+ * The movement points a unit may spend this turn: its Jumping MP once it has jumped, its Running MP otherwise, each with
+ * the rules in force. A unit that may not run (infantry, a 'Mech without its leg) is read in the mode "walk", so a rule
+ * that adds to running gives it nothing.
+ */
+export function allowance(unit: BoardUnit, rules: PlayRules = NO_RULES): number {
+  if (stuckProblem(unit) !== null) return 0;
+  if (unit.jumped === true) return jumpAllowance(unit, rules);
+  const runs = unit.role !== "infantry" && mayRun(unit);
+  const mode: MoveMode = runs ? "run" : "walk";
+  return allowanceWith(unit, mode, runs ? runningMP(unit) : walkingMP(unit), rules);
+}
 
 /** The movement points a unit has left this turn. */
-export const remaining = (unit: BoardUnit): number => Math.max(0, allowance(unit) - unit.spent);
+export const remaining = (unit: BoardUnit, rules: PlayRules = NO_RULES): number => Math.max(0, allowance(unit, rules) - unit.spent);
 
 /** The way the unit has moved this turn, for the attacker movement modifier (p. 117) and its heat (p. 159). */
 export function moveMode(unit: Pick<BoardUnit, "move" | "role" | "spent"> & Partial<BoardUnit>): "stationary" | "walked" | "ran" | "jumped" {
@@ -141,23 +159,24 @@ export function levelOf(map: MapFile, place: HexCoord): number {
   return (hex?.elevation ?? 0) - (DEPTH[hex?.terrain ?? ""] ?? 0);
 }
 
-/** What one step costs, and whether it may be taken. With `jumping`, the step is part of a jump (p. 53). The sentence says why not. */
-export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardUnit, to: HexCoord, jumping = false): Step {
+/** What one step costs, and whether it may be taken. With `jumping`, the step is part of a jump (p. 53). The rules in force may change the ground and the cost. The sentence says why not. */
+export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardUnit, to: HexCoord, jumping = false, rules: PlayRules = NO_RULES): Step {
   const from = { column: unit.column, row: unit.row };
   if (!neighbours(map, from.column, from.row).some((place) => place.column === to.column && place.row === to.row)) {
     return { ok: false, problem: "A unit moves one hex at a time, to a hex that shares an edge." };
   }
-  const ground = terrainAt(map, to.column, to.row);
-  if (ground === null) return { ok: false, problem: "That hex is off the map." };
+  const held = groundAt(map, to.column, to.row, rules);
+  if (held === null) return { ok: false, problem: "That hex is off the map." };
+  const ground = held.rule;
   if (ground.impassable) return { ok: false, problem: `A unit cannot enter ${ground.label.toLowerCase()}.` };
-  const held = unitAt(units, to.column, to.row);
-  if (held !== undefined) return { ok: false, problem: `Column ${String(to.column)}, row ${String(to.row)} already holds ${held.name}.` };
+  const holder = unitAt(units, to.column, to.row);
+  if (holder !== undefined) return { ok: false, problem: `Column ${String(to.column)}, row ${String(to.row)} already holds ${holder.name}.` };
   const facing = facingBetween(from, to);
 
   if (jumping) {
     const problem = jumpProblem(unit);
     if (problem !== null) return { ok: false, problem };
-    const left = Math.max(0, jumpingMP(unit) - unit.spent);
+    const left = Math.max(0, jumpAllowance(unit, rules) - unit.spent);
     if (left < 1) return { ok: false, problem: `${unit.name} has no Jumping MP left.` };
     if (unit.jumped !== true && levelOf(map, from) - (hexAt(map, from.column, from.row)?.elevation ?? 0) <= -2) {
       return { ok: false, problem: `${unit.name} stands in Depth 2 water, where jump jets cannot fire (p. 53).` };
@@ -177,8 +196,9 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
   if (change > most) {
     return { ok: false, problem: `That hex is ${String(change)} levels away; ${unit.name} may change at most ${String(most)} level${most === 1 ? "" : "s"} a hex (p. 48).` };
   }
-  const cost = Math.max(1, ground.cost) + change + turnSides(unit.facing, facing);
-  const left = remaining(unit);
+  const turned = turnSides(unit.facing, facing);
+  const cost = stepCostWith({ unit, ground, kind: held.kind, climb: change, turned, cost: Math.max(1, ground.cost) + change + turned }, rules);
+  const left = remaining(unit, rules);
   if (cost > left) {
     return { ok: false, problem: `That move costs ${String(cost)} movement points; ${unit.name} has ${String(left)} left.` };
   }
@@ -189,9 +209,9 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
 }
 
 /** The hexes a unit may move to now, with what each one costs. */
-export function legalSteps(map: MapFile, units: readonly BoardUnit[], unit: BoardUnit, jumping = false): { place: HexCoord; cost: number; facing: Facing }[] {
+export function legalSteps(map: MapFile, units: readonly BoardUnit[], unit: BoardUnit, jumping = false, rules: PlayRules = NO_RULES): { place: HexCoord; cost: number; facing: Facing }[] {
   return neighbours(map, unit.column, unit.row).flatMap((place) => {
-    const step = stepCost(map, units, unit, place, jumping);
+    const step = stepCost(map, units, unit, place, jumping, rules);
     return step.ok ? [{ place, cost: step.cost, facing: step.facing }] : [];
   });
 }
@@ -214,12 +234,12 @@ export function moveUnit(units: readonly BoardUnit[], unit: BoardUnit, to: HexCo
 }
 
 /** Why a unit may not turn one hexside now, or null when it may: a turn costs 1 MP (p. 50), free once it has jumped (it lands with any facing, p. 53). */
-export function turnProblem(unit: BoardUnit): string | null {
+export function turnProblem(unit: BoardUnit, rules: PlayRules = NO_RULES): string | null {
   if (unit.role === "infantry") return `${unit.name} has no facing (p. 49).`;
   const stuck = stuckProblem(unit);
   if (stuck !== null) return stuck;
   if (unit.jumped === true) return null;
-  if (remaining(unit) < 1) return `${unit.name} has no movement points left to turn: a facing change costs 1 MP per hexside (p. 50).`;
+  if (remaining(unit, rules) < 1) return `${unit.name} has no movement points left to turn: a facing change costs 1 MP per hexside (p. 50).`;
   return null;
 }
 

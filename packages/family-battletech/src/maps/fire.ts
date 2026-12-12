@@ -16,9 +16,10 @@
  * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line, and so do three
  * hexes of woods (p. 100).
  */
-import { centreOf, terrainAt, type HexCoord, type MapFile } from "./format";
+import { centreOf, type HexCoord, type MapFile } from "./format";
 import { isImmobile, type BoardUnit } from "./units";
-import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
+import { bestWeapon, type BoardWeapon } from "./weapons";
+import { NO_RULES, bracketAt, clusterFor, damageFor, groundAt, reachOf, toHitParts, weaponBarredBy, type PlayRules, type RangeBracket } from "./play-options";
 import { rollDice } from "@salvage-rights/shared";
 import { TW_CLUSTER_PAGE, clusterHits } from "../data/tw-tables";
 import {
@@ -39,6 +40,9 @@ import { pilotGunnery } from "./pilot";
 import { stabilizerHit, strikeVehicle, vehicleFireModifier, vehicleFireProblem, vehicleWeaponWorks } from "./vehicles";
 
 export { armourLeft, isOut } from "./damage";
+
+/** The ground of a hex with the rules in force, or null off the map or with no map. */
+const groundOf = (map: MapFile | undefined, place: HexCoord, rules: PlayRules) => (map === undefined ? null : (groundAt(map, place.column, place.row, rules)?.rule ?? null));
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -70,9 +74,10 @@ const isWoods = (label: string): boolean => /woods/i.test(label);
 
 /**
  * The line of sight between two hexes (p. 99): a building or a cliff on the way stops it, and so do three hexes of light
- * woods (p. 100). Both ends are left out. Our reading: the board's flat line ignores the levels of the ground.
+ * woods (p. 100). Both ends are left out. The rules in force may change the ground. Our reading: the board's flat line
+ * ignores the levels of the ground.
  */
-export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord): LineOfSight {
+export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: PlayRules = NO_RULES): LineOfSight {
   const a = centreOf(from.column, from.row, 1);
   const b = centreOf(to.column, to.row, 1);
   const steps = Math.max(8, Math.round(Math.hypot(b.x - a.x, b.y - a.y) * 6));
@@ -85,8 +90,9 @@ export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord): LineOfS
     if (key === `${String(from.column)},${String(from.row)}` || key === `${String(to.column)},${String(to.row)}`) continue;
     if (seen.has(key)) continue;
     seen.add(key);
-    const ground = terrainAt(map, place.column, place.row);
-    if (ground === null) return { clear: false, blocker: place, why: "The line of sight runs off the map." };
+    const held = groundAt(map, place.column, place.row, rules);
+    if (held === null) return { clear: false, blocker: place, why: "The line of sight runs off the map." };
+    const ground = held.rule;
     if (ground.cover >= 2) {
       return { clear: false, blocker: place, why: `${ground.label} at column ${String(place.column)}, row ${String(place.row)} blocks the line of sight.` };
     }
@@ -119,9 +125,9 @@ export function weaponWorks(unit: BoardUnit, weapon: BoardWeapon): boolean {
   return weapon.location === undefined || unit.locations === undefined || !locationGone(unit, weapon.location);
 }
 
-/** The weapon a shooter would use at this distance against this target, or null when none reaches and covers it. */
-export function weaponAt(unit: BoardUnit, distance: number, target?: HexCoord): BoardWeapon | null {
-  return bestWeapon(unit.weapons ?? [], distance, (weapon) => weaponWorks(unit, weapon) && (target === undefined || weaponCovers(unit, weapon, target)));
+/** The weapon a shooter would use at this distance against this target, or null when none reaches and covers it. The rules in force may lengthen a reach or bar a weapon. */
+export function weaponAt(unit: BoardUnit, distance: number, target?: HexCoord, rules: PlayRules = NO_RULES): BoardWeapon | null {
+  return bestWeapon(unit.weapons ?? [], distance, (weapon) => weaponWorks(unit, weapon) && (target === undefined || weaponCovers(unit, weapon, target)), rules, unit);
 }
 
 /** Why the unit cannot fire at all now, or null (pp. 41, 128, 160, 194-195). */
@@ -132,8 +138,8 @@ export function fireProblem(unit: BoardUnit): string | null {
   return vehicleFireProblem(unit);
 }
 
-/** Why a shot cannot be taken, in a sentence, or null when it can. */
-export function shotProblem(map: MapFile, _units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit): string | null {
+/** Why a shot cannot be taken, in a sentence, or null when it can. The rules in force may lengthen a weapon's reach or bar a weapon. */
+export function shotProblem(map: MapFile, _units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, rules: PlayRules = NO_RULES): string | null {
   if (shooter.side === target.side) return `${target.name} is on your own side.`;
   if (isOut(shooter)) return `${shooter.name} is out of the fight and cannot fire.`;
   if (isOut(target)) return `${target.name} is already out of the fight.`;
@@ -144,21 +150,23 @@ export function shotProblem(map: MapFile, _units: readonly BoardUnit[], shooter:
   if (weapons.length === 0 && (shooter.weapons ?? []).length > 0) return `Every weapon on ${shooter.name} is out of action.`;
   if (weapons.length === 0) return `${shooter.name} carries no weapon the board can read.`;
   const range = hexDistance(shooter, target);
-  if (bestWeapon(weapons, range) === null) {
-    const reach = Math.max(...weapons.map((weapon) => weapon.long));
+  if (bestWeapon(weapons, range, () => true, rules, shooter) === null) {
+    const barred = weapons.map((weapon) => (bracketAt(weapon, range, rules, shooter) === null ? null : weaponBarredBy(weapon, shooter, rules))).find((why) => why !== null);
+    if (barred !== undefined && barred !== null) return barred;
+    const reach = Math.max(...weapons.map((weapon) => reachOf(weapon, rules, shooter)));
     return `${target.name} is ${String(range)} hexes away. The longest weapon on ${shooter.name} reaches ${String(reach)} hexes.`;
   }
-  const seen = lineOfSight(map, shooter, target);
+  const seen = lineOfSight(map, shooter, target, rules);
   if (!seen.clear) return seen.why;
-  if (weaponAt(shooter, range, target) === null) {
+  if (weaponAt(shooter, range, target, rules) === null) {
     return `${target.name} lies outside the firing arc of every weapon on ${shooter.name} that reaches it (pp. 105-106).`;
   }
   return null;
 }
 
 /** The targets a unit may fire at now, so the page can outline them. */
-export function shotsOpen(map: MapFile, units: readonly BoardUnit[], shooter: BoardUnit): BoardUnit[] {
-  return units.filter((unit) => shotProblem(map, units, shooter, unit) === null);
+export function shotsOpen(map: MapFile, units: readonly BoardUnit[], shooter: BoardUnit, rules: PlayRules = NO_RULES): BoardUnit[] {
+  return units.filter((unit) => shotProblem(map, units, shooter, unit, rules) === null);
 }
 
 /** How the shot leaves the target: its armour or troopers left, or that it is out. */
@@ -171,15 +179,34 @@ function endLine(target: BoardUnit, after: BoardUnit): string {
 const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit, heat: number): BoardUnit[] =>
   units.map((unit) => (unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true, heatBuilt: (unit.heatBuilt ?? 0) + heat } : unit));
 
-/** One term of the to-hit number, with its page. */
+/** One term of the to-hit number, with its page: a Total Warfare page number, or a rule's own cite in words. */
 interface Term {
   label: string;
   value: number;
   page: number;
+  cite?: string;
 }
 
-/** The terms of the to-hit number for this weapon at this target, in GATOR order (p. 106). Zero terms are left out but for range. */
-export function toHitTerms(shooter: BoardUnit, target: BoardUnit, weapon: BoardWeapon, range: number, woodsBetween: number, map?: MapFile): { gunnery: number; terms: Term[] } {
+/** Where a term's figure comes from, as the shot's line writes it. */
+const termCite = (term: Term): string => term.cite ?? `p. ${String(term.page)}`;
+
+/** The bracket a shot falls in; a shot past every bracket is read at long range, which the board never fires. */
+const bracketOf = (weapon: BoardWeapon, range: number, rules: PlayRules, shooter: BoardUnit): RangeBracket =>
+  bracketAt(weapon, range, rules, shooter) ?? { id: "long", label: "long", upTo: weapon.long, modifier: TW_RANGE_MODIFIER.long, cite: "p. 118" };
+
+/**
+ * The terms of the to-hit number for this weapon at this target, in GATOR order (p. 106). Zero terms are left out but for
+ * range. The rules in force add their own parts with the other modifiers, and may add range brackets past long range.
+ */
+export function toHitTerms(
+  shooter: BoardUnit,
+  target: BoardUnit,
+  weapon: BoardWeapon,
+  range: number,
+  woodsBetween: number,
+  map?: MapFile,
+  rules: PlayRules = NO_RULES,
+): { gunnery: number; terms: Term[] } {
   const terms: Term[] = [];
   // A: the attacker's movement mode, not its MP or hexes (p. 106); none for infantry. Prone +2, not for a quad (p. 117).
   if (shooter.role !== "infantry") {
@@ -195,7 +222,7 @@ export function toHitTerms(shooter: BoardUnit, target: BoardUnit, weapon: BoardW
   if (target.jumped === true) terms.push({ label: "target jumped", value: TW_TARGET_STATE.jumpedOrAirborne, page: 117 });
   // O: woods between and in the target's hex, partial cover, a prone or immobile target, heat, minimum range.
   if (woodsBetween > 0) terms.push({ label: `${String(woodsBetween)} woods between`, value: woodsBetween * TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
-  const ground = map === undefined ? null : terrainAt(map, target.column, target.row);
+  const ground = groundOf(map, target, rules);
   if (ground !== null && isWoods(ground.label)) terms.push({ label: "woods", value: TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
   const cover = partialCoverOf(ground, target);
   if (cover !== 0) terms.push({ label: "partial cover", value: cover, page: 117 });
@@ -212,9 +239,13 @@ export function toHitTerms(shooter: BoardUnit, target: BoardUnit, weapon: BoardW
   if ((weapon.minimum ?? 0) > 0 && range <= (weapon.minimum ?? 0)) {
     terms.push({ label: `minimum range ${String(weapon.minimum ?? 0)}`, value: minimumRangeModifier(weapon.minimum ?? 0, range), page: 118 });
   }
-  // R: the range band.
-  const band = rangeBand(weapon, range) ?? "long";
-  terms.push({ label: `${band} range`, value: TW_RANGE_MODIFIER[band], page: 118 });
+  // What the rules in force add (recoil in low gravity, for one), each part with its own cite.
+  const bracket = bracketOf(weapon, range, rules, shooter);
+  for (const part of toHitParts({ shooter, target, weapon, bracket, distance: range, targetGround: ground }, rules)) {
+    if (part.value !== 0) terms.push({ label: part.label, value: part.value, page: 0, cite: part.cite ?? "optional rule" });
+  }
+  // R: the range bracket: short, medium or long (p. 118), or one a rule adds past long range.
+  terms.push({ label: `${bracket.label} range`, value: bracket.modifier, page: 118, ...(bracket.cite === "p. 118" ? {} : { cite: bracket.cite }) });
   return { gunnery: pilotGunnery(shooter), terms };
 }
 
@@ -229,13 +260,13 @@ export interface Shot {
 /**
  * Fires the shooter's best weapon that reaches and covers the target. The caller checks `shotProblem` first.
  */
-export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number, map?: MapFile): Shot {
+export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number, map?: MapFile, rules: PlayRules = NO_RULES): Shot {
   const range = hexDistance(shooter, target);
-  const weapon = weaponAt(shooter, range, target);
+  const weapon = weaponAt(shooter, range, target, rules);
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name} in its arc.` };
-  const band = rangeBand(weapon, range) ?? "long";
+  const bracket = bracketOf(weapon, range, rules, shooter);
   const direction = target.vehicle !== undefined ? vehicleAttackDirection(target, shooter) : attackDirection(target, shooter);
-  const where = `${band} range, ${String(range)} hexes, ${arcLabel(direction)}`;
+  const where = `${bracket.label} range, ${String(range)} hexes, ${arcLabel(direction)}`;
   // A rack the table prints no column for stops the shot with a sentence, rather than a guess at the missiles that land.
   if (weapon.missiles !== undefined && weapon.streak !== true && clusterHits(7, weapon.missiles) === null) {
     return {
@@ -245,10 +276,10 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
     };
   }
 
-  const seen = map === undefined ? { clear: true as const, woods: 0 } : lineOfSight(map, shooter, target);
-  const { gunnery, terms } = toHitTerms(shooter, target, weapon, range, seen.clear ? seen.woods : 0, map);
+  const seen = map === undefined ? { clear: true as const, woods: 0 } : lineOfSight(map, shooter, target, rules);
+  const { gunnery, terms } = toHitTerms(shooter, target, weapon, range, seen.clear ? seen.woods : 0, map, rules);
   const number = gunnery + terms.reduce((sum, term) => sum + term.value, 0);
-  const attack = `Gunnery ${String(gunnery)}${terms.map((term) => ` ${term.value < 0 ? "-" : "+"} ${term.label} ${String(Math.abs(term.value))} (p. ${String(term.page)})`).join("")} = ${String(number)}`;
+  const attack = `Gunnery ${String(gunnery)}${terms.map((term) => ` ${term.value < 0 ? "-" : "+"} ${term.label} ${String(Math.abs(term.value))} (${termCite(term)})`).join("")} = ${String(number)}`;
   // Over 12 the shot misses without a roll, and the player may hold it (p. 106). The board holds it.
   if (number > 12) {
     return { units: [...units], seed, line: `${shooter.name} holds its ${weapon.name}: ${attack}, more than 12, so the shot cannot hit (p. 106).` };
@@ -256,6 +287,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const roll = rollDice(seed);
   const landed = number <= 2 || roll.total >= number;
   const heat = weapon.heat ?? 0;
+  const facts = { shooter, target, weapon, bracket, distance: range, targetGround: groundOf(map, target, rules) };
   if (!landed) {
     // A Streak launcher that fails to lock does not fire, and builds no heat (p. 138).
     const built = weapon.streak === true ? 0 : heat;
@@ -266,9 +298,10 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
     };
   }
 
-  // A platoon takes the weapon's whole damage as troopers (pp. 215-217).
+  // A platoon takes the weapon's whole damage as troopers (pp. 215-217). Our reading: a rule's damage change is for
+  // armour, so the platoon table is read as printed.
   if (target.troopers !== undefined) {
-    const ground = map === undefined ? null : terrainAt(map, target.column, target.row);
+    const ground = facts.targetGround;
     const clear = ground === null || (!isWoods(ground.label) && partialCoverOf(ground) === 0 && !/building/i.test(ground.label));
     const hit = hitPlatoon(target, weapon, roll.seed, clear);
     const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? hit.unit : unit));
@@ -282,28 +315,35 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   // The damage: a fresh 2D6 on the Cluster Hits Table for a launcher (p. 116), all missiles for a Streak (p. 138), then
   // its groupings (pp. 303-304), each on its own hit location (p. 120). A single weapon hits one location whole.
   let next = roll.seed;
-  let groups: number[];
+  let points: number;
   let clusterNote = "";
   if (weapon.missiles !== undefined) {
     let hits = weapon.missiles;
     if (weapon.streak !== true) {
       const cluster = rollDice(next);
       next = cluster.seed;
-      hits = clusterHits(cluster.total, weapon.missiles) ?? 0;
-      clusterNote = ` Cluster roll ${String(cluster.total)}: ${String(hits)} of ${String(weapon.missiles)} missiles hit (p. ${String(TW_CLUSTER_PAGE)}).`;
+      // A rule with a table of its own for this salvo (the extreme-range missile table) answers first; the Cluster Hits Table is the plain game's.
+      const own = clusterFor({ ...facts, missiles: weapon.missiles, roll: cluster.total }, rules);
+      hits = own?.hits ?? clusterHits(cluster.total, weapon.missiles) ?? 0;
+      clusterNote = ` Cluster roll ${String(cluster.total)}: ${String(hits)} of ${String(weapon.missiles)} missiles hit (${own?.cite ?? `p. ${String(TW_CLUSTER_PAGE)}`}).`;
     } else {
       clusterNote = ` All ${String(hits)} Streak missiles hit (p. 138).`;
     }
-    // Our reading: a launcher whose grouping is not entered puts each missile on a location of its own.
-    groups = groupings(hits * weapon.damage, weapon.group ?? weapon.damage);
+    points = hits * weapon.damage;
   } else {
-    groups = [weapon.damage];
+    points = weapon.damage;
   }
-  const cover = partialCoverOf(map === undefined ? null : terrainAt(map, target.column, target.row), target) > 0;
+  // A rule may change the damage of the hit; each change says so in the line.
+  const changed = damageFor({ ...facts, points }, rules);
+  const changeNote = changed.notes.map((note) => ` ${note}`).join("");
+  // Our reading: a launcher whose grouping is not entered puts each missile on a location of its own.
+  const groups = changed.points <= 0 ? [] : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
+  const cover = partialCoverOf(facts.targetGround, target) > 0;
   const struck = target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next) : strike(target, groups, direction, next, cover);
   next = struck.seed;
   const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? struck.unit : unit));
   const total = groups.reduce((sum, group) => sum + group, 0);
+  clusterNote += changeNote;
   return {
     units: spentShot(after, shooter, heat),
     seed: next,
