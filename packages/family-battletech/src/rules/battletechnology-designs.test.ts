@@ -139,7 +139,7 @@ describe("the Light Laser, as far as the magazine prints it", () => {
 
 describe("the vehicles", () => {
   const vehicle = (id: string, edition: string): VehicleRecord => magazineDesignOf(id, edition, catalog) as VehicleRecord;
-  const offeredIn = (edition: string): string[] => magazineListFor(edition).filter((design) => design.family === "vehicle").map((design) => design.name);
+  const offeredIn = (edition: string): string[] => magazineListFor(edition).filter((design) => design.family === "vehicle" && VEHICLES.some((spec) => magazineDesignId(spec) === design.id)).map((design) => design.name);
 
   it("offers a vehicle only where the edition builds vehicles, and each from the issue's year", () => {
     expect(VEHICLES.map((spec) => spec.chassis)).toEqual([
@@ -174,7 +174,7 @@ describe("the vehicles", () => {
   it("builds clean except the designs whose print does not add up, whose slips say what is reported", () => {
     const flaggedNames = ["Devastator", "Whirlwind", "Goshawk", "Ki-Rin", "Iroquois", "Wyvern", "Behemoth", "Roo", "Guppy", "Minnow"];
     for (const edition of ["compendium-1990", "rules-of-warfare", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) {
-      for (const design of magazineListFor(edition).filter((one) => one.family === "vehicle")) {
+      for (const design of magazineListFor(edition).filter((one) => one.family === "vehicle" && VEHICLES.some((spec) => magazineDesignId(spec) === one.id))) {
         const found = checkVehicle(vehicle(design.id, edition), catalog).filter((finding) => finding.level !== "note").map((finding) => finding.check);
         const heavy = flaggedNames.some((name) => design.name.includes(name));
         if (!heavy) expect([edition, design.name, found]).toEqual([edition, design.name, []]);

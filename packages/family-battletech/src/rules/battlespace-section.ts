@@ -144,3 +144,13 @@ export const bsArmorFacings = (kind: BsKind): readonly string[] => {
       return [];
   }
 };
+
+/** Whether the section keeps the armor sections of a page of its own (a magazine page prints eight: Command, Cargo and Engine sections) instead of the four facings of the book: it has a key the facings of its kind lack. */
+export function bsHasPrintedSections(bs: Pick<BsSection, "kind" | "armor">): boolean {
+  const standard = bsArmorFacings(bs.kind);
+  return standard.length > 0 && bs.armor !== undefined && Object.keys(bs.armor).some((key) => key !== "Nose" && !standard.includes(key));
+}
+
+/** The armor facings the editor and the checks list for a section: the four of the book for its kind, or the page's own sections in print order where the section keeps them. */
+export const bsPrintedFacings = (bs: Pick<BsSection, "kind" | "armor">): readonly string[] =>
+  bsHasPrintedSections(bs) ? Object.keys(bs.armor ?? {}) : bsArmorFacings(bs.kind);

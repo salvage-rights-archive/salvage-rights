@@ -149,7 +149,7 @@ describe("The BattleTech Compendium (1990)", () => {
     for (const id of AMMO_115) expect([id, listed(id)], id).toEqual([id, { level: "standard", book: BOOK, page: 115 }]);
     for (const [id, page] of [...BESIDE, ...SPECIALS]) expect([id, listed(id)], id).toEqual([id, { level: "standard", book: BOOK, page }]);
     // Every row of the Third Edition's table is this book's too, so nothing of the base is dropped; the one exception is the second cockpit seat of a 1991 magazine, newer than this 1990 book.
-    for (const id of [...(rulesetOf("third-edition").equipment?.keys() ?? [])].filter((one) => one !== "dual-cockpit-seat-is")) expect([id, listed(id) !== undefined], id).toEqual([id, true]);
+    for (const id of [...(rulesetOf("third-edition").equipment?.keys() ?? [])].filter((one) => one !== "dual-cockpit-seat-is" && one !== "dual-combat-cockpit-is")) expect([id, listed(id) !== undefined], id).toEqual([id, true]);
   });
 
   it("offers nothing of the newer books' lists: a later laser, an ATM, a sword, the rounds it never gives", () => {
