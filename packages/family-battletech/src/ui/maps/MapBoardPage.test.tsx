@@ -527,9 +527,12 @@ describe("the Classic map board page", () => {
     fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
 
     // The board rolls the attack from the Total Warfare tables, so the shot lands or misses; the sentence names the terms.
-    expect(
-      within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes, (front|left|right|rear) arc\): Gunnery 4 \+ short range 0 \(p\. 118\) \+ movement 0 \(p\. 117\)( \+ woods 1 \(p\. 117\))?( \+ partial cover 1 \(p\. 117\))? = \d+; rolled \d+/),
-    ).toBeTruthy();
+    // The sentence comes after the dice, so the page is given a moment to draw it.
+    await vi.waitFor(() => {
+      expect(
+        within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes, (front|left|right|rear) arc\): Gunnery 4 \+ short range 0 \(p\. 118\) \+ movement 0 \(p\. 117\)( \+ woods 1 \(p\. 117\))?( \+ partial cover 1 \(p\. 117\))? = \d+; rolled \d+/),
+      ).toBeTruthy();
+    });
     expect(within(container).getByText(/Has fired this turn\. Weapons: Medium Laser \(3\/6\/9\)\./)).toBeTruthy();
     await vi.waitFor(() => {
       expect(table.sent).toHaveLength(1);
