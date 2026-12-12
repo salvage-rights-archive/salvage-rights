@@ -77,6 +77,8 @@ export interface ClassicBoard {
   edition?: string;
   /** The optional rules switched on for this table, with their settings (maps/play-options.ts). Both seats play by them; an option an edition does not offer is kept and read as nothing. */
   options?: PlayOptionSelection;
+  /** The id of the scenario (scenarios/library) the board was set up from, so the other seat can show its card and rebuild its map. */
+  scenario?: string;
 }
 
 interface Blueprint {

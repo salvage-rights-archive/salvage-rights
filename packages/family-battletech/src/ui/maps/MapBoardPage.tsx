@@ -55,6 +55,10 @@ import { openInfantryStorage, type InfantryEntry } from "../infantry/storage";
 import { openFamilyStorage, type SavedEntry } from "../storage";
 import { openVehicleStorage, type VehicleEntry } from "../vehicle/storage";
 import { openBoardStorage, openMapStorage } from "./boardStorage";
+import { SCENARIOS, scenarioById } from "../../scenarios/library";
+import { availabilityIn } from "../../scenarios/editions";
+import { catalogFigures, loadScenario, scenarioMapOf, type HeldUnit, type LoadedScenario } from "../../scenarios/loader";
+import ScenarioCard from "./ScenarioCard";
 
 /** Shown if the list of maps is ever empty, so the page always has a board to draw. */
 const FALLBACK = haldenCrossing();
@@ -75,6 +79,8 @@ interface UnitChoice extends UnitKind {
   mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots">;
   /** What a vehicle's or platoon's record gives the board: armor and structure by location, motive and crew state, troopers. */
   extra?: Pick<BoardUnit, "vehicle" | "locations" | "troopers">;
+  /** A unit a scenario holds off the board: it brings its pilot, damage and side with it. */
+  held?: HeldUnit;
 }
 
 /** A unit's tonnage and kind in words: "75 tons, heavy 'Mech", or "infantry" for a platoon. */
@@ -146,6 +152,15 @@ function damageWords(unit: BoardUnit): string {
   if (unit.shutdown === true) parts.push("shut down");
   return parts.length === 0 ? "" : ` Damage: ${parts.join("; ")}.`;
 }
+
+/** A unit's pilot in a line: the name, the rating word and the skills the scenario printed. */
+const pilotWords = (unit: BoardUnit): string => {
+  const pilot = unit.pilot;
+  if (pilot === undefined) return "";
+  const skills = pilot.piloting !== undefined && pilot.gunnery !== undefined ? `Piloting ${String(pilot.piloting)}, Gunnery ${String(pilot.gunnery)}` : "";
+  const detail = [pilot.rating, skills].filter((part) => part !== undefined && part !== "").join(", ");
+  return `Pilot${pilot.name === undefined ? "" : ` ${pilot.name}`}${detail === "" ? "" : ` (${detail})`}.`;
+};
 
 /** The weapons that make a unit an artillery piece: the four towed pieces, the cannons, the missiles and a battle armor tube. */
 const ARTILLERY = /(^arrow-iv|^thumper|^sniper|^long-tom|^cruise-missile|^mortar|-artillery)/;
@@ -374,7 +389,18 @@ export default function MapBoardPage() {
   const [mapProblem, setMapProblem] = useState<string | null>(null);
   const [picked, setPicked] = useState<HexCoord | null>(null);
 
-  const maps = useMemo(() => [...SAMPLE_MAPS, ...ownMaps], [ownMaps]);
+  /** The maps of the scenarios set up on this page, each kept under its own name. */
+  const [scenarioMaps, setScenarioMaps] = useState<MapFile[]>([]);
+  const [loaded, setLoaded] = useState<LoadedScenario | null>(null);
+  const [pickedScenario, setPickedScenario] = useState("");
+  const [scenarioNote, setScenarioNote] = useState<string | null>(null);
+  /** The held units of the loaded scenario that are on the board now. */
+  const [placedHeld, setPlacedHeld] = useState<string[]>([]);
+  const scenarioSeed = useRef<{ mapName: string; units: BoardUnit[] } | null>(null);
+  const catalogRef = useRef<Catalog | null>(null);
+  const loadedRef = useRef<LoadedScenario | null>(null);
+
+  const maps = useMemo(() => [...SAMPLE_MAPS, ...scenarioMaps, ...ownMaps], [ownMaps, scenarioMaps]);
   const map = maps.find((sample) => sample.name === mapName) ?? FALLBACK;
   const own = ownMaps.some((sample) => sample.name === map.name);
   const hex = picked === null ? null : hexAt(map, picked.column, picked.row);
@@ -415,7 +441,22 @@ export default function MapBoardPage() {
   /** True while a change is kept on this device because the table did not take it. */
   const [unsent, setUnsent] = useState(false);
 
-  const unit = library.find((choice) => choice.key === chosen);
+  /** The loaded scenario's held units still off the board, offered beside the player's own units. */
+  const heldChoices: UnitChoice[] = (loaded?.held ?? [])
+    .filter((one) => !placedHeld.includes(one.key))
+    .map((one) => ({
+      key: `scenario:${one.key}`,
+      name: `${one.unit.name} (${loaded?.scenario.sides[one.side].name ?? "scenario"})`,
+      tons: one.unit.tons,
+      role: one.unit.role,
+      move: one.unit.move,
+      held: one,
+      ...(one.unit.weight === undefined ? {} : { weight: one.unit.weight }),
+      ...(one.unit.body === undefined ? {} : { body: one.unit.body }),
+    }));
+  const choices = [...library, ...heldChoices];
+  const shownScenario = scenarioById(pickedScenario);
+  const unit = choices.find((choice) => choice.key === chosen);
   const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
   const shooter = firing === null ? undefined : unitAt(units, firing.column, firing.row);
   const targets = shooter === undefined ? [] : shotsOpen(map, units, shooter, rules);
@@ -491,6 +532,7 @@ export default function MapBoardPage() {
         loadCatalog().catch(() => null),
       ]);
       if (!live) return;
+      catalogRef.current = catalog;
       const choices = [...mechChoices(mechs, catalog), ...vehicleChoices(vehicles, catalog), ...infantryChoices(platoons, catalog)].sort((a, b) => a.name.localeCompare(b.name));
       setLibrary(choices);
       setLibraryProblem(problems.length === 0 ? null : `We could not read ${problems.join(" or ")} on this device.`);
@@ -527,6 +569,16 @@ export default function MapBoardPage() {
         const storage = await openBoardStorage();
         const read = await storage.load(map);
         if (!live) return;
+        // A scenario just set up on this map replaces whatever board was kept for the name.
+        const seed = scenarioSeed.current;
+        if (seed !== null && seed.mapName === map.name) {
+          scenarioSeed.current = null;
+          setUnits(seed.units);
+          setTurnState(startTurn());
+          setBoardNotice(null);
+          void storage.save(map, { units: seed.units, turn: startTurn() }).catch(() => undefined);
+          return;
+        }
         setUnits(read.units);
         setTurnState(read.turn);
         const kept = readSelection(read.options);
@@ -575,7 +627,7 @@ export default function MapBoardPage() {
     lastAction.current = action;
     const state: ClassicState = {
       ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])),
-      board: { map: mapRef.current.name, units: next, turn, options: optionsRef.current, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
+      board: { map: mapRef.current.name, units: next, turn, options: optionsRef.current, ...(editionRef.current === null ? {} : { edition: editionRef.current }), ...scenarioTag() },
     };
     void sendAction(now.code, now.token, Math.max(now.version, versionRef.current), { seat: now.seat, ...action }, state)
       .then((result) => {
@@ -592,6 +644,12 @@ export default function MapBoardPage() {
       .catch(() => {
         markUnsent("We could not reach the shared table.");
       });
+  };
+
+  /** The scenario id a board carries to the shared table: only while the board is on that scenario's own map. */
+  const scenarioTag = (): { scenario?: string } => {
+    const now = loadedRef.current;
+    return now !== null && now.map.name === mapRef.current.name ? { scenario: now.scenario.id } : {};
   };
 
   const chooseMap = (name: string): void => {
@@ -629,12 +687,47 @@ export default function MapBoardPage() {
     setMapProblem(`Took ${map.name} off this device.`);
   };
 
+  /** Loads a scenario: its map is added and chosen, its placed units seed the board and its held units are offered to place. */
+  const setUpScenario = (id: string): void => {
+    const scenario = scenarioById(id);
+    if (scenario === undefined) return;
+    const catalog = catalogRef.current;
+    if (catalog === null) {
+      setScenarioNote("The equipment table is not ready, so the units cannot be read. Try again in a moment.");
+      return;
+    }
+    const result = loadScenario(scenario, { edition, figures: catalogFigures(catalog) });
+    loadedRef.current = result;
+    setLoaded(result);
+    setPlacedHeld([]);
+    setScenarioMaps((now) => [...now.filter((one) => one.name !== result.map.name), result.map]);
+    scenarioSeed.current = { mapName: result.map.name, units: result.units };
+    chooseMap(result.map.name);
+    setScenarioNote(
+      `Set up ${scenario.name}: ${String(result.units.length)} units on the board, ${String(result.held.length)} held for you to place from the unit list${
+        result.unresolved.length === 0 ? "" : `, and ${String(result.unresolved.length)} not in the app yet (listed on the card, not placed)`
+      }.`,
+    );
+  };
+
+  /** The map of a scenario a table names, added to this page so a seat that did not set it up can follow. */
+  const adoptScenarioMap = (id: string | undefined, name: string): MapFile | undefined => {
+    const have = mapsRef.current.find((sample) => sample.name === name);
+    if (have !== undefined || id === undefined) return have;
+    const scenario = scenarioById(id);
+    if (scenario === undefined) return undefined;
+    const made = scenarioMapOf(scenario);
+    setScenarioMaps((now) => [...now.filter((one) => one.name !== made.name), made]);
+    setPickedScenario(id);
+    return made;
+  };
+
   /** Starts a shared table with this board on it. */
   const startRoom = async (): Promise<void> => {
     const name = roomName.trim() === "" ? "Player 1" : roomName.trim();
     const state: ClassicState = {
       ...classicTable.create([name, "Player 2"]),
-      board: { map: map.name, units, turn: turnRef.current, options, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
+      board: { map: map.name, units, turn: turnRef.current, options, ...(editionRef.current === null ? {} : { edition: editionRef.current }), ...scenarioTag() },
     };
     const result = await createRoom("classic", name, state);
     if (!result.ok) {
@@ -671,7 +764,7 @@ export default function MapBoardPage() {
     const board = (result.value.state as ClassicState).board;
     agreedBoard.current = boardKey(board);
     if (board !== undefined) {
-      const known = maps.find((sample) => sample.name === board.map);
+      const known = adoptScenarioMap(board.scenario, board.map);
       if (known !== undefined) setMapName(known.name);
       setUnits(board.units);
       if (board.turn !== undefined) {
@@ -730,6 +823,7 @@ export default function MapBoardPage() {
               turn: turnRef.current,
               options: optionsRef.current,
               ...(editionRef.current === null ? {} : { edition: editionRef.current }),
+              ...scenarioTag(),
             },
           };
           const again = await sendAction(roomCode, roomToken, snapshot.version, { seat: roomSeat, ...waiting }, state);
@@ -761,7 +855,7 @@ export default function MapBoardPage() {
       const sameBoard = board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current);
       const sameTurn = JSON.stringify(turn) === JSON.stringify(turnRef.current);
       if (sameBoard && sameTurn && sameSelection(sentOptions, optionsRef.current)) return;
-      const known = mapsRef.current.find((sample) => sample.name === board.map);
+      const known = adoptScenarioMap(board.scenario, board.map);
       if (known !== undefined) setMapName(known.name);
       setUnits(board.units);
       unitsRef.current = board.units;
@@ -923,6 +1017,13 @@ export default function MapBoardPage() {
       }
       setBoardProblem(null);
       setBoardNotice(null);
+      if (unit.held !== undefined) {
+        const one = unit.held;
+        setPlacedHeld((now) => [...now, one.key]);
+        setChosen("");
+        keep(addUnit(units, { ...one.unit, column: place.column, row: place.row, facing }), { id: "place", target: `${String(place.column)},${String(place.row)}` });
+        return;
+      }
       keep(
         addUnit(units, {
           id: unit.key,
@@ -1075,6 +1176,46 @@ export default function MapBoardPage() {
         weapon reaches, or load a map file of your own. A turn belongs to one side, and the initiative decides who acts.
       </p>
 
+      <section className="bt-section" aria-labelledby="scenario-choose">
+        <h2 id="scenario-choose">Scenarios</h2>
+        <p className="bt-hint">
+          A scenario sets up a map and forces from a printed page. Pick one to read its card, then set it up: its map is added
+          below, its units that start on the board are placed, and the rest wait in the unit list for you to place.
+        </p>
+        <p>
+          <label htmlFor="scenario-name">Scenario</label>{" "}
+          <select
+            id="scenario-name"
+            value={pickedScenario}
+            onChange={(event) => {
+              setPickedScenario(event.target.value);
+              setScenarioNote(null);
+            }}
+          >
+            <option value="">None chosen</option>
+            {SCENARIOS.filter((one) => edition === null || availabilityIn(one, edition) !== "not-offered" || one.id === pickedScenario).map((one) => (
+              <option key={one.id} value={one.id}>
+                {`${one.name} (${one.source.book}, ${String(one.source.year)})`}
+              </option>
+            ))}
+          </select>{" "}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            disabled={pickedScenario === ""}
+            onClick={() => {
+              setUpScenario(pickedScenario);
+            }}
+          >
+            Set up this scenario
+          </button>
+        </p>
+        <p role="status">{scenarioNote ?? ""}</p>
+        {shownScenario !== undefined && (
+          <ScenarioCard scenario={shownScenario} edition={edition} {...(loaded !== null && loaded.scenario.id === shownScenario.id ? { unresolvedKeys: loaded.unresolved.map((one) => one.key) } : {})} />
+        )}
+      </section>
+
       <section className="bt-section" aria-labelledby="map-choose">
         <h2 id="map-choose">The map</h2>
         <p>
@@ -1188,12 +1329,14 @@ export default function MapBoardPage() {
             value={chosen}
             onChange={(event) => {
               setChosen(event.target.value);
+              const heldOne = heldChoices.find((choice) => choice.key === event.target.value)?.held;
+              if (heldOne !== undefined && ownSide === null) setSide(heldOne.side);
               setBoardProblem(null);
               setMoving(null);
             }}
           >
             <option value="">No unit: read the ground only</option>
-            {library.map((choice) => (
+            {choices.map((choice) => (
               <option key={choice.key} value={choice.key}>
                 {`${choice.name} (${describe(choice)})`}
               </option>
@@ -1259,6 +1402,8 @@ export default function MapBoardPage() {
                   <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}${held.twist === undefined || held.twist === 0 ? "" : `, torso twisted ${held.twist === 1 ? "right" : "left"}`}${held.prone === true ? ", prone" : ""}, movement ${String(remaining(held, rules))} left (${movementWords(held, rules)})${held.role === "mech" ? `, heat ${String(held.heat ?? 0)}` : ""}.`}</span>{" "}
                   <span className="bt-hint">{`${armourWords(held)}${damageWords(held)}${isOut(held) ? " Out of the fight." : ""}`}</span>{" "}
                   <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
+                  {held.pilot !== undefined && <span className="bt-hint">{pilotWords(held)}</span>}{" "}
+                  {held.note !== undefined && <span className="bt-hint">{`Scenario start: ${held.note}`}</span>}{" "}
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
                   {mine && (
                   <>

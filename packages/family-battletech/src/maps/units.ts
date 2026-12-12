@@ -75,7 +75,9 @@ export interface BoardUnit {
    */
   twist?: -1 | 0 | 1;
   /** The pilot in the seat. A board with none reads a regular pilot: Gunnery 4, Piloting 5. */
-  pilot?: { gunnery: number; piloting: number };
+  pilot?: BoardPilot;
+  /** A word the table wants beside the unit: what a scenario says about its start ("right-arm heavy laser inoperative"). */
+  note?: string;
   /** True when the unit is on the ground: it cannot twist (p. 106), and a shot at it or by it changes (p. 117). */
   prone?: boolean;
   /** The hexside a vehicle's turret points at, 0 to 5. A turret fires along its own facing (p. 106). */
@@ -166,6 +168,17 @@ export interface LocationState {
   armor: number;
   rear?: number;
   structure: number;
+}
+
+/**
+ * A pilot: a name, then the two skills or the rating word a scenario's page gives instead (one is never worked out from
+ * the other). A missing skill reads as a regular pilot's (maps/pilot.ts).
+ */
+export interface BoardPilot {
+  name?: string;
+  piloting?: number;
+  gunnery?: number;
+  rating?: "green" | "regular" | "veteran" | "elite";
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -401,6 +414,21 @@ function readSlot(value: Record<string, unknown>): CritSlot {
   };
 }
 
+/** A pilot as a saved board or a scenario carries one, or null when it names neither the skills nor a rating. */
+function readPilot(value: unknown): BoardPilot | null {
+  if (!isObject(value)) return null;
+  const { name, piloting, gunnery, rating } = value;
+  const skill = (one: unknown): one is number => typeof one === "number" && Number.isInteger(one) && one >= 0 && one <= 12;
+  const pilot: BoardPilot = {};
+  if (typeof name === "string" && name.trim() !== "") pilot.name = name.trim();
+  if (skill(piloting) && skill(gunnery)) {
+    pilot.piloting = piloting;
+    pilot.gunnery = gunnery;
+  }
+  if (rating === "green" || rating === "regular" || rating === "veteran" || rating === "elite") pilot.rating = rating;
+  return pilot.piloting === undefined && pilot.rating === undefined ? null : pilot;
+}
+
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
   const { id, name, tons, side, column, row, facing, role, weight, body, move, spent, armour, damage, weapons, fired } = value;
@@ -516,10 +544,9 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
       unit.troopers = { left: Math.min(left, full), full, divisor: divisor !== undefined && divisor > 0 ? divisor : 1, mechanized: t.mechanized === true };
     }
   }
-  const pilot = value.pilot;
-  if (isObject(pilot) && typeof pilot.gunnery === "number" && typeof pilot.piloting === "number") {
-    unit.pilot = { gunnery: pilot.gunnery, piloting: pilot.piloting };
-  }
+  const pilot = readPilot(value.pilot);
+  if (pilot !== null) unit.pilot = pilot;
+  if (typeof value.note === "string" && value.note.trim() !== "") unit.note = value.note.trim();
   return unit;
 }
 
