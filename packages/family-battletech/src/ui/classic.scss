@@ -109,6 +109,25 @@ a.bt-button {
   }
 }
 
+// The kind-of-unit switch at the top of the Classic home and its Mordel import: a wrapping row of 44 px links.
+.bt-typenav {
+  margin: 0 0 var(--sr-space-4);
+
+  &__label {
+    margin: 0 0 var(--sr-space-1);
+    font-weight: 600;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sr-space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
 .bt-back {
   display: inline-flex;
   align-items: center;

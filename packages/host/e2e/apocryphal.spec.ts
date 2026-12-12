@@ -8,7 +8,7 @@ import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
 const HOME = `${DEV}${CLASSIC}/home`;
 
 async function build(page: Page, name: string, type: string, techBase?: "clan") {
-  await page.goto(HOME);
+  await page.goto(type === "Tracked" ? `${HOME}?type=vehicle` : HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("total-warfare");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
@@ -16,7 +16,7 @@ async function build(page: Page, name: string, type: string, techBase?: "clan") 
   if (techBase) await form.getByLabel("Tech base").selectOption(techBase);
   if (type === "BattleMech") await form.getByLabel("Tonnage").selectOption("50");
   else {
-    await form.getByLabel("Type", { exact: true }).selectOption({ label: type });
+    await form.getByLabel("Kind", { exact: true }).selectOption({ label: type });
     await form.getByLabel("Tonnage").fill("50");
   }
   await form.getByRole("button", { name: "Start building" }).click();

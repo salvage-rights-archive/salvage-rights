@@ -12,12 +12,12 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 
 /** Builds a bare Standard-level tracked vehicle from the Classic home and returns the editor's path. */
 async function startVehicle(page: Page, name: string): Promise<string> {
-  await page.goto(`${DEV}${CLASSIC}/home`);
-  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
+  await expectPage(page.getByLabel("Import a vehicle file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3060");
-  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:tracked");
+  await form.getByLabel("Kind", { exact: true }).selectOption("tracked");
   await form.getByLabel("Tonnage").fill("40");
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
@@ -57,7 +57,7 @@ test("build a tracked vehicle at 320 px, give it armor and a weapon, save it and
   await page.getByRole("link", { name: "Record sheet" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Scan Tank record sheet" })).toBeVisible();
   await expect(page.getByRole("img", { name: "Scan Tank record sheet" })).toBeVisible();
-  await page.goto(`${DEV}${CLASSIC}/home`);
+  await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   await expectPage(page.getByRole("link", { name: "Open Scan Tank" })).toBeVisible();
 });
 
@@ -136,11 +136,11 @@ test("vehicular stealth and modular armor on a vehicle: offered from the year an
 
 test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compared, printed, exported, deleted and imported back", async ({ page }, testInfo) => {
   test.setTimeout(240_000);
-  await page.goto(`${DEV}${CLASSIC}/home`);
-  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
+  await expectPage(page.getByLabel("Import a vehicle file")).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Hephaestus");
-  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:hover");
+  await form.getByLabel("Kind", { exact: true }).selectOption("hover");
   await form.getByLabel("Tech base").selectOption("clan");
   await form.getByLabel("Year").fill("3060");
   await form.getByLabel("Tonnage").fill("30");
@@ -193,7 +193,7 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   await page.goto(page.url().replace(/&c=[^&]+/, "&c=base"));
   await expect(page.getByRole("heading", { level: 1, name: "Hephaestus Base record sheet" })).toBeVisible();
   // Reload: the chassis is still listed on the Classic home, with its configurations.
-  await page.goto(`${DEV}${CLASSIC}/home`);
+  await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   await expectPage(page.getByRole("link", { name: "Open Hephaestus" })).toBeVisible();
   await page.getByRole("button", { name: "Configurations of Hephaestus" }).click();
   await expect(page.getByRole("link", { name: "Open Hephaestus Prime" })).toBeVisible();
@@ -206,7 +206,7 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   expect(download.suggestedFilename()).toMatch(/\.vehicle-omni\.json$/);
   const exported = testInfo.outputPath(download.suggestedFilename());
   await download.saveAs(exported);
-  await page.goto(`${DEV}${CLASSIC}/home`);
+  await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   await expectPage(page.getByLabel("Import a vehicle file")).toBeEnabled();
   await page.getByRole("button", { name: "Delete Hephaestus" }).click();
   await page.getByRole("group", { name: "Confirm delete" }).getByRole("button", { name: "Delete" }).click();

@@ -43,7 +43,7 @@ test("dev edition has no axe violations in either theme", async ({ page }) => {
   test.setTimeout(150_000);
   const editorPath = await importForScan(page);
   const sheetPath = editorPath.replace("/editor", "/sheet");
-  await expectNoViolations(page, DEV, ["/", "/about", "/settings", `${CLASSIC}/home`, `${CLASSIC}/import`, editorPath, sheetPath]);
+  await expectNoViolations(page, DEV, ["/", "/about", "/settings", `${CLASSIC}/home`, `${CLASSIC}/home?type=vehicle`, `${CLASSIC}/home?type=infantry`, `${CLASSIC}/home?type=building`, `${CLASSIC}/import`, `${CLASSIC}/import?type=vehicle`, `${CLASSIC}/import?type=battle-armor`, editorPath, sheetPath]);
 });
 
 
@@ -107,10 +107,10 @@ test("an OmniMech editor, base and comparison have no axe violations in either t
 
 test("an OmniVehicle editor, base, comparison and sheet have no axe violations in either theme", async ({ page }) => {
   test.setTimeout(120_000);
-  await page.goto(`${DEV}${CLASSIC}/home`);
+  await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Hephaestus");
-  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:hover");
+  await form.getByLabel("Kind", { exact: true }).selectOption("hover");
   await form.getByLabel("Year").fill("3060");
   await form.getByLabel(/^Omni/).check();
   await form.getByRole("button", { name: "Start building" }).click();

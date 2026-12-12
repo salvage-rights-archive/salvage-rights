@@ -12,12 +12,11 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 
 /** Builds a bare Standard-level Support Vehicle of the motive type from the Classic home and returns the editor's path. */
 async function startSv(page: Page, name: string, motive: string, tons: string): Promise<string> {
-  await page.goto(`${DEV}${CLASSIC}/home`);
-  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await page.goto(`${DEV}${CLASSIC}/home?type=support-vehicle`);
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3060");
-  await form.getByLabel("Type", { exact: true }).selectOption(`supportvehicle:${motive}`);
+  await form.getByLabel("Kind", { exact: true }).selectOption(motive);
   await form.getByLabel("Tonnage").fill(tons);
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
@@ -59,7 +58,7 @@ test("build a wheeled Support Vehicle at 320 px: chassis, engine, fuel, armor, a
   await page.getByRole("link", { name: "Record sheet" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Scan Hauler record sheet" })).toBeVisible();
   await expect(page.getByRole("img", { name: "Scan Hauler record sheet" })).toBeVisible();
-  await page.goto(`${DEV}${CLASSIC}/home`);
+  await page.goto(`${DEV}${CLASSIC}/home?type=support-vehicle`);
   await expectPage(page.getByRole("link", { name: "Open Scan Hauler" })).toBeVisible();
 });
 

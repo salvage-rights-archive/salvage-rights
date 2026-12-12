@@ -51,7 +51,7 @@ const byId = async (id: string) =>
 const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
 
 async function pickEdition(user: ReturnType<typeof userEvent.setup>, id = MR) {
-  render(<MemoryRouter><HomePage /></MemoryRouter>);
+  render(<MemoryRouter initialEntries={["/?type=vehicle"]}><HomePage /></MemoryRouter>);
   await user.selectOptions(await screen.findByLabelText("Edition"), id);
   return screen.findByRole("form", { name: "Build a new one" });
 }
@@ -60,8 +60,7 @@ describe("the new-unit form under the edition", () => {
   it("lists the book's seven vehicle types under Vehicles, no WiGE, and asks the edition's rules level but no year or era", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
-    const group = within(form).getByRole("group", { name: "Vehicles (opens the vehicle editor)" });
-    expect([...group.querySelectorAll("option")].map((o) => o.textContent)).toEqual(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
+    expect(optionTexts(within(form).getByLabelText("Kind"))).toEqual(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
     for (const label of ["Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
     expect(within(form).getByLabelText("Rules level")).toBeTruthy();
   });
@@ -69,7 +68,7 @@ describe("the new-unit form under the edition", () => {
   it("says where the book builds the type, not TechManual", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
-    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
+    const type = within(form).getByLabelText<HTMLSelectElement>("Kind");
     await user.selectOptions(type, "Hover");
     const note = document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
     expect(note).toContain(`${BOOK}, p. 127`);
@@ -82,7 +81,7 @@ describe("the new-unit form under the edition", () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     await user.type(within(form).getByLabelText("Name"), "Digger");
-    await user.selectOptions(within(form).getByLabelText("Type"), "Tracked");
+    await user.selectOptions(within(form).getByLabelText("Kind"), "Tracked");
     await user.selectOptions(within(form).getByLabelText("Tech base"), "clan");
     await user.click(within(form).getByRole("button", { name: "Start building" }));
     await waitFor(async () => {
@@ -96,7 +95,7 @@ describe("the new-unit form under the edition", () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     await user.type(within(form).getByLabelText("Name"), "Pod");
-    await user.selectOptions(within(form).getByLabelText("Type"), "Hover");
+    await user.selectOptions(within(form).getByLabelText("Kind"), "Hover");
     await user.click(within(form).getByLabelText(/^Omni/));
     await user.click(within(form).getByRole("button", { name: "Start building" }));
     await waitFor(async () => {
@@ -107,17 +106,17 @@ describe("the new-unit form under the edition", () => {
 
   it("is still offered after a reload from the stored edition", async () => {
     await (await openFamilyStorage()).setEdition(MR);
-    render(<MemoryRouter><HomePage /></MemoryRouter>);
+    render(<MemoryRouter initialEntries={["/?type=vehicle"]}><HomePage /></MemoryRouter>);
     const form = await screen.findByRole("form", { name: "Build a new one" });
     await waitFor(() => expect(within(form).queryByLabelText("Year")).toBeNull());
-    expect(optionTexts(within(form).getByLabelText("Type"))).toContain("Tracked");
-    expect(optionTexts(within(form).getByLabelText("Type"))).not.toContain("Wing-in-Ground Effect (WiGE)");
+    expect(optionTexts(within(form).getByLabelText("Kind"))).toContain("Tracked");
+    expect(optionTexts(within(form).getByLabelText("Kind"))).not.toContain("Wing-in-Ground Effect (WiGE)");
   });
 
   it("keeps the current editions as they were: the WiGE is there and the note names TechManual", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user, TW);
-    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
+    const type = within(form).getByLabelText<HTMLSelectElement>("Kind");
     expect(optionTexts(type).some((t) => t.startsWith("Wing-in-Ground"))).toBe(true);
     await user.selectOptions(type, "Hover");
     expect(document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent).toContain("built under TechManual");

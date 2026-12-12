@@ -49,9 +49,9 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-function renderHome() {
+function renderHome(search = "") {
   render(
-    <MemoryRouter>
+    <MemoryRouter initialEntries={[`/${search}`]}>
       <HomePage />
     </MemoryRouter>,
   );
@@ -75,7 +75,7 @@ describe("Classic BattleTech home", () => {
     expect(screen.getByText(/^Play: Total Warfare \(Catalyst Game Labs\), corrected eleventh printing\. Construction: TechManual \(Catalyst Game Labs\),/)).toBeTruthy();
     expect(screen.getByText(/^The two current editions build from the TechManual;/)).toBeTruthy();
     expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
-    expect(screen.getByRole("link", { name: "Import from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
+    expect(screen.getByRole("link", { name: "Search and import 'Mechs from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
     expect(await rawEdition()).toBeUndefined();
           expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules, Revised",         "Master Rules (1998)", "BattleTech (Fourth Edition)", "Rules of Warfare (1995)", "BattleTech (Third Edition)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare", "BattleTech (Second Edition)", "Battledroids"]);
     await user.selectOptions(select, "bcr-tm");
@@ -195,10 +195,11 @@ describe("Classic BattleTech home", () => {
     const config = within(form).getByLabelText<HTMLSelectElement>("Configuration");
     const texts = (select: HTMLSelectElement) => [...select.options].map((o) => o.text);
     expect([type.value, config.value]).toEqual(["mech", "biped"]); // a new unit starts as a BattleMech biped
-    // The vehicles, the aerospace units, the ProtoMech, the battle armor and the infantry come after the Mechs, in the order the select shows them, and go (with the level they need) when the rules level is below Standard.
-    expect(texts(type)).toEqual(["BattleMech", "IndustrialMech", "OmniMech", "Tracked", "Wheeled", "Hover", "Wing-in-Ground Effect (WiGE)", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "Support vehicle: Airship", "Support vehicle: Fixed-wing", "Support vehicle: Hover", "Support vehicle: Naval", "Support vehicle: Tracked", "Support vehicle: VTOL", "Support vehicle: Wheeled", "Support vehicle: Wing-in-Ground-Effect (WiGE)", "Aerospace fighter", "Conventional fighter", "Small craft", "DropShip", "ProtoMech", "Battle armor", "Conventional infantry"]);
+    // Only the 'Mech types are here: the other kinds of unit are each on a page of their own.
+    expect(texts(type)).toEqual(["BattleMech", "IndustrialMech", "OmniMech"]);
+    expect(within(form).queryByLabelText("Kind")).toBeNull();
     await user.selectOptions(within(form).getByLabelText("Rules level"), "introductory");
-    expect(texts(type)).toEqual(["BattleMech"]); // vehicles begin at Standard: the BattleTech Master Rules, Revised Edition p. 6 puts Level One at BattleMechs only, and Total Warfare p. 9 names a game without vehicles as the introductory one
+    expect(texts(type)).toEqual(["BattleMech"]); // the other 'Mech types begin at Standard: the BattleTech Master Rules, Revised Edition p. 6 puts Level One at BattleMechs only
     await user.selectOptions(within(form).getByLabelText("Rules level"), "experimental");
     expect(texts(config)).toEqual(["Biped", "Quad", "Tripod", "Land-Air 'Mech", "Bimodal Land-Air 'Mech"]);
     await user.selectOptions(config, "tripod");
@@ -216,6 +217,28 @@ describe("Classic BattleTech home", () => {
       const [entry] = await (await openFamilyStorage()).list();
       expect(entry?.record).toMatchObject({ unitType: "industrialmech", tons: 10, configuration: "biped", chassis: { structure: "industrial", cockpit: "industrial" } });
     });
+  });
+
+  it("shows one kind of unit at a time: a vehicle page has the vehicle form and import and nothing of 'Mechs, buildings or infantry", async () => {
+    renderHome("?type=vehicle");
+    const form = await screen.findByRole("form", { name: "Build a new one" });
+    expect(within(form).getByLabelText("Kind")).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 2, name: "Add a combat vehicle" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 2, name: "Import combat vehicles" })).toBeTruthy();
+    for (const gone of [/Your 'Mechs/, /Gun emplacements and buildings/, /Your infantry platoons/, /Your battle armor/, /Your ProtoMechs/, /Your Support Vehicles/, /Add a 'Mech/]) expect(screen.queryByRole("heading", { name: gone }), String(gone)).toBeNull();
+    expect(screen.queryByLabelText("Import a file", { exact: true })).toBeNull();
+    // The one switch lists every kind, marks the one on show, and each is a link.
+    const nav = screen.getByRole("navigation", { name: "Kind of unit" });
+    expect(within(nav).getAllByRole("link")).toHaveLength(8);
+    expect(within(nav).getByRole("link", { name: "Combat vehicles" }).getAttribute("aria-current")).toBe("page");
+    expect(within(nav).getByRole("link", { name: "Buildings" }).getAttribute("href")).toBe("/battletech/classic/home?type=building");
+    expect(screen.getByRole("link", { name: "Search and import combat vehicles from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import?type=vehicle");
+  });
+
+  it("offers no Mordel search for a kind mordel.net does not serve", async () => {
+    renderHome("?type=battle-armor");
+    expect(await screen.findByText(/mordel\.net serves no battle armor; import a MegaMekLab file below\./)).toBeTruthy();
+    expect(screen.queryByRole("link", { name: /from Mordel/ })).toBeNull();
   });
 
   it("offers superheavy weights and the Primitive types only where the level and year allow, and builds a Primitive BattleMech and a superheavy 'Mech", async () => {
@@ -243,10 +266,10 @@ describe("Classic BattleTech home", () => {
 
   it("offers the aerospace units in the new-unit list and builds one in the AeroTech editor's store, with a link to the AeroTech home", async () => {
     const user = userEvent.setup();
-    renderHome();
+    renderHome("?type=aero");
     const form = await screen.findByRole("form", { name: "Build a new one" });
-    expect(screen.getByRole("link", { name: "Go to the AeroTech home" }).getAttribute("href")).toBe(AERO_HOME);
-    await user.selectOptions(within(form).getByLabelText("Type"), "aero:conventional-fighter");
+    expect(screen.getByRole("link", { name: /AeroTech home/ }).getAttribute("href")).toBe(AERO_HOME);
+    await user.selectOptions(within(form).getByLabelText("Kind"), "conventional-fighter");
     // A fighter has no configuration or walking speed; it has a tonnage and a Safe Thrust.
     expect(within(form).queryByLabelText("Configuration")).toBeNull();
     expect(within(form).queryByLabelText("Walking MP")).toBeNull();
@@ -591,12 +614,11 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
   };
   const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
 
-  it("offers only the BattleMech, the OmniMech, the seven vehicle types, the ProtoMech, battle armor and infantry, Inner Sphere and Clan, weights 20 to 100, the edition's own levels, and no year or era", async () => {
+  it("offers only the BattleMech and the OmniMech, Inner Sphere and Clan, weights 20 to 100, the edition's own levels, and no year or era", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     const type = within(form).getByLabelText<HTMLSelectElement>("Type");
-    expect(optionTexts(type)).toEqual(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "ProtoMech", "Battle armor", "Conventional infantry"]);
-    expect(type.querySelectorAll("optgroup")).toHaveLength(4); // the vehicles, the ProtoMech, battle armor and infantry, each in a group of its own
+    expect(optionTexts(type)).toEqual(["BattleMech", "OmniMech"]);
     expect(optionTexts(within(form).getByLabelText("Tech base"))).toEqual(["Inner Sphere", "Clan"]);
     const tons = optionTexts(within(form).getByLabelText("Tonnage"));
     expect([tons[0], tons.at(-1), tons.length]).toEqual(["20 tons", "100 tons", 17]);
@@ -607,7 +629,22 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
     // The current editions keep every one of them.
     await user.selectOptions(screen.getByLabelText("Edition"), "total-warfare");
     for (const label of ["Rules level", "Year", "Era"]) expect(within(form).getByLabelText(label), label).toBeTruthy();
-    expect(within(form).getByLabelText("Type").querySelectorAll("optgroup").length).toBeGreaterThan(0);
+  });
+
+  it("offers the seven vehicle types on the vehicle page, and the ProtoMech, battle armor and infantry forms on theirs", async () => {
+    const user = userEvent.setup();
+    renderHome("?type=vehicle");
+    await user.selectOptions(await screen.findByLabelText("Edition"), "master-rules-revised");
+    const vehicles = await screen.findByRole("form", { name: "Build a new one" });
+    expect(optionTexts(within(vehicles).getByLabelText("Kind"))).toEqual(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
+    expect(within(vehicles).queryByLabelText("Type")).toBeNull();
+    cleanup();
+    for (const type of ["protomech", "battle-armor", "infantry"]) {
+      renderHome(`?type=${type}`);
+      await user.selectOptions(await screen.findByLabelText("Edition"), "master-rules-revised");
+      expect(await screen.findByRole("form", { name: "Build a new one" }), type).toBeTruthy();
+      cleanup();
+    }
   });
 
   it("cites the book under Type, not TechManual: construction p. 115 for a BattleMech and p. 129 for an OmniMech", async () => {
