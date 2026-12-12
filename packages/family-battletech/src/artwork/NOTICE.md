@@ -2,9 +2,10 @@
 
 The files here are not covered by the GPL license of this package. Each has its own terms.
 
-Every picture is shown in the app with a label saying it is AI-generated. We will replace each one as soon as someone
-gives us artwork made by a person that we can legally use. To offer a piece, start a thread in Discussions on the
-GitHub repository, or open an issue there.
+Every picture is listed on the Images page in the app (About, then Images) with where it appears, its tool and its
+prompt, and its alt text says it was generated. The list is `images.ts` in this folder, one entry per file, and a test
+checks that no file is missing from it. If you make artwork and can let us use it legally, we would be glad to show it
+and credit you: start a thread in Discussions on the GitHub repository, or open an issue there.
 
 The game pictures below were made with DeviantArt DreamUp, except Nova Combat's and MechWarrior RPG's, which say their own tools. Each entry reads: "Made by the Salvage Rights team with an
 AI image tool (DeviantArt DreamUp) on or before 2026-11-25, cropped and resized." The prompt is given as DeviantArt
@@ -94,13 +95,13 @@ picture and shares its prompt.
 ## empty-bay.jpg
 
 - Made by the Salvage Rights team with an AI image tool (Nano Banana 2) on 2026-11-24, and resized. It is shown on
-  the Classic BattleTech page when no 'Mech is saved, with a label saying it is AI-generated.
-- Prompt: not recorded yet.
+  the Classic BattleTech page when no 'Mech is saved.
+- Prompt: not recorded.
 
 ## aces-empty-quartermaster.jpg
 
 - Made by the Salvage Rights team with an AI image tool (creen.ai) on 2026-11-26, and resized. It is shown on the
-  Aces home while no Aces card and no campaign is saved, with a label saying it is AI-generated. creen.ai's terms of
+  Aces home while no Aces card and no campaign is saved. creen.ai's terms of
   service (effective 2025-10-11) say the user keeps ownership of what they generate, and ask for no attribution.
 - Prompt: "Classic 1980s sci-fi painted book cover art, retro-futuristic military logistics and salvage depot scene..."
   (cut off here; the prompt goes on)
