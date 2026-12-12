@@ -41,25 +41,32 @@ for it, and the tables are yours.
 
    It prints your address, like `https://salvage-tables.your-name.workers.dev`.
 
-6. Tell the app to use it. Open the table page once with the address on the end:
+6. Play from your own address. Your server hands out the app you built in step 4, so open the table page there:
 
    ```
-   https://salvage-rights-archive.github.io/salvage-rights/battletech/classic/shared-table?server=https://salvage-tables.your-name.workers.dev
+   https://salvage-tables.your-name.workers.dev/battletech/classic/shared-table
    ```
 
-   The browser keeps the choice. Every later visit uses your server.
+   The app on your address keeps its tables on your server.
 
-7. To go back to our server, open the page with `?server=none`.
+## Why not `?server=` on our published sites
+
+The published sites carry a Content Security Policy that lets the page talk only to its own address, the Mordel
+import and our table server (`packages/host/vite/csp-plugin.ts`). A copy of the app opened from our sites therefore
+cannot reach your server, and `?server=https://...` there does nothing useful. We keep that policy narrow on purpose:
+opening it to any address would let an injected script send a player's tables anywhere. The `?server=` setting is for
+a build of your own whose policy names your server (add it next to `TABLE_SERVER` in `csp-plugin.ts` before step 4),
+and for the development server, which sends no policy. `?server=none` forgets the setting.
 
 ## Both players must use the same server
 
-A table lives on one server. Send your friend the address with `?server=` on the end, so their page uses your server
-too. If one player uses our server and the other uses yours, they will not see the same table.
+A table lives on one server. Send your friend your own address from step 6, so their page uses your server too. If
+one player uses our server and the other uses yours, they will not see the same table.
 
 ## Let other sites call your server
 
-The server answers only the sites it knows. Add your site's address to `OTHER_APP_ORIGINS` in
-`deploy/sites/worker.js` before step 5. Our two sites are already in that list.
+The server answers only the sites it knows. If a build of yours on another address calls your server, add that
+address to `OTHER_APP_ORIGINS` in `deploy/sites/worker.js` before step 5, and name your server in that build's policy.
 
 ## What it costs
 
@@ -76,6 +83,8 @@ The server answers only the sites it knows. Add your site's address to `OTHER_AP
 - 30 joins in 10 minutes from one address.
 - 240 reads a minute of one room.
 - 60 writes a minute to one room.
+- A read or write is checked against its seat before it counts against the room. A code and token that name no seat
+  get the same refusal whether the room exists or not, and 30 such refusals in 10 minutes stop that address.
 - A room code is five characters. A seat token is kept only as its SHA-256.
 
 ## Your data
