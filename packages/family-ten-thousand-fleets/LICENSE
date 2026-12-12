@@ -1,12 +1,22 @@
 TEN THOUSAND FLEETS — PROPRIETARY LICENSE
 
-Copyright © 2026 David Niemitz. All rights reserved.
-Ten Thousand Fleets setting, names, 'Mech and unit designs, artwork, story, and related
-world-building.
+This package has two parts with two rights holders. The code and the content are separate works. Both are all
+rights reserved, and no open-source licence applies to either.
+
+PART A — CODE
 
 Copyright © 2026 Salvage Rights Archive Team. All rights reserved.
-Original tabletop rules, software, documentation, and game data in this package.
-Project lead: Chris Fells.
+
+The software in this package (the source in src/, the tests, the build and configuration files) and the original
+tabletop rules, documentation and game data the team wrote for it.
+
+PART B — CONTENT
+
+Copyright © 2026 David Niemitz. All rights reserved.
+
+The Ten Thousand Fleets setting, names, 'Mech and unit designs, artwork, story, and related world-building. It is
+used here with his permission. It stays his work; the team's code does not make any of it the team's. The files in
+content/ are described in content/NOTICE.md, which says whose each one is.
 
 1. NO LICENCE GRANTED
 
@@ -21,11 +31,11 @@ an authorised release.
 
 2. RESERVED RIGHTS
 
-David Niemitz retains all rights in the Ten Thousand Fleets setting and in the game,
-including the sole right to decide whether and how the game is commercialised.
+The Salvage Rights Archive Team retains all rights in the code (Part A), including the original
+rules and documentation it authored, subject to David Niemitz's rights in the underlying setting.
 
-The Salvage Rights Archive Team retains all rights in the original rules, code, and
-documentation it authored, subject to David Niemitz's rights in the underlying setting.
+David Niemitz retains all rights in the content (Part B) and in the game, including the sole
+right to decide whether and how the game is commercialised.
 
 No trademark, trade-name, or publicity right is granted by this notice.
 

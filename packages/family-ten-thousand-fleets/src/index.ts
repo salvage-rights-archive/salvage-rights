@@ -213,7 +213,7 @@ const manifest: FamilyManifest = {
   routes: [],
   credits: {
     owner:
-      "Ten Thousand Fleets created by David Niemitz. Tabletop rules, code, and documentation © 2026 Salvage Rights Archive Team, led by Chris Fells. All rights reserved.",
+      "Ten Thousand Fleets created by David Niemitz. Tabletop rules, code, and documentation © 2026 Salvage Rights Archive Team. All rights reserved.",
     license:
       "UNLICENSED — proprietary, all rights reserved (see LICENSE). Not open source.",
     notes: [
