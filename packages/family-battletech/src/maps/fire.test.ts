@@ -145,7 +145,8 @@ describe("a shot that rolls the attack", () => {
   });
 
   it("adds the heat row of p. 118, and carries the shot's heat to the next one", () => {
-    const hot = unit({ heat: 8 });
+    const hotLaser = { ...laser, heat: 3 };
+    const hot = unit({ heat: 8, weapons: [hotLaser] });
     const shot = shoot([hot, scout()], hot, scout(), 4);
     expect(shot.line).toContain("+ heat 8 1 (p. 118)");
     // A medium laser adds 3 heat, so the shooter carries 11 into its next shot.
