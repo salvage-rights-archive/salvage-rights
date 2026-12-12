@@ -130,6 +130,16 @@ describe("validateManifest", () => {
     expectMessage(mutate((m) => { m.games[0]!.icon = ""; }), "games[0].icon");
   });
 
+  it("accepts a list of images, with a decorative one, and rejects an incomplete or repeated entry", () => {
+    const image = { id: "pic", title: "Picture", file: "pic.jpg", alt: "A picture", appears: "Home", madeBy: "Team", made: "2026-11-24" };
+    expect(mutate((m) => (m.images = [image, { ...image, id: "icon", alt: "", tool: "Tool", prompt: "A prompt" }]))).toEqual([]);
+    expectMessage(mutate((m) => (m.images = [{ ...image, appears: "" }])), "images[0].appears");
+    expectMessage(mutate((m) => (m.images = [{ ...image, tool: "" }])), "images[0].tool");
+    expectMessage(mutate((m) => (m.images = [{ ...image, id: "Bad Id" }])), "images[0].id");
+    expectMessage(mutate((m) => (m.images = [{ ...image, alt: undefined as unknown as string }])), "images[0].alt");
+    expectMessage(mutate((m) => (m.images = [image, { ...image }])), 'duplicate image id "pic"');
+  });
+
   it("rejects empty credits", () => {
     expectMessage(mutate((m) => (m.credits.owner = "")), "credits.owner");
     expectMessage(mutate((m) => (m.credits.license = "")), "credits.license");

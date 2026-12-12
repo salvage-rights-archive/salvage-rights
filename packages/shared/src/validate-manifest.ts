@@ -49,6 +49,29 @@ function checkArtwork(artwork: unknown, where: string, out: string[]): void {
   for (const key of ["src", "alt", "credit", "permission"]) checkText(artwork, key, where, out);
 }
 
+function checkImages(images: unknown, where: string, out: string[]): void {
+  if (images === undefined) return;
+  if (!Array.isArray(images)) {
+    out.push(`${where} must be an array`);
+    return;
+  }
+  images.forEach((image, i) => {
+    const at = `${where}[${i}]`;
+    if (!isRec(image)) {
+      out.push(`${at} is not an object`);
+      return;
+    }
+    checkId(image, at, out);
+    for (const key of ["title", "file", "appears", "madeBy", "made"]) checkText(image, key, at, out);
+    // An empty alt text is allowed (a decorative picture); a missing one is not.
+    if (typeof image["alt"] !== "string") out.push(`${at}.alt must be text, empty for a decorative picture`);
+    for (const key of ["src", "tool", "prompt", "note"]) {
+      if (image[key] !== undefined) checkText(image, key, at, out);
+    }
+  });
+  checkDuplicates(images, where, "image id", out);
+}
+
 /** `gameIds`, when given, are ids a route's first segment must not equal (it would hide that game's pages). */
 function checkRoutes(routes: unknown, where: string, out: string[], gameIds: string[] = []): void {
   if (!Array.isArray(routes)) {
@@ -125,6 +148,7 @@ export function validateManifest(manifest: unknown): string[] {
   }
 
   checkArtwork(manifest["artwork"], "artwork", out);
+  checkImages(manifest["images"], "images", out);
 
   const credits = manifest["credits"];
   if (!isRec(credits)) {
