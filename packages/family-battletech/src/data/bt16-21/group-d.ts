@@ -139,7 +139,7 @@ export const DESIGNS: readonly MagazineSpec[] = [
     mounts: [["medium-laser-is", "CT", 2], ["small-laser-is", "RA", 2], ["small-laser-is", "LA", 2]],
     slips: [
       corrected("the heading prints the power plant as a Magna 170; the table, the speeds (7 walking, 11 running, 75.6 and 118.8 kph) and the text's smaller engine all say 140, and the weights add to the 20 tons with it, which the record carries"),
-      "The sheet prints each side torso's armor as 6 front and 5 rear, 11 points over 5 structure boxes; the limit of twice the structure is 10. The armor factor of 64 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (the armor check reports it).",
+      "The sheet prints each side torso's armor as 6 front and 5 rear, 11 points over 5 structure boxes; the limit of twice the structure is 10. The armor factor of 64 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (the armor check reports it). The page is original to The Lost Issues of 1992, not a reprint of the 1987 issue, so it was written under the books of its own day, and the Compendium of 1990 (p. 113) already caps a torso's front and rear together, as the Third Edition (p. 43) does.",
     ],
   },
   {
@@ -154,7 +154,7 @@ export const DESIGNS: readonly MagazineSpec[] = [
     slips: [
       "The sheet gives its three jump jets (the jumping 3) no location, slots or weight. They stay on the record unplaced and weigh a ton each at 80 tons, and the slot check reports them; no place is invented.",
       "The sheet's printed masses add to 74 tons of the 80 it prints; with the three tons of jets the record weighs 77, and the weight check reports 3 tons unused (a book that bars a total under the tonnage says so). The rules do not say which part is the slip, so it is undetermined and no figure is invented to fill the tons.",
-      "The sheet prints the centre torso's armor as 30 front and 21 rear, 51 points over 25 structure boxes (the limit is 50), and each side torso as 22 and 16, 38 over 17 (the limit is 34). The armor factor of 248 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (the armor check reports it).",
+      "The sheet prints the centre torso's armor as 30 front and 21 rear, 51 points over 25 structure boxes (the limit is 50), and each side torso as 22 and 16, 38 over 17 (the limit is 34). The armor factor of 248 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (the armor check reports it). The page is original to The Lost Issues of 1992, not a reprint of the 1987 issue, so it was written under the books of its own day, and the Compendium of 1990 (p. 113) already caps a torso's front and rear together, as the Third Edition (p. 43) does.",
     ],
   },
 ];
