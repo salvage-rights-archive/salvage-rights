@@ -4,9 +4,14 @@ import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, terrainAt, validateMap, type HexCoord, type MapFile } from "../../maps/format";
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
-import { endOfTurn, jumpProblem, legalSteps, moveMode, moveUnit, payTurn, remaining, runningMP, stepCost, turnProblem } from "../../maps/move";
-import { fall, groundEvent, pilotingRoll } from "../../maps/pilot";
+import { jumpProblem, jumpingMP, legalSteps, moveMode, moveUnit, payTurn, remaining, runningMP, stepCost, stuckProblem, turnProblem, walkingMP } from "../../maps/move";
+import { fall, groundEvent, movePending, pilotingRoll } from "../../maps/pilot";
 import { locationLine, locationsFrom } from "../../maps/damage";
+import { engineHits, gyroState, hitsOn, legState, legsOf, binDamage, slotsFrom } from "../../maps/critical";
+import { endPhase } from "../../maps/endphase";
+import { vehicleLocations } from "../../maps/vehicles";
+import { platoonOf } from "../../rules/infantry/platoon";
+import { armorLocations, isFusion, structurePoints as vehicleStructure, type VehicleRecord } from "../../rules/vehicle/vehicle";
 import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
 import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
 import { loadCatalog, type Catalog } from "../../rules/catalog";
@@ -16,7 +21,7 @@ import { equipmentItems, heatSinkCapacity, jumpMP } from "../../rules/walk";
 
 /** What a shot rolls, and the Total Warfare pages it reads. */
 const PLAY_LINE =
-  "A shot rolls 2D6 against Gunnery + the range (p. 118) + the attacker's and the target's movement (p. 117) + woods, cover and a prone or immobile target (pp. 117-118) + heat (p. 118); more than 12 cannot hit (p. 106). A launcher rolls its own Cluster Hits Table roll (p. 116), and its damage goes on in groupings of 5 (or 2 for an SRM, p. 120), each on its own roll of the 'Mech Hit Location Table (p. 119) in the column of the attack direction (p. 119). A 'Mech takes damage on armor, then structure, location by location (pp. 121-123). Entering water or rubble, and standing up, needs a piloting skill roll (p. 60).";
+  "A shot rolls 2D6 against Gunnery + the range (p. 118) + the attacker's and the target's movement (p. 117) + woods, cover and a prone or immobile target (pp. 117-118) + heat (p. 118) + the shooter's damage (pp. 127-128, 195); more than 12 cannot hit (p. 106). A launcher rolls its own Cluster Hits Table roll (p. 116), and its damage goes on in groupings of 5 (or 2 for an SRM, p. 120), each on its own roll of the 'Mech Hit Location Table (p. 119) in the column of the attack direction (p. 119). A 'Mech takes damage on armor, then structure, location by location (pp. 121-123), with a critical hit roll for structure struck (p. 124); a vehicle reads its own tables (pp. 192-198), a platoon loses troopers (pp. 215-217). Entering water or rubble, standing up, 20 points in a phase and leg or gyro damage need a piloting skill roll (p. 60). Ending a turn makes the waiting rolls, then heat: shutdown and ammunition explosion rolls (pp. 159-160).";
 import { editionName, playCites } from "../../data/editions";
 import {
   FACINGS,
@@ -62,8 +67,10 @@ interface UnitChoice extends UnitKind {
   move: number;
   /** The weapons its record carries, with the range bands of the equipment table. */
   weapons?: BoardWeapon[];
-  /** What a 'Mech's record gives the board: Jumping MP, heat sinks, whether it may flip its arms, armor and structure by location. */
-  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations">;
+  /** What a 'Mech's record gives the board: Jumping MP, heat sinks, whether it may flip its arms, armor and structure by location, critical slots. */
+  mech?: Pick<BoardUnit, "jump" | "sinks" | "canFlip" | "locations" | "slots">;
+  /** What a vehicle's or platoon's record gives the board: armor and structure by location, motive and crew state, troopers. */
+  extra?: Pick<BoardUnit, "vehicle" | "locations" | "troopers">;
 }
 
 /** A unit's tonnage and kind in words: "75 tons, heavy 'Mech", or "infantry" for a platoon. */
@@ -87,19 +94,52 @@ const weaponsLine = (unit: BoardUnit): string =>
 
 /** A unit's movement in words: "walk 4, run 6, jump 4; walked 3 this turn". */
 function movementWords(unit: BoardUnit): string {
-  const allowances = [`walk ${String(unit.move)}`, ...(unit.role === "infantry" ? [] : [`run ${String(runningMP(unit))}`]), ...((unit.jump ?? 0) > 0 ? [`jump ${String(unit.jump)}`] : [])];
+  const allowances = [`walk ${String(walkingMP(unit))}`, ...(unit.role === "infantry" ? [] : [`run ${String(runningMP(unit))}`]), ...((unit.jump ?? 0) > 0 ? [`jump ${String(jumpingMP(unit))}`] : [])];
   const mode = moveMode(unit);
   const done = mode === "stationary" ? "has not moved this turn" : `${mode} ${String(unit.spent)} MP this turn`;
   return `${allowances.join(", ")}; ${done}`;
 }
 
-/** A 'Mech's armor and structure by location, in a line, or its pool of armour. */
+/** A 'Mech's armor and structure by location, in a line, a platoon's troopers, or its pool of armour. */
 function armourWords(unit: BoardUnit): string {
+  if (unit.troopers !== undefined) {
+    return `Troopers ${String(unit.troopers.left)} of ${String(unit.troopers.full)}${unit.troopers.divisor > 1 ? `, damage divisor ${String(unit.troopers.divisor)}` : ""}${unit.troopers.mechanized ? ", mechanized" : ""}.`;
+  }
   if (unit.locations !== undefined) {
     const codes = Object.keys(unit.locations);
     return `Armor and structure: ${codes.map((code) => locationLine(code, unit.locations?.[code])).join("; ")}.`;
   }
   return `Armour ${String(armourLeft(unit))} of ${String(unit.armour ?? armourFor(unit.tons))}.`;
+}
+
+/** What damage has done to a unit beyond its armor, in a line: critical hits, the warrior, heat shutdown; empty when none. */
+function damageWords(unit: BoardUnit): string {
+  const parts: string[] = [];
+  if (unit.slots !== undefined) {
+    const engine = engineHits(unit);
+    if (engine > 0) parts.push(`engine hits ${String(engine)}`);
+    const gyro = gyroState(unit);
+    if (gyro.hits > 0) parts.push(gyro.destroyed ? "gyro destroyed" : `gyro hits ${String(gyro.hits)}`);
+    const sensors = hitsOn(unit, "sensors");
+    if (sensors > 0) parts.push(`sensor hits ${String(sensors)}`);
+    if (hitsOn(unit, "lifeSupport") > 0) parts.push("life support hit");
+    for (const code of legsOf(unit)) {
+      const leg = legState(unit, code);
+      if (!leg.destroyed && (leg.hip || leg.actuators > 0)) parts.push(`${code} ${leg.hip ? "hip" : `${String(leg.actuators)} actuator`} hit`);
+    }
+    const lost = Object.values(unit.slots).flatMap((list) => list ?? []).filter((slot) => slot.hit === true && ["weapon", "ammo", "heatSink", "jumpJet", "equipment"].includes(slot.kind));
+    if (lost.length > 0) parts.push(`critical hits on ${lost.map((slot) => slot.label).join(", ")}`);
+  }
+  if (unit.vehicle !== undefined) {
+    const crits = [...(unit.vehicle.motiveHits ?? []).map((one) => `${one} motive damage`), ...(unit.vehicle.crits ?? [])];
+    if (crits.length > 0) parts.push(crits.join(", "));
+    if (unit.vehicle.stunned === true) parts.push("crew stunned");
+    if (unit.vehicle.immobile === true) parts.push("immobile");
+  }
+  if ((unit.pilotHits ?? 0) > 0) parts.push(`warrior hits ${String(unit.pilotHits)}`);
+  if (unit.unconscious === true) parts.push("warrior unconscious");
+  if (unit.shutdown === true) parts.push("shut down");
+  return parts.length === 0 ? "" : ` Damage: ${parts.join("; ")}.`;
 }
 
 /** The weapons that make a unit an artillery piece: the four towed pieces, the cannons, the missiles and a battle armor tube. */
@@ -156,7 +196,7 @@ function tryRead<T>(read: () => T): T | undefined {
  * split between an arm and its torso fires as a torso weapon.
  */
 function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons: BoardWeapon[]; mech: NonNullable<UnitChoice["mech"]> } {
-  const mounts = record.mounts.map((mount) => ({ equipmentId: mount.equipmentId, location: arcLocation(mount), ...(mount.rear === true ? { rear: true } : {}) }));
+  const mounts = record.mounts.map((mount) => ({ id: mount.id, equipmentId: mount.equipmentId, location: arcLocation(mount), ...(mount.rear === true ? { rear: true } : {}) }));
   const jump = catalog === null ? undefined : tryRead(() => jumpMP(equipmentItems(record, catalog).items));
   const sinks = tryRead(() => heatSinkCapacity(record)) ?? undefined;
   const bare = (arm: "LA" | "RA"): boolean => {
@@ -169,6 +209,7 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
   });
   const canFlip = bodyOf(record.configuration) === "biped" && record.levelThree?.armless !== true && bare("LA") && bare("RA") && !armSplit;
   const locations = tryRead(() => locationsFrom(record.armor, structurePoints(record))) ?? undefined;
+  const slots = catalog === null ? undefined : (tryRead(() => slotsFrom(record, catalog)) ?? undefined);
   return {
     weapons: weaponsFor(mounts, catalog),
     mech: {
@@ -176,6 +217,7 @@ function mechFromRecord(record: MechRecord, catalog: Catalog | null): { weapons:
       ...(sinks === undefined ? {} : { sinks }),
       ...(canFlip ? { canFlip } : {}),
       ...(locations === undefined ? {} : { locations }),
+      ...(slots === undefined ? {} : { slots }),
     },
   };
 }
@@ -225,6 +267,33 @@ function mechChoices(entries: readonly SavedEntry[], catalog: Catalog | null): U
   return choices;
 }
 
+/**
+ * What a vehicle's record gives the board (pp. 192-198): armor by location and a tenth of its tons of structure in each
+ * (TechManual p. 98), its motive type and engine, and the damage all its ammunition would do (p. 194). Our reading: every
+ * bin is full; Gauss rounds and one-shot weapons do not explode.
+ */
+function vehicleFromRecord(record: VehicleRecord, catalog: Catalog | null): NonNullable<UnitChoice["extra"]> {
+  const codes = armorLocations(record);
+  const locations = vehicleLocations(codes, record.armor.points, vehicleStructure(record));
+  let ammo = 0;
+  for (const mount of record.mounts) {
+    const row = mount.equipmentId === null || catalog === null ? undefined : catalog.byId(mount.equipmentId);
+    if (row === undefined || catalog === null) continue;
+    ammo += binDamage(row, (id) => catalog.byId(id), mount.amount).boom;
+  }
+  const hasCase = record.mounts.some((mount) => /^case/.test(mount.equipmentId ?? ""));
+  return {
+    locations,
+    vehicle: {
+      motive: record.motive,
+      fusion: isFusion(record.engine.type),
+      cruise: record.cruise,
+      ...(ammo > 0 ? { ammo } : {}),
+      ...(hasCase ? { case: true } : {}),
+    },
+  };
+}
+
 /** The player's saved combat vehicles: a VTOL is its own token, and a vehicle with artillery is an artillery piece. */
 function vehicleChoices(entries: readonly VehicleEntry[], catalog: Catalog | null): UnitChoice[] {
   const choices: UnitChoice[] = [];
@@ -240,13 +309,20 @@ function vehicleChoices(entries: readonly VehicleEntry[], catalog: Catalog | nul
       weight: weightOf(record.tons),
       move: Math.max(1, Number.isFinite(record.cruise) ? record.cruise : 4),
       ...(weaponsFor(record.mounts, catalog).length === 0 ? {} : { weapons: weaponsFor(record.mounts, catalog) }),
+      ...(() => {
+        const extra = tryRead(() => vehicleFromRecord(record, catalog));
+        return extra === undefined ? {} : { extra };
+      })(),
     });
   }
   return choices;
 }
 
-/** The player's saved infantry platoons, and a platoon that carries artillery. */
-function infantryChoices(entries: readonly InfantryEntry[]): UnitChoice[] {
+/**
+ * The player's saved infantry platoons, and a platoon that carries artillery. A platoon carries its troopers (p. 212), its
+ * armor kit's damage divisor (TO:AUE p. 129) and whether it is mechanized (p. 216).
+ */
+function infantryChoices(entries: readonly InfantryEntry[], catalog: Catalog | null): UnitChoice[] {
   const choices: UnitChoice[] = [];
   for (const entry of entries) {
     const record = entry.record;
@@ -257,6 +333,12 @@ function infantryChoices(entries: readonly InfantryEntry[]): UnitChoice[] {
       tons: 0,
       role: isArtillery(record.primary) ? "artillery" : "infantry",
       move: platoonMove(record.motive),
+      ...(() => {
+        const platoon = catalog === null ? undefined : tryRead(() => platoonOf(record, catalog));
+        const troopers = platoon?.troopers ?? record.squads * record.perSquad;
+        if (!Number.isFinite(troopers) || troopers <= 0) return {};
+        return { extra: { troopers: { left: troopers, full: troopers, divisor: platoon?.divisor ?? 1, mechanized: platoon?.motive?.mechanized === true } } };
+      })(),
     });
   }
   return choices;
@@ -398,7 +480,7 @@ export default function MapBoardPage() {
         loadCatalog().catch(() => null),
       ]);
       if (!live) return;
-      const choices = [...mechChoices(mechs, catalog), ...vehicleChoices(vehicles, catalog), ...infantryChoices(platoons)].sort((a, b) => a.name.localeCompare(b.name));
+      const choices = [...mechChoices(mechs, catalog), ...vehicleChoices(vehicles, catalog), ...infantryChoices(platoons, catalog)].sort((a, b) => a.name.localeCompare(b.name));
       setLibrary(choices);
       setLibraryProblem(problems.length === 0 ? null : `We could not read ${problems.join(" or ")} on this device.`);
     })();
@@ -776,7 +858,9 @@ export default function MapBoardPage() {
           setMoveProblem(step.problem);
           return;
         }
-        let next = moveUnit(units, walker, place, step, jumpNow);
+        let next = moveUnit(units, walker, place, step, jumpNow).map((held) =>
+          held.column === place.column && held.row === place.row ? movePending(walker, held) : held,
+        );
         let turnNow = turnRef.current;
         let note: string | null = null;
         // Entering water or rubble on foot needs a piloting skill roll (p. 60); the dice come from the turn's seed.
@@ -839,6 +923,7 @@ export default function MapBoardPage() {
           ...(unit.weight === undefined ? {} : { weight: unit.weight }),
           ...(unit.body === undefined ? {} : { body: unit.body }),
           ...(unit.mech ?? {}),
+          ...(unit.extra ?? {}),
         }),
         { id: "place", target: `${String(place.column)},${String(place.row)}` },
       );
@@ -897,6 +982,8 @@ export default function MapBoardPage() {
     const left = remaining(held);
     const problem =
       notItsTurn(held) ??
+      stuckProblem(held) ??
+      (gyroState(held).destroyed ? `${held.name} has lost its gyro and cannot stand (p. 126).` : null) ??
       (held.jumped === true ? `${held.name} jumped this turn, and a unit may not combine movement modes (p. 53).` : null) ??
       (left < 2 ? `Standing up costs 2 MP (p. 50); ${held.name} has ${String(left)} left.` : null);
     if (problem !== null) {
@@ -907,7 +994,9 @@ export default function MapBoardPage() {
     let after: BoardUnit = { ...paid, prone: false };
     let turnNow = turnRef.current;
     let note = `${held.name} stands up (2 MP, p. 50).`;
-    if (held.body !== "quad") {
+    // A four-legged 'Mech stands without a roll only while it has all four legs (p. 122).
+    const legLost = legsOf(held).some((code) => legState(held, code).destroyed);
+    if (held.body !== "quad" || legLost) {
       const check = pilotingRoll(paid, turnNow.seed, "stand");
       let seed = check.seed;
       note = check.line;
@@ -1141,7 +1230,7 @@ export default function MapBoardPage() {
               return (
                 <li key={`${String(held.column)},${String(held.row)}`}>
                   <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}${held.twist === undefined || held.twist === 0 ? "" : `, torso twisted ${held.twist === 1 ? "right" : "left"}`}${held.prone === true ? ", prone" : ""}, movement ${String(remaining(held))} left (${movementWords(held)})${held.role === "mech" ? `, heat ${String(held.heat ?? 0)}` : ""}.`}</span>{" "}
-                  <span className="bt-hint">{`${armourWords(held)}${isOut(held) ? " Out of the fight." : ""}`}</span>{" "}
+                  <span className="bt-hint">{`${armourWords(held)}${damageWords(held)}${isOut(held) ? " Out of the fight." : ""}`}</span>{" "}
                   <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
                   {mine && (
@@ -1313,15 +1402,17 @@ export default function MapBoardPage() {
               disabled={!mayAct}
               onClick={() => {
                 if (!mayAct) return;
-                const next = endTurn(turnState);
-                // The ending side's heat and torso twists are settled, and the starting side moves and fires afresh.
-                const cleared = endOfTurn(units, turnState.active);
+                // The waiting piloting skill rolls, the ending side's heat and the End Phase (maps/endphase.ts), on the turn's seed;
+                // then the starting side moves and fires afresh.
+                const ended = endPhase(units, turnState.active, turnRef.current.seed, mapRef.current);
+                const next = { ...endTurn(turnRef.current), seed: ended.seed };
                 setJumping(false);
                 setTurnState(next);
                 turnRef.current = next;
-                keep(cleared, { id: "endTurn" }, next);
+                keep(ended.units, { id: "endTurn" }, next);
                 setMoveProblem(null);
                 setFireNote(null);
+                setBoardNotice(ended.lines.length === 0 ? null : ended.lines.join(" "));
               }}
             >
               End turn: pass it to the other side
