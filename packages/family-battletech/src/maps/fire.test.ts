@@ -118,36 +118,29 @@ describe("whether a shot may be taken", () => {
   });
 });
 
-describe("a shot that rolls the attack", () => {
-  /** The seeds decide the dice, so a test finds a shot that lands and one that misses by trying seeds. */
-  const shots = (weapons = [laser]) => Array.from({ length: 40 }, (_, i) => shoot([unit({ weapons }), scout()], unit({ weapons }), scout(), i + 1));
-
-  it("names the weapon and the band, rolls the attack, and puts the damage on a location of a hit", () => {
-    const all = shots();
-    const hit = all.find((one) => one.line.includes("a hit"));
-    const miss = all.find((one) => one.line.includes("a miss"));
-    expect(hit?.line).toMatch(/^Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes\): rolled \d+ against \d+, a hit, 5 points on the (CT|RT|RA|RL|LL|LA|LT|HD)\./);
-    expect(miss?.line).toMatch(/^Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes\): rolled \d+ against \d+, a miss\.$/);
-    expect(hit?.units[1]).toMatchObject({ damage: 5 });
-    expect(hit?.units[0]).toMatchObject({ fired: true });
-    expect(miss?.units[1]).toMatchObject({ damage: 0 });
+describe("a shot that lands", () => {
+  it("names the weapon and the band, puts the damage on the target, and gives the recorded movement term", () => {
+    const shot = shoot([unit(), scout()], unit(), scout(), 11);
+    expect(shot.line).toBe(
+      "Marauder MAD-3R fires its Medium Laser at Stinger STG-3R (short range, 2 hexes): 5 points on the target. It moved 0 hexes, so its movement modifier is 0 (p. 33). The attack tables are not entered, so this shot takes no attack roll, cluster table or hit location. Stinger STG-3R has 7 of 12 armour left.",
+    );
+    expect(shot.units[1]).toMatchObject({ damage: 5 });
+    expect(shot.units[0]).toMatchObject({ fired: true });
   });
 
-  it("takes a unit out when its damage reaches its armour", () => {
-    const hurt = scout({ damage: 9 });
-    const all = Array.from({ length: 40 }, (_, i) => shoot([unit(), hurt], unit(), hurt, i + 1));
-    const hit = all.find((one) => one.line.includes("a hit"));
-    const after = hit?.units[1] ?? hurt;
-    const damage = after.damage ?? 0;
-    expect(hit?.line).toContain("points on the");
-    expect(damage).toBeGreaterThanOrEqual(9);
-    if (damage >= 12) expect(hit?.line).toContain("is out of the fight");
-    else expect(armourLeft(after)).toBe(12 - damage);
+  it("gives the target's movement modifier from p. 33, and takes a unit out at its armour", () => {
+    const moved = scout({ spent: 5, damage: 9 });
+    const shot = shoot([unit(), moved], unit(), moved, 11);
+    expect(shot.line).toContain("It moved 5 hexes, so its movement modifier is 2 (p. 33).");
+    expect(shot.line).toContain("Stinger STG-3R is out of the fight.");
+    expect(isOut(shot.units[1]!)).toBe(true);
   });
 
-  it("splits a missile salvo by the salvo table, on the cluster and hit location tables", () => {
-    const hit = shots([lrm]).find((one) => one.line.includes("clusters land"));
-    expect(hit?.line).toMatch(/rolled \d+ against \d+, a hit\. \d of 3 clusters land on the salvo table, \d+ points: (CT|RT|RA|RL|LL|LA|LT|HD) \d+/);
+  it("does a launcher's whole salvo as one blow, with no cluster table", () => {
+    const shot = shoot([unit({ weapons: [lrm] }), scout()], unit({ weapons: [lrm] }), scout(), 11);
+    expect(shot.line).toContain("Marauder MAD-3R fires its LRM 20 at Stinger STG-3R (short range, 2 hexes): 20 points on the target.");
+    expect(shot.line).not.toContain("cluster table,");
+    expect(shot.units[1]?.damage).toBe(20);
   });
 
   it("reads a board kept before damage was tracked as unhurt", () => {
