@@ -6,6 +6,9 @@
  * because the roll comes from the board's seed, and the seed moves on with every roll.
  */
 import { randomSeed, rollDice } from "@salvage-rights/shared";
+import type { MapFile } from "./format";
+import { NO_RULES, groundAt, turnHeatParts, type PlayRules } from "./play-options";
+import type { BoardUnit } from "./units";
 
 /** The turn a board is in. */
 export interface BoardTurn {
@@ -61,4 +64,18 @@ export function initiativeLine(turn: BoardTurn, names: readonly [string, string]
   const { red, blue } = turn.initiative;
   const winner = red === blue ? "A tie, so the turn stays where it was." : `${names[red > blue ? 0 : 1]} won the initiative.`;
   return `${names[0]} rolled ${String(red)}, ${names[1]} rolled ${String(blue)}. ${winner}`;
+}
+
+/** The units as a turn closes: movement back, the mode of the move forgotten, the shot marks cleared, and the heat set to what the rules in force add (the plain game clears it). */
+export function closeTurn(units: readonly BoardUnit[], map: MapFile | undefined, rules: PlayRules = NO_RULES): { units: BoardUnit[]; notes: string[] } {
+  const notes: string[] = [];
+  const closed = units.map((unit) => {
+    const ground = map === undefined ? null : groundAt(map, unit.column, unit.row, rules);
+    const parts = turnHeatParts(unit, ground, rules);
+    const heat = parts.reduce((sum, part) => sum + part.value, 0);
+    if (heat > 0) notes.push(`${unit.name} gains ${String(heat)} heat: ${parts.filter((part) => part.value > 0).map((part) => `${part.label} ${String(part.value)}${part.cite === undefined ? "" : ` (${part.cite})`}`).join(", ")}.`);
+    const { running: _running, ...rest } = unit;
+    return { ...rest, spent: 0, fired: false, heat: Math.max(0, heat) };
+  });
+  return { units: closed, notes };
 }

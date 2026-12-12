@@ -4,11 +4,14 @@ import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
-import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
-import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
+import { allowanceOf, legalSteps, moveUnit, remaining, setRunning, stepCost } from "../../maps/move";
+import { NO_SELECTION, readSelection, rulesChangeRunning, sameSelection, type PlayOptionSelection } from "../../maps/play-options";
+import { rulesFor } from "../../maps/play-options-registry";
+import PlayOptionsPanel from "./PlayOptionsPanel";
+import { closeTurn, endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
 /** What a shot rolls, and the Total Warfare pages it reads. The terms the board leaves out are named too. */
 const PLAY_LINE =
-  "A shot rolls 2D6 against Gunnery 4 + the range row (p. 118) + the target's movement (p. 117) + the woods of its hex (p. 117) + heat (p. 118). A hit splits into groups of five, each on its own place of the 'Mech Hit Location Table (p. 119), and a launcher reads its tubes on the Cluster Hits Table (p. 113). Not rolled: partial cover, the arcs (every shot is the front arc) and pilot skill rolls.";
+  "A shot rolls 2D6 against Gunnery 4 + the range row (p. 118) + the target's movement (p. 117) + the woods of its hex (p. 117) + heat (p. 118). A hit splits into groups of five, each on its own place of the 'Mech Hit Location Table (p. 119), and a launcher reads its tubes on the Cluster Hits Table (p. 113). Not rolled: partial cover, the arcs (every shot is the front arc) and pilot skill rolls. An optional rule switched on below adds its own parts to the number, the reach, the movement and the heat, and the line of each shot names them.";
 import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
 import { loadCatalog, type Catalog } from "../../rules/catalog";
 import { editionName, playCites } from "../../data/editions";
@@ -210,6 +213,11 @@ export default function MapBoardPage() {
   /** The edition this device plays under (data/editions.ts): the board follows its play rules. */
   const [edition, setEdition] = useState<string | null>(null);
   const editionRef = useRef<string | null>(null);
+  /** The optional rules switched on for this table (maps/play-options.ts): kept with the board, on the device and on the shared table. */
+  const [options, setOptions] = useState<PlayOptionSelection>(NO_SELECTION);
+  const optionsRef = useRef<PlayOptionSelection>(NO_SELECTION);
+  /** The rules in force: the options the edition offers that the table switched on. */
+  const rules = useMemo(() => rulesFor(options, edition ?? undefined), [options, edition]);
 
   const [room, setRoom] = useState<Room | null>(null);
   const [roomName, setRoomName] = useState("");
@@ -221,7 +229,7 @@ export default function MapBoardPage() {
   const unit = library.find((choice) => choice.key === chosen);
   const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
   const shooter = firing === null ? undefined : unitAt(units, firing.column, firing.row);
-  const targets = shooter === undefined ? [] : shotsOpen(map, units, shooter);
+  const targets = shooter === undefined ? [] : shotsOpen(map, units, shooter, rules);
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
   /** The side this seat moves, on a shared table. Null when the board is only on this device. */
   const ownSide: 0 | 1 | null = room === null ? null : room.seat === 1 ? 1 : 0;
@@ -319,6 +327,9 @@ export default function MapBoardPage() {
         if (!live) return;
         setUnits(read.units);
         setTurnState(read.turn);
+        const kept = readSelection(read.options);
+        setOptions(kept);
+        optionsRef.current = kept;
         setBoardNotice(read.problem ?? null);
       } catch {
         if (live) setBoardNotice("We could not read the units saved on this device.");
@@ -333,7 +344,7 @@ export default function MapBoardPage() {
   const keep = (next: BoardUnit[], action: { id: string; target?: string; value?: number }, turn: BoardTurn = turnRef.current): void => {
     setUnits(next);
     void openBoardStorage()
-      .then((storage) => storage.save(mapRef.current, { units: next, turn }))
+      .then((storage) => storage.save(mapRef.current, { units: next, turn, options: optionsRef.current }))
       .catch(() => {
         setBoardNotice("We could not save the units on this device.");
       });
@@ -362,7 +373,7 @@ export default function MapBoardPage() {
     lastAction.current = action;
     const state: ClassicState = {
       ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])),
-      board: { map: mapRef.current.name, units: next, turn, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
+      board: { map: mapRef.current.name, units: next, turn, options: optionsRef.current, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
     };
     void sendAction(now.code, now.token, now.version, { seat: now.seat, ...action }, state)
       .then((result) => {
@@ -417,7 +428,7 @@ export default function MapBoardPage() {
   /** Starts a shared table with this board on it. */
   const startRoom = async (): Promise<void> => {
     const name = roomName.trim() === "" ? "Player 1" : roomName.trim();
-    const state: ClassicState = { ...classicTable.create([name, "Player 2"]), board: { map: map.name, units } };
+    const state: ClassicState = { ...classicTable.create([name, "Player 2"]), board: { map: map.name, units, options } };
     const result = await createRoom("classic", name, state);
     if (!result.ok) {
       setRoomNote(result.error);
@@ -487,7 +498,7 @@ export default function MapBoardPage() {
       // lands, so the change stays on this device.
       const waiting = lastAction.current;
       if (unsentRef.current && waiting !== null) {
-        const state: ClassicState = { ...(snapshot.state as ClassicState), board: { map: mapRef.current.name, units: unitsRef.current } };
+        const state: ClassicState = { ...(snapshot.state as ClassicState), board: { map: mapRef.current.name, units: unitsRef.current, options: optionsRef.current } };
         const again = await sendAction(roomCode, roomToken, snapshot.version, { seat: roomSeat, ...waiting }, state);
         if (!live) return;
         if (again.ok) {
@@ -504,10 +515,13 @@ export default function MapBoardPage() {
 
       const board = (snapshot.state as ClassicState).board;
       if (board === undefined) return;
-      if (board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current)) return;
+      const sentOptions = readSelection(board.options);
+      if (board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current) && sameSelection(sentOptions, optionsRef.current)) return;
       const known = mapsRef.current.find((sample) => sample.name === board.map);
       if (known !== undefined) setMapName(known.name);
       setUnits(board.units);
+      setOptions(sentOptions);
+      optionsRef.current = sentOptions;
       const turn = readTurn(board.turn);
       setTurnState(turn);
       turnRef.current = turn;
@@ -516,7 +530,7 @@ export default function MapBoardPage() {
         editionRef.current = board.edition;
       }
       void openBoardStorage()
-        .then((storage) => storage.save(known ?? mapRef.current, { units: board.units, turn }))
+        .then((storage) => storage.save(known ?? mapRef.current, { units: board.units, turn, options: sentOptions }))
         .catch(() => undefined);
     };
     void tick();
@@ -552,7 +566,7 @@ export default function MapBoardPage() {
           setFireNote(null);
           return;
         }
-        const problem = shotProblem(map, units, gunner, held);
+        const problem = shotProblem(map, units, gunner, held, rules);
         if (problem !== null) {
           setFireNote(problem);
           return;
@@ -561,7 +575,7 @@ export default function MapBoardPage() {
           setFireNote(`It is ${sideName(turnState.active)}'s turn.`);
           return;
         }
-        const shot = shoot(units, gunner, held, turnRef.current.seed, mapRef.current);
+        const shot = shoot(units, gunner, held, turnRef.current.seed, mapRef.current, rules);
         const shotTurn: BoardTurn = { ...turnRef.current, seed: shot.seed };
         setTurnState(shotTurn);
         turnRef.current = shotTurn;
@@ -611,7 +625,7 @@ export default function MapBoardPage() {
           setMoveProblem(null);
           return;
         }
-        const step = stepCost(map, units, walker, place);
+        const step = stepCost(map, units, walker, place, rules);
         if (!step.ok) {
           setMoveProblem(step.problem);
           return;
@@ -683,9 +697,19 @@ export default function MapBoardPage() {
   const outline: HexCoord[] = [
     ...(picked === null ? [] : [picked]),
     ...(unit === undefined ? [] : (map.deploy[side]?.hexes ?? [])),
-    ...(mover === undefined ? [] : legalSteps(map, units, mover).map((step) => step.place)),
+    ...(mover === undefined ? [] : legalSteps(map, units, mover, rules).map((step) => step.place)),
     ...targets.map((target) => ({ column: target.column, row: target.row })),
   ];
+
+  /** True while a rule in force changes running, so the board offers the choice to run. The plain board walks. */
+  const runnable = rulesChangeRunning(rules);
+
+  /** Switches an optional rule on or off, or sets its figure: the board keeps it, and the shared table carries it to the other device. */
+  const changeOptions = (next: PlayOptionSelection): void => {
+    setOptions(next);
+    optionsRef.current = next;
+    keep(unitsRef.current, { id: "options" });
+  };
 
   const message =
     fireNote ??
@@ -695,7 +719,7 @@ export default function MapBoardPage() {
     (shooter !== undefined
       ? `${shooter.name} fires. Pick an outlined enemy unit, or the unit's own hex to hold fire.`
       : mover !== undefined
-        ? `${mover.name} has ${String(remaining(mover))} of ${String(mover.move)} movement points left. Pick an outlined hex to move there, or the unit's own hex to let it go.`
+        ? `${mover.name} has ${String(remaining(mover, rules))} of ${String(allowanceOf(mover, rules))} movement points left. Pick an outlined hex to move there, or the unit's own hex to let it go.`
         : unit === undefined
           ? "Choose a unit to place, or pick a unit on the board to move or fire it. A picked hex alone tells you its ground."
           : `Pick a ${sideName(side)} starting hex. They are outlined on the board.`);
@@ -785,6 +809,8 @@ export default function MapBoardPage() {
           damage of all its missiles in one blow.
         </p>
       </section>
+
+      <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} />
 
       <section className="bt-section" aria-labelledby="map-hex">
         <h2 id="map-hex">The hex you picked</h2>
@@ -883,7 +909,7 @@ export default function MapBoardPage() {
               const mine = ownSide === null || held.side === ownSide;
               return (
                 <li key={`${String(held.column)},${String(held.row)}`}>
-                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held))}/${String(held.move)}.`}</span>{" "}
+                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held, rules))}/${String(allowanceOf(held, rules))}${held.running === true ? ", running" : ""}.`}</span>{" "}
                   <span className="bt-hint">{`Armour ${String(armourLeft(held))} of ${String(held.armour ?? armourFor(held.tons))}${isOut(held) ? ", out of the fight" : ""}.`}</span>{" "}
                   <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
@@ -901,6 +927,22 @@ export default function MapBoardPage() {
                   >
                     {pickedUnit ? "Stop moving" : "Move"}
                   </button>{" "}
+                  {runnable && held.role === "mech" && (
+                    <>
+                      <label className="bt-check" htmlFor={`run-${String(held.column)}-${String(held.row)}`}>
+                        <input
+                          id={`run-${String(held.column)}-${String(held.row)}`}
+                          type="checkbox"
+                          checked={held.running === true}
+                          disabled={held.spent > 0}
+                          onChange={(event) => {
+                            keep(setRunning(units, held.column, held.row, event.target.checked), { id: "run", target: `${String(held.column)},${String(held.row)}`, value: event.target.checked ? 1 : 0 });
+                          }}
+                        />
+                        {`Run ${held.name}`}
+                      </label>{" "}
+                    </>
+                  )}
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
@@ -961,13 +1003,13 @@ export default function MapBoardPage() {
               className="bt-button bt-button--secondary"
               onClick={() => {
                 const next = endTurn(turnState);
-                // A turn returns every unit's movement points and clears its heat, so the attack roll starts level again.
-                const cleared = resetMovement(units).map((held) => ({ ...held, fired: false, heat: 0 }));
+                // A turn returns every unit's movement points and clears its heat, so the attack roll starts level again; a rule in force may add heat as the turn closes.
+                const closed = closeTurn(units, mapRef.current, rules);
                 setTurnState(next);
                 turnRef.current = next;
-                keep(cleared, { id: "endTurn" }, next);
+                keep(closed.units, { id: "endTurn" }, next);
                 setMoveProblem(null);
-                setFireNote(null);
+                setFireNote(closed.notes.length === 0 ? null : closed.notes.join(" "));
               }}
             >
               End turn: pass it to the other side
