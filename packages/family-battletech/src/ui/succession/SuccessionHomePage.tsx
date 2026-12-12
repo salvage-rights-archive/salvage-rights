@@ -2,6 +2,7 @@ import { Link } from "react-router";
 
 export const SUCCESSION_HOME = "/battletech/succession-wars/home";
 export const SUCCESSION_TABLE = "/battletech/succession-wars/shared-table";
+export const SUCCESSION_WAR_PACKS = "/battletech/succession-wars/war-packs";
 
 /** The Succession Wars tile's home: what the war-room game is, and the way into a shared table. */
 export default function SuccessionHomePage() {
@@ -36,6 +37,18 @@ export default function SuccessionHomePage() {
         </p>
         <p className="bt-hint">
           Every game in this family has a shared table: Classic BattleTech, Alpha Strike, the MechWarrior RPG and this one.
+        </p>
+      </section>
+      <section className="bt-section" aria-labelledby="succession-war-packs">
+        <h2 id="succession-war-packs">Play a war pack</h2>
+        <p>
+          Three late-era campaigns are ready to play hot-seat on one device: Operation Serpent, The Shattered
+          Fortress and The ilClan Trial.
+        </p>
+        <p>
+          <Link className="bt-button" to={SUCCESSION_WAR_PACKS}>
+            Choose a war pack
+          </Link>
         </p>
       </section>
     </div>
