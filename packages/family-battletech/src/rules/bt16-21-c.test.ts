@@ -43,9 +43,25 @@ describe("issues 20 and 21: the printed totals", () => {
       expect([model, weights(unit, catalog.factsOf).total, armorSum(spec), unit.chassis.heatSinks.count, spec.armorFactor]).toEqual([model, total, armor, sinks, factor]);
       expect(layout(unit, catalog.factsOf).unplaced, model).toEqual([]);
       expect(layout(unit, catalog.factsOf).conflicts, model).toEqual([]);
-      // Where the locations do not add to the printed factor, the slip says so and keeps the print (undetermined, not a correction).
-      if (armor !== factor) expect((spec.slips ?? []).filter((slip) => slip.includes("armor factor")).every((slip) => isUndetermined(slip) && !isPrintCorrection(slip)), model).toBe(true);
+      // Where the locations do not add to the printed factor, the slip says so. The Avatar's is a correction (the page's masses close on the 182 points, 2026-12-12); the others keep the print (undetermined).
+      if (armor !== factor) {
+        const armorSlips = (spec.slips ?? []).filter((slip) => slip.includes("armor factor"));
+        expect(armorSlips.length, model).toBeGreaterThan(0);
+        expect(armorSlips.every((slip) => (model === "AVT-7A" ? isPrintCorrection(slip) : isUndetermined(slip) && !isPrintCorrection(slip))), model).toBe(true);
+      }
     }
+  });
+
+  it("closes the Avatar's table on exactly 80.0 tons with the 182 points, the table's own masses (PPC 8.0, rounds 5.0) and a 15-ton Arrow IV, and weighs 83.0 with the rules' PPC and the record sheet's nine tons of rounds", () => {
+    // The page's masses (issue 21, p. 39): structure 8.0, engine 22.5, gyro 4.0, cockpit 3.0, PPC 8.0, three lasers 3.0, rounds 2.5 + 2.5, Arrow IV 15 (rules, the table prints none), armor 182 / 16.
+    const armorTons = Math.ceil((182 / 16) * 2) / 2;
+    expect([armorTons, 8 + 22.5 + 4 + 3 + 8 + 3 + 5 + 15 + armorTons, 8 + 22.5 + 4 + 3 + 8 + 3 + 5 + 15 + 9]).toEqual([11.5, 80, 77.5]);
+    const avatar = mech("AVT-7A", "master-rules-1998");
+    expect(avatar.mounts.filter((mount) => mount.equipmentId === "ammo-arrow-iv-is")).toHaveLength(9);
+    expect(avatar.mounts.find((mount) => mount.equipmentId === "er-ppc-is")).toBeDefined();
+    expect(weights(avatar, catalog.factsOf).total).toBe(83);
+    // The slip names both readings and keeps the record's.
+    expect((SPECS.find((spec) => spec.model === "AVT-7A")?.slips ?? []).some((slip) => isUndetermined(slip) && slip.includes("83.0") && slip.includes("80.0"))).toBe(true);
   });
 
   it("builds the sheets' own parts: ferro-fibrous armor, the claws at the sheet's 4 tons and 4 slots, triple-strength myomer, the Arrow IV over three torsos and the two Rattlesnakes' heads", () => {
