@@ -8,3 +8,4 @@ export * from "./scan";
 export * from "./table";
 export * from "./table-limits";
 export * from "./table-room";
+export * from "./community";
