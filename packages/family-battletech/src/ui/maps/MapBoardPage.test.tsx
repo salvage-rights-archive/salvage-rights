@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { emptyMap, setHex, type MapFile } from "../../maps/format";
 import { haldenCrossing } from "../../maps/sample-maps";
@@ -16,6 +16,8 @@ const held = vi.hoisted(() => ({
   maps: [] as MapFile[],
   /** The dice seed of the board this device kept, so a shot rolls the same dice on every run. */
   seed: 1,
+  /** True where a test needs the real equipment table (a scenario reads its units from it). */
+  realCatalog: false,
 }));
 
 vi.mock("../storage", () => ({
@@ -68,7 +70,10 @@ vi.mock("../../table/api", () => ({
   },
 }));
 
-vi.mock("../../rules/catalog", () => ({ loadCatalog: () => Promise.resolve(null) }));
+vi.mock("../../rules/catalog", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("../../rules/catalog")>();
+  return { ...actual, loadCatalog: () => (held.realCatalog ? actual.loadCatalog() : Promise.resolve(null)) };
+});
 
 vi.mock("./boardStorage", () => ({
   openBoardStorage: () =>
@@ -165,6 +170,7 @@ beforeEach(() => {
   held.boards.clear();
   held.options.clear();
   held.maps = [];
+  held.realCatalog = false;
   table.created = [];
   table.sent = [];
   table.saved = [];
@@ -184,6 +190,29 @@ async function open(): Promise<HTMLElement> {
 }
 
 describe("the Classic map board page", () => {
+  it("sets up a scenario: its map is added and chosen, its units placed, the held ones offered, and its card says how the edition treats it", async () => {
+    held.realCatalog = true;
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Scenario"), { target: { value: "bt-0102-hide-and-seek" } });
+    expect(within(container).getByRole("heading", { name: "Hide and Seek" })).toBeTruthy();
+    expect(within(container).getByText(/Apocryphal \(Licensed non-canon\) in .*never marked OFFICIAL/)).toBeTruthy();
+    const setUp = within(container).getByRole("button", { name: "Set up this scenario" });
+    // The equipment table loads on its own clock, so the button is pressed until the page says it is set up.
+    await waitFor(() => {
+      fireEvent.click(setUp);
+      expect(within(container).getByText(/Set up Hide and Seek: 1 units on the board, 4 held/)).toBeTruthy();
+    });
+    expect((within(container).getByLabelText("Map") as HTMLSelectElement).value).toBe("Hide and Seek: Droman Avenue, Penobscot");
+    await waitFor(() => {
+      expect(container.querySelectorAll("[data-unit]")).toHaveLength(1);
+    });
+    expect(within(container).getByText(/Atlas AS7-D \(Col\. Marcus Galliani\) \(100 tons, assault 'Mech\), Marik raider, column 1, row 4/)).toBeTruthy();
+    const options = within(container)
+      .getAllByRole("option")
+      .map((option) => option.textContent);
+    expect(options.some((text) => text?.startsWith("Panther") === true && text.includes("Steiner mercenary"))).toBe(true);
+  });
+
   it("draws the first map, one hex for each cell, and waits for a pick", async () => {
     const container = await open();
     expect(screen.getByRole("heading", { name: "Classic map board" })).toBeTruthy();
