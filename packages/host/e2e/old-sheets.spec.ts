@@ -2,12 +2,11 @@ import { DEV, expect, test } from "./fixtures";
 
 test("a Manual vehicle record sheet is drawn in the book's own layout", async ({ page }) => {
   test.setTimeout(120_000);
-  await page.goto(`${DEV}/battletech/classic/home`);
-  await expect(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await page.goto(`${DEV}/battletech/classic/home?type=vehicle`);
   await page.getByLabel("Edition", { exact: true }).selectOption("manual-1987");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Manual Tank");
-  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:tracked");
+  await form.getByLabel("Kind", { exact: true }).selectOption("tracked");
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Manual Tank" })).toBeVisible();
   await page.getByLabel("Armor tons").fill("2");

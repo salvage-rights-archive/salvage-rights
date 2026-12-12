@@ -25,17 +25,16 @@ const noSidewaysScroll = async (page: Page, where: string) => {
   expect(widths.scroll, `scroll width on ${where}`).toBe(widths.client);
 };
 
-async function pickEdition(page: Page) {
-  await page.goto(HOME);
+async function pickEdition(page: Page, kind: string) {
+  await page.goto(`${HOME}?type=${kind}`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   return page.getByRole("form", { name: "Build a new one" });
 }
 
 /** Starts a platoon under the edition; returns the editor's path. */
 async function startPlatoon(page: Page, name: string, type: string, techBase = "Inner Sphere"): Promise<string> {
-  const form = await pickEdition(page);
+  const form = await pickEdition(page, "infantry");
   await form.getByLabel("Name").fill(name);
-  await form.getByLabel("Type", { exact: true }).selectOption({ label: "Conventional infantry" });
   await form.getByLabel("Tech base").selectOption({ label: techBase });
   await form.getByLabel("Platoon type").selectOption({ label: type });
   await form.getByRole("button", { name: "Start building" }).click();
@@ -46,9 +45,8 @@ async function startPlatoon(page: Page, name: string, type: string, techBase = "
 
 /** Starts a suit unit under the edition; returns the editor's path. */
 async function startSuit(page: Page, name: string, suit: string, techBase: string): Promise<string> {
-  const form = await pickEdition(page);
+  const form = await pickEdition(page, "battle-armor");
   await form.getByLabel("Name").fill(name);
-  await form.getByLabel("Type", { exact: true }).selectOption({ label: "Battle armor" });
   await form.getByLabel("Tech base").selectOption({ label: techBase });
   await form.getByLabel("Suit", { exact: true }).selectOption({ label: suit });
   await form.getByRole("button", { name: "Start building" }).click();

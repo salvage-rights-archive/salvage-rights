@@ -210,14 +210,14 @@ export async function importMech(page: Page, base: string): Promise<void> {
   await page.goto(`${base}/`);
   await page.getByRole("link", { name: "Classic, BattleTech" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Classic BattleTech");
-  await page.getByRole("link", { name: "Import from Mordel" }).click();
+  await page.getByRole("link", { name: "Search and import 'Mechs from Mordel" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Import from Mordel");
   await page.getByLabel("Mordel key").fill(FAKE_KEY);
   await page.getByRole("button", { name: "Save key" }).click();
   await expect(page.getByText("A key is saved on this device.")).toBeVisible();
   // The page asks mordel.net for the member's designs as it opens; let that finish before going on, so leaving the
   // page never cancels a request in flight (WebKit reports that as a page error).
-  await expect(page.getByText("You have no designs on mordel.net yet.")).toBeVisible();
+  await expect(page.getByText("You have no designs of this kind on mordel.net yet.")).toBeVisible();
   await page.getByLabel("Unit number or address").fill(String(UNIT_ID));
   await page.getByRole("button", { name: "Import", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(MECH_NAME);

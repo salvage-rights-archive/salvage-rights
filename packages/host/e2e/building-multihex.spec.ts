@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { DEV, expect, expectPage, test } from "./fixtures";
 
-const HOME = `${DEV}/battletech/classic/home`;
+const HOME = `${DEV}/battletech/classic/home?type=building`;
 
 test("build a three-hex, two-level fortress, save it, print its sheet and export it for MegaMekLab; a fence is refused", async ({ page }) => {
   test.setTimeout(180_000);

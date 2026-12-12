@@ -94,7 +94,7 @@ describe("the saved 'Mechs on the Classic home", () => {
 
   it("names the file field for both programs", async () => {
     render(<MemoryRouter><HomePage /></MemoryRouter>);
-    expect(await screen.findByLabelText("Import a MegaMekLab or Mordel file")).toBeTruthy();
+    expect(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/)).toBeTruthy();
   });
 });
 

@@ -39,7 +39,7 @@ const HAULER = `${[
 function renderClassic() {
   const router = createMemoryRouter(
     [
-      { path: SV_HOME, element: <HomePage /> },
+      { path: "/battletech/classic/home", element: <HomePage /> },
       { path: SV_EDITOR, element: <SvEditorPage /> },
     ],
     { initialEntries: [SV_HOME] },
@@ -49,13 +49,13 @@ function renderClassic() {
 }
 
 async function choose(text: string) {
-  await userEvent.setup().upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), new File([text], "Testbed_Hauler_TH-1.blk", { type: "text/plain" }));
+  await userEvent.setup().upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([text], "Testbed_Hauler_TH-1.blk", { type: "text/plain" }));
 }
 
 describe("Importing a Support Vehicle file on the Classic home", () => {
   it("says in the field's help that a Support Vehicle file opens", async () => {
     renderClassic();
-    const field = await screen.findByLabelText("Import a MegaMekLab or Mordel file");
+    const field = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
     expect(document.getElementById(field.getAttribute("aria-describedby") ?? "")?.textContent).toContain("Support Vehicle");
   });
 

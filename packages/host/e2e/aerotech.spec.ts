@@ -197,17 +197,16 @@ test("a DropShip and a WarShip are built, checked and printed: editor and sheet 
 });
 
 test("the Classic home offers an aerospace unit that opens the AeroTech editor, and links to the AeroTech home", async ({ page }) => {
-  await page.goto(`${DEV}/battletech/classic/home`);
-  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await page.goto(`${DEV}/battletech/classic/home?type=aero`);
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Classic Door");
-  await form.getByLabel("Type").selectOption("aero:aerospace-fighter");
+  await form.getByLabel("Kind").selectOption("aerospace-fighter");
   await form.getByLabel("Year").fill("3060");
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Classic Door" })).toBeVisible();
   await expect(page.getByText("Built under: Total Warfare / TechManual / Strategic Operations")).toBeVisible();
-  await page.goto(`${DEV}/battletech/classic/home`);
-  await page.getByRole("link", { name: "Go to the AeroTech home" }).click();
+  await page.goto(`${DEV}/battletech/classic/home?type=aero`);
+  await page.getByRole("link", { name: /AeroTech home/ }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: "BattleTech: AeroTech" })).toBeVisible();
 });
 

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, useNavigate, useSearchParams } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType, RulesLevel } from "../data/chassis";
 import { apocryphalIn, asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
@@ -30,7 +30,10 @@ import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
 import { ConfigurationRows } from "./editor/ConfigurationRows";
 import { downloadForMegaMekLab } from "./editor/megamekDownload";
-import { openBlkFile } from "./megamekImport";
+import { fileUnitType, openBlkFile } from "./megamekImport";
+import { classicTypeRow, homeHref, mordelHref, parseClassicType } from "./classicTypes";
+import type { ClassicType } from "./classicTypes";
+import UnitTypeNav from "./UnitTypeNav";
 import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
 import type { Catalog } from "../rules/catalog";
@@ -139,7 +142,17 @@ function Configurations({ chassis, catalog, onDownload }: { chassis: OmniChassis
   );
 }
 
+/** The page shows one kind of unit at a time: `?type=` picks it (BattleMechs without one) and nothing of another kind is drawn. Switching kind starts the page fresh (the key), so no message or offer follows. */
 export default function HomePage() {
+  const [params] = useSearchParams();
+  const type = parseClassicType(params.get("type"));
+  return <ClassicHome key={type} type={type} />;
+}
+
+function ClassicHome({ type }: { type: ClassicType }) {
+  const here = classicTypeRow(type);
+  /** The kind a file picked here turned out to hold, when it is not this page's: the page offers to switch to it and imports nothing. */
+  const [elsewhere, setElsewhere] = useState<ClassicType>();
   const [storage, setStorage] = useState<FamilyStorage>();
   const [entries, setEntries] = useState<SavedEntry[]>([]);
   const [edition, setEdition] = useState(DEFAULT_EDITION);
@@ -160,10 +173,6 @@ export default function HomePage() {
   const [aeroType, setAeroType] = useState<string>();
   const [aeroTons, setAeroTons] = useState<number>();
   const [aeroThrust, setAeroThrust] = useState(5);
-  /** True when conventional infantry is the choice in the new-unit list: it opens the infantry editor. */
-  const [infantryWanted, setInfantryPicked] = useState(false);
-  /** The ProtoMech chosen in the new-unit list, when it is: it opens the ProtoMech editor. */
-  const [protoType, setProtoType] = useState<string>();
   const [protoTons, setProtoTons] = useState(5);
   const [protoWalk, setProtoWalk] = useState(4);
   /** The Combat Vehicle chosen in the new-unit list, when one is: it opens the vehicle editor. */
@@ -177,7 +186,6 @@ export default function HomePage() {
   const [svTons, setSvTons] = useState<number>();
   const [svCruise, setSvCruise] = useState(3);
   /** Battle armor chosen in the new-unit list: it opens the battle armor editor, with the weight class and body picked here. */
-  const [baPick, setBaPick] = useState<string>();
   const [baClass, setBaClass] = useState<string>();
   const [baBody, setBaBody] = useState<"humanoid" | "quad">("humanoid");
   /** Under an edition whose book lists fixed entries: the suit and the platoon type chosen in the new-unit form. */
@@ -442,15 +450,15 @@ export default function HomePage() {
     if (!familyOffered(edition, "aero") || !row || !typeReady(DEFAULT_AERO_EDITION, type) || !levelAtLeast(level ?? "standard", row.level ?? "standard")) return [];
     return [{ id: type, label: row.label, note: `${row.label}: built under the current rules and opened in the AeroTech editor. ${row.cite}.`, row }];
   });
-  const aeroPicked = aeroOptions.find((option) => option.id === aeroType);
+  const aeroPicked = type === "aero" ? (aeroOptions.find((option) => option.id === aeroType) ?? aeroOptions[0]) : undefined;
   const aeroRow = aeroPicked?.row;
 
   // The ProtoMech the current rules build (Clan only, from its prototype years), offered where the level, year and era allow it (hidden, never marked).
   const protoOptions = !familyOffered(edition, "protomech") ? [] : protoNewOptions({ rulesLevel: level, year: yearTyped, era: eraChosen?.id, clanOffered: offeredBases.some(([value]) => value === "clan"), editionId: edition });
-  const protoPicked = protoOptions.some((option) => option.id === protoType);
+  const protoPicked = type === "protomech" && protoOptions.length > 0;
   // Infantry is Level Two (Total Warfare p. 9): not offered at Introductory.
   const infantryOffered = familyOffered(edition, "infantry") && levelAtLeast(level ?? "standard", "standard");
-  const infantryPicked = infantryWanted && infantryOffered;
+  const infantryPicked = type === "infantry" && infantryOffered;
   const buildProto = async () => {
     if (!storage || !draft.chassis.trim() || missing !== "") return;
     const made = newProtoRecord({ chassis: draft.chassis.trim(), model: draft.model.trim(), tons: protoTons, walk: protoWalk, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: level, editionId: edition });
@@ -467,7 +475,7 @@ export default function HomePage() {
     note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under ${vehicleBook === undefined ? "TechManual" : `${pageOf(vehicleBook, vehicleBook.typePage)},`} and opened in the vehicle editor.`,
     row: m,
   }));
-  const vehiclePicked = vehicleOptions.find((option) => option.id === vehicleType);
+  const vehiclePicked = type === "vehicle" ? (vehicleOptions.find((option) => option.id === vehicleType) ?? vehicleOptions[0]) : undefined;
   const vehicleTonnage = vehicleTons ?? vehicleStartTons(vehiclePicked?.id ?? "");
   // Omni is offered where the family says an OmniVehicle may be built (hidden elsewhere, never marked): a combat vehicle motive type, under the current rules.
   const vehicleOmniOffered = vehiclePicked !== undefined && vehicleAllowed({ motive: vehiclePicked.row.id, editionId: edition }).ok;
@@ -497,7 +505,7 @@ export default function HomePage() {
   // A Clan unit needs the Clan tech base to exist in the year (IO:AE p. 17); the book prints no motive type dates, so year and tech base cut the list only that far.
   const svTimeOk = techBase !== "clan" || clanInTime({ editionId: edition, year: yearTyped, era: eraChosen?.id });
   const svOptions = SV_MOTIVES.filter((m) => familyOffered(edition, "support-vehicle") && svTimeOk && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: `Support vehicle: ${m.label}`, note: `${m.label}: a Support Vehicle of up to ${String(m.maxTons)} tons, built under ${m.id === "rail" ? "Tactical Operations: Advanced Units and Equipment" : "TechManual"} and opened in the Support Vehicle editor.`, row: m }));
-  const svPicked = svOptions.find((option) => option.id === svType);
+  const svPicked = type === "support-vehicle" ? (svOptions.find((option) => option.id === svType) ?? svOptions[0]) : undefined;
   const svTonnage = svTons ?? svStartTons(svPicked?.id ?? "");
   const buildSv = async () => {
     if (!storage || !svPicked || !draft.chassis.trim() || svTonnage < 0.1 || missing !== "") return;
@@ -535,7 +543,7 @@ export default function HomePage() {
   const suitTables = listed?.suits;
   const suitsAt = suitTables === undefined ? "" : suitTables.tablesPage === suitTables.lastPage ? `p. ${String(suitTables.tablesPage)}` : `pp. ${String(suitTables.tablesPage)}-${String(suitTables.lastPage)}`;
   const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}${suitsAt === "" ? "" : `, ${suitsAt}`}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
-  const baPicked = baOptions.find((option) => option.id === baPick);
+  const baPicked = type === "battle-armor" ? baOptions[0] : undefined;
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
 
   const buildBa = async () => {
@@ -701,6 +709,7 @@ export default function HomePage() {
     if (!chosen) return;
     say("");
     setOfferAs(false);
+    setElsewhere(undefined);
     let message = "";
     if (chosen.size > MAX_IMPORT_BYTES) message = "That file is too large to be a Mordel file.";
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
@@ -708,8 +717,14 @@ export default function HomePage() {
       try {
         const text = await chosen.text();
         const kind = fileKind(text, chosen.name);
-        const opened = kind === "blk" ? openBlkFile(text, edition) : undefined;
-        if (opened) {
+        // A file of another kind than this page's is not imported, silently or otherwise: the page says what it holds and offers to switch to that kind.
+        const holds = kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
+        const otherKind = holds !== undefined && holds !== type ? holds : undefined;
+        const opened = kind === "blk" && otherKind === undefined ? openBlkFile(text, edition) : undefined;
+        if (otherKind !== undefined) {
+          message = `This file holds a ${classicTypeRow(otherKind).one}, and this page imports ${here.lower}. Nothing was imported.`;
+          setElsewhere(otherKind);
+        } else if (opened) {
           // Every .blk family but the combat vehicle (./megamekImport.ts): saved in its own store and opened in its editor with the import notes.
           const result = await opened;
           if (result.ok) void navigate(result.href, { state: { notes: result.notes, listedOffer: result.listedOffer } });
@@ -778,6 +793,31 @@ export default function HomePage() {
     input.value = "";
   };
 
+  // The new-unit form of the kind on show; a kind the edition does not build has none. A family with several kinds (vehicle motives, aerospace types) gets one list of them.
+  const kinds =
+    vehiclePicked !== undefined
+      ? { options: vehicleOptions, chosen: vehiclePicked.id, onChoose: (id: string) => { setVehicleType(id); setVehicleTons(undefined); } }
+      : svPicked !== undefined
+        ? { options: svOptions, chosen: svPicked.id, onChoose: (id: string) => { setSvType(id); setSvTons(undefined); } }
+        : aeroPicked !== undefined
+          ? { options: aeroOptions, chosen: aeroPicked.id, onChoose: (id: string) => { setAeroType(id); setAeroTons(undefined); } }
+          : undefined;
+  // What the kind on show is and where its rules are, said under the heading when it has no list of kinds to choose from.
+  const kindNote = vehiclePicked?.note ?? svPicked?.note ?? aeroPicked?.note ?? (protoPicked ? protoOptions[0]?.note : undefined) ?? baPicked?.note ?? (infantryPicked ? INFANTRY_CHOICE.note : undefined);
+  const levelField = (
+    <LevelSelect
+      id="bt-new-level"
+      record={draft}
+      ruleset={ruleset}
+      onChange={(rulesLevel) => {
+        // A tech base the new level does not offer gives way to Inner Sphere (Clan below Standard, Mixed below Advanced).
+        const fits = techBaseChoices(rulesLevel, "inner-sphere", when).some(([value]) => value === draft.techBase);
+        setDraft({ ...draft, rulesLevel, techBase: fits ? draft.techBase : "inner-sphere" });
+      }}
+    />
+  );
+  const formReady = type === "mech" || protoPicked || vehiclePicked !== undefined || svPicked !== undefined || baPicked !== undefined || aeroPicked !== undefined || infantryPicked;
+
   const askDelete = (target: { id: string; name: string }, opener: HTMLElement) => {
     openerRef.current = opener;
     setConfirming(target);
@@ -786,7 +826,8 @@ export default function HomePage() {
   return (
     <div className="sr-page">
       <h1>Classic BattleTech</h1>
-      <GamePicture game="classic" />
+      <UnitTypeNav current={type} href={homeHref} />
+      {type === "mech" && <GamePicture game="classic" />}
       {storage && !storage.persistent && (
         <p className="bt-warning">This browser is not letting us save. Your 'Mechs last until you close this tab.</p>
       )}
@@ -805,6 +846,13 @@ export default function HomePage() {
         <p>
           <Link className="sr-action" to="/battletech/alpha-strike/home">
             Go to the Alpha Strike home
+          </Link>
+        </p>
+      )}
+      {elsewhere && (
+        <p>
+          <Link className="sr-action" to={homeHref(elsewhere)}>
+            {`Switch to ${classicTypeRow(elsewhere).label} to import it`}
           </Link>
         </p>
       )}
@@ -836,6 +884,7 @@ export default function HomePage() {
         )}
       </section>
 
+      {type === "mech" && (
       <section className="bt-section" aria-labelledby="bt-saved">
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your 'Mechs
@@ -1024,7 +1073,6 @@ export default function HomePage() {
             })}
           </ul>
         )}
-        <InfantrySaved />
         {entries.some((e) => e.record !== undefined || e.chassis !== undefined) && (
           <p>
             <button
@@ -1081,19 +1129,38 @@ export default function HomePage() {
           </div>
         )}
       </section>
+      )}
 
-      <ProtoSavedUnits />
-      <VehicleShelf key={`vehicles-${vehiclesListed}`} />
-      <SvShelf />
-      <BuildingShelf />
-      <SavedBattleArmor key={baListed} />
+      {type === "protomech" && <ProtoSavedUnits />}
+      {type === "vehicle" && <VehicleShelf key={`vehicles-${vehiclesListed}`} />}
+      {type === "support-vehicle" && <SvShelf />}
+      {type === "building" && <BuildingShelf />}
+      {type === "battle-armor" && <SavedBattleArmor key={baListed} />}
+      {type === "infantry" && (
+        <div className="bt-section">
+          <InfantrySaved />
+        </div>
+      )}
+      {type === "aero" && (
+        <section className="bt-section" aria-labelledby="bt-aero-saved">
+          <h2 id="bt-aero-saved">Your aerospace units</h2>
+          <p>Aerospace units are kept with the AeroTech editions, on the AeroTech home. New units made below open there.</p>
+          <p>
+            <Link className="bt-button bt-button--secondary" to={AERO_HOME}>
+              Open your aerospace units (AeroTech home)
+            </Link>
+          </p>
+        </section>
+      )}
 
+      {type !== "building" && (
       <section className="bt-section" aria-labelledby="bt-add">
-        <h2 id="bt-add">Add a 'Mech</h2>
-        {/* The box prints twenty-four sheets of its own: they are offered under that edition alone. */}
-        {(ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0) && catalog !== undefined && (
-          <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />
+        <h2 id="bt-add">{`Add ${/^[aeiou]/i.test(here.one) ? "an" : "a"} ${here.one}`}</h2>
+        {/* The box prints twenty-four sheets of its own: they are offered under that edition alone, and only the designs of the kind on show. */}
+        {(type === "mech" || type === "vehicle") && (ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0) && catalog !== undefined && (
+          <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} families={type === "mech" ? ["mech", "omni"] : ["vehicle"]} onAdd={(record) => void addReadyMade(record)} />
         )}
+        {formReady ? (
         <form
           className="bt-new"
           aria-labelledby="bt-new-heading"
@@ -1112,78 +1179,28 @@ export default function HomePage() {
               <label htmlFor="bt-new-model">Model</label>
               <input id="bt-new-model" value={draft.model} onChange={(e) => setDraft({ ...draft, model: e.target.value })} />
             </div>
-            <TypeSelect
-              id="bt-new-type"
-              record={typed}
-              onChange={(next) => { setDraft({ ...draft, unitType: next }); }}
-              families={[
-                {
-                  prefix: "vehicle:",
-                  label: "Vehicles (opens the vehicle editor)",
-                  choices: {
-                    options: vehicleOptions,
-                    chosen: vehiclePicked?.id,
-                    onChoose: (id) => {
-                      setVehicleType(id);
-                      setVehicleTons(undefined);
-                    },
-                  },
-                },
-                {
-                  prefix: "supportvehicle:",
-                  label: "Support vehicles (opens the Support Vehicle editor)",
-                  choices: {
-                    options: svOptions,
-                    chosen: svPicked?.id,
-                    onChoose: (id) => {
-                      setSvType(id);
-                      setSvTons(undefined);
-                    },
-                  },
-                },
-                {
-                  prefix: "aero:",
-                  label: "Aerospace (opens the AeroTech editor)",
-                  choices: {
-                    options: aeroOptions,
-                    chosen: aeroPicked?.id,
-                    onChoose: (id) => {
-                      setAeroType(id);
-                      setAeroTons(undefined);
-                    },
-                  },
-                },
-                {
-                  prefix: "protomech:",
-                  label: "ProtoMech (opens the ProtoMech editor)",
-                  choices: {
-                    options: protoOptions,
-                    chosen: protoPicked ? protoType : undefined,
-                    onChoose: setProtoType,
-                  },
-                },
-                {
-                  prefix: "ba:",
-                  label: "Battle armor (opens the battle armor editor)",
-                  choices: { options: baOptions, chosen: baPicked?.id, onChoose: setBaPick },
-                },
-                {
-                  prefix: "infantry:",
-                  label: "Infantry (opens the infantry editor)",
-                  choices: { options: infantryOffered ? [INFANTRY_CHOICE] : [], chosen: infantryPicked ? INFANTRY_CHOICE.id : undefined, onChoose: (id) => { setInfantryPicked(id !== undefined); } },
-                },
-              ]}
-            />
-            <LevelSelect
-              id="bt-new-level"
-              record={draft}
-              ruleset={ruleset}
-              onChange={(rulesLevel) => {
-                // A tech base the new level does not offer gives way to Inner Sphere (Clan below Standard, Mixed below Advanced).
-                const fits = techBaseChoices(rulesLevel, "inner-sphere", when).some(([value]) => value === draft.techBase);
-                setDraft({ ...draft, rulesLevel, techBase: fits ? draft.techBase : "inner-sphere" });
-              }}
-            />
+            {type === "mech" && (
+              <TypeSelect
+                id="bt-new-type"
+                record={typed}
+                onChange={(next) => { setDraft({ ...draft, unitType: next }); }}
+              />
+            )}
+            {kindNote !== undefined && (kinds === undefined || kinds.options.length <= 1) && (
+              <span id="bt-new-kind-note" className="bt-hint bt-grid__wide">{kindNote}</span>
+            )}
+            {kinds !== undefined && kinds.options.length > 1 && (
+              <div className="bt-field bt-level">
+                <label htmlFor="bt-new-kind">Kind</label>
+                <select id="bt-new-kind" value={kinds.chosen} aria-describedby="bt-new-kind-note" onChange={(event) => { kinds.onChoose(event.target.value); }}>
+                  {kinds.options.map((option) => (
+                    <option key={option.id} value={option.id}>{option.label}</option>
+                  ))}
+                </select>
+                <span id="bt-new-kind-note" className="bt-hint bt-level__note">{kinds.options.find((option) => option.id === kinds.chosen)?.note}</span>
+              </div>
+            )}
+            {levelField}
             {dated && (
             <div className="bt-grid__wide bt-yearera">
               <div className="bt-field">
@@ -1390,47 +1407,61 @@ export default function HomePage() {
             Start building
           </button>
         </form>
-        <p>
-          <Link className="sr-action" to="/battletech/classic/import">
-            Import from Mordel
-          </Link>
-        </p>
-        <p>
-          <Link className="sr-action" to={AERO_HOME}>
-            Go to the AeroTech home
-          </Link>
-        </p>
+        ) : (
+          <>
+            <p className="bt-hint">{`${editionName(edition)} does not offer ${here.lower}${levelAsked ? " at this rules level" : ""}. ${levelAsked ? "Raise the rules level here, or choose" : "Choose"} another edition under "Built under" to add one.`}</p>
+            {levelAsked && <div className="bt-grid">{levelField}</div>}
+          </>
+        )}
+      </section>
+      )}
+
+      <section className="bt-section" aria-labelledby="bt-import">
+        <h2 id="bt-import">{`Import ${here.lower}`}</h2>
+        {here.mordel.length > 0 ? (
+          <p>
+            <Link className="sr-action" to={mordelHref(type)}>
+              {`Search and import ${here.lower} from Mordel`}
+            </Link>
+          </p>
+        ) : (
+          <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
+        )}
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">Import a MegaMekLab or Mordel file</label>
+          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf)" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)`}</label>
           <input
             id="bt-mordel-file"
             type="file"
-            accept=".mtf,.blk,.txt,text/plain"
+            accept={type === "mech" ? ".mtf,.txt,text/plain" : ".blk,.txt,text/plain"}
             aria-describedby="bt-mordel-file-hint"
             onChange={(event) => {
               void uploadMordel(event);
             }}
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
-            A MegaMekLab file, or one from a mordel.net unit page: the 'Mech file (.mtf), or the .blk file of a combat vehicle, Support Vehicle, aerospace unit, ProtoMech, battle armor, infantry platoon, or the .blk file of a hangar, standard building, fortress or gun emplacement. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once); every other unit is saved and opens in its own editor. Handheld weapons are not built. No key is needed.
+            {type === "mech"
+              ? "A MegaMekLab file, or one from a mordel.net unit page. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+              : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>
-        <div className="bt-field">
-          <label htmlFor="bt-file">Import a file</label>
-          <input
-            id="bt-file"
-            type="file"
-            accept="application/json,.json"
-            aria-describedby="bt-file-hint"
-            disabled={!storage}
-            onChange={(event) => {
-              void upload(event);
-            }}
-          />
-          <p id="bt-file-hint" className="bt-hint">
-            One 'Mech or OmniMech, or the file Export all makes. Designs whose id you already have are added as new ones.
-          </p>
-        </div>
+        {type === "mech" && (
+          <div className="bt-field">
+            <label htmlFor="bt-file">Import a file</label>
+            <input
+              id="bt-file"
+              type="file"
+              accept="application/json,.json"
+              aria-describedby="bt-file-hint"
+              disabled={!storage}
+              onChange={(event) => {
+                void upload(event);
+              }}
+            />
+            <p id="bt-file-hint" className="bt-hint">
+              One 'Mech or OmniMech, or the file Export all makes. Designs whose id you already have are added as new ones.
+            </p>
+          </div>
+        )}
       </section>
     </div>
   );

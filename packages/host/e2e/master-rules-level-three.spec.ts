@@ -99,11 +99,11 @@ test("build a Level Three 'Mech with an XXL engine, a Thunderbolt and patchwork 
 
 test("build a Level Three vehicle with sponsons and a bulldozer; see its Level Three items, its sheet and its Battle Value notes; scan it in both themes and at 320 px", async ({ page }) => {
   test.setTimeout(240_000);
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=vehicle`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Thorn Tank");
-  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:tracked");
+  await form.getByLabel("Kind", { exact: true }).selectOption("tracked");
   await form.getByLabel("Tonnage").fill("40");
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByRole("button", { name: "Start building" }).click();
@@ -152,11 +152,10 @@ test("build a Level Three vehicle with sponsons and a bulldozer; see its Level T
 
 test("build a Level Three LRM platoon with ECM suits; see its figures with Maximum Tech's pages and its sheet; scan it in both themes and at 320 px", async ({ page }) => {
   test.setTimeout(240_000);
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=infantry`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Far Shot");
-  await form.getByLabel("Type", { exact: true }).selectOption({ label: "Conventional infantry" });
   await form.getByLabel("Rules level").selectOption("experimental");
   await form.getByLabel("Platoon type").selectOption({ label: "Foot platoon, LRMs" });
   await form.getByRole("button", { name: "Start building" }).click();
