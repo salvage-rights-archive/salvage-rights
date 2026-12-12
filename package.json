@@ -10,7 +10,7 @@
   },
   "scripts": {
     "dev": "vite packages/host --mode dev",
-    "build:free": "bash scripts/test-lock.sh vite build packages/host --mode free && node scripts/check-edition.mjs free --require-dist",
+    "build:free": "bash scripts/test-lock.sh vite build packages/host --mode free && node scripts/check-edition.mjs free --require-dist && node scripts/build-table-rules.mjs",
     "build:tkf": "bash scripts/test-lock.sh vite build packages/host --mode ten-thousand-fleets && node scripts/check-edition.mjs ten-thousand-fleets --require-dist",
     "build:dev": "bash scripts/test-lock.sh vite build packages/host --mode dev",
     "test:e2e": "bash scripts/test-lock.sh npm run build:dev && npm run build:free && playwright test -c packages/host/playwright.config.ts --project=chromium",

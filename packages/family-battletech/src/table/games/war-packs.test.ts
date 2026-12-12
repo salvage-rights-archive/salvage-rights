@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { WAR_PACKS, warPackById } from "./war-pack-data";
-import { createWarPack, legalTargets, warPackAction, warPackView, type WarPackState } from "./war-packs";
+import { actingSide, createWarPack, legalTargets, warPackAction, warPackView, type WarPackState } from "./war-packs";
 
 function stateOf(result: ReturnType<typeof warPackAction>): WarPackState {
   if (result.state === undefined) throw new Error(result.error ?? "no state");
@@ -269,5 +269,86 @@ describe("the war packs", () => {
     const last: WarPackState = { ...start, turn: 5, activeSide: "rim-worlds-republic", regions };
     const next = stateOf(warPackAction(last, { type: "end-turn" }));
     expect(next.winner).toBe("star-league");
+  });
+});
+
+/** A big militia force from the pool against a big one on a world whose owner holds a world beside it. */
+function front(seed: number, attackers = 20, defenders = 20) {
+  const start = createWarPack("reunification", seed);
+  const pack = warPackById("reunification");
+  const players = new Set(pack.sides.filter((side) => side.player).map((side) => side.id));
+  const ownerOf = (id: string) => start.regions.find((region) => region.id === id)?.owner ?? "";
+  const attacker = start.activeSide;
+  const to = legalTargets(start).find((id) => players.has(ownerOf(id))) ?? "";
+  // A world beside the target, given to the defender so that it has somewhere to go.
+  const fallback = pack.regions.find((row) => row.id === to)?.borders.find((border) => ownerOf(border) !== attacker) ?? "";
+  const state: WarPackState = {
+    ...start,
+    regions: start.regions.map((region) => {
+      if (region.id === to) return { ...region, mech: 0, conventional: 0, militia: defenders };
+      return region.id === fallback ? { ...region, owner: ownerOf(to), mech: 0, conventional: 0, militia: 0 } : region;
+    }),
+    pools: { ...start.pools, [attacker]: { mech: 0, conventional: 0, militia: attackers, money: 6 } },
+  };
+  return { state, to, fallback, attacker, defender: ownerOf(to) };
+}
+
+const regionIn = (state: WarPackState, id: string) => state.regions.find((region) => region.id === id);
+
+describe("a war pack battle, as The Succession Wars fights one", () => {
+  it("keeps both forces in the fight while both still stand, and allows nothing else", () => {
+    const { state, to, attacker, defender } = front(7);
+    const after = stateOf(warPackAction(state, { type: "attack", from: "pool", to }));
+    expect(after.battle).toMatchObject({ from: "pool", to, attacker, step: "attacker", round: 1 });
+    expect(after.battle?.units.militia).toBeGreaterThan(0);
+    expect(regionIn(after, to)?.militia).toBeGreaterThan(0);
+    expect(regionIn(after, to)?.owner).toBe(defender);
+    expect(after.pools[attacker]?.militia).toBe(0);
+    expect(legalTargets(after)).toEqual([]);
+    expect(warPackAction(after, { type: "end-turn" }).error).toMatch(/Finish the battle/);
+    expect(warPackAction(after, { type: "build", kind: "militia" }).error).toMatch(/Finish the battle/);
+  });
+
+  it("brings the attacker's survivors home when the attacker retreats", () => {
+    const { state, to, attacker, defender } = front(7);
+    const fought = stateOf(warPackAction(state, { type: "attack", from: "pool", to }));
+    const home = stateOf(warPackAction(fought, { type: "retreat" }));
+    expect(home.battle).toBeNull();
+    expect(home.pools[attacker]?.militia).toBe(fought.battle?.units.militia);
+    expect(regionIn(home, to)?.owner).toBe(defender);
+  });
+
+  it("lets the defender retreat to a world it holds once the attacker stays", () => {
+    const { state, to, fallback, attacker, defender } = front(7);
+    const fought = stateOf(warPackAction(state, { type: "attack", from: "pool", to }));
+    const stayed = stateOf(warPackAction(fought, { type: "fight-on" }));
+    expect(stayed.battle?.step).toBe("defender");
+    expect(actingSide(stayed)).toBe(defender);
+    expect(warPackAction(stayed, { type: "retreat", to }).error).toBeDefined();
+    const gone = stateOf(warPackAction(stayed, { type: "retreat", to: fallback }));
+    expect(gone.battle).toBeNull();
+    expect(regionIn(gone, fallback)?.militia).toBe(regionIn(fought, to)?.militia);
+    expect(regionIn(gone, to)).toMatchObject({ owner: attacker, militia: fought.battle?.units.militia });
+  });
+
+  it("ends a battle fought to the finish with only one side left, and takes a world only then", () => {
+    for (let seed = 1; seed <= 20; seed += 1) {
+      const { state, to, attacker, defender } = front(seed, 6, 6);
+      let now = stateOf(warPackAction(state, { type: "attack", from: "pool", to }));
+      for (let i = 0; i < 100 && now.battle; i += 1) {
+        now = stateOf(warPackAction(now, { type: now.battle.step === "attacker" ? "fight-on" : "hold" }));
+      }
+      expect(now.battle).toBeNull();
+      const world = regionIn(now, to);
+      if (world?.owner === attacker) expect(world.militia).toBeGreaterThan(0);
+      else expect(world?.owner).toBe(defender);
+    }
+  });
+
+  it("takes an undefended world at once", () => {
+    const { state, to, attacker } = front(7, 3, 0);
+    const after = stateOf(warPackAction(state, { type: "attack", from: "pool", to }));
+    expect(after.battle ?? null).toBeNull();
+    expect(regionIn(after, to)).toMatchObject({ owner: attacker, militia: 3 });
   });
 });

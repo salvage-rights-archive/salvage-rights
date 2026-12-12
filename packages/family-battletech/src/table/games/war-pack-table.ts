@@ -5,6 +5,7 @@
  */
 import { warPackById, type WarPackId } from "./war-pack-data";
 import {
+  actingSide,
   createWarPack,
   warPackAction,
   warPackView,
@@ -12,6 +13,7 @@ import {
   type WarPackState,
   type WarPackView,
 } from "./war-packs";
+import { playComputer } from "./war-pack-npc";
 
 export interface WarPackTableState extends WarPackState {
   /** One name for each player side, in pack order. An empty string is a seat nobody has taken. */
@@ -87,12 +89,15 @@ export function warPackTableView(state: WarPackTableState, seat: number): WarPac
   });
   const yourSide = sides[seat];
   const activeSeat = sides.findIndex((side) => side.id === state.activeSide);
-  const canAct = state.winner === null && yourSide !== undefined && yourSide.id === state.activeSide;
+  const acting = actingSide(state);
+  const canAct = state.winner === null && yourSide !== undefined && yourSide.id === acting;
   const note = state.winner !== null
     ? `${game.winnerName ?? "A side"} has won.`
     : canAct
       ? game.note
-      : `It is ${sideName(state, state.activeSide)}'s turn.`;
+      : game.battle?.step === "defender"
+        ? `Waiting for ${sideName(state, acting)} to retreat or stand at ${game.battle.toName}.`
+        : `It is ${sideName(state, state.activeSide)}'s turn.`;
   return {
     game,
     seats,
@@ -116,11 +121,15 @@ export function warPackTableAction(
   const sides = warPackPlayerSides(state.packId);
   const side = sides[seat];
   if (side === undefined) return { error: "There is no such seat at this pack." };
-  if (state.winner === null && side.id !== state.activeSide) {
-    return { error: `It is ${sideName(state, state.activeSide)}'s turn.` };
+  if (state.winner === null && side.id !== actingSide(state)) {
+    return actingSide(state) === state.activeSide
+      ? { error: `It is ${sideName(state, state.activeSide)}'s turn.` }
+      : { error: `It is for ${sideName(state, actingSide(state))} to choose now.` };
   }
   const result = warPackAction(state, action);
   if (result.error !== undefined) return { error: result.error };
   if (result.state === undefined) return { error: "That action did not change the table." };
-  return { state: { ...result.state, seats: state.seats } };
+  // The computer plays every side nobody has taken, until the choice comes back to a person.
+  const nobody = (id: string): boolean => (state.seats[sides.findIndex((row) => row.id === id)] ?? "") === "";
+  return { state: playComputer({ ...result.state, seats: state.seats }, nobody) };
 }

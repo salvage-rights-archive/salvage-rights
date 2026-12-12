@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { configDefaults, defineConfig } from "vitest/config";
 import { MOCKS_A_MODULE, testFilesMatching } from "./scripts/lib/test-files.mjs";
 
@@ -20,6 +21,10 @@ import { MOCKS_A_MODULE, testFilesMatching } from "./scripts/lib/test-files.mjs"
 const mocking = testFilesMatching(MOCKS_A_MODULE).filter((file) => file.endsWith(".test.ts"));
 
 export default defineConfig({
+  // The table server imports its rules as a built file. Tests read the source it is built from, so they are never stale.
+  resolve: {
+    alias: [{ find: /^\.\/table-rules\.js$/, replacement: fileURLToPath(new URL("./packages/family-battletech/src/table/server-rules.ts", import.meta.url)) }],
+  },
   test: {
     environment: "happy-dom",
     setupFiles: ["tests/setup.ts"],

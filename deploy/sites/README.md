@@ -28,13 +28,15 @@ The server makes its own `tables` table on first use. The routes are:
 
 | Route | What it does |
 | --- | --- |
-| `POST /api/table/new` | `{game, name, state, seats?}` → `{code, seat: 0, token}` |
-| `POST /api/table/join` | `{code, name}` → `{code, seat, token, state, version}` |
+| `POST /api/table/new` | `{game, name, options?}` → `{code, seat: 0, token}`. A war pack names its pack: `options: {packId}` |
+| `POST /api/table/join` | `{code, name}` → `{code, seat, token, state, version}`; the server writes the name into the table |
 | `GET /api/table/state` | `?code=&token=` → the table, the seats and this device's seat |
-| `POST /api/table/action` | `{code, token, version, action, state}`; a stale version answer is 409 |
-| `POST /api/table/reset` | `{code, token, version, state}` |
-| `POST /api/table/name` | `{code, token, version, state}`: the seats' names, written like a move |
+| `POST /api/table/action` | `{code, token, version, action}`; an action the game does not allow is 403, a stale version is 409 |
+| `POST /api/table/reset` | `{code, token, version}`; only seat 0 may reset a war pack |
 | `GET /api/table/health` | `{ok, tables}`; 503 when the database is missing |
+
+The Classic map board is the exception: it sends `state` with `new` and `action`, and the server keeps it, because that
+board's rules are still in the page.
 
 Stale rate counters are swept whenever any counter opens a fresh window (at most 50 a time, by an index on the window's
 end), and stale tables whenever a table is made. A Cron Trigger (`"triggers": { "crons": ["0 * * * *"] }` in the
@@ -44,11 +46,12 @@ The limits, the 14-day expiry and the cross-origin headers are pinned by `tests/
 real Worker against an in-memory SQLite database. A player who wants a server of their own follows
 `docs/host-your-own-table.md`.
 
-`seats` is optional. The war packs give one seat for each side of the pack (2 to 11); the other games leave it out
-and get two. The server cuts a larger number to 11.
+A war pack seats one player for each side it plays (2 to 11); the computer plays a side nobody has taken. The other
+games seat two.
 
-A seat's token is kept as its SHA-256. The rules live on the device, in
-`packages/family-battletech/src/table/games/`; the server keeps the room, the seats and the version.
+The server runs the rules. `npm run build:free` writes `deploy/sites/table-rules.js` from
+`packages/family-battletech/src/table/server-rules.ts` (`node scripts/build-table-rules.mjs` does only that), and
+`worker.js` imports it, so build before you deploy. A seat's token is kept as its SHA-256.
 
 ## Two sites, one server
 

@@ -16,6 +16,10 @@ function total(counts: { mech: number; conventional: number; militia: number }):
   return counts.mech + counts.conventional + counts.militia;
 }
 
+function force(counts: { mech: number; conventional: number; militia: number }): string {
+  return `${String(counts.mech)} 'Mechs, ${String(counts.conventional)} conventional, ${String(counts.militia)} militia`;
+}
+
 interface WarPackBoardProps {
   state: WarPackState;
   /** True when the person looking may give the orders now: always hot-seat, only on your turn online. */
@@ -39,7 +43,8 @@ export default function WarPackBoard({ state, canAct, onAction, problem = null, 
   const [year, setYear] = useState<Year>("current");
   const [source, setSource] = useState<string>("pool");
   const [kind, setKind] = useState<WarPackUnitKind>("mech");
-  const locked = state.winner !== null || state.trial !== null;
+  const locked = state.winner !== null || state.trial !== null || Boolean(state.battle);
+  const [retreatTo, setRetreatTo] = useState("");
   const selectedRegion = state.regions.find((region) => region.id === selected) ?? null;
   const selectedView = view.regions.find((region) => region.id === selected) ?? null;
   const owned = state.regions.filter((region) => region.owner === state.activeSide);
@@ -109,8 +114,51 @@ export default function WarPackBoard({ state, canAct, onAction, problem = null, 
           the worlds you can attack, and the arrow points at the world you picked as the target.
         </p>
       </section>
+      {view.battle !== null && (
+        <section className="bt-section" aria-labelledby="war-pack-battle">
+          <h2 id="war-pack-battle">{`The battle for ${view.battle.toName}`}</h2>
+          <p>{`${view.battle.attackerName}: ${force(view.battle.attacking)}. ${view.battle.defenderName}: ${force(view.battle.defending)}.`}</p>
+          <p className="bt-hint">
+            The battle goes on until one side is gone or retreats. The attacker chooses first, then the defender.
+          </p>
+          {canAct && view.battle.step === "attacker" && (
+            <p className="bt-row__actions">
+              <button type="button" className="bt-button" onClick={() => onAction({ type: "fight-on" })}>
+                Fight another round
+              </button>{" "}
+              <button type="button" className="bt-button bt-button--secondary" onClick={() => onAction({ type: "retreat" })}>
+                Retreat
+              </button>
+            </p>
+          )}
+          {canAct && view.battle.step === "defender" && (
+            <div className="bt-war-orders">
+              <button type="button" className="bt-button" onClick={() => onAction({ type: "hold" })}>
+                Stand and fight
+              </button>
+              <label>
+                Retreat to
+                <select value={retreatTo || (view.battle.retreats[0]?.id ?? "")} onChange={(event) => setRetreatTo(event.target.value)}>
+                  {view.battle.retreats.map((row) => (
+                    <option key={row.id} value={row.id}>
+                      {row.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <button
+                type="button"
+                className="bt-button bt-button--secondary"
+                onClick={() => onAction({ type: "retreat", to: retreatTo || view.battle?.retreats[0]?.id })}
+              >
+                Retreat
+              </button>
+            </div>
+          )}
+        </section>
+      )}
       <section className="bt-section" aria-labelledby="war-pack-orders">
-        <h2 id="war-pack-orders">{canAct ? `Orders for ${view.activeSideName}` : `Waiting for ${view.activeSideName}`}</h2>
+        <h2 id="war-pack-orders">{canAct ? `Orders for ${view.actingSideName}` : `Waiting for ${view.actingSideName}`}</h2>
         {selectedRegion === null ? (
           <p>Select a world on the map.</p>
         ) : (

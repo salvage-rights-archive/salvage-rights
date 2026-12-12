@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import { TableServerBox, TableServerNotice, daysLeft, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
-import type { TableActionRequest, TableGameId, TableStateBase } from "@salvage-rights/shared";
-import { createRoom, joinRoom, nameRoom, readRoom, resetRoom, seatStore, sendAction, tableServerName } from "./api";
+import type { TableActionRequest, TableGameId } from "@salvage-rights/shared";
+import { createRoom, joinRoom, readRoom, resetRoom, seatStore, sendAction, tableServerName } from "./api";
 import type { RoomSnapshot } from "./api";
 import { TABLE_GAMES } from "./games";
 
@@ -30,7 +30,10 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     return kept === null ? null : { code: wanted, seat: kept.seat, token: kept.token };
   });
   const [room, setRoom] = useState<RoomSnapshot | null>(null);
+  // What an action or a join was refused for stays until the next one. A failed read is kept apart, so that the next
+  // good read clears only its own message.
   const [problem, setProblem] = useState("");
+  const [readProblem, setReadProblem] = useState("");
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
   // Worked out when the table is read, not while the page paints: the clock is not part of a render.
@@ -59,14 +62,14 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
       if (!alive.current) return;
       if (result.ok) {
         absorb(result.value, result.value.seat);
-        setProblem("");
+        setReadProblem("");
       } else if (result.status === 403) {
         seatStore.clear(at.code);
         setSeated(null);
         setRoom(null);
         setProblem("This tab is no longer at that table. Join again with the code.");
       } else if (result.status !== 0) {
-        setProblem(result.error);
+        setReadProblem(result.error);
       }
     },
     [absorb],
@@ -91,8 +94,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     const player = name.trim() === "" ? "Player 1" : name.trim();
     setBusy(true);
     setProblem("");
-    const state = JSON.parse(JSON.stringify(game.create([player, "Player 2"]))) as TableStateBase;
-    const result = await createRoom(gameId, player, state);
+    const result = await createRoom(gameId, player);
     setBusy(false);
     if (!result.ok) {
       setProblem(result.error);
@@ -122,45 +124,24 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     seatStore.save(result.value.code, result.value.seat, result.value.token);
     setSeated({ code: result.value.code, seat: result.value.seat, token: result.value.token });
     setStatus("You are at the table.");
-    // Both seats are named now. The game is told the two names, so the table reads "Alice" and "Bob" without a new
-    // game: it is a write like a move, so a move made before the join is kept. If the table moved in the meantime the
-    // write is refused, and the names wait for the next join.
-    const at = { code: result.value.code, seat: result.value.seat, token: result.value.token };
-    const snapshot = await readRoom(at.code, at.token);
-    if (snapshot.ok && game.rename !== undefined) {
-      const seats: [string, string] = [snapshot.value.seats[0]?.name ?? "Player 1", player];
-      const renamed = JSON.parse(JSON.stringify(game.rename(snapshot.value.state, seats))) as TableStateBase;
-      const written = await nameRoom(at.code, at.token, snapshot.value.version, renamed);
-      if (written.ok) await refresh(at);
-    }
   };
 
   const act = async (action: TableActionRequest) => {
     if (!seated || !room || busy) return;
-    const state = JSON.parse(JSON.stringify(game.act(room.state, action))) as { state?: TableStateBase; error?: string };
-    if (state.error !== undefined || state.state === undefined) {
-      setProblem(state.error ?? "That action cannot be taken.");
-      return;
-    }
     setBusy(true);
-    const result = await sendAction(seated.code, seated.token, room.version, action, state.state);
+    setProblem("");
+    const result = await sendAction(seated.code, seated.token, room.version, action);
     setBusy(false);
-    if (result.ok) {
-      setProblem("");
-      await refresh(seated);
-      return;
-    }
-    setProblem(result.error);
+    if (!result.ok) setProblem(result.error);
     await refresh(seated);
   };
 
   const reset = async () => {
     if (!seated || !room) return;
     setConfirmingReset(false);
-    const seats: [string, string] = [room.seats[0]?.name ?? "Player 1", room.seats[1]?.name ?? "Player 2"];
-    const state = JSON.parse(JSON.stringify(game.create(seats))) as TableStateBase;
     setBusy(true);
-    const result = await resetRoom(seated.code, seated.token, room.version, state);
+    setProblem("");
+    const result = await resetRoom(seated.code, seated.token, room.version);
     setBusy(false);
     if (!result.ok) setProblem(result.error);
     await refresh(seated);
@@ -172,6 +153,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     setRoom(null);
     setStatus("");
     setProblem("");
+    setReadProblem("");
   };
 
   const view = room ? game.view(room.state, seated?.seat ?? 0) : null;
@@ -182,7 +164,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
       <h1>{`${game.title}: shared table`}</h1>
       <p className="bt-hint">{game.blurb}</p>
       <div role="alert" className="bt-problem">
-        {problem}
+        {problem !== "" ? problem : readProblem}
       </div>
       <p role="status">{status}</p>
 

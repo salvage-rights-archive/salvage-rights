@@ -1,15 +1,19 @@
 // Salvage Rights — the shared table server.
 //
-// A table is a room: a code, its seats, and the game state every player sees. The state is written by a player's
-// device, which runs the game's own rules; this server keeps the room, the seats and the version, and refuses a
-// write from a device that is behind. Rooms live in D1 (binding DB), so a table survives a reload on either phone.
+// A table is a room: a code, its seats, and the game state every player sees. A device sends only what its player
+// chose; this server runs the game's own rules (table-rules.js, built from the same modules the pages use), rolls the
+// dice and keeps the result, and refuses a write from a device that is behind. Rooms live in D1 (binding DB), so a
+// table survives a reload on either phone.
+//
+// One exception: the Classic map board keeps its rules in the page, so for a room opened by that board the server
+// still keeps the state the device sends.
 //
 // The routes are all under /api/table. Everything else is the built app, served from the ASSETS binding.
 
+import { nameTable, playTable, startTable } from "./table-rules.js";
+
 const CODE_ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
 const GAMES = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars", "war-packs"];
-const DEFAULT_SEATS = 2;
-const MAX_SEATS = 11;
 const MAX_BODY = 96 * 1024;
 const MAX_STATE = 64 * 1024;
 const MAX_NAME = 24;
@@ -119,6 +123,9 @@ function readRoom(row) {
     updatedAt: row.updated_at,
   };
 }
+
+/** A room the Classic map board opened. A table whose rules run here never gains a board, so it cannot turn into one. */
+const isMapBoard = (game, state) => game === "classic" && typeof state === "object" && state !== null && state.board !== undefined;
 
 /** A table nobody has touched for the whole time is gone. */
 const expired = (updatedAt, now) => now - updatedAt >= TABLE_TTL;
@@ -231,23 +238,6 @@ async function roomRow(env, code) {
   return (await env.DB.prepare("SELECT * FROM tables WHERE code = ?").bind(code).first()) ?? null;
 }
 
-/**
- * Does `after` carry on the war pack in `before`? The server does not run the rules, but a move never changes the pack
- * or the seats, never rewinds the turn and never loses the history. This keeps a reset with the player who started the
- * table: without it, any seat could send a fresh game as a move.
- */
-function continuesWarPack(before, after) {
-  const newest = before.log?.[0];
-  return (
-    typeof after === "object" &&
-    after !== null &&
-    after.packId === before.packId &&
-    (after.turn === before.turn || after.turn > before.turn) &&
-    JSON.stringify(after.seats) === JSON.stringify(before.seats) &&
-    (newest === undefined || (Array.isArray(after.log) && after.log.slice(1, 6).includes(newest)))
-  );
-}
-
 /** A write that only lands on the version the player read. returns true when it landed. */
 async function writeState(env, code, version, state) {
   const result = await env.DB.prepare("UPDATE tables SET state = ?, version = version + 1, updated_at = ? WHERE code = ? AND version = ?")
@@ -262,7 +252,9 @@ async function createTable(env, request) {
   if (!isGame(body.game)) return fail("That game cannot have a table.");
   const name = cleanName(body.name);
   if (!name) return fail("Give the player a name.");
-  if (body.state === undefined || stateTooLarge(body.state)) return fail("The table is missing, or too large.");
+  const made = isMapBoard(body.game, body.state) ? { state: body.state, seats: 2 } : startTable(body.game, [name], body.options);
+  if (made === null) return fail("Choose a game this table can play.");
+  if (stateTooLarge(made.state)) return fail("The table is too large.");
 
   await ensureSchema(env);
   const started = Date.now();
@@ -272,22 +264,17 @@ async function createTable(env, request) {
   if (!(await spend(env, `create:${await addressOf(request)}`, CREATE_LIMIT, CREATE_WINDOW))) {
     return fail("Too many new tables from this address. Try again in an hour.", 429);
   }
-  // A game says how many people it seats. The war packs seat one player for each side a pack plays, up to eleven;
-  // the other games ask for the usual two.
-  const seatCount = body.game === "war-packs" && Number.isInteger(body.seats)
-    ? Math.min(MAX_SEATS, Math.max(DEFAULT_SEATS, body.seats))
-    : DEFAULT_SEATS;
   for (let attempt = 0; attempt < CODE_TRIES; attempt += 1) {
     const code = makeCode();
     const token = makeToken();
     const tokenHash = await hashToken(token);
-    const seats = Array.from({ length: seatCount }, (_, index) => (index === 0
+    const seats = Array.from({ length: made.seats }, (_, index) => (index === 0
       ? { name, tokenHash, joined: true }
       : { name: "", tokenHash: "", joined: false }));
     const now = Date.now();
     try {
       await env.DB.prepare("INSERT INTO tables (code, game, state, version, seats, created_at, updated_at) VALUES (?, ?, ?, 1, ?, ?, ?)")
-        .bind(code, body.game, JSON.stringify(body.state), JSON.stringify(seats), now, now)
+        .bind(code, body.game, JSON.stringify(made.state), JSON.stringify(seats), now, now)
         .run();
       return json({ code, seat: 0, token });
     } catch {
@@ -321,13 +308,16 @@ async function joinTable(env, request) {
 
   const token = makeToken();
   room.seats[seat] = { name, tokenHash: await hashToken(token), joined: true };
-  // The write lands only on the seats this join read. A join does not move the version, so two joins at the same
-  // moment would both pass a version guard, and the later one would take the earlier one's seat.
-  const result = await env.DB.prepare("UPDATE tables SET seats = ?, updated_at = ? WHERE code = ? AND seats = ?")
-    .bind(JSON.stringify(room.seats), Date.now(), room.code, row.seats)
+  const state = isMapBoard(room.game, room.state)
+    ? room.state
+    : nameTable(room.game, room.state, room.seats.map((entry) => entry.name));
+  // The write lands only on the seats and the version this join read. A join does not move the version, so two joins
+  // at the same moment would both pass a version guard, and the later one would take the earlier one's seat.
+  const result = await env.DB.prepare("UPDATE tables SET seats = ?, state = ?, updated_at = ? WHERE code = ? AND seats = ? AND version = ?")
+    .bind(JSON.stringify(room.seats), JSON.stringify(state), Date.now(), room.code, row.seats, room.version)
     .run();
-  if ((result.meta?.changes ?? 0) !== 1) return fail("Someone joined at the same moment. Try again.", 409);
-  return json({ code: room.code, seat, token, game: room.game, state: room.state, version: room.version });
+  if ((result.meta?.changes ?? 0) !== 1) return fail("The table changed at the same moment. Try again.", 409);
+  return json({ code: room.code, seat, token, game: room.game, state, version: room.version });
 }
 
 async function readTable(env, request, url) {
@@ -359,7 +349,6 @@ async function act(env, request, kind) {
   if (!isCode(body.code)) return fail("That is not a room code.");
   if (!isToken(body.token)) return fail("This device is not at a table.", 403);
   if (!Number.isInteger(body.version) || body.version < 1) return fail("Say which version of the table you read.");
-  if (body.state === undefined || stateTooLarge(body.state)) return fail("The table is missing, or too large.");
 
   await ensureSchema(env);
   // The seat is proved first: only a seat spends the room's write counter.
@@ -390,11 +379,19 @@ async function act(env, request, kind) {
     return json({ error: "Another player moved first. The table has been brought up to date.", room: publicRoom(room), seat }, 409);
   }
   let state = body.state;
-  if (room.game === "war-packs") {
-    // A join writes the seats' names and nothing else, so the server takes them from the seats it holds.
-    if (kind === "name") state = { ...room.state, seats: room.seats.map((entry) => entry.name) };
-    if (kind === "action" && !continuesWarPack(room.state, state)) return fail("That move does not follow from this table.", 403);
+  if (isMapBoard(room.game, room.state)) {
+    if (state === undefined) return fail("The table is missing.");
+  } else if (kind === "action") {
+    const played = playTable(room.game, room.state, seat, body.action);
+    if (played.error !== undefined) return fail(played.error, 403);
+    state = played.state;
+  } else {
+    const names = room.seats.map((entry) => entry.name);
+    const fresh = startTable(room.game, names, { packId: room.state.packId });
+    if (fresh === null) return fail("That table cannot be started again.");
+    state = fresh.state;
   }
+  if (stateTooLarge(state)) return fail("The table is too large.");
   if (!(await writeState(env, room.code, room.version, state))) {
     const fresh = await roomRow(env, room.code);
     return json(
@@ -427,9 +424,6 @@ async function api(request, env, url) {
   if (url.pathname === "/api/table/state" && request.method === "GET") return readTable(env, request, url);
   if (url.pathname === "/api/table/action" && request.method === "POST") return act(env, request, "action");
   if (url.pathname === "/api/table/reset" && request.method === "POST") return act(env, request, "reset");
-  // A seat's name is written into the table the same way a move is: checked against the version the device read,
-  // so a join that arrives after play has started cannot wipe a move.
-  if (url.pathname === "/api/table/name" && request.method === "POST") return act(env, request, "name");
   return fail("There is no such address.", 404);
 }
 

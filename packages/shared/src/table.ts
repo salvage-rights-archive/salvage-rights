@@ -39,6 +39,8 @@ export interface TableActionRequest {
   target?: string;
   /** An optional number the action needs (a damage value, for example). */
   value?: number;
+  /** The whole order, for a game whose orders carry more than a target and a number (the war packs). */
+  order?: unknown;
 }
 
 export type TableResult<S> = { state: S } | { error: string };

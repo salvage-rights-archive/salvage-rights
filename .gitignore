@@ -1,6 +1,8 @@
 .superpowers/
 node_modules/
 dist/
+# Built from the rules modules by scripts/build-table-rules.mjs.
+deploy/sites/table-rules.js
 .wrangler/
 test-results/
 playwright-report/

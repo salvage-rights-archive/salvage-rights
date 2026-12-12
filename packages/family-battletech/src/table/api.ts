@@ -113,14 +113,14 @@ function writable(state: TableStateBase): TableStateBase {
 }
 
 /**
- * A new room. A game that seats more than two people gives the number of seats, up to eleven; the other games
- * leave it out and get the usual two.
+ * A new room. The server makes the table and its seats; a war pack names its pack in `options`. Only the Classic map
+ * board sends a state of its own.
  */
-export function createRoom(game: TableRoomGameId, name: string, state: TableStateBase, seats?: number) {
+export function createRoom(game: TableRoomGameId, name: string, state?: TableStateBase, options?: { packId: string }) {
   return call<{ code: string; seat: number; token: string }>("/new", {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ game, name, state: writable(state), ...(seats === undefined ? {} : { seats }) }),
+    body: JSON.stringify({ game, name, ...(state === undefined ? {} : { state: writable(state) }), ...(options === undefined ? {} : { options }) }),
   });
 }
 
@@ -137,28 +137,20 @@ export function readRoom(code: string, token: string) {
   return call<RoomSnapshot & { seat: number }>(`/state?${query.toString()}`);
 }
 
-export function sendAction(code: string, token: string, version: number, action: TableActionRequest, state: TableStateBase) {
+/** What a seat chose. The server works out what follows; `state` is only for the Classic map board. */
+export function sendAction(code: string, token: string, version: number, action: TableActionRequest, state?: TableStateBase) {
   return call<{ version: number }>("/action", {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ code, token, version, action, state: writable(state) }),
+    body: JSON.stringify({ code, token, version, action, ...(state === undefined ? {} : { state: writable(state) }) }),
   });
 }
 
-/** Puts the two players' names into the table. A write like a move, so the version must still match. */
-export function nameRoom(code: string, token: string, version: number, state: TableStateBase) {
-  return call<{ version: number }>("/name", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ code, token, version, state: writable(state) }),
-  });
-}
-
-export function resetRoom(code: string, token: string, version: number, state: TableStateBase) {
+export function resetRoom(code: string, token: string, version: number) {
   return call<{ version: number }>("/reset", {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ code, token, version, state: writable(state) }),
+    body: JSON.stringify({ code, token, version }),
   });
 }
 

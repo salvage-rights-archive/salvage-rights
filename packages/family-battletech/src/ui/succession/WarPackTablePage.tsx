@@ -1,20 +1,16 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
-import { MAX_TABLE_SEATS, TableServerBox, TableServerNotice, daysLeft, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
+import { TableServerBox, TableServerNotice, daysLeft, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
 import { WAR_PACKS, warPackById, type WarPackId } from "../../table/games/war-pack-data";
 import type { WarPackAction } from "../../table/games/war-packs";
 import {
-  createWarPackTable,
   warPackSeatCount,
-  warPackTableAction,
-  warPackTableRename,
   warPackTableView,
   type WarPackTableState,
 } from "../../table/games/war-pack-table";
 import {
   createRoom,
   joinRoom,
-  nameRoom,
   readRoom,
   resetRoom,
   seatStore,
@@ -123,9 +119,7 @@ export default function WarPackTablePage() {
     const player = playerName("Player 1");
     setBusy(true);
     setProblem("");
-    const state = createWarPackTable(packId, [player]);
-    const seats = Math.min(warPackSeatCount(packId), MAX_TABLE_SEATS);
-    const result = await createRoom("war-packs", player, state, seats);
+    const result = await createRoom("war-packs", player, undefined, { packId });
     setBusy(false);
     if (!result.ok) {
       setProblem(result.error);
@@ -175,36 +169,13 @@ export default function WarPackTablePage() {
     const at = { code: result.value.code, seat: result.value.seat, token: result.value.token };
     setSeated(at);
     setStatus("You are at the table.");
-    const snapshot = await readRoom(at.code, at.token);
-    if (snapshot.ok && snapshot.value.game === "war-packs" && knownPack((snapshot.value.state as unknown as WarPackTableState).packId) !== null) {
-      const table = warPackTableRename(
-        snapshot.value.state as unknown as WarPackTableState,
-        snapshot.value.seats.map((seat) => seat.name),
-      );
-      const written = await nameRoom(at.code, at.token, snapshot.value.version, table);
-      if (written.ok) {
-        await refresh(at);
-      } else {
-        setProblem(written.error);
-      }
-    }
   };
 
   const act = async (action: WarPackAction) => {
     if (!seated || room === null || busy) return;
-    const table = tableOf(room);
-    if (table === null) {
-      setProblem("This room does not hold a war pack.");
-      return;
-    }
-    const result = warPackTableAction(table, seated.seat, action);
-    if (result.state === undefined) {
-      setProblem(result.error ?? "That action cannot be taken.");
-      return;
-    }
     setBusy(true);
     setProblem("");
-    const sent = await sendAction(seated.code, seated.token, room.version, { seat: seated.seat, id: action.type }, result.state);
+    const sent = await sendAction(seated.code, seated.token, room.version, { seat: seated.seat, id: action.type, order: action });
     setBusy(false);
     if (!sent.ok) setProblem(sent.error);
     await refresh(seated);
@@ -213,12 +184,9 @@ export default function WarPackTablePage() {
   const reset = async () => {
     if (!seated || room === null) return;
     setConfirmingReset(false);
-    const table = tableOf(room);
-    if (table === null) return;
-    const fresh = createWarPackTable(table.packId, room.seats.map((seat) => seat.name));
     setBusy(true);
     setProblem("");
-    const result = await resetRoom(seated.code, seated.token, room.version, fresh);
+    const result = await resetRoom(seated.code, seated.token, room.version);
     setBusy(false);
     if (!result.ok) setProblem(result.error);
     await refresh(seated);
@@ -369,7 +337,7 @@ export default function WarPackTablePage() {
         <p role="status">{status}</p>
         <p className="bt-hint">
           {`${String(seatsHere)} of ${String(room.seats.length)} players are here.`}
-          {freeSeats > 0 ? " Send the code to the other players; a free seat takes the next side." : " Every seat is taken."}
+          {freeSeats > 0 ? " The computer plays a side nobody has taken. A player who joins takes over the next one." : " Every seat is taken."}
         </p>
         {tableServerName() !== "" && <p className="bt-hint">{`Kept on ${tableServerName()}.`}</p>}
         <p className="bt-hint">
@@ -380,7 +348,7 @@ export default function WarPackTablePage() {
             const server = room.seats[seat.seat];
             return (
               <li key={seat.seat}>
-                <strong>{server?.name === undefined || server.name === "" ? "Free seat" : server.name}</strong>
+                <strong>{server?.name === undefined || server.name === "" ? "Computer" : server.name}</strong>
                 {seat.seat === seated.seat ? " (you)" : ""} — {seat.sideName}
                 {seat.active ? " — to move" : ""}
               </li>
