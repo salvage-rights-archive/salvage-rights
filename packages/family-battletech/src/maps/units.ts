@@ -68,6 +68,18 @@ export interface BoardUnit {
   fired?: boolean;
   /** The heat it carries into its next shot, from the weapons it has fired. */
   heat?: number;
+  /** The pilot's skills when a scenario names them (Classic: Piloting and Gunnery, lower is better). */
+  pilot?: BoardPilot;
+  /** A word the table wants beside the unit: what a scenario says about its start ("right-arm heavy laser inoperative"). */
+  note?: string;
+}
+
+/** A pilot as a scenario prints one: a name, then the two skills or the rating word the page gives instead (one is never worked out from the other). */
+export interface BoardPilot {
+  name?: string;
+  piloting?: number;
+  gunnery?: number;
+  rating?: "green" | "regular" | "veteran" | "elite";
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -212,6 +224,20 @@ export function unitLabel(unit: BoardUnit, sideName: string): string {
 const isObject = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
+function readPilot(value: unknown): BoardPilot | null {
+  if (!isObject(value)) return null;
+  const { name, piloting, gunnery, rating } = value;
+  const skill = (one: unknown): one is number => typeof one === "number" && Number.isInteger(one) && one >= 0 && one <= 12;
+  const pilot: BoardPilot = {};
+  if (typeof name === "string" && name.trim() !== "") pilot.name = name.trim();
+  if (skill(piloting) && skill(gunnery)) {
+    pilot.piloting = piloting;
+    pilot.gunnery = gunnery;
+  }
+  if (rating === "green" || rating === "regular" || rating === "veteran" || rating === "elite") pilot.rating = rating;
+  return pilot.piloting === undefined && pilot.rating === undefined ? null : pilot;
+}
+
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
   const { id, name, tons, side, column, row, facing, role, weight, body, move, spent, armour, damage, weapons, fired } = value;
@@ -248,6 +274,9 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (fired === true) unit.fired = true;
   const heat = value.heat;
   if (typeof heat === "number" && Number.isFinite(heat) && heat >= 0) unit.heat = heat;
+  const pilot = readPilot(value.pilot);
+  if (pilot !== null) unit.pilot = pilot;
+  if (typeof value.note === "string" && value.note.trim() !== "") unit.note = value.note.trim();
   return unit;
 }
 
