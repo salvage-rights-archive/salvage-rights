@@ -53,6 +53,33 @@ Several npm test, check or build runs at once crash this computer. Bash `flock` 
 - Stop any local dev server (for example `127.0.0.1:5199`) when a turn ends, unless the user says to keep it, and do not
   keep a browser session open between turns.
 
+## Tests: per change, not per commit (12 December 2026)
+
+The owner's ruling: test what a change could have touched, and run the browser specs once a day per app, or when
+something major might have broken everything else. Every command below already takes the heavy-command lock.
+
+- **Every change:** `npm run check:quick`. It type-checks, lints the changed files, runs the unit tests that import a
+  changed file (plus the ones that read the repository's files from disk), runs `check:editions` and builds both
+  editions. It measures from `BASE_REF` (a sha or ref; CI passes the push's `before`), else from the merge-base with
+  `origin/main`. It runs the whole unit suite instead when `package.json`, the lockfile, a `tsconfig`, a vite, vitest
+  or playwright config or the test setup changed, when more than 150 files changed, and when there is no base.
+  A push to `main` runs it in `.github/workflows/pages.yml` before the deploy.
+- **Browser specs (Playwright) are not run per commit or push.** They run once a day in `.github/workflows/nightly.yml`
+  (the whole unit suite, then each app's specs on Chromium: `free` and `ten-thousand-fleets`; skipped when `main` has no
+  commit in 24 hours; a failure opens or updates one issue labelled `bug`). To run them yourself: `npm run e2e:changed`
+  (only the specs mapped to your changed files, map in `scripts/lib/change-rules.mjs`), `npm run test:e2e` (all).
+- **Major change:** `npm run major-change` (`node scripts/major-change.mjs`) prints `MAJOR` and exits 1 when the change
+  touches dependencies (any `package.json`, the lockfile, `.nvmrc`), build, test or CI configuration (`tsconfig*`, vite,
+  vitest, playwright and eslint configs, `eslint-rules/`, `tests/setup.ts`, `scripts/`, `.github/workflows/`,
+  `editions/`, `site.config.json`, `packages/host/vite/`, the e2e fixtures and server), `packages/shared`, or the host
+  core (`index.html`, the files directly in `packages/host/src`, the family route page, header, footer and error
+  boundary); with no base it also says MAJOR. Tests and Markdown never count. **Only then** run the full check and the
+  full browser run locally: `npm run check:ship` does it (full `check` and `test:e2e` when MAJOR, `check:quick`
+  otherwise). Everything else ships on `check:quick`; the nightly run catches what it did not look at.
+- Keep `scripts/lib/change-rules.mjs` (the rule, the spec map, the app split) in step with
+  `.superpowers/quick-check.sh`, and add a new spec to the map; `tests/change-rules.test.ts` fails when the map names a
+  spec that does not exist.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**
