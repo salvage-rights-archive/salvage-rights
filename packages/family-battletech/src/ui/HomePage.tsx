@@ -826,7 +826,6 @@ function ClassicHome({ type }: { type: ClassicType }) {
   return (
     <div className="sr-page">
       <h1>Classic BattleTech</h1>
-      <UnitTypeNav current={type} href={homeHref} />
       <GamePicture game="classic" />
       {storage && !storage.persistent && (
         <p className="bt-warning">This browser is not letting us save. Your 'Mechs last until you close this tab.</p>
@@ -883,6 +882,8 @@ function ClassicHome({ type }: { type: ClassicType }) {
           </p>
         )}
       </section>
+
+      <UnitTypeNav current={type} href={homeHref} />
 
       {type === "mech" && (
       <section className="bt-section" aria-labelledby="bt-saved">
