@@ -961,7 +961,8 @@ export default function MapBoardPage() {
               className="bt-button bt-button--secondary"
               onClick={() => {
                 const next = endTurn(turnState);
-                const cleared = resetMovement(units).map((held) => ({ ...held, fired: false }));
+                // A turn returns every unit's movement points and clears its heat, so the attack roll starts level again.
+                const cleared = resetMovement(units).map((held) => ({ ...held, fired: false, heat: 0 }));
                 setTurnState(next);
                 turnRef.current = next;
                 keep(cleared, { id: "endTurn" }, next);

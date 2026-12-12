@@ -28,7 +28,7 @@ export const TW_CLUSTER_HITS: readonly { roll: number; hits: readonly number[] }
   { roll: 7, hits: [1, 3, 3, 4, 5, 7, 9, 12, 18, 24] },
   { roll: 8, hits: [2, 3, 3, 4, 5, 7, 9, 12, 18, 24] },
   { roll: 9, hits: [2, 3, 4, 5, 6, 8, 12, 16, 24, 32] },
-  { roll: 10, hits: [2, 3, 4, 5, 6, 8, 12, 17, 24, 32] },
+  { roll: 10, hits: [2, 3, 4, 5, 6, 8, 12, 16, 24, 32] },
   { roll: 11, hits: [2, 4, 5, 6, 8, 10, 15, 20, 30, 40] },
   { roll: 12, hits: [2, 4, 5, 6, 8, 10, 15, 20, 30, 40] },
 ];
