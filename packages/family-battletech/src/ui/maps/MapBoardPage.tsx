@@ -5,7 +5,7 @@ import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
 import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
-import { moveKind, pilotingRoll } from "../../maps/pilot";
+import { fallingDamage, moveKind, pilotingRoll } from "../../maps/pilot";
 import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
 /** What a shot rolls, and the Total Warfare pages it reads. The terms the board leaves out are named too. */
 const PLAY_LINE =
@@ -26,6 +26,9 @@ import {
   twistUnit,
   flipArms,
   rotateTurret,
+  jumpUnit,
+  standUp,
+  damageOf,
   unitAt,
   weightOf,
   withoutUnit,
@@ -623,11 +626,21 @@ export default function MapBoardPage() {
         let next = moveUnit(units, walker, place, step);
         // A run needs a piloting skill roll (p. 43), and a failed roll puts the 'Mech on the ground.
         const moved = next.find((unit) => unit.column === place.column && unit.row === place.row);
-        if (moved !== undefined && moved.role === "mech" && moveKind(moved.spent, moved.move) === "ran") {
+        const kind = moved !== undefined && moved.jumped === true ? "jumped" : moved === undefined ? "walked" : moveKind(moved.spent, moved.move);
+        if (moved !== undefined && moved.role === "mech" && kind !== "walked") {
           const seed = moved.spent * 7919 + turnState.turn * 104729 + moved.column * 31 + moved.row;
-          const check = pilotingRoll(moved, seed);
+          const check = pilotingRoll(moved, seed, kind);
           setBoardNotice(check.line);
-          if (!check.passed) next = next.map((unit) => (unit.column === place.column && unit.row === place.row ? { ...unit, prone: true } : unit));
+          if (!check.passed) {
+            // A fall does damage from p. 68, and a jump that falls is treated as a fall of 0 levels.
+            const fall = fallingDamage(moved.tons, kind === "jumped" ? 0 : 1);
+            next = next.map((unit) =>
+              unit.column === place.column && unit.row === place.row
+                ? { ...unit, prone: true, damage: damageOf(unit) + fall }
+                : unit,
+            );
+            setBoardNotice(`${check.line} The fall does ${String(fall)} points (p. 68).`);
+          }
         }
         keep(next, { id: "move", target: `${String(moving.column)},${String(moving.row)}>${String(place.column)},${String(place.row)}` });
         setMoving(null);
@@ -989,6 +1002,30 @@ export default function MapBoardPage() {
                   >
                     {held.armsFlipped === true ? "Arms back" : "Flip arms"}
                   </button>{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    aria-label={`${held.jumped === true ? "Walk" : "Jump"} ${held.name}`}
+                    onClick={() => {
+                      keep(jumpUnit(units, held.column, held.row, held.jumped !== true), { id: "jump", target: `${String(held.column)},${String(held.row)}` });
+                    }}
+                  >
+                    {held.jumped === true ? "Walk instead" : "Jump"}
+                  </button>{" "}
+                  {held.prone !== true ? null : (
+                    <>
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Stand up ${held.name}`}
+                        onClick={() => {
+                          keep(standUp(units, held.column, held.row), { id: "stand", target: `${String(held.column)},${String(held.row)}` });
+                        }}
+                      >
+                        Stand up
+                      </button>{" "}
+                    </>
+                  )}
                   {held.turret === undefined ? null : (
                     <>
                       <button
@@ -1040,7 +1077,7 @@ export default function MapBoardPage() {
               onClick={() => {
                 const next = endTurn(turnState);
                 // A turn returns every unit's movement points and clears its heat, so the attack roll starts level again.
-                const cleared = resetMovement(units).map((held) => ({ ...held, fired: false, heat: 0 }));
+                const cleared = resetMovement(units).map((held) => ({ ...held, fired: false, heat: 0, jumped: false }));
                 setTurnState(next);
                 turnRef.current = next;
                 keep(cleared, { id: "endTurn" }, next);

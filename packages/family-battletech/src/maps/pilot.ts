@@ -10,6 +10,19 @@
 import { rollDice } from "@salvage-rights/shared";
 import type { BoardUnit } from "./units";
 
+/** The page the falling rule is read from. */
+export const TW_FALLING_PAGE = 68;
+
+/**
+ * The damage a fall does to a 'Mech (p. 68): 1 point for every 10 tons of the 'Mech's weight, rounding up, times one
+ * more than the levels it fell. A 'Mech that jumped in the Movement Phase and falls on a failed piloting skill roll is
+ * treated as having fallen 0 levels.
+ */
+export function fallingDamage(tons: number, levels: number): number {
+  const step = Math.max(1, Math.ceil(tons / 10));
+  return step * (Math.max(0, levels) + 1);
+}
+
 /** A regular pilot's skills, as the book's own example. */
 export const DEFAULT_PILOT = { gunnery: 4, piloting: 5 } as const;
 
