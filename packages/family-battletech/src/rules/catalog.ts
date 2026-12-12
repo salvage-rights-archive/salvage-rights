@@ -428,7 +428,7 @@ export function loadCatalog(): Promise<Catalog> {
       import("../data/equipment/maximum-tech"),
       import("../data/equipment/battletechnology"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS, ...battletechnology.BATTLETECHNOLOGY_NEW_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;
