@@ -337,6 +337,24 @@ describe("the Classic map board page", () => {
     expect(within(container).getByText(/, movement 4\/4\.$/)).toBeTruthy();
   });
 
+  it("takes a move as a jump, so the piloting skill roll is a jump's", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
+    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(within(container).getByRole("button", { name: "Jump the move of Marauder MAD-3R" }));
+
+    const south = { column: red.column, row: red.row + 1 };
+    fireEvent.click(container.querySelector(`[data-hex="${String(south.column)},${String(south.row)}"]`) as Element);
+
+    // The roll comes from the move itself, and its +2 is the jump's.
+    expect(await within(container).findByText(/makes a piloting skill roll for the jumped move: Piloting \d \+ 2 =/)).toBeTruthy();
+    await vi.waitFor(() => {
+      expect(held.boards.get(map.name)?.[0]).toMatchObject({ column: south.column, row: south.row, jumped: true, spent: 1 });
+    });
+  });
+
   it("refuses a step that is not beside the unit, and says why", async () => {
     const container = await open();
     fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
