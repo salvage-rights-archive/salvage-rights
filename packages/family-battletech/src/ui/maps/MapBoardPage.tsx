@@ -170,6 +170,10 @@ function infantryChoices(entries: readonly InfantryEntry[]): UnitChoice[] {
   return choices;
 }
 
+/** The board a shared table holds, as one string: two boards are the same board when their strings are equal. */
+const boardKey = (board: { map: string; units: readonly BoardUnit[]; turn?: unknown } | undefined): string | null =>
+  board === undefined ? null : JSON.stringify({ map: board.map, units: board.units, turn: board.turn ?? null });
+
 /** A shared table this page is at. */
 interface Room {
   code: string;
@@ -233,6 +237,12 @@ export default function MapBoardPage() {
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
   /** The side this seat moves, on a shared table. Null when the board is only on this device. */
   const ownSide: 0 | 1 | null = room === null ? null : room.seat === 1 ? 1 : 0;
+  /**
+   * May this device roll initiative or end the turn? On a shared table only the seat whose side has the turn may, and
+   * initiative is rolled once a turn, so neither seat can roll again until it wins. Our reading: the board keeps one
+   * side's turn at a time, so the side that has the turn rolls for it.
+   */
+  const mayAct = ownSide === null || ownSide === turnState.active;
 
   // The poll reads the newest board, so it needs the newest map and units without being restarted for each move.
   const unitsRef = useRef(units);
@@ -261,6 +271,13 @@ export default function MapBoardPage() {
   /** The change the table did not take, so the next read can send it again. */
   const lastAction = useRef<{ id: string; target?: string; value?: number } | null>(null);
   const unsentRef = useRef(false);
+  /** The newest table version this page has read or written: an older read is not taken over a newer write. */
+  const versionRef = useRef(0);
+  /**
+   * The board the table held the last time this page and the table agreed. A change kept on the device is sent again
+   * only while the table still holds that board: if the other seat wrote in between, the other seat's change stands.
+   */
+  const agreedBoard = useRef<string | null>(null);
   useEffect(() => {
     unitsRef.current = units;
   }, [units]);
@@ -372,10 +389,12 @@ export default function MapBoardPage() {
       ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])),
       board: { map: mapRef.current.name, units: next, turn, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
     };
-    void sendAction(now.code, now.token, now.version, { seat: now.seat, ...action }, state)
+    void sendAction(now.code, now.token, Math.max(now.version, versionRef.current), { seat: now.seat, ...action }, state)
       .then((result) => {
         if (result.ok) {
           roomState.current = state;
+          agreedBoard.current = boardKey(state.board);
+          versionRef.current = Math.max(versionRef.current, result.value.version);
           setRoom((held) => (held === null ? held : { ...held, version: result.value.version }));
           markSent();
         } else {
@@ -425,7 +444,10 @@ export default function MapBoardPage() {
   /** Starts a shared table with this board on it. */
   const startRoom = async (): Promise<void> => {
     const name = roomName.trim() === "" ? "Player 1" : roomName.trim();
-    const state: ClassicState = { ...classicTable.create([name, "Player 2"]), board: { map: map.name, units } };
+    const state: ClassicState = {
+      ...classicTable.create([name, "Player 2"]),
+      board: { map: map.name, units, turn: turnRef.current, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
+    };
     const result = await createRoom("classic", name, state);
     if (!result.ok) {
       setRoomNote(result.error);
@@ -433,6 +455,8 @@ export default function MapBoardPage() {
     }
     seatStore.save(result.value.code, result.value.seat, result.value.token);
     roomState.current = state;
+    agreedBoard.current = boardKey(state.board);
+    versionRef.current = 1;
     setRoom({ code: result.value.code, seat: result.value.seat, token: result.value.token, version: 1 });
     setSide(result.value.seat === 1 ? 1 : 0);
     setRoomNote(`Table ${result.value.code} is open. Give the code to the other player.`);
@@ -455,11 +479,18 @@ export default function MapBoardPage() {
     roomState.current = result.value.state as ClassicState;
     setRoom({ code, seat: result.value.seat, token: result.value.token, version: result.value.version });
     setSide(result.value.seat === 1 ? 1 : 0);
+    versionRef.current = result.value.version;
     const board = (result.value.state as ClassicState).board;
+    agreedBoard.current = boardKey(board);
     if (board !== undefined) {
       const known = maps.find((sample) => sample.name === board.map);
       if (known !== undefined) setMapName(known.name);
       setUnits(board.units);
+      if (board.turn !== undefined) {
+        const turn = readTurn(board.turn);
+        setTurnState(turn);
+        turnRef.current = turn;
+      }
     }
     setRoomNote(`Joined table ${code}, seat ${String(result.value.seat + 1)}.`);
   };
@@ -469,6 +500,8 @@ export default function MapBoardPage() {
     roomState.current = null;
     lastAction.current = null;
     unsentRef.current = false;
+    versionRef.current = 0;
+    agreedBoard.current = null;
     setUnsent(false);
     setRoomNote("Left the shared table. The board stays on this device.");
   };
@@ -488,35 +521,60 @@ export default function MapBoardPage() {
         return;
       }
       const snapshot = result.value;
+      // A read that left before this page's own write landed is older than the board on this device: skip it.
+      if (snapshot.version < versionRef.current) return;
+      versionRef.current = snapshot.version;
       roomState.current = snapshot.state as ClassicState;
       setRoom((held) => (held === null ? held : { ...held, version: snapshot.version }));
+      const board = (snapshot.state as ClassicState).board;
 
-      // A change the table did not take is sent again on the newest version. The table's board is not taken until it
-      // lands, so the change stays on this device.
+      // A change the table did not take is sent again on the newest version, with the turn it was made in, but only
+      // while the table still holds the board this page last agreed with. If the other seat wrote in between, its
+      // change stands and this one is dropped: sending ours again would wipe theirs.
       const waiting = lastAction.current;
       if (unsentRef.current && waiting !== null) {
-        const state: ClassicState = { ...(snapshot.state as ClassicState), board: { map: mapRef.current.name, units: unitsRef.current } };
-        const again = await sendAction(roomCode, roomToken, snapshot.version, { seat: roomSeat, ...waiting }, state);
-        if (!live) return;
-        if (again.ok) {
-          roomState.current = state;
-          setRoom((held) => (held === null ? held : { ...held, version: again.value.version }));
-          unsentRef.current = false;
-          setUnsent(false);
-          setRoomNote("The change reached the table.");
-        } else {
-          setRoomNote(`${again.error} That change did not reach the table. It is kept on this device and will be sent again.`);
+        if (board === undefined || boardKey(board) === agreedBoard.current) {
+          const state: ClassicState = {
+            ...(snapshot.state as ClassicState),
+            board: {
+              map: mapRef.current.name,
+              units: unitsRef.current,
+              turn: turnRef.current,
+              ...(editionRef.current === null ? {} : { edition: editionRef.current }),
+            },
+          };
+          const again = await sendAction(roomCode, roomToken, snapshot.version, { seat: roomSeat, ...waiting }, state);
+          if (!live) return;
+          if (again.ok) {
+            roomState.current = state;
+            agreedBoard.current = boardKey(state.board);
+            versionRef.current = Math.max(versionRef.current, again.value.version);
+            setRoom((held) => (held === null ? held : { ...held, version: again.value.version }));
+            unsentRef.current = false;
+            setUnsent(false);
+            setRoomNote("The change reached the table.");
+          } else {
+            setRoomNote(`${again.error} That change did not reach the table. It is kept on this device and will be sent again.`);
+          }
+          return;
         }
-        return;
+        unsentRef.current = false;
+        lastAction.current = null;
+        setUnsent(false);
+        setRoomNote("The other player changed the table first, so your change was not kept. The board shows the table.");
       }
 
-      const board = (snapshot.state as ClassicState).board;
       if (board === undefined) return;
-      if (board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current)) return;
+      agreedBoard.current = boardKey(board);
+      // A board kept before the table carried a turn keeps this device's turn.
+      const turn = board.turn === undefined ? turnRef.current : readTurn(board.turn);
+      const sameBoard = board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current);
+      const sameTurn = JSON.stringify(turn) === JSON.stringify(turnRef.current);
+      if (sameBoard && sameTurn) return;
       const known = mapsRef.current.find((sample) => sample.name === board.map);
       if (known !== undefined) setMapName(known.name);
       setUnits(board.units);
-      const turn = readTurn(board.turn);
+      unitsRef.current = board.units;
       setTurnState(turn);
       turnRef.current = turn;
       if (typeof board.edition === "string" && board.edition !== editionRef.current) {
@@ -797,11 +855,14 @@ export default function MapBoardPage() {
         <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
         <p className="bt-hint">{editionLine(edition)}</p>
         <p className="bt-hint">{PLAY_LINE}</p>
+        {!mayAct && <p className="bt-hint">{`Your seat moves ${sideName(ownSide ?? 0)}. Wait for ${sideName(turnState.active)} to end the turn.`}</p>}
         <p>
           <button
             type="button"
             className="bt-button bt-button--secondary"
+            disabled={!mayAct || turnState.initiative !== null}
             onClick={() => {
+              if (!mayAct || turnState.initiative !== null) return;
               const next = rollInitiative(turnState);
               setTurnState(next);
               turnRef.current = next;
@@ -1086,7 +1147,9 @@ export default function MapBoardPage() {
             <button
               type="button"
               className="bt-button bt-button--secondary"
+              disabled={!mayAct}
               onClick={() => {
+                if (!mayAct) return;
                 const next = endTurn(turnState);
                 // A turn returns every unit's movement points and clears its heat, so the attack roll starts level again.
                 const cleared = resetMovement(units).map((held) => ({ ...held, fired: false, heat: 0, jumped: false }));
