@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DEFAULT_PILOT, moveKind, pilotGunnery, pilotingModifier, pilotingRoll } from "./pilot";
+import { DEFAULT_PILOT, TW_FALLING_PAGE, fallingDamage, moveKind, pilotGunnery, pilotingModifier, pilotingRoll } from "./pilot";
 
 describe("the pilot and its skill rolls", () => {
   it("gives a board with no pilot a regular one: Gunnery 4, Piloting 5", () => {
@@ -28,6 +28,14 @@ describe("the pilot and its skill rolls", () => {
     expect(roll.line).toContain("Piloting 5 + 1 = 6");
     expect(roll.line).toMatch(/rolled \d+, /);
     expect(typeof roll.passed).toBe("boolean");
+  });
+
+  it("does a fall's damage from p. 68: 1 point per 10 tons, rounding up, times levels plus 1", () => {
+    expect(TW_FALLING_PAGE).toBe(68);
+    expect(fallingDamage(75, 0)).toBe(8);
+    expect(fallingDamage(75, 1)).toBe(16);
+    expect(fallingDamage(20, 0)).toBe(2);
+    expect(fallingDamage(100, 2)).toBe(30);
   });
 
   it("reads a jump as the hardest move and adds +2", () => {

@@ -81,6 +81,8 @@ export interface BoardUnit {
   turret?: Facing;
   /** True when a 'Mech has flipped its arms to fire behind it (p. 98); this takes the place of a torso twist. */
   armsFlipped?: boolean;
+  /** True when the unit jumped this turn, which makes its piloting skill roll harder (p. 53). */
+  jumped?: boolean;
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -238,6 +240,16 @@ export function flipArms(units: readonly BoardUnit[], column: number, row: numbe
   });
 }
 
+/** The list with a unit marked as having jumped this turn, or as having walked. */
+export function jumpUnit(units: readonly BoardUnit[], column: number, row: number, jumped: boolean): BoardUnit[] {
+  return units.map((unit) => (unit.column === column && unit.row === row ? { ...unit, jumped } : unit));
+}
+
+/** The list with a unit standing up again, so it can twist, fire without the prone penalty and move. */
+export function standUp(units: readonly BoardUnit[], column: number, row: number): BoardUnit[] {
+  return units.map((unit) => (unit.column === column && unit.row === row ? { ...unit, prone: false } : unit));
+}
+
 /** The list with a vehicle's turret turned some sides. A unit without a turret keeps its facing. */
 export function rotateTurret(units: readonly BoardUnit[], column: number, row: number, sides: number): BoardUnit[] {
   return units.map((unit) => {
@@ -299,6 +311,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   const twist = value.twist;
   if ((twist === -1 || twist === 1) && unit.body !== "quad") unit.twist = twist;
   if (value.prone === true) unit.prone = true;
+  if (value.jumped === true) unit.jumped = true;
   if (value.armsFlipped === true && unit.role === "mech") unit.armsFlipped = true;
   const turret = value.turret;
   if (typeof turret === "number" && Number.isFinite(turret)) unit.turret = normaliseFacing(turret);
