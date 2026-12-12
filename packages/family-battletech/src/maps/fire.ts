@@ -15,6 +15,7 @@ import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
 import { rollDice } from "@salvage-rights/shared";
 import { clusterHits, hitLocation } from "../data/tw-tables";
 import { TW_RANGE_MODIFIER, TW_TERRAIN_MODIFIER, heatModifier, targetMovementModifier } from "../data/tw-attack-modifiers";
+import { arcLabel, arcOf, hitColumn } from "./arcs";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -154,20 +155,24 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
         : /woods/i.test(ground.label)
           ? TW_TERRAIN_MODIFIER.lightWoods
           : 0;
+  // Partial cover (p. 117): +1 when the target stands behind cover that hides its legs, such as depth 1 water.
+  const cover = ground !== null && /partial cover|depth 1/i.test(ground.label) ? TW_TERRAIN_MODIFIER.partialCover : 0;
+  // The arc the shot comes from, read from the target's facing and its torso twist (p. 119, p. 98).
+  const arc = arcOf(target, shooter);
   const movement = targetMovementModifier(target.spent);
   const heat = shooter.heat ?? 0;
   const heatPart = heatModifier(heat);
   const heatAfter = heat + (weapon.heat ?? 0);
-  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods + heatPart;
+  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods + cover + heatPart;
   const roll = rollDice(seed);
   const landed = roll.total === 12 || (roll.total !== 2 && roll.total >= number);
-  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`}${heatPart === 0 ? "" : ` + heat ${String(heat)} ${String(heatPart)} (p. 118)`} = ${String(number)}; rolled ${String(roll.total)}`;
+  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`}${cover === 0 ? "" : ` + partial cover ${String(cover)} (p. 117)`}${heatPart === 0 ? "" : ` + heat ${String(heat)} ${String(heatPart)} (p. 118)`} = ${String(number)}; rolled ${String(roll.total)}`;
   if (!landed) {
     return { units: spentShot(units, shooter, weapon.heat ?? 0), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss.` };
   }
 
   // The damage in groups of no more than five points, each group on a place of its own from the 'Mech Hit Location Table
-  // (p. 119), rolling the front arc as the board has no arc yet.
+  // (p. 119), in the column of the arc the shot comes from. The front and the rear share one column.
   // The shot's own heat goes on the shooter for its next shot, where the heat row of p. 118 counts it.
   const salvo = weapon.missiles === undefined ? weapon.damage : (clusterHits(roll.total, weapon.missiles) ?? 0) * weapon.damage;
   const groups: number[] = [];
@@ -177,7 +182,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   for (const group of groups) {
     const pick = rollDice(nextSeed);
     nextSeed = pick.seed;
-    places.push(`${hitLocation(pick.total, "front") ?? "Center Torso"} ${String(group)}`);
+    places.push(`${hitLocation(pick.total, hitColumn(arc)) ?? "Center Torso"} ${String(group)}`);
   }
   const points = groups.reduce((sum, group) => sum + group, 0);
   const result = hurt(units, target, points);
@@ -185,6 +190,6 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   return {
     units: spentShot(result.units, shooter, weapon.heat ?? 0),
     seed: nextSeed,
-    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a hit.${notes} ${String(points)} points in groups of five: ${places.join(", ")}. ${endLine(target, result.after)}`,
+    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}, ${arcLabel(arc)}): ${attack}, a hit.${notes} ${String(points)} points in groups of five: ${places.join(", ")}. ${endLine(target, result.after)}`,
   };
 }
