@@ -2,11 +2,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import { TableServerBox, TableServerNotice, daysLeft, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
 import type { TableActionRequest, TableGameId } from "@salvage-rights/shared";
-import { createRoom, joinRoom, readRoom, resetRoom, seatStore, sendAction, tableServerName } from "./api";
+import { createRoom, joinRoom, readRoom, resetRoom, seatRequest, seatStore, sendAction, tableServerName } from "./api";
 import type { RoomSnapshot } from "./api";
 import { TABLE_GAMES } from "./games";
+import TableLobby from "./TableLobby";
 
 const POLL_MS = 2500;
+/** A hidden page still says it is there, so a player who looks away is not taken for one who dropped. */
+const HIDDEN_MS = 30 * 1000;
 
 interface Seated {
   code: string;
@@ -39,7 +42,9 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
   // Worked out when the table is read, not while the page paints: the clock is not part of a render.
   const [daysToLive, setDaysToLive] = useState(0);
   const [confirmingReset, setConfirmingReset] = useState(false);
+  const [wait, setWait] = useState(5);
   const alive = useRef(true);
+  const lastRead = useRef(0);
 
   useEffect(() => {
     alive.current = true;
@@ -58,6 +63,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
 
   const refresh = useCallback(
     async (at: Seated) => {
+      lastRead.current = Date.now();
       const result = await readRoom(at.code, at.token);
       if (!alive.current) return;
       if (result.ok) {
@@ -81,7 +87,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     // The first read runs from a timer as well: the table is read, not copied into state during the effect.
     const first = setTimeout(() => { void refresh(seated); }, 0);
     const timer = setInterval(() => {
-      if (document.visibilityState === "visible") void refresh(seated);
+      if (document.visibilityState === "visible" || Date.now() - lastRead.current >= HIDDEN_MS) void refresh(seated);
     }, POLL_MS);
     return () => {
       clearTimeout(first);
@@ -94,7 +100,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     const player = name.trim() === "" ? "Player 1" : name.trim();
     setBusy(true);
     setProblem("");
-    const result = await createRoom(gameId, player);
+    const result = await createRoom(gameId, player, undefined, { wait });
     setBusy(false);
     if (!result.ok) {
       setProblem(result.error);
@@ -112,12 +118,24 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
       setProblem("A room code is five characters.");
       return;
     }
+    // A seat left on this tab is found again first: a started game takes nobody new.
+    const back = async (kept: { seat: number; token: string } | null): Promise<boolean> => {
+      if (kept === null || !(await readRoom(wanted, kept.token)).ok) return false;
+      seatStore.save(wanted, kept.seat, kept.token);
+      setSeated({ code: wanted, seat: kept.seat, token: kept.token });
+      setStatus("You are back at the table.");
+      setProblem("");
+      return true;
+    };
+    if (await back(seatStore.load(wanted))) return;
     const player = name.trim() === "" ? "Player 2" : name.trim();
     setBusy(true);
     setProblem("");
     const result = await joinRoom(wanted, player);
     setBusy(false);
     if (!result.ok) {
+      // This device may have held a seat in a tab that has since closed.
+      if (result.status === 409 && (await back(seatStore.kept(wanted)))) return;
       setProblem(result.error);
       return;
     }
@@ -147,8 +165,16 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     await refresh(seated);
   };
 
+  const seatDo = async (what: "start" | "wait" | "computer", other?: number) => {
+    if (!seated) return;
+    setProblem("");
+    const result = await seatRequest(seated.code, seated.token, what, other);
+    if (!result.ok) setProblem(result.error);
+    await refresh(seated);
+  };
+
   const leave = () => {
-    if (seated) seatStore.clear(seated.code);
+    if (seated) void seatRequest(seated.code, seated.token, "leave");
     setSeated(null);
     setRoom(null);
     setStatus("");
@@ -177,6 +203,14 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
           <p>
             <label htmlFor="table-name">Your name</label>
             <input id="table-name" value={name} onChange={(event) => { setName(event.target.value); }} maxLength={24} autoComplete="nickname" />
+          </p>
+          <p>
+            <label htmlFor="table-wait">Wait for the other player</label>
+            <select id="table-wait" value={wait} onChange={(event) => { setWait(Number(event.target.value)); }}>
+              {[2, 5, 10, 30].map((minutes) => (
+                <option key={minutes} value={minutes}>{`${String(minutes)} minutes`}</option>
+              ))}
+            </select>
           </p>
           <p className="bt-row__actions">
             <button type="button" className="bt-button" disabled={busy} onClick={() => { void start(); }}>
@@ -268,6 +302,8 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
             )}
           </section>
 
+          <TableLobby room={room} seat={seated.seat} onDo={(what, other) => { if (what !== "leave") void seatDo(what, other); }} />
+
           <section className="bt-section" aria-labelledby="table-view">
             <h2 id="table-view" aria-live="polite">
               {view.headline}
@@ -285,7 +321,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
                 </li>
               ))}
             </ul>
-            {view.actions.length > 0 && (
+            {room.started !== false && view.actions.length > 0 && (
               <p className="bt-row__actions">
                 {view.actions.map((action, index) => (
                   <button

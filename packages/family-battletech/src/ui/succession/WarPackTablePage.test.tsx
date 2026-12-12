@@ -16,6 +16,7 @@ const server = vi.hoisted(() => ({
 }));
 
 vi.mock("../../table/api", () => ({
+  seatRequest: () => Promise.resolve({ ok: true, value: { ok: true } }),
   createRoom: () => Promise.resolve({ ok: false, error: "not in this test", status: 0 }),
   joinRoom: () => {
     server.joins += 1;
@@ -41,7 +42,7 @@ vi.mock("../../table/api", () => ({
     });
   },
   seatStore: {
-    load: () => server.kept,
+    load: () => server.kept, kept: () => null,
     save: () => undefined,
     clear: () => {
       server.cleared += 1;

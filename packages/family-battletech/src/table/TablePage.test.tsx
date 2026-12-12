@@ -9,6 +9,7 @@ import TablePage from "./TablePage";
 const server = vi.hoisted(() => ({ reads: 0, state: null as unknown }));
 
 vi.mock("./api", () => ({
+  seatRequest: () => Promise.resolve({ ok: true, value: { ok: true } }),
   createRoom: () => Promise.resolve({ ok: false, error: "not in this test", status: 0 }),
   joinRoom: () => Promise.resolve({ ok: false, error: "not in this test", status: 0 }),
   nameRoom: () => Promise.resolve({ ok: false, error: "not in this test", status: 0 }),

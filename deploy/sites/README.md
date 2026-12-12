@@ -33,6 +33,7 @@ The server makes its own `tables` table on first use. The routes are:
 | `GET /api/table/state` | `?code=&token=` → the table, the seats and this device's seat |
 | `POST /api/table/action` | `{code, token, version, action}`; an action the game does not allow is 403, a stale version is 409 |
 | `POST /api/table/reset` | `{code, token, version}`; only seat 0 may reset a war pack |
+| `POST /api/table/seat` | `{code, token, do, seat?}`: `start`, `wait`, `leave`, or `computer` for a dropped player's seat |
 | `GET /api/table/health` | `{ok, tables}`; 503 when the database is missing |
 
 The Classic map board is the exception: it sends `state` with `new` and `action`, and the server keeps it, because that

@@ -9,6 +9,10 @@ const API = "/api/table";
 export interface RoomSeatSummary {
   name: string;
   joined: boolean;
+  /** The computer is playing this seat. */
+  computer?: boolean;
+  /** A person sat here and has since left or gone quiet. */
+  away?: boolean;
 }
 
 /** The table as the server holds it. */
@@ -20,6 +24,12 @@ export interface RoomSnapshot {
   seats: RoomSeatSummary[];
   /** When the table last moved, so the page can say how long it has left. */
   updatedAt: number;
+  /** False while the table waits for its players. */
+  started?: boolean;
+  /** When the waiting time ends. */
+  joinBy?: number;
+  /** True when this game has a computer player. */
+  computer?: boolean;
 }
 
 export type ApiResult<T> = { ok: true; value: T } | { ok: false; error: string; status: number };
@@ -116,7 +126,7 @@ function writable(state: TableStateBase): TableStateBase {
  * A new room. The server makes the table and its seats; a war pack names its pack in `options`. Only the Classic map
  * board sends a state of its own.
  */
-export function createRoom(game: TableRoomGameId, name: string, state?: TableStateBase, options?: { packId: string }) {
+export function createRoom(game: TableRoomGameId, name: string, state?: TableStateBase, options?: { packId?: string; wait?: number }) {
   return call<{ code: string; seat: number; token: string }>("/new", {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -154,6 +164,17 @@ export function resetRoom(code: string, token: string, version: number) {
   });
 }
 
+export type SeatRequest = "start" | "wait" | "leave" | "computer";
+
+/** Start the game, wait longer, leave, or give a dropped player's seat to the computer. */
+export function seatRequest(code: string, token: string, what: SeatRequest, seat?: number) {
+  return call<{ ok: boolean }>("/seat", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ code, token, do: what, ...(seat === undefined ? {} : { seat }) }),
+  });
+}
+
 /**
  * A seat's token belongs to one tab, so two tabs on one phone can sit in both seats and test a table. The code
  * outlives the tab, so a reload can find its way back.
@@ -164,6 +185,19 @@ export const seatStore = {
     sessionStorage.setItem(`${seatStore.key(code)}:token`, token);
     sessionStorage.setItem(`${seatStore.key(code)}:seat`, String(seat));
     localStorage.setItem("sr-table-last", code);
+    localStorage.setItem(`${seatStore.key(code)}:kept`, JSON.stringify({ seat, token }));
+  },
+  /**
+   * The seat this device last held at a table, kept after its tab is gone. It is used only when the table is closed to
+   * newcomers, so a second tab can still join an open table as another player.
+   */
+  kept(code: string): { seat: number; token: string } | null {
+    try {
+      const value = JSON.parse(localStorage.getItem(`${seatStore.key(code)}:kept`) ?? "null") as { seat?: unknown; token?: unknown } | null;
+      return value !== null && typeof value.seat === "number" && typeof value.token === "string" ? { seat: value.seat, token: value.token } : null;
+    } catch {
+      return null;
+    }
   },
   load(code: string): { seat: number; token: string } | null {
     const token = sessionStorage.getItem(`${seatStore.key(code)}:token`);
