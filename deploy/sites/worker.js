@@ -164,6 +164,8 @@ function ensureSchema(env) {
          )`,
       ).run(),
     )
+    // The purge finds stale counters by their window's end, so it reads an index rather than the whole table.
+    .then(() => env.DB.prepare("CREATE INDEX IF NOT EXISTS limits_reset_at ON limits (reset_at)").run())
     .catch((error) => {
       schema = undefined;
       throw error;
@@ -177,6 +179,17 @@ async function addressOf(request) {
   return (await hashToken(ip)).slice(0, 16);
 }
 
+/** The most stale counters one fresh window sweeps away, so the sweep stays a small, bounded write. */
+const PURGE_BATCH = 50;
+
+/**
+ * Deletes up to PURGE_BATCH counters whose window has gone. It runs only when `spend` opens a fresh window (a write
+ * already), not on every tick, so the counters cannot pile up between room creations and a busy caller pays nothing.
+ */
+async function purgeLimits(env, now) {
+  await env.DB.prepare("DELETE FROM limits WHERE key IN (SELECT key FROM limits WHERE reset_at < ? LIMIT ?)").bind(now, PURGE_BATCH).run();
+}
+
 /** One tick of a counter. False when the caller has used up its window. */
 async function spend(env, key, limit, windowMs) {
   const now = Date.now();
@@ -187,6 +200,7 @@ async function spend(env, key, limit, windowMs) {
     )
       .bind(key, now + windowMs)
       .run();
+    await purgeLimits(env, now);
     return true;
   }
   if (row.count >= limit) return false;
@@ -403,5 +417,11 @@ export default {
     const wantsPage = request.method === "GET" && (request.headers.get("accept") ?? "").includes("text/html");
     if (response.status === 404 && wantsPage) return env.ASSETS.fetch(new Request(new URL("/index.html", request.url), request));
     return response;
+  },
+
+  /** A Cron Trigger, if the deployment adds one ("triggers": { "crons": [...] }), sweeps old tables and counters. */
+  async scheduled(_controller, env) {
+    await ensureSchema(env);
+    await cleanup(env, Date.now());
   },
 };
