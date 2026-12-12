@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router";
 import type { FamilyManifest } from "@salvage-rights/shared";
+import { LinkedText } from "../components/LinkedText";
 import { resetAppCache, workerVersion } from "../pwa";
 
 const FONTS = [
@@ -78,17 +80,29 @@ export function About({ families, editionId }: { families: FamilyManifest[]; edi
         {families.map((family) => (
           <section key={family.id} aria-labelledby={`credits-${family.id}`} className="sr-credits">
             <h3 id={`credits-${family.id}`}>{family.name}</h3>
-            <p>{family.credits.owner}</p>
+            <p>
+              <LinkedText text={family.credits.owner} />
+            </p>
             <p>License of this section's code: {family.credits.license}.</p>
             {family.credits.notes.length > 0 && (
               <ul>
                 {family.credits.notes.map((note) => (
-                  <li key={note}>{note}</li>
+                  <li key={note}>
+                    <LinkedText text={note} />
+                  </li>
                 ))}
               </ul>
             )}
           </section>
         ))}
+      </section>
+
+      <section aria-labelledby="images-heading">
+        <h2 id="images-heading">Images</h2>
+        <p>
+          Some of the pictures in this app were generated with image tools.{" "}
+          <Link to="/about/images">See each image, the tool it was made with and its prompt</Link>.
+        </p>
       </section>
 
       <h2>Fonts</h2>

@@ -43,7 +43,7 @@ test("dev edition has no axe violations in either theme", async ({ page }) => {
   test.setTimeout(150_000);
   const editorPath = await importForScan(page);
   const sheetPath = editorPath.replace("/editor", "/sheet");
-  await expectNoViolations(page, DEV, ["/", "/about", "/settings", `${CLASSIC}/home`, `${CLASSIC}/import`, editorPath, sheetPath]);
+  await expectNoViolations(page, DEV, ["/", "/about", "/about/images", "/settings", `${CLASSIC}/home`, `${CLASSIC}/import`, editorPath, sheetPath]);
 });
 
 
@@ -143,7 +143,7 @@ test("the 404 page has no axe violations in either theme", async ({ page }) => {
 });
 
 test("free edition has no axe violations in either theme", async ({ page }) => {
-  await expectNoViolations(page, FREE, ["/", "/about", "/settings"]);
+  await expectNoViolations(page, FREE, ["/", "/about", "/about/images", "/settings"]);
 });
 
 test("the Alpha Strike home and unit pages have no axe violations in either theme", async ({ page }) => {

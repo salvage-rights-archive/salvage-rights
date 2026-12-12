@@ -86,7 +86,7 @@ will arrange a private way to send them.
 
 ## Packages and licenses
 
-The repository wrapper is Apache-2.0, copyright © 2026 **Chris Fells** and the **Salvage Rights Archive Team**. Each package keeps its own license; the wrapper does not relicense any component. See [`LICENSING.md`](LICENSING.md) for the component map and the third-party rules.
+The repository wrapper is Apache-2.0, copyright © 2026 **Salvage Rights Archive Team**. Each package keeps its own license; the wrapper does not relicense any component. See [`LICENSING.md`](LICENSING.md) for the component map and the third-party rules.
 
 | Package | License |
 | --- | --- |
@@ -101,14 +101,14 @@ A build that includes `packages/family-battletech` carries the GNU General Publi
 
 ## Credits
 
-The repository wrapper is © 2026 **Chris Fells** and the **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**, led by **Chris Fells**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
+The repository wrapper is © 2026 **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
 
 These tools are built with AI assistance.
 
 ## Artwork
 
-Some pictures in the app were generated with an AI image tool, and each one is labelled where it is shown. We would
-rather show work made by a person. If you are an artist, or hold the rights to a piece, and can let us use it
-legally, we will gladly replace any AI-generated art and credit you. To offer a piece, start a thread in
+Some pictures in the app were generated with AI image tools. The Images page (About, then Images) lists each one, where
+it appears, the tool it was made with and its prompt. If you are an artist, or hold the rights to a piece, and can let us
+use it legally, we would be glad to show it and credit you. To offer a piece, start a thread in
 [Discussions](https://github.com/salvage-rights-archive/salvage-rights/discussions) or open an
 [issue](https://github.com/salvage-rights-archive/salvage-rights/issues).

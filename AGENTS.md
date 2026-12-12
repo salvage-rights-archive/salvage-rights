@@ -109,8 +109,8 @@ Several npm test, check or build runs at once crash this computer. Bash `flock` 
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**
   (`UNLICENSED`). Do not relicense them, remove notices, or add an open-source licence.
-- David Niemitz owns the setting, names, designs, artwork, and story. The Salvage Rights Archive Team, led by Chris
-  Fells, owns the original rules, code, and documentation.
+- David Niemitz owns the setting, names, designs, artwork, and story. The Salvage Rights Archive Team owns the
+  original rules, code, and documentation.
 - The repository wrapper is Apache-2.0; each component keeps its own licence. `family-battletech` is
   GPL-3.0-or-later.
 - Third-party CC/GPL material keeps its own licence and must be recorded in `THIRD_PARTY.md`. GPL cannot enter the

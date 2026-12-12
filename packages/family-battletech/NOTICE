@@ -1,0 +1,31 @@
+BattleTech family of Salvage Rights
+
+Copyright © 2026 Salvage Rights Archive Team.
+
+This package is free software: you can redistribute it and modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
+version. It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. The full text is in the LICENSE file in this folder.
+
+The GPL covers this package's code. It does not cover the pictures in src/artwork, which have their own terms (see
+src/artwork/NOTICE.md), and it grants no right in any BattleTech intellectual property.
+
+BattleTech intellectual property
+
+NOTICE: The Salvage Rights Archive Team is a non-profit group of volunteers creating free software for the BattleTech
+community.
+
+All BattleTech intellectual property, including its trademarks, names, logos, rules and setting, belongs to its owners:
+The Topps Company, Inc., InMediaRes Productions, LLC, Catalyst Game Labs, Microsoft Corporation, Harebrained Schemes
+and Piranha Games. Nothing in this package grants a right in any of it.
+
+MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All Rights Reserved.
+Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+The BattleTech name for electronic games is a trademark of Microsoft Corporation.
+
+This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or licensed by Microsoft
+Corporation, The Topps Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.
+
+The wording follows the notice the MegaMek project carries in its source headers ("The MegaMek organization is a
+non-profit group of volunteers ..."), its LICENSE ("Intellectual Property Notices") and its README ("BattleTech IP
+Notice"). The list of owners is ours.

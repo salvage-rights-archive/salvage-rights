@@ -1207,7 +1207,7 @@ named only as a relation here; ch. 33 settles that he is the duke's **brother**.
 
 ## Ruling — inclusion first (1 December 2026)
 
-Standing instruction from Chris: when in doubt, **include it**. Mechanics can be pulled later, but they are harder to
+Standing instruction from the project lead: when in doubt, **include it**. Mechanics can be pulled later, but they are harder to
 add afterwards, and the point of the sweep is that nothing canon gets left on the floor. So the old "fluff" status is
 gone: every named item has a record, and every optional rule is a module with a switch (`src/rules/extensions.ts`,
 documented in `07-equipment.md` §12). All modules default to on.

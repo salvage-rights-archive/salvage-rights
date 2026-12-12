@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { FamilyManifest, GameManifest } from "./family";
 import { DEFAULT_SETTINGS, type Settings } from "./settings";
-import { comingFamilies, listedGames, openableFamilies, shownFamilies, tileLayout } from "./visibility";
+import { comingFamilies, listedGames, openableFamilies, shownFamilies, tileLayout, visibleFamilies } from "./visibility";
 
 function game(id: string, ready: boolean): GameManifest {
   return { id, shortName: id, fullName: id, ready, routes: [] };
@@ -70,6 +70,19 @@ describe("comingFamilies", () => {
   it("keeps families with no ready game that are not hidden", () => {
     expect(comingFamilies([a, c, b], DEFAULT_SETTINGS).map((f) => f.id)).toEqual(["c"]);
     expect(comingFamilies([a, c], settings({ hiddenFamilies: ["c"] }))).toEqual([]);
+  });
+});
+
+describe("visibleFamilies", () => {
+  it("keeps the families whose tile shows, ready or coming soon, in input order", () => {
+    expect(visibleFamilies([c, b, a], DEFAULT_SETTINGS).map((f) => f.id)).toEqual(["c", "b", "a"]);
+  });
+  it("drops a hidden family, a family whose ready games are all hidden, and a hidden coming-soon family", () => {
+    expect(visibleFamilies([a, b, c], settings({ hiddenFamilies: ["a", "c"] })).map((f) => f.id)).toEqual(["b"]);
+    expect(visibleFamilies([a, b], settings({ hiddenGames: ["a/one", "a/three"] })).map((f) => f.id)).toEqual(["b"]);
+  });
+  it("ignores unknown ids", () => {
+    expect(visibleFamilies([a, b], settings({ hiddenFamilies: ["x"], hiddenGames: ["x/y"] }))).toEqual([a, b]);
   });
 });
 
