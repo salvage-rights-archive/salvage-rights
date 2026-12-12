@@ -179,12 +179,6 @@
     font-size: .85rem;
   }
 
-  &__credit {
-    margin: var(--sr-space-1) 0 0;
-    color: var(--sr-ink-muted);
-    font-size: .8rem;
-  }
-
   @media (max-width: 480px) {
     &__text {
       padding: var(--sr-space-3);
@@ -384,15 +378,6 @@
         max-height: 14rem;
       }
     }
-
-    // A caption under the banner, not a band across it: the picture stays clean at tile width.
-    .sr-tile__credit {
-      position: static;
-      padding: var(--sr-space-1) var(--sr-space-2);
-      background: var(--sr-surface);
-      color: var(--sr-ink-muted);
-      font-size: .72rem;
-    }
   }
 
   &__art {
@@ -411,18 +396,5 @@
       aspect-ratio: 4 / 3;
       object-fit: cover;
     }
-  }
-
-  &__credit {
-    position: absolute;
-    right: var(--sr-space-2);
-    bottom: var(--sr-space-2);
-    left: var(--sr-space-2);
-    margin: 0;
-    padding: var(--sr-space-1) var(--sr-space-2);
-    background: var(--sr-header-bg);
-    color: var(--sr-header-ink);
-    font-family: var(--sr-font-tag);
-    font-size: .85rem;
   }
 }

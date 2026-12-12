@@ -1502,7 +1502,7 @@ a.bt-button {
   }
 }
 
-// A game picture at the top of its home page, centred with its label.
+// A game picture at the top of its home page, centred.
 .bt-game-art {
   max-width: 40rem;
   margin: 0 auto var(--sr-space-3);
@@ -1514,10 +1514,6 @@ a.bt-button {
     height: auto;
     border: var(--sr-border) solid var(--sr-line);
     border-radius: var(--sr-radius);
-  }
-
-  figcaption {
-    margin-top: var(--sr-space-1);
   }
 }
 

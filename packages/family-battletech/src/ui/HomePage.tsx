@@ -76,7 +76,8 @@ import { openBaStorage } from "./battlearmor/storage";
 import type { MechRecord, NewMechOptions } from "../rules/mech";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadLibrary, downloadMech, downloadOmni, fileGame, fromLibraryFile, fromMechFile, fromOmniFile, openFamilyStorage, wrongGameMessage } from "./storage";
 import type { FamilyStorage, SavedEntry } from "./storage";
-import emptyBay from "../artwork/empty-bay.jpg";
+import { EMPTY_BAY } from "../artwork/games";
+import { imageAlt } from "@salvage-rights/shared";
 import GamePicture from "./GamePicture";
 import ReadyMadeList from "./fourth-edition/ReadyMadeList";
 import { magazineListFor } from "../data/battletechnology-designs";
@@ -844,12 +845,11 @@ export default function HomePage() {
         <TonnageLimit units={entries.flatMap((entry) => (entry.record ? [{ editionId: entry.record.editionId, tons: entry.record.tons }] : []))} />
         {storage && entries.length === 0 ? (
           <div className="bt-empty">
-            {/* Decorative: the line below says what the empty bay means. Terms: ../artwork/NOTICE.md. */}
-            <img src={emptyBay} alt="" width={1200} height={670} />
+            {/* Its alt text is made from its entry in ../artwork/images.ts; terms: ../artwork/NOTICE.md. */}
+            <img src={EMPTY_BAY.src} alt={imageAlt(EMPTY_BAY)} width={1200} height={670} />
             <p ref={emptyRef} tabIndex={-1}>
               No 'Mechs saved yet.
             </p>
-            <p className="bt-hint">Picture: AI-generated image (Nano Banana 2).</p>
           </div>
         ) : (
           <ul className="bt-list">
