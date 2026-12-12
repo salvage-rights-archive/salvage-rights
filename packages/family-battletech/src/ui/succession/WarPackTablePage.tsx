@@ -13,6 +13,7 @@ import {
   joinRoom,
   readRoom,
   resetRoom,
+  seatRequest,
   seatStore,
   sendAction,
   tableServerName,
@@ -20,8 +21,11 @@ import {
 } from "../../table/api";
 import { SUCCESSION_HOME, SUCCESSION_WAR_PACKS } from "./SuccessionHomePage";
 import WarPackBoard from "./WarPackBoard";
+import TableLobby from "../../table/TableLobby";
 
 const POLL_MS = 2500;
+/** A hidden page still says it is there, so a player who looks away is not taken for one who dropped. */
+const HIDDEN_MS = 30 * 1000;
 
 interface Seated {
   code: string;
@@ -62,7 +66,9 @@ export default function WarPackTablePage() {
   const [busy, setBusy] = useState(false);
   const [daysToLive, setDaysToLive] = useState(0);
   const [confirmingReset, setConfirmingReset] = useState(false);
+  const [wait, setWait] = useState(5);
   const alive = useRef(true);
+  const lastRead = useRef(0);
 
   useEffect(() => {
     alive.current = true;
@@ -81,6 +87,7 @@ export default function WarPackTablePage() {
 
   const refresh = useCallback(
     async (at: Seated) => {
+      lastRead.current = Date.now();
       const result = await readRoom(at.code, at.token);
       if (!alive.current) return;
       if (result.ok) {
@@ -104,7 +111,7 @@ export default function WarPackTablePage() {
       void refresh(seated);
     }, 0);
     const timer = setInterval(() => {
-      if (document.visibilityState === "visible") void refresh(seated);
+      if (document.visibilityState === "visible" || Date.now() - lastRead.current >= HIDDEN_MS) void refresh(seated);
     }, POLL_MS);
     return () => {
       clearTimeout(first);
@@ -119,7 +126,7 @@ export default function WarPackTablePage() {
     const player = playerName("Player 1");
     setBusy(true);
     setProblem("");
-    const result = await createRoom("war-packs", player, undefined, { packId });
+    const result = await createRoom("war-packs", player, undefined, { packId, wait });
     setBusy(false);
     if (!result.ok) {
       setProblem(result.error);
@@ -162,6 +169,14 @@ export default function WarPackTablePage() {
     const result = await joinRoom(wanted, player);
     setBusy(false);
     if (!result.ok) {
+      // This device may have held a seat in a tab that has since closed.
+      const old = result.status === 409 ? seatStore.kept(wanted) : null;
+      if (old !== null && (await readRoom(wanted, old.token)).ok) {
+        seatStore.save(wanted, old.seat, old.token);
+        setSeated({ code: wanted, seat: old.seat, token: old.token });
+        setStatus("You are back at the table.");
+        return;
+      }
       setProblem(result.error);
       return;
     }
@@ -192,7 +207,16 @@ export default function WarPackTablePage() {
     await refresh(seated);
   };
 
+  const seatDo = async (what: "start" | "wait" | "computer", other?: number) => {
+    if (!seated) return;
+    setProblem("");
+    const result = await seatRequest(seated.code, seated.token, what, other);
+    if (!result.ok) setProblem(result.error);
+    await refresh(seated);
+  };
+
   const leave = () => {
+    if (seated) void seatRequest(seated.code, seated.token, "leave");
     // The token stays in this tab, so the same player can come back with the code. The seat is not freed for someone
     // else, because the server has no way to hand a side to a new person in the middle of a war.
     setSeated(null);
@@ -254,6 +278,14 @@ export default function WarPackTablePage() {
           </p>
           <p className="bt-hint">
             {`${chosen.years}. ${String(warPackSeatCount(chosen.id))} seats. ${chosen.victory}`}
+          </p>
+          <p>
+            <label htmlFor="war-table-wait">Wait for the other players</label>
+            <select id="war-table-wait" value={wait} onChange={(event) => { setWait(Number(event.target.value)); }}>
+              {[2, 5, 10, 30].map((minutes) => (
+                <option key={minutes} value={minutes}>{`${String(minutes)} minutes`}</option>
+              ))}
+            </select>
           </p>
           <p className="bt-row__actions">
             <button type="button" className="bt-button" disabled={busy} onClick={() => { void start(); }}>
@@ -337,7 +369,7 @@ export default function WarPackTablePage() {
         <p role="status">{status}</p>
         <p className="bt-hint">
           {`${String(seatsHere)} of ${String(room.seats.length)} players are here.`}
-          {freeSeats > 0 ? " The computer plays a side nobody has taken. A player who joins takes over the next one." : " Every seat is taken."}
+          {freeSeats === 0 ? " Every seat is taken." : room.started === false ? " Send the code to the other players." : " The computer plays the other sides."}
         </p>
         {tableServerName() !== "" && <p className="bt-hint">{`Kept on ${tableServerName()}.`}</p>}
         <p className="bt-hint">
@@ -348,7 +380,7 @@ export default function WarPackTablePage() {
             const server = room.seats[seat.seat];
             return (
               <li key={seat.seat}>
-                <strong>{server?.name === undefined || server.name === "" ? "Computer" : server.name}</strong>
+                <strong>{server?.computer === true || (room.started !== false && !server?.joined) ? "Computer" : server?.name || "Free seat"}</strong>
                 {seat.seat === seated.seat ? " (you)" : ""} — {seat.sideName}
                 {seat.active ? " — to move" : ""}
               </li>
@@ -369,9 +401,10 @@ export default function WarPackTablePage() {
           </div>
         )}
       </section>
+      <TableLobby room={room} seat={seated.seat} onDo={(what, other) => { if (what !== "leave") void seatDo(what, other); }} />
       <WarPackBoard
         state={table}
-        canAct={view.canAct}
+        canAct={view.canAct && room.started !== false}
         onAction={(action) => { void act(action); }}
         problem={shownProblem === "" ? null : shownProblem}
         yourSideName={view.yourSideName}
