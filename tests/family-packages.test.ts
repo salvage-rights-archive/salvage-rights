@@ -68,6 +68,52 @@ describe("licence notices", () => {
     }
   });
 
+  it("carry MegaMek's non-profit volunteers wording and Microsoft's Game Content Usage Rules sentence in the BattleTech credits, NOTICE and README", () => {
+    for (const [where, raw] of [
+      ["About credits", battletech.credits.owner],
+      ["NOTICE", read("packages/family-battletech/NOTICE")],
+      ["README", read("packages/family-battletech/README.md")],
+    ] as const) {
+      const text = raw.replace(/\s+/g, " ");
+      expect(text, where).toContain("The Salvage Rights Archive Team is a non-profit group of volunteers creating free software for the BattleTech community.");
+      // Microsoft's own sentence (https://www.xbox.com/en-US/developers/rules): the game and its copyright, the title of the
+      // Item, "created under Microsoft's "Game Content Usage Rules" using assets from", and the non-endorsement.
+      expect(text, where).toContain(
+        "MechWarrior © Microsoft Corporation. The BattleTech family of Salvage Rights was created under Microsoft's \"Game Content Usage Rules\" using assets from MechWarrior, and it is not endorsed by or affiliated with Microsoft.",
+      );
+      expect(text, where).toContain("https://www.xbox.com/en-US/developers/rules");
+    }
+  });
+
+  it("keep the Microsoft sentence to the BattleTech family: the wrapper and Ten Thousand Fleets do not carry it", () => {
+    const files = [
+      "NOTICE",
+      "README.md",
+      "LICENSING.md",
+      "packages/host/CREDITS.md",
+      "packages/family-ten-thousand-fleets/LICENSE",
+      "packages/family-ten-thousand-fleets/content/NOTICE.md",
+    ];
+    for (const file of files) expect(read(file), file).not.toMatch(/Game Content Usage Rules|xbox\.com/);
+    expect(tenThousandFleets.credits.owner).not.toMatch(/Game Content Usage Rules|Microsoft/);
+  });
+
+  it("name only the team and David Niemitz as rights holders and credited people in the Ten Thousand Fleets notices", () => {
+    const texts = [
+      read("packages/family-ten-thousand-fleets/LICENSE"),
+      read("packages/family-ten-thousand-fleets/content/NOTICE.md"),
+      tenThousandFleets.credits.owner,
+    ];
+    for (const text of texts) {
+      for (const holder of text.matchAll(/Copyright ©(?: 2026)? ([^.\n]+)\./g)) {
+        expect(["David Niemitz", "Salvage Rights Archive Team"], holder[0]).toContain(holder[1]);
+      }
+      expect(text).not.toMatch(/Chris|Fells|@\w+\.\w+/);
+    }
+    expect(texts.join("\n")).toContain("David Niemitz");
+    expect(texts.join("\n")).toContain("Salvage Rights Archive Team");
+  });
+
   it("give the code's copyright to the team alone, with no personal name, in the wrapper, the packages and the app's credits", () => {
     const files = [
       "NOTICE",

@@ -11,6 +11,9 @@ Code: Copyright © 2026 Salvage Rights Archive Team, under the GNU General Publi
 
 ## BattleTech intellectual property
 
+NOTICE: The Salvage Rights Archive Team is a non-profit group of volunteers creating free software for the BattleTech
+community.
+
 All BattleTech intellectual property, including its trademarks, names, logos, rules and setting, belongs to its owners:
 The Topps Company, Inc., InMediaRes Productions, LLC, Catalyst Game Labs, Microsoft Corporation, Harebrained Schemes and
 Piranha Games. Nothing in this package grants a right in any of it.
@@ -20,5 +23,9 @@ Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes 
 
 The BattleTech name for electronic games is a trademark of Microsoft Corporation.
 
-This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or licensed by Microsoft
-Corporation, The Topps Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.
+MechWarrior © Microsoft Corporation. The BattleTech family of Salvage Rights was created under Microsoft's "Game
+Content Usage Rules" using assets from MechWarrior, and it is not endorsed by or affiliated with Microsoft. The Rules
+are at <https://www.xbox.com/en-US/developers/rules>.
+
+This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or licensed by The Topps
+Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.
