@@ -1,4 +1,5 @@
 import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import type { Plugin } from "vite";
 
 export interface Edition {
@@ -188,6 +189,25 @@ export function noticesText(packages: NoticePackage[], extras: string[]): string
   }
   for (const extra of extras) parts.push("", rule, "", extra.trim());
   return `${parts.join("\n")}\n`;
+}
+
+/**
+ * The notice files the families of an edition ask to have in the notices file, as absolute paths. A family lists them in its
+ * own package.json (`salvageRights.noticeFiles`, paths from the package folder), so a build carries the notices of the families
+ * it holds and of no other, and the host's own notice file names none of them.
+ */
+export function familyNoticeFiles(familyIds: string[], packagesDir: string): string[] {
+  return familyIds.flatMap((id) => {
+    const dir = join(packagesDir, `family-${id}`);
+    let listed: unknown;
+    try {
+      listed = (JSON.parse(readFileSync(join(dir, "package.json"), "utf8")) as { salvageRights?: { noticeFiles?: unknown } }).salvageRights
+        ?.noticeFiles;
+    } catch {
+      return [];
+    }
+    return Array.isArray(listed) ? listed.filter((file): file is string => typeof file === "string").map((file) => join(dir, file)) : [];
+  });
 }
 
 function readTextFile(file: string): string | undefined {
