@@ -49,7 +49,8 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     if (!alive.current) return;
     setRoom(snapshot);
     setDaysToLive(daysLeft(snapshot.updatedAt, Date.now()));
-    setSeated((current) => (current === null ? current : { ...current, seat }));
+    // The same object when the seat is unchanged: a new one would restart the polling effect at once, every read.
+    setSeated((current) => (current === null || current.seat === seat ? current : { ...current, seat }));
   }, []);
 
   const refresh = useCallback(

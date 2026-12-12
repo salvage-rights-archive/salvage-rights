@@ -25,6 +25,8 @@ export interface TableServerEnv {
 
 declare const worker: {
   fetch(request: Request, env: TableServerEnv): Promise<Response>;
+  /** The Cron Trigger's sweep of old tables and counters; the controller is not read. */
+  scheduled(controller: unknown, env: TableServerEnv): Promise<void>;
 };
 
 export default worker;

@@ -16,6 +16,7 @@
  */
 import { inBounds, terrainAt, type MapFile } from "./format";
 import type { BoardWeapon } from "./weapons";
+import type { CritSlot } from "./critical";
 
 /** The six sides a unit may face, clockwise from the top of the board. */
 export const FACINGS = ["North", "North-east", "South-east", "South", "South-west", "North-west"] as const;
@@ -66,23 +67,105 @@ export interface BoardUnit {
   weapons?: BoardWeapon[];
   /** True once the unit has fired this turn. */
   fired?: boolean;
-  /** The heat it carries into its next shot, from the weapons it has fired. */
+  /** The heat level the unit carries on the heat scale: what is left after the last End Phase, which its shots read (p. 118). */
   heat?: number;
   /**
-   * The torso twist this turn (Total Warfare p. 98): 1 turns the front arc one hexside right, -1 left, 0 is forward.
-   * A four-legged 'Mech cannot twist, so it never carries one.
+   * The torso twist this turn (Total Warfare pp. 98-99): 1 turns the front arc one hexside right, -1 left, 0 is forward.
+   * A four-legged 'Mech cannot twist, so it never carries one. It returns to forward in the End Phase (p. 99).
    */
   twist?: -1 | 0 | 1;
   /** The pilot in the seat. A board with none reads a regular pilot: Gunnery 4, Piloting 5. */
   pilot?: { gunnery: number; piloting: number };
-  /** True when the unit is on the ground (p. 43): it cannot twist, and a shot at it is easier, a shot by it harder. */
+  /** True when the unit is on the ground: it cannot twist (p. 106), and a shot at it or by it changes (p. 117). */
   prone?: boolean;
-  /** The hexside a vehicle's turret points at, 0 to 5. A turret fires along its own facing (p. 98). */
+  /** The hexside a vehicle's turret points at, 0 to 5. A turret fires along its own facing (p. 106). */
   turret?: Facing;
-  /** True when a 'Mech has flipped its arms to fire behind it (p. 98); this takes the place of a torso twist. */
+  /** True when a 'Mech has flipped its arms to fire behind it (p. 106); this takes the place of a torso twist. */
   armsFlipped?: boolean;
-  /** True when the unit jumped this turn, which makes its piloting skill roll harder (p. 53). */
+  /** True when the 'Mech may flip its arms: built without hand and lower arm actuators in both arms, and no weapon split between torso and arm (p. 106). */
+  canFlip?: boolean;
+  /** True when the unit jumped this turn: it may not walk or run as well (p. 53), and a shot at it adds +1 (p. 117). */
   jumped?: boolean;
+  /** The Jumping MP the record gives (p. 53): one for each jump jet. Absent or 0: the unit cannot jump. */
+  jump?: number;
+  /** The hexes the unit has moved this turn, for the target movement modifier (p. 107). */
+  hexes?: number;
+  /** The heat built up this turn by moving and firing, added to `heat` in the End Phase (pp. 158-159). */
+  heatBuilt?: number;
+  /** The heat the unit's heat sinks take away each turn, read from its record. */
+  sinks?: number;
+  /** True when the unit is immobile (p. 110): a shot at it adds -4. A shut-down 'Mech, an unconscious warrior and a stopped vehicle are immobile too (`isImmobile`). */
+  immobile?: boolean;
+  /**
+   * A 'Mech's armor and internal structure, location by location, as they stand now (p. 121): read from its record when
+   * it is placed. A unit without them uses the single pool in `armour` and `damage`.
+   */
+  locations?: Partial<Record<string, LocationState>>;
+  /** A 'Mech's Critical Hit Table as its record lays it out, with the slots hit so far (pp. 124-128, maps/critical.ts). */
+  slots?: Partial<Record<string, CritSlot[]>>;
+  /** Points of damage the warrior has taken (p. 41): the sixth kills. */
+  pilotHits?: number;
+  /** True while the warrior is unconscious (p. 41): the unit cannot move or fire and is an immobile target. */
+  unconscious?: boolean;
+  /** True while a 'Mech is shut down by heat (p. 160): it cannot move or fire and is an immobile target. */
+  shutdown?: boolean;
+  /** The damage the unit has taken in this phase, for the piloting skill roll at 20 or more (p. 60). */
+  phaseDamage?: number;
+  /** Piloting skill rolls and automatic falls waiting for the end of the phase (pp. 60, 124-128). */
+  pending?: PendingRoll[];
+  /** A Combat Vehicle's damage that is not armor: motive damage and critical hits (pp. 192-198). */
+  vehicle?: VehicleState;
+  /** A conventional infantry platoon's troopers (p. 212): one box each, and the damage divisor of its armor kit. */
+  troopers?: TrooperState;
+}
+
+/** A piloting skill roll waiting for the end of the phase, or an automatic fall with its modifier to spare the warrior. */
+export interface PendingRoll {
+  label: string;
+  modifier: number;
+  /** True for an automatic fall (a destroyed gyro or leg, p. 60). */
+  fall?: boolean;
+  /** For an automatic fall, the modifier of the roll to avoid damage to the warrior (+6 gyro, +5 leg, p. 60). */
+  pilotModifier?: number;
+}
+
+/** What a Combat Vehicle carries of its damage beyond armor and structure. */
+export interface VehicleState {
+  /** The record's motive type ("tracked", "wheeled", "hover", "vtol"...), for the motive damage modifiers (p. 193). */
+  motive: string;
+  /** False for an ICE or fuel cell engine: a Fuel Tank result then explodes the vehicle (p. 194). */
+  fusion: boolean;
+  /** The Cruising MP the record gives; the unit's `move` is what is left of it. */
+  cruise: number;
+  /** The motive damage results taken (p. 193): their driving modifiers count once each. */
+  motiveHits?: string[];
+  /** The critical hits taken, by name, with a location after a colon where it matters ("Stabilizer:f"). */
+  crits?: string[];
+  /** True while the crew is stunned (p. 195): until the end of the vehicle's next turn. */
+  stunned?: boolean;
+  /** True when the vehicle is destroyed by a critical hit or its crew is killed (pp. 128, 194). */
+  destroyed?: boolean;
+  /** True when it can no longer move (motive major damage, an engine hit, p. 193-194). */
+  immobile?: boolean;
+  /** The damage all its ammunition does when an Ammunition result sets it off (p. 194); one-shot weapons and Gauss rounds left out. */
+  ammo?: number;
+  /** True when it carries CASE: an ammunition explosion goes on the rear armor instead (p. 194). */
+  case?: boolean;
+}
+
+/** A platoon's troopers: how many are left of how many, its damage divisor, and whether it is mechanized (p. 216). */
+export interface TrooperState {
+  left: number;
+  full: number;
+  divisor: number;
+  mechanized: boolean;
+}
+
+/** One location of a 'Mech: armor in front, armor behind (torsos only) and internal structure left. */
+export interface LocationState {
+  armor: number;
+  rear?: number;
+  structure: number;
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -100,8 +183,19 @@ function isWeapon(value: unknown): value is BoardWeapon {
   );
 }
 
-/** A unit's armour from its tonnage, for a board that carries no record: six points for every ten tons, at least ten. */
+/**
+ * A unit's armour from its tonnage, for a unit that carries no armor by location: six points for every ten tons, at
+ * least ten. Our reading, not a printed figure: a 'Mech placed from a record carries its own armor and structure by
+ * location instead, and only a vehicle, a platoon or a unit kept before that uses this pool.
+ */
 export const armourFor = (tons: number): number => Math.max(10, Math.round(tons * 0.6));
+
+/**
+ * True when a shot at the unit takes the immobile modifier (p. 110): a shut-down 'Mech (p. 160), an unconscious warrior
+ * (p. 41), a vehicle stopped by motive or engine damage or with its crew killed (pp. 193-194).
+ */
+export const isImmobile = (unit: BoardUnit): boolean =>
+  unit.immobile === true || unit.shutdown === true || unit.unconscious === true || unit.vehicle?.immobile === true;
 
 /** The damage a unit has taken. A board kept before damage was tracked has taken none. */
 export const damageOf = (unit: Pick<BoardUnit, "damage">): number => (typeof unit.damage === "number" && unit.damage > 0 ? unit.damage : 0);
@@ -222,20 +316,30 @@ export function twistUnit(units: readonly BoardUnit[], column: number, row: numb
   return units.map((unit) => {
     if (unit.column !== column || unit.row !== row) return unit;
     if (unit.body === "quad" || unit.prone === true) return unit;
-    // A twist and a flipped arm cannot be held at once (p. 98): the twist puts the arms back.
+    // A twist and a flipped arm cannot be held at once (p. 106): the twist puts the arms back.
     return { ...unit, twist: side, ...(side === 0 ? {} : { armsFlipped: false }) };
   });
 }
 
+/** Why a unit may not flip its arms, in a sentence, or null when it may (p. 106). */
+export function flipProblem(unit: BoardUnit): string | null {
+  if (unit.role !== "mech" || unit.body === "quad") return `${unit.name} has no arms to flip.`;
+  if (unit.prone === true) return `${unit.name} is prone, and a prone 'Mech cannot flip its arms (p. 106).`;
+  if (unit.canFlip !== true) {
+    return `${unit.name} cannot flip its arms: only a 'Mech built without hand and lower arm actuators in both arms, with no weapon split between torso and arm, may (p. 106).`;
+  }
+  return null;
+}
+
 /**
- * The list with a 'Mech's arms flipped over its back, so its arm weapons fire into the rear arc (p. 98). A four-legged
- * 'Mech, a prone 'Mech and a unit that is not a 'Mech keep their arms where they are. Flipping takes the place of a
- * torso twist, so the twist goes back to forward.
+ * The list with a 'Mech's arms flipped over its back, so its arm weapons fire into the rear arc instead of their usual
+ * arcs (p. 106). Only a 'Mech `flipProblem` allows may. Flipping takes the place of a torso twist, so the twist goes back
+ * to forward.
  */
 export function flipArms(units: readonly BoardUnit[], column: number, row: number, flipped: boolean): BoardUnit[] {
   return units.map((unit) => {
     if (unit.column !== column || unit.row !== row) return unit;
-    if (unit.role !== "mech" || unit.body === "quad" || unit.prone === true) return unit;
+    if (flipped && flipProblem(unit) !== null) return unit;
     return { ...unit, armsFlipped: flipped, twist: 0 };
   });
 }
@@ -271,6 +375,31 @@ export function unitLabel(unit: BoardUnit, sideName: string): string {
 
 const isObject = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
+
+const SLOT_KINDS = new Set<string>([
+  "engine", "gyro", "cockpit", "sensors", "lifeSupport", "shoulder", "upperArm", "lowerArm", "hand", "hip", "upperLeg", "lowerLeg", "foot",
+  "weapon", "ammo", "heatSink", "jumpJet", "equipment", "none",
+]);
+
+/** One critical slot as a saved board carries it; anything it cannot read becomes an empty slot. */
+function readSlot(value: Record<string, unknown>): CritSlot {
+  const kind = typeof value.kind === "string" && SLOT_KINDS.has(value.kind) ? (value.kind as CritSlot["kind"]) : "none";
+  const number = (one: unknown): number | undefined => (typeof one === "number" && Number.isFinite(one) && one > 0 ? one : undefined);
+  const boom = number(value.boom);
+  const sinks = number(value.sinks);
+  const perShot = number(value.perShot);
+  return {
+    kind,
+    label: typeof value.label === "string" ? value.label : "",
+    ...(typeof value.mount === "string" ? { mount: value.mount } : {}),
+    ...(value.hit === true ? { hit: true as const } : {}),
+    ...(boom === undefined ? {} : { boom }),
+    ...(perShot === undefined ? {} : { perShot }),
+    ...(sinks === undefined ? {} : { sinks }),
+    ...(value.heavy === true ? { heavy: true as const } : {}),
+    ...(value.vents === true ? { vents: true as const } : {}),
+  };
+}
 
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
@@ -315,6 +444,78 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (value.armsFlipped === true && unit.role === "mech") unit.armsFlipped = true;
   const turret = value.turret;
   if (typeof turret === "number" && Number.isFinite(turret)) unit.turret = normaliseFacing(turret);
+  if (value.canFlip === true && unit.role === "mech") unit.canFlip = true;
+  const count = (one: unknown): number | undefined => (typeof one === "number" && Number.isFinite(one) && one >= 0 ? one : undefined);
+  const jump = count(value.jump);
+  if (jump !== undefined && jump > 0) unit.jump = jump;
+  const hexes = count(value.hexes);
+  if (hexes !== undefined && hexes > 0) unit.hexes = hexes;
+  const heatBuilt = count(value.heatBuilt);
+  if (heatBuilt !== undefined && heatBuilt > 0) unit.heatBuilt = heatBuilt;
+  const sinks = count(value.sinks);
+  if (sinks !== undefined) unit.sinks = sinks;
+  if (value.immobile === true) unit.immobile = true;
+  if (isObject(value.locations)) {
+    const locations: Partial<Record<string, LocationState>> = {};
+    for (const [code, state] of Object.entries(value.locations)) {
+      if (!isObject(state)) continue;
+      const armor = count(state.armor);
+      const structure = count(state.structure);
+      const rear = count(state.rear);
+      if (armor === undefined || structure === undefined) continue;
+      locations[code] = { armor, structure, ...(rear === undefined ? {} : { rear }) };
+    }
+    if (Object.keys(locations).length > 0) unit.locations = locations;
+  }
+  if (isObject(value.slots)) {
+    const slots: Partial<Record<string, CritSlot[]>> = {};
+    for (const [code, list] of Object.entries(value.slots)) {
+      if (!Array.isArray(list)) continue;
+      slots[code] = list.filter(isObject).map(readSlot);
+    }
+    if (Object.keys(slots).length > 0) unit.slots = slots;
+  }
+  const pilotHits = count(value.pilotHits);
+  if (pilotHits !== undefined && pilotHits > 0) unit.pilotHits = Math.min(6, pilotHits);
+  if (value.unconscious === true) unit.unconscious = true;
+  if (value.shutdown === true && unit.role === "mech") unit.shutdown = true;
+  const phaseDamage = count(value.phaseDamage);
+  if (phaseDamage !== undefined && phaseDamage > 0) unit.phaseDamage = phaseDamage;
+  if (Array.isArray(value.pending)) {
+    const pending = value.pending.filter(isObject).flatMap((entry): PendingRoll[] => {
+      if (typeof entry.label !== "string" || typeof entry.modifier !== "number" || !Number.isFinite(entry.modifier)) return [];
+      const pilotModifier = typeof entry.pilotModifier === "number" && Number.isFinite(entry.pilotModifier) ? entry.pilotModifier : undefined;
+      return [{ label: entry.label, modifier: entry.modifier, ...(entry.fall === true ? { fall: true } : {}), ...(pilotModifier === undefined ? {} : { pilotModifier }) }];
+    });
+    if (pending.length > 0) unit.pending = pending;
+  }
+  if (isObject(value.vehicle) && typeof value.vehicle.motive === "string" && count(value.vehicle.cruise) !== undefined) {
+    const v = value.vehicle;
+    const words = (list: unknown): string[] | undefined => (Array.isArray(list) ? list.filter((one): one is string => typeof one === "string") : undefined);
+    const motiveHits = words(v.motiveHits);
+    const crits = words(v.crits);
+    unit.vehicle = {
+      motive: v.motive as string,
+      fusion: v.fusion !== false,
+      cruise: count(v.cruise) ?? 0,
+      ...(motiveHits === undefined || motiveHits.length === 0 ? {} : { motiveHits }),
+      ...(crits === undefined || crits.length === 0 ? {} : { crits }),
+      ...(v.stunned === true ? { stunned: true } : {}),
+      ...(v.destroyed === true ? { destroyed: true } : {}),
+      ...(v.immobile === true ? { immobile: true } : {}),
+      ...((count(v.ammo) ?? 0) > 0 ? { ammo: count(v.ammo) } : {}),
+      ...(v.case === true ? { case: true } : {}),
+    };
+  }
+  if (isObject(value.troopers)) {
+    const t = value.troopers;
+    const left = count(t.left);
+    const full = count(t.full);
+    const divisor = count(t.divisor);
+    if (left !== undefined && full !== undefined && full > 0) {
+      unit.troopers = { left: Math.min(left, full), full, divisor: divisor !== undefined && divisor > 0 ? divisor : 1, mechanized: t.mechanized === true };
+    }
+  }
   const pilot = value.pilot;
   if (isObject(pilot) && typeof pilot.gunnery === "number" && typeof pilot.piloting === "number") {
     unit.pilot = { gunnery: pilot.gunnery, piloting: pilot.piloting };

@@ -165,6 +165,30 @@ describe("reading a board kept on the device", () => {
     expect(read.dropped).toBe(4);
   });
 
+  it("keeps the damage a shared board carries: slots hit, the warrior, shutdown, waiting rolls, a vehicle's and a platoon's state", () => {
+    const damaged = unit({
+      slots: { HD: [{ kind: "cockpit", label: "Cockpit", hit: true }, { kind: "ammo", label: "AC/20 Ammo", mount: "a1", boom: 100, perShot: 20 }] },
+      pilotHits: 2,
+      unconscious: true,
+      shutdown: true,
+      phaseDamage: 12,
+      pending: [{ label: "the gyro hit", modifier: 3 }, { label: "the left leg destroyed", modifier: 0, fall: true, pilotModifier: 0 }],
+    });
+    const tank = unit({
+      id: "v1",
+      column: blue.column,
+      row: blue.row,
+      side: 1,
+      role: "vehicle",
+      vehicle: { motive: "hover", fusion: false, cruise: 8, motiveHits: ["minor"], crits: ["Sensors"], stunned: true, immobile: true, ammo: 40, case: true },
+    });
+    const read = readBoard(map, JSON.parse(JSON.stringify({ units: [damaged, tank] })));
+    expect(read.units[0]).toMatchObject(damaged);
+    expect(read.units[1]?.vehicle).toEqual(tank.vehicle);
+    const platoon = unit({ role: "infantry", troopers: { left: 20, full: 28, divisor: 2, mechanized: true } });
+    expect(readBoard(map, { units: [platoon] }).units[0]?.troopers).toEqual(platoon.troopers);
+  });
+
   it("reads nothing at all as an empty board, not a failure", () => {
     expect(readBoard(map, undefined)).toEqual({ units: [], dropped: 0 });
     expect(readBoard(map, { units: "none" })).toEqual({ units: [], dropped: 0 });
