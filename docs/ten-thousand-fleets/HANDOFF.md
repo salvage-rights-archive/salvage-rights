@@ -65,8 +65,9 @@ Not built:
   its own license; the free build does not relicense 10KF.
 - The BattleTech card is labelled **unofficial** and names the games its tools cover. The 10KF card describes
   the combined-arms, long-range, AP/AV game and carries a proprietary license line.
-- The 10KF card is a box with two games now: **Tacticalis** and **Roleplay**. The AI-generated placeholder key art
-  sits on the Tacticalis home page, where the credit stays visible. The old crest is kept for later use.
+- The 10KF card is a box with two games now: **Tacticalis** and **Roleplay**. The key art (made with DeviantArt
+  DreamUp) sits on the Tacticalis home page; its alt text says it was generated, and the Images page under About lists
+  it with its prompt (`src/images.ts`). The old crest is kept for later use.
 
 ## 2. The rules in brief
 
