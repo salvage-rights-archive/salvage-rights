@@ -150,11 +150,11 @@ test("the home, import and editor pages do not scroll sideways at 320 px wide", 
   await page.setViewportSize({ width: 320, height: 700 });
   await importMech(page, DEV);
   const editor = page.url();
-  for (const address of [HOME, `${DEV}${CLASSIC}/import`, editor]) {
+  for (const address of [HOME, `${HOME}?type=vehicle`, `${HOME}?type=building`, `${DEV}${CLASSIC}/import`, `${DEV}${CLASSIC}/import?type=vehicle`, editor]) {
     await page.goto(address);
     await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
     // Leaving the import page while its designs request is in flight shows up as a page error in WebKit.
-    if (address.endsWith("/import")) await expect(page.getByText("You have no designs on mordel.net yet.")).toBeVisible();
+    if (/\/import(\?|$)/.test(address)) await expect(page.getByText("You have no designs of this kind on mordel.net yet.")).toBeVisible();
     const widths = await page.evaluate(() => ({
       scroll: document.documentElement.scrollWidth,
       client: document.documentElement.clientWidth,
@@ -425,4 +425,33 @@ test("build a 150-ton superheavy 'Mech and a Primitive BattleMech through the fo
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Mackie");
   await expect(page.getByLabel("Type", { exact: true })).toHaveValue("primitive-mech");
   await expect(page.getByRole("region", { name: "Rules check" }).getByText(/built as a 360/)).toBeVisible();
+});
+
+test("the Classic home shows one kind of unit at a time, the switch is reachable by keyboard with 44 px targets at 320 px, and a file of another kind is not imported", async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto(HOME);
+  const nav = page.getByRole("navigation", { name: "Kind of unit" });
+  await expectPage(nav).toBeVisible();
+  await expect(nav.getByRole("link", { name: "'Mechs" })).toHaveAttribute("aria-current", "page");
+  for (const link of await nav.getByRole("link").all()) {
+    const box = await link.boundingBox();
+    expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
+  }
+  // 'Mechs only: no vehicle, building or infantry section is drawn.
+  await expect(page.getByRole("heading", { level: 2, name: "Your 'Mechs" })).toBeVisible();
+  for (const gone of ["Your vehicles", "Gun emplacements and buildings", "Your infantry platoons", "Your battle armor"]) await expect(page.getByRole("heading", { name: gone })).toHaveCount(0);
+  // Keyboard: focus the Combat vehicles link and press Enter.
+  await nav.getByRole("link", { name: "Combat vehicles" }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/\?type=vehicle$/);
+  await expect(page.getByRole("heading", { level: 2, name: "Your vehicles" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your 'Mechs" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { level: 2, name: "Import combat vehicles" })).toBeVisible();
+  // A 'Mech file on the vehicle page imports nothing and offers the switch.
+  const mtf = "chassis:Test Strider\nmodel:TS-1\nmass:50\n";
+  await page.getByLabel(/^Import a MegaMekLab or Mordel/).setInputFiles({ name: "x.mtf", mimeType: "text/plain", buffer: Buffer.from(mtf) });
+  await expect(page.getByText("This file holds a 'Mech, and this page imports combat vehicles. Nothing was imported.")).toBeVisible();
+  await page.getByRole("link", { name: "Switch to 'Mechs to import it" }).click();
+  await expect(page.getByRole("heading", { level: 2, name: "Your 'Mechs" })).toBeVisible();
 });

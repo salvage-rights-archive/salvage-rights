@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { DEV, expect, expectPage, test } from "./fixtures";
 
-const HOME = `${DEV}/battletech/classic/home`;
+const HOME = `${DEV}/battletech/classic/home?type=building`;
 
 test("build a mobile fortress, give it motive and power systems, save it, print its sheet; the MegaMek download is refused", async ({ page }) => {
   test.setTimeout(180_000);

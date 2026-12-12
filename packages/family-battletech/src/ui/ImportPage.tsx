@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import type { FormEvent } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, useNavigate, useSearchParams } from "react-router";
 import { editionName } from "../data/editions";
 import { asksLevels, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "../rules/catalog";
@@ -21,6 +21,9 @@ import { openVehicleStorage } from "./vehicle/storage";
 import { editorHref } from "./protomech/routes";
 import { openProtoStorage } from "./protomech/storage";
 import type { MechRecord } from "../rules/mech";
+import { CLASSIC_TYPES, classicTypeRow, homeHref, mordelHref, parseClassicType } from "./classicTypes";
+import type { ClassicType } from "./classicTypes";
+import UnitTypeNav from "./UnitTypeNav";
 import { createMordelClient } from "./mordel-client";
 import type { MordelClient, MordelListRow } from "./mordel-client";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, openFamilyStorage } from "./storage";
@@ -34,12 +37,21 @@ export interface ImportPageProps {
 /** What "My designs" calls each kind of unit mordel.net serves. */
 const KIND_NAMES: Record<string, string> = { bm: "BattleMech", im: "IndustrialMech", pm: "ProtoMech", cv: "Combat vehicle" };
 
+/** The Classic kind each of mordel.net's unit types belongs to, so a unit of another kind can be pointed at its own page. */
+const TYPE_OF_MORDEL = (unitType: string): ClassicType | undefined => CLASSIC_TYPES.find((row) => row.mordel.includes(unitType))?.id;
+
 /** Most variants one import fetches: the API allows 120 requests a minute. */
 const MAX_VARIANTS = 12;
 const defaultMakeClient = (key: string, onWait?: () => void) => createMordelClient({ key, onWait });
 
 export default function ImportPage({ makeClient = defaultMakeClient }: ImportPageProps) {
   const navigate = useNavigate();
+  // One kind of unit at a time, as on the Classic home: `?type=` picks it (BattleMechs without one), and the search, the box and the list are that kind's alone.
+  const [params] = useSearchParams();
+  const type = parseClassicType(params.get("type"));
+  const here = classicTypeRow(type);
+  /** The kind a unit named in the box turned out to be, when it is not this page's: the page offers to switch to it and imports nothing. */
+  const [elsewhere, setElsewhere] = useState<ClassicType>();
   const [storage, setStorage] = useState<FamilyStorage>();
   const [storedKey, setStoredKey] = useState<string>();
   const [builtUnder, setBuiltUnder] = useState<string>();
@@ -348,14 +360,31 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
 
   const submit = (event: FormEvent) => {
     event.preventDefault();
+    setElsewhere(undefined);
     const ref = parseMordelRef(reference);
     if (!ref) {
       setProblem("Enter a unit number such as 474, or a mordel.net address.");
       setStatus("");
       return;
     }
-    void importUnit(ref.unitType, ref.id);
+    // A number alone means the kind this page is on; a kind written first (or in the address) must be this page's.
+    const bare = /^\d+$/.test(reference.trim());
+    const unitType = bare ? (here.mordel[0] ?? ref.unitType) : ref.unitType;
+    if (!here.mordel.includes(unitType)) {
+      const other = TYPE_OF_MORDEL(unitType);
+      setStatus("");
+      setProblem(
+        other === undefined
+          ? "mordel.net offers BattleMechs, IndustrialMechs, ProtoMechs and combat vehicles; this unit is none of them. Nothing was imported."
+          : `That is a ${classicTypeRow(other).one}, and this page imports ${here.lower}. Nothing was imported.`,
+      );
+      setElsewhere(other);
+      return;
+    }
+    void importUnit(unitType, ref.id);
   };
+
+  const ownRows = designs?.rows.filter((row) => here.mordel.includes(row.unitType)) ?? [];
 
   return (
     <div className="sr-page">
@@ -367,7 +396,20 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
         </a>
       </p>
       {builtUnder && <p>Built under: {builtUnder}</p>}
+      <UnitTypeNav current={type} href={mordelHref} />
 
+      {here.mordel.length === 0 ? (
+        <section className="bt-section" aria-labelledby="bt-none">
+          <h2 id="bt-none">{`mordel.net has no ${here.lower}`}</h2>
+          <p>mordel.net serves BattleMechs, IndustrialMechs, ProtoMechs and combat vehicles only. Import a {here.one} from a MegaMekLab file instead: the box is on its own page.</p>
+          <p>
+            <Link className="bt-button" to={homeHref(type)}>
+              {`Import a ${here.one} file`}
+            </Link>
+          </p>
+        </section>
+      ) : (
+      <>
       <section className="bt-section" aria-labelledby="bt-key">
         <h2 id="bt-key">Your key</h2>
         {storedKey ? (
@@ -451,12 +493,23 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
       <div role="alert" className="bt-problem">
         {problem}
       </div>
+      {elsewhere && (
+        <p>
+          <Link className="sr-action" to={mordelHref(elsewhere)}>
+            {`Switch to ${classicTypeRow(elsewhere).label} to import it`}
+          </Link>
+        </p>
+      )}
 
       {storedKey && (
         <>
           <section className="bt-section" aria-labelledby="bt-unit">
-            <h2 id="bt-unit">Import a 'Mech, ProtoMech or vehicle</h2>
-            <p className="bt-hint">A number alone is a BattleMech. Put the kind first for anything else: im 12 for an IndustrialMech, pm 14 for a ProtoMech, cv 40 for a combat vehicle. A mordel.net address says its own kind.</p>
+            <h2 id="bt-unit">{`Import a ${here.one}`}</h2>
+            <p className="bt-hint">
+              {type === "mech"
+                ? "A number alone is a BattleMech. Put im first for an IndustrialMech: im 12. A mordel.net address says its own kind."
+                : `A number alone is a ${here.one}. A mordel.net address says its own kind, and a unit of another kind is not imported.`}
+            </p>
             <form onSubmit={submit}>
               <div className="bt-field">
                 <label htmlFor="bt-ref">Unit number or address</label>
@@ -479,10 +532,10 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
 
           <section className="bt-section" aria-labelledby="bt-designs">
             <h2 id="bt-designs">My designs</h2>
-            {designs && designs.rows.length === 0 && <p>You have no designs on mordel.net yet.</p>}
-            {designs && designs.rows.length > 0 && (
+            {designs && ownRows.length === 0 && <p>You have no designs of this kind on mordel.net yet.</p>}
+            {designs && ownRows.length > 0 && (
               <ul className="bt-list">
-                {designs.rows.map((row) => (
+                {ownRows.map((row) => (
                   <li key={`${row.unitType}-${row.id}`} className="bt-row">
                     <span className="bt-row__text">
                       <strong>{row.name}</strong> {`${KIND_NAMES[row.unitType] ?? row.unitType}, ${String(row.tons)} tons`}, designed by {row.designer || "an unnamed designer"}
@@ -508,8 +561,10 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           </section>
         </>
       )}
+      </>
+      )}
       <p>
-        <Link className="sr-action" to="/battletech/classic/home">
+        <Link className="sr-action" to={homeHref(type)}>
           Back to Classic BattleTech
         </Link>
       </p>

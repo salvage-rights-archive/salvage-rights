@@ -62,7 +62,7 @@ const byId = async (id: string) =>
 const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
 
 async function pickEdition(user: ReturnType<typeof userEvent.setup>, id = MR) {
-  render(<MemoryRouter><HomePage /></MemoryRouter>);
+  render(<MemoryRouter initialEntries={["/?type=protomech"]}><HomePage /></MemoryRouter>);
   await user.selectOptions(await screen.findByLabelText("Edition"), id);
   return screen.findByRole("form", { name: "Build a new one" });
 }
@@ -71,14 +71,10 @@ describe("the new-unit form under the edition", () => {
   it("lists the ProtoMech, 2 to 9 tons and Clan only, asks the edition's rules level but no year or era, and names the book's page", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
-    const group = within(form).getByRole("group", { name: "ProtoMech (opens the ProtoMech editor)" });
-    expect([...group.querySelectorAll("option")].map((o) => o.textContent)).toEqual(["ProtoMech"]);
-    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
-    await user.selectOptions(type, "ProtoMech");
     expect(optionTexts(within(form).getByLabelText("Tonnage"))).toEqual(["2 tons", "3 tons", "4 tons", "5 tons", "6 tons", "7 tons", "8 tons", "9 tons"]);
     for (const label of ["Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
     expect(within(form).getByLabelText("Rules level")).toBeTruthy();
-    const note = document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
+    const note = document.getElementById("bt-new-kind-note")?.textContent ?? "";
     expect(note).toContain(`${BOOK}, p. 124`);
     expect(note).not.toContain("TechManual");
     expect(note).not.toContain("Ultraheavy");
@@ -88,7 +84,6 @@ describe("the new-unit form under the edition", () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     await user.type(within(form).getByLabelText("Name"), "Roc");
-    await user.selectOptions(within(form).getByLabelText("Type"), "ProtoMech");
     await user.click(within(form).getByRole("button", { name: "Start building" }));
     await waitFor(async () => {
       const [entry] = await (await openProtoStorage()).list();
@@ -100,9 +95,7 @@ describe("the new-unit form under the edition", () => {
   it("keeps the current editions as they were, and a ProtoMech started under the Core Rulebook is that edition's", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user, "bcr-tm");
-    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
-    await user.selectOptions(type, "ProtoMech");
-    expect(document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent).toContain("TechManual");
+    expect(document.getElementById("bt-new-kind-note")?.textContent).toContain("TechManual");
     await user.type(within(form).getByLabelText("Name"), "Roc");
     await user.type(within(form).getByLabelText("Year"), "3070");
     await user.click(within(form).getByRole("button", { name: "Start building" }));

@@ -2,7 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
 import { DEV, expect, expectPage, test } from "./fixtures";
 
-const HOME = `${DEV}/battletech/classic/home`;
+const HOME = `${DEV}/battletech/classic/home?type=protomech`;
 
 async function chooseTheme(page: Page, theme: "Light" | "Dark") {
   await page.goto(`${DEV}/settings`);
@@ -13,11 +13,9 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 /** Builds a bare ProtoMech from the Classic home (a Clan year at Standard rules) and returns the editor's path. */
 async function startProto(page: Page, name: string): Promise<string> {
   await page.goto(HOME);
-  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3070");
-  await form.getByLabel("Type").selectOption({ label: "ProtoMech" });
   await form.getByLabel("Tonnage").selectOption("9");
   await form.getByRole("button", { name: "Start building" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name })).toBeVisible();

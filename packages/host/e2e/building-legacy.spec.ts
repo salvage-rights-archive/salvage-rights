@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { DEV, expect, expectPage, test } from "./fixtures";
 
-const HOME = `${DEV}/battletech/classic/home`;
+const HOME = `${DEV}/battletech/classic/home?type=building`;
 
 test("build a Manual gun emplacement, see its weight and cost, move it to CityTech, print the sheet; no MegaMek file is offered", async ({ page }) => {
   test.setTimeout(180_000);
