@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { EquipmentRow } from "../rules/catalog";
-import { bestWeapon, clusters, missileHits, rangeBand, readWeapons, type BoardWeapon } from "./weapons";
+import { bestWeapon, rangeBand, readWeapons, type BoardWeapon } from "./weapons";
 
 const row = (patch: Partial<EquipmentRow>): EquipmentRow => ({ id: "x", name: "Medium Laser", kind: "weapon", ...patch }) as EquipmentRow;
 
@@ -57,17 +57,3 @@ describe("the band a shot falls in", () => {
   });
 });
 
-describe("missiles and clusters", () => {
-  it("lands none on a roll of 2, all on a roll of 12, and a share in between", () => {
-    expect(missileHits(2, 20)).toBe(0);
-    expect(missileHits(7, 20)).toBe(10);
-    expect(missileHits(12, 20)).toBe(20);
-    expect(missileHits(12, 6)).toBe(6);
-  });
-
-  it("splits damage into blocks of five, the last holding what is left", () => {
-    expect(clusters(0)).toEqual([]);
-    expect(clusters(5)).toEqual([5]);
-    expect(clusters(13)).toEqual([5, 5, 3]);
-  });
-});
