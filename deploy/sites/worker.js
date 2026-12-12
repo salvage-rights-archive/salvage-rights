@@ -10,7 +10,7 @@
 //
 // The routes are all under /api/table. Everything else is the built app, served from the ASSETS binding.
 
-import { nameTable, playTable, startTable } from "./table-rules.js";
+import { computerTurns, hasComputer, nameTable, playTable, startTable } from "./table-rules.js";
 
 const CODE_ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
 const GAMES = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars", "war-packs"];
@@ -35,6 +35,13 @@ const TABLE_TTL = 14 * 24 * 60 * 60 * 1000;
 const DENY_LIMIT = 30;
 const DENY_WINDOW = 10 * 60 * 1000;
 const MAX_TABLES = 5000;
+// The waiting room. The host picks how long to wait for the others, in minutes.
+const WAITS = [2, 5, 10, 30];
+const DEFAULT_WAIT = 5;
+// A page reads the table every few seconds, and a hidden one now and then. Silent for this long, a player has dropped.
+const AWAY_AFTER = 150 * 1000;
+// How often a read notes that its seat is still there, so most reads write nothing.
+const SEEN_EVERY = 20 * 1000;
 
 const encoder = new TextEncoder();
 
@@ -134,14 +141,31 @@ async function deleteRoom(env, code) {
   await env.DB.prepare("DELETE FROM tables WHERE code = ?").bind(code).run();
 }
 
+/** A person who sat down and has since gone quiet or left, and whose seat nobody is playing. */
+const isAway = (seat, now) => seat.joined && !seat.computer && (seat.left === true || now - (seat.seenAt ?? now) > AWAY_AFTER);
+
+/** A game is under way once the first seat says so. A room with no waiting room (the map board) always is. */
+const isStarted = (seats) => seats[0]?.started !== false;
+
+const computerSeats = (seats) => seats.flatMap((seat, index) => (seat.computer ? [index] : []));
+
 /** What a player may see of a room: never a seat's token hash. */
 function publicRoom(room) {
+  const now = Date.now();
   return {
     code: room.code,
     game: room.game,
     version: room.version,
     state: room.state,
-    seats: room.seats.map((seat) => ({ name: seat.name, joined: seat.joined === true })),
+    seats: room.seats.map((seat) => ({
+      name: seat.name,
+      joined: seat.joined === true,
+      computer: seat.computer === true,
+      away: isAway(seat, now),
+    })),
+    started: isStarted(room.seats),
+    joinBy: room.seats[0]?.joinBy ?? 0,
+    computer: hasComputer(room.game),
     updatedAt: room.updatedAt,
   };
 }
@@ -246,6 +270,9 @@ async function writeState(env, code, version, state) {
   return (result.meta?.changes ?? 0) === 1;
 }
 
+/** The waiting time asked for, in milliseconds. */
+const waitOf = (options) => (WAITS.includes(options?.wait) ? options.wait : DEFAULT_WAIT) * 60 * 1000;
+
 async function createTable(env, request) {
   const body = await readJson(request);
   if (!body) return fail("Send the table as JSON.");
@@ -268,8 +295,9 @@ async function createTable(env, request) {
     const code = makeCode();
     const token = makeToken();
     const tokenHash = await hashToken(token);
+    const lobby = isMapBoard(body.game, made.state) ? {} : { started: false, wait: waitOf(body.options), joinBy: Date.now() + waitOf(body.options) };
     const seats = Array.from({ length: made.seats }, (_, index) => (index === 0
-      ? { name, tokenHash, joined: true }
+      ? { name, tokenHash, joined: true, seenAt: Date.now(), ...lobby }
       : { name: "", tokenHash: "", joined: false }));
     const now = Date.now();
     try {
@@ -305,9 +333,11 @@ async function joinTable(env, request) {
   const room = readRoom(row);
   const seat = room.seats.findIndex((entry) => !entry.joined);
   if (seat === -1) return fail("All seats at this table are taken.", 409);
+  if (!isMapBoard(room.game, room.state) && isStarted(room.seats)) return fail("That game has already started.", 409);
 
   const token = makeToken();
-  room.seats[seat] = { name, tokenHash: await hashToken(token), joined: true };
+  room.seats[seat] = { name, tokenHash: await hashToken(token), joined: true, seenAt: Date.now() };
+  if (room.seats[0].started === false && room.seats.every((entry) => entry.joined)) room.seats[0].started = true;
   const state = isMapBoard(room.game, room.state)
     ? room.state
     : nameTable(room.game, room.state, room.seats.map((entry) => entry.name));
@@ -340,7 +370,90 @@ async function readTable(env, request, url) {
   if (!(await spend(env, `state:${code}`, STATE_LIMIT, STATE_WINDOW))) {
     return fail("This table is being read too often. Wait a moment.", 429);
   }
+  await noteSeen(env, row, room, seat);
   return json({ ...publicRoom(room), seat });
+}
+
+/** Marks a seat as present. A player who comes back takes their seat back from the computer. */
+async function noteSeen(env, row, room, seat) {
+  const now = Date.now();
+  const entry = room.seats[seat];
+  const returning = entry.computer === true || entry.left === true;
+  if (!returning && now - (entry.seenAt ?? 0) < SEEN_EVERY) return;
+  const reclaimed = entry.computer === true;
+  room.seats[seat] = { ...entry, seenAt: now, left: false, computer: false };
+  if (reclaimed) {
+    room.state = nameTable(room.game, room.state, room.seats.map((other) => (other.computer ? "" : other.name)));
+    // A write that loses a race is simply tried again at the next read.
+    if (await writeRoom(env, row, room)) room.version += 1;
+    return;
+  }
+  await env.DB.prepare("UPDATE tables SET seats = ? WHERE code = ? AND seats = ?")
+    .bind(JSON.stringify(room.seats), room.code, row.seats)
+    .run();
+}
+
+/** Writes the seats and the table together, as a new version, only if neither has changed since they were read. */
+async function writeRoom(env, row, room) {
+  const result = await env.DB.prepare(
+    "UPDATE tables SET seats = ?, state = ?, version = version + 1, updated_at = ? WHERE code = ? AND seats = ? AND version = ?",
+  )
+    .bind(JSON.stringify(room.seats), JSON.stringify(room.state), Date.now(), room.code, row.seats, row.version)
+    .run();
+  return (result.meta?.changes ?? 0) === 1;
+}
+
+/** What a seat does about the other seats: start, wait longer, leave, or give a dropped player's side to the computer. */
+async function seatChange(env, request) {
+  const body = await readJson(request);
+  if (!body) return fail("Send the request as JSON.");
+  if (!isCode(body.code)) return fail("That is not a room code.");
+  if (!isToken(body.token)) return fail("This device is not at a table.", 403);
+
+  await ensureSchema(env);
+  const row = await roomRow(env, body.code);
+  if (!row) return refuse(env, request);
+  const room = readRoom(row);
+  const seat = seatOf(room.seats, await hashToken(body.token));
+  if (seat === -1) return refuse(env, request);
+  if (!(await spend(env, `action:${body.code}`, ACTION_LIMIT, ACTION_WINDOW))) {
+    return fail("This table has moved too often this minute. Wait a moment.", 429);
+  }
+  const now = Date.now();
+  const host = room.seats[0];
+  if (body.do === "leave") {
+    room.seats[seat] = { ...room.seats[seat], left: true };
+    await env.DB.prepare("UPDATE tables SET seats = ? WHERE code = ? AND seats = ?")
+      .bind(JSON.stringify(room.seats), room.code, row.seats)
+      .run();
+    return json({ ok: true });
+  }
+  if (body.do === "wait" || body.do === "start") {
+    if (isStarted(room.seats)) return fail("The game has already started.", 409);
+    if (seat !== 0) return fail("Only the player who started the table chooses that.", 403);
+    if (body.do === "wait") {
+      host.joinBy = now + host.wait;
+    } else {
+      const empty = room.seats.some((entry) => !entry.joined);
+      if (empty && !hasComputer(room.game)) return fail("This table has no computer player. Wait for the other player.", 403);
+      room.seats = room.seats.map((entry) => (entry.joined ? entry : { ...entry, computer: true }));
+      room.seats[0].started = true;
+    }
+  } else if (body.do === "computer") {
+    // The first person still there decides, so two players cannot answer differently.
+    const decider = room.seats.findIndex((entry) => entry.joined && !entry.computer && !isAway(entry, now));
+    const target = room.seats[body.seat];
+    if (!isStarted(room.seats) || !hasComputer(room.game)) return fail("The computer cannot take a seat here.", 403);
+    if (seat !== decider) return fail("Another player at the table decides that.", 403);
+    if (target === undefined || body.seat === seat || !isAway(target, now)) return fail("That player has not dropped.", 403);
+    room.seats[body.seat] = { ...target, computer: true };
+  } else {
+    return fail("There is no such request.");
+  }
+  if (isStarted(room.seats)) room.state = computerTurns(room.game, room.state, computerSeats(room.seats));
+  if (stateTooLarge(room.state)) return fail("The table is too large.");
+  if (!(await writeRoom(env, row, room))) return fail("The table changed at the same moment. Try again.", 409);
+  return json({ ok: true });
 }
 
 async function act(env, request, kind) {
@@ -382,14 +495,16 @@ async function act(env, request, kind) {
   if (isMapBoard(room.game, room.state)) {
     if (state === undefined) return fail("The table is missing.");
   } else if (kind === "action") {
+    if (!isStarted(room.seats)) return fail("The game has not started yet.", 403);
     const played = playTable(room.game, room.state, seat, body.action);
     if (played.error !== undefined) return fail(played.error, 403);
-    state = played.state;
+    state = computerTurns(room.game, played.state, computerSeats(room.seats));
   } else {
     const names = room.seats.map((entry) => entry.name);
     const fresh = startTable(room.game, names, { packId: room.state.packId });
     if (fresh === null) return fail("That table cannot be started again.");
-    state = fresh.state;
+    const held = computerSeats(room.seats);
+    state = computerTurns(room.game, fresh.state, held);
   }
   if (stateTooLarge(state)) return fail("The table is too large.");
   if (!(await writeState(env, room.code, room.version, state))) {
@@ -421,6 +536,7 @@ async function api(request, env, url) {
   if (url.pathname === "/api/table/health" && request.method === "GET") return health(env);
   if (url.pathname === "/api/table/new" && request.method === "POST") return createTable(env, request);
   if (url.pathname === "/api/table/join" && request.method === "POST") return joinTable(env, request);
+  if (url.pathname === "/api/table/seat" && request.method === "POST") return seatChange(env, request);
   if (url.pathname === "/api/table/state" && request.method === "GET") return readTable(env, request, url);
   if (url.pathname === "/api/table/action" && request.method === "POST") return act(env, request, "action");
   if (url.pathname === "/api/table/reset" && request.method === "POST") return act(env, request, "reset");

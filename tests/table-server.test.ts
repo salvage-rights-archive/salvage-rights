@@ -150,7 +150,7 @@ describe("a table", () => {
 
     const room = (await (await stateOf(made.code, made.token)).json()) as { version: number; seats: { name: string; joined: boolean }[] };
     expect(room.version).toBe(1);
-    expect(room.seats[1]).toEqual({ name: "Bob", joined: true });
+    expect(room.seats[1]).toMatchObject({ name: "Bob", joined: true });
   });
 
   it("makes a room with a seat for each side of a war pack, and none for a pack that is not there", async () => {
@@ -176,6 +176,7 @@ describe("a table", () => {
 
   it("works out a move itself, so a state the device sends changes nothing", async () => {
     const made = await create();
+    await join(made.code);
     const written = await act(made.code, made.token, 1, 0, "endTurn", { state: { seed: 1, log: ["forged"], board: {} } });
     expect(written.status).toBe(200);
     const room = await read(made.code, made.token);
@@ -186,6 +187,7 @@ describe("a table", () => {
 
   it("refuses an action the game does not offer that seat, and keeps the table as it was", async () => {
     const made = await create();
+    await join(made.code);
     const refused = await act(made.code, made.token, 1, 0, "win");
     expect(refused.status).toBe(403);
     expect((await read(made.code, made.token)).version).toBe(1);
@@ -213,7 +215,8 @@ describe("a table", () => {
 
   it("has the computer play the sides nobody has taken", async () => {
     const { code, tokens } = await warTable("shatteredfortress", 1);
-    expect((await order(code, tokens[0] ?? "", 1, 0, "end-turn")).status).toBe(200);
+    expect((await post("/api/table/seat", { code, token: tokens[0], do: "start" })).status).toBe(200);
+    expect((await order(code, tokens[0] ?? "", 2, 0, "end-turn")).status).toBe(200);
     const room = await read(code, tokens[0] ?? "");
     // Ten computer turns have passed, and it is this player's turn again.
     expect(room.state.turn).toBe(2);
@@ -361,6 +364,7 @@ describe("a seat is proved before a counter is spent", () => {
 
   it("does not spend a room's write counter on a token that holds no seat", async () => {
     const made = await create();
+    await join(made.code);
     for (let i = 0; i < 70; i += 1) {
       expect((await act(made.code, "0".repeat(64), 1, 0, "endTurn")).status).toBe(403);
     }
