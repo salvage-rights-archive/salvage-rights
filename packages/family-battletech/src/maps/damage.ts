@@ -7,17 +7,26 @@
  * internal structure (pp. 122-123, Damage Resolution). Damage a location cannot hold transfers to the next location
  * inward: an arm or a leg to the torso on its side, a side torso to the center torso (p. 123, Transferring Damage). A
  * destroyed side torso blows off the arm on its side (p. 121). The 'Mech is destroyed when its head or its center
- * torso is (p. 121, p. 123). A hit on a leg of a 'Mech with partial cover strikes the cover instead (p. 107).
+ * torso is, when its engine takes a third hit or when its warrior dies (p. 128). A hit on a leg of a 'Mech with partial
+ * cover strikes the cover instead (p. 107).
  *
- * The board does not roll critical hits (p. 124), nor the piloting skill roll for 20 or more points in one phase (p. 60);
- * a sentence says so where a hit would call for one.
+ * Each hit that damages internal structure gives a chance for a critical hit on that location, and so does a roll of 2
+ * on the hit location table (p. 124; maps/critical.ts). An ammunition or Gauss explosion puts its damage on the internal
+ * structure of its location and on inward; CASE there keeps it in the location (p. 125). Damage to the head hurts the
+ * warrior (p. 41). A destroyed leg, a leg blown off and a destroyed gyro are automatic falls, and gyro, hip and leg
+ * actuator hits call for piloting skill rolls; the board keeps them on the unit as `pending`, with the damage taken in
+ * the phase, and resolves them at the end of the phase (maps/endphase.ts).
  *
- * A unit without armor by location (a vehicle, a platoon, a board kept before) takes damage on a single pool of armour:
- * our reading, as the board has not entered the vehicle and infantry damage tables (pp. 193, 212).
+ * Our reading: CASE stops the damage at the location's structure, and what is left over is lost.
+ *
+ * A Combat Vehicle takes damage in maps/vehicles.ts and a platoon in maps/infantry.ts. A unit without armor by
+ * location (a board kept before) takes damage on a single pool of armour.
  */
 import { hitLocation } from "../data/tw-tables";
 import { hitColumn, type ShotArc } from "./arcs";
-import { armourFor, damageOf, type BoardUnit, type LocationState } from "./units";
+import { criticalChance, engineDestroyed, vented, type CritEffect } from "./critical";
+import { armourFor, damageOf, type BoardUnit, type LocationState, type PendingRoll } from "./units";
+import { hurtWarrior, warriorDead } from "./warrior";
 import { rollDice } from "@salvage-rights/shared";
 
 /** The location code a table entry names, for this body: "Right Arm (Right Front Leg)" is RA on a biped, FRL on a quad. */
@@ -49,6 +58,14 @@ export const LOCATION_WORDS: Record<string, string> = {
   FRL: "front right leg",
   RLL: "rear left leg",
   RRL: "rear right leg",
+  f: "front",
+  l: "left side",
+  r: "right side",
+  b: "rear",
+  t: "turret",
+  t2: "second turret",
+  rot: "rotor",
+  ch: "chin turret",
 };
 
 /** The next location inward (p. 123): a limb to the torso on its side, a side torso to the center torso, nothing past that. */
@@ -82,14 +99,23 @@ const HAS_REAR = new Set(["CT", "LT", "RT"]);
 /** True when a location's internal structure is gone. */
 const destroyed = (state: LocationState | undefined): boolean => state === undefined || state.structure <= 0;
 
-/** True when the unit is out of the fight: a 'Mech with its head or center torso destroyed, or a pool unit whose damage reaches its armour. */
+/**
+ * True when the unit is out of the fight: a 'Mech with its head or center torso destroyed, three engine hits or its
+ * warrior dead (p. 128); a vehicle with one location's structure gone, or destroyed by a critical hit (p. 128); a
+ * platoon with no troopers left (p. 128); a pool unit whose damage reaches its armour.
+ */
 export function isOut(unit: BoardUnit): boolean {
-  if (unit.locations !== undefined) return destroyed(unit.locations.HD) || destroyed(unit.locations.CT);
+  if (unit.troopers !== undefined) return unit.troopers.left <= 0;
+  if (unit.vehicle !== undefined && unit.locations !== undefined) {
+    return unit.vehicle.destroyed === true || Object.values(unit.locations).some((state) => destroyed(state));
+  }
+  if (unit.locations !== undefined) return destroyed(unit.locations.HD) || destroyed(unit.locations.CT) || engineDestroyed(unit) || warriorDead(unit);
   return damageOf(unit) >= (unit.armour ?? armourFor(unit.tons));
 }
 
-/** The armour a unit has left: all its armor points front and rear, or its pool less the damage. */
+/** The armour a unit has left: all its armor points front and rear, a platoon's troopers, or its pool less the damage. */
 export function armourLeft(unit: BoardUnit): number {
+  if (unit.troopers !== undefined) return unit.troopers.left;
   if (unit.locations !== undefined) {
     return Object.values(unit.locations).reduce((sum, state) => sum + (state === undefined ? 0 : state.armor + (state.rear ?? 0)), 0);
   }
@@ -108,60 +134,80 @@ export interface Hit {
   unit: BoardUnit;
   /** What happened, in words. */
   line: string;
+  /** The locations whose internal structure took damage, each a chance for a critical hit (p. 124). */
+  struck: string[];
+  /** The locations destroyed by this hit, limbs blown off with their torso included. */
+  destroyed: string[];
+}
+
+/** How a grouping goes on: `internal` skips the armor (an explosion, p. 125), `vents` stops it at the location (CASE). */
+export interface DamageOptions {
+  internal?: boolean;
+  vents?: boolean;
 }
 
 /**
  * One Damage Value grouping on one location (pp. 122-123): armor, then structure, then the next location inward. `rear`
  * when the shot came from behind, so a torso's rear armor takes it.
  */
-export function damageLocation(unit: BoardUnit, start: string, points: number, rear: boolean): Hit {
+export function damageLocation(unit: BoardUnit, start: string, points: number, rear: boolean, options: DamageOptions = {}): Hit {
   if (unit.locations === undefined) {
-    return { unit: { ...unit, damage: damageOf(unit) + points }, line: `${String(points)} points` };
+    return { unit: { ...unit, damage: damageOf(unit) + points }, line: `${String(points)} points`, struck: [], destroyed: [] };
   }
   const locations: Partial<Record<string, LocationState>> = { ...unit.locations };
   const notes: string[] = [];
+  const struck: string[] = [];
+  const gone: string[] = [];
   let left = points;
   let code: string | null = start;
-  let structureHit = false;
   while (left > 0 && code !== null) {
     const state: LocationState | undefined = locations[code];
     if (destroyed(state) || state === undefined) {
       // A location already gone passes the damage to the next one inward, to its rear armor for a shot from behind.
-      code = inward(code);
+      code = options.vents === true ? null : inward(code);
       continue;
     }
     const next = { ...state };
-    const facingRear = rear && HAS_REAR.has(code);
-    const armor = facingRear ? (next.rear ?? 0) : next.armor;
-    const onArmor = Math.min(armor, left);
-    if (facingRear) next.rear = armor - onArmor;
-    else next.armor = armor - onArmor;
-    left -= onArmor;
+    if (options.internal !== true) {
+      const facingRear = rear && HAS_REAR.has(code);
+      const armor = facingRear ? (next.rear ?? 0) : next.armor;
+      const onArmor = Math.min(armor, left);
+      if (facingRear) next.rear = armor - onArmor;
+      else next.armor = armor - onArmor;
+      left -= onArmor;
+    }
     if (left > 0) {
       const onStructure = Math.min(next.structure, left);
       next.structure -= onStructure;
       left -= onStructure;
-      if (onStructure > 0) structureHit = true;
+      if (onStructure > 0) struck.push(code);
     }
     locations[code] = next;
     if (next.structure <= 0) {
       // A destroyed location loses its armor too (p. 122, step 5); a side torso takes its arm with it (p. 121).
       locations[code] = { armor: 0, ...(next.rear === undefined ? {} : { rear: 0 }), structure: 0 };
       notes.push(`the ${LOCATION_WORDS[code] ?? code} is destroyed`);
+      gone.push(code);
       for (const limb of LIMB_OF[code] ?? []) {
         const held = locations[limb];
         if (held !== undefined && held.structure > 0) {
           locations[limb] = { armor: 0, structure: 0 };
           notes.push(`the ${LOCATION_WORDS[limb] ?? limb} is blown off`);
+          gone.push(limb);
         }
       }
-      if (code === "HD" || code === "CT") break;
+      if (code === "HD" || code === "CT" || options.vents === true) break;
       code = inward(code);
     }
   }
-  const crit = structureHit ? " (internal structure struck: the board does not roll critical hits, p. 124)" : "";
+  const vent = options.vents === true && left > 0 ? `, and CASE vents the other ${String(left)} (p. 125)` : "";
   const after = notes.length === 0 ? "" : `, and ${notes.join(", ")}`;
-  return { unit: { ...unit, locations }, line: `${String(points)} on the ${LOCATION_WORDS[start] ?? start}${rear && HAS_REAR.has(start) ? " (rear)" : ""}${crit}${after}` };
+  return {
+    unit: { ...unit, locations },
+    line: `${String(points)} on the ${LOCATION_WORDS[start] ?? start}${options.internal === true ? " structure" : ""}${rear && HAS_REAR.has(start) && options.internal !== true ? " (rear)" : ""}${after}${vent}`,
+    struck,
+    destroyed: gone,
+  };
 }
 
 /** Splits damage into Damage Value groupings of at most `size`, the remainder its own grouping (p. 69, p. 120). */
@@ -176,10 +222,111 @@ export interface Strike {
   seed: number;
   /** One phrase for each grouping: "5 on the left arm", or "5 on the left leg, which strikes the cover". */
   places: string[];
+  /** What followed: critical hits, explosions, the warrior's damage, falls to come. One sentence each. */
+  notes: string[];
+}
+
+/** The unit with a piloting skill roll or an automatic fall added for the end of the phase. */
+const addPending = (unit: BoardUnit, roll: PendingRoll): BoardUnit => ({ ...unit, pending: [...(unit.pending ?? []), roll] });
+
+/** The first location from `code` inward that still stands, for a critical chance in a destroyed location (p. 124). */
+function standing(unit: BoardUnit, code: string): string | null {
+  let at: string | null = code;
+  while (at !== null && destroyed(unit.locations?.[at])) at = at === "HD" || at === "CT" ? null : inward(at);
+  return at;
+}
+
+interface Applied {
+  unit: BoardUnit;
+  seed: number;
+  notes: string[];
+}
+
+/** The effects a critical hit sets off (p. 125-128): explosions, damage to the warrior, rolls and falls for later. */
+function applyEffects(unit: BoardUnit, effects: readonly CritEffect[], seed: number, depth: number): Applied {
+  let current = unit;
+  let next = seed;
+  const notes: string[] = [];
+  for (const effect of effects) {
+    switch (effect.type) {
+      case "explosion": {
+        const blast = applyDamage(current, effect.code, effect.points, false, next, { internal: true, vents: vented(current, effect.code) }, depth + 1);
+        current = blast.unit;
+        next = blast.seed;
+        notes.push(`The explosion: ${blast.line}.`, ...blast.notes);
+        break;
+      }
+      case "pilot": {
+        const hurt = hurtWarrior(current, effect.points, next, effect.label);
+        current = hurt.unit;
+        next = hurt.seed;
+        if (hurt.line !== "") notes.push(hurt.line);
+        break;
+      }
+      case "psr":
+        if (current.prone !== true) current = addPending(current, { label: effect.label, modifier: effect.modifier });
+        break;
+      case "fall":
+        if (current.prone !== true) current = addPending(current, { label: effect.label, modifier: 0, fall: true, pilotModifier: effect.pilotModifier });
+        break;
+      default:
+        break;
+    }
+  }
+  return { unit: current, seed: next, notes };
 }
 
 /**
- * Puts damage on a target, one grouping at a time, each on its own roll of the 'Mech Hit Location Table in the column of
+ * One grouping on a 'Mech, with all that follows from it: the warrior's point for a head hit (p. 41), an automatic fall
+ * for a leg destroyed (p. 122), a critical chance for each location whose structure it struck (p. 124) and their effects.
+ */
+function applyDamage(unit: BoardUnit, code: string, points: number, rear: boolean, seed: number, options: DamageOptions, depth = 0): Applied & { line: string } {
+  const hit = damageLocation(unit, code, points, rear, options);
+  let current: BoardUnit = { ...hit.unit, phaseDamage: (unit.phaseDamage ?? 0) + points };
+  let next = seed;
+  const notes: string[] = [];
+  if (unit.locations === undefined || unit.vehicle !== undefined) return { unit: current, seed: next, notes, line: hit.line };
+  // A hit on the head hurts the warrior, even when the armor holds (p. 41).
+  if (code === "HD" && options.internal !== true && !destroyed(unit.locations.HD)) {
+    const hurt = hurtWarrior(current, 1, next, "the hit to the head");
+    current = hurt.unit;
+    next = hurt.seed;
+    if (hurt.line !== "") notes.push(hurt.line);
+  }
+  // A destroyed leg is an automatic fall (pp. 60, 122); its +5 to spare the warrior is the leg's own preexisting modifier.
+  for (const gone of hit.destroyed) {
+    if (LEGS.has(gone) && current.prone !== true) {
+      current = addPending(current, { label: `the ${LOCATION_WORDS[gone] ?? gone} destroyed`, modifier: 0, fall: true, pilotModifier: 0 });
+    }
+  }
+  // Explosions can set off more explosions; the bins run out long before this does.
+  if (depth > 20) return { unit: current, seed: next, notes, line: hit.line };
+  for (const place of hit.struck) {
+    const crit = criticalChance(current, place, next);
+    current = crit.unit;
+    next = crit.seed;
+    if (crit.lines.length > 0) notes.push(`${capital(crit.lines.join("; "))}.`);
+    const after = applyEffects(current, crit.effects, next, depth);
+    current = after.unit;
+    next = after.seed;
+    notes.push(...after.notes);
+  }
+  return { unit: current, seed: next, notes, line: hit.line };
+}
+
+const capital = (text: string): string => text.charAt(0).toUpperCase() + text.slice(1);
+
+/** A critical chance on a location, outside a damage roll: the hit location roll of 2 (p. 119, p. 124). */
+export function extraCritical(unit: BoardUnit, code: string, seed: number): Applied {
+  const at = standing(unit, code) ?? code;
+  const crit = criticalChance(unit, at, seed);
+  const notes = crit.lines.length > 0 ? [`The hit location roll of 2: ${crit.lines.join("; ")}.`] : [];
+  const after = applyEffects(crit.unit, crit.effects, crit.seed, 0);
+  return { unit: after.unit, seed: after.seed, notes: [...notes, ...after.notes] };
+}
+
+/**
+ * Puts damage on a 'Mech, one grouping at a time, each on its own roll of the 'Mech Hit Location Table in the column of
  * `direction`. `cover` when the target has partial cover, so a leg hit strikes the cover (p. 107). A unit without armor
  * by location takes it all on its pool.
  */
@@ -187,6 +334,7 @@ export function strike(target: BoardUnit, groups: readonly number[], direction: 
   let unit = target;
   let next = seed;
   const places: string[] = [];
+  const notes: string[] = [];
   for (const group of groups) {
     if (unit.locations === undefined) {
       unit = { ...unit, damage: damageOf(unit) + group };
@@ -197,16 +345,31 @@ export function strike(target: BoardUnit, groups: readonly number[], direction: 
     next = pick.seed;
     const entry = hitLocation(pick.total, hitColumn(direction)) ?? "Center Torso";
     const code = locationOf(entry, unit.body);
-    const critical = pick.total === 2 ? " (a roll of 2 may cause a critical hit, p. 119; the board does not roll it)" : "";
     if (cover && LEGS.has(code)) {
       places.push(`${String(group)} on the ${LOCATION_WORDS[code] ?? code}, which strikes the cover (p. 107)`);
       continue;
     }
-    const hit = damageLocation(unit, code, group, direction === "rear");
+    const hit = applyDamage(unit, code, group, direction === "rear", next, {});
     unit = hit.unit;
-    places.push(`${hit.line}${critical}`);
+    next = hit.seed;
+    places.push(hit.line);
+    notes.push(...hit.notes);
+    if (pick.total === 2) {
+      const extra = extraCritical(unit, code, next);
+      unit = extra.unit;
+      next = extra.seed;
+      notes.push(...extra.notes);
+    }
   }
-  return { unit, seed: next, places };
+  return { unit, seed: next, places, notes };
+}
+
+/**
+ * Damage straight onto a location's internal structure, as an ammunition explosion does (p. 125): the heat phase's
+ * explosions use it (p. 160).
+ */
+export function explode(unit: BoardUnit, effects: readonly CritEffect[], seed: number): Applied {
+  return applyEffects(unit, effects, seed, 0);
 }
 
 /**

@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import { rollValue } from "@salvage-rights/shared";
 import { TW_FACING_AFTER_FALL } from "../data/tw-tables";
 import { armourLeft } from "./damage";
-import { DEFAULT_PILOT, PILOTING_EVENTS, TW_FALLING_PAGE, TW_PILOTING_PAGE, fall, fallingDamage, groundEvent, pilotGunnery, pilotingRoll } from "./pilot";
+import { DEFAULT_PILOT, PILOTING_EVENTS, TW_FALLING_PAGE, TW_PILOTING_PAGE, damageTerms, fall, fallingDamage, groundEvent, movePending, pilotGunnery, pilotingRoll, resolvePending } from "./pilot";
+import { testMech, withHits } from "./test-mech";
 import type { BoardUnit } from "./units";
 
 describe("the pilot and its skill rolls", () => {
@@ -37,6 +38,49 @@ describe("the pilot and its skill rolls", () => {
 
   it("gives a four-legged 'Mech -2 (p. 59)", () => {
     expect(pilotingRoll({ name: "Goliath", body: "quad" }, 3, "rubble").line).toContain("Piloting 5 - 2 (four legs, p. 59) = 3");
+  });
+
+  it("adds the preexisting damage: +1 an actuator, +2 a hip in place of its leg's actuators, +3 the gyro, +5 a leg destroyed (p. 60)", () => {
+    const damaged = withHits(withHits(withHits(testMech(), "LL", 0, 3), "RL", 3), "CT", 3);
+    expect(damageTerms(damaged).map((term) => term.value)).toEqual([2, 1, 3]);
+    const legless = { ...testMech(), locations: { ...testMech().locations, RL: { armor: 0, structure: 0 } } };
+    expect(damageTerms(legless).map((term) => term.value)).toEqual([5]);
+    expect(pilotingRoll(damaged, 4, "depthOne").line).toContain("Piloting 5 - 1 + 2 (left leg hip) + 1 (right leg actuators) + 3 (gyro hit) = 10");
+  });
+
+  it("fails every roll of a shut-down 'Mech or an unconscious warrior (p. 59)", () => {
+    const roll = pilotingRoll(testMech({ shutdown: true }), 4, "stand");
+    expect(roll.passed).toBe(false);
+    expect(roll.line).toContain("is shut down");
+    expect(pilotingRoll(testMech({ unconscious: true }), 4, "stand").passed).toBe(false);
+  });
+
+  it("makes the rolls the phase left waiting, and the one for 20 points; a fall ends them (p. 60)", () => {
+    const waiting = testMech({ phaseDamage: 22, pending: [{ label: "the gyro hit", modifier: 3 }] });
+    for (let seed = 1; seed < 40; seed += 1) {
+      const done = resolvePending(waiting, seed);
+      expect(done.unit.pending).toBeUndefined();
+      expect(done.unit.phaseDamage).toBeUndefined();
+      expect(done.line).toContain("for the gyro hit (p. 60)");
+      if (done.unit.prone === true) expect(done.line).toContain("falls");
+      else expect(done.line).toContain("20 or more points of damage this phase");
+    }
+    const auto = resolvePending(testMech({ pending: [{ label: "the left leg destroyed", modifier: 0, fall: true, pilotModifier: 0 }] }), 5);
+    expect(auto.unit.prone).toBe(true);
+    expect(auto.line).toContain("falls automatically: the left leg destroyed (p. 60)");
+    expect(auto.line).toContain("the warrior to ride out the fall (p. 69)");
+    // A prone 'Mech has no fall to avoid (our reading).
+    expect(resolvePending(testMech({ prone: true, phaseDamage: 30 }), 5).line).toBe("");
+  });
+
+  it("asks for a roll when a 'Mech with a damaged hip or gyro runs, or jumps with leg damage (p. 60)", () => {
+    const hip = withHits(testMech(), "LL", 0);
+    // Walking MP 4 halves to 2 with a hip hit, so a third point spent is a run.
+    const ran = movePending({ ...hip, spent: 2 }, { ...hip, spent: 3 });
+    expect(ran.pending).toEqual([{ label: "running with a damaged hip or gyro", modifier: 0 }]);
+    const foot = withHits(testMech(), "RL", 3);
+    expect(movePending(foot, { ...foot, jumped: true, spent: 1 }).pending).toEqual([{ label: "jumping with a damaged gyro, leg or actuators", modifier: 0 }]);
+    expect(movePending(testMech(), { ...testMech(), spent: 6 }).pending).toBeUndefined();
   });
 
   it("does a fall's damage from p. 68: 1 point per 10 tons, rounding up, times levels plus 1, half under water (p. 57)", () => {

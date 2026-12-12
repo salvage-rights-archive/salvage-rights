@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { emptyMap, setHex } from "./format";
-import { endOfTurn, facingBetween, jumpProblem, legalSteps, moveHeat, moveMode, moveUnit, payTurn, remaining, resetMovement, runningMP, stepCost, turnProblem, turnSides } from "./move";
+import { endOfTurn, facingBetween, heatAfter, jumpProblem, jumpingMP, legalSteps, moveHeat, moveMode, moveUnit, payTurn, remaining, resetMovement, runningMP, stepCost, stuckProblem, turnProblem, turnSides, walkingMP } from "./move";
+import { testMech, withHits } from "./test-mech";
 import type { BoardUnit } from "./units";
 
 /** A flat 4 by 4 map of clear ground, with a unit on column 1, row 1 facing north. */
@@ -19,6 +20,40 @@ const unit = (patch: Partial<BoardUnit> = {}): BoardUnit => ({
   move: 5,
   spent: 0,
   ...patch,
+});
+
+describe("movement after damage and heat (pp. 122, 126-128, 159)", () => {
+  it("halves the Walking MP for a hip, takes 1 for each other leg actuator, and takes heat's share", () => {
+    expect(walkingMP(testMech())).toBe(4);
+    expect(walkingMP(withHits(testMech({ move: 5 }), "LL", 0))).toBe(3);
+    expect(walkingMP(withHits(testMech({ move: 5 }), "LL", 0, 3))).toBe(2);
+    expect(walkingMP(withHits(withHits(testMech(), "LL", 0), "RL", 0))).toBe(0);
+    expect(walkingMP(withHits(testMech(), "RL", 1, 2))).toBe(2);
+    expect(walkingMP(testMech({ heat: 10 }))).toBe(2);
+    expect(runningMP(testMech({ heat: 10 }))).toBe(3);
+  });
+
+  it("leaves a 'Mech with a leg destroyed 1 MP and no running, and none with both (p. 122)", () => {
+    const one = testMech({ move: 6, locations: { ...testMech().locations, LL: { armor: 0, structure: 0 } } });
+    expect(walkingMP(one)).toBe(1);
+    expect(runningMP(one)).toBe(1);
+    const both = { ...one, locations: { ...one.locations, RL: { armor: 0, structure: 0 } } };
+    expect(walkingMP(both)).toBe(0);
+  });
+
+  it("stops a shut-down 'Mech, an unconscious warrior and an immobile vehicle (pp. 41, 160, 193)", () => {
+    expect(remaining(testMech({ shutdown: true }))).toBe(0);
+    expect(stuckProblem(testMech({ unconscious: true }))).toContain("unconscious");
+    expect(stepCost(map, [], testMech({ column: 1, row: 1, shutdown: true }), { column: 1, row: 2 })).toMatchObject({ ok: false });
+    const tank = unit({ role: "vehicle", vehicle: { motive: "tracked", fusion: true, cruise: 4, immobile: true } });
+    expect(remaining(tank)).toBe(0);
+  });
+
+  it("counts the jump jets left (p. 127)", () => {
+    expect(jumpingMP(testMech())).toBe(1);
+    expect(jumpingMP(withHits(testMech(), "RT", 3))).toBe(0);
+    expect(jumpProblem(withHits(testMech(), "RT", 3))).toContain("no jump jets left");
+  });
 });
 
 describe("the facing a move leaves by", () => {
@@ -183,6 +218,22 @@ describe("moving a unit", () => {
     expect(first?.heatBuilt).toBeUndefined();
     expect(second).toMatchObject({ spent: 0, jumped: false, fired: false });
     expect(second?.hexes).toBeUndefined();
+  });
+
+  it("adds a damaged engine's heat and leaves out the heat sinks destroyed; a shut-down 'Mech builds none (pp. 127, 159-160)", () => {
+    const engine = withHits(testMech({ heat: 0, sinks: 10 }), "CT", 0);
+    expect(heatAfter(engine)).toBe(0);
+    expect(heatAfter({ ...engine, heatBuilt: 8 })).toBe(3);
+    const sinks = withHits(testMech({ heat: 0, sinks: 10, heatBuilt: 10 }), "RT", 2);
+    expect(heatAfter(sinks)).toBe(2);
+    expect(heatAfter({ ...engine, heat: 20, heatBuilt: 8, shutdown: true })).toBe(10);
+  });
+
+  it("clears a vehicle's stunned crew and jammed weapons at the end of its own turn (our reading of p. 195)", () => {
+    const tank = unit({ role: "vehicle", vehicle: { motive: "tracked", fusion: true, cruise: 4, stunned: true, crits: ["Turret Jam", "Sensors"] }, weapons: [{ name: "AC/10", short: 5, medium: 10, long: 15, damage: 10, jammed: true }] });
+    const [after] = endOfTurn([tank], 0);
+    expect(after?.vehicle).toEqual({ motive: "tracked", fusion: true, cruise: 4, crits: ["Sensors"] });
+    expect(after?.weapons?.[0]?.jammed).toBeUndefined();
   });
 
   it("gives every unit its movement points back for a new turn", () => {

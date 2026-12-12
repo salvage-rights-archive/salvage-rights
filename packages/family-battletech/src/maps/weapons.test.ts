@@ -46,6 +46,12 @@ describe("the weapons a unit carries", () => {
     expect(weapons.map((weapon) => weapon.name)).toEqual(["Medium Laser"]);
   });
 
+  it("keeps the mount ids of a repeated weapon and its Type, for critical hits and infantry damage", () => {
+    const typed = (id: string): EquipmentRow | undefined => (id === "medium-laser" ? row({ id, name: "Medium Laser", range: [0, 3, 6, 9], damage: "5", type: "DE" }) : undefined);
+    const weapons = readWeapons([{ id: "m1", equipmentId: "medium-laser", location: "LA" }, { id: "m2", equipmentId: "medium-laser", location: "LA" }], typed);
+    expect(weapons).toEqual([{ name: "Medium Laser", short: 3, medium: 6, long: 9, damage: 5, location: "LA", mounts: ["m1", "m2"], type: "DE" }]);
+  });
+
   it("leaves out a weapon with no reach", () => {
     expect(readWeapons([{ equipmentId: "mace" }], (id) => (id === "mace" ? row({ id: "mace", name: "Mace", range: [0, 0, 0, 0] }) : undefined))).toEqual([]);
   });
