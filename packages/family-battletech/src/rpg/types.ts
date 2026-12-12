@@ -2,7 +2,10 @@
 // in plain words and the page it comes from. Nothing here throws: an input outside what the book's table covers is read at the
 // table's edge and the conversion says so in `notes`.
 
-export type RpgEditionId = "mw1" | "mw2" | "mw3" | "classic-rpg" | "atow" | "destiny";
+import type { RpgEditionId } from "../data/rpg-edition-years";
+
+// The ids live with the editions' years (data/rpg-edition-years.ts), which data/ also reads.
+export type { RpgEditionId };
 
 /** A book and the page (or pages) a figure comes from, as the player will see it: "MechWarrior, First Edition" and "p. 90". */
 export interface Cite {

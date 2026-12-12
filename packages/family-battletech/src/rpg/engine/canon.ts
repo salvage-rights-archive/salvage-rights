@@ -2,7 +2,7 @@
 // `magazineEditionsOf` in data/battletechnology-designs.ts: a FASA-era book printed in or after the year carries the item as canon, a
 // later FASA-era book printed before it does not have it at all, and every book printed after FASA's licence ended carries it as
 // Licensed non-canon. An item completed from outside references (reconstructed) is Licensed non-canon in every edition, never OFFICIAL.
-import { FASA_LICENCE_ENDED } from "../../data/battletechnology-books";
+import { rpgStandingOf } from "../../data/rpg-edition-years";
 import { RPG_EDITIONS } from "../convert";
 import type { RpgEditionId } from "../types";
 import type { ItemDef } from "./module";
@@ -12,13 +12,14 @@ export type Standing = "canon" | "apocryphal";
 /** What the app calls apocryphal data, wherever it is shown. */
 export const LICENSED_NON_CANON = "Licensed non-canon";
 
-/** The editions that print data of the given year as canon (a FASA-era book printed in or after it) and as apocryphal (every later book). Editions printed before the year do not carry it. */
+/** The editions that print data of the given year as canon (a FASA-era edition counted in or after it) and as apocryphal (every later one). Editions counted before the year do not carry it. The years an
+ * edition is placed by are the one table in data/rpg-edition-years.ts (MechWarrior, Second Edition counts its 1995 Companion, though its first printing is 1991). */
 export function rpgEditionsOf(year: number): { canon: RpgEditionId[]; apocryphal: RpgEditionId[] } {
   const canon: RpgEditionId[] = [];
   const apocryphal: RpgEditionId[] = [];
   for (const edition of RPG_EDITIONS) {
-    if (edition.year < year) continue;
-    (edition.year <= FASA_LICENCE_ENDED ? canon : apocryphal).push(edition.id);
+    const standing = rpgStandingOf(edition.id, year);
+    if (standing !== "hidden") (standing === "canon" ? canon : apocryphal).push(edition.id);
   }
   return { canon, apocryphal };
 }
