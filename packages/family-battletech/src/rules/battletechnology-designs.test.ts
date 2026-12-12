@@ -137,6 +137,23 @@ describe("the designs as units", () => {
     for (const edition of [...FASA_1987.filter((id) => id !== "manual-1987"), ...LATER]) expect(weights(magazineDesignOf("battletechnology-0201-gld-3r", edition, catalog) as MechRecord, catalog.factsOf).total, edition).toBe(55);
   });
 
+  it("keeps the torso slips of the designs of 1990 and 1991 (Rhino, Monster, Brian, Huntress, Centurion Maximus): they need parts the Manual of 1987 lacks, so they were built for the Compendium, which already caps a torso's front and rear together", () => {
+    for (const model of ["RHN-10", "", "BRN-1", "HNT-1S", "CN-9-MAX"]) {
+      const spec = MECHS.find((one) => one.model === model && ["Rhino", "Monster", "Brian", "Huntress", "Centurion Maximus"].includes(one.chassis));
+      const slip = (spec?.slips ?? []).find((one) => /twice (their|the) structure|exceed twice|over twice|structure boxes/.test(one));
+      expect(slip, model).toBeDefined();
+      expect(slip?.startsWith("Not a slip"), model).toBe(false);
+      expect(slip, model).toContain("Compendium of 1990 (p. 113)");
+      expect(spec?.rearArmorOwnMaximum, model).toBeUndefined();
+      const id = magazineDesignId(spec as MagazineMechSpec);
+      // The Manual's own edition cannot build them (a quad body, double heat sinks, pulse lasers, a Gauss rifle or a split Thumper it lacks), and the later books' armor check reports the torso.
+      const inManual = runChecks(magazineDesignOf(id, "manual-1987", catalog) as MechRecord, catalog).map((finding) => finding.check);
+      expect(inManual.some((check) => ["availability", "parts", "configuration", "split"].includes(check)), model).toBe(true);
+      const unit = magazineDesignOf(id, "rules-of-warfare", catalog) as MechRecord;
+      expect(runChecks(unit, catalog).some((finding) => finding.check === "armor"), model).toBe(true);
+    }
+  });
+
   it("notes that the Wolfman is one of the first Frankenmechs, on the record's overview", () => {
     expect(magazineDesignOf("battletechnology-0102-wvr/rfl", "fourth-edition", catalog)).toMatchObject({ notes: { overview: expect.stringMatching(/first Frankenmechs/) as string } });
     expect(officialState(magazineDesignOf("battletechnology-0102-wvr/rfl", "fourth-edition", catalog) as MechRecord).official).toBe(true);
