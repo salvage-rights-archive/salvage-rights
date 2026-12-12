@@ -1,0 +1,66 @@
+name: Report a bug
+description: Something broke, or does not look or work right.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. A few short answers help us find the problem. Please do not include personal details, passwords or room tokens.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game or page?
+      options:
+        - Classic BattleTech
+        - Alpha Strike
+        - Aces
+        - AeroTech
+        - Gothic
+        - MechWarrior RPG
+        - Succession Wars
+        - Ten Thousand Fleets
+        - A shared (online) table
+        - The site itself (menus, settings, About)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Edition or build
+      description: The edition is at the bottom of the About page. Also say whether you use the GitHub Pages site, the FreeBuff site or your own copy.
+      placeholder: "Edition: free, on GitHub Pages"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      description: What did you click or type, in order?
+      placeholder: |
+        1. Open ...
+        2. Choose ...
+        3. Press ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: A screenshot or a copy of any message is welcome. If it is an accessibility problem (screen reader, keyboard, contrast, zoom), please say so.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: "Firefox 150 on Windows 11, or Safari on an iPad"
+    validations:
+      required: true
