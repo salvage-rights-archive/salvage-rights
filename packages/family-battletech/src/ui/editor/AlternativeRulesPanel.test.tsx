@@ -28,7 +28,8 @@ describe("the choices", () => {
     try {
       expect(alternativeRuleChoices(mech({ editionId: "test-prints-panel" }))).toEqual([]);
       const { container } = render(<AlternativeRulesPanel record={mech({ editionId: "test-prints-panel" })} onEdit={vi.fn()} />);
-      expect(container.innerHTML).toBe("");
+      // The earlier-book section is gone; the magazine's optional rules are a section of their own and stay.
+      expect(container.innerHTML).not.toContain("Rear torso armor");
     } finally {
       undo();
     }

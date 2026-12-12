@@ -119,6 +119,7 @@ function checksOf(record: InfantryRecord, catalog: Catalog): InfantryFinding[] {
       const spec = specializationOf(id);
       if (!spec) add("warning", "spec-unknown", `Specialty "${id}" is not in our table.`, at(TO, 153));
       else {
+        if (spec.level !== undefined && !levelAtLeast(level, spec.level)) add("error", "spec-level", `${spec.name} need ${levelRow(spec.level).label} rules or higher.`, at(spec.cite.book, spec.cite.page), "specializations");
         if (spec.motives && m && !spec.motives.includes(m.id)) add("error", "spec-motive", `${spec.name} needs ${spec.motives.map((x) => x).join(" or ")} infantry.`, at(TO, 153), "specializations");
         if (spec.maxSquad !== null && record.perSquad > spec.maxSquad) add("error", "spec-squad", `${spec.name} squads hold at most ${String(spec.maxSquad)} troopers.`, at(TO, 153), "perSquad");
         if (spec.maxSecondary !== null && record.secondary.perSquad > spec.maxSecondary) add("error", "spec-secondary", `${spec.name} carry at most ${String(spec.maxSecondary)} Secondary Weapons a squad.`, at(TO, 153), "secondary");
