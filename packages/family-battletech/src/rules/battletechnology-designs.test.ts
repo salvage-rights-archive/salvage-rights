@@ -99,16 +99,14 @@ describe("the designs as units", () => {
         if (found.length > 0) expect(design.slips?.length ?? 0, `${edition} ${design.name}`).toBeGreaterThan(0);
       }
     }
-    const weight = (name: string) => FASA_1987.filter((id) => magazineListFor(id).some((design) => design.name === name));
-    expect(flagged.filter((line) => line.includes("Battleax weight")).length).toBe(weight("BTX-7K Battleax").length + LATER.length);
-    // These build clean everywhere they are offered (the Munin where its book builds Land-Air Mechs).
-    for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1", "LYN-5X", "MLS-1A", "TI-1A", "MN-1B"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
+    // These build clean everywhere they are offered (the Munin where its book builds Land-Air Mechs). The Battleax now closes at its 70 tons: its armor distribution adds to the sheet's factor of 128, a reconstruction its slip names.
+    for (const model of ["FLC-4N", "BNC-3S", "CGR-SB", "WLF-1", "LYN-5X", "MLS-1A", "TI-1A", "MN-1B", "BTX-7K"]) expect(flagged.filter((line) => line.includes(model)), model).toEqual([]);
   });
 
-  it("adds each armor factor up as printed, except the ten sheets whose locations do not, each of which says so and keeps the print", () => {
+  it("adds each armor factor up as printed, except the nine sheets whose locations do not, each of which says so and keeps the print", () => {
     const off = MECHS.filter((spec) => armorSum(spec) !== spec.armorFactor).map((spec) => spec.model);
     // The empty model is the Monster, which the issue gives none.
-    expect(off.sort()).toEqual(["", "ALI-1A", "BRN-1", "BTX-7K", "CGR-1A2", "CGR-SB", "CN-9-MAX", "FLE-14", "WLF-1", "WVR/RFL"]);
+    expect(off.sort()).toEqual(["", "ALI-1A", "BRN-1", "CGR-1A2", "CGR-SB", "CN-9-MAX", "FLE-14", "WLF-1", "WVR/RFL"]);
     for (const spec of MECHS.filter((one) => armorSum(one) !== one.armorFactor)) {
       const armorSlips = (spec.slips ?? []).filter((slip) => slip.includes("armor factor"));
       expect(armorSlips.length, spec.model).toBeGreaterThan(0);

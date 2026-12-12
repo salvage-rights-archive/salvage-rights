@@ -178,13 +178,14 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   {
     // Issue 0203, p. 41. Two PPCs, an SRM 6 and its rounds and an LRM 5 with a ton of rounds on each side torso, four jump jets in the legs (two to a leg).
     family: "mech", issue: "0203", page: 41, chassis: "Battleax", model: "BTX-7K", tons: 70, engine: 280, heatSinks: 15, armorFactor: 128,
-    armor: { HD: 9, CT: { front: 20, rear: 7 }, LT: { front: 18, rear: 6 }, RT: { front: 18, rear: 6 }, LA: 14, RA: 14, LL: 16, RL: 16 },
+    // The armor locations are a reconstruction (owner ruling 2026-12-12: by weight the 128 points are right): the sheet's eight printed locations add to 144, these add to 128 (the slip says where they come from).
+    armor: { HD: 9, CT: { front: 19, rear: 6 }, LT: { front: 16, rear: 5 }, RT: { front: 16, rear: 5 }, LA: 12, RA: 12, LL: 14, RL: 14 },
     mounts: [
       ["ppc-is", "RA"], ["ppc-is", "LA"], ["srm-6-is", "RT"], ["ammo-srm-6-is", "RT"], ["lrm-5-is", "RT"], ["lrm-5-is", "LT"], ["ammo-lrm-5-is", "RT"],
       ["ammo-lrm-5-is", "LT"], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LL", 2],
     ],
     slips: [
-      undetermined("the sheet prints an armor factor of 128 (8 tons), which with its other parts makes the 70 tons it prints; its locations add to 144, which is 9 tons. The rules do not say which locations are the slip, so it is undetermined and the print is kept: the record carries the 144 points and weighs a ton over its tonnage, which the weight check reports."),
+      "Reconstructed: the armor distribution is not the page's. The sheet prints an armor factor of 128 (8 tons), which with its other parts makes the exact 70 tons it prints, but its eight locations (center torso 20 front and 7 rear, side torsos 18 and 6, arms 14, legs 16) add to 144, which is 9 tons and a ton over. By weight the 128 is right (owner ruling 2026-12-12), so the record carries a distribution that adds to 128, taken from an outside build of the same 'Mech: center torso 19 front and 6 rear, side torsos 16 and 5, arms 12, legs 14, the head kept at its printed 9. The rest of the design is the page's.",
     ],
   },
   {
