@@ -36,6 +36,10 @@ The server makes its own `tables` table on first use. The routes are:
 | `POST /api/table/name` | `{code, token, version, state}`: the seats' names, written like a move |
 | `GET /api/table/health` | `{ok, tables}`; 503 when the database is missing |
 
+Stale rate counters are swept whenever any counter opens a fresh window (at most 50 a time, by an index on the window's
+end), and stale tables whenever a table is made. A Cron Trigger (`"triggers": { "crons": ["0 * * * *"] }` in the
+Wrangler config) would also run the Worker's `scheduled` sweep; none is set up here.
+
 The limits, the 14-day expiry and the cross-origin headers are pinned by `tests/table-server.test.ts`, which runs the
 real Worker against an in-memory SQLite database. A player who wants a server of their own follows
 `docs/host-your-own-table.md`.
@@ -55,8 +59,11 @@ that answers for an hour, and prints the host it is using.
 Two lists must agree when a server is added:
 
 - the page: `TABLE_SERVERS` in `packages/family-battletech/src/table/servers.ts`;
-- the browser policy: `TABLE_SERVER` in `packages/host/vite/csp-plugin.ts` (`connect-src`);
 - the server: `OTHER_APP_ORIGINS` in `deploy/sites/worker.js` (which site may call it).
+
+The browser policy needs no entry: a build with a shared table lets the page reach any https address, so a player can
+name a server of their own in the Table server box (`packages/host/vite/csp-plugin.ts`, `connect-src`). A player who
+names one uses that server and no other.
 
 A server without the `DB` binding answers 503 on `/api/table/health`, so pages skip it and use the next one.
 

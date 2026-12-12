@@ -39,11 +39,11 @@ async function importForScan(page: Page): Promise<string> {
 }
 
 test("dev edition has no axe violations in either theme", async ({ page }) => {
-  // Twelve axe scans, about three seconds each on the editor in Firefox: the default 30 seconds is too short.
+  // Thirteen axe scans, about three seconds each on the editor in Firefox: the default 30 seconds is too short.
   test.setTimeout(150_000);
   const editorPath = await importForScan(page);
   const sheetPath = editorPath.replace("/editor", "/sheet");
-  await expectNoViolations(page, DEV, ["/", "/about", "/settings", `${CLASSIC}/home`, `${CLASSIC}/import`, editorPath, sheetPath]);
+  await expectNoViolations(page, DEV, ["/", "/about", "/about/images", "/settings", `${CLASSIC}/home`, `${CLASSIC}/home?type=vehicle`, `${CLASSIC}/home?type=infantry`, `${CLASSIC}/home?type=building`, `${CLASSIC}/import`, `${CLASSIC}/import?type=vehicle`, `${CLASSIC}/import?type=battle-armor`, editorPath, sheetPath]);
 });
 
 
@@ -107,10 +107,10 @@ test("an OmniMech editor, base and comparison have no axe violations in either t
 
 test("an OmniVehicle editor, base, comparison and sheet have no axe violations in either theme", async ({ page }) => {
   test.setTimeout(120_000);
-  await page.goto(`${DEV}${CLASSIC}/home`);
+  await page.goto(`${DEV}${CLASSIC}/home?type=vehicle`);
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Hephaestus");
-  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:hover");
+  await form.getByLabel("Kind", { exact: true }).selectOption("hover");
   await form.getByLabel("Year").fill("3060");
   await form.getByLabel(/^Omni/).check();
   await form.getByRole("button", { name: "Start building" }).click();
@@ -143,7 +143,29 @@ test("the 404 page has no axe violations in either theme", async ({ page }) => {
 });
 
 test("free edition has no axe violations in either theme", async ({ page }) => {
-  await expectNoViolations(page, FREE, ["/", "/about", "/settings"]);
+  await expectNoViolations(page, FREE, ["/", "/about", "/about/images", "/settings"]);
+});
+
+test("the feedback buttons, the Host your own table page and the table notice are clean in both themes and fit 320 px", async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 700 });
+  // The Table server box is on the table page, on the host page and in Settings.
+  const paths = ["/about", "/about/host-a-table", `${CLASSIC}/shared-table`, "/settings"];
+  await expectNoViolations(page, DEV, paths);
+  for (const path of paths) {
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+    const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+    expect(widths.scroll, `${path} has no sideways scroll at 320 px`).toBe(widths.client);
+    // Buttons and the footer's links are full-size touch targets; links inside a sentence are not held to it.
+    for (const link of await page.locator("a.sr-button, button.sr-button, .sr-community__link, .sr-community__browse, .sr-server__input").all()) {
+      const box = await link.boundingBox();
+      if (box) expect(box.height).toBeGreaterThanOrEqual(44);
+    }
+  }
+  // The notice is on the table page (not in Settings, the last page above).
+  await page.goto(`${DEV}${CLASSIC}/shared-table`);
+  await expectPage(page.getByRole("note", { name: "About the free table server" })).toBeVisible();
 });
 
 test("the Alpha Strike home and unit pages have no axe violations in either theme", async ({ page }) => {

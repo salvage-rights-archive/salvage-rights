@@ -27,6 +27,9 @@ const STATE_WINDOW = 60 * 1000;
 const ACTION_LIMIT = 60;
 const ACTION_WINDOW = 60 * 1000;
 const TABLE_TTL = 14 * 24 * 60 * 60 * 1000;
+// A read or write whose code and token name no seat: counted per address, so probing for codes is slow.
+const DENY_LIMIT = 30;
+const DENY_WINDOW = 10 * 60 * 1000;
 const MAX_TABLES = 5000;
 
 const encoder = new TextEncoder();
@@ -162,6 +165,8 @@ function ensureSchema(env) {
          )`,
       ).run(),
     )
+    // The purge finds stale counters by their window's end, so it reads an index rather than the whole table.
+    .then(() => env.DB.prepare("CREATE INDEX IF NOT EXISTS limits_reset_at ON limits (reset_at)").run())
     .catch((error) => {
       schema = undefined;
       throw error;
@@ -175,6 +180,17 @@ async function addressOf(request) {
   return (await hashToken(ip)).slice(0, 16);
 }
 
+/** The most stale counters one fresh window sweeps away, so the sweep stays a small, bounded write. */
+const PURGE_BATCH = 50;
+
+/**
+ * Deletes up to PURGE_BATCH counters whose window has gone. It runs only when `spend` opens a fresh window (a write
+ * already), not on every tick, so the counters cannot pile up between room creations and a busy caller pays nothing.
+ */
+async function purgeLimits(env, now) {
+  await env.DB.prepare("DELETE FROM limits WHERE key IN (SELECT key FROM limits WHERE reset_at < ? LIMIT ?)").bind(now, PURGE_BATCH).run();
+}
+
 /** One tick of a counter. False when the caller has used up its window. */
 async function spend(env, key, limit, windowMs) {
   const now = Date.now();
@@ -185,6 +201,7 @@ async function spend(env, key, limit, windowMs) {
     )
       .bind(key, now + windowMs)
       .run();
+    await purgeLimits(env, now);
     return true;
   }
   if (row.count >= limit) return false;
@@ -198,8 +215,37 @@ async function cleanup(env, now) {
   await env.DB.prepare("DELETE FROM limits WHERE reset_at < ?").bind(now).run();
 }
 
+/**
+ * The answer to a read or write whose code and token name no seat. It is the same whether the room exists or not,
+ * so a stranger learns nothing about which codes are live, and it is counted against the caller's address, not
+ * against the room: a room's own counters are spent only by its seats.
+ */
+async function refuse(env, request) {
+  if (!(await spend(env, `deny:${await addressOf(request)}`, DENY_LIMIT, DENY_WINDOW))) {
+    return fail("Too many refused requests from this address. Wait ten minutes.", 429);
+  }
+  return fail("This device is not at that table.", 403);
+}
+
 async function roomRow(env, code) {
   return (await env.DB.prepare("SELECT * FROM tables WHERE code = ?").bind(code).first()) ?? null;
+}
+
+/**
+ * Does `after` carry on the war pack in `before`? The server does not run the rules, but a move never changes the pack
+ * or the seats, never rewinds the turn and never loses the history. This keeps a reset with the player who started the
+ * table: without it, any seat could send a fresh game as a move.
+ */
+function continuesWarPack(before, after) {
+  const newest = before.log?.[0];
+  return (
+    typeof after === "object" &&
+    after !== null &&
+    after.packId === before.packId &&
+    (after.turn === before.turn || after.turn > before.turn) &&
+    JSON.stringify(after.seats) === JSON.stringify(before.seats) &&
+    (newest === undefined || (Array.isArray(after.log) && after.log.slice(1, 6).includes(newest)))
+  );
 }
 
 /** A write that only lands on the version the player read. returns true when it landed. */
@@ -228,7 +274,7 @@ async function createTable(env, request) {
   }
   // A game says how many people it seats. The war packs seat one player for each side a pack plays, up to eleven;
   // the other games ask for the usual two.
-  const seatCount = Number.isInteger(body.seats)
+  const seatCount = body.game === "war-packs" && Number.isInteger(body.seats)
     ? Math.min(MAX_SEATS, Math.max(DEFAULT_SEATS, body.seats))
     : DEFAULT_SEATS;
   for (let attempt = 0; attempt < CODE_TRIES; attempt += 1) {
@@ -275,32 +321,35 @@ async function joinTable(env, request) {
 
   const token = makeToken();
   room.seats[seat] = { name, tokenHash: await hashToken(token), joined: true };
-  const result = await env.DB.prepare("UPDATE tables SET seats = ?, updated_at = ? WHERE code = ? AND version = ?")
-    .bind(JSON.stringify(room.seats), Date.now(), room.code, room.version)
+  // The write lands only on the seats this join read. A join does not move the version, so two joins at the same
+  // moment would both pass a version guard, and the later one would take the earlier one's seat.
+  const result = await env.DB.prepare("UPDATE tables SET seats = ?, updated_at = ? WHERE code = ? AND seats = ?")
+    .bind(JSON.stringify(room.seats), Date.now(), room.code, row.seats)
     .run();
   if ((result.meta?.changes ?? 0) !== 1) return fail("Someone joined at the same moment. Try again.", 409);
   return json({ code: room.code, seat, token, game: room.game, state: room.state, version: room.version });
 }
 
-async function readTable(env, url) {
+async function readTable(env, request, url) {
   const code = url.searchParams.get("code");
   const token = url.searchParams.get("token");
   if (!isCode(code)) return fail("That is not a room code.");
   if (!isToken(token)) return fail("This device is not at a table.", 403);
 
   await ensureSchema(env);
-  if (!(await spend(env, `state:${code}`, STATE_LIMIT, STATE_WINDOW))) {
-    return fail("This table is being read too often. Wait a moment.", 429);
-  }
+  // The seat is proved first: only a seat spends the room's read counter.
   const row = await roomRow(env, code);
-  if (!row) return fail("No room has that code.", 404);
+  if (!row) return refuse(env, request);
+  const room = readRoom(row);
+  const seat = seatOf(room.seats, await hashToken(token));
+  if (seat === -1) return refuse(env, request);
   if (expired(row.updated_at, Date.now())) {
     await deleteRoom(env, code);
     return fail("This table has expired. Start a new one.", 410);
   }
-  const room = readRoom(row);
-  const seat = seatOf(room.seats, await hashToken(token));
-  if (seat === -1) return fail("This device is not at that table.", 403);
+  if (!(await spend(env, `state:${code}`, STATE_LIMIT, STATE_WINDOW))) {
+    return fail("This table is being read too often. Wait a moment.", 429);
+  }
   return json({ ...publicRoom(room), seat });
 }
 
@@ -313,21 +362,22 @@ async function act(env, request, kind) {
   if (body.state === undefined || stateTooLarge(body.state)) return fail("The table is missing, or too large.");
 
   await ensureSchema(env);
-  if (!(await spend(env, `action:${body.code}`, ACTION_LIMIT, ACTION_WINDOW))) {
-    return fail("This table has moved too often this minute. Wait a moment.", 429);
-  }
+  // The seat is proved first: only a seat spends the room's write counter.
   const row = await roomRow(env, body.code);
-  if (!row) return fail("No room has that code.", 404);
+  if (!row) return refuse(env, request);
+  const room = readRoom(row);
+  const seat = seatOf(room.seats, await hashToken(body.token));
+  if (seat === -1) return refuse(env, request);
   if (expired(row.updated_at, Date.now())) {
     await deleteRoom(env, body.code);
     return fail("This table has expired. Start a new one.", 410);
   }
-  const room = readRoom(row);
-  const seat = seatOf(room.seats, await hashToken(body.token));
-  if (seat === -1) return fail("This device is not at that table.", 403);
   // A war pack may hold eleven people; only the player who started it may wipe their game.
   if (kind === "reset" && room.game === "war-packs" && seat !== 0) {
     return fail("Only the player who started the table can reset it.", 403);
+  }
+  if (!(await spend(env, `action:${body.code}`, ACTION_LIMIT, ACTION_WINDOW))) {
+    return fail("This table has moved too often this minute. Wait a moment.", 429);
   }
   if (kind === "action") {
     const action = body.action;
@@ -339,7 +389,13 @@ async function act(env, request, kind) {
   if (body.version !== room.version) {
     return json({ error: "Another player moved first. The table has been brought up to date.", room: publicRoom(room), seat }, 409);
   }
-  if (!(await writeState(env, room.code, room.version, body.state))) {
+  let state = body.state;
+  if (room.game === "war-packs") {
+    // A join writes the seats' names and nothing else, so the server takes them from the seats it holds.
+    if (kind === "name") state = { ...room.state, seats: room.seats.map((entry) => entry.name) };
+    if (kind === "action" && !continuesWarPack(room.state, state)) return fail("That move does not follow from this table.", 403);
+  }
+  if (!(await writeState(env, room.code, room.version, state))) {
     const fresh = await roomRow(env, room.code);
     return json(
       { error: "Another player moved first. The table has been brought up to date.", room: fresh ? publicRoom(readRoom(fresh)) : null, seat },
@@ -368,7 +424,7 @@ async function api(request, env, url) {
   if (url.pathname === "/api/table/health" && request.method === "GET") return health(env);
   if (url.pathname === "/api/table/new" && request.method === "POST") return createTable(env, request);
   if (url.pathname === "/api/table/join" && request.method === "POST") return joinTable(env, request);
-  if (url.pathname === "/api/table/state" && request.method === "GET") return readTable(env, url);
+  if (url.pathname === "/api/table/state" && request.method === "GET") return readTable(env, request, url);
   if (url.pathname === "/api/table/action" && request.method === "POST") return act(env, request, "action");
   if (url.pathname === "/api/table/reset" && request.method === "POST") return act(env, request, "reset");
   // A seat's name is written into the table the same way a move is: checked against the version the device read,
@@ -394,5 +450,11 @@ export default {
     const wantsPage = request.method === "GET" && (request.headers.get("accept") ?? "").includes("text/html");
     if (response.status === 404 && wantsPage) return env.ASSETS.fetch(new Request(new URL("/index.html", request.url), request));
     return response;
+  },
+
+  /** A Cron Trigger, if the deployment adds one ("triggers": { "crons": [...] }), sweeps old tables and counters. */
+  async scheduled(_controller, env) {
+    await ensureSchema(env);
+    await cleanup(env, Date.now());
   },
 };

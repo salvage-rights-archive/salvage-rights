@@ -6,6 +6,8 @@
  */
 import { DatabaseSync } from "node:sqlite";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import { WAR_PACKS } from "../packages/family-battletech/src/table/games/war-pack-data";
+import { createWarPackTable, warPackSeatCount, warPackTableAction, warPackTableView } from "../packages/family-battletech/src/table/games/war-pack-table";
 import type { TableDatabase, TableServerEnv } from "../deploy/sites/worker.js";
 
 const BASE = "https://tables.test";
@@ -14,7 +16,7 @@ const ALLOWED_ORIGIN = "https://salvage-rights-archive.github.io";
 /** The database's own columns, so a test can age a table or fill the store without going through a route. */
 let db: DatabaseSync;
 let env: TableServerEnv;
-let server: { fetch(request: Request, env: TableServerEnv): Promise<Response> };
+let server: { fetch(request: Request, env: TableServerEnv): Promise<Response>; scheduled(controller: unknown, env: TableServerEnv): Promise<void> };
 let addressCount = 0;
 
 /** A fresh caller address per test, so the per-address counters start at nothing. */
@@ -156,6 +158,81 @@ describe("a table", () => {
     expect(wideRoom.seats).toHaveLength(11);
   });
 
+  it("seats two at any other game, whatever the request asks for", async () => {
+    const response = await post("/api/table/new", { game: "classic", name: "Alice", state: { seed: 1, log: [] }, seats: 11 });
+    const made = (await response.json()) as Created;
+    const room = (await (await stateOf(made.code, made.token)).json()) as { seats: unknown[] };
+    expect(room.seats).toHaveLength(2);
+  });
+
+  it("writes only the seat names on a war pack, not the state the device sends", async () => {
+    const state = { packId: "ilclan", turn: 2, seed: 1, log: ["a move"], seats: ["Alice", ""] };
+    const response = await post("/api/table/new", { game: "war-packs", name: "Alice", state, seats: 2 });
+    const made = (await response.json()) as Created;
+    const second = await join(made.code);
+    const written = await post("/api/table/name", {
+      code: made.code,
+      token: second.token,
+      version: 1,
+      state: { packId: "ilclan", turn: 1, seed: 2, log: ["fresh"], seats: ["Mallory", "Mallory"] },
+    });
+    expect(written.status).toBe(200);
+    const room = (await (await stateOf(made.code, made.token)).json()) as { state: typeof state };
+    expect(room.state).toEqual({ ...state, seats: ["Alice", "Bob"] });
+  });
+
+  it("refuses a war pack move that wipes or rewinds the game", async () => {
+    const state = { packId: "ilclan", turn: 2, seed: 1, log: ["a move", "the start"], seats: ["Alice", "Bob"] };
+    const response = await post("/api/table/new", { game: "war-packs", name: "Alice", state, seats: 2 });
+    const made = (await response.json()) as Created;
+    const second = await join(made.code);
+    const send = (next: object) =>
+      post("/api/table/action", {
+        code: made.code,
+        token: second.token,
+        version: 1,
+        action: { seat: 1, id: "end-turn" },
+        state: next,
+      });
+
+    for (const bad of [
+      { ...state, turn: 1, log: ["x", "a move", "the start"] },
+      { ...state, log: ["the start"] },
+      { ...state, packId: "serpent", log: ["x", "a move"] },
+      { ...state, seats: ["Bob", "Bob"], log: ["x", "a move"] },
+    ]) {
+      expect((await send(bad)).status).toBe(403);
+    }
+    expect((await send({ ...state, turn: 3, log: ["x", "a move", "the start"] })).status).toBe(200);
+  });
+
+  it("accepts every move the war pack rules make, through to the end of each pack", async () => {
+    for (const pack of WAR_PACKS) {
+      const seats = warPackSeatCount(pack.id);
+      let table = createWarPackTable(pack.id, ["Alice"], 7);
+      const made = (await (
+        await post("/api/table/new", { game: "war-packs", name: "Alice", state: table, seats })
+      ).json()) as Created;
+      let version = 1;
+      for (let i = 0; i < pack.turns * seats && table.winner === null && table.trial === null; i += 1) {
+        const seat = warPackTableView(table, 0).activeSeat;
+        const next = warPackTableAction(table, seat, { type: "end-turn" }).state;
+        if (next === undefined) throw new Error(`${pack.id}: no move`);
+        table = next;
+        // Seat 0 sends every move here: the server checks the history, and whose turn it is stays with the rules.
+        const written = await post("/api/table/action", {
+          code: made.code,
+          token: made.token,
+          version,
+          action: { seat: 0, id: "end-turn" },
+          state: table,
+        });
+        expect(written.status, `${pack.id} move ${String(i + 1)}`).toBe(200);
+        version += 1;
+      }
+    }
+  });
+
   it("holds an eleven-seat room and a full round of writes through every seat", async () => {
     const response = await post("/api/table/new", {
       game: "war-packs",
@@ -170,6 +247,7 @@ describe("a table", () => {
     }
 
     let version = 1;
+    let log: string[] = [];
     for (let seat = 0; seat < 11; seat += 1) {
       const token = tokens[seat];
       if (token === undefined) throw new Error(`no token for seat ${String(seat)}`);
@@ -178,7 +256,7 @@ describe("a table", () => {
         token,
         version,
         action: { seat, id: "end-turn" },
-        state: { seed: 10 + seat, log: [`seat ${String(seat + 1)} ended the turn`] },
+        state: { seed: 10 + seat, log: (log = [`seat ${String(seat + 1)} ended the turn`, ...log]) },
       });
       expect(written.status).toBe(200);
       version += 1;
@@ -272,6 +350,27 @@ describe("a table", () => {
 });
 
 describe("the limits", () => {
+  it("sweeps stale counters when any caller opens a fresh window, not only when a room is made", async () => {
+    const made = await create();
+    const stale = Date.now() - 60_000;
+    const insert = db.prepare("INSERT INTO limits (key, count, reset_at) VALUES (?, 1, ?)");
+    for (let i = 0; i < 30; i += 1) insert.run(`join:stale${String(i)}`, stale);
+    const before = rowsIn("limits");
+    // A read from a new address opens that address's state window, which sweeps the stale counters on the way.
+    expect((await stateOf(made.code, made.token)).status).toBe(200);
+    expect(Number((db.prepare("SELECT COUNT(*) AS n FROM limits WHERE reset_at < ?").get(Date.now()) as { n: number }).n)).toBe(0);
+    expect(rowsIn("limits")).toBeLessThan(before);
+  });
+
+  it("sweeps old tables and counters on a scheduled run", async () => {
+    const made = await create();
+    db.prepare("UPDATE tables SET updated_at = ? WHERE code = ?").run(Date.now() - 15 * 24 * 60 * 60 * 1000, made.code);
+    db.prepare("INSERT INTO limits (key, count, reset_at) VALUES ('join:old', 1, ?)").run(Date.now() - 1000);
+    await server.scheduled({}, env);
+    expect(rowsIn("tables")).toBe(0);
+    expect(Number((db.prepare("SELECT COUNT(*) AS n FROM limits WHERE key = 'join:old'").get() as { n: number }).n)).toBe(0);
+  });
+
   it("stops an address at ten new tables an hour, and does not stop another address", async () => {
     const from = address();
     for (let i = 0; i < 10; i += 1) {
@@ -332,6 +431,72 @@ describe("the limits", () => {
     });
     expect(over.status).toBe(429);
     expect(((await over.json()) as { error: string }).error).toMatch(/moved too often/);
+  });
+});
+
+describe("a seat is proved before a counter is spent", () => {
+  it("lets two joins at the same moment take one seat between them, never the same seat twice", async () => {
+    const made = await create();
+    const [a, b] = await Promise.all([
+      post("/api/table/join", { code: made.code, name: "Bob" }),
+      post("/api/table/join", { code: made.code, name: "Cara" }),
+    ]);
+    const statuses = [a.status, b.status].sort();
+    expect(statuses).toEqual([200, 409]);
+    const winner = (await (a.status === 200 ? a : b).json()) as { seat: number; token: string };
+    const winnerName = a.status === 200 ? "Bob" : "Cara";
+    expect(winner.seat).toBe(1);
+    // The seat holds the winner's name and token: the loser did not overwrite it.
+    const room = (await (await stateOf(made.code, winner.token)).json()) as { seat: number; seats: { name: string }[] };
+    expect(room.seat).toBe(1);
+    expect(room.seats[1]?.name).toBe(winnerName);
+  });
+
+  it("does not spend a room's read counter on a token that holds no seat", async () => {
+    const made = await create();
+    // More bad reads than the room's whole allowance, each from its own address.
+    for (let i = 0; i < 250; i += 1) {
+      expect((await stateOf(made.code, "0".repeat(64))).status).toBe(403);
+    }
+    expect((await stateOf(made.code, made.token)).status).toBe(200);
+    expect(db.prepare("SELECT COUNT(*) AS n FROM limits WHERE key LIKE 'state:%'").get()).toEqual({ n: 1 });
+  });
+
+  it("does not spend a room's write counter on a token that holds no seat", async () => {
+    const made = await create();
+    for (let i = 0; i < 70; i += 1) {
+      const response = await post("/api/table/action", {
+        code: made.code,
+        token: "0".repeat(64),
+        version: 1,
+        action: { seat: 0, id: "endTurn" },
+        state: { seed: i, log: [] },
+      });
+      expect(response.status).toBe(403);
+    }
+    const real = await post("/api/table/action", {
+      code: made.code,
+      token: made.token,
+      version: 1,
+      action: { seat: 0, id: "endTurn" },
+      state: { seed: 1, log: ["a real move"] },
+    });
+    expect(real.status).toBe(200);
+  });
+
+  it("answers a missing room and a wrong token the same way, and stops an address after thirty refusals", async () => {
+    const made = await create();
+    const from = address();
+    const missing = await stateOf("Z2345", "0".repeat(64), from);
+    const wrong = await stateOf(made.code, "0".repeat(64), from);
+    expect(missing.status).toBe(403);
+    expect(wrong.status).toBe(403);
+    expect(await missing.json()).toEqual(await wrong.json());
+    for (let i = 0; i < 28; i += 1) expect((await stateOf("Z2345", "0".repeat(64), from)).status).toBe(403);
+    const over = await stateOf(made.code, "0".repeat(64), from);
+    expect(over.status).toBe(429);
+    // The seat itself still reads, from that same address.
+    expect((await stateOf(made.code, made.token, from)).status).toBe(200);
   });
 });
 

@@ -31,7 +31,7 @@ function Where() {
   );
 }
 
-function renderClassic() {
+function renderClassic(search = "") {
   const router = createMemoryRouter(
     [
       { path: "/battletech/classic/home", element: <HomePage /> },
@@ -39,7 +39,7 @@ function renderClassic() {
       { path: "/battletech/alpha-strike/home", element: <p>Alpha Strike home</p> },
       { path: "/battletech/classic/vehicle-editor", element: <Where /> },
     ],
-    { initialEntries: ["/battletech/classic/home"] },
+    { initialEntries: [`/battletech/classic/home${search}`] },
   );
   render(<RouterProvider router={router} />);
 }
@@ -48,7 +48,7 @@ describe("Importing a Mordel file on the Classic home", () => {
   it("opens a 'Mech file in the editor unsaved, credits the unnamed member, and keeps it only when Save is pressed", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect(screen.getByText("This 'Mech is not saved yet. Review it, then press Save.")).toBeTruthy();
     expect(screen.getByText("Designed by a mordel.net member on mordel.net")).toBeTruthy();
@@ -66,7 +66,7 @@ describe("Importing a Mordel file on the Classic home", () => {
     const user = userEvent.setup();
     const omni = STRIDER.replace("Config:Biped", "Config:Biped OmniMek").replace("Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser", "Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser (OMNIPOD)");
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(omni, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(omni, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
     // The chassis is saved as the editor opens; wait for the store, as the test above does.
     await waitFor(async () => {
@@ -90,7 +90,7 @@ describe("Importing a Mordel file on the Classic home", () => {
   it("alerts the player when a 'Mech downloaded for MegaMekLab will not convert cleanly", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
     await user.clear(screen.getByLabelText("Year"));
     const create = vi.spyOn(URL, "createObjectURL").mockImplementation(() => "blob:x");
@@ -101,8 +101,8 @@ describe("Importing a Mordel file on the Classic home", () => {
 
   it("saves a vehicle file in the vehicle store and opens the vehicle editor with the import notes", async () => {
     const user = userEvent.setup();
-    renderClassic();
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(TANK_BLK, "Test_Roller_TR-2.blk"));
+    renderClassic("?type=vehicle");
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(TANK_BLK, "Test_Roller_TR-2.blk"));
     const where = await screen.findByTestId("where");
     const saved = await (await openVehicleStorage()).list();
     expect(saved).toHaveLength(1);
@@ -114,19 +114,36 @@ describe("Importing a Mordel file on the Classic home", () => {
 
   it("opens an OmniVehicle's file as a chassis whose configuration holds the items the file marks as pods", async () => {
     const user = userEvent.setup();
-    renderClassic();
+    renderClassic("?type=vehicle");
     const omni = TANK_BLK.replace("Medium Laser\n", "Medium Laser:OMNI\n").replace("<source>", "<omni>\n1\n</omni>\n\n<source>");
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(omni, "Test_Roller_TR-2.blk"));
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(omni, "Test_Roller_TR-2.blk"));
     const where = await screen.findByTestId("where");
     const id = where.textContent.split("id=")[1] ?? "";
     const chassis = await (await openVehicleStorage()).getChassis(id);
     expect(chassis?.configurations[0]?.mounts.map((m) => m.name)).toEqual(["Medium Laser"]);
   });
 
+  it("imports nothing from a file of another kind, says which kind it holds, and offers to switch to it", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(TANK_BLK, "Test_Roller_TR-2.blk"));
+    expect(await screen.findByText("This file holds a combat vehicle, and this page imports 'Mechs. Nothing was imported.")).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Switch to Combat vehicles to import it" }).getAttribute("href")).toBe("/battletech/classic/home?type=vehicle");
+    expect(await (await openVehicleStorage()).list()).toEqual([]);
+  });
+
+  it("does the same the other way: a 'Mech file on the vehicle page", async () => {
+    const user = userEvent.setup();
+    renderClassic("?type=vehicle");
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByText("This file holds a 'Mech, and this page imports combat vehicles. Nothing was imported.")).toBeTruthy();
+    expect(await (await openFamilyStorage()).list()).toEqual([]);
+  });
+
   it("refuses a file of a kind it does not build, with a plain message", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nFrobship"), "x.blk"));
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nFrobship"), "x.blk"));
     expect(await screen.findByText(/This file holds a Frobship unit/)).toBeTruthy();
     expect(await (await openVehicleStorage()).list()).toEqual([]);
   });
@@ -172,7 +189,7 @@ describe("Importing a Mordel file under Master Rules (1998)", () => {
       expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-1998");
     });
     // The Strider with its autocannon made a Rotary AC/5, which no list of the 1998 book holds.
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER.replaceAll("AC/5", "Rotary AC/5"), "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(STRIDER.replaceAll("AC/5", "Rotary AC/5"), "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect(await screen.findByText("Not in Master Rules (1998): Rotary AC/5.")).toBeTruthy();
   });
@@ -187,7 +204,7 @@ describe("Importing a Mordel file under Master Rules, Revised", () => {
     await waitFor(() => {
       expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
     });
-    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect((screen.getByLabelText("Rules level") as HTMLSelectElement).value).toBe("standard"); // the edition has Level Two and Level Three now
     await user.click(screen.getByRole("button", { name: "Save" }));

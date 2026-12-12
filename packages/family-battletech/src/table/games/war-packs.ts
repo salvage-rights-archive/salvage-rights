@@ -438,7 +438,7 @@ function endTurn(state: WarPackState): WarPackResult {
       };
     }
   }
-  if (HISTORICAL_PACKS.has(state.packId) && turn > pack.turns) {
+  if ((HISTORICAL_PACKS.has(state.packId) || state.packId === "wars-of-reaving") && turn > pack.turns) {
     const winner = mostWorldsWinner(pack, next.regions);
     if (winner !== null) {
       next = {

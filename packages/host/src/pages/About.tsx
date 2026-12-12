@@ -1,5 +1,8 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router";
+import { CommunityButtons, HOST_A_TABLE_PATH, communityLinksFor, hasSharedTable } from "@salvage-rights/shared";
 import type { FamilyManifest } from "@salvage-rights/shared";
+import { LinkedText } from "../components/LinkedText";
 import { resetAppCache, workerVersion } from "../pwa";
 
 const FONTS = [
@@ -73,22 +76,48 @@ export function About({ families, editionId }: { families: FamilyManifest[]; edi
       </p>
       <p>These tools are built with AI assistance.</p>
 
+      <section id="feedback" aria-labelledby="feedback-heading">
+        <h2 id="feedback-heading">Feedback and community</h2>
+        <p>
+          Found a bug, or have an idea? Tell us on GitHub. The buttons open the project&rsquo;s GitHub pages in a new tab,
+          and you need a free GitHub account to post there. Nothing here costs anything.
+        </p>
+        <CommunityButtons links={communityLinksFor(families)} />
+        {hasSharedTable(families) && (
+          <p>
+            Playing online with a friend? Read how to <Link to={HOST_A_TABLE_PATH}>host your own table</Link>.
+          </p>
+        )}
+      </section>
+
       <section id="credits" aria-labelledby="credits-heading">
         <h2 id="credits-heading">Credits</h2>
         {families.map((family) => (
           <section key={family.id} aria-labelledby={`credits-${family.id}`} className="sr-credits">
             <h3 id={`credits-${family.id}`}>{family.name}</h3>
-            <p>{family.credits.owner}</p>
+            <p>
+              <LinkedText text={family.credits.owner} />
+            </p>
             <p>License of this section's code: {family.credits.license}.</p>
             {family.credits.notes.length > 0 && (
               <ul>
                 {family.credits.notes.map((note) => (
-                  <li key={note}>{note}</li>
+                  <li key={note}>
+                    <LinkedText text={note} />
+                  </li>
                 ))}
               </ul>
             )}
           </section>
         ))}
+      </section>
+
+      <section aria-labelledby="images-heading">
+        <h2 id="images-heading">Images</h2>
+        <p>
+          Some of the pictures in this app were generated with image tools.{" "}
+          <Link to="/about/images">See each image, the tool it was made with and its prompt</Link>.
+        </p>
       </section>
 
       <h2>Fonts</h2>

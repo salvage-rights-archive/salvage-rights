@@ -46,23 +46,27 @@ describe("the new-unit form", () => {
   const omniBox = (within_: HTMLElement) => within_.querySelector<HTMLInputElement>("input[type=checkbox][id=bt-new-vehicle-omni]");
   it("offers Omni for a hover vehicle in the current rules and not for a support vehicle", async () => {
     const user = userEvent.setup();
-    render(<MemoryRouter><HomePage /></MemoryRouter>);
+    render(<MemoryRouter initialEntries={["/?type=vehicle"]}><HomePage /></MemoryRouter>);
     const f = await form();
-    await user.selectOptions(within(f).getByLabelText("Type"), "Hover");
+    await user.selectOptions(within(f).getByLabelText("Kind"), "Hover");
     expect(omniBox(f)).not.toBeNull();
     expect(within(f).getByLabelText(/^Omni/)).toBeTruthy();
-    await user.selectOptions(within(f).getByLabelText("Type"), "Support vehicle: Hover");
-    expect(omniBox(f)).toBeNull();
-    await user.selectOptions(within(f).getByLabelText("Type"), "BattleMech");
-    expect(omniBox(f)).toBeNull();
+    cleanup();
+    render(<MemoryRouter initialEntries={["/?type=support-vehicle"]}><HomePage /></MemoryRouter>);
+    const sv = await form();
+    await user.selectOptions(within(sv).getByLabelText("Kind"), "Support vehicle: Hover");
+    expect(omniBox(sv)).toBeNull();
+    cleanup();
+    render(<MemoryRouter><HomePage /></MemoryRouter>);
+    expect(omniBox(await form())).toBeNull();
   });
 
   it("opens a chassis with an empty Prime when it is ticked", async () => {
     const user = userEvent.setup();
-    render(<MemoryRouter><HomePage /></MemoryRouter>);
+    render(<MemoryRouter initialEntries={["/?type=vehicle"]}><HomePage /></MemoryRouter>);
     const f = await form();
     await user.type(within(f).getByLabelText("Name"), "Hephaestus");
-    await user.selectOptions(within(f).getByLabelText("Type"), "Hover");
+    await user.selectOptions(within(f).getByLabelText("Kind"), "Hover");
     await user.type(within(f).getByLabelText("Year"), "3060");
     await user.click(within(f).getByLabelText(/^Omni/));
     await waitFor(() => expect(within(f).getByRole<HTMLButtonElement>("button", { name: "Start building" }).disabled).toBe(false));
@@ -77,10 +81,10 @@ describe("the new-unit form", () => {
 
   it("makes a plain vehicle when it is not ticked", async () => {
     const user = userEvent.setup();
-    render(<MemoryRouter><HomePage /></MemoryRouter>);
+    render(<MemoryRouter initialEntries={["/?type=vehicle"]}><HomePage /></MemoryRouter>);
     const f = await form();
     await user.type(within(f).getByLabelText("Name"), "Saladin");
-    await user.selectOptions(within(f).getByLabelText("Type"), "Hover");
+    await user.selectOptions(within(f).getByLabelText("Kind"), "Hover");
     await user.type(within(f).getByLabelText("Year"), "3060");
     await waitFor(() => expect(within(f).getByRole<HTMLButtonElement>("button", { name: "Start building" }).disabled).toBe(false));
     await user.click(within(f).getByRole("button", { name: "Start building" }));

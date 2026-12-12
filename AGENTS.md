@@ -2,9 +2,20 @@
 
 This repository is the Salvage Rights tabletop-tools app. The active work is **Ten Thousand Fleets: Tacticalis**.
 
+## Where the work goes (every agent, every time)
+
+- **Commit to both hosts.** A commit is not done until it is on GitHub (`salvage-rights-archive/salvage-rights`) and on
+  the GitLab mirror. Push both remotes in the same turn as the commit.
+- **Deploy to both sites.** A deploy is not done until it is on GitHub Pages and on FreeBuff Sites. The app is
+  published on both, and only the FreeBuff site runs the shared-table server, so a Pages-only deploy leaves the two
+  copies out of step.
+- Say in the final message which of the two got the commit or the deploy, and which did not.
+
 ## Read first
 
 1. `docs/ten-thousand-fleets/HANDOFF.md` — detailed state, rules summary, file map, verification, and next steps.
+2. `docs/classic-battletech-map-handoff.md` — the Classic BattleTech map board: what it plays, the printed pages
+   it reads, and what is still open. The two games never mix.
 2. `packages/family-ten-thousand-fleets/RULES.md` — player-facing rules reference.
 3. `LICENSING.md` — wrapper/component licensing map.
 4. `THIRD_PARTY.md` — register for third-party creative content.
@@ -56,12 +67,63 @@ Git and file edits need no lock.
   draws each world's units, and a chosen world draws an attack line to its target; the same `WarPackBoard` is used by
   the hot-seat page and the shared table.
 
+## One heavy command at a time (12 December 2026)
+
+Several npm test, check or build runs at once crash this computer. Bash `flock` does not exist on Windows, so the lock is
+`scripts/test-lock.sh`, and the `test`, `check` and `build` scripts in `package.json` already take it.
+
+- **Every agent and every turn:** run a heavy command only through `bash scripts/test-lock.sh <command>`. Never start a
+  second heavy command in the background or in a parallel shell.
+- The lock is `/tmp/freebuff-test.lock`, a directory: the script waits up to 30 minutes, then says `BUSY` and exits 75.
+  Wait for the lock; do not force it. If it stays busy, tell the user and stop.
+- The script removes the lock when the command ends, fails or is stopped. A command already under the lock runs straight
+  away, so `npm run check` can call `npm test` and `npm run build:free` without waiting on itself.
+- Git and file edits take no lock.
+- Stop any local dev server (for example `127.0.0.1:5199`) when a turn ends, unless the user says to keep it, and do not
+  keep a browser session open between turns.
+
+## Tests: per change, not per commit (12 December 2026)
+
+The owner's ruling: test what a change could have touched, and run the browser specs once a day per app, or when
+something major might have broken everything else. Every command below already takes the heavy-command lock.
+
+- **Every change:** `npm run check:quick`. It type-checks, lints the changed files, runs the unit tests that import a
+  changed file (plus the ones that read the repository's files from disk), runs `check:editions` and builds both
+  editions. It measures from `BASE_REF` (a sha or ref; CI passes the push's `before`), else from the merge-base with
+  `origin/main`. It runs the whole unit suite instead when `package.json`, the lockfile, a `tsconfig`, a vite, vitest
+  or playwright config or the test setup changed, when more than 150 files changed, and when there is no base.
+  A push to `main` runs it in `.github/workflows/pages.yml` before the deploy.
+- **Browser specs (Playwright) are not run per commit or push.** They run once a day in `.github/workflows/nightly.yml`
+  (the whole unit suite, then each app's specs on Chromium: `free` and `ten-thousand-fleets`; skipped when `main` has no
+  commit in 24 hours; a failure opens or updates one issue labelled `bug`). To run them yourself: `npm run e2e:changed`
+  (only the specs mapped to your changed files, map in `scripts/lib/change-rules.mjs`), `npm run test:e2e` (all).
+- **Major change:** `npm run major-change` (`node scripts/major-change.mjs`) prints `MAJOR` and exits 1 when the change
+  touches dependencies (any `package.json`, the lockfile, `.nvmrc`), build, test or CI configuration (`tsconfig*`, vite,
+  vitest, playwright and eslint configs, `eslint-rules/`, `tests/setup.ts`, `scripts/`, `.github/workflows/`,
+  `editions/`, `site.config.json`, `packages/host/vite/`, the e2e fixtures and server), `packages/shared`, or the host
+  core (`index.html`, the files directly in `packages/host/src`, the family route page, header, footer and error
+  boundary); with no base it also says MAJOR. Tests and Markdown never count. **Only then** run the full check and the
+  full browser run locally: `npm run check:ship` does it (full `check` and `test:e2e` when MAJOR, `check:quick`
+  otherwise). Everything else ships on `check:quick`; the nightly run catches what it did not look at.
+- **Writing unit tests (three Vitest projects, `vitest.config.mts`).** A `*.test.ts` file shares its worker with other
+  files and keeps its modules between them (`isolate: false`; the suite takes about 50 s instead of 120 s): put back
+  whatever it patches on `globalThis`, and keep module-level state out of what it tests. A file that calls `vi.mock`
+  is found by scanning and runs in a worker of its own, so nothing needs registering. A `*.test.tsx` file keeps its own
+  worker. `userEvent.setup()` there waits for no timer between actions (`delay: null`, set in
+  `tests/setup-user-event.ts`): before the first click or after one that starts async work, wait for what the page
+  shows (`findBy...`, or `waitFor` on a button the page keeps disabled until its storage is open) instead of relying on
+  the old tick; a test that cannot observe the work passes `userEvent.setup({ delay: 0 })` and says why.
+  `docs/test-diet-plan.md` has the measurements.
+- Keep `scripts/lib/change-rules.mjs` (the rule, the spec map, the app split) in step with
+  `.superpowers/quick-check.sh`, and add a new spec to the map; `tests/change-rules.test.ts` fails when the map names a
+  spec that does not exist.
+
 ## License guardrails
 
 - `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary, all rights reserved**
   (`UNLICENSED`). Do not relicense them, remove notices, or add an open-source licence.
-- David Niemitz owns the setting, names, designs, artwork, and story. The Salvage Rights Archive Team, led by Chris
-  Fells, owns the original rules, code, and documentation.
+- David Niemitz owns the setting, names, designs, artwork, and story. The Salvage Rights Archive Team owns the
+  original rules, code, and documentation.
 - The repository wrapper is Apache-2.0; each component keeps its own licence. `family-battletech` is
   GPL-3.0-or-later.
 - Third-party CC/GPL material keeps its own licence and must be recorded in `THIRD_PARTY.md`. GPL cannot enter the

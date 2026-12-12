@@ -4,6 +4,8 @@
  * A saved answer is reused for an hour, so an ordinary page load does not pay for the search.
  */
 
+import { validOrigin } from "@salvage-rights/shared";
+
 export interface TableServer {
   /** Short name, for debugging. */
   id: string;
@@ -20,8 +22,6 @@ export const TABLE_SERVERS: readonly TableServer[] = [
 ];
 
 const KEY = "sr-table-server";
-/** A server the player runs themselves, chosen with `?server=` and kept on the device. */
-const CUSTOM_KEY = "sr-table-server-of-my-own";
 /** How long a saved server is trusted before the page looks again. */
 export const REMEMBER_MS = 60 * 60 * 1000;
 
@@ -59,48 +59,9 @@ export function forgetRemembered(): void {
   }
 }
 
-/**
- * An address a player may name for a server of their own: https only, with no path or query, because the app adds the
- * routes. `http` is allowed only on the machine itself, for a server run for a test.
- */
-export function validOrigin(value: unknown): string | null {
-  if (typeof value !== "string" || value.trim() === "") return null;
-  let url: URL;
-  try {
-    url = new URL(value.trim());
-  } catch {
-    return null;
-  }
-  const local = url.hostname === "localhost" || url.hostname === "127.0.0.1";
-  if (url.protocol !== "https:" && !(local && url.protocol === "http:")) return null;
-  if (url.pathname !== "/" || url.search !== "" || url.hash !== "" || url.username !== "" || url.password !== "") return null;
-  return url.origin;
-}
-
-/** The server the player runs themselves, if they have named one on this device. */
-export function readCustomServer(): string | null {
-  try {
-    return validOrigin(localStorage.getItem(CUSTOM_KEY));
-  } catch {
-    return null;
-  }
-}
-
-export function setCustomServer(origin: string): void {
-  try {
-    localStorage.setItem(CUSTOM_KEY, origin);
-  } catch {
-    // A browser that refuses storage searches the known servers again.
-  }
-}
-
-export function clearCustomServer(): void {
-  try {
-    localStorage.removeItem(CUSTOM_KEY);
-  } catch {
-    // Nothing to clear.
-  }
-}
+// The server a player names for themselves is one value on the device. The shared package keeps it, so Settings, the
+// Table server box and every game read the same one.
+export { clearCustomServer, readCustomServer, setCustomServer, validOrigin } from "@salvage-rights/shared";
 
 /**
  * The servers to try, best first: the player's own server, the one that answered last, this site, then the rest. A

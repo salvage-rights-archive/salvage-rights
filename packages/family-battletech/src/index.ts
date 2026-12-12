@@ -2,6 +2,7 @@ import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
 import { EDITIONS, ERAS } from "./data/editions";
 import "./ui/shared-styles";
 import { FAMILY_ART, GAME_ART } from "./artwork/games";
+import { BATTLETECH_IMAGES } from "./artwork/images";
 import { RPG_EDITIONS } from "./rpg/convert";
 
 const classicRoutes: FamilyRoute[] = [
@@ -129,17 +130,25 @@ const manifest: FamilyManifest = {
   eras: ERAS, // the Master Unit List's twelve (data/editions.ts)
   measures: ["hexes"],
   routes: gothicPreviewRoutes,
+  // Every picture in ./artwork, with where it appears and how it was made; the Images page lists them.
+  images: BATTLETECH_IMAGES,
   // The player's Mordel key (ui/storage.ts).
   privateKeys: ["mordel-key"],
   credits: {
     owner:
-      // The non-affiliation notice fan projects for this game commonly carry, word for word, then two lines of our own.
-      "BattleTech, 'Mech, BattleMech, and MechWarrior are registered trademarks and/or trademarks of The Topps Company, Inc. " +
-      "in the United States and/or other countries. " +
+      // The code's copyright, then the owners of the game's intellectual property. The trademark lines follow the notice
+      // MegaMek carries (its source headers, its LICENSE, "Intellectual Property Notices", and its README, "BattleTech IP
+      // Notice"); the same text is in ../NOTICE and ../README.md. No Microsoft game assets are used, so the family does
+      // not claim to be made under Microsoft's Game Content Usage Rules; ../../../LICENSING.md says what it does follow.
+      "Code © 2026 Salvage Rights Archive Team. " +
+      "NOTICE: The Salvage Rights Archive Team is a non-profit group of volunteers creating free software for the BattleTech community. " +
+      "All BattleTech intellectual property, including its trademarks, names, logos, rules and setting, belongs to its owners: " +
+      "The Topps Company, Inc., InMediaRes Productions, LLC, Catalyst Game Labs, Microsoft Corporation, Harebrained Schemes and Piranha Games. " +
+      "MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All Rights Reserved. " +
       "Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. " +
-      "This is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Topps or Catalyst Game Labs. " +
-      "The BattleTech name for electronic games is a trademark of Microsoft Corporation, which has not endorsed this project either. " +
-      "BattleTech game material is copyright The Topps Company, Inc. All rights reserved.",
+      "The BattleTech name for electronic games is a trademark of Microsoft Corporation. " +
+      "This is an unofficial, non-commercial fan project and is not affiliated with, endorsed by, or licensed by " +
+      "Microsoft Corporation, The Topps Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.",
     license: "GPL-3.0-or-later",
     notes: [
       "The import from mordel.net uses the API built by MordelBlacknight.",
@@ -154,7 +163,7 @@ const manifest: FamilyManifest = {
       "The Succession Wars war-room game (its worlds, its resource points, its attacks and its win condition) is our own small game and our own expression, built for this family. It is not the published board game by that name, and its numbers are not taken from it.",
       "The Succession Wars war packs (Operation Serpent, The Shattered Fortress and The ilClan Trial) are our own small hot-seat games, and they also play on a shared table with one seat for each side. Their worlds and historical owners come from the archive's succession-wars notes; their rules, map and numbers are ours. The counter and token marks on the war-pack counter sheet are our own drawings, not copies of the published pieces.",
       "\"Verified Standard Rules Compliant\" means only that our own rules check, against the rulebooks we cite, found nothing wrong with a Standard-level 'Mech; tournament organisers have the final word. \"OFFICIAL\" is what the player states about a Classic design, and it turns off when the design is changed. For Alpha Strike it depends only on the Master Unit List: a unit imported from the list and not changed is OFFICIAL, and every other unit is NOT OFFICIAL.",
-      "The pictures on the BattleTech tile and for each game were generated with an AI image tool (DeviantArt DreamUp, creen.ai for Nova Combat, Campaign play and Succession Wars, and freegen.app for MechWarrior RPG); the picture shown on the Classic BattleTech page when no 'Mech is saved was generated with another (Nano Banana 2). We would rather show work made by a person. If you are an artist, or hold the rights to a piece, and can let us use it legally, we will gladly replace any AI-generated art here and credit you. To offer a piece, start a thread in Discussions on our GitHub repository (https://github.com/salvage-rights-archive/salvage-rights/discussions), or open an issue there.",
+      "The pictures on the BattleTech tile, on the game pages and beside each game's name were generated by the Salvage Rights team with image tools; the Images page, under About, lists each one with its tool and its prompt. If you make artwork and can let us use it legally, we would be glad to show it and credit you: start a thread in Discussions on our GitHub repository (https://github.com/salvage-rights-archive/salvage-rights/discussions), or open an issue there.",
     ],
   },
 };

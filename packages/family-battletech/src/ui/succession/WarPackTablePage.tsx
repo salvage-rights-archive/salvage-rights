@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
-import { MAX_TABLE_SEATS, daysLeft } from "@salvage-rights/shared";
+import { MAX_TABLE_SEATS, TableServerBox, TableServerNotice, daysLeft, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
 import { WAR_PACKS, warPackById, type WarPackId } from "../../table/games/war-pack-data";
 import type { WarPackAction } from "../../table/games/war-packs";
 import {
@@ -58,7 +58,10 @@ export default function WarPackTablePage() {
     return kept === null ? null : { code: wanted, seat: kept.seat, token: kept.token };
   });
   const [room, setRoom] = useState<RoomSnapshot | null>(null);
+  // What an order or a join was refused for stays until the next one. A failed read is kept apart, so that the next
+  // good read clears only its own message.
   const [problem, setProblem] = useState("");
+  const [readProblem, setReadProblem] = useState("");
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
   const [daysToLive, setDaysToLive] = useState(0);
@@ -76,7 +79,8 @@ export default function WarPackTablePage() {
     if (!alive.current) return;
     setRoom(snapshot);
     setDaysToLive(daysLeft(snapshot.updatedAt, Date.now()));
-    setSeated((current) => (current === null ? current : { ...current, seat }));
+    // The same object when the seat is unchanged: a new one would restart the polling effect at once, every read.
+    setSeated((current) => (current === null || current.seat === seat ? current : { ...current, seat }));
   }, []);
 
   const refresh = useCallback(
@@ -85,14 +89,14 @@ export default function WarPackTablePage() {
       if (!alive.current) return;
       if (result.ok) {
         absorb(result.value, result.value.seat);
-        setProblem("");
+        setReadProblem("");
       } else if (result.status === 403) {
         seatStore.clear(at.code);
         setSeated(null);
         setRoom(null);
         setProblem("This tab is no longer at that table. Join again with the code.");
       } else if (result.status !== 0) {
-        setProblem(result.error);
+        setReadProblem(result.error);
       }
     },
     [absorb],
@@ -151,6 +155,11 @@ export default function WarPackTablePage() {
         setProblem("");
         return;
       }
+      // Only a seat the server says is gone is dropped. Any other failure keeps it for the next try.
+      if (back.status !== 403 && back.status !== 410) {
+        setProblem(back.error);
+        return;
+      }
       seatStore.clear(wanted);
     }
     const player = playerName("Player 2");
@@ -194,9 +203,10 @@ export default function WarPackTablePage() {
       return;
     }
     setBusy(true);
+    setProblem("");
     const sent = await sendAction(seated.code, seated.token, room.version, { seat: seated.seat, id: action.type }, result.state);
     setBusy(false);
-    setProblem(sent.ok ? "" : sent.error);
+    if (!sent.ok) setProblem(sent.error);
     await refresh(seated);
   };
 
@@ -207,6 +217,7 @@ export default function WarPackTablePage() {
     if (table === null) return;
     const fresh = createWarPackTable(table.packId, room.seats.map((seat) => seat.name));
     setBusy(true);
+    setProblem("");
     const result = await resetRoom(seated.code, seated.token, room.version, fresh);
     setBusy(false);
     if (!result.ok) setProblem(result.error);
@@ -218,10 +229,12 @@ export default function WarPackTablePage() {
     // else, because the server has no way to hand a side to a new person in the middle of a war.
     setSeated(null);
     setRoom(null);
+    setReadProblem("");
     setStatus(seated === null ? "" : `You left room ${seated.code}. Your seat is kept; join with the code to return.`);
     setProblem("");
   };
 
+  const shownProblem = problem !== "" ? problem : readProblem;
   const table = tableOf(room);
   const view = table !== null && seated !== null ? warPackTableView(table, seated.seat) : null;
   const pack = table !== null ? warPackById(table.packId) : null;
@@ -231,7 +244,7 @@ export default function WarPackTablePage() {
       <div className="sr-page">
         <h1>War packs: shared table</h1>
         <p role="status">Opening the table…</p>
-        {problem !== "" && <p role="alert">{problem}</p>}
+        {shownProblem !== "" && <p role="alert">{shownProblem}</p>}
       </div>
     );
   }
@@ -245,10 +258,12 @@ export default function WarPackTablePage() {
           Every side of the pack has a seat. Pick a pack, start the table, and send the five-character code to the other
           players. A pack seats two to eleven people, and each player gives the orders for one side on its turn.
         </p>
-        <div role="alert" className="bt-problem">{problem}</div>
+        <div role="alert" className="bt-problem">{shownProblem}</div>
         <p role="status">{status}</p>
         <section className="bt-section" aria-labelledby="war-table-start">
           <h2 id="war-table-start">Start or join a table</h2>
+          <TableServerNotice />
+          <TableServerBox />
           <p>
             <label htmlFor="war-table-name">Your name</label>
             <input
@@ -295,10 +310,7 @@ export default function WarPackTablePage() {
             </button>
           </p>
         </section>
-        <p className="bt-hint">
-          A table is kept on a server, so every player sees the same war. You can run your own server: the steps are in
-          <code>docs/host-your-own-table.md</code> in the repository.
-        </p>
+        <p className="bt-hint">A table is kept on a server, so every player sees the same war.</p>
         <p>
           <Link to={SUCCESSION_WAR_PACKS}>Back to the war packs</Link> ·{" "}
           <Link to={SUCCESSION_HOME}>Succession Wars</Link>
@@ -330,6 +342,20 @@ export default function WarPackTablePage() {
             }}
           >
             Copy the code
+          </button>{" "}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              // The link names the server this table is on, so a friend who opens it is brought to the same one.
+              const link = tableJoinAddress(`${window.location.origin}${window.location.pathname}`, room.code, readCustomServer());
+              void navigator.clipboard?.writeText(link).then(
+                () => { setStatus("Join link copied. It names this table and its server."); },
+                () => { setStatus(`The join link is ${link}`); },
+              );
+            }}
+          >
+            Copy the join link
           </button>{" "}
           <button type="button" className="bt-button bt-button--secondary" onClick={leave}>
             Leave
@@ -379,7 +405,7 @@ export default function WarPackTablePage() {
         state={table}
         canAct={view.canAct}
         onAction={(action) => { void act(action); }}
-        problem={problem}
+        problem={shownProblem === "" ? null : shownProblem}
         yourSideName={view.yourSideName}
         note={view.note}
       />

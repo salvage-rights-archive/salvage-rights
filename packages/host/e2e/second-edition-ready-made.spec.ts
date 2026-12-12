@@ -18,14 +18,14 @@ test("the Second Edition lists its book's sample 'Mechs and CityTech's units und
   const ready = page.locator(".bt-ready");
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
 
-  // Fourteen 'Mechs under the 1985 book; six 'Mechs and six vehicles under CityTech. Each row is OFFICIAL.
-  await expect(ready.getByRole("listitem")).toHaveCount(26);
+  // Fourteen 'Mechs under the 1985 book and six under CityTech: the 'Mech page lists 'Mechs only (the six vehicles are on the vehicle page). Each row is OFFICIAL.
+  await expect(ready.getByRole("listitem")).toHaveCount(20);
   await expect(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
   await expect(ready.getByRole("region", { name: "BattleTech (Second Edition)" }).getByRole("listitem")).toHaveCount(14);
   const cityTech = ready.getByRole("region", { name: "CityTech" });
-  await expect(cityTech.getByRole("listitem")).toHaveCount(12);
-  await expect(cityTech.getByRole("listitem").filter({ hasText: "Condor, p. 43" })).toHaveCount(1);
-  await expect(cityTech.getByRole("listitem").filter({ hasText: "Wheeled Scout, p. 44" })).toHaveCount(1);
+  await expect(cityTech.getByRole("listitem")).toHaveCount(6);
+  await expect(cityTech.getByRole("listitem").filter({ hasText: "Condor" })).toHaveCount(0);
+  await expect(cityTech.getByRole("listitem").filter({ hasText: "Wheeled Scout" })).toHaveCount(0);
 
   const locust = ready.getByRole("region", { name: "BattleTech (Second Edition)" }).getByRole("listitem").filter({ hasText: "LCT-1V Locust" });
   await expect(locust).toContainText("p. 40, OFFICIAL");
@@ -35,6 +35,15 @@ test("the Second Edition lists its book's sample 'Mechs and CityTech's units und
   await expect(taken).toHaveCount(1);
   await expect(taken).toContainText("20 tons");
   await expect(taken).toContainText("OFFICIAL");
+
+  // The vehicle page lists CityTech's six vehicles, and no 'Mech.
+  await page.goto(`${HOME}?type=vehicle`);
+  const vehicles = page.locator(".bt-ready");
+  await expectPage(vehicles.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
+  await expect(vehicles.getByRole("listitem")).toHaveCount(6);
+  await expect(vehicles.getByRole("listitem").filter({ hasText: "Wheeled Scout, p. 44" })).toHaveCount(1);
+  await expect(vehicles.getByRole("listitem").filter({ hasText: "Condor, p. 43" })).toHaveCount(1);
+  await expect(vehicles.getByRole("listitem").filter({ hasText: "Locust" })).toHaveCount(0);
 
   const results = await new AxeBuilder({ page }).analyze();
   expect(results.violations).toEqual([]);

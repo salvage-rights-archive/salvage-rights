@@ -4,7 +4,7 @@ import { UNLIMITED_NOTE } from "../../rules/time";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
-import { AERO_EDITION_ART, aiLabel } from "../../artwork/games";
+import { AERO_EDITION_ART } from "../../artwork/games";
 import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroEditionName } from "../../data/aero";
 import { AERO_FIGHTER_EDITIONS } from "../../data/aero-fighter-editions";
 import { ERAS, SUB_ERAS, bookName } from "../../data/editions";
@@ -23,7 +23,7 @@ import { duplicateChassis } from "../../rules/omni-core";
 import { ConfigurationRows } from "../editor/ConfigurationRows";
 import LevelSelect from "../editor/LevelSelect";
 import { downloadForMegaMekLab } from "../editor/megamekDownload";
-import { aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-made";
+import { aeroMagazineList, aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-made";
 import { aeroBvName } from "./AeroBvPanel";
 import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -233,7 +233,6 @@ export default function AeroHomePage() {
             return (
               <li key={edition.id}>
                 {art && <img src={art.src} alt={art.alt} width={800} height={600} loading="lazy" />}
-                {art && <p className="bt-hint">{aiLabel(art)}</p>}
                 <h3>{edition.name}</h3>
                 {edition.id === DEFAULT_AERO_EDITION && (
                   <p>
@@ -243,6 +242,7 @@ export default function AeroHomePage() {
                 <p className="bt-hint">{bookLines(edition).join("; ")}</p>
                 <p>{`Builds: ${edition.types.filter((t) => typeReady(edition.id, t.type)).map((t) => t.label).join(", ")}.`}</p>
                 {aeroReadyMadeList(edition.id).length > 0 && <p className="bt-hint">{`Ready-made: ${String(aeroReadyMadeList(edition.id).length)} designs the book prints, under Build a new unit.`}</p>}
+                {aeroMagazineList(edition.id).length > 0 && <p className="bt-hint">{`Magazine: ${String(aeroMagazineList(edition.id).length)} BattleTechnology designs, under Build a new unit.`}</p>}
                 <p className="bt-hint">{count === 0 ? "No units saved." : `${String(count)} ${count === 1 ? "unit" : "units"} saved.`}</p>
                 <button
                   type="button"

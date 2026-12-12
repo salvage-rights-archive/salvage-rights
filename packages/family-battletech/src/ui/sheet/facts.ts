@@ -15,6 +15,7 @@ import { runChecks } from "../../rules/checks";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
 import { alternativeRulesUsed } from "../../data/alternative-rules";
+import { magazineRuleBook, magazineRuleLevel, magazineRulesUsed } from "../../data/battletechnology-rules";
 import { basicStatisticsOf, tierOf } from "../../data/battledroids-tiers";
 import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
@@ -242,10 +243,17 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
         })();
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An alternative rule the design switched on is printed with the earlier book it comes from and the level it stands at there (owner ruling 2026-12-02: apocryphal is Licensed non-canon).
-  const alternative = alternativeRulesUsed(ruleset, record).map((rule) => ({
-    full: `${rule.label} (${rule.book}, p. ${String(rule.page)}; ${levelRow(rule.level, ruleset).label})`,
-    short: `Alternative rule: ${rule.short} (${levelRow(rule.level, ruleset).label})`,
-  }));
+  const alternative = [
+    ...alternativeRulesUsed(ruleset, record).map((rule) => ({
+      full: `${rule.label} (${rule.book}, p. ${String(rule.page)}; ${levelRow(rule.level, ruleset).label})`,
+      short: `Alternative rule: ${rule.short} (${levelRow(rule.level, ruleset).label})`,
+    })),
+    // The magazine's optional rules (data/battletechnology-rules.ts), named the same way with the issue and the level they stand at in the edition.
+    ...magazineRulesUsed(ruleset, record).map((rule) => ({
+      full: `${rule.label} (${magazineRuleBook(rule)}, p. ${String(rule.page)}; ${levelRow(magazineRuleLevel(rule, ruleset), ruleset).label})`,
+      short: `Optional rule: ${rule.short} (${levelRow(magazineRuleLevel(rule, ruleset), ruleset).label})`,
+    })),
+  ];
   const quadRules = ruleset.rules?.quad;
   const specialRules = quadRules === undefined || record.configuration !== "quad" ? undefined : {
     title: `Four-legged walkers (${quadRules.cite.book}, p. ${String(quadRules.cite.page)})`,

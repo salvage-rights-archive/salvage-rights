@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
-import { daysLeft } from "@salvage-rights/shared";
+import { TableServerBox, TableServerNotice, daysLeft, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
 import type { TableActionRequest, TableGameId, TableStateBase } from "@salvage-rights/shared";
 import { createRoom, joinRoom, nameRoom, readRoom, resetRoom, seatStore, sendAction, tableServerName } from "./api";
 import type { RoomSnapshot } from "./api";
@@ -49,7 +49,8 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
     if (!alive.current) return;
     setRoom(snapshot);
     setDaysToLive(daysLeft(snapshot.updatedAt, Date.now()));
-    setSeated((current) => (current === null ? current : { ...current, seat }));
+    // The same object when the seat is unchanged: a new one would restart the polling effect at once, every read.
+    setSeated((current) => (current === null || current.seat === seat ? current : { ...current, seat }));
   }, []);
 
   const refresh = useCallback(
@@ -189,6 +190,8 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
         <section className="bt-section" aria-labelledby="table-start">
           <h2 id="table-start">Start or join a table</h2>
           <p>The table is kept on the server, so both players see the same state from different devices.</p>
+          <TableServerNotice />
+          <TableServerBox />
           <p>
             <label htmlFor="table-name">Your name</label>
             <input id="table-name" value={name} onChange={(event) => { setName(event.target.value); }} maxLength={24} autoComplete="nickname" />
@@ -234,6 +237,20 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
                 }}
               >
                 Copy the code
+              </button>{" "}
+              <button
+                type="button"
+                className="bt-button bt-button--secondary"
+                onClick={() => {
+                  // The link names the server this table is on, so a friend who opens it is brought to the same one.
+                  const link = tableJoinAddress(`${window.location.origin}${window.location.pathname}`, room.code, readCustomServer());
+                  void navigator.clipboard?.writeText(link).then(
+                    () => { setStatus("Join link copied. It names this table and its server."); },
+                    () => { setStatus(`The join link is ${link}`); },
+                  );
+                }}
+              >
+                Copy the join link
               </button>{" "}
               <button type="button" className="bt-button bt-button--secondary" onClick={leave}>
                 Leave

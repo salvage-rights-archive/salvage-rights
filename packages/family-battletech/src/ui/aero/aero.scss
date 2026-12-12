@@ -136,6 +136,12 @@
     break-inside: avoid;
   }
 
+  // A wide weapon table scrolls inside its own region on a phone (focusable, so a keyboard can reach it), never the page.
+  &__scroll {
+    overflow-x: auto;
+    max-width: 100%;
+  }
+
   &__armor {
     display: flex;
     flex-wrap: wrap;

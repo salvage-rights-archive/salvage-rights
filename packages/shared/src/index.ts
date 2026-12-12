@@ -1,4 +1,5 @@
 export * from "./family";
+export * from "./image-credits";
 export * from "./validate-manifest";
 export * from "./store";
 export * from "./store-transfer";
@@ -8,3 +9,5 @@ export * from "./scan";
 export * from "./table";
 export * from "./table-limits";
 export * from "./table-room";
+export * from "./table-server";
+export * from "./community";

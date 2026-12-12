@@ -29,6 +29,7 @@ import { openInfantryStorage } from "./infantry/storage";
 import { editorHref as protoEditorHref } from "./protomech/routes";
 import { openProtoStorage } from "./protomech/storage";
 import { STORAGE_WRITE_FAILED } from "./storage";
+import type { ClassicType } from "./classicTypes";
 import { svEditorHref } from "./support-vehicle/routes";
 import { openSvStorage } from "./support-vehicle/storage";
 
@@ -101,6 +102,23 @@ const ROUTES: [is: (text: string) => boolean, open: Opener][] = [
 
 /** The unit types of MegaMek's files that the app does not build, with what to call them. */
 const NOT_BUILT: Record<string, string> = { handheldweapon: "handheld weapons" };
+
+/**
+ * The Classic kind of unit a MegaMekLab file holds, read from its text before anything is saved: an .mtf is a 'Mech, a .blk is the family `isXBlk` says, and a .blk none of
+ * those claim is a combat vehicle. A kind the app does not build (a handheld weapon) is undefined, so the reader's own message for it stands.
+ */
+export function fileUnitType(text: string, kind: "mtf" | "blk"): ClassicType | undefined {
+  if (kind === "mtf") return "mech";
+  const unitType = readBlocks(text).get("unittype")?.[0] ?? "";
+  if (Object.hasOwn(NOT_BUILT, unitType.toLowerCase())) return undefined;
+  if (isSvBlk(text)) return "support-vehicle";
+  if (isAeroBlk(text)) return "aero";
+  if (isProtoBlk(text)) return "protomech";
+  if (isBaBlk(text)) return "battle-armor";
+  if (isInfantryBlk(text)) return "infantry";
+  if (isBuildingBlk(text)) return "building";
+  return /^(tank|vtol)$/i.test(unitType) ? "vehicle" : undefined;
+}
 
 /** Opens a .blk file of any family but combat vehicles; undefined for a file this module does not take. */
 export function openBlkFile(text: string, edition: string): Promise<BlkOpened> | undefined {

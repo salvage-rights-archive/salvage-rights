@@ -52,9 +52,9 @@ function Where() {
   );
 }
 
-function renderImport(client: MordelClient) {
+function renderImport(client: MordelClient, search = "") {
   render(
-    <MemoryRouter initialEntries={["/battletech/classic/import"]}>
+    <MemoryRouter initialEntries={[`/battletech/classic/import${search}`]}>
       <Routes>
         <Route path="/battletech/classic/import" element={<ImportPage makeClient={() => client} />} />
         <Route path="*" element={<Where />} />
@@ -142,7 +142,7 @@ describe("Import from Mordel", () => {
     await user.type(box, "ba 12");
     await user.click(screen.getByRole("button", { name: "Import" }));
     await waitFor(() => {
-      expect(screen.getByRole("alert").textContent).toBe("mordel.net offers BattleMechs, IndustrialMechs, ProtoMechs and combat vehicles; this unit is none of them.");
+      expect(screen.getByRole("alert").textContent).toBe("mordel.net offers BattleMechs, IndustrialMechs, ProtoMechs and combat vehicles; this unit is none of them. Nothing was imported.");
     });
     expect(unit).not.toHaveBeenCalled();
 
@@ -195,7 +195,7 @@ describe("Import from Mordel", () => {
     await (await openFamilyStorage()).setKey("abc123");
     const body = { status: "OK", unit: { unit_type_short: "pm", id: 14, name_parts: { name: "Centaur", model: "1" }, tech_base: "Clan", year: 3070, tons: 4, configuration: "Biped", movement: { walk: 4, run: 6, jump: 0 }, locations: [{ code: "H", armor: 3 }], equipment: [{ id: 1, name: "Frobnicator 9000", location: "T" }] } };
     const unit = vi.fn(() => Promise.resolve<MordelResult<unknown>>({ ok: true, value: body }));
-    renderImport(fakeClient({ unit }));
+    renderImport(fakeClient({ unit }), "?type=protomech");
     await user.type(await screen.findByLabelText("Unit number or address"), "pm 14");
     await user.click(screen.getByRole("button", { name: "Import" }));
     const where = await screen.findByTestId("where");
@@ -229,7 +229,7 @@ describe("Import from Mordel", () => {
       const user = userEvent.setup();
       await (await openFamilyStorage()).setKey("abc123");
       const unit = vi.fn(() => Promise.resolve<MordelResult<unknown>>({ ok: true, value: tank(40) }));
-      renderImport(fakeClient({ unit }));
+      renderImport(fakeClient({ unit }), "?type=vehicle");
       await user.type(await screen.findByLabelText("Unit number or address"), "cv 40");
       await user.click(screen.getByRole("button", { name: "Import" }));
       const where = await screen.findByTestId("where");
@@ -251,11 +251,11 @@ describe("Import from Mordel", () => {
         { unitType: "cv", id: 40, name: "Test Roller TR-1", tons: 40, year: 3050, designer: "Somebody" },
       ];
       const unit = vi.fn(() => Promise.resolve<MordelResult<unknown>>({ ok: true, value: tank(40) }));
-      renderImport(fakeClient({ unit, myUnits: () => Promise.resolve({ ok: true, value: { rows, truncated: false } }) }));
+      renderImport(fakeClient({ unit, myUnits: () => Promise.resolve({ ok: true, value: { rows, truncated: false } }) }), "?type=vehicle");
       const item = (await screen.findByText(/Test Roller TR-1/)).closest("li");
       if (!item) throw new Error("no row");
       expect(within(item).getByText(/Combat vehicle, 40 tons/)).toBeTruthy();
-      expect(screen.getByText(/BattleMech, 50 tons/)).toBeTruthy();
+      expect(screen.queryByText(/BattleMech, 50 tons/)).toBeNull(); // the page lists vehicles only
       await user.click(within(item).getByRole("button", { name: "Import Test Roller TR-1" }));
       expect((await screen.findByTestId("where")).textContent).toMatch(/^\/battletech\/classic\/vehicle-editor\?id=/);
       expect(unit).toHaveBeenCalledWith("cv", 40);
@@ -267,7 +267,7 @@ describe("Import from Mordel", () => {
       const base = tank(70, { omni: true, omni_variants: [71] }, [item(1, "Medium Laser", "FR", true)]);
       const variant = tank(71, { omni: true, omni_base_id: 70, name_parts: { name: "Test Roller", model: "TR-1 A" } }, [item(1, "Medium Laser", "FR", true), item(2, "Small Laser", "TU")]);
       const unit = vi.fn((_type: string, id: number) => Promise.resolve<MordelResult<unknown>>({ ok: true, value: id === 70 ? base : variant }));
-      renderImport(fakeClient({ unit }));
+      renderImport(fakeClient({ unit }), "?type=vehicle");
       await user.type(await screen.findByLabelText("Unit number or address"), "cv 71");
       await user.click(screen.getByRole("button", { name: "Import" }));
       const where = await screen.findByTestId("where");
@@ -289,7 +289,7 @@ describe("Import from Mordel", () => {
       const storage = await openFamilyStorage();
       await storage.setKey("abc123");
       await storage.setEdition("master-rules-revised");
-      renderImport(fakeClient({ unit: () => Promise.resolve<MordelResult<unknown>>({ ok: true, value }) }));
+      renderImport(fakeClient({ unit: () => Promise.resolve<MordelResult<unknown>>({ ok: true, value }) }), reference.startsWith("pm") ? "?type=protomech" : "");
       await user.type(await screen.findByLabelText("Unit number or address"), reference);
       await user.click(screen.getByRole("button", { name: "Import" }));
       await screen.findByTestId("where");
@@ -382,6 +382,32 @@ describe("Import from Mordel", () => {
     expect(screen.getByText("This list is cut short. mordel.net has more of your designs than we can show here.")).toBeTruthy();
     cleanup();
     renderImport(fakeClient());
-    expect(await screen.findByText("You have no designs on mordel.net yet.")).toBeTruthy();
+    expect(await screen.findByText("You have no designs of this kind on mordel.net yet.")).toBeTruthy();
+  });
+
+  it("shows one kind at a time: a vehicle page lists only the member's vehicles, and a unit of another kind is refused with an offer to switch", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).setKey("abc123");
+    const rows = [
+      { unitType: "bm", id: 474, name: "Test Walker TW-1", tons: 50, year: 3050, designer: "Somebody" },
+      { unitType: "cv", id: 40, name: "Test Roller TR-1", tons: 40, year: 3050, designer: "Somebody" },
+    ];
+    const unit = vi.fn(() => Promise.resolve<MordelResult<unknown>>({ ok: true, value: mordelOdd() }));
+    renderImport(fakeClient({ unit, myUnits: () => Promise.resolve({ ok: true, value: { rows, truncated: false } }) }), "?type=vehicle");
+    expect(await screen.findByText(/Test Roller TR-1/)).toBeTruthy();
+    expect(screen.queryByText(/Test Walker TW-1/)).toBeNull();
+    expect(screen.getByRole("heading", { level: 2, name: "Import a combat vehicle" })).toBeTruthy();
+    await user.type(screen.getByLabelText("Unit number or address"), "pm 14");
+    await user.click(screen.getByRole("button", { name: "Import" }));
+    expect((await screen.findByRole("alert")).textContent).toBe("That is a ProtoMech, and this page imports combat vehicles. Nothing was imported.");
+    expect(screen.getByRole("link", { name: "Switch to ProtoMechs to import it" }).getAttribute("href")).toBe("/battletech/classic/import?type=protomech");
+    expect(unit).not.toHaveBeenCalled();
+  });
+
+  it("says plainly that mordel.net serves no battle armor, and sends the player to the file import", async () => {
+    renderImport(fakeClient(), "?type=battle-armor");
+    expect(await screen.findByRole("heading", { level: 2, name: "mordel.net has no battle armor" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Import a battle armor unit file" }).getAttribute("href")).toBe("/battletech/classic/home?type=battle-armor");
+    expect(screen.queryByLabelText("Unit number or address")).toBeNull();
   });
 });

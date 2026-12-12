@@ -8,6 +8,17 @@ function stateOf(result: ReturnType<typeof warPackAction>): WarPackState {
 }
 
 describe("the war packs", () => {
+  it("decides every pack once its last turn is over", () => {
+    for (const pack of WAR_PACKS) {
+      let state = createWarPack(pack.id, 7);
+      const players = pack.sides.filter((side) => side.player).length;
+      for (let i = 0; i < pack.turns * players && state.winner === null && state.trial === null; i += 1) {
+        state = stateOf(warPackAction(state, { type: "end-turn" }));
+      }
+      expect(state.winner !== null || state.trial !== null, pack.id).toBe(true);
+    }
+  });
+
   it("has symmetric borders and both owners for every region", () => {
     for (const pack of WAR_PACKS) {
       for (const region of pack.regions) {
