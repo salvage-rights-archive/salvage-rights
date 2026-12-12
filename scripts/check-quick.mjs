@@ -10,11 +10,12 @@
 //
 // The base is BASE_REF (a sha or ref; CI passes the push's `before`), else the merge-base of HEAD and origin/main. A base
 // that is missing, all zeros or not in the clone means a full run. Usage: node scripts/check-quick.mjs [--full]
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 import { FULL_LINT_TRIGGERS, FULL_UNIT_TRIGGERS, matchesAny } from "./lib/change-rules.mjs";
 import { changedFiles, resolveBase, short } from "./lib/changes.mjs";
+import { DISK_READER, testFilesMatching } from "./lib/test-files.mjs";
 import { node, npm, root, step } from "./lib/run.mjs";
 
 /** More changed files than this and the whole suite is the cheaper, safer run. */
@@ -22,21 +23,6 @@ const MAX_CHANGED = 150;
 /** Keeps a command line well under the Windows limit (about 8,000 characters). */
 const MAX_ARG_CHARS = 6000;
 const LINTABLE = /\.(ts|tsx|mts|cts|js|jsx|mjs|cjs)$/;
-
-/** The test files that import node:fs: they read the repository's own files, which `vitest related` cannot follow. */
-function diskReaderTests() {
-  const folders = ["tests", ...readdirSync(join(root, "packages")).flatMap((name) => ["src", "vite"].map((sub) => join("packages", name, sub)))];
-  const found = [];
-  for (const folder of folders) {
-    if (!existsSync(join(root, folder))) continue;
-    for (const entry of readdirSync(join(root, folder), { recursive: true })) {
-      const file = `${folder}/${String(entry)}`.replaceAll("\\", "/");
-      if (!/\.test\.tsx?$/.test(file) || file.startsWith("tests/live/")) continue;
-      if (/from\s+["'](?:node:)?fs(?:\/promises)?["']/.test(readFileSync(join(root, file), "utf8"))) found.push(file);
-    }
-  }
-  return found.sort();
-}
 
 /** Splits a file list into groups that fit on one command line. */
 function batches(files) {
@@ -103,7 +89,7 @@ if (fullReason) {
   run("unit tests (whole suite)", node("scripts/vitest.mjs", "run"));
 } else {
   const present = files.filter((file) => existsSync(join(root, file)));
-  const readers = diskReaderTests();
+  const readers = testFilesMatching(DISK_READER); // they read the repository's files by path, which `vitest related` cannot follow
   console.log(`\n(${readers.length} tests read the repository's files from disk and always run with a change)`);
   run(
     "unit tests (affected by the change)",

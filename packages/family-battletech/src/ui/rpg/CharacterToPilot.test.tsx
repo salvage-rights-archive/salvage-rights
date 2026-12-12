@@ -113,7 +113,9 @@ describe("Character to pilot", () => {
     // DEX 6 with no level is 9; Piloting with level 1 is 8.
     await user.clear(screen.getByLabelText("Gunnery/Mech skill level"));
     await user.type(screen.getByLabelText("Gunnery/Mech skill level"), "0");
-    const choose = await screen.findByLabelText("Which 'Mech");
+    const choose = await screen.findByLabelText<HTMLSelectElement>("Which 'Mech");
+    // The saved 'Mechs fill the list after it first shows.
+    await waitFor(() => expect([...choose.options].map((option) => option.value)).toContain("old"));
     await user.selectOptions(choose, "old");
     const preview = screen.getByTestId("rpg-preview");
     expect(preview.textContent).toContain("Gunnery 7, Piloting 7");

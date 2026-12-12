@@ -76,6 +76,15 @@ something major might have broken everything else. Every command below already t
   boundary); with no base it also says MAJOR. Tests and Markdown never count. **Only then** run the full check and the
   full browser run locally: `npm run check:ship` does it (full `check` and `test:e2e` when MAJOR, `check:quick`
   otherwise). Everything else ships on `check:quick`; the nightly run catches what it did not look at.
+- **Writing unit tests (three Vitest projects, `vitest.config.mts`).** A `*.test.ts` file shares its worker with other
+  files and keeps its modules between them (`isolate: false`; the suite takes about 50 s instead of 120 s): put back
+  whatever it patches on `globalThis`, and keep module-level state out of what it tests. A file that calls `vi.mock`
+  is found by scanning and runs in a worker of its own, so nothing needs registering. A `*.test.tsx` file keeps its own
+  worker. `userEvent.setup()` there waits for no timer between actions (`delay: null`, set in
+  `tests/setup-user-event.ts`): before the first click or after one that starts async work, wait for what the page
+  shows (`findBy...`, or `waitFor` on a button the page keeps disabled until its storage is open) instead of relying on
+  the old tick; a test that cannot observe the work passes `userEvent.setup({ delay: 0 })` and says why.
+  `docs/test-diet-plan.md` has the measurements.
 - Keep `scripts/lib/change-rules.mjs` (the rule, the spec map, the app split) in step with
   `.superpowers/quick-check.sh`, and add a new spec to the map; `tests/change-rules.test.ts` fails when the map names a
   spec that does not exist.

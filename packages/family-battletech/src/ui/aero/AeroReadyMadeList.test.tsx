@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { act, cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -93,6 +93,10 @@ describe("the AeroTech home", () => {
     const router = createMemoryRouter([{ path: AERO_HOME, element: <AeroHomePage /> }, { path: "*", element: <h1>elsewhere</h1> }], { initialEntries: [AERO_HOME] });
     render(<RouterProvider router={router} />);
     await screen.findByRole("heading", { level: 1, name: "BattleTech: AeroTech" });
+    // The page opens its storage in an effect and ignores a click until that is done; opening the same store here waits behind it.
+    await act(async () => {
+      await openAeroStorage();
+    });
     expect(screen.queryByRole("heading", { name: "The book’s ready-made units" })).toBeNull();
     await user.click(screen.getByRole("button", { name: "Build a unit under AeroTech (1986)" }));
     const list = (await screen.findByRole("heading", { name: "The book’s ready-made units" })).closest("div");
