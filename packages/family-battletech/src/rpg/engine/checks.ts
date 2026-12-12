@@ -2,6 +2,8 @@
 // builder lets the player do anything and says what does not add up, with the page.
 import type { Cite } from "../types";
 import type { Built, RpgFinding } from "./build";
+import { findItem } from "./catalog";
+import { LICENSED_NON_CANON, isReconstructed, itemStanding } from "./canon";
 import { diceText } from "./dice";
 import type { Requirement } from "./module";
 import { rollStatus, rollWords, splitStat, statLabel, statValue } from "./state";
@@ -92,6 +94,7 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
       }
     } else if (pick.kind === "item") {
       if (!a.known) add("warning", "unknown-id", `"${pick.item}" is not in this edition's lists; it is kept as chosen.`, undefined, `step-${pick.step}`);
+      else itemFindings(b, pick.item, `step-${pick.step}`, add);
     } else if (pick.kind === "roll") {
       const table = step?.kind === "roll" ? module.tables[step.table] : undefined;
       if (table && (pick.dice.length !== table.dice.count || pick.dice.some((d) => !Number.isInteger(d) || d < 1 || d > table.dice.sides))) {
@@ -126,6 +129,18 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     }
   }
   return out;
+}
+
+/** What an item taken says about its standing in this edition: kept but not carried by the book, Licensed non-canon, completed from outside references, or lacking a figure the source does not print. */
+function itemFindings(b: Built, id: string, field: string, add: (level: RpgFinding["level"], check: string, message: string, cite?: Cite, field?: string) => void): void {
+  const def = findItem(b.module, id);
+  if (def === undefined) return;
+  const standing = itemStanding(def, b.module.id);
+  if (standing === undefined) add("warning", "item-not-in-book", `${def.name} was printed after this book, so this book does not carry it; it is kept as chosen.`, def.cite, field);
+  else if (standing === "apocryphal") add("note", "item-apocryphal", `${def.name} is ${LICENSED_NON_CANON} in this book.`, def.cite, field);
+  if (isReconstructed(def)) add("note", "item-reconstructed", `${def.name}: ${Object.keys(def.completed ?? {}).join(", ")} was completed from the rules and outside references and is not printed in the source.`, def.cite, field);
+  const missing = (def.unprinted ?? []).filter((k) => def.completed?.[k] === undefined);
+  if (missing.length > 0) add("note", "item-unprinted", `${def.name}: the source does not print its ${missing.join(", ")}; the referee sets it.`, def.cite, field);
 }
 
 function requirementHolds(b: Built, req: Requirement): boolean {

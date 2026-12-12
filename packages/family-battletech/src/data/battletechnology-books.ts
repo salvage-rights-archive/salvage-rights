@@ -73,3 +73,6 @@ export const BATTLETECHNOLOGY_VEHICLE_JETS: readonly [id: string, page: number, 
 export const BATTLETECHNOLOGY_AERO_ITEMS: readonly (readonly [id: string, page: number, issue: string])[] = [["service-refueling-arm-is", 29, "10"]];
 /** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
 export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];
+
+/** The year FASA licence ended: a book printed after it is not FASA-era (owner ruling 2026-12-11). Kept here, in a leaf module, so the design split and the RPG canon table read the one year. */
+export const FASA_LICENCE_ENDED = 2001;

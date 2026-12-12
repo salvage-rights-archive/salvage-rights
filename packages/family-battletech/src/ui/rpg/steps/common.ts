@@ -24,7 +24,10 @@ export function errorOn(built: Built, field: string): string | undefined {
 }
 
 /** A price as the books write it: "75 cp", or "gives 15 cp" for a credit. */
-export const priceText = (amount: number, currency: string): string => (amount < 0 ? `gives ${String(-amount)} ${currency}` : `${String(amount)} ${currency}`);
+export const priceText = (amount: number, currency: string): string => {
+  const unit = currency === "money" ? "Cb" : currency;
+  return amount < 0 ? `gives ${String(-amount)} ${unit}` : `${String(amount)} ${unit}`;
+};
 
 export function optionPrice(option: OptionDef): string {
   return (option.cost ?? []).map((c) => (c.amount === 0 ? "free" : priceText(c.amount, c.currency))).join(", ");
