@@ -46,6 +46,20 @@ export interface WarPackTrial {
   defenderHits: number;
 }
 
+/**
+ * A battle still being fought, after The Succession Wars: both sides roll, losses come off together, and it goes on
+ * until one side is gone or retreats. The attacking force waits here; the defenders stay on their world.
+ */
+export interface WarPackBattle {
+  from: string;
+  to: string;
+  attacker: string;
+  units: WarPackUnitCounts;
+  /** Who is choosing: the attacker declares first, then the defender. */
+  step: "attacker" | "defender";
+  round: number;
+}
+
 export interface WarPackState {
   packId: WarPackId;
   seed: number;
@@ -56,6 +70,7 @@ export interface WarPackState {
   log: string[];
   winner: string | null;
   trial: WarPackTrial | null;
+  battle?: WarPackBattle | null;
 }
 
 export type WarPackAction =
@@ -64,7 +79,10 @@ export type WarPackAction =
   | { type: "mobilize"; region: string; kind: WarPackUnitKind }
   | { type: "garrison"; region: string; kind: WarPackUnitKind }
   | { type: "end-turn" }
-  | { type: "trial" };
+  | { type: "trial" }
+  | { type: "fight-on" }
+  | { type: "hold" }
+  | { type: "retreat"; to?: string };
 
 export interface WarPackResult {
   state?: WarPackState;
@@ -192,7 +210,7 @@ export function createWarPack(id: WarPackId, seed: number = Date.now() >>> 0): W
 
 /** The worlds the acting side may attack now. */
 export function legalTargets(state: WarPackState): string[] {
-  if (state.winner !== null || state.trial !== null) return [];
+  if (state.winner !== null || state.trial !== null || state.battle) return [];
   const pack = warPackById(state.packId);
   const active = state.activeSide;
   if (state.packId === "serpent") return active === "star-league" ? ["Huntress"] : [];
@@ -232,7 +250,7 @@ export function legalTargets(state: WarPackState): string[] {
 export function canBuild(state: WarPackState): boolean {
   const pack = warPackById(state.packId);
   const side = pack.sides.find((row) => row.id === state.activeSide);
-  return state.winner === null && state.trial === null && side?.player === true && poolOf(state, state.activeSide).money >= 1;
+  return state.winner === null && state.trial === null && !state.battle && side?.player === true && poolOf(state, state.activeSide).money >= 1;
 }
 
 export function canTrial(state: WarPackState): boolean {
@@ -245,11 +263,11 @@ export function canAttack(state: WarPackState): boolean {
 }
 
 export function canMobilize(state: WarPackState): boolean {
-  return totalUnits(poolOf(state, state.activeSide)) > 0 && state.regions.some((region) => region.owner === state.activeSide);
+  return !state.battle && totalUnits(poolOf(state, state.activeSide)) > 0 && state.regions.some((region) => region.owner === state.activeSide);
 }
 
 export function canGarrison(state: WarPackState): boolean {
-  return state.regions.some((region) => region.owner === state.activeSide && totalUnits(region) > 0);
+  return !state.battle && state.regions.some((region) => region.owner === state.activeSide && totalUnits(region) > 0);
 }
 
 function attack(state: WarPackState, action: Extract<WarPackAction, { type: "attack" }>): WarPackResult {
@@ -275,14 +293,34 @@ function attack(state: WarPackState, action: Extract<WarPackAction, { type: "att
     return refuse("You do not have those units there.");
   }
   if (totalUnits(units) === 0) return refuse("Choose at least one unit to attack with.");
-  const side = pack.sides.find((row) => row.id === active);
-  const combat = side?.combat ?? 0;
+  const sourceAfter: WarPackUnitCounts = {
+    mech: available.mech - units.mech,
+    conventional: available.conventional - units.conventional,
+    militia: available.militia - units.militia,
+  };
+  const regions = source === undefined
+    ? state.regions
+    : state.regions.map((region) => (region.id === source.id ? { ...region, ...sourceAfter } : region));
+  const pools = action.from === "pool"
+    ? { ...state.pools, [active]: { ...poolOf(state, active), ...sourceAfter } }
+    : state.pools;
+  const opening = `${sideName(pack, active)} attacks ${target.name} from ${action.from === "pool" ? "the off-map pool" : source?.name ?? action.from}`;
+  const battle: WarPackBattle = { from: action.from, to: target.id, attacker: active, units, step: "attacker", round: 0 };
+  return fightRound({ ...state, regions, pools }, battle, opening);
+}
+
+/** One round: both sides roll, then the losses come off together. */
+function fightRound(state: WarPackState, battle: WarPackBattle, opening: string): WarPackResult {
+  const pack = warPackById(state.packId);
+  const target = regionOf(state, battle.to);
+  if (target === undefined) return refuse("That world is not on this map.");
+  const combat = pack.sides.find((row) => row.id === battle.attacker)?.combat ?? 0;
   const defenderCombat = pack.sides.find((row) => row.id === target.owner)?.combat ?? 0;
   let seed = state.seed;
   let attackerHits = 0;
   let defenderHits = 0;
   for (const kind of UNIT_KINDS) {
-    for (let i = 0; i < units[kind]; i += 1) {
+    for (let i = 0; i < battle.units[kind]; i += 1) {
       const roll = rollDie(seed);
       seed = roll.seed;
       if (roll.roll <= WAR_PACK_HIT_ON[kind] + combat) attackerHits += 1;
@@ -293,31 +331,114 @@ function attack(state: WarPackState, action: Extract<WarPackAction, { type: "att
       if (roll.roll <= WAR_PACK_HIT_ON[kind] + defenderCombat) defenderHits += 1;
     }
   }
-  const attackerSurvivors = applyHits(units, defenderHits);
-  const defenderSurvivors = applyHits(target, attackerHits);
-  const taken = attackerHits > defenderHits && totalUnits(attackerSurvivors) > 0;
-  const sourceAfter: WarPackUnitCounts = {
-    mech: available.mech - units.mech,
-    conventional: available.conventional - units.conventional,
-    militia: available.militia - units.militia,
+  const attackers = applyHits(battle.units, defenderHits);
+  const defenders = applyHits(target, attackerHits);
+  const regions = state.regions.map((region) => (region.id === target.id ? { ...region, ...defenders } : region));
+  const fought: WarPackState = { ...state, seed, regions };
+  const line = `${opening}: ${String(attackerHits)} hits to ${String(defenderHits)}.`;
+  // With no attacker left the world stays with its owner, even when its defenders fell too.
+  if (totalUnits(attackers) === 0) {
+    return { state: { ...fought, battle: null, log: addLog(state.log, `${line} ${target.name} holds.`) } };
+  }
+  if (totalUnits(defenders) === 0) {
+    return { state: capture(fought, { ...battle, units: attackers }, line) };
+  }
+  return {
+    state: {
+      ...fought,
+      battle: { ...battle, units: attackers, step: "attacker", round: battle.round + 1 },
+      log: addLog(state.log, `${line} Both forces are still at ${target.name}.`),
+    },
   };
-  const regions = state.regions.map((region) => {
-    if (region.id === target.id) {
-      return { ...region, owner: taken ? active : region.owner, ...(taken ? attackerSurvivors : defenderSurvivors) };
-    }
-    if (source !== undefined && region.id === source.id) return { ...region, ...sourceAfter };
-    return region;
-  });
-  const pools = action.from === "pool"
-    ? { ...state.pools, [active]: { ...poolOf(state, active), ...sourceAfter } }
-    : state.pools;
-  const line = `${sideName(pack, active)} attacks ${target.name} from ${action.from === "pool" ? "the off-map pool" : source?.name ?? action.from}: ${String(attackerHits)} hits to ${String(defenderHits)}. ${taken ? `${target.name} falls to ${sideName(pack, active)}.` : `${target.name} holds.`}`;
-  const next: WarPackState = { ...state, seed, regions, pools, log: addLog(state.log, line) };
-  if (taken && state.packId === "serpent" && target.id === "Huntress" && active === "star-league") {
-    next.winner = active;
+}
+
+/** The attacker is alone on the world, so it is theirs. */
+function capture(state: WarPackState, battle: WarPackBattle, line: string): WarPackState {
+  const pack = warPackById(state.packId);
+  const name = regionOf(state, battle.to)?.name ?? battle.to;
+  const next: WarPackState = {
+    ...state,
+    battle: null,
+    regions: state.regions.map((region) => (region.id === battle.to ? { ...region, owner: battle.attacker, ...battle.units } : region)),
+    log: addLog(state.log, `${line} ${name} falls to ${sideName(pack, battle.attacker)}.`),
+  };
+  if (state.packId === "serpent" && battle.to === "Huntress" && battle.attacker === "star-league") {
+    next.winner = battle.attacker;
     next.log = addLog(next.log, "The Star League holds Huntress. Operation Serpent is won.");
   }
-  return { state: next };
+  return next;
+}
+
+/** Whose decision the table is waiting for: the side to move, or the side defending in a battle. */
+export function actingSide(state: WarPackState): string {
+  const owner = state.battle?.step === "defender" ? regionOf(state, state.battle.to)?.owner : null;
+  return owner ?? state.activeSide;
+}
+
+/** Where the defenders may retreat to: a world beside the battle that their side holds. */
+export function retreatWorlds(state: WarPackState): string[] {
+  const battle = state.battle;
+  if (!battle) return [];
+  const owner = regionOf(state, battle.to)?.owner ?? null;
+  if (owner === null) return [];
+  const record = warPackById(state.packId).regions.find((row) => row.id === battle.to);
+  return (record?.borders ?? []).filter((id) => regionOf(state, id)?.owner === owner);
+}
+
+/** The attacker stays. A defender that is a player with somewhere to go is asked; any other stands and fights. */
+function fightOn(state: WarPackState, battle: WarPackBattle): WarPackResult {
+  const pack = warPackById(state.packId);
+  const target = regionOf(state, battle.to);
+  if (battle.step !== "attacker" || target === undefined) return refuse("The defender is choosing now.");
+  const defender = pack.sides.find((side) => side.id === target.owner);
+  if (defender?.player === true && retreatWorlds(state).length > 0) {
+    return {
+      state: {
+        ...state,
+        battle: { ...battle, step: "defender" },
+        log: addLog(state.log, `${sideName(pack, battle.attacker)} stays to fight at ${target.name}.`),
+      },
+    };
+  }
+  return fightRound(state, battle, `Round ${String(battle.round + 1)} at ${target.name}`);
+}
+
+function retreat(state: WarPackState, battle: WarPackBattle, to: string | undefined): WarPackResult {
+  const pack = warPackById(state.packId);
+  const target = regionOf(state, battle.to);
+  if (target === undefined) return refuse("That world is not on this map.");
+  if (battle.step === "attacker") {
+    const units = battle.units;
+    const home = battle.from === "pool" ? undefined : regionOf(state, battle.from);
+    const back = <T extends WarPackUnitCounts>(counts: T): T => ({
+      ...counts,
+      mech: counts.mech + units.mech,
+      conventional: counts.conventional + units.conventional,
+      militia: counts.militia + units.militia,
+    });
+    return {
+      state: {
+        ...state,
+        battle: null,
+        regions: home === undefined ? state.regions : state.regions.map((region) => (region.id === home.id ? back(region) : region)),
+        pools: home === undefined ? { ...state.pools, [battle.attacker]: back(poolOf(state, battle.attacker)) } : state.pools,
+        log: addLog(state.log, `${sideName(pack, battle.attacker)} retreats from ${target.name} to ${home?.name ?? "the off-map pool"}.`),
+      },
+    };
+  }
+  if (to === undefined || !retreatWorlds(state).includes(to)) return refuse("Retreat to a world you hold beside the battle.");
+  const regions = state.regions.map((region) =>
+    region.id === to
+      ? {
+          ...region,
+          mech: region.mech + target.mech,
+          conventional: region.conventional + target.conventional,
+          militia: region.militia + target.militia,
+        }
+      : region,
+  );
+  const line = `${sideName(pack, target.owner ?? "")} retreats from ${target.name} to ${regionOf(state, to)?.name ?? to}.`;
+  return { state: capture({ ...state, regions }, battle, line) };
 }
 
 function build(state: WarPackState, kind: WarPackUnitKind): WarPackResult {
@@ -395,6 +516,7 @@ function endTurn(state: WarPackState): WarPackResult {
   const pack = warPackById(state.packId);
   if (state.winner !== null) return refuse(`${sideName(pack, state.winner)} already won.`);
   if (state.trial !== null) return refuse("Fight the ilClan Trial first.");
+  if (state.battle) return refuse("Finish the battle first.");
   const players = pack.sides.filter((side) => side.player).map((side) => side.id);
   const index = players.indexOf(state.activeSide);
   const nextIndex = index + 1;
@@ -562,6 +684,21 @@ export function warPackAction(state: WarPackState, action: WarPackAction): WarPa
   const pack = warPackById(state.packId);
   if (state.winner !== null) return refuse(`${sideName(pack, state.winner)} already won.`);
   if (state.trial !== null && action.type !== "trial") return refuse("Fight the ilClan Trial first.");
+  const battle = state.battle;
+  if (action.type === "fight-on" || action.type === "hold" || action.type === "retreat") {
+    if (!battle) return refuse("There is no battle now.");
+    if (action.type === "retreat") return retreat(state, battle, action.to);
+    if (action.type === "fight-on") return fightOn(state, battle);
+    if (battle.step !== "defender") return refuse("The attacker is choosing now.");
+    return fightRound(state, battle, `Round ${String(battle.round + 1)} at ${regionOf(state, battle.to)?.name ?? battle.to}`);
+  }
+  if (battle) return refuse(`Finish the battle at ${regionOf(state, battle.to)?.name ?? battle.to} first.`);
+  if ((action.type === "build" || action.type === "mobilize" || action.type === "garrison") && !UNIT_KINDS.includes(action.kind)) {
+    return refuse("There is no such unit.");
+  }
+  if (action.type === "attack" && Object.values(action.units ?? {}).some((count) => !Number.isInteger(count))) {
+    return refuse("A unit count is a whole number.");
+  }
   switch (action.type) {
     case "attack":
       return attack(state, action);
@@ -604,6 +741,16 @@ export interface WarPackRegionView extends WarPackRegionState {
   legal: boolean;
 }
 
+export interface WarPackBattleView {
+  toName: string;
+  attackerName: string;
+  defenderName: string;
+  step: "attacker" | "defender";
+  attacking: WarPackUnitCounts;
+  defending: WarPackUnitCounts;
+  retreats: { id: string; name: string }[];
+}
+
 export interface WarPackView {
   pack: WarPack;
   turn: number;
@@ -613,6 +760,8 @@ export interface WarPackView {
   winner: string | null;
   winnerName: string | null;
   trial: WarPackTrial | null;
+  battle: WarPackBattleView | null;
+  actingSideName: string;
   headline: string;
   note: string;
   log: string[];
@@ -666,6 +815,18 @@ export function warPackView(state: WarPackState): WarPackView {
       pool: { mech: pool.mech, conventional: pool.conventional, militia: pool.militia },
     };
   });
+  const fighting = state.battle ? regionOf(state, state.battle.to) : undefined;
+  const battle: WarPackBattleView | null = state.battle && fighting
+    ? {
+        toName: fighting.name,
+        attackerName: sideName(pack, state.battle.attacker),
+        defenderName: fighting.owner === null ? "Neutral" : sideName(pack, fighting.owner),
+        step: state.battle.step,
+        attacking: state.battle.units,
+        defending: { mech: fighting.mech, conventional: fighting.conventional, militia: fighting.militia },
+        retreats: retreatWorlds(state).map((id) => ({ id, name: regionOf(state, id)?.name ?? id })),
+      }
+    : null;
   const winnerName = state.winner === null ? null : sideName(pack, state.winner);
   const headline = winnerName === null
     ? `${pack.title} — turn ${String(state.turn)} of ${String(pack.turns)}, ${sideName(pack, active)}`
@@ -684,6 +845,8 @@ export function warPackView(state: WarPackState): WarPackView {
     winner: state.winner,
     winnerName,
     trial: state.trial,
+    battle,
+    actingSideName: sideName(pack, actingSide(state)),
     headline,
     note,
     log: state.log,
@@ -692,7 +855,7 @@ export function warPackView(state: WarPackState): WarPackView {
     legal,
     canTrial: canTrial(state),
     canBuild: canBuild(state),
-    canEndTurn: state.winner === null && state.trial === null,
+    canEndTurn: state.winner === null && state.trial === null && !state.battle,
     canAttack: canAttack(state),
     canMobilize: canMobilize(state),
     canGarrison: canGarrison(state),

@@ -6,7 +6,7 @@ import packageBoundaries from "./eslint-rules/package-boundaries.mjs";
 
 export default tseslint.config(
   // `**/.wrangler/**` is Wrangler's own build output, and `freebuff-realtime/` is the hosting platform's helper.
-  { ignores: ["**/dist/**", "node_modules/**", "test-results/**", "playwright-report/**", ".superpowers/**", "docs/superpowers/**", "**/.wrangler/**", "freebuff-realtime/**"] },
+  { ignores: ["**/dist/**", "node_modules/**", "test-results/**", "playwright-report/**", ".superpowers/**", "docs/superpowers/**", "**/.wrangler/**", "freebuff-realtime/**", "deploy/sites/table-rules.js"] },
   js.configs.recommended,
   tseslint.configs.recommended,
   reactHooks.configs.flat.recommended,

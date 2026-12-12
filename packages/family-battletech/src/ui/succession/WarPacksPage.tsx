@@ -10,19 +10,28 @@ import {
 } from "../../table/games/war-packs";
 import { SUCCESSION_HOME, SUCCESSION_WAR_PACK_COUNTERS, SUCCESSION_WAR_PACK_TABLE } from "./SuccessionHomePage";
 import WarPackBoard from "./WarPackBoard";
-import { warPackSeatCount } from "../../table/games/war-pack-table";
+import { warPackPlayerSides, warPackSeatCount } from "../../table/games/war-pack-table";
+import { playComputer } from "../../table/games/war-pack-npc";
 
 export const WAR_PACKS_PATH = "/battletech/succession-wars/war-packs";
 
-/** The war packs, from the Reunification War to the ilClan Trial, played hot-seat on one device. */
+/** With one player, the computer takes every side but the first; otherwise the people take them all. */
+function afterComputer(state: WarPackState, solo: boolean): WarPackState {
+  if (!solo) return state;
+  const mine = warPackPlayerSides(state.packId)[0]?.id;
+  return playComputer(state, (side) => side !== mine);
+}
+
+/** The war packs, from the Reunification War to the ilClan Trial, played on one device. */
 export default function WarPacksPage() {
   const [packId, setPackId] = useState<WarPackId | null>(null);
   const [state, setState] = useState<WarPackState | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
+  const [solo, setSolo] = useState(false);
 
   const start = (id: WarPackId) => {
     setPackId(id);
-    setState(createWarPack(id));
+    setState(afterComputer(createWarPack(id), solo));
     setProblem(null);
   };
 
@@ -34,7 +43,7 @@ export default function WarPacksPage() {
       return;
     }
     setProblem(null);
-    if (result.state !== undefined) setState(result.state);
+    if (result.state !== undefined) setState(afterComputer(result.state, solo));
   };
 
   if (packId === null || state === null) {
@@ -47,6 +56,12 @@ export default function WarPacksPage() {
         </p>
         <section className="bt-section" aria-labelledby="war-pack-picker">
           <h2 id="war-pack-picker">Choose a pack</h2>
+          <p>
+            <label>
+              <input type="checkbox" checked={solo} onChange={(event) => setSolo(event.target.checked)} /> The computer plays
+              the other sides
+            </label>
+          </p>
           <ul className="bt-war-packs">
             {WAR_PACKS.map((pack) => (
               <li key={pack.id}>

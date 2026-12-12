@@ -6,8 +6,6 @@
  */
 import { DatabaseSync } from "node:sqlite";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { WAR_PACKS } from "../packages/family-battletech/src/table/games/war-pack-data";
-import { createWarPackTable, warPackSeatCount, warPackTableAction, warPackTableView } from "../packages/family-battletech/src/table/games/war-pack-table";
 import type { TableDatabase, TableServerEnv } from "../deploy/sites/worker.js";
 
 const BASE = "https://tables.test";
@@ -75,7 +73,7 @@ interface Created {
 
 /** A new table, made the way the page makes one. */
 async function create(from = address()): Promise<Created> {
-  const response = await post("/api/table/new", { game: "classic", name: "Alice", state: { seed: 7, log: [] } }, from);
+  const response = await post("/api/table/new", { game: "classic", name: "Alice" }, from);
   expect(response.status).toBe(200);
   return (await response.json()) as Created;
 }
@@ -88,6 +86,32 @@ async function join(code: string, from = address()): Promise<{ seat: number; tok
 }
 
 const stateOf = (code: string, token: string, from = address()) => get(`/api/table/state?code=${code}&token=${token}`, from);
+
+/** A war pack table, and a token for each of the first `players` seats. */
+async function warTable(packId: string, players: number) {
+  const response = await post("/api/table/new", { game: "war-packs", name: "Seat 1", options: { packId } });
+  expect(response.status).toBe(200);
+  const made = (await response.json()) as Created;
+  const tokens = [made.token];
+  for (let seat = 1; seat < players; seat += 1) tokens.push((await join(made.code)).token);
+  return { code: made.code, tokens };
+}
+
+interface Read {
+  version: number;
+  seat: number;
+  seats: { name: string; joined: boolean }[];
+  state: { log: string[]; seats: string[]; turn: number };
+}
+
+const read = async (code: string, token: string) => (await (await stateOf(code, token)).json()) as Read;
+
+/** One seat's action, the way the pages send it: what was chosen, and no state. */
+const act = (code: string, token: string, version: number, seat: number, id: string, extra: object = {}) =>
+  post("/api/table/action", { code, token, version, action: { seat, id }, ...extra });
+
+const order = (code: string, token: string, version: number, seat: number, type: string) =>
+  post("/api/table/action", { code, token, version, action: { seat, id: type, order: { type } } });
 
 const rowsIn = (table: "tables" | "limits"): number =>
   Number((db.prepare(`SELECT COUNT(*) AS n FROM ${table}`).get() as { n: number }).n);
@@ -129,223 +153,108 @@ describe("a table", () => {
     expect(room.seats[1]).toEqual({ name: "Bob", joined: true });
   });
 
-  it("makes a room with a seat for each side of a war pack, up to eleven", async () => {
-    const response = await post("/api/table/new", {
-      game: "war-packs",
-      name: "Alice",
-      state: { seed: 1, log: [] },
-      seats: 11,
-    });
-    expect(response.status).toBe(200);
-    const made = (await response.json()) as Created;
-
-    const first = (await (await stateOf(made.code, made.token)).json()) as { seats: { name: string }[] };
-    expect(first.seats).toHaveLength(11);
-    expect(first.seats[0]?.name).toBe("Alice");
-
-    for (let seat = 1; seat < 11; seat += 1) {
-      expect((await join(made.code)).seat).toBe(seat);
-    }
-    const full = await post("/api/table/join", { code: made.code, name: "Late" });
+  it("makes a room with a seat for each side of a war pack, and none for a pack that is not there", async () => {
+    const { code, tokens } = await warTable("shatteredfortress", 11);
+    const room = await read(code, tokens[0] ?? "");
+    expect(room.seats).toHaveLength(11);
+    expect(room.state.seats).toEqual(["Seat 1", ...Array<string>(10).fill("Bob")]);
+    const full = await post("/api/table/join", { code, name: "Late" });
     expect(full.status).toBe(409);
     expect(((await full.json()) as { error: string }).error).toMatch(/All seats/);
 
-    // A request for more seats than the largest pack is cut to eleven.
-    const wide = await post("/api/table/new", { game: "war-packs", name: "Wide", state: { seed: 2, log: [] }, seats: 99 });
-    expect(wide.status).toBe(200);
-    const wideMade = (await wide.json()) as Created;
-    const wideRoom = (await (await stateOf(wideMade.code, wideMade.token)).json()) as { seats: unknown[] };
-    expect(wideRoom.seats).toHaveLength(11);
+    expect((await post("/api/table/new", { game: "war-packs", name: "Alice", options: { packId: "nope" } })).status).toBe(400);
+    expect((await post("/api/table/new", { game: "war-packs", name: "Alice", state: { seed: 1, log: [] } })).status).toBe(400);
   });
 
-  it("seats two at any other game, whatever the request asks for", async () => {
-    const response = await post("/api/table/new", { game: "classic", name: "Alice", state: { seed: 1, log: [] }, seats: 11 });
+  it("seats two at any other game, and keeps none of a state the device sends", async () => {
+    const response = await post("/api/table/new", { game: "classic", name: "Alice", state: { seed: 1, log: ["forged"] }, seats: 11 });
     const made = (await response.json()) as Created;
-    const room = (await (await stateOf(made.code, made.token)).json()) as { seats: unknown[] };
+    const room = await read(made.code, made.token);
     expect(room.seats).toHaveLength(2);
+    expect(room.state.log).not.toContain("forged");
   });
 
-  it("writes only the seat names on a war pack, not the state the device sends", async () => {
-    const state = { packId: "ilclan", turn: 2, seed: 1, log: ["a move"], seats: ["Alice", ""] };
-    const response = await post("/api/table/new", { game: "war-packs", name: "Alice", state, seats: 2 });
-    const made = (await response.json()) as Created;
-    const second = await join(made.code);
-    const written = await post("/api/table/name", {
-      code: made.code,
-      token: second.token,
-      version: 1,
-      state: { packId: "ilclan", turn: 1, seed: 2, log: ["fresh"], seats: ["Mallory", "Mallory"] },
-    });
+  it("works out a move itself, so a state the device sends changes nothing", async () => {
+    const made = await create();
+    const written = await act(made.code, made.token, 1, 0, "endTurn", { state: { seed: 1, log: ["forged"], board: {} } });
     expect(written.status).toBe(200);
-    const room = (await (await stateOf(made.code, made.token)).json()) as { state: typeof state };
-    expect(room.state).toEqual({ ...state, seats: ["Alice", "Bob"] });
+    const room = await read(made.code, made.token);
+    expect(room.version).toBe(2);
+    expect(room.state.log).not.toContain("forged");
+    expect(room.state).not.toHaveProperty("board");
   });
 
-  it("refuses a war pack move that wipes or rewinds the game", async () => {
-    const state = { packId: "ilclan", turn: 2, seed: 1, log: ["a move", "the start"], seats: ["Alice", "Bob"] };
-    const response = await post("/api/table/new", { game: "war-packs", name: "Alice", state, seats: 2 });
+  it("refuses an action the game does not offer that seat, and keeps the table as it was", async () => {
+    const made = await create();
+    const refused = await act(made.code, made.token, 1, 0, "win");
+    expect(refused.status).toBe(403);
+    expect((await read(made.code, made.token)).version).toBe(1);
+  });
+
+  it("keeps the state the Classic map board sends, since its rules are in the page", async () => {
+    const response = await post("/api/table/new", { game: "classic", name: "Alice", state: { seed: 1, log: [], board: { map: "a" } } });
     const made = (await response.json()) as Created;
-    const second = await join(made.code);
-    const send = (next: object) =>
-      post("/api/table/action", {
-        code: made.code,
-        token: second.token,
-        version: 1,
-        action: { seat: 1, id: "end-turn" },
-        state: next,
-      });
-
-    for (const bad of [
-      { ...state, turn: 1, log: ["x", "a move", "the start"] },
-      { ...state, log: ["the start"] },
-      { ...state, packId: "serpent", log: ["x", "a move"] },
-      { ...state, seats: ["Bob", "Bob"], log: ["x", "a move"] },
-    ]) {
-      expect((await send(bad)).status).toBe(403);
-    }
-    expect((await send({ ...state, turn: 3, log: ["x", "a move", "the start"] })).status).toBe(200);
+    const written = await act(made.code, made.token, 1, 0, "move", { state: { seed: 1, log: [], board: { map: "b" } } });
+    expect(written.status).toBe(200);
+    const room = (await (await stateOf(made.code, made.token)).json()) as { state: { board: { map: string } } };
+    expect(room.state.board.map).toBe("b");
   });
 
-  it("accepts every move the war pack rules make, through to the end of each pack", async () => {
-    for (const pack of WAR_PACKS) {
-      const seats = warPackSeatCount(pack.id);
-      let table = createWarPackTable(pack.id, ["Alice"], 7);
-      const made = (await (
-        await post("/api/table/new", { game: "war-packs", name: "Alice", state: table, seats })
-      ).json()) as Created;
-      let version = 1;
-      for (let i = 0; i < pack.turns * seats && table.winner === null && table.trial === null; i += 1) {
-        const seat = warPackTableView(table, 0).activeSeat;
-        const next = warPackTableAction(table, seat, { type: "end-turn" }).state;
-        if (next === undefined) throw new Error(`${pack.id}: no move`);
-        table = next;
-        // Seat 0 sends every move here: the server checks the history, and whose turn it is stays with the rules.
-        const written = await post("/api/table/action", {
-          code: made.code,
-          token: made.token,
-          version,
-          action: { seat: 0, id: "end-turn" },
-          state: table,
-        });
-        expect(written.status, `${pack.id} move ${String(i + 1)}`).toBe(200);
-        version += 1;
-      }
-    }
-  });
-
-  it("holds an eleven-seat room and a full round of writes through every seat", async () => {
-    const response = await post("/api/table/new", {
-      game: "war-packs",
-      name: "Seat 1",
-      state: { seed: 1, log: [] },
-      seats: 11,
-    });
-    const made = (await response.json()) as Created;
-    const tokens = [made.token];
-    for (let seat = 1; seat < 11; seat += 1) {
-      tokens.push((await join(made.code)).token);
-    }
-
-    let version = 1;
-    let log: string[] = [];
+  it("plays a full round of a war pack through every seat", async () => {
+    const { code, tokens } = await warTable("shatteredfortress", 11);
     for (let seat = 0; seat < 11; seat += 1) {
-      const token = tokens[seat];
-      if (token === undefined) throw new Error(`no token for seat ${String(seat)}`);
-      const written = await post("/api/table/action", {
-        code: made.code,
-        token,
-        version,
-        action: { seat, id: "end-turn" },
-        state: { seed: 10 + seat, log: (log = [`seat ${String(seat + 1)} ended the turn`, ...log]) },
-      });
-      expect(written.status).toBe(200);
-      version += 1;
+      expect((await order(code, tokens[seat] ?? "", seat + 1, seat, "end-turn")).status).toBe(200);
     }
-
-    const lastToken = tokens[10];
-    if (lastToken === undefined) throw new Error("no token for the last seat");
-    const final = (await (await stateOf(made.code, lastToken)).json()) as {
-      version: number;
-      seat: number;
-      state: { log: string[] };
-    };
-    expect(final.version).toBe(12);
-    expect(final.seat).toBe(10);
-    expect(final.state.log[0]).toBe("seat 11 ended the turn");
+    const room = await read(code, tokens[10] ?? "");
+    expect(room.version).toBe(12);
+    expect(room.seat).toBe(10);
+    expect(room.state.turn).toBe(2);
   });
 
-  it("lets only the player who started a war pack reset it", async () => {
-    const response = await post("/api/table/new", { game: "war-packs", name: "Alice", state: { seed: 1, log: [] }, seats: 3 });
-    const made = (await response.json()) as Created;
-    const second = await join(made.code);
+  it("has the computer play the sides nobody has taken", async () => {
+    const { code, tokens } = await warTable("shatteredfortress", 1);
+    expect((await order(code, tokens[0] ?? "", 1, 0, "end-turn")).status).toBe(200);
+    const room = await read(code, tokens[0] ?? "");
+    // Ten computer turns have passed, and it is this player's turn again.
+    expect(room.state.turn).toBe(2);
+    expect((await order(code, tokens[0] ?? "", room.version, 0, "end-turn")).status).toBe(200);
+  });
 
-    const refused = await post("/api/table/reset", {
-      code: made.code,
-      token: second.token,
-      version: 1,
-      state: { seed: 2, log: [] },
-    });
+  it("lets only the player who started a war pack reset it, and starts it from the beginning", async () => {
+    const { code, tokens } = await warTable("serpent", 2);
+    expect((await order(code, tokens[0] ?? "", 1, 0, "end-turn")).status).toBe(200);
+
+    const refused = await post("/api/table/reset", { code, token: tokens[1], version: 2 });
     expect(refused.status).toBe(403);
     expect(((await refused.json()) as { error: string }).error).toMatch(/who started/);
 
-    const allowed = await post("/api/table/reset", {
-      code: made.code,
-      token: made.token,
-      version: 1,
-      state: { seed: 2, log: [] },
-    });
-    expect(allowed.status).toBe(200);
+    expect((await post("/api/table/reset", { code, token: tokens[0], version: 2 })).status).toBe(200);
+    const room = await read(code, tokens[0] ?? "");
+    expect(room.state.turn).toBe(1);
+    expect(room.state.seats).toEqual(["Seat 1", "Bob"]);
+    expect(room.state.log).toHaveLength(1);
   });
 
   it("refuses a write from a stale version with 409 and leaves the table alone", async () => {
     const made = await create();
     const joined = await join(made.code);
-    const first = await post("/api/table/action", {
-      code: made.code,
-      token: joined.token,
-      version: 1,
-      action: { seat: 1, id: "endTurn" },
-      state: { seed: 8, log: ["Bob ends the turn"] },
-    });
-    expect(first.status).toBe(200);
+    expect((await act(made.code, made.token, 1, 0, "endTurn")).status).toBe(200);
+    const before = await read(made.code, made.token);
 
-    const stale = await post("/api/table/action", {
-      code: made.code,
-      token: joined.token,
-      version: 1,
-      action: { seat: 1, id: "endTurn" },
-      state: { seed: 9, log: ["a second, stale move"] },
-    });
+    const stale = await act(made.code, joined.token, 1, 1, "endTurn");
     expect(stale.status).toBe(409);
     const room = (await stale.json()) as { room: { state: { log: string[] }; version: number } };
     expect(room.room.version).toBe(2);
-    expect(room.room.state.log).toEqual(["Bob ends the turn"]);
+    expect(room.room.state.log).toEqual(before.state.log);
   });
 
   it("refuses a write from another seat, and a token that belongs to no seat", async () => {
     const made = await create();
     const joined = await join(made.code);
 
-    const wrongSeat = await post("/api/table/action", {
-      code: made.code,
-      token: made.token,
-      version: 1,
-      action: { seat: 1, id: "endTurn" },
-      state: { seed: 8, log: [] },
-    });
-    expect(wrongSeat.status).toBe(403);
-
-    const wrongToken = await stateOf(made.code, "0".repeat(64));
-    expect(wrongToken.status).toBe(403);
-
-    const badWrite = await post("/api/table/action", {
-      code: made.code,
-      token: "0".repeat(64),
-      version: 1,
-      action: { seat: joined.seat, id: "endTurn" },
-      state: { seed: 8, log: [] },
-    });
-    expect(badWrite.status).toBe(403);
+    expect((await act(made.code, made.token, 1, 1, "endTurn")).status).toBe(403);
+    expect((await stateOf(made.code, "0".repeat(64))).status).toBe(403);
+    expect((await act(made.code, "0".repeat(64), 1, joined.seat, "endTurn")).status).toBe(403);
   });
 });
 
@@ -374,13 +283,13 @@ describe("the limits", () => {
   it("stops an address at ten new tables an hour, and does not stop another address", async () => {
     const from = address();
     for (let i = 0; i < 10; i += 1) {
-      expect((await post("/api/table/new", { game: "classic", name: "Alice", state: { seed: i, log: [] } }, from)).status).toBe(200);
+      expect((await post("/api/table/new", { game: "classic", name: "Alice" }, from)).status).toBe(200);
     }
-    const eleventh = await post("/api/table/new", { game: "classic", name: "Alice", state: { seed: 99, log: [] } }, from);
+    const eleventh = await post("/api/table/new", { game: "classic", name: "Alice" }, from);
     expect(eleventh.status).toBe(429);
     expect(((await eleventh.json()) as { error: string }).error).toMatch(/Too many new tables/);
 
-    expect((await post("/api/table/new", { game: "classic", name: "Cara", state: { seed: 1, log: [] } })).status).toBe(200);
+    expect((await post("/api/table/new", { game: "classic", name: "Cara" })).status).toBe(200);
   });
 
   it("stops an address at thirty join attempts, and a wrong code counts as one", async () => {
@@ -412,23 +321,11 @@ describe("the limits", () => {
   it("stops a room at 60 writes a minute", async () => {
     const made = await create();
     const joined = await join(made.code);
+    const tokens = [made.token, joined.token];
     for (let i = 0; i < 60; i += 1) {
-      const response = await post("/api/table/action", {
-        code: made.code,
-        token: joined.token,
-        version: i + 1,
-        action: { seat: 1, id: "endTurn" },
-        state: { seed: i, log: [`move ${String(i)}`] },
-      });
-      expect(response.status).toBe(200);
+      expect((await act(made.code, tokens[i % 2] ?? "", i + 1, i % 2, "endTurn")).status).toBe(200);
     }
-    const over = await post("/api/table/action", {
-      code: made.code,
-      token: joined.token,
-      version: 61,
-      action: { seat: 1, id: "endTurn" },
-      state: { seed: 99, log: [] },
-    });
+    const over = await act(made.code, made.token, 61, 0, "endTurn");
     expect(over.status).toBe(429);
     expect(((await over.json()) as { error: string }).error).toMatch(/moved too often/);
   });
@@ -465,22 +362,9 @@ describe("a seat is proved before a counter is spent", () => {
   it("does not spend a room's write counter on a token that holds no seat", async () => {
     const made = await create();
     for (let i = 0; i < 70; i += 1) {
-      const response = await post("/api/table/action", {
-        code: made.code,
-        token: "0".repeat(64),
-        version: 1,
-        action: { seat: 0, id: "endTurn" },
-        state: { seed: i, log: [] },
-      });
-      expect(response.status).toBe(403);
+      expect((await act(made.code, "0".repeat(64), 1, 0, "endTurn")).status).toBe(403);
     }
-    const real = await post("/api/table/action", {
-      code: made.code,
-      token: made.token,
-      version: 1,
-      action: { seat: 0, id: "endTurn" },
-      state: { seed: 1, log: ["a real move"] },
-    });
+    const real = await act(made.code, made.token, 1, 0, "endTurn");
     expect(real.status).toBe(200);
   });
 
@@ -523,7 +407,7 @@ describe("the life of a table", () => {
     db.exec("COMMIT");
     expect(rowsIn("tables")).toBe(5000);
 
-    const response = await post("/api/table/new", { game: "classic", name: "Late", state: { seed: 1, log: [] } });
+    const response = await post("/api/table/new", { game: "classic", name: "Late" });
     expect(response.status).toBe(503);
     expect(((await response.json()) as { error: string }).error).toMatch(/full/);
     // The table that was there was not swept away by the refusal.
@@ -554,7 +438,7 @@ describe("cross-origin headers", () => {
       new Request(`${BASE}/api/table/new`, {
         method: "POST",
         headers: { "content-type": "application/json", Origin: ALLOWED_ORIGIN, "CF-Connecting-IP": address() },
-        body: JSON.stringify({ game: "classic", name: "Alice", state: { seed: 1, log: [] } }),
+        body: JSON.stringify({ game: "classic", name: "Alice" }),
       }),
       env,
     );
@@ -567,7 +451,7 @@ describe("cross-origin headers", () => {
       new Request(`${BASE}/api/table/new`, {
         method: "POST",
         headers: { "content-type": "application/json", Origin: "https://evil.example", "CF-Connecting-IP": address() },
-        body: JSON.stringify({ game: "classic", name: "Eve", state: { seed: 1, log: [] } }),
+        body: JSON.stringify({ game: "classic", name: "Eve" }),
       }),
       env,
     );
@@ -597,28 +481,12 @@ describe("the other routes", () => {
     expect(await answer.json()).toEqual({ ok: false, tables: false });
   });
 
-  it("writes a seat's names when the version matches, and refuses a stale one", async () => {
+  it("names a joiner in the table itself, so no device writes names", async () => {
     const made = await create();
     const joined = await join(made.code);
-
-    const named = await post("/api/table/name", {
-      code: made.code,
-      token: joined.token,
-      version: 1,
-      state: { seed: 7, log: [], names: ["Alice", "Bob"] },
-    });
-    expect(named.status).toBe(200);
-    expect((await named.json()) as { version: number }).toEqual({ version: 2 });
-
-    const stale = await post("/api/table/name", {
-      code: made.code,
-      token: joined.token,
-      version: 1,
-      state: { seed: 7, log: [], names: ["someone", "else"] },
-    });
-    expect(stale.status).toBe(409);
-    const room = (await (await stateOf(made.code, made.token)).json()) as { state: { names: string[] } };
-    expect(room.state.names).toEqual(["Alice", "Bob"]);
+    const room = (await (await stateOf(made.code, made.token)).json()) as { state: { sides: { name: string }[] } };
+    expect(room.state.sides.map((side) => side.name)).toEqual(["Alice", "Bob"]);
+    expect((await post("/api/table/name", { code: made.code, token: joined.token, version: 1 })).status).toBe(404);
   });
 
   it("answers an unknown API path with JSON 404, and serves anything else from the app", async () => {

@@ -2,8 +2,10 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { SUCCESSION_WAR_PACK_COUNTERS } from "./SuccessionHomePage";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import WarPacksPage from "./WarPacksPage";
+import WarPackBoard from "./WarPackBoard";
+import { createWarPack } from "../../table/games/war-packs";
 
 afterEach(cleanup);
 
@@ -70,5 +72,29 @@ describe("the war packs page", () => {
     expect(screen.getByRole("button", { name: /Terra, Republic of the Sphere/ })).toBeTruthy();
     await user.click(screen.getByRole("button", { name: "Choose another pack" }));
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("BattleTech war packs");
+  });
+
+  it("offers to fight on or retreat while both sides still stand", async () => {
+    const user = userEvent.setup();
+    const onAction = vi.fn();
+    const state = {
+      ...createWarPack("serpent", 7),
+      battle: { from: "pool", to: "Huntress", attacker: "star-league", units: { mech: 2, conventional: 0, militia: 0 }, step: "attacker" as const, round: 1 },
+    };
+    render(<WarPackBoard state={state} canAct onAction={onAction} />);
+    expect(screen.getByRole("heading", { name: "The battle for Huntress" })).toBeTruthy();
+    expect((screen.getByRole("button", { name: "End turn" }) as HTMLButtonElement).disabled).toBe(true);
+    await user.click(screen.getByRole("button", { name: "Retreat" }));
+    expect(onAction).toHaveBeenCalledWith({ type: "retreat" });
+  });
+
+  it("lets one player face the computer, which plays every other side", async () => {
+    const user = userEvent.setup();
+    renderPage();
+    await user.click(screen.getByRole("checkbox", { name: "The computer plays the other sides" }));
+    await user.click(screen.getByRole("button", { name: "Start The Shattered Fortress" }));
+    await user.click(screen.getByRole("button", { name: "End turn" }));
+    // Ten computer turns have passed, and the orders are this player's again.
+    expect(screen.getByText(/turn 2 of 5 · Federated Suns to move/)).toBeTruthy();
   });
 });

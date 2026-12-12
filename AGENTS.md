@@ -99,8 +99,9 @@ Git and file edits need no lock.
 
 ## Shared tables (11 December 2026)
 
-- `packages/shared/src/table.ts` is the contract: two seats, a view, an action and a result; the state carries a seed
-  so both devices roll the same dice. `table-room.ts` holds the code, the seat and the version rules.
+- `packages/shared/src/table.ts` is the contract: seats, a view, an action and a result; the state carries a dice seed.
+  The server runs the rules (`table/server-rules.ts`, built into `deploy/sites/table-rules.js`): a device sends an
+  action, never a state. The Classic map board is the one exception until its rules leave the page.
 - Each game's rules are one module in `packages/family-battletech/src/table/games/` (`classic.ts`, `alpha-strike.ts`,
   `rpg.ts`, `succession.ts`), with tests beside them. `games/index.ts` gives the page one shape for all four.
 - The app is published on FreeBuff Sites and on GitHub Pages, and only the FreeBuff site keeps tables. A page tries

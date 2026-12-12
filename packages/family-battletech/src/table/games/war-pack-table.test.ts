@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { WAR_PACKS } from "./war-pack-data";
+import { WAR_PACKS, warPackById } from "./war-pack-data";
 import {
   createWarPackTable,
   warPackSeatCount,
@@ -79,5 +79,42 @@ describe("turns at a war pack table", () => {
   it("refuses a seat that the pack does not have", () => {
     const table = createWarPackTable("serpent", names(2), 9);
     expect(warPackTableAction(table, 2, { type: "end-turn" }).error).toMatch(/no such seat/);
+  });
+});
+
+describe("a battle at a shared table", () => {
+  const sides = warPackById("serpent").sides.filter((side) => side.player).map((side) => side.id);
+
+  /** Operation Serpent with a second world for the Jaguars, so they have somewhere to retreat to. */
+  function fought(names: string[]) {
+    const table = createWarPackTable("serpent", names, 7);
+    const borders = warPackById("serpent").regions.find((row) => row.id === "Huntress")?.borders ?? [];
+    const ready = {
+      ...table,
+      pools: { ...table.pools, "star-league": { mech: 0, conventional: 0, militia: 40, money: 0 } },
+      regions: table.regions.map((region) => {
+        if (region.id === "Huntress") return { ...region, mech: 0, conventional: 0, militia: 40 };
+        return region.id === borders[0] ? { ...region, owner: "smoke-jaguar" } : region;
+      }),
+    };
+    const result = warPackTableAction(ready, 0, { type: "attack", from: "pool", to: "Huntress" });
+    if (result.state?.battle === undefined || result.state.battle === null) throw new Error("no battle");
+    return result.state;
+  }
+
+  it("asks the defender's seat once the attacker stays", () => {
+    expect(sides).toEqual(["star-league", "smoke-jaguar"]);
+    const stayed = warPackTableAction(fought(["Alice", "Bob"]), 0, { type: "fight-on" }).state;
+    if (stayed === undefined) throw new Error("no state");
+    expect(warPackTableView(stayed, 1).canAct).toBe(true);
+    expect(warPackTableView(stayed, 0).canAct).toBe(false);
+    expect(warPackTableView(stayed, 0).note).toContain("Smoke Jaguar");
+    expect(warPackTableAction(stayed, 0, { type: "hold" }).error).toBeDefined();
+    expect(warPackTableAction(stayed, 1, { type: "hold" }).state).toBeDefined();
+  });
+
+  it("stands and fights for a defender whose seat nobody has taken", () => {
+    const stayed = warPackTableAction(fought(["Alice"]), 0, { type: "fight-on" }).state;
+    expect(stayed?.battle?.step).not.toBe("defender");
   });
 });

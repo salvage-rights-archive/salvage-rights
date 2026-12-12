@@ -1,0 +1,18 @@
+// Builds deploy/sites/table-rules.js, the game rules the table server imports, from the modules the pages use.
+import { fileURLToPath } from "node:url";
+import { build } from "rolldown";
+
+const at = (path) => fileURLToPath(new URL(path, import.meta.url));
+
+export const TABLE_RULES_ENTRY = at("../packages/family-battletech/src/table/server-rules.ts");
+
+export function buildTableRules(file = at("../deploy/sites/table-rules.js")) {
+  return build({
+    input: TABLE_RULES_ENTRY,
+    // Only the table helpers are wanted from the shared package; the rest of it is React pages.
+    resolve: { alias: { "@salvage-rights/shared": at("../packages/shared/src/table.ts") } },
+    output: { file, format: "esm" },
+  });
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) await buildTableRules();

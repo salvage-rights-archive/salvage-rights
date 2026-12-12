@@ -89,7 +89,8 @@ the five-character code to the other players. Each player joins with the code an
   the FedCom Civil War or the Jihad; 3 for the Wars of Reaving or the ilClan; 4 for the Fourth Succession War;
   5 for the Reunification War or the First, Second or Third Succession War; 7 for the Clan Invasion; and 11 for
   The Shattered Fortress.
-- The free seats can be taken at any time, in any order. A side plays only on its own turn.
+- The computer plays every side nobody has taken. A player who joins takes over the next one.
+- A side plays only on its own turn. A battle goes on until one side is gone or retreats.
 - Leave keeps that seat in the browser tab. Type the code again to return to it.
 - Only the player who started the table can reset it.
 - Nothing extra is needed to host a war pack table. The steps above are the whole setup.
