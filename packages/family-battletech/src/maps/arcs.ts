@@ -73,6 +73,19 @@ export function attackDirection(target: Pick<BoardUnit, "column" | "row" | "faci
   return "rear";
 }
 
+/**
+ * The side of a Combat Vehicle a shot strikes (the Vehicle Attack Direction diagram, p. 192): front through the front
+ * hexside only (30 degrees either side of its facing), rear through the rear hexside, a side through the four between.
+ * On a line, our reading as for a 'Mech: the front line goes to the front and the rear line to the side.
+ */
+export function vehicleAttackDirection(target: Pick<BoardUnit, "column" | "row" | "facing">, from: HexCoord): ShotArc {
+  const turn = turnFrom(bearingTo(target, from), target.facing);
+  const size = Math.abs(turn);
+  if (size <= 30 + EDGE) return "front";
+  if (size <= 150 + EDGE) return turn > 0 ? "right" : "left";
+  return "rear";
+}
+
 /** The column of the 'Mech Hit Location Table an arc reads: the front and the rear share one column (p. 119). */
 export const hitColumn = (arc: ShotArc): "front" | "left" | "right" => (arc === "rear" ? "front" : arc);
 
