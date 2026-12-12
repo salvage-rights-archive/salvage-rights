@@ -163,6 +163,8 @@ test("the feedback buttons, the Host your own table page and the table notice ar
       if (box) expect(box.height).toBeGreaterThanOrEqual(44);
     }
   }
+  // The notice is on the table page (not in Settings, the last page above).
+  await page.goto(`${DEV}${CLASSIC}/shared-table`);
   await expectPage(page.getByRole("note", { name: "About the free table server" })).toBeVisible();
 });
 
