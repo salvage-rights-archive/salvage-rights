@@ -4,11 +4,16 @@ import { RouterProvider, createMemoryRouter } from "react-router";
 import { IDBFactory } from "fake-indexeddb";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { COMMUNITY_LINKS, HOSTING_DOC_URL, communityLink } from "@salvage-rights/shared";
+import type { FamilyManifest } from "@salvage-rights/shared";
 import { App } from "../App";
-import { fixtureFamily } from "../test-fixtures";
+import { fixtureFamily, fixtureGame, fixtureRoute } from "../test-fixtures";
 
-function renderAt(path: string) {
-  const router = createMemoryRouter([{ path: "*", element: <App families={[fixtureFamily("alpha")]} editionId="testbed-edition" /> }], {
+/** A build with a game that has a shared table, and one whose games have none. The host finds out from the routes. */
+const withTables = fixtureFamily("tables", { games: [fixtureGame("main", "Main", { routes: [fixtureRoute, { ...fixtureRoute, path: "shared-table" }] })] });
+const withoutTables = fixtureFamily("plain");
+
+function renderAt(path: string, families: FamilyManifest[] = [withTables]) {
+  const router = createMemoryRouter([{ path: "*", element: <App families={families} editionId="testbed-edition" /> }], {
     initialEntries: [path],
   });
   return render(<RouterProvider router={router} />);
@@ -112,5 +117,53 @@ describe("the Host your own table page", () => {
     const main = screen.getByRole("main");
     expect(main.textContent).not.toMatch(/\S+@\S+\.\S+/);
     expect(main.querySelector('a[href^="mailto:"]')).toBeNull();
+  });
+});
+
+describe("a build with no shared table", () => {
+  const without = [withoutTables];
+
+  it("keeps the bug, enhancement and comment buttons on About, and leaves out the community server button and the hosting link", () => {
+    renderAt("/about", without);
+    const section = screen.getByRole("region", { name: "Feedback and community" });
+    for (const id of ["bug", "enhancement", "comment"] as const) {
+      const link = communityLink(id);
+      expect(within(section).getByRole("link", { name: `${link.label} (opens in a new tab)` }).getAttribute("href")).toBe(link.href);
+    }
+    expect(within(section).queryByRole("link", { name: /Host a community server/ })).toBeNull();
+    expect(within(section).queryByRole("link", { name: "host your own table" })).toBeNull();
+    expect(section.textContent).not.toContain("table");
+  });
+
+  it("keeps the three links in the footer and leaves out the community server link", () => {
+    renderAt("/", without);
+    const list = within(screen.getByRole("contentinfo")).getByRole("list", { name: "Feedback and community" });
+    expect(within(list).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual(
+      ["bug", "enhancement", "comment"].map((id) => communityLink(id as "bug").href),
+    );
+  });
+
+  it("has no Host your own table page: the address is the not-found page", () => {
+    renderAt("/about/host-a-table", without);
+    expect(screen.getByRole("heading", { level: 1, name: "Nothing here" })).toBeTruthy();
+    expect(screen.queryByRole("heading", { name: "Host your own table" })).toBeNull();
+  });
+});
+
+describe("a build with a shared table", () => {
+  it("offers the community server button and the hosting link everywhere", () => {
+    renderAt("/about");
+    const section = screen.getByRole("region", { name: "Feedback and community" });
+    expect(within(section).getByRole("link", { name: /Host a community server/ })).toBeTruthy();
+    cleanup();
+    renderAt("/", [withTables]);
+    const list = within(screen.getByRole("contentinfo")).getByRole("list", { name: "Feedback and community" });
+    expect(within(list).getAllByRole("link")).toHaveLength(4);
+  });
+
+  it("does not count a game that is not ready, because its table page is not served", () => {
+    const waiting = fixtureFamily("waiting", { games: [fixtureGame("main", "Main", { ready: false, routes: [{ ...fixtureRoute, path: "shared-table" }] })] });
+    renderAt("/about", [waiting]);
+    expect(screen.queryByRole("link", { name: /Host a community server/ })).toBeNull();
   });
 });
