@@ -134,16 +134,21 @@ const manifest: FamilyManifest = {
   credits: {
     owner:
       // The code's copyright, then the owners of the game's intellectual property. The trademark lines follow the notice
-      // MegaMek carries (its LICENSE, "Intellectual Property Notices", and its README, "BattleTech IP Notice"); the same
-      // text is in ../NOTICE and ../README.md.
+      // MegaMek carries (its source headers, its LICENSE, "Intellectual Property Notices", and its README, "BattleTech IP
+      // Notice"); the same text is in ../NOTICE and ../README.md. The Microsoft sentence is the one Microsoft's Game
+      // Content Usage Rules ask for, with the link to the Rules beside it.
       "Code © 2026 Salvage Rights Archive Team. " +
+      "NOTICE: The Salvage Rights Archive Team is a non-profit group of volunteers creating free software for the BattleTech community. " +
       "All BattleTech intellectual property, including its trademarks, names, logos, rules and setting, belongs to its owners: " +
       "The Topps Company, Inc., InMediaRes Productions, LLC, Catalyst Game Labs, Microsoft Corporation, Harebrained Schemes and Piranha Games. " +
       "MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All Rights Reserved. " +
       "Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. " +
       "The BattleTech name for electronic games is a trademark of Microsoft Corporation. " +
+      "MechWarrior © Microsoft Corporation. The BattleTech family of Salvage Rights was created under Microsoft's \"Game Content Usage Rules\" " +
+      "using assets from MechWarrior, and it is not endorsed by or affiliated with Microsoft. " +
+      "The Rules are at https://www.xbox.com/en-US/developers/rules. " +
       "This is an unofficial, non-commercial fan project and is not affiliated with, endorsed by, or licensed by " +
-      "Microsoft Corporation, The Topps Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.",
+      "The Topps Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.",
     license: "GPL-3.0-or-later",
     notes: [
       "The import from mordel.net uses the API built by MordelBlacknight.",
