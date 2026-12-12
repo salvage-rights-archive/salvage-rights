@@ -1,9 +1,14 @@
 /**
  * The arcs a shot can strike, read from the 'Mech Attack Direction Diagram (Total Warfare p. 119).
  *
- * A 'Mech faces one hexside, so the two hexes that share that side are in front of it, the two that share the side
- * behind it are behind it, and the hex to each hand is that side. The diagram's white hexes are the ones the target
- * chooses between, and the board gives them to the side they lean to.
+ * A 'Mech faces one hexside. A hex has six neighbours, and the board names every one of them:
+ * - the hex the feet face, and the two hexes beside it in the same arc, are the front (three hexes);
+ * - the hex directly behind the feet is the rear (one hex);
+ * - the two hexes left over, at the rear corners, are the left and the right side (one hex each).
+ *
+ * The diagram draws its front band and its rear band and marks the boundary hexes "target's choice", so a table that
+ * prefers it may call a rear-corner hex front or rear; the board gives each of the two to the side it lies on, so no
+ * hex is left unnamed.
  *
  * The 'Mech Hit Location Table prints one column for the front and the rear together, so a rear shot reads the front
  * column. That means the arc changes the places a shot strikes only when it comes from a side.

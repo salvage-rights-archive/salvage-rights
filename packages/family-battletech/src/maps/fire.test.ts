@@ -98,6 +98,33 @@ describe("whether a shot may be taken", () => {
     expect(shotProblem(map, [unit({ armsFlipped: true }), far], unit({ armsFlipped: true }), far)).toBeNull();
   });
 
+  it("fires from the flank into that side's column of the hit location table", () => {
+    // The target faces north on 5,5, so the hex on 6,6 is its right side.
+    const target = scout({ column: 5, row: 5, facing: 0 });
+    const shooter = unit({ column: 6, row: 6 });
+    expect(shotProblem(map, [shooter, target], shooter, target)).toBeNull();
+    expect(shoot([shooter, target], shooter, target, 5, map).line).toMatch(/right arc/);
+  });
+
+  it("fires from behind only with flipped arms", () => {
+    // The shooter on 5,5 faces north, so the enemy on 5,6 stands behind it.
+    const target = scout({ column: 5, row: 6, facing: 0 });
+    const shooter = unit({ column: 5, row: 5 });
+    expect(shotProblem(map, [shooter, target], shooter, target)).toBe(
+      "Stinger STG-3R is behind Marauder MAD-3R. A 'Mech fires into its rear arc only with flipped arms.",
+    );
+    const flipped = unit({ column: 5, row: 5, armsFlipped: true, weapons: [small] });
+    expect(shotProblem(map, [flipped, target], flipped, target)).toBeNull();
+  });
+
+  it("names the arc on a miss as well as on a hit, so the table reads the same sentence either way", () => {
+    const target = scout({ column: 5, row: 5, facing: 0 });
+    const shooter = unit({ column: 6, row: 6 });
+    for (const seed of [1, 5, 9, 13]) {
+      expect(shoot([shooter, target], shooter, target, seed, map).line).toMatch(/right arc/);
+    }
+  });
+
   it("refuses a shot into the rear arc unless the 'Mech has flipped its arms (p. 98)", () => {
     const behind = scout({ column: 1, row: 8 });
     expect(shotProblem(map, [unit(), behind], unit(), behind)).toBe(
@@ -135,7 +162,7 @@ describe("a shot that rolls the attack", () => {
     const miss = all.find((one) => one.line.includes("a miss"));
     expect(hit?.line).toContain("Gunnery 4 + short range 0 (p. 118) + movement 0 (p. 117) = 4; rolled");
     expect(hit?.line).toContain("5 points in groups of five: ");
-    expect(miss?.line).toMatch(/rolled \d+, a miss\.$/);
+    expect(miss?.line).toMatch(/rolled \d+, a miss\./);
     expect(hit?.units[0]).toMatchObject({ fired: true });
   });
 
