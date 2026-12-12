@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
+import { TableServerNotice } from "@salvage-rights/shared";
 import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
@@ -1121,6 +1122,7 @@ export default function MapBoardPage() {
         </p>
         {room === null ? (
           <>
+            <TableServerNotice />
             <p>
               <label htmlFor="room-name">Your name</label>{" "}
               <input
