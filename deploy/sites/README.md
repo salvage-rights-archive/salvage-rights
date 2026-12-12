@@ -52,8 +52,11 @@ that answers for an hour, and prints the host it is using.
 Two lists must agree when a server is added:
 
 - the page: `TABLE_SERVERS` in `packages/family-battletech/src/table/servers.ts`;
-- the browser policy: `TABLE_SERVER` in `packages/host/vite/csp-plugin.ts` (`connect-src`);
 - the server: `OTHER_APP_ORIGINS` in `deploy/sites/worker.js` (which site may call it).
+
+The browser policy needs no entry: a build with a shared table lets the page reach any https address, so a player can
+name a server of their own in the Table server box (`packages/host/vite/csp-plugin.ts`, `connect-src`). A player who
+names one uses that server and no other.
 
 A server without the `DB` binding answers 503 on `/api/table/health`, so pages skip it and use the next one.
 
