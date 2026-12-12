@@ -4,7 +4,8 @@
 //                                                 smoke test (the map is E2E_MAP in scripts/lib/change-rules.mjs)
 //   node scripts/e2e-run.mjs --app free           every spec of the BattleTech app (all but ten-thousand-fleets)
 //   node scripts/e2e-run.mjs --app ten-thousand-fleets
-// Options: --list (print the specs, run nothing), --no-build, --project chromium (default), --workers N, --retries N.
+// Options: --list (print the specs, run nothing), --no-build, --project chromium (default), --workers N (default 4
+// outside CI), --retries N.
 // It builds the dev and free editions first, as `npm run test:e2e` does, because the config serves both.
 // The browser run is not part of the per-change check; use it for a major change (scripts/major-change.mjs), and let
 // .github/workflows/nightly.yml run `--app` once a day.
@@ -49,7 +50,9 @@ if (!args.includes("--no-build")) {
 }
 if (ok) {
   const playwright = ["node_modules/@playwright/test/cli.js", "test", "-c", "packages/host/playwright.config.ts", `--project=${option("--project", "chromium")}`];
-  if (option("--workers")) playwright.push(`--workers=${option("--workers")}`);
+  // Four browsers at a time on a developer machine (Playwright's own default is half the cores); CI keeps its default.
+  const workers = option("--workers", process.env.CI ? undefined : "4");
+  if (workers) playwright.push(`--workers=${workers}`);
   if (option("--retries")) playwright.push(`--retries=${option("--retries")}`);
   // A filter is a regular expression on the path; the slash before the name works with both kinds of path separator.
   ok = step("playwright", node(...playwright, ...chosen.map((name) => `e2e[\\\\/]${name.replaceAll(".", "\\.")}\\.spec\\.ts$`)));
