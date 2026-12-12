@@ -53,10 +53,17 @@ editor and in saved files, to the mordel.net member who made it.
 `npm run check` runs the type check, lint, the unit tests and the edition checks, and builds both shipped editions
 (`free` and `ten-thousand-fleets`). It does not run the browser tests.
 
+`npm run check:quick` is the check for a single change: the type check, lint on the changed files, the unit tests that
+import a changed file, the edition checks and both builds. A push to `main` runs it (`.github/workflows/pages.yml`)
+against the commit `main` was at before the push. The whole unit suite and the browser tests run once a day in
+`.github/workflows/nightly.yml`, and by hand when a change is major (`npm run major-change` says so; `npm run
+check:ship` picks the right check). See `AGENTS.md`, "Tests".
+
 - `npm run test:e2e` builds the `dev` and `free` editions, serves each the way GitHub Pages does and runs the
   Playwright specs in `packages/host/e2e/` in Chromium (the shell, every game's flows, and axe scans in both
   themes). The first time, run `npx playwright install chromium`.
 - `npm run test:e2e:all` also runs Firefox and WebKit. It needs `npx playwright install` first.
+- `npm run e2e:changed` runs only the specs mapped to the files you changed (plus the shell smoke test).
 
 On Windows, `npm test` works from any path. Calling `npx vitest` directly, or an editor's Vitest extension, can still
 fail with "failed to find the current suite" when the folder was opened with a lowercase drive letter (`c:\...`). The
