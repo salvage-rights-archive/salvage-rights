@@ -107,8 +107,8 @@ These tools are built with AI assistance.
 
 ## Artwork
 
-Some pictures in the app were generated with an AI image tool, and each one is labelled where it is shown. We would
-rather show work made by a person. If you are an artist, or hold the rights to a piece, and can let us use it
-legally, we will gladly replace any AI-generated art and credit you. To offer a piece, start a thread in
+Some pictures in the app were generated with AI image tools. The Images page (About, then Images) lists each one, where
+it appears, the tool it was made with and its prompt. If you are an artist, or hold the rights to a piece, and can let us
+use it legally, we would be glad to show it and credit you. To offer a piece, start a thread in
 [Discussions](https://github.com/salvage-rights-archive/salvage-rights/discussions) or open an
 [issue](https://github.com/salvage-rights-archive/salvage-rights/issues).

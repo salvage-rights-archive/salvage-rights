@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router";
 import type { FamilyManifest } from "@salvage-rights/shared";
 import { resetAppCache, workerVersion } from "../pwa";
 
@@ -89,6 +90,14 @@ export function About({ families, editionId }: { families: FamilyManifest[]; edi
             )}
           </section>
         ))}
+      </section>
+
+      <section aria-labelledby="images-heading">
+        <h2 id="images-heading">Images</h2>
+        <p>
+          Some of the pictures in this app were generated with image tools.{" "}
+          <Link to="/about/images">See each image, the tool it was made with and its prompt</Link>.
+        </p>
       </section>
 
       <h2>Fonts</h2>

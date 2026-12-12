@@ -162,6 +162,74 @@ h1:focus {
   overflow-wrap: anywhere;
 }
 
+// The Images page: one card for each picture, its thumbnail beside a list of where it appears, what made it and its prompt.
+.sr-images {
+  display: grid;
+  gap: var(--sr-space-3);
+  margin: 0 0 var(--sr-space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.sr-image {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sr-space-3);
+  padding: var(--sr-space-2) var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line);
+  border-radius: var(--sr-radius);
+  // Prompts are long and some words in them are not.
+  overflow-wrap: anywhere;
+
+  &__thumb {
+    flex: none;
+    width: 8rem;
+    height: 6rem;
+    object-fit: contain;
+    background: var(--sr-surface-sunk);
+    border: var(--sr-border) solid var(--sr-line);
+    border-radius: var(--sr-radius);
+  }
+
+  &__text {
+    flex: 1 1 auto;
+    min-width: 0;
+
+    h3 {
+      margin: 0 0 var(--sr-space-1);
+    }
+
+    dl {
+      display: grid;
+      grid-template-columns: max-content minmax(0, 1fr);
+      gap: var(--sr-space-1) var(--sr-space-3);
+      margin: 0;
+    }
+
+    dt {
+      font-weight: bold;
+    }
+
+    dd {
+      margin: 0;
+    }
+  }
+
+  @media (max-width: 40rem) {
+    flex-direction: column;
+
+    &__text dl {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+    }
+
+    &__text dd {
+      margin-bottom: var(--sr-space-1);
+    }
+  }
+}
+
 .sr-footer {
   padding: var(--sr-space-3);
   background: var(--sr-surface-sunk);

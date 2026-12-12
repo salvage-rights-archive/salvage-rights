@@ -39,14 +39,14 @@ describe("landing page", () => {
     expect(screen.queryAllByTestId("family-tile")).toHaveLength(0);
   });
 
-  it("marks a family with no ready game coming soon under the tiles, with its picture and credit, and not as a link", async () => {
+  it("marks a family with no ready game coming soon under the tiles, with its picture and no label, and not as a link", async () => {
     const waiting = fixtureFamily("waiting", { games: [fixtureGame("main", "Main", { ready: false })], artwork: FIXTURE_ARTWORK });
     await renderLanding([fixtureFamily("alpha"), waiting]);
     const coming = await screen.findByTestId("family-coming");
     expect(within(coming).getByRole("heading", { name: "Family waiting" })).toBeTruthy();
     expect(within(coming).getByText("Coming soon")).toBeTruthy();
     expect(within(coming).getByRole("img", { name: "A fixture picture" })).toBeTruthy();
-    expect(within(coming).getByText(/Fixture Artist/)).toBeTruthy();
+    expect(within(coming).queryByText(/Fixture Artist|Artwork:/)).toBeNull();
     expect(within(coming).queryByRole("link")).toBeNull();
     // The family that can be opened keeps the large layout: a coming-soon family is not one of the tiles.
     expect(screen.getByTestId("family-tile").getAttribute("data-size")).toBe("single");
@@ -83,12 +83,12 @@ describe("landing page", () => {
     expect(screen.getByRole("link", { name: /^Family alpha Blurb of alpha\./ })).toBe(tile);
   });
 
-  it("shows a single tile large, with its artwork and credit", async () => {
+  it("shows a single tile large, with its artwork and no label on it", async () => {
     await renderLanding([fixtureFamily("alpha", { artwork: FIXTURE_ARTWORK })]);
     const tile = await screen.findByTestId("family-tile");
     expect(tile.getAttribute("data-size")).toBe("single");
     expect(within(tile).getByRole("img", { name: "A fixture picture" })).toBeTruthy();
-    expect(within(tile).getByText(/Fixture Artist/)).toBeTruthy();
+    expect(within(tile).queryByText(/Fixture Artist|Artwork:/)).toBeNull();
     expect(screen.getByRole("heading", { name: "Your game" })).toBeTruthy();
     // The name starts with the family name, not the picture's text.
     expect(screen.getByRole("link", { name: /^Family alpha / })).toBe(tile);
@@ -127,17 +127,16 @@ describe("landing page", () => {
       expect(tile.getAttribute("data-size")).toBe("grid");
       const withinTile = within(tile as HTMLElement);
       expect(withinTile.getByRole("img", { name: "A fixture picture" })).toBeTruthy();
-      expect(withinTile.getByText(/Fixture Artist/)).toBeTruthy();
+      expect(withinTile.queryByText(/Fixture Artist|Artwork:/)).toBeNull();
       expect(withinTile.getByRole("heading", { name: /^Family / })).toBeTruthy();
     }
   });
 
-  it("drops the artwork and its credit when the picture fails to load", async () => {
+  it("drops the artwork when the picture fails to load", async () => {
     await renderLanding([fixtureFamily("alpha", { artwork: FIXTURE_ARTWORK })]);
     const tile = await screen.findByTestId("family-tile");
     fireEvent.error(within(tile).getByRole("img"));
     expect(within(tile).queryByRole("img")).toBeNull();
-    expect(within(tile).queryByText(/Fixture Artist/)).toBeNull();
     expect(within(tile).getByRole("heading", { name: "Family alpha" })).toBeTruthy();
     expect(within(tile).getByText("Blurb of alpha.")).toBeTruthy();
     expect(tile.getAttribute("href")).toBe("/alpha/main/play");

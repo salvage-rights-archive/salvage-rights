@@ -95,6 +95,22 @@ describe("host frame", () => {
     );
   });
 
+  it("links to the Images page from the About page, and the page opens with its own title and a way back", async () => {
+    renderAt("/about");
+    const section = screen.getByRole("region", { name: "Images" });
+    const link = within(section).getByRole("link", { name: /each image, the tool it was made with and its prompt/ });
+    expect(link.getAttribute("href")).toBe("/about/images");
+    await userEvent.click(link);
+    const heading = await screen.findByRole("heading", { level: 1, name: "Images" });
+    await waitFor(() => {
+      expect(document.title).toBe("Images · Salvage Rights");
+    });
+    expect(heading).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Back to About" }).getAttribute("href")).toBe("/about");
+    // About stays marked in the site navigation, being the page this one belongs to.
+    expect(within(screen.getByRole("navigation", { name: "Site" })).getByRole("link", { name: "About" }).getAttribute("aria-current")).toBe("page");
+  });
+
   it("shows the not-found page with a link to the landing page for an unknown path", () => {
     renderAt("/no/such/page");
     expect(screen.getByRole("heading", { name: "Nothing here" })).toBeTruthy();
