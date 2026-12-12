@@ -36,6 +36,10 @@ The server makes its own `tables` table on first use. The routes are:
 | `POST /api/table/name` | `{code, token, version, state}`: the two seats' names, written like a move |
 | `GET /api/table/health` | `{ok, tables}`; 503 when the database is missing |
 
+Stale rate counters are swept whenever any counter opens a fresh window (at most 50 a time, by an index on the window's
+end), and stale tables whenever a table is made. A Cron Trigger (`"triggers": { "crons": ["0 * * * *"] }` in the
+Wrangler config) would also run the Worker's `scheduled` sweep; none is set up here.
+
 The limits, the 14-day expiry and the cross-origin headers are pinned by `tests/table-server.test.ts`, which runs the
 real Worker against an in-memory SQLite database. A player who wants a server of their own follows
 `docs/host-your-own-table.md`.
