@@ -74,6 +74,8 @@ export interface ClassicBoard {
   turn?: BoardTurn;
   /** The edition the board plays under (data/editions.ts): both seats follow its play rules. */
   edition?: string;
+  /** The id of the scenario (scenarios/library) the board was set up from, so the other seat can show its card and rebuild its map. */
+  scenario?: string;
 }
 
 interface Blueprint {
