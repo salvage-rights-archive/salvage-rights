@@ -363,6 +363,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
     slips: [
       "The model prints four ways: TI-1A in the heading, TIT-1A over the stat block, TIA-1B in the text and TIA-Titan on the sheets. The heading's is taken.",
+      "BattleTechnology issue 17 (p. 48) reprints this design's record sheet, headed TIA-Titan: 100 tons, 3/5/0, two PPCs, six medium lasers, four SRM 4 and an SRM 6, 22 heat sinks and the same critical table. It agrees with this record in every figure, so no second record is made.",
       corrected("the stat block's last ammunition row reads SRM-4s, 15 rounds, in the left torso; fifteen rounds a ton is the SRM 6's count, and the record sheet of the same issue names it SRM 6 ammunition, which the record carries"),
     ],
   },

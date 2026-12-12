@@ -195,6 +195,11 @@ export interface Specialization extends Cited {
   prohibited?: string;
   /** The year the specialty appears (p. 225: PS is 1950, ES 2200); absent where the book prints no date (mechanized SCUBA). */
   year?: number;
+  /** The rules level the specialty needs where it is not the Advanced rules of its book (a magazine's troops are Licensed non-canon in the current books). Absent: Advanced. */
+  level?: RulesLevel;
+  /** Where the book prints no platoon figures and the row takes another row's: its id. The figures that are the other row's are marked in `note`. */
+  figuresOf?: string;
+  note?: string;
 }
 const S = { book: TO, page: 153 };
 /** Specialized Infantry Types Table (TO:AUE p. 153) with the cost factors of the Conventional Infantry Construction Data table (p. 225). Advanced; Veteran or better. */
@@ -209,6 +214,28 @@ export const SPECIALIZATIONS: Specialization[] = [
   // and the p. 153 table prints no date, so it is priced at the base (factor 1) and has no year; the Unit Type Modifiers Table's one SCUBA row (+0.1) is applied. The book says only that it follows the submarine vehicle rules.
   { id: "scuba-mechanized", name: "SCUBA (mechanized)", maxSquad: 5, maxPlatoon: [20, 4], maxSecondary: 2, mp: 3, mpType: "Sub", addedTons: 0.9, costFactor: 1, motives: ["hover", "tracked", "wheeled"], prohibited: "Depth 0 / non-water", bvModifier: 0.1, cite: S, checked: "page" },
 ];
+/** Underwater troops of BattleTechnology issue 12 (pp. 44-45, 1990): BattleTroops with SCUBA gear and a wet suit, an optional modified jump pack, in the water. The article prints one weight, the
+ * SCUBA apparatus (8 kg, four hours of air), and prints no squad size, platoon size, weapon allowance, movement points, price factor or Battle Value for troops. Those figures are the standard SCUBA
+ * row's of TO:AUE p. 153 (`figuresOf`), the one printed row of troops who work in the water, and are our inference, not the issue's. Licensed non-canon in the current books; it needs foot infantry. */
+SPECIALIZATIONS.push({
+  id: "underwater-bt12",
+  name: "Underwater troops (BattleTechnology 12)",
+  maxSquad: 10,
+  maxPlatoon: [30, 4],
+  maxSecondary: 0,
+  mp: 1,
+  mpType: "Sub",
+  addedTons: 0.008,
+  costFactor: 2,
+  motives: ["foot"],
+  prohibited: "Water (depth 3+)",
+  bvModifier: 0.1,
+  level: "licensed-noncanon",
+  figuresOf: "scuba-standard",
+  note: "The issue prints the 8 kg of the SCUBA apparatus and nothing else for troops; squad and platoon size, weapons, movement, cost and Battle Value are the standard SCUBA row's (TO:AUE p. 153).",
+  cite: { book: "BattleTechnology Issue 12", page: 45 },
+  checked: "page",
+});
 export const specializationOf = (id: string): Specialization | undefined => SPECIALIZATIONS.find((s) => s.id === id);
 /** Weight of a specialized trooper before the added tons: Combat engineers and Marines use the motive's own figure (with the anti-'Mech kit included), the others 0.1 (TO:AUE p. 152). */
 export const SPECIALIST_BASE_TONS: Record<MotiveId, number> = { foot: 0.1, motorized: 0.21, jump: 0.18, hover: 1, tracked: 1, wheeled: 1, microlite: 1.5, microcopter: 2, beast: 0.2 };
