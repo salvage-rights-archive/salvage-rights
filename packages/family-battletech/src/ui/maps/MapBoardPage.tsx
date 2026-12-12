@@ -559,7 +559,7 @@ export default function MapBoardPage() {
           setFireNote(`It is ${sideName(turnState.active)}'s turn.`);
           return;
         }
-        const shot = shoot(units, gunner, held, turnRef.current.seed);
+        const shot = shoot(units, gunner, held, turnRef.current.seed, mapRef.current);
         const shotTurn: BoardTurn = { ...turnRef.current, seed: shot.seed };
         setTurnState(shotTurn);
         turnRef.current = shotTurn;

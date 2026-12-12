@@ -12,7 +12,9 @@
 import { centreOf, terrainAt, type HexCoord, type MapFile } from "./format";
 import { armourFor, damageOf, type BoardUnit } from "./units";
 import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
-import { movementFor } from "./classic-play";
+import { rollDice } from "@salvage-rights/shared";
+import { clusterHits, hitLocation } from "../data/tw-tables";
+import { TW_RANGE_MODIFIER, TW_TERRAIN_MODIFIER, targetMovementModifier } from "../data/tw-attack-modifiers";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -125,20 +127,60 @@ export interface Shot {
  * Fires the shooter's best weapon at the target. A launcher's missiles are rolled for, and their damage arrives in
  * clusters of five, each on a place of its own. The caller checks `shotProblem` first, so the shot always lands.
  */
-export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number): Shot {
+export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: BoardUnit, seed: number, map?: MapFile): Shot {
   const range = hexDistance(shooter, target);
   const weapon = weaponAt(shooter, range);
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name}.` };
   const band = rangeBand(weapon, range) ?? "long";
   const where = `${band} range, ${String(range)} hexes`;
-  // The one recorded Classic term: the target movement modifier (p. 33). No attack table is entered, so no roll stands
-  // in for the printed attack, and no cluster or hit location table is used.
-  const moved = target.spent;
-  const points = weapon.missiles === undefined ? weapon.damage : weapon.missiles * weapon.damage;
+  // A rack whose column is not entered stops the shot with a sentence, rather than a guess at the missiles that land.
+  if (weapon.missiles !== undefined && clusterHits(7, weapon.missiles) === null) {
+    return {
+      units: [...units],
+      seed,
+      line: `${weapon.name} carries ${String(weapon.missiles)} tubes, and the board has no column for that rack on the Cluster Hits Table (p. 113). Entered racks: 2, 4, 5, 6, 8, 10, 15, 20, 30 and 40.`,
+    };
+  }
+
+  // The attack, from the Total Warfare tables: Gunnery 4, the range row (p. 118), the target's movement (p. 117) and the
+  // woods of the target's hex (p. 117). Heat and the pilot's own Gunnery are not tracked, so both are fixed.
+  const gunnery = 4;
+  const ground = map === undefined ? null : terrainAt(map, target.column, target.row);
+  const woods =
+    ground === null
+      ? 0
+      : /heavy woods/i.test(ground.label)
+        ? TW_TERRAIN_MODIFIER.heavyWoods
+        : /woods/i.test(ground.label)
+          ? TW_TERRAIN_MODIFIER.lightWoods
+          : 0;
+  const movement = targetMovementModifier(target.spent);
+  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods;
+  const roll = rollDice(seed);
+  const landed = roll.total === 12 || (roll.total !== 2 && roll.total >= number);
+  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`} = ${String(number)}; rolled ${String(roll.total)}`;
+  if (!landed) {
+    return { units: spentShot(units, shooter), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss.` };
+  }
+
+  // The damage in groups of no more than five points, each group on a place of its own from the 'Mech Hit Location Table
+  // (p. 119), rolling the front arc as the board has no arc yet.
+  const salvo = weapon.missiles === undefined ? weapon.damage : (clusterHits(roll.total, weapon.missiles) ?? 0) * weapon.damage;
+  const groups: number[] = [];
+  for (let left = salvo; left > 0; left -= 5) groups.push(Math.min(5, left));
+  const places: string[] = [];
+  let nextSeed = roll.seed;
+  for (const group of groups) {
+    const pick = rollDice(nextSeed);
+    nextSeed = pick.seed;
+    places.push(`${hitLocation(pick.total, "front") ?? "Center Torso"} ${String(group)}`);
+  }
+  const points = groups.reduce((sum, group) => sum + group, 0);
   const result = hurt(units, target, points);
+  const notes = weapon.missiles === undefined ? "" : ` ${String(clusterHits(roll.total, weapon.missiles) ?? 0)} of ${String(weapon.missiles)} tubes hit (p. 113).`;
   return {
     units: spentShot(result.units, shooter),
-    seed,
-    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${String(points)} points on the target. It moved ${String(moved)} hex${moved === 1 ? "" : "es"}, so its movement modifier is ${String(movementFor(moved))} (p. 33). The attack tables are not entered, so this shot takes no attack roll, cluster table or hit location. ${endLine(target, result.after)}`,
+    seed: nextSeed,
+    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a hit.${notes} ${String(points)} points in groups of five: ${places.join(", ")}. ${endLine(target, result.after)}`,
   };
 }
