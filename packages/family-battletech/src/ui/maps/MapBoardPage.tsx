@@ -5,7 +5,7 @@ import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, terrainAt, validateMap, type HexCoord, type MapFile } from "../../maps/format";
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
-import { jumpProblem, jumpingMP, legalSteps, moveMode, moveUnit, payTurn, remaining, runningMP, stepCost, stuckProblem, turnProblem, walkingMP } from "../../maps/move";
+import { jumpAllowance, jumpProblem, legalSteps, moveMode, moveUnit, payTurn, remaining, runningMP, stepCost, stuckProblem, turnProblem, walkingMP } from "../../maps/move";
 import { fall, groundEvent, movePending, pilotingRoll } from "../../maps/pilot";
 import { locationLine, locationsFrom } from "../../maps/damage";
 import { engineHits, gyroState, hitsOn, legState, legsOf, binDamage, slotsFrom } from "../../maps/critical";
@@ -14,6 +14,9 @@ import { vehicleLocations } from "../../maps/vehicles";
 import { platoonOf } from "../../rules/infantry/platoon";
 import { armorLocations, isFusion, structurePoints as vehicleStructure, type VehicleRecord } from "../../rules/vehicle/vehicle";
 import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
+import { NO_RULES, NO_SELECTION, allowanceWith, readSelection, sameSelection, type PlayOptionSelection, type PlayRules } from "../../maps/play-options";
+import { rulesFor } from "../../maps/play-options-registry";
+import PlayOptionsPanel from "./PlayOptionsPanel";
 import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
 import { loadCatalog, type Catalog } from "../../rules/catalog";
 import { arcLocation, splitOf, structurePoints, type MechRecord } from "../../rules/mech";
@@ -22,7 +25,7 @@ import { equipmentItems, heatSinkCapacity, jumpMP } from "../../rules/walk";
 
 /** What a shot rolls, and the Total Warfare pages it reads. */
 const PLAY_LINE =
-  "A shot rolls 2D6 against Gunnery + the range (p. 118) + the attacker's and the target's movement (p. 117) + woods, cover and a prone or immobile target (pp. 117-118) + heat (p. 118) + the shooter's damage (pp. 127-128, 195); more than 12 cannot hit (p. 106). A launcher rolls its own Cluster Hits Table roll (p. 116), and its damage goes on in groupings of 5 (or 2 for an SRM, p. 120), each on its own roll of the 'Mech Hit Location Table (p. 119) in the column of the attack direction (p. 119). A 'Mech takes damage on armor, then structure, location by location (pp. 121-123), with a critical hit roll for structure struck (p. 124); a vehicle reads its own tables (pp. 192-198), a platoon loses troopers (pp. 215-217). Entering water or rubble, standing up, 20 points in a phase and leg or gyro damage need a piloting skill roll (p. 60). Ending a turn makes the waiting rolls, then heat: shutdown and ammunition explosion rolls (pp. 159-160).";
+  "A shot rolls 2D6 against Gunnery + the range (p. 118) + the attacker's and the target's movement (p. 117) + woods, cover and a prone or immobile target (pp. 117-118) + heat (p. 118) + the shooter's damage (pp. 127-128, 195); more than 12 cannot hit (p. 106). An optional rule switched on below adds its own parts to the number, the reach, the movement and the heat, and the line of each shot names them. A launcher rolls its own Cluster Hits Table roll (p. 116), and its damage goes on in groupings of 5 (or 2 for an SRM, p. 120), each on its own roll of the 'Mech Hit Location Table (p. 119) in the column of the attack direction (p. 119). A 'Mech takes damage on armor, then structure, location by location (pp. 121-123), with a critical hit roll for structure struck (p. 124); a vehicle reads its own tables (pp. 192-198), a platoon loses troopers (pp. 215-217). Entering water or rubble, standing up, 20 points in a phase and leg or gyro damage need a piloting skill roll (p. 60). Ending a turn makes the waiting rolls, then heat: shutdown and ammunition explosion rolls (pp. 159-160).";
 import { editionName, playCites } from "../../data/editions";
 import {
   FACINGS,
@@ -93,9 +96,10 @@ const weaponsLine = (unit: BoardUnit): string =>
         .map((weapon) => `${weapon.name} (${String(weapon.short)}/${String(weapon.medium)}/${String(weapon.long)})`)
         .join(", ")}.`;
 
-/** A unit's movement in words: "walk 4, run 6, jump 4; walked 3 this turn". */
-function movementWords(unit: BoardUnit): string {
-  const allowances = [`walk ${String(walkingMP(unit))}`, ...(unit.role === "infantry" ? [] : [`run ${String(runningMP(unit))}`]), ...((unit.jump ?? 0) > 0 ? [`jump ${String(jumpingMP(unit))}`] : [])];
+/** A unit's movement in words: "walk 4, run 6, jump 4; walked 3 this turn". The rules in force may add to a run or a jump. */
+function movementWords(unit: BoardUnit, rules: PlayRules = NO_RULES): string {
+  const run = allowanceWith(unit, "run", runningMP(unit), rules);
+  const allowances = [`walk ${String(walkingMP(unit))}`, ...(unit.role === "infantry" ? [] : [`run ${String(run)}`]), ...((unit.jump ?? 0) > 0 ? [`jump ${String(jumpAllowance(unit, rules))}`] : [])];
   const mode = moveMode(unit);
   const done = mode === "stationary" ? "has not moved this turn" : `${mode} ${String(unit.spent)} MP this turn`;
   return `${allowances.join(", ")}; ${done}`;
@@ -346,8 +350,8 @@ function infantryChoices(entries: readonly InfantryEntry[], catalog: Catalog | n
 }
 
 /** The board a shared table holds, as one string: two boards are the same board when their strings are equal. */
-const boardKey = (board: { map: string; units: readonly BoardUnit[]; turn?: unknown } | undefined): string | null =>
-  board === undefined ? null : JSON.stringify({ map: board.map, units: board.units, turn: board.turn ?? null });
+const boardKey = (board: { map: string; units: readonly BoardUnit[]; turn?: unknown; options?: unknown } | undefined): string | null =>
+  board === undefined ? null : JSON.stringify({ map: board.map, units: board.units, turn: board.turn ?? null, options: readSelection(board.options) });
 
 /** A shared table this page is at. */
 interface Room {
@@ -397,6 +401,11 @@ export default function MapBoardPage() {
   /** The edition this device plays under (data/editions.ts): the board follows its play rules. */
   const [edition, setEdition] = useState<string | null>(null);
   const editionRef = useRef<string | null>(null);
+  /** The optional rules switched on for this table (maps/play-options.ts): kept with the board, on the device and on the shared table. */
+  const [options, setOptions] = useState<PlayOptionSelection>(NO_SELECTION);
+  const optionsRef = useRef<PlayOptionSelection>(NO_SELECTION);
+  /** The rules in force: the options the edition offers that the table switched on. */
+  const rules = useMemo(() => rulesFor(options, edition ?? undefined), [options, edition]);
 
   const [room, setRoom] = useState<Room | null>(null);
   const [roomName, setRoomName] = useState("");
@@ -409,7 +418,7 @@ export default function MapBoardPage() {
   const unit = library.find((choice) => choice.key === chosen);
   const mover = moving === null ? undefined : unitAt(units, moving.column, moving.row);
   const shooter = firing === null ? undefined : unitAt(units, firing.column, firing.row);
-  const targets = shooter === undefined ? [] : shotsOpen(map, units, shooter);
+  const targets = shooter === undefined ? [] : shotsOpen(map, units, shooter, rules);
   const sideName = (which: number): string => map.deploy[which]?.name ?? `Side ${String(which + 1)}`;
   /** The side this seat moves, on a shared table. Null when the board is only on this device. */
   const ownSide: 0 | 1 | null = room === null ? null : room.seat === 1 ? 1 : 0;
@@ -520,6 +529,9 @@ export default function MapBoardPage() {
         if (!live) return;
         setUnits(read.units);
         setTurnState(read.turn);
+        const kept = readSelection(read.options);
+        setOptions(kept);
+        optionsRef.current = kept;
         setBoardNotice(read.problem ?? null);
       } catch {
         if (live) setBoardNotice("We could not read the units saved on this device.");
@@ -534,7 +546,7 @@ export default function MapBoardPage() {
   const keep = (next: BoardUnit[], action: { id: string; target?: string; value?: number }, turn: BoardTurn = turnRef.current): void => {
     setUnits(next);
     void openBoardStorage()
-      .then((storage) => storage.save(mapRef.current, { units: next, turn }))
+      .then((storage) => storage.save(mapRef.current, { units: next, turn, options: optionsRef.current }))
       .catch(() => {
         setBoardNotice("We could not save the units on this device.");
       });
@@ -563,7 +575,7 @@ export default function MapBoardPage() {
     lastAction.current = action;
     const state: ClassicState = {
       ...(roomState.current ?? classicTable.create(["Player 1", "Player 2"])),
-      board: { map: mapRef.current.name, units: next, turn, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
+      board: { map: mapRef.current.name, units: next, turn, options: optionsRef.current, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
     };
     void sendAction(now.code, now.token, Math.max(now.version, versionRef.current), { seat: now.seat, ...action }, state)
       .then((result) => {
@@ -622,7 +634,7 @@ export default function MapBoardPage() {
     const name = roomName.trim() === "" ? "Player 1" : roomName.trim();
     const state: ClassicState = {
       ...classicTable.create([name, "Player 2"]),
-      board: { map: map.name, units, turn: turnRef.current, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
+      board: { map: map.name, units, turn: turnRef.current, options, ...(editionRef.current === null ? {} : { edition: editionRef.current }) },
     };
     const result = await createRoom("classic", name, state);
     if (!result.ok) {
@@ -716,6 +728,7 @@ export default function MapBoardPage() {
               map: mapRef.current.name,
               units: unitsRef.current,
               turn: turnRef.current,
+              options: optionsRef.current,
               ...(editionRef.current === null ? {} : { edition: editionRef.current }),
             },
           };
@@ -744,13 +757,16 @@ export default function MapBoardPage() {
       agreedBoard.current = boardKey(board);
       // A board kept before the table carried a turn keeps this device's turn.
       const turn = board.turn === undefined ? turnRef.current : readTurn(board.turn);
+      const sentOptions = readSelection(board.options);
       const sameBoard = board.map === mapRef.current.name && JSON.stringify(board.units) === JSON.stringify(unitsRef.current);
       const sameTurn = JSON.stringify(turn) === JSON.stringify(turnRef.current);
-      if (sameBoard && sameTurn) return;
+      if (sameBoard && sameTurn && sameSelection(sentOptions, optionsRef.current)) return;
       const known = mapsRef.current.find((sample) => sample.name === board.map);
       if (known !== undefined) setMapName(known.name);
       setUnits(board.units);
       unitsRef.current = board.units;
+      setOptions(sentOptions);
+      optionsRef.current = sentOptions;
       setTurnState(turn);
       turnRef.current = turn;
       if (typeof board.edition === "string" && board.edition !== editionRef.current) {
@@ -758,7 +774,7 @@ export default function MapBoardPage() {
         editionRef.current = board.edition;
       }
       void openBoardStorage()
-        .then((storage) => storage.save(known ?? mapRef.current, { units: board.units, turn }))
+        .then((storage) => storage.save(known ?? mapRef.current, { units: board.units, turn, options: sentOptions }))
         .catch(() => undefined);
     };
     void tick();
@@ -794,7 +810,7 @@ export default function MapBoardPage() {
           setFireNote(null);
           return;
         }
-        const problem = shotProblem(map, units, gunner, held);
+        const problem = shotProblem(map, units, gunner, held, rules);
         if (problem !== null) {
           setFireNote(problem);
           return;
@@ -803,7 +819,7 @@ export default function MapBoardPage() {
           setFireNote(`It is ${sideName(turnState.active)}'s turn.`);
           return;
         }
-        const shot = shoot(units, gunner, held, turnRef.current.seed, mapRef.current);
+        const shot = shoot(units, gunner, held, turnRef.current.seed, mapRef.current, rules);
         const shotTurn: BoardTurn = { ...turnRef.current, seed: shot.seed };
         setTurnState(shotTurn);
         turnRef.current = shotTurn;
@@ -855,7 +871,7 @@ export default function MapBoardPage() {
         }
         // A jump costs 1 MP a hex whatever the ground, and a unit may not mix it with a walk or a run (p. 53).
         const jumpNow = (jumping || walker.jumped === true) && walker.role === "mech";
-        const step = stepCost(map, units, walker, place, jumpNow);
+        const step = stepCost(map, units, walker, place, jumpNow, rules);
         if (!step.ok) {
           setMoveProblem(step.problem);
           return;
@@ -955,7 +971,7 @@ export default function MapBoardPage() {
 
   /** Turns a unit in its hex one hexside: 1 MP (p. 50), or free once it has jumped (p. 53). */
   const turnInPlace = (held: BoardUnit, sides: -1 | 1): void => {
-    const problem = notItsTurn(held) ?? turnProblem(held);
+    const problem = notItsTurn(held) ?? turnProblem(held, rules);
     if (problem !== null) {
       setMoveProblem(problem);
       return;
@@ -981,7 +997,7 @@ export default function MapBoardPage() {
    * A four-legged 'Mech stands without the roll. A failed roll is a fall in its own hex (p. 68).
    */
   const standInPlace = (held: BoardUnit): void => {
-    const left = remaining(held);
+    const left = remaining(held, rules);
     const problem =
       notItsTurn(held) ??
       stuckProblem(held) ??
@@ -1026,9 +1042,16 @@ export default function MapBoardPage() {
   const outline: HexCoord[] = [
     ...(picked === null ? [] : [picked]),
     ...(unit === undefined ? [] : (map.deploy[side]?.hexes ?? [])),
-    ...(mover === undefined ? [] : legalSteps(map, units, mover, (jumping || mover.jumped === true) && mover.role === "mech").map((step) => step.place)),
+    ...(mover === undefined ? [] : legalSteps(map, units, mover, (jumping || mover.jumped === true) && mover.role === "mech", rules).map((step) => step.place)),
     ...targets.map((target) => ({ column: target.column, row: target.row })),
   ];
+
+  /** Switches an optional rule on or off, or sets its figure: the board keeps it, and the shared table carries it to the other device. */
+  const changeOptions = (next: PlayOptionSelection): void => {
+    setOptions(next);
+    optionsRef.current = next;
+    keep(unitsRef.current, { id: "options" });
+  };
 
   const message =
     fireNote ??
@@ -1038,7 +1061,7 @@ export default function MapBoardPage() {
     (shooter !== undefined
       ? `${shooter.name} fires. Pick an outlined enemy unit, or the unit's own hex to hold fire.`
       : mover !== undefined
-        ? `${mover.name} has ${String(remaining(mover))} movement points left (${movementWords(mover)}). Pick an outlined hex to ${jumping || mover.jumped === true ? "jump" : "move"} there, or the unit's own hex to let it go.`
+        ? `${mover.name} has ${String(remaining(mover, rules))} movement points left (${movementWords(mover, rules)}). Pick an outlined hex to ${jumping || mover.jumped === true ? "jump" : "move"} there, or the unit's own hex to let it go.`
         : unit === undefined
           ? "Choose a unit to place, or pick a unit on the board to move or fire it. A picked hex alone tells you its ground."
           : `Pick a ${sideName(side)} starting hex. They are outlined on the board.`);
@@ -1131,6 +1154,8 @@ export default function MapBoardPage() {
           Walking MP, runs up to its Running MP, or jumps up to its Jumping MP, never two of them in one turn (p. 53).
         </p>
       </section>
+
+      <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} units={units} sideNames={[sideName(0), sideName(1)]} />
 
       <section className="bt-section" aria-labelledby="map-hex">
         <h2 id="map-hex">The hex you picked</h2>
@@ -1231,7 +1256,7 @@ export default function MapBoardPage() {
               const mine = ownSide === null || held.side === ownSide;
               return (
                 <li key={`${String(held.column)},${String(held.row)}`}>
-                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}${held.twist === undefined || held.twist === 0 ? "" : `, torso twisted ${held.twist === 1 ? "right" : "left"}`}${held.prone === true ? ", prone" : ""}, movement ${String(remaining(held))} left (${movementWords(held)})${held.role === "mech" ? `, heat ${String(held.heat ?? 0)}` : ""}.`}</span>{" "}
+                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}${held.twist === undefined || held.twist === 0 ? "" : `, torso twisted ${held.twist === 1 ? "right" : "left"}`}${held.prone === true ? ", prone" : ""}, movement ${String(remaining(held, rules))} left (${movementWords(held, rules)})${held.role === "mech" ? `, heat ${String(held.heat ?? 0)}` : ""}.`}</span>{" "}
                   <span className="bt-hint">{`${armourWords(held)}${damageWords(held)}${isOut(held) ? " Out of the fight." : ""}`}</span>{" "}
                   <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
@@ -1404,9 +1429,9 @@ export default function MapBoardPage() {
               disabled={!mayAct}
               onClick={() => {
                 if (!mayAct) return;
-                // The waiting piloting skill rolls, the ending side's heat and the End Phase (maps/endphase.ts), on the turn's seed;
-                // then the starting side moves and fires afresh.
-                const ended = endPhase(units, turnState.active, turnRef.current.seed, mapRef.current);
+                // The waiting piloting skill rolls, the ending side's heat (with what a rule in force adds) and the End Phase
+                // (maps/endphase.ts), on the turn's seed; then the starting side moves and fires afresh.
+                const ended = endPhase(units, turnState.active, turnRef.current.seed, mapRef.current, rules);
                 const next = { ...endTurn(turnRef.current), seed: ended.seed };
                 setJumping(false);
                 setTurnState(next);

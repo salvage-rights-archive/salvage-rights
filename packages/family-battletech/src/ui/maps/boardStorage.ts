@@ -3,6 +3,7 @@
 // never thrown, and a unit that no longer fits its map is dropped and counted.
 import { openStore } from "@salvage-rights/shared";
 import { parseMapFile, type MapFile } from "../../maps/format";
+import { readSelection, type PlayOptionSelection } from "../../maps/play-options";
 import { readTurn, startTurn, type BoardTurn } from "../../maps/turn";
 import { readBoard, type BoardUnit } from "../../maps/units";
 
@@ -14,6 +15,8 @@ const MAP_PREFIX = "map:";
 export interface BoardRead {
   units: BoardUnit[];
   turn: BoardTurn;
+  /** The optional rules switched on for this board (maps/play-options.ts). A board saved before they existed has none. */
+  options: PlayOptionSelection;
   problem?: string;
 }
 
@@ -21,6 +24,7 @@ export interface BoardRead {
 export interface SavedBoard {
   units: readonly BoardUnit[];
   turn: BoardTurn;
+  options?: PlayOptionSelection;
 }
 
 export interface BoardStorage {
@@ -40,18 +44,20 @@ export async function openBoardStorage(): Promise<BoardStorage> {
     persistent: store.persistent,
     load: async (map) => {
       const stored = await store.get<unknown>(keyOf(map));
-      if (stored === undefined) return { units: [], turn: startTurn() };
+      if (stored === undefined) return { units: [], turn: startTurn(), options: readSelection(undefined) };
       const read = readBoard(map, stored);
       const turn = readTurn((stored as { turn?: unknown }).turn);
-      if (read.dropped === 0) return { units: read.units, turn };
+      const options = readSelection((stored as { options?: unknown }).options);
+      if (read.dropped === 0) return { units: read.units, turn, options };
       return {
         units: read.units,
         turn,
+        options,
         problem: `This board lost ${String(read.dropped)} unit${read.dropped === 1 ? "" : "s"}: it no longer fits the map.`,
       };
     },
     save: (map, board) =>
-      store.set(keyOf(map), { units: board.units.map((unit) => ({ ...unit })), turn: board.turn, savedAt: new Date().toISOString() }),
+      store.set(keyOf(map), { units: board.units.map((unit) => ({ ...unit })), turn: board.turn, options: board.options ?? readSelection(undefined), savedAt: new Date().toISOString() }),
     clear: (map) => store.delete(keyOf(map)),
   };
 }

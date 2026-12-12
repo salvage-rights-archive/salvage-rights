@@ -3,6 +3,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { beforeEach, describe, expect, it } from "vitest";
 import { openStore } from "@salvage-rights/shared";
 import { haldenCrossing, ridgeLine } from "../../maps/sample-maps";
+import { NO_SELECTION, withOption, withSetting } from "../../maps/play-options";
 import { startTurn } from "../../maps/turn";
 import type { BoardUnit } from "../../maps/units";
 import { openBoardStorage, openMapStorage } from "./boardStorage";
@@ -25,6 +26,18 @@ describe("the board store", () => {
     const read = await reopened.load(map);
     expect(read.units).toEqual([marauder]);
     expect(read.turn).toEqual(startTurn(7));
+  });
+
+  it("keeps the optional rules switched on with the board, and reads an older board as having none", async () => {
+    const storage = await openBoardStorage();
+    const options = withSetting(withOption(NO_SELECTION, "low-gravity-0103-b", true), "low-gravity-0103-b", "gravity", 0.12);
+    await storage.save(map, { units: [marauder], turn: startTurn(7), options });
+    expect((await (await openBoardStorage()).load(map)).options).toEqual(options);
+    await storage.save(other, { units: [marauder], turn: startTurn(7) });
+    expect((await storage.load(other)).options).toEqual(NO_SELECTION);
+    const store = await openStore("battletech");
+    await store.set(`board:${map.name}`, { units: [marauder], options: { enabled: ["extended-range-0103-a", 5], settings: "junk" } });
+    expect((await storage.load(map)).options).toEqual({ enabled: ["extended-range-0103-a"], settings: {} });
   });
 
   it("keeps each map's board apart", async () => {
