@@ -38,11 +38,17 @@ describe("the shelf", () => {
     await user.type(await screen.findByLabelText("Older building name"), "Gate Tower");
     await user.clear(screen.getByLabelText("Older building CF"));
     await user.type(screen.getByLabelText("Older building CF"), "60");
-    await user.click(screen.getByRole("button", { name: "Create older building" }));
-    await waitFor(async () => {
-      const list = await (await openBuildingStorage()).list();
-      expect(list.map((e) => [e.record?.editionId, e.record?.structure?.cf, e.record?.structure?.type])).toEqual([["manual-1987", 60, "heavy"]]);
-    });
+    // The button stays disabled until the page's storage has opened; with instant typing the click can come first.
+    const create = screen.getByRole("button", { name: "Create older building" });
+    await waitFor(() => expect((create as HTMLButtonElement).disabled).toBe(false), { timeout: 15000 });
+    await user.click(create);
+    await waitFor(
+      async () => {
+        const list = await (await openBuildingStorage()).list();
+        expect(list.map((e) => [e.record?.editionId, e.record?.structure?.cf, e.record?.structure?.type])).toEqual([["manual-1987", 60, "heavy"]]);
+      },
+      { timeout: 15000 },
+    );
   });
 
   it("describes a saved older building and offers its sheet, never a MegaMek file", async () => {
