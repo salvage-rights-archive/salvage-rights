@@ -22,8 +22,8 @@ export const TW_CLUSTER_SIZES = [2, 4, 5, 6, 8, 10, 15, 20, 30, 40] as const;
 export const TW_CLUSTER_HITS: readonly { roll: number; hits: readonly number[] }[] = [
   { roll: 2, hits: [1, 1, 1, 2, 3, 3, 5, 6, 10, 12] },
   { roll: 3, hits: [1, 2, 2, 2, 3, 3, 5, 6, 10, 12] },
-  { roll: 4, hits: [1, 2, 2, 3, 4, 4, 6, 9, 12, 18] },
-  { roll: 5, hits: [1, 2, 3, 3, 4, 6, 9, 11, 18, 24] },
+  { roll: 4, hits: [1, 2, 3, 3, 4, 4, 6, 8, 12, 18] },
+  { roll: 5, hits: [1, 2, 3, 4, 5, 7, 9, 12, 18, 24] },
   { roll: 6, hits: [1, 2, 3, 4, 5, 7, 9, 12, 18, 24] },
   { roll: 7, hits: [1, 3, 3, 4, 5, 7, 9, 12, 18, 24] },
   { roll: 8, hits: [2, 3, 3, 4, 5, 7, 9, 12, 18, 24] },

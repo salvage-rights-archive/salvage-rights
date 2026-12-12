@@ -14,6 +14,14 @@ describe("the Cluster Hits Table (p. 113)", () => {
     // A roll of 7 for the same racks, and the largest racks on a roll of 11.
     expect([2, 4, 6, 10, 20].map((rack) => clusterHits(7, rack))).toEqual([1, 3, 4, 7, 12]);
     expect([20, 30, 40].map((rack) => clusterHits(11, rack))).toEqual([20, 30, 40]);
+    // Rows 2 to 6, read again on the page, for the ten entered rack sizes.
+    expect([2, 3, 4, 5, 6].map((roll) => [2, 4, 5, 6, 8, 10, 15, 20, 30, 40].map((rack) => clusterHits(roll, rack)))).toEqual([
+      [1, 1, 1, 2, 3, 3, 5, 6, 10, 12],
+      [1, 2, 2, 2, 3, 3, 5, 6, 10, 12],
+      [1, 2, 3, 3, 4, 4, 6, 8, 12, 18],
+      [1, 2, 3, 4, 5, 7, 9, 12, 18, 24],
+      [1, 2, 3, 4, 5, 7, 9, 12, 18, 24],
+    ]);
     // Rows 9 and 10, read again on the page: 20 tubes on a roll of 10 hit 16, not 17.
     expect([2, 4, 5, 6, 8, 10, 15, 20, 30, 40].map((rack) => clusterHits(9, rack))).toEqual([2, 3, 4, 5, 6, 8, 12, 16, 24, 32]);
     expect([2, 4, 5, 6, 8, 10, 15, 20, 30, 40].map((rack) => clusterHits(10, rack))).toEqual([2, 3, 4, 5, 6, 8, 12, 16, 24, 32]);
