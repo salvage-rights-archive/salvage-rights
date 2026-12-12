@@ -21,7 +21,11 @@
     "test:watch": "bash scripts/test-lock.sh node scripts/vitest.mjs",
     "mordel:smoke": "bash scripts/test-lock.sh node scripts/vitest.mjs run --config vitest.live.config.mts",
     "check:editions": "node scripts/check-edition.mjs free && node scripts/check-edition.mjs ten-thousand-fleets && node scripts/check-edition.mjs dev",
-    "check": "bash scripts/test-lock.sh npm run typecheck && npm run lint && npm test && npm run check:editions && npm run build:free && npm run build:tkf"
+    "check": "bash scripts/test-lock.sh npm run typecheck && npm run lint && npm test && npm run check:editions && npm run build:free && npm run build:tkf",
+    "check:quick": "bash scripts/test-lock.sh node scripts/check-quick.mjs",
+    "check:ship": "bash scripts/test-lock.sh node scripts/check-ship.mjs",
+    "major-change": "node scripts/major-change.mjs",
+    "e2e:changed": "bash scripts/test-lock.sh node scripts/e2e-run.mjs --changed"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
