@@ -53,10 +53,17 @@ editor and in saved files, to the mordel.net member who made it.
 `npm run check` runs the type check, lint, the unit tests and the edition checks, and builds both shipped editions
 (`free` and `ten-thousand-fleets`). It does not run the browser tests.
 
+`npm run check:quick` is the check for a single change: the type check, lint on the changed files, the unit tests that
+import a changed file, the edition checks and both builds. A push to `main` runs it (`.github/workflows/pages.yml`)
+against the commit `main` was at before the push. The whole unit suite and the browser tests run once a day in
+`.github/workflows/nightly.yml`, and by hand when a change is major (`npm run major-change` says so; `npm run
+check:ship` picks the right check). See `AGENTS.md`, "Tests".
+
 - `npm run test:e2e` builds the `dev` and `free` editions, serves each the way GitHub Pages does and runs the
   Playwright specs in `packages/host/e2e/` in Chromium (the shell, every game's flows, and axe scans in both
   themes). The first time, run `npx playwright install chromium`.
 - `npm run test:e2e:all` also runs Firefox and WebKit. It needs `npx playwright install` first.
+- `npm run e2e:changed` runs only the specs mapped to the files you changed (plus the shell smoke test).
 
 On Windows, `npm test` works from any path. Calling `npx vitest` directly, or an editor's Vitest extension, can still
 fail with "failed to find the current suite" when the folder was opened with a lowercase drive letter (`c:\...`). The
@@ -86,7 +93,7 @@ will arrange a private way to send them.
 
 ## Packages and licenses
 
-The repository wrapper is Apache-2.0, copyright © 2026 **Chris Fells** and the **Salvage Rights Archive Team**. Each package keeps its own license; the wrapper does not relicense any component. See [`LICENSING.md`](LICENSING.md) for the component map and the third-party rules.
+The repository wrapper is Apache-2.0, copyright © 2026 **Salvage Rights Archive Team**. Each package keeps its own license; the wrapper does not relicense any component. See [`LICENSING.md`](LICENSING.md) for the component map and the third-party rules.
 
 | Package | License |
 | --- | --- |
@@ -101,14 +108,14 @@ A build that includes `packages/family-battletech` carries the GNU General Publi
 
 ## Credits
 
-The repository wrapper is © 2026 **Chris Fells** and the **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**, led by **Chris Fells**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
+The repository wrapper is © 2026 **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
 
 These tools are built with AI assistance.
 
 ## Artwork
 
-Some pictures in the app were generated with an AI image tool, and each one is labelled where it is shown. We would
-rather show work made by a person. If you are an artist, or hold the rights to a piece, and can let us use it
-legally, we will gladly replace any AI-generated art and credit you. To offer a piece, start a thread in
+Some pictures in the app were generated with AI image tools. The Images page (About, then Images) lists each one, where
+it appears, the tool it was made with and its prompt. If you are an artist, or hold the rights to a piece, and can let us
+use it legally, we would be glad to show it and credit you. To offer a piece, start a thread in
 [Discussions](https://github.com/salvage-rights-archive/salvage-rights/discussions) or open an
 [issue](https://github.com/salvage-rights-archive/salvage-rights/issues).

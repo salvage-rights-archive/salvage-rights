@@ -1,0 +1,131 @@
+name: Nightly checks
+
+# The slow checks, once a day instead of on every push: the full unit suite and the Playwright browser specs (Chromium)
+# for each app. A push to main runs only the quick check (pages.yml). The run is skipped when main has no commit in the
+# last 24 hours, unless started by hand with "force". A failure opens, or adds a comment to, one issue labelled bug.
+# See AGENTS.md, "Tests".
+on:
+  schedule:
+    # 04:23 UTC every day (an odd minute, since GitHub delays runs queued on the hour).
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Run even when main has no commits in the last 24 hours
+        type: boolean
+        default: false
+
+# Each job asks only for what it needs. Actions are pinned to a commit (the tag is in the comment), so a moved tag
+# cannot change what runs here.
+permissions:
+  contents: read
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    name: Has main moved?
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      run: ${{ steps.decide.outputs.run }}
+    steps:
+      - id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          since=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          recent=$(gh api "repos/$REPO/commits?sha=main&since=$since&per_page=1" --jq 'length')
+          if [ "$FORCE" = "true" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Forced: running although main had $recent commit(s) since $since." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$recent" -gt 0 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Main has commits since $since: running." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Main has no commits since $since: skipped. Start the workflow by hand with force to run anyway." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  unit:
+    name: Unit tests (whole suite)
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+  e2e:
+    name: Browser specs (${{ matrix.app }}, chromium)
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        # `free` is the BattleTech app; the ten-thousand-fleets edition has no spec of its own, so its family's spec runs on
+        # the dev build, which includes it. scripts/e2e-run.mjs knows which specs belong to which app.
+        app: [free, ten-thousand-fleets]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      # One retry: a spec that fails twice is a real failure; one that passes the second time is reported as flaky, not red.
+      - run: node scripts/e2e-run.mjs --app "$APP" --project chromium --retries 1
+        env:
+          APP: ${{ matrix.app }}
+      - if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: e2e-${{ matrix.app }}-results
+          path: test-results
+          retention-days: 7
+          if-no-files-found: ignore
+
+  report:
+    name: Report a failure
+    needs: [gate, unit, e2e]
+    if: always() && contains(needs.*.result, 'failure')
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write # open the issue or comment on it
+      actions: read # name the failed jobs
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SHA: ${{ github.sha }}
+        run: |
+          title="Nightly checks failed"
+          failed=$(gh run view "$RUN_ID" --json jobs --jq '.jobs[] | select(.conclusion == "failure") | "- " + .name')
+          printf 'The nightly checks failed on `%s`.\n\n%s\n\nRun: %s\n\nThe browser specs leave their traces in the run (artifact `e2e-<app>-results`, kept 7 days). This issue stays open and gets a comment for each failing night; close it once main is green.\n' "$SHA" "$failed" "$RUN_URL" > body.md
+          gh label create bug --color d73a4a --description "Something isn't working" 2> /dev/null || true
+          number=$(gh issue list --label bug --state open --limit 200 --json number,title --jq "map(select(.title == \"$title\")) | .[0].number // empty")
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file body.md
+          else
+            gh issue create --title "$title" --label bug --body-file body.md
+          fi

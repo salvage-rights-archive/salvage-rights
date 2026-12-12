@@ -1,0 +1,9 @@
+# Bugs and enhancements use the forms next to this file, so every report has what we need. Everything else goes to Discussions.
+blank_issues_enabled: false
+contact_links:
+  - name: Comments and questions
+    url: https://github.com/salvage-rights-archive/salvage-rights/discussions/new?category=general
+    about: Ask how something works, say hello, or tell us what you think. A question can go in the Q&A category.
+  - name: Host a community server
+    url: https://github.com/salvage-rights-archive/salvage-rights/discussions/new?category=general
+    about: Offer a table server that other players can use, or ask how to run your own.

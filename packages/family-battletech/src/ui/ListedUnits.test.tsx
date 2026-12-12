@@ -61,8 +61,8 @@ const byId = async (id: string) =>
 const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
 const figures = (heading: string) => [...(screen.getByRole("heading", { name: heading }).closest("section")?.querySelectorAll("li") ?? [])].map((li) => li.textContent);
 
-async function pickEdition(user: ReturnType<typeof userEvent.setup>, id = MR) {
-  render(<MemoryRouter><HomePage /></MemoryRouter>);
+async function pickEdition(user: ReturnType<typeof userEvent.setup>, id = MR, type = "") {
+  render(<MemoryRouter initialEntries={[`/${type === "" ? "" : `?type=${type}`}`]}><HomePage /></MemoryRouter>);
   await user.selectOptions(await screen.findByLabelText("Edition"), id);
   return screen.findByRole("form", { name: "Build a new one" });
 }
@@ -70,8 +70,7 @@ async function pickEdition(user: ReturnType<typeof userEvent.setup>, id = MR) {
 describe("the new-unit form under the edition", () => {
   it("asks a battle armor unit for a suit of the chosen tech base, and no weight class or body", async () => {
     const user = userEvent.setup();
-    const form = await pickEdition(user);
-    await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
+    const form = await pickEdition(user, MR, "battle-armor");
     expect(within(form).queryByLabelText("Weight class")).toBeNull();
     expect(within(form).queryByLabelText("Body")).toBeNull();
     expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual(U.suits!.entries.filter((s) => s.techBase === "inner-sphere").map((s) => s.name));
@@ -80,9 +79,8 @@ describe("the new-unit form under the edition", () => {
   });
   it("starts the suit chosen, with its troopers and tech base, and opens the editor", async () => {
     const user = userEvent.setup();
-    const form = await pickEdition(user);
+    const form = await pickEdition(user, MR, "battle-armor");
     await user.type(within(form).getByLabelText("Name"), "Point A");
-    await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
     await user.selectOptions(within(form).getByLabelText("Tech base"), "clan");
     await user.selectOptions(within(form).getByLabelText("Suit"), "Gnome");
     await user.click(within(form).getByRole("button", { name: "Start building" }));
@@ -93,9 +91,8 @@ describe("the new-unit form under the edition", () => {
   });
   it("asks a platoon for one of the fifteen types, and starts it trained as ordinary troops", async () => {
     const user = userEvent.setup();
-    const form = await pickEdition(user);
+    const form = await pickEdition(user, MR, "infantry");
     await user.type(within(form).getByLabelText("Name"), "Jumpers");
-    await user.selectOptions(within(form).getByLabelText("Type"), "Conventional infantry");
     const types = optionTexts(within(form).getByLabelText("Platoon type"));
     expect(types).toHaveLength(15);
     expect(types[0]).toBe("Foot platoon, rifles");
@@ -108,12 +105,12 @@ describe("the new-unit form under the edition", () => {
   });
   it("keeps the current editions' battle armor form: weight class and body, no suit", async () => {
     const user = userEvent.setup();
-    const form = await pickEdition(user, TW);
-    await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
+    const form = await pickEdition(user, TW, "battle-armor");
     expect(within(form).getByLabelText("Weight class")).toBeTruthy();
     expect(within(form).queryByLabelText("Suit")).toBeNull();
-    await user.selectOptions(within(form).getByLabelText("Type"), "Conventional infantry");
-    expect(within(form).queryByLabelText("Platoon type")).toBeNull();
+    cleanup();
+    const infantry = await pickEdition(user, TW, "infantry");
+    expect(within(infantry).queryByLabelText("Platoon type")).toBeNull();
   });
 });
 
@@ -329,9 +326,8 @@ describe("under The BattleTech Compendium", () => {
 
   it("makes an Inner Sphere point from the new-unit form, as p. 46 gives the Inner Sphere the same suit", async () => {
     const user = userEvent.setup();
-    const form = await pickEdition(user, C);
+    const form = await pickEdition(user, C, "battle-armor");
     await user.type(within(form).getByLabelText("Name"), "Squad");
-    await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
     expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual([cu().suits!.entries[0]!.name]);
     // The suit's tables are on one page (p. 46); the note does not print a range of one page.
     expect(form.textContent).toContain("The BattleTech Compendium, p. 46");

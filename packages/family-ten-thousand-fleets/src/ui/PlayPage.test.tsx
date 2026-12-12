@@ -141,7 +141,11 @@ describe("battle tracker", () => {
 
 describe("the first-person hand-off", () => {
   it("issues a contact, refuses another fight's result, and applies its own", async () => {
-    const user = userEvent.setup();
+    // Keeps the timer wait between actions that the other tests no longer have (tests/setup-user-event.ts). After "Load
+    // starter battle" the page reloads the play record from storage (an effect on the library's units) and sets it over the
+    // state, with nothing on the screen to say it has finished; an "Issue a contact" click that lands before that read
+    // returns is overwritten by it, and the result is then refused as "Issue a contact before pasting a result".
+    const user = userEvent.setup({ delay: 0 });
     render(
       <MemoryRouter>
         <PlayPage />

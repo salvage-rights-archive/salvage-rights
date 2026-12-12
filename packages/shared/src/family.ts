@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import type { ImageCredit } from "./image-credits";
 
 export type Measure = "hexes" | "inches" | "meters" | "kilometers";
 export type Accent = "rust" | "patina" | "hazard" | "info";
@@ -13,7 +14,8 @@ export interface Era {
 }
 
 export interface FamilyRoute {
-  /** Relative, no leading slash, e.g. "workshop/unit". */
+  /** Relative, no leading slash, e.g. "workshop/unit". A game's shared (online) table page is named "shared-table"; the host reads that to
+   * know whether the build has online play (see community/sharedTable.ts). */
   path: string;
   label: string;
   section: Section;
@@ -68,6 +70,8 @@ export interface FamilyManifest {
   /** Family-wide pages, mounted at /<family id>/<path>. Game routes mount at /<family id>/<game id>/<path>. */
   routes: FamilyRoute[];
   credits: Credits;
+  /** Every picture the family ships, with where it appears and how it was made; the Images page lists them. */
+  images?: ImageCredit[];
   /** Keys of the family's store that never leave the device: a backup leaves them out and a restore never writes them. */
   privateKeys?: string[];
 }

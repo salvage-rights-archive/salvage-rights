@@ -41,21 +41,43 @@ for it, and the tables are yours.
 
    It prints your address, like `https://salvage-tables.your-name.workers.dev`.
 
-6. Tell the app to use it. Open the table page once with the address on the end:
+6. Tell the app to use your server. There are three ways, and any one is enough:
 
-   ```
-   https://salvage-rights-archive.github.io/salvage-rights/battletech/classic/shared-table?server=https://salvage-tables.your-name.workers.dev
-   ```
+   - **The Table server box.** Open any shared table page (or Settings, or the "Host your own table" page in the app).
+     Type your address in the Table server box, for example `https://salvage-tables.your-name.workers.dev`. Choose
+     **Test the server** to see it answer, then **Save**. The device keeps the address, and every game's shared table
+     uses it. **Use our free server** puts it back.
+   - **Your own address.** Your server hands out the app you built in step 4, so you can open the table page there and
+     nothing needs setting:
 
-   The browser keeps the choice. Every later visit uses your server. The same works on the war pack table:
-   `.../battletech/succession-wars/war-packs/shared-table?server=https://salvage-tables.your-name.workers.dev`.
+     ```
+     https://salvage-tables.your-name.workers.dev/battletech/classic/shared-table
+     ```
 
-7. To go back to our server, open the page with `?server=none`.
+   - **A link.** Put `?server=` and your address on the end of any shared table page. The device keeps the address.
+     `?server=none` puts it back on our free server.
+
+   The address must start with `https://` and have nothing after the host name (no path, no `?`, no user name or
+   password). Plain `http://` is allowed only for `localhost` and `127.0.0.1`, to try a server on the same computer.
 
 ## Every player must use the same server
 
-A table lives on one server. Send the other players the address with `?server=` on the end, so their page uses your
-server too. If one player uses our server and another uses yours, they will not see the same table.
+A table lives on one server. On a table page, **Copy the join link** (the Classic map board has the same button)
+makes a link with the room code and the server on the end: `?code=ABCDE&server=https://...`. A friend who opens it is
+set to your server on their device, with nothing to type. If the table is on our free server, the link ends with
+`server=none`, so a friend who had named a server of their own is brought back to ours. If one player uses our server
+and the other uses yours, they will not see the same table.
+
+A player who has named a server uses that one only. If it does not answer, the page says so and does not move to ours.
+
+## What the browser allows
+
+A published copy of the app (our sites) may connect to any `https://` address for its tables, and to `http://localhost`
+and `http://127.0.0.1`, so a server named in the box works there. This is the `connect-src` of the Content Security
+Policy in `packages/host/vite/csp-plugin.ts`, and it is set only for a build whose families keep a shared table. It
+is wider than the policy was before. Scripts are still limited to the app's own files, and nothing but `https` (and
+localhost) is opened, so no web sockets and no plain `http` elsewhere. Only name a server you trust: it sees the room
+codes and the names the players type.
 
 ## War packs at a table
 
@@ -74,8 +96,10 @@ the five-character code to the other players. Each player joins with the code an
 
 ## Let other sites call your server
 
-The server answers only the sites it knows. Add your site's address to `OTHER_APP_ORIGINS` in
-`deploy/sites/worker.js` before step 5. Our two sites are already in that list.
+The server answers only the sites it knows (`OTHER_APP_ORIGINS` in `deploy/sites/worker.js`). The GitHub Pages copy of
+the app is already in the list. If players use the app from any other address, such as the FreeBuff copy or a build of
+your own, add that address to `OTHER_APP_ORIGINS` before step 5. A player who opens the app from your server's own
+address needs nothing added.
 
 ## What it costs
 
@@ -94,6 +118,8 @@ The server answers only the sites it knows. Add your site's address to `OTHER_AP
 - 30 joins in 10 minutes from one address.
 - 600 reads a minute of one room. Eleven players use about 264.
 - 60 writes a minute to one room.
+- A read or write is checked against its seat before it counts against the room. A code and token that name no seat
+  get the same refusal whether the room exists or not, and 30 such refusals in 10 minutes stop that address.
 - A room code is five characters. A seat token is kept only as its SHA-256.
 
 ## Your data

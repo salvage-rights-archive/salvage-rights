@@ -2,7 +2,8 @@
 // play aid, not a virtual tabletop: it builds records, prints them, and keeps the counters a table would mark off.
 import { useState } from "react";
 import { Link } from "react-router";
-import keyArt from "../../content/key-art.webp";
+import { imageAlt } from "@salvage-rights/shared";
+import { tenThousandFleetsImage } from "../images";
 import { forceRequisition } from "../data/formations";
 import {
   BACKUP_MAX_BYTES,
@@ -14,6 +15,9 @@ import {
 import { builderHref, playHref, printHref, tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
 import { PaperDoll } from "./PaperDoll";
+
+// Its alt text is made from its entry in ../images.ts.
+const KEY_ART = tenThousandFleetsImage("key-art");
 
 export default function HomePage() {
   const { units, force, storage, problem, reload } = useLibrary();
@@ -80,16 +84,7 @@ export default function HomePage() {
     <div className="sr-page tkf">
       <h1>Ten Thousand Fleets: Tacticalis</h1>
       <figure className="tkf-banner">
-        <img
-          src={keyArt}
-          alt="A lone 'Mech stands on a jungle cliff above a misty city and a tower, while spacecraft fight in the sky."
-          width={1152}
-          height={896}
-        />
-        <figcaption className="tkf-hint">
-          Placeholder art (DeviantArt DreamUp), made by the Salvage Rights team;
-          to be replaced with David Niemitz's artwork.
-        </figcaption>
+        <img src={KEY_ART.src} alt={imageAlt(KEY_ART)} width={1152} height={896} />
       </figure>
       <p className="tkf-lead">
         The tabletop game of Ten Thousand Fleets. Build a unit from a mass

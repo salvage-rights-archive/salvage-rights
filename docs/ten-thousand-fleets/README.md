@@ -2,9 +2,9 @@
 
 Status: **ruleset built, 2026-11-30**. The implemented rules are in
 `packages/family-ten-thousand-fleets/RULES.md` and `src/rules/`: weapon rating against defensive
-rating, and kilometre range bands. The repository wrapper is Apache-2.0 © Chris Fells and the Salvage
+rating, and kilometre range bands. The repository wrapper is Apache-2.0 © the Salvage
 Rights Archive Team; this package and folder are proprietary and all rights reserved. David Niemitz owns
-the setting, and Chris Fells leads the team that authored the rules and code.
+the setting, and the Salvage Rights Archive Team authored the rules and code.
 This folder keeps the design record and the earlier buy-in questions; where the two differ, the built
 ruleset and its tests are the authority.
 

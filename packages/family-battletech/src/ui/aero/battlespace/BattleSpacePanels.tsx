@@ -7,7 +7,8 @@ import type { AeroRecord } from "../../../rules/aero";
 import {
   BS_KIND_NAME,
   bsArcTotals,
-  bsArmorFacings,
+  bsHasPrintedSections,
+  bsPrintedFacings,
   bsTotalHeat,
 } from "../../../rules/battlespace-section";
 import type {
@@ -143,7 +144,8 @@ function MovementPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEd
 
 function ArmorPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit }) {
   const bs = bsOf(record);
-  const facings = bsArmorFacings(bs.kind);
+  const facings = bsPrintedFacings(bs);
+  const printed = bsHasPrintedSections(bs);
   // A printed "Nose" stands in the Fore place (the Star Lord's page names its forward armor so).
   const keys = bs.armor === undefined ? [] : Object.keys(bs.armor);
   const shown = facings.map((facing) => (facing === "Fore" && !keys.includes("Fore") && keys.includes("Nose") ? "Nose" : facing));
@@ -163,9 +165,10 @@ function ArmorPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit 
             label={`Armor, ${facing}`}
             read={(s) => s.armor?.[facing]}
             write={(s, v) => {
-              if (v === undefined) {
+              // A page that prints sections of its own keeps each one listed: a cleared section reads as no armor (0), so its row stays to be filled again.
+              if (v === undefined && !printed) {
                 if (s.armor !== undefined) delete s.armor[facing];
-              } else s.armor = { ...s.armor, [facing]: v };
+              } else s.armor = { ...s.armor, [facing]: v ?? 0 };
             }}
           />
         ))}
@@ -533,6 +536,7 @@ function WeaponsPart({
         )}
       </p>
       {totals.length > 0 && (
+        <div className="bs-sheet__scroll" role="region" aria-label="Arc totals table" tabIndex={0}>
         <table className="bs-totals">
           <caption>Each arc taken together (a dash counts as nothing)</caption>
           <thead>
@@ -559,6 +563,7 @@ function WeaponsPart({
             ))}
           </tbody>
         </table>
+        </div>
       )}
     </section>
   );

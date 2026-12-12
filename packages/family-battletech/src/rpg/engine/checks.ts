@@ -2,6 +2,8 @@
 // builder lets the player do anything and says what does not add up, with the page.
 import type { Cite } from "../types";
 import type { Built, RpgFinding } from "./build";
+import { findItem } from "./catalog";
+import { LICENSED_NON_CANON, isReconstructed, itemStanding } from "./canon";
 import { diceText } from "./dice";
 import type { Requirement } from "./module";
 import { rollStatus, rollWords, splitStat, statLabel, statValue } from "./state";
@@ -26,8 +28,8 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     if ((def.min !== undefined && budget.available < def.min) || (def.max !== undefined && budget.available > def.max)) {
       add("error", "budget-allotment", `${def.name} may be ${String(def.min ?? "any")} to ${String(def.max ?? "any")} here; this character has ${String(budget.available)}.`, def.cite, field);
     }
-    if (budget.left < 0) add("error", "budget-over", `${String(-budget.left)} ${def.currency} more has been spent than the character has (${String(budget.spent)} of ${String(budget.available)}).`, def.cite, field);
-    else if (budget.left > 0) add(def.mustSpendAll ? "warning" : "note", def.mustSpendAll ? "budget-spend-all" : "budget-left", `${String(budget.left)} ${def.currency} is still unspent${def.mustSpendAll ? "; the book wants every point spent" : ""}.`, def.cite, field);
+    if (budget.left < 0) add("error", "budget-over", `${String(-budget.left)} ${def.unit ?? def.currency} more has been spent than the character has (${String(budget.spent)} of ${String(budget.available)}).`, def.cite, field);
+    else if (budget.left > 0) add(def.mustSpendAll ? "warning" : "note", def.mustSpendAll ? "budget-spend-all" : "budget-left", `${String(budget.left)} ${def.unit ?? def.currency} is still unspent${def.mustSpendAll ? "; the book wants every point spent" : ""}.`, def.cite, field);
   }
   for (const l of b.budgets) {
     if (!procedure.budgets.some((d) => d.currency === l.currency) && l.left < 0) add("error", "budget-over", `${String(-l.left)} ${l.currency} more has been spent than the character has earned (${String(l.spent)} of ${String(l.available)}).`, undefined, `budget-${l.currency}`);
@@ -41,7 +43,7 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     const s = b.attributes[def.id];
     if (!s) continue;
     if (s.score < s.min && s.minFrom !== undefined) add("error", "attribute-minimum", `A ${s.minFrom} may not have ${def.abbr} under ${String(s.min)}; this one has ${String(s.score)}.`, def.cite, `attr-${def.id}`);
-    else if (s.score < def.min || s.score > def.max) add("warning", "attribute-scale", `${def.abbr} is ${String(s.score)}; the book's scale runs ${String(def.min)} to ${String(def.max)}.`, def.cite, `attr-${def.id}`);
+    else if (s.score < def.min || s.score > Math.max(def.max, s.max)) add("warning", "attribute-scale", `${def.abbr} is ${String(s.score)}; the book's scale runs ${String(def.min)} to ${String(def.max)}.`, def.cite, `attr-${def.id}`);
     else if (s.score > s.max) add("warning", "attribute-maximum", `${def.abbr} is ${String(s.score)}; the most allowed here is ${String(s.max)}.`, def.cite, `attr-${def.id}`);
   }
   const top = module.scale.levels.max;
@@ -57,6 +59,8 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     const title = step?.title ?? pick.step;
     if (step === undefined && !(pick.kind === "roll" && requirementRolls.has(pick.step))) add("note", "unknown-id", `A choice for "${pick.step}" is kept, but this edition has no such step.`, undefined, `step-${pick.step}`);
     if (!a.applicable) {
+      // A default the player never picked is not theirs to be told about.
+      if (a.index < 0) continue;
       add("warning", "step-not-applicable", `${title} does not apply to this character; what was entered there is not counted.`, step?.cite, `step-${pick.step}`);
       continue;
     }
@@ -90,13 +94,14 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
       }
     } else if (pick.kind === "item") {
       if (!a.known) add("warning", "unknown-id", `"${pick.item}" is not in this edition's lists; it is kept as chosen.`, undefined, `step-${pick.step}`);
+      else itemFindings(b, pick.item, `step-${pick.step}`, add);
     } else if (pick.kind === "roll") {
       const table = step?.kind === "roll" ? module.tables[step.table] : undefined;
       if (table && (pick.dice.length !== table.dice.count || pick.dice.some((d) => !Number.isInteger(d) || d < 1 || d > table.dice.sides))) {
         add("warning", "roll-invalid", `${title}: enter ${diceText(table.dice)} as ${String(table.dice.count)} dice, each from 1 to ${String(table.dice.sides)}.`, step?.cite, `step-${pick.step}`);
       }
     } else if (pick.kind === "priority") {
-      add("note", "unsupported-pick", `${title}: this engine version does not work priority picks; the choice is kept.`, step?.cite, `step-${pick.step}`);
+      if (!a.known) add("warning", "priority-unknown", `${title}: level ${String(pick.priority)} of "${pick.column}" is not on the table; it is kept as chosen.`, step?.cite, `step-${pick.step}`);
     } else if (pick.kind !== "text") {
       add("note", "unknown-id", `A choice of an unknown kind for "${(pick as { step: string }).step}" is kept as read.`);
     }
@@ -124,6 +129,18 @@ export function standardChecks(b: Built, requirementRolls: ReadonlySet<string>):
     }
   }
   return out;
+}
+
+/** What an item taken says about its standing in this edition: kept but not carried by the book, Licensed non-canon, completed from outside references, or lacking a figure the source does not print. */
+function itemFindings(b: Built, id: string, field: string, add: (level: RpgFinding["level"], check: string, message: string, cite?: Cite, field?: string) => void): void {
+  const def = findItem(b.module, id);
+  if (def === undefined) return;
+  const standing = itemStanding(def, b.module.id);
+  if (standing === undefined) add("warning", "item-not-in-book", `${def.name} was printed after this book, so this book does not carry it; it is kept as chosen.`, def.cite, field);
+  else if (standing === "apocryphal") add("note", "item-apocryphal", `${def.name} is ${LICENSED_NON_CANON} in this book.`, def.cite, field);
+  if (isReconstructed(def)) add("note", "item-reconstructed", `${def.name}: ${Object.keys(def.completed ?? {}).join(", ")} was completed from the rules and outside references and is not printed in the source.`, def.cite, field);
+  const missing = (def.unprinted ?? []).filter((k) => def.completed?.[k] === undefined);
+  if (missing.length > 0) add("note", "item-unprinted", `${def.name}: the source does not print its ${missing.join(", ")}; the referee sets it.`, def.cite, field);
 }
 
 function requirementHolds(b: Built, req: Requirement): boolean {

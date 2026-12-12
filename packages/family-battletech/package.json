@@ -15,6 +15,13 @@
   },
   "salvageRights": {
     "familyId": "battletech",
-    "familyName": "BattleTech"
+    "familyName": "BattleTech",
+    "noticeFiles": [
+      "NOTICE",
+      "src/artwork/NOTICE.md",
+      "src/ui/gothic/fonts/CREDITS.md",
+      "src/ui/gothic/fonts/OFL.txt"
+    ],
+    "sharedTables": true
   }
 }

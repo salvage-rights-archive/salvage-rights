@@ -1,0 +1,46 @@
+name: Suggest an enhancement
+description: A feature or an improvement you would like.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the idea. If you would rather talk it over first, use Comments and questions in Discussions. Please do not include personal details.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game or page?
+      options:
+        - Classic BattleTech
+        - Alpha Strike
+        - Aces
+        - AeroTech
+        - Gothic
+        - MechWarrior RPG
+        - Succession Wars
+        - Ten Thousand Fleets
+        - A shared (online) table
+        - The site itself (menus, settings, About)
+        - A new game or tool
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: wanted
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Other ways you tried to solve it, links, or pictures. Optional.

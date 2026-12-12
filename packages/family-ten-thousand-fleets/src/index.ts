@@ -1,7 +1,6 @@
+import { artworkOf } from "@salvage-rights/shared";
 import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
-import keyArt from "../content/key-art.webp";
-import roleplayIcon from "../content/roleplay-icon.webp";
-import tacticalisIcon from "../content/tacticalis-icon.webp";
+import { TEN_THOUSAND_FLEETS_IMAGES, tenThousandFleetsImage } from "./images";
 import "./ui/styles.scss";
 
 // The game's own pages, under /ten-thousand-fleets/tacticalis/<path>. The first route is what the family tile opens.
@@ -174,22 +173,16 @@ const manifest: FamilyManifest = {
   blurb:
     "David Niemitz's combined-arms tabletop game: 'Mechs, vehicles, infantry, aircraft and warships, from knife range to a light-second. Weapon ratings against defensive ratings, battery banks and armour that wears down under fire. The same family holds a roleplaying layer for the people who crew them.",
   accent: "patina",
-  // Placeholder key art made for this app; not David Niemitz's final artwork. Terms: ../content/NOTICE.md.
-  artwork: {
-    src: keyArt,
-    alt: "A lone 'Mech stands on a jungle cliff above a misty city and a tower, while spacecraft fight in the sky.",
-    credit:
-      "AI-generated placeholder art (DeviantArt DreamUp), made by the Salvage Rights team. To be replaced with David Niemitz's artwork.",
-    permission:
-      "Placeholder art made for this app by the Salvage Rights team. All rights reserved.",
-  },
+  // The key art, its alt text and every other picture are listed in ./images.ts. Terms: ../content/NOTICE.md.
+  artwork: artworkOf(tenThousandFleetsImage("key-art")),
+  images: TEN_THOUSAND_FLEETS_IMAGES,
   games: [
     {
       id: "tacticalis",
       shortName: "Tacticalis",
       fullName: "Ten Thousand Fleets: Tacticalis",
       ready: true,
-      icon: tacticalisIcon,
+      icon: tenThousandFleetsImage("tacticalis-icon").src,
       routes: tacticalisRoutes,
     },
     {
@@ -197,7 +190,7 @@ const manifest: FamilyManifest = {
       shortName: "Roleplay",
       fullName: "Ten Thousand Fleets: Roleplay",
       ready: true,
-      icon: roleplayIcon,
+      icon: tenThousandFleetsImage("roleplay-icon").src,
       routes: rpgRoutes,
     },
     {
@@ -220,7 +213,7 @@ const manifest: FamilyManifest = {
   routes: [],
   credits: {
     owner:
-      "Ten Thousand Fleets created by David Niemitz. Tabletop rules, code, and documentation © 2026 Salvage Rights Archive Team, led by Chris Fells. All rights reserved.",
+      "Ten Thousand Fleets created by David Niemitz. Tabletop rules, code, and documentation © 2026 Salvage Rights Archive Team. All rights reserved.",
     license:
       "UNLICENSED — proprietary, all rights reserved (see LICENSE). Not open source.",
     notes: [
