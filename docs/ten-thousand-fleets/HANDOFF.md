@@ -65,8 +65,9 @@ Not built:
   its own license; the free build does not relicense 10KF.
 - The BattleTech card is labelled **unofficial** and names the games its tools cover. The 10KF card describes
   the combined-arms, long-range, AP/AV game and carries a proprietary license line.
-- The 10KF card is a box with two games now: **Tacticalis** and **Roleplay**. The AI-generated placeholder key art
-  sits on the Tacticalis home page, where the credit stays visible. The old crest is kept for later use.
+- The 10KF card is a box with two games now: **Tacticalis** and **Roleplay**. The key art (made with DeviantArt
+  DreamUp) sits on the Tacticalis home page; its alt text says it was generated, and the Images page under About lists
+  it with its prompt (`src/images.ts`). The old crest is kept for later use.
 
 ## 2. The rules in brief
 
@@ -123,7 +124,7 @@ Ground/air points: `mass × 0.5 + weapon mass × 8 + total AV × 2`, times quali
 | `docs/ten-thousand-fleets/` | Design record: game design, construction, delivery plan |
 | `docs/ten-thousand-fleets/HANDOFF.md` | This file |
 | `LICENSING.md` | Wrapper/component license map and third-party policy |
-| `NOTICE` | Wrapper attribution (Chris Fells and the team only) |
+| `NOTICE` | Wrapper attribution (the team only) |
 | `THIRD_PARTY.md` | Register for third-party creative content and its licenses |
 
 Sample units: T-3 Tyro, A-3 Culverin, FS-3 Kestrel (zero-G), Pronghorn IMV, Saker VTOL, Marine Squad,
@@ -158,11 +159,11 @@ The Pages build was published with this commit, so the fleet route is live.
 The licensing is a wrapper/component model.
 
 - **Wrapper:** the top-level build, configuration, and repository plumbing are **Apache-2.0**, copyright ©
-  2026 **Chris Fells** and the **Salvage Rights Archive Team**. The root `LICENSE` is the Apache text; the
-  root `NOTICE` names only Chris Fells and the team.
+  2026 **Salvage Rights Archive Team**. The root `LICENSE` is the Apache text; the
+  root `NOTICE` names only the team.
 - **10KF component:** `packages/family-ten-thousand-fleets` and `docs/ten-thousand-fleets` are **proprietary,
   all rights reserved** (`UNLICENSED`). David Niemitz owns the setting, names, designs, artwork, and story. The
-  Salvage Rights Archive Team, led by Chris Fells, authored the original rules, code, and documentation.
+  Salvage Rights Archive Team authored the original rules, code, and documentation.
 - **Other components:** `host`, `shared`, and `family-example` are Apache-2.0; `family-battletech` is
   GPL-3.0-or-later. Each package's own `LICENSE` and `package.json` govern it.
 - **Third-party material:** any CC, GPL, or other licensed material keeps its own license and attribution. See
@@ -222,7 +223,7 @@ notice, and do not add an open-source licence to that package.
 
 ## 9. Open follow-up
 
-- A reply to David Niemitz's 23 November email is saved in Gmail drafts on `ngcfells@gmail.com`; it has not
+- A reply to David Niemitz's 23 November email is saved in the team's Gmail drafts; it has not
   been sent. It asks what licence he wants for his setting/IP, the AP/AV data, and the mech files, and explains
   the wrapper/component structure. Review it before sending.
 

@@ -33,3 +33,15 @@ export function tileLayout(families: FamilyManifest[], settings: Settings): Tile
   if (shown === 0) return "all-hidden";
   return shown === 1 ? "single" : "grid";
 }
+
+/**
+ * Families whose tile the landing page shows, ready or coming soon, in input order: the ones the player has not hidden
+ * and, when they have games to list, has not hidden every game of. What the app shows about a family's pictures (the
+ * Images page) follows this, so hiding a family hides its art and the credits for it together with its tile and games.
+ */
+export function visibleFamilies(families: FamilyManifest[], settings: Settings): FamilyManifest[] {
+  const listed = new Set(
+    [...shownFamilies(families, settings), ...comingFamilies(families, settings)].map((family) => family.id),
+  );
+  return families.filter((family) => listed.has(family.id));
+}

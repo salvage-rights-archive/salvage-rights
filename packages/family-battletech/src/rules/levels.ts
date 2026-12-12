@@ -6,6 +6,7 @@ import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis
 import { CLASSIC, apocryphalIn, buildsUnitType, fanMadeOpen, inGame, levelThreeRules, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import { alternativeRulesUsed } from "../data/alternative-rules";
+import { magazineRuleBook, magazineRuleLevel, magazineRulesUsed } from "../data/battletechnology-rules";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
@@ -301,6 +302,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   }
   // An alternative rule the record switched on (data/alternative-rules.ts): a rule of an earlier book, at Licensed non-canon, cited to that book.
   for (const rule of alternativeRulesUsed(ruleset, record)) items.push({ what: "option", name: `Alternative rule: ${rule.short}`, level: rule.level, cite: { book: rule.book, page: rule.page }, where: { field: "alternativeRules" } });
+  // An optional rule of the BattleTechnology magazine (data/battletechnology-rules.ts): canon at Experimental in the FASA-era books printed in or after its issue, Licensed non-canon elsewhere.
+  for (const rule of magazineRulesUsed(ruleset, record)) items.push({ what: "option", name: `Optional rule: ${rule.short}`, level: magazineRuleLevel(rule, ruleset), cite: { book: magazineRuleBook(rule), page: rule.page }, where: { field: "alternativeRules" } });
   // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it. Its very light 'Mechs (p. 64) are the
   // 10 and 15 tons the Fourth Edition builds too, so the weight is read here before the walk's Licensed non-canon offer below.
   const options = levelThreeRules(ruleset)?.options;

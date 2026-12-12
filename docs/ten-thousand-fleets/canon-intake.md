@@ -9,7 +9,7 @@ Not in the Discord history. The 10,000 Fleets material the setting owner has rel
 
 | Source | Where | What it holds |
 | --- | --- | --- |
-| Email thread "10KF Battletech port" | `david.niemitz@gmail.com` ↔ `ngcfells@gmail.com`, 23–30 November 2026 | The mech powerscaling rules, verbatim, plus the licence position |
+| Email thread "10KF Battletech port" | David Niemitz and the team, 23–30 November 2026 | The mech powerscaling rules, verbatim, plus the licence position |
 | Guild Mage Discord, Ten Thousand Fleets category | guild `1347634042430029854` | Reader discussion, author answers, one commissioned art preview |
 | ↳ `royal-road-discussion` | channel `1509188207466512384` | **10 messages**, all 1 December; author answers in passing ("142&143 are all about upgrades", FTL "first … from Arc's pov in book 3") |
 | ↳ `Mech Designs` thread | thread `1560991966102159380` | **8 messages**; design suggestions from readers, not canon |

@@ -3,7 +3,7 @@ import { join, resolve } from "node:path";
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 import { cspPlugin } from "./vite/csp-plugin.ts";
-import { familiesPlugin, readEdition } from "./vite/families-plugin.ts";
+import { familiesPlugin, familyNoticeFiles, readEdition } from "./vite/families-plugin.ts";
 import { ocrNotice, ocrPlugin } from "./vite/ocr-plugin.ts";
 import { pwaPlugin } from "./vite/pwa-plugin.ts";
 
@@ -25,13 +25,14 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       // The host's own credits (fonts and pictures) and the two font licenses go into the build's notices file:
-      // the Open Font License for Stardos Stencil, the Apache License for Special Elite.
+      // the Open Font License for Stardos Stencil, the Apache License for Special Elite. Each family of the edition adds
+      // its own notices (salvageRights.noticeFiles in its package.json), so the file names no family the build lacks.
       familiesPlugin(
         editionPath,
         [
           join(import.meta.dirname, "CREDITS.md"),
           join(import.meta.dirname, "src/fonts/OFL.txt"),
-          join(import.meta.dirname, "../family-battletech/src/ui/gothic/fonts/OFL.txt"),
+          ...familyNoticeFiles(edition.families, join(repoRoot, "packages")),
           join(import.meta.dirname, "LICENSE"),
         ],
         ocr ? [ocrNotice(nodeModules)] : [],

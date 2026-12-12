@@ -42,6 +42,20 @@ const testbed: FamilyManifest = {
   measures: ["inches"],
   routes: [],
   credits: { owner: "Fixture Owner Ltd", license: "Apache-2.0", notes: [] },
+  images: [
+    {
+      id: "testbed-picture",
+      title: "Testbed picture",
+      file: "testbed.jpg",
+      src: "testbed.jpg",
+      alt: "A fixture scene.",
+      appears: "Nowhere.",
+      madeBy: "Fixture team",
+      tool: "Fixture Tool",
+      made: "2026-11-24",
+      prompt: "A fixture scene",
+    },
+  ],
 };
 
 function renderAt(path: string) {
@@ -93,6 +107,47 @@ describe("host frame", () => {
     expect(within(source).getByRole("link", { name: "Third-party notices" }).getAttribute("href")).toMatch(
       /third-party-notices\.txt$/,
     );
+  });
+
+  it("links to the Images page from the About page, and the page opens with its own title and a way back", async () => {
+    renderAt("/about");
+    const section = screen.getByRole("region", { name: "Images" });
+    const link = within(section).getByRole("link", { name: /each image, the tool it was made with and its prompt/ });
+    expect(link.getAttribute("href")).toBe("/about/images");
+    await userEvent.click(link);
+    const heading = await screen.findByRole("heading", { level: 1, name: "Images" });
+    await waitFor(() => {
+      expect(document.title).toBe("Images · Salvage Rights");
+    });
+    expect(heading).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Back to About" }).getAttribute("href")).toBe("/about");
+    // About stays marked in the site navigation, being the page this one belongs to.
+    expect(within(screen.getByRole("navigation", { name: "Site" })).getByRole("link", { name: "About" }).getAttribute("aria-current")).toBe("page");
+  });
+
+  it("lists a family's pictures on the Images page only while Settings shows the family, as it does its tile", async () => {
+    renderAt("/settings");
+    // The Settings page lists the family once the saved settings are read.
+    await screen.findByRole("checkbox", { name: "Show Testbed Family" });
+    const openImages = async () => {
+      await userEvent.click(screen.getByRole("link", { name: "About" }));
+      await userEvent.click(await screen.findByRole("link", { name: /each image, the tool it was made with and its prompt/ }));
+      await screen.findByRole("heading", { level: 1, name: "Images" });
+      await screen.findByRole("heading", { level: 2, name: "The site" });
+    };
+    await openImages();
+    expect(screen.getByRole("heading", { level: 3, name: "Testbed picture" })).toBeTruthy();
+    // Hide the family in Settings: its picture and its entry go from the list.
+    await userEvent.click(screen.getByRole("link", { name: "Settings" }));
+    await userEvent.click(await screen.findByRole("checkbox", { name: "Show Testbed Family" }));
+    await openImages();
+    expect(screen.queryByRole("heading", { level: 3, name: "Testbed picture" })).toBeNull();
+    expect(screen.queryByRole("region", { name: "Testbed Family" })).toBeNull();
+    // Show it again: the entry is back.
+    await userEvent.click(screen.getByRole("link", { name: "Settings" }));
+    await userEvent.click(await screen.findByRole("checkbox", { name: "Show Testbed Family" }));
+    await openImages();
+    expect(screen.getByRole("heading", { level: 3, name: "Testbed picture" })).toBeTruthy();
   });
 
   it("shows the not-found page with a link to the landing page for an unknown path", () => {

@@ -41,13 +41,13 @@ detail of the setting while writing rules, and so a claim in the rules can be tr
 
 The setting, its names and all related material: **© 2026 David Niemitz. All rights reserved.**
 
-These notes as compiled text: **© 2026 Salvage Rights Archive Team, led by Chris Fells. All rights reserved.**
+These notes as compiled text: **© 2026 Salvage Rights Archive Team. All rights reserved.**
 They are not open source and carry no permission to copy, modify, distribute, sublicense or use commercially.
 They sit under the same proprietary terms as the Ten Thousand Fleets package (`UNLICENSED`), not the repository
 wrapper's Apache-2.0 licence.
 
 If any of these notes is ever to be published, quoted, or shown to David as a deliverable, that is a decision for
-him and for Chris Fells in writing, and the text should be rewritten as our own game material first — not lifted
+him and for the Salvage Rights Archive Team in writing, and the text should be rewritten as our own game material first — not lifted
 from here.
 
 ## What each note covers

@@ -20,13 +20,12 @@ hex map can be a later game in the same family if the table wants it.
 
 ## 2. Licensing, credits, and canon gate
 
-- The repository wrapper is Apache-2.0, copyright © 2026 Chris Fells and the Salvage Rights Archive
-  Team. That license covers the wrapper only; every package and content collection keeps its own
+- The repository wrapper is Apache-2.0, copyright © 2026 Salvage Rights Archive Team. That license covers the wrapper only; every package and content collection keeps its own
   license (see `LICENSING.md`).
 - The setting, names, 'Mech and unit designs, artwork, story, and related world-building are **David
   Niemitz's**.
 - The original tabletop rules, code, documentation, and game data are the **Salvage Rights Archive
-  Team's**, led by **Chris Fells**.
+  Team's**.
 - The package is **proprietary and all rights reserved**. It is not open source, and Apache-2.0 does
   not apply. See `packages/family-ten-thousand-fleets/LICENSE` and `content/NOTICE.md`.
 - No part may be copied, modified, distributed, sublicensed, sold, or used commercially without prior
@@ -40,7 +39,7 @@ hex map can be a later game in the same family if the table wants it.
   records are re-expressed as game data in our own schema; descriptive prose is rewritten, not
   pasted.
 - Credit line to use everywhere: "Ten Thousand Fleets created by David Niemitz. Tacticalis tabletop
-  rules and implementation © 2026 Salvage Rights Archive Team, led by Chris Fells. All rights
+  rules and implementation © 2026 Salvage Rights Archive Team. All rights
   reserved."
 - The app keeps `ready: false` until the UI is built; the proprietary notice is already in force.
 
@@ -250,8 +249,7 @@ for every commit.
 
 **Licensing (settled for now)**
 
-The package is proprietary: David Niemitz owns the setting, and the Salvage Rights Archive Team (lead:
-Chris Fells) authored the original rules and code. It stays closed until David decides otherwise in
+The package is proprietary: David Niemitz owns the setting, and the Salvage Rights Archive Team authored the original rules and code. It stays closed until David decides otherwise in
 writing. A future open licence is David's decision; no answer is needed now.
 
 **Canon**

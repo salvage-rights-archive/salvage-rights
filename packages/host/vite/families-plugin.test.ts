@@ -1,4 +1,4 @@
-import { mkdtempSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -6,6 +6,7 @@ import {
   bundleProblems,
   familiesModuleSource,
   familiesPlugin,
+  familyNoticeFiles,
   noticesText,
   readEdition,
   thirdPartyPackages,
@@ -132,6 +133,56 @@ describe("the notices file", () => {
     expect(text).toContain("bare unknown version\nLicense: ISC");
     expect(text).toContain("ships no license file");
     expect(text.indexOf("Font credits")).toBeGreaterThan(text.indexOf("Permission is hereby granted"));
+  });
+});
+
+describe("familyNoticeFiles", () => {
+  it("gives the notice files each family lists in its package.json, as paths from its folder, and none for a family that lists none", () => {
+    const packages = mkdtempSync(join(tmpdir(), "packages-"));
+    mkdirSync(join(packages, "family-a"));
+    mkdirSync(join(packages, "family-b"));
+    writeFileSync(join(packages, "family-a", "package.json"), JSON.stringify({ salvageRights: { noticeFiles: ["NOTICE", "src/x.md", 7] } }));
+    writeFileSync(join(packages, "family-b", "package.json"), JSON.stringify({ salvageRights: {} }));
+    expect(familyNoticeFiles(["a", "b", "missing"], packages)).toEqual([join(packages, "family-a", "NOTICE"), join(packages, "family-a", "src/x.md")]);
+    expect(familyNoticeFiles(["b"], packages)).toEqual([]);
+  });
+});
+
+describe("the notices of each edition", () => {
+  // The same test check-edition makes of the built notices file: it must not name a family the edition lacks. The inputs
+  // are the files vite.config.mts hands the plugin.
+  const root = process.cwd();
+  const familyNames = Object.fromEntries(
+    readdirSync(join(root, "packages"))
+      .filter((dir) => dir.startsWith("family-"))
+      .map((dir) => {
+        const pkg = JSON.parse(readFileSync(join(root, "packages", dir, "package.json"), "utf8")) as { salvageRights: { familyName: string } };
+        return [dir.slice("family-".length), pkg.salvageRights.familyName];
+      }),
+  );
+
+  for (const file of readdirSync(join(root, "editions")).filter((name) => name.endsWith(".json"))) {
+    const edition = readEdition(join(root, "editions", file));
+    it(`name only the families of edition "${edition.id}"`, () => {
+      const inputs = [
+        join(root, "packages/host/CREDITS.md"),
+        join(root, "packages/host/src/fonts/OFL.txt"),
+        ...familyNoticeFiles(edition.families, join(root, "packages")),
+        join(root, "packages/host/LICENSE"),
+      ];
+      const text = inputs.map((input) => readFileSync(input, "utf8")).join("\n").toLowerCase();
+      for (const [id, name] of Object.entries(familyNames)) {
+        if (edition.families.includes(id)) continue;
+        expect(text.includes(name.toLowerCase()), `${name} in the notices of ${edition.id}`).toBe(false);
+      }
+    });
+  }
+
+  it("carry a family's own notices only with that family", () => {
+    const free = familyNoticeFiles(["battletech"], join(process.cwd(), "packages"));
+    expect(free.length).toBeGreaterThan(0);
+    for (const file of free) expect(readFileSync(file, "utf8").length).toBeGreaterThan(0);
+    expect(familyNoticeFiles(["ten-thousand-fleets"], join(process.cwd(), "packages")).some((file) => file.includes("family-battletech"))).toBe(false);
   });
 });
 
