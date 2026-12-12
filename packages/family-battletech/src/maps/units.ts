@@ -16,6 +16,7 @@
  */
 import { inBounds, terrainAt, type MapFile } from "./format";
 import type { BoardWeapon } from "./weapons";
+import type { CritSlot } from "./critical";
 
 /** The six sides a unit may face, clockwise from the top of the board. */
 export const FACINGS = ["North", "North-east", "South-east", "South", "South-west", "North-west"] as const;
@@ -93,13 +94,71 @@ export interface BoardUnit {
   heatBuilt?: number;
   /** The heat the unit's heat sinks take away each turn, read from its record. */
   sinks?: number;
-  /** True when the unit is immobile (p. 110): a shot at it adds -4. The board has nothing yet that makes a unit immobile. */
+  /** True when the unit is immobile (p. 110): a shot at it adds -4. A shut-down 'Mech, an unconscious warrior and a stopped vehicle are immobile too (`isImmobile`). */
   immobile?: boolean;
   /**
    * A 'Mech's armor and internal structure, location by location, as they stand now (p. 121): read from its record when
    * it is placed. A unit without them uses the single pool in `armour` and `damage`.
    */
   locations?: Partial<Record<string, LocationState>>;
+  /** A 'Mech's Critical Hit Table as its record lays it out, with the slots hit so far (pp. 124-128, maps/critical.ts). */
+  slots?: Partial<Record<string, CritSlot[]>>;
+  /** Points of damage the warrior has taken (p. 41): the sixth kills. */
+  pilotHits?: number;
+  /** True while the warrior is unconscious (p. 41): the unit cannot move or fire and is an immobile target. */
+  unconscious?: boolean;
+  /** True while a 'Mech is shut down by heat (p. 160): it cannot move or fire and is an immobile target. */
+  shutdown?: boolean;
+  /** The damage the unit has taken in this phase, for the piloting skill roll at 20 or more (p. 60). */
+  phaseDamage?: number;
+  /** Piloting skill rolls and automatic falls waiting for the end of the phase (pp. 60, 124-128). */
+  pending?: PendingRoll[];
+  /** A Combat Vehicle's damage that is not armor: motive damage and critical hits (pp. 192-198). */
+  vehicle?: VehicleState;
+  /** A conventional infantry platoon's troopers (p. 212): one box each, and the damage divisor of its armor kit. */
+  troopers?: TrooperState;
+}
+
+/** A piloting skill roll waiting for the end of the phase, or an automatic fall with its modifier to spare the warrior. */
+export interface PendingRoll {
+  label: string;
+  modifier: number;
+  /** True for an automatic fall (a destroyed gyro or leg, p. 60). */
+  fall?: boolean;
+  /** For an automatic fall, the modifier of the roll to avoid damage to the warrior (+6 gyro, +5 leg, p. 60). */
+  pilotModifier?: number;
+}
+
+/** What a Combat Vehicle carries of its damage beyond armor and structure. */
+export interface VehicleState {
+  /** The record's motive type ("tracked", "wheeled", "hover", "vtol"...), for the motive damage modifiers (p. 193). */
+  motive: string;
+  /** False for an ICE or fuel cell engine: a Fuel Tank result then explodes the vehicle (p. 194). */
+  fusion: boolean;
+  /** The Cruising MP the record gives; the unit's `move` is what is left of it. */
+  cruise: number;
+  /** The motive damage results taken (p. 193): their driving modifiers count once each. */
+  motiveHits?: string[];
+  /** The critical hits taken, by name, with a location after a colon where it matters ("Stabilizer:f"). */
+  crits?: string[];
+  /** True while the crew is stunned (p. 195): until the end of the vehicle's next turn. */
+  stunned?: boolean;
+  /** True when the vehicle is destroyed by a critical hit or its crew is killed (pp. 128, 194). */
+  destroyed?: boolean;
+  /** True when it can no longer move (motive major damage, an engine hit, p. 193-194). */
+  immobile?: boolean;
+  /** The damage all its ammunition does when an Ammunition result sets it off (p. 194); one-shot weapons and Gauss rounds left out. */
+  ammo?: number;
+  /** True when it carries CASE: an ammunition explosion goes on the rear armor instead (p. 194). */
+  case?: boolean;
+}
+
+/** A platoon's troopers: how many are left of how many, its damage divisor, and whether it is mechanized (p. 216). */
+export interface TrooperState {
+  left: number;
+  full: number;
+  divisor: number;
+  mechanized: boolean;
 }
 
 /** One location of a 'Mech: armor in front, armor behind (torsos only) and internal structure left. */
@@ -130,6 +189,13 @@ function isWeapon(value: unknown): value is BoardWeapon {
  * location instead, and only a vehicle, a platoon or a unit kept before that uses this pool.
  */
 export const armourFor = (tons: number): number => Math.max(10, Math.round(tons * 0.6));
+
+/**
+ * True when a shot at the unit takes the immobile modifier (p. 110): a shut-down 'Mech (p. 160), an unconscious warrior
+ * (p. 41), a vehicle stopped by motive or engine damage or with its crew killed (pp. 193-194).
+ */
+export const isImmobile = (unit: BoardUnit): boolean =>
+  unit.immobile === true || unit.shutdown === true || unit.unconscious === true || unit.vehicle?.immobile === true;
 
 /** The damage a unit has taken. A board kept before damage was tracked has taken none. */
 export const damageOf = (unit: Pick<BoardUnit, "damage">): number => (typeof unit.damage === "number" && unit.damage > 0 ? unit.damage : 0);
@@ -310,6 +376,31 @@ export function unitLabel(unit: BoardUnit, sideName: string): string {
 const isObject = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
+const SLOT_KINDS = new Set<string>([
+  "engine", "gyro", "cockpit", "sensors", "lifeSupport", "shoulder", "upperArm", "lowerArm", "hand", "hip", "upperLeg", "lowerLeg", "foot",
+  "weapon", "ammo", "heatSink", "jumpJet", "equipment", "none",
+]);
+
+/** One critical slot as a saved board carries it; anything it cannot read becomes an empty slot. */
+function readSlot(value: Record<string, unknown>): CritSlot {
+  const kind = typeof value.kind === "string" && SLOT_KINDS.has(value.kind) ? (value.kind as CritSlot["kind"]) : "none";
+  const number = (one: unknown): number | undefined => (typeof one === "number" && Number.isFinite(one) && one > 0 ? one : undefined);
+  const boom = number(value.boom);
+  const sinks = number(value.sinks);
+  const perShot = number(value.perShot);
+  return {
+    kind,
+    label: typeof value.label === "string" ? value.label : "",
+    ...(typeof value.mount === "string" ? { mount: value.mount } : {}),
+    ...(value.hit === true ? { hit: true as const } : {}),
+    ...(boom === undefined ? {} : { boom }),
+    ...(perShot === undefined ? {} : { perShot }),
+    ...(sinks === undefined ? {} : { sinks }),
+    ...(value.heavy === true ? { heavy: true as const } : {}),
+    ...(value.vents === true ? { vents: true as const } : {}),
+  };
+}
+
 function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (!isObject(value)) return null;
   const { id, name, tons, side, column, row, facing, role, weight, body, move, spent, armour, damage, weapons, fired } = value;
@@ -375,6 +466,55 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
       locations[code] = { armor, structure, ...(rear === undefined ? {} : { rear }) };
     }
     if (Object.keys(locations).length > 0) unit.locations = locations;
+  }
+  if (isObject(value.slots)) {
+    const slots: Partial<Record<string, CritSlot[]>> = {};
+    for (const [code, list] of Object.entries(value.slots)) {
+      if (!Array.isArray(list)) continue;
+      slots[code] = list.filter(isObject).map(readSlot);
+    }
+    if (Object.keys(slots).length > 0) unit.slots = slots;
+  }
+  const pilotHits = count(value.pilotHits);
+  if (pilotHits !== undefined && pilotHits > 0) unit.pilotHits = Math.min(6, pilotHits);
+  if (value.unconscious === true) unit.unconscious = true;
+  if (value.shutdown === true && unit.role === "mech") unit.shutdown = true;
+  const phaseDamage = count(value.phaseDamage);
+  if (phaseDamage !== undefined && phaseDamage > 0) unit.phaseDamage = phaseDamage;
+  if (Array.isArray(value.pending)) {
+    const pending = value.pending.filter(isObject).flatMap((entry): PendingRoll[] => {
+      if (typeof entry.label !== "string" || typeof entry.modifier !== "number" || !Number.isFinite(entry.modifier)) return [];
+      const pilotModifier = typeof entry.pilotModifier === "number" && Number.isFinite(entry.pilotModifier) ? entry.pilotModifier : undefined;
+      return [{ label: entry.label, modifier: entry.modifier, ...(entry.fall === true ? { fall: true } : {}), ...(pilotModifier === undefined ? {} : { pilotModifier }) }];
+    });
+    if (pending.length > 0) unit.pending = pending;
+  }
+  if (isObject(value.vehicle) && typeof value.vehicle.motive === "string" && count(value.vehicle.cruise) !== undefined) {
+    const v = value.vehicle;
+    const words = (list: unknown): string[] | undefined => (Array.isArray(list) ? list.filter((one): one is string => typeof one === "string") : undefined);
+    const motiveHits = words(v.motiveHits);
+    const crits = words(v.crits);
+    unit.vehicle = {
+      motive: v.motive as string,
+      fusion: v.fusion !== false,
+      cruise: count(v.cruise) ?? 0,
+      ...(motiveHits === undefined || motiveHits.length === 0 ? {} : { motiveHits }),
+      ...(crits === undefined || crits.length === 0 ? {} : { crits }),
+      ...(v.stunned === true ? { stunned: true } : {}),
+      ...(v.destroyed === true ? { destroyed: true } : {}),
+      ...(v.immobile === true ? { immobile: true } : {}),
+      ...((count(v.ammo) ?? 0) > 0 ? { ammo: count(v.ammo) } : {}),
+      ...(v.case === true ? { case: true } : {}),
+    };
+  }
+  if (isObject(value.troopers)) {
+    const t = value.troopers;
+    const left = count(t.left);
+    const full = count(t.full);
+    const divisor = count(t.divisor);
+    if (left !== undefined && full !== undefined && full > 0) {
+      unit.troopers = { left: Math.min(left, full), full, divisor: divisor !== undefined && divisor > 0 ? divisor : 1, mechanized: t.mechanized === true };
+    }
   }
   const pilot = value.pilot;
   if (isObject(pilot) && typeof pilot.gunnery === "number" && typeof pilot.piloting === "number") {
