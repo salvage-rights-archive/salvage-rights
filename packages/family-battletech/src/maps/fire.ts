@@ -14,8 +14,9 @@ import { armourFor, damageOf, type BoardUnit } from "./units";
 import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
 import { rollDice } from "@salvage-rights/shared";
 import { clusterHits, hitLocation } from "../data/tw-tables";
-import { TW_RANGE_MODIFIER, TW_TERRAIN_MODIFIER, heatModifier, targetMovementModifier } from "../data/tw-attack-modifiers";
+import { TW_ATTACKER_MOVEMENT, TW_RANGE_MODIFIER, TW_TERRAIN_MODIFIER, heatModifier, targetMovementModifier } from "../data/tw-attack-modifiers";
 import { arcLabel, arcOf, hitColumn } from "./arcs";
+import { pilotGunnery } from "./pilot";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -64,6 +65,14 @@ export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord): LineOfS
   return { clear: true };
 }
 
+/**
+ * The partial cover modifier for the ground a target stands on (p. 117): +1 when the ground hides its legs, such as a
+ * depth 1 water hex. Any other ground gives none.
+ */
+export function partialCoverOf(ground: { label: string } | null): number {
+  return ground !== null && /partial cover|depth 1/i.test(ground.label) ? TW_TERRAIN_MODIFIER.partialCover : 0;
+}
+
 /** The weapon a shooter would use at this distance, or null when none reaches it. */
 export const weaponAt = (unit: BoardUnit, distance: number): BoardWeapon | null => bestWeapon(unit.weapons ?? [], distance);
 
@@ -82,6 +91,12 @@ export function shotProblem(map: MapFile, units: readonly BoardUnit[], shooter: 
   }
   const seen = lineOfSight(map, shooter, target);
   if (!seen.clear) return seen.why;
+  // A 'Mech cannot fire into its rear arc, unless its arms are flipped, which puts the arc in front of its arms (p. 98).
+  // A turret fires along its own facing, so it treats that side as its forward arc (p. 98).
+  const aim = shooter.turret === undefined ? shooter : { ...shooter, facing: shooter.turret, twist: 0 as const };
+  if (arcOf(aim, target) === "rear" && shooter.armsFlipped !== true) {
+    return `${target.name} is behind ${shooter.name}. A 'Mech fires into its rear arc only with flipped arms.`;
+  }
   return null;
 }
 
@@ -145,7 +160,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
 
   // The attack, from the Total Warfare tables: Gunnery 4, the range row (p. 118), the target's movement (p. 117) and the
   // woods of the target's hex (p. 117). Heat and the pilot's own Gunnery are not tracked, so both are fixed.
-  const gunnery = 4;
+  const gunnery = pilotGunnery(shooter);
   const ground = map === undefined ? null : terrainAt(map, target.column, target.row);
   const woods =
     ground === null
@@ -156,17 +171,19 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
           ? TW_TERRAIN_MODIFIER.lightWoods
           : 0;
   // Partial cover (p. 117): +1 when the target stands behind cover that hides its legs, such as depth 1 water.
-  const cover = ground !== null && /partial cover|depth 1/i.test(ground.label) ? TW_TERRAIN_MODIFIER.partialCover : 0;
+  const cover = partialCoverOf(ground);
   // The arc the shot comes from, read from the target's facing and its torso twist (p. 119, p. 98).
   const arc = arcOf(target, shooter);
   const movement = targetMovementModifier(target.spent);
   const heat = shooter.heat ?? 0;
   const heatPart = heatModifier(heat);
   const heatAfter = heat + (weapon.heat ?? 0);
-  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods + cover + heatPart;
+  // A prone shooter adds +2 to its own shots (p. 117).
+  const prone = shooter.prone === true ? TW_ATTACKER_MOVEMENT.prone : 0;
+  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods + cover + prone + heatPart;
   const roll = rollDice(seed);
   const landed = roll.total === 12 || (roll.total !== 2 && roll.total >= number);
-  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`}${cover === 0 ? "" : ` + partial cover ${String(cover)} (p. 117)`}${heatPart === 0 ? "" : ` + heat ${String(heat)} ${String(heatPart)} (p. 118)`} = ${String(number)}; rolled ${String(roll.total)}`;
+  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`}${cover === 0 ? "" : ` + partial cover ${String(cover)} (p. 117)`}${prone === 0 ? "" : ` + prone ${String(prone)} (p. 117)`}${heatPart === 0 ? "" : ` + heat ${String(heat)} ${String(heatPart)} (p. 118)`} = ${String(number)}; rolled ${String(roll.total)}`;
   if (!landed) {
     return { units: spentShot(units, shooter, weapon.heat ?? 0), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss.` };
   }
