@@ -6,7 +6,7 @@ import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
 import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
 import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
-import { LEFT_OUT } from "../../maps/attack";
+import { playLine } from "../../maps/classic-play";
 import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
 import { loadCatalog, type Catalog } from "../../rules/catalog";
 import { editionName, playCites } from "../../data/editions";
@@ -761,9 +761,7 @@ export default function MapBoardPage() {
         <p role="status">{turnLabel(turnState, [sideName(0), sideName(1)])}</p>
         <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
         <p className="bt-hint">{editionLine(edition)}</p>
-        <p className="bt-hint">
-          {`Attack roll: 2D6 against 8 + range band + target movement (p. 33) + cover − Gunnery 4. A miss does no damage. Not in the roll: ${LEFT_OUT.join(", ")}.`}
-        </p>
+        <p className="bt-hint">{playLine()}</p>
         <p>
           <button
             type="button"
@@ -781,8 +779,8 @@ export default function MapBoardPage() {
         <Board map={map} units={units} highlight={outline} onPick={pickHex} />
         <p className="bt-hint">
           A turn belongs to one side: that side moves and fires, and a unit fires once in a turn. Weapons come from the
-          unit's record, and each shot uses the weapon that reaches with the most damage. A missile launcher fires all
-          its missiles: two dice decide how many land, and the damage arrives in clusters of five.
+          unit's record, and each shot uses the weapon that reaches with the most damage. A launcher's salvo does the
+          damage of all its missiles in one blow.
         </p>
       </section>
 
