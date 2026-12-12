@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { rollDice } from "@salvage-rights/shared";
-import { hexDistance, lineOfSight, pointToHex, shotProblem, shotsOpen, armourLeft, shoot, isOut, toHitTerms } from "./fire";
+import { hexDistance, lineOfSight, pointToHex, shotProblem, shotsOpen, armourLeft, shoot, isOut, toHitTerms, weaponWorks } from "./fire";
+import { testMech, withHits } from "./test-mech";
 import { centreOf, emptyMap, setHex } from "./format";
 import type { BoardUnit, LocationState } from "./units";
 import type { BoardWeapon } from "./weapons";
@@ -282,5 +283,43 @@ describe("a shot that rolls the attack", () => {
     const old: BoardUnit = { id: "m1", name: "Old 'Mech", tons: 50, side: 0, column: 1, row: 1, facing: 0, role: "mech", move: 4, spent: 0 };
     expect(isOut(old)).toBe(false);
     expect(armourLeft(old)).toBe(30);
+  });
+});
+
+describe("firing with damage, and at vehicles and platoons (pp. 127-128, 160, 192-198, 215-217)", () => {
+  it("stops a shut-down or unconscious shooter, and one whose weapons are all knocked out", () => {
+    expect(shotProblem(map, [], unit({ shutdown: true }), scout())).toContain("shut down");
+    expect(shotProblem(map, [], unit({ unconscious: true }), scout())).toContain("unconscious");
+    const gone = unit({ weapons: [{ ...laser, location: "LA" }], locations: { ...locations(), LA: { armor: 0, structure: 0 } } });
+    expect(shotProblem(map, [], gone, scout())).toContain("out of action");
+    expect(weaponWorks(gone, { ...laser, location: "RA" })).toBe(true);
+  });
+
+  it("adds a sensor hit, arm actuators and a shut-down target's immobile modifier", () => {
+    const shooter = withHits(withHits(testMech({ side: 0, column: 1, row: 1, weapons: [{ ...laser, location: "LA" }] }), "HD", 1), "LA", 1);
+    const { terms } = toHitTerms(shooter, scout({ shutdown: true }), { ...laser, location: "LA" }, 2, 0, map);
+    expect(terms).toContainEqual({ label: "sensor hit", value: 2, page: 128 });
+    expect(terms).toContainEqual({ label: "arm actuators hit", value: 1, page: 128 });
+    expect(terms).toContainEqual(expect.objectContaining({ label: "immobile target", value: -4 }));
+  });
+
+  it("puts a hit on a platoon as troopers, doubled in the open", () => {
+    const platoon = scout({ role: "infantry", tons: 0, armour: undefined, troopers: { left: 28, full: 28, divisor: 1, mechanized: false } });
+    const seed = seedWhere((s) => shoot([unit(), platoon], unit(), platoon, s, map).line, /a hit/);
+    const shot = shoot([unit(), platoon], unit(), platoon, seed, map);
+    expect(shot.line).toContain("doubled in clear terrain: 2 (p. 216)");
+    expect(shot.units[1]?.troopers?.left).toBe(26);
+  });
+
+  it("reads the vehicle hit table and attack direction for a vehicle", () => {
+    const tank = scout({
+      role: "vehicle",
+      armour: undefined,
+      locations: { f: { armor: 20, structure: 4 }, l: { armor: 20, structure: 4 }, r: { armor: 20, structure: 4 }, b: { armor: 20, structure: 4 } },
+      vehicle: { motive: "tracked", fusion: true, cruise: 4 },
+    });
+    const seed = seedWhere((s) => shoot([unit(), tank], unit(), tank, s, map).line, /a hit/);
+    const shot = shoot([unit(), tank], unit(), tank, seed, map);
+    expect(shot.line).toMatch(/5 points: 5 on the (front|left side|right side|rear)/);
   });
 });
