@@ -9,11 +9,13 @@ import { WAR_PACKS, type WarPackId } from "./games/war-pack-data";
 import type { WarPackAction } from "./games/war-packs";
 import {
   createWarPackTable,
+  warPackPlayerSides,
   warPackSeatCount,
   warPackTableAction,
   warPackTableRename,
   type WarPackTableState,
 } from "./games/war-pack-table";
+import { playComputer } from "./games/war-pack-npc";
 
 export interface StartedTable {
   state: TableStateBase;
@@ -61,4 +63,35 @@ export function playTable(
     .actions.some((row) => row.id === action.id && row.target === action.target && row.value === action.value);
   if (!offered) return { error: "That action is not open to this seat now." };
   return runtime.act(seeded, { seat, id: action.id, target: action.target, value: action.value });
+}
+
+/** The games the computer can play. The other card tables only keep score of dice rolled by hand. */
+export function hasComputer(game: TableRoomGameId): boolean {
+  return game === "war-packs" || game === "succession-wars";
+}
+
+/** Plays every turn that falls to a seat the computer holds, up to the next person's. */
+export function computerTurns(game: TableRoomGameId, state: TableStateBase, seats: readonly number[]): TableStateBase {
+  if (seats.length === 0) return state;
+  if (game === "war-packs") {
+    const table = state as WarPackTableState;
+    const sides = warPackPlayerSides(table.packId);
+    const emptied = { ...table, seed: randomSeed(), seats: table.seats.map((name, seat) => (seats.includes(seat) ? "" : name)) };
+    return playComputer(emptied, (side) => seats.includes(sides.findIndex((row) => row.id === side)));
+  }
+  if (game !== "succession-wars") return state;
+  const runtime = TABLE_GAMES[game];
+  let now = state;
+  // Each turn spends points and ends, so this returns to a person or to a winner long before the stop.
+  for (let i = 0; i < 500; i += 1) {
+    const seat = (now as TableStateBase & { active: number }).active;
+    if (!seats.includes(seat)) break;
+    const offered = runtime.view(now, seat).actions;
+    const pick = offered.find((row) => row.id === "attack") ?? offered.find((row) => row.id === "reinforce") ?? offered[0];
+    if (pick === undefined) break;
+    const result = runtime.act({ ...now, seed: randomSeed() }, { seat, id: pick.id, target: pick.target, value: pick.value });
+    if ("error" in result) break;
+    now = result.state;
+  }
+  return now;
 }
