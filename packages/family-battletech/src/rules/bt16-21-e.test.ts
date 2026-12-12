@@ -68,6 +68,17 @@ describe("the Arrow IV Miser (issue 21, p. 47)", () => {
     expect(catalog.byId("ammo-arrow-iv-miser-is")?.printedNote).toMatch(/18,000.*200 C-bills/);
   });
 
+  it("holds the page's rules as data the play code can read: 80% of the missed rounds salvaged at 200 C-bills a ton, a reload at 18,000 a ton, and hits that start no fire and make no rubble", () => {
+    const weapon = catalog.byId("arrow-iv-miser-is");
+    const rounds = catalog.byId("ammo-arrow-iv-miser-is");
+    const arrow = catalog.byId("arrow-iv-is");
+    const rounds4 = catalog.byId("ammo-arrow-iv-is");
+    expect([rounds?.missSalvage, rounds?.reloadCostPerTon, weapon?.hitEffects]).toEqual([{ share: 0.8, costPerTon: 200 }, 18_000, { fires: false, rubble: false }]);
+    // The standard Arrow IV's weight, slots, heat, damage and rounds, and none of the rules above on it.
+    expect([weapon?.tons, weapon?.slots, weapon?.heat, weapon?.damage, rounds?.shotsPerTon]).toEqual([arrow?.tons, arrow?.slots, arrow?.heat, arrow?.damage, rounds4?.shotsPerTon]);
+    expect([arrow?.hitEffects, rounds4?.missSalvage, rounds4?.reloadCostPerTon]).toEqual([undefined, undefined, undefined]);
+  });
+
   it("is listed by the books of 1994 and after, not before", () => {
     expect(rulesetOf("master-rules-1998").equipment?.get("arrow-iv-miser-is")).toEqual({ level: "standard", book: "BattleTechnology Issue 21", page: 47 });
     expect(rulesetOf("compendium-1990").equipment?.has("arrow-iv-miser-is")).toBe(false);
