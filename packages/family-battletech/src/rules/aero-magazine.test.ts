@@ -45,16 +45,16 @@ describe("which AeroTech editions take a magazine design", () => {
 describe("a magazine design as an AeroTech unit", () => {
   it("is OFFICIAL as printed in a FASA-era edition, naming the issue and its page, and carries no level", () => {
     const made = magazineAeroRecord(fighter, "aerotech2", catalog);
-    expect([made.id, made.editionId, made.rulesLevel, made.year]).toEqual(["battletechnology-10-st-1", "aerotech2", undefined, null]);
+    expect([made.id, made.editionId, made.rulesLevel, made.year]).toEqual(["battletechnology-10-st-1", "aerotech2", undefined, 3035]);
     expect(aeroOfficialState(made)).toEqual({ official: true, book: "BattleTechnology Issue 10", page: 59 });
   });
 
-  it("is unmarked in the later editions, at Licensed non-canon with the masthead's year only where the edition has levels and asks for dates", () => {
+  it("is unmarked in the later editions, at Licensed non-canon where the edition has levels, and dated in every edition by the masthead year", () => {
     const current = magazineAeroRecord(fighter, DEFAULT_AERO_EDITION, catalog);
     expect([current.rulesLevel, current.year, current.official, aeroOfficialState(current)]).toEqual(["licensed-noncanon", 3035, undefined, { official: false }]);
     const revised = magazineAeroRecord(fighter, "aerotech2-revised", catalog);
     // AeroTech 2: Revised has no levels, so the unit there is only unmarked.
-    expect([revised.rulesLevel, revised.year, revised.official, aeroOfficialState(revised)]).toEqual([undefined, null, undefined, { official: false }]);
+    expect([revised.rulesLevel, revised.year, revised.official, aeroOfficialState(revised)]).toEqual([undefined, 3035, undefined, { official: false }]);
     // The issue 12 masthead (February 3046) and the issue 20 masthead (July 3053).
     expect(magazineAeroRecord(conventional, DEFAULT_AERO_EDITION, catalog).year).toBe(3046);
   });
