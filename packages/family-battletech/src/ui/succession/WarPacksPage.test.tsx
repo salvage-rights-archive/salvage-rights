@@ -1,6 +1,7 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
+import { SUCCESSION_WAR_PACK_COUNTERS } from "./SuccessionHomePage";
 import { afterEach, describe, expect, it } from "vitest";
 import WarPacksPage from "./WarPacksPage";
 
@@ -19,9 +20,13 @@ describe("the war packs page", () => {
     const user = userEvent.setup();
     renderPage();
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Succession Wars war packs");
+    expect(screen.getByRole("link", { name: "Counters and tokens" }).getAttribute("href")).toBe(
+      SUCCESSION_WAR_PACK_COUNTERS,
+    );
     await user.click(screen.getByRole("button", { name: "Start Operation Serpent" }));
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Operation Serpent");
     expect(screen.getByRole("img", { name: "Operation Serpent map" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Counters and tokens" })).toBeTruthy();
     await user.click(screen.getByRole("button", { name: /Huntress/ }));
     expect(screen.getByRole("heading", { level: 3, name: "Huntress" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Attack with all units" })).toBeTruthy();

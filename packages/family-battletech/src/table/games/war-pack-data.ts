@@ -202,7 +202,13 @@ export const WAR_PACK_COLORS: Readonly<Record<string, string>> = {
   Neutral: "#6b7280",
 };
 
-const LIGHT_OWNERS = new Set(["Republic of the Sphere", "Buena Collective", "Shared", "Neutral"]);
+const LIGHT_OWNERS = new Set([
+  "Republic of the Sphere",
+  "Buena Collective",
+  "Clan Protectorate",
+  "Shared",
+  "Neutral",
+]);
 
 export function warPackColor(owner: string | null): string {
   return owner === null ? "#6b7280" : WAR_PACK_COLORS[owner] ?? "#6b7280";
