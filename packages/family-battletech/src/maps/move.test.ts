@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { emptyMap, setHex } from "./format";
-import { facingBetween, legalSteps, moveUnit, remaining, resetMovement, stepCost, turnSides } from "./move";
+import { endOfTurn, facingBetween, jumpProblem, legalSteps, moveHeat, moveMode, moveUnit, payTurn, remaining, resetMovement, runningMP, stepCost, turnProblem, turnSides } from "./move";
 import type { BoardUnit } from "./units";
 
 /** A flat 4 by 4 map of clear ground, with a unit on column 1, row 1 facing north. */
@@ -55,13 +55,64 @@ describe("the cost of one step", () => {
     expect(step).toEqual({ ok: true, cost: 4, facing: 2 });
   });
 
-  it("charges one point for each level climbed, and nothing for going down", () => {
+  it("charges one point for each level changed, up or down, at most two a hex for a 'Mech (p. 48)", () => {
     const hill = setHex(map, 2, 1, { elevation: 2 });
     expect(stepCost(hill, [unit()], unit(), { column: 2, row: 1 })).toEqual({ ok: true, cost: 4, facing: 1 });
 
     const high = setHex(map, 1, 1, { elevation: 2 });
     const down = stepCost(high, [unit()], unit({ facing: 1 }), { column: 2, row: 1 });
-    expect(down).toEqual({ ok: true, cost: 1, facing: 1 });
+    expect(down).toEqual({ ok: true, cost: 3, facing: 1 });
+
+    const cliff = setHex(map, 2, 1, { elevation: 3 });
+    expect(stepCost(cliff, [unit()], unit({ facing: 1 }), { column: 2, row: 1 })).toEqual({
+      ok: false,
+      problem: "That hex is 3 levels away; Marauder MAD-3R may change at most 2 levels a hex (p. 48).",
+    });
+  });
+
+  it("charges water its cost and its depth as levels (pp. 48, 52), and keeps a running unit out of it (p. 53)", () => {
+    const ford = setHex(map, 2, 1, { terrain: "depth-1" });
+    // 1 base + 1 for Depth 1 + 1 level down.
+    expect(stepCost(ford, [unit({ facing: 1 })], unit({ facing: 1 }), { column: 2, row: 1 })).toEqual({ ok: true, cost: 3, facing: 1 });
+    const pool = setHex(map, 2, 1, { terrain: "depth-2" });
+    // 1 base + 3 for Depth 2 + 2 levels down: a 'Mech must walk all 6, as a running one may not enter.
+    const strider = unit({ facing: 1, move: 6 });
+    expect(stepCost(pool, [strider], strider, { column: 2, row: 1 })).toEqual({ ok: true, cost: 6, facing: 1 });
+    expect(stepCost(pool, [unit({ facing: 1 })], unit({ facing: 1 }), { column: 2, row: 1 })).toMatchObject({ ok: false });
+    const running = unit({ facing: 1, spent: 4 });
+    expect(stepCost(ford, [running], running, { column: 2, row: 1 })).toEqual({
+      ok: false,
+      problem: "That step would make Marauder MAD-3R run, and a running unit may not enter water of Depth 1 or deeper (p. 53).",
+    });
+  });
+
+  it("jumps one point a hex whatever the ground, and never mixes a jump with a walk (p. 53)", () => {
+    const jumper = unit({ jump: 3 });
+    const wooded = setHex(map, 1, 2, { terrain: "woods" });
+    expect(stepCost(wooded, [jumper], jumper, { column: 1, row: 2 }, true)).toEqual({ ok: true, cost: 1, facing: 3 });
+    expect(jumpProblem(unit())).toBe("Marauder MAD-3R has no Jumping MP.");
+    expect(jumpProblem(unit({ jump: 3, spent: 1 }))).toContain("may not combine movement modes (p. 53)");
+    const landed = unit({ jump: 3, spent: 1, jumped: true });
+    expect(stepCost(map, [landed], landed, { column: 2, row: 1 })).toEqual({
+      ok: false,
+      problem: "Marauder MAD-3R jumped this turn, and a unit may not combine movement modes (p. 53).",
+    });
+    expect(remaining(landed)).toBe(2);
+    expect(moveMode(landed)).toBe("jumped");
+  });
+
+  it("names the movement mode from the points spent: walking up to the Walking MP, running past it", () => {
+    expect(runningMP(unit())).toBe(8);
+    expect(moveMode(unit())).toBe("stationary");
+    expect(moveMode(unit({ spent: 5 }))).toBe("walked");
+    expect(moveMode(unit({ spent: 6 }))).toBe("ran");
+  });
+
+  it("charges 1 point a hexside to turn in place, free after a jump (pp. 50, 53)", () => {
+    expect(turnProblem(unit())).toBeNull();
+    expect(turnProblem(unit({ spent: 8 }))).toContain("costs 1 MP per hexside (p. 50)");
+    expect(payTurn([unit()], unit())[0]?.spent).toBe(1);
+    expect(payTurn([unit({ jumped: true, jump: 3, spent: 3 })], unit({ jumped: true, jump: 3, spent: 3 }))[0]?.spent).toBe(3);
   });
 
   it("refuses ground a unit cannot stand on, and a hex another unit holds", () => {
@@ -84,7 +135,7 @@ describe("the cost of one step", () => {
       problem: "A unit moves one hex at a time, to a hex that shares an edge.",
     });
 
-    const tired = unit({ spent: 4 });
+    const tired = unit({ spent: 7 });
     expect(stepCost(map, [tired], tired, { column: 2, row: 1 })).toEqual({
       ok: false,
       problem: "That move costs 2 movement points; Marauder MAD-3R has 1 left.",
@@ -108,9 +159,30 @@ describe("moving a unit", () => {
     if (!step.ok) throw new Error(step.problem);
     const [after] = moveUnit([before], before, { column: 2, row: 1 }, step);
     expect(after).toMatchObject({ column: 2, row: 1, facing: 1, spent: 2 });
-    expect(remaining(after!)).toBe(3);
+    // Walking MP 5 gives Running MP 8 (p. 53).
+    expect(remaining(after!)).toBe(6);
     // The list it came from is left as it was.
     expect(before).toMatchObject({ column: 1, row: 1, spent: 0 });
+  });
+
+  it("builds heat by the way a 'Mech moved (p. 159)", () => {
+    expect(moveHeat(unit())).toBe(0);
+    expect(moveHeat(unit({ spent: 3 }))).toBe(1);
+    expect(moveHeat(unit({ spent: 7 }))).toBe(2);
+    expect(moveHeat(unit({ jump: 5, spent: 2, hexes: 2, jumped: true }))).toBe(3);
+    expect(moveHeat(unit({ jump: 5, spent: 5, hexes: 5, jumped: true }))).toBe(5);
+    expect(moveHeat(unit({ role: "vehicle", spent: 3 }))).toBe(0);
+  });
+
+  it("ends one side's turn: its heat less its sinks, its torso forward; the other side moves and fires afresh", () => {
+    const ending = unit({ spent: 7, heat: 4, heatBuilt: 10, sinks: 10, twist: 1, armsFlipped: true, hexes: 3 });
+    const starting = unit({ id: "m2", side: 1, column: 3, row: 3, spent: 4, hexes: 2, jumped: true, fired: true });
+    const [first, second] = endOfTurn([ending, starting], 0);
+    // 4 carried + 10 from fire + 2 for running - 10 sinks.
+    expect(first).toMatchObject({ heat: 6, twist: 0, armsFlipped: false, spent: 7, hexes: 3 });
+    expect(first?.heatBuilt).toBeUndefined();
+    expect(second).toMatchObject({ spent: 0, jumped: false, fired: false });
+    expect(second?.hexes).toBeUndefined();
   });
 
   it("gives every unit its movement points back for a new turn", () => {

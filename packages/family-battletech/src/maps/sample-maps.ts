@@ -31,7 +31,7 @@ function canStart(map: MapFile, place: HexCoord): boolean {
   const hex = map.hexes[(place.row - 1) * map.columns + (place.column - 1)];
   if (hex === undefined) return false;
   const ground = TERRAIN[hex.terrain];
-  return !ground.impassable && ground.cost <= 2;
+  return !ground.impassable && ground.cost <= 2 && !/water/i.test(ground.label);
 }
 
 /** The starting hexes along a set of columns, from the top of the map to the bottom. */

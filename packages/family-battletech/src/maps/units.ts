@@ -66,23 +66,47 @@ export interface BoardUnit {
   weapons?: BoardWeapon[];
   /** True once the unit has fired this turn. */
   fired?: boolean;
-  /** The heat it carries into its next shot, from the weapons it has fired. */
+  /** The heat level the unit carries on the heat scale: what is left after the last End Phase, which its shots read (p. 118). */
   heat?: number;
   /**
-   * The torso twist this turn (Total Warfare p. 98): 1 turns the front arc one hexside right, -1 left, 0 is forward.
-   * A four-legged 'Mech cannot twist, so it never carries one.
+   * The torso twist this turn (Total Warfare pp. 98-99): 1 turns the front arc one hexside right, -1 left, 0 is forward.
+   * A four-legged 'Mech cannot twist, so it never carries one. It returns to forward in the End Phase (p. 99).
    */
   twist?: -1 | 0 | 1;
   /** The pilot in the seat. A board with none reads a regular pilot: Gunnery 4, Piloting 5. */
   pilot?: { gunnery: number; piloting: number };
-  /** True when the unit is on the ground (p. 43): it cannot twist, and a shot at it is easier, a shot by it harder. */
+  /** True when the unit is on the ground: it cannot twist (p. 106), and a shot at it or by it changes (p. 117). */
   prone?: boolean;
-  /** The hexside a vehicle's turret points at, 0 to 5. A turret fires along its own facing (p. 98). */
+  /** The hexside a vehicle's turret points at, 0 to 5. A turret fires along its own facing (p. 106). */
   turret?: Facing;
-  /** True when a 'Mech has flipped its arms to fire behind it (p. 98); this takes the place of a torso twist. */
+  /** True when a 'Mech has flipped its arms to fire behind it (p. 106); this takes the place of a torso twist. */
   armsFlipped?: boolean;
-  /** True when the unit jumped this turn, which makes its piloting skill roll harder (p. 53). */
+  /** True when the 'Mech may flip its arms: built without hand and lower arm actuators in both arms, and no weapon split between torso and arm (p. 106). */
+  canFlip?: boolean;
+  /** True when the unit jumped this turn: it may not walk or run as well (p. 53), and a shot at it adds +1 (p. 117). */
   jumped?: boolean;
+  /** The Jumping MP the record gives (p. 53): one for each jump jet. Absent or 0: the unit cannot jump. */
+  jump?: number;
+  /** The hexes the unit has moved this turn, for the target movement modifier (p. 107). */
+  hexes?: number;
+  /** The heat built up this turn by moving and firing, added to `heat` in the End Phase (pp. 158-159). */
+  heatBuilt?: number;
+  /** The heat the unit's heat sinks take away each turn, read from its record. */
+  sinks?: number;
+  /** True when the unit is immobile (p. 110): a shot at it adds -4. The board has nothing yet that makes a unit immobile. */
+  immobile?: boolean;
+  /**
+   * A 'Mech's armor and internal structure, location by location, as they stand now (p. 121): read from its record when
+   * it is placed. A unit without them uses the single pool in `armour` and `damage`.
+   */
+  locations?: Partial<Record<string, LocationState>>;
+}
+
+/** One location of a 'Mech: armor in front, armor behind (torsos only) and internal structure left. */
+export interface LocationState {
+  armor: number;
+  rear?: number;
+  structure: number;
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -100,7 +124,11 @@ function isWeapon(value: unknown): value is BoardWeapon {
   );
 }
 
-/** A unit's armour from its tonnage, for a board that carries no record: six points for every ten tons, at least ten. */
+/**
+ * A unit's armour from its tonnage, for a unit that carries no armor by location: six points for every ten tons, at
+ * least ten. Our reading, not a printed figure: a 'Mech placed from a record carries its own armor and structure by
+ * location instead, and only a vehicle, a platoon or a unit kept before that uses this pool.
+ */
 export const armourFor = (tons: number): number => Math.max(10, Math.round(tons * 0.6));
 
 /** The damage a unit has taken. A board kept before damage was tracked has taken none. */
@@ -222,20 +250,30 @@ export function twistUnit(units: readonly BoardUnit[], column: number, row: numb
   return units.map((unit) => {
     if (unit.column !== column || unit.row !== row) return unit;
     if (unit.body === "quad" || unit.prone === true) return unit;
-    // A twist and a flipped arm cannot be held at once (p. 98): the twist puts the arms back.
+    // A twist and a flipped arm cannot be held at once (p. 106): the twist puts the arms back.
     return { ...unit, twist: side, ...(side === 0 ? {} : { armsFlipped: false }) };
   });
 }
 
+/** Why a unit may not flip its arms, in a sentence, or null when it may (p. 106). */
+export function flipProblem(unit: BoardUnit): string | null {
+  if (unit.role !== "mech" || unit.body === "quad") return `${unit.name} has no arms to flip.`;
+  if (unit.prone === true) return `${unit.name} is prone, and a prone 'Mech cannot flip its arms (p. 106).`;
+  if (unit.canFlip !== true) {
+    return `${unit.name} cannot flip its arms: only a 'Mech built without hand and lower arm actuators in both arms, with no weapon split between torso and arm, may (p. 106).`;
+  }
+  return null;
+}
+
 /**
- * The list with a 'Mech's arms flipped over its back, so its arm weapons fire into the rear arc (p. 98). A four-legged
- * 'Mech, a prone 'Mech and a unit that is not a 'Mech keep their arms where they are. Flipping takes the place of a
- * torso twist, so the twist goes back to forward.
+ * The list with a 'Mech's arms flipped over its back, so its arm weapons fire into the rear arc instead of their usual
+ * arcs (p. 106). Only a 'Mech `flipProblem` allows may. Flipping takes the place of a torso twist, so the twist goes back
+ * to forward.
  */
 export function flipArms(units: readonly BoardUnit[], column: number, row: number, flipped: boolean): BoardUnit[] {
   return units.map((unit) => {
     if (unit.column !== column || unit.row !== row) return unit;
-    if (unit.role !== "mech" || unit.body === "quad" || unit.prone === true) return unit;
+    if (flipped && flipProblem(unit) !== null) return unit;
     return { ...unit, armsFlipped: flipped, twist: 0 };
   });
 }
@@ -315,6 +353,29 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (value.armsFlipped === true && unit.role === "mech") unit.armsFlipped = true;
   const turret = value.turret;
   if (typeof turret === "number" && Number.isFinite(turret)) unit.turret = normaliseFacing(turret);
+  if (value.canFlip === true && unit.role === "mech") unit.canFlip = true;
+  const count = (one: unknown): number | undefined => (typeof one === "number" && Number.isFinite(one) && one >= 0 ? one : undefined);
+  const jump = count(value.jump);
+  if (jump !== undefined && jump > 0) unit.jump = jump;
+  const hexes = count(value.hexes);
+  if (hexes !== undefined && hexes > 0) unit.hexes = hexes;
+  const heatBuilt = count(value.heatBuilt);
+  if (heatBuilt !== undefined && heatBuilt > 0) unit.heatBuilt = heatBuilt;
+  const sinks = count(value.sinks);
+  if (sinks !== undefined) unit.sinks = sinks;
+  if (value.immobile === true) unit.immobile = true;
+  if (isObject(value.locations)) {
+    const locations: Partial<Record<string, LocationState>> = {};
+    for (const [code, state] of Object.entries(value.locations)) {
+      if (!isObject(state)) continue;
+      const armor = count(state.armor);
+      const structure = count(state.structure);
+      const rear = count(state.rear);
+      if (armor === undefined || structure === undefined) continue;
+      locations[code] = { armor, structure, ...(rear === undefined ? {} : { rear }) };
+    }
+    if (Object.keys(locations).length > 0) unit.locations = locations;
+  }
   const pilot = value.pilot;
   if (isObject(pilot) && typeof pilot.gunnery === "number" && typeof pilot.piloting === "number") {
     unit.pilot = { gunnery: pilot.gunnery, piloting: pilot.piloting };
