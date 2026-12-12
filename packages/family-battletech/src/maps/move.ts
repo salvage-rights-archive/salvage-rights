@@ -81,16 +81,19 @@ export function moveUnit(units: readonly BoardUnit[], unit: BoardUnit, to: HexCo
 }
 
 /** The list with every unit's movement points back, for a new turn. A unit that ran walks again. */
-export const resetMovement = (units: readonly BoardUnit[]): BoardUnit[] =>
-  units.map((unit) => {
-    const { running: _running, ...rest } = unit;
-    return { ...rest, spent: 0 };
-  });
+export const resetMovement = (units: readonly BoardUnit[]): BoardUnit[] => units.map((unit) => ({ ...withoutRunning(unit), spent: 0 }));
+
+/** The unit with no mode of move set: it walks. */
+export function withoutRunning(unit: BoardUnit): BoardUnit {
+  const copy = { ...unit };
+  delete copy.running;
+  return copy;
+}
 
 /** The list with the unit on a hex set to run or to walk. A unit that has spent points this turn keeps the mode it began in. */
 export const setRunning = (units: readonly BoardUnit[], column: number, row: number, running: boolean): BoardUnit[] =>
   units.map((unit) => {
     if (unit.column !== column || unit.row !== row || unit.spent > 0) return unit;
-    const { running: _running, ...rest } = unit;
+    const rest = withoutRunning(unit);
     return running ? { ...rest, running: true } : rest;
   });

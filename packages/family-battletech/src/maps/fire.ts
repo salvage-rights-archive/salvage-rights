@@ -78,9 +78,9 @@ export function shotProblem(map: MapFile, units: readonly BoardUnit[], shooter: 
   if (weapons.length === 0) return `${shooter.name} carries no weapon the board can read.`;
   const range = hexDistance(shooter, target);
   if (weaponAt(shooter, range, rules) === null) {
-    const barred = weapons.map((weapon) => (bracketAt(weapon, range, rules) === null ? null : weaponBarredBy(weapon, shooter, rules))).find((why) => why !== null && why !== undefined);
+    const barred = weapons.map((weapon) => (bracketAt(weapon, range, rules, shooter) === null ? null : weaponBarredBy(weapon, shooter, rules))).find((why) => why !== null && why !== undefined);
     if (barred !== undefined && barred !== null) return barred;
-    const reach = Math.max(...weapons.map((weapon) => reachOf(weapon, rules)));
+    const reach = Math.max(...weapons.map((weapon) => reachOf(weapon, rules, shooter)));
     return `${target.name} is ${String(range)} hexes away. The longest weapon on ${shooter.name} reaches ${String(reach)} hexes.`;
   }
   const seen = lineOfSight(map, shooter, target, rules);
@@ -135,7 +135,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const range = hexDistance(shooter, target);
   const weapon = weaponAt(shooter, range, rules);
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name}.` };
-  const bracket = bracketAt(weapon, range, rules) ?? { id: "long", label: "long", upTo: weapon.long, modifier: 4, cite: "p. 118" };
+  const bracket = bracketAt(weapon, range, rules, shooter) ?? { id: "long", label: "long", upTo: weapon.long, modifier: 4, cite: "p. 118" };
   const where = `${bracket.label} range, ${String(range)} hexes`;
   // A rack whose column is not entered stops the shot with a sentence, rather than a guess at the missiles that land.
   if (weapon.missiles !== undefined && clusterHits(7, weapon.missiles) === null) {

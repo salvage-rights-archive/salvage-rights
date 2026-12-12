@@ -2,7 +2,7 @@
 // figures under it.
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { NO_SELECTION, withOption } from "../../maps/play-options";
+import { NO_SELECTION, withOption, withScope } from "../../maps/play-options";
 import PlayOptionsPanel, { standingLine } from "./PlayOptionsPanel";
 import { playOption } from "../../maps/play-options-registry";
 
@@ -53,6 +53,22 @@ describe("the optional rules panel", () => {
     rerender(<PlayOptionsPanel edition="total-warfare" selection={withOption(NO_SELECTION, "vacuum-heat-0103-b", true)} onChange={onChange} />);
     fireEvent.click(screen.getByLabelText("'Mechs are painted silver and fitted for vacuum"));
     expect(onChange).toHaveBeenLastCalledWith({ enabled: ["vacuum-heat-0103-b"], settings: { "vacuum-heat-0103-b": { prepared: 1 } } });
+  });
+
+  it("lets the table choose whom a rule applies to once it is on: the whole game, a side, or chosen units", () => {
+    const onChange = vi.fn();
+    const mech = { id: "mech:a", name: "Marauder MAD-3R", tons: 75, side: 0 as const, column: 1, row: 1, facing: 0 as const, role: "mech" as const, move: 4, spent: 0 };
+    const base = withOption(NO_SELECTION, "extended-range-0103-a", true);
+    const { rerender } = render(<PlayOptionsPanel edition="total-warfare" selection={base} onChange={onChange} units={[mech]} sideNames={["Red", "Blue"]} />);
+    const scope = screen.getByLabelText("Applies to") as HTMLSelectElement;
+    expect(scope.value).toBe("game");
+    fireEvent.change(scope, { target: { value: "side-1" } });
+    expect(onChange).toHaveBeenLastCalledWith({ enabled: ["extended-range-0103-a"], settings: {}, scopes: { "extended-range-0103-a": { kind: "side", side: 1 } } });
+    fireEvent.change(scope, { target: { value: "units" } });
+    expect(onChange).toHaveBeenLastCalledWith({ enabled: ["extended-range-0103-a"], settings: {}, scopes: { "extended-range-0103-a": { kind: "units", ids: [] } } });
+    rerender(<PlayOptionsPanel edition="total-warfare" selection={withScope(base, "extended-range-0103-a", { kind: "units", ids: [] })} onChange={onChange} units={[mech]} sideNames={["Red", "Blue"]} />);
+    fireEvent.click(screen.getByLabelText("Marauder MAD-3R"));
+    expect(onChange).toHaveBeenLastCalledWith({ enabled: ["extended-range-0103-a"], settings: {}, scopes: { "extended-range-0103-a": { kind: "units", ids: ["mech:a"] } } });
   });
 
   it("prints each option's tables of figures with the page, ready to open under it", () => {
