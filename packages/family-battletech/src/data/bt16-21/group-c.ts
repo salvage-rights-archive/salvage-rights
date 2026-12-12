@@ -123,16 +123,18 @@ export const ROWS: EquipmentGroup[] = [
   // The Arrow IV Miser Missile Artillery System of Thornhill Arms (issue 21, p. 47, an advertisement): "functions exactly like the Arrow IV Missile Artillery System", with a missile that disarms itself and falls
   // harmlessly where it misses its target. The page prints a price (450,000 C-bills for the system, 18,000 a ton to reload) and the rules for a simulation: 80% of the missiles that miss can be reused after combat
   // at 200 C-bills a ton, and its hits start no fires and make no rubble. It prints no weight, slots, heat or damage, so those are the Arrow IV's (15 tons, 15 slots, heat 10, damage 20), marked inferred;
-  // the year is the masthead's (3054), kept as a floor and marked inferred.
+  // the year is the masthead's (3054), kept as a floor and marked inferred. The page's rules are data the play code can read: `hitEffects` on the weapon (no fires, no rubble), `missSalvage` and
+  // `reloadCostPerTon` on the rounds (80% of the missed rounds come back at 200 C-bills a ton; a ton reloads at 18,000). The play board has no artillery, ammunition count or terrain fire yet, so nothing reads them today.
   {
     defaults: { kind: "weapon", techBase: "inner-sphere", checked: "page", units: ["mech", "industrialmech", "vehicle"], yearsInferred: true, tonsInferred: true, cite: { book: battletechnologyBook("21"), page: 47 } },
     items: [
       {
         id: "arrow-iv-miser-is", name: "Arrow IV Miser Missile Artillery System", aliases: ["AMMAS", "ARRM System", "Arrow IV Miser"], tons: 15, slots: 15, heat: 10, damage: "20A", type: "AE, S, F",
-        splittable: true, availability: [{ from: 3054 }], by: { vehicle: { slots: 1 } },
+        splittable: true, availability: [{ from: 3054 }], by: { vehicle: { slots: 1 } }, hitEffects: { fires: false, rubble: false },
       },
       {
         id: "ammo-arrow-iv-miser-is", name: "Arrow IV Miser Ammo", aliases: ["AMMAS Ammo", "Arrow IV Miser Missiles"], kind: "ammunition", tons: 1, slots: 1, shotsPerTon: 5, availability: [{ from: 3054 }],
+        missSalvage: { share: 0.8, costPerTon: 200 }, reloadCostPerTon: 18_000,
         printedNote: "The page prints a reload price of 18,000 C-bills a ton. For a simulation, 80% of the missiles that missed can be reused after combat, at 200 C-bills a ton; hits start no fires and make no rubble.",
       },
     ],
