@@ -153,7 +153,7 @@ export function HostATable() {
           <li>
             <strong>Name your server with <code>?server=</code>.</strong> Open any shared table page of any copy of the app,
             with your address on the end:
-            <Code>{`.../battletech/classic/shared-table?server=${EXAMPLE_SERVER}`}</Code>
+            <Code>{`.../shared-table?server=${EXAMPLE_SERVER}`}</Code>
             The browser keeps the choice, so every later visit on that device uses your server. Send the same address to the
             other player so their page uses it too. To go back to ours, open a table page with <code>?server=none</code>.
             The address must start with <code>https://</code> and have nothing after the host name. Only <code>http://localhost</code> may
