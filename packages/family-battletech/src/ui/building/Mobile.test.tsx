@@ -37,6 +37,8 @@ describe("a mobile structure", () => {
     await user.type(await screen.findByLabelText("Building name"), "Skybase");
     await user.click(screen.getByLabelText(/Mobile structure \(it moves/));
     await user.selectOptions(screen.getByLabelText("Building classification"), "hangar");
+    // The button stays disabled until the shelf has opened its storage.
+    await waitFor(() => expect(screen.getByRole<HTMLButtonElement>("button", { name: "Create building" }).disabled).toBe(false));
     await user.click(screen.getByRole("button", { name: "Create building" }));
     await waitFor(async () => {
       const list = await (await openBuildingStorage()).list();
