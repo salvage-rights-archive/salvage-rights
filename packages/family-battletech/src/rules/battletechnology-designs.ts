@@ -15,6 +15,7 @@ import { rulesetOf } from "../data/rulesets";
 import { ALL_MAGAZINE_DESIGNS, issueInUniverseYear, magazineDesignId, magazineEditionsFor } from "../data/battletechnology-designs";
 import type { MagazineMechSpec, MagazineSpec, MagazineVehicleSpec } from "../data/battletechnology-designs";
 import { battletechnologyBook } from "../data/battletechnology-books";
+import { REAR_ARMOR_OWN_MAXIMUM } from "../data/alternative-rules";
 
 /** Apocryphal where the edition's book was printed after FASA's licence ended: Licensed non-canon, never OFFICIAL. */
 const isApocryphalIn = (spec: MagazineSpec, editionId: string): boolean => (spec.family === "mech" && spec.apocryphal === true) || !magazineEditionsFor(spec).canon.includes(editionId);
@@ -43,6 +44,8 @@ const mechRecord = (spec: MagazineMechSpec, editionId: string, catalog: Catalog)
     official: { book, page: spec.page },
   });
   if (spec.myomer !== undefined) record.chassis.myomer = spec.myomer;
+  if (spec.overview !== undefined) record.notes = { ...record.notes, overview: spec.overview };
+  if (spec.rearArmorOwnMaximum === true) record.alternativeRules = [REAR_ARMOR_OWN_MAXIMUM];
   const nameOf = (id: string): string => catalog.rowFor(id, editionId)?.name ?? catalog.byId(id)?.name ?? id;
   const splitId = mountIds();
   for (const [equipmentId, location, slot, other, otherSlot, otherSlots, spread] of spec.split ?? []) {

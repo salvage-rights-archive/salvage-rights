@@ -11,7 +11,7 @@ import { BATTLETECHNOLOGY_0101 } from "../data/battletechnology-books";
 import { apocryphalIn, rulesetOf } from "../data/rulesets";
 import { isPrintCorrection } from "../data/print-correction";
 import type { Catalog } from "./catalog";
-import { layout } from "./mech";
+import { layout, weights } from "./mech";
 import type { MechRecord } from "./mech";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
@@ -115,6 +115,31 @@ describe("the designs as units", () => {
       // The armor slip is no correction: the rules cannot say which location is the slip, so the print stands as undetermined.
       expect(armorSlips.some(isPrintCorrection), spec.model).toBe(false);
     }
+  });
+
+  it("keeps the 1988 sheets' torsos as printed (GLD-3R 24/6, Modified Griffin 20/8): no slip, a note that they follow the Manual of 1987, the alternative rule set, and clean where it reaches", () => {
+    for (const [model, id] of [["GLD-3R", "battletechnology-0201-gld-3r"], ["GFN-1 RG", "battletechnology-09-gfn-1-rg"]] as const) {
+      const spec = MECHS.find((one) => one.model === model);
+      expect([model, spec?.rearArmorOwnMaximum, (spec?.slips ?? []).filter((slip) => slip.includes("structure boxes")).map((slip) => slip.startsWith("Not a slip: "))], model).toEqual([model, true, [true]]);
+      // No slip of an armor limit is left, undetermined or corrected.
+      expect((spec?.slips ?? []).some((slip) => /undetermined|corrected/i.test(slip.slice(0, 14))), model).toBe(false);
+      for (const edition of [...FASA_1987, ...LATER]) {
+        if (!magazineListFor(edition).some((design) => design.id === id)) continue;
+        const unit = magazineDesignOf(id, edition, catalog) as MechRecord;
+        expect([model, edition, unit.alternativeRules], `${model} ${edition}`).toEqual([model, edition, ["rear-armor-own-maximum"]]);
+        const found = runChecks(unit, catalog).filter((finding) => finding.level !== "note").map((finding) => finding.check);
+        // Where the alternative rule reaches (Licensed non-canon) the sheet builds clean; in a FASA-era book that caps the two faces together the armor check says so.
+        if (LATER.includes(edition)) expect(found, `${model} ${edition}`).toEqual([]);
+        else if (edition !== "manual-1987") expect(found, `${model} ${edition}`).toContain("armor");
+      }
+    }
+    // The GLD-3R's parts weigh the 55 tons it prints in every edition: the sheet's twelve sinks at 2 tons are no slip.
+    for (const edition of [...FASA_1987.filter((id) => id !== "manual-1987"), ...LATER]) expect(weights(magazineDesignOf("battletechnology-0201-gld-3r", edition, catalog) as MechRecord, catalog.factsOf).total, edition).toBe(55);
+  });
+
+  it("notes that the Wolfman is one of the first Frankenmechs, on the record's overview", () => {
+    expect(magazineDesignOf("battletechnology-0102-wvr/rfl", "fourth-edition", catalog)).toMatchObject({ notes: { overview: expect.stringMatching(/first Frankenmechs/) as string } });
+    expect(officialState(magazineDesignOf("battletechnology-0102-wvr/rfl", "fourth-edition", catalog) as MechRecord).official).toBe(true);
   });
 
   it("gives every mount an id of its own and every design an id of its own", () => {
