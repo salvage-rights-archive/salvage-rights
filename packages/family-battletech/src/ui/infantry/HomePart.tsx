@@ -70,7 +70,7 @@ export function InfantrySaved() {
   if (entries.length === 0) return null;
   return (
     <>
-      <h3 id="bt-saved-infantry">Your infantry platoons</h3>
+      <h2 id="bt-saved-infantry">Your infantry platoons</h2>
       <div role="status">{said.status}</div>
       {said.problem !== "" && <p role="alert" className="bt-problem">{said.problem}</p>}
       <ul className="bt-list" aria-labelledby="bt-saved-infantry">

@@ -44,7 +44,7 @@ export interface ReadyMadeSource<T> {
 }
 
 /** The source of a Classic edition's list: its ruleset's designs and its own builder (rules/ready-made.ts), or undefined where it has none (an edition with a list and no builder shows no list, rather than another edition's). */
-const sourceOf = (ruleset: Ruleset, editionId: string | undefined): ReadyMadeSource<ReadyMadeUnit> | undefined => {
+const sourceOf = (ruleset: Ruleset, editionId: string | undefined, families?: readonly string[]): ReadyMadeSource<ReadyMadeUnit> | undefined => {
   const id = ruleset.edition ?? editionId ?? "";
   const own = readyMadeBuilder(id);
   // The designs BattleTechnology magazine prints: offered by the FASA-era books printed in or after the issue's year (canon) and by the later books (apocryphal).
@@ -57,17 +57,19 @@ const sourceOf = (ruleset: Ruleset, editionId: string | undefined): ReadyMadeSou
     if (made === undefined) throw new Error(`${designId}: no builder in ${id}`);
     return made(designId, catalog);
   };
+  // Only the kinds of unit the page is showing: a design of another family is not listed (its page lists it).
+  const shown = (design: ReadyMadeDesign) => families === undefined || families.includes(design.family ?? "mech");
   return {
     edition: id,
-    designs: own === undefined ? [] : (ruleset.rules?.readyMade ?? []),
-    otherDesigns: [...(own === undefined ? [] : (ruleset.rules?.otherDesigns ?? [])), ...magazine],
+    designs: (own === undefined ? [] : (ruleset.rules?.readyMade ?? [])).filter(shown),
+    otherDesigns: [...(own === undefined ? [] : (ruleset.rules?.otherDesigns ?? [])), ...magazine].filter(shown),
     build,
   };
 };
 
 /** A Classic edition's list (the Fourth and Third Edition boxes, the Rules of Warfare, the Second Edition, Battledroids). */
-export default function ReadyMadeList({ ruleset, catalog, onAdd, editionId }: { ruleset: Ruleset; catalog: Catalog; onAdd: (made: ReadyMadeUnit) => void; editionId?: string }) {
-  const source = sourceOf(ruleset, editionId);
+export default function ReadyMadeList({ ruleset, catalog, onAdd, editionId, families }: { ruleset: Ruleset; catalog: Catalog; onAdd: (made: ReadyMadeUnit) => void; editionId?: string; families?: readonly string[] }) {
+  const source = sourceOf(ruleset, editionId, families);
   return source === undefined ? null : <ReadyMadeRows source={source} catalog={catalog} onAdd={onAdd} />;
 }
 

@@ -195,10 +195,9 @@ describe("the battle armor editor at Level Three", () => {
 describe("the new-unit form under the edition", () => {
   it("offers the LRM platoons and the combat engineers once Level Three is chosen", async () => {
     const user = userEvent.setup();
-    render(<MemoryRouter><HomePage /></MemoryRouter>);
+    render(<MemoryRouter initialEntries={["/?type=infantry"]}><HomePage /></MemoryRouter>);
     await user.selectOptions(await screen.findByLabelText("Edition"), MR);
     const form = await screen.findByRole("form", { name: "Build a new one" });
-    await user.selectOptions(within(form).getByLabelText("Type"), "Conventional infantry");
     expect(optionTexts(within(form).getByLabelText("Platoon type"))).toHaveLength(15);
     await user.selectOptions(within(form).getByLabelText("Rules level"), "experimental");
     expect(optionTexts(within(form).getByLabelText("Platoon type"))).toHaveLength(19);

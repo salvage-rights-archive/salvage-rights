@@ -40,7 +40,7 @@ test("pick Master Rules, Revised, see a form with the edition's own rules levels
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await expect(page.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeVisible();
-  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "ProtoMech", "Battle armor", "Conventional infantry"]);
+  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech"]);
   await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("20 tons");
   await expect(form.getByLabel("Tonnage").locator("option").last()).toHaveText("100 tons");
@@ -214,13 +214,13 @@ test("a long item name in the critical slots shows whole beside its Actions butt
   }
 });
 
-/** Picks the edition on the Classic home and starts a vehicle of the type (an option value such as `vehicle:tracked`); returns the editor's path. */
+/** Picks the edition on the vehicle page and starts a vehicle of the kind (an option value such as `tracked`); returns the editor's path. */
 async function startVehicleUnderTheEdition(page: Page, name: string, type: string, tons: string, omni = false): Promise<string> {
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=vehicle`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
-  await form.getByLabel("Type", { exact: true }).selectOption(type);
+  await form.getByLabel("Kind", { exact: true }).selectOption(type);
   await form.getByLabel("Tonnage").fill(tons);
   if (omni) await form.getByLabel(/^Omni/).check();
   await form.getByRole("button", { name: "Start building" }).click();
@@ -233,14 +233,14 @@ const BOOK = "BattleTech Master Rules, Revised Edition (FanPro)";
 
 test("pick the edition, build a tracked tank and a VTOL with BV1 and the book's cost cite, and open the tank's sheet", async ({ page }) => {
   test.setTimeout(150_000);
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=vehicle`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   // The seven types the book builds, in a group of their own, and a form with the edition's rules levels and no year or era.
-  await expect(form.locator('optgroup[label="Vehicles (opens the vehicle editor)"] option')).toHaveText(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
+  await expect(form.getByLabel("Kind", { exact: true }).locator("option")).toHaveText(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
 
-  await startVehicleUnderTheEdition(page, "Anvil", "vehicle:tracked", "40");
+  await startVehicleUnderTheEdition(page, "Anvil", "tracked", "40");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
   for (const label of ["Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
   await expect(page.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
@@ -265,7 +265,7 @@ test("pick the edition, build a tracked tank and a VTOL with BV1 and the book's 
   await expect(sheet.locator("text", { hasText: /^BV1$/ })).toBeVisible();
 
   // A VTOL: no turret, a rotor of at most 2 armor points.
-  await startVehicleUnderTheEdition(page, "Kite", "vehicle:vtol", "20");
+  await startVehicleUnderTheEdition(page, "Kite", "vtol", "20");
   await expect(page.getByLabel(/^Turret/)).toHaveCount(0);
   await expect(page.getByText("A rotor holds 2 points at most.")).toBeVisible();
   await page.getByLabel("Armor tons").fill("3");
@@ -273,14 +273,14 @@ test("pick the edition, build a tracked tank and a VTOL with BV1 and the book's 
   await expect(page.getByRole("region", { name: "BV1 (Battle Value 1) and cost" })).toContainText(/BV1 \d/);
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=vehicle`);
   await expect(page.getByRole("link", { name: "Open Anvil" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Open Kite" })).toBeVisible();
 });
 
 test("build an OmniVehicle under the edition with a Prime, compare it, and see the book's turret and cost rules", async ({ page }) => {
   test.setTimeout(150_000);
-  await startVehicleUnderTheEdition(page, "Pod", "vehicle:tracked", "40", true);
+  await startVehicleUnderTheEdition(page, "Pod", "tracked", "40", true);
   await expect(page.getByRole("tab", { name: "Base" })).toBeVisible();
   await expect(page.getByRole("tab", { name: "Prime (Primary)" })).toHaveAttribute("aria-selected", "true");
   // The base: a turret with a capacity, from which its weight is fixed (a 2-ton turret holds 20 tons, p. 129).
@@ -300,15 +300,15 @@ test("build an OmniVehicle under the edition with a Prime, compare it, and see t
   await expect(page.getByText("Cost has no Omni factor: the book prints none (p. 150).")).toBeVisible();
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=vehicle`);
   await expect(page.getByText(/OmniVehicle, 40 tons, 1 configuration/)).toBeVisible();
 });
 
 test("copy a tank to Total Warfare and back, from the saved list and from the editor", async ({ page }) => {
   test.setTimeout(150_000);
   // A new vehicle is saved as it is made, so there is nothing to save.
-  await startVehicleUnderTheEdition(page, "Relay Tank", "vehicle:tracked", "40");
-  await page.goto(HOME);
+  await startVehicleUnderTheEdition(page, "Relay Tank", "tracked", "40");
+  await page.goto(`${HOME}?type=vehicle`);
   const row = page.getByRole("listitem").filter({ hasText: "Relay Tank" });
   await row.getByRole("button", { name: "Copy to another edition: Relay Tank" }).click();
   const dialog = page.getByRole("dialog", { name: /^Copy Relay Tank to another edition$/ });
@@ -336,12 +336,12 @@ test("copy a tank to Total Warfare and back, from the saved list and from the ed
 
 test("the vehicle screens under the edition have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }) => {
   test.setTimeout(240_000);
-  const editor = await startVehicleUnderTheEdition(page, "Scan Tank", "vehicle:tracked", "40");
+  const editor = await startVehicleUnderTheEdition(page, "Scan Tank", "tracked", "40");
   await page.getByLabel("Armor tons").fill("5");
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
   const sheet = editor.replace("vehicle-editor", "vehicle-sheet");
-  const home = `${CLASSIC}/home`;
+  const home = `${CLASSIC}/home?type=vehicle`;
   for (const theme of ["Light", "Dark"] as const) {
     await chooseTheme(page, theme);
     for (const path of [home, editor, sheet]) {
@@ -372,11 +372,10 @@ test("the vehicle screens under the edition have no axe violations in either the
 
 /** Picks the edition on the Classic home and starts a ProtoMech under it; returns the editor's path. */
 async function startProtoUnderTheEdition(page: Page, name: string, tons: string): Promise<string> {
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=protomech`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
-  await form.getByLabel("Type", { exact: true }).selectOption({ label: "ProtoMech" });
   await form.getByLabel("Tonnage").selectOption(tons);
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
@@ -386,10 +385,9 @@ async function startProtoUnderTheEdition(page: Page, name: string, tons: string)
 
 test("pick the edition, build a ProtoMech with BV1, the book's pages and the ammunition bought, and open its sheet", async ({ page }) => {
   test.setTimeout(150_000);
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=protomech`);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
-  await form.getByLabel("Type", { exact: true }).selectOption({ label: "ProtoMech" });
   await expect(form.getByLabel("Tonnage").locator("option")).toHaveText(["2 tons", "3 tons", "4 tons", "5 tons", "6 tons", "7 tons", "8 tons", "9 tons"]);
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
 
@@ -428,7 +426,7 @@ test("pick the edition, build a ProtoMech with BV1, the book's pages and the amm
 test("copy a ProtoMech to Total Warfare and back, from the saved list and from the editor", async ({ page }) => {
   test.setTimeout(150_000);
   await startProtoUnderTheEdition(page, "Relay Proto", "5");
-  await page.goto(HOME);
+  await page.goto(`${HOME}?type=protomech`);
   const row = page.getByRole("listitem").filter({ hasText: "Relay Proto" });
   await expect(row).toContainText("Built under Master Rules, Revised");
   await row.getByRole("button", { name: "Copy to another edition: Relay Proto" }).click();
@@ -465,7 +463,7 @@ test("the ProtoMech screens under the edition have no axe violations in either t
   await expect(page.getByText("Saved.")).toBeVisible();
   const id = new URL(page.url()).searchParams.get("id") ?? "";
   const sheet = `${CLASSIC}/protomech-sheet?id=${encodeURIComponent(id)}`;
-  const home = `${CLASSIC}/home`;
+  const home = `${CLASSIC}/home?type=protomech`;
   for (const theme of ["Light", "Dark"] as const) {
     await chooseTheme(page, theme);
     for (const path of [home, editor, sheet]) {

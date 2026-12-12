@@ -29,17 +29,19 @@ const noSidewaysScroll = async (page: Page, where: string) => {
 };
 
 /** Picks the edition on the Classic home and hands back the new-unit form. */
-async function pickEdition(page: Page) {
-  await page.goto(HOME);
+async function pickEdition(page: Page, kind = "") {
+  await page.goto(kind === "" ? HOME : `${HOME}?type=${kind}`);
   await page.getByLabel("Edition", { exact: true }).selectOption(EDITION);
   return page.getByRole("form", { name: "Build a new one" });
 }
 
 /** Starts a unit of the type under the edition and returns the editor's path. */
 async function start(page: Page, name: string, type: string, fill: (form: ReturnType<Page["getByRole"]>) => Promise<void> = async () => undefined): Promise<string> {
-  const form = await pickEdition(page);
+  const kind = { Tracked: "vehicle", "Conventional infantry": "infantry", "Battle armor": "battle-armor" }[type] ?? "";
+  const form = await pickEdition(page, kind);
   await form.getByLabel("Name").fill(name);
-  await form.getByLabel("Type", { exact: true }).selectOption({ label: type });
+  if (kind === "vehicle") await form.getByLabel("Kind", { exact: true }).selectOption({ label: type });
+  else if (kind === "") await form.getByLabel("Type", { exact: true }).selectOption({ label: type });
   await fill(form);
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
@@ -57,7 +59,7 @@ test("build a 'Mech under Master Rules (1998), see its pages and levels, and cop
   const form = await pickEdition(page);
   // Both older editions are offered by name in the Edition selector, Revised beside 1998.
   await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toContainText(["Master Rules, Revised", NAME]);
-  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toContainText(["BattleMech", "Battle armor", "Conventional infantry"]);
+  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toContainText(["BattleMech"]);
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
   // Nothing is built before the edition is picked: the form's own level control is the edition's.
   await expectLevels(page);
