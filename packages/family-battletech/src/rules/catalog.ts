@@ -74,6 +74,8 @@ export interface EquipmentRow {
   /** A row no current book prints: only a record of a named edition may have it. Hidden wherever the record's edition is not named, never matched by an import name,
    * and an availability error on a record of any other edition (see `rowOffered`). Absent: every edition the game and its list allow. */
   onlyEditions?: string[];
+  /** A printed price or rule the tool does not compute, in our words (the Arrow IV Miser reload price and salvage rule); shown beside the row, never read by a check. */
+  printedNote?: string;
   /** The page that gives the item's rules level, where it is not `cite` (a game's overlay sets it), and whether that level is our
    * inference rather than printed. */
   levelCite?: { book: string; page: number };
