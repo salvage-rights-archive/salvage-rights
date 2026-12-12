@@ -9,11 +9,10 @@
  * The range is counted in hexes, the way a map counts them. The line of sight is found by walking a line between the
  * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line.
  */
-import { rollDice } from "@salvage-rights/shared";
 import { centreOf, terrainAt, type HexCoord, type MapFile } from "./format";
 import { armourFor, damageOf, type BoardUnit } from "./units";
 import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
-import { clustersFor, clustersLanded, lands, locationFor, movementFor, splitDamage, targetNumber } from "./attack";
+import { movementFor } from "./classic-play";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -132,47 +131,14 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name}.` };
   const band = rangeBand(weapon, range) ?? "long";
   const where = `${band} range, ${String(range)} hexes`;
-  const number = targetNumber(band, movementFor(target.spent), 0);
-  const hit = rollDice(seed);
-  let nextSeed = hit.seed;
-  if (!lands(hit.total, number)) {
-    return {
-      units: spentShot(units, shooter),
-      seed: nextSeed,
-      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): rolled ${String(hit.total)} against ${String(number)}, a miss.`,
-    };
-  }
-  const hitNote = `rolled ${String(hit.total)} against ${String(number)}, a hit`;
-
-  if (weapon.missiles !== undefined) {
-    const clusters = clustersFor(weapon.missiles);
-    const table = rollDice(nextSeed);
-    nextSeed = table.seed;
-    const landed = clustersLanded(table.total, clusters);
-    const blocks = splitDamage(weapon.missiles * weapon.damage, landed);
-    const places: string[] = [];
-    for (const block of blocks) {
-      const pick = rollDice(nextSeed);
-      nextSeed = pick.seed;
-      places.push(`${locationFor(pick.total)} ${String(block)}`);
-    }
-    const points = blocks.reduce((sum, block) => sum + block, 0);
-    const result = hurt(units, target, points);
-    const spread = places.length === 0 ? "no cluster lands" : places.join(", ");
-    return {
-      units: spentShot(result.units, shooter),
-      seed: nextSeed,
-      line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${hitNote}. ${String(landed)} of ${String(clusters)} clusters land on the salvo table, ${String(points)} points: ${spread}. ${endLine(target, result.after)}`,
-    };
-  }
-
-  const pick = rollDice(nextSeed);
-  nextSeed = pick.seed;
-  const place = locationFor(pick.total);
-  const result = hurt(units, target, weapon.damage);
+  // The one recorded Classic term: the target movement modifier (p. 33). No attack table is entered, so no roll stands
+  // in for the printed attack, and no cluster or hit location table is used.
+  const moved = target.spent;
+  const points = weapon.missiles === undefined ? weapon.damage : weapon.missiles * weapon.damage;
+  const result = hurt(units, target, points);
   return {
     units: spentShot(result.units, shooter),
-    seed: nextSeed,
-    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${hitNote}, ${String(weapon.damage)} points on the ${place}. ${endLine(target, result.after)}`,
+    seed,
+    line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${String(points)} points on the target. It moved ${String(moved)} hex${moved === 1 ? "" : "es"}, so its movement modifier is ${String(movementFor(moved))} (p. 33). The attack tables are not entered, so this shot takes no attack roll, cluster table or hit location. ${endLine(target, result.after)}`,
   };
 }
