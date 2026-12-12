@@ -243,6 +243,72 @@ describe("the limits", () => {
   });
 });
 
+describe("a seat is proved before a counter is spent", () => {
+  it("lets two joins at the same moment take one seat between them, never the same seat twice", async () => {
+    const made = await create();
+    const [a, b] = await Promise.all([
+      post("/api/table/join", { code: made.code, name: "Bob" }),
+      post("/api/table/join", { code: made.code, name: "Cara" }),
+    ]);
+    const statuses = [a.status, b.status].sort();
+    expect(statuses).toEqual([200, 409]);
+    const winner = (await (a.status === 200 ? a : b).json()) as { seat: number; token: string };
+    const winnerName = a.status === 200 ? "Bob" : "Cara";
+    expect(winner.seat).toBe(1);
+    // The seat holds the winner's name and token: the loser did not overwrite it.
+    const room = (await (await stateOf(made.code, winner.token)).json()) as { seat: number; seats: { name: string }[] };
+    expect(room.seat).toBe(1);
+    expect(room.seats[1]?.name).toBe(winnerName);
+  });
+
+  it("does not spend a room's read counter on a token that holds no seat", async () => {
+    const made = await create();
+    // More bad reads than the room's whole allowance, each from its own address.
+    for (let i = 0; i < 250; i += 1) {
+      expect((await stateOf(made.code, "0".repeat(64))).status).toBe(403);
+    }
+    expect((await stateOf(made.code, made.token)).status).toBe(200);
+    expect(db.prepare("SELECT COUNT(*) AS n FROM limits WHERE key LIKE 'state:%'").get()).toEqual({ n: 1 });
+  });
+
+  it("does not spend a room's write counter on a token that holds no seat", async () => {
+    const made = await create();
+    for (let i = 0; i < 70; i += 1) {
+      const response = await post("/api/table/action", {
+        code: made.code,
+        token: "0".repeat(64),
+        version: 1,
+        action: { seat: 0, id: "endTurn" },
+        state: { seed: i, log: [] },
+      });
+      expect(response.status).toBe(403);
+    }
+    const real = await post("/api/table/action", {
+      code: made.code,
+      token: made.token,
+      version: 1,
+      action: { seat: 0, id: "endTurn" },
+      state: { seed: 1, log: ["a real move"] },
+    });
+    expect(real.status).toBe(200);
+  });
+
+  it("answers a missing room and a wrong token the same way, and stops an address after thirty refusals", async () => {
+    const made = await create();
+    const from = address();
+    const missing = await stateOf("Z2345", "0".repeat(64), from);
+    const wrong = await stateOf(made.code, "0".repeat(64), from);
+    expect(missing.status).toBe(403);
+    expect(wrong.status).toBe(403);
+    expect(await missing.json()).toEqual(await wrong.json());
+    for (let i = 0; i < 28; i += 1) expect((await stateOf("Z2345", "0".repeat(64), from)).status).toBe(403);
+    const over = await stateOf(made.code, "0".repeat(64), from);
+    expect(over.status).toBe(429);
+    // The seat itself still reads, from that same address.
+    expect((await stateOf(made.code, made.token, from)).status).toBe(200);
+  });
+});
+
 describe("the life of a table", () => {
   it("refuses a read of an expired table with 410 and deletes the row", async () => {
     const made = await create();
