@@ -1,20 +1,33 @@
 import { describe, expect, it } from "vitest";
-import { hexDistance, lineOfSight, pointToHex, shotProblem, shotsOpen, armourLeft, shoot, isOut } from "./fire";
+import { rollDice } from "@salvage-rights/shared";
+import { hexDistance, lineOfSight, pointToHex, shotProblem, shotsOpen, armourLeft, shoot, isOut, toHitTerms } from "./fire";
 import { centreOf, emptyMap, setHex } from "./format";
-import type { BoardUnit } from "./units";
+import type { BoardUnit, LocationState } from "./units";
 import type { BoardWeapon } from "./weapons";
 
 /** A flat 8 by 8 map of clear ground, so a shot test is about the shot and not the ground. */
 const map = emptyMap("Test ground", 8, 8);
 
-/** A medium laser: 5 points, and nine hexes of reach. */
+/** A medium laser: 5 points, and nine hexes of reach. Kept with no location, as a board saved before locations. */
 const laser: BoardWeapon = { name: "Medium Laser", short: 3, medium: 6, long: 9, damage: 5 };
 
 /** A small laser: 3 points, and three hexes of reach. */
 const small: BoardWeapon = { name: "Small Laser", short: 1, medium: 2, long: 3, damage: 3 };
 
-/** An LRM 20: twenty missiles of 1 point, in clusters of five. */
-const lrm: BoardWeapon = { name: "LRM 20", short: 7, medium: 14, long: 21, damage: 1, missiles: 20 };
+/** An LRM 20: twenty missiles of 1 point, in groupings of five, harder to aim inside six hexes. */
+const lrm: BoardWeapon = { name: "LRM 20", minimum: 6, short: 7, medium: 14, long: 21, damage: 1, missiles: 20, group: 5 };
+
+/** A full biped's armor and structure: 20 armor and 10 structure everywhere, torsos with 5 rear armor. */
+const locations = (): Partial<Record<string, LocationState>> => ({
+  HD: { armor: 9, structure: 3 },
+  CT: { armor: 20, rear: 5, structure: 10 },
+  LT: { armor: 20, rear: 5, structure: 10 },
+  RT: { armor: 20, rear: 5, structure: 10 },
+  LA: { armor: 20, structure: 10 },
+  RA: { armor: 20, structure: 10 },
+  LL: { armor: 20, structure: 10 },
+  RL: { armor: 20, structure: 10 },
+});
 
 const unit = (patch: Partial<BoardUnit> = {}): BoardUnit => ({
   id: "m1",
@@ -37,6 +50,12 @@ const unit = (patch: Partial<BoardUnit> = {}): BoardUnit => ({
 const scout = (patch: Partial<BoardUnit> = {}): BoardUnit =>
   unit({ id: "s1", name: "Stinger STG-3R", tons: 20, side: 1, column: 3, row: 1, armour: 12, ...patch });
 
+/** The first seed from 1 up whose shot lands, or misses, so a test does not hang on the dice. */
+const seedWhere = (fire: (seed: number) => string, want: RegExp): number => {
+  for (let seed = 1; seed < 400; seed += 1) if (want.test(fire(seed))) return seed;
+  throw new Error(`no seed gives ${String(want)}`);
+};
+
 describe("the range between two hexes", () => {
   it("counts one per step, along the way a unit walks", () => {
     expect(hexDistance({ column: 1, row: 1 }, { column: 1, row: 2 })).toBe(1);
@@ -55,10 +74,10 @@ describe("the range between two hexes", () => {
   });
 });
 
-describe("the line of sight", () => {
+describe("the line of sight (pp. 99-100)", () => {
   it("is clear over open ground, and the two ends are left out of it", () => {
-    expect(lineOfSight(map, { column: 1, row: 1 }, { column: 1, row: 4 })).toEqual({ clear: true });
-    expect(lineOfSight(map, { column: 1, row: 1 }, { column: 5, row: 5 })).toEqual({ clear: true });
+    expect(lineOfSight(map, { column: 1, row: 1 }, { column: 1, row: 4 })).toEqual({ clear: true, woods: 0 });
+    expect(lineOfSight(map, { column: 1, row: 1 }, { column: 5, row: 5 })).toEqual({ clear: true, woods: 0 });
   });
 
   it("is stopped by a building on the way, and says which hex", () => {
@@ -68,13 +87,15 @@ describe("the line of sight", () => {
       blocker: { column: 1, row: 2 },
       why: "Building at column 1, row 2 blocks the line of sight.",
     });
-    // A target standing in a building may still be fired at: the hex it holds does not block its own shot.
-    expect(lineOfSight(town, { column: 1, row: 2 }, { column: 1, row: 4 })).toEqual({ clear: true });
+    expect(lineOfSight(town, { column: 1, row: 2 }, { column: 1, row: 4 })).toEqual({ clear: true, woods: 0 });
   });
 
-  it("is stopped by a cliff, and not by woods", () => {
+  it("is stopped by a cliff, counts woods on the way, and is stopped by three hexes of woods", () => {
     expect(lineOfSight(setHex(map, 1, 3, { terrain: "cliff" }), { column: 1, row: 1 }, { column: 1, row: 4 }).clear).toBe(false);
-    expect(lineOfSight(setHex(map, 1, 3, { terrain: "woods" }), { column: 1, row: 1 }, { column: 1, row: 4 }).clear).toBe(true);
+    expect(lineOfSight(setHex(map, 1, 3, { terrain: "woods" }), { column: 1, row: 1 }, { column: 1, row: 4 })).toEqual({ clear: true, woods: 1 });
+    let forest = map;
+    for (const row of [2, 3, 4]) forest = setHex(forest, 1, row, { terrain: "woods" });
+    expect(lineOfSight(forest, { column: 1, row: 1 }, { column: 1, row: 6 })).toMatchObject({ clear: false, why: "Three hexes of woods on the way block the line of sight (p. 100)." });
   });
 });
 
@@ -94,48 +115,31 @@ describe("whether a shot may be taken", () => {
     expect(shotProblem(map, [unit({ weapons: [small] }), far], unit({ weapons: [small] }), far)).toBe(
       "Stinger STG-3R is 7 hexes away. The longest weapon on Marauder MAD-3R reaches 3 hexes.",
     );
-    // The medium laser reaches nine hexes, so the same target is a shot for that unit when its arms are flipped.
-    expect(shotProblem(map, [unit({ armsFlipped: true }), far], unit({ armsFlipped: true }), far)).toBeNull();
   });
 
-  it("fires from the flank into that side's column of the hit location table", () => {
-    // The target faces north on 5,5, so the hex on 6,6 is its right side.
-    const target = scout({ column: 5, row: 5, facing: 0 });
-    const shooter = unit({ column: 6, row: 6 });
-    expect(shotProblem(map, [shooter, target], shooter, target)).toBeNull();
-    expect(shoot([shooter, target], shooter, target, 5, map).line).toMatch(/right arc/);
+  it("fires a torso weapon only forward, an arm weapon also into its side (p. 105)", () => {
+    // The target on 2,2 lies to the shooter's right side (the shooter faces north on 1,1).
+    const side = scout({ column: 2, row: 2 });
+    const torso = unit({ weapons: [{ ...laser, location: "RT" }] });
+    const arm = unit({ weapons: [{ ...laser, location: "RA" }] });
+    expect(shotProblem(map, [torso, side], torso, side)).toBe("Stinger STG-3R lies outside the firing arc of every weapon on Marauder MAD-3R that reaches it (pp. 105-106).");
+    expect(shotProblem(map, [arm, side], arm, side)).toBeNull();
+    // A torso twisted right brings the side into the torso's forward arc (p. 105).
+    expect(shotProblem(map, [torso, side], { ...torso, twist: 1 }, side)).toBeNull();
   });
 
-  it("fires from behind only with flipped arms", () => {
-    // The shooter on 5,5 faces north, so the enemy on 5,6 stands behind it.
+  it("fires behind only with a rear-mounted weapon or flipped arms (p. 106)", () => {
     const target = scout({ column: 5, row: 6, facing: 0 });
-    const shooter = unit({ column: 5, row: 5 });
-    expect(shotProblem(map, [shooter, target], shooter, target)).toBe(
-      "Stinger STG-3R is behind Marauder MAD-3R. A 'Mech fires into its rear arc only with flipped arms.",
-    );
-    const flipped = unit({ column: 5, row: 5, armsFlipped: true, weapons: [small] });
+    const shooter = unit({ column: 5, row: 5, weapons: [{ ...laser, location: "LA" }] });
+    expect(shotProblem(map, [shooter, target], shooter, target)).toMatch(/outside the firing arc/);
+    const flipped = { ...shooter, armsFlipped: true };
     expect(shotProblem(map, [flipped, target], flipped, target)).toBeNull();
-  });
-
-  it("names the arc on a miss as well as on a hit, so the table reads the same sentence either way", () => {
-    const target = scout({ column: 5, row: 5, facing: 0 });
-    const shooter = unit({ column: 6, row: 6 });
-    for (const seed of [1, 5, 9, 13]) {
-      expect(shoot([shooter, target], shooter, target, seed, map).line).toMatch(/right arc/);
-    }
-  });
-
-  it("refuses a shot into the rear arc unless the 'Mech has flipped its arms (p. 98)", () => {
-    const behind = scout({ column: 1, row: 8 });
-    expect(shotProblem(map, [unit(), behind], unit(), behind)).toBe(
-      "Stinger STG-3R is behind Marauder MAD-3R. A 'Mech fires into its rear arc only with flipped arms.",
-    );
+    const rear = unit({ column: 5, row: 5, weapons: [{ ...laser, location: "CT", rear: true }] });
+    expect(shotProblem(map, [rear, target], rear, target)).toBeNull();
   });
 
   it("refuses a unit with no weapon the board can read, and a unit that has fired", () => {
-    expect(shotProblem(map, [unit({ weapons: [] }), scout()], unit({ weapons: [] }), scout())).toBe(
-      "Marauder MAD-3R carries no weapon the board can read.",
-    );
+    expect(shotProblem(map, [unit({ weapons: [] }), scout()], unit({ weapons: [] }), scout())).toBe("Marauder MAD-3R carries no weapon the board can read.");
     expect(shotProblem(map, [unit({ fired: true }), scout()], unit({ fired: true }), scout())).toBe("Marauder MAD-3R has fired this turn.");
   });
 
@@ -152,53 +156,126 @@ describe("whether a shot may be taken", () => {
   });
 });
 
+describe("the to-hit number (pp. 117-118)", () => {
+  const terms = (shooter: BoardUnit, target: BoardUnit, weapon: BoardWeapon = laser, range = 2, woods = 0, ground = map) =>
+    toHitTerms(shooter, target, weapon, range, woods, ground).terms.map((term) => [term.label, term.value]);
+
+  it("adds the attacker's movement mode, not its points", () => {
+    expect(terms(unit({ spent: 3 }), scout())).toContainEqual(["walked", 1]);
+    expect(terms(unit({ spent: 5 }), scout())).toContainEqual(["ran", 2]);
+    expect(terms(unit({ spent: 1, jumped: true, jump: 4 }), scout())).toContainEqual(["jumped", 3]);
+    expect(terms(unit({ prone: true }), scout())).toContainEqual(["prone", 2]);
+    // No attacker movement for infantry (p. 106).
+    expect(terms(unit({ role: "infantry", spent: 1 }), scout())).not.toContainEqual(["walked", 1]);
+  });
+
+  it("adds the hexes the target moved, not its points, and +1 more for a jump", () => {
+    expect(terms(unit(), scout({ spent: 8, hexes: 2 }))).not.toContainEqual(expect.arrayContaining(["target moved 2 hexes"]));
+    expect(terms(unit(), scout({ spent: 7, hexes: 5 }))).toContainEqual(["target moved 5 hexes", 2]);
+    expect(terms(unit(), scout({ hexes: 4, jumped: true }))).toEqual(expect.arrayContaining([["target moved 4 hexes", 1], ["target jumped", 1]]));
+  });
+
+  it("adds woods between and in the target's hex, partial cover for a standing 'Mech in Depth 1 water, and a prone target", () => {
+    expect(terms(unit(), scout(), laser, 2, 2, setHex(map, 3, 1, { terrain: "woods" }))).toEqual(expect.arrayContaining([["2 woods between", 2], ["woods", 1]]));
+    const pond = setHex(map, 3, 1, { terrain: "depth-1" });
+    expect(terms(unit(), scout(), laser, 2, 0, pond)).toContainEqual(["partial cover", 1]);
+    expect(terms(unit(), scout({ role: "vehicle" }), laser, 2, 0, pond)).not.toContainEqual(["partial cover", 1]);
+    expect(terms(unit(), scout({ prone: true }), laser, 1)).toContainEqual(["prone target, adjacent", -2]);
+    expect(terms(unit(), scout({ prone: true }), laser, 3)).toContainEqual(["prone target", 1]);
+    expect(terms(unit(), scout({ immobile: true }))).toContainEqual(["immobile target", -4]);
+  });
+
+  it("adds the heat the shooter carries, and the minimum range", () => {
+    expect(terms(unit({ heat: 8 }), scout())).toContainEqual(["heat 8", 1]);
+    expect(terms(unit({ heat: 7 }), scout())).not.toContainEqual(["heat 7", 0]);
+    // An LRM 20 at 4 hexes: 6 - 4 + 1 = 3 (p. 118).
+    expect(terms(unit(), scout(), lrm, 4)).toContainEqual(["minimum range 6", 3]);
+  });
+
+  it("holds a shot whose number is over 12 (p. 106)", () => {
+    const shooter = unit({ spent: 1, jumped: true, jump: 4, heat: 30 });
+    const shot = shoot([shooter, scout({ hexes: 25 })], shooter, scout({ hexes: 25 }), 5, map);
+    expect(shot.line).toMatch(/more than 12, so the shot cannot hit \(p\. 106\)\.$/);
+    expect(shot.units[0]?.fired).toBeUndefined();
+  });
+});
+
 describe("a shot that rolls the attack", () => {
-  /** The dice decide, so a test finds a hit and a miss by trying seeds. */
-  const shots = (weapons = [laser]) => Array.from({ length: 40 }, (_, i) => shoot([unit({ weapons }), scout()], unit({ weapons }), scout(), i + 1));
+  const fire = (shooter: BoardUnit, target: BoardUnit, seed: number) => shoot([shooter, target], shooter, target, seed, map);
 
-  it("rolls Gunnery 4 plus the range and movement rows, and can miss", () => {
-    const all = shots();
-    const hit = all.find((one) => one.line.includes("a hit"));
-    const miss = all.find((one) => one.line.includes("a miss"));
-    expect(hit?.line).toContain("Gunnery 4 + short range 0 (p. 118) + movement 0 (p. 117) = 4; rolled");
-    expect(hit?.line).toContain("5 points in groups of five: ");
-    expect(miss?.line).toMatch(/rolled \d+, a miss\./);
-    expect(hit?.units[0]).toMatchObject({ fired: true });
+  it("names the terms, the roll and the side it strikes, and can miss", () => {
+    const hitSeed = seedWhere((seed) => fire(unit(), scout(), seed).line, /a hit/);
+    const missSeed = seedWhere((seed) => fire(unit(), scout(), seed).line, /a miss/);
+    expect(fire(unit(), scout(), hitSeed).line).toContain("Gunnery 4 + short range 0 (p. 118) = 4; rolled");
+    expect(fire(unit(), scout(), missSeed).line).toMatch(/rolled \d+, a miss\.$/);
+    expect(fire(unit(), scout(), hitSeed).units[0]).toMatchObject({ fired: true });
   });
 
-  it("adds the target's movement and the woods of its hex", () => {
-    const moved = scout({ spent: 5 });
-    const town = setHex(map, 3, 1, { terrain: "woods" });
-    const shot = shoot([unit(), moved], unit(), moved, 5, town);
-    expect(shot.line).toContain("+ movement 2 (p. 117) + woods 1 (p. 117) = 7;");
+  it("strikes the side of the target from the p. 119 diagram, not the firing arc", () => {
+    // From 8,5 the target on 5,5 facing north is struck in front: 79 degrees is ahead of the 90 degree line.
+    const target = scout({ column: 5, row: 5 });
+    const shooter = unit({ column: 8, row: 5, facing: 4 });
+    expect(fire(shooter, target, 3).line).toContain("front arc");
+    // A torso twist does not change the side struck.
+    expect(fire(unit({ column: 6, row: 6 }), { ...target, twist: -1 }, 3).line).toContain("right arc");
   });
 
-  it("reads a launcher's tubes on the Cluster Hits Table (p. 113)", () => {
-    const hit = shots([lrm]).find((one) => one.line.includes("tubes hit (p. 113)"));
-    expect(hit?.line).toMatch(/\d+ of 20 tubes hit \(p\. 113\)\. \d+ points in groups of five: /);
+  it("puts a single weapon's damage on one location, armor first", () => {
+    const target = scout({ locations: locations() });
+    const seed = seedWhere((s) => fire(unit(), target, s).line, /a hit/);
+    const shot = fire(unit(), target, seed);
+    expect(shot.line).toMatch(/a hit\. 5 points: 5 on the [a-z ]+(\(rear\))?/);
+    expect(armourLeft(shot.units[1] ?? target)).toBe(armourLeft(target) - 5);
   });
 
-  it("adds the heat row of p. 118, and carries the shot's heat to the next one", () => {
-    const hotLaser = { ...laser, heat: 3 };
-    const hot = unit({ heat: 8, weapons: [hotLaser] });
-    const shot = shoot([hot, scout()], hot, scout(), 4);
+  it("rolls a fresh 2D6 on the Cluster Hits Table, apart from the to-hit roll (p. 116)", () => {
+    const shooter = unit({ weapons: [lrm], column: 1, row: 1, facing: 3 });
+    const target = scout({ column: 1, row: 8, facing: 3 });
+    const seed = seedWhere((s) => fire(shooter, target, s).line, /a hit/);
+    const toHit = rollDice(seed);
+    const cluster = rollDice(toHit.seed);
+    const line = fire(shooter, target, seed).line;
+    expect(line).toContain(`rolled ${String(toHit.total)}, a hit. Cluster roll ${String(cluster.total)}:`);
+    expect(line).toMatch(/missiles hit \(p\. 116\)\./);
+  });
+
+  it("groups an LRM's damage in fives, each grouping on a location of its own (pp. 120, 303)", () => {
+    const shooter = unit({ weapons: [lrm], facing: 3 });
+    const target = scout({ column: 1, row: 8, facing: 3, locations: locations() });
+    const seed = seedWhere((s) => fire(shooter, target, s).line, /a hit/);
+    const line = fire(shooter, target, seed).line;
+    const hits = Number(/: (\d+) of 20 missiles hit/.exec(line)?.[1]);
+    expect(line.split(" on the ").length - 1).toBe(Math.ceil(hits / 5));
+  });
+
+  it("hits with every missile of a Streak, and builds no heat when it fails to lock (p. 138)", () => {
+    const streak: BoardWeapon = { name: "Streak SRM 2", short: 3, medium: 6, long: 9, damage: 2, missiles: 2, group: 2, streak: true, heat: 2 };
+    const shooter = unit({ weapons: [streak] });
+    const hit = fire(shooter, scout(), seedWhere((s) => fire(shooter, scout(), s).line, /a hit/));
+    expect(hit.line).toContain("All 2 Streak missiles hit (p. 138). 4 points:");
+    const miss = fire(shooter, scout(), seedWhere((s) => fire(shooter, scout(), s).line, /a miss/));
+    expect(miss.units[0]?.heatBuilt).toBe(0);
+  });
+
+  it("puts the shot's heat on the shooter for the End Phase, not on the heat it fires with", () => {
+    const hot = unit({ heat: 8, weapons: [{ ...laser, heat: 3 }] });
+    const shot = fire(hot, scout(), 4);
     expect(shot.line).toContain("+ heat 8 1 (p. 118)");
-    // A medium laser adds 3 heat, so the shooter carries 11 into its next shot.
-    expect(shot.units[0]?.heat).toBe(11);
+    expect(shot.units[0]).toMatchObject({ heat: 8, heatBuilt: 3 });
   });
 
-  it("refuses a rack whose cluster column is not entered", () => {
-    const odd = { ...lrm, name: "MRM 3", missiles: 3 };
-    const shot = shoot([unit({ weapons: [odd] }), scout()], unit({ weapons: [odd] }), scout(), 5);
-    expect(shot.line).toBe("MRM 3 carries 3 tubes, and the board has no column for that rack on the Cluster Hits Table (p. 113). Entered racks: 2, 4, 5, 6, 8, 10, 15, 20, 30 and 40.");
+  it("refuses a rack the table prints no column for", () => {
+    const odd = { ...lrm, name: "LRM 35", missiles: 35, minimum: 0 };
+    const shot = fire(unit({ weapons: [odd] }), scout(), 5);
+    expect(shot.line).toBe("LRM 35 carries 35 tubes, and the Cluster Hits Table prints no column for that rack (p. 116). It prints 2 to 30, and 40.");
     expect(shot.units[1]).toMatchObject({ damage: 0 });
   });
 
-  it("takes a unit out when its damage reaches its armour", () => {
+  it("takes a unit out when its damage reaches its armour, or its center torso is destroyed", () => {
     const hurt = scout({ damage: 9 });
-    const hit = Array.from({ length: 40 }, (_, i) => shoot([unit(), hurt], unit(), hurt, i + 1)).find((one) => one.line.includes("a hit"));
-    expect(isOut(hit?.units[1] ?? hurt)).toBe(true);
-    expect(hit?.line).toContain("is out of the fight.");
+    const hit = fire(unit(), hurt, seedWhere((s) => fire(unit(), hurt, s).line, /a hit/));
+    expect(isOut(hit.units[1] ?? hurt)).toBe(true);
+    expect(hit.line).toContain("is out of the fight.");
   });
 
   it("reads a board kept before damage was tracked as unhurt", () => {

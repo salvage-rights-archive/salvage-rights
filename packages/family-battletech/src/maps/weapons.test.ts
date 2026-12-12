@@ -21,11 +21,27 @@ describe("the weapons a unit carries", () => {
 
   it("reads a missile launcher as one point per missile, with the rack size in its name", () => {
     expect(readWeapons([{ equipmentId: "lrm-20" }], lookup)).toEqual([
-      { name: "LRM 20", short: 7, medium: 14, long: 21, damage: 1, missiles: 20 },
+      { name: "LRM 20", minimum: 6, short: 7, medium: 14, long: 21, damage: 1, missiles: 20, group: 5 },
     ]);
   });
 
-  it("leaves out gear that is not a weapon, a mount with nothing in it, and a repeat of a weapon", () => {
+  it("keeps where each weapon sits, so its firing arc is known, and its minimum range", () => {
+    const weapons = readWeapons(
+      [
+        { equipmentId: "medium-laser", location: "LA" },
+        { equipmentId: "medium-laser", location: "CT", rear: true },
+        { equipmentId: "ac-20", location: "RT" },
+      ],
+      lookup,
+    );
+    expect(weapons).toEqual([
+      { name: "Medium Laser", short: 3, medium: 6, long: 9, damage: 5, location: "LA" },
+      { name: "Medium Laser", short: 3, medium: 6, long: 9, damage: 5, location: "CT", rear: true },
+      { name: "AC/20", minimum: 3, short: 3, medium: 6, long: 9, damage: 20, location: "RT" },
+    ]);
+  });
+
+  it("leaves out gear that is not a weapon, a mount with nothing in it, and a repeat of a weapon in the same place", () => {
     const weapons = readWeapons([{ equipmentId: "heat-sink" }, { equipmentId: null }, { equipmentId: "medium-laser" }, { equipmentId: "medium-laser" }], lookup);
     expect(weapons.map((weapon) => weapon.name)).toEqual(["Medium Laser"]);
   });

@@ -1,25 +1,28 @@
 /**
- * The arcs a shot can strike, read from the 'Mech Attack Direction Diagram (Total Warfare p. 119).
+ * Two different arcs, read from two different diagrams of Total Warfare.
  *
- * A 'Mech faces one hexside. A hex has six neighbours, and the board names every one of them:
- * - the hex the feet face, and the two hexes beside it in the same arc, are the front (three hexes);
- * - the hex directly behind the feet is the rear (one hex);
- * - the two hexes left over, at the rear corners, are the left and the right side (one hex each).
+ * **Firing arcs** (the 'Mech Firing Arcs Diagram, p. 105): where a unit's weapons may shoot. The forward arc reaches 60
+ * degrees either side of the way the unit faces, each side arc runs from there to 120 degrees, and the rear arc is the
+ * rest. Of the six hexes beside the unit, three are forward, one is on each side and one is rear. A torso twist turns the
+ * upper-body arcs one hexside (p. 99, p. 105); a turret's arc follows the turret (p. 106).
  *
- * The diagram draws its front band and its rear band and marks the boundary hexes "target's choice", so a table that
- * prefers it may call a rear-corner hex front or rear; the board gives each of the two to the side it lies on, so no
- * hex is left unnamed.
+ * **Attack direction** (the 'Mech Attack Direction Diagram, p. 119): which side of a target a shot strikes. Here the front
+ * hit zone is everything ahead of a line drawn across the target (90 degrees either side of its facing), the rear hit
+ * zone is a wedge 30 degrees either side of straight behind (from 150 degrees round), and the side zones lie between.
+ * The target's feet decide, "regardless of torso twist" (p. 119); a prone target uses the way its head points, which the
+ * board keeps as its facing.
+ *
+ * The diagram marks the hexes on those boundary lines white, "target's choice". Our reading: the board makes the choice
+ * a defender would usually make and gives a hex exactly on the front line to the front, and a hex exactly on the rear
+ * line to the side, so no hex is left unnamed.
  *
  * The 'Mech Hit Location Table prints one column for the front and the rear together, so a rear shot reads the front
- * column. That means the arc changes the places a shot strikes only when it comes from a side.
- *
- * A torso twist turns the front arc one hexside to the left or the right (p. 98). A four-legged 'Mech cannot twist, and
- * neither can a prone one, so the board refuses the twist for a quad.
+ * column, but a rear shot strikes the rear armor of a torso.
  */
 import type { HexCoord } from "./format";
 import { facingAngle, type BoardUnit } from "./units";
 
-/** The arc a shot comes from, as the target sees it. */
+/** An arc as the board names it. */
 export type ShotArc = "front" | "left" | "right" | "rear";
 
 /** The hex as a pair of map axes, so a direction is a subtraction. */
@@ -38,19 +41,35 @@ export function bearingTo(from: HexCoord, to: HexCoord): number {
 
 /** An angle as the turn from the facing, from -180 to 180 degrees. */
 function turnFrom(angle: number, facing: number): number {
-  const raw = ((angle - facingAngle(facing)) % 360 + 540) % 360 - 180;
-  return raw;
+  return ((((angle - facingAngle(facing)) % 360) + 540) % 360) - 180;
+}
+
+/** A hex that lies on a diagram's line, within the noise of the arithmetic. */
+const EDGE = 1e-6;
+
+/**
+ * The firing arc of `to` as seen from a unit that faces `facing` (p. 105): forward to 60 degrees, a side to 120, the
+ * rear beyond. The hexes on the 60 and 120 degree lines belong to the forward arc and to the side arc, as the diagram
+ * draws them.
+ */
+export function firingArcOf(from: HexCoord & { facing: number }, to: HexCoord): ShotArc {
+  const turn = turnFrom(bearingTo(from, to), from.facing);
+  const size = Math.abs(turn);
+  if (size <= 60 + EDGE) return "front";
+  if (size <= 120 + EDGE) return turn > 0 ? "right" : "left";
+  return "rear";
 }
 
 /**
- * The arc a shot from `from` strikes the target in, with the target's torso twist added to its facing. A twist of 1
- * turns the front arc to the right, and -1 to the left.
+ * The side of the target a shot from `from` strikes (p. 119): the target's own facing, never its torso twist. Front
+ * ahead of the 90 degree line, rear behind the 150 degree line, a side between. On a line, our reading of the
+ * "target's choice": the front line goes to the front and the rear line to the side.
  */
-export function arcOf(target: Pick<BoardUnit, "column" | "row" | "facing" | "twist">, from: HexCoord): ShotArc {
-  const turn = turnFrom(bearingTo(target, from), target.facing + (target.twist ?? 0));
+export function attackDirection(target: Pick<BoardUnit, "column" | "row" | "facing">, from: HexCoord): ShotArc {
+  const turn = turnFrom(bearingTo(target, from), target.facing);
   const size = Math.abs(turn);
-  if (size <= 60) return "front";
-  if (size <= 120) return turn > 0 ? "right" : "left";
+  if (size <= 90 + EDGE) return "front";
+  if (size <= 150 + EDGE) return turn > 0 ? "right" : "left";
   return "rear";
 }
 
@@ -59,3 +78,71 @@ export const hitColumn = (arc: ShotArc): "front" | "left" | "right" => (arc === 
 
 /** The word the board writes for an arc. */
 export const arcLabel = (arc: ShotArc): string => (arc === "rear" ? "rear arc" : `${arc} arc`);
+
+/** Where a weapon sits, as far as its firing arc goes. */
+export interface WeaponPlace {
+  /** The record's location code ("LA", "CT", "RLL"; a vehicle's "f", "l", "r", "b", "t"). Absent on a board kept before. */
+  location?: string;
+  /** True when the weapon is mounted to fire to the rear. */
+  rear?: boolean;
+}
+
+const LEGS = new Set(["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"]);
+
+/**
+ * The arcs a weapon may fire into, read from p. 105 and p. 106.
+ * - A 'Mech's torso, head and leg weapons fire forward; an arm weapon forward and into its own side; a rear-mounted
+ *   weapon only rearward. The upper body turns with a torso twist, the legs never do.
+ * - Flipped arms fire their weapons rearward instead of their usual arcs (p. 106).
+ * - A vehicle's front, side and rear weapons fire into that arc alone; a turret fires forward along the turret.
+ * - Infantry has no facing, and fires all round (p. 49).
+ * Our reading: a weapon kept on a board saved before locations were kept fires forward and to both sides, as the board
+ * allowed before; a vehicle's arcs use the same 60/120 degree lines as a 'Mech's.
+ */
+export function weaponArcs(
+  shooter: Pick<BoardUnit, "role" | "armsFlipped">,
+  weapon: WeaponPlace,
+): { arcs: readonly ShotArc[]; turns: "torso" | "feet" | "turret" | "none" } {
+  if (shooter.role === "infantry") return { arcs: ["front", "left", "right", "rear"], turns: "none" };
+  const where = weapon.location;
+  if (shooter.role === "mech") {
+    if (where === undefined) return { arcs: ["front", "left", "right"], turns: "torso" };
+    const legs = LEGS.has(where);
+    if (weapon.rear === true) return { arcs: ["rear"], turns: legs ? "feet" : "torso" };
+    if (where === "LA" || where === "RA") {
+      if (shooter.armsFlipped === true) return { arcs: ["rear"], turns: "torso" };
+      return { arcs: ["front", where === "LA" ? "left" : "right"], turns: "torso" };
+    }
+    return { arcs: ["front"], turns: legs ? "feet" : "torso" };
+  }
+  switch ((where ?? "").toLowerCase()) {
+    case "f":
+    case "front":
+      return { arcs: ["front"], turns: "feet" };
+    case "l":
+    case "left":
+      return { arcs: ["left"], turns: "feet" };
+    case "r":
+    case "right":
+      return { arcs: ["right"], turns: "feet" };
+    case "b":
+    case "rear":
+      return { arcs: ["rear"], turns: "feet" };
+    case "t":
+    case "t2":
+    case "ch":
+    case "turret":
+      return { arcs: ["front"], turns: "turret" };
+    default:
+      return { arcs: ["front", "left", "right"], turns: "feet" };
+  }
+}
+
+/** Whether a weapon on the shooter can fire at a hex: the hex lies in one of the weapon's arcs. */
+export function weaponCovers(shooter: BoardUnit, weapon: WeaponPlace, to: HexCoord): boolean {
+  const { arcs, turns } = weaponArcs(shooter, weapon);
+  if (turns === "none") return true;
+  const facing =
+    turns === "turret" ? (shooter.turret ?? shooter.facing) : turns === "torso" ? shooter.facing + (shooter.twist ?? 0) : shooter.facing;
+  return arcs.includes(firingArcOf({ column: shooter.column, row: shooter.row, facing }, to));
+}
