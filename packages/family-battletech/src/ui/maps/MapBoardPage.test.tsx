@@ -526,10 +526,11 @@ describe("the Classic map board page", () => {
     expect(within(container).getByText(/Marauder MAD-3R fires\. Pick an outlined enemy unit/)).toBeTruthy();
     fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
 
-    // The board rolls the dice, so the shot lands or misses; the sentence names the weapon, the band and the roll.
+    // The board names the weapon, the band, and the one recorded Classic term, with no attack table.
     expect(
-      within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes\): rolled \d+ against \d+, a (hit|miss)/),
+      within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes\): 5 points on the target\. It moved 0 hexes, so its movement modifier is 0 \(p\. 33\)/),
     ).toBeTruthy();
+    expect(within(container).getByText("Armour 7 of 12.")).toBeTruthy();
     expect(within(container).getByText(/Has fired this turn\. Weapons: Medium Laser \(3\/6\/9\)\./)).toBeTruthy();
     await vi.waitFor(() => {
       expect(table.sent).toHaveLength(1);
