@@ -53,11 +53,12 @@ const DRAGON: MagazineMechSpec = {
 const AVATAR: MagazineMechSpec = {
   // Issue 21, p. 39 (the header is on p. 38, the critical hit table on p. 40). The artillery support 'Mech: an Arrow IV over both side torsos and the centre torso, five tons of rounds in the side
   // torsos (the table's 5.0; the sheet's nine slots and the text's nine tons are not built, see the slips), an ER PPC in the left arm, three medium lasers in the right, triple-strength myomer (an actuator
-  // slot in each arm and two in each leg). Weighed under BattleTech Compendium: The Rules of Warfare (FASA 1691, copyright 1994, p. 105), the book current when issue 21 was written.
+  // slot in each arm and two in each leg) and, from the text (p. 38), the one ton of ferro-fibrous armor that covers the ammunition canisters. Weighed under BattleTech Compendium: The Rules of
+  // Warfare (FASA 1691, copyright 1994, p. 105), the book current when issue 21 was written: 80.0 tons.
   family: "mech", issue: "21", page: 39, chassis: "Avatar", model: "AVT-7A", tons: 80, engine: 320, myomer: "tsm", heatSinkType: "double", heatSinks: 10, armorFactor: 144,
   armor: { HD: 9, CT: { front: 25, rear: 10 }, LT: { front: 17, rear: 6 }, RT: { front: 17, rear: 6 }, LA: 20, RA: 20, LL: 26, RL: 26 },
   mounts: [
-    ["tsm-is", "LA"], ["tsm-is", "RA"], ["tsm-is", "LL", 2], ["tsm-is", "RL", 2], ["er-ppc-is", "LA"], ["medium-laser-is", "RA", 3], ["ammo-arrow-iv-is", "LT", 3], ["ammo-arrow-iv-is", "RT", 2],
+    ["tsm-is", "LA"], ["tsm-is", "RA"], ["tsm-is", "LL", 2], ["tsm-is", "RL", 2], ["er-ppc-is", "LA"], ["medium-laser-is", "RA", 3], ["ammo-arrow-iv-is", "LT", 3], ["ammo-arrow-iv-is", "RT", 2], ["canister-armor-is", "RA"],
   ],
   split: [["arrow-iv-is", "RT", 4, "CT", 10, 2, [{ location: "LT", slot: 6, slots: 6 }]]],
   slips: [
@@ -65,7 +66,8 @@ const AVATAR: MagazineMechSpec = {
     corrected("the sheet weighs the ER PPC at 8 tons; it weighs 7, which the record carries. The book current in 1994, BattleTech Compendium: The Rules of Warfare (FASA 1691, copyright 1994, p. 105), gives an ER PPC 7 tons and 3 slots (the sheet's 3 slots agree) and prints no PPC capacitor (the one capacitor in that book is the Gauss rifle's own; the PPC capacitor is a later part, a prototype of 3060 in the universe), so the extra ton is not a capacitor"),
     corrected("the weapon table gives the Arrow IV 6 + 6 + 2 slots; the record sheet of the same issue gives 6 + 7 + 2, the 15 slots the Rules of Warfare (p. 105) give it, which the record carries"),
     "The Arrow IV lies over the left torso, the right torso and the centre torso, one location more than the rules allow a weapon; the split check says so. The print is kept. The Rules of Warfare grade the Arrow IV and its rounds as Advanced equipment, and its check says so.",
-    undetermined("the record carries the table's 5.0 tons of rounds (2.5 + 2.5) and the rules' 7-ton PPC (owner ruling 2026-12-12), so with the 182 points the parts come to 79.0 tons, one under the 80 the sheet prints. Read on issue 21, pp. 38-40: the table's own masses, with its 8.0-ton PPC, close at exactly 80.0; the rules' 7 tons for the PPC with the record sheet's nine slots and 45 rounds, which the text also gives as nine tons of reloads, make 83.0. The text says the ammunition canisters are covered with one ton of ferro-fibrous armor, which would make up the missing ton exactly, but no sheet lists it as a part, so it is not built. The table's rounds are five tons in 5 + 5 slots at half a ton a slot, where the Rules of Warfare (p. 105) and the Compendium (p. 113) give a ton a slot (5 rounds a ton), so the record builds them as five whole-ton slots, 3 in the left torso and 2 in the right (a reconstructed spread of the sheet's 5 + 4 slots; the nine slots the sheet gives are not built). The weight check reports the ton in a book that bars a total under the tonnage. Awaits the owner"),
+    "Reconstructed: the one ton of ferro-fibrous armor. The text (issue 21, p. 38, under Capabilities) says the ammunition canisters the Avatar carries in its hands, which hold up to nine tons of reloads, are covered with one ton of ferro-fibrous armor to protect the ammo; no sheet lists it. The record carries it as a weight-only part, Canister Armor (Ferro-Fibrous), one ton and no slots, in the right arm (the text puts the canisters in the hands; the arm is our choice), by the owner's ruling of 2026-12-12; the page gives no armor points for it, so none are built. With it the parts come to exactly the 80.0 tons the sheet prints: 182 points of armor 11.5, the rules' 7-ton PPC, the table's 5.0 tons of rounds, the 15-ton Arrow IV and this ton. The table's masses reach the same 80.0 with an 8.0-ton PPC and no armor ton; the rules weigh the PPC at 7 and the text supplies the ton.",
+    "Reconstructed: the spread of the rounds. The table prints 5.0 tons of rounds, 2.5 in each side torso, in five slots of half a ton each; the Rules of Warfare (p. 105) and the Compendium (p. 113) give a ton a slot (5 rounds a ton), so the record builds five whole-ton slots, 3 in the left torso and 2 in the right. The sheet's 5 + 4 slots and its 45 rounds are not built; the nine tons of the text are the canisters' capacity, carried in the hands, not mounted weight.",
     "The sheet prints the internal structure as the Dragon's (centre torso 17, side torsos 15, arms 10, legs 14); the rules give an 80-ton design 25, 17, 13 and 17. The record builds the structure the rules give.",
     "The header prints a cruising speed of 54 kph and a maximum of 86.4; the table and the record sheet give 4 and 6 movement points, which at a 320 engine and 80 tons are what the rules give (43.2 and 64.8 kph). The text speaks of two targeting computers, but the sheets list none, so none is built.",
   ],
@@ -124,6 +126,13 @@ export const ROWS: EquipmentGroup[] = [
       },
     ],
   },
+  // The ferro-fibrous cover of the Avatar's ammunition canisters (issue 21, p. 38, the Capabilities text: the canisters are "covered with one ton of ferro-fibrous armor to protect the ammo"). The sheet lists no such
+  // part, so the row is a weight and nothing else: one ton, no slots, for a 'Mech's arms (the canisters are carried in the hands), with no armor points. The issue prints no price and no year; the floor is the
+  // masthead's (3054), marked inferred.
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, cite: { book: battletechnologyBook("21"), page: 38 } },
+    items: [{ id: "canister-armor-is", name: "Canister Armor (Ferro-Fibrous)", aliases: ["Ammo Clip Armor", "Ammo Canister Armor"], tons: 1, slots: 0, availability: [{ from: 3054 }], locations: ["LA", "RA"], locationsQuad: [] }],
+  },
   // The Arrow IV Miser Missile Artillery System of Thornhill Arms (issue 21, p. 47, an advertisement): "functions exactly like the Arrow IV Missile Artillery System", with a missile that disarms itself and falls
   // harmlessly where it misses its target. The page prints a price (450,000 C-bills for the system, 18,000 a ton to reload) and the rules for a simulation: 80% of the missiles that miss can be reused after combat
   // at 200 C-bills a ton, and its hits start no fires and make no rubble. It prints no weight, slots, heat or damage, so those are the Arrow IV's (15 tons, 15 slots, heat 10, damage 20), marked inferred;
@@ -146,4 +155,4 @@ export const ROWS: EquipmentGroup[] = [
 ];
 
 /** The new rows' listing by the books: [catalog id, printed page, issue id, the issue's year]; a book printed in or after the year lists the row. */
-export const ITEMS: readonly (readonly [id: string, page: number, issue: string, year: number])[] = [["battleclaw-mk4-is", 53, "20", 1993], ["arrow-iv-miser-is", 47, "21", 1994], ["ammo-arrow-iv-miser-is", 47, "21", 1994]];
+export const ITEMS: readonly (readonly [id: string, page: number, issue: string, year: number])[] = [["battleclaw-mk4-is", 53, "20", 1993], ["canister-armor-is", 38, "21", 1994], ["arrow-iv-miser-is", 47, "21", 1994], ["ammo-arrow-iv-miser-is", 47, "21", 1994]];
