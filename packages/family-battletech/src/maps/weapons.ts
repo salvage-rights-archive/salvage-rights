@@ -21,6 +21,8 @@ export interface BoardWeapon {
   damage: number;
   /** Missiles in one shot of a launcher; absent on a single-shot weapon. */
   missiles?: number;
+  /** The heat one shot adds, from the equipment table. */
+  heat?: number;
 }
 
 /** The band a shot at this distance falls in, or null when the weapon cannot reach it. */
@@ -59,6 +61,7 @@ export function readWeapons(mounts: readonly WeaponMount[], lookup: (id: string)
       medium,
       long,
       damage: points,
+      ...(typeof row.heat === "number" ? { heat: row.heat } : {}),
       ...(perMissile && racks > 0 ? { missiles: racks } : {}),
     });
   }
@@ -80,6 +83,6 @@ export function bestWeapon(weapons: readonly BoardWeapon[], distance: number): B
 
 /**
  * What a shot does with a launcher's salvo and where a hit lands are printed tables, and the Classic package does not
- * hold them yet. Nothing here stands in for them: see maps/classic-play.ts for the figures the board does record, and
- * for the list it prints of the ones it does not.
+ * hold them yet. Nothing here stands in for them: the board's figures live in data/tw-attack-modifiers.ts and
+ * data/tw-tables.ts, each with the page it is read from.
  */

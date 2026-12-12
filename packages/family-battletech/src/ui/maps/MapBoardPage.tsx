@@ -6,7 +6,9 @@ import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
 import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
 import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
-import { playLine } from "../../maps/classic-play";
+/** What a shot rolls, and the Total Warfare pages it reads. The terms the board leaves out are named too. */
+const PLAY_LINE =
+  "A shot rolls 2D6 against Gunnery 4 + the range row (p. 118) + the target's movement (p. 117) + the woods of its hex (p. 117) + heat (p. 118). A hit splits into groups of five, each on its own place of the 'Mech Hit Location Table (p. 119), and a launcher reads its tubes on the Cluster Hits Table (p. 113). Not rolled: partial cover, the arcs (every shot is the front arc) and pilot skill rolls.";
 import { readWeapons, type BoardWeapon, type WeaponMount } from "../../maps/weapons";
 import { loadCatalog, type Catalog } from "../../rules/catalog";
 import { editionName, playCites } from "../../data/editions";
@@ -761,7 +763,7 @@ export default function MapBoardPage() {
         <p role="status">{turnLabel(turnState, [sideName(0), sideName(1)])}</p>
         <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
         <p className="bt-hint">{editionLine(edition)}</p>
-        <p className="bt-hint">{playLine()}</p>
+        <p className="bt-hint">{PLAY_LINE}</p>
         <p>
           <button
             type="button"
