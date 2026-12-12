@@ -546,8 +546,8 @@ export function infantryBv(record: InfantryRecord, catalog: Catalog): InfantryBv
 }
 
 /** Hide, do not mark: an Advanced option is offered from the Advanced rules level and from its year; one the record already holds stays listed (the rules check reports it). */
-export function offered(level: RulesLevel, year: number | null, option: { year?: number }, held = false): boolean {
-  return held || (levelAtLeast(level, "advanced") && (year === null || option.year === undefined || option.year <= year));
+export function offered(level: RulesLevel, year: number | null, option: { year?: number; level?: RulesLevel }, held = false): boolean {
+  return held || (levelAtLeast(level, option.level ?? "advanced") && (year === null || option.year === undefined || option.year <= year));
 }
 
 /** The field artillery pieces to offer a platoon (TO:AUE pp. 122-123: Advanced, both tech bases; the Sniper, Thumper and Long Tom, an Arrow IV piece and the artillery cannons). The Long Tom row is a vehicle's in
