@@ -6,6 +6,8 @@ import { CP_TO_SPEND, ATTRIBUTES, ITEMS, MECH_MINUS, MECH_PLUS, OPTIONS, SKILLS,
 import { MW1_RULES } from "./rules";
 
 const c = (page: string): Cite => ({ book: BOOKS.mw1, page });
+const WEAPON_COLUMNS = ["Weapon", "Range m", "Weight kg", "Reliability %", "Damage", "Notes"];
+const WEAPON_STATS = { "Range m": "range-m", "Weight kg": "weight-kg", "Reliability %": "reliability-pct" };
 const modifierRange = { min: -MECH_MINUS.max, max: MECH_PLUS.max };
 
 /** A character's own machine: a MechWarrior's, or a Scout who chose a 'Mech in place of a vehicle. */
@@ -30,6 +32,7 @@ export const MW1_PROCEDURE: ProcedureDef = {
     { kind: "roll", id: "fighter-roll", title: "Fighter assignment", table: "fighter", modifierStat: "mod:fighter-roll", modifierRange, when: [{ flag: "class:aerospace" }], cite: c("pp. 18-19") },
     { kind: "roll", id: "backup-roll", title: "Backup 'Mech assignment", table: "mech", modifierStat: "mod:backup-extra", modifierRange: { min: 0, max: 20 }, baseModifier: -6, when: [{ flag: "backup" }], cite: c("p. 17") },
     { kind: "items", id: "connections", title: "Connections", list: "connections", currency: "cp", when: [{ flag: "class:scout" }], cite: c("p. 19") },
+    { kind: "items", id: "equipment", title: "Personal equipment", list: "equipment", currency: "money" },
     { kind: "review", id: "review", title: "Review" },
   ],
 };
@@ -54,6 +57,7 @@ export const MW1: RpgModule = {
   options: OPTIONS,
   tables: TABLES,
   items: ITEMS,
+  catalog: { weapons: [], armor: [], gear: [] },
   procedures: [MW1_PROCEDURE],
   pools: [
     { currency: "xp", name: "xp Available", total: "xp-total", convertTo: { currency: "adv-cp", per: XP_PER_CP } },
@@ -84,6 +88,7 @@ export const MW1: RpgModule = {
           { kind: "track", id: "lethal", label: "Lethal HTK", boxes: "htk" },
           { kind: "track", id: "non-lethal", label: "Non-lethal HTK", boxes: "htk" },
           { kind: "skills", columns: ["level", "attribute-target", "modified-target"], order: "book", split: 2 },
+          { kind: "weapons", columns: WEAPON_COLUMNS, stats: WEAPON_STATS },
           { kind: "box", id: "equipment", label: "Equipment" },
           { kind: "box", id: "contacts", label: "Contacts" },
           { kind: "box", id: "notes", label: "Notes" },

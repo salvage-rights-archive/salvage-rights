@@ -11,7 +11,7 @@
 // the original print: " (data/print-correction.ts), or, where the rules cannot say which figure is the slip, the print is kept and the slip says it is
 // undetermined. The magazine prints no price and no Battle Value for any of these, and a year of manufacture for one only (the Wolfman, 2986).
 import { BOOKS, EDITIONS, LEGACY_EDITIONS, offeredEditions } from "./editions";
-import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES } from "./battletechnology-books";
+import { battletechnologyBook, BATTLETECHNOLOGY_ISSUES, FASA_LICENCE_ENDED } from "./battletechnology-books";
 import { BATTLETECHNOLOGY_NEW_DESIGNS, BATTLETECHNOLOGY_NEW_ISSUES } from "./battletechnology-16-21";
 import { apocryphalIn, buildsUnitType, partOffered, rulesetOf } from "./rulesets";
 import { corrected, undetermined } from "./print-correction";
@@ -778,9 +778,6 @@ export const issueYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES,
 
 /** The in-universe year of an issue's masthead, which a design at Licensed non-canon in a dated edition is given (the magazine prints no year of its own for a design). */
 export const issueInUniverseYear = (issue: string): number => [...BATTLETECHNOLOGY_ISSUES, ...BATTLETECHNOLOGY_NEW_ISSUES].find((one) => one.id === issue)?.inUniverse ?? 3025;
-
-/** The year FASA's licence ended: a book printed after it is not FASA-era (owner ruling 2026-12-11). */
-export const FASA_LICENCE_ENDED = 2001;
 
 /** An edition as the year split reads it: its id and its books (the Classic and the AeroTech editions both have them). */
 export interface PrintedEdition {
