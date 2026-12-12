@@ -133,13 +133,17 @@ const manifest: FamilyManifest = {
   privateKeys: ["mordel-key"],
   credits: {
     owner:
-      // The non-affiliation notice fan projects for this game commonly carry, word for word, then two lines of our own.
-      "BattleTech, 'Mech, BattleMech, and MechWarrior are registered trademarks and/or trademarks of The Topps Company, Inc. " +
-      "in the United States and/or other countries. " +
+      // The code's copyright, then the owners of the game's intellectual property. The trademark lines follow the notice
+      // MegaMek carries (its LICENSE, "Intellectual Property Notices", and its README, "BattleTech IP Notice"); the same
+      // text is in ../NOTICE and ../README.md.
+      "Code © 2026 Salvage Rights Archive Team. " +
+      "All BattleTech intellectual property, including its trademarks, names, logos, rules and setting, belongs to its owners: " +
+      "The Topps Company, Inc., InMediaRes Productions, LLC, Catalyst Game Labs, Microsoft Corporation, Harebrained Schemes and Piranha Games. " +
+      "MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All Rights Reserved. " +
       "Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. " +
-      "This is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Topps or Catalyst Game Labs. " +
-      "The BattleTech name for electronic games is a trademark of Microsoft Corporation, which has not endorsed this project either. " +
-      "BattleTech game material is copyright The Topps Company, Inc. All rights reserved.",
+      "The BattleTech name for electronic games is a trademark of Microsoft Corporation. " +
+      "This is an unofficial, non-commercial fan project and is not affiliated with, endorsed by, or licensed by " +
+      "Microsoft Corporation, The Topps Company, Inc., Catalyst Game Labs, Harebrained Schemes or Piranha Games.",
     license: "GPL-3.0-or-later",
     notes: [
       "The import from mordel.net uses the API built by MordelBlacknight.",
