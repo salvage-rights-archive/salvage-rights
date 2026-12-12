@@ -1,15 +1,6 @@
+import { applyServerParam, hostOf, probeTableServer, readCustomServer } from "@salvage-rights/shared";
 import type { TableActionRequest, TableGameId, TableStateBase } from "@salvage-rights/shared";
-import {
-  clearCustomServer,
-  forgetRemembered,
-  readCustomServer,
-  readRemembered,
-  serverLabel,
-  serverOrder,
-  setCustomServer,
-  validOrigin,
-  writeRemembered,
-} from "./servers";
+import { forgetRemembered, readRemembered, serverLabel, serverOrder, writeRemembered } from "./servers";
 
 /** The server's paths. A server may be at another site, so the address is built from the origin each time. */
 const API = "/api/table";
@@ -35,6 +26,8 @@ export type ApiResult<T> = { ok: true; value: T } | { ok: false; error: string; 
 
 /** The origin this page is using, or null while no server has answered. */
 let chosen: string | null = null;
+/** The player's own server (or null) that `chosen` was picked under, so a change in the box or on a link picks again. */
+let chosenUnder: string | null = null;
 
 /** Where the page is keeping its table, for the page to print. Empty until a server answers. */
 export function tableServerName(): string {
@@ -49,53 +42,25 @@ function message(value: unknown, fallback: string): string {
   return fallback;
 }
 
-/** Does this origin run the table server? A site without one answers its own page, not our JSON. */
-async function probe(origin: string): Promise<boolean> {
-  try {
-    const response = await fetch(`${origin}${API}/health`, {
-      cache: "no-store",
-      signal: AbortSignal.timeout(4000),
-    });
-    if (!response.ok) return false;
-    const value = (await response.json()) as { tables?: unknown };
-    return value.tables === true;
-  } catch {
-    return false;
-  }
-}
-
 /**
- * A player who runs a table server of their own names it once, with `?server=https://...` in the address. `?server=none`
- * forgets it. The choice is kept on the device, so an ordinary visit uses it without the parameter.
- */
-let appliedServerParam = false;
-function applyServerParam(): void {
-  if (appliedServerParam) return;
-  appliedServerParam = true;
-  let value: string | null;
-  try {
-    value = new URLSearchParams(window.location.search).get("server");
-  } catch {
-    return;
-  }
-  if (value === null) return;
-  if (value === "none") {
-    clearCustomServer();
-    return;
-  }
-  const origin = validOrigin(value);
-  if (origin !== null) setCustomServer(origin);
-}
-
-/**
- * The server to use: the player's own server, the one that answered last, this site, then the ones the app knows.
- * The app is published on more than one site and only some of them keep tables, so it asks each in turn.
+ * The server to use. A player who has named a server of their own (in the Table server box, or with `?server=` on a link)
+ * gets that server and no other, so two players who both named it are always at the same table. Otherwise the page tries
+ * the places it knows: the one that answered last, this site, then the hosted ones. The app is published on more than one
+ * site and only some keep tables, so it asks each in turn.
  */
 async function chooseServer(): Promise<string | null> {
   applyServerParam();
-  if (chosen !== null) return chosen;
-  for (const server of serverOrder(readRemembered(), Date.now(), readCustomServer())) {
-    if (await probe(server.origin)) {
+  const own = readCustomServer();
+  // A server chosen earlier holds only while the player's own choice is the one it was chosen under.
+  if (chosen !== null && chosenUnder === own) return chosen;
+  chosen = null;
+  chosenUnder = own;
+  if (own !== null) {
+    if (await probeTableServer(own)) chosen = own;
+    return chosen;
+  }
+  for (const server of serverOrder(readRemembered(), Date.now())) {
+    if (await probeTableServer(server.origin)) {
       chosen = server.origin;
       writeRemembered(server.origin);
       return chosen;
@@ -104,16 +69,21 @@ async function chooseServer(): Promise<string | null> {
   return null;
 }
 
+/** What to tell the player when no server answered. A server of their own is named, because it is the one they chose. */
+function noServerMessage(): string {
+  const own = readCustomServer();
+  if (own !== null) {
+    return `Your table server, ${hostOf(own)}, did not answer. Check the address in the Table server box, or choose Use our free server.`;
+  }
+  return "No table server answered. Shared play needs one of the sites that keeps tables, so open it from the published site.";
+}
+
 async function call<T>(path: string, init?: RequestInit): Promise<ApiResult<T>> {
   // Two tries: a server that has just gone away is dropped, and the next one is asked.
   for (let attempt = 0; attempt < 2; attempt += 1) {
     const origin = await chooseServer();
     if (origin === null) {
-      return {
-        ok: false,
-        error: "No table server answered. Shared play needs one of the sites that keeps tables, so open it from the published site.",
-        status: 0,
-      };
+      return { ok: false, error: noServerMessage(), status: 0 };
     }
     let response: Response;
     try {

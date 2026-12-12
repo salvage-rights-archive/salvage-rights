@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
+import { TableServerBox, TableServerNotice, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
 import { Board } from "../../maps/Board";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, terrainAt, validateMap, type HexCoord, type MapFile } from "../../maps/format";
@@ -45,7 +46,7 @@ import {
   type MechBody,
   type UnitRole,
 } from "../../maps/units";
-import { createRoom, joinRoom, readRoom, seatStore, sendAction } from "../../table/api";
+import { createRoom, joinRoom, readRoom, seatStore, sendAction, tableServerName } from "../../table/api";
 import { classicTable, type ClassicState } from "../../table/games/classic";
 import { openInfantryStorage, type InfantryEntry } from "../infantry/storage";
 import { openFamilyStorage, type SavedEntry } from "../storage";
@@ -399,7 +400,8 @@ export default function MapBoardPage() {
 
   const [room, setRoom] = useState<Room | null>(null);
   const [roomName, setRoomName] = useState("");
-  const [joinCode, setJoinCode] = useState("");
+  // A join link carries the room code (and its server), so the code is already in the box when the page opens.
+  const [joinCode, setJoinCode] = useState(() => (new URLSearchParams(window.location.search).get("code") ?? "").toUpperCase().slice(0, 5));
   const [roomNote, setRoomNote] = useState<string | null>(null);
   /** True while a change is kept on this device because the table did not take it. */
   const [unsent, setUnsent] = useState(false);
@@ -1439,6 +1441,8 @@ export default function MapBoardPage() {
         </p>
         {room === null ? (
           <>
+            <TableServerNotice />
+            <TableServerBox />
             <p>
               <label htmlFor="room-name">Your name</label>{" "}
               <input
@@ -1472,8 +1476,23 @@ export default function MapBoardPage() {
         ) : (
           <>
             <p role="status">{`Table ${room.code}, seat ${String(room.seat + 1)}.`}</p>
+            {tableServerName() !== "" && <p className="bt-hint">{`Kept on ${tableServerName()}.`}</p>}
             {unsent && <p className="bt-hint">A change is waiting to reach the table. It is kept on this device.</p>}
             <p>
+              <button
+                type="button"
+                className="bt-button bt-button--secondary"
+                onClick={() => {
+                  // The link names the server this table is on, so a friend who opens it is brought to the same one.
+                  const link = tableJoinAddress(`${window.location.origin}${window.location.pathname}`, room.code, readCustomServer());
+                  void navigator.clipboard?.writeText(link).then(
+                    () => { setRoomNote("Join link copied. It names this table and its server."); },
+                    () => { setRoomNote(`The join link is ${link}`); },
+                  );
+                }}
+              >
+                Copy the join link
+              </button>{" "}
               <button type="button" className="bt-button bt-button--secondary" onClick={leaveRoom}>
                 Leave this table
               </button>

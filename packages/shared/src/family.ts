@@ -14,7 +14,8 @@ export interface Era {
 }
 
 export interface FamilyRoute {
-  /** Relative, no leading slash, e.g. "workshop/unit". */
+  /** Relative, no leading slash, e.g. "workshop/unit". A game's shared (online) table page is named "shared-table"; the host reads that to
+   * know whether the build has online play (see community/sharedTable.ts). */
   path: string;
   label: string;
   section: Section;

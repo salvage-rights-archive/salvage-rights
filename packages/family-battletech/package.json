@@ -21,6 +21,7 @@
       "src/artwork/NOTICE.md",
       "src/ui/gothic/fonts/CREDITS.md",
       "src/ui/gothic/fonts/OFL.txt"
-    ]
+    ],
+    "sharedTables": true
   }
 }

@@ -146,6 +146,26 @@ test("free edition has no axe violations in either theme", async ({ page }) => {
   await expectNoViolations(page, FREE, ["/", "/about", "/about/images", "/settings"]);
 });
 
+test("the feedback buttons, the Host your own table page and the table notice are clean in both themes and fit 320 px", async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 700 });
+  // The Table server box is on the table page, on the host page and in Settings.
+  const paths = ["/about", "/about/host-a-table", `${CLASSIC}/shared-table`, "/settings"];
+  await expectNoViolations(page, DEV, paths);
+  for (const path of paths) {
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+    const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+    expect(widths.scroll, `${path} has no sideways scroll at 320 px`).toBe(widths.client);
+    // Buttons and the footer's links are full-size touch targets; links inside a sentence are not held to it.
+    for (const link of await page.locator("a.sr-button, button.sr-button, .sr-community__link, .sr-community__browse, .sr-server__input").all()) {
+      const box = await link.boundingBox();
+      if (box) expect(box.height).toBeGreaterThanOrEqual(44);
+    }
+  }
+  await expectPage(page.getByRole("note", { name: "About the free table server" })).toBeVisible();
+});
+
 test("the Alpha Strike home and unit pages have no axe violations in either theme", async ({ page }) => {
   test.setTimeout(90_000);
   // One saved unit with a finding, so the list, the preview and the findings are all on the page.
