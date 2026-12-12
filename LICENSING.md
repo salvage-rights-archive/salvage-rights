@@ -9,7 +9,7 @@ project policy, not legal advice.
 The **repository wrapper** is the top-level build, configuration, and repository plumbing that is not part
 of a package or another documented component. It is licensed under the **Apache License, Version 2.0**.
 
-Copyright © 2026 **Chris Fells** and the **Salvage Rights Archive Team**.
+Copyright © 2026 **Salvage Rights Archive Team**.
 
 See `LICENSE` (the Apache text) and `NOTICE` (the wrapper attribution).
 
@@ -24,8 +24,8 @@ grant rights in any third-party material.
 | Host app | `packages/host` | Apache-2.0 | Salvage Rights Archive Team |
 | Shared shell | `packages/shared` | Apache-2.0 | Salvage Rights Archive Team |
 | Example family | `packages/family-example` | Apache-2.0 | Salvage Rights Archive Team |
-| BattleTech family | `packages/family-battletech` | GPL-3.0-or-later | its respective authors, as stated in that package |
-| Ten Thousand Fleets | `packages/family-ten-thousand-fleets` | Proprietary, all rights reserved (`UNLICENSED`) | David Niemitz (setting and related material); Salvage Rights Archive Team, led by Chris Fells (original rules, code, documentation) |
+| BattleTech family | `packages/family-battletech` | GPL-3.0-or-later | Salvage Rights Archive Team (code). BattleTech intellectual property belongs to its owners; see that package's `NOTICE` |
+| Ten Thousand Fleets | `packages/family-ten-thousand-fleets` | Proprietary, all rights reserved (`UNLICENSED`) | David Niemitz (setting and related material); Salvage Rights Archive Team (code, original rules, documentation) |
 | Ten Thousand Fleets design docs | `docs/ten-thousand-fleets` | Proprietary, all rights reserved | as above |
 | Third-party material | wherever it is recorded | its own license | its own author |
 

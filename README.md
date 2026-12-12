@@ -86,7 +86,7 @@ will arrange a private way to send them.
 
 ## Packages and licenses
 
-The repository wrapper is Apache-2.0, copyright © 2026 **Chris Fells** and the **Salvage Rights Archive Team**. Each package keeps its own license; the wrapper does not relicense any component. See [`LICENSING.md`](LICENSING.md) for the component map and the third-party rules.
+The repository wrapper is Apache-2.0, copyright © 2026 **Salvage Rights Archive Team**. Each package keeps its own license; the wrapper does not relicense any component. See [`LICENSING.md`](LICENSING.md) for the component map and the third-party rules.
 
 | Package | License |
 | --- | --- |
@@ -101,7 +101,7 @@ A build that includes `packages/family-battletech` carries the GNU General Publi
 
 ## Credits
 
-The repository wrapper is © 2026 **Chris Fells** and the **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**, led by **Chris Fells**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
+The repository wrapper is © 2026 **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
 
 These tools are built with AI assistance.
 
