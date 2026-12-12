@@ -94,8 +94,15 @@ describe("whether a shot may be taken", () => {
     expect(shotProblem(map, [unit({ weapons: [small] }), far], unit({ weapons: [small] }), far)).toBe(
       "Stinger STG-3R is 7 hexes away. The longest weapon on Marauder MAD-3R reaches 3 hexes.",
     );
-    // The medium laser reaches nine hexes, so the same target is a shot for that unit.
-    expect(shotProblem(map, [unit(), far], unit(), far)).toBeNull();
+    // The medium laser reaches nine hexes, so the same target is a shot for that unit when its arms are flipped.
+    expect(shotProblem(map, [unit({ armsFlipped: true }), far], unit({ armsFlipped: true }), far)).toBeNull();
+  });
+
+  it("refuses a shot into the rear arc unless the 'Mech has flipped its arms (p. 98)", () => {
+    const behind = scout({ column: 1, row: 8 });
+    expect(shotProblem(map, [unit(), behind], unit(), behind)).toBe(
+      "Stinger STG-3R is behind Marauder MAD-3R. A 'Mech fires into its rear arc only with flipped arms.",
+    );
   });
 
   it("refuses a unit with no weapon the board can read, and a unit that has fired", () => {

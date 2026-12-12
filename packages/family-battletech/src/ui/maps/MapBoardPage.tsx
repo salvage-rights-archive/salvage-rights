@@ -5,6 +5,7 @@ import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
 import { legalSteps, moveUnit, remaining, resetMovement, stepCost } from "../../maps/move";
+import { moveKind, pilotingRoll } from "../../maps/pilot";
 import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
 /** What a shot rolls, and the Total Warfare pages it reads. The terms the board leaves out are named too. */
 const PLAY_LINE =
@@ -23,6 +24,8 @@ import {
   placementProblem,
   turnUnit,
   twistUnit,
+  flipArms,
+  rotateTurret,
   unitAt,
   weightOf,
   withoutUnit,
@@ -617,7 +620,15 @@ export default function MapBoardPage() {
           setMoveProblem(step.problem);
           return;
         }
-        const next = moveUnit(units, walker, place, step);
+        let next = moveUnit(units, walker, place, step);
+        // A run needs a piloting skill roll (p. 43), and a failed roll puts the 'Mech on the ground.
+        const moved = next.find((unit) => unit.column === place.column && unit.row === place.row);
+        if (moved !== undefined && moved.role === "mech" && moveKind(moved.spent, moved.move) === "ran") {
+          const seed = moved.spent * 7919 + turnState.turn * 104729 + moved.column * 31 + moved.row;
+          const check = pilotingRoll(moved, seed);
+          setBoardNotice(check.line);
+          if (!check.passed) next = next.map((unit) => (unit.column === place.column && unit.row === place.row ? { ...unit, prone: true } : unit));
+        }
         keep(next, { id: "move", target: `${String(moving.column)},${String(moving.row)}>${String(place.column)},${String(place.row)}` });
         setMoving(null);
         setMoveProblem(null);
@@ -968,6 +979,40 @@ export default function MapBoardPage() {
                   >
                     Torso forward
                   </button>{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    aria-label={`${held.armsFlipped === true ? "Put back" : "Flip"} the arms of ${held.name}`}
+                    onClick={() => {
+                      keep(flipArms(units, held.column, held.row, held.armsFlipped !== true), { id: "flip", target: `${String(held.column)},${String(held.row)}` });
+                    }}
+                  >
+                    {held.armsFlipped === true ? "Arms back" : "Flip arms"}
+                  </button>{" "}
+                  {held.turret === undefined ? null : (
+                    <>
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Rotate the turret of ${held.name} left`}
+                        onClick={() => {
+                          keep(rotateTurret(units, held.column, held.row, -1), { id: "turret", target: `${String(held.column)},${String(held.row)}`, value: -1 });
+                        }}
+                      >
+                        Turret left
+                      </button>{" "}
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Rotate the turret of ${held.name} right`}
+                        onClick={() => {
+                          keep(rotateTurret(units, held.column, held.row, 1), { id: "turret", target: `${String(held.column)},${String(held.row)}`, value: 1 });
+                        }}
+                      >
+                        Turret right
+                      </button>{" "}
+                    </>
+                  )}
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
