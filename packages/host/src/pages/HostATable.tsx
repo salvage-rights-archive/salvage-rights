@@ -8,6 +8,7 @@ import {
   MAX_TABLES,
   SERVER_SOURCE_URL,
   TABLE_TTL_MS,
+  TableServerBox,
   communityLink,
 } from "@salvage-rights/shared";
 
@@ -23,13 +24,14 @@ const TABLE_DAYS = Math.round(TABLE_TTL_MS / (24 * 60 * 60 * 1000));
 const EXAMPLE_SERVER = "https://salvage-tables.your-name.workers.dev";
 
 /**
- * How a player names a server of their own, as the code does it today: `?server=` on the end of a table page's address
- * (see `applyServerParam` in packages/family-battletech/src/table/api.ts). One place, so the wording is easy to change.
+ * How a player names a server of their own: the Table server box (here, in Settings and on every shared table page), or
+ * `?server=` on a link (see `applyServerParam` in packages/shared/src/table-server.ts). One place for the wording that may change.
  */
 const SERVER_PARAM = {
-  // The note about what the page may refuse. It describes the browser policy of the published sites; adjust it when that changes.
+  // What to remember about naming a server. The sites we publish let the table page reach any secure address; the server must
+  // also allow the site the page comes from. Adjust this when either changes.
   caveat:
-    "A copy of the app that is published with a strict browser policy may refuse to talk to a server it does not list. If your page says no table server answered, use the first way, or ask us.",
+    "Only name a server you trust: it sees the room codes and the names the players type. The sites we publish let the table page connect to any secure (https) address, so this works from them. The server must also allow the site the page comes from: the GitHub Pages copy is already allowed, and any other site goes in OTHER_APP_ORIGINS in the server file before you deploy.",
 } as const;
 
 function Code({ children }: { children: string }) {
@@ -144,7 +146,13 @@ export function HostATable() {
 
       <section aria-labelledby="host-point">
         <h2 id="host-point">Point your game at your server</h2>
-        <p>There are two ways. Both players must use the same server, because a table lives on one server only.</p>
+        <p>
+          Both players must use the same server, because a table lives on one server only. Type your server&rsquo;s address in
+          the box below, choose Test the server to see it answer, then choose Save. The same box is in Settings and where you
+          start or join a shared table, and every game uses what it holds.
+        </p>
+        <TableServerBox />
+        <p>Two other ways need no typing:</p>
         <ol>
           <li>
             <strong>Open your server&rsquo;s own address.</strong> Your server hands out the app as well, so{" "}
@@ -152,16 +160,17 @@ export function HostATable() {
             player. There is nothing to set.
           </li>
           <li>
-            <strong>Name your server with <code>?server=</code>.</strong> Open any shared table page of any copy of the app,
-            with your address on the end:
+            <strong>Send a join link.</strong> On a table, choose Copy the join link. It ends with <code>?server=</code> and
+            your address, so a friend who opens it is set to the same server without typing. You can add it to any shared
+            table page yourself:
             <Code>{`.../shared-table?server=${EXAMPLE_SERVER}`}</Code>
-            The browser keeps the choice, so every later visit on that device uses your server. Send the same address to the
-            other player so their page uses it too. To go back to ours, open a table page with <code>?server=none</code>.
-            The address must start with <code>https://</code> and have nothing after the host name. Only <code>http://localhost</code> may
-            be plain <code>http</code>. A server must also list the site the page comes from; see{" "}
-            <code>OTHER_APP_ORIGINS</code> in the server file.
+            A link that ends with <code>?server=none</code> puts a friend back on our free server.
           </li>
         </ol>
+        <p>
+          The address must start with <code>https://</code> and have nothing after the host name. Only{" "}
+          <code>http://localhost</code> may be plain <code>http</code>.
+        </p>
         <p className="sr-host__hint">{SERVER_PARAM.caveat}</p>
       </section>
 

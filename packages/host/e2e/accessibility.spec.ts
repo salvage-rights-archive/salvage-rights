@@ -149,7 +149,8 @@ test("free edition has no axe violations in either theme", async ({ page }) => {
 test("the feedback buttons, the Host your own table page and the table notice are clean in both themes and fit 320 px", async ({ page }) => {
   test.setTimeout(90_000);
   await page.setViewportSize({ width: 320, height: 700 });
-  const paths = ["/about", "/about/host-a-table", `${CLASSIC}/shared-table`];
+  // The Table server box is on the table page, on the host page and in Settings.
+  const paths = ["/about", "/about/host-a-table", `${CLASSIC}/shared-table`, "/settings"];
   await expectNoViolations(page, DEV, paths);
   for (const path of paths) {
     await page.goto(`${DEV}${path}`);
@@ -157,7 +158,7 @@ test("the feedback buttons, the Host your own table page and the table notice ar
     const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
     expect(widths.scroll, `${path} has no sideways scroll at 320 px`).toBe(widths.client);
     // Buttons and the footer's links are full-size touch targets; links inside a sentence are not held to it.
-    for (const link of await page.locator("a.sr-button, .sr-community__link, .sr-community__browse").all()) {
+    for (const link of await page.locator("a.sr-button, button.sr-button, .sr-community__link, .sr-community__browse, .sr-server__input").all()) {
       const box = await link.boundingBox();
       if (box) expect(box.height).toBeGreaterThanOrEqual(44);
     }
