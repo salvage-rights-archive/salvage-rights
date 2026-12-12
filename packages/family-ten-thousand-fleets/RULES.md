@@ -375,7 +375,7 @@ fleet — are in `docs/ten-thousand-fleets/06-threats.md`.
 ## Licence and credits
 
 Ten Thousand Fleets is created by **David Niemitz**; the setting, names, designs, artwork, and story are his. The
-original tabletop rules in this file are by the **Salvage Rights Archive Team**, led by **Chris Fells**.
+original tabletop rules in this file are by the **Salvage Rights Archive Team**.
 
 Copyright © 2026 David Niemitz (setting and related material).
 Copyright © 2026 Salvage Rights Archive Team (this rules text). All rights reserved. This is not an open-source

@@ -4,7 +4,7 @@ Ten Thousand Fleets is the work of **David Niemitz**. The setting, names, 'Mech 
 and related world-building are his, and are used here with his permission. All rights reserved.
 
 The original tabletop rules, software, documentation, and game data in this package are the work of the
-**Salvage Rights Archive Team**. All rights reserved. **Chris Fells is the lead of the Salvage Rights Archive Team.**
+**Salvage Rights Archive Team**. All rights reserved.
 
 This package is proprietary. It is **not** open source, and the Apache License 2.0 does **not** apply to it. No part
 may be copied, modified, distributed, sublicensed, sold, or used commercially without prior written permission from
