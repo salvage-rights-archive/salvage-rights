@@ -43,8 +43,11 @@ describe("From Mordel on the Alpha Strike home", () => {
     const user = userEvent.setup();
     renderImport({ ok: true, value: mordelAsBody() });
     await user.type(await screen.findByLabelText("Mordel key"), "made-up-key");
+    // The button stays disabled until the page has opened its storage.
+    await waitFor(() => expect(screen.getByRole<HTMLButtonElement>("button", { name: "Save key" }).disabled).toBe(false));
     await user.click(screen.getByRole("button", { name: "Save key" }));
-    expect(await (await openFamilyStorage()).getKey()).toBe("made-up-key");
+    // The key is written after the click returns; wait for it.
+    await waitFor(async () => expect(await (await openFamilyStorage()).getKey()).toBe("made-up-key"));
     await user.type(await screen.findByLabelText("Unit number or address"), "bm 900002");
     await user.click(screen.getByRole("button", { name: "Import from Mordel" }));
     const draft = JSON.parse((await screen.findByTestId("draft")).textContent) as { name: unknown; source: { credit: string; ref: string } };

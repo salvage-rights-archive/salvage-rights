@@ -17,7 +17,7 @@ export const FULL_UNIT_TRIGGERS = [
   /(^|\/)tsconfig[^/]*\.json$/,
   /(^|\/)(vite|vitest|playwright)(\.[a-z]+)*\.config\.[cm]?[jt]s$/,
   /(^|\/)(setupTests?|test-setup)\.[cm]?[jt]sx?$/,
-  /^tests\/setup\.ts$/,
+  /^tests\/setup[^/]*\.ts$/,
   /^scripts\/vitest\.mjs$/,
   /^\.nvmrc$/,
 ];
@@ -43,7 +43,7 @@ export const MAJOR_AREAS = [
       /(^|\/)(vite|vitest|playwright)(\.[a-z]+)*\.config\.[cm]?[jt]s$/,
       /^eslint\.config\.[cm]?js$/,
       /^eslint-rules\//,
-      /^tests\/setup\.ts$/,
+      /^tests\/setup[^/]*\.ts$/,
       /^scripts\//,
       /^\.github\/workflows\//,
       /^editions\//,
