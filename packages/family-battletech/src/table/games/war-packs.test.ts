@@ -150,4 +150,113 @@ describe("the war packs", () => {
     expect(fought.winner === "clan-wolf" || fought.winner === "clan-jade-falcon").toBe(true);
     expect(fought.regions.find((region) => region.id === "Terra")?.owner).toBe(fought.winner);
   });
+
+  it("has the historical wars in order", () => {
+    expect(WAR_PACKS.map((pack) => pack.id)).toEqual([
+      "reunification",
+      "amaris-civil-war",
+      "first-succession",
+      "second-succession",
+      "third-succession",
+      "fourth-succession",
+      "war-3039",
+      "clan-invasion",
+      "serpent",
+      "fedcom-civil-war",
+      "jihad",
+      "wars-of-reaving",
+      "shatteredfortress",
+      "ilclan",
+    ]);
+  });
+
+  it("starts the Clan Invasion with the Clans on their corridor worlds", () => {
+    const state = createWarPack("clan-invasion", 7);
+    expect(state.regions.find((region) => region.id === "Tamar")?.owner).toBe("clan-wolf");
+    expect(state.regions.find((region) => region.id === "Rasalhague")?.owner).toBe("clan-wolf");
+    expect(state.regions.find((region) => region.id === "Sudeten")?.owner).toBe("clan-jade-falcon");
+    expect(state.regions.find((region) => region.id === "Twycross")?.owner).toBe("clan-jade-falcon");
+    expect(state.regions.find((region) => region.id === "Alshain")?.owner).toBe("clan-ghost-bear");
+    expect(state.regions.find((region) => region.id === "Turtle Bay")?.owner).toBe("smoke-jaguar");
+    expect(state.regions.find((region) => region.id === "Tharkad")?.owner).toBe("lyran-commonwealth");
+    expect(state.regions.find((region) => region.id === "Luthien")?.owner).toBe("draconis-combine");
+  });
+
+  it("starts the Jihad with the Word on Terra and ComStar on Tukayyid", () => {
+    const state = createWarPack("jihad", 7);
+    expect(state.regions.find((region) => region.id === "Terra")?.owner).toBe("word-of-blake");
+    expect(state.regions.find((region) => region.id === "Tukayyid")?.owner).toBe("comstar");
+  });
+
+  it("scores the First Succession War at the end", () => {
+    const start = createWarPack("first-succession", 7);
+    const last: WarPackState = { ...start, turn: 5, activeSide: "capellan-confederation" };
+    const next = stateOf(warPackAction(last, { type: "end-turn" }));
+    expect(next.turn).toBe(6);
+    expect(next.winner).not.toBeNull();
+  });
+
+  it("starts the Star League-era wars on their historical maps", () => {
+    const reunification = createWarPack("reunification", 7);
+    expect(reunification.regions.find((region) => region.id === "Taurus")?.owner).toBe("taurian-concordat");
+    expect(reunification.regions.find((region) => region.id === "Terra")?.owner).toBe("star-league");
+    const amaris = createWarPack("amaris-civil-war", 7);
+    expect(amaris.regions.find((region) => region.id === "Terra")?.owner).toBe("amaris-empire");
+    expect(amaris.regions.find((region) => region.id === "New Avalon")?.owner).toBe("star-league");
+    const reaving = createWarPack("wars-of-reaving", 7);
+    expect(reaving.regions.find((region) => region.id === "Strana Mechty")?.owner).toBe("star-adder");
+    expect(reaving.regions.find((region) => region.id === "Ironhold")?.owner).toBe("ice-hellion");
+    expect(reaving.regions.find((region) => region.id === "Tathis")?.owner).toBe("diamond-shark");
+  });
+
+  it("blocks Star League and ComStar worlds in the historical packs", () => {
+    const state = createWarPack("first-succession", 7);
+    const targets = legalTargets(state);
+    expect(targets).not.toContain("Terra");
+    expect(targets).not.toContain("Tukayyid");
+  });
+
+  it("blocks Clan attacks on other Clans in the Clan Invasion", () => {
+    const state: WarPackState = { ...createWarPack("clan-invasion", 7), activeSide: "clan-ghost-bear" };
+    const targets = legalTargets(state);
+    expect(targets).toContain("Luthien");
+    expect(targets).not.toContain("Turtle Bay");
+  });
+
+  it("gives the Clan Invasion to a Clan that holds Terra", () => {
+    const start = createWarPack("clan-invasion", 7);
+    const last: WarPackState = {
+      ...start,
+      turn: 5,
+      activeSide: "draconis-combine",
+      regions: start.regions.map((region) => (region.id === "Terra" ? { ...region, owner: "clan-wolf" } : region)),
+    };
+    const next = stateOf(warPackAction(last, { type: "end-turn" }));
+    expect(next.winner).toBe("clan-wolf");
+  });
+
+  it("gives the Jihad to the side that holds Terra", () => {
+    const start = createWarPack("jihad", 7);
+    const last: WarPackState = { ...start, turn: 5, activeSide: "comstar" };
+    const next = stateOf(warPackAction(last, { type: "end-turn" }));
+    expect(next.winner).toBe("word-of-blake");
+  });
+
+  it("gives the Amaris Civil War to the side that holds Terra", () => {
+    const start = createWarPack("amaris-civil-war", 7);
+    const last: WarPackState = { ...start, turn: 5, activeSide: "amaris-empire" };
+    const next = stateOf(warPackAction(last, { type: "end-turn" }));
+    expect(next.winner).toBe("amaris-empire");
+  });
+
+  it("gives the Reunification War to the Star League when it holds all four capitals", () => {
+    const start = createWarPack("reunification", 7);
+    const capitals = ["Taurus", "Canopus", "Alpheratz", "Apollo"];
+    const regions = start.regions.map((region) =>
+      capitals.includes(region.id) ? { ...region, owner: "star-league" } : region,
+    );
+    const last: WarPackState = { ...start, turn: 5, activeSide: "rim-worlds-republic", regions };
+    const next = stateOf(warPackAction(last, { type: "end-turn" }));
+    expect(next.winner).toBe("star-league");
+  });
 });

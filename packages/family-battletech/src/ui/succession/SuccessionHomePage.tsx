@@ -4,6 +4,7 @@ export const SUCCESSION_HOME = "/battletech/succession-wars/home";
 export const SUCCESSION_TABLE = "/battletech/succession-wars/shared-table";
 export const SUCCESSION_WAR_PACKS = "/battletech/succession-wars/war-packs";
 export const SUCCESSION_WAR_PACK_COUNTERS = "/battletech/succession-wars/war-pack-counters";
+export const SUCCESSION_WAR_PACK_TABLE = "/battletech/succession-wars/war-packs/shared-table";
 
 /** The Succession Wars tile's home: what the war-room game is, and the way into a shared table. */
 export default function SuccessionHomePage() {
@@ -43,12 +44,15 @@ export default function SuccessionHomePage() {
       <section className="bt-section" aria-labelledby="succession-war-packs">
         <h2 id="succession-war-packs">Play a war pack</h2>
         <p>
-          Three late-era campaigns are ready to play hot-seat on one device: Operation Serpent, The Shattered
-          Fortress and The ilClan Trial.
+          The war packs play hot-seat on one device, or on a shared table from the Reunification War to the ilClan
+          Trial. At a shared table each side gets a seat, so every pack seats as many people as it has player sides.
         </p>
         <p>
           <Link className="bt-button" to={SUCCESSION_WAR_PACKS}>
             Choose a war pack
+          </Link>{" "}
+          <Link className="bt-button bt-button--secondary" to={SUCCESSION_WAR_PACK_TABLE}>
+            Play a war pack online
           </Link>{" "}
           <Link className="bt-button bt-button--secondary" to={SUCCESSION_WAR_PACK_COUNTERS}>
             Counters and tokens

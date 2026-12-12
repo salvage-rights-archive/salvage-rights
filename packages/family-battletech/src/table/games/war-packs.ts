@@ -1,9 +1,25 @@
 /**
- * The three late-era war packs as a local hot-seat game. The packs are played on one device: the page passes the
+ * The war packs as a local hot-seat game. The packs are played on one device: the page passes the
  * state to the next player. The map, the units and the small rules are ours; the worlds and the historical owners
  * come from the archive's succession-wars notes (war-pack-data.ts).
  */
 import { warPackById, type WarPack, type WarPackId, type WarPackUnitKind } from "./war-pack-data";
+
+/** The Succession Wars and FedCom packs: the Great Houses and Terra are not player sides. */
+const HISTORICAL_PACKS: ReadonlySet<WarPackId> = new Set([
+  "first-succession",
+  "second-succession",
+  "third-succession",
+  "fourth-succession",
+  "war-3039",
+  "fedcom-civil-war",
+]);
+
+/** The packs where holding Terra wins. */
+const TERRA_VICTORY: Readonly<Record<string, readonly string[]>> = {
+  jihad: ["word-of-blake", "comstar"],
+  "amaris-civil-war": ["star-league", "amaris-empire"],
+};
 
 export interface WarPackUnitCounts {
   mech: number;
@@ -61,7 +77,7 @@ export const UNIT_LABEL: Readonly<Record<WarPackUnitKind, string>> = {
   conventional: "conventional",
   militia: "militia",
 };
-const HIT_ON: Readonly<Record<WarPackUnitKind, number>> = { mech: 5, conventional: 3, militia: 3 };
+export const WAR_PACK_HIT_ON: Readonly<Record<WarPackUnitKind, number>> = { mech: 5, conventional: 3, militia: 3 };
 const UNIT_KINDS: readonly WarPackUnitKind[] = ["mech", "conventional", "militia"];
 
 function nextSeed(seed: number): number {
@@ -129,7 +145,7 @@ export function createWarPack(id: WarPackId, seed: number = Date.now() >>> 0): W
   }));
   const pools: Record<string, WarPackPool> = {};
   for (const side of pack.sides) {
-    pools[side.id] = { mech: side.mech, conventional: side.conventional, militia: side.militia, money: 0 };
+    pools[side.id] = { mech: side.mech, conventional: side.conventional, militia: side.militia, money: side.player ? 6 : 0 };
   }
   if (id === "serpent") {
     pools["star-league"] = { mech: 12, conventional: 8, militia: 0, money: 0 };
@@ -138,16 +154,6 @@ export function createWarPack(id: WarPackId, seed: number = Date.now() >>> 0): W
     if (huntress !== undefined) {
       huntress.mech = 6;
       huntress.conventional = 6;
-    }
-  }
-  if (id === "shatteredfortress") {
-    for (const side of pack.sides) {
-      pools[side.id] = {
-        mech: side.mech,
-        conventional: side.conventional,
-        militia: side.militia,
-        money: side.player ? 6 : 0,
-      };
     }
   }
   if (id === "ilclan") {
@@ -159,6 +165,15 @@ export function createWarPack(id: WarPackId, seed: number = Date.now() >>> 0): W
       terra.mech = 12;
       terra.conventional = 8;
       terra.militia = 6;
+    }
+  }
+  if (id === "clan-invasion") {
+    const clanIds = new Set(pack.sides.filter((side) => side.combat === 1).map((side) => side.id));
+    for (const region of regions) {
+      const source = pack.regions.find((row) => row.id === region.id);
+      const owner = source?.owners[pack.endYear] ?? null;
+      const ownerId = owner === null ? null : sideIdOf(pack, owner);
+      if (ownerId !== null && clanIds.has(ownerId)) region.owner = ownerId;
     }
   }
   const activeSide = pack.sides.find((side) => side.player)?.id ?? pack.sides[0]?.id ?? "";
@@ -189,7 +204,13 @@ export function legalTargets(state: WarPackState): string[] {
     return ["Terra"];
   }
   const fortressWall = state.packId === "shatteredfortress" && state.turn <= 3 && active !== "republic";
-  const blocked = (owner: string | null): boolean => fortressWall && owner === "republic";
+  const neutral = HISTORICAL_PACKS.has(state.packId);
+  const clanInvasion = state.packId === "clan-invasion";
+  const clanIds = new Set(pack.sides.filter((side) => side.combat === 1).map((side) => side.id));
+  const blocked = (owner: string | null): boolean =>
+    (fortressWall && owner === "republic") ||
+    (neutral && (owner === "Star League" || owner === "ComStar")) ||
+    (clanInvasion && clanIds.has(active) && owner !== null && clanIds.has(owner));
   const owned = state.regions.filter((region) => region.owner === active);
   if (owned.length === 0) {
     return state.regions
@@ -264,12 +285,12 @@ function attack(state: WarPackState, action: Extract<WarPackAction, { type: "att
     for (let i = 0; i < units[kind]; i += 1) {
       const roll = rollDie(seed);
       seed = roll.seed;
-      if (roll.roll <= HIT_ON[kind] + combat) attackerHits += 1;
+      if (roll.roll <= WAR_PACK_HIT_ON[kind] + combat) attackerHits += 1;
     }
     for (let i = 0; i < target[kind]; i += 1) {
       const roll = rollDie(seed);
       seed = roll.seed;
-      if (roll.roll <= HIT_ON[kind] + defenderCombat) defenderHits += 1;
+      if (roll.roll <= WAR_PACK_HIT_ON[kind] + defenderCombat) defenderHits += 1;
     }
   }
   const attackerSurvivors = applyHits(units, defenderHits);
@@ -352,6 +373,24 @@ function garrison(state: WarPackState, regionId: string, kind: WarPackUnitKind):
   };
 }
 
+/** The side with the most named worlds; ties go to the most Resource Values, then the tie-break side. */
+function mostWorldsWinner(
+  pack: WarPack,
+  regions: readonly WarPackRegionState[],
+  tieBreak?: string,
+): string | null {
+  const score = pack.sides.map((side) => {
+    const held = regions.filter((region) => region.owner === side.id);
+    const value = held.reduce((sum, region) => sum + (pack.regions.find((row) => row.id === region.id)?.value ?? 0), 0);
+    return { id: side.id, worlds: held.length, value };
+  });
+  const mostWorlds = Math.max(...score.map((row) => row.worlds));
+  const top = score.filter((row) => row.worlds === mostWorlds);
+  const mostValue = Math.max(...top.map((row) => row.value));
+  const valueTop = top.filter((row) => row.value === mostValue);
+  return valueTop.find((row) => row.id === tieBreak)?.id ?? valueTop[0]?.id ?? null;
+}
+
 function endTurn(state: WarPackState): WarPackResult {
   const pack = warPackById(state.packId);
   if (state.winner !== null) return refuse(`${sideName(pack, state.winner)} already won.`);
@@ -389,21 +428,67 @@ function endTurn(state: WarPackState): WarPackResult {
     next = { ...next, winner, log: addLog(next.log, `${sideName(pack, winner)} wins Operation Serpent.`) };
   }
   if (state.packId === "shatteredfortress" && turn > pack.turns) {
-    const score = pack.sides.map((side) => {
-      const held = next.regions.filter((region) => region.owner === side.id);
-      const value = held.reduce((sum, region) => sum + (pack.regions.find((row) => row.id === region.id)?.value ?? 0), 0);
-      return { id: side.id, worlds: held.length, value };
-    });
-    const mostWorlds = Math.max(...score.map((row) => row.worlds));
-    const top = score.filter((row) => row.worlds === mostWorlds);
-    const mostValue = Math.max(...top.map((row) => row.value));
-    const valueTop = top.filter((row) => row.value === mostValue);
-    const winner = valueTop.find((row) => row.id === "republic")?.id ?? valueTop[0]?.id ?? null;
+    const winner = mostWorldsWinner(pack, next.regions, "republic");
+    if (winner !== null) {
+      const worlds = next.regions.filter((region) => region.owner === winner).length;
+      next = {
+        ...next,
+        winner,
+        log: addLog(next.log, `${sideName(pack, winner)} wins The Shattered Fortress with ${String(worlds)} named worlds.`),
+      };
+    }
+  }
+  if (HISTORICAL_PACKS.has(state.packId) && turn > pack.turns) {
+    const winner = mostWorldsWinner(pack, next.regions);
     if (winner !== null) {
       next = {
         ...next,
         winner,
-        log: addLog(next.log, `${sideName(pack, winner)} wins The Shattered Fortress with ${String(mostWorlds)} named worlds.`),
+        log: addLog(next.log, `${sideName(pack, winner)} wins ${pack.title} with the most named worlds.`),
+      };
+    }
+  }
+  if (state.packId === "clan-invasion" && turn > pack.turns) {
+    const terraOwner = regionOf(next, "Terra")?.owner ?? null;
+    const clanIds = pack.sides.filter((side) => side.combat === 1).map((side) => side.id);
+    const clan = terraOwner !== null && clanIds.includes(terraOwner) ? terraOwner : null;
+    const winner = clan ?? mostWorldsWinner(pack, next.regions);
+    if (winner !== null) {
+      next = {
+        ...next,
+        winner,
+        log: addLog(
+          next.log,
+          clan !== null
+            ? `${sideName(pack, clan)} holds Terra. The Clan wins the invasion.`
+            : `${sideName(pack, winner)} wins the Clan Invasion with the most named worlds.`,
+        ),
+      };
+    }
+  }
+  const terraSides = TERRA_VICTORY[state.packId];
+  if (terraSides !== undefined && turn > pack.turns) {
+    const terraOwner = regionOf(next, "Terra")?.owner ?? null;
+    const winner = terraOwner !== null && terraSides.includes(terraOwner)
+      ? terraOwner
+      : mostWorldsWinner(pack, next.regions);
+    if (winner !== null) {
+      next = {
+        ...next,
+        winner,
+        log: addLog(next.log, `${sideName(pack, winner)} holds Terra and wins ${pack.title}.`),
+      };
+    }
+  }
+  if (state.packId === "reunification" && turn > pack.turns) {
+    const capitals = ["Taurus", "Canopus", "Alpheratz", "Apollo"];
+    const starLeague = capitals.every((id) => regionOf(next, id)?.owner === "star-league");
+    const winner = starLeague ? "star-league" : mostWorldsWinner(pack, next.regions);
+    if (winner !== null) {
+      next = {
+        ...next,
+        winner,
+        log: addLog(next.log, `${sideName(pack, winner)} wins ${pack.title}.`),
       };
     }
   }

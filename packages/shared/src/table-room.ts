@@ -43,9 +43,12 @@ export function cleanName(value: unknown): string | null {
   return name.slice(0, MAX_NAME_LENGTH);
 }
 
-/** The seat a new player takes, or null when both are taken. */
+/**
+ * The seat a new player takes, or null when every seat is taken. A room's seats array says how many seats it has;
+ * a room that has not made its seats yet gets the usual two.
+ */
 export function freeSeat(seats: RoomSeat[]): number | null {
-  for (let i = 0; i < TABLE_SEATS; i += 1) {
+  for (let i = 0; i < Math.max(seats.length, TABLE_SEATS); i += 1) {
     if (!seats[i]?.joined) return i;
   }
   return null;
@@ -62,7 +65,7 @@ export function seatOf(seats: RoomSeat[], tokenHash: string): number | null {
 
 /** Why an action cannot be written, or null when it can. */
 export function actionProblem(room: { seats: RoomSeat[]; version: number }, seat: number, version: number): string | null {
-  if (!Number.isInteger(seat) || seat < 0 || seat >= TABLE_SEATS) return "There is no such seat at this table.";
+  if (!Number.isInteger(seat) || seat < 0 || seat >= room.seats.length) return "There is no such seat at this table.";
   if (!room.seats[seat]?.joined) return "That seat has not been taken.";
   if (!Number.isInteger(version) || version < 1) return "This table has no version.";
   if (version !== room.version) return "Another player moved first. The table has been brought up to date.";

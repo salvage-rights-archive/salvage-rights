@@ -1,14 +1,15 @@
 // Salvage Rights — the shared table server.
 //
-// A table is a room: a code, two seats, and the game state both players see. The state is written by a player's
+// A table is a room: a code, its seats, and the game state every player sees. The state is written by a player's
 // device, which runs the game's own rules; this server keeps the room, the seats and the version, and refuses a
 // write from a device that is behind. Rooms live in D1 (binding DB), so a table survives a reload on either phone.
 //
 // The routes are all under /api/table. Everything else is the built app, served from the ASSETS binding.
 
 const CODE_ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
-const GAMES = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars"];
-const SEATS = 2;
+const GAMES = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars", "war-packs"];
+const DEFAULT_SEATS = 2;
+const MAX_SEATS = 11;
 const MAX_BODY = 96 * 1024;
 const MAX_STATE = 64 * 1024;
 const MAX_NAME = 24;
@@ -21,7 +22,7 @@ const CREATE_LIMIT = 10;
 const CREATE_WINDOW = 60 * 60 * 1000;
 const JOIN_LIMIT = 30;
 const JOIN_WINDOW = 10 * 60 * 1000;
-const STATE_LIMIT = 240;
+const STATE_LIMIT = 600;
 const STATE_WINDOW = 60 * 1000;
 const ACTION_LIMIT = 60;
 const ACTION_WINDOW = 60 * 1000;
@@ -225,13 +226,18 @@ async function createTable(env, request) {
   if (!(await spend(env, `create:${await addressOf(request)}`, CREATE_LIMIT, CREATE_WINDOW))) {
     return fail("Too many new tables from this address. Try again in an hour.", 429);
   }
+  // A game says how many people it seats. The war packs seat one player for each side a pack plays, up to eleven;
+  // the other games ask for the usual two.
+  const seatCount = Number.isInteger(body.seats)
+    ? Math.min(MAX_SEATS, Math.max(DEFAULT_SEATS, body.seats))
+    : DEFAULT_SEATS;
   for (let attempt = 0; attempt < CODE_TRIES; attempt += 1) {
     const code = makeCode();
     const token = makeToken();
-    const seats = [
-      { name, tokenHash: await hashToken(token), joined: true },
-      { name: "", tokenHash: "", joined: false },
-    ];
+    const tokenHash = await hashToken(token);
+    const seats = Array.from({ length: seatCount }, (_, index) => (index === 0
+      ? { name, tokenHash, joined: true }
+      : { name: "", tokenHash: "", joined: false }));
     const now = Date.now();
     try {
       await env.DB.prepare("INSERT INTO tables (code, game, state, version, seats, created_at, updated_at) VALUES (?, ?, ?, 1, ?, ?, ?)")
@@ -265,7 +271,7 @@ async function joinTable(env, request) {
   }
   const room = readRoom(row);
   const seat = room.seats.findIndex((entry) => !entry.joined);
-  if (seat === -1 || seat >= SEATS) return fail("Both seats at this table are taken.", 409);
+  if (seat === -1) return fail("All seats at this table are taken.", 409);
 
   const token = makeToken();
   room.seats[seat] = { name, tokenHash: await hashToken(token), joined: true };
@@ -298,7 +304,7 @@ async function readTable(env, url) {
   return json({ ...publicRoom(room), seat });
 }
 
-async function act(env, request, reset) {
+async function act(env, request, kind) {
   const body = await readJson(request);
   if (!body) return fail("Send the action as JSON.");
   if (!isCode(body.code)) return fail("That is not a room code.");
@@ -319,7 +325,11 @@ async function act(env, request, reset) {
   const room = readRoom(row);
   const seat = seatOf(room.seats, await hashToken(body.token));
   if (seat === -1) return fail("This device is not at that table.", 403);
-  if (!reset) {
+  // A war pack may hold eleven people; only the player who started it may wipe their game.
+  if (kind === "reset" && room.game === "war-packs" && seat !== 0) {
+    return fail("Only the player who started the table can reset it.", 403);
+  }
+  if (kind === "action") {
     const action = body.action;
     if (!action || typeof action !== "object" || typeof action.id !== "string") return fail("That action has no id.");
     if (action.seat !== seat) return fail("That is not your seat.", 403);
@@ -359,11 +369,11 @@ async function api(request, env, url) {
   if (url.pathname === "/api/table/new" && request.method === "POST") return createTable(env, request);
   if (url.pathname === "/api/table/join" && request.method === "POST") return joinTable(env, request);
   if (url.pathname === "/api/table/state" && request.method === "GET") return readTable(env, url);
-  if (url.pathname === "/api/table/action" && request.method === "POST") return act(env, request, false);
-  if (url.pathname === "/api/table/reset" && request.method === "POST") return act(env, request, true);
+  if (url.pathname === "/api/table/action" && request.method === "POST") return act(env, request, "action");
+  if (url.pathname === "/api/table/reset" && request.method === "POST") return act(env, request, "reset");
   // A seat's name is written into the table the same way a move is: checked against the version the device read,
   // so a join that arrives after play has started cannot wipe a move.
-  if (url.pathname === "/api/table/name" && request.method === "POST") return act(env, request, true);
+  if (url.pathname === "/api/table/name" && request.method === "POST") return act(env, request, "name");
   return fail("There is no such address.", 404);
 }
 

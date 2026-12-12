@@ -1,59 +1,97 @@
 import { Link } from "react-router";
 import { SUCCESSION_HOME, SUCCESSION_WAR_PACKS } from "./SuccessionHomePage";
-import { WAR_PACK_FACTIONS, WAR_PACK_PIECE_ORDER } from "./war-pack-counters";
+import {
+  WAR_PACK_COUNTER_GROUPS,
+  WAR_PACK_PIECE_BASE_VALUE,
+  type WarPackCounterSide,
+} from "./war-pack-counters";
 import WarPackPiece from "./WarPackPiece";
 import "./war-pack-counters.scss";
 
+const TOTAL_PIECES = WAR_PACK_COUNTER_GROUPS.reduce(
+  (sum, group) => sum + group.sides.reduce((count, side) => count + side.pieces.length, 0),
+  0,
+);
+const TOTAL_CARDS = WAR_PACK_COUNTER_GROUPS.reduce((sum, group) => sum + group.sides.length, 0);
+
+function countsLine(side: WarPackCounterSide): string {
+  const units = side.counts.mech + side.counts.conventional + side.counts.militia;
+  if (units === 0) return "No units in this pack · tokens only";
+  const mech =
+    side.startMech === undefined
+      ? `${side.counts.mech} 'Mechs`
+      : `${side.counts.mech} 'Mechs (${side.startMech} at start, ${side.counts.mech - side.startMech} in turn 3)`;
+  const parts = [mech, `${side.counts.conventional} conventional`];
+  if (side.counts.militia > 0) parts.push(`${side.counts.militia} militia`);
+  return parts.join(" · ");
+}
+
 /**
- * The counter and token sheet for the factions added after the original five Great Houses. The original game's
- * counters carried a colour, a crest and a combat value, and its tokens marked JumpShips, factories, money and
- * control; this sheet keeps that language with our own marks.
+ * The full counter and token set for the sides added after the original five Great Houses. The pack membership,
+ * unit counts and combat edge come from the war-pack data; the marks are our own drawings.
  */
 export default function WarPackCountersPage() {
+  const base = WAR_PACK_PIECE_BASE_VALUE;
   return (
     <div className="sr-page bt-wp-counters">
       <h1>War pack counters and tokens</h1>
       <p className="bt-wp-counters__hint">
-        Our own counters and tokens for the factions added in the late-era war packs. The five Great Houses keep their
-        published colours and pieces; every mark on this sheet is ours. Print at 100%: 1-inch unit counters,
-        3/4-inch leader, JumpShip and factory tokens, 1/2-inch control tokens, and 0.7-inch C-bill hexes.
+        The full set for the added sides in the war packs. The Great Houses and the Lyran Alliance keep their
+        published colours and pieces; every mark on this sheet is ours. Print at 100%: 1-inch unit counters, 3/4-inch leader,
+        JumpShip and factory tokens, 1/2-inch control tokens, and 0.7-inch C-bill hexes.
       </p>
       <div className="bt-wp-counters__bar">
         <button type="button" className="bt-button" onClick={() => { window.print(); }}>
-          Print this sheet
+          Print the full set
         </button>
         <Link className="bt-button bt-button--secondary" to={SUCCESSION_WAR_PACKS}>
           War packs
         </Link>
       </div>
       <section className="bt-section" aria-labelledby="war-pack-counter-sheet">
-        <h2 id="war-pack-counter-sheet">The sheet</h2>
+        <h2 id="war-pack-counter-sheet">The full set</h2>
         <p className="bt-hint bt-wp-counters__hint">
           The original counters were coloured squares with a unit crest and a combat value, black conventional
           counters, green leaders, and tokens for JumpShips, factories, money and control. We keep that language here.
         </p>
         <p className="bt-hint bt-wp-counters__legend">
-          One of each kind per faction. 4 is the &apos;Mech combat value, 3 the conventional value, 1 the JumpShip,
-          and 5 the C-bill value. This is a sample sheet, not a full order of battle.
+          The full set is {TOTAL_PIECES} pieces on {TOTAL_CARDS} cards. Unit values are the roll the piece hits on:
+          &apos;Mech {base.mech}, conventional {base.conventional}, militia {base.militia}, plus the side&apos;s Clan
+          bonus (+1). Leader {base.leader}, JumpShip {base.jumpship}, factory {base.factory}, C-bill {base.resource},
+          control {base.control}. Each card prints the side&apos;s full count for that pack; a faction in two packs
+          gets a card for each.
         </p>
-        <div className="bt-wp-counters__grid">
-          {WAR_PACK_FACTIONS.map((faction) => (
-            <article
-              key={faction.id}
-              className="bt-wp-counters__faction"
-              aria-labelledby={`faction-${faction.id}`}
-            >
-              <h3 id={`faction-${faction.id}`}>{faction.name}</h3>
-              <p className="bt-wp-counters__packs">{faction.packs.join(" · ")}</p>
-              <p className="bt-wp-counters__factionnote">{faction.note}</p>
-              <div className="bt-wp-counters__pieces">
-                {WAR_PACK_PIECE_ORDER.map((kind) => (
-                  <WarPackPiece key={kind} faction={faction} kind={kind} />
-                ))}
-              </div>
-            </article>
-          ))}
-        </div>
+        {WAR_PACK_COUNTER_GROUPS.map((group) => (
+          <section key={group.id} className="bt-wp-counters__pack" aria-labelledby={`pack-${group.id}`}>
+            <h3 id={`pack-${group.id}`}>{group.title}</h3>
+            <p className="bt-wp-counters__packyears">
+              {group.years} · {group.sides.length} added sides
+            </p>
+            <div className="bt-wp-counters__grid">
+              {group.sides.map((side) => (
+                <article
+                  key={side.key}
+                  className="bt-wp-counters__faction"
+                  aria-labelledby={`side-${side.key}`}
+                >
+                  <h4 id={`side-${side.key}`}>{side.name}</h4>
+                  <p className="bt-wp-counters__counts">{countsLine(side)}</p>
+                  <p className="bt-wp-counters__factionnote">{side.note}</p>
+                  <div className="bt-wp-counters__pieces">
+                    {side.pieces.map((piece, index) => (
+                      <WarPackPiece
+                        key={`${piece.kind}-${index}`}
+                        faction={side}
+                        kind={piece.kind}
+                        value={piece.value}
+                      />
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
       </section>
       <p className="bt-wp-counters__back">
         <Link to={SUCCESSION_HOME}>Back to Succession Wars</Link>

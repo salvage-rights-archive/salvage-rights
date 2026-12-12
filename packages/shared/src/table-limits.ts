@@ -12,8 +12,8 @@ export const CREATE_WINDOW_MS = 60 * 60 * 1000;
 export const JOIN_LIMIT = 30;
 export const JOIN_WINDOW_MS = 10 * 60 * 1000;
 
-/** Reads of one room in a minute. The page reads every 2.5 seconds, so two players use about 48. */
-export const STATE_LIMIT = 240;
+/** Reads of one room in a minute. The page reads every 2.5 seconds: two players use about 48, eleven use about 264. */
+export const STATE_LIMIT = 600;
 export const STATE_WINDOW_MS = 60 * 1000;
 
 /** Moves of one room in a minute. A table is turn-based; this is far above a real game. */

@@ -28,17 +28,20 @@ The server makes its own `tables` table on first use. The routes are:
 
 | Route | What it does |
 | --- | --- |
-| `POST /api/table/new` | `{game, name, state}` → `{code, seat: 0, token}` |
+| `POST /api/table/new` | `{game, name, state, seats?}` → `{code, seat: 0, token}` |
 | `POST /api/table/join` | `{code, name}` → `{code, seat, token, state, version}` |
 | `GET /api/table/state` | `?code=&token=` → the table, the seats and this device's seat |
 | `POST /api/table/action` | `{code, token, version, action, state}`; a stale version answer is 409 |
 | `POST /api/table/reset` | `{code, token, version, state}` |
-| `POST /api/table/name` | `{code, token, version, state}`: the two seats' names, written like a move |
+| `POST /api/table/name` | `{code, token, version, state}`: the seats' names, written like a move |
 | `GET /api/table/health` | `{ok, tables}`; 503 when the database is missing |
 
 The limits, the 14-day expiry and the cross-origin headers are pinned by `tests/table-server.test.ts`, which runs the
 real Worker against an in-memory SQLite database. A player who wants a server of their own follows
 `docs/host-your-own-table.md`.
+
+`seats` is optional. The war packs give one seat for each side of the pack (2 to 11); the other games leave it out
+and get two. The server cuts a larger number to 11.
 
 A seat's token is kept as its SHA-256. The rules live on the device, in
 `packages/family-battletech/src/table/games/`; the server keeps the room, the seats and the version.

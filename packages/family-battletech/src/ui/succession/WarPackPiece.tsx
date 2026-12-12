@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import { warPackColor, warPackTextColor } from "../../table/games/war-pack-data";
 import {
   WAR_PACK_PIECE_LABEL,
-  type WarPackFactionMark,
+  type WarPackCounterSide,
   type WarPackPieceKind,
 } from "./war-pack-counters";
 import WarPackCrest from "./WarPackCrest";
@@ -39,14 +39,25 @@ function FactoryIcon() {
   );
 }
 
+function MilitiaIcon() {
+  return (
+    <svg className="bt-wp-piece__icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M5 27 L23 9 L26 12 L8 30 Z" fill="currentColor" />
+      <path d="M21 7 L25 3 L29 7 L25 11 Z" fill="currentColor" />
+      <path d="M4 28 L7 31" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 interface WarPackPieceProps {
-  faction: WarPackFactionMark;
+  faction: WarPackCounterSide;
   kind: WarPackPieceKind;
+  value: number;
 }
 
 /** One counter or token: a coloured face, our own mark, and the value the piece carries. */
-export default function WarPackPiece({ faction, kind }: WarPackPieceProps) {
-  const label = `${faction.name} ${WAR_PACK_PIECE_LABEL[kind]}`;
+export default function WarPackPiece({ faction, kind, value }: WarPackPieceProps) {
+  const label = `${faction.name} ${WAR_PACK_PIECE_LABEL[kind]} for ${faction.packTitle}`;
   const nameClass =
     faction.short.length > 10 ? "bt-wp-piece__name bt-wp-piece__name--long" : "bt-wp-piece__name";
   const style = {
@@ -60,45 +71,54 @@ export default function WarPackPiece({ faction, kind }: WarPackPieceProps) {
           <>
             <WarPackCrest crest={faction.crest} />
             <span className={nameClass}>{faction.short}</span>
-            <span className="bt-wp-piece__strength">4</span>
+            <span className="bt-wp-piece__strength">{value}</span>
           </>
         )}
         {kind === "conventional" && (
           <>
             <TankIcon />
             <span className="bt-wp-piece__name">CONV</span>
-            <span className="bt-wp-piece__strength">3</span>
+            <span className="bt-wp-piece__strength">{value}</span>
+          </>
+        )}
+        {kind === "militia" && (
+          <>
+            <MilitiaIcon />
+            <span className="bt-wp-piece__name">MILITIA</span>
+            <span className="bt-wp-piece__strength">{value}</span>
           </>
         )}
         {kind === "leader" && (
           <>
             <span className="bt-wp-piece__big">L</span>
             <span className="bt-wp-piece__name">LEADER</span>
+            <span className="bt-wp-piece__strength">{value}</span>
           </>
         )}
         {kind === "jumpship" && (
           <>
             <JumpSailIcon />
             <span className="bt-wp-piece__name">JUMP</span>
-            <span className="bt-wp-piece__strength">1</span>
+            <span className="bt-wp-piece__strength">{value}</span>
           </>
         )}
         {kind === "factory" && (
           <>
             <FactoryIcon />
             <span className="bt-wp-piece__name">MFG</span>
+            <span className="bt-wp-piece__strength">{value}</span>
           </>
         )}
         {kind === "resource" && (
           <>
-            <span className="bt-wp-piece__big">5</span>
+            <span className="bt-wp-piece__big">{value}</span>
             <span className="bt-wp-piece__name">C-BILLS</span>
           </>
         )}
         {kind === "control" && (
           <>
             <WarPackCrest crest={faction.crest} />
-            <span className="bt-wp-piece__name">CONTROL</span>
+            <span className="bt-wp-piece__strength">{value}</span>
           </>
         )}
       </div>

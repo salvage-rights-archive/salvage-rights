@@ -9,6 +9,23 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 3. `LICENSING.md` — wrapper/component licensing map.
 4. `THIRD_PARTY.md` — register for third-party creative content.
 
+## Heavy commands: take the machine-wide test lock
+
+Several npm tests, checks or builds at once can crash this computer. Run every heavy command through the lock
+script, from Git Bash:
+
+```
+bash scripts/test-lock.sh npm test
+bash scripts/test-lock.sh npm run check
+bash scripts/test-lock.sh npm run build:free
+```
+
+The script takes `/tmp/freebuff-test.lock`, which every project on this machine shares. It writes the owner and the
+command, waits up to 30 minutes, and removes the lock on exit, failure or Ctrl+C. Run one heavy command at a time,
+never in the background or in a second shell. If the lock stays busy, wait. Do not delete the lock; only the holder
+removes it. Read the holder with `cat /tmp/freebuff-test.lock/owner`. If it stays busy, stop and tell the user.
+Git and file edits need no lock.
+
 ## Shared tables (11 December 2026)
 
 - `packages/shared/src/table.ts` is the contract: two seats, a view, an action and a result; the state carries a seed
@@ -24,8 +41,12 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 - `deploy/sites/worker.js` is the server: `/api/table/new|join|state|action|reset`, rooms in D1 (binding `DB`), a
   seat's token kept as its SHA-256, and a write only on the version the device read. Publish steps:
   `deploy/sites/README.md`.
-- Succession Wars is now a ready game with a home page and a shared table. Games are text tables, not maps: the
-  war-room game lists worlds and pays for attacks rather than drawing the Inner Sphere.
+- Succession Wars is now a ready game with a home page and a shared table. Its war-room game lists worlds and pays
+  for attacks rather than drawing the Inner Sphere.
+- The war packs share a table too: `ui/succession/WarPackTablePage.tsx` at `war-packs/shared-table`. The room holds
+  one seat for each player side of the pack, up to 11, and `/api/table/new` takes an optional `seats` count. The map
+  draws each world's units, and a chosen world draws an attack line to its target; the same `WarPackBoard` is used by
+  the hot-seat page and the shared table.
 
 ## License guardrails
 
