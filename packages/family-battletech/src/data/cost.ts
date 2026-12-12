@@ -283,6 +283,12 @@ interface PriceGroup extends Sourced {
 }
 export const EQUIPMENT_COST: PriceGroup[] = [
   {
+    // BattleTechnology issue 21 p. 47 (an advertisement): the Arrow IV Miser Missile Artillery System, "ARRM System 450,000 C-bills".
+    cite: { book: "BattleTechnology Issue 21", page: 47 },
+    checked: "page",
+    prices: { "arrow-iv-miser": 450_000 },
+  },
+  {
     // no printed BV/cost; inferred from Mordel unit totals, owner 2026-11-26.
     // The heavy plasma rifle (catalog row flagged `costInferred`): no book we hold prints its cost, and Mordel's author says the figure Mordel uses is his own
     // invention, nothing published (his reply, 2026-12-02). 320,000 is the figure that makes Mordel's cost for the Atlas AS7-Ln (unit 99519, 11,286,000) come out

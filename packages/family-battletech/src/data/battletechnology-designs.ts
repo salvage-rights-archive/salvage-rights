@@ -68,6 +68,8 @@ export interface MagazineMechSpec {
    * with no slot, and the design's slips say why. */
   unplaced?: readonly (readonly [id: string, location: string | null, count?: number, rear?: true])[];
   slips?: readonly string[];
+  /** The name the article heading prints where it differs from the sheet (a heading is text, never a model code): kept as a name variant of the listing so a search finds it. */
+  heading?: string;
 }
 
 /** [catalog id, location (f, l, r, b, t or body), the tons of an ammunition bin or the size of an item chosen by weight]. */
@@ -88,6 +90,8 @@ export interface MagazineVehicleSpec {
   /** The engine type the sheet prints: "standard" (fusion) or "ice". */
   engine: "standard" | "ice" | "xl";
   turret: boolean;
+  /** The engine weight the sheet prints, kept where the rules' minimum is higher (the Roo Scout): the record carries it and its check reports the minimum. Absent: the rules' weight. */
+  engineTons?: number;
   /** The armor points of each location the sheet prints (f, l, r, b, t), and the tons it prints for them. */
   armor: Readonly<Record<string, number>>;
   armorTons: number;
@@ -97,6 +101,8 @@ export interface MagazineVehicleSpec {
   heatSinks: number;
   mounts: readonly VehiclePlaced[];
   slips?: readonly string[];
+  /** The name the article heading prints where it differs from the sheet (a heading is text, never a model code): kept as a name variant of the listing so a search finds it. */
+  heading?: string;
 }
 
 export type MagazineSpec = MagazineMechSpec | MagazineVehicleSpec;
@@ -135,6 +141,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
     slips: [
       undetermined("the sheet prints each side torso as 24 front and 6 rear, 30 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The armor factor of 160 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it)."),
+      "The sheet counts 12 heat sinks as 2 tons, the ten in the engine riding free. A book whose 275 engine carries 11 sinks weighs the sinks as 1 ton instead of the sheet's 2, so the unit totals 54 tons there and the weight check says so.",
     ],
   },
   {
@@ -407,6 +414,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["medium-laser-is", "t"], ["srm-6-is", "t"], ["srm-6-is", "t"], ["ammo-srm-6-is", "body", 2]],
     slips: [
       corrected("the sheet prints an armor of 72 points (4.5 tons); its five locations add to 104 points, 6.5 tons, which with every other part makes the 50 tons it prints (the print adds to 48), and which the record carries"),
+      "The sheet prints no heat sink count for the Beatie; the record carries the ten sinks the fusion engine supplies, which is a store-supplied figure and not a printed one.",
     ],
   },
   {
@@ -723,14 +731,13 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   // ---- Issues 12 and 14 vehicles --------------------------------------------------------------------------------------------------------------------------------------------
   {
     // Issue 14, p. 45. The jumping scout hover tank: two medium pulse lasers and a medium laser to the front, a machine gun with a half ton of rounds to the rear, six jumping MP of vehicle jump jets.
-    family: "vehicle", issue: "14", page: 45, chassis: "Roo Scout", model: "RO-2A", tons: 20, motive: "hover", cruise: 8, engine: "standard", turret: false,
+    family: "vehicle", issue: "14", page: 45, chassis: "Roo Scout", model: "RO-2A", tons: 20, motive: "hover", cruise: 8, engine: "standard", engineTons: 3, turret: false,
     armor: { f: 16, l: 10, r: 10, b: 12 }, armorTons: 3, heatSinks: 10,
     mounts: [
       ["medium-pulse-laser-is", "f"], ["medium-pulse-laser-is", "f"], ["medium-laser-is", "f"], ["machine-gun-is", "b"], ["ammo-machine-gun-is", "body", 0.5], ["vehicular-jump-jets-is", "body", 6],
     ],
     slips: [
-      corrected("the sheet prints an engine of 3 tons; a hover vehicle's engine weighs at least a fifth of its tonnage, 4 tons, which the record carries"),
-      "The sheet's own parts add to exactly 20.0 tons with its engine of 3 tons, so the print is sound as arithmetic: the ton the record carries over comes from the engine correction alone (the rules' minimum is 4 tons), and the weight check reports it.",
+      undetermined("the sheet prints an engine of 3 tons, which the record keeps as printed; a hover vehicle's engine weighs at least a fifth of its tonnage, 4 tons, in the books that print the minimum, and the engine check reports the one ton. The sheet's own parts add to exactly 20.0 tons with its engine of 3 tons, so the print is sound as arithmetic and the record weighs the 20 tons it prints."),
       undetermined("the sheet counts 10 heat sinks and energy weapons that make 11 points of heat; the heat check reports it. The rules do not say which figure is the slip, so it is undetermined and the print is kept."),
       "The Total Warfare and Core Rulebook dates have Inner Sphere vehicle jump jets extinct in 3050, and their check says so.",
     ],
@@ -759,6 +766,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       mounts,
       slips: [
         "The sheet weighs the engine at three quarters of a ton and the controls at a quarter, and its parts make the 5 tons with those figures; the rules take each up to the half ton, so the record weighs more than 5 tons and the weight check reports it. The sheet is kept as printed.",
+        ...(fit === "A" || fit === "C" ? ["The record carries 10 heat sinks, which the sheet counts for the energy weapons of this fit; the sheet prints no sink weight, so the sinks are supplied by the store (the fusion engine's free ten), not a printed line."] : []),
       ],
     }),
   ),
@@ -859,6 +867,7 @@ export function magazineListFor(editionId: string): readonly ReadyMadeDesign[] {
       book: battletechnologyBook(spec.issue),
       family: spec.family,
       ...(spec.slips === undefined ? {} : { slips: spec.slips }),
+      ...(spec.heading === undefined ? {} : { aliases: [`${spec.heading} ${spec.chassis}`] }),
       ...(isCanon ? {} : { official: false, apocryphal: true as const }),
     });
   }

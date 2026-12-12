@@ -49,9 +49,10 @@ describe("the printed figures of the fighters, in the Compendium, which carries 
   });
 
   it("states what each page has wrong: the Wildcat's overthrust corrected and its engine weight undetermined, the Cerberus's armor undetermined, the Striga's thrust corrected", () => {
-    expect(slipsOf("AT-1B").map((slip) => isPrintCorrection(slip))).toEqual([true, false]);
+    expect(slipsOf("AT-1B").map((slip) => isPrintCorrection(slip))).toEqual([true, true, false]);
     expect(slipsOf("AT-1B")[0]).toMatch(/^Corrected from the original print: .*Overthrust 7.*8\.$/);
-    expect(slipsOf("AT-1B")[1]).toMatch(/38 tons.*19 tons.*undetermined/);
+    expect(slipsOf("AT-1B")[1]).toMatch(/^Corrected from the original print: .*38 tons.*19 tons/);
+    expect(slipsOf("AT-1B")[2]).toMatch(/^Undetermined: .*81 of the 100 tons/);
     expect(slipsOf("CBR-6S")).toHaveLength(1);
     expect(slipsOf("CBR-6S")[0]).toMatch(/220.*210.*undetermined/);
     expect(slipsOf("STC-13")).toHaveLength(1);

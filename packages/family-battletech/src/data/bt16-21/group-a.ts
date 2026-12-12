@@ -186,7 +186,7 @@ const MECHS: readonly MagazineMechSpec[] = [
 const VEHICLES: readonly MagazineVehicleSpec[] = [
   {
     // Issue 16, p. 47 (sheet), p. 46 (text). The wheeled urban scout: two SRM 6 and three machine guns in the turret, a machine gun to the front and each side, structural bracing.
-    family: "vehicle", issue: "16", page: 47, chassis: "Interloper Urban Scout", model: "URS-12A", tons: 35, motive: "wheeled", cruise: 4, engine: "ice", turret: true,
+    family: "vehicle", issue: "16", page: 47, chassis: "Interloper Urban Scout", model: "URS-12A", heading: "UBS-1C", tons: 35, motive: "wheeled", cruise: 4, engine: "ice", turret: true,
     armor: { f: 30, l: 26, r: 26, b: 20, t: 26 }, armorTons: 8, heatSinks: 0,
     mounts: [
       ["srm-6-is", "t"], ["srm-6-is", "t"], ["ammo-srm-6-is", "body", 2], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["machine-gun-is", "t"], ["machine-gun-is", "f"], ["machine-gun-is", "r"], ["machine-gun-is", "l"],

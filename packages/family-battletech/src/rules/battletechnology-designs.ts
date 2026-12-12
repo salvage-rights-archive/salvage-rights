@@ -118,7 +118,7 @@ const vehicleRecord = (spec: MagazineVehicleSpec, editionId: string, catalog: Ca
     cruise: spec.cruise,
     rulesLevel: "standard",
   });
-  record.engine = { type: spec.engine };
+  record.engine = { type: spec.engine, ...(spec.engineTons === undefined ? {} : { tons: spec.engineTons }) };
   record.turret = spec.turret;
   record.armor = { type: spec.armorType ?? "standard", tons: spec.armorTons, points: { ...spec.armor } };
   record.heatSinks = { count: spec.heatSinks };

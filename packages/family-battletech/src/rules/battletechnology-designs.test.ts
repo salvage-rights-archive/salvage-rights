@@ -180,7 +180,7 @@ describe("the vehicles", () => {
         if (!heavy) expect([edition, design.name, found]).toEqual([edition, design.name, []]);
         else {
           // The current books also date the Roo's jump jets as extinct in its year, which its slip says.
-          for (const check of found) expect(["weight", "heat", "armor", ...(design.name.includes("Behemoth") ? ["minimum-ammo"] : []), ...(design.name.includes("Roo") || design.name.includes("Behemoth") ? ["equipment"] : [])], `${edition} ${design.name}`).toContain(check);
+          for (const check of found) expect(["weight", "heat", "armor", ...(design.name.includes("Behemoth") ? ["minimum-ammo"] : []), ...(design.name.includes("Roo") || design.name.includes("Behemoth") ? ["equipment"] : []), ...(design.name.includes("Roo") ? ["engine"] : [])], `${edition} ${design.name}`).toContain(check);
           expect(design.slips?.some((slip) => !isPrintCorrection(slip)), design.name).toBe(true);
         }
       }
