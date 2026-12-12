@@ -15,19 +15,21 @@ import { movementModifier } from "../rules/bv1";
 export const movementFor = (hexes: number): number => movementModifier(hexes);
 
 /** The figures of the printed attack that the project has recorded, with their page. */
-export const RECORDED = ["the target movement modifier (Attack Modifiers Table, p. 33)"] as const;
+export const RECORDED = [
+  "Gunnery 4 and the range row (Total Warfare, pp. 117-118)",
+  "the target movement and woods modifiers (Total Warfare, p. 117)",
+  "the Cluster Hits Table (Total Warfare, p. 113)",
+  "the 'Mech Hit Location Table (Total Warfare, p. 119)",
+] as const;
 
 /** The figures of the printed attack that are not entered, so the board does not roll them or stand in for them. */
 export const NOT_ENTERED = [
-  "the base to-hit number by range",
-  "the range band modifiers",
-  "the attacker's movement modifiers",
-  "terrain and cover modifiers",
-  "the pilot's Gunnery and Piloting",
-  "the Cluster Hits Table",
-  "the 'Mech hit location table",
+  "heat, which the board does not track",
+  "the pilot's own Gunnery, which is a regular 4",
+  "partial cover and the arcs, so every shot rolls the front arc",
+  "pilot skill rolls",
 ] as const;
 
 /** One line for the board: what a shot uses, and what it leaves out. */
 export const playLine = (): string =>
-  `A shot uses ${RECORDED.join(", ")}. Not entered, so not rolled and not stood in for: ${NOT_ENTERED.join(", ")}.`;
+  `A shot rolls 2D6 against Gunnery + range + target movement + woods. It reads ${RECORDED.join("; ")}. Not rolled: ${NOT_ENTERED.join(", ")}.`;
