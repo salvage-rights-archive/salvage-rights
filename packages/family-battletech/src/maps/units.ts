@@ -66,6 +66,8 @@ export interface BoardUnit {
   weapons?: BoardWeapon[];
   /** True once the unit has fired this turn. */
   fired?: boolean;
+  /** The heat it carries into its next shot, from the weapons it has fired. */
+  heat?: number;
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -244,6 +246,8 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
     if (kept.length > 0) unit.weapons = kept;
   }
   if (fired === true) unit.fired = true;
+  const heat = value.heat;
+  if (typeof heat === "number" && Number.isFinite(heat) && heat >= 0) unit.heat = heat;
   return unit;
 }
 
