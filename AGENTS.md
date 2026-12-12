@@ -14,6 +14,8 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 ## Read first
 
 1. `docs/ten-thousand-fleets/HANDOFF.md` — detailed state, rules summary, file map, verification, and next steps.
+2. `docs/classic-battletech-map-handoff.md` — the Classic BattleTech map board: what it plays, the printed pages
+   it reads, and what is still open. The two games never mix.
 2. `packages/family-ten-thousand-fleets/RULES.md` — player-facing rules reference.
 3. `LICENSING.md` — wrapper/component licensing map.
 4. `THIRD_PARTY.md` — register for third-party creative content.
