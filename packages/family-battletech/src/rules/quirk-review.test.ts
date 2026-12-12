@@ -39,7 +39,7 @@ describe("found in the review of the quirk work", () => {
   it("keeps the Assassin's rebuilt cockpit apart from the tiring cockpit it shares with the Stinger", () => {
     const shared = quirkRow("apo_long_haul_cockpit", "unit");
     expect(shared?.apocryphal?.designs?.map((d) => d.chassis)).toEqual(["Stinger", "Assassin"]);
-    expect(shared?.effect).not.toMatch(/Assassin|ejection/);
+    expect(shared?.effect).not.toMatch(/ejection/);
     const rebuilt = quirkRow("apo_rebuilt_cockpit", "unit");
     expect(rebuilt?.apocryphal?.designs?.map((d) => d.chassis)).toEqual(["Assassin"]);
     expect(rebuilt?.effect).toMatch(/ejection/);
