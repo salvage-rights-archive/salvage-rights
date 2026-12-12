@@ -59,8 +59,8 @@ export const BATTLETECHNOLOGY_1990_ITEMS: readonly (readonly [id: string, page: 
 ];
 /** The Minnow submarine's short range torpedo and its rounds (issue 12, Chart 3 on p. 43, 1990), which the FASA-era vehicle books do not list. */
 export const BATTLETECHNOLOGY_TORPEDOES: readonly (readonly [id: string, page: number, book: string])[] = [
-  ["srt-2-is", 43, battletechnologyBook("12")],
-  ["ammo-srt-2-is", 43, battletechnologyBook("12")],
+  // Chart 3 prints every row of both families: the short range torpedoes in packs of 2, 4 and 6 and the long range ones in packs of 5, 10, 15 and 20, with their ammunition per ton.
+  ...["srt-2", "srt-4", "srt-6", "lrt-5", "lrt-10", "lrt-15", "lrt-20"].flatMap((stem): [string, number, string][] => [[`${stem}-is`, 43, battletechnologyBook("12")], [`ammo-${stem}-is`, 43, battletechnologyBook("12")]]),
 ];
 /** The Brawler's one-shot LRM 5 (issue 13, p. 55), which the Compendium of 1990 does not list. */
 export const BATTLETECHNOLOGY_ONE_SHOT: readonly [id: string, page: number, book: string] = ["lrm-5-os-is", 55, battletechnologyBook("13")];
@@ -73,3 +73,6 @@ export const BATTLETECHNOLOGY_VEHICLE_JETS: readonly [id: string, page: number, 
 export const BATTLETECHNOLOGY_AERO_ITEMS: readonly (readonly [id: string, page: number, issue: string])[] = [["service-refueling-arm-is", 29, "10"]];
 /** Cargo space, which the Whirlwind sheet and its note print (0202, p. 49): the Compendium alone lacks it, the books from the Rules of Warfare on list it. */
 export const BATTLETECHNOLOGY_CARGO: readonly [id: string, page: number, book: string] = ["cargo-standard-is", 49, battletechnologyBook("0202")];
+
+/** The year FASA licence ended: a book printed after it is not FASA-era (owner ruling 2026-12-11). Kept here, in a leaf module, so the design split and the RPG canon table read the one year. */
+export const FASA_LICENCE_ENDED = 2001;

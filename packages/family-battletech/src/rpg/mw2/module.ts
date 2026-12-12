@@ -28,6 +28,7 @@ export const MW2_PROCEDURE: ProcedureDef = {
     { kind: "option", id: "package", title: "Skill package", group: "package", cite: c("pp. 16-19") },
     { kind: "point-buy", id: "skills", title: "Skills", stats: ["skill:"], currency: "skills", cite: c("p. 16") },
     { kind: "text", id: "details", title: "Specialisations", fields: [{ id: "specialisations", label: "Specialisations (a skill and its specialty on each line)" }], cite: cc("p. 13") },
+    { kind: "items", id: "equipment", title: "Personal equipment", list: "equipment", currency: "money" },
     { kind: "review", id: "review", title: "Review" },
   ],
 };
@@ -56,6 +57,7 @@ export const MW2: RpgModule = {
   options: OPTIONS,
   tables: { master: MASTER_TABLE },
   items: ITEMS,
+  catalog: { weapons: [], armor: [], gear: [] },
   advanceMarks: [
     { id: "no-ap", label: "Improve without spending AP (10 times the AP in Skill Points; not above LRN)" },
     { id: "no-sp", label: "Improve without spending Skill Points (double the AP; not above LRN)" },
@@ -81,7 +83,7 @@ export const MW2: RpgModule = {
           { kind: "derived", ids: ["skill-package", "vehicle"] },
           { kind: "derived", ids: ["assets", "equipment-allowance"] },
           { kind: "box", id: "equipment", label: "Equipment and notes" },
-          { kind: "weapons", columns: ["Weapon", "Skill", "Roll", "Short", "Medium", "Long", "Shots", "Notes"] },
+          { kind: "weapons", columns: ["Weapon", "Skill", "Roll", "Short", "Medium", "Long", "Shots", "Range m", "Weight kg", "Damage", "Notes"], stats: { "Range m": "range-m", "Weight kg": "weight-kg" } },
           {
             kind: "locations",
             ids: ["damage-head", "damage-torso", { id: "damage-arm", label: "Left arm" }, { id: "damage-arm", label: "Right arm" }, { id: "damage-leg", label: "Left leg" }, { id: "damage-leg", label: "Right leg" }],

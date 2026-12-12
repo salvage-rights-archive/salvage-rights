@@ -90,6 +90,8 @@ const ADDED_SINCE = new Set([
   "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is",
   // The designs and fittings of BattleTechnology issues 16 to 21 and the two Special Editions, held by rules/bt16-21-*.test.ts.
   "structural-bracing-is", "dual-combat-cockpit-is", "hospital-equipment-is", "sensor-comm-gear-is", "drone-carrying-bay-is", "scout-sensors-is", "battleclaw-mk4-is", "rescue-pod-is",
+  // The underwater infantry gear of BattleTechnology issue 12 (pp. 43-45), held by rules/battletechnology-missing.test.ts.
+  "underwater-light-spear-gun-is", "underwater-heavy-spear-gun-is", "underwater-srt-pack-is", "underwater-law-t-is", "underwater-vlaw-t-is", "underwater-heavy-srt-pack-is", "underwater-bang-stick-is", "underwater-scuba-is", "underwater-wet-suit-is", "underwater-jump-pack-is", "underwater-aquatic-mammal-is",
   // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.
   "chin-turret-is", "lobster-claws-is", "icewind-cooling-is",
 ]);
@@ -199,9 +201,9 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 // Current editions' row checksums retaken on 2026-12-09 (checked: the only change is `ship` added to the capital missile launchers' unit types).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1617, "bbce6d0a2747850e"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1619, "b374402687adedb4"], units: [73, "c731d92fc77fa095"] },
   // Rows retaken (bcr-tm only, same count, units unchanged): the Artemis-capable ammunition row feeds the Extended LRM under the Core Rulebook (errata v0.2 p. 5).
-  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1617, "71b684ad18dd6bda"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1619, "a0d98675f0826f48"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.

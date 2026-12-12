@@ -98,6 +98,7 @@ async function buildMechWarrior(page: Page) {
   await page.getByLabel("'Mech assignment, die 1").fill("3");
   await page.getByLabel("'Mech assignment, die 2").fill("4");
   await expect(page.getByText(/^Rolled 3 and 4: 7\./)).toBeVisible();
+  await next("Personal equipment");
   await next("Review");
   // 150 less DEX 8 (30) and the Academy (75).
   await expect(page.getByRole("group", { name: "Points" })).toContainText("45 left");
@@ -142,7 +143,7 @@ test("the builder's steps and the record sheet pass axe in both themes and fit a
   await buildMechWarrior(page);
   const builder = page.url();
   const sheet = builder.replace("/character?", "/character-sheet?");
-  const steps = ["Name and notes", "Character type", "Character points to spend", "Attributes", "Skills", "Skill package", "Inborn abilities", "'Mech assignment", "Review", "Advancement"];
+  const steps = ["Name and notes", "Character type", "Character points to spend", "Attributes", "Skills", "Skill package", "Inborn abilities", "'Mech assignment", "Personal equipment", "Review", "Advancement"];
   for (const theme of ["Light", "Dark"] as const) {
     await chooseTheme(page, theme);
     await page.goto(builder);

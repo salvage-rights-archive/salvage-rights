@@ -106,7 +106,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
     const current = id === null ? undefined : catalog.byId(id);
     return current && !rows.some((r) => r.id === current.id) ? [current, ...rows] : rows;
   };
-  const primaries = withCurrent(offered.filter((r) => r.infantry?.mode !== "Support"), record.primary);
+  const primaries = withCurrent(offered.filter((r) => r.infantry !== undefined && r.infantry.mode !== "Support"), record.primary);
   const secondaries = withCurrent(offered.filter((r) => r.infantry !== undefined), record.secondary.weapon);
   const motives = MOTIVES.filter((m) => m.id === record.motive || (levelAtLeast(level, m.level) && (record.year === null || m.year === undefined || m.year <= record.year)));
   const sneakKit = record.armor ? armorKitOf(record.armor) : undefined;

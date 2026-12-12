@@ -103,6 +103,11 @@ export interface RollRow { from: number; to: number; result: string; data?: Reco
 /** A table rolled on at the table. A total off either end is read at that end and reported; `slip` is shown then. */
 export interface RollTable { id: string; dice: Dice; rows: RollRow[]; cite: Cite; slip?: string }
 
+export type GearCategory = "weapon" | "armor" | "gear";
+
+/** Where an item is printed outside the edition's own book: a magazine issue and page, with the year the issue is dated (the canon test reads it). */
+export interface ItemSource { book: string; issue?: string; page: string; year: number }
+
 export interface ItemDef {
   id: string;
   name: string;
@@ -111,11 +116,25 @@ export interface ItemDef {
   currency?: string;
   mass?: number;
   rating?: string;
+  /** The figures the source prints, keyed by our own short names ("range-m", "weight-kg"). */
   stats: Record<string, string | number>;
   cite: Cite;
   book?: string;
   slip?: string;
+  /** Equipment catalog items (rpg/engine/catalog.ts) are sorted by this; connections and titles have none. */
+  category?: GearCategory;
+  /** Set on an item printed in a magazine or sourcebook, not in the edition's own book. Its year decides where it is canon (rpg/engine/canon.ts). */
+  source?: ItemSource;
+  /** Stats the item needs for play that the source does not print (no damage figure, say). They stay blank and are reported until the data slice completes them. */
+  unprinted?: string[];
+  /** Figures completed from the rules and outside references because the source does not print them. Any entry makes the item reconstructed: apocryphal in every edition, never OFFICIAL. */
+  completed?: Record<string, string | number>;
+  /** The few fields an edition changes (a conversion into its own scale), by edition id; nothing repeated from the base record. */
+  edition?: Partial<Record<RpgEditionId, { cost?: number; mass?: number; rating?: string; stats?: Record<string, string | number> }>>;
 }
+
+/** An edition's own equipment, by kind. The shared magazine gear (rpg/gear) is added to every module by `catalogFor`. */
+export interface EquipmentCatalog { weapons: ItemDef[]; armor: ItemDef[]; gear: ItemDef[] }
 
 // ---- Steps -------------------------------------------------------------------------------------------------------------------------------
 
@@ -200,6 +219,8 @@ export interface RpgModule {
   modules?: ModuleDef[];
   tables: Record<string, RollTable>;
   items?: ItemDef[];
+  /** The edition's own weapons, armor and gear; `catalogFor` adds the shared magazine gear. */
+  catalog?: EquipmentCatalog;
   itemColumns?: string[];
   procedures: ProcedureDef[];
   pools: PoolDef[];
