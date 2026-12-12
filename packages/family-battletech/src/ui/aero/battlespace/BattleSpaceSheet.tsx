@@ -117,6 +117,7 @@ export default function BattleSpaceSheet({ record }: { record: AeroRecord }) {
         {bs.weapons.length === 0 ? (
           <p>No weapons.</p>
         ) : (
+          <div className="bs-sheet__scroll" role="region" aria-label="Weapon data table" tabIndex={0}>
           <table>
             <thead>
               <tr>
@@ -147,6 +148,7 @@ export default function BattleSpaceSheet({ record }: { record: AeroRecord }) {
               ))}
             </tbody>
           </table>
+          </div>
         )}
         {bs.alternate !== undefined && bs.alternate.length > 0 && (
           <>

@@ -536,6 +536,7 @@ function WeaponsPart({
         )}
       </p>
       {totals.length > 0 && (
+        <div className="bs-sheet__scroll" role="region" aria-label="Arc totals table" tabIndex={0}>
         <table className="bs-totals">
           <caption>Each arc taken together (a dash counts as nothing)</caption>
           <thead>
@@ -562,6 +563,7 @@ function WeaponsPart({
             ))}
           </tbody>
         </table>
+        </div>
       )}
     </section>
   );
