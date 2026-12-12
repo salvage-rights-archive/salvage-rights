@@ -52,6 +52,43 @@ describe("the Battlemaster-K (issue 18, p. 30)", () => {
   });
 });
 
+const FISHER = DESIGNS.find((spec) => spec.model === "FSH-9R") as MagazineMechSpec;
+const fisherIn = (edition: string): MechRecord => magazineDesignOf(magazineDesignId(FISHER), edition, catalog) as MechRecord;
+
+describe("the Fisher FSH-9R (The Early Years, p. 69), reconstructed from its sheet", () => {
+  it("is 45 tons with an extralight 315 engine (7/11/7), endo steel, standard armor and ten double heat sinks, with the armor counted from the pips (152 points)", () => {
+    const unit = fisherIn("master-rules-1998");
+    expect([unit.tons, unit.chassis.engine, unit.chassis.structure, unit.chassis.armorType, unit.chassis.heatSinks]).toEqual([45, { type: "xl", rating: 315 }, "endo-steel", "standard", { type: "double", count: 10 }]);
+    expect([unit.armor.HD?.front, unit.armor.CT, unit.armor.LT, unit.armor.RT, unit.armor.LA?.front, unit.armor.RA?.front, unit.armor.LL?.front, unit.armor.RL?.front]).toEqual([9, { front: 17, rear: 10 }, { front: 12, rear: 10 }, { front: 12, rear: 10 }, 14, 14, 22, 22]);
+    expect(Object.values(FISHER.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0)).toBe(FISHER.armorFactor);
+    expect(FISHER.armorFactor).toBe(152);
+    expect(unit.mounts.filter((mount) => mount.equipmentId === "jump-jet-is")).toHaveLength(7);
+    // The parts weigh 44.5 of the 45 (the rider bays are not built); the half ton is not invented.
+    expect(weights(unit, catalog.factsOf).total).toBe(44.5);
+  });
+
+  it("is never OFFICIAL, says it is reconstructed, and is offered as Licensed non-canon by the books of 1995 and after and by none before", () => {
+    expect(FISHER.apocryphal).toBe(true);
+    expect(FISHER.slips?.[0]).toMatch(/^Reconstructed, never OFFICIAL/);
+    expect(FISHER.slips?.some((slip) => slip.includes("manufacturer and the Battle Value are printed nowhere"))).toBe(true);
+    const offered = ["manual-1987", "compendium-1990", "third-edition", "rules-of-warfare", "fourth-edition", "master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"].filter((edition) => magazineListFor(edition).some((one) => one.id === magazineDesignId(FISHER)));
+    expect(offered).toEqual(expect.arrayContaining(["master-rules-1998", "total-warfare", "bcr-tm"]));
+    for (const edition of ["manual-1987", "compendium-1990", "third-edition"]) expect(offered, edition).not.toContain(edition);
+    for (const edition of offered) {
+      const unit = fisherIn(edition);
+      expect([edition, officialState(unit).official, unit.rulesLevel]).toEqual([edition, false, "licensed-noncanon"]);
+      // Only the half ton under the tonnage (a book that bars it) is reported, and the slips say so.
+      // The Fourth Edition has no endo steel, extralight engine or double heat sink, so it reports those three parts and nothing else.
+      const found = runChecks(unit, catalog).filter((finding) => finding.level !== "note");
+      const rest = found.filter((finding) => finding.check !== "weight");
+      if (edition === "fourth-edition") {
+        expect(rest.map((finding) => finding.check), edition).toEqual(["parts", "parts", "parts"]);
+        expect(rest.map((finding) => finding.message.split(" is not in")[0]).sort(), edition).toEqual(["Double heat sink", "Endo Steel structure", "XL Fusion engine"]);
+      } else expect(rest, edition).toEqual([]);
+    }
+  });
+});
+
 describe("the Arrow IV Miser (issue 21, p. 47)", () => {
   it("is the page's weapon row, found by its short name, with the Arrow IV's figures marked inferred, and a reload row", () => {
     const row = catalog.byId("arrow-iv-miser-is");
