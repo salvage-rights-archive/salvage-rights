@@ -77,7 +77,7 @@ describe("issues 20 and 21: where they are offered", () => {
   });
 
   it("lists the BattleClaw row at issue 20 p. 53 in the books of 1993 and after, not before", () => {
-    expect(ITEMS).toEqual([["battleclaw-mk4-is", 53, "20", 1993]]);
+    expect(ITEMS).toEqual([["battleclaw-mk4-is", 53, "20", 1993], ["arrow-iv-miser-is", 47, "21", 1994], ["ammo-arrow-iv-miser-is", 47, "21", 1994]]);
     expect(rulesetOf("master-rules-1998").equipment?.get("battleclaw-mk4-is")).toEqual({ level: "standard", book: "BattleTechnology Issue 20", page: 53 });
     expect(rulesetOf("compendium-1990").equipment?.has("battleclaw-mk4-is")).toBe(false);
     // The catalog's own claw row is untouched (a ton and a slot per 15 tons, rounded up).

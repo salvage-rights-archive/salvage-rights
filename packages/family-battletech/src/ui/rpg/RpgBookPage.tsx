@@ -5,6 +5,7 @@ import { RPG_EDITIONS } from "../../rpg/convert";
 import { moduleOf } from "../../rpg/engine/registry";
 import CharacterList from "./CharacterList";
 import CharacterToPilot from "./CharacterToPilot";
+import NpcSection from "./NpcSection";
 import { RPG_HOME } from "./routes";
 import { citeText } from "./steps/common";
 import { useCharacters } from "./useCharacters";
@@ -50,6 +51,7 @@ export default function RpgBookPage() {
         </dl>
       </section>
       {module && <CharacterList module={module} characters={characters} />}
+      {module && <NpcSection module={module} />}
       {module && module.printNotes.length > 0 && (
         <section className="bt-section" aria-labelledby="rpg-print-notes">
           <h2 id="rpg-print-notes">Where the book needed a ruling</h2>

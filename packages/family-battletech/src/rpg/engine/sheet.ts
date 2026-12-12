@@ -1,6 +1,7 @@
 // The record sheet as data: each edition declares a layout of blocks, and `sheetModel` turns a built character into plain rows that one
 // component draws as HTML (and prints). Nothing here draws; no book text, logo or art is involved.
 import type { Built } from "./build";
+import { LICENSED_NON_CANON, isReconstructed, itemStanding } from "./canon";
 
 export type SheetBlock =
   | { kind: "identity"; fields: string[] }
@@ -11,7 +12,8 @@ export type SheetBlock =
   | { kind: "track"; id: string; label: string; boxes: string; rows?: number }
   /** Body locations, each a derived figure; a figure that counts for two (each arm) is listed twice, with its own label each time. */
   | { kind: "locations"; ids: (string | { id: string; label: string })[] }
-  | { kind: "weapons"; columns: string[] }
+  /** The carried weapons. A column reads the stat of its own name lowercased ("Range" reads "range"); `stats` names another key for a column. */
+  | { kind: "weapons"; columns: string[]; stats?: Record<string, string> }
   | { kind: "vehicles" }
   | { kind: "spas" }
   | { kind: "xp"; pools: string[] }
@@ -87,7 +89,23 @@ export function sheetModel(b: Built, layout: SheetLayout = b.module.sheet): Shee
           }),
         };
       case "weapons":
-        return { kind: "weapons", header: block.columns, rows: [] };
+        return {
+          kind: "weapons",
+          header: block.columns,
+          rows: b.items.flatMap((item) => {
+            const def = item.def;
+            if (def?.category !== "weapon") return [];
+            const notes = [item.count > 1 ? `x${String(item.count)}` : "", itemStanding(def, b.module.id) === "apocryphal" ? LICENSED_NON_CANON : "", isReconstructed(def) ? "figures completed from outside references" : ""].filter(Boolean).join("; ");
+            const cell = (column: string): string => {
+              if (column === "Weapon") return item.name;
+              if (column === "Notes") return notes;
+              const key = block.stats?.[column] ?? column.toLowerCase();
+              const value = def.stats[key];
+              return value !== undefined ? String(value) : (def.unprinted ?? []).includes(key) ? "not printed" : "";
+            };
+            return [{ cells: block.columns.map(cell) }];
+          }),
+        };
       case "vehicles":
         return { kind: "vehicles", rows: b.character.vehicles.map((v) => ({ cells: [v.name, v.weightClass ?? (v.tons === undefined ? "" : `${String(v.tons)} t`)] })) };
       case "spas":
