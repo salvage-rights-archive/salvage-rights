@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { ChangeEvent } from "react";
-import { openableFamilies } from "@salvage-rights/shared";
+import { TableServerBox, hasSharedTable, openableFamilies } from "@salvage-rights/shared";
 import type { FamilyManifest, Settings, Theme } from "@salvage-rights/shared";
 import { BackupEverything } from "../components/BackupEverything";
 import { InstallApp } from "../components/InstallApp";
@@ -160,6 +160,9 @@ export function SettingsPage({ families }: { families: FamilyManifest[] }) {
               </p>
             </fieldset>
           )}
+
+          {/* Only a build with a shared table has a table server to choose. */}
+          {hasSharedTable(families) && <TableServerBox />}
 
           <InstallApp />
 

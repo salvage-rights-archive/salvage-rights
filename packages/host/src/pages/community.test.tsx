@@ -167,3 +167,38 @@ describe("a build with a shared table", () => {
     expect(screen.queryByRole("link", { name: /Host a community server/ })).toBeNull();
   });
 });
+
+describe("the Table server box", () => {
+  it("is in Settings in a build with a shared table, with its field and three buttons", async () => {
+    renderAt("/settings");
+    const box = await screen.findByRole("group", { name: "Table server" });
+    expect(within(box).getByLabelText("Your table server address")).toBeTruthy();
+    for (const name of ["Save", "Use our free server", "Test the server"]) {
+      expect(within(box).getByRole("button", { name })).toBeTruthy();
+    }
+  });
+
+  it("is not in Settings in a build with no shared table", async () => {
+    renderAt("/settings", [withoutTables]);
+    await screen.findByRole("group", { name: "Theme" });
+    expect(screen.queryByRole("group", { name: "Table server" })).toBeNull();
+    expect(screen.queryByLabelText("Your table server address")).toBeNull();
+  });
+
+  it("is on the Host your own table page, where the way to point the game at a server is explained", () => {
+    renderAt("/about/host-a-table");
+    const point = screen.getByRole("region", { name: "Point your game at your server" });
+    expect(within(point).getByRole("group", { name: "Table server" })).toBeTruthy();
+    expect(point.textContent).toContain("Test the server");
+    expect(point.textContent).toContain("Copy the join link");
+    expect(point.textContent).toContain("?server=none");
+    // The page no longer tells a player that the browser may refuse a server of their own.
+    expect(point.textContent).not.toContain("strict browser policy");
+    expect(point.textContent).toContain("any secure (https) address");
+  });
+
+  it("is not anywhere in a build with no shared table, including the About page and the footer", () => {
+    renderAt("/about", [withoutTables]);
+    expect(screen.queryByRole("group", { name: "Table server" })).toBeNull();
+  });
+});
