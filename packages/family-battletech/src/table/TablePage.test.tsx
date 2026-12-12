@@ -19,6 +19,8 @@ describe("the shared table page", () => {
       expect(note.textContent).toContain("extremely limited");
       expect(within(note).getByRole("link", { name: "How to host your own table" }).getAttribute("href")).toBe(HOST_A_TABLE_PATH);
       expect(within(note).getByRole("link", { name: /contact the team/ }).getAttribute("href")).toBe(communityLink("host").href);
+      // The Table server box sits with it, where a player starts or joins.
+      expect(within(start).getByRole("group", { name: "Table server" })).toBeTruthy();
       // The notice sits above the controls, so it is read before a table is started.
       const buttons = within(start).getAllByRole("button");
       expect(note.compareDocumentPosition(buttons[0] as HTMLElement) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();

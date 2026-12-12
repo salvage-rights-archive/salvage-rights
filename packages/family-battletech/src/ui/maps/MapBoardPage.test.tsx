@@ -52,6 +52,7 @@ vi.mock("../../table/api", () => ({
     table.sent.push({ code, action, state });
     return Promise.resolve({ ok: true, value: { version: version + 1 } });
   },
+  tableServerName: () => "",
   seatStore: {
     save: (code: string) => {
       table.saved.push(code);
@@ -188,6 +189,41 @@ describe("the Classic map board page", () => {
     expect(note.textContent).toContain("extremely limited");
     expect(within(note).getByRole("link", { name: "How to host your own table" }).getAttribute("href")).toBe("/about/host-a-table");
     expect(within(note).getByRole("link", { name: /contact the team/ }).getAttribute("href")).toContain("/discussions/new");
+  });
+
+  it("offers the Table server box next to the notice, and copies a join link that names the server", async () => {
+    const container = await open();
+    const share = within(container).getByRole("region", { name: "Share this table" });
+    expect(within(share).getByRole("group", { name: "Table server" })).toBeTruthy();
+    localStorage.setItem("sr-table-server-of-my-own", "https://map-group.example.org");
+    const writeText = vi.fn(() => Promise.resolve());
+    Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true });
+    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+    // The box is for choosing a table, so it goes while one is open.
+    expect(within(share).queryByRole("group", { name: "Table server" })).toBeNull();
+    fireEvent.click(within(container).getByRole("button", { name: "Copy the join link" }));
+    await vi.waitFor(() => {
+      expect(writeText).toHaveBeenCalledTimes(1);
+    });
+    const link = new URL((writeText.mock.calls as unknown as string[][])[0]?.[0] ?? "");
+    expect(link.searchParams.get("code")).toBe("ABCDE");
+    expect(link.searchParams.get("server")).toBe("https://map-group.example.org");
+    localStorage.removeItem("sr-table-server-of-my-own");
+  });
+
+  it("says none in the join link when the table is on our free server", async () => {
+    const container = await open();
+    const writeText = vi.fn(() => Promise.resolve());
+    Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true });
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+    fireEvent.click(within(container).getByRole("button", { name: "Copy the join link" }));
+    await vi.waitFor(() => {
+      expect(writeText).toHaveBeenCalledTimes(1);
+    });
+    expect(new URL((writeText.mock.calls as unknown as string[][])[0]?.[0] ?? "").searchParams.get("server")).toBe("none");
   });
 
   it("says the map is sound, so a broken sample map cannot ship quietly", async () => {
