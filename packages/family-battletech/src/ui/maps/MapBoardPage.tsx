@@ -5,7 +5,7 @@ import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
 import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
 import { allowanceOf, legalSteps, moveUnit, remaining, setRunning, stepCost } from "../../maps/move";
-import { NO_SELECTION, readSelection, rulesChangeRunning, sameSelection, type PlayOptionSelection } from "../../maps/play-options";
+import { NO_SELECTION, readSelection, rulesChangeRunning, rulesForUnit, sameSelection, type PlayOptionSelection } from "../../maps/play-options";
 import { rulesFor } from "../../maps/play-options-registry";
 import PlayOptionsPanel from "./PlayOptionsPanel";
 import { closeTurn, endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
@@ -701,9 +701,6 @@ export default function MapBoardPage() {
     ...targets.map((target) => ({ column: target.column, row: target.row })),
   ];
 
-  /** True while a rule in force changes running, so the board offers the choice to run. The plain board walks. */
-  const runnable = rulesChangeRunning(rules);
-
   /** Switches an optional rule on or off, or sets its figure: the board keeps it, and the shared table carries it to the other device. */
   const changeOptions = (next: PlayOptionSelection): void => {
     setOptions(next);
@@ -810,7 +807,7 @@ export default function MapBoardPage() {
         </p>
       </section>
 
-      <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} />
+      <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} units={units} sideNames={[sideName(0), sideName(1)]} />
 
       <section className="bt-section" aria-labelledby="map-hex">
         <h2 id="map-hex">The hex you picked</h2>
@@ -927,7 +924,7 @@ export default function MapBoardPage() {
                   >
                     {pickedUnit ? "Stop moving" : "Move"}
                   </button>{" "}
-                  {runnable && held.role === "mech" && (
+                  {rulesChangeRunning(rulesForUnit(rules, held)) && held.role === "mech" && (
                     <>
                       <label className="bt-check" htmlFor={`run-${String(held.column)}-${String(held.row)}`}>
                         <input

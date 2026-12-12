@@ -4,8 +4,8 @@ import { describe, expect, it } from "vitest";
 import { hexDistance, shoot, shotProblem, shotsOpen } from "./fire";
 import { emptyMap, setHex } from "./format";
 import { allowanceOf, legalSteps, remaining, resetMovement, setRunning, stepCost } from "./move";
-import { NO_RULES, NO_SELECTION, bracketsFor, withOption, withSetting } from "./play-options";
-import { rulesFor } from "./play-options-registry";
+import { NO_RULES, NO_SELECTION, bracketsFor, groundAt, readSelection, scopeOf, withOption, withScope, withSetting, type PlayOption } from "./play-options";
+import { PLAY_OPTIONS, registerPlayOption, rulesFor } from "./play-options-registry";
 import { EXTREME_MISSILE_TABLE, extremeMissileHits, maximumRange } from "./options/extended-range";
 import { fullStepsUnder } from "./options/gravity";
 import { closeTurn } from "./turn";
@@ -211,6 +211,57 @@ describe("vacuum (0103-B)", () => {
     expect(shotProblem(wide, [tank, near], tank, near)).toBeNull();
     expect(shotProblem(wide, [tank, near], tank, near, rules)).toBe("Flamer on Rommel Tank is a chemical flamer, and a chemical flamer will not work in vacuum (p. 53).");
     expect(shotProblem(wide, [mech, near], mech, near, rules)).toBeNull();
+  });
+});
+
+describe("the scope of a rule", () => {
+  const scoped = (id: string, scope: Parameters<typeof withScope>[2]) => rulesFor(withScope(withOption(NO_SELECTION, id, true), id, scope), EDITION);
+
+  it("applies a rule to the whole game, one side or chosen units, and only to the units in scope", () => {
+    const red = gun(mediumLaser, { id: "mech:red" });
+    const blue = gun(mediumLaser, { id: "mech:blue", side: 1 });
+    const far = target(21);
+    const farBlue = { ...far, side: 0 as const, id: "mech:farblue" };
+    // Whole game: both sides reach.
+    expect(shotProblem(wide, [red, far], red, far, on(EXTENDED))).toBeNull();
+    // One side: Red reaches, Blue does not.
+    expect(shotProblem(wide, [red, far], red, far, scoped(EXTENDED, { kind: "side", side: 0 }))).toBeNull();
+    expect(shotProblem(wide, [blue, farBlue], blue, farBlue, scoped(EXTENDED, { kind: "side", side: 0 }))).toMatch(/reaches 9 hexes/);
+    // Chosen units: only the one named.
+    const only = scoped(EXTENDED, { kind: "units", ids: ["mech:red"] });
+    expect(shotProblem(wide, [red, far], red, far, only)).toBeNull();
+    expect(shotProblem(wide, [{ ...red, id: "mech:other" }, far], { ...red, id: "mech:other" }, far, only)).toMatch(/reaches 9 hexes/);
+    expect(shoot([red, far], red, far, 5, wide, only).line).toContain("extreme range 8 (p. 46)");
+  });
+
+  it("scopes movement, recoil and heat to the unit, and the ground to a rule for the whole game", () => {
+    const runner = gun(mediumLaser, { id: "mech:a", move: 4, running: true });
+    const other = { ...runner, id: "mech:b" };
+    const lowG = scoped(GRAVITY, { kind: "units", ids: ["mech:a"] });
+    expect(allowanceOf(runner, lowG)).toBeGreaterThan(allowanceOf(other, lowG));
+    expect(allowanceOf(other, lowG)).toBe(6);
+    const rough = setHex(emptyMap("Rough ground", 4, 4), 1, 1, { terrain: "rough" });
+    const sided = scoped(VACUUM, { kind: "side", side: 1 });
+    expect(closeTurn([gun(mediumLaser), gun(mediumLaser, { side: 1, column: 2, row: 2 })], rough, sided).units.map((one) => one.heat)).toEqual([0, 2]);
+    const probe: PlayOption = { ...(PLAY_OPTIONS[0] as PlayOption), id: "ground-probe", effects: { terrain: (ground) => ({ ...ground, cost: 7 }) } };
+    const undo = registerPlayOption(probe);
+    try {
+      expect(groundAt(rough, 1, 1, scoped("ground-probe", { kind: "side", side: 0 }))?.rule.cost).toBe(2);
+      expect(groundAt(rough, 1, 1, on("ground-probe"))?.rule.cost).toBe(7);
+    } finally {
+      undo();
+    }
+  });
+
+  it("is kept in the selection, read leniently, and put back to the whole game when cleared", () => {
+    const picked = withScope(withOption(NO_SELECTION, EXTENDED, true), EXTENDED, { kind: "units", ids: ["a", "b"] });
+    expect(picked.scopes).toEqual({ [EXTENDED]: { kind: "units", ids: ["a", "b"] } });
+    expect(readSelection(JSON.parse(JSON.stringify(picked)))).toEqual(picked);
+    expect(readSelection({ enabled: [], settings: {}, scopes: { x: { kind: "side", side: 5 }, y: "junk", z: { kind: "side", side: 1 } } }).scopes).toEqual({ z: { kind: "side", side: 1 } });
+    expect(scopeOf(picked, "other")).toEqual({ kind: "game" });
+    expect(withScope(picked, EXTENDED, { kind: "game" }).scopes).toBeUndefined();
+    expect(rulesFor(picked, EDITION)[0]?.scope).toEqual({ kind: "units", ids: ["a", "b"] });
+    expect(rulesFor(withOption(NO_SELECTION, EXTENDED, true), EDITION)[0]?.scope).toBeUndefined();
   });
 });
 

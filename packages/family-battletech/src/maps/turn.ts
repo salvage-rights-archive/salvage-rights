@@ -8,6 +8,7 @@
 import { randomSeed, rollDice } from "@salvage-rights/shared";
 import type { MapFile } from "./format";
 import { NO_RULES, groundAt, turnHeatParts, type PlayRules } from "./play-options";
+import { withoutRunning } from "./move";
 import type { BoardUnit } from "./units";
 
 /** The turn a board is in. */
@@ -74,8 +75,7 @@ export function closeTurn(units: readonly BoardUnit[], map: MapFile | undefined,
     const parts = turnHeatParts(unit, ground, rules);
     const heat = parts.reduce((sum, part) => sum + part.value, 0);
     if (heat > 0) notes.push(`${unit.name} gains ${String(heat)} heat: ${parts.filter((part) => part.value > 0).map((part) => `${part.label} ${String(part.value)}${part.cite === undefined ? "" : ` (${part.cite})`}`).join(", ")}.`);
-    const { running: _running, ...rest } = unit;
-    return { ...rest, spent: 0, fired: false, heat: Math.max(0, heat) };
+    return { ...withoutRunning(unit), spent: 0, fired: false, heat: Math.max(0, heat) };
   });
   return { units: closed, notes };
 }

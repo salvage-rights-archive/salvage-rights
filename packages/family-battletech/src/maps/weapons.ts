@@ -96,7 +96,7 @@ const weight = (weapon: BoardWeapon): number => weapon.damage * (weapon.missiles
 export function bestWeapon(weapons: readonly BoardWeapon[], distance: number, rules: PlayRules = NO_RULES, unit?: BoardUnit): BoardWeapon | null {
   let best: BoardWeapon | null = null;
   for (const weapon of weapons) {
-    if (bracketAt(weapon, distance, rules) === null) continue;
+    if (bracketAt(weapon, distance, rules, unit) === null) continue;
     if (unit !== undefined && weaponBarredBy(weapon, unit, rules) !== null) continue;
     if (best === null || weight(weapon) > weight(best)) best = weapon;
   }

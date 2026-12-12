@@ -150,7 +150,27 @@ export interface PlayOption {
 export interface ActiveOption {
   option: PlayOption;
   settings: Settings;
+  /** Whom the rule is in force for. Absent: the whole game. */
+  scope?: PlayScope;
 }
+
+/**
+ * Whom a switched-on rule applies to (owner ruling 2026-12-11): the whole game, one side, or a chosen set of units (one unit, a lance, a company: the
+ * saved-unit ids the table picked, so every copy of a chosen design on the board is in scope). A hook that has a unit in hand (a shot's shooter, a unit
+ * that moves, a unit whose turn closes) runs only for units in scope; a hook with no unit in hand (the ground itself) runs only for a game-wide rule.
+ */
+export type PlayScope = { kind: "game" } | { kind: "side"; side: 0 | 1 } | { kind: "units"; ids: string[] };
+
+export const GAME_SCOPE: PlayScope = { kind: "game" };
+
+/** Whether a unit is in a scope. */
+export function inScope(scope: PlayScope | undefined, unit: Pick<BoardUnit, "id" | "side">): boolean {
+  if (scope === undefined || scope.kind === "game") return true;
+  return scope.kind === "side" ? unit.side === scope.side : scope.ids.includes(unit.id);
+}
+
+/** The rules in force for one unit: those whose scope holds it. With no unit named, every rule. */
+export const rulesForUnit = (rules: PlayRules, unit?: Pick<BoardUnit, "id" | "side">): PlayRules => (unit === undefined ? rules : rules.filter((one) => inScope(one.scope, unit)));
 
 /** The options in force. Empty is the plain game. */
 export type PlayRules = readonly ActiveOption[];
@@ -166,23 +186,23 @@ export function baseBrackets(weapon: BoardWeapon): RangeBracket[] {
 }
 
 /** The brackets of a weapon with the rules in force applied in order, nearest first. */
-export function bracketsFor(weapon: BoardWeapon, rules: PlayRules = NO_RULES): RangeBracket[] {
+export function bracketsFor(weapon: BoardWeapon, rules: PlayRules = NO_RULES, unit?: BoardUnit): RangeBracket[] {
   let brackets = baseBrackets(weapon);
-  for (const { option, settings } of rules) brackets = option.effects.brackets?.(weapon, brackets, settings) ?? brackets;
+  for (const { option, settings } of rulesForUnit(rules, unit)) brackets = option.effects.brackets?.(weapon, brackets, settings) ?? brackets;
   return brackets;
 }
 
 /** The bracket a shot at this distance falls in, or null when the weapon cannot reach it. */
-export function bracketAt(weapon: BoardWeapon, distance: number, rules: PlayRules = NO_RULES): RangeBracket | null {
-  return bracketsFor(weapon, rules).find((bracket) => distance <= bracket.upTo) ?? null;
+export function bracketAt(weapon: BoardWeapon, distance: number, rules: PlayRules = NO_RULES, unit?: BoardUnit): RangeBracket | null {
+  return bracketsFor(weapon, rules, unit).find((bracket) => distance <= bracket.upTo) ?? null;
 }
 
 /** The farthest hex a weapon reaches with the rules in force. */
-export const reachOf = (weapon: BoardWeapon, rules: PlayRules = NO_RULES): number => Math.max(...bracketsFor(weapon, rules).map((bracket) => bracket.upTo));
+export const reachOf = (weapon: BoardWeapon, rules: PlayRules = NO_RULES, unit?: BoardUnit): number => Math.max(...bracketsFor(weapon, rules, unit).map((bracket) => bracket.upTo));
 
 /** The reason a rule stops this unit using this weapon, or null. */
 export function weaponBarredBy(weapon: BoardWeapon, unit: BoardUnit, rules: PlayRules = NO_RULES): string | null {
-  for (const { option, settings } of rules) {
+  for (const { option, settings } of rulesForUnit(rules, unit)) {
     const why = option.effects.weaponBarred?.(weapon, unit, settings) ?? null;
     if (why !== null) return why;
   }
@@ -190,11 +210,11 @@ export function weaponBarredBy(weapon: BoardWeapon, unit: BoardUnit, rules: Play
 }
 
 /** The parts the rules add to a hit number. */
-export const toHitParts = (shot: ShotFacts, rules: PlayRules = NO_RULES): Part[] => rules.flatMap(({ option, settings }) => option.effects.toHit?.(shot, settings) ?? []);
+export const toHitParts = (shot: ShotFacts, rules: PlayRules = NO_RULES): Part[] => rulesForUnit(rules, shot.shooter).flatMap(({ option, settings }) => option.effects.toHit?.(shot, settings) ?? []);
 
 /** The missiles a rule's own table lands, or undefined where no rule has one for this shot. The first rule that answers wins. */
 export function clusterFor(shot: ShotFacts & { missiles: number; roll: number }, rules: PlayRules = NO_RULES): { hits: number; cite: string } | undefined {
-  for (const { option, settings } of rules) {
+  for (const { option, settings } of rulesForUnit(rules, shot.shooter)) {
     const answer = option.effects.cluster?.(shot, settings);
     if (answer !== undefined) return answer;
   }
@@ -205,7 +225,7 @@ export function clusterFor(shot: ShotFacts & { missiles: number; roll: number },
 export function damageFor(shot: ShotFacts & { points: number }, rules: PlayRules = NO_RULES): { points: number; notes: string[] } {
   let points = shot.points;
   const notes: string[] = [];
-  for (const { option, settings } of rules) {
+  for (const { option, settings } of rulesForUnit(rules, shot.shooter)) {
     const change = option.effects.damage?.({ ...shot, points }, settings);
     if (change === undefined) continue;
     points = Math.max(0, change.points);
@@ -217,27 +237,28 @@ export function damageFor(shot: ShotFacts & { points: number }, rules: PlayRules
 /** The movement points of a mode: the base, then every rule's change. */
 export function allowanceWith(unit: BoardUnit, mode: MoveMode, base: number, rules: PlayRules = NO_RULES): number {
   let value = base;
-  for (const { option, settings } of rules) value = option.effects.allowance?.(unit, mode, value, settings) ?? value;
+  for (const { option, settings } of rulesForUnit(rules, unit)) value = option.effects.allowance?.(unit, mode, value, settings) ?? value;
   return Math.max(0, value);
 }
 
 /** The cost of a step after every rule. */
 export function stepCostWith(step: StepFacts, rules: PlayRules = NO_RULES): number {
   let cost = step.cost;
-  for (const { option, settings } of rules) cost = option.effects.stepCost?.({ ...step, cost }, settings) ?? cost;
+  for (const { option, settings } of rulesForUnit(rules, step.unit)) cost = option.effects.stepCost?.({ ...step, cost }, settings) ?? cost;
   return Math.max(1, cost);
 }
 
 /** The ground a hex counts as after every rule. */
 export function groundWith(ground: TerrainRule, kind: TerrainKind | null, rules: PlayRules = NO_RULES): TerrainRule {
   let held = ground;
-  for (const { option, settings } of rules) held = option.effects.terrain?.(held, kind, settings) ?? held;
+  // The ground belongs to no unit, so only a rule for the whole game changes it.
+  for (const { option, settings } of rules.filter((one) => one.scope === undefined || one.scope.kind === "game")) held = option.effects.terrain?.(held, kind, settings) ?? held;
   return held;
 }
 
 /** The heat the rules add to a unit as the turn closes, with the reason for each part. */
 export const turnHeatParts = (unit: BoardUnit, ground: { rule: TerrainRule; kind: TerrainKind | null } | null, rules: PlayRules = NO_RULES): Part[] =>
-  rules.flatMap(({ option, settings }) => option.effects.turnHeat?.(unit, ground, settings) ?? []);
+  rulesForUnit(rules, unit).flatMap(({ option, settings }) => option.effects.turnHeat?.(unit, ground, settings) ?? []);
 
 /** Whether any rule in force changes how far a unit may move, so the board offers the choice of running. */
 export const rulesChangeRunning = (rules: PlayRules): boolean => rules.some(({ option }) => option.effects.allowance !== undefined);
@@ -250,9 +271,33 @@ export interface PlayOptionSelection {
   enabled: string[];
   /** The figures set, by option and then setting. */
   settings: Record<string, Record<string, number>>;
+  /** Whom each option applies to, chosen when it is switched on. An option with no entry is for the whole game. */
+  scopes?: Record<string, PlayScope>;
 }
 
 export const NO_SELECTION: PlayOptionSelection = { enabled: [], settings: {} };
+
+/** Reads a scope kept beside an option; anything that cannot be read is the whole game. */
+export function readScope(value: unknown): PlayScope {
+  if (typeof value !== "object" || value === null) return GAME_SCOPE;
+  const { kind, side, ids } = value as Record<string, unknown>;
+  if (kind === "side" && (side === 0 || side === 1)) return { kind: "side", side };
+  if (kind === "units" && Array.isArray(ids)) return { kind: "units", ids: [...new Set(ids.filter((id): id is string => typeof id === "string" && id !== ""))] };
+  return GAME_SCOPE;
+}
+
+/** The scope the selection holds for an option. */
+export const scopeOf = (selection: PlayOptionSelection, id: string): PlayScope => selection.scopes?.[id] ?? GAME_SCOPE;
+
+/** The selection with the scope of one option set. The whole game is kept as no entry. */
+export function withScope(selection: PlayOptionSelection, id: string, scope: PlayScope): PlayOptionSelection {
+  const rest = { ...selection.scopes };
+  delete rest[id];
+  if (scope.kind !== "game") rest[id] = scope;
+  const next: PlayOptionSelection = { enabled: selection.enabled, settings: selection.settings };
+  if (Object.keys(rest).length > 0) next.scopes = rest;
+  return next;
+}
 
 /** Reads a selection kept beside a board. Anything that cannot be read is the empty selection, and what can be read is kept. */
 export function readSelection(value: unknown): PlayOptionSelection {
@@ -268,7 +313,15 @@ export function readSelection(value: unknown): PlayOptionSelection {
       read[optionId] = kept;
     }
   }
-  return { enabled: ids, settings: read };
+  const scopes: Record<string, PlayScope> = {};
+  const rawScopes = (value as Record<string, unknown>).scopes;
+  if (typeof rawScopes === "object" && rawScopes !== null && !Array.isArray(rawScopes)) {
+    for (const [optionId, scope] of Object.entries(rawScopes)) {
+      const read2 = readScope(scope);
+      if (read2.kind !== "game") scopes[optionId] = read2;
+    }
+  }
+  return Object.keys(scopes).length > 0 ? { enabled: ids, settings: read, scopes } : { enabled: ids, settings: read };
 }
 
 /** The selection with one option switched on or off. */

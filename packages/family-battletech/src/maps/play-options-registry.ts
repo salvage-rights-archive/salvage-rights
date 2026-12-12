@@ -11,7 +11,7 @@ import { standingInEdition, type RuleStanding } from "../data/optional-rules";
 import { EXTENDED_RANGE } from "./options/extended-range";
 import { LOW_GRAVITY } from "./options/gravity";
 import { VACUUM } from "./options/vacuum";
-import { readSelection, resolveSettings, type ActiveOption, type PlayOption, type PlayOptionSelection, type PlayRules } from "./play-options";
+import { readSelection, resolveSettings, scopeOf, type ActiveOption, type PlayOption, type PlayOptionSelection, type PlayRules } from "./play-options";
 
 /** Every option the app ships, in the order the panel lists them. */
 export const PLAY_OPTIONS: PlayOption[] = [EXTENDED_RANGE, LOW_GRAVITY, VACUUM];
@@ -50,7 +50,8 @@ export function rulesFor(selection: PlayOptionSelection | undefined, editionId: 
   const rules: ActiveOption[] = [];
   for (const { option } of playOptionsFor(editionId)) {
     if (!held.enabled.includes(option.id)) continue;
-    rules.push({ option, settings: resolveSettings(option, held.settings[option.id]) });
+    const scope = scopeOf(held, option.id);
+    rules.push({ option, settings: resolveSettings(option, held.settings[option.id]), ...(scope.kind === "game" ? {} : { scope }) });
   }
   return rules;
 }
