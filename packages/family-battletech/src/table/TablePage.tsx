@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router";
-import { daysLeft } from "@salvage-rights/shared";
+import { TableServerNotice, daysLeft } from "@salvage-rights/shared";
 import type { TableActionRequest, TableGameId, TableStateBase } from "@salvage-rights/shared";
 import { createRoom, joinRoom, nameRoom, readRoom, resetRoom, seatStore, sendAction, tableServerName } from "./api";
 import type { RoomSnapshot } from "./api";
@@ -189,6 +189,7 @@ export default function TablePage({ gameId }: { gameId: TableGameId }) {
         <section className="bt-section" aria-labelledby="table-start">
           <h2 id="table-start">Start or join a table</h2>
           <p>The table is kept on the server, so both players see the same state from different devices.</p>
+          <TableServerNotice />
           <p>
             <label htmlFor="table-name">Your name</label>
             <input id="table-name" value={name} onChange={(event) => { setName(event.target.value); }} maxLength={24} autoComplete="nickname" />

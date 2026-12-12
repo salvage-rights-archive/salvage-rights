@@ -181,6 +181,15 @@ describe("the Classic map board page", () => {
     expect(within(container).getByText("No hex picked yet.")).toBeTruthy();
   });
 
+  it("tells a player who starts or joins a shared table that the free server is extremely limited", async () => {
+    const container = await open();
+    const share = within(container).getByRole("region", { name: "Share this table" });
+    const note = within(share).getByRole("note", { name: "About the free table server" });
+    expect(note.textContent).toContain("extremely limited");
+    expect(within(note).getByRole("link", { name: "How to host your own table" }).getAttribute("href")).toBe("/about/host-a-table");
+    expect(within(note).getByRole("link", { name: /contact the team/ }).getAttribute("href")).toContain("/discussions/new");
+  });
+
   it("says the map is sound, so a broken sample map cannot ship quietly", async () => {
     const container = await open();
     expect(within(container).getByText(/The map is sound/)).toBeTruthy();
