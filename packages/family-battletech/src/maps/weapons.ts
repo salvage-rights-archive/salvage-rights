@@ -78,23 +78,8 @@ export function bestWeapon(weapons: readonly BoardWeapon[], distance: number): B
   return best;
 }
 
-/** How many missiles of a shot land: a roll of 2 lands none, 12 lands them all, and the rest are spread evenly. */
-export function missileHits(roll: number, missiles: number): number {
-  const share = (Math.min(12, Math.max(2, roll)) - 2) / 10;
-  return Math.round(missiles * share);
-}
-
-/** The damage in blocks of five, the last block holding what is left. */
-export function clusters(points: number, size = 5): number[] {
-  const blocks: number[] = [];
-  let left = Math.max(0, Math.round(points));
-  while (left > 0) {
-    const block = Math.min(size, left);
-    blocks.push(block);
-    left -= block;
-  }
-  return blocks;
-}
-
-/** The places a cluster lands on a 'Mech, in the order the board's dice pick them. */
-export const HIT_LOCATIONS = ["CT", "LT", "RT", "LA", "RA", "LL", "RL"] as const;
+/**
+ * What a shot does with a launcher's salvo and where a hit lands are printed tables, and the Classic package does not
+ * hold them yet. Nothing here stands in for them: see maps/classic-play.ts for the figures the board does record, and
+ * for the list it prints of the ones it does not.
+ */
