@@ -2,5 +2,6 @@
 // A data slice adds its file here; the canon table (rpg/engine/canon.ts) decides in which editions each record is shown.
 import type { ItemDef } from "../engine/module";
 import { LASER_PISTOLS_0101 } from "./bt-0101-laser-pistols";
+import { UNDERWATER_WEAPONS_12 } from "./bt-12-underwater-weapons";
 
-export const SHARED_GEAR: readonly ItemDef[] = [...LASER_PISTOLS_0101];
+export const SHARED_GEAR: readonly ItemDef[] = [...LASER_PISTOLS_0101, ...UNDERWATER_WEAPONS_12];
