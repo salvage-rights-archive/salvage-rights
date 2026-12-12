@@ -28,6 +28,7 @@ const MECHS: readonly MagazineMechSpec[] = [
     split: [["lb-10-x-ac-is", "CT", 10, "LT", 8, 4]],
     unplaced: [["tsm-is", null, 3]],
     slips: [
+      "Named parts: the armor is Starshield and the jump jets are the Hildco Model 10.5 (60 meters of jump capability, two of them), as the text and sheet print them (names only; the issue gives no figures for either).",
       corrected("the sheet weighs the armor at 17.0 tons; its 280 points need 17.5 (the text of the same issue says 17.5), which the record carries"),
       corrected("the sheet weighs the 200 XL engine at 4.25 tons and leaves the internal structure's weight blank; the rules take the engine up to the half ton, 4.5, and give a 100-ton 'Mech 10.0 tons of structure, which with the armor above makes the parts add up to the 100 tons (the print adds to 99.25 with the structure counted)"),
       corrected("the sheet gives each leg 20 points of internal structure; the rules give a 100-ton 'Mech 21 in each, which the record carries"),
@@ -52,6 +53,23 @@ const MECHS: readonly MagazineMechSpec[] = [
       corrected("the sheet weighs the anti-missile ammunition at 1.5 tons (18 shots); ammunition is carried by the whole ton, so the record carries two tons, 24 shots"),
       undetermined("with the rules' weights the parts come to over 30 tons, more than five tons over the 25 the sheet prints (its own lines add to 30.5, five and a half over), and the weight check reports it. The rules do not say which part is the slip, so no figure is invented to make up the weight."),
       "The sheet prints no critical slots: the items sit in the locations it names, the nine jump jets in the legs and torsos, and the structure's and the armor's slots in what is free (the armor's last four find no room and stay unplaced).",
+    ],
+  },
+  {
+    // Issue 16, p. 50 (text only, under Variants). The Federated Commonwealth's one variant of the Weasel: standard medium lasers in place of the pulse lasers, the small laser swapped for a small pulse laser,
+    // and half a ton more anti-missile ammunition; double heat sinks (which the base already carries) make up the heat. The issue prints no sheet and no figures for it, so the record is the WS3-L with
+    // those changes, never OFFICIAL.
+    family: "mech", issue: "16", page: 50, chassis: "Weasel", model: "WS-3-1A", tons: 25, engine: 250, engineType: "xl", structure: "endo-steel", armorType: "ferro-fibrous", heatSinkType: "double", heatSinks: 10, armorFactor: 80, apocryphal: true,
+    armor: { HD: 9, CT: { front: 11, rear: 5 }, LT: { front: 8, rear: 4 }, RT: { front: 8, rear: 4 }, LA: 6, RA: 6, LL: 10, RL: 10 },
+    mounts: [
+      ["medium-laser-is", "CT"], ["small-pulse-laser-is", "CT", 1, true], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["ams-is", "RT"], ["ammo-ams-is", "RT", 2], ["case-is", "RT"],
+      ["jump-jet-is", "LL", 2], ["jump-jet-is", "RL", 2], ["jump-jet-is", "LT", 3], ["jump-jet-is", "RT", 2],
+    ],
+    slips: [
+      "The text says the variant takes the Weasel's pulse lasers (the medium pulse laser and the two small pulse lasers of the arms) and replaces them with standard medium lasers, and exchanges the small laser for a small pulse laser; the record reads that as three medium lasers (center torso front and both arms) and the rear small pulse laser.",
+      WEASEL_PARTS_SLIP,
+      undetermined("the text adds half a ton of anti-missile ammunition; the Weasel's sheet carries 1.5 tons (18 shots), which the record rounds up to two whole tons, so the added half ton makes the printed two tons and the record keeps two. The text prints no other figure, so the weight check reports what the rules' weights give and no figure is invented to make up the difference."),
+      "The issue prints no sheet, armor or critical slots for the variant: it is the WS3-L's, with the changes above.",
     ],
   },
   {
@@ -150,6 +168,19 @@ const MECHS: readonly MagazineMechSpec[] = [
       undetermined("the table puts the small laser in the left torso; the record sheet puts it in the right. The record follows the sheet. The magazine's Hand Axe is the catalog's Hatchet, four slots and four tons at 60."),
     ],
   },
+  {
+    // Issue 17, p. 35, the box "Partial Reprint from Sorenson's Sabres: Phoenix Hawk-1K" of the Defending Coalston scenario. It prints the movement (6 walking, 9 running, 0 jumping), 13 heat sinks, armor factor 152
+    // with its locations and the four weapons (large laser RA, medium lasers RA and LA, small laser CT); it prints no tonnage, engine or critical table. Sorenson's Sabres (1987) gives the same figures and says the
+    // 'Mech is otherwise the standard PHX-1. The armor fixes the frame: every location is the most a 45-ton 'Mech may carry (center torso 28, side torsos 22, arms 14, legs 22; the head 8 of 9), and 6 walking MP at
+    // 45 tons is a 270 engine, so the record is a 45-ton 'Mech with a 270 standard engine. The scenario's roster spells it "Phoenix Hawk-K". Never OFFICIAL: the print is a partial reprint.
+    family: "mech", issue: "17", page: 35, chassis: "Phoenix Hawk", model: "PHX-1K", tons: 45, engine: 270, heatSinks: 13, armorFactor: 152, apocryphal: true,
+    armor: { HD: 8, CT: { front: 23, rear: 5 }, LT: { front: 18, rear: 4 }, RT: { front: 18, rear: 4 }, LA: 14, RA: 14, LL: 22, RL: 22 },
+    mounts: [["large-laser-is", "RA"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["small-laser-is", "CT"]],
+    slips: [
+      undetermined("the box prints no tonnage and no engine; the armor values are the 45-ton maxima and 6 walking MP at 45 tons is a 270 engine, so the record carries those, which the rules fix from the printed figures. The head's 8 is a point under the 9 a 'Mech may carry."),
+      "The box prints no critical slots, structure, myomer or armor type: the record is standard throughout, with the heat sinks the print counts and the weapons in the locations it gives. The roster of the scenario spells the design Phoenix Hawk-K.",
+    ],
+  },
 ];
 
 const VEHICLES: readonly MagazineVehicleSpec[] = [
@@ -162,6 +193,7 @@ const VEHICLES: readonly MagazineVehicleSpec[] = [
       ["ammo-machine-gun-is", "body", 1.5], ["structural-bracing-is", "body"],
     ],
     slips: [
+      "Named part: the armor is Valiant Buckler, 128 points on 8 tons, as the sheet prints it (name only).",
       "The article's heading prints UBS-1C for the design; its sheet prints URS-12A, which is the model code; the heading's UBS-1C is printed text of that page, not a second model code. The text speaks of seven machine guns and eight tons of StarSlab armor; the sheet has six and names the armor Valiant Buckler, and the sheet is taken.",
       corrected("the power plant line names an Interstar 175; the sheet's rating is 120, which the 4 cruising MP of a 35-ton wheeled vehicle give, and which weighs the 8.0 tons the sheet prints"),
       corrected("the sheet weighs the controls at 1.75 tons and the turret at 0.75; the rules take each up to the half ton, 2.0 and 1.0, which the record carries"),
@@ -178,6 +210,7 @@ const VEHICLES: readonly MagazineVehicleSpec[] = [
       ["ammo-machine-gun-is", "body", 2], ["compartment-infantry-is", "body", 1.5],
     ],
     slips: [
+      "Named part: the armor is Protech Ultra, as the sheet prints it (name only).",
       corrected("the power plant line names an InterStar 210; the sheet's rating is 225, which the 3 cruising MP of a 75-ton tracked vehicle give, and which weighs the 20 tons the sheet prints"),
       corrected("the sheet weighs the controls at 3.75 tons and the turret at 1.65; the rules take the controls up to the half ton, 4.0, and the turret to a tenth of the 19.5 tons of weapons it holds, up to the half ton, 2.0, which the record carries"),
       undetermined("with those weights the parts come to a ton and a half over the 75 tons the sheet prints (its own lines add to 75.9), and the weight check reports it. The rules do not say which other part is the slip, so no figure is invented to make up the weight."),
