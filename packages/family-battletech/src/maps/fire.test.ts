@@ -144,6 +144,14 @@ describe("a shot that rolls the attack", () => {
     expect(hit?.line).toMatch(/\d+ of 20 tubes hit \(p\. 113\)\. \d+ points in groups of five: /);
   });
 
+  it("adds the heat row of p. 118, and carries the shot's heat to the next one", () => {
+    const hot = unit({ heat: 8 });
+    const shot = shoot([hot, scout()], hot, scout(), 4);
+    expect(shot.line).toContain("+ heat 8 1 (p. 118)");
+    // A medium laser adds 3 heat, so the shooter carries 11 into its next shot.
+    expect(shot.units[0]?.heat).toBe(11);
+  });
+
   it("refuses a rack whose cluster column is not entered", () => {
     const odd = { ...lrm, name: "MRM 3", missiles: 3 };
     const shot = shoot([unit({ weapons: [odd] }), scout()], unit({ weapons: [odd] }), scout(), 5);

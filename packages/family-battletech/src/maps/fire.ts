@@ -14,7 +14,7 @@ import { armourFor, damageOf, type BoardUnit } from "./units";
 import { bestWeapon, rangeBand, type BoardWeapon } from "./weapons";
 import { rollDice } from "@salvage-rights/shared";
 import { clusterHits, hitLocation } from "../data/tw-tables";
-import { TW_RANGE_MODIFIER, TW_TERRAIN_MODIFIER, targetMovementModifier } from "../data/tw-attack-modifiers";
+import { TW_RANGE_MODIFIER, TW_TERRAIN_MODIFIER, heatModifier, targetMovementModifier } from "../data/tw-attack-modifiers";
 
 /** The hex as a pair of map axes, so a distance on the map is a subtraction. */
 function axial(place: HexCoord): { q: number; r: number } {
@@ -112,8 +112,8 @@ function endLine(target: BoardUnit, after: BoardUnit): string {
 }
 
 /** The mark on the shooter that it has fired this turn. */
-const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit): BoardUnit[] =>
-  units.map((unit) => (unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true } : unit));
+const spentShot = (units: readonly BoardUnit[], shooter: BoardUnit, heat = 0): BoardUnit[] =>
+  units.map((unit) => (unit.column === shooter.column && unit.row === shooter.row ? { ...unit, fired: true, heat: (unit.heat ?? 0) + heat } : unit));
 
 export interface Shot {
   units: BoardUnit[];
@@ -155,16 +155,20 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
           ? TW_TERRAIN_MODIFIER.lightWoods
           : 0;
   const movement = targetMovementModifier(target.spent);
-  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods;
+  const heat = shooter.heat ?? 0;
+  const heatPart = heatModifier(heat);
+  const heatAfter = heat + (weapon.heat ?? 0);
+  const number = gunnery + TW_RANGE_MODIFIER[band] + movement + woods + heatPart;
   const roll = rollDice(seed);
   const landed = roll.total === 12 || (roll.total !== 2 && roll.total >= number);
-  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`} = ${String(number)}; rolled ${String(roll.total)}`;
+  const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`}${heatPart === 0 ? "" : ` + heat ${String(heat)} ${String(heatPart)} (p. 118)`} = ${String(number)}; rolled ${String(roll.total)}`;
   if (!landed) {
-    return { units: spentShot(units, shooter), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss.` };
+    return { units: spentShot(units, shooter, weapon.heat ?? 0), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss.` };
   }
 
   // The damage in groups of no more than five points, each group on a place of its own from the 'Mech Hit Location Table
   // (p. 119), rolling the front arc as the board has no arc yet.
+  // The shot's own heat goes on the shooter for its next shot, where the heat row of p. 118 counts it.
   const salvo = weapon.missiles === undefined ? weapon.damage : (clusterHits(roll.total, weapon.missiles) ?? 0) * weapon.damage;
   const groups: number[] = [];
   for (let left = salvo; left > 0; left -= 5) groups.push(Math.min(5, left));
@@ -177,9 +181,9 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   }
   const points = groups.reduce((sum, group) => sum + group, 0);
   const result = hurt(units, target, points);
-  const notes = weapon.missiles === undefined ? "" : ` ${String(clusterHits(roll.total, weapon.missiles) ?? 0)} of ${String(weapon.missiles)} tubes hit (p. 113).`;
+  const notes = `${weapon.missiles === undefined ? "" : ` ${String(clusterHits(roll.total, weapon.missiles) ?? 0)} of ${String(weapon.missiles)} tubes hit (p. 113).`}${(weapon.heat ?? 0) === 0 ? "" : ` Heat rises to ${String(heatAfter)}.`}`;
   return {
-    units: spentShot(result.units, shooter),
+    units: spentShot(result.units, shooter, weapon.heat ?? 0),
     seed: nextSeed,
     line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a hit.${notes} ${String(points)} points in groups of five: ${places.join(", ")}. ${endLine(target, result.after)}`,
   };
