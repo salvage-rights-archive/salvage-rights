@@ -1,4 +1,4 @@
-import type { TableActionRequest, TableGameId, TableStateBase } from "@salvage-rights/shared";
+import type { TableActionRequest, TableRoomGameId, TableStateBase } from "@salvage-rights/shared";
 import {
   clearCustomServer,
   forgetRemembered,
@@ -23,7 +23,7 @@ export interface RoomSeatSummary {
 /** The table as the server holds it. */
 export interface RoomSnapshot {
   code: string;
-  game: TableGameId;
+  game: TableRoomGameId;
   version: number;
   state: TableStateBase;
   seats: RoomSeatSummary[];
@@ -142,16 +142,20 @@ function writable(state: TableStateBase): TableStateBase {
   return JSON.parse(JSON.stringify(state)) as TableStateBase;
 }
 
-export function createRoom(game: TableGameId, name: string, state: TableStateBase) {
+/**
+ * A new room. A game that seats more than two people gives the number of seats, up to eleven; the other games
+ * leave it out and get the usual two.
+ */
+export function createRoom(game: TableRoomGameId, name: string, state: TableStateBase, seats?: number) {
   return call<{ code: string; seat: number; token: string }>("/new", {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ game, name, state: writable(state) }),
+    body: JSON.stringify({ game, name, state: writable(state), ...(seats === undefined ? {} : { seats }) }),
   });
 }
 
 export function joinRoom(code: string, name: string) {
-  return call<{ code: string; seat: number; token: string; state: TableStateBase; version: number }>("/join", {
+  return call<{ code: string; seat: number; token: string; game: TableRoomGameId; state: TableStateBase; version: number }>("/join", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ code, name }),

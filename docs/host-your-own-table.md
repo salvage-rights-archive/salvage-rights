@@ -47,14 +47,30 @@ for it, and the tables are yours.
    https://salvage-rights-archive.github.io/salvage-rights/battletech/classic/shared-table?server=https://salvage-tables.your-name.workers.dev
    ```
 
-   The browser keeps the choice. Every later visit uses your server.
+   The browser keeps the choice. Every later visit uses your server. The same works on the war pack table:
+   `.../battletech/succession-wars/war-packs/shared-table?server=https://salvage-tables.your-name.workers.dev`.
 
 7. To go back to our server, open the page with `?server=none`.
 
-## Both players must use the same server
+## Every player must use the same server
 
-A table lives on one server. Send your friend the address with `?server=` on the end, so their page uses your server
-too. If one player uses our server and the other uses yours, they will not see the same table.
+A table lives on one server. Send the other players the address with `?server=` on the end, so their page uses your
+server too. If one player uses our server and another uses yours, they will not see the same table.
+
+## War packs at a table
+
+The same server keeps the war packs. Open
+`/battletech/succession-wars/war-packs/shared-table`, pick a pack, give your name, and press **Start a table**. Send
+the five-character code to the other players. Each player joins with the code and takes the next side of the pack.
+
+- A pack seats one player for each side it plays: 2 for the Amaris Civil War, the War of 3039, Operation Serpent,
+  the FedCom Civil War or the Jihad; 3 for the Wars of Reaving or the ilClan; 4 for the Fourth Succession War;
+  5 for the Reunification War or the First, Second or Third Succession War; 7 for the Clan Invasion; and 11 for
+  The Shattered Fortress.
+- The free seats can be taken at any time, in any order. A side plays only on its own turn.
+- Leave keeps that seat in the browser tab. Type the code again to return to it.
+- Only the player who started the table can reset it.
+- Nothing extra is needed to host a war pack table. The steps above are the whole setup.
 
 ## Let other sites call your server
 
@@ -65,6 +81,8 @@ The server answers only the sites it knows. Add your site's address to `OTHER_AP
 
 - **Free plan:** 100,000 requests a day. One open table asks the server every 2.5 seconds, which is about 34,000
   requests a day for each device. So the free plan holds one or two tables.
+- A full war pack table is one device for each player. Eleven players at The Shattered Fortress ask about 374,000
+  times a day, so that game needs Workers Paid.
 - **Workers Paid:** $5 a month, with 10 million requests a month. Cloudflare takes Google Pay.
 - There is no charge for bandwidth.
 
@@ -74,7 +92,7 @@ The server answers only the sites it knows. Add your site's address to `OTHER_AP
 - A table that nobody touches for 14 days is deleted.
 - 10 new tables an hour from one address.
 - 30 joins in 10 minutes from one address.
-- 240 reads a minute of one room.
+- 600 reads a minute of one room. Eleven players use about 264.
 - 60 writes a minute to one room.
 - A room code is five characters. A seat token is kept only as its SHA-256.
 

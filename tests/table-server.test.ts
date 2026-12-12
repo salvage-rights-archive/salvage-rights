@@ -127,6 +127,98 @@ describe("a table", () => {
     expect(room.seats[1]).toEqual({ name: "Bob", joined: true });
   });
 
+  it("makes a room with a seat for each side of a war pack, up to eleven", async () => {
+    const response = await post("/api/table/new", {
+      game: "war-packs",
+      name: "Alice",
+      state: { seed: 1, log: [] },
+      seats: 11,
+    });
+    expect(response.status).toBe(200);
+    const made = (await response.json()) as Created;
+
+    const first = (await (await stateOf(made.code, made.token)).json()) as { seats: { name: string }[] };
+    expect(first.seats).toHaveLength(11);
+    expect(first.seats[0]?.name).toBe("Alice");
+
+    for (let seat = 1; seat < 11; seat += 1) {
+      expect((await join(made.code)).seat).toBe(seat);
+    }
+    const full = await post("/api/table/join", { code: made.code, name: "Late" });
+    expect(full.status).toBe(409);
+    expect(((await full.json()) as { error: string }).error).toMatch(/All seats/);
+
+    // A request for more seats than the largest pack is cut to eleven.
+    const wide = await post("/api/table/new", { game: "war-packs", name: "Wide", state: { seed: 2, log: [] }, seats: 99 });
+    expect(wide.status).toBe(200);
+    const wideMade = (await wide.json()) as Created;
+    const wideRoom = (await (await stateOf(wideMade.code, wideMade.token)).json()) as { seats: unknown[] };
+    expect(wideRoom.seats).toHaveLength(11);
+  });
+
+  it("holds an eleven-seat room and a full round of writes through every seat", async () => {
+    const response = await post("/api/table/new", {
+      game: "war-packs",
+      name: "Seat 1",
+      state: { seed: 1, log: [] },
+      seats: 11,
+    });
+    const made = (await response.json()) as Created;
+    const tokens = [made.token];
+    for (let seat = 1; seat < 11; seat += 1) {
+      tokens.push((await join(made.code)).token);
+    }
+
+    let version = 1;
+    for (let seat = 0; seat < 11; seat += 1) {
+      const token = tokens[seat];
+      if (token === undefined) throw new Error(`no token for seat ${String(seat)}`);
+      const written = await post("/api/table/action", {
+        code: made.code,
+        token,
+        version,
+        action: { seat, id: "end-turn" },
+        state: { seed: 10 + seat, log: [`seat ${String(seat + 1)} ended the turn`] },
+      });
+      expect(written.status).toBe(200);
+      version += 1;
+    }
+
+    const lastToken = tokens[10];
+    if (lastToken === undefined) throw new Error("no token for the last seat");
+    const final = (await (await stateOf(made.code, lastToken)).json()) as {
+      version: number;
+      seat: number;
+      state: { log: string[] };
+    };
+    expect(final.version).toBe(12);
+    expect(final.seat).toBe(10);
+    expect(final.state.log[0]).toBe("seat 11 ended the turn");
+  });
+
+  it("lets only the player who started a war pack reset it", async () => {
+    const response = await post("/api/table/new", { game: "war-packs", name: "Alice", state: { seed: 1, log: [] }, seats: 3 });
+    const made = (await response.json()) as Created;
+    const second = await join(made.code);
+
+    const refused = await post("/api/table/reset", {
+      code: made.code,
+      token: second.token,
+      version: 1,
+      state: { seed: 2, log: [] },
+    });
+    expect(refused.status).toBe(403);
+    expect(((await refused.json()) as { error: string }).error).toMatch(/who started/);
+
+    const allowed = await post("/api/table/reset", {
+      code: made.code,
+      token: made.token,
+      version: 1,
+      state: { seed: 2, log: [] },
+    });
+    expect(allowed.status).toBe(200);
+  });
+
   it("refuses a write from a stale version with 409 and leaves the table alone", async () => {
     const made = await create();
     const joined = await join(made.code);
@@ -208,9 +300,9 @@ describe("the limits", () => {
     expect((await join(made.code)).seat).toBe(1);
   });
 
-  it("stops a room at 240 reads a minute", async () => {
+  it("stops a room at 600 reads a minute", async () => {
     const made = await create();
-    for (let i = 0; i < 240; i += 1) {
+    for (let i = 0; i < 600; i += 1) {
       expect((await stateOf(made.code, made.token)).status).toBe(200);
     }
     const over = await stateOf(made.code, made.token);

@@ -1,5 +1,5 @@
 /**
- * A shared table: two seats, one saved game state, and the rules that turn an action into the next state.
+ * A shared table: seats, one saved game state, and the rules that turn an action into the next state.
  * Each game supplies one module of this shape (`family-battletech/src/table/games/`). The same module runs on
  * both devices, so a table shared between them stays the same on both. A state carries a seed, so both devices
  * roll the same dice: the seed advances with every roll.
@@ -10,8 +10,17 @@ export type TableGameId = "classic" | "alpha-strike" | "mechwarrior-rpg" | "succ
 
 export const TABLE_GAME_IDS: readonly TableGameId[] = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars"];
 
-/** Two players. A third visitor can read the table, but takes no action. */
+/**
+ * The games a room can hold. The war packs have their own page, because a pack seats one player for each of its
+ * player sides, but they use the same rooms and the same server.
+ */
+export type TableRoomGameId = TableGameId | "war-packs";
+
+/** The usual table: two players. A third visitor can read the table, but takes no action. */
 export const TABLE_SEATS = 2;
+
+/** The most seats a room may hold. The Shattered Fortress has eleven player sides, and it is the largest pack. */
+export const MAX_TABLE_SEATS = 11;
 
 /** Every game's state carries these two fields. */
 export interface TableStateBase {

@@ -1,0 +1,12 @@
+// The map worlds are SVG circles that act as buttons. The browser draws its focus ring as a box around the
+// whole circle, so the map uses a ring on the hit circle instead, and only for keyboard focus.
+.bt-war-map {
+  circle[role="button"] {
+    outline: none;
+
+    &:focus-visible {
+      stroke: #f8fafc;
+      stroke-width: 0.9;
+    }
+  }
+}

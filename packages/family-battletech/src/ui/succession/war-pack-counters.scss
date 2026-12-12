@@ -5,6 +5,20 @@
     max-width: 52rem;
   }
 
+  &__pack {
+    margin-top: var(--sr-space-4);
+  }
+
+  &__pack h3 {
+    margin: 0;
+  }
+
+  &__packyears {
+    margin: 0 0 var(--sr-space-2);
+    color: var(--sr-ink-muted);
+    font-size: 0.9rem;
+  }
+
   &__bar {
     display: flex;
     flex-wrap: wrap;
@@ -15,7 +29,7 @@
 
   &__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    grid-template-columns: 1fr;
     gap: var(--sr-space-3);
     margin-top: var(--sr-space-2);
   }
@@ -29,11 +43,11 @@
     break-inside: avoid;
   }
 
-  &__faction h3 {
+  &__faction h4 {
     margin: 0 0 0.15rem;
   }
 
-  &__packs {
+  &__counts {
     margin: 0 0 0.25rem;
     color: var(--sr-ink-muted);
     font-size: 0.9rem;
@@ -86,6 +100,7 @@
   }
 
   &--conventional &__face,
+  &--militia &__face,
   &--leader &__face,
   &--jumpship &__face,
   &--factory &__face {
@@ -102,9 +117,19 @@
     }
   }
 
+  &--militia {
+    --bt-wp-size: 1in;
+
+    .bt-wp-piece__face {
+      background: #1f2937;
+      border-top: 0.12in solid var(--bt-wp-color);
+    }
+  }
+
   // Lift the crest and name clear of the combat value in the bottom-right corner.
   &--mech .bt-wp-piece__face,
-  &--conventional .bt-wp-piece__face {
+  &--conventional .bt-wp-piece__face,
+  &--militia .bt-wp-piece__face {
     padding-bottom: 0.14in;
   }
 
@@ -142,14 +167,25 @@
       border-radius: 50%;
     }
 
-    .bt-wp-piece__name {
-      display: none;
+    .bt-wp-piece__crest {
+      width: 48%;
+      height: 48%;
     }
 
-    .bt-wp-piece__crest {
-      width: 62%;
-      height: 62%;
+    .bt-wp-piece__strength {
+      right: auto;
+      bottom: 0.02in;
+      left: 50%;
+      font-size: 0.1in;
+      transform: translateX(-50%);
     }
+  }
+
+  // Keep the combat value clear of the name on the small tokens.
+  &--leader .bt-wp-piece__face,
+  &--jumpship .bt-wp-piece__face,
+  &--factory .bt-wp-piece__face {
+    padding-bottom: 0.1in;
   }
 
   &--resource {
@@ -210,10 +246,12 @@
   &--jumpship &__name,
   &--factory &__name,
   &--control &__name {
-    font-size: 0.1in;
+    font-size: 0.09in;
   }
 
-  &--jumpship &__strength {
+  &--leader &__strength,
+  &--jumpship &__strength,
+  &--factory &__strength {
     font-size: 0.14in;
   }
 
@@ -245,9 +283,12 @@
     background: #fff;
   }
 
-  .bt-wp-counters h1,
-  .bt-wp-counters h2 {
+  .bt-wp-counters h1 {
     color: #000;
+  }
+
+  .bt-wp-counters h2 {
+    display: none;
   }
 
   .bt-wp-counters__bar,
@@ -257,12 +298,33 @@
     display: none;
   }
 
+  .bt-wp-counters__pack {
+    margin-top: 0.12in;
+    break-inside: auto;
+  }
+
+  .bt-wp-counters__pack h3,
+  .bt-wp-counters__packyears {
+    color: #000;
+    break-after: avoid;
+  }
+
+  .bt-wp-counters__pack h3 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  .bt-wp-counters__packyears {
+    margin: 0 0 0.06in;
+    font-size: 0.8rem;
+  }
+
   .bt-wp-counters__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.15in;
+    display: block;
   }
 
   .bt-wp-counters__faction {
+    margin-bottom: 0.12in;
     padding: 0.1in;
     background: #fff;
     color: #000;
@@ -270,14 +332,35 @@
     break-inside: avoid;
   }
 
-  .bt-wp-counters__faction h3,
-  .bt-wp-counters__packs,
+  .bt-wp-counters__faction h4,
+  .bt-wp-counters__counts,
   .bt-wp-counters__factionnote,
   .bt-wp-counters__legend {
     color: #000;
   }
 
+  .bt-wp-counters__faction h4 {
+    margin: 0 0 0.05in;
+    font-size: 0.95rem;
+  }
+
+  .bt-wp-counters__counts {
+    margin: 0 0 0.05in;
+    font-size: 0.8rem;
+  }
+
+  .bt-wp-counters__factionnote {
+    margin: 0 0 0.08in;
+    font-size: 0.8rem;
+  }
+
+  .bt-wp-counters__legend {
+    font-size: 0.8rem;
+  }
+
   .bt-wp-counters__pieces {
+    display: grid;
+    grid-template-columns: repeat(7, 1in);
     gap: 0.08in;
   }
 }

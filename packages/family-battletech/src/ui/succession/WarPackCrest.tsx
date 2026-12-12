@@ -78,6 +78,92 @@ export default function WarPackCrest({ crest }: { crest: WarPackCrestKind }) {
           <path d="M13 6 L16 13 L10 13 Z" fill="var(--bt-wp-color)" />
         </g>
       )}
+      {crest === "bear" && (
+        <g>
+          <circle cx="16" cy="17" r="9" fill="currentColor" />
+          <circle cx="8" cy="8" r="4" fill="currentColor" />
+          <circle cx="24" cy="8" r="4" fill="currentColor" />
+          <path d="M12 20 L16 25 L20 20 Z" fill="var(--bt-wp-color)" />
+          <circle cx="12" cy="15" r="1.4" fill="var(--bt-wp-color)" />
+          <circle cx="20" cy="15" r="1.4" fill="var(--bt-wp-color)" />
+        </g>
+      )}
+      {crest === "comstar" && (
+        <g>
+          <polygon points="16,3 19,11 27,11 21,16 23,24 16,19 9,24 11,16 5,11 13,11" fill="currentColor" />
+          <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" strokeWidth="2" />
+        </g>
+      )}
+      {crest === "word-of-blake" && (
+        <g>
+          <path d="M16 2 C22 10 27 14 27 20 C27 26 22 30 16 30 C10 30 5 26 5 20 C5 14 10 10 16 2 Z" fill="currentColor" />
+          <path d="M16 12 C19 17 21 19 21 22 C21 25 19 27 16 27 C13 27 11 25 11 22 C11 19 13 17 16 12 Z" fill="var(--bt-wp-color)" />
+        </g>
+      )}
+      {crest === "amaris" && (
+        <g>
+          <path d="M5 27 L8 8 L13 16 L16 5 L19 16 L24 8 L27 27 Z" fill="currentColor" />
+          <rect x="7" y="26" width="18" height="3" fill="currentColor" />
+        </g>
+      )}
+      {crest === "bull" && (
+        <g>
+          <path
+            d="M8 6 C4 8 3 14 6 18 C8 21 12 22 16 22 C20 22 24 21 26 18 C29 14 28 8 24 6"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+          <path d="M10 18 L16 28 L22 18 Z" fill="currentColor" />
+          <circle cx="12" cy="15" r="1.5" fill="var(--bt-wp-color)" />
+          <circle cx="20" cy="15" r="1.5" fill="var(--bt-wp-color)" />
+        </g>
+      )}
+      {crest === "chalice" && (
+        <g>
+          <path d="M8 5 H24 C24 14 21 18 16 18 C11 18 8 14 8 5 Z" fill="currentColor" />
+          <rect x="14" y="18" width="4" height="8" fill="currentColor" />
+          <rect x="9" y="26" width="14" height="3" fill="currentColor" />
+        </g>
+      )}
+      {crest === "wing" && (
+        <g fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
+          <path d="M5 24 C12 10 22 6 28 5" />
+          <path d="M9 27 C16 16 24 12 29 11" />
+          <path d="M13 29 C20 21 26 18 30 17" />
+        </g>
+      )}
+      {crest === "rim-star" && (
+        <g>
+          <polygon points="16,3 19,12 28,12 21,17 24,26 16,21 8,26 11,17 4,12 13,12" fill="currentColor" />
+          <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" strokeWidth="2" />
+        </g>
+      )}
+      {crest === "adder" && (
+        <g fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round">
+          <path d="M22 4 C10 6 10 14 18 15 C26 16 26 24 14 28" />
+          <path d="M22 4 L26 7" />
+          <circle cx="25" cy="6" r="1.5" fill="currentColor" />
+        </g>
+      )}
+      {crest === "snowflake" && (
+        <g fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
+          <path d="M16 3 V29" />
+          <path d="M5 9 L27 23" />
+          <path d="M27 9 L5 23" />
+          <path d="M13 6 L16 10 L19 6" />
+          <path d="M13 26 L16 22 L19 26" />
+          <path d="M7 12 L12 13 L11 18" />
+          <path d="M25 20 L20 19 L21 14" />
+        </g>
+      )}
+      {crest === "shark" && (
+        <g>
+          <path d="M5 26 C13 26 22 20 27 6 C29 18 27 26 21 29 Z" fill="currentColor" />
+          <path d="M5 26 C12 28 20 27 27 22" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+        </g>
+      )}
     </svg>
   );
 }
