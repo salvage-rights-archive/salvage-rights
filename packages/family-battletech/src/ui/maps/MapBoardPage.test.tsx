@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { MapFile } from "../../maps/format";
+import { emptyMap, type MapFile } from "../../maps/format";
 import { haldenCrossing } from "../../maps/sample-maps";
 import { startTurn } from "../../maps/turn";
 import type { BoardUnit } from "../../maps/units";
@@ -12,6 +12,7 @@ const held = vi.hoisted(() => ({
   vehicles: [] as unknown[],
   platoons: [] as unknown[],
   boards: new Map<string, BoardUnit[]>(),
+  options: new Map<string, unknown>(),
   maps: [] as MapFile[],
 }));
 
@@ -31,7 +32,7 @@ vi.mock("../infantry/storage", () => ({
 /** The shared table the page talks to, held out here so a test can read what the page sent. */
 const table = vi.hoisted(() => ({
   created: [] as unknown[],
-  sent: [] as { code: string; action: { id: string; target?: string; value?: number }; state: { board?: { map: string; units: BoardUnit[]; turn?: unknown } } }[],
+  sent: [] as { code: string; action: { id: string; target?: string; value?: number }; state: { board?: { map: string; units: BoardUnit[]; turn?: unknown; options?: { enabled: string[] } } } }[],
   saved: [] as string[],
   /** How many sends the table refuses, so a test can make one fail. */
   failNext: 0,
@@ -44,7 +45,7 @@ vi.mock("../../table/api", () => ({
   },
   joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", state: {}, version: 3 } }),
   readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: 1, state: {}, seats: [], updatedAt: 0, seat: 0 } }),
-  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[]; turn?: unknown } }) => {
+  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[]; turn?: unknown; options?: { enabled: string[] } } }) => {
     if (table.failNext > 0) {
       table.failNext -= 1;
       return Promise.resolve({ ok: false, error: "The table server cannot be reached just now.", status: 0 });
@@ -67,8 +68,9 @@ vi.mock("./boardStorage", () => ({
   openBoardStorage: () =>
     Promise.resolve({
       persistent: true,
-      load: (map: MapFile) => Promise.resolve({ units: held.boards.get(map.name) ?? [], turn: startTurn() }),
-      save: (map: MapFile, board: { units: BoardUnit[] }) => {
+      load: (map: MapFile) => Promise.resolve({ units: held.boards.get(map.name) ?? [], turn: startTurn(), options: held.options.get(map.name) ?? { enabled: [], settings: {} } }),
+      save: (map: MapFile, board: { units: BoardUnit[]; options?: unknown }) => {
+        held.options.set(map.name, board.options);
         held.boards.set(
           map.name,
           board.units.map((unit) => ({ ...unit })),
@@ -155,6 +157,7 @@ beforeEach(() => {
   held.vehicles = [rommel(), warrior(), sniper()];
   held.platoons = [platoon()];
   held.boards.clear();
+  held.options.clear();
   held.maps = [];
   table.created = [];
   table.sent = [];
@@ -563,5 +566,54 @@ describe("the Classic map board page", () => {
     const container = await open();
     expect(await within(container).findByText(/, facing South-east, movement 4\/4\.$/)).toBeTruthy();
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
+  });
+
+  describe("with an optional rule switched on", () => {
+    /** A long flat map, a Marauder with a medium laser and a Stinger fourteen hexes away: past the laser's nine hexes. */
+    const openGround = (): void => {
+      held.maps = [emptyMap("Open ground", 20, 6)];
+      held.boards.set("Open ground", [
+        { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: 1, row: 1, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0, weapons: [laser] },
+        { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: 15, row: 1, facing: 0, role: "mech", weight: "light", move: 4, spent: 0 },
+      ]);
+    };
+
+    it("lets the shot reach past long range, sends the choice to the shared table and keeps it on the device", async () => {
+      openGround();
+      const container = await open();
+      fireEvent.change(within(container).getByLabelText("Map"), { target: { value: "Open ground" } });
+      expect(await within(container).findByText(/Marauder MAD-3R \(.*\), Red, column 1, row 1/)).toBeTruthy();
+      fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+      fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+      expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+
+      fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
+      fireEvent.click(container.querySelector('[data-hex="15,1"]') as Element);
+      expect(within(container).getByText(/Stinger STG-3R is 14 hexes away\. The longest weapon on Marauder MAD-3R reaches 9 hexes\./)).toBeTruthy();
+
+      fireEvent.click(within(container).getByLabelText("Extended range: extreme and maximum range"));
+      await vi.waitFor(() => {
+        expect(table.sent.at(-1)?.action).toEqual({ seat: 0, id: "options" });
+      });
+      expect(table.sent.at(-1)?.state.board?.options).toEqual({ enabled: ["extended-range-0103-a"], settings: {} });
+      expect(held.options.get("Open ground")).toEqual({ enabled: ["extended-range-0103-a"], settings: {} });
+
+      fireEvent.click(container.querySelector('[data-hex="15,1"]') as Element);
+      expect(
+        within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(extreme range, 14 hexes\): Gunnery 4 \+ extreme range 8 \(p\. 46\) \+ movement 0 \(p\. 117\) = 12; rolled \d+/),
+      ).toBeTruthy();
+    });
+
+    it("takes the choice the other device sent, so both seats play by the same rules", async () => {
+      openGround();
+      held.options.set("Open ground", { enabled: ["low-gravity-0103-b"], settings: { "low-gravity-0103-b": { gravity: 0.12 } } });
+      const container = await open();
+      fireEvent.change(within(container).getByLabelText("Map"), { target: { value: "Open ground" } });
+      expect(((await within(container).findByLabelText("Low gravity: faster running and jumping, recoil below .4 G")) as HTMLInputElement).checked).toBe(true);
+      expect((within(container).getByLabelText("Surface gravity (G)") as HTMLInputElement).value).toBe("0.12");
+      // Low gravity offers the choice to run, and the allowance of a runner grows by the full .2 G steps under 1 G.
+      fireEvent.click(within(container).getByLabelText("Run Marauder MAD-3R"));
+      expect(await within(container).findByText(/movement 10\/10, running\./)).toBeTruthy();
+    });
   });
 });

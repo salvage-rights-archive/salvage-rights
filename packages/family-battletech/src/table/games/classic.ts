@@ -4,6 +4,7 @@
 // show the same dice.
 import { addLog, randomSeed, rollDice } from "@salvage-rights/shared";
 import type { BoardTurn } from "../../maps/turn";
+import type { PlayOptionSelection } from "../../maps/play-options";
 import type { BoardUnit } from "../../maps/units";
 import type { TableAction, TableActionRequest, TableGame, TableResult, TableStateBase, TableView } from "@salvage-rights/shared";
 
@@ -74,6 +75,8 @@ export interface ClassicBoard {
   turn?: BoardTurn;
   /** The edition the board plays under (data/editions.ts): both seats follow its play rules. */
   edition?: string;
+  /** The optional rules switched on for this table, with their settings (maps/play-options.ts). Both seats play by them; an option an edition does not offer is kept and read as nothing. */
+  options?: PlayOptionSelection;
 }
 
 interface Blueprint {

@@ -66,6 +66,10 @@ export interface BoardUnit {
   weapons?: BoardWeapon[];
   /** True once the unit has fired this turn. */
   fired?: boolean;
+  /** True once the unit moves at a run this turn (a run rule in force offers the choice; the plain board walks). */
+  running?: boolean;
+  /** The jump movement points the unit has, where its record is read for them. */
+  jump?: number;
   /** The heat it carries into its next shot, from the weapons it has fired. */
   heat?: number;
 }
@@ -246,6 +250,8 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
     if (kept.length > 0) unit.weapons = kept;
   }
   if (fired === true) unit.fired = true;
+  if (value.running === true) unit.running = true;
+  if (typeof value.jump === "number" && Number.isFinite(value.jump) && value.jump > 0) unit.jump = value.jump;
   const heat = value.heat;
   if (typeof heat === "number" && Number.isFinite(heat) && heat >= 0) unit.heat = heat;
   return unit;
