@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import { CommunityButtons, HOST_A_TABLE_PATH } from "@salvage-rights/shared";
+import { CommunityButtons, HOST_A_TABLE_PATH, communityLinksFor, hasSharedTable } from "@salvage-rights/shared";
 import type { FamilyManifest } from "@salvage-rights/shared";
 import { resetAppCache, workerVersion } from "../pwa";
 
@@ -81,10 +81,12 @@ export function About({ families, editionId }: { families: FamilyManifest[]; edi
           Found a bug, or have an idea? Tell us on GitHub. The buttons open the project&rsquo;s GitHub pages in a new tab,
           and you need a free GitHub account to post there. Nothing here costs anything.
         </p>
-        <CommunityButtons />
-        <p>
-          Playing online with a friend? Read how to <Link to={HOST_A_TABLE_PATH}>host your own table</Link>.
-        </p>
+        <CommunityButtons links={communityLinksFor(families)} />
+        {hasSharedTable(families) && (
+          <p>
+            Playing online with a friend? Read how to <Link to={HOST_A_TABLE_PATH}>host your own table</Link>.
+          </p>
+        )}
       </section>
 
       <section id="credits" aria-labelledby="credits-heading">

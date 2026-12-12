@@ -72,7 +72,7 @@ function Frame({ families, editionId }: { families: FamilyManifest[]; editionId:
       <main ref={main} id="sr-content" className="sr-content">
         <AppRoutes families={families} editionId={editionId} />
       </main>
-      <Footer />
+      <Footer families={families} />
     </div>
   );
 }

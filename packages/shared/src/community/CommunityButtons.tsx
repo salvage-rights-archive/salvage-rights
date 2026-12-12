@@ -10,11 +10,14 @@ import { ExternalLink } from "./ExternalLink";
  *   For a page with room, such as About.
  * - `links`: one plain row of links, for the footer that every page shares.
  *
+ * `links` is the list to show: all four by default, or what `communityLinksFor` gives for the build (an edition with no shared
+ * table has no "Host a community server").
+ *
  * The styles are the host's (`sr-button`, `sr-community`), written with the theme tokens, so both themes and the focus
  * ring come with them.
  */
-export function CommunityButtons({ variant = "buttons", only }: { variant?: "buttons" | "links"; only?: readonly CommunityLink["id"][] }) {
-  const shown = only === undefined ? COMMUNITY_LINKS : COMMUNITY_LINKS.filter((link) => only.includes(link.id));
+export function CommunityButtons({ variant = "buttons", links = COMMUNITY_LINKS }: { variant?: "buttons" | "links"; links?: readonly CommunityLink[] }) {
+  const shown = links;
 
   if (variant === "links") {
     return (

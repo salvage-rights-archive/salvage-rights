@@ -8,6 +8,7 @@ import {
   MAX_TABLES,
   SERVER_SOURCE_URL,
   TABLE_TTL_MS,
+  communityLink,
 } from "@salvage-rights/shared";
 
 /**
@@ -170,7 +171,7 @@ export function HostATable() {
           If you would like to host a server for the community, it would be appreciated. Contact the team on GitHub
           Discussions and tell us what you can offer. You need a free GitHub account to post.
         </p>
-        <CommunityButtons only={["host", "comment"]} />
+        <CommunityButtons links={[communityLink("host"), communityLink("comment")]} />
       </section>
     </div>
   );

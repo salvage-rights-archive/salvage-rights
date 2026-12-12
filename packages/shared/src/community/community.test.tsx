@@ -76,7 +76,7 @@ describe("the community buttons", () => {
   });
 
   it("can show only some of them", () => {
-    render(<CommunityButtons only={["host"]} />);
+    render(<CommunityButtons links={[communityLink("host")]} />);
     expect(screen.getAllByRole("link")).toHaveLength(1);
     expect(screen.getByRole("link", { name: /Host a community server/ })).toBeTruthy();
   });
