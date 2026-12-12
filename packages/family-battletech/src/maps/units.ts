@@ -68,6 +68,11 @@ export interface BoardUnit {
   fired?: boolean;
   /** The heat it carries into its next shot, from the weapons it has fired. */
   heat?: number;
+  /**
+   * The torso twist this turn (Total Warfare p. 98): 1 turns the front arc one hexside right, -1 left, 0 is forward.
+   * A four-legged 'Mech cannot twist, so it never carries one.
+   */
+  twist?: -1 | 0 | 1;
 }
 
 /** One weapon as a saved board carries it, checked before it is kept. */
@@ -199,6 +204,18 @@ export function turnUnit(units: readonly BoardUnit[], column: number, row: numbe
   return units.map((unit) => (unit.column === column && unit.row === row ? { ...unit, facing: turn(unit.facing, sides) } : unit));
 }
 
+/**
+ * The list with the unit's torso twisted one hexside to the left (-1) or the right (1). A quad cannot twist, and a
+ * twist of 0 puts the torso back to its forward position.
+ */
+export function twistUnit(units: readonly BoardUnit[], column: number, row: number, side: -1 | 0 | 1): BoardUnit[] {
+  return units.map((unit) => {
+    if (unit.column !== column || unit.row !== row) return unit;
+    if (unit.body === "quad") return unit;
+    return { ...unit, twist: side };
+  });
+}
+
 /** The list without the unit on a hex. */
 export function withoutUnit(units: readonly BoardUnit[], column: number, row: number): BoardUnit[] {
   return units.filter((unit) => unit.column !== column || unit.row !== row);
@@ -248,6 +265,8 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   if (fired === true) unit.fired = true;
   const heat = value.heat;
   if (typeof heat === "number" && Number.isFinite(heat) && heat >= 0) unit.heat = heat;
+  const twist = value.twist;
+  if ((twist === -1 || twist === 1) && unit.body !== "quad") unit.twist = twist;
   return unit;
 }
 

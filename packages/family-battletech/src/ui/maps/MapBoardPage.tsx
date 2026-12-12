@@ -22,6 +22,7 @@ import {
   normaliseFacing,
   placementProblem,
   turnUnit,
+  twistUnit,
   unitAt,
   weightOf,
   withoutUnit,
@@ -883,7 +884,7 @@ export default function MapBoardPage() {
               const mine = ownSide === null || held.side === ownSide;
               return (
                 <li key={`${String(held.column)},${String(held.row)}`}>
-                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}, movement ${String(remaining(held))}/${String(held.move)}.`}</span>{" "}
+                  <span>{`${String(index + 1)}. ${held.name} (${describe(held)}), ${sideName(held.side)}, ${where}, facing ${facingLabel(held.facing)}${held.twist === undefined || held.twist === 0 ? "" : `, torso twisted ${held.twist === 1 ? "right" : "left"}`}, movement ${String(remaining(held))}/${String(held.move)}.`}</span>{" "}
                   <span className="bt-hint">{`Armour ${String(armourLeft(held))} of ${String(held.armour ?? armourFor(held.tons))}${isOut(held) ? ", out of the fight" : ""}.`}</span>{" "}
                   <span className="bt-hint">{`${held.fired === true ? "Has fired this turn. " : ""}${weaponsLine(held)}`}</span>{" "}
                   {!mine && <span className="bt-hint">{`The other side's unit: your seat moves ${sideName(ownSide ?? 0)}.`}</span>}
@@ -934,6 +935,38 @@ export default function MapBoardPage() {
                     }}
                   >
                     Turn right
+                  </button>{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    aria-label={`Twist ${held.name} torso left`}
+                    disabled={held.body === "quad"}
+                    onClick={() => {
+                      keep(twistUnit(units, held.column, held.row, -1), { id: "twist", target: `${String(held.column)},${String(held.row)}`, value: -1 });
+                    }}
+                  >
+                    Twist left
+                  </button>{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    aria-label={`Twist ${held.name} torso right`}
+                    disabled={held.body === "quad"}
+                    onClick={() => {
+                      keep(twistUnit(units, held.column, held.row, 1), { id: "twist", target: `${String(held.column)},${String(held.row)}`, value: 1 });
+                    }}
+                  >
+                    Twist right
+                  </button>{" "}
+                  <button
+                    type="button"
+                    className="bt-button bt-button--secondary"
+                    aria-label={`Face ${held.name} forward`}
+                    onClick={() => {
+                      keep(twistUnit(units, held.column, held.row, 0), { id: "twist", target: `${String(held.column)},${String(held.row)}`, value: 0 });
+                    }}
+                  >
+                    Torso forward
                   </button>{" "}
                   <button
                     type="button"
