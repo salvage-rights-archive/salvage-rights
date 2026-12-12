@@ -13,6 +13,8 @@ import type { ItemDef } from "./module";
 import { sheetModel } from "./sheet";
 
 const STARFLASH = "bt-0101-starflash-m2412a1";
+/** The five pistols of issue 0101; the shared gear holds the issue 12 underwater weapons too (rpg/gear/bt-12-underwater-weapons.test.ts). */
+const PISTOLS = SHARED_GEAR.filter((i) => i.id.startsWith("bt-0101-"));
 const made = (extra: Partial<ItemDef> = {}): ItemDef => ({ id: "made", name: "Made", list: "equipment", category: "weapon", stats: { "range-m": 10 }, cite: { book: "b", page: "p. 1" }, source: { book: "b", page: "p. 1", year: 1987 }, ...extra });
 
 describe("the RPG canon table", () => {
@@ -37,15 +39,15 @@ describe("the RPG canon table", () => {
 describe("the catalog", () => {
   it("shows the five pistols where they are legal and hides them where they are not (the First Edition)", () => {
     expect(catalogFor(MW1, "equipment")).toEqual([]);
-    const second = catalogFor(MW2, "equipment");
+    const second = catalogFor(MW2, "equipment").filter((e) => e.def.id.startsWith("bt-0101-"));
     expect(second).toHaveLength(5);
     expect(second.every((e) => e.standing === "canon" && e.def.category === "weapon")).toBe(true);
   });
 
   it("holds each printed figure once, with its page, and says damage is not printed", () => {
-    expect(SHARED_GEAR.map((i) => [i.name.split(" ")[0], i.cost, i.cite.page])).toEqual([["Optronics", 850, "p. 12"], ["Kogyo-Khorsakov", 550, "p. 12"], ["Magna", 1200, "p. 13"], ["Bereiter", 180, "p. 13"], ["Thorvald", 700, "p. 14"]]);
+    expect(PISTOLS.map((i) => [i.name.split(" ")[0], i.cost, i.cite.page])).toEqual([["Optronics", 850, "p. 12"], ["Kogyo-Khorsakov", 550, "p. 12"], ["Magna", 1200, "p. 13"], ["Bereiter", 180, "p. 13"], ["Thorvald", 700, "p. 14"]]);
     expect(new Set(SHARED_GEAR.map((i) => i.id)).size).toBe(SHARED_GEAR.length);
-    expect(SHARED_GEAR.every((i) => i.unprinted?.includes("damage") && i.source?.year === 1987 && i.completed === undefined)).toBe(true);
+    expect(PISTOLS.every((i) => i.unprinted?.includes("damage") && i.source?.year === 1987 && i.completed === undefined)).toBe(true);
     expect(findItem(MW2, STARFLASH)?.stats).toMatchObject({ "range-m": 60, "reliability-pct": 96, "weight-kg": 1.2 });
   });
 
