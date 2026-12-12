@@ -41,32 +41,50 @@ for it, and the tables are yours.
 
    It prints your address, like `https://salvage-tables.your-name.workers.dev`.
 
-6. Play from your own address. Your server hands out the app you built in step 4, so open the table page there:
+6. Tell the app to use your server. There are three ways, and any one is enough:
 
-   ```
-   https://salvage-tables.your-name.workers.dev/battletech/classic/shared-table
-   ```
+   - **The Table server box.** Open any shared table page (or Settings, or the "Host your own table" page in the app).
+     Type your address in the Table server box, for example `https://salvage-tables.your-name.workers.dev`. Choose
+     **Test the server** to see it answer, then **Save**. The device keeps the address, and every game's shared table
+     uses it. **Use our free server** puts it back.
+   - **Your own address.** Your server hands out the app you built in step 4, so you can open the table page there and
+     nothing needs setting:
 
-   The app on your address keeps its tables on your server.
+     ```
+     https://salvage-tables.your-name.workers.dev/battletech/classic/shared-table
+     ```
 
-## Why not `?server=` on our published sites
+   - **A link.** Put `?server=` and your address on the end of any shared table page. The device keeps the address.
+     `?server=none` puts it back on our free server.
 
-The published sites carry a Content Security Policy that lets the page talk only to its own address, the Mordel
-import and our table server (`packages/host/vite/csp-plugin.ts`). A copy of the app opened from our sites therefore
-cannot reach your server, and `?server=https://...` there does nothing useful. We keep that policy narrow on purpose:
-opening it to any address would let an injected script send a player's tables anywhere. The `?server=` setting is for
-a build of your own whose policy names your server (add it next to `TABLE_SERVER` in `csp-plugin.ts` before step 4),
-and for the development server, which sends no policy. `?server=none` forgets the setting.
+   The address must start with `https://` and have nothing after the host name (no path, no `?`, no user name or
+   password). Plain `http://` is allowed only for `localhost` and `127.0.0.1`, to try a server on the same computer.
 
 ## Both players must use the same server
 
-A table lives on one server. Send your friend your own address from step 6, so their page uses your server too. If
-one player uses our server and the other uses yours, they will not see the same table.
+A table lives on one server. On a table page, **Copy the join link** (the Classic map board has the same button)
+makes a link with the room code and the server on the end: `?code=ABCDE&server=https://...`. A friend who opens it is
+set to your server on their device, with nothing to type. If the table is on our free server, the link ends with
+`server=none`, so a friend who had named a server of their own is brought back to ours. If one player uses our server
+and the other uses yours, they will not see the same table.
+
+A player who has named a server uses that one only. If it does not answer, the page says so and does not move to ours.
+
+## What the browser allows
+
+A published copy of the app (our sites) may connect to any `https://` address for its tables, and to `http://localhost`
+and `http://127.0.0.1`, so a server named in the box works there. This is the `connect-src` of the Content Security
+Policy in `packages/host/vite/csp-plugin.ts`, and it is set only for a build whose families keep a shared table. It
+is wider than the policy was before. Scripts are still limited to the app's own files, and nothing but `https` (and
+localhost) is opened, so no web sockets and no plain `http` elsewhere. Only name a server you trust: it sees the room
+codes and the names the players type.
 
 ## Let other sites call your server
 
-The server answers only the sites it knows. If a build of yours on another address calls your server, add that
-address to `OTHER_APP_ORIGINS` in `deploy/sites/worker.js` before step 5, and name your server in that build's policy.
+The server answers only the sites it knows (`OTHER_APP_ORIGINS` in `deploy/sites/worker.js`). The GitHub Pages copy of
+the app is already in the list. If players use the app from any other address, such as the FreeBuff copy or a build of
+your own, add that address to `OTHER_APP_ORIGINS` before step 5. A player who opens the app from your server's own
+address needs nothing added.
 
 ## What it costs
 
