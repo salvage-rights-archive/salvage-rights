@@ -160,6 +160,11 @@ describe("the Early Years and Lost Issues designs, as printed", () => {
     expect(corrections.length).toBeGreaterThanOrEqual(10);
     for (const spec of DESIGNS.filter((one) => one.chassis === "Lumberer" || one.chassis === "Cobra")) {
       expect((spec.slips ?? []).some((slip) => isUndetermined(slip) || !isPrintCorrection(slip)), spec.chassis).toBe(true);
+      // Original to the book of 1992 (not the 1987 reprint inside it), so written under books that already cap a torso's two faces together: the slip stays, and says why.
+      const torso = (spec.slips ?? []).find((slip) => slip.includes("structure boxes"));
+      expect(torso?.startsWith("Not a slip"), spec.chassis).toBe(false);
+      expect(torso, spec.chassis).toContain("original to The Lost Issues of 1992");
+      expect(torso, spec.chassis).toContain("Compendium of 1990 (p. 113)");
     }
   });
 });

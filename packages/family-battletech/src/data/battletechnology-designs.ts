@@ -61,6 +61,11 @@ export interface MagazineMechSpec {
   configuration?: "lam" | "quad";
   /** The armor factor the sheet prints, which its locations sometimes do not add up to. */
   armorFactor: number;
+  /** A sheet of 1987-88 whose torsos carry front plus rear armor past twice the structure (the Manual of 1987 sets a most for each face and none on the two together): the record switches the
+   * alternative rule "rear torso armor up to the front's maximum" on, which an edition that caps the two together offers at Licensed non-canon. Absent: the edition's own rule. */
+  rearArmorOwnMaximum?: true;
+  /** Our own line for the record's Overview note (a note on the design, never a print figure). */
+  overview?: string;
   armor: Armor;
   /** Placed as the sheet's weapon table lists them, jump jets included (the table gives their location and slots). */
   mounts: readonly PlacedItem[];
@@ -111,6 +116,14 @@ export type MagazineSpec = MagazineMechSpec | MagazineVehicleSpec;
 export const magazineDesignId = (spec: Pick<MagazineSpec, "issue" | "model" | "chassis">): string =>
   `battletechnology-${spec.issue}-${(spec.model === "" ? spec.chassis : spec.model).toLowerCase().replaceAll(/[^a-z0-9/]+/g, "-").replace(/^-|-$/g, "")}`;
 
+/**
+ * The line a sheet of 1987-88 carries for torso armor past twice the structure with front and rear counted together. It is no slip: the Manual of 1987 (p. 80), the Second Edition (p. 40) and Battledroids (p. 25) give each
+ * face a most of twice the structure and print no limit on the two together; the Compendium of 1990 (p. 113) is the first book to print one, and the Third Edition (p. 43, read on the page image) keeps it. The print stands.
+ * "Not a slip" starts the line so the lists give it a line of its own, never "kept as printed".
+ */
+const torsoUnderManual = (printed: string): string =>
+  `Not a slip: the sheet prints ${printed}. It follows the BattleTech Manual of 1987, which gives a torso's front and rear each a most of twice the structure and no limit on the two together; the Compendium of 1990 and every later book cap them together, so those books' armor check reports it, and the design carries the alternative rule "rear torso armor up to the front's maximum", which a book that caps them offers at Licensed non-canon.`;
+
 export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   {
     // Issue 0101, p. 41. Two Light Laser rows (the magazine's own weapon, no figures printed but half a ton and one slot), six jump jets in three-slot rows.
@@ -122,8 +135,9 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
   },
   {
-    // Issue 0102, p. 39. The hybrid built in the field (a Wolverine and a Rifleman): two autocannon and two medium lasers, no jump jets.
+    // Issue 0102, p. 39. The hybrid built in the field (a Wolverine and a Rifleman): two autocannon and two medium lasers, no jump jets. One of the first Frankenmechs (owner, 2026-12-11).
     family: "mech", issue: "0102", page: 39, chassis: "Wolfman", model: "WVR/RFL", tons: 55, engine: 275, heatSinks: 11, printedYear: 2986, armorFactor: 112,
+    overview: "One of the first Frankenmechs: a hybrid built in the field from two other designs, a Wolverine and a Rifleman.",
     armor: { HD: 5, CT: { front: 19, rear: 4 }, LT: { front: 15, rear: 2 }, RT: { front: 15, rear: 2 }, LA: 12, RA: 12, LL: 12, RL: 12 },
     mounts: [["ac-5-is", "RA"], ["ac-5-is", "LA"], ["ammo-ac-5-is", "CT"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"]],
     slips: [
@@ -133,16 +147,14 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   },
   {
     // Issue 0201, p. 43. Two LRM 10 racks with a ton of rounds each side, a medium laser in each arm, four jump jets (two a side).
-    family: "mech", issue: "0201", page: 43, chassis: "Gladiator", model: "GLD-3R", tons: 55, engine: 275, heatSinks: 12, armorFactor: 160,
+    // The side torsos of 24 front and 6 rear are no slip (owner, 2026-12-12): a sheet of 1988 follows the Manual of 1987, whose armor rule has no limit on a torso's front and rear together.
+    family: "mech", issue: "0201", page: 43, chassis: "Gladiator", model: "GLD-3R", tons: 55, engine: 275, heatSinks: 12, armorFactor: 160, rearArmorOwnMaximum: true,
     armor: { HD: 9, CT: { front: 25, rear: 6 }, LT: { front: 24, rear: 6 }, RT: { front: 24, rear: 6 }, LA: 15, RA: 15, LL: 15, RL: 15 },
     mounts: [
       ["lrm-10-is", "RT"], ["lrm-10-is", "LT"], ["ammo-lrm-10-is", "RT"], ["ammo-lrm-10-is", "LT"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"],
       ["jump-jet-is", "RT", 2], ["jump-jet-is", "LT", 2],
     ],
-    slips: [
-      undetermined("the sheet prints each side torso as 24 front and 6 rear, 30 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The armor factor of 160 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it)."),
-      "The sheet counts 12 heat sinks as 2 tons, the ten in the engine riding free. A book whose 275 engine carries 11 sinks weighs the sinks as 1 ton instead of the sheet's 2, so the unit totals 54 tons there and the weight check says so.",
-    ],
+    slips: [torsoUnderManual("each side torso as 24 front and 6 rear, 30 points over 13 structure boxes, where the later limit is 26")],
   },
   {
     // Issue 0202, p. 43. The Steiner variant of the Banshee: an AC/10 and its rounds in the left torso, a PPC in the right torso and left arm, an SRM 6 with
@@ -318,7 +330,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
   },
   {
     // Issue 09, p. 38. The hypothetical 2867 guard 'Mech of the Steiner Archon's essay: a large laser and a medium laser in the right arm, a medium laser in each of the right and centre torsos, a small laser and a machine gun with a half ton of rounds in each side torso.
-    family: "mech", issue: "09", page: 38, chassis: "Modified Griffin", model: "GFN-1 RG", tons: 55, engine: 275, heatSinks: 17, armorFactor: 160,
+    family: "mech", issue: "09", page: 38, chassis: "Modified Griffin", model: "GFN-1 RG", tons: 55, engine: 275, heatSinks: 17, armorFactor: 160, rearArmorOwnMaximum: true,
     armor: { HD: 9, CT: { front: 20, rear: 9 }, LT: { front: 20, rear: 8 }, RT: { front: 20, rear: 8 }, LA: 15, RA: 15, LL: 18, RL: 18 },
     mounts: [
       ["large-laser-is", "RA"], ["medium-laser-is", "RA"], ["medium-laser-is", "RT"], ["medium-laser-is", "CT"], ["small-laser-is", "RT"], ["small-laser-is", "LT"],
@@ -326,7 +338,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     ],
     slips: [
       "The model prints as GFN followed by a glyph that reads as a 1 or a capital I, then RG; the 1 is taken. The sheet is the Archon's guard 'Mech of an essay on the 2867 attempt on her life, not a design of the magazine's own day.",
-      undetermined("the sheet prints each side torso as 20 front and 8 rear, 28 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The armor factor of 160 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it)."),
+      torsoUnderManual("each side torso as 20 front and 8 rear, 28 points over 13 structure boxes, where the later limit is 26"),
     ],
   },
   {
@@ -525,7 +537,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     slips: [
       corrected("the armament line lists seven medium lasers; the weapon table lists six, the text speaks of five and one to the rear, and only six make the parts add up to the 60 tons"),
       corrected("the sheet prints 10 points of structure in each front leg and 15 in each hind leg; the rules give each leg of a 60-ton four-legged Mech the same structure, which the record carries"),
-      undetermined("the sheet prints each side torso as 25 front and 8 rear, 33 points over 14 structure boxes; the limit of twice the structure is 28. The armor factor of 184 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept."),
+      undetermined("the sheet prints each side torso as 25 front and 8 rear, 33 points over 14 structure boxes; the limit of twice the structure is 28. The armor factor of 184 adds up with them and the rules do not say which points are the slip, so it is undetermined and the print is kept. It is not the Manual's looser rule: the design needs a quad body, which the Manual of 1987 does not have, so it was built for the Compendium, and the Compendium of 1990 (p. 113) already caps a torso's front and rear together, as the Third Edition (p. 43) does."),
       "Reinforced structure comes into the rules after the issue: Level Three in the 1998 Master Rules, and dated from 3057 by the current books. Their checks say so, and the Compendium books, which have no such structure, do not offer the design.",
     ],
   },
@@ -571,7 +583,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     mounts: [["ppc-is", "RA"], ["srm-6-is", "LT"], ["ammo-srm-6-is", "CT"], ["small-laser-is", "HD"], ["large-laser-is", "LA"]],
     slips: [
       undetermined("the sheet prints an armor factor of 152 (9.5 tons); its locations add to 148. The rules do not say which points are the slip, so it is undetermined and the print is kept."),
-      undetermined("the sheet prints each side torso as 20 front and 7 rear, 27 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The rules do not say which point is the slip, so it is undetermined and the print is kept."),
+      undetermined("the sheet prints each side torso as 20 front and 7 rear, 27 points over 13 structure boxes; the limit of twice the structure, in the books that apply it, is 26. The rules do not say which point is the slip, so it is undetermined and the print is kept. The design needs double heat sinks, which the Manual of 1987 does not have, so it was built for the Compendium, and the Compendium of 1990 (p. 113) already caps a torso's front and rear together, as the Third Edition (p. 43) does."),
     ],
   },
   {
@@ -587,7 +599,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       corrected("the sheet prints a 250 engine; 3 walking MP at 90 tons is a 270, whose 14.5 tons are the weight the sheet prints"),
       corrected("the sheet weighs the medium laser in the left leg at 2 tons; it weighs 1, which the record carries"),
       corrected("the sheet weighs the anti-missile ammunition at half a ton (6 shots); ammunition is carried by the whole ton, so the record carries one ton, 12 shots"),
-      undetermined("the sheet prints an armor factor of 312 (19.5 tons); its locations add to 353, and the centre and side torsos each exceed twice their structure. The rules do not say which figures are the slip, so it is undetermined and the print is kept: the record carries the 353 points, and the armor and weight checks report them."),
+      undetermined("the sheet prints an armor factor of 312 (19.5 tons); its locations add to 353, and the centre and side torsos each exceed twice their structure. The rules do not say which figures are the slip, so it is undetermined and the print is kept: the record carries the 353 points, and the armor and weight checks report them. The design needs double heat sinks, pulse lasers and Swarm missiles, none of them in the Manual of 1987, so it was built for the Compendium, and the Compendium of 1990 (p. 113) already caps a torso's front and rear together, as the Third Edition (p. 43) does."),
       "The Swarm missiles are Star League stock: the current books call them extinct in 3049, the year the issue is dated, and their check says so.",
       "The sheet prints no slot counts, and each leg is given more than its two free slots hold: the SRM ammunition and the anti-missile ammunition stay unplaced in the legs the sheet names.",
     ],
@@ -612,7 +624,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
     slips: [
       "The sheet gives each Thumper 15 slots in a side torso, which has 12; the record lays the other three in the arm beside it.",
       "The text cuts three points of structure from each side torso (18, not 21) to fit the guns; the app builds the structure the rules give the tonnage.",
-      undetermined("the sheet prints each side torso as 33 front and 10 rear, 43 points, one over twice the structure of a 100 ton design; the armor factor of 240 adds up with them, so it is undetermined and the print is kept."),
+      undetermined("the sheet prints each side torso as 33 front and 10 rear, 43 points, one over twice the structure of a 100 ton design; the armor factor of 240 adds up with them, so it is undetermined and the print is kept. The sheet lays a Thumper over a torso and an arm, which the Manual of 1987 does not allow, so it was built for the Compendium (1990), and the Compendium of 1990 (p. 113) already caps a torso's front and rear together, as the Third Edition (p. 43) does."),
       "A book that holds artillery to a higher rules level says so of the two Thumpers.",
     ],
   },
@@ -658,7 +670,7 @@ export const MAGAZINE_DESIGNS: readonly MagazineSpec[] = [
       ["lrm-10-is", "LT"], ["artemis-iv-is", "LT"], ["ammo-lrm-10-is", "LT"], ["case-is", "LT"],
     ],
     slips: [
-      undetermined("the sheet prints an armor factor of 240 (15 tons); its locations add to 238, and the centre and side torsos each exceed twice their structure. The rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it)."),
+      undetermined("the sheet prints an armor factor of 240 (15 tons); its locations add to 238, and the centre and side torsos each exceed twice their structure. The rules do not say which points are the slip, so it is undetermined and the print is kept (a book whose limit it breaks flags it). The design needs a Gauss rifle, pulse lasers and CASE, none of them in the Manual of 1987, so it was built for the Compendium, and the Compendium of 1990 (p. 113) already caps a torso's front and rear together, as the Third Edition (p. 43) does."),
       "The heading prints the model as CNT-9; the stat block and the text call it CN-9-MAX, which is taken.",
       "The sheet gives the right arm a 7-slot Gauss rifle and 2 slots of rounds, one more than an arm with a hand holds, so the record builds it without one.",
     ],

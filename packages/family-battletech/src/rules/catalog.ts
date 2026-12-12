@@ -76,6 +76,13 @@ export interface EquipmentRow {
   onlyEditions?: string[];
   /** A printed price or rule the tool does not compute, in our words (the Arrow IV Miser reload price and salvage rule); shown beside the row, never read by a check. */
   printedNote?: string;
+  /** Ammunition only: the rounds that miss can be reused after the fight. `share` is the part of the missed rounds that comes back (0 to 1) and `costPerTon` the C-bills a ton of them costs to make
+   * ready again (BattleTechnology issue 21, p. 47, the Arrow IV Miser: 80% at 200 C-bills a ton). Absent: a missed round is spent. */
+  missSalvage?: { share: number; costPerTon: number };
+  /** Ammunition only: the C-bills a ton costs to reload, where the page prints a price of its own apart from any edition's cost table (the Arrow IV Miser, 18,000). */
+  reloadCostPerTon?: number;
+  /** A weapon's hits do less to the ground than the rules give its kind: `fires: false` starts no fires and `rubble: false` makes no rubble (the Arrow IV Miser). Absent: the rules' own for its kind. */
+  hitEffects?: { fires?: false; rubble?: false };
   /** The page that gives the item's rules level, where it is not `cite` (a game's overlay sets it), and whether that level is our
    * inference rather than printed. */
   levelCite?: { book: string; page: number };
@@ -226,6 +233,8 @@ export function expand(groups: EquipmentGroup[]): EquipmentRow[] {
       if (row.mapsheets !== undefined && !(Number.isInteger(row.mapsheets) && row.mapsheets > 0)) bad("mapsheets is not a whole number above zero");
       if (row.shotsPerTon !== undefined && !(Number.isInteger(row.shotsPerTon) && row.shotsPerTon > 0)) bad("shotsPerTon is not a whole number above zero");
       if (row.feeds !== undefined && row.shotsPerTon !== undefined) bad("a special munition takes its launcher's shots, so it has no shotsPerTon");
+      if (row.missSalvage !== undefined && !(row.kind === "ammunition" && row.missSalvage.share > 0 && row.missSalvage.share <= 1 && row.missSalvage.costPerTon >= 0)) bad("missSalvage is for ammunition, with a share above 0 and at most 1 and a cost of 0 or more");
+      if (row.reloadCostPerTon !== undefined && !(row.kind === "ammunition" && row.reloadCostPerTon > 0)) bad("reloadCostPerTon is for ammunition, above zero");
       rows.push(row);
     }
   }

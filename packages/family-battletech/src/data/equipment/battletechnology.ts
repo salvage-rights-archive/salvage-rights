@@ -8,7 +8,7 @@
 import type { EquipmentGroup } from "../../rules/catalog";
 import { BATTLETECHNOLOGY_0101, battletechnologyBook } from "../battletechnology-books";
 import { BATTLETECHNOLOGY_NEW_ROWS } from "../battletechnology-16-21";
-import { UNDERWATER_BOOK, UNDERWATER_PAGES, UNDERWATER_WEAPONS } from "../battletechnology-underwater";
+import { UNDERWATER_BOOK, UNDERWATER_MELEE, UNDERWATER_PAGES, UNDERWATER_WEAPONS, classicDamageOfPrinted, classicDamageText, reconstructedNote } from "../battletechnology-underwater";
 
 export { BATTLETECHNOLOGY_NEW_ROWS };
 
@@ -85,18 +85,20 @@ export const BATTLETECHNOLOGY_ROWS: EquipmentGroup[] = [
     ],
   },
   // The underwater gear of issue 12 (pp. 43-45, 1990): the weapons and equipment the article introduces for BattleTroops and MechWarrior, as rows for infantry. The article prints no weight, price or
-  // year for a weapon, so a weapon weighs nothing here (the infantry builder takes no weight from it) and its year is the masthead's (3046), kept as a floor and marked inferred. The MechWarrior
-  // figures sit in `range` (short, medium, long) and `damage`; the BattleTroops figures, the prices and the article's other lines are in data/battletechnology-underwater.ts. Licensed non-canon in the
-  // current books; the FASA-era books printed in or after 1990 list them (data/battletechnology-books.ts).
+  // year for a weapon, so a weapon weighs nothing here (the infantry builder takes no weight from it) and its year is the masthead's (3046), kept as a floor and marked inferred. Chart 5 prints
+  // BattleTroops and MechWarrior figures, never Classic BattleTech ones: the BattleTroops figures and the prices are in data/battletechnology-underwater.ts, the MechWarrior ones in the RPG gear
+  // (rpg/gear/bt-12-underwater-weapons.ts). A weapon's `damage` here is the Classic conversion of its BattleTroops damage (L / 4, BattleTroops p. 24; the impact dot's, the rings out are in
+  // `classicOf`) and its reach in hexes is `classicOf`'s too; both are reconstructed, and each row's `printedNote` says so. The gear is printed in the issue, so the books of 1990 and after list it
+  // (`BATTLETECHNOLOGY_UNDERWATER`): canon by year, Licensed non-canon in the later books (owner ruling 2026-12-12).
   {
     defaults: { kind: "weapon", techBase: "inner-sphere", checked: "page", units: ["infantry"], yearsInferred: true, slots: 0, availability: [{ from: 3046 }], rulesLevel: "licensed-noncanon", levelInferred: true },
     items: [
       ...UNDERWATER_WEAPONS.flatMap((weapon) =>
-        weapon.introduced === true && weapon.row !== undefined && weapon.mechWarrior !== undefined
-          ? [{ id: weapon.row, name: weapon.name, tons: 0, damage: weapon.mechWarrior.damage, range: [0, ...weapon.mechWarrior.range] as [number, number, number, number], cite: { book: UNDERWATER_BOOK, page: weapon.page } }]
+        weapon.introduced === true && weapon.row !== undefined
+          ? [{ id: weapon.row, name: weapon.name, tons: 0, damage: classicDamageText(weapon), printedNote: reconstructedNote(weapon.battleTroops.damage), cite: { book: UNDERWATER_BOOK, page: weapon.page } }]
           : [],
       ),
-      { id: "underwater-bang-stick-is", name: "Bang Stick", tons: 0, damage: "3D6 +2", range: [0, 0, 0, 0] as [number, number, number, number], cite: { book: UNDERWATER_BOOK, page: UNDERWATER_PAGES.chart6 } },
+      { id: "underwater-bang-stick-is", name: "Bang Stick", tons: 0, damage: classicDamageOfPrinted(UNDERWATER_MELEE.find((one) => one.row === "underwater-bang-stick-is")?.battleTroops ?? ""), printedNote: reconstructedNote(UNDERWATER_MELEE.find((one) => one.row === "underwater-bang-stick-is")?.battleTroops ?? ""), cite: { book: UNDERWATER_BOOK, page: UNDERWATER_PAGES.chart6 } },
     ],
   },
   {

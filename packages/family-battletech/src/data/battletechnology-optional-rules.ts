@@ -8,6 +8,8 @@ import { battletechnologyBook } from "./battletechnology-books";
 import { magazineEditionsOf } from "./battletechnology-designs";
 import { CASUALTY_TABLE } from "./battletechnology-casualties";
 import type { CasualtyRow } from "./battletechnology-casualties";
+import { RPG_EDITION_YEARS, rpgStandingOf } from "./rpg-edition-years";
+import type { RpgEditionId, RpgStanding } from "./rpg-edition-years";
 
 export type OptionalRuleGroup = "classic-play" | "classic-campaign" | "rpg";
 
@@ -38,21 +40,12 @@ export const BT_OPTIONAL_RULES: readonly BtOptionalRule[] = [
 
 export const btOptionalRule = (id: string): BtOptionalRule | undefined => BT_OPTIONAL_RULES.find((rule) => rule.id === id);
 
-/** The year each RPG edition's newest printing is dated (MechWarrior 2 counts its 1995 Companion), as rpg/types.ts BOOKS names them. */
-/** The RPG edition ids (rpg/types.ts RpgEditionId), kept here because data/ imports only data/ and rules/. */
-type RpgEditionId = "mw1" | "mw2" | "mw3" | "classic-rpg" | "atow" | "destiny";
-const RPG_PRINTED: Record<RpgEditionId, number> = { mw1: 1986, mw2: 1995, mw3: 1999, "classic-rpg": 2006, atow: 2022, destiny: 2022 };
-const FASA_ENDED = 2001;
-
-export type OptionalRuleStatus = "canon" | "apocryphal" | "hidden";
+export type OptionalRuleStatus = RpgStanding;
 
 /** How an edition sees a rule: canon in a FASA-era edition printed in or after the issue's year, apocryphal (Licensed non-canon) in a later one, hidden in an older one. A Classic edition is named by its id
- * ("master-rules-1998"); an RPG edition by its RpgEditionId. An id that is neither is hidden. */
+ * ("master-rules-1998"); an RPG edition by its RpgEditionId, and its year is the one the RPG side reads too (data/rpg-edition-years.ts). An id that is neither is hidden. */
 export function optionalRuleStatus(rule: BtOptionalRule, editionId: string): OptionalRuleStatus {
-  if (Object.hasOwn(RPG_PRINTED, editionId)) {
-    const printed = RPG_PRINTED[editionId as RpgEditionId];
-    return printed < rule.year ? "hidden" : printed <= FASA_ENDED ? "canon" : "apocryphal";
-  }
+  if (Object.hasOwn(RPG_EDITION_YEARS, editionId)) return rpgStandingOf(editionId as RpgEditionId, rule.year);
   const { canon, apocryphal } = magazineEditionsOf(rule.year);
   return canon.includes(editionId) ? "canon" : apocryphal.includes(editionId) ? "apocryphal" : "hidden";
 }

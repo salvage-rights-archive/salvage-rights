@@ -34,34 +34,40 @@ const DRAGON: MagazineMechSpec = {
   // Issue 21, p. 21. The Dragon refitted in 3051 with an Ultra AC/5 in the right arm (its rounds and CASE in the right torso), an LRM 10 in the centre torso (rounds and CASE in the left torso) and
   // a medium laser in the left torso facing the rear.
   family: "mech", issue: "21", page: 21, chassis: "Dragon", model: "DRG-2N", tons: 60, engine: 300, heatSinkType: "double", heatSinks: 10, armorFactor: 144,
-  armor: { HD: 9, CT: { front: 25, rear: 10 }, LT: { front: 17, rear: 6 }, RT: { front: 17, rear: 6 }, LA: 20, RA: 20, LL: 26, RL: 26 },
+  // The armor locations are a reconstruction (owner ruling 2026-12-12: by weight the 144 points are right): the sheet's eight printed locations add to 182 and are the Avatar's, copied; these are the printed
+  // ones scaled to 144, the head kept at its 9, each rounded to whole points and kept symmetric (the slips say which).
+  armor: { HD: 9, CT: { front: 19, rear: 8 }, LT: { front: 13, rear: 5 }, RT: { front: 13, rear: 5 }, LA: 16, RA: 16, LL: 20, RL: 20 },
   mounts: [
     ["ultra-ac-5-is", "RA"], ["ammo-ultra-ac-5-is", "RT"], ["case-is", "RT"], ["lrm-10-is", "CT"], ["ammo-lrm-10-is", "LT", 2], ["case-is", "LT"], ["medium-laser-is", "LT", 1, true],
   ],
   slips: [
     "The title reads DRG-2N Puffing Dragon with a stray closing apostrophe, the type line DRG-2N Dragon; the model is taken from the type line.",
-    undetermined("the sheet prints an armor factor of 144 (9 tons); its locations add to 182. The whole tonnage the sheet prints closes on 144, but the rules do not say which figures are the slip, so the print is kept and the record carries the 182 points of its locations, which weigh two and a half tons more; the weight check reports it."),
+    corrected("the sheet's eight armor locations add to 182 (11.5 tons) against the armor factor of 144 (9.0 tons) it prints; the locations are the Avatar's, copied (the Avatar's sheet prints the same figures, where they are the ones that close its tonnage). By weight the 144 is right (owner ruling 2026-12-12; read on issue 21, p. 21): the sheet's own masses add to exactly the 60 tons on 9.0 tons of armor (6.0 structure, 19.0 engine, 4.0 gyro, 3.0 cockpit, 9.0 armor, 19.0 of weapons, rounds and CASE), and on 182 they would be 2.5 tons over. The record carries 144 points"),
+    "Reconstructed: the armor distribution is ours, not the page's. The page prints no location figures that add to 144, so the printed ones were scaled down to 144 (head kept at its 9, every other location by about 0.78, rounded to whole points and kept symmetric, none over the most the 60 tons allow): centre torso 19 front and 8 rear (printed 25 and 10), each side torso 13 and 5 (17 and 6), each arm 16 (20), each leg 20 (26). The design stays as the page's design, with only this one reconstructed block named here.",
     corrected("the sheet prints a gyro of 4.0 tons; the rules give a 300 engine a gyro of 3.0 (a hundredth of its rating, rounded up), which the record carries"),
-    undetermined("with the rules' gyro and the sheet's own armor of 144 points the parts the sheet prints come to 59 tons, a ton under the 60 it prints; the rules do not say which part is the slip, so no figure is invented to make up the ton, and the record (which carries the 182 points) weighs a ton and a half over."),
+    undetermined("with the rules' gyro and the 144 points (9.0 tons) the parts come to 59.0 tons, a ton under the 60 the sheet prints; the sheet's own gyro of 4.0 would close it at exactly 60.0, but the rules give a 300 engine 3.0. The rules do not say which part is the slip, so no figure is invented to make up the ton (a book that bars a total under the tonnage reports it)."),
     "The sheet prints the internal structure of the centre torso as 17 and the side torsos as 15; the rules give a 60-ton design 20 and 14. The record builds the structure the rules give.",
   ],
 };
 
 const AVATAR: MagazineMechSpec = {
-  // Issue 21, p. 39 (the header is on p. 38, the critical hit table on p. 40). The artillery support 'Mech: an Arrow IV over both side torsos and the centre torso, nine tons of rounds in the side
-  // torsos, an ER PPC in the left arm, three medium lasers in the right, triple-strength myomer (an actuator slot in each arm and two in each leg).
+  // Issue 21, p. 39 (the header is on p. 38, the critical hit table on p. 40). The artillery support 'Mech: an Arrow IV over both side torsos and the centre torso, five tons of rounds in the side
+  // torsos (the table's 5.0; the sheet's nine slots and the text's nine tons are not built, see the slips), an ER PPC in the left arm, three medium lasers in the right, triple-strength myomer (an actuator
+  // slot in each arm and two in each leg) and, from the text (p. 38), the one ton of ferro-fibrous armor that covers the ammunition canisters. Weighed under BattleTech Compendium: The Rules of
+  // Warfare (FASA 1691, copyright 1994, p. 105), the book current when issue 21 was written: 80.0 tons.
   family: "mech", issue: "21", page: 39, chassis: "Avatar", model: "AVT-7A", tons: 80, engine: 320, myomer: "tsm", heatSinkType: "double", heatSinks: 10, armorFactor: 144,
   armor: { HD: 9, CT: { front: 25, rear: 10 }, LT: { front: 17, rear: 6 }, RT: { front: 17, rear: 6 }, LA: 20, RA: 20, LL: 26, RL: 26 },
   mounts: [
-    ["tsm-is", "LA"], ["tsm-is", "RA"], ["tsm-is", "LL", 2], ["tsm-is", "RL", 2], ["er-ppc-is", "LA"], ["medium-laser-is", "RA", 3], ["ammo-arrow-iv-is", "LT", 5], ["ammo-arrow-iv-is", "RT", 4],
+    ["tsm-is", "LA"], ["tsm-is", "RA"], ["tsm-is", "LL", 2], ["tsm-is", "RL", 2], ["er-ppc-is", "LA"], ["medium-laser-is", "RA", 3], ["ammo-arrow-iv-is", "LT", 3], ["ammo-arrow-iv-is", "RT", 2], ["canister-armor-is", "RA"],
   ],
   split: [["arrow-iv-is", "RT", 4, "CT", 10, 2, [{ location: "LT", slot: 6, slots: 6 }]]],
   slips: [
-    undetermined("the sheet prints an armor factor of 144 (9 tons); its locations add to 182, the same locations as the Dragon's. The rules do not say which figures are the slip, so the print is kept and the record carries the 182 points, which weigh two and a half tons more."),
-    corrected("the sheet weighs the ER PPC at 8 tons; it weighs 7, which the record carries"),
-    corrected("the weapon table gives the Arrow IV 6 + 6 + 2 slots and its rounds 5 + 5 slots at 2.5 tons each; the record sheet of the same issue gives 6 + 7 + 2 (the 15 slots the rules give the Arrow IV) and rounds in 5 + 4 slots (9 tons, the 45 rounds the sheet counts), which the record carries"),
+    corrected("the sheet prints an armor factor of 144 (9.0 tons), the Dragon's line (the same sheet's structure column is the Dragon's too); its eight locations add to 182 (11.5 tons), the same locations as the Dragon's, which the record carries. Read against the page (issue 21, p. 39, 2026-12-12): the table's other masses (8.0 structure, 22.5 engine, 4.0 gyro, 3.0 cockpit, 8.0 PPC, 3.0 for the three lasers, 5.0 of rounds) and a 15-ton Arrow IV add to exactly 80.0 tons with 11.5 tons of armor, and to 77.5 with 9.0, so the 144 line is the slip"),
+    corrected("the sheet weighs the ER PPC at 8 tons; it weighs 7, which the record carries. The book current in 1994, BattleTech Compendium: The Rules of Warfare (FASA 1691, copyright 1994, p. 105), gives an ER PPC 7 tons and 3 slots (the sheet's 3 slots agree) and prints no PPC capacitor (the one capacitor in that book is the Gauss rifle's own; the PPC capacitor is a later part, a prototype of 3060 in the universe), so the extra ton is not a capacitor"),
+    corrected("the weapon table gives the Arrow IV 6 + 6 + 2 slots; the record sheet of the same issue gives 6 + 7 + 2, the 15 slots the Rules of Warfare (p. 105) give it, which the record carries"),
     "The Arrow IV lies over the left torso, the right torso and the centre torso, one location more than the rules allow a weapon; the split check says so. The print is kept. The Rules of Warfare grade the Arrow IV and its rounds as Advanced equipment, and its check says so.",
-    "With the rules' weights for the ER PPC, the Arrow IV (the table prints none) and the nine tons of rounds, the parts come to half a ton over the 80 tons the sheet prints even with the 144 points of armor it prints; the rules do not say which part is the slip, so no figure is invented to make up the difference.",
+    "Reconstructed: the one ton of ferro-fibrous armor. The text (issue 21, p. 38, under Capabilities) says the ammunition canisters the Avatar carries in its hands, which hold up to nine tons of reloads, are covered with one ton of ferro-fibrous armor to protect the ammo; no sheet lists it. The record carries it as a weight-only part, Canister Armor (Ferro-Fibrous), one ton and no slots, in the right arm (the text puts the canisters in the hands; the arm is our choice), by the owner's ruling of 2026-12-12; the page gives no armor points for it, so none are built. With it the parts come to exactly the 80.0 tons the sheet prints: 182 points of armor 11.5, the rules' 7-ton PPC, the table's 5.0 tons of rounds, the 15-ton Arrow IV and this ton. The table's masses reach the same 80.0 with an 8.0-ton PPC and no armor ton; the rules weigh the PPC at 7 and the text supplies the ton.",
+    "Reconstructed: the spread of the rounds. The table prints 5.0 tons of rounds, 2.5 in each side torso, in five slots of half a ton each; the Rules of Warfare (p. 105) and the Compendium (p. 113) give a ton a slot (5 rounds a ton), so the record builds five whole-ton slots, 3 in the left torso and 2 in the right. The sheet's 5 + 4 slots and its 45 rounds are not built; the nine tons of the text are the canisters' capacity, carried in the hands, not mounted weight.",
     "The sheet prints the internal structure as the Dragon's (centre torso 17, side torsos 15, arms 10, legs 14); the rules give an 80-ton design 25, 17, 13 and 17. The record builds the structure the rules give.",
     "The header prints a cruising speed of 54 kph and a maximum of 86.4; the table and the record sheet give 4 and 6 movement points, which at a 320 engine and 80 tons are what the rules give (43.2 and 64.8 kph). The text speaks of two targeting computers, but the sheets list none, so none is built.",
   ],
@@ -120,19 +126,28 @@ export const ROWS: EquipmentGroup[] = [
       },
     ],
   },
+  // The ferro-fibrous cover of the Avatar's ammunition canisters (issue 21, p. 38, the Capabilities text: the canisters are "covered with one ton of ferro-fibrous armor to protect the ammo"). The sheet lists no such
+  // part, so the row is a weight and nothing else: one ton, no slots, for a 'Mech's arms (the canisters are carried in the hands), with no armor points. The issue prints no price and no year; the floor is the
+  // masthead's (3054), marked inferred.
+  {
+    defaults: { kind: "other", techBase: "inner-sphere", checked: "page", units: ["mech"], yearsInferred: true, cite: { book: battletechnologyBook("21"), page: 38 } },
+    items: [{ id: "canister-armor-is", name: "Canister Armor (Ferro-Fibrous)", aliases: ["Ammo Clip Armor", "Ammo Canister Armor"], tons: 1, slots: 0, availability: [{ from: 3054 }], locations: ["LA", "RA"], locationsQuad: [] }],
+  },
   // The Arrow IV Miser Missile Artillery System of Thornhill Arms (issue 21, p. 47, an advertisement): "functions exactly like the Arrow IV Missile Artillery System", with a missile that disarms itself and falls
   // harmlessly where it misses its target. The page prints a price (450,000 C-bills for the system, 18,000 a ton to reload) and the rules for a simulation: 80% of the missiles that miss can be reused after combat
   // at 200 C-bills a ton, and its hits start no fires and make no rubble. It prints no weight, slots, heat or damage, so those are the Arrow IV's (15 tons, 15 slots, heat 10, damage 20), marked inferred;
-  // the year is the masthead's (3054), kept as a floor and marked inferred.
+  // the year is the masthead's (3054), kept as a floor and marked inferred. The page's rules are data the play code can read: `hitEffects` on the weapon (no fires, no rubble), `missSalvage` and
+  // `reloadCostPerTon` on the rounds (80% of the missed rounds come back at 200 C-bills a ton; a ton reloads at 18,000). The play board has no artillery, ammunition count or terrain fire yet, so nothing reads them today.
   {
     defaults: { kind: "weapon", techBase: "inner-sphere", checked: "page", units: ["mech", "industrialmech", "vehicle"], yearsInferred: true, tonsInferred: true, cite: { book: battletechnologyBook("21"), page: 47 } },
     items: [
       {
         id: "arrow-iv-miser-is", name: "Arrow IV Miser Missile Artillery System", aliases: ["AMMAS", "ARRM System", "Arrow IV Miser"], tons: 15, slots: 15, heat: 10, damage: "20A", type: "AE, S, F",
-        splittable: true, availability: [{ from: 3054 }], by: { vehicle: { slots: 1 } },
+        splittable: true, availability: [{ from: 3054 }], by: { vehicle: { slots: 1 } }, hitEffects: { fires: false, rubble: false },
       },
       {
         id: "ammo-arrow-iv-miser-is", name: "Arrow IV Miser Ammo", aliases: ["AMMAS Ammo", "Arrow IV Miser Missiles"], kind: "ammunition", tons: 1, slots: 1, shotsPerTon: 5, availability: [{ from: 3054 }],
+        missSalvage: { share: 0.8, costPerTon: 200 }, reloadCostPerTon: 18_000,
         printedNote: "The page prints a reload price of 18,000 C-bills a ton. For a simulation, 80% of the missiles that missed can be reused after combat, at 200 C-bills a ton; hits start no fires and make no rubble.",
       },
     ],
@@ -140,4 +155,4 @@ export const ROWS: EquipmentGroup[] = [
 ];
 
 /** The new rows' listing by the books: [catalog id, printed page, issue id, the issue's year]; a book printed in or after the year lists the row. */
-export const ITEMS: readonly (readonly [id: string, page: number, issue: string, year: number])[] = [["battleclaw-mk4-is", 53, "20", 1993], ["arrow-iv-miser-is", 47, "21", 1994], ["ammo-arrow-iv-miser-is", 47, "21", 1994]];
+export const ITEMS: readonly (readonly [id: string, page: number, issue: string, year: number])[] = [["battleclaw-mk4-is", 53, "20", 1993], ["canister-armor-is", 38, "21", 1994], ["arrow-iv-miser-is", 47, "21", 1994], ["ammo-arrow-iv-miser-is", 47, "21", 1994]];

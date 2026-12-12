@@ -3,7 +3,7 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { magazineListFor } from "../data/battletechnology-designs";
 import { BATTLETECHNOLOGY_PART_NAMES, DCC_TRAINING, EJECTION_MODIFIERS, HEAVY_MISSILES, HIRING_HALL_CODE, LANDING_MISHAP, MAGAZINE_RULES, MANUAL_ESCAPE_MISHAP, REMUNERATION, dccTargetModifier, editionYear, ejectionDifference, ejectionRoll, hiringHallCode, magazineRuleCanon, magazineRuleLevel, magazineRulesOf, magazineRulesUsed, mishapFor, EJECTION_MISHAP } from "../data/battletechnology-rules";
-import { UNDERWATER_EQUIPMENT, UNDERWATER_MELEE, UNDERWATER_WEAPONS } from "../data/battletechnology-underwater";
+import { UNDERWATER_EQUIPMENT, UNDERWATER_MELEE, UNDERWATER_TO_HIT, UNDERWATER_WEAPONS, classicDamageText, classicOf } from "../data/battletechnology-underwater";
 import { DESIGNS } from "../data/bt16-21/group-a";
 import type { MagazineMechSpec } from "../data/battletechnology-designs";
 import { SPECIALIZATIONS, specializationOf } from "../data/infantry-tables";
@@ -44,23 +44,80 @@ describe("issue 12, Chart 3: every torpedo row is cited to p. 43", () => {
 });
 
 describe("issue 12, pp. 43-45: underwater infantry", () => {
-  it("keeps Chart 5 and Chart 6 as printed, the new gear as infantry rows with the MechWarrior figures, and the price lines of p. 45", () => {
+  it("keeps the BattleTroops columns of Chart 5 and Chart 6 as printed and the new gear as infantry rows with the Classic conversion, never the MechWarrior dice, and the price lines of p. 45", () => {
     const heavy = UNDERWATER_WEAPONS.find((one) => one.name === "Heavy SRT-Pack");
-    expect([heavy?.battleTroops, heavy?.mechWarrior]).toEqual([{ range: [26, 80], damage: "12,6,3,1L" }, { range: [13, 40, 48], damage: "10D6 +6" }]);
+    expect(heavy?.battleTroops).toEqual({ range: [26, 80], damage: "12,6,3,1L" });
+    expect(heavy).not.toHaveProperty("mechWarrior");
     expect(UNDERWATER_WEAPONS).toHaveLength(14);
+    expect(UNDERWATER_WEAPONS.map((one) => [one.name, one.battleTroops.range, one.battleTroops.damage])).toEqual([
+      ["Light Spear Gun", [2, 7], "1L"], ["Heavy Spear Gun", [4, 9], "2L"], ["Tranq Gun", [2, 6], "special"], ["Laser Pistol", [4, 8], "4L"], ["Laser Rifle", [8, 36], "5L"], ["Blazer", [8, 36], "10L"],
+      ["SRT Pack", [20, 90], "8,4,2 L"], ["Man Pack PPC", [14, 45], "8L"], ["Semi Portable PPC", [30, 80], "12L"], ["Semi Portable Laser", [20, 80], "11L"], ["Semi Portable Heavy Laser", [30, 100], "14L"],
+      ["LAW-T", [6, 24], "7,3,1L"], ["VLAW-T", [4, 44], "3/2/1L"], ["Heavy SRT-Pack", [26, 80], "12,6,3,1L"],
+    ]);
     expect(UNDERWATER_MELEE.map((one) => [one.name, one.battleTroops])).toEqual([["Dagger", "1L"], ["Sword", "2L"], ["Vibrodagger", "2L"], ["Vibroblade", "3L"], ["Stunstick", "1L"], ["Bang Stick", "4L"]]);
     for (const weapon of UNDERWATER_WEAPONS.filter((one) => one.introduced === true)) {
       const row = catalog.byId(weapon.row ?? "");
-      expect([weapon.name, row?.units, row?.damage, row?.range, row?.cite]).toEqual([weapon.name, ["infantry"], weapon.mechWarrior?.damage, [0, ...(weapon.mechWarrior?.range ?? [])], { book: ISSUE_12, page: 43 }]);
+      expect([weapon.name, row?.units, row?.damage, row?.range, row?.cite]).toEqual([weapon.name, ["infantry"], classicDamageText(weapon), undefined, { book: ISSUE_12, page: 43 }]);
+      expect(row?.damage, `${weapon.name} carries no MechWarrior dice`).not.toMatch(/D6/);
     }
-    expect(catalog.byId("underwater-bang-stick-is")?.cite).toEqual({ book: ISSUE_12, page: 44 });
+    expect(catalog.byId("underwater-bang-stick-is")).toMatchObject({ damage: "1", cite: { book: ISSUE_12, page: 44 } });
+    expect(catalog.byId("underwater-bang-stick-is")?.damage).not.toMatch(/D6/);
     expect(catalog.byId("underwater-scuba-is")?.tons).toBe(UNDERWATER_EQUIPMENT.scuba.kg / 1000);
     expect([UNDERWATER_EQUIPMENT.wetSuit.cost, UNDERWATER_EQUIPMENT.jumpPack.cost, UNDERWATER_EQUIPMENT.mammal.cost, UNDERWATER_EQUIPMENT.mammal.monthly]).toEqual([75, 10_500, 2_500_000, 7_500]);
     expect(catalog.byId("underwater-aquatic-mammal-is")?.cite.page).toBe(45);
   });
 
-  it("is canon in the FASA-era books of 1990 and after (Standard-listed) and Licensed non-canon in the current ones", () => {
+  it("converts each Chart 5 weapon to Classic BattleTech by the printed rule (BattleTroops p. 24: 12 dots a hex, 4 L a point) held to the cap of Chart 2 (laser 0-2 hexes, SMT launcher 0-6)", () => {
+    expect(UNDERWATER_TO_HIT).toEqual({ laser: [2, 5, 7], smt: [3, 4, 4, 6, 6, 8, 8] });
+    // [weapon, damage in points (impact dot first), the BattleTroops short and long ranges in whole hexes, the longest range after the cap, the to-hit by hex]
+    const table: readonly (readonly [string, number[], number[], number, number[] | undefined])[] = [
+      ["Light Spear Gun", [0.25], [0, 0], 0, undefined],
+      ["Heavy Spear Gun", [0.5], [0, 0], 0, undefined],
+      ["Tranq Gun", [], [0, 0], 0, undefined],
+      ["Laser Pistol", [1], [0, 0], 0, [2]],
+      ["Laser Rifle", [1.25], [0, 3], 2, [2, 5, 7]],
+      ["Blazer", [2.5], [0, 3], 2, [2, 5, 7]],
+      ["SRT Pack", [2, 1, 0.5], [1, 7], 6, [3, 4, 4, 6, 6, 8, 8]],
+      ["Man Pack PPC", [2], [1, 3], 2, [2, 5, 7]],
+      ["Semi Portable PPC", [3], [2, 6], 2, [2, 5, 7]],
+      ["Semi Portable Laser", [2.75], [1, 6], 2, [2, 5, 7]],
+      ["Semi Portable Heavy Laser", [3.5], [2, 8], 2, [2, 5, 7]],
+      ["LAW-T", [1.75, 0.75, 0.25], [0, 2], 2, [3, 4, 4]],
+      ["VLAW-T", [0.75, 0.5, 0.25], [0, 3], 3, [3, 4, 4, 6]],
+      ["Heavy SRT-Pack", [3, 1.5, 0.75, 0.25], [2, 6], 6, [3, 4, 4, 6, 6, 8, 8]],
+    ];
+    for (const [name, damage, hexes, max, toHit] of table) {
+      const weapon = UNDERWATER_WEAPONS.find((one) => one.name === name);
+      if (weapon === undefined) throw new Error(name);
+      const figures = classicOf(weapon);
+      expect([name, figures.damage, figures.hexes, figures.maxHexes, figures.toHit]).toEqual([name, damage, hexes, max, toHit]);
+    }
+    expect(table.map(([name]) => name)).toEqual(UNDERWATER_WEAPONS.map((one) => one.name));
+  });
+
+  it("carries the VLAW-T BattleTroops range as printed, 4/44, with no slip claimed and nothing waiting on the owner (owner ruling 2026-12-12)", () => {
+    const vlaw = UNDERWATER_WEAPONS.find((one) => one.name === "VLAW-T");
+    expect(vlaw?.battleTroops.range).toEqual([4, 44]);
+    expect(vlaw).not.toHaveProperty("open");
+    expect(vlaw?.note).toBe("BattleTroops range as printed, 4/44; no slip is claimed (owner ruling 2026-12-12).");
+    expect(vlaw?.note).not.toMatch(/await|corrected|4\/14/i);
+    expect(UNDERWATER_WEAPONS.filter((one) => "open" in one)).toEqual([]);
+    // The Dagger's print slip and minimum are the MechWarrior column's: see rpg/gear/bt-12-underwater-weapons.test.ts.
+  });
+
+  it("lists the gear and the weapons as canon in the FASA-era books of 1990 and after, marks the converted Classic figures reconstructed, and offers it all at Licensed non-canon in the current books (owner ruling 2026-12-12)", () => {
     for (const edition of FASA) expect(rulesetOf(edition).equipment?.get("underwater-scuba-is"), edition).toMatchObject({ level: "standard", book: ISSUE_12, page: 45 });
+    for (const edition of FASA) {
+      for (const [id, page] of [["underwater-law-t-is", 43], ["underwater-light-spear-gun-is", 43], ["underwater-vlaw-t-is", 43], ["underwater-bang-stick-is", 44]] as const) {
+        expect(rulesetOf(edition).equipment?.get(id), `${edition} ${id}`).toEqual({ level: "standard", book: ISSUE_12, page });
+      }
+    }
+    // The Compendium of 1990 is the first book printed in or after the issue; none of the earlier ones lists them.
+    for (const edition of ["manual-1987", "third-edition"]) expect(rulesetOf(edition).equipment?.has("underwater-law-t-is"), edition).toBeFalsy();
+    // The Classic figure is converted, so each row and each conversion says so.
+    for (const weapon of UNDERWATER_WEAPONS) expect([weapon.name, classicOf(weapon).reconstructed]).toEqual([weapon.name, true]);
+    for (const weapon of UNDERWATER_WEAPONS.filter((one) => one.introduced === true)) expect(catalog.byId(weapon.row ?? "")?.printedNote, weapon.name).toMatch(/^Reconstructed: .*BattleTroops p\. 24/);
+    expect(catalog.byId("underwater-bang-stick-is")?.printedNote).toMatch(/^Reconstructed: /);
     const row = catalog.byId("underwater-heavy-srt-pack-is");
     expect(row?.rulesLevel).toBe("licensed-noncanon");
     expect(catalog.offered("total-warfare", { techBase: "inner-sphere", year: 3050, unit: "infantry", level: "licensed-noncanon" }).some((one) => one.id === "underwater-heavy-srt-pack-is")).toBe(true);
