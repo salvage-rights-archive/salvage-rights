@@ -185,7 +185,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const landed = roll.total === 12 || (roll.total !== 2 && roll.total >= number);
   const attack = `Gunnery ${String(gunnery)} + ${band} range ${String(TW_RANGE_MODIFIER[band])} (p. 118) + movement ${String(movement)} (p. 117)${woods === 0 ? "" : ` + woods ${String(woods)} (p. 117)`}${cover === 0 ? "" : ` + partial cover ${String(cover)} (p. 117)`}${prone === 0 ? "" : ` + prone ${String(prone)} (p. 117)`}${heatPart === 0 ? "" : ` + heat ${String(heat)} ${String(heatPart)} (p. 118)`} = ${String(number)}; rolled ${String(roll.total)}`;
   if (!landed) {
-    return { units: spentShot(units, shooter, weapon.heat ?? 0), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss.` };
+    return { units: spentShot(units, shooter, weapon.heat ?? 0), seed: roll.seed, line: `${shooter.name} fires its ${weapon.name} at ${target.name} (${where}): ${attack}, a miss. The shot comes from the ${arcLabel(arc)} of ${target.name}.` };
   }
 
   // The damage in groups of no more than five points, each group on a place of its own from the 'Mech Hit Location Table
