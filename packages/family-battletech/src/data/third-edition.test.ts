@@ -106,7 +106,7 @@ describe("the Third Edition edition", () => {
     // The whole of both lists, not a sample: every key the next newer book lists is offered here only when it is one of this book's.
     const mine = ruleset().equipment ?? new Map();
     // The Light Laser is BattleTechnology issue 0101's, listed by every FASA-era book of 1987 and after (a leaf of its own, not the Compendium's row).
-    const rows = new Set<string>([...ROWS, ...AMMO, ...BESIDE_THE_TABLE.map(([id]) => id), "light-laser-is", "experimental-double-heat-sink-is", "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is", "lobster-claws-is", "icewind-cooling-is"]);
+    const rows = new Set<string>([...ROWS, ...AMMO, ...BESIDE_THE_TABLE.map(([id]) => id), "light-laser-is", "experimental-double-heat-sink-is", "ram-plate-is", "foot-infantry-carrier-is", "jump-infantry-carrier-is", "myomer-whip-is", "dual-cockpit-seat-is", "lobster-claws-is", "icewind-cooling-is", "dual-combat-cockpit-is"]);
     for (const id of rulesetOf("rules-of-warfare").equipment?.keys() ?? []) expect([id, mine.has(id)], id).toEqual([id, rows.has(id)]);
     const myParts = ruleset().parts ?? new Map();
     const parts = new Set(PARTS.map(([key]) => key));

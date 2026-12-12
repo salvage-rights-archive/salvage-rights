@@ -13,7 +13,7 @@ import {
   bsPartRows,
 } from "./battlespace-bays";
 import { BS_FIGHTER_MASS, bsFighterFuelPoints, bsFighterThrust } from "./battlespace-fighter";
-import { BS_KIND_NAME, bsArmorFacings } from "./battlespace-section";
+import { BS_KIND_NAME, bsPrintedFacings } from "./battlespace-section";
 import type { BsSection } from "./battlespace-section";
 import {
   BS_MASS_LIMITS,
@@ -193,7 +193,7 @@ export function checkBattleSpace(record: AeroRecord): AeroFinding[] {
     if (bs.armorEachSide === undefined && bs.armor === undefined) out.push({ check: "bs-armor", level: "note", message: "No armor is set for the station's six sides.", where: { field: "armor.points" } });
   } else {
     const facings = bs.armor === undefined ? [] : Object.keys(bs.armor);
-    for (const facing of bsArmorFacings(bs.kind)) {
+    for (const facing of bsPrintedFacings(bs)) {
       if (!facings.includes(facing) && !(facing === "Fore" && facings.includes("Nose"))) out.push({ check: "bs-armor", level: "note", message: `No armor value is set for the ${facing} facing.`, where: { field: `armor.points.${facing}` } });
     }
   }

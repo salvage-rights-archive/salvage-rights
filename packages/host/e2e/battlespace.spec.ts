@@ -15,10 +15,11 @@ test("BattleSpace lists its printed designs; a DropShip is added, its sheet and 
   await form.getByLabel("Edition").selectOption("battlespace");
   const ready = page.locator(".bt-ready");
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
-  await expect(ready.getByRole("listitem")).toHaveCount(90);
+  await expect(ready.getByRole("listitem")).toHaveCount(95);
   await expect(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
   await expect(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem")).toHaveCount(24);
   await expect(ready.getByRole("listitem").filter({ hasText: "Fury, p. 42, OFFICIAL" })).toBeVisible();
+  await expect(ready.getByRole("listitem").filter({ hasText: "Lorelei" })).toContainText("OFFICIAL");
   const axe = await new AxeBuilder({ page }).analyze();
   expect(axe.violations).toEqual([]);
 

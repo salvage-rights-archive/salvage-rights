@@ -10,8 +10,8 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.setViewportSize({ width: 320, height: 900 });
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
-  // The current rules, chosen at first, list only the magazine's four.
-  await expect(page.locator(".bt-ready").getByRole("listitem")).toHaveCount(4);
+  // The current rules, chosen at first, list only the magazine's six.
+  await expect(page.locator(".bt-ready").getByRole("listitem")).toHaveCount(6);
 
   const form = page.getByRole("form", { name: "Build a new unit" });
   await form.getByLabel("Edition").selectOption("aerotech-1986");
@@ -38,7 +38,7 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2-revised");
-  await expect(ready.getByRole("listitem")).toHaveCount(6);
+  await expect(ready.getByRole("listitem")).toHaveCount(8);
   await expect(ready.getByRole("button", { name: "Add Eagle" })).toHaveCount(0);
   await ready.getByRole("button", { name: "Add EST-R3 Eisensturm" }).click();
   await expect(page.getByRole("status")).toHaveText("Added Eisensturm EST-R3 to your AeroTech units.");
@@ -50,7 +50,7 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await form.getByLabel("Edition").selectOption("aerotech2");
-  await expect(ready.getByRole("listitem")).toHaveCount(62);
+  await expect(ready.getByRole("listitem")).toHaveCount(64);
   await expect(ready.getByRole("region", { name: "Record Sheets, from TRO 3025: Fighters" }).getByRole("listitem")).toHaveCount(38);
   await expect(ready.getByRole("listitem").filter({ hasText: "SYD Z1 Seydlitz, p. 18, OFFICIAL" })).toBeVisible();
   await expect(ready.getByRole("listitem").filter({ hasText: "TR-11 Transit" })).toContainText("Kept as printed");
@@ -60,12 +60,12 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await second.getByRole("link", { name: "Record sheet of Seydlitz SYD Z1" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: "Seydlitz SYD Z1 record sheet" })).toBeVisible();
 
-  // The current rules list only BattleTechnology's four, Licensed non-canon and none OFFICIAL; one is taken, opened in the editor, and both pages are scanned in each theme.
+  // The current rules list only BattleTechnology's six, Licensed non-canon and none OFFICIAL; one is taken, opened in the editor, and both pages are scanned in each theme.
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
   await expect(form.getByLabel("Edition")).toHaveValue("tw-tm-so");
-  await expect(ready.getByRole("listitem")).toHaveCount(4);
-  await expect(ready.getByRole("listitem").filter({ hasText: "Licensed non-canon here, not OFFICIAL" })).toHaveCount(4);
+  await expect(ready.getByRole("listitem")).toHaveCount(6);
+  await expect(ready.getByRole("listitem").filter({ hasText: "Licensed non-canon here, not OFFICIAL" })).toHaveCount(6);
   await expect(ready.getByRole("listitem").filter({ hasText: /^OFFICIAL/ })).toHaveCount(0);
   await ready.getByRole("button", { name: /^Add CBR-6S/ }).click();
   await expect(page.getByRole("status")).toContainText("Added");
