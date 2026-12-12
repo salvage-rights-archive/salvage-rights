@@ -17,6 +17,8 @@
  */
 import { centreOf, hexAt, neighbours, terrainAt, type HexCoord, type MapFile } from "./format";
 import { normaliseFacing, unitAt, type BoardUnit, type Facing } from "./units";
+import { engineHits, jumpLeft, legState, legsOf, sinksLost } from "./critical";
+import { engineHeat, heatMovementLoss } from "../data/tw-damage-tables";
 
 /** What one step costs, and whether it may be taken. */
 export type Step = { ok: true; cost: number; facing: Facing } | { ok: false; problem: string };
@@ -35,25 +37,94 @@ export function turnSides(from: Facing, to: Facing): number {
   return Math.min(gap, 6 - gap);
 }
 
+/** The fields a movement count reads: Walking MP and kind, and what damage and heat may take off them. */
+type Movable = Pick<BoardUnit, "move" | "role"> & Partial<BoardUnit>;
+
+/** What a 'Mech's legs leave it: legs destroyed, hips hit, other leg actuators hit (pp. 122, 126-128). */
+function legDamage(unit: Movable): { lost: number; hips: number; actuators: number; legs: number } {
+  if (unit.role !== "mech" || (unit.locations === undefined && unit.slots === undefined)) return { lost: 0, hips: 0, actuators: 0, legs: 0 };
+  const full = unit as BoardUnit;
+  const codes = legsOf(full);
+  let lost = 0;
+  let hips = 0;
+  let actuators = 0;
+  for (const code of codes) {
+    const leg = legState(full, code);
+    if (leg.destroyed) lost += 1;
+    else {
+      if (leg.hip) hips += 1;
+      actuators += leg.actuators;
+    }
+  }
+  return { lost, hips, actuators, legs: codes.length };
+}
+
+/**
+ * A unit's Walking MP now (pp. 126-128, 159): each hip hit halves it, rounding up (a two-legged 'Mech's second hip, a
+ * four-legged one's fourth, leave 0); each other leg actuator hit takes 1 off; heat takes 1 at 5, 2 at 10, 3 at 15, 4 at
+ * 20 and 5 at 25 (p. 159). A two-legged 'Mech with a leg destroyed has 1 MP and none with both (p. 122); a four-legged
+ * one loses 1 for one leg (in place of that leg's actuators), has 1 MP with two gone and none with three (p. 122). A
+ * vehicle's `move` is its Cruising MP after its motive damage (p. 193).
+ */
+export function walkingMP(unit: Movable): number {
+  if (unit.role !== "mech") return unit.move;
+  const legs = legDamage(unit);
+  const quad = legs.legs >= 4;
+  let walk = unit.move;
+  for (let hip = 0; hip < legs.hips; hip += 1) walk = Math.ceil(walk / 2);
+  if ((!quad && legs.hips >= 2) || (quad && legs.hips >= 4)) walk = 0;
+  walk -= legs.actuators;
+  if (quad && legs.lost === 1) walk -= 1;
+  walk -= heatMovementLoss(unit.heat ?? 0);
+  if ((!quad && legs.lost >= 1) || (quad && legs.lost >= 2)) walk = Math.min(walk, 1);
+  if ((!quad && legs.lost >= 2) || (quad && legs.lost >= 3)) walk = 0;
+  return Math.max(0, walk);
+}
+
+/** True when the unit may run: not a 'Mech that has lost a leg (two on a quad, p. 122), nor a VTOL whose flight stabilizer is hit (p. 198). */
+function mayRun(unit: Movable): boolean {
+  const legs = legDamage(unit);
+  if (unit.role === "mech" && ((legs.legs >= 4 && legs.lost >= 2) || (legs.legs < 4 && legs.lost >= 1))) return false;
+  if ((unit.vehicle?.crits ?? []).includes("Flight Stabilizer Hit")) return false;
+  // A stunned crew may move no faster than cruise (p. 195).
+  if (unit.vehicle?.stunned === true) return false;
+  return true;
+}
+
 /** A unit's Running MP (p. 53): its Walking MP times 1.5, rounding up. Infantry does not run. */
-export const runningMP = (unit: Pick<BoardUnit, "move" | "role">): number => (unit.role === "infantry" ? unit.move : Math.ceil(unit.move * 1.5));
+export const runningMP = (unit: Movable): number => (unit.role === "infantry" || !mayRun(unit) ? walkingMP(unit) : Math.ceil(walkingMP(unit) * 1.5));
+
+/** Why a unit cannot move at all now, or null when it can (pp. 41, 160, 193-195). */
+export function stuckProblem(unit: Movable): string | null {
+  const name = unit.name ?? "The unit";
+  if (unit.shutdown === true) return `${name} is shut down and cannot move (p. 160).`;
+  if (unit.unconscious === true) return `The warrior of ${name} is unconscious, so it cannot move (p. 41).`;
+  if (unit.vehicle?.immobile === true) return `${name} is immobile (pp. 193-194).`;
+  return null;
+}
+
+/** The Jumping MP the unit has now: its jump jets less those hit (p. 127). */
+export const jumpingMP = (unit: BoardUnit): number => (unit.role === "mech" ? jumpLeft(unit) : (unit.jump ?? 0));
 
 /** The movement points a unit may spend this turn: its Jumping MP once it has jumped, its Running MP otherwise. */
-export const allowance = (unit: BoardUnit): number => (unit.jumped === true ? (unit.jump ?? 0) : runningMP(unit));
+export const allowance = (unit: BoardUnit): number => (stuckProblem(unit) !== null ? 0 : unit.jumped === true ? jumpingMP(unit) : runningMP(unit));
 
 /** The movement points a unit has left this turn. */
 export const remaining = (unit: BoardUnit): number => Math.max(0, allowance(unit) - unit.spent);
 
 /** The way the unit has moved this turn, for the attacker movement modifier (p. 117) and its heat (p. 159). */
-export function moveMode(unit: BoardUnit): "stationary" | "walked" | "ran" | "jumped" {
+export function moveMode(unit: Pick<BoardUnit, "move" | "role" | "spent"> & Partial<BoardUnit>): "stationary" | "walked" | "ran" | "jumped" {
   if (unit.jumped === true) return "jumped";
   if (unit.spent <= 0) return "stationary";
-  return unit.spent > unit.move ? "ran" : "walked";
+  return unit.spent > walkingMP(unit) ? "ran" : "walked";
 }
 
 /** Why a unit may not start a jump now, or null when it may (p. 53). */
 export function jumpProblem(unit: BoardUnit): string | null {
   if (unit.role !== "mech" || (unit.jump ?? 0) <= 0) return `${unit.name} has no Jumping MP.`;
+  const stuck = stuckProblem(unit);
+  if (stuck !== null) return stuck;
+  if (jumpingMP(unit) <= 0) return `${unit.name} has no jump jets left (p. 127).`;
   if (unit.prone === true) return `${unit.name} is prone: a 'Mech must be standing at the start of the turn to jump (p. 53).`;
   if (unit.jumped !== true && unit.spent > 0) return `${unit.name} has already walked this turn, and a unit may not combine movement modes (p. 53).`;
   return null;
@@ -86,7 +157,7 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
   if (jumping) {
     const problem = jumpProblem(unit);
     if (problem !== null) return { ok: false, problem };
-    const left = Math.max(0, (unit.jump ?? 0) - unit.spent);
+    const left = Math.max(0, jumpingMP(unit) - unit.spent);
     if (left < 1) return { ok: false, problem: `${unit.name} has no Jumping MP left.` };
     if (unit.jumped !== true && levelOf(map, from) - (hexAt(map, from.column, from.row)?.elevation ?? 0) <= -2) {
       return { ok: false, problem: `${unit.name} stands in Depth 2 water, where jump jets cannot fire (p. 53).` };
@@ -98,6 +169,8 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
   }
   if (unit.jumped === true) return { ok: false, problem: `${unit.name} jumped this turn, and a unit may not combine movement modes (p. 53).` };
   if (unit.prone === true) return { ok: false, problem: `${unit.name} is prone. A prone 'Mech cannot move into another hex until it stands (p. 49).` };
+  const stuck = stuckProblem(unit);
+  if (stuck !== null) return { ok: false, problem: stuck };
 
   const change = Math.abs(levelOf(map, to) - levelOf(map, from));
   const most = unit.role === "mech" ? 2 : 1;
@@ -109,7 +182,7 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
   if (cost > left) {
     return { ok: false, problem: `That move costs ${String(cost)} movement points; ${unit.name} has ${String(left)} left.` };
   }
-  if (unit.role !== "infantry" && unit.spent + cost > unit.move && isWater(ground.label)) {
+  if (unit.role !== "infantry" && unit.spent + cost > walkingMP(unit) && isWater(ground.label)) {
     return { ok: false, problem: `That step would make ${unit.name} run, and a running unit may not enter water of Depth 1 or deeper (p. 53).` };
   }
   return { ok: true, cost, facing };
@@ -143,6 +216,8 @@ export function moveUnit(units: readonly BoardUnit[], unit: BoardUnit, to: HexCo
 /** Why a unit may not turn one hexside now, or null when it may: a turn costs 1 MP (p. 50), free once it has jumped (it lands with any facing, p. 53). */
 export function turnProblem(unit: BoardUnit): string | null {
   if (unit.role === "infantry") return `${unit.name} has no facing (p. 49).`;
+  const stuck = stuckProblem(unit);
+  if (stuck !== null) return stuck;
   if (unit.jumped === true) return null;
   if (remaining(unit) < 1) return `${unit.name} has no movement points left to turn: a facing change costs 1 MP per hexside (p. 50).`;
   return null;
@@ -175,6 +250,17 @@ export function moveHeat(unit: BoardUnit): number {
 const DEFAULT_SINKS = 10;
 
 /**
+ * A 'Mech's heat after this turn (pp. 158-159): its heat, plus what it built moving and firing and what its damaged
+ * engine adds (5 for one hit, 10 for two), less what its heat sinks still sink. A shut-down 'Mech builds none of its own,
+ * not even from its engine (p. 160), but its heat sinks still work.
+ */
+export function heatAfter(unit: BoardUnit): number {
+  const built = unit.shutdown === true ? 0 : (unit.heatBuilt ?? 0) + moveHeat(unit) + engineHeat(engineHits(unit));
+  const sinks = Math.max(0, (unit.sinks ?? DEFAULT_SINKS) - sinksLost(unit));
+  return Math.max(0, (unit.heat ?? 0) + built - sinks);
+}
+
+/**
  * The list at the end of one side's turn. Our reading: the board keeps one side's half of a game turn at a time, so the
  * End Phase work is split by side. The side whose turn ends adds this turn's heat, less its heat sinks, to its heat level
  * (pp. 158-159, 'Mechs only), and its torso twists and flipped arms return to forward (pp. 99, 106). The side whose turn
@@ -184,7 +270,7 @@ const DEFAULT_SINKS = 10;
 export function endOfTurn(units: readonly BoardUnit[], ending: 0 | 1): BoardUnit[] {
   return units.map((unit) => {
     if (unit.side === ending) {
-      const heat = unit.role === "mech" ? Math.max(0, (unit.heat ?? 0) + (unit.heatBuilt ?? 0) + moveHeat(unit) - (unit.sinks ?? DEFAULT_SINKS)) : unit.heat;
+      const heat = unit.role === "mech" ? heatAfter(unit) : unit.heat;
       const settled: BoardUnit = {
         ...unit,
         ...(heat === undefined ? {} : { heat }),
@@ -192,6 +278,20 @@ export function endOfTurn(units: readonly BoardUnit[], ending: 0 | 1): BoardUnit
         ...(unit.armsFlipped === undefined ? {} : { armsFlipped: false }),
       };
       delete settled.heatBuilt;
+      // A stunned crew, a jammed weapon and a jammed turret are cleared by the vehicle's own turn (p. 195, our reading).
+      if (settled.vehicle !== undefined && (settled.vehicle.stunned === true || settled.vehicle.crits?.includes("Turret Jam") === true)) {
+        const vehicle = { ...settled.vehicle, ...(settled.vehicle.crits === undefined ? {} : { crits: settled.vehicle.crits.filter((one) => one !== "Turret Jam") }) };
+        delete vehicle.stunned;
+        settled.vehicle = vehicle;
+      }
+      if (settled.weapons?.some((weapon) => weapon.jammed === true) === true) {
+        settled.weapons = settled.weapons.map((weapon) => {
+          if (weapon.jammed !== true) return weapon;
+          const cleared = { ...weapon };
+          delete cleared.jammed;
+          return cleared;
+        });
+      }
       return settled;
     }
     const fresh: BoardUnit = { ...unit, spent: 0, jumped: false, fired: false };

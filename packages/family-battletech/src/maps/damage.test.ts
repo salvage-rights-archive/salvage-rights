@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { armourLeft, damageLocation, groupings, inward, isOut, locationOf, locationsFrom, strike } from "./damage";
 import type { BoardUnit, LocationState } from "./units";
+import { testMech as critMech } from "./test-mech";
 
 const locations = (): Partial<Record<string, LocationState>> => ({
   HD: { armor: 9, structure: 3 },
@@ -42,7 +43,7 @@ describe("damage on a location (pp. 121-123)", () => {
   it("takes armor first, then structure", () => {
     const hit = damageLocation(mech(), "LA", 8, false);
     expect(hit.unit.locations?.LA).toEqual({ armor: 0, structure: 3 });
-    expect(hit.line).toContain("internal structure struck");
+    expect(hit.struck).toEqual(["LA"]);
   });
 
   it("takes a torso's rear armor for a shot from behind", () => {
@@ -106,6 +107,58 @@ describe("groupings and strikes", () => {
   it("puts damage on the pool of a unit without locations", () => {
     const tank: BoardUnit = { ...mech({ role: "vehicle" }), locations: undefined, armour: 30, damage: 0 };
     expect(strike(tank, [5, 5], "left", 3, false).unit.damage).toBe(10);
+  });
+});
+
+describe("what follows a hit: the warrior, falls, critical hits and explosions", () => {
+  it("hurts the warrior for a hit to the head, even when the armor holds (p. 41)", () => {
+    for (let seed = 1; seed < 400; seed += 1) {
+      const hit = strike(mech(), [5], "front", seed, false);
+      if (hit.places[0]?.includes("head") === true) {
+        expect(hit.unit.pilotHits).toBe(1);
+        expect(hit.notes.join(" ")).toContain("from the hit to the head");
+        return;
+      }
+    }
+    throw new Error("no seed hit the head");
+  });
+
+  it("keeps the damage of the phase, and an automatic fall for a leg destroyed (pp. 60, 122)", () => {
+    for (let seed = 1; seed < 400; seed += 1) {
+      const hit = strike(mech(), [20], "front", seed, false);
+      if (hit.places[0]?.startsWith("20 on the left leg") === true) {
+        expect(hit.unit.phaseDamage).toBe(20);
+        expect(hit.unit.pending).toContainEqual({ label: "the left leg destroyed", modifier: 0, fall: true, pilotModifier: 0 });
+        return;
+      }
+    }
+    throw new Error("no seed hit the left leg");
+  });
+
+  it("rolls for critical hits where the structure is struck, from the record's slots (p. 124)", () => {
+    const withSlots = critMech();
+    let rolled = false;
+    for (let seed = 1; seed < 200 && !rolled; seed += 1) {
+      const hit = strike(withSlots, [15], "front", seed, false);
+      rolled = hit.notes.some((note) => /Critical roll \d+ on the/i.test(note));
+    }
+    expect(rolled).toBe(true);
+  });
+
+  it("puts an explosion on the structure, and CASE keeps it in its location (p. 125)", () => {
+    const plain = damageLocation(mech(), "LT", 30, false, { internal: true });
+    expect(plain.unit.locations?.LT).toEqual({ armor: 0, rear: 0, structure: 0 });
+    expect(plain.unit.locations?.CT?.structure).toBe(0);
+    const vented = damageLocation(mech(), "LT", 30, false, { internal: true, vents: true });
+    expect(vented.unit.locations?.CT).toEqual(locations().CT);
+    expect(vented.line).toContain("CASE vents the other 22");
+  });
+
+  it("takes a 'Mech out when its engine takes three hits or its warrior dies (p. 128)", () => {
+    expect(isOut(mech({ pilotHits: 6 }))).toBe(true);
+    const engine = critMech();
+    const slots = { ...engine.slots, CT: (engine.slots?.CT ?? []).map((one, at) => (at < 3 ? { ...one, hit: true as const } : one)) };
+    expect(isOut({ ...engine, slots })).toBe(true);
   });
 });
 
