@@ -6,6 +6,7 @@ import * as a from "./bt16-21/group-a";
 import * as b from "./bt16-21/group-b";
 import * as c from "./bt16-21/group-c";
 import * as d from "./bt16-21/group-d";
+import * as e from "./bt16-21/group-e";
 
 /** The issues: id, the year of the copyright line (data/battletechnology-books.ts is the source of truth for the rulings), the in-universe year of the masthead, and the title the issue is cited under. */
 export const BATTLETECHNOLOGY_NEW_ISSUES = [
@@ -24,8 +25,8 @@ export const BATTLETECHNOLOGY_NEW_BOOKS: Record<string, { printing: string; prin
   BATTLETECHNOLOGY_NEW_ISSUES.map((issue) => [issue.title, { printing: `Pacific Rim Publishing, ${String(issue.year)}`, printed: `${String(issue.year)}-06`, approx: true as const }]),
 );
 
-export const BATTLETECHNOLOGY_NEW_DESIGNS: readonly MagazineSpec[] = [...a.DESIGNS, ...b.DESIGNS, ...c.DESIGNS, ...d.DESIGNS];
-export const BATTLETECHNOLOGY_NEW_ROWS: EquipmentGroup[] = [...a.ROWS, ...b.ROWS, ...c.ROWS, ...d.ROWS];
+export const BATTLETECHNOLOGY_NEW_DESIGNS: readonly MagazineSpec[] = [...a.DESIGNS, ...b.DESIGNS, ...c.DESIGNS, ...d.DESIGNS, ...e.DESIGNS];
+export const BATTLETECHNOLOGY_NEW_ROWS: EquipmentGroup[] = [...a.ROWS, ...b.ROWS, ...c.ROWS, ...d.ROWS, ...e.ROWS];
 
 /** The Sandmans' rescue pod (Early Years p. 65, 1995), listed by the Compendium of 1990 as well: the Sandmans are offered as canon by the last FASA-era book that builds a Land-Air 'Mech (owner ruling 2026-12-11). */
 export const BATTLETECHNOLOGY_BACKDATED_ITEMS: readonly (readonly [id: string, page: number, book: string])[] = [["rescue-pod-is", 65, "BattleTechnology: The Early Years"]];
@@ -37,6 +38,6 @@ const MECH_ROW_IDS = new Set(BATTLETECHNOLOGY_NEW_ROWS.flatMap((group) => group.
 
 /** The new rows a book printed in `printedYear` lists: those of an issue of that year or before, as `equipment.plus` entries. A book with no vehicle rules (`mechOnly`) lists only the 'Mech rows. */
 export const battletechnologyNewItemsFor = (printedYear: number, mechOnly = false): [id: string, page: number, book: string][] =>
-  [...a.ITEMS, ...b.ITEMS, ...c.ITEMS, ...d.ITEMS]
+  [...a.ITEMS, ...b.ITEMS, ...c.ITEMS, ...d.ITEMS, ...e.ITEMS]
     .filter(([id, , , year]) => year <= printedYear && (!mechOnly || MECH_ROW_IDS.has(id)))
     .map(([id, page, issue]) => [id, page, titleOf(issue)]);

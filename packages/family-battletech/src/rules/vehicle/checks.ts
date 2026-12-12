@@ -27,7 +27,7 @@ import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBoo
 import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
-  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf, topRating,
+  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, hoverMinimum, isFusion, itemFacts, motiveRowOf, topRating,
   levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally, isTrailer, unpowered, NO_ENGINE, TRAILER_CITE, FLATBED_CITE, flatbedSpareTons, isFlatbed,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
@@ -225,6 +225,10 @@ const engineCheck: VehicleCheck = {
       if (base > top) out.push(finding("engine", "error", `The speed asked for needs an engine rated ${num(Math.ceil(base / 5) * 5)}; no ${top === VEHICLE_RULES.engine.max ? "vehicle" : "large"} engine is rated above ${top}.${hint}`, { where: { field: "cruise" }, cite: top === VEHICLE_RULES.engine.max ? tm(100) : LARGE_VEHICLE_ENGINE.cite, rule: "engine-table" }));
     }
     if (rating !== null && engineWeight(record) === null) out.push(finding("engine", "warning", `The Master Engine Table has no ${type} engine of rating ${rating}, so its weight is not known.`, { where: { field: "engine" }, cite: tm(101), rule: "engine-table" }));
+    if (record.motive === "hover" && typeof record.engine.tons === "number") {
+      const least = hoverMinimum(record);
+      if (record.engine.tons < least) out.push(finding("engine", "warning", `The engine is carried at the ${num(record.engine.tons)} tons it was printed with; a hover vehicle's engine weighs at least ${num(least)} tons.`, { where: { field: "engine" }, cite: tm(101), rule: "engine-table" }));
+    }
     const lost = engineSlots(record);
     if (lost !== 0) out.push(finding("engine", "note", lost > 0 ? `The ${type} engine takes ${plural(lost, "item slot")}.` : `The ${type} engine gives ${plural(-lost, "extra item slot")}.`, { where: { field: "engine" }, cite: ENGINE_SLOTS_CITE }));
     return out;
