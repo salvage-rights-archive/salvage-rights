@@ -9,6 +9,14 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 3. `LICENSING.md` — wrapper/component licensing map.
 4. `THIRD_PARTY.md` — register for third-party creative content.
 
+## Commits: the team only, no trailers
+
+Every commit is authored and committed as `Salvage Rights Archive Team
+<360458246+salvagerightsarchiveteam@users.noreply.github.com>`. Do not add `Co-Authored-By:` lines, "Generated with"
+lines or any other tool or AI attribution to commit messages, pull requests or files, and turn off any tool setting
+that adds them. No personal names, emails or tokens in commits or committed files. The history was rewritten on
+2026-12-12 to remove such lines; do not bring them back.
+
 ## Heavy commands: take the machine-wide test lock
 
 Several npm tests, checks or builds at once can crash this computer. Run every heavy command through the lock
