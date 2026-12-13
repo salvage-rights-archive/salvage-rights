@@ -13,6 +13,10 @@ SITE_BASE=/ npm run build:free
 rm -f dist/free/.nojekyll          # a hidden file; Sites refuses to upload it
 ```
 
+In Git Bash on Windows, add `MSYS2_ENV_CONV_EXCL=SITE_BASE` to that line. Without it, Git Bash turns
+`SITE_BASE=/` into the Git install path, and the built page asks for its scripts at `/Users/...`. Check
+that `dist/free/index.html` starts its script with `/assets/` before you deploy.
+
 Then deploy `deploy/sites/manifest.json` (the Worker is `deploy/sites/worker.js`; it answers a deep link with
 the app shell). Do not put the realtime helper in `freebuff-realtime/` in this manifest: it is for local tests only.
 
