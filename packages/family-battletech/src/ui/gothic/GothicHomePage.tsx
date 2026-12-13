@@ -50,6 +50,8 @@ const BOX_GROUPS = GOTHIC_BOX_SPECS.reduce<{ chassis: string; specs: typeof GOTH
 export default function GothicHomePage() {
   useGothicTheme();
   const [storage, setStorage] = useState<FamilyStorage>();
+  /** True once the saved 'Mechs have been read, or the read has failed, so the list never shows as empty before it is known. */
+  const [listLoaded, setListLoaded] = useState(false);
   const [entries, setEntries] = useState<SavedEntry[]>([]);
   const [catalog, setCatalog] = useState<Catalog>();
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
@@ -97,6 +99,8 @@ export default function GothicHomePage() {
         setEntries(gothicOnly(await s.list()));
       } catch {
         setProblem(STORAGE_READ_FAILED);
+      } finally {
+        setListLoaded(true);
       }
       try {
         setCatalog(await loadCatalog());
@@ -244,7 +248,9 @@ export default function GothicHomePage() {
           Your Gothic 'Mechs
         </h2>
         {savedBv && <p className="bt-hint">{bvHint(rows.map((entry) => entry.record?.editionId), "mech")}</p>}
-        {storage && rows.length === 0 ? (
+        {!listLoaded ? (
+          <p role="status">Loading your Gothic &apos;Mechs.</p>
+        ) : storage && rows.length === 0 ? (
           <p ref={emptyRef} tabIndex={-1}>
             No Gothic 'Mechs saved yet.
           </p>

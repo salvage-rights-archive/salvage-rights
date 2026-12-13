@@ -19,6 +19,8 @@ const defaultMakeClient = (key: string, onWait?: () => void) => createMordelClie
 export default function AsMordelImport({ makeClient = defaultMakeClient }: AsMordelImportProps) {
   const navigate = useNavigate();
   const [storage, setStorage] = useState<FamilyStorage>();
+  /** True once the saved key has been read, so the key form does not show for a key that is already set. */
+  const [keyLoaded, setKeyLoaded] = useState(false);
   const [storedKey, setStoredKey] = useState<string>();
   const [typedKey, setTypedKey] = useState("");
   const [showKey, setShowKey] = useState(false);
@@ -35,6 +37,8 @@ export default function AsMordelImport({ makeClient = defaultMakeClient }: AsMor
         setStoredKey(await s.getKey());
       } catch {
         setProblem(STORAGE_READ_FAILED);
+      } finally {
+        setKeyLoaded(true);
       }
     })();
   }, []);
@@ -117,7 +121,9 @@ export default function AsMordelImport({ makeClient = defaultMakeClient }: AsMor
       <div role="alert" className="bt-problem">
         {problem}
       </div>
-      {storedKey ? (
+      {!keyLoaded ? (
+        <p role="status">Loading your Mordel key.</p>
+      ) : storedKey ? (
         <>
           <form
             onSubmit={(event) => {

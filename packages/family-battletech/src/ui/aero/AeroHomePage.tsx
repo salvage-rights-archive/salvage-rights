@@ -46,6 +46,8 @@ const bookLines = (edition: (typeof AERO_EDITIONS)[number]): string[] =>
 
 export default function AeroHomePage() {
   const [storage, setStorage] = useState<AeroStorage>();
+  /** True once the saved units have been read, or the read has failed, so the list never shows as empty before it is known. */
+  const [listLoaded, setListLoaded] = useState(false);
   const [entries, setEntries] = useState<AeroEntry[]>([]);
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
   const [status, setStatus] = useState("");
@@ -89,6 +91,8 @@ export default function AeroHomePage() {
         if (list.some((e) => e.chassis)) void loadCatalog().then(setCatalog).catch(() => undefined);
       } catch {
         setProblem(STORAGE_READ_FAILED);
+      } finally {
+        setListLoaded(true);
       }
     })();
   }, []);
@@ -278,7 +282,9 @@ export default function AeroHomePage() {
         <h2 id="aero-saved" ref={headingRef} tabIndex={-1}>
           Your AeroTech units
         </h2>
-        {storage && entries.length === 0 && (
+        {!listLoaded ? (
+          <p role="status">Loading your AeroTech units.</p>
+        ) : storage && entries.length === 0 && (
           <p ref={emptyRef} tabIndex={-1}>
             No units saved yet.
           </p>

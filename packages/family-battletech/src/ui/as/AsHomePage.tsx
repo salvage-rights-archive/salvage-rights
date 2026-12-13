@@ -22,6 +22,8 @@ const unitHref = (id: string) => `/battletech/alpha-strike/unit?id=${encodeURICo
 
 export default function AsHomePage() {
   const [storage, setStorage] = useState<AsStorage>();
+  /** True once the saved units have been read, or the read has failed, so the list never shows as empty before it is known. */
+  const [listLoaded, setListLoaded] = useState(false);
   const [entries, setEntries] = useState<AsEntry[]>([]);
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
   const [status, setStatus] = useState("");
@@ -49,6 +51,8 @@ export default function AsHomePage() {
         setEntries(await s.list());
       } catch {
         fail(STORAGE_READ_FAILED);
+      } finally {
+        setListLoaded(true);
       }
     })();
   }, []);
@@ -159,7 +163,9 @@ export default function AsHomePage() {
         <h2 id="as-saved" ref={headingRef} tabIndex={-1}>
           Your units
         </h2>
-        {storage && entries.length === 0 ? (
+        {!listLoaded ? (
+          <p role="status">Loading your units.</p>
+        ) : storage && entries.length === 0 ? (
           <p ref={emptyRef} tabIndex={-1}>
             No units saved yet.
           </p>
