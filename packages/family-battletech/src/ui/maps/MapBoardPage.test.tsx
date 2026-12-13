@@ -54,6 +54,12 @@ const table = vi.hoisted(() => ({
   /** How the server answers the next create or action, when not the usual way. */
   refuseCreate: null as { status: number; error: string } | null,
   refuseNext: null as { status: number; error: string; then?: () => void } | null,
+  /** The seat this tab, and this device, last held at the table. */
+  stored: null as { seat: number; token: string } | null,
+  kept: null as { seat: number; token: string } | null,
+  /** How often the page asked for a new seat, and how the server answers it when not the usual way. */
+  joins: 0,
+  refuseJoin: null as { status: number; error: string } | null,
 }));
 
 vi.mock("../../table/api", () => ({
@@ -65,7 +71,11 @@ vi.mock("../../table/api", () => ({
     table.state = table.opening === null ? startBoardRoom([name, "Player 2"], options) : { board: table.opening };
     return { ok: true, value: { code: "ABCDE", seat: 0, token: "token-a" } };
   },
-  joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", game: table.game, state: table.state, version: table.version } }),
+  joinRoom: () => {
+    table.joins += 1;
+    if (table.refuseJoin !== null) return Promise.resolve({ ok: false, ...table.refuseJoin });
+    return Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", game: table.game, state: table.state, version: table.version } });
+  },
   readRoom: () =>
     Promise.resolve({
       ok: true,
@@ -108,7 +118,8 @@ vi.mock("../../table/api", () => ({
     save: (code: string) => {
       table.saved.push(code);
     },
-    load: () => null,
+    load: () => table.stored,
+    kept: () => table.kept,
     clear: () => undefined,
   },
 }));
@@ -224,6 +235,10 @@ beforeEach(() => {
   table.opening = null;
   table.refuseCreate = null;
   table.refuseNext = null;
+  table.stored = null;
+  table.kept = null;
+  table.joins = 0;
+  table.refuseJoin = null;
   held.seed = 1;
 });
 
@@ -553,7 +568,7 @@ describe("the Classic map board page", () => {
   it("opens a shared table with its map and rules, not a board of its own", async () => {
     const container = await open();
     await share(container);
-    expect(table.created).toEqual([{ game: "classic-board", state: undefined, options: { map: map.name, edition: "total-warfare", options: { enabled: [], settings: {} } } }]);
+    expect(table.created).toEqual([{ game: "classic-board", state: undefined, options: { map: map.name, edition: "total-warfare", options: { enabled: [], settings: {} }, wait: 5 } }]);
     expect(table.saved).toEqual(["ABCDE"]);
     expect(within(container).getByText(/The table's board starts empty/)).toBeTruthy();
   });
@@ -624,6 +639,40 @@ describe("the Classic map board page", () => {
     expect(await within(container).findByText("The shared map board needs the newer table server. You can keep playing on this device.")).toBeTruthy();
     expect(within(container).queryByText("Table ABCDE, seat 1.")).toBeNull();
     expect(table.saved).toEqual([]);
+  });
+
+  it("asks how long to wait for the other player", async () => {
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Wait for the other player"), { target: { value: "30" } });
+    await share(container);
+    expect(table.created[0]?.options).toMatchObject({ wait: 30 });
+  });
+
+  /** Types the code and presses Join, as a player coming back after a reload does. */
+  const joinByCode = (container: HTMLElement): void => {
+    fireEvent.change(within(container).getByLabelText("Room code"), { target: { value: "ABCDE" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Join a table" }));
+  };
+
+  it("takes its old seat again after a reload, without asking for a new one", async () => {
+    table.stored = { seat: 0, token: "token-a" };
+    table.state = { board: inPlay([redMech]) };
+    const container = await open();
+    joinByCode(container);
+    expect(await within(container).findByText("Back at table ABCDE, seat 1.")).toBeTruthy();
+    expect(within(container).getByText("Table ABCDE, seat 1.")).toBeTruthy();
+    expect(unitOn(container, red)).not.toBeNull();
+    expect(table.joins).toBe(0);
+  });
+
+  it("finds its seat again after the tab was closed, when the table takes nobody new", async () => {
+    table.kept = { seat: 1, token: "token-b" };
+    table.refuseJoin = { status: 409, error: "All seats at this table are taken." };
+    table.state = { board: inPlay([redMech]) };
+    const container = await open();
+    joinByCode(container);
+    expect(await within(container).findByText("Back at table ABCDE, seat 2.")).toBeTruthy();
+    expect(unitOn(container, red)).not.toBeNull();
   });
 
   it("shows the waiting room until the other player is there", async () => {

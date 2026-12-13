@@ -196,6 +196,8 @@ export default function MapBoardPage() {
 
   const [room, setRoom] = useState<Room | null>(null);
   const [roomName, setRoomName] = useState("");
+  /** How long a new table waits for the other player, in minutes. */
+  const [wait, setWait] = useState(5);
   // A join link carries the room code (and its server), so the code is already in the box when the page opens.
   const [joinCode, setJoinCode] = useState(() => (new URLSearchParams(window.location.search).get("code") ?? "").toUpperCase().slice(0, 5));
   const [roomNote, setRoomNote] = useState<string | null>(null);
@@ -661,6 +663,7 @@ export default function MapBoardPage() {
       ...(editionRef.current === null ? {} : { edition: editionRef.current }),
       options: optionsRef.current,
       ...(scenario === undefined ? {} : { scenario }),
+      wait,
     });
     if (!result.ok) {
       setRoomNote(result.status === 400 ? OLD_SERVER : result.error);
@@ -676,6 +679,29 @@ export default function MapBoardPage() {
     setRoomNote(`Table ${result.value.code} is open. Give the code to the other player. The table's board starts empty: each player places their own side.`);
   };
 
+  /** Sits this page at a table in the seat given, and draws what it holds. */
+  const sitDown = (code: string, seat: number, token: string, held: { game: string; state: unknown; version: number }, note: string): void => {
+    if (held.game !== "classic" && held.game !== "classic-board") {
+      setRoomNote("That code is for another game's table.");
+      return;
+    }
+    seatStore.save(code, seat, token);
+    roomState.current = held.state as ClassicState;
+    enterRoom({ code, seat, token, version: held.version, legacy: held.game === "classic" });
+    const board = (held.state as ClassicState).board;
+    if (board !== undefined) draw(board);
+    setRoomNote(note);
+  };
+
+  /** Takes a seat this device held before, if the table still knows it: a started game takes nobody new. */
+  const sitBack = async (code: string, had: { seat: number; token: string } | null): Promise<boolean> => {
+    if (had === null) return false;
+    const read = await readRoom(code, had.token);
+    if (!read.ok) return false;
+    sitDown(code, had.seat, had.token, read.value, `Back at table ${code}, seat ${String(had.seat + 1)}.`);
+    return true;
+  };
+
   /** Joins the shared table whose code the other player gave. */
   const joinSharedRoom = async (): Promise<void> => {
     const code = joinCode.trim().toUpperCase();
@@ -683,23 +709,18 @@ export default function MapBoardPage() {
       setRoomNote("Type the five-character room code.");
       return;
     }
+    // A seat left on this tab is found again first.
+    if (await sitBack(code, seatStore.load(code))) return;
     const name = roomName.trim() === "" ? "Player 2" : roomName.trim();
     const result = await joinRoom(code, name);
     if (!result.ok) {
+      // This device may have held a seat in a tab that has since closed.
+      if (result.status === 409 && (await sitBack(code, seatStore.kept(code)))) return;
       setRoomNote(result.error);
       return;
     }
-    const { game, state } = result.value;
-    if (game !== "classic" && game !== "classic-board") {
-      setRoomNote("That code is for another game's table.");
-      return;
-    }
-    seatStore.save(code, result.value.seat, result.value.token);
-    roomState.current = state as ClassicState;
-    enterRoom({ code, seat: result.value.seat, token: result.value.token, version: result.value.version, legacy: game === "classic" });
-    const board = (state as ClassicState).board;
-    if (board !== undefined) draw(board);
-    setRoomNote(`Joined table ${code}, seat ${String(result.value.seat + 1)}.`);
+    const { seat, token } = result.value;
+    sitDown(code, seat, token, result.value, `Joined table ${code}, seat ${String(seat + 1)}.`);
   };
 
   const leaveRoom = (): void => {
@@ -1398,6 +1419,20 @@ export default function MapBoardPage() {
                   setRoomName(event.target.value);
                 }}
               />
+            </p>
+            <p>
+              <label htmlFor="room-wait">Wait for the other player</label>{" "}
+              <select
+                id="room-wait"
+                value={wait}
+                onChange={(event) => {
+                  setWait(Number(event.target.value));
+                }}
+              >
+                {[2, 5, 10, 30].map((minutes) => (
+                  <option key={minutes} value={minutes}>{`${String(minutes)} minutes`}</option>
+                ))}
+              </select>
             </p>
             <p>
               <button type="button" className="bt-button" onClick={() => void startRoom()}>

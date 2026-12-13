@@ -123,11 +123,11 @@ test("two players set up a shared map board, and both see the move and the shot"
     await guest.getByRole("button", { name: "Accept both forces" }).click();
     for (const seat of [page, guest]) await expectPage(seat.getByRole("list", { name: "What happened at the table" })).toContainText("The game begins.");
 
-    // Red has the first turn and rolls for it; whichever side wins the roll moves one hex and fires.
+    // Red has the first turn and rolls for it; whichever side then has the turn (a tie leaves it with Red) moves one hex and fires.
     await page.getByRole("button", { name: "Roll initiative" }).click();
-    const rolled = page.getByText(/won the initiative\./).first();
+    const rolled = page.getByText(/^Red rolled \d+, Blue rolled \d+\./).first();
     await expectPage(rolled).toBeVisible();
-    const redWon = /Red won the initiative\./.test((await rolled.textContent()) ?? "");
+    const redWon = !/Blue won the initiative\./.test((await rolled.textContent()) ?? "");
     const [mover, waiter] = redWon ? [page, guest] : [guest, page];
     const [from, to] = redWon ? [1, 2] : [4, 3];
     await expectPage(mover.getByText(redWon ? "Red's turn, turn 1." : "Blue's turn, turn 1.")).toBeVisible();
