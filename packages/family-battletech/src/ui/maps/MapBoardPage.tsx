@@ -174,6 +174,8 @@ export default function MapBoardPage() {
   const [side, setSide] = useState<0 | 1>(0);
   const [facing, setFacing] = useState<Facing>(0);
   const [units, setUnits] = useState<BoardUnit[]>([]);
+  /** False until this map's saved board has been read: a hex picked before then would find no unit. */
+  const [boardLoaded, setBoardLoaded] = useState(false);
   const [boardProblem, setBoardProblem] = useState<string | null>(null);
   const [boardNotice, setBoardNotice] = useState<string | null>(null);
   const [moving, setMoving] = useState<HexCoord | null>(null);
@@ -352,8 +354,12 @@ export default function MapBoardPage() {
   useEffect(() => {
     let live = true;
     const tableHasIt = (): boolean => roomRef.current !== null && !roomRef.current.legacy;
+    setBoardLoaded(false);
     void (async () => {
-      if (tableHasIt()) return;
+      if (tableHasIt()) {
+        setBoardLoaded(true);
+        return;
+      }
       try {
         const storage = await openBoardStorage();
         const read = await storage.load(map);
@@ -376,6 +382,8 @@ export default function MapBoardPage() {
         setBoardNotice(read.problem ?? null);
       } catch {
         if (live) setBoardNotice("We could not read the units saved on this device.");
+      } finally {
+        if (live) setBoardLoaded(true);
       }
     })();
     return () => {
@@ -1060,7 +1068,7 @@ export default function MapBoardPage() {
         />
       )}
 
-      <section className="bt-section" aria-labelledby="map-board">
+      <section className="bt-section" aria-labelledby="map-board" data-board-ready={boardLoaded ? "yes" : "no"}>
         <h2 id="map-board">The board</h2>
         <p role="status">{turnLabel(turnState, [sideName(0), sideName(1)])}</p>
         <p className="bt-hint">{initiativeLine(turnState, [sideName(0), sideName(1)])}</p>
@@ -1081,7 +1089,7 @@ export default function MapBoardPage() {
             Roll initiative
           </button>
         </p>
-        <Board map={map} units={units} highlight={outline} onPick={pickHex} />
+        {boardLoaded ? <Board map={map} units={units} highlight={outline} onPick={pickHex} /> : <p role="status">Loading the board.</p>}
         <p className="bt-hint">
           A turn belongs to one side: that side moves and fires, and a unit fires once in a turn. Weapons come from the
           unit's record, and each shot uses the weapon in arc that reaches with the most damage. A unit walks up to its

@@ -271,9 +271,11 @@ function ClassicHome({ type }: { type: ClassicType }) {
 
   /** Takes one of the edition's ready-made units into the player's units: a design of this edition, under an id of its own. */
   const addReadyMade = async (made: MechRecord | VehicleRecord | OmniChassis) => {
+    // A click can land while the store is still opening: wait for it rather than drop the unit without a word.
+    const store = storage ?? (await openFamilyStorage().catch(() => undefined));
     if ("body" in made) {
-      if (!storage) return;
-      if ((await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(made))) && (await reload(storage))) say(`Added ${made.name.chassis} to your OmniMechs.`);
+      if (!store) return;
+      if ((await attempt(STORAGE_WRITE_FAILED, () => store.saveOmni(made))) && (await reload(store))) say(`Added ${made.name.chassis} to your OmniMechs.`);
       return;
     }
     if ("motive" in made) {
@@ -285,8 +287,8 @@ function ClassicHome({ type }: { type: ClassicType }) {
       }
       return;
     }
-    if (!storage) return;
-    if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(made))) && (await reload(storage))) say(`Added ${made.name.chassis} to your 'Mechs.`);
+    if (!store) return;
+    if ((await attempt(STORAGE_WRITE_FAILED, () => store.save(made))) && (await reload(store))) say(`Added ${made.name.chassis} to your 'Mechs.`);
   };
 
   const current = ALL_EDITIONS.find((e) => e.id === edition);
