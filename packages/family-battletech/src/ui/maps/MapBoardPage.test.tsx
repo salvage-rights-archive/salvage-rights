@@ -60,6 +60,10 @@ const table = vi.hoisted(() => ({
   /** How often the page asked for a new seat, and how the server answers it when not the usual way. */
   joins: 0,
   refuseJoin: null as { status: number; error: string } | null,
+  /** What the page told the server about its seat. */
+  asked: [] as string[],
+  /** While set, an order is not answered until it resolves. */
+  hold: null as Promise<void> | null,
 }));
 
 vi.mock("../../table/api", () => ({
@@ -93,6 +97,7 @@ vi.mock("../../table/api", () => ({
     }),
   sendAction: async (code: string, _token: string, version: number, action: { id: string; seat: 0 | 1; order: Parameters<typeof playBoard>[2] }, state?: unknown) => {
     table.sent.push({ code, action, state });
+    if (table.hold !== null) await table.hold;
     const refused = table.refuseNext;
     if (refused !== null) {
       table.refuseNext = null;
@@ -112,7 +117,10 @@ vi.mock("../../table/api", () => ({
     table.version = version + 1;
     return { ok: true, value: { version: table.version, state: table.state } };
   },
-  seatRequest: () => Promise.resolve({ ok: true, value: { ok: true } }),
+  seatRequest: (_code: string, _token: string, what: string) => {
+    table.asked.push(what);
+    return Promise.resolve({ ok: true, value: { ok: true } });
+  },
   tableServerName: () => "",
   seatStore: {
     save: (code: string) => {
@@ -238,6 +246,8 @@ beforeEach(() => {
   table.stored = null;
   table.kept = null;
   table.joins = 0;
+  table.asked = [];
+  table.hold = null;
   table.refuseJoin = null;
   held.seed = 1;
 });
@@ -844,6 +854,41 @@ describe("the Classic map board page", () => {
     await vi.waitFor(() => {
       expect(unitOn(container, red)).not.toBeNull();
     });
+  });
+
+  it("tells the server when the player leaves", async () => {
+    const container = await open();
+    await share(container);
+    fireEvent.click(within(container).getByRole("button", { name: "Leave this table" }));
+    expect(table.asked).toEqual(["leave"]);
+  });
+
+  it("does not send an order still waiting its turn once the player has left", async () => {
+    let release = (): void => undefined;
+    table.hold = new Promise<void>((done) => {
+      release = done;
+    });
+    const container = await open();
+    await share(container);
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.click(hexOf(container, red));
+    fireEvent.click(hexOf(container, map.deploy[0].hexes[1]!));
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(1);
+    });
+    fireEvent.click(within(container).getByRole("button", { name: "Leave this table" }));
+    release();
+    await new Promise((done) => setTimeout(done, 100));
+    expect(table.sent).toHaveLength(1);
+  });
+
+  it("shows no torso twist for a vehicle", async () => {
+    table.opening = inPlay([{ ...redMech, name: "Rommel Tank", role: "vehicle" }]);
+    const container = await open();
+    await share(container);
+    expect(await within(container).findByRole("button", { name: "Move Rommel Tank" })).toBeTruthy();
+    expect(within(container).queryByRole("button", { name: "Twist left: Rommel Tank" })).toBeNull();
+    expect(within(container).queryByRole("button", { name: "Torso forward: Rommel Tank" })).toBeNull();
   });
 
   it("plays a table an older page opened the old way, sending the board", async () => {

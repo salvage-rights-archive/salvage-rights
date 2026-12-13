@@ -8,6 +8,7 @@ import { LEGACY_EDITIONS } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
 import { LARGE_VEHICLE_ENGINE, MOTIVES, SUPER_HEAVY, VEHICLE_RULES } from "../data/vehicle";
 import type { Scenario } from "../scenarios/types";
+import type { SlotKind } from "./critical";
 import type { WeaponRow } from "./weapon-rows";
 import { BODIES, ROLES, WEIGHT_CLASSES, armourFor, type BoardUnit, type LocationState } from "./units";
 
@@ -20,6 +21,13 @@ const LEAST_MECH_TONS = 5;
 
 /** The most movement points a platoon has, by any way of getting about. */
 const PLATOON_MOVE = 3;
+
+/** The slots of each location of a critical hit table: six on the head and on a leg, twelve elsewhere. */
+const SHORT_LOCATIONS = new Set(["HD", "LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"]);
+const SLOT_KINDS: ReadonlySet<string> = new Set<SlotKind>([
+  "engine", "gyro", "cockpit", "sensors", "lifeSupport", "shoulder", "upperArm", "lowerArm", "hand", "hip", "upperLeg", "lowerLeg", "foot",
+  "weapon", "ammo", "heatSink", "jumpJet", "equipment", "none",
+]);
 
 /** The largest engine a 'Mech takes (the Large Engine Weight Table stops at it). */
 const LARGEST_RATING = LARGE_VEHICLE_ENGINE.maxRating;
@@ -102,6 +110,38 @@ function used(unit: BoardUnit, allowed: number): boolean {
   );
 }
 
+/**
+ * Play takes its critical hits from the unit's own table, so a 'Mech with armor by location brings a whole one: every
+ * location it has, with no more slots than the location holds, an engine in the center torso and known contents.
+ */
+function soundSlots(unit: BoardUnit): boolean {
+  if (unit.slots === undefined) return unit.locations === undefined;
+  const tables = Object.entries(unit.slots);
+  if (Object.keys(unit.locations ?? {}).some((code) => (unit.slots?.[code]?.length ?? 0) === 0)) return false;
+  if (unit.locations !== undefined && !(unit.slots["CT"] ?? []).some((slot) => slot.kind === "engine")) return false;
+  return tables.every(([code, list]) => {
+    const most = SHORT_LOCATIONS.has(code) ? 6 : 12;
+    return Array.isArray(list) && list.length <= most && list.every((slot) => SLOT_KINDS.has(slot.kind) && (slot.sinks === undefined || slot.sinks === 1 || slot.sinks === 2));
+  });
+}
+
+/** What a 'Mech's record decides and play reads: heat sinks, the critical hit table, arm flipping and the turret. */
+function parts(unit: BoardUnit): string | null {
+  const mech = unit.role === "mech";
+  if (unit.sinks !== undefined) {
+    // Sinks past the engine's own weigh a ton each, and a double sink takes away two points.
+    const most = mech ? 2 * (10 + Math.floor(unit.tons / 2)) : 0;
+    if (!mech || !Number.isInteger(unit.sinks) || unit.sinks < 0 || unit.sinks > most) return "it has more heat sinks than its tonnage can carry.";
+  }
+  if (mech && !soundSlots(unit)) return "its critical hit table is not one its record could have.";
+  if (unit.canFlip === true) {
+    const hands = ["LA", "RA"].some((code) => (unit.slots?.[code] ?? []).some((slot) => slot.kind === "lowerArm" || slot.kind === "hand"));
+    if (!mech || unit.body !== undefined && unit.body !== "biped" || hands) return "its arms cannot flip.";
+  }
+  if (unit.turret !== undefined && (mech || unit.role === "infantry" || unit.troopers !== undefined)) return "it has no turret.";
+  return null;
+}
+
 function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[]>, scenario: Scenario | undefined): string | null {
   if (!ROLES.includes(unit.role) || (unit.weight !== undefined && !WEIGHT_CLASSES.includes(unit.weight)) || (unit.body !== undefined && !BODIES.includes(unit.body))) {
     return "the board does not know this kind of unit.";
@@ -133,6 +173,9 @@ function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[
   if (!Number.isInteger(unit.move) || unit.move < 0 || unit.move > mostMove(unit)) return "it moves faster than a unit of its kind and tonnage can.";
   // Improved jump jets, and a design or two as printed, jump farther than the unit walks, but never past its running speed.
   if (some(unit.jump) && !(Number.isInteger(unit.jump) && (unit.jump ?? 0) > 0 && (unit.jump ?? 0) <= Math.ceil(unit.move * 1.5))) return "it jumps farther than it can.";
+
+  const part = parts(unit);
+  if (part !== null) return part;
 
   for (const weapon of unit.weapons ?? []) {
     const match = (weapons.get(weapon.name) ?? []).some((row) => FIGURES.every((figure) => row[figure] === weapon[figure]));

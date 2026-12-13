@@ -418,7 +418,15 @@ export default function MapBoardPage() {
   const order = (ordered: BoardOrder, seat: 0 | 1 = ownSide ?? turnRef.current.active, done: (result: BoardResult) => void = sayRefusal): void => {
     const at = roomRef.current;
     if (at !== null && !at.legacy) {
-      queueRef.current = queueRef.current.then(() => sendOrder(at, ordered)).then((result) => done(result)).catch(() => undefined);
+      // An order still waiting its turn when the player leaves the table is dropped.
+      const here = (): boolean => roomRef.current?.token === at.token;
+      queueRef.current = queueRef.current
+        .then(async () => {
+          if (!here()) return;
+          const result = await sendOrder(at, ordered);
+          if (here()) done(result);
+        })
+        .catch(() => undefined);
       return;
     }
     const turn = turnRef.current;
@@ -444,7 +452,7 @@ export default function MapBoardPage() {
 
   const sendOrder = async (at: Room, ordered: BoardOrder): Promise<BoardResult> => {
     const result = await sendAction(at.code, at.token, versionRef.current, { seat: at.seat, id: "board", order: ordered });
-    if (roomRef.current?.token !== at.token) return { error: "You have left that table." };
+    if (roomRef.current?.token !== at.token) return { error: "" };
     if (!result.ok) {
       // What the server holds may have moved on; show it.
       await readTable(at);
@@ -724,7 +732,10 @@ export default function MapBoardPage() {
   };
 
   const leaveRoom = (): void => {
-    const own = roomRef.current !== null && !roomRef.current.legacy;
+    const left = roomRef.current;
+    // The table is told, so the other player sees a departure at once. Its seat stays this device's to come back to.
+    if (left !== null) void seatRequest(left.code, left.token, "leave");
+    const own = left !== null && !left.legacy;
     roomRef.current = null;
     setRoom(null);
     setLobby(null);
@@ -1250,38 +1261,42 @@ export default function MapBoardPage() {
                   >
                     Turn right
                   </button>{" "}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`Twist left: ${held.name}`}
-                    disabled={held.body === "quad"}
-                    onClick={() => {
-                      orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: -1 });
-                    }}
-                  >
-                    Twist left
-                  </button>{" "}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`Twist right: ${held.name}`}
-                    disabled={held.body === "quad"}
-                    onClick={() => {
-                      orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 1 });
-                    }}
-                  >
-                    Twist right
-                  </button>{" "}
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-label={`Torso forward: ${held.name}`}
-                    onClick={() => {
-                      orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 0 });
-                    }}
-                  >
-                    Torso forward
-                  </button>{" "}
+                  {held.role !== "mech" ? null : (
+                    <>
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Twist left: ${held.name}`}
+                        disabled={held.body === "quad"}
+                        onClick={() => {
+                          orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: -1 });
+                        }}
+                      >
+                        Twist left
+                      </button>{" "}
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Twist right: ${held.name}`}
+                        disabled={held.body === "quad"}
+                        onClick={() => {
+                          orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 1 });
+                        }}
+                      >
+                        Twist right
+                      </button>{" "}
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Torso forward: ${held.name}`}
+                        onClick={() => {
+                          orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 0 });
+                        }}
+                      >
+                        Torso forward
+                      </button>{" "}
+                    </>
+                  )}
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
