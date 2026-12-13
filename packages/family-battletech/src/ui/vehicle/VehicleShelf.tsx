@@ -224,139 +224,139 @@ export default function VehicleShelf() {
       {!listLoaded ? (
         <p role="status">Loading your vehicles.</p>
       ) : (
-      <ul className="bt-list">
-        {entries.map((entry) => {
-          const chassis = entry.chassis;
-          if (chassis) {
-            const chassisName = chassis.name.chassis.trim() || "Unnamed vehicle";
-            const configurations = `${String(chassis.configurations.length)} configuration${chassis.configurations.length === 1 ? "" : "s"}`;
-            return (
-              <li key={`omni-${entry.id}`} className="bt-row">
-                <span className="bt-row__text">
-                  <strong>{chassisName}</strong>
-                  {` OmniVehicle, ${String(chassis.tons)} tons, ${configurations}`}
-                  <span className="bt-row__credit">{`${motiveRowOf({ motive: chassis.base.motive })?.label ?? chassis.base.motive}`}</span>
-                  {vehicleBookOf(chassis.editionId) !== undefined && <span className="bt-row__credit">Built under {editionName(chassis.editionId)}</span>}
-                </span>
-                <span className="bt-row__actions">
-                  <button
-                    type="button"
-                    className="bt-button bt-button--secondary"
-                    aria-expanded={open.has(entry.id)}
-                    aria-controls={`omni-configs-${entry.id}`}
-                    aria-label={`Configurations of ${chassisName}`}
-                    onClick={() => {
-                      const next = new Set(open);
-                      if (next.has(entry.id)) next.delete(entry.id);
-                      else next.add(entry.id);
-                      setOpen(next);
-                    }}
-                  >
-                    Configurations
-                  </button>
-                  <Link className="bt-button" aria-label={`Open ${chassisName}`} to={vehicleEditorHref(entry.id)}>
-                    Open
-                  </Link>
-                  <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${chassisName}`} to={vehicleSheetHref(entry.id)}>
-                    Record sheet
-                  </Link>
-                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${chassisName}`} onClick={() => { void duplicate(chassis); }}>
-                    Duplicate
-                  </button>
-                  {copyTargets(chassis.editionId, "vehicle").length > 0 && (
-                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${chassisName}`} onClick={() => { void askCopy(chassisName, { chassis }); }}>
-                      Copy to another edition
-                    </button>
-                  )}
-                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${chassisName}`} onClick={() => { setConfirming({ id: entry.id, name: chassisName }); }}>
-                    Delete
-                  </button>
-                </span>
-                <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!open.has(entry.id)}>
-                  {open.has(entry.id) && (
-                    <ConfigurationRows
-                      chassis={chassis}
-                      editorRoute={VEHICLE_EDITOR}
-                      sheetRoute={VEHICLE_SHEET}
-                      actions={(id, name) => {
-                        const resolved = vehicleOmni.resolve(chassis, id);
-                        if (!resolved) return null;
-                        return (
-                          <button
-                            type="button"
-                            className="bt-button bt-button--secondary"
-                            aria-label={`Download for MegaMekLab (.blk): ${name}`}
-                            onClick={() => {
-                              void downloadFile(resolved);
-                            }}
-                          >
-                            Download for MegaMekLab (.blk)
-                          </button>
-                        );
-                      }}
-                      detail={(id) => {
-                        const resolved = vehicleOmni.resolve(chassis, id);
-                        if (!resolved) return null;
-                        return <span className="bt-row__credit">{catalog ? `${bvWord(resolved.editionId, "vehicle")} ${vehicleBattleValue(resolved, catalog).total.toLocaleString("en-US")}, ${vehicleCost(resolved, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures."}</span>;
-                      }}
-                    />
-                  )}
-                </div>
-              </li>
-            );
-          }
-          const record = entry.record;
-          const name = record ? `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed vehicle" : entry.id;
-          return (
-            <li key={entry.id} className="bt-row">
-              <span className="bt-row__text">
-                <strong>{name}</strong>
-                {record ? (
-                  <>
-                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvWord(record.editionId, "vehicle")} ${vehicleBattleValue(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
-                    <span className="bt-row__credit">
-                      <VehicleOfficialBadge record={record} />
-                    </span>
-                    {vehicleBookOf(record.editionId) !== undefined && <span className="bt-row__credit">Built under {editionName(record.editionId)}</span>}
-                  </>
-                ) : (
-                  <span className="bt-row__credit">{entry.unreadable}</span>
-                )}
-              </span>
-              <span className="bt-row__actions">
-                {record && (
-                  <>
-                    <Link className="bt-button" aria-label={`Open ${name}`} to={vehicleEditorHref(entry.id)}>
-                      Open
-                    </Link>
-                    <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={vehicleSheetHref(entry.id)}>
-                      Record sheet
-                    </Link>
-                    {copyTargets(record.editionId, "vehicle").length > 0 && (
-                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, { record }); }}>
-                        Copy to another edition
-                      </button>
-                    )}
+        <ul className="bt-list">
+          {entries.map((entry) => {
+            const chassis = entry.chassis;
+            if (chassis) {
+              const chassisName = chassis.name.chassis.trim() || "Unnamed vehicle";
+              const configurations = `${String(chassis.configurations.length)} configuration${chassis.configurations.length === 1 ? "" : "s"}`;
+              return (
+                <li key={`omni-${entry.id}`} className="bt-row">
+                  <span className="bt-row__text">
+                    <strong>{chassisName}</strong>
+                    {` OmniVehicle, ${String(chassis.tons)} tons, ${configurations}`}
+                    <span className="bt-row__credit">{`${motiveRowOf({ motive: chassis.base.motive })?.label ?? chassis.base.motive}`}</span>
+                    {vehicleBookOf(chassis.editionId) !== undefined && <span className="bt-row__credit">Built under {editionName(chassis.editionId)}</span>}
+                  </span>
+                  <span className="bt-row__actions">
                     <button
                       type="button"
                       className="bt-button bt-button--secondary"
-                      aria-label={`Download for MegaMekLab (.blk): ${name}`}
+                      aria-expanded={open.has(entry.id)}
+                      aria-controls={`omni-configs-${entry.id}`}
+                      aria-label={`Configurations of ${chassisName}`}
                       onClick={() => {
-                        void downloadFile(record);
+                        const next = new Set(open);
+                        if (next.has(entry.id)) next.delete(entry.id);
+                        else next.add(entry.id);
+                        setOpen(next);
                       }}
                     >
-                      Download for MegaMekLab (.blk)
+                      Configurations
                     </button>
-                  </>
-                )}
-                <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={() => { setConfirming({ id: entry.id, name }); }}>
-                  Delete
-                </button>
-              </span>
-            </li>
-          );
-        })}
-      </ul>
+                    <Link className="bt-button" aria-label={`Open ${chassisName}`} to={vehicleEditorHref(entry.id)}>
+                      Open
+                    </Link>
+                    <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${chassisName}`} to={vehicleSheetHref(entry.id)}>
+                      Record sheet
+                    </Link>
+                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${chassisName}`} onClick={() => { void duplicate(chassis); }}>
+                      Duplicate
+                    </button>
+                    {copyTargets(chassis.editionId, "vehicle").length > 0 && (
+                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${chassisName}`} onClick={() => { void askCopy(chassisName, { chassis }); }}>
+                        Copy to another edition
+                      </button>
+                    )}
+                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${chassisName}`} onClick={() => { setConfirming({ id: entry.id, name: chassisName }); }}>
+                      Delete
+                    </button>
+                  </span>
+                  <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!open.has(entry.id)}>
+                    {open.has(entry.id) && (
+                      <ConfigurationRows
+                        chassis={chassis}
+                        editorRoute={VEHICLE_EDITOR}
+                        sheetRoute={VEHICLE_SHEET}
+                        actions={(id, name) => {
+                          const resolved = vehicleOmni.resolve(chassis, id);
+                          if (!resolved) return null;
+                          return (
+                            <button
+                              type="button"
+                              className="bt-button bt-button--secondary"
+                              aria-label={`Download for MegaMekLab (.blk): ${name}`}
+                              onClick={() => {
+                                void downloadFile(resolved);
+                              }}
+                            >
+                              Download for MegaMekLab (.blk)
+                            </button>
+                          );
+                        }}
+                        detail={(id) => {
+                          const resolved = vehicleOmni.resolve(chassis, id);
+                          if (!resolved) return null;
+                          return <span className="bt-row__credit">{catalog ? `${bvWord(resolved.editionId, "vehicle")} ${vehicleBattleValue(resolved, catalog).total.toLocaleString("en-US")}, ${vehicleCost(resolved, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures."}</span>;
+                        }}
+                      />
+                    )}
+                  </div>
+                </li>
+              );
+            }
+            const record = entry.record;
+            const name = record ? `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed vehicle" : entry.id;
+            return (
+              <li key={entry.id} className="bt-row">
+                <span className="bt-row__text">
+                  <strong>{name}</strong>
+                  {record ? (
+                    <>
+                      <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvWord(record.editionId, "vehicle")} ${vehicleBattleValue(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
+                      <span className="bt-row__credit">
+                        <VehicleOfficialBadge record={record} />
+                      </span>
+                      {vehicleBookOf(record.editionId) !== undefined && <span className="bt-row__credit">Built under {editionName(record.editionId)}</span>}
+                    </>
+                  ) : (
+                    <span className="bt-row__credit">{entry.unreadable}</span>
+                  )}
+                </span>
+                <span className="bt-row__actions">
+                  {record && (
+                    <>
+                      <Link className="bt-button" aria-label={`Open ${name}`} to={vehicleEditorHref(entry.id)}>
+                        Open
+                      </Link>
+                      <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={vehicleSheetHref(entry.id)}>
+                        Record sheet
+                      </Link>
+                      {copyTargets(record.editionId, "vehicle").length > 0 && (
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, { record }); }}>
+                          Copy to another edition
+                        </button>
+                      )}
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Download for MegaMekLab (.blk): ${name}`}
+                        onClick={() => {
+                          void downloadFile(record);
+                        }}
+                      >
+                        Download for MegaMekLab (.blk)
+                      </button>
+                    </>
+                  )}
+                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={() => { setConfirming({ id: entry.id, name }); }}>
+                    Delete
+                  </button>
+                </span>
+              </li>
+            );
+          })}
+        </ul>
       )}
       <div className="bt-field">
         <label htmlFor="bt-vehicle-file">Import a vehicle file</label>
