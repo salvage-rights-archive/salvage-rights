@@ -22,7 +22,8 @@ const sound = (map: MapFile): boolean => {
 
 /** The board's own map file when it has a sound one, else the sample map it names; null when neither can be read. */
 export function boardMap(board: ClassicBoard): MapFile | null {
-  if (board.mapFile !== undefined) return sound(board.mapFile) ? board.mapFile : null;
+  // A board with no phase is on this device, and plays on the map the page shows, which the page has already read.
+  if (board.mapFile !== undefined) return board.phase === undefined || sound(board.mapFile) ? board.mapFile : null;
   return SAMPLE_MAPS.find((map) => map.name === board.map) ?? null;
 }
 

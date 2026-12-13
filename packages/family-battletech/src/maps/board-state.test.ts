@@ -37,6 +37,11 @@ describe("the map of a board", () => {
     const junk = { name: "junk" } as unknown as MapFile;
     expect(boardMap(newBoard({ map: "Crossing at Halden", mapFile: junk }, 1))).toBeNull();
   });
+
+  it("is the map file of a board on one device, which the page has already read", () => {
+    const short = { ...emptyMap("My field", 4, 3), hexes: [] };
+    expect(boardMap({ map: "My field", mapFile: short, units: [] })).toBe(short);
+  });
 });
 
 describe("the board's log", () => {
