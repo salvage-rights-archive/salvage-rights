@@ -193,10 +193,16 @@ describe("the war packs", () => {
     expect(state.regions.find((region) => region.id === "Luthien")?.owner).toBe("draconis-combine");
   });
 
-  it("starts the Jihad with the Word on Terra and ComStar on Tukayyid", () => {
+  it("starts the Jihad with the Word on Terra, ComStar on Tukayyid and the Houses on their capitals", () => {
     const state = createWarPack("jihad", 7);
     expect(state.regions.find((region) => region.id === "Terra")?.owner).toBe("word-of-blake");
     expect(state.regions.find((region) => region.id === "Tukayyid")?.owner).toBe("comstar");
+    expect(state.regions.find((region) => region.id === "New Avalon")?.owner).toBe("federated-suns");
+    expect(state.regions.find((region) => region.id === "Tharkad")?.owner).toBe("lyran-commonwealth");
+    expect(state.regions.find((region) => region.id === "Luthien")?.owner).toBe("draconis-combine");
+    expect(state.regions.find((region) => region.id === "Atreus")?.owner).toBe("free-worlds-league");
+    expect(state.regions.find((region) => region.id === "Sian")?.owner).toBe("capellan-confederation");
+    expect(warPackById("jihad").sides.filter((side) => side.player)).toHaveLength(7);
   });
 
   it("scores the First Succession War at the end", () => {
@@ -246,11 +252,15 @@ describe("the war packs", () => {
     expect(next.winner).toBe("clan-wolf");
   });
 
-  it("gives the Jihad to the side that holds Terra", () => {
+  it("gives the Jihad to the side that holds Terra, House or not", () => {
     const start = createWarPack("jihad", 7);
-    const last: WarPackState = { ...start, turn: 5, activeSide: "comstar" };
-    const next = stateOf(warPackAction(last, { type: "end-turn" }));
-    expect(next.winner).toBe("word-of-blake");
+    const last: WarPackState = { ...start, turn: 5, activeSide: "capellan-confederation" };
+    expect(stateOf(warPackAction(last, { type: "end-turn" })).winner).toBe("word-of-blake");
+    const kurita = {
+      ...last,
+      regions: start.regions.map((region) => (region.id === "Terra" ? { ...region, owner: "draconis-combine" } : region)),
+    };
+    expect(stateOf(warPackAction(kurita, { type: "end-turn" })).winner).toBe("draconis-combine");
   });
 
   it("gives the Amaris Civil War to the side that holds Terra", () => {

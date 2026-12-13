@@ -13,6 +13,8 @@ interface WarPackMapProps {
   units?: Readonly<Record<string, number>>;
   /** The world the orders will attack from; a line with an arrow points at the selected target. */
   source?: string | null;
+  /** A printed map: the worlds are plain shapes, not buttons, and nothing can be picked. */
+  readOnly?: boolean;
 }
 
 /** A line that starts and ends outside the two world circles, so the arrow head is not hidden under the target. */
@@ -37,6 +39,7 @@ export default function WarPackMap({
   onSelect,
   units,
   source = null,
+  readOnly = false,
 }: WarPackMapProps) {
   const byId = new Map(pack.regions.map((region) => [region.id, region]));
   const sideNames = new Map(pack.sides.map((side) => [side.id, side.name]));
@@ -106,6 +109,8 @@ export default function WarPackMap({
           const isSelected = selected === region.id;
           const isSource = source === region.id;
           const radius = region.capital === null ? 4.2 : 5.2;
+          // Long names would spill out of their circle, so they get a smaller size that still fits across it.
+          const labelSize = Math.min(2.4, (radius * 1.7) / (region.name.length * 0.58));
           const count = units?.[region.id] ?? 0;
           const badgeWidth = Math.max(4.2, String(count).length * 1.15 + 2.1);
           return (
@@ -122,7 +127,7 @@ export default function WarPackMap({
                 x={region.x}
                 y={region.y + 0.8}
                 textAnchor="middle"
-                fontSize="2.4"
+                fontSize={labelSize}
                 fill={warPackTextColor(ownerName(owner))}
                 pointerEvents="none"
               >
@@ -153,29 +158,31 @@ export default function WarPackMap({
                   </text>
                 </g>
               )}
-              <circle
-                cx={region.x}
-                cy={region.y}
-                r={6.5}
-                fill="transparent"
-                role="button"
-                tabIndex={0}
-                aria-label={`${region.name}, ${ownerName(owner) ?? "neutral"}${count > 0 ? `, ${String(count)} units` : ""}`}
-                aria-pressed={isSelected}
-                onClick={() => onSelect(region.id)}
-                onKeyDown={(event) => {
-                  if (event.key === "Enter" || event.key === " ") {
-                    event.preventDefault();
-                    onSelect(region.id);
-                  }
-                }}
-                style={{ cursor: "pointer" }}
-              />
+              {!readOnly && (
+                <circle
+                  cx={region.x}
+                  cy={region.y}
+                  r={6.5}
+                  fill="transparent"
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`${region.name}, ${ownerName(owner) ?? "neutral"}${count > 0 ? `, ${String(count)} units` : ""}`}
+                  aria-pressed={isSelected}
+                  onClick={() => onSelect(region.id)}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                      event.preventDefault();
+                      onSelect(region.id);
+                    }
+                  }}
+                  style={{ cursor: "pointer" }}
+                />
+              )}
             </g>
           );
         })}
         <text x="2" y="68" fontSize="1.5" fill="#94a3b8">
-          Number under a world = units. Gold = a legal target.
+          {readOnly ? "Colour = the side that holds the world." : "Number under a world = units. Gold = a legal target."}
         </text>
       </svg>
       <figcaption>{caption}</figcaption>

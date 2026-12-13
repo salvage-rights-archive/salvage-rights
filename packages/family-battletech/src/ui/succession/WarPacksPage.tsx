@@ -8,7 +8,12 @@ import {
   type WarPackAction,
   type WarPackState,
 } from "../../table/games/war-packs";
-import { SUCCESSION_HOME, SUCCESSION_WAR_PACK_COUNTERS, SUCCESSION_WAR_PACK_TABLE } from "./SuccessionHomePage";
+import {
+  SUCCESSION_HOME,
+  SUCCESSION_JIHAD_PRINT,
+  SUCCESSION_WAR_PACK_COUNTERS,
+  SUCCESSION_WAR_PACK_TABLE,
+} from "./SuccessionHomePage";
 import WarPackBoard from "./WarPackBoard";
 import { warPackPlayerSides, warPackSeatCount } from "../../table/games/war-pack-table";
 import { playComputer } from "../../table/games/war-pack-npc";
@@ -73,7 +78,8 @@ export default function WarPacksPage() {
                 <p>{pack.victory}</p>
                 <button className="bt-button" type="button" onClick={() => start(pack.id)}>
                   Start {pack.title}
-                </button>
+                </button>{" "}
+                {pack.id === "jihad" && <Link to={SUCCESSION_JIHAD_PRINT}>Printable set</Link>}
               </li>
             ))}
           </ul>
@@ -121,7 +127,12 @@ export default function WarPacksPage() {
         </Link>{" "}
         <Link className="bt-button bt-button--secondary" to={SUCCESSION_WAR_PACK_COUNTERS}>
           Counters and tokens
-        </Link>
+        </Link>{" "}
+        {pack.id === "jihad" && (
+          <Link className="bt-button bt-button--secondary" to={SUCCESSION_JIHAD_PRINT}>
+            Printable set
+          </Link>
+        )}
       </p>
     </div>
   );

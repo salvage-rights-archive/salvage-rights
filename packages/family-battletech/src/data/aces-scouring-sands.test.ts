@@ -10,7 +10,7 @@ describe("Scouring Sands data", () => {
     for (const s of SS_SORTIES) {
       const where = `sortie ${s.id}`;
       expect(s.checked, where).toBe("page");
-      expect(s.pages, where).toMatch(/^\d+-\d+$/);
+      expect(s.pages ?? "", where).toMatch(/^\d+-\d+$/);
       expect(s.player.pv, where).toBeGreaterThan(0);
       expect(s.opposing.pv, where).toBeGreaterThan(0);
       expect(ACES_LETTERS, where).toContain(s.command.start);

@@ -17,6 +17,7 @@ describe("the seats of a war pack", () => {
     expect(warPackSeatCount("shatteredfortress")).toBe(11);
     expect(warPackSeatCount("serpent")).toBe(2);
     expect(warPackSeatCount("ilclan")).toBe(3);
+    expect(warPackSeatCount("jihad")).toBe(7);
     expect(WAR_PACKS.every((pack) => warPackSeatCount(pack.id) >= 2 && warPackSeatCount(pack.id) <= 11)).toBe(true);
   });
 

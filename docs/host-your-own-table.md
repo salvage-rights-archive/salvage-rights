@@ -84,10 +84,13 @@ codes and the names the players type.
 The same server keeps the war packs. Open
 `/battletech/succession-wars/war-packs/shared-table`, pick a pack, give your name, and press **Start a table**. Send
 the five-character code to the other players. Each player joins with the code and takes the next side of the pack.
+For a table with paper pieces, the Jihad has a printable set at
+`/battletech/succession-wars/war-packs/jihad/print`: the 3067 map, the setup, the fronts and the counters for all
+seven sides.
 
-- A pack seats one player for each side it plays: 2 for the Amaris Civil War, the War of 3039, Operation Serpent,
-  the FedCom Civil War or the Jihad; 3 for the Wars of Reaving or the ilClan; 4 for the Fourth Succession War;
-  5 for the Reunification War or the First, Second or Third Succession War; 7 for the Clan Invasion; and 11 for
+- A pack seats one player for each side it plays: 2 for the Amaris Civil War, the War of 3039, Operation Serpent or
+  the FedCom Civil War; 3 for the Wars of Reaving or the ilClan; 4 for the Fourth Succession War; 5 for the
+  Reunification War or the First, Second or Third Succession War; 7 for the Clan Invasion or the Jihad; and 11 for
   The Shattered Fortress.
 - The computer plays every side nobody has taken. A player who joins takes over the next one.
 - A side plays only on its own turn. A battle goes on until one side is gone or retreats.

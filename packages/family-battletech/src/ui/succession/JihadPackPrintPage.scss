@@ -1,0 +1,101 @@
+// The printable Jihad set. On screen it reads like the other pages; in print the buttons and hints step aside and the
+// map and each side's card stay whole on the page.
+.bt-jihad-print {
+  &__hint {
+    max-width: 52rem;
+  }
+
+  &__bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sr-space-2);
+    margin: var(--sr-space-3) 0;
+  }
+
+  &__map {
+    max-width: 46rem;
+    overflow-x: auto;
+  }
+
+  &__map .bt-war-map {
+    margin: 0;
+  }
+
+  // The world labels need room to read on a phone; the map scrolls sideways instead of shrinking to nothing.
+  &__map svg {
+    min-width: 34rem;
+  }
+
+  &__back {
+    margin-top: var(--sr-space-3);
+  }
+}
+
+@page jihad-set {
+  size: Letter;
+  margin: 0.35in;
+}
+
+@media print {
+  .bt-jihad-print {
+    page: jihad-set;
+    color: #000;
+    background: #fff;
+  }
+
+  .bt-jihad-print h1,
+  .bt-jihad-print h2,
+  .bt-jihad-print h3 {
+    color: #000;
+  }
+
+  .bt-jihad-print__hint,
+  .bt-jihad-print__bar,
+  .bt-jihad-print__back,
+  .bt-jihad-print .bt-back,
+  .bt-jihad-print p:has(> .bt-back) {
+    display: none;
+  }
+
+  // The counter sheets start on a fresh page, so the heading is never left alone at the foot of the rules.
+  .bt-jihad-print__counters {
+    break-before: page;
+  }
+
+  .bt-jihad-print__map,
+  .bt-jihad-print .bt-wp-counters__faction {
+    break-inside: avoid;
+  }
+
+  // A sideways scroll on screen must not clip the map on paper.
+  .bt-jihad-print__map {
+    overflow: visible;
+  }
+
+  .bt-jihad-print .bt-wp-counters__faction {
+    background: #fff;
+    border-color: #000;
+  }
+
+  // The muted grey that reads on the dark page is too light for white paper.
+  .bt-jihad-print .bt-hint,
+  .bt-jihad-print figcaption,
+  .bt-jihad-print .bt-wp-counters__counts,
+  .bt-jihad-print .bt-wp-counters__factionnote {
+    color: #333;
+  }
+
+  // The map prints on white paper: a white field, black front borders and a black legend.
+  .bt-jihad-print .bt-war-map svg > rect {
+    fill: #fff;
+  }
+
+  .bt-jihad-print .bt-war-map svg > text {
+    fill: #000;
+  }
+
+  .bt-jihad-print .bt-war-map svg line[data-front="yes"] {
+    stroke: #000;
+  }
+}

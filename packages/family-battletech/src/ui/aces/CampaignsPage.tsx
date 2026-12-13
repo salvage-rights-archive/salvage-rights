@@ -7,6 +7,7 @@ import { Link } from "react-router";
 import type { AcesRecord } from "../../rules/aces-card";
 import { difficultyRow, warchest } from "../../rules/aces-campaign";
 import type { AcesCampaign } from "../../rules/aces-campaign";
+import { BOOK_LABEL } from "../../data/aces-jihad";
 import type { AcesGame } from "../../rules/aces-game";
 import type { AsUnit } from "../../rules/as-unit";
 import { openAsStorage } from "../as/storage";
@@ -239,7 +240,7 @@ export default function CampaignsPage() {
               <li key={c.id} className="bt-row">
                 <span className="bt-row__text">
                   {c.name}
-                  <span className="bt-row__credit">{`${c.book === "scouring-sands" ? "Scouring Sands" : "Own campaign"}, ${difficultyRow(c.difficulty).label}, warchest ${String(warchest(c))} SP, ${plural(c.sorties.filter((s) => s.result === "win").length, "sortie")} won`}</span>
+                  <span className="bt-row__credit">{`${BOOK_LABEL[c.book]}, ${difficultyRow(c.difficulty).label}, warchest ${String(warchest(c))} SP, ${plural(c.sorties.filter((s) => s.result === "win").length, "sortie")} won`}</span>
                 </span>
                 <span className="bt-row__actions">
                   <Link className="bt-button" aria-label={`Open ${c.name}`} to={campaignHref(c.id)}>

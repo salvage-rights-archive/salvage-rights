@@ -194,6 +194,31 @@ const MARKS: Readonly<Record<string, WarPackFactionMark>> = {
     crest: "star",
     note: "Holds Terra in 3152; it fields no units in the pack.",
   },
+  "federated-suns": {
+    short: "FED SUNS",
+    crest: "sun",
+    note: "The Federated Suns in the Jihad.",
+  },
+  "lyran-commonwealth": {
+    short: "LYRANS",
+    crest: "mountain",
+    note: "The Lyran Commonwealth in the Jihad.",
+  },
+  "draconis-combine": {
+    short: "KURITA",
+    crest: "shield",
+    note: "The Draconis Combine in the Jihad.",
+  },
+  "free-worlds-league": {
+    short: "MARIK",
+    crest: "chalice",
+    note: "The Free Worlds League in the Jihad.",
+  },
+  "capellan-confederation": {
+    short: "LIAO",
+    crest: "wing",
+    note: "The Capellan Confederation in the Jihad.",
+  },
 };
 
 /** The Smoke Jaguars receive 2 'Mechs in turn 3 of Operation Serpent. */
@@ -212,7 +237,7 @@ export const WAR_PACK_PIECE_LABEL: Readonly<Record<WarPackPieceKind, string>> = 
   conventional: "Conventional counter",
   militia: "Militia counter",
   leader: "Leader counter",
-  jumpship: "JumpShip token",
+  jumpship: "JumpShip transport marker",
   factory: "Manufacturing center token",
   resource: "Resource token",
   control: "Control token",
@@ -241,6 +266,15 @@ function markFor(id: string, name: string): WarPackFactionMark {
   return mark;
 }
 
+/**
+ * The JumpShip 5 markers a side needs. All movement uses JumpShips: a 'Mech or militia takes 1 place and a
+ * conventional unit takes 2, and one marker carries 5. The counts the war packs give match this rule.
+ */
+export function warPackTransportMarkers(counts: Readonly<Record<WarPackUnitKind, number>>): number {
+  const lift = counts.mech + counts.conventional * 2 + counts.militia;
+  return lift === 0 ? 0 : Math.ceil(lift / 5);
+}
+
 function piecesFor(counts: Readonly<Record<WarPackUnitKind, number>>, combat: number): WarPackPieceSpec[] {
   const units = (kind: WarPackUnitKind, count: number): WarPackPieceSpec[] =>
     Array.from({ length: count }, () => ({ kind, value: warPackPieceValue(kind, combat) }));
@@ -249,7 +283,10 @@ function piecesFor(counts: Readonly<Record<WarPackUnitKind, number>>, combat: nu
     ...units("conventional", counts.conventional),
     ...units("militia", counts.militia),
     { kind: "leader", value: warPackPieceValue("leader", combat) },
-    { kind: "jumpship", value: warPackPieceValue("jumpship", combat) },
+    ...Array.from({ length: warPackTransportMarkers(counts) }, () => ({
+      kind: "jumpship" as const,
+      value: warPackPieceValue("jumpship", combat),
+    })),
     { kind: "factory", value: warPackPieceValue("factory", combat) },
     { kind: "resource", value: warPackPieceValue("resource", combat) },
     { kind: "control", value: warPackPieceValue("control", combat) },
@@ -301,17 +338,25 @@ function regionOnlyFor(pack: WarPack): WarPackCounterSide[] {
   ).map((entry) => makeRegionSide(pack, entry));
 }
 
+/**
+ * The counter sides of one pack. The counter sheet leaves the Great Houses to their published pieces, so by default
+ * they are left out; the printable Jihad set takes them in, because that pack seats the Houses.
+ */
+export function warPackCounterSides(pack: WarPack, includeGreatHouses = false): WarPackCounterSide[] {
+  return [
+    ...pack.sides
+      .filter((side) => includeGreatHouses || !GREAT_HOUSES.includes(side.name))
+      .map((side) => makeSide(pack, side)),
+    ...regionOnlyFor(pack),
+  ];
+}
+
 /** The full set: every added side in every pack, plus the region-only factions. */
 export const WAR_PACK_COUNTER_GROUPS: readonly WarPackCounterGroup[] = WAR_PACKS
   .map((pack) => ({
     id: pack.id,
     title: pack.title,
     years: pack.years,
-    sides: [
-      ...pack.sides
-        .filter((side) => !GREAT_HOUSES.includes(side.name))
-        .map((side) => makeSide(pack, side)),
-      ...regionOnlyFor(pack),
-    ],
+    sides: warPackCounterSides(pack),
   }))
   .filter((group) => group.sides.length > 0);

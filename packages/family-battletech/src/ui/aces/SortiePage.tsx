@@ -4,7 +4,7 @@
 // book") and shows figures. A campaign of the player's own types every figure on this same page.
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
-import { SS_SORTIES } from "../../data/aces-scouring-sands";
+import { bookSorties } from "../../data/aces-jihad";
 import type { SsRecon, SsSortie } from "../../data/aces-scouring-sands";
 import { ACES_LETTERS } from "../../data/aces-vocab";
 import type { CommandLetter } from "../../data/aces-vocab";
@@ -115,10 +115,11 @@ export default function SortiePage() {
 function Sortie({ loaded, firstNumber }: { loaded: Loaded; firstNumber?: number }) {
   const { campaign, roster, cards, commands } = loaded;
   const navigate = useNavigate();
-  const book = campaign.book === "scouring-sands";
+  const book = campaign.book !== "own";
+  const sorties = book ? bookSorties(campaign.book) : [];
   const offers = nextSortieOffers(campaign);
   const [number, setNumber] = useState<number>(firstNumber ?? offers[0]?.n ?? 1);
-  const sortie: SsSortie | undefined = book ? SS_SORTIES.find((s) => s.n === number && s.n > 0) : undefined;
+  const sortie: SsSortie | undefined = book ? sorties.find((s) => s.n === number && s.n > 0) : undefined;
 
   const [reconPicked, setReconPicked] = useState<number[]>([]);
   const [ownRecon, setOwnRecon] = useState("");
@@ -243,13 +244,17 @@ function Sortie({ loaded, firstNumber }: { loaded: Loaded; firstNumber?: number 
                   setIncluded({});
                 }}
               >
-                {SS_SORTIES.filter((s) => s.n > 0).map((s) => (
+                {sorties.filter((s) => s.n > 0).map((s) => (
                   <option key={s.n} value={s.n}>{`${two(s.n)}, ${s.title}${offers.some((o) => o.n === s.n) ? " (next)" : ""}`}</option>
                 ))}
               </select>
             </div>
             {sortie && (
-              <p className="bt-hint">{`Read sortie ${two(sortie.n)} in your campaign book, pages ${sortie.pages}. We show only the figures.`}</p>
+              sortie.pages ? (
+                <p className="bt-hint">{`Read sortie ${two(sortie.n)} in your campaign book, pages ${sortie.pages}. We show only the figures.`}</p>
+              ) : (
+                <p className="bt-hint">This sortie is our own design; every figure is on this page.</p>
+              )
             )}
           </>
         ) : (
@@ -490,7 +495,13 @@ function Sortie({ loaded, firstNumber }: { loaded: Loaded; firstNumber?: number 
                 </select>
               </div>
             )}
-            {sortie && <p className="bt-hint">{`The book names the ${sortie.command.commander} deck, starting on card ${sortie.command.start}.`}</p>}
+            {sortie && (
+              <p className="bt-hint">
+                {sortie.pages
+                  ? `The book names the ${sortie.command.commander} deck, starting on card ${sortie.command.start}.`
+                  : `The sortie uses the ${sortie.command.commander} deck, starting on card ${sortie.command.start}.`}
+              </p>
+            )}
           </>
         )}
       </section>

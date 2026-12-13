@@ -6,6 +6,8 @@ import {
   type WarPackPieceKind,
 } from "./war-pack-counters";
 import WarPackCrest from "./WarPackCrest";
+// The piece's sizes and marks live with the counter sheet; every page that draws a piece needs them.
+import "./war-pack-counters.scss";
 
 function TankIcon() {
   return (

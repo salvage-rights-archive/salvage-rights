@@ -104,6 +104,7 @@ const successionRoutes: FamilyRoute[] = [
   { path: "shared-table", label: "Succession Wars shared table", section: "play", load: () => import("./ui/table/SuccessionTablePage") },
   { path: "war-packs", label: "Succession Wars war packs", section: "play", load: () => import("./ui/succession/WarPacksPage") },
   { path: "war-packs/shared-table", label: "War pack shared table", section: "play", load: () => import("./ui/succession/WarPackTablePage") },
+  { path: "war-packs/jihad/print", label: "Jihad printable set", section: "play", load: () => import("./ui/succession/JihadPackPrintPage") },
   { path: "war-pack-counters", label: "War pack counters and tokens", section: "play", load: () => import("./ui/succession/WarPackCountersPage") },
 ];
 

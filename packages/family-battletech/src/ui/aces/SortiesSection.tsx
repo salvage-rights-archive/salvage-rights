@@ -1,7 +1,7 @@
 // The Sorties section of the campaign page: each recorded sortie with its figures, and a small form to correct the words on it
 // (name, date, keywords, the sortie to play next). The money figures stay as the after-sortie steps worked them out.
 import { useId } from "react";
-import { SS_SORTIES } from "../../data/aces-scouring-sands";
+import { bookSorties } from "../../data/aces-jihad";
 import { editSortie } from "../../rules/aces-campaign";
 import type { AcesCampaign } from "../../rules/aces-campaign";
 import type { Edit } from "./CampaignParts";
@@ -51,7 +51,7 @@ function SortieEdit({ campaign, index, edit }: { campaign: AcesCampaign; index: 
 }
 
 export default function SortiesSection({ campaign, edit }: { campaign: AcesCampaign; edit: Edit }) {
-  const book = campaign.book === "scouring-sands";
+  const sorties = campaign.book === "own" ? [] : bookSorties(campaign.book);
   const unitName = (unitId: string) => campaign.roster.find((r) => r.unitId === unitId)?.name ?? unitId;
   return (
     <section aria-labelledby="aces-c-sorties">
@@ -61,7 +61,7 @@ export default function SortiesSection({ campaign, edit }: { campaign: AcesCampa
       ) : (
         <ul className="bt-list">
           {campaign.sorties.map((s, i) => {
-            const name = (book ? SS_SORTIES.find((x) => x.n === s.number)?.title : undefined) ?? s.name;
+            const name = sorties.find((x) => x.n === s.number)?.title ?? s.name;
             return (
               <li key={`${String(s.number)}-${String(i)}`} className="bt-row">
                 <span className="bt-row__text">
