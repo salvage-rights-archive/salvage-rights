@@ -40,6 +40,8 @@ export default function VehicleShelf() {
   const navigate = useNavigate();
   const [copying, setCopying] = useState<CopyOf>();
   const [storage, setStorage] = useState<VehicleStorage>();
+  /** True once the saved vehicles have been read, or the read has failed, so the list never shows as empty before it is known. */
+  const [listLoaded, setListLoaded] = useState(false);
   const [entries, setEntries] = useState<VehicleEntry[]>([]);
   const [catalog, setCatalog] = useState<Catalog>();
   const [problem, setProblem] = useState("");
@@ -61,6 +63,8 @@ export default function VehicleShelf() {
         if (list.some((e) => e.record ?? e.chassis)) void loadCatalog().then((c) => { if (live) setCatalog(c); }).catch(() => undefined);
       } catch {
         if (live) setProblem(STORAGE_READ_FAILED);
+      } finally {
+        if (live) setListLoaded(true);
       }
     })();
     return () => {
@@ -217,6 +221,9 @@ export default function VehicleShelf() {
           {problem}
         </p>
       )}
+      {!listLoaded ? (
+        <p role="status">Loading your vehicles.</p>
+      ) : (
       <ul className="bt-list">
         {entries.map((entry) => {
           const chassis = entry.chassis;
@@ -350,6 +357,7 @@ export default function VehicleShelf() {
           );
         })}
       </ul>
+      )}
       <div className="bt-field">
         <label htmlFor="bt-vehicle-file">Import a vehicle file</label>
         <input

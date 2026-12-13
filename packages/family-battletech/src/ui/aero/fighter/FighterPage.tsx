@@ -360,7 +360,9 @@ export default function FighterPage() {
       <section className="bt-section" role="region" aria-label="Saved fighters">
         <h2>Saved fighters</h2>
         {storage !== undefined && !storage.persistent && <p className="bt-warning">This browser is not letting us save. Your fighters last until you close this tab.</p>}
-        {entries.length === 0 ? (
+        {loading ? (
+          <p role="status">Loading your saved fighters.</p>
+        ) : entries.length === 0 ? (
           <p>No fighters saved yet.</p>
         ) : (
           <ul className="bt-list">
