@@ -7,6 +7,9 @@
 import { DatabaseSync } from "node:sqlite";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { TableDatabase, TableServerEnv } from "../deploy/sites/worker.js";
+import { emptyMap, type MapFile } from "../packages/family-battletech/src/maps/format";
+import { testMech } from "../packages/family-battletech/src/maps/test-mech";
+import { weaponTable } from "../packages/family-battletech/src/table/weapon-table";
 
 const BASE = "https://tables.test";
 const ALLOWED_ORIGIN = "https://salvage-rights-archive.github.io";
@@ -507,5 +510,111 @@ describe("the other routes", () => {
     const deepLink = await get("/missing/page", address(), { accept: "text/html" });
     expect(deepLink.status).toBe(200);
     expect(await deepLink.text()).toContain("id=\"root\"");
+  });
+});
+
+describe("the Classic map board, played by orders", () => {
+  /** An open field where each side's starting hex is in the other's reach. */
+  const field: MapFile = {
+    ...emptyMap("Field", 8, 8),
+    deploy: [
+      { name: "Red", hexes: [{ column: 4, row: 6 }] },
+      { name: "Blue", hexes: [{ column: 4, row: 3 }] },
+    ],
+  };
+  const laser = weaponTable().get("Medium Laser")![0]!;
+  const unit = (side: 0 | 1) => testMech({ id: `u${String(side)}`, name: side === 0 ? "Red Hunchback" : "Blue Hunchback", side, weapons: [laser] });
+  const hexOf = (side: 0 | 1) => field.deploy[side].hexes[0]!;
+  const place = (side: 0 | 1) => ({ kind: "place", unit: unit(side), at: hexOf(side), facing: side === 0 ? 0 : 3 });
+
+  interface Board {
+    phase: string;
+    units: { name: string; fired?: boolean }[];
+    turn: { active: 0 | 1 };
+    log: string[];
+  }
+
+  async function open() {
+    const response = await post("/api/table/new", { game: "classic-board", name: "Alice", options: { map: field.name, mapFile: field } });
+    expect(response.status).toBe(200);
+    const made = (await response.json()) as Created;
+    const boardNow = async () => ((await (await stateOf(made.code, made.token)).json()) as { version: number; started: boolean; state: { board: Board } });
+    return { ...made, boardNow };
+  }
+
+  const send = (code: string, token: string, version: number, seat: number, ordered: unknown, extra: object = {}) =>
+    post("/api/table/action", { code, token, version, action: { seat, id: "board", order: ordered }, ...extra });
+
+  it("waits for the second player before it takes an order", async () => {
+    const made = await open();
+    expect(await made.boardNow()).toMatchObject({ started: false, computer: false });
+    const early = await send(made.code, made.token, 1, 0, place(0));
+    expect(early.status).toBe(403);
+    expect(await early.json()).toEqual({ error: "The game has not started yet." });
+    await join(made.code);
+    expect((await made.boardNow()).started).toBe(true);
+  });
+
+  it("plays from setup to a shot, each reply carrying the table as the server holds it", async () => {
+    const made = await open();
+    const other = await join(made.code);
+    const tokens = [made.token, other.token];
+    let version = 1;
+    const play = async (seat: 0 | 1, ordered: unknown): Promise<Board> => {
+      const response = await send(made.code, tokens[seat]!, version, seat, ordered);
+      const reply = (await response.json()) as { version: number; state: { board: Board }; error?: string };
+      expect([response.status, reply.error]).toEqual([200, undefined]);
+      const held = await made.boardNow();
+      expect(reply.state).toEqual(held.state);
+      expect(reply.version).toBe(held.version);
+      version = reply.version;
+      return reply.state.board;
+    };
+    await play(0, place(0));
+    await play(1, place(1));
+    await play(0, { kind: "accept", on: true });
+    expect((await play(1, { kind: "accept", on: true })).phase).toBe("play");
+    const rolled = await play(0, { kind: "initiative" });
+    const active = rolled.turn.active;
+    const shot = await play(active, { kind: "fire", from: hexOf(active), to: hexOf(active === 0 ? 1 : 0) });
+    expect(shot.units.filter((one) => one.fired === true)).toHaveLength(1);
+    expect(shot.log.at(-1)).toContain("Hunchback");
+
+    const idle = active === 0 ? 1 : 0;
+    const refused = await send(made.code, tokens[idle]!, version, idle, { kind: "endTurn" });
+    expect(refused.status).toBe(403);
+    expect(((await refused.json()) as { error: string }).error).toContain("'s turn.");
+  });
+
+  it("takes nothing a device writes itself, and keeps one side off the other's units", async () => {
+    const made = await open();
+    const other = await join(made.code);
+    const before = await made.boardNow();
+    const forged = await post("/api/table/action", { code: made.code, token: made.token, version: 1, action: { seat: 0, id: "board" }, state: { seed: 1, log: ["forged"], board: {} } });
+    expect(forged.status).toBe(403);
+    expect((await made.boardNow()).state).toEqual(before.state);
+
+    expect((await send(made.code, made.token, 1, 0, place(0))).status).toBe(200);
+    const theirs = await send(made.code, other.token, 2, 1, { kind: "remove", at: hexOf(0) });
+    expect(theirs.status).toBe(403);
+    expect(await theirs.json()).toEqual({ error: "Red Hunchback belongs to Red. Your seat moves Blue." });
+  });
+
+  it("answers the second of two orders sent at once with the table as it stands", async () => {
+    const made = await open();
+    const other = await join(made.code);
+    expect((await send(made.code, made.token, 1, 0, place(0))).status).toBe(200);
+    const late = await send(made.code, other.token, 1, 1, place(1));
+    expect(late.status).toBe(409);
+    expect(((await late.json()) as { room: { state: { board: Board } } }).room.state.board.units).toHaveLength(1);
+  });
+
+  it("lets only the player who opened it start again, on the same map", async () => {
+    const made = await open();
+    const other = await join(made.code);
+    expect((await send(made.code, made.token, 1, 0, place(0))).status).toBe(200);
+    expect((await post("/api/table/reset", { code: made.code, token: other.token, version: 2 })).status).toBe(403);
+    expect((await post("/api/table/reset", { code: made.code, token: made.token, version: 2 })).status).toBe(200);
+    expect((await made.boardNow()).state.board).toMatchObject({ units: [], phase: "setup" });
   });
 });
