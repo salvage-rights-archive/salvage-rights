@@ -2,16 +2,16 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { TableServerBox, TableServerNotice, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
 import { Board } from "../../maps/Board";
+import { playBoard, type BoardOrder, type BoardResult } from "../../maps/board-actions";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
-import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, terrainAt, validateMap, type HexCoord, type MapFile } from "../../maps/format";
-import { armourLeft, isOut, shoot, shotProblem, shotsOpen } from "../../maps/fire";
-import { jumpAllowance, jumpProblem, legalSteps, moveMode, moveUnit, payTurn, remaining, runningMP, stepCost, stuckProblem, turnProblem, walkingMP } from "../../maps/move";
-import { fall, groundEvent, movePending, pilotingRoll } from "../../maps/pilot";
+import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
+import { armourLeft, isOut, shotsOpen } from "../../maps/fire";
+import { jumpAllowance, jumpProblem, legalSteps, moveMode, remaining, runningMP, walkingMP } from "../../maps/move";
+
 import { locationLine } from "../../maps/damage";
 import { engineHits, gyroState, hitsOn, legState, legsOf } from "../../maps/critical";
-import { endPhase } from "../../maps/endphase";
 
-import { endTurn, initiativeLine, readTurn, rollInitiative, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
+import { initiativeLine, readTurn, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
 import { NO_RULES, NO_SELECTION, allowanceWith, readSelection, sameSelection, type PlayOptionSelection, type PlayRules } from "../../maps/play-options";
 import { rulesFor } from "../../maps/play-options-registry";
 import PlayOptionsPanel from "./PlayOptionsPanel";
@@ -24,24 +24,16 @@ const PLAY_LINE =
 import { editionName, playCites } from "../../data/editions";
 import {
   FACINGS,
-  addUnit,
   armourFor,
   facingLabel,
   kindLabel,
   normaliseFacing,
-  placementProblem,
-  turnUnit,
-  twistUnit,
-  flipArms,
-  flipProblem,
-  rotateTurret,
   unitAt,
-  withoutUnit,
   type BoardUnit,
   type Facing,
 } from "../../maps/units";
 import { createRoom, joinRoom, readRoom, seatStore, sendAction, tableServerName } from "../../table/api";
-import { classicTable, type ClassicState } from "../../table/games/classic";
+import { classicTable, type ClassicBoard, type ClassicState } from "../../table/games/classic";
 import { openInfantryStorage } from "../infantry/storage";
 import { openFamilyStorage } from "../storage";
 import { openVehicleStorage } from "../vehicle/storage";
@@ -133,6 +125,15 @@ const pilotWords = (unit: BoardUnit): string => {
   const detail = [pilot.rating, skills].filter((part) => part !== undefined && part !== "").join(", ");
   return `Pilot${pilot.name === undefined ? "" : ` ${pilot.name}`}${detail === "" ? "" : ` (${detail})`}.`;
 };
+
+/** An order as the old shared table's action names it. */
+function sentAs(order: BoardOrder): { id: string; target?: string; value?: number } {
+  const hex = (at: HexCoord): string => `${String(at.column)},${String(at.row)}`;
+  if (order.kind === "move" || order.kind === "fire") return { id: order.kind, target: `${hex(order.from)}>${hex(order.to)}` };
+  if (!("at" in order)) return { id: order.kind };
+  const value = order.kind === "turn" ? order.sides : order.kind === "twist" || order.kind === "turret" ? order.value : undefined;
+  return { id: order.kind, target: hex(order.at), ...(value === undefined ? {} : { value }) };
+}
 
 /** The board a shared table holds, as one string: two boards are the same board when their strings are equal. */
 const boardKey = (board: { map: string; units: readonly BoardUnit[]; turn?: unknown; options?: unknown } | undefined): string | null =>
@@ -373,6 +374,29 @@ export default function MapBoardPage() {
         setBoardNotice("We could not save the units on this device.");
       });
     send(action, next, turn);
+  };
+
+  /**
+   * Plays an order with the rules the table server uses (maps/board-actions.ts) on the board as this device holds it,
+   * and draws what it leaves. The caller says why an order was refused, where its own sentences go.
+   */
+  const order = (ordered: BoardOrder, seat: 0 | 1 = ownSide ?? turnRef.current.active): BoardResult => {
+    const turn = turnRef.current;
+    const board: ClassicBoard = { map: mapRef.current.name, mapFile: mapRef.current, units, turn, options: optionsRef.current, ...(editionRef.current === null ? {} : { edition: editionRef.current }) };
+    const result = playBoard(board, seat, ordered, turn.seed);
+    if ("error" in result) return result;
+    const next = result.board.turn ?? turn;
+    setTurnState(next);
+    turnRef.current = next;
+    keep(result.board.units, sentAs(ordered), next);
+    return result;
+  };
+
+  /** An order for a unit, from its buttons: the sentence shows where the move's do. */
+  const orderFor = (held: BoardUnit, ordered: BoardOrder): BoardResult => {
+    const result = order(ordered, ownSide ?? held.side);
+    setMoveProblem("error" in result ? result.error : null);
+    return result;
   };
 
   /** Says a change did not reach the table. The board keeps it, and the next read sends it again. */
@@ -674,25 +698,12 @@ export default function MapBoardPage() {
           setFireNote(null);
           return;
         }
-        const problem = shotProblem(map, units, gunner, held, rules);
-        if (problem !== null) {
-          setFireNote(problem);
+        const shot = order({ kind: "fire", from: firing, to: { column: place.column, row: place.row } }, ownSide ?? gunner.side);
+        if ("error" in shot) {
+          setFireNote(shot.error);
           return;
         }
-        if (gunner.side !== turnState.active) {
-          setFireNote(`It is ${sideName(turnState.active)}'s turn.`);
-          return;
-        }
-        const shot = shoot(units, gunner, held, turnRef.current.seed, mapRef.current, rules);
-        const shotTurn: BoardTurn = { ...turnRef.current, seed: shot.seed };
-        setTurnState(shotTurn);
-        turnRef.current = shotTurn;
-        keep(
-          shot.units,
-          { id: "fire", target: `${String(gunner.column)},${String(gunner.row)}>${String(held.column)},${String(held.row)}` },
-          shotTurn,
-        );
-        setFireNote(shot.line);
+        setFireNote(shot.lines.join(" "));
         setFiring(null);
         return;
       } else {
@@ -733,40 +744,13 @@ export default function MapBoardPage() {
           setMoveProblem(null);
           return;
         }
-        // A jump costs 1 MP a hex whatever the ground, and a unit may not mix it with a walk or a run (p. 53).
-        const jumpNow = (jumping || walker.jumped === true) && walker.role === "mech";
-        const step = stepCost(map, units, walker, place, jumpNow, rules);
-        if (!step.ok) {
-          setMoveProblem(step.problem);
+        const moved = order({ kind: "move", from: moving, to: { column: place.column, row: place.row }, jump: jumping }, ownSide ?? walker.side);
+        if ("error" in moved) {
+          setMoveProblem(moved.error);
           return;
         }
-        let next = moveUnit(units, walker, place, step, jumpNow).map((held) =>
-          held.column === place.column && held.row === place.row ? movePending(walker, held) : held,
-        );
-        let turnNow = turnRef.current;
-        let note: string | null = null;
-        // Entering water or rubble on foot needs a piloting skill roll (p. 60); the dice come from the turn's seed.
-        const ground = terrainAt(map, place.column, place.row)?.label;
-        const event = jumpNow ? null : groundEvent(ground);
-        const moved = unitAt(next, place.column, place.row);
-        if (moved !== undefined && moved.role === "mech" && event !== null) {
-          const check = pilotingRoll(moved, turnNow.seed, event);
-          let seed = check.seed;
-          note = check.line;
-          if (!check.passed) {
-            // The 'Mech falls in the hex it entered: 0 levels (p. 68), and under the surface in water (p. 57).
-            const dropped = fall(moved, seed, 0, ground !== undefined && /water/i.test(ground));
-            seed = dropped.seed;
-            next = next.map((held) => (held.column === place.column && held.row === place.row ? dropped.unit : held));
-            note = `${check.line} ${dropped.line}`;
-          }
-          turnNow = { ...turnNow, seed };
-          setTurnState(turnNow);
-          turnRef.current = turnNow;
-        }
-        setBoardNotice(note);
+        setBoardNotice(moved.lines.length === 0 ? null : moved.lines.join(" "));
         setJumping(false);
-        keep(next, { id: "move", target: `${String(moving.column)},${String(moving.row)}>${String(place.column)},${String(place.row)}` }, turnNow);
         setMoving(null);
         setMoveProblem(null);
         return;
@@ -780,24 +764,20 @@ export default function MapBoardPage() {
         setBoardProblem(`It is ${sideName(turnState.active)}'s turn.`);
         return;
       }
-      const problem = placementProblem(map, units, side, place.column, place.row);
-      if (problem !== null) {
-        setBoardProblem(problem);
+      const at = { column: place.column, row: place.row };
+      const one = unit.held;
+      const fresh = one === undefined ? unitFromChoice(unit, side, at, facing) : { ...one.unit, ...at, facing };
+      const placed = order({ kind: "place", unit: fresh, at, facing }, fresh.side);
+      if ("error" in placed) {
+        setBoardProblem(placed.error);
         return;
       }
       setBoardProblem(null);
       setBoardNotice(null);
-      if (unit.held !== undefined) {
-        const one = unit.held;
+      if (one !== undefined) {
         setPlacedHeld((now) => [...now, one.key]);
         setChosen("");
-        keep(addUnit(units, { ...one.unit, column: place.column, row: place.row, facing }), { id: "place", target: `${String(place.column)},${String(place.row)}` });
-        return;
       }
-      keep(
-        addUnit(units, unitFromChoice(unit, side, place, facing)),
-        { id: "place", target: `${String(place.column)},${String(place.row)}` },
-      );
       return;
     }
 
@@ -819,76 +799,20 @@ export default function MapBoardPage() {
     }
   };
 
-  /** Says why a unit may not act now, or null when it may: only on its own side's turn. */
-  const notItsTurn = (held: BoardUnit): string | null => (held.side === turnState.active ? null : `It is ${sideName(turnState.active)}'s turn.`);
-
   /** Turns a unit in its hex one hexside: 1 MP (p. 50), or free once it has jumped (p. 53). */
   const turnInPlace = (held: BoardUnit, sides: -1 | 1): void => {
-    const problem = notItsTurn(held) ?? turnProblem(held, rules);
-    if (problem !== null) {
-      setMoveProblem(problem);
-      return;
-    }
-    setMoveProblem(null);
-    keep(turnUnit(payTurn(units, held), held.column, held.row, sides), { id: "turn", target: `${String(held.column)},${String(held.row)}`, value: sides });
+    orderFor(held, { kind: "turn", at: { column: held.column, row: held.row }, sides });
   };
 
   /** Flips a 'Mech's arms, or puts them back; the sentence says why a 'Mech may not (p. 106). */
   const flipInPlace = (held: BoardUnit): void => {
-    const flip = held.armsFlipped !== true;
-    const problem = flip ? flipProblem(held) : null;
-    if (problem !== null) {
-      setMoveProblem(problem);
-      return;
-    }
-    setMoveProblem(null);
-    keep(flipArms(units, held.column, held.row, flip), { id: "flip", target: `${String(held.column)},${String(held.row)}` });
+    orderFor(held, { kind: "flip", at: { column: held.column, row: held.row } });
   };
 
-  /**
-   * A prone 'Mech tries to stand (p. 50): 2 MP and a piloting skill roll (p. 60), and 1 heat point an attempt (p. 159).
-   * A four-legged 'Mech stands without the roll. A failed roll is a fall in its own hex (p. 68).
-   */
+  /** A prone 'Mech tries to stand (p. 50), with its piloting skill roll. */
   const standInPlace = (held: BoardUnit): void => {
-    const left = remaining(held, rules);
-    const problem =
-      notItsTurn(held) ??
-      stuckProblem(held) ??
-      (gyroState(held).destroyed ? `${held.name} has lost its gyro and cannot stand (p. 126).` : null) ??
-      (held.jumped === true ? `${held.name} jumped this turn, and a unit may not combine movement modes (p. 53).` : null) ??
-      (left < 2 ? `Standing up costs 2 MP (p. 50); ${held.name} has ${String(left)} left.` : null);
-    if (problem !== null) {
-      setMoveProblem(problem);
-      return;
-    }
-    const paid: BoardUnit = { ...held, spent: held.spent + 2, ...(held.role === "mech" ? { heatBuilt: (held.heatBuilt ?? 0) + 1 } : {}) };
-    let after: BoardUnit = { ...paid, prone: false };
-    let turnNow = turnRef.current;
-    let note = `${held.name} stands up (2 MP, p. 50).`;
-    // A four-legged 'Mech stands without a roll only while it has all four legs (p. 122).
-    const legLost = legsOf(held).some((code) => legState(held, code).destroyed);
-    if (held.body !== "quad" || legLost) {
-      const check = pilotingRoll(paid, turnNow.seed, "stand");
-      let seed = check.seed;
-      note = check.line;
-      if (!check.passed) {
-        const ground = terrainAt(map, held.column, held.row)?.label;
-        const dropped = fall({ ...paid, prone: true }, seed, 0, ground !== undefined && /water/i.test(ground));
-        seed = dropped.seed;
-        after = dropped.unit;
-        note = `${check.line} ${dropped.line}`;
-      }
-      turnNow = { ...turnNow, seed };
-      setTurnState(turnNow);
-      turnRef.current = turnNow;
-    }
-    setMoveProblem(null);
-    setBoardNotice(note);
-    keep(
-      units.map((one) => (one.column === held.column && one.row === held.row ? after : one)),
-      { id: "stand", target: `${String(held.column)},${String(held.row)}` },
-      turnNow,
-    );
+    const stood = orderFor(held, { kind: "stand", at: { column: held.column, row: held.row } });
+    if (!("error" in stood)) setBoardNotice(stood.lines.join(" "));
   };
 
   /** The hexes outlined on the board: the chosen hex, the starting hexes of a side, and the steps a picked unit may take. */
@@ -903,7 +827,7 @@ export default function MapBoardPage() {
   const changeOptions = (next: PlayOptionSelection): void => {
     setOptions(next);
     optionsRef.current = next;
-    keep(unitsRef.current, { id: "options" });
+    order({ kind: "options", selection: next }, 0);
   };
 
   const message =
@@ -1031,10 +955,7 @@ export default function MapBoardPage() {
             disabled={!mayAct || turnState.initiative !== null}
             onClick={() => {
               if (!mayAct || turnState.initiative !== null) return;
-              const next = rollInitiative(turnState);
-              setTurnState(next);
-              turnRef.current = next;
-              keep(units, { id: "initiative" }, next);
+              order({ kind: "initiative" });
             }}
           >
             Roll initiative
@@ -1211,7 +1132,7 @@ export default function MapBoardPage() {
                     aria-label={`Twist ${held.name} torso left`}
                     disabled={held.body === "quad"}
                     onClick={() => {
-                      keep(twistUnit(units, held.column, held.row, -1), { id: "twist", target: `${String(held.column)},${String(held.row)}`, value: -1 });
+                      orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: -1 });
                     }}
                   >
                     Twist left
@@ -1222,7 +1143,7 @@ export default function MapBoardPage() {
                     aria-label={`Twist ${held.name} torso right`}
                     disabled={held.body === "quad"}
                     onClick={() => {
-                      keep(twistUnit(units, held.column, held.row, 1), { id: "twist", target: `${String(held.column)},${String(held.row)}`, value: 1 });
+                      orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 1 });
                     }}
                   >
                     Twist right
@@ -1232,7 +1153,7 @@ export default function MapBoardPage() {
                     className="bt-button bt-button--secondary"
                     aria-label={`Face ${held.name} forward`}
                     onClick={() => {
-                      keep(twistUnit(units, held.column, held.row, 0), { id: "twist", target: `${String(held.column)},${String(held.row)}`, value: 0 });
+                      orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 0 });
                     }}
                   >
                     Torso forward
@@ -1282,7 +1203,7 @@ export default function MapBoardPage() {
                         className="bt-button bt-button--secondary"
                         aria-label={`Rotate the turret of ${held.name} left`}
                         onClick={() => {
-                          keep(rotateTurret(units, held.column, held.row, -1), { id: "turret", target: `${String(held.column)},${String(held.row)}`, value: -1 });
+                          orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: -1 });
                         }}
                       >
                         Turret left
@@ -1292,7 +1213,7 @@ export default function MapBoardPage() {
                         className="bt-button bt-button--secondary"
                         aria-label={`Rotate the turret of ${held.name} right`}
                         onClick={() => {
-                          keep(rotateTurret(units, held.column, held.row, 1), { id: "turret", target: `${String(held.column)},${String(held.row)}`, value: 1 });
+                          orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: 1 });
                         }}
                       >
                         Turret right
@@ -1304,7 +1225,7 @@ export default function MapBoardPage() {
                     className="bt-button bt-button--secondary"
                     aria-label={`Remove ${held.name}`}
                     onClick={() => {
-                      keep(withoutUnit(units, held.column, held.row), { id: "remove", target: `${String(held.column)},${String(held.row)}` });
+                      order({ kind: "remove", at: { column: held.column, row: held.row } });
                       setBoardProblem(null);
                       setMoving(null);
                     }}
@@ -1326,14 +1247,9 @@ export default function MapBoardPage() {
               disabled={!mayAct}
               onClick={() => {
                 if (!mayAct) return;
-                // The waiting piloting skill rolls, the ending side's heat (with what a rule in force adds) and the End Phase
-                // (maps/endphase.ts), on the turn's seed; then the starting side moves and fires afresh.
-                const ended = endPhase(units, turnState.active, turnRef.current.seed, mapRef.current, rules);
-                const next = { ...endTurn(turnRef.current), seed: ended.seed };
+                const ended = order({ kind: "endTurn" });
+                if ("error" in ended) return;
                 setJumping(false);
-                setTurnState(next);
-                turnRef.current = next;
-                keep(ended.units, { id: "endTurn" }, next);
                 setMoveProblem(null);
                 setFireNote(null);
                 setBoardNotice(ended.lines.length === 0 ? null : ended.lines.join(" "));
@@ -1345,7 +1261,7 @@ export default function MapBoardPage() {
               type="button"
               className="bt-button bt-button--secondary"
               onClick={() => {
-                keep([], { id: "clear" });
+                order({ kind: "clear" });
                 setBoardProblem(null);
                 setMoving(null);
               }}
