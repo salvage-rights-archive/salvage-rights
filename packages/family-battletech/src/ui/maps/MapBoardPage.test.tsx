@@ -413,7 +413,7 @@ describe("the Classic map board page", () => {
     fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)?.getAttribute("data-facing")).toBe("North");
 
-    fireEvent.click(within(container).getByRole("button", { name: "Turn Marauder MAD-3R right" }));
+    fireEvent.click(within(container).getByRole("button", { name: "Turn right: Marauder MAD-3R" }));
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)?.getAttribute("data-facing")).toBe("North-east");
     // A turn in the hex costs 1 MP a hexside (p. 50).
     expect(within(container).getByText(/, facing North-east, movement 5 left \(walk 4, run 6; walked 1 MP this turn\), heat 0\.$/)).toBeTruthy();
@@ -502,7 +502,7 @@ describe("the Classic map board page", () => {
     ]);
     const container = await open();
     fireEvent.click(await within(container).findByRole("button", { name: "Move Phoenix Hawk PXH-1" }));
-    fireEvent.click(within(container).getByRole("button", { name: "Jump the move of Phoenix Hawk PXH-1" }));
+    fireEvent.click(within(container).getByRole("button", { name: "Jump this move: Phoenix Hawk PXH-1" }));
     const south = { column: red.column, row: red.row + 1 };
     fireEvent.click(container.querySelector(`[data-hex="${String(south.column)},${String(south.row)}"]`) as Element);
 
@@ -517,7 +517,7 @@ describe("the Classic map board page", () => {
     cleanup();
     const again = await open();
     fireEvent.click(await within(again).findByRole("button", { name: "Move Marauder MAD-3R" }));
-    expect(within(again).queryByRole("button", { name: "Jump the move of Marauder MAD-3R" })).toBeNull();
+    expect(within(again).queryByRole("button", { name: "Jump this move: Marauder MAD-3R" })).toBeNull();
   });
 
   it("rolls a piloting skill roll for a 'Mech that walks into water, from the turn's dice (p. 60)", async () => {

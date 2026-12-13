@@ -1626,3 +1626,8 @@ a.bt-button {
     min-height: 44px;
   }
 }
+
+// A select in a line of text is never wider than the page, however long its longest choice.
+.bt-section p > select {
+  max-width: 100%;
+}

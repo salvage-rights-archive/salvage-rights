@@ -1212,7 +1212,7 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Turn ${held.name} left`}
+                    aria-label={`Turn left: ${held.name}`}
                     onClick={() => {
                       turnInPlace(held, -1);
                     }}
@@ -1222,7 +1222,7 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Turn ${held.name} right`}
+                    aria-label={`Turn right: ${held.name}`}
                     onClick={() => {
                       turnInPlace(held, 1);
                     }}
@@ -1232,7 +1232,7 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Twist ${held.name} torso left`}
+                    aria-label={`Twist left: ${held.name}`}
                     disabled={held.body === "quad"}
                     onClick={() => {
                       orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: -1 });
@@ -1243,7 +1243,7 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Twist ${held.name} torso right`}
+                    aria-label={`Twist right: ${held.name}`}
                     disabled={held.body === "quad"}
                     onClick={() => {
                       orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 1 });
@@ -1254,7 +1254,7 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`Face ${held.name} forward`}
+                    aria-label={`Torso forward: ${held.name}`}
                     onClick={() => {
                       orderFor(held, { kind: "twist", at: { column: held.column, row: held.row }, value: 0 });
                     }}
@@ -1264,7 +1264,7 @@ export default function MapBoardPage() {
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
-                    aria-label={`${held.armsFlipped === true ? "Put back" : "Flip"} the arms of ${held.name}`}
+                    aria-label={`${held.armsFlipped === true ? "Arms back" : "Flip arms"}: ${held.name}`}
                     onClick={() => {
                       flipInPlace(held);
                     }}
@@ -1276,7 +1276,7 @@ export default function MapBoardPage() {
                       <button
                         type="button"
                         className="bt-button bt-button--secondary"
-                        aria-label={`${jumping ? "Walk" : "Jump"} the move of ${held.name}`}
+                        aria-label={`${jumping ? "Walk this move" : "Jump this move"}: ${held.name}`}
                         onClick={() => {
                           setJumping(!jumping);
                         }}
@@ -1304,7 +1304,7 @@ export default function MapBoardPage() {
                       <button
                         type="button"
                         className="bt-button bt-button--secondary"
-                        aria-label={`Rotate the turret of ${held.name} left`}
+                        aria-label={`Turret left: ${held.name}`}
                         onClick={() => {
                           orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: -1 });
                         }}
@@ -1314,7 +1314,7 @@ export default function MapBoardPage() {
                       <button
                         type="button"
                         className="bt-button bt-button--secondary"
-                        aria-label={`Rotate the turret of ${held.name} right`}
+                        aria-label={`Turret right: ${held.name}`}
                         onClick={() => {
                           orderFor(held, { kind: "turret", at: { column: held.column, row: held.row }, value: 1 });
                         }}
