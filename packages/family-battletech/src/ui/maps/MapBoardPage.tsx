@@ -5,10 +5,9 @@ import { Board } from "../../maps/Board";
 import { playBoard, type BoardOrder, type BoardResult } from "../../maps/board-actions";
 import { SAMPLE_MAPS, haldenCrossing } from "../../maps/sample-maps";
 import { TERRAIN, TERRAIN_KINDS, hexAt, parseMapFile, validateMap, type HexCoord, type MapFile } from "../../maps/format";
-import { armourLeft, isOut, shotsOpen } from "../../maps/fire";
+import { isOut, shotsOpen } from "../../maps/fire";
 import { jumpAllowance, jumpProblem, legalSteps, moveMode, remaining, runningMP, walkingMP } from "../../maps/move";
 
-import { locationLine } from "../../maps/damage";
 import { engineHits, gyroState, hitsOn, legState, legsOf } from "../../maps/critical";
 
 import { initiativeLine, readTurn, startTurn, turnLabel, type BoardTurn } from "../../maps/turn";
@@ -24,9 +23,7 @@ const PLAY_LINE =
 import { editionName, playCites } from "../../data/editions";
 import {
   FACINGS,
-  armourFor,
   facingLabel,
-  kindLabel,
   normaliseFacing,
   unitAt,
   type BoardUnit,
@@ -43,14 +40,12 @@ import { SCENARIOS, scenarioById } from "../../scenarios/library";
 import { availabilityIn } from "../../scenarios/editions";
 import { catalogFigures, loadScenario, scenarioMapOf, type HeldUnit, type LoadedScenario } from "../../scenarios/loader";
 import ScenarioCard from "./ScenarioCard";
-import { infantryChoices, mechChoices, unitFromChoice, vehicleChoices, type UnitChoice, type UnitKind } from "./unitChoices";
+import BoardSetup from "./BoardSetup";
+import { armourWords, describe, weaponsLine } from "./unitWords";
+import { infantryChoices, mechChoices, unitFromChoice, vehicleChoices, type UnitChoice } from "./unitChoices";
 
 /** Shown if the list of maps is ever empty, so the page always has a board to draw. */
 const FALLBACK = haldenCrossing();
-
-/** A unit's tonnage and kind in words: "75 tons, heavy 'Mech", or "infantry" for a platoon. */
-const describe = (unit: UnitKind): string =>
-  unit.role === "infantry" ? kindLabel(unit) : `${String(unit.tons)} tons, ${kindLabel(unit)}`;
 
 /** The edition the board plays under, with the pages its play rules are read from. */
 function editionLine(edition: string | null): string {
@@ -59,14 +54,6 @@ function editionLine(edition: string | null): string {
   return `Rules: ${editionName(edition)}.${cites === "" ? "" : ` ${cites}`}`;
 }
 
-/** A unit's weapons with their range bands, in a line: "Weapons: Medium Laser (3/6/9), LRM 20 (7/14/21)." */
-const weaponsLine = (unit: BoardUnit): string =>
-  unit.weapons === undefined || unit.weapons.length === 0
-    ? "The board cannot read a weapon on this unit."
-    : `Weapons: ${unit.weapons
-        .map((weapon) => `${weapon.name} (${String(weapon.short)}/${String(weapon.medium)}/${String(weapon.long)})`)
-        .join(", ")}.`;
-
 /** A unit's movement in words: "walk 4, run 6, jump 4; walked 3 this turn". The rules in force may add to a run or a jump. */
 function movementWords(unit: BoardUnit, rules: PlayRules = NO_RULES): string {
   const run = allowanceWith(unit, "run", runningMP(unit), rules);
@@ -74,18 +61,6 @@ function movementWords(unit: BoardUnit, rules: PlayRules = NO_RULES): string {
   const mode = moveMode(unit);
   const done = mode === "stationary" ? "has not moved this turn" : `${mode} ${String(unit.spent)} MP this turn`;
   return `${allowances.join(", ")}; ${done}`;
-}
-
-/** A 'Mech's armor and structure by location, in a line, a platoon's troopers, or its pool of armour. */
-function armourWords(unit: BoardUnit): string {
-  if (unit.troopers !== undefined) {
-    return `Troopers ${String(unit.troopers.left)} of ${String(unit.troopers.full)}${unit.troopers.divisor > 1 ? `, damage divisor ${String(unit.troopers.divisor)}` : ""}${unit.troopers.mechanized ? ", mechanized" : ""}.`;
-  }
-  if (unit.locations !== undefined) {
-    const codes = Object.keys(unit.locations);
-    return `Armor and structure: ${codes.map((code) => locationLine(code, unit.locations?.[code])).join("; ")}.`;
-  }
-  return `Armour ${String(armourLeft(unit))} of ${String(unit.armour ?? armourFor(unit.tons))}.`;
 }
 
 /** What damage has done to a unit beyond its armor, in a line: critical hits, the warrior, heat shutdown; empty when none. */
@@ -226,10 +201,13 @@ export default function MapBoardPage() {
   const [roomNote, setRoomNote] = useState<string | null>(null);
   /** The table's players and waiting time, as last read. */
   const [lobby, setLobby] = useState<RoomSnapshot | null>(null);
+  /** The board the table holds, for its forces, acceptances and log; null while the board is only on this device. */
+  const [tableBoard, setTableBoard] = useState<ClassicBoard | null>(null);
+  const [setupProblem, setSetupProblem] = useState<string | null>(null);
   /** "setup" while the players at a table are still placing their forces; a board on this device has no phase. */
-  const [phase, setPhase] = useState<ClassicBoard["phase"]>(undefined);
+  const phase = tableBoard?.phase;
   /** The scenario the table's board is from, so a seat that did not set it up gets its units to place. */
-  const [tableScenario, setTableScenario] = useState<string | undefined>(undefined);
+  const tableScenario = tableBoard?.scenario;
   const [catalogReady, setCatalogReady] = useState(false);
   /** Counts the returns from a table, each of which reads this device's own board again. */
   const [reload, setReload] = useState(0);
@@ -511,8 +489,8 @@ export default function MapBoardPage() {
       setTurnState(turn);
       turnRef.current = turn;
     }
-    setPhase(board.phase);
-    setTableScenario(board.scenario);
+    setTableBoard(board);
+    setSetupProblem(null);
     if (typeof board.edition === "string" && board.edition !== editionRef.current) {
       setEdition(board.edition);
       editionRef.current = board.edition;
@@ -692,8 +670,7 @@ export default function MapBoardPage() {
     setUnits([]);
     unitsRef.current = [];
     setTurnState(startTurn());
-    setPhase("setup");
-    setTableScenario(scenario);
+    setTableBoard({ map: map.name, units: [], phase: "setup", accepted: [false, false], log: [], ...(scenario === undefined ? {} : { scenario }) });
     const opened: Room = { code: result.value.code, seat: result.value.seat, token: result.value.token, version: 1, legacy: false };
     enterRoom(opened);
     setRoomNote(`Table ${result.value.code} is open. Give the code to the other player. The table's board starts empty: each player places their own side.`);
@@ -733,8 +710,8 @@ export default function MapBoardPage() {
     roomState.current = null;
     versionRef.current = 0;
     drawnRef.current = null;
-    setPhase(undefined);
-    setTableScenario(undefined);
+    setTableBoard(null);
+    setSetupProblem(null);
     if (own) {
       // This device's own board was left alone while the table had the page; read it again.
       setTableMap(null);
@@ -1079,6 +1056,21 @@ export default function MapBoardPage() {
           Walking MP, runs up to its Running MP, or jumps up to its Jumping MP, never two of them in one turn (p. 53).
         </p>
       </section>
+
+      {atTable && tableBoard !== null && (
+        <BoardSetup
+          board={tableBoard}
+          seat={room.seat === 1 ? 1 : 0}
+          sideNames={[sideName(0), sideName(1)]}
+          problem={setupProblem}
+          onOrder={(ordered) => {
+            setSetupProblem(null);
+            order(ordered, undefined, (result) => {
+              setSetupProblem("error" in result ? result.error : null);
+            });
+          }}
+        />
+      )}
 
       <PlayOptionsPanel edition={edition} selection={options} onChange={changeOptions} units={units} sideNames={[sideName(0), sideName(1)]} />
 
