@@ -5,15 +5,15 @@
 // dice and keeps the result, and refuses a write from a device that is behind. Rooms live in D1 (binding DB), so a
 // table survives a reload on either phone.
 //
-// One exception: the Classic map board keeps its rules in the page, so for a room opened by that board the server
-// still keeps the state the device sends.
+// One exception, until the last of them expires: a `classic` room that an older page opened for the map board keeps the
+// state the device sends. The map board now plays here, as `classic-board`.
 //
 // The routes are all under /api/table. Everything else is the built app, served from the ASSETS binding.
 
 import { computerTurns, hasComputer, nameTable, playTable, startTable } from "./table-rules.js";
 
 const CODE_ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
-const GAMES = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars", "war-packs"];
+const GAMES = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars", "war-packs", "classic-board"];
 const MAX_BODY = 96 * 1024;
 // A map board of twelve large 'Mechs, with every armor location and critical slot, is about 120 KB.
 const MAX_STATE = 256 * 1024;
@@ -132,7 +132,7 @@ function readRoom(row) {
   };
 }
 
-/** A room the Classic map board opened. A table whose rules run here never gains a board, so it cannot turn into one. */
+/** A room an older map board page opened, which sends its whole board. A card table never gains a board, so it cannot turn into one. */
 const isMapBoard = (game, state) => game === "classic" && typeof state === "object" && state !== null && state.board !== undefined;
 
 /** A table nobody has touched for the whole time is gone. */
@@ -145,7 +145,7 @@ async function deleteRoom(env, code) {
 /** A person who sat down and has since gone quiet or left, and whose seat nobody is playing. */
 const isAway = (seat, now) => seat.joined && !seat.computer && (seat.left === true || now - (seat.seenAt ?? now) > AWAY_AFTER);
 
-/** A game is under way once the first seat says so. A room with no waiting room (the map board) always is. */
+/** A game is under way once the first seat says so. A room with no waiting room (an older map board) always is. */
 const isStarted = (seats) => seats[0]?.started !== false;
 
 const computerSeats = (seats) => seats.flatMap((seat, index) => (seat.computer ? [index] : []));
@@ -475,8 +475,9 @@ async function act(env, request, kind) {
     await deleteRoom(env, body.code);
     return fail("This table has expired. Start a new one.", 410);
   }
-  // A war pack may hold eleven people; only the player who started it may wipe their game.
-  if (kind === "reset" && room.game === "war-packs" && seat !== 0) {
+  // A war pack may hold eleven people, and a map board holds forces both players built; only the player who started it
+  // may wipe their game.
+  if (kind === "reset" && (room.game === "war-packs" || room.game === "classic-board") && seat !== 0) {
     return fail("Only the player who started the table can reset it.", 403);
   }
   if (!(await spend(env, `action:${body.code}`, ACTION_LIMIT, ACTION_WINDOW))) {
@@ -502,7 +503,9 @@ async function act(env, request, kind) {
     state = computerTurns(room.game, played.state, computerSeats(room.seats));
   } else {
     const names = room.seats.map((entry) => entry.name);
-    const fresh = startTable(room.game, names, { packId: room.state.packId });
+    // A map board starts again on its own map, under its own rules; a war pack with its own pack.
+    const options = room.game === "classic-board" ? room.state.board : { packId: room.state.packId };
+    const fresh = startTable(room.game, names, options);
     if (fresh === null) return fail("That table cannot be started again.");
     const held = computerSeats(room.seats);
     state = computerTurns(room.game, fresh.state, held);
@@ -515,7 +518,8 @@ async function act(env, request, kind) {
       409,
     );
   }
-  return json({ version: room.version + 1 });
+  // The table as it now stands, so the page that acted draws it without reading again.
+  return json({ version: room.version + 1, state });
 }
 
 /** Is this server awake and is its database there? A page asks before it sends anyone to this site. */
