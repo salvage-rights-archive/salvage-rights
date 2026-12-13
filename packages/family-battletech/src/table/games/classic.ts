@@ -3,6 +3,7 @@
 // keeps the numbers straight. Everything here is pure, and every roll comes from the state's seed, so the two devices
 // show the same dice.
 import { addLog, randomSeed, rollDice } from "@salvage-rights/shared";
+import type { MapFile } from "../../maps/format";
 import type { BoardTurn } from "../../maps/turn";
 import type { PlayOptionSelection } from "../../maps/play-options";
 import type { BoardUnit } from "../../maps/units";
@@ -79,6 +80,14 @@ export interface ClassicBoard {
   options?: PlayOptionSelection;
   /** The id of the scenario (scenarios/library) the board was set up from, so the other seat can show its card and rebuild its map. */
   scenario?: string;
+  /** Setting up the forces, or playing. A board kept without it is in play. */
+  phase?: "setup" | "play";
+  /** Whether each seat has accepted both forces as they stand. */
+  accepted?: [boolean, boolean];
+  /** A custom map, carried with the board. A sample map is named by `map` alone. */
+  mapFile?: MapFile;
+  /** What happened, newest last (maps/board-state.ts). */
+  log?: string[];
 }
 
 interface Blueprint {
