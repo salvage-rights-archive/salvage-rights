@@ -15,6 +15,7 @@ import {
   warchest,
 } from "../../rules/aces-campaign";
 import type { AcesCampaign } from "../../rules/aces-campaign";
+import { BOOK_LABEL } from "../../data/aces-jihad";
 import type { AsUnit } from "../../rules/as-unit";
 import { openAsStorage } from "../as/storage";
 import { LeaveGuard } from "../editor/LeaveConfirm";
@@ -111,7 +112,7 @@ function Campaign({ storage, campaign: initial, units }: { storage: CampaignStor
   };
 
   const lost = campaign.pilots.filter((p) => p.killed);
-  const book = campaign.book === "scouring-sands";
+  const book = campaign.book !== "own";
   const offers = nextSortieOffers(campaign);
   const won = campaign.sorties.filter((s) => s.result === "win");
   const findings = [
@@ -162,7 +163,7 @@ function Campaign({ storage, campaign: initial, units }: { storage: CampaignStor
             <dt>Difficulty</dt>
             <dd>{`${difficultyRow(campaign.difficulty).label}: PV ${pvPercent(campaign) >= 0 ? "+" : ""}${String(pvPercent(campaign))}%, SP earned ${String(spPercent(campaign))}%${campaign.existingForce ? " (force carried over)" : ""}`}</dd>
             <dt>Campaign</dt>
-            <dd>{book ? "Scouring Sands" : "My own campaign"}</dd>
+            <dd>{BOOK_LABEL[campaign.book]}</dd>
             <dt>Roster</dt>
             <dd>{`${plural(activeUnits(campaign).length, "unit")} ready, ${String(rosterPv(campaign))} PV`}</dd>
             <dt>Sorties</dt>

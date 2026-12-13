@@ -12,7 +12,7 @@ import { openCampaignStorage } from "./campaign-storage";
 import { openGameStorage } from "./game-storage";
 import { ACES_GAME, ACES_SORTIE, sortieHref } from "./routes";
 
-// The campaign, units and pilots are invented; only the opposing unit names are the book's.
+// The campaign, units and pilots are invented; only the Scouring Sands opposing unit names are the book's.
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
@@ -68,5 +68,28 @@ describe("Sortie page", () => {
     expect(game?.sides.automated.units.map((u) => u.name)).toEqual(["Locust IIC 4"]);
     const saved = (await (await openCampaignStorage()).get("c1"))?.campaign;
     expect(saved?.started).toEqual({ number: 2, gameId: game?.id, recon: [{ label: "Reconnaissance 02-Y", sp: 60 }] });
+  });
+
+  it("shows the six Jihad sorties for a Jihad campaign", async () => {
+    const campaign = newCampaign({ id: "c2", name: "Jihad run", book: "jihad", difficulty: "standard", startWarchest: 400 });
+    await (await openCampaignStorage()).save(campaign);
+
+    const router = createMemoryRouter([{ path: ACES_SORTIE, element: <SortiePage /> }], {
+      initialEntries: [sortieHref("c2", 1)],
+    });
+    render(<RouterProvider router={router} />);
+
+    expect(await screen.findByRole("heading", { level: 1, name: "Start sortie 01" })).toBeTruthy();
+    const options = [...(screen.getByLabelText("Sortie") as HTMLSelectElement).options].map((o) => o.textContent);
+    expect(options).toEqual([
+      "01, The Word Strikes (next)",
+      "02, Hold the HPG",
+      "03, The Dragon Answers",
+      "04, Break the Blockade",
+      "05, The Road to Terra",
+      "06, The Last Broadcast",
+    ]);
+    expect(screen.getByText("This sortie is our own design; every figure is on this page.")).toBeTruthy();
+    expect(screen.getByText("This sortie has no reconnaissance to pay for.")).toBeTruthy();
   });
 });

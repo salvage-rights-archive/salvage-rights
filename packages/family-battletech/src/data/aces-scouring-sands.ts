@@ -50,10 +50,11 @@ export interface SsSortie {
   n: number;
   /** The book's short title. */
   title: string;
-  /** Pages of the sortie (printed), and the page of its outcome entry. */
-  pages: string;
+  /** Pages of the sortie (printed), and the page of its outcome entry. Absent for a sortie of our own design. */
+  pages?: string;
   outcomePage?: number;
-  checked: "page";
+  /** `page`: read from the book's page images. `design`: our own campaign, with no pages to read. */
+  checked: "page" | "design";
   player: {
     pv: number;
     maxUnits?: number;

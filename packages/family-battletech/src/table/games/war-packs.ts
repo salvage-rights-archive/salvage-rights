@@ -17,7 +17,15 @@ const HISTORICAL_PACKS: ReadonlySet<WarPackId> = new Set([
 
 /** The packs where holding Terra wins. */
 const TERRA_VICTORY: Readonly<Record<string, readonly string[]>> = {
-  jihad: ["word-of-blake", "comstar"],
+  jihad: [
+    "word-of-blake",
+    "comstar",
+    "federated-suns",
+    "lyran-commonwealth",
+    "draconis-combine",
+    "free-worlds-league",
+    "capellan-confederation",
+  ],
   "amaris-civil-war": ["star-league", "amaris-empire"],
 };
 

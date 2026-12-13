@@ -117,6 +117,7 @@ export default function NewCampaignForm({ storage, units }: { storage: CampaignS
         <label htmlFor={`${uid}-book`}>Campaign</label>
         <select id={`${uid}-book`} value={form.book} onChange={(e) => { set({ book: e.target.value as AcesCampaign["book"] }); }}>
           <option value="scouring-sands">Scouring Sands</option>
+          <option value="jihad">The Jihad</option>
           <option value="own">My own campaign (I type every figure)</option>
         </select>
       </div>

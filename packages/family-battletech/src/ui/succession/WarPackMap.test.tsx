@@ -51,6 +51,17 @@ describe("the war pack map", () => {
     expect(container.querySelector('[data-attack]')).toBeNull();
   });
 
+  it("draws a printed map with no buttons", () => {
+    const pack = warPackById("jihad");
+    const owners: Record<string, string | null> = {};
+    for (const region of pack.regions) owners[region.id] = region.owners[pack.startYear] ?? null;
+    const { container } = render(
+      <WarPackMap pack={pack} owners={owners} legal={[]} selected={null} caption="test" onSelect={() => {}} readOnly />,
+    );
+    expect(container.querySelectorAll('[role="button"]')).toHaveLength(0);
+    expect(container.querySelector("[aria-label='The Jihad map']")).not.toBeNull();
+  });
+
   it("colours the new sides by their faction", () => {
     const pack = warPackById("jihad");
     const owners: Record<string, string | null> = {};

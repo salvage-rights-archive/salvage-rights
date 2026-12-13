@@ -18,7 +18,7 @@ import {
   type RepairCategory,
 } from "../data/aces";
 import { ACES_SS_BOOK, acesCite } from "../data/aces";
-import { SS_SORTIES } from "../data/aces-scouring-sands";
+import { bookSorties } from "../data/aces-jihad";
 import type { SsSortie, SsUnit } from "../data/aces-scouring-sands";
 import type { CommandLetter } from "../data/aces-vocab";
 import { crippled } from "./as-play";
@@ -107,7 +107,7 @@ export interface AcesCampaign {
   kind: "aces-campaign";
   id: string;
   name: string;
-  book: "scouring-sands" | "own";
+  book: "scouring-sands" | "jihad" | "own";
   difficulty: DifficultyId;
   /** Legendary lets the player pick a harder number ("or less"). */
   customPvPercent?: number;
@@ -735,12 +735,13 @@ export function matchOpposingUnit(name: string, roster: readonly AsUnit[]): AsUn
 }
 
 /** The sortie numbers to offer: the next steps of the last recorded sortie, the same number again after a failure, 1 at the start. */
-export function nextSortieOffers(c: Pick<AcesCampaign, "sorties">): { n: number; keyword?: true }[] {
+export function nextSortieOffers(c: Pick<AcesCampaign, "sorties"> & { book?: AcesCampaign["book"] }): { n: number; keyword?: true }[] {
   const last = c.sorties.at(-1);
   if (!last) return [{ n: 1 }];
   if (last.result === "failed") return [{ n: last.number }];
   if (last.next !== undefined) return [{ n: last.next }];
-  const data = SS_SORTIES.find((s) => s.n === last.number && s.n > 0);
+  if (c.book === "own") return [];
+  const data = bookSorties(c.book ?? "scouring-sands").find((s) => s.n === last.number && s.n > 0);
   return data ? data.next : [];
 }
 
@@ -787,7 +788,7 @@ export interface FieldingCheck {
   findings: Finding[];
 }
 
-const ssPages = (s: { pages: string }): string => `${ACES_SS_BOOK}, pp. ${s.pages}`;
+const ssPages = (s: { pages?: string }): string => (s.pages ? `${ACES_SS_BOOK}, pp. ${s.pages}` : "the campaign's own sortie");
 
 /** The force against the sortie's limit adjusted for the difficulty (p. 31), and the book's count limits. Advice, never a refusal. */
 export function checkFielding(c: AcesCampaign, fielded: readonly FieldedUnit[], sortie: Pick<SsSortie, "pages"> & { player: { pv: number; maxUnits?: number; units?: number } } | undefined, limitOverride?: number): FieldingCheck {

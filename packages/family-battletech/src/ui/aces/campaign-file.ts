@@ -87,7 +87,7 @@ export function isReadableCampaign(v: unknown): v is AcesCampaign {
   const c = v as unknown as Obj;
   return (
     isString(c.name) &&
-    oneOf(c.book, ["scouring-sands", "own"]) &&
+    oneOf(c.book, ["scouring-sands", "jihad", "own"]) &&
     oneOf(c.difficulty, DIFFICULTY.map((d) => d.id)) &&
     isBool(c.existingForce) &&
     isNum(c.startWarchest) &&
