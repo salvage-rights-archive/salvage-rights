@@ -14,7 +14,7 @@ export const TABLE_GAME_IDS: readonly TableGameId[] = ["classic", "alpha-strike"
  * The games a room can hold. The war packs have their own page, because a pack seats one player for each of its
  * player sides, but they use the same rooms and the same server.
  */
-export type TableRoomGameId = TableGameId | "war-packs";
+export type TableRoomGameId = TableGameId | "war-packs" | "classic-board";
 
 /** The usual table: two players. A third visitor can read the table, but takes no action. */
 export const TABLE_SEATS = 2;
