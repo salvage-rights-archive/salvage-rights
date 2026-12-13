@@ -1,0 +1,199 @@
+/**
+ * Every change a player makes to the map board, as an order: the page runs it when it plays alone, and the table server
+ * runs it for a shared table, so the two cannot differ. Pure: the dice come from the seed given, and the board given is
+ * never changed.
+ */
+import type { ClassicBoard } from "../table/games/classic";
+import { boardMap, withLog } from "./board-state";
+import { gyroState, legState, legsOf } from "./critical";
+import { endPhase } from "./endphase";
+import { shoot, shotProblem } from "./fire";
+import { terrainAt, type HexCoord, type MapFile } from "./format";
+import { movePending, fall, groundEvent, pilotingRoll } from "./pilot";
+import { moveUnit, payTurn, remaining, stepCost, stuckProblem, turnProblem } from "./move";
+import { rulesFor } from "./play-options-registry";
+import type { PlayOptionSelection, PlayRules } from "./play-options";
+import { endTurn, initiativeLine, rollInitiative, startTurn, type BoardTurn } from "./turn";
+import { flipArms, flipProblem, rotateTurret, turnUnit, twistUnit, unitAt, type BoardUnit, type Facing } from "./units";
+
+export type Hex = HexCoord;
+
+export type BoardOrder =
+  | { kind: "place"; unit: BoardUnit; at: Hex; facing: Facing }
+  | { kind: "remove"; at: Hex }
+  | { kind: "clear" }
+  | { kind: "map"; name: string; file?: MapFile }
+  | { kind: "edition"; id: string }
+  | { kind: "options"; selection: PlayOptionSelection }
+  | { kind: "accept"; on: boolean }
+  | { kind: "initiative" }
+  | { kind: "endTurn" }
+  | { kind: "move"; from: Hex; to: Hex; jump: boolean }
+  | { kind: "turn"; at: Hex; sides: -1 | 1 }
+  | { kind: "twist"; at: Hex; value: -1 | 0 | 1 }
+  | { kind: "turret"; at: Hex; value: -1 | 1 }
+  | { kind: "flip"; at: Hex }
+  | { kind: "stand"; at: Hex }
+  | { kind: "fire"; from: Hex; to: Hex };
+
+export type BoardResult = { board: ClassicBoard; lines: string[] } | { error: string };
+
+type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "stand" | "fire" }>;
+
+/** What a play order reads and changes. */
+interface Play {
+  map: MapFile;
+  units: BoardUnit[];
+  turn: BoardTurn;
+  rules: PlayRules;
+  names: [string, string];
+}
+
+/** What a play order leaves behind, or why it was refused. */
+type Played = { units?: BoardUnit[]; turn?: BoardTurn; lines?: string[] } | { error: string };
+
+const sideNames = (map: MapFile): [string, string] => [map.deploy[0].name, map.deploy[1].name];
+
+const replaced = (units: readonly BoardUnit[], at: Hex, next: BoardUnit): BoardUnit[] =>
+  units.map((one) => (one.column === at.column && one.row === at.row ? next : one));
+
+const inWater = (map: MapFile, at: Hex): boolean => /water/i.test(terrainAt(map, at.column, at.row)?.label ?? "");
+
+/** One hex of a walk, a run or a jump, with the piloting skill roll that entering water or rubble on foot needs (p. 60). */
+function move({ map, units, turn, rules }: Play, walker: BoardUnit, to: Hex, jump: boolean): Played {
+  // A jump costs 1 MP a hex whatever the ground, and a unit may not mix it with a walk or a run (p. 53).
+  const jumping = (jump || walker.jumped === true) && walker.role === "mech";
+  const step = stepCost(map, units, walker, to, jumping, rules);
+  if (!step.ok) return { error: step.problem };
+  let next = moveUnit(units, walker, to, step, jumping).map((one) => (one.column === to.column && one.row === to.row ? movePending(walker, one) : one));
+  const event = jumping ? null : groundEvent(terrainAt(map, to.column, to.row)?.label);
+  const moved = unitAt(next, to.column, to.row);
+  if (moved === undefined || moved.role !== "mech" || event === null) return { units: next };
+  const check = pilotingRoll(moved, turn.seed, event);
+  let { seed, line } = check;
+  if (!check.passed) {
+    // The 'Mech falls in the hex it entered: 0 levels (p. 68), and under the surface in water (p. 57).
+    const dropped = fall(moved, seed, 0, inWater(map, to));
+    seed = dropped.seed;
+    next = replaced(next, to, dropped.unit);
+    line = `${line} ${dropped.line}`;
+  }
+  return { units: next, turn: { ...turn, seed }, lines: [line] };
+}
+
+/**
+ * A prone 'Mech tries to stand (p. 50): 2 MP and a piloting skill roll (p. 60), and 1 heat point an attempt (p. 159).
+ * A four-legged 'Mech stands without the roll. A failed roll is a fall in its own hex (p. 68).
+ */
+function stand({ map, units, turn, rules }: Play, held: BoardUnit): Played {
+  const left = remaining(held, rules);
+  const problem =
+    stuckProblem(held) ??
+    (held.prone !== true ? `${held.name} is not prone.` : null) ??
+    (gyroState(held).destroyed ? `${held.name} has lost its gyro and cannot stand (p. 126).` : null) ??
+    (held.jumped === true ? `${held.name} jumped this turn, and a unit may not combine movement modes (p. 53).` : null) ??
+    (left < 2 ? `Standing up costs 2 MP (p. 50); ${held.name} has ${String(left)} left.` : null);
+  if (problem !== null) return { error: problem };
+  const paid: BoardUnit = { ...held, spent: held.spent + 2, ...(held.role === "mech" ? { heatBuilt: (held.heatBuilt ?? 0) + 1 } : {}) };
+  const up: BoardUnit = { ...paid, prone: false };
+  // A four-legged 'Mech stands without a roll only while it has all four legs (p. 122).
+  const legLost = legsOf(held).some((code) => legState(held, code).destroyed);
+  if (held.body === "quad" && !legLost) return { units: replaced(units, held, up), lines: [`${held.name} stands up (2 MP, p. 50).`] };
+  const check = pilotingRoll(paid, turn.seed, "stand");
+  if (check.passed) return { units: replaced(units, held, up), turn: { ...turn, seed: check.seed }, lines: [check.line] };
+  const dropped = fall({ ...paid, prone: true }, check.seed, 0, inWater(map, held));
+  return { units: replaced(units, held, dropped.unit), turn: { ...turn, seed: dropped.seed }, lines: [`${check.line} ${dropped.line}`] };
+}
+
+/** The order for one unit, which its caller has found and checked the side of. */
+function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | "endTurn" }>, held: BoardUnit): Played {
+  const { map, units, turn, rules } = play;
+  const { column, row } = held;
+  switch (order.kind) {
+    case "move":
+      return move(play, held, order.to, order.jump);
+    case "stand":
+      return stand(play, held);
+    case "turn": {
+      const problem = turnProblem(held, rules);
+      if (problem !== null) return { error: problem };
+      return { units: turnUnit(payTurn(units, held), column, row, order.sides) };
+    }
+    case "twist":
+      if (held.body === "quad" || held.prone === true) return { error: `${held.name} cannot twist its torso (pp. 98-99).` };
+      return { units: twistUnit(units, column, row, order.value) };
+    case "turret":
+      if (held.turret === undefined) return { error: `${held.name} has no turret.` };
+      return { units: rotateTurret(units, column, row, order.value) };
+    case "flip": {
+      const flip = held.armsFlipped !== true;
+      const problem = flip ? flipProblem(held) : null;
+      if (problem !== null) return { error: problem };
+      return { units: flipArms(units, column, row, flip) };
+    }
+    case "fire": {
+      const target = unitAt(units, order.to.column, order.to.row);
+      if (target === undefined) return { error: "There is no unit on that hex." };
+      const problem = shotProblem(map, units, held, target, rules);
+      if (problem !== null) return { error: problem };
+      const shot = shoot(units, held, target, turn.seed, map, rules);
+      return { units: shot.units, turn: { ...turn, seed: shot.seed }, lines: [shot.line] };
+    }
+  }
+}
+
+function playOrder(play: Play, seat: 0 | 1, order: PlayOrder): Played {
+  const { map, units, turn, rules, names } = play;
+  if (seat !== turn.active) return { error: `It is ${names[turn.active]}'s turn.` };
+  switch (order.kind) {
+    case "initiative": {
+      if (turn.initiative !== null) return { error: "Initiative has been rolled this turn." };
+      const rolled = rollInitiative(turn);
+      return { turn: rolled, lines: [initiativeLine(rolled, names)] };
+    }
+    case "endTurn": {
+      // The waiting piloting skill rolls, the ending side's heat (with what a rule in force adds) and the End Phase
+      // (endphase.ts); then the other side moves and fires afresh.
+      const ended = endPhase(units, turn.active, turn.seed, map, rules);
+      return { units: ended.units, turn: { ...endTurn(turn), seed: ended.seed }, lines: ended.lines };
+    }
+    default: {
+      const where = order.kind === "move" || order.kind === "fire" ? order.from : order.at;
+      const held = unitAt(units, where.column, where.row);
+      if (held === undefined) return { error: "There is no unit on that hex." };
+      if (held.side !== seat) return { error: `${held.name} belongs to ${names[held.side]}. Your seat moves ${names[seat]}.` };
+      return unitOrder(play, order, held);
+    }
+  }
+}
+
+/** Plays one order for a seat: the new board and the lines that say what happened, or why the order is refused. */
+export function playBoard(board: ClassicBoard, seat: 0 | 1, order: BoardOrder, seed: number): BoardResult {
+  const map = boardMap(board);
+  if (map === null) return { error: "The board's map cannot be read." };
+  switch (order.kind) {
+    case "place":
+    case "remove":
+    case "clear":
+    case "map":
+    case "edition":
+    case "options":
+    case "accept":
+      return { error: "That is not an order." };
+    default: {
+      if (board.phase === "setup") return { error: "The game has not started: both players must accept the forces." };
+      // The dice of this order come from the seed given, never from one a device has seen on the board.
+      const turn = { ...(board.turn ?? startTurn(seed)), seed };
+      const result = playOrder({ map, units: board.units, turn, rules: rulesFor(board.options, board.edition), names: sideNames(map) }, seat, order);
+      if ("error" in result) return result;
+      const lines = result.lines ?? [];
+      const next: ClassicBoard = {
+        ...board,
+        units: result.units ?? board.units,
+        // An order that rolled nothing leaves the turn as it was, seed and all.
+        ...(result.turn === undefined ? {} : { turn: result.turn }),
+      };
+      return { board: lines.length === 0 ? next : withLog(next, lines), lines };
+    }
+  }
+}
