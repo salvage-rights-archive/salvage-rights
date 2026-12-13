@@ -3,7 +3,10 @@
  * runs it for a shared table, so the two cannot differ. Pure: the dice come from the seed given, and the board given is
  * never changed.
  */
+import { scenarioById } from "../scenarios/library";
 import type { ClassicBoard } from "../table/games/classic";
+import { weaponTable } from "../table/weapon-table";
+import { checkUnit } from "./board-check";
 import { boardMap, withLog } from "./board-state";
 import { gyroState, legState, legsOf } from "./critical";
 import { endPhase } from "./endphase";
@@ -12,9 +15,9 @@ import { terrainAt, type HexCoord, type MapFile } from "./format";
 import { movePending, fall, groundEvent, pilotingRoll } from "./pilot";
 import { moveUnit, payTurn, remaining, stepCost, stuckProblem, turnProblem } from "./move";
 import { rulesFor } from "./play-options-registry";
-import type { PlayOptionSelection, PlayRules } from "./play-options";
+import { readSelection, type PlayOptionSelection, type PlayRules } from "./play-options";
 import { endTurn, initiativeLine, rollInitiative, startTurn, type BoardTurn } from "./turn";
-import { flipArms, flipProblem, rotateTurret, turnUnit, twistUnit, unitAt, type BoardUnit, type Facing } from "./units";
+import { addUnit, flipArms, flipProblem, normaliseFacing, placementProblem, rotateTurret, turnUnit, twistUnit, unitAt, withoutUnit, type BoardUnit, type Facing } from "./units";
 
 export type Hex = HexCoord;
 
@@ -39,6 +42,7 @@ export type BoardOrder =
 export type BoardResult = { board: ClassicBoard; lines: string[] } | { error: string };
 
 type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "stand" | "fire" }>;
+type SetupOrder = Exclude<BoardOrder, PlayOrder>;
 
 /** What a play order reads and changes. */
 interface Play {
@@ -167,6 +171,65 @@ function playOrder(play: Play, seat: 0 | 1, order: PlayOrder): Played {
   }
 }
 
+/** The board a setup order leaves, before anyone is asked to accept it again. */
+function setupChange(board: ClassicBoard, map: MapFile, seat: 0 | 1, order: Exclude<SetupOrder, { kind: "accept" }>): ClassicBoard | { error: string } {
+  const names = sideNames(map);
+  // A board with no phase is on one device, where one player sets up both sides.
+  const shared = board.phase !== undefined;
+  switch (order.kind) {
+    case "place": {
+      if (order.unit.side !== seat) return { error: `Your seat places ${names[seat]} units.` };
+      const unit: BoardUnit = { ...order.unit, column: order.at.column, row: order.at.row, facing: normaliseFacing(order.facing) };
+      const unsound = shared ? checkUnit(unit, weaponTable(), board.scenario === undefined ? undefined : scenarioById(board.scenario)) : null;
+      const problem = unsound ?? placementProblem(map, board.units, unit.side, unit.column, unit.row);
+      return problem === null ? { ...board, units: addUnit(board.units, unit) } : { error: problem };
+    }
+    case "remove": {
+      const held = unitAt(board.units, order.at.column, order.at.row);
+      if (held === undefined) return { error: "There is no unit on that hex." };
+      if (shared && held.side !== seat) return { error: `${held.name} belongs to ${names[held.side]}. Your seat moves ${names[seat]}.` };
+      return { ...board, units: withoutUnit(board.units, order.at.column, order.at.row) };
+    }
+    case "clear":
+      return { ...board, units: shared ? board.units.filter((unit) => unit.side !== seat) : [] };
+    case "map":
+    case "edition":
+    case "options": {
+      if (shared && seat !== 0) return { error: "Only the player who opened the table chooses the map and the rules." };
+      if (order.kind === "edition") return { ...board, edition: order.id };
+      if (order.kind === "options") return { ...board, options: readSelection(order.selection) };
+      // Another map starts an empty board, and leaves behind the scenario and the file that went with the old one.
+      const next: ClassicBoard = { ...board, map: order.file?.name ?? order.name, units: [], ...(order.file === undefined ? {} : { mapFile: order.file }) };
+      if (order.file === undefined) delete next.mapFile;
+      delete next.scenario;
+      return boardMap(next) === null ? { error: "The board's map cannot be read." } : next;
+    }
+  }
+}
+
+/** One seat's "Accept both forces", or its withdrawal. With both accepted, play begins. */
+function accept(board: ClassicBoard, seat: 0 | 1, on: boolean): BoardResult {
+  if (on && ([0, 1] as const).some((side) => !board.units.some((unit) => unit.side === side))) {
+    return { error: "Each side needs at least one unit before the forces can be accepted." };
+  }
+  const accepted: [boolean, boolean] = [...(board.accepted ?? [false, false])];
+  accepted[seat] = on;
+  if (!accepted[0] || !accepted[1]) return { board: { ...board, accepted }, lines: [] };
+  const lines = ["Both players accepted the forces. The game begins."];
+  return { board: withLog({ ...board, accepted, phase: "play" }, lines), lines };
+}
+
+/** A setup order. Any change to the forces or the ground asks both players to accept again. */
+function setupOrder(board: ClassicBoard, map: MapFile, seat: 0 | 1, order: SetupOrder): BoardResult {
+  if (board.phase === "play") return { error: "The forces are fixed once the game has started." };
+  if (order.kind === "accept") return board.phase === undefined ? { error: "That is not an order." } : accept(board, seat, order.on);
+  const next = setupChange(board, map, seat, order);
+  if ("error" in next) return next;
+  if (board.accepted?.some(Boolean) !== true) return { board: next, lines: [] };
+  const lines = [`${sideNames(map)[seat]} changed the forces; both players must accept again.`];
+  return { board: withLog({ ...next, accepted: [false, false] }, lines), lines };
+}
+
 /** Plays one order for a seat: the new board and the lines that say what happened, or why the order is refused. */
 export function playBoard(board: ClassicBoard, seat: 0 | 1, order: BoardOrder, seed: number): BoardResult {
   const map = boardMap(board);
@@ -179,7 +242,7 @@ export function playBoard(board: ClassicBoard, seat: 0 | 1, order: BoardOrder, s
     case "edition":
     case "options":
     case "accept":
-      return { error: "That is not an order." };
+      return setupOrder(board, map, seat, order);
     default: {
       if (board.phase === "setup") return { error: "The game has not started: both players must accept the forces." };
       // The dice of this order come from the seed given, never from one a device has seen on the board.
