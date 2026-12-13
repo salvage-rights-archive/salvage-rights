@@ -258,6 +258,8 @@ afterEach(cleanup);
 async function open(): Promise<HTMLElement> {
   const { container } = render(<MapBoardPage />);
   await screen.findByRole("option", { name: "Marauder MAD-3R (75 tons, heavy 'Mech)" });
+  // The board itself is drawn after this map's saved units are read; a click before then finds no unit.
+  await waitFor(() => expect(container.querySelector('[data-board-ready="yes"]')).not.toBeNull());
   return container;
 }
 

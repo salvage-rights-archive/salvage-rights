@@ -178,7 +178,9 @@ export default function UseAsPilot({ conversion, character }: { conversion: Conv
         ))}
       </fieldset>
 
-      {nothingSaved ? (
+      {!loaded ? (
+        <p role="status">Loading your saved units.</p>
+      ) : nothingSaved ? (
         <p className="bt-hint" data-testid="rpg-none">
           {kind === "classic" ? (
             <>

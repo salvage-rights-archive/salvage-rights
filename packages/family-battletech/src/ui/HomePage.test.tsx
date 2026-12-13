@@ -430,7 +430,8 @@ describe("Classic BattleTech home", () => {
     const era = within(form).getByLabelText<HTMLSelectElement>("Era");
     await user.type(year, "3025");
     expect(era.value).toBe("late-succession-war-renaissance"); // 3025 is in two eras; Inner Sphere, the first tech base, takes the main one
-    expect(start().disabled).toBe(false);
+    // The button stays off until the page's storage has opened; wait for it as a player would.
+    await waitFor(() => expect(start().disabled).toBe(false));
     expect(era.title).toBe("Late Succession War - Renaissance (3020-3049)");
     await user.clear(year);
     await user.type(year, "2900");
