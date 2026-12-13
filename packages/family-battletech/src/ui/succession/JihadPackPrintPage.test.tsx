@@ -54,4 +54,21 @@ describe("the printable Jihad set", () => {
     const fedSuns = screen.getByRole("article", { name: "Federated Suns" });
     expect(within(fedSuns).getByText(/6 JumpShip markers/)).toBeTruthy();
   });
+
+  it("names every colour of the map next to its swatch", () => {
+    const { container } = render(
+      <MemoryRouter>
+        <JihadPackPrintPage />
+      </MemoryRouter>,
+    );
+    const key = screen.getByRole("list", { name: "The colours on the map" });
+    const items = within(key).getAllByRole("listitem");
+    expect(items.map((item) => item.textContent?.trim())).toEqual(NAMES);
+    const swatches = [...key.querySelectorAll(".bt-jihad-print__swatch")];
+    expect(swatches).toHaveLength(NAMES.length);
+    for (const swatch of swatches) {
+      expect(swatch.getAttribute("style")).toContain("background");
+    }
+    expect(container.querySelector(".bt-jihad-print__key")).toBeTruthy();
+  });
 });

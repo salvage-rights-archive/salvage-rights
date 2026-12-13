@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { warPackById } from "../../table/games/war-pack-data";
+import { warPackById, warPackColor } from "../../table/games/war-pack-data";
 import {
   SUCCESSION_HOME,
   SUCCESSION_WAR_PACKS,
@@ -71,9 +71,21 @@ export default function JihadPackPrintPage() {
             readOnly
           />
         </div>
+        <ul className="bt-jihad-print__key" aria-label="The colours on the map">
+          {PACK.sides.map((side) => (
+            <li key={side.id}>
+              <span
+                className="bt-jihad-print__swatch"
+                style={{ background: warPackColor(side.name) }}
+                aria-hidden="true"
+              />
+              {side.name}
+            </li>
+          ))}
+        </ul>
       </section>
 
-      <section className="bt-section" aria-labelledby="jihad-print-setup">
+      <section className="bt-section bt-jihad-print__setup" aria-labelledby="jihad-print-setup">
         <h2 id="jihad-print-setup">Setup</h2>
         <p>
           Each side starts with its units and {String(START_MONEY)} money, and with the JumpShip 5 markers its force

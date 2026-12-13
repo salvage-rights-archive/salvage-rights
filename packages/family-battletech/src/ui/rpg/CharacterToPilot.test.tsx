@@ -147,7 +147,9 @@ describe("Character to pilot", () => {
       await user.clear(screen.getByLabelText(label));
       await user.type(screen.getByLabelText(label), "6");
     }
-    const choose = await screen.findByLabelText("Which unit");
+    const choose = await screen.findByLabelText<HTMLSelectElement>("Which unit");
+    // The saved force fills the list after the select first shows.
+    await waitFor(() => expect([...choose.options].map((option) => option.value)).toContain("member:f1:0"));
     expect(within(choose).getByRole("group", { name: "Force Red lance" })).toBeTruthy();
     await user.selectOptions(choose, "member:f1:0");
     await user.type(screen.getByLabelText("Pilot's name (optional)"), "Kai");

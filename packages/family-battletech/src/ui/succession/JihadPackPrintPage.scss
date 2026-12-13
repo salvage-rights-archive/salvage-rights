@@ -27,6 +27,33 @@
     min-width: 34rem;
   }
 
+  // The map's colour key: one swatch and name for each side, so paper readers can tell the colours apart.
+  &__key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.9rem;
+    margin: 0.35rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.85rem;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+  }
+
+  &__swatch {
+    width: 0.7rem;
+    height: 0.7rem;
+    flex: none;
+    border: 1px solid #0b1220;
+    border-radius: 0.12rem;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
   &__back {
     margin-top: var(--sr-space-3);
   }
@@ -58,7 +85,8 @@
     display: none;
   }
 
-  // The counter sheets start on a fresh page, so the heading is never left alone at the foot of the rules.
+  // Page 1 is the map and its colour key; the rules and the counter sheets each start on a fresh page.
+  .bt-jihad-print__setup,
   .bt-jihad-print__counters {
     break-before: page;
   }
