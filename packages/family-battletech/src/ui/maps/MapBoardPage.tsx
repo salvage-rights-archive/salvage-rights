@@ -175,7 +175,7 @@ export default function MapBoardPage() {
   const [facing, setFacing] = useState<Facing>(0);
   const [units, setUnits] = useState<BoardUnit[]>([]);
   /** False until this map's saved board has been read: a hex picked before then would find no unit. */
-  const [boardLoaded, setBoardLoaded] = useState(false);
+  const [localBoardLoaded, setLocalBoardLoaded] = useState(false);
   const [boardProblem, setBoardProblem] = useState<string | null>(null);
   const [boardNotice, setBoardNotice] = useState<string | null>(null);
   const [moving, setMoving] = useState<HexCoord | null>(null);
@@ -203,6 +203,8 @@ export default function MapBoardPage() {
   // A join link carries the room code (and its server), so the code is already in the box when the page opens.
   const [joinCode, setJoinCode] = useState(() => (new URLSearchParams(window.location.search).get("code") ?? "").toUpperCase().slice(0, 5));
   const [roomNote, setRoomNote] = useState<string | null>(null);
+  /** A shared table holds this board, so the local read is not needed and the table's board is the one drawn. */
+  const boardLoaded = localBoardLoaded || (room !== null && !room.legacy);
   /** The table's players and waiting time, as last read. */
   const [lobby, setLobby] = useState<RoomSnapshot | null>(null);
   /** The board the table holds, for its forces, acceptances and log; null while the board is only on this device. */
@@ -354,12 +356,8 @@ export default function MapBoardPage() {
   useEffect(() => {
     let live = true;
     const tableHasIt = (): boolean => roomRef.current !== null && !roomRef.current.legacy;
-    setBoardLoaded(false);
     void (async () => {
-      if (tableHasIt()) {
-        setBoardLoaded(true);
-        return;
-      }
+      if (tableHasIt()) return;
       try {
         const storage = await openBoardStorage();
         const read = await storage.load(map);
@@ -383,7 +381,7 @@ export default function MapBoardPage() {
       } catch {
         if (live) setBoardNotice("We could not read the units saved on this device.");
       } finally {
-        if (live) setBoardLoaded(true);
+        if (live) setLocalBoardLoaded(true);
       }
     })();
     return () => {
