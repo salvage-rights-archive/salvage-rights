@@ -4,7 +4,9 @@
  */
 import { randomSeed } from "@salvage-rights/shared";
 import type { TableActionRequest, TableGameId, TableRoomGameId, TableStateBase } from "@salvage-rights/shared";
+import { playBoardRoom, startBoardRoom } from "./board-room";
 import { TABLE_GAMES } from "./games";
+import type { ClassicState } from "./games/classic";
 import { WAR_PACKS, type WarPackId } from "./games/war-pack-data";
 import type { WarPackAction } from "./games/war-packs";
 import {
@@ -24,7 +26,10 @@ export interface StartedTable {
 
 const two = (names: readonly string[]): [string, string] => [names[0] || "Player 1", names[1] || "Player 2"];
 
-/** A new table, or null when the server has no such game or pack. */
+/** A game of the card tables that the room's game keeps its table as: the map board keeps Classic's, with a board in it. */
+const tableGame = (game: Exclude<TableRoomGameId, "war-packs">): TableGameId => (game === "classic-board" ? "classic" : game);
+
+/** A new table, or null when the server has no such game, pack or map. */
 export function startTable(game: TableRoomGameId, names: readonly string[], options: unknown): StartedTable | null {
   if (game === "war-packs") {
     const wanted = (options as { packId?: unknown } | null | undefined)?.packId;
@@ -33,14 +38,18 @@ export function startTable(game: TableRoomGameId, names: readonly string[], opti
     const packId: WarPackId = pack.id;
     return { state: createWarPackTable(packId, names, randomSeed()), seats: warPackSeatCount(packId) };
   }
-  const runtime = TABLE_GAMES[game as TableGameId];
+  if (game === "classic-board") {
+    const state = startBoardRoom(two(names), options);
+    return state === null ? null : { state, seats: 2 };
+  }
+  const runtime = TABLE_GAMES[game];
   return runtime === undefined ? null : { state: runtime.create(two(names)), seats: 2 };
 }
 
 /** The same table with the players' names in it. Nothing is played. */
 export function nameTable(game: TableRoomGameId, state: TableStateBase, names: readonly string[]): TableStateBase {
   if (game === "war-packs") return warPackTableRename(state as WarPackTableState, names);
-  return TABLE_GAMES[game as TableGameId].rename(state, two(names));
+  return TABLE_GAMES[tableGame(game)].rename(state, two(names));
 }
 
 /** One seat's choice, checked and played. The dice are rolled here, from a seed no device has seen. */
@@ -57,7 +66,8 @@ export function playTable(
     const result = warPackTableAction(seeded as WarPackTableState, seat, order);
     return result.state === undefined ? { error: result.error ?? "That order cannot be taken." } : { state: result.state };
   }
-  const runtime = TABLE_GAMES[game as TableGameId];
+  if (game === "classic-board") return playBoardRoom(state as ClassicState, seat, action.order);
+  const runtime = TABLE_GAMES[game];
   const offered = runtime
     .view(state, seat)
     .actions.some((row) => row.id === action.id && row.target === action.target && row.value === action.value);

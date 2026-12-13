@@ -15,7 +15,8 @@ import { computerTurns, hasComputer, nameTable, playTable, startTable } from "./
 const CODE_ALPHABET = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
 const GAMES = ["classic", "alpha-strike", "mechwarrior-rpg", "succession-wars", "war-packs"];
 const MAX_BODY = 96 * 1024;
-const MAX_STATE = 64 * 1024;
+// A map board of twelve large 'Mechs, with every armor location and critical slot, is about 120 KB.
+const MAX_STATE = 256 * 1024;
 const MAX_NAME = 24;
 const CODE_TRIES = 6;
 
