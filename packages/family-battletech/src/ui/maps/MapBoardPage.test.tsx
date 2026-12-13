@@ -733,7 +733,8 @@ describe("the Classic map board page", () => {
     fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
     expect(within(container).getByText(/Marauder MAD-3R fires\. Pick an outlined enemy unit/)).toBeTruthy();
     fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
-    expect(await within(container).findByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes/)).toBeTruthy();
+    // By the fire button, and again in the table's log.
+    expect(await within(container).findAllByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes/)).toHaveLength(2);
     expect(table.sent[0]?.action.order).toEqual({ kind: "fire", from: { column: 1, row: 1 }, to: { column: 3, row: 1 } });
     expect(await within(container).findByText(/Has fired this turn\./)).toBeTruthy();
   });
@@ -845,6 +846,17 @@ describe("the Classic map board page", () => {
     expect((await within(container).findAllByRole("option", { name: /\(Steiner mercenary/ }, { timeout: 15000 })).length).toBeGreaterThan(0);
     expect(within(container).queryByRole("option", { name: /Atlas AS7-D/ })).toBeNull();
   }, 30000);
+
+  it("shows both forces at a table in setup, and accepting them is an order", async () => {
+    table.opening = { ...inPlay([redMech, blueMech]), phase: "setup", accepted: [false, true] };
+    const container = await open();
+    await share(container);
+    expect(await within(container).findByText("Blue has accepted.")).toBeTruthy();
+    fireEvent.click(within(container).getByRole("button", { name: "Accept both forces" }));
+    expect(await within(container).findByRole("list", { name: "What happened at the table" })).toBeTruthy();
+    expect(within(container).getByText("Both players accepted the forces. The game begins.")).toBeTruthy();
+    expect(table.sent[0]?.action.order).toEqual({ kind: "accept", on: true });
+  });
 
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
     held.boards.set(map.name, [
