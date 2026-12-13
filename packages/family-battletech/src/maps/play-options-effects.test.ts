@@ -106,6 +106,10 @@ describe("extended range (0103-A)", () => {
     expect(extreme.line).toContain("Gunnery 4 + extreme range 8 (p. 46) = 12");
     const maximum = shoot([shooter, target(80)], shooter, target(80), 5, long, rules);
     expect(maximum.line).toContain("+ maximum range 11 (p. 46) = 15, more than 12, so the shot cannot hit (p. 106).");
+    // Owner 2026-12-12: the 0201 rule means maximum range to be fired; a better Gunnery (or a targeting system) brings the number in reach.
+    const ace = gun(mediumLaser, { pilot: { gunnery: 1, piloting: 2 } });
+    const aced = shoot([ace, target(80)], ace, target(80), 5, long, rules);
+    expect(aced.line).toContain("Gunnery 1 + maximum range 11 (p. 46) = 12; rolled");
     // Every other modifier applies as usual: a target that moved 5 hexes adds 2 (p. 117), and heat adds its own row.
     const moved = shoot([shooter, target(20, { hexes: 5 })], shooter, target(20, { hexes: 5 }), 5, long, rules);
     expect(moved.line).toContain("+ target moved 5 hexes 2 (p. 117)");
