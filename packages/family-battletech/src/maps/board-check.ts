@@ -1,0 +1,148 @@
+/**
+ * The checks a shared table makes on a unit a player places. The unit is built on that player's device from a saved
+ * record the server never sees, so these are sanity checks: it must be fresh, and nothing on it may be more than the
+ * construction rules could give a unit of its kind and tonnage. Both players then see both forces and accept them.
+ */
+import { HEAD_MAX_ARMOR, HEAD_STRUCTURE, INTERNAL_STRUCTURE, SUPERHEAVY, type StructureRow } from "../data/chassis";
+import { LEGACY_EDITIONS } from "../data/editions";
+import { rulesetOf } from "../data/rulesets";
+import { LARGE_VEHICLE_ENGINE, MOTIVES, SUPER_HEAVY, VEHICLE_RULES } from "../data/vehicle";
+import type { Scenario } from "../scenarios/types";
+import type { WeaponRow } from "./weapon-rows";
+import { BODIES, ROLES, WEIGHT_CLASSES, armourFor, type BoardUnit, type LocationState } from "./units";
+
+/** The figures a weapon on a unit must share with a row of its name. */
+const FIGURES = ["minimum", "short", "medium", "long", "damage", "heat", "missiles", "group", "streak", "type"] as const;
+
+/** The most tons the board takes of each role: the heaviest a 'Mech or a vehicle of any kind is built. */
+const MOST_TONS = { mech: 200, vehicle: 555, vtol: 60, artillery: 555, infantry: 0 } as const;
+const LEAST_MECH_TONS = 5;
+
+/** The most movement points a platoon has, by any way of getting about. */
+const PLATOON_MOVE = 3;
+
+/** The largest engine a 'Mech takes (the Large Engine Weight Table stops at it). */
+const LARGEST_RATING = LARGE_VEHICLE_ENGINE.maxRating;
+
+/**
+ * The most armor to allow where the book's maximum is `most`. Some designs are printed over it and are kept as printed
+ * (the Brian BRN-1's side torsos, a 50-ton anti-air hover vehicle), so a fifth over passes.
+ */
+const printed = (most: number): number => Math.ceil((most * 6) / 5);
+
+const some = (value: number | undefined): boolean => value !== undefined && value !== 0;
+
+/** Every row of structure the tonnage has in any edition: an edition may print its own legs. */
+function structureRows(tons: number): StructureRow[] {
+  const shared = INTERNAL_STRUCTURE.rows[tons] ?? (tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.rows[tons] : undefined);
+  const own = LEGACY_EDITIONS.flatMap((edition) => {
+    const row = rulesetOf(edition.id).rules?.structure?.rows[tons];
+    return row === undefined ? [] : [{ ...shared, ...row } as StructureRow];
+  });
+  return shared === undefined ? own : [shared, ...own];
+}
+
+const columnOf = (code: string): keyof StructureRow => (code === "CT" ? "ct" : code === "LT" || code === "RT" ? "side" : code === "LA" || code === "RA" ? "arm" : "leg");
+
+/** A 'Mech's locations: each has the structure of its tonnage and no more armor than it holds (9 on the head, twice the structure elsewhere). */
+function mechLocations(unit: BoardUnit, locations: Partial<Record<string, LocationState>>): string | null {
+  const superheavy = unit.tons > SUPERHEAVY.standardMaxTons;
+  const rows = structureRows(unit.tons);
+  for (const [code, place] of Object.entries(locations)) {
+    if (place === undefined) continue;
+    const standard = code === "HD" ? [superheavy ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points] : rows.map((row) => row[columnOf(code)]);
+    if (!standard.includes(place.structure)) return `the ${code} does not have the internal structure of its tonnage.`;
+    const most = code === "HD" ? (superheavy ? SUPERHEAVY.structure.headMaxArmor : HEAD_MAX_ARMOR.points) : place.structure * 2;
+    // An older book, or a rule in force, lets the rear of a torso take the location's maximum of its own.
+    if (place.armor < 0 || place.armor > printed(most) || (place.rear ?? 0) < 0 || (place.rear ?? 0) > printed(most)) return `the ${code} carries more armor than it can hold.`;
+  }
+  return null;
+}
+
+/** The most Cruising MP the largest engine gives a vehicle of this motive type and tonnage, with its suspension. */
+function mostCruise(motive: string, tons: number): number {
+  const row = MOTIVES.find((one) => one.id === motive);
+  const superHeavy = SUPER_HEAVY.motives[motive as keyof typeof SUPER_HEAVY.motives];
+  const suspension = row?.suspension.find(([upTo]) => tons <= upTo)?.[1] ?? superHeavy?.suspension(tons) ?? 0;
+  return Math.max(1, Math.floor((LARGEST_RATING + suspension) / tons));
+}
+
+function mostMove(unit: BoardUnit): number {
+  if (unit.troopers !== undefined || unit.role === "infantry") return PLATOON_MOVE;
+  if (unit.role === "mech") return Math.max(1, Math.floor(LARGEST_RATING / unit.tons));
+  if (unit.vehicle !== undefined) return mostCruise(unit.vehicle.motive, unit.tons);
+  // A vehicle whose record the board could not read in full: the lightest motive type allows the most.
+  return Math.max(...MOTIVES.map((row) => mostCruise(row.id, unit.tons)));
+}
+
+/** What a scenario starts a unit of its roster with: the damage taken and the pilot. Nothing for any other unit. */
+function rosterStart(unit: BoardUnit, scenario: Scenario | undefined): { lost: number; pilot: string } {
+  const none = { lost: 0, pilot: "" };
+  if (scenario === undefined) return none;
+  const entry = scenario.sides.flatMap((side) => side.roster).find((one) => `scenario:${scenario.id}:${one.key}` === unit.id);
+  if (entry === undefined) return none;
+  const lost = (entry.start?.damage ?? []).reduce((total, hit) => total + (hit.armor ?? 0) + (hit.internal ?? 0), 0);
+  return { lost, pilot: entry.pilot === undefined ? "" : pilotKey(entry.pilot) };
+}
+
+const pilotKey = (pilot: NonNullable<BoardUnit["pilot"]>): string => JSON.stringify([pilot.name ?? null, pilot.piloting ?? null, pilot.gunnery ?? null, pilot.rating ?? null]);
+
+/** Whether anything has happened to the unit: damage past `allowed`, heat, a hit slot, a roll waiting or part of a turn. */
+function used(unit: BoardUnit, allowed: number): boolean {
+  return (
+    (unit.damage ?? 0) !== allowed ||
+    [unit.spent, unit.heat, unit.hexes, unit.heatBuilt, unit.pilotHits, unit.phaseDamage, unit.twist].some(some) ||
+    [unit.fired, unit.jumped, unit.prone, unit.armsFlipped, unit.unconscious, unit.shutdown, unit.immobile].some((flag) => flag === true) ||
+    (unit.pending?.length ?? 0) > 0 ||
+    Object.values(unit.slots ?? {}).some((list) => (list ?? []).some((slot) => slot.hit === true)) ||
+    (unit.weapons ?? []).some((weapon) => weapon.jammed === true || (weapon.lost ?? 0) > 0) ||
+    (unit.troopers !== undefined && unit.troopers.left !== unit.troopers.full) ||
+    (unit.vehicle !== undefined &&
+      ((unit.vehicle.motiveHits?.length ?? 0) > 0 || (unit.vehicle.crits?.length ?? 0) > 0 || unit.vehicle.stunned === true || unit.vehicle.destroyed === true || unit.vehicle.immobile === true))
+  );
+}
+
+function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[]>, scenario: Scenario | undefined): string | null {
+  if (!ROLES.includes(unit.role) || (unit.weight !== undefined && !WEIGHT_CLASSES.includes(unit.weight)) || (unit.body !== undefined && !BODIES.includes(unit.body))) {
+    return "the board does not know this kind of unit.";
+  }
+  const { tons } = unit;
+  const platoon = unit.role === "infantry" || unit.troopers !== undefined;
+  if (!Number.isFinite(tons) || (platoon ? tons !== 0 : tons < (unit.role === "mech" ? LEAST_MECH_TONS : 1) || tons > MOST_TONS[unit.role])) {
+    return "its tonnage is outside what the board takes.";
+  }
+  const start = rosterStart(unit, scenario);
+  if (used(unit, start.lost)) return "it is not fresh: it carries damage, heat or part of a turn already played.";
+  if ((unit.pilot === undefined ? "" : pilotKey(unit.pilot)) !== start.pilot) return "its pilot is not the one a scenario gives it.";
+
+  if ((unit.armour ?? 0) > armourFor(tons)) return "it carries more armor than its tonnage allows.";
+  if (unit.locations !== undefined) {
+    if (unit.role === "mech") {
+      const found = mechLocations(unit, unit.locations);
+      if (found !== null) return found;
+    } else {
+      const places = Object.values(unit.locations).filter((place) => place !== undefined);
+      const structure = Math.ceil(Math.round(tons * VEHICLE_RULES.structure.share * 1e6) / 1e6);
+      if (places.some((place) => place.structure !== structure)) return "it does not have the internal structure of its tonnage.";
+      const armor = places.reduce((total, place) => total + place.armor, 0);
+      const most = Math.floor(tons * VEHICLE_RULES.armor.maxFactor.perTon + VEHICLE_RULES.armor.maxFactor.add);
+      if (places.some((place) => place.armor < 0) || armor > printed(most)) return "it carries more armor than its tonnage allows.";
+    }
+  }
+
+  if (!Number.isInteger(unit.move) || unit.move < 0 || unit.move > mostMove(unit)) return "it moves faster than a unit of its kind and tonnage can.";
+  // Improved jump jets, and a design or two as printed, jump farther than the unit walks, but never past its running speed.
+  if (some(unit.jump) && !(Number.isInteger(unit.jump) && (unit.jump ?? 0) > 0 && (unit.jump ?? 0) <= Math.ceil(unit.move * 1.5))) return "it jumps farther than it can.";
+
+  for (const weapon of unit.weapons ?? []) {
+    const match = (weapons.get(weapon.name) ?? []).some((row) => FIGURES.every((figure) => row[figure] === weapon[figure]));
+    if (!match) return `its ${String(weapon.name)} does not match the equipment table.`;
+  }
+  return null;
+}
+
+/** Why a shared table refuses this unit, in one sentence, or null when it is sound. */
+export function checkUnit(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[]>, scenario?: Scenario): string | null {
+  const why = fault(unit, weapons, scenario);
+  return why === null ? null : `${unit.name}: ${why}`;
+}
