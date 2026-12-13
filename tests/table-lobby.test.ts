@@ -26,11 +26,12 @@ function asDatabase(database: DatabaseSync): TableDatabase {
 }
 
 beforeEach(async () => {
+  // The first load of the server's rules takes over ten seconds when the whole suite is loading at once.
   vi.useFakeTimers({ toFake: ["Date"] });
   vi.resetModules();
   server = (await import("../deploy/sites/worker.js")).default;
   env = { DB: asDatabase(new DatabaseSync(":memory:")), ASSETS: { fetch: () => Promise.resolve(new Response("")) } };
-});
+}, 60_000);
 
 afterEach(() => {
   vi.useRealTimers();

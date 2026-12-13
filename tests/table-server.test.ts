@@ -117,12 +117,13 @@ const rowsIn = (table: "tables" | "limits"): number =>
   Number((db.prepare(`SELECT COUNT(*) AS n FROM ${table}`).get() as { n: number }).n);
 
 beforeEach(async () => {
+  // The first load of the server's rules takes over ten seconds when the whole suite is loading at once.
   vi.resetModules();
   const module = await import("../deploy/sites/worker.js");
   server = module.default;
   db = new DatabaseSync(":memory:");
   env = { DB: asDatabase(db), ASSETS: assets };
-});
+}, 60_000);
 
 describe("a table", () => {
   it("answers a code, a seat and a token, and that token reads the table back", async () => {
