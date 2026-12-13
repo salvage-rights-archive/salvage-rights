@@ -155,6 +155,8 @@ function ClassicHome({ type }: { type: ClassicType }) {
   /** The kind a file picked here turned out to hold, when it is not this page's: the page offers to switch to it and imports nothing. */
   const [elsewhere, setElsewhere] = useState<ClassicType>();
   const [storage, setStorage] = useState<FamilyStorage>();
+  /** True once the saved 'Mechs have been read, or the read has failed, so the list never shows as empty before it is known. */
+  const [listLoaded, setListLoaded] = useState(false);
   const [entries, setEntries] = useState<SavedEntry[]>([]);
   const [edition, setEdition] = useState(DEFAULT_EDITION);
   const chosenEdition = useRef<string | null>(null);
@@ -247,6 +249,8 @@ function ClassicHome({ type }: { type: ClassicType }) {
         setEntries(classicOnly(await s.list()));
       } catch {
         setProblem(STORAGE_READ_FAILED);
+      } finally {
+        setListLoaded(true);
       }
     })();
   }, []);
@@ -895,7 +899,9 @@ function ClassicHome({ type }: { type: ClassicType }) {
         </h2>
         {entries.length > 0 && savedHint !== "" && <p className="bt-hint">{savedHint}</p>}
         <TonnageLimit units={entries.flatMap((entry) => (entry.record ? [{ editionId: entry.record.editionId, tons: entry.record.tons }] : []))} />
-        {storage && entries.length === 0 ? (
+        {!listLoaded ? (
+          <p role="status">Loading your &apos;Mechs.</p>
+        ) : storage && entries.length === 0 ? (
           <div className="bt-empty">
             {/* Its alt text is made from its entry in ../artwork/images.ts; terms: ../artwork/NOTICE.md. */}
             <img src={EMPTY_BAY.src} alt={imageAlt(EMPTY_BAY)} width={1200} height={670} />

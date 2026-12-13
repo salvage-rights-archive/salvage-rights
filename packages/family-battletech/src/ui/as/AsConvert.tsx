@@ -84,7 +84,9 @@ export default function AsConvert() {
       <div role="alert" className="bt-problem">
         {problem}
       </div>
-      {choices && choices.length === 0 ? (
+      {choices === undefined ? (
+        <p role="status">Loading your saved Classic &apos;Mechs.</p>
+      ) : choices.length === 0 ? (
         <p>You have no saved Classic 'Mechs to convert yet.</p>
       ) : (
         <div className="bt-field">

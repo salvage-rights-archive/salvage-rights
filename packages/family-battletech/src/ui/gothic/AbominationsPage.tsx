@@ -77,6 +77,8 @@ function NumberField({ id, label, value, onChange, optional, max }: { id: string
 export default function AbominationsPage() {
   useGothicTheme();
   const [storage, setStorage] = useState<GothicStorage>();
+  /** True once the saved units have been read, or the read has failed, so the list never shows as empty before it is known. */
+  const [listLoaded, setListLoaded] = useState(false);
   const [entries, setEntries] = useState<AbomEntry[]>([]);
   const [catalog, setCatalog] = useState<Catalog>();
   const [level, setLevel] = useState<RulesLevel>(DEFAULT_LEVEL);
@@ -121,6 +123,8 @@ export default function AbominationsPage() {
         setEntries(await s.list());
       } catch {
         setProblem(STORAGE_READ_FAILED);
+      } finally {
+        setListLoaded(true);
       }
       try {
         setCatalog(await loadCatalog());
@@ -286,7 +290,9 @@ export default function AbominationsPage() {
         <h2 id="bt-abom-saved" ref={savedRef} tabIndex={-1}>
           Your Abomination units
         </h2>
-        {storage && entries.length === 0 ? (
+        {!listLoaded ? (
+          <p role="status">Loading your Abomination units.</p>
+        ) : storage && entries.length === 0 ? (
           <p>No units saved yet.</p>
         ) : (
           <ul className="bt-list">

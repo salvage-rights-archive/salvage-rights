@@ -62,6 +62,8 @@ export default function ForcePage() {
 
 function ForceList() {
   const [storage, setStorage] = useState<GothicStorage>();
+  /** True once the saved forces have been read, or the read has failed, so the list never shows as empty before it is known. */
+  const [listLoaded, setListLoaded] = useState(false);
   const [entries, setEntries] = useState<ForceEntry[]>([]);
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
   const [problem, setProblem] = useState("");
@@ -81,6 +83,8 @@ function ForceList() {
         setEntries(await s.listForces());
       } catch {
         setProblem(STORAGE_READ_FAILED);
+      } finally {
+        setListLoaded(true);
       }
     })();
   }, []);
@@ -229,7 +233,9 @@ function ForceList() {
         <h2 id="bt-forces-saved" ref={headingRef} tabIndex={-1}>
           Your forces
         </h2>
-        {storage && entries.length === 0 ? (
+        {!listLoaded ? (
+          <p role="status">Loading your forces.</p>
+        ) : storage && entries.length === 0 ? (
           <p>No forces saved yet.</p>
         ) : (
           <ul className="bt-list">

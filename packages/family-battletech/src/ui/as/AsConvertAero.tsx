@@ -83,7 +83,9 @@ export default function AsConvertAero() {
       <div role="alert" className="bt-problem">
         {problem}
       </div>
-      {choices && choices.length === 0 ? (
+      {choices === undefined ? (
+        <p role="status">Loading your saved aerospace units.</p>
+      ) : choices.length === 0 ? (
         <p>You have no saved aerospace units to convert yet.</p>
       ) : (
         <div className="bt-field">
