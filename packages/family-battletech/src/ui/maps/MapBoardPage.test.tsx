@@ -1,9 +1,14 @@
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { playBoard } from "../../maps/board-actions";
 import { emptyMap, setHex, type MapFile } from "../../maps/format";
 import { haldenCrossing } from "../../maps/sample-maps";
 import { startTurn } from "../../maps/turn";
 import type { BoardUnit } from "../../maps/units";
+import { scenarioById } from "../../scenarios/library";
+import { scenarioMapOf } from "../../scenarios/loader";
+import { startBoardRoom } from "../../table/board-room";
+import type { ClassicBoard, ClassicState } from "../../table/games/classic";
 import MapBoardPage from "./MapBoardPage";
 
 /** The library, the map files and the device store the page reads, held out here so a test can fill them. */
@@ -35,31 +40,69 @@ vi.mock("../infantry/storage", () => ({
 
 /** The shared table the page talks to, held out here so a test can read what the page sent. */
 const table = vi.hoisted(() => ({
-  created: [] as unknown[],
-  sent: [] as { code: string; action: { id: string; target?: string; value?: number }; state: { board?: { map: string; units: BoardUnit[]; turn?: unknown; options?: { enabled: string[] } } } }[],
+  created: [] as { game: string; state: unknown; options: unknown }[],
+  /** The orders (and, at an old table, the actions) the page sent, taken or not. */
+  sent: [] as { code: string; action: { id: string; seat?: number; order?: { kind: string }; target?: string; value?: number }; state: unknown }[],
   saved: [] as string[],
-  /** How many sends the table refuses, so a test can make one fail. */
-  failNext: 0,
-  /** What a read of the table answers: its version and its state. */
+  /** What a read of the table answers: its game, its version, its state and whether it has started. */
+  game: "classic-board",
   version: 1,
   state: {} as unknown,
+  started: true,
+  /** A board a test wants the next new table to hold, in place of the empty one the server makes. */
+  opening: null as unknown,
+  /** How the server answers the next create or action, when not the usual way. */
+  refuseCreate: null as { status: number; error: string } | null,
+  refuseNext: null as { status: number; error: string; then?: () => void } | null,
 }));
 
 vi.mock("../../table/api", () => ({
-  createRoom: (_game: string, _name: string, state: unknown) => {
-    table.created.push(state);
-    return Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 0, token: "token-a" } });
+  createRoom: async (game: string, name: string, state: unknown, options: unknown) => {
+    table.created.push({ game, state, options });
+    if (table.refuseCreate !== null) return { ok: false, ...table.refuseCreate };
+    const { startBoardRoom } = await import("../../table/board-room");
+    table.game = game;
+    table.state = table.opening === null ? startBoardRoom([name, "Player 2"], options) : { board: table.opening };
+    return { ok: true, value: { code: "ABCDE", seat: 0, token: "token-a" } };
   },
-  joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", state: {}, version: 3 } }),
-  readRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", game: "classic", version: table.version, state: table.state, seats: [], updatedAt: 0, seat: 0 } }),
-  sendAction: (code: string, _token: string, version: number, action: { id: string; target?: string; value?: number }, state: { board?: { map: string; units: BoardUnit[]; turn?: unknown; options?: { enabled: string[] } } }) => {
-    if (table.failNext > 0) {
-      table.failNext -= 1;
-      return Promise.resolve({ ok: false, error: "The table server cannot be reached just now.", status: 0 });
-    }
+  joinRoom: () => Promise.resolve({ ok: true, value: { code: "ABCDE", seat: 1, token: "token-b", game: table.game, state: table.state, version: table.version } }),
+  readRoom: () =>
+    Promise.resolve({
+      ok: true,
+      value: {
+        code: "ABCDE",
+        game: table.game,
+        version: table.version,
+        state: table.state,
+        seats: [{ name: "Kai", joined: true }, { name: "Player 2", joined: table.started }],
+        started: table.started,
+        joinBy: Date.now() + 5 * 60_000,
+        updatedAt: 0,
+        seat: 0,
+      },
+    }),
+  sendAction: async (code: string, _token: string, version: number, action: { id: string; seat: 0 | 1; order: Parameters<typeof playBoard>[2] }, state?: unknown) => {
     table.sent.push({ code, action, state });
-    return Promise.resolve({ ok: true, value: { version: version + 1 } });
+    const refused = table.refuseNext;
+    if (refused !== null) {
+      table.refuseNext = null;
+      refused.then?.();
+      return { ok: false, error: refused.error, status: refused.status };
+    }
+    if (table.game === "classic") {
+      table.state = state;
+      table.version = version + 1;
+      return { ok: true, value: { version: table.version } };
+    }
+    const { playBoard } = await import("../../maps/board-actions");
+    const held = table.state as { board: Parameters<typeof playBoard>[0] };
+    const result = playBoard(held.board, action.seat, action.order, 7);
+    if ("error" in result) return { ok: false, error: result.error, status: 403 };
+    table.state = { ...held, board: result.board };
+    table.version = version + 1;
+    return { ok: true, value: { version: table.version, state: table.state } };
   },
+  seatRequest: () => Promise.resolve({ ok: true, value: { ok: true } }),
   tableServerName: () => "",
   seatStore: {
     save: (code: string) => {
@@ -174,9 +217,13 @@ beforeEach(() => {
   table.created = [];
   table.sent = [];
   table.saved = [];
-  table.failNext = 0;
+  table.game = "classic-board";
   table.version = 1;
   table.state = {};
+  table.started = true;
+  table.opening = null;
+  table.refuseCreate = null;
+  table.refuseNext = null;
   held.seed = 1;
 });
 
@@ -188,6 +235,30 @@ async function open(): Promise<HTMLElement> {
   await screen.findByRole("option", { name: "Marauder MAD-3R (75 tons, heavy 'Mech)" });
   return container;
 }
+
+/** Opens a shared table from a rendered page. */
+async function share(container: HTMLElement): Promise<void> {
+  fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
+  fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+  expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+}
+
+/** A board a table holds once play has started. */
+const inPlay = (units: BoardUnit[], more: Partial<ClassicBoard> = {}): ClassicBoard => ({
+  map: map.name,
+  units,
+  turn: startTurn(1),
+  phase: "play",
+  accepted: [true, true],
+  log: [],
+  ...more,
+});
+
+const redMech: BoardUnit = { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 3, role: "mech", weight: "heavy", move: 4, spent: 0 };
+const blueMech: BoardUnit = { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: blue.column, row: blue.row, facing: 0, role: "mech", weight: "light", move: 6, spent: 0 };
+
+const hexOf = (container: HTMLElement, at: { column: number; row: number }): Element => container.querySelector(`[data-hex="${String(at.column)},${String(at.row)}"]`) as Element;
+const unitOn = (container: HTMLElement, at: { column: number; row: number }): Element | null => container.querySelector(`[data-unit="${String(at.column)},${String(at.row)}"]`);
 
 describe("the Classic map board page", () => {
   it("sets up a scenario: its map is added and chosen, its units placed, the held ones offered, and its card says how the edition treats it", async () => {
@@ -479,71 +550,120 @@ describe("the Classic map board page", () => {
     expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
   });
 
-  it("shows a move on a shared table, so the other player sees it", async () => {
+  it("opens a shared table with its map and rules, not a board of its own", async () => {
     const container = await open();
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
-    expect(table.created).toHaveLength(1);
+    await share(container);
+    expect(table.created).toEqual([{ game: "classic-board", state: undefined, options: { map: map.name, edition: "total-warfare", options: { enabled: [], settings: {} } } }]);
     expect(table.saved).toEqual(["ABCDE"]);
+    expect(within(container).getByText(/The table's board starts empty/)).toBeTruthy();
+  });
+
+  it("sends a move as an order and draws the board the server answers with", async () => {
+    table.opening = inPlay([redMech, blueMech]);
+    const container = await open();
+    await share(container);
+    await vi.waitFor(() => {
+      expect(unitOn(container, red)).not.toBeNull();
+    });
+
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(hexOf(container, { column: red.column, row: red.row + 1 }));
+    await vi.waitFor(() => {
+      expect(unitOn(container, { column: red.column, row: red.row + 1 })).not.toBeNull();
+    });
+    expect(table.sent).toEqual([
+      { code: "ABCDE", action: { seat: 0, id: "board", order: { kind: "move", from: { column: red.column, row: red.row }, to: { column: red.column, row: red.row + 1 }, jump: false } }, state: undefined },
+    ]);
+    expect(unitOn(container, red)).toBeNull();
+  });
+
+  it("shows the server's sentence for a refused order and keeps the board the server holds", async () => {
+    table.opening = { ...inPlay([redMech]), phase: "setup", accepted: [false, false] };
+    const container = await open();
+    await share(container);
+    await vi.waitFor(() => {
+      expect(unitOn(container, red)).not.toBeNull();
+    });
+
+    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
+    fireEvent.click(hexOf(container, { column: red.column, row: red.row + 1 }));
+    expect(await within(container).findByText("The game has not started: both players must accept the forces.")).toBeTruthy();
+    expect(unitOn(container, red)).not.toBeNull();
+    expect(unitOn(container, { column: red.column, row: red.row + 1 })).toBeNull();
+  });
+
+  it("shows the table's board when the other player wrote first, and does not send the order again", async () => {
+    table.opening = { ...inPlay([]), phase: "setup", accepted: [false, false] };
+    const container = await open();
+    await share(container);
+    table.refuseNext = {
+      status: 409,
+      error: "Another player moved first. The table has been brought up to date.",
+      then: () => {
+        table.version = 2;
+        table.state = { board: { ...(table.opening as ClassicBoard), units: [blueMech] } };
+      },
+    };
+    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
+    fireEvent.click(hexOf(container, red));
+
+    expect(await within(container).findByText("Another player moved first. The table has been brought up to date.")).toBeTruthy();
+    await vi.waitFor(() => {
+      expect(unitOn(container, blue)).not.toBeNull();
+    });
+    expect(unitOn(container, red)).toBeNull();
+    // Longer than one read of the table, which is when a kept change used to be sent again.
+    await new Promise((done) => setTimeout(done, 3000));
+    expect(table.sent).toHaveLength(1);
+  }, 20000);
+
+  it("says an older table server cannot keep the map board, and opens no table", async () => {
+    table.refuseCreate = { status: 400, error: "That game is not one the table knows." };
+    const container = await open();
+    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    expect(await within(container).findByText("The shared map board needs the newer table server. You can keep playing on this device.")).toBeTruthy();
+    expect(within(container).queryByText("Table ABCDE, seat 1.")).toBeNull();
+    expect(table.saved).toEqual([]);
+  });
+
+  it("shows the waiting room until the other player is there", async () => {
+    table.started = false;
+    const container = await open();
+    await share(container);
+    expect(await within(container).findByRole("region", { name: "Waiting for players" })).toBeTruthy();
+    expect(within(container).getByText(/1 of 2 players are here\./)).toBeTruthy();
+  });
+
+  it("lets the player who joins place for their own side while the forces are set up", async () => {
+    table.state = startBoardRoom(["Kai", "Player 2"], { map: map.name });
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Room code"), { target: { value: "ABCDE" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Join a table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 2.")).toBeTruthy();
 
     fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
-    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
-    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
-    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
-    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row + 1)}"]`) as Element);
-
-    // The place went first, then the move.
+    fireEvent.click(hexOf(container, blue));
     await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(2);
+      expect(unitOn(container, blue)).not.toBeNull();
     });
-    expect(table.sent[1]?.action).toEqual({ seat: 0, id: "move", target: `${String(red.column)},${String(red.row)}>${String(red.column)},${String(red.row + 1)}` });
-    expect(table.sent[1]?.state.board?.map).toBe(map.name);
-    expect(table.sent[1]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 1 });
+    expect((table.state as ClassicState).board?.units[0]).toMatchObject({ side: 1, name: "Marauder MAD-3R" });
+    expect((within(container).getByRole("button", { name: "Roll initiative" }) as HTMLButtonElement).disabled).toBe(true);
   });
 
   it("lets a seat move only its own side on a shared table", async () => {
-    const blue = map.deploy[1].hexes[0]!;
-    held.boards.set(map.name, [
-      { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 1, column: blue.column, row: blue.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 },
-    ]);
+    table.opening = inPlay([{ ...redMech, side: 1, column: blue.column, row: blue.row }]);
     const container = await open();
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+    await share(container);
+    await vi.waitFor(() => {
+      expect(unitOn(container, blue)).not.toBeNull();
+    });
 
     // The seat is Red, so the Blue unit is not this player's to move.
-    fireEvent.click(container.querySelector(`[data-hex="${String(blue.column)},${String(blue.row)}"]`) as Element);
+    fireEvent.click(hexOf(container, blue));
     expect(within(container).getByText("Marauder MAD-3R belongs to Blue. Your seat moves Red.")).toBeTruthy();
     expect(within(container).getByText(/The other side's unit: your seat moves Red\./)).toBeTruthy();
     expect(within(container).queryByRole("button", { name: "Move Marauder MAD-3R" })).toBeNull();
     expect(table.sent).toHaveLength(0);
-  });
-
-  it("sends a new turn to the shared table, so both boards get the points back", async () => {
-    const container = await open();
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
-
-    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
-    fireEvent.change(within(container).getByLabelText("Facing"), { target: { value: "3" } });
-    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
-    fireEvent.click(within(container).getByRole("button", { name: "Move Marauder MAD-3R" }));
-    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row + 1)}"]`) as Element);
-    // The place and the move went first.
-    await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(2);
-    });
-
-    fireEvent.click(within(container).getByRole("button", { name: "End turn: pass it to the other side" }));
-    await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(3);
-    });
-    expect(table.sent[2]?.action).toEqual({ seat: 0, id: "endTurn" });
-    // Red's move stands until Red's next turn starts, so Blue's shots read it (p. 107).
-    expect(table.sent[2]?.state.board?.units[0]).toMatchObject({ column: red.column, row: red.row + 1, spent: 1, hexes: 1 });
-    expect(table.sent[2]?.state.board?.turn).toMatchObject({ turn: 2, active: 1 });
   });
 
   it("keeps a side to its own turn, and passes the turn on with End turn", async () => {
@@ -562,125 +682,60 @@ describe("the Classic map board page", () => {
     expect(within(container).queryByRole("button", { name: "Move Marauder MAD-3R" })).toBeTruthy();
   });
 
-  it("sends every board change to the shared table: place, turn, remove and clear", async () => {
+  it("sends every board change to the shared table as an order: place, turn, remove and clear", async () => {
     const container = await open();
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+    await share(container);
 
-    const place = (): void => {
+    const place = async (): Promise<void> => {
       fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
-      fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
+      fireEvent.click(hexOf(container, red));
+      await vi.waitFor(() => {
+        expect(unitOn(container, red)).not.toBeNull();
+      });
     };
-    place();
-    await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(1);
-    });
-    fireEvent.click(within(container).getByRole("button", { name: "Turn Marauder MAD-3R right" }));
-    await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(2);
-    });
+    await place();
     fireEvent.click(within(container).getByRole("button", { name: "Remove Marauder MAD-3R" }));
     await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(3);
+      expect(unitOn(container, red)).toBeNull();
     });
-    place();
-    await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(4);
-    });
+    await place();
     fireEvent.click(within(container).getByRole("button", { name: "Clear this map" }));
     await vi.waitFor(() => {
-      expect(table.sent).toHaveLength(5);
+      expect(unitOn(container, red)).toBeNull();
     });
-
-    expect(table.sent.map((one) => one.action.id)).toEqual(["place", "turn", "remove", "place", "clear"]);
-    expect(table.sent[0]?.action.target).toBe(`${String(red.column)},${String(red.row)}`);
-    expect(table.sent[1]?.action).toMatchObject({ target: `${String(red.column)},${String(red.row)}`, value: 1 });
-    expect(table.sent[2]?.state.board?.units).toEqual([]);
-    expect(table.sent[4]?.state.board?.units).toEqual([]);
+    expect(table.sent.map((one) => one.action.order?.kind)).toEqual(["place", "remove", "place", "clear"]);
+    expect(table.sent.every((one) => one.state === undefined)).toBe(true);
   });
 
-  it("keeps a change the table did not take, says so, and sends it again", async () => {
-    table.failNext = 1;
+  it("sends the map chosen at a table as an order", async () => {
+    held.maps = [emptyMap("Open ground", 6, 20)];
     const container = await open();
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
-
-    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
-    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
-
-    // The board keeps the change, and the page says it did not reach the table.
-    expect(
-      await within(container).findByText(/That change did not reach the table\. It is kept on this device and will be sent again\./),
-    ).toBeTruthy();
-    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
-    expect(within(container).getByText("A change is waiting to reach the table. It is kept on this device.")).toBeTruthy();
-    expect(table.sent).toHaveLength(0);
-
-    // The next read from the table sends it again, and the board still has it. The page reads the table every 2.5
-    // seconds, so the wait is generous: a slow machine must not make the test fail.
-    await vi.waitFor(
-      () => {
-        expect(table.sent).toHaveLength(1);
-      },
-      { timeout: 15000, interval: 250 },
-    );
-    expect(table.sent[0]?.action.id).toBe("place");
-    // The change goes again with the turn it was made in, so the other seat is not sent back to a new turn one.
-    expect(table.sent[0]?.state.board?.turn).toMatchObject({ turn: 1, active: 0, seed: 1 });
-    expect(within(container).getByText("The change reached the table.")).toBeTruthy();
-    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).not.toBeNull();
+    await within(container).findByRole("option", { name: /^Open ground/ });
+    await share(container);
+    fireEvent.change(within(container).getByLabelText("Map"), { target: { value: "Open ground" } });
+    await vi.waitFor(() => {
+      expect((within(container).getByLabelText("Map") as HTMLSelectElement).value).toBe("Open ground");
+    });
+    expect(table.sent[0]?.action.order).toMatchObject({ kind: "map", name: "Open ground", file: { name: "Open ground", rows: 20 } });
   });
 
-  it("fires at an enemy in range, keeps the damage on the board and sends the shot to the table", async () => {
-    held.boards.set(map.name, [
-      {
-        id: "mech:m1",
-        name: "Marauder MAD-3R",
-        tons: 75,
-        side: 0,
-        column: 1,
-        row: 1,
-        facing: 0,
-        role: "mech",
-        weight: "heavy",
-        move: 4,
-        spent: 0,
-        weapons: [laser],
-      },
-      { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: 3, row: 1, facing: 0, role: "mech", weight: "light", move: 4, spent: 0 },
+  it("fires at an enemy in range and shows the shot the server rolled", async () => {
+    table.opening = inPlay([
+      { ...redMech, column: 1, row: 1, facing: 0, weapons: [laser] },
+      { ...blueMech, column: 3, row: 1 },
     ]);
     const container = await open();
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
+    await share(container);
+    await vi.waitFor(() => {
+      expect(unitOn(container, { column: 1, row: 1 })).not.toBeNull();
+    });
 
     fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
     expect(within(container).getByText(/Marauder MAD-3R fires\. Pick an outlined enemy unit/)).toBeTruthy();
     fireEvent.click(container.querySelector('[data-hex="3,1"]') as Element);
-
-    // The board rolls the attack from the Total Warfare tables, so the shot lands or misses; the sentence names the terms.
-    // The sentence comes after the dice, so the page is given a moment to draw it. The default wait of one second is too
-    // short when many test files run at once (it failed that way in full runs), so this test, like the one above, is generous.
-    await vi.waitFor(
-      () => {
-        expect(
-          within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes, (front|left|right|rear) arc\): Gunnery 4( \+ (woods|partial cover|\d woods between) \d \(p\. 117\))* \+ short range 0 \(p\. 118\) = \d+; rolled \d+/),
-        ).toBeTruthy();
-      },
-      { timeout: 15000, interval: 250 },
-    );
-    expect(within(container).getByText(/Has fired this turn\. Weapons: Medium Laser \(3\/6\/9\)\./)).toBeTruthy();
-    await vi.waitFor(
-      () => {
-        expect(table.sent).toHaveLength(1);
-      },
-      { timeout: 15000, interval: 250 },
-    );
-    expect(table.sent[0]?.action).toEqual({ seat: 0, id: "fire", target: "1,1>3,1" });
-    expect(table.sent[0]?.state.board?.units[1]).toMatchObject({ damage: 5 });
-    expect(table.sent[0]?.state.board?.units[0]).toMatchObject({ fired: true });
+    expect(await within(container).findByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(short range, 2 hexes/)).toBeTruthy();
+    expect(table.sent[0]?.action.order).toEqual({ kind: "fire", from: { column: 1, row: 1 }, to: { column: 3, row: 1 } });
+    expect(await within(container).findByText(/Has fired this turn\./)).toBeTruthy();
   });
 
   it("refuses a shot at an enemy beyond six hexes, and says how far it is", async () => {
@@ -700,25 +755,12 @@ describe("the Classic map board page", () => {
     expect(table.sent).toHaveLength(0);
   });
 
-  it("takes the turn from the shared table even when no unit moved", async () => {
+  it("takes the turn from the shared table, and only the seat whose side has it may end it", async () => {
+    table.opening = inPlay([redMech], { turn: { turn: 2, active: 1, seed: 3, initiative: { red: 4, blue: 9 } } });
     const container = await open();
-    table.version = 5;
-    table.state = { board: { map: map.name, units: [], turn: { turn: 2, active: 1, seed: 3, initiative: { red: 4, blue: 9 } } } };
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
+    await share(container);
     expect(await within(container).findByText("Blue's turn, turn 2.")).toBeTruthy();
     expect(within(container).getByText("Red rolled 4, Blue rolled 9. Blue won the initiative.")).toBeTruthy();
-  });
-
-  it("lets only the seat whose side has the turn end it or roll initiative, and initiative once a turn", async () => {
-    const unit: BoardUnit = { id: "mech:m1", name: "Marauder MAD-3R", tons: 75, side: 0, column: red.column, row: red.row, facing: 0, role: "mech", weight: "heavy", move: 4, spent: 0 };
-    held.boards.set(map.name, [unit]);
-    const container = await open();
-    table.version = 5;
-    table.state = { board: { map: map.name, units: [unit], turn: { turn: 2, active: 1, seed: 3, initiative: null } } };
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Blue's turn, turn 2.")).toBeTruthy();
     // This seat moves Red, so on Blue's turn both buttons wait.
     expect((within(container).getByRole("button", { name: "Roll initiative" }) as HTMLButtonElement).disabled).toBe(true);
     expect((within(container).getByRole("button", { name: "End turn: pass it to the other side" }) as HTMLButtonElement).disabled).toBe(true);
@@ -737,31 +779,72 @@ describe("the Classic map board page", () => {
     expect(within(container).queryByText("Initiative has not been rolled this turn.")).toBeNull();
   });
 
-  it("drops a waiting change when the other seat changed the table first, and shows the table's board", async () => {
+  it("leaves this device's own board alone at a table, and brings it back on leaving", async () => {
+    held.boards.set(map.name, [{ ...redMech, facing: 2 }]);
     const container = await open();
-    fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-    fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-    expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
-
-    table.failNext = 1;
-    fireEvent.change(within(container).getByLabelText("Unit"), { target: { value: "mech:m1" } });
-    fireEvent.click(container.querySelector(`[data-hex="${String(red.column)},${String(red.row)}"]`) as Element);
-    // Meanwhile the other seat put its own unit on the table.
-    const theirs: BoardUnit = { id: "mech:s1", name: "Stinger STG-3R", tons: 20, side: 1, column: blue.column, row: blue.row, facing: 0, role: "mech", weight: "light", move: 6, spent: 0 };
-    table.version = 2;
-    table.state = { board: { map: map.name, units: [theirs], turn: { turn: 1, active: 0, seed: 1, initiative: null } } };
-
-    expect(
-      await within(container).findByText(
-        "The other player changed the table first, so your change was not kept. The board shows the table.",
-        undefined,
-        { timeout: 15000, interval: 250 },
-      ),
-    ).toBeTruthy();
-    expect(table.sent).toHaveLength(0);
-    expect(container.querySelector(`[data-unit="${String(blue.column)},${String(blue.row)}"]`)).not.toBeNull();
-    expect(container.querySelector(`[data-unit="${String(red.column)},${String(red.row)}"]`)).toBeNull();
+    await vi.waitFor(() => {
+      expect(unitOn(container, red)).not.toBeNull();
+    });
+    await share(container);
+    await vi.waitFor(() => {
+      expect(unitOn(container, red)).toBeNull();
+    });
+    expect(held.boards.get(map.name)).toHaveLength(1);
+    fireEvent.click(within(container).getByRole("button", { name: "Leave this table" }));
+    await vi.waitFor(() => {
+      expect(unitOn(container, red)).not.toBeNull();
+    });
   });
+
+  it("plays a table an older page opened the old way, sending the board", async () => {
+    table.game = "classic";
+    table.state = { board: { map: map.name, units: [redMech], turn: { turn: 1, active: 1, seed: 1, initiative: null } } };
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Room code"), { target: { value: "ABCDE" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Join a table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 2.")).toBeTruthy();
+    await vi.waitFor(() => {
+      expect(unitOn(container, red)).not.toBeNull();
+    });
+    fireEvent.click(within(container).getByRole("button", { name: "End turn: pass it to the other side" }));
+    await vi.waitFor(() => {
+      expect(table.sent).toHaveLength(1);
+    });
+    expect(table.sent[0]?.action).toEqual({ seat: 1, id: "endTurn" });
+    expect((table.sent[0]?.state as ClassicState).board).toMatchObject({ map: map.name, turn: { turn: 2, active: 0 }, units: [{ name: "Marauder MAD-3R" }] });
+  });
+
+  it("offers each seat its own side of a table's scenario, the ready units included", async () => {
+    held.realCatalog = true;
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Scenario"), { target: { value: "bt-0102-hide-and-seek" } });
+    const setUp = within(container).getByRole("button", { name: "Set up this scenario" });
+    await waitFor(() => {
+      fireEvent.click(setUp);
+      expect(within(container).getByText(/Set up Hide and Seek/)).toBeTruthy();
+    });
+    await waitFor(() => {
+      expect(container.querySelectorAll("[data-unit]")).toHaveLength(1);
+    });
+    await share(container);
+    expect(table.created[0]?.options).toMatchObject({ scenario: "bt-0102-hide-and-seek", mapFile: { name: "Hide and Seek: Droman Avenue, Penobscot" } });
+    // The Atlas is on the board when the scenario is set up on this device; the table starts empty, so it is offered.
+    expect(await within(container).findByRole("option", { name: /Atlas AS7-D/ })).toBeTruthy();
+    expect(within(container).queryByRole("option", { name: /\(Steiner mercenary/ })).toBeNull();
+    expect((setUp as HTMLButtonElement).disabled).toBe(true);
+  }, 30000);
+
+  it("gives the player who joins a scenario table their own side's units", async () => {
+    held.realCatalog = true;
+    const scenario = scenarioById("bt-0102-hide-and-seek")!;
+    table.state = startBoardRoom(["Kai", "Player 2"], { map: scenarioMapOf(scenario).name, mapFile: scenarioMapOf(scenario), scenario: scenario.id });
+    const container = await open();
+    fireEvent.change(within(container).getByLabelText("Room code"), { target: { value: "ABCDE" } });
+    fireEvent.click(within(container).getByRole("button", { name: "Join a table" }));
+    expect(await within(container).findByText("Table ABCDE, seat 2.")).toBeTruthy();
+    expect((await within(container).findAllByRole("option", { name: /\(Steiner mercenary/ }, { timeout: 15000 })).length).toBeGreaterThan(0);
+    expect(within(container).queryByRole("option", { name: /Atlas AS7-D/ })).toBeNull();
+  }, 30000);
 
   it("reads the board this device kept, so a reload does not sweep the table", async () => {
     held.boards.set(map.name, [
@@ -782,14 +865,11 @@ describe("the Classic map board page", () => {
       ]);
     };
 
-    it("lets the shot reach past long range, sends the choice to the shared table and keeps it on the device", async () => {
+    it("lets the shot reach past long range once the rule is on", async () => {
       openGround();
       const container = await open();
       fireEvent.change(within(container).getByLabelText("Map"), { target: { value: "Open ground" } });
       expect(await within(container).findByText(/Marauder MAD-3R \(.*\), Red, column 2, row 18/)).toBeTruthy();
-      fireEvent.change(within(container).getByLabelText("Your name"), { target: { value: "Kai" } });
-      fireEvent.click(within(container).getByRole("button", { name: "Start a shared table" }));
-      expect(await within(container).findByText("Table ABCDE, seat 1.")).toBeTruthy();
 
       fireEvent.click(within(container).getByRole("button", { name: "Fire Marauder MAD-3R" }));
       fireEvent.click(container.querySelector('[data-hex="2,4"]') as Element);
@@ -797,15 +877,22 @@ describe("the Classic map board page", () => {
 
       fireEvent.click(within(container).getByLabelText("Extended range: extreme and maximum range"));
       await vi.waitFor(() => {
-        expect(table.sent.at(-1)?.action).toEqual({ seat: 0, id: "options" });
+        expect(held.options.get("Open ground")).toEqual({ enabled: ["extended-range-0103-a"], settings: {} });
       });
-      expect(table.sent.at(-1)?.state.board?.options).toEqual({ enabled: ["extended-range-0103-a"], settings: {} });
-      expect(held.options.get("Open ground")).toEqual({ enabled: ["extended-range-0103-a"], settings: {} });
-
       fireEvent.click(container.querySelector('[data-hex="2,4"]') as Element);
       expect(
         within(container).getByText(/Marauder MAD-3R fires its Medium Laser at Stinger STG-3R \(extreme range, 14 hexes, [^)]*\): Gunnery 4 \+ extreme range 8 \(p\. 46\) = 12; rolled \d+/),
       ).toBeTruthy();
+    });
+
+    it("sends the choice of an optional rule to a shared table and ticks it from the reply", async () => {
+      const container = await open();
+      await share(container);
+      fireEvent.click(within(container).getByLabelText("Extended range: extreme and maximum range"));
+      await vi.waitFor(() => {
+        expect((within(container).getByLabelText("Extended range: extreme and maximum range") as HTMLInputElement).checked).toBe(true);
+      });
+      expect(table.sent[0]?.action.order).toEqual({ kind: "options", selection: { enabled: ["extended-range-0103-a"], settings: {} } });
     });
 
     it("takes the choice the other device sent, so both seats play by the same rules", async () => {

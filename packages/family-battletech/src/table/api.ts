@@ -123,10 +123,10 @@ function writable(state: TableStateBase): TableStateBase {
 }
 
 /**
- * A new room. The server makes the table and its seats; a war pack names its pack in `options`. Only the Classic map
- * board sends a state of its own.
+ * A new room. The server makes the table and its seats; a war pack names its pack in `options`, and the Classic map
+ * board its map and rules.
  */
-export function createRoom(game: TableRoomGameId, name: string, state?: TableStateBase, options?: { packId?: string; wait?: number }) {
+export function createRoom(game: TableRoomGameId, name: string, state?: TableStateBase, options?: { packId?: string; wait?: number; [more: string]: unknown }) {
   return call<{ code: string; seat: number; token: string }>("/new", {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -147,9 +147,10 @@ export function readRoom(code: string, token: string) {
   return call<RoomSnapshot & { seat: number }>(`/state?${query.toString()}`);
 }
 
-/** What a seat chose. The server works out what follows; `state` is only for the Classic map board. */
+/** What a seat chose. The server works out what follows; `state` is only for a map board an older page opened. */
 export function sendAction(code: string, token: string, version: number, action: TableActionRequest, state?: TableStateBase) {
-  return call<{ version: number }>("/action", {
+  // The reply carries the table from a server new enough to play a map board by orders.
+  return call<{ version: number; state?: TableStateBase }>("/action", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ code, token, version, action, ...(state === undefined ? {} : { state: writable(state) }) }),
