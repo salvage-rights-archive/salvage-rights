@@ -618,3 +618,16 @@ describe("the Classic map board, played by orders", () => {
     expect((await made.boardNow()).state.board).toMatchObject({ units: [], phase: "setup" });
   });
 });
+
+describe("a map board on the largest map", () => {
+  it("opens a table and takes it as an order", async () => {
+    const big: MapFile = { ...emptyMap("Sixty square", 60, 60), deploy: [{ name: "Red", hexes: [{ column: 1, row: 1 }] }, { name: "Blue", hexes: [{ column: 60, row: 60 }] }] };
+    expect(JSON.stringify(big).length).toBeGreaterThan(96 * 1024);
+    const made = await post("/api/table/new", { game: "classic-board", name: "Alice", options: { map: big.name, mapFile: big } });
+    expect(made.status).toBe(200);
+    const host = (await made.json()) as Created;
+    const guest = await join(host.code);
+    const chosen = await post("/api/table/action", { code: host.code, token: host.token, version: guest.version, action: { seat: 0, id: "board", order: { kind: "map", name: big.name, file: big } } });
+    expect(chosen.status).toBe(200);
+  }, 30_000);
+});

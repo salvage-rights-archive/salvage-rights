@@ -11,7 +11,8 @@ export function buildTableRules(file = at("../deploy/sites/table-rules.js")) {
     input: TABLE_RULES_ENTRY,
     // Only the table helpers are wanted from the shared package; the rest of it is React pages.
     resolve: { alias: { "@salvage-rights/shared": at("../packages/shared/src/table.ts") } },
-    output: { file, format: "esm" },
+    // Minified: the bundle carries the board's design data, and it is published by hand.
+    output: { file, format: "esm", minify: true },
   });
 }
 

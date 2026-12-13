@@ -124,6 +124,7 @@ function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | 
       return { units: turnUnit(payTurn(units, held), column, row, order.sides) };
     }
     case "twist":
+      if (held.role !== "mech") return { error: `${held.name} has no torso to twist.` };
       if (held.body === "quad" || held.prone === true) return { error: `${held.name} cannot twist its torso (pp. 98-99).` };
       return { units: twistUnit(units, column, row, order.value) };
     case "turret":

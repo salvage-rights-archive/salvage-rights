@@ -138,6 +138,12 @@ describe("turning, twisting, the turret and the arms", () => {
     expect(refused(board([red({ spent: 6 }), blue()]), { kind: "turn", at: where, sides: 1 })).toContain("no movement points left to turn");
   });
 
+  it("has no torso twist for a vehicle or a platoon", () => {
+    for (const role of ["vehicle", "vtol", "artillery", "infantry"] as const) {
+      expect(refused(board([red({ role }), blue()]), { kind: "twist", at: where, value: 1 })).toBe("Red Hunchback has no torso to twist.");
+    }
+  });
+
   it("twists the torso, which a four-legged or prone 'Mech cannot", () => {
     expect(at(played(board(), { kind: "twist", at: where, value: -1 }), 4, 6)).toMatchObject({ twist: -1 });
     expect(refused(board([red({ body: "quad" }), blue()]), { kind: "twist", at: where, value: 1 })).toBe("Red Hunchback cannot twist its torso (pp. 98-99).");

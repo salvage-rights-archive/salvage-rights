@@ -162,3 +162,44 @@ describe("a unit changed by hand", () => {
     expect(fault(mech, { tons: 4000 })).toBe(`${mech.name}: its tonnage is outside what the board takes.`);
   });
 });
+
+describe("the parts of a placed unit the server reads in play", () => {
+  const sinks = "it has more heat sinks than its tonnage can carry.";
+  const table = "its critical hit table is not one its record could have.";
+
+  it("is refused for heat sinks its tonnage could not carry, or a vehicle with any", () => {
+    expect(fault(mech, { sinks: 9999 })).toBe(`${mech.name}: ${sinks}`);
+    expect(fault(mech, { sinks: -1 })).toBe(`${mech.name}: ${sinks}`);
+    expect(fault(mech, { sinks: 2.5 })).toBe(`${mech.name}: ${sinks}`);
+    expect(fault(tank, { sinks: 10 })).toBe(`${tank.name}: ${sinks}`);
+  });
+
+  it("is refused for a critical hit table that is missing or cut down, so it cannot dodge critical hits", () => {
+    const slots = mech.slots!;
+    expect(fault(mech, { slots: undefined })).toBe(`${mech.name}: ${table}`);
+    expect(fault(mech, { slots: { ...slots, CT: [] } })).toBe(`${mech.name}: ${table}`);
+    const noLeft = { ...slots };
+    delete noLeft.LT;
+    expect(fault(mech, { slots: noLeft })).toBe(`${mech.name}: ${table}`);
+    expect(fault(mech, { slots: { ...slots, HD: [...slots.HD!, ...slots.HD!] } })).toBe(`${mech.name}: ${table}`);
+    expect(fault(mech, { slots: { ...slots, RT: [{ kind: "heatSink", label: "Sink", sinks: 40 }, ...slots.RT!.slice(1)] } })).toBe(`${mech.name}: ${table}`);
+    expect(fault(mech, { slots: { ...slots, RT: [{ kind: "shield" as never, label: "?" }, ...slots.RT!.slice(1)] } })).toBe(`${mech.name}: ${table}`);
+  });
+
+  it("is refused for arms it could not flip", () => {
+    const why = "its arms cannot flip.";
+    // The first ready-made design has no hands, so it may; give it one and it may not.
+    expect(fault(mech, { canFlip: true })).toBe("sound");
+    const hand = { ...mech.slots!, LA: [{ kind: "hand" as const, label: "Hand Actuator" }, ...mech.slots!.LA!.slice(1)] };
+    expect(fault(mech, { canFlip: true, slots: hand })).toBe(`${mech.name}: ${why}`);
+    expect(fault(tank, { canFlip: true })).toBe(`${tank.name}: ${why}`);
+    expect(fault(testMech({ name: "Test", weapons: [], body: "quad", canFlip: true, slots: undefined, locations: undefined }), {})).toBe(`Test: ${why}`);
+  });
+
+  it("is refused for a turret on a unit that carries none", () => {
+    const why = "it has no turret.";
+    expect(fault(mech, { turret: 2 })).toBe(`${mech.name}: ${why}`);
+    expect(fault(foot, { turret: 2 })).toBe(`${foot.name}: ${why}`);
+    expect(fault(tank, { turret: 0 })).toBe("sound");
+  });
+});
