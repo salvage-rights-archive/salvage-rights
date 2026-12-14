@@ -12,6 +12,7 @@
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
 import type { Cite, Checked } from "./chassis";
+import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM } from "./pleiades-mechworks";
 
 const TM = "TechManual" as const;
 const IO = "Interstellar Operations: Alternate Eras" as const;
@@ -282,6 +283,12 @@ interface PriceGroup extends Sourced {
   prices: Record<string, Price>;
 }
 export const EQUIPMENT_COST: PriceGroup[] = [
+  // Pleiades Mechworks (r/NormalBattletech). The improved weapons take the standard weapon's price, which the IO:AE table
+  // already gives at its own cite; only the items that table lacks are priced here.
+  { cite: { book: PLEIADES_AC12, page: 1 }, checked: "text", prices: { "ac-12": 300_000 } },
+  { cite: { book: PLEIADES_GRAB_BAG, page: 1 }, checked: "text", prices: { "recoilless-rifle-vehicle": 8_000 } },
+  { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", prices: { "personal-ecm-suite": 200_000 } },
+  { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", prices: { "advanced-ammunition-feed": 75_000 } },
   {
     // BattleTechnology issue 21 p. 47 (an advertisement): the Arrow IV Miser Missile Artillery System, "ARRM System 450,000 C-bills".
     cite: { book: "BattleTechnology Issue 21", page: 47 },
