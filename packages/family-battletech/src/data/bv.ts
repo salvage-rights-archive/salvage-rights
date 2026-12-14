@@ -7,6 +7,8 @@
 // The equipment figures are keyed by catalog row id (rules/catalog.ts) and grouped, so a weapon and its ammunition are one
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
+import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-mechworks";
+
 export interface BvCite {
   book: string;
   page: number;
@@ -599,6 +601,24 @@ export const ONE_SHOT_BV: Sourced & { tags: string[]; rows: Record<string, numbe
 
 export const WEAPON_BV: BvGroup[] = [
   {
+    // Pleiades Mechworks (r/NormalBattletech): the improved weapons take the standard weapon's BV, as the post says.
+    cite: { book: PLEIADES_IMPROVED, page: 1 },
+    checked: "text",
+    rows: [["improved-large-laser-is", 123], ["improved-ppc-is", 176], ["improved-ac-2-is", 37, 5], ["improved-ac-5-is", 70, 9], ["improved-ac-10-is", 123, 15], ["improved-ac-20-is", 178, 22]],
+  },
+  {
+    // The Autocannon/12: BV 142 and ammunition BV 18 a ton, as its stat block prints.
+    cite: { book: PLEIADES_AC12, page: 1 },
+    checked: "text",
+    rows: [["ac-12-is", 142, 18]],
+  },
+  {
+    // The vehicle-mounted recoilless rifle: BV 10 and ammunition BV 1 a ton, as the grab bag prints.
+    cite: { book: PLEIADES_GRAB_BAG, page: 1 },
+    checked: "text",
+    rows: [["recoilless-rifle-vehicle-is", 10, 1]],
+  },
+  {
     cite: { book: TM, page: 317 },
     checked: "page",
     rows: [
@@ -815,6 +835,8 @@ export const WEAPON_BV: BvGroup[] = [
 ];
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
 export const EQUIPMENT_BV: BvGroup[] = [
+  { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", rows: [["personal-ecm-suite-is", 20, undefined, { defensive: true }]] },
+  { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", rows: [["advanced-ammunition-feed-is", 10]] },
   // A QuadVee's wheels add nothing: the unit is valued as a standard quad BattleMech with no further modifiers (IO:AE printed p.187).
   { cite: { book: IO, page: 187 }, checked: "page", rows: [["wheels-clan", 0]] },
   {

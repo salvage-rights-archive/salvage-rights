@@ -94,6 +94,9 @@ const ADDED_SINCE = new Set([
   "underwater-light-spear-gun-is", "underwater-heavy-spear-gun-is", "underwater-srt-pack-is", "underwater-law-t-is", "underwater-vlaw-t-is", "underwater-heavy-srt-pack-is", "underwater-bang-stick-is", "underwater-scuba-is", "underwater-wet-suit-is", "underwater-jump-pack-is", "underwater-aquatic-mammal-is",
   // Issues 09 and 11: the chin turret, the lobster claws and the Icewind cooling unit.
   "chin-turret-is", "lobster-claws-is", "icewind-cooling-is",
+  // Pleiades Mechworks (r/NormalBattletech, CC BY-NC 4.0), held by rules/pleiades-mechworks.test.ts.
+  "improved-large-laser-is", "improved-ppc-is", "improved-ac-2-is", "improved-ac-5-is", "improved-ac-10-is", "improved-ac-20-is",
+  "ac-12-is", "ammo-ac-12-is", "recoilless-rifle-vehicle-is", "ammo-recoilless-rifle-vehicle-is", "personal-ecm-suite-is", "advanced-ammunition-feed-is",
 ]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];

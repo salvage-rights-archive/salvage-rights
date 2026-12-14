@@ -36,7 +36,7 @@ export const EQUIPMENT_GROUPS: GroupRule[] = [
   { id: "physical", label: "Physical weapons", match: words("melee|claws|battleclaw-mk4|mace|lance|talons|hatchet|sword|retractable-blade|chain-whip|myomer-whip|flail|spikes|ram-plate|vibroblade") },
   { id: "missile", label: "Missile weapons", match: words("fusillade|lrm|srm|srt|lrt|mrm|mml|atm|rocket-launcher|narc|thunderbolt|mortar") },
   { id: "energy", label: "Energy weapons", match: words("laser|ppc|plasma|flamer|tsemp|binary|blazer|bombast|centurion|capacitor|chemical") },
-  { id: "ballistic", label: "Ballistic weapons", match: words("ac|lb|gauss|rifle|rotary|ultra|magshot") },
+  { id: "ballistic", label: "Ballistic weapons", match: words("ac|lb|gauss|rifle|rotary|ultra|magshot|advanced-ammunition-feed") },
 ];
 export const OTHER_GROUP = { id: "other", label: "Other equipment" };
 
