@@ -257,7 +257,7 @@ A(f"| other_geocities | {ic.get('other_geocities',0)} | Galleries, miniatures, m
 # ---- 7 Images (continued) ----
 image_cat_labels = [
  ('art_galleries', 'Titan O\'Connell art galleries'),
- ('miniatures', 'Battletech Miniatures (6 photos + 6 thumbnails)'),
+ ('miniatures', 'Battletech Miniatures gallery'),
  ('miniatures_tiny', 'tiny BattleTech photo gallery'),
  ('uniforms', '3D Battletech Uniforms gallery'),
  ('ccg', 'BattleTech CCG card-image pages'),
@@ -279,12 +279,14 @@ for key_url, key_label in [
  ('http://geocities.com/neo_god_nataku/ismap1a.gif', 'Inner Sphere map'),
  ('http://www.geocities.com/elbola1/Centermap.jpg', 'Diplomacy center map'),
  ('http://geocities.com/Area51/Shadowlands/1956/union.jpg', 'Union dropship picture'),
+ ('http://geocities.com/the_devillin/timbermech.jpg', 'Timber Wolf art (recovered by CDX recheck)'),
+ ('http://www.geocities.com/lgpaladin2/wolverine.jpg', 'Wolverine roster portrait (recovered by CDX recheck)'),
 ]:
     krow = next((x for x in oi_ok if x.get('source_url') == key_url), None)
     if krow:
         key_examples.append(f"{key_label} (`{krow['local_path']}`)")
 key_text = (' Key examples saved: ' + '; '.join(key_examples) + '.') if key_examples else ''
-A(f'\n**Images from the 47 other Geocities pages:** **{len(oi_ok)} image files were saved** under `images/other_geocities/` from the deferred galleries and from the remaining page graphics, unit pictures, maps and cover art. Of **{len(other_images)} image links checked**, **{len(oi_fail)}** had no Wayback capture (the availability check found no archived copy). Saved by group: ' + '; '.join(cat_bits) + '.' + key_text + ' Original URLs, capture timestamps, bytes and failure status are in `images/IMAGE_SOURCES.md`, `data/manifest_images.csv` and `data/other-images.csv`.\n')
+A(f'\n**Images from the 47 other Geocities pages:** **{len(oi_ok)} image files were saved** under `images/other_geocities/` from the deferred galleries and from the remaining page graphics, unit pictures, maps and cover art. All **{len(other_images)} image links** in the manifest are saved. A CDX recheck recovered 2 earlier captures (the Timber Wolf art and the Wolverine roster portrait); 186 links with no capture were removed from the manifest. Saved by group: ' + '; '.join(cat_bits) + '.' + key_text + ' Original URLs, capture timestamps and bytes are in `images/IMAGE_SOURCES.md`, `data/manifest_images.csv` and `data/other-images.csv`.\n')
 
 # ---- 8 Other ----
 A('### 8. Other recovered material\n')
@@ -342,9 +344,9 @@ A("""- **Wayback rate limiting (HTTP 429/503)** slowed downloads heavily. Some q
   - timesquare_7105: `Hbk-6tnk.zip`, `Shd-gh.zip`, `Cn9-zp.zip`, `Dwr-kk2.zip`, `Kim-2gh.zip`, `Mechworks.zip` (all Wayback 410).
   - kioshii: Karai OmniMech record sheets, `.MEP`/`NSDAmech.ZIP` files mentioned on pages, full stats chart for Mk 1 OmniMechs linked by LordJim13; NSDA "Enhanced" pages are error stubs only.
   - hyperaviator: 23 of the 150 gallery images have no Wayback capture; `WK Odd Terrain.pdf` link not fetched/archived check not done.
-  - other_geocities images: see the image counts above and `data/other-images.csv` (failed rows give the error).
+  - other_geocities image links: a CDX recheck recovered 2 earlier captures; the other 186 links with no Wayback capture were removed from `data/other-images.csv`.
 - **Collection search coverage is still only a sample:** the search UI reports ~2,645 matches; 4 result pages yielded 309 unique records. All 47 pages that were hand-listed in `collection-search/other-pages.md` were fetched (47/47) plus their key linked subpages. Many other hits from the ~2,645 were not reviewed. Foreign-language material has 6 translated entries: the 3 earlier translated pages, the German Behemoth page, the Spanish Compendium FAQ and the German BattleTech-AG club pages; all are translated in `translations.md`, and 3 other foreign hits remain listed with links.
-- **Second-pass gaps (47 other pages):** the listed entry pages were all fetched, and 115 linked BattleTech subpages were saved. 18 selected linked subpages had no Wayback capture and are missing: Linfield's TRO `battletechNA-001.html`; NorCal's `Davion.htm` and `GhostBear.htm`; Ninyu Kerai's `clanmec1.html`, `clanmec2.html`, `PersMechs.html`; 10 `jade_rogue` reference pages (history 1-3, cheats, clan/is crests, editors, maps, patches, sitemap); `fedcom_regular/battlemech.html`; and German `phil1.htm`. The LAM Factory frameset content (`header.html`, `menu.html`, `lam.html`) was not captured; the Alternate Future `notes.html` was a Rifts/Robotech page and was excluded; Snowridr's reference files (PDF/XLS/DOC), Battletech Diplomacy's `BattletechDiplomacyRules.txt`, Ninyu Kerai's design ZIPs and Ral Partha product pages were left as links. The images from these pages (galleries, miniatures, models, CCG cards, page graphics, unit pictures, maps and covers) were fetched where Wayback had them; see the Images section and `data/other-images.csv` for saved files and unavailable links.
+- **Second-pass gaps (47 other pages):** the listed entry pages were all fetched, and 115 linked BattleTech subpages were saved. 18 selected linked subpages had no Wayback capture and are missing: Linfield's TRO `battletechNA-001.html`; NorCal's `Davion.htm` and `GhostBear.htm`; Ninyu Kerai's `clanmec1.html`, `clanmec2.html`, `PersMechs.html`; 10 `jade_rogue` reference pages (history 1-3, cheats, clan/is crests, editors, maps, patches, sitemap); `fedcom_regular/battlemech.html`; and German `phil1.htm`. The LAM Factory frameset content (`header.html`, `menu.html`, `lam.html`) was not captured; the Alternate Future `notes.html` was a Rifts/Robotech page and was excluded; Snowridr's reference files (PDF/XLS/DOC), Battletech Diplomacy's `BattletechDiplomacyRules.txt`, Ninyu Kerai's design ZIPs and Ral Partha product pages were left as links. The images from these pages (galleries, miniatures, models, CCG cards, page graphics, unit pictures, maps and covers) were fetched where Wayback had them; see the Images section and `data/other-images.csv` for saved files.
 - **textfiles.com limits:** only files whose index descriptions or names match BattleTech/MechWarrior terms were found (7 files); this is not a full-text search of every textfiles.com file, and two of the 7 are a fan-fiction story and a game walkthrough rather than rules/units.
 - **Unrelated material on the same accounts:** AD&D 2e Evermore Campaign Worlds pages, Star Trek/USS Cerberus/embr pages, e-zines, personal game pages and the Rifts/Robotech notes page were left aside or excluded; they are not BattleTech fan material.
 - **Notes on interpretation:** "Not on Mordel" means no exact name+model record was found in the Mordel catalogue on 2026-12-15, not that the design is undocumented elsewhere. The TG 3025CustomLights listing only gives name/model, so stats (and therefore design validity) could not be checked. Three Koichi catalogue-only names are marked name-match-only.
@@ -366,7 +368,7 @@ A(f'- **Additional custom units on the 47 other pages:** 26 TRO pages in Designs
 A(f'- **textfiles.com files:** {len(textfiles)} old text files saved in `textfiles/` — 2 custom rules documents (Omega Rules 1.2.2 by Hall Moore, Additional Rules by Matt Murphy), 1 custom Technical Readout (Omega TRO, {len(omega_units)} design blocks, about 130 designs per the text), 2 fan BattleMech design sheets by Nightblade (Hellfire, Cheetah), 1 MechWarrior fan-fiction story by Douglas M. Warren (Rain Dance), and 1 game walkthrough (Crescent Hawk\'s Revenge). Author/source and original date are listed for each in the textfiles table.\n')
 A('- **Translations:** 6 entries (11 source pages) with original + English text in translations.md: Spanish novel review, German legal/webring page, German Atlas entry, German Behemoth page, the full Spanish BattleTech Compendium FAQ, and the German BattleTech-AG Nice Dice e.V. club pages (6 pages); 3 other foreign hits are listed with links.\n')
 A('- **Failures/blocked:** list above — 2 Hyper and 5 Koichi image failures observed, known Wayback-410/missing downloads for bofh/crossman/tg/timesquare/Koichi, 2 Evermore XLS files not archived, 23 Hyper gallery images not in CDX, 18 linked subpages among the 47 other pages with no Wayback capture, and only a sample of the ~2,645 collection-search hits reviewed.\n')
-A(f'- **Other Geocities image gaps:** {len(oi_fail)} of {len(other_images)} checked image links from the 47 other pages had no usable Wayback capture; each failed URL and error is listed in `data/other-images.csv`.\n')
+A(f'- **Other Geocities image links:** all {len(other_images)} entries in `data/other-images.csv` are saved. A CDX recheck recovered 2 earlier captures; 186 links with no capture were removed from the manifest.\n')
 
 # ---- Appendices ----
 A('\n## Appendix A: every saved page/file (manifest)\n')
