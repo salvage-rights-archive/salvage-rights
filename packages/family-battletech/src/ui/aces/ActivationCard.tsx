@@ -9,7 +9,7 @@ import type { MoveMode } from "../../data/aces-vocab";
 import type { AcesGame, ForceName, GameUnit } from "../../rules/aces-game";
 import { answer, emptySheet, step } from "../../rules/aces-resolve";
 import type { Reply } from "../../rules/aces-resolve";
-import { currentMove } from "../../rules/as-play";
+import { currentMove, isSubmergedCard, isWaterOnly } from "../../rules/as-play";
 import {
   TURN_CITE,
   activatables,
@@ -233,11 +233,23 @@ function ModeButtons({ unit, current, onPick }: { unit: GameUnit; current?: Move
   return (
     <span className="aces-modes" role="group" aria-label={`How ${unit.name} moved`}>
       {modesOf(unit).map((m) => (
-        <button key={m} type="button" className={`bt-button${current === m ? "" : " bt-button--secondary"}`} aria-pressed={current === undefined ? undefined : current === m} aria-label={`${unit.name}: ${modeLabel(m)}`} onClick={() => { onPick(m); }}>
-          {modeLabel(m)}
+        <button key={m} type="button" className={`bt-button${current === m ? "" : " bt-button--secondary"}`} aria-pressed={current === undefined ? undefined : current === m} aria-label={`${unit.name}: ${modeLabel(m, unit.card)}`} onClick={() => { onPick(m); }}>
+          {modeLabel(m, unit.card)}
         </button>
       ))}
     </span>
+  );
+}
+
+/** A water-only unit's reminder: it operates only in Depth 1+ water, never on land. */
+function WaterOnlyNote({ unit }: { unit: GameUnit }) {
+  if (!isWaterOnly(unit.card)) return null;
+  return (
+    <p className="bt-hint" role="note">
+      {isSubmergedCard(unit.card)
+        ? "Water-only: this submarine operates only underwater in Depth 1+ water. Its Move is submerged; SRM, LRM and indirect fire cannot fire underwater, and only its turret medium lasers can attack."
+        : "Water-only: this hydrofoil operates only on the surface of Depth 1+ water, never on land. Its Move is on the water."}
+    </p>
   );
 }
 
@@ -255,11 +267,11 @@ function Activation({ game, records, unit, apply, headingRef }: Omit<PanelProps,
 
   const finish = (): void => {
     if (!decision || !mode) return;
-    const instruction = moveInstruction(decision, unit.name, name);
+    const instruction = moveInstruction(decision, unit.name, name, unit.card);
     apply((g) => {
       const moved = recordMoved(g, unit.id, mode);
       const tmm = unitById(moved, unit.id)?.play.moved?.tmm;
-      const lines = [logLine(g, `${unit.name} moved by ${modeLabel(mode)}${tmm === undefined ? "" : `, TMM ${String(tmm)}`}. ${instruction}`, TURN_CITE.activation.cite), ...fromResolver(g, decision.log)];
+      const lines = [logLine(g, `${unit.name} moved by ${modeLabel(mode, unit.card)}${tmm === undefined ? "" : `, TMM ${String(tmm)}`}. ${instruction}`, TURN_CITE.activation.cite), ...fromResolver(g, decision.log)];
       return withTurnState({ ...addLog(moved, ...lines), sight: emptySheet() }, (t) => ({ ...t, active: undefined, lastDistances: { ...t.lastDistances, ...g.sight.inches } }));
     });
   };
@@ -268,6 +280,7 @@ function Activation({ game, records, unit, apply, headingRef }: Omit<PanelProps,
     <div>
       <h2 ref={headingRef} tabIndex={-1}>{`Moving ${unit.name}`}</h2>
       <p className="bt-hint">{unitFacts(unit)}</p>
+      <WaterOnlyNote unit={unit} />
       {"ask" in result && (
         <QuestionView
           key={result.ask.key + result.ask.kind}
@@ -279,7 +292,7 @@ function Activation({ game, records, unit, apply, headingRef }: Omit<PanelProps,
       {decision && (
         <>
           <p className="aces-pinned" role="status">
-            {moveInstruction(decision, unit.name, name)}
+            {moveInstruction(decision, unit.name, name, unit.card)}
           </p>
           {decision.filters.length > 0 && (
             <section aria-labelledby="mv-filters-h">
@@ -319,7 +332,7 @@ function Activation({ game, records, unit, apply, headingRef }: Omit<PanelProps,
           <div role="group" aria-labelledby="mv-how-h" className="aces-modes">
             {available.map((m) => (
               <button key={m} type="button" className={`bt-button${mode === m ? "" : " bt-button--secondary"}`} aria-pressed={mode === m} onClick={() => { setChoice({ unitId: unit.id, mode: m }); }}>
-                {modeLabel(m)}
+                {modeLabel(m, unit.card)}
               </button>
             ))}
           </div>
@@ -402,7 +415,7 @@ function MovementPanel({ game, records, apply, touched }: PanelProps) {
     apply((g) => {
       const next = recordMoved(g, u.id, mode);
       const tmm = unitById(next, u.id)?.play.moved?.tmm;
-      return addLog(next, logLine(g, `${u.name} moved by ${modeLabel(mode)}${tmm === undefined ? "" : `, TMM ${String(tmm)}`}.`, TURN_CITE.loserFirst.cite));
+      return addLog(next, logLine(g, `${u.name} moved by ${modeLabel(mode, u.card)}${tmm === undefined ? "" : `, TMM ${String(tmm)}`}.`, TURN_CITE.loserFirst.cite));
     });
   };
 
@@ -435,6 +448,7 @@ function MovementPanel({ game, records, apply, touched }: PanelProps) {
                   <li key={u.id} className="bt-row aces-mover">
                     <span className="bt-row__text">
                       <strong>{u.name}</strong>
+                      {isWaterOnly(u.card) && <span className="bt-tag">{isSubmergedCard(u.card) ? "Water-only: underwater" : "Water-only: surface"}</span>}
                       <span className="bt-row__credit">{unitFacts(u)}</span>
                     </span>
                     <ModeButtons unit={u} onPick={(m) => { mark(u, m); }} />

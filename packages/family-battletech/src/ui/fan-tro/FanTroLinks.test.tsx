@@ -158,7 +158,7 @@ describe("Pleiades design links", () => {
       expect(row("Weight used")).toBe("30 of 30 tons");
       expect(row("Cost")).toBe(cost);
       const drawn = [...sheet.querySelectorAll("text")].map((t) => t.textContent ?? "").join(" ");
-      expect(drawn).toContain(`${mode} mode. Dive boat: change mode only in water Depth 1+`);
+      expect(drawn).toContain(`${mode} mode. Dive boat: water-only, operating only in water Depth 1+`);
       expect(drawn).toContain("NOT OFFICIAL");
       expect(drawn).not.toContain("OFFICIAL:");
       expect(await (await openVehicleStorage()).get(id)).toBeUndefined();

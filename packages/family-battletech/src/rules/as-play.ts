@@ -70,6 +70,18 @@ export interface PlayEvent {
 const cite = (pages: string): string => `Alpha Strike: Commander's Edition, ${pages}`;
 
 const has = (card: AsCard, code: string): boolean => card.specials.some((s) => s.code === code);
+
+/** Wet-navy units: Move letter n (surface) or s (submersible) only. They operate only in water Depth 1+ (Total Warfare pp. 52-53). */
+export const isWaterOnly = (card: Pick<AsCard, "move">): boolean => {
+  const moving = card.move.filter((m) => m.inches > 0);
+  return moving.length > 0 && moving.every((m) => m.mode === "n" || m.mode === "s");
+};
+
+/** A submersible card (Move letter s) fights from under the surface: only its TUR weapons and weapons that can fire underwater are usable. */
+export const isSubmergedCard = (card: Pick<AsCard, "move">): boolean => card.move.some((m) => m.inches > 0 && m.mode === "s");
+
+/** True when the unit may use its IF special: a submerged submarine cannot fire SRM, LRM or their IF attack underwater. */
+export const canUseIf = (card: Pick<AsCard, "move" | "specials">): boolean => !isSubmergedCard(card) && card.specials.some((s) => s.code === "IF");
 const typeOf = (card: AsCard) => AS_UNIT_TYPES.find((t) => t.code === card.type);
 export const tracksHeat = (card: AsCard): boolean => typeOf(card)?.heat === true;
 const isVehicle = (card: AsCard): boolean => card.type === "CV" || card.type === "SV";
@@ -112,6 +124,31 @@ export function currentIf(state: PlayState, card: AsCard): AsDamage {
 /** The specials whose figures are damage values and so lose 1 to a Weapon Hit (ASCE errata v7.02, p. 50: AC, FLK, HT, IF, LRM, SRM, TOR, TUR).
  * ARTX is on the book's list but its number on a card is a count of weapons, not a damage value, so it is left alone. */
 const WEAPON_HIT_SPECIALS = ["AC", "FLK", "HT", "IF", "LRM", "SRM", "TOR", "TUR"];
+
+const parseSpecialDamage = (raw: string | undefined): AsDamage => {
+  if (raw === undefined) return null;
+  const t = raw.trim();
+  if (t === "" || t === "-") return null;
+  return t.endsWith("*") ? { value: 0, minimal: true } : { value: Number.parseInt(t, 10) || 0 };
+};
+
+/** The TUR damage values now, with Weapon Hits and a vehicle's engine hit applied (ASCE p. 50; errata v7.02, p. 51). Null with no TUR. */
+export function currentTurret(state: PlayState, card: AsCard): AsCard["damage"] | null {
+  const turret = currentSpecials(state, card).find((s) => s.code === "TUR");
+  if (!turret) return null;
+  let d = { s: parseSpecialDamage(turret.values[0]), m: parseSpecialDamage(turret.values[1]), l: parseSpecialDamage(turret.values[2]) };
+  if (isVehicle(card) && state.crits.engine >= 1) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l) };
+  return d;
+}
+
+/** The damage values a unit fires with now: a submerged submarine uses only its turret's values (dive-boat rules). */
+export function attackDamage(state: PlayState, card: AsCard): AsCard["damage"] {
+  if (isSubmergedCard(card)) {
+    const turret = currentTurret(state, card);
+    if (turret) return turret;
+  }
+  return currentDamage(state, card);
+}
 
 /** One damage figure of a special as typed ("2", "0*", "-"), after one Weapon Hit: 1 becomes 0*, 0* becomes 0, the rest lose 1. */
 function oneLessText(v: string): string {

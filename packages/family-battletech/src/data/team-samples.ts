@@ -219,7 +219,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Moat DVB-1: hydrofoil to submarine, 30 tons -----------------------------------------------------------
   {
     family: "vehicle", id: "team-moat-dvb-1-hydrofoil", unitId: "moat-dvb-1", mode: "Hydrofoil mode", name: "Moat DVB-1", chassis: "Moat", model: "DVB-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "Hydrofoil mode. Dive boat: change mode only in water Depth 1+; takes one full turn with no movement and no fire; counts as a surface vessel during the change. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed lift or dive equipment also locks the mode. Submerged: only medium lasers (0/1-2/3-4/5-6) or torpedoes fire; SRM-4 and LRM-5 cannot fire underwater.",
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "Hydrofoil mode. Dive boat: water-only, operating only in water Depth 1+, surface or submerged, never on land. Change mode only in water Depth 1+; takes one full turn with no movement and no fire; counts as a surface vessel during the change. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed lift or dive equipment also locks the mode. Submerged: only medium lasers (0/1-2/3-4/5-6) or torpedoes fire; SRM-4 and LRM-5 cannot fire underwater.",
     motive: "hydrofoil", cruise: 8, engine: "standard", turret: true, armorTons: 8,
     armor: { f: 36, l: 24, r: 24, b: 20, t: 24 },
     mounts: [
@@ -229,7 +229,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "vehicle", id: "team-moat-dvb-1-submarine", unitId: "moat-dvb-1", mode: "Submarine mode", name: "Moat DVB-1", chassis: "Moat", model: "DVB-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "Submarine mode. Dive boat: change mode only in water Depth 1+; takes one full turn with no movement and no fire; counts as a surface vessel during the change. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed lift or dive equipment also locks the mode. Submerged: only medium lasers (0/1-2/3-4/5-6) or torpedoes fire; SRM-4 and LRM-5 cannot fire underwater.",
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "Submarine mode. Dive boat: water-only, operating only in water Depth 1+, surface or submerged, never on land. Change mode only in water Depth 1+; takes one full turn with no movement and no fire; counts as a surface vessel during the change. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed lift or dive equipment also locks the mode. Submerged: only medium lasers (0/1-2/3-4/5-6) or torpedoes fire; SRM-4 and LRM-5 cannot fire underwater.",
     motive: "submarine", cruise: 4, engine: "standard", turret: true, armorTons: 8,
     armor: { f: 36, l: 24, r: 24, b: 20, t: 24 },
     mounts: [

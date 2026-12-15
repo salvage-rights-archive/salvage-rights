@@ -24,7 +24,7 @@ import {
 } from "../../rules/aces-combat";
 import type { AttackRecord } from "../../rules/aces-combat";
 import { physicalOptions } from "../../rules/aces-resolve";
-import { currentOv, tracksHeat } from "../../rules/as-play";
+import { canUseIf, currentOv, isSubmergedCard, isWaterOnly, tracksHeat } from "../../rules/as-play";
 import { resolveMultipleRolls } from "../../rules/as-attack";
 import { forceOf, turnStateOf, unitById } from "../../rules/aces-turn";
 import type { Apply } from "./ActivationCard";
@@ -234,7 +234,9 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
 export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGame; attacker: GameUnit; apply: Apply; onCancel: () => void }) {
   const enemies = enemiesOf(game, attacker);
   const physicals = physicalOptions(attacker.card);
-  const canIndirect = attacker.card.specials.some((s) => s.code === "IF");
+  const submerged = isSubmergedCard(attacker.card);
+  const waterOnly = isWaterOnly(attacker.card);
+  const canIndirect = canUseIf(attacker.card);
   const side = forceOf(game, attacker.id);
   const spotters = (side ? game.sides[side].units : []).filter((u) => u.id !== attacker.id && !u.play.destroyed && !u.play.escaped && !u.flags.mountedIn);
   const [targetId, setTargetId] = useState(enemies[0]?.id ?? "");
@@ -263,6 +265,13 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
   return (
     <section className="aces-card" aria-label={`${attacker.name} attacks`}>
       <h3>{`${attacker.name} attacks`}</h3>
+      {waterOnly && (
+        <p className="bt-hint" role="note">
+          {submerged
+            ? "Water-only, submerged: only its turret medium lasers can fire (using TUR values, 1/1/0). SRM, LRM and indirect fire cannot be used underwater."
+            : "Water-only: this hydrofoil operates only on the surface of Depth 1+ water, never on land."}
+        </p>
+      )}
       {enemies.length === 0 ? (
         <p>There is no enemy left to attack.</p>
       ) : (

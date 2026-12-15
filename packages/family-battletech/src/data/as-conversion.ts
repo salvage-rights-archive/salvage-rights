@@ -77,7 +77,7 @@ export const TRANSFORMABLE_CLASSES: Readonly<Record<TransformableClassId, Transf
     name: "Dive boat",
     modes: ["Hydrofoil mode", "Submarine mode"],
     summary:
-      "Separate Hydrofoil and Submarine cards. Change mode only in water Depth 1+: a full turn with no Move and no attack, counting as a surface vessel during the change. Carry over damage and critical results. Submerged, only the turret medium lasers may fire; SRM and LRM (and their IF attack) cannot fire underwater. Destroyed lift or dive equipment locks the mode. A critical hit during a change fails it; a gear hit jams the current mode.",
+      "Separate Hydrofoil and Submarine cards. A dive boat operates only in water Depth 1+: Hydrofoil on the surface or Submarine submerged; it cannot move on land. Change mode only in water Depth 1+: a full turn with no Move and no attack, counting as a surface vessel during the change. Carry over damage and critical results. Submerged, only the turret medium lasers may fire (TUR values); SRM and LRM (and their IF attack) cannot fire underwater. Destroyed lift or dive equipment locks the mode. A critical hit during a change fails it; a gear hit jams the current mode."
   },
 };
 
@@ -91,7 +91,7 @@ export const AS_PLAY_NAMES: Readonly<Record<string, string>> = {
 export const AS_PLAY_GLOSSES: Readonly<Record<string, string>> = {
   CF: "Construction factor of an armed building; use the building rules for its armor, structure and attacks (ASCE p. 72).",
   IMMOBILE: "Never moves; counts as an emplacement (Aces p. 6).",
-  CONV: "Unofficial transformable unit: use the card of its current mode. Changing mode takes a full turn with no Move or attack, on the ground (dive boats in water Depth 1+). See its Fan TRO page for the class rule.",
+  CONV: "Unofficial transformable unit: use the card of its current mode. Changing mode takes a full turn with no Move or attack, on the ground (dive boats in water Depth 1+). A dive boat operates only in water Depth 1+, on the surface or submerged, never on land. See its Fan TRO page for the class rule.",
 };
 
 /** True when a card carries our unofficial transformable Conversion Gear ability. */

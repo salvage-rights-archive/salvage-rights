@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
-import { applyCrit, applyEndPhase, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, fireControlModifier, isImmobile, motiveResult, newPlayState, stage, withdraws } from "./as-play";
+import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, isImmobile, isSubmergedCard, isWaterOnly, motiveResult, newPlayState, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
 import { eachRow } from "./each-row";
 
@@ -46,6 +46,20 @@ describe("table state", () => {
     expect(currentSpecials(one, c).map((s) => s.raw)).toEqual(["LRM0*/0*/0", "IF1", "FLK0*/0*/-", "CASE"]);
     const two = applyCrit(one, c, "weapon").state;
     expect(currentSpecials(two, c).map((s) => s.raw)).toEqual(["LRM0/0/0", "IF0*", "FLK0/0/-", "CASE"]);
+  });
+
+  it("keeps a wet-navy unit on the water: a submerged submarine fires only its TUR values and cannot use IF", () => {
+    const submarine = card({ type: "CV", ov: 0, move: [{ inches: 8, mode: "s" }], specials: parseSpecials("CONV, IF0*, TUR(1/1/0)") });
+    const hydrofoil = { ...submarine, move: [{ inches: 16, mode: "n" }] };
+    expect([isWaterOnly(submarine), isWaterOnly(hydrofoil), isWaterOnly(tank)]).toEqual([true, true, false]);
+    expect([isSubmergedCard(submarine), isSubmergedCard(hydrofoil)]).toEqual([true, false]);
+    expect([canUseIf(submarine), canUseIf(hydrofoil), canUseIf(card({ specials: parseSpecials("IF1") }))]).toEqual([false, true, true]);
+    const fresh = newPlayState(submarine);
+    expect(currentTurret(fresh, submarine)).toEqual({ s: { value: 1 }, m: { value: 1 }, l: { value: 0 } });
+    expect(attackDamage(fresh, submarine)).toEqual({ s: { value: 1 }, m: { value: 1 }, l: { value: 0 } });
+    expect(attackDamage(fresh, hydrofoil)).toEqual(submarine.damage);
+    // Weapon Hits lower TUR figures too: 1 becomes 0*, and 0 stays 0 (ASCE errata v7.02, p. 50).
+    expect(currentTurret(applyCrit(fresh, submarine, "weapon").state, submarine)).toEqual({ s: { value: 0, minimal: true }, m: { value: 0, minimal: true }, l: { value: 0 } });
   });
 
   it("pilot abilities in the table: Speed Demon, Hopper and Hot Dog (ASCE pp. 97, 99)", () => {
