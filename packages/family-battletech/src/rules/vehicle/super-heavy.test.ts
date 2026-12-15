@@ -28,6 +28,9 @@ describe("super-heavy combat vehicles", () => {
     expect(suspensionFactor(vehicle("hover", 51))).toBe(280); // 235 + 45 for the fraction of 25 tons over 50
     expect(suspensionFactor(vehicle("hover", 100))).toBe(325);
     expect(suspensionFactor(vehicle("wheeled", 120))).toBe(40);
+    expect(suspensionFactor(vehicle("vtol", 35))).toBe(185);
+    expect(suspensionFactor(vehicle("vtol", 50))).toBe(185);
+    expect(suspensionFactor(vehicle("vtol", 55))).toBe(230);
     expect(suspensionFactor(vehicle("vtol", 60))).toBe(230); // 140 + 45 x 2
     expect(suspensionFactor(vehicle("wige", 81))).toBe(175);
     expect(suspensionFactor(vehicle("naval", 301))).toBe(35); // 30.1, up to the nearest 5
@@ -35,6 +38,7 @@ describe("super-heavy combat vehicles", () => {
 
   it("weighs a non-naval one's structure at a fifth of its tons, gives each location a tenth, and has six facings (a VTOL four)", () => {
     expect(structureTons(vehicle("tracked", 150))).toBe(30);
+    expect(structureTons(vehicle("vtol", 60))).toBe(12);
     expect(structureTons(vehicle("naval", 400))).toBe(40);
     expect(structurePoints(vehicle("tracked", 150))).toBe(15);
     expect(armorLocations(vehicle("tracked", 150, { turret: true }))).toEqual(["f", "fl", "fr", "bl", "br", "b", "t"]);
@@ -47,6 +51,15 @@ describe("super-heavy combat vehicles", () => {
     expect(messages(vehicle("tracked", 210))).toContain("A Tracked vehicle weighs at most 200 tons as a super-heavy vehicle; this one is 210 tons.");
     expect(messages(vehicle("tracked", 150, { rulesLevel: "standard" }))).toContain("A Tracked vehicle over 100 tons is super-heavy, which needs Advanced rules.");
     expect(messages(vehicle("tracked", 150, { rulesLevel: "advanced" })).filter((m) => /super-heavy|weighs at most/.test(m))).toEqual([]);
+  });
+
+  it("caps a VTOL at 60 tons as super-heavy and allows it at Advanced rules", () => {
+    expect(isSuperHeavy(vehicle("vtol", 35))).toBe(true);
+    expect(isSuperHeavy(vehicle("vtol", 60))).toBe(true);
+    const messages = (r: VehicleRecord) => checkVehicle(r, catalog).map((f) => f.message);
+    expect(messages(vehicle("vtol", 60, { rulesLevel: "standard" })).some((m) => m.includes("over 30 tons is super-heavy"))).toBe(true);
+    expect(messages(vehicle("vtol", 60, { rulesLevel: "advanced" })).filter((m) => /super-heavy|weighs at most/.test(m))).toEqual([]);
+    expect(messages(vehicle("vtol", 65, { rulesLevel: "advanced" })).some((m) => /weighs at most 60 tons as a super-heavy vehicle/.test(m))).toBe(true);
   });
 
   it("reads MegaMek's file for one: six facings in its order, the corner blocks, and a dual turret after them", () => {

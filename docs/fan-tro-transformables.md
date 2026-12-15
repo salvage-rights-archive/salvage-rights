@@ -2,7 +2,8 @@
 
 The first entries for the **Salvage Rights Archive Team** section of the Fan TROs page. This
 file is the design work behind them: the unit types that can be made to change shape, the
-samples we are starting, and the rules still to write.
+samples we are starting, and their rules. The VTOLAM and dive boat rules are settled; the
+other classes still need theirs.
 
 The lockdown artillery rule is in `docs/house-rule-lockdown-artillery.md`. Its first unit,
 the Gabion GBN-2S, shares the Fan TROs page with these samples.
@@ -25,11 +26,11 @@ earns its gear weight.
 
 | Pairing | Working class name | Mass band | Verdict |
 | --- | --- | --- | --- |
-| VTOL vehicle to biped 'Mech | VTOLAM | 20 to 30 t | **Strong.** Fills a gap below the 55-ton LAM. Sample: Ravelin RVL-1. |
+| VTOL vehicle to biped 'Mech | VTOLAM | 20 to 60 t: 20 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Fills a gap below the 55-ton LAM; super-heavy VTOL doubles its ceiling. Rules settled in section 5.1. Sample: Ravelin RVL-1. |
 | Small Craft (assault shuttle) to superheavy 'Mech | Shuttle LAM | 100 to 200 t | **Strong.** The only aerospace type that shares a mass band with superheavy 'Mechs. Sample: Redoubt RDT-1. |
 | Hover vehicle to WiGE | Motive-shift vehicle | 20 to 50 t | **Strong.** Same hull, same gun, different terrain. Sample: Palisade PLS-1. |
 | Tracked or wheeled vehicle to biped 'Mech | Walker vehicle | 20 to 55 t | Possible, but close to the QuadVee and the LAM. Wait. |
-| VTOL vehicle to WiGE | Rotor-wing vehicle (RWV) | 10 to 30 t | **Strong.** Approved and designed. Sample: Bartizan BTZ-1. |
+| VTOL vehicle to WiGE | Rotor-wing vehicle (RWV) | 10 to 60 t: 10 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Approved and designed. Sample: Bartizan BTZ-1. |
 | Tripod BattleMech to tracked vehicle | Tripod vehicle (TV) | 55 to 100 t | **Strong.** Approved and designed. Sample: Buttress BTS-1. |
 | IndustrialMech to support vehicle | SupportMech | 20 to 100 t | Possible. A work machine that folds into a truck is a civilian niche, not a war unit. |
 | Battle armor to ProtoMech | ProtoSuit | 2 to 5 t | Weak. The pilot interfaces do not match. Skip unless a story needs it. |
@@ -46,8 +47,8 @@ below.
 ## 3. The samples
 
 Each sample is a short Technical Readout entry on the Fan TROs page (data in
-`packages/family-battletech/src/data/fan-tro.ts`). The figures are a first sketch. None has
-a record sheet or a settled rules set yet.
+`packages/family-battletech/src/data/fan-tro.ts`). None has a record sheet yet. The Ravelin
+RVL-1 and Moat DVB-1 have settled rules; the others are first sketches.
 
 The names were checked on 15 December 2026 against Sarna, mech.guide and Mordel.Net (all
 public designs, canon and custom). No canon unit uses Ravelin, Redoubt, Palisade, Bartizan
@@ -64,8 +65,10 @@ or Buttress.
 - **Armour:** 6 tons standard.
 - **Idea:** the rotor mast folds across the back and feeds the jump jets. In flight it is a
   scout VTOL. On the ground it is a light 'Mech.
-- **Rules to settle:** does a rotor hit in VTOL mode carry over to 'Mech mode? How many
-  jump MP does the folded rotor give? What happens when the unit is forced to land?
+- **Rules settled:** VTOLAM rules are in section 5.1. The rotor works only in VTOL mode
+  and gives no jump MP; jump jets are standard 'Mech jump jets and work only in 'Mech mode.
+  Rotor damage applies only in VTOL mode. A forced landing leaves the unit in VTOL mode on
+  the ground, where it can change later if its gear works.
 - **Name:** checked; no canon unit uses it. It is not the VTOLAM posted by Bishop Steiner or
   by any other maker.
 
@@ -105,8 +108,9 @@ or Buttress.
 ### 3.4 Bartizan BTZ-1 (rotor-wing vehicle)
 
 - **Type:** VTOL vehicle to WiGE.
-- **Mass:** 30 tons in both modes. The class tops out at 30 tons because its VTOL mode
-  cannot be heavier; a WiGE may weigh up to 80 tons.
+- **Mass:** 30 tons in both modes. Under standard rules the class tops out at 30 tons
+  because its VTOL mode cannot be heavier; with super-heavy VTOL rules it reaches 60 tons
+  at Advanced rules, while a WiGE may weigh up to 80 tons (160 tons super-heavy).
 - **VTOL mode:** cruise 8, flank 12; rotor.
 - **WiGE mode:** cruise 6, flank 9; stub wing.
 - **Engine:** 100 standard fusion, 4.5 tons. A 30-ton VTOL has suspension factor 140 and
@@ -234,7 +238,78 @@ boat is the weaker second option and is not approved.
   lift and dive assembly has no critical slot of its own. A critical hit that destroys the
   vehicle's lift or dive equipment also locks the boat in its current mode until repaired.
 
-## 5. Builder check
+## 5. VTOLAM and the super-heavy VTOL
+
+The VTOLAM is approved with the rules below. Section 5.1 settles the class; section 5.2
+shows what the super-heavy VTOL rules do to the class limits and to the rotor-wing vehicle.
+
+### 5.1 VTOLAM rules
+
+- **Mass and rules level:** A VTOLAM weighs 20 to 60 tons in 5-ton steps. A 20 to 30-ton
+  hull uses standard VTOL rules. A 35 to 60-ton hull uses the super-heavy combat vehicle
+  rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment p. 190), so it
+  needs Advanced rules. 'Mech mode is always a standard biped 'Mech, never a superheavy
+  'Mech: superheavy 'Mechs start at 105 tons.
+- **Shared chassis:** Both modes use the same mass, engine, armour tonnage, weapons,
+  ammunition, heat sinks and gear. At 35 to 60 tons the frame uses the super-heavy
+  vehicle's structure share (a fifth of mass) in both modes, because the same frame carries
+  the super-heavy VTOL's reinforcement. At 20 to 30 tons structure is the standard 10%.
+- **Conversion gear:** 15% of mass, rounded up to the half ton, in one critical slot: the
+  body in VTOL mode and the center torso in 'Mech mode, as on a bimodal LAM. A critical hit
+  jams the current mode for the rest of the game. A hit during a change fails the change
+  and leaves the unit in its old mode.
+- **Engine and movement:** One engine serves both modes. The 'Mech walk MP sets the engine
+  rating (tons x walk MP, rounded up to the next 5 and capped at 400). VTOL cruise MP is
+  (rating + VTOL suspension factor) / tons, rounded down; flank MP is 1.5 x cruise, rounded
+  up. The suspension factor is 95 at 20 tons, 140 at 25 to 30 tons, 185 at 35 to 50 tons
+  and 230 at 55 to 60 tons. Example: the 30-ton Ravelin has a 120-rated engine;
+  (120 + 140) / 30 = 8.67, so cruise 8 and flank 12.
+- **Jump jets and rotor:** Jump jets are standard 'Mech jump jets and work only in 'Mech
+  mode. The rotor works only in VTOL mode and gives no jump MP. A hit that destroys jump
+  jets does not reduce rotor MP; rotor damage does not reduce jump MP.
+- **Rotor and mode damage:** Rotor damage applies only in VTOL mode. A destroyed rotor
+  forces a standard VTOL crash. A surviving VTOLAM may still change to 'Mech mode on the
+  ground if its gear works, and it cannot return to VTOL mode until the rotor is repaired.
+  A jammed mode cannot change at all.
+- **Mode change:** A scenario starts the unit in either mode. The unit changes mode only
+  on the ground, never in the air or while prone. The change takes one full turn with no
+  movement and no fire; during that turn it uses the rules of its old mode. At the end of
+  the turn it is in the new mode in the same hex with the same facing. A forced landing
+  leaves the unit in VTOL mode on the ground; it may change later when its gear works.
+- **Crew, heat and fire arcs:** One crewman pilots and fights in both modes, like a LAM.
+  The unit uses the BattleMech heat scale in both modes. Weapons, ammunition and armour
+  are shared; firing arcs and legal locations follow the record sheet of the current mode.
+  In VTOL mode the unit has four vehicle facings plus its rotor; in 'Mech mode it has
+  standard biped 'Mech locations.
+
+### 5.2 What the super-heavy VTOL does to the mass limits
+
+The standard combat vehicle tables cap a VTOL at 30 tons. The super-heavy combat vehicle
+rules (Tactical Operations: Advanced Units and Equipment p. 190) cap a super-heavy VTOL at
+60 tons, give it a 20% structure share, four facings plus its rotor, and suspension factors
+of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops short of the
+100-ton hover and 160-ton WiGE limits, so 60 tons is the hard ceiling of the VTOL mode.
+
+| Pair | Standard ceiling | With super-heavy VTOL | Class mass band |
+| --- | --- | --- | --- |
+| VTOLAM | 30 t | 60 t (VTOL mode, Advanced rules) | 20 to 30 t standard; 35 to 60 t Advanced |
+| Rotor-wing vehicle | 30 t (WiGE 80 t) | 60 t (WiGE up to 160 t) | 10 to 30 t standard; 35 to 60 t Advanced |
+
+- **VTOLAM:** the ceiling doubles from 30 to 60 tons and the class spans 20 to 60 tons in
+  5-ton steps. The 35 to 60-ton band overlaps the 35 to 55-ton LAM, but has no space or
+  fighter mode. It cannot become a superheavy 'Mech, since those start at 105 tons. At 35 to
+  60 tons the shared frame pays the 20% super-heavy structure share in both modes, on top of
+  the 15% conversion gear. Example at 60 tons: a walk-4 'Mech needs a 240-rated engine, so
+  VTOL cruise is floor((240 + 230) / 60) = 7 and flank is ceil(7 x 1.5) = 11.
+- **Rotor-wing vehicle:** the ceiling rises from 30 to 60 tons because the VTOL mode is the
+  limiting half; a WiGE can already reach 80 tons standard and 160 tons super-heavy. The
+  same shared-frame rule above 30 tons applies: 20% of mass for structure in both modes.
+- **Unchanged:** the LAM stays at 55 tons, shuttle LAM 100 to 200 tons, motive-shift
+  vehicle 20 to 50 tons, tripod vehicle 55 to 100 tons, dive boat 20 to 100 tons, and the
+  standard-rules ceiling of both VTOL pairings stays 30 tons. The Ravelin and Bartizan stay
+  30-ton standard-rules samples; no sample figures change.
+
+## 6. Builder check
 
 The samples use base unit types. All of them can be chosen and started in the Classic
 BattleTech builder in every edition whose books print them:
@@ -254,14 +329,16 @@ Revised, Master Rules (1998), Rules of Warfare, the Compendium and the Manual pr
 vehicle types with no WiGE. Second Edition's CityTech prints only tracked, wheeled and hover.
 Third Edition, Fourth Edition and Battledroids build no vehicles. The current editions build
 tripods and superheavy 'Mechs at Advanced rules, and Small Craft; the older books do not
-print those parts.
+print those parts. A 35 to 60-ton VTOLAM or rotor-wing vehicle starts from the current
+editions' super-heavy VTOL hull at Advanced rules; its other mode is still a standard 'Mech
+or WiGE.
 
 The test `packages/family-battletech/src/ui/fan-tro/FanTroBuilder.test.tsx` checks the builder
 choices, the Moat hull figures and the starting records. It also checks the Conversion Gear
 item: on offer at the Fan-made rules level, 1.5 tons at 5% on the 30-ton Moat hull, so the
 hull adds up to 30 tons with no free mass.
 
-## 6. Conversion gear price
+## 7. Conversion gear price
 
 The Classic builder has one Fan-made item, **Conversion Gear** (`conversion-gear-is`), in
 `data/transformable-gear.ts`. Choose a size of 5%, 10% or 15% of the unit's mass. The item
@@ -289,9 +366,10 @@ For the Moat at 5%, the gear fills the last 1.5 tons of the 30-ton hull. Its bas
 537,500 C-bills, so the gear adds 134,375 C-bills before the final 1.4 multiplier and the
 unit costs 940,625 C-bills. Its 669 base BV becomes 736.
 
-## 7. What happens next
+## 8. What happens next
 
-1. Settle the construction rules for one class at a time, starting with the VTOLAM and the
-   rotor-wing vehicle.
+1. Settle the construction rules for one class at a time. The VTOLAM and dive boat are
+   settled; the rotor-wing vehicle, tripod vehicle, shuttle LAM, motive-shift vehicle and
+   walker vehicle still need their rules.
 2. Build the record sheets, then add the samples to the Classic builder if the rules hold.
 3. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.
