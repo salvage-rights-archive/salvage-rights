@@ -1,6 +1,6 @@
-"""Fetch the deferred gallery, miniature, model and CCG images from the 47 other Geocities pages.
+"""Fetch images from the 47 other Geocities pages and their linked subpages.
 
-Usage: python fetch_other_images.py [--dry-run]
+Usage: python fetch_other_images.py [--dry-run] [--retry-nocapture]
 Reads the raw pages under pages/other_geocities/ and their linked subpages.
 Uses the Wayback availability API to find a capture for each image link, then downloads
 the raw (id_) image. Saves files under images/other_geocities/<group>/, writes
@@ -25,6 +25,10 @@ TARGET_PAGES = {
     25: ('miniatures', 'Battletech Miniatures gallery'),
     26: ('miniatures_tiny', 'tiny battletech photo gallery'),
     28: ('uniforms', '3D Battletech Uniforms gallery'),
+}
+NEW_CAT_LABELS = {
+    'content_pictures': 'Unit pictures, maps, covers and content art',
+    'page_graphics': 'Page graphics (backgrounds, logos, buttons, icons, borders)',
 }
 
 
@@ -61,55 +65,123 @@ def image_refs(fn, base):
     return seen
 
 
-def wanted(page_no, fn, url):
+def is_ignored_asset(url):
+    low = url.lower()
+    return any(x in low for x in (
+        'visit.geocities', 'geo.yahoo.com', 'webcounter',
+        'visit.webhosting.yahoo.com', 'nerdtests.com', 'stupidtester.com',
+    ))
+
+
+def is_content_picture(page_no, url):
+    """Separate unit/map/cover pictures from page layout graphics."""
     path = urllib.parse.unquote(urllib.parse.urlparse(url).path).lower()
-    if page_no == 17:
-        if 'area51/meteor/6408/' not in path:
-            return False
-        if os.path.basename(fn).startswith('og'):
-            return path.endswith(('/btech.gif', '/btgrey.gif'))
-        # Save the shared page background once (from the main page).
-        if path.endswith('/btgrey.gif'):
-            return False
+    name = os.path.basename(path)
+    if page_no == 4:
+        return name in ('timbermech.jpg', 'shad1.jpg', 'shad2.jpg')
+    if page_no == 10:
         return True
-    if page_no == 18:
-        return '/soho/lofts/9639/mechs/' in path and not path.endswith('/gc_icon.gif')
-    if page_no == 24:
-        return 'area51/dungeon/8581/' in path
-    if page_no == 25:
-        return '/timessquare/tower/4224/btech/mech' in path
+    if page_no == 13:
+        return name == 'asteroidmechs.jpg'
+    if page_no == 14:
+        return name == 'lct-1xa.jpg'
+    if page_no == 15:
+        return name in ('btechdiplomacy.jpg', 'centermap.jpg', 'comstarwarshipflt.jpg')
+    if page_no == 16:
+        return '/timessquare/maze/8509/' in path and name not in ('email.png', 'brown-st.jpg')
+    if page_no == 19:
+        return name == 'stonemech.jpg'
+    if page_no == 20:
+        return name == 'ismap1a.gif'
+    if page_no == 21:
+        return name in ('battle.jpg', 'btech.jpg')
+    if page_no == 22:
+        return name in ('wh.gif', 'btech.jpg', 'hdavion.gif', 'davionun.gif', 'serv.gif')
     if page_no == 26:
-        return path.endswith('/urban1.jpg') or path.endswith('/urban2.jpg')
-    if page_no == 28:
-        return '/timessquare/6966/' in path
+        return name in ('union.jpg', 'warrior.jpg', 'nightm2.gif', 'deltasni7.gif') or name.startswith('mech')
+    if page_no == 31:
+        return name in ('catapult.jpg', 'hunchback.jpg', 'wolverine.jpg', 'thor.jpg', 'madcat.jpg',
+                        'griffin.jpg', 'puma.jpg', 'lusgust.jpg', 'raven.jpg', 'cougar.jpg',
+                        'bushwacker.jpg', 'battlemaste.jpg', 'warhammer.jpg', 'mauler.jpg',
+                        'awesome.jpg', 'atlas.jpg')
+    if page_no == 32:
+        return name in ('atlas.gif', 'catapult.gif', 'rifileman.gif', 'artillery.gif',
+                        'mechbay.gif', 'mechbay2.gif', 'shore.gif')
+    if page_no == 35:
+        return True
+    if page_no == 36:
+        return name in ('mecht.gif', '7_off.jpg')
+    if page_no == 38:
+        return name in ('falcon2.jpg', 'title4.jpg', 'ccg109.jpg', 'btlogo3.gif', 'ccg74.jpg')
+    if page_no == 39:
+        return name in ('thedarkknights.jpg', 'knights.jpg', 'rules.jpg')
+    if page_no == 40:
+        return name == 'lords.jpg'
+    if page_no == 41:
+        return name in ('citytech.jpg', 'masterrules.jpg', 'shatteredsphere.jpg', 'tro3050.jpg',
+                        'fourthedition.jpg', 'firststrike.jpg', 'fourthwar.jpg')
+    if page_no == 43:
+        return name in ('trueborn_small.gif', 'timberwolf.gif', 'fasa_logo.gif')
+    if page_no == 44:
+        return name not in ('corner_l.gif', 'blank.gif', 'corner_r.gif', 'corner_lb.gif', 'corner_rb.gif')
+    if page_no == 46:
+        return name == 'behemoth.jpg' or name.startswith('ca_')
     return False
 
 
 def build_items():
     sources = page_sources()
+    old_by_url = {}
+    if os.path.exists(os.path.join(ROOT, 'data', 'other-images.csv')):
+        for r in read_csv('data/other-images.csv'):
+            old_by_url[r['source_url']] = r
     items = []
-    used_paths = set()
+    used_paths = {r['local_path'].lower() for r in old_by_url.values()}
     seen_urls = set()
-    for page_no, (folder, label) in sorted(TARGET_PAGES.items()):
-        for fn, base in sources.get(page_no, []):
+    for page_no in sorted(sources):
+        for fn, base in sources[page_no]:
             for url in image_refs(fn, base):
-                if not wanted(page_no, fn, url) or url in seen_urls:
+                if url in seen_urls or is_ignored_asset(url):
                     continue
                 seen_urls.add(url)
-                base_name = urllib.parse.unquote(os.path.basename(urllib.parse.urlparse(url).path)) or 'image'
-                base_name = re.sub(r'[^A-Za-z0-9._-]+', '_', base_name)
-                rel_dir = f'other_geocities/{folder}'
-                dest_rel = f'images/{rel_dir}/{base_name}'
+                prev = old_by_url.get(url)
+                if prev:
+                    items.append({
+                        'source_page': int(prev['source_page']),
+                        'source_file': prev['source_file'],
+                        'category': prev['category'],
+                        'category_label': prev['category_label'],
+                        'local_path': prev['local_path'],
+                        'source_url': url,
+                        'capture_timestamp': '',
+                        'bytes': 0,
+                        'status': '',
+                        'error': '',
+                    })
+                    continue
+                cat = 'content_pictures' if is_content_picture(page_no, url) else 'page_graphics'
+                label = NEW_CAT_LABELS[cat]
+                parts = urllib.parse.urlsplit(url)
+                host = parts.netloc.lower().split(':')[0]
+                if host.startswith('www.'):
+                    host = host[4:]
+                host = re.sub(r'[^a-z0-9.-]+', '_', host)
+                comps = [re.sub(r'[^A-Za-z0-9._-]+', '_', urllib.parse.unquote(c))
+                         for c in parts.path.split('/') if c]
+                if not comps:
+                    comps = ['image']
+                rel_dir = f'other_geocities/{cat}/{host}/' + '/'.join(comps[:-1])
+                dest_rel = f"images/{rel_dir.rstrip('/')}/{comps[-1]}"
                 n = 2
-                while dest_rel in used_paths:
-                    stem, ext = os.path.splitext(base_name)
-                    dest_rel = f'images/{rel_dir}/{stem}_{n}{ext}'
+                while dest_rel.lower() in used_paths:
+                    stem, ext = os.path.splitext(comps[-1])
+                    dest_rel = f"images/{rel_dir.rstrip('/')}/{stem}_{n}{ext}"
                     n += 1
-                used_paths.add(dest_rel)
+                used_paths.add(dest_rel.lower())
                 items.append({
                     'source_page': page_no,
                     'source_file': fn,
-                    'category': folder,
+                    'category': cat,
                     'category_label': label,
                     'local_path': dest_rel,
                     'source_url': url,
@@ -118,6 +190,22 @@ def build_items():
                     'status': '',
                     'error': '',
                 })
+    for url, prev in old_by_url.items():
+        if url in seen_urls:
+            continue
+        seen_urls.add(url)
+        items.append({
+            'source_page': int(prev['source_page']),
+            'source_file': prev['source_file'],
+            'category': prev['category'],
+            'category_label': prev['category_label'],
+            'local_path': prev['local_path'],
+            'source_url': url,
+            'capture_timestamp': '',
+            'bytes': 0,
+            'status': '',
+            'error': '',
+        })
     return items
 
 
@@ -182,6 +270,20 @@ def resolve_one(item):
         item['capture_timestamp'] = ts
         item['_snapshot'] = f"https://web.archive.org/web/{ts}id_/{used_url}"
     return item
+
+
+def cdx_captures(url):
+    """List 200 image captures from the CDX index, oldest first."""
+    api = ('https://web.archive.org/cdx/search/cdx?url='
+           + urllib.parse.quote(url, safe='')
+           + '&output=json&filter=statuscode:200&filter=mimetype:image/.*&collapse=digest&limit=20')
+    try:
+        req = urllib.request.Request(api, headers={'User-Agent': UA})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode('utf-8', 'replace'))
+        return data[1:] if len(data) > 1 else []
+    except Exception:
+        return []
 
 
 def fetch_one(item):
@@ -298,6 +400,16 @@ def main():
         failed = [i for i in todo if done[i['source_url']]['status'] == 'failed']
         if failed:
             print('retrying failed downloads:', len(failed), flush=True)
+            for i in failed:
+                err = i.get('error', '')
+                if '410' in err or 'not-image' in err or 'HTTP 404' in err:
+                    cur = i.get('capture_timestamp', '')
+                    for cap in cdx_captures(i['source_url']):
+                        if cap[1] != cur:
+                            i['capture_timestamp'] = cap[1]
+                            i['_snapshot'] = f"https://web.archive.org/web/{cap[1]}id_/{cap[2]}"
+                            i['error'] = ''
+                            break
             time.sleep(5)
             with ThreadPoolExecutor(max_workers=2) as ex:
                 for res in ex.map(fetch_one, failed):
