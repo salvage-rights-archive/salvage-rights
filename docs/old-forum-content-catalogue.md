@@ -6,22 +6,21 @@ Compiled 2026-12-15 for Salvage Rights. This is a research snapshot. It is not a
 
 ## Summary
 
-| Category | Items kept after Mordel removal | Notes |
-| --- | ---: | --- |
-| BattleMech | 721 | |
-| Combat Vehicle | 135 | |
-| Battle Armor | 44 | |
-| Aerospace | 26 | |
-| ProtoMech | 17 | |
-| IndustrialMech | 1 | |
-| Support Vehicle | 5 | |
-| Infantry & Other | 2 | |
-| BattleMech, vehicle, industrial, proto matches removed | 5 | Exact name, mass, BV and tech match to a Mordel public unit |
-| Weapons and equipment | 13 named items + 27 Sarna threads | Plus 4 Solaris7 rules threads listed by title |
-| Scenarios and campaigns | 86 official forum topics + 5 Solaris7 threads + 0 Sarna threads | Official thread text mostly blocked; listing data kept |
-| Recovered old Solaris7 design index | 93 names | Names, designer/armory and tons only; no stats |
+| Category | Items kept | Mordel exact matches removed | MUL cross-check removed | Notes |
+| --- | ---: | ---: | ---: | --- |
+| BattleMech | 721 | 5 | not used | Mordel comparison applied |
+| Combat Vehicle | 135 | 0 | not used | Mordel comparison applied |
+| Battle Armor | 44 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
+| Aerospace | 26 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
+| ProtoMech | 17 | 0 | not used | Mordel comparison applied |
+| IndustrialMech | 1 | 0 | not used | Mordel comparison applied |
+| Support Vehicle | 5 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
+| Infantry & Other | 2 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
+| Weapons and equipment | 13 named items + 27 Sarna threads | not applicable | not applicable | Plus 4 Solaris7 rules threads listed by title |
+| Scenarios and campaigns | 86 official forum topics + 5 Solaris7 threads + 0 Sarna threads | not applicable | not applicable | Official thread text mostly blocked; listing data kept |
+| Recovered old Solaris7 design index | 93 names | not applicable | not applicable | Names, designer/armory and tons only; no stats |
 
-Total unit entries kept: **951**. Removed as 100% Mordel matches: **5**. Partial Mordel matches kept for review: **37**.
+Total unit entries kept: **951**. Removed as 100% Mordel matches: **5**. Partial Mordel matches settled: **37 kept, 0 removed**. MUL cross-check exact matches removed: **0** (77 entries checked).
 
 ## Sources and method
 
@@ -30,23 +29,26 @@ Total unit entries kept: **951**. Removed as 100% Mordel matches: **5**. Partial
 - **TRO: Lords of the Battlefield:** fan PDF, version 1.00, February 2006, 93 pages; 42 units parsed (29 BattleMechs, 2 Battle Armor, 11 Combat Vehicles).
 - **Recovered old Solaris7 design list:** Fabrizo's Google Sheet, shared in the Solaris7 thread "List of Other People's Designs I Have From the Old Solaris 7" (14 January 2018). Index only.
 - **BattleTech official forum, Fan Scenarios and Campaigns board (board 104):** 3 listing pages, 86 topics recorded (title, starter, replies, link). Thread pages returned HTTP 403 to automated requests; only one saved sample thread was parsed.
-- **Mordel:** all 57,492 public unit summaries from the Mordel API (50,958 BattleMech, 5,531 Combat Vehicle, 586 IndustrialMech, 417 ProtoMech).
+- **Mordel:** all 57,492 public unit summaries from the Mordel API (50,958 BattleMech, 5,531 Combat Vehicle, 586 IndustrialMech, 417 ProtoMech). The API, All Designs filter and force-unit listing expose only these four types.
+- **Master Unit List cross-check (separate source):** public MUL-derived index published by Blake's Recognition Guide (mech.guide), 8,725 records downloaded 2026-12-15: 1,195 Battle Armor, 1,018 Aerospace, 446 Support Vehicles, 445 conventional Infantry, plus the other types. Used only for the four categories Mordel does not cover. It is not Mordel data.
 
 ### Limits
 
 - Old Solaris7 armory pages are mostly gone. The old site is offline and Wayback has almost no individual design pages. This catalogue uses current-forum reposts, the recovered index and one archived armory page.
 - Sarna live board pages returned "The forums currently down"; only archived listings and print-view threads were used. The 837 threads are not the whole board.
 - Sarna and Solaris7 parsing is automated and best effort. Alternate-format Sarna entries (marked in notes) and some missing BV, tech or mass values are not verified.
+- Spot-check found parse artifacts in the Sarna records: equipment and metadata entries (Battle Armor combat shields, ECM, ER medium laser, range bands; Combat Vehicle jump jets, fuel tanks, seating), the 50-ton Gimp MiT-GRC carrier 'Mech classified as Battle Armor, and a Fixed Wing Support Vehicle duplicate of the Swallow SSW-22 BattleMech entry. They are kept as source records and are not confirmed units; the category counts include them.
 - Weapons, equipment and scenarios are not fully transcribed from every thread. Named items and links are included; many threads are listed by title only.
 - Attached images (Alpha Strike cards, record sheets) were not transcribed.
-- Mordel comparison covers only BattleMechs, Combat Vehicles, IndustrialMechs and ProtoMechs. It does not cover Battle Armor, Aerospace, Support Vehicles, infantry, equipment or scenarios.
+- Mordel's public catalogue has only BattleMech, Combat Vehicle, IndustrialMech and ProtoMech records. The API rejects other type codes; the All Designs filter lists only those four; the force-unit listing returns 5,420 units, all of those four types. Battle Armor, Aerospace, Support Vehicle and Infantry therefore have no Mordel comparison. Every entry in those categories was checked by normalized name against all 57,492 Mordel records: no same-type match exists. 4 entries collide with Mordel names of a different type (Fox, Monolith, Shredder, Hedgehog); the type differs, so they are not duplicates. A separate MUL-derived cross-check found 0 exact matches among the 77 entries.
 
-## Mordel comparison and removal log
+## Mordel comparison, MUL cross-check and removal log
 
-Mordel comparison rule: remove an item only when all of these match a public Mordel entry of the same unit type: normalized name, mass, BV, and tech base where both sides state one. Name and mass matches without an equal BV are **kept** and listed as partial matches for review.
+Mordel comparison rule: remove an item only when all of these match a public Mordel entry of the same unit type: normalized name, mass, BV, and tech base where both sides state one. Name and mass matches without an equal BV are **kept** and settled below. This rule applies to BattleMech, Combat Vehicle, IndustrialMech and ProtoMech, the only types in Mordel's public catalogue.
 
-- Removed as 100% matches: **5**
-- Kept as partial matches: **37**
+- Removed as 100% Mordel matches: **5**
+- Partial Mordel matches settled: **37 kept, 0 removed**
+- MUL cross-check exact matches removed: **0** (77 entries checked)
 
 ### Removed items
 
@@ -58,47 +60,68 @@ Mordel comparison rule: remove an item only when all of these match a public Mor
 | BattleMech | Marauder MAD-3R | MajorTom | Solaris7: Test Design Post | [Marauder MAD-3R](https://www.mordel.net/tro.php?a=vt&ut=bm&id=79) |
 | BattleMech | Legacy LGC-01 | MajorTom | Solaris7: Test Design Post | [Legacy LGC-01](https://www.mordel.net/tro.php?a=vt&ut=bm&id=1057) |
 
-### Kept partial matches (review before ingest)
+### Partial-match outcomes (settled)
 
-- **Atlas AS7-D3** — name and mass match; BV differs (Mordel 1819, ours 1948) — source [Solaris7: Atlas AS7-D3](http://solaris7.com/thread/atlas-as7-d3/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=61053)
-- **Commando COM-9X** — name and mass match; BV differs (Mordel 674, ours 1202) — source [Solaris7: Idle Thoughts](http://solaris7.com/thread/idle-thoughts/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=5641)
-- **Clint IIC 2** — name and mass match; BV differs (Mordel 1890, ours 1569) — source [Solaris7: Lost all files](http://solaris7.com/thread/lost-all-files/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=4216)
-- **Marauder MAD-4D** — name and mass match; BV differs (Mordel 1622, ours 1726) — source [Solaris7: Marauder MAD-4D](http://solaris7.com/thread/marauder-mad-4d/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=63993)
-- **Atlas AS9-D** — name and mass match; BV differs (Mordel 2421, ours 2221) — source [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=1555)
-- **Annihilator IIC** — name and mass match; BV differs (Mordel 3235, ours 1095) — source [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=2119)
-- **Urbanmech UM-R81** — name and mass match; BV differs (Mordel 804, ours 927) — source [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=90707)
-- **Stinger STG-6W** — name and mass match; BV differs (Mordel 847, ours 1072) — source [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=88109)
-- **Shadow Hawk SHD-5H** — name and mass match; BV differs (Mordel 1408, ours 1355) — source [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=5798)
-- **Albatross ALB-5U** — name and mass match; BV differs (Mordel 1934, ours 1882) — source [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=1896)
-- **Commando COM-8D** — name and mass match; BV differs (Mordel 784, ours 584) — source [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=100622)
-- **Catapult CPLT-C1c** — name and mass match; BV differs (Mordel 1658, ours 1453) — source [Solaris7: TRO 3050 Refit Guide](http://solaris7.com/thread/tro-3050-refit-guide/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=7320)
-- **Grasshopper GHR-6H** — name and mass match; BV differs (Mordel 1611, ours 1676) — source [Solaris7: TRO 3050 Refit Guide](http://solaris7.com/thread/tro-3050-refit-guide/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=27080)
-- **Banshee BNC-4S** — name and mass match; BV differs (Mordel 2241, ours 2290) — source [Solaris7: TRO 3050 Refit Guide](http://solaris7.com/thread/tro-3050-refit-guide/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=2179)
-- **Archer ARC-3R** — name and mass match; BV differs (Mordel 1528, ours 1551) — source [Solaris7: TRO 3050 Refit Guide](http://solaris7.com/thread/tro-3050-refit-guide/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=8174)
-- **Thunderbolt TDR-6S** — name and mass match; BV differs (Mordel 1767, ours 1576) — source [Solaris7: TRO 3050 Refit Guide](http://solaris7.com/thread/tro-3050-refit-guide/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=89112)
-- **Charger CGR-2A1** — name and mass match; BV differs (Mordel 2395, ours 1785) — source [Solaris7: TRO 3050 Refit Guide](http://solaris7.com/thread/tro-3050-refit-guide/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=43413)
-- **Uziel UZL-4S** — name and mass match; BV differs (Mordel 1562, ours 1564) — source [Solaris7: Uziel UZL-4S](http://solaris7.com/thread/uziel-uzl-4s/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=73227)
-- **Whitworth WTH-2K** — name and mass match; BV differs (Mordel 883, ours 1108) — source [Solaris7: Whitworth WTH-2K (my first attempt at a Whitworth)](http://solaris7.com/thread/whitworth-wth-2k-my-first-attempt-at-a-whitworth/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=1441)
-- **Wolfhound IIC 3** — name and mass match; BV differs (Mordel 1573, ours 2129) — source [Solaris7: Wolfhound IIC 3](http://solaris7.com/thread/wolfhound-iic-3/) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=71534)
-- **Hunchback** — name and mass match; BV differs (Mordel 1996, ours 851) — source [Sarna: 2008 Battlemech Trade and Armaments Show](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/152842/type/thread); [Sarna: Hunchback](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/155442/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=58899)
-- **Talos TLS-1E** — name and mass match; BV differs (Mordel 1539, ours 1087) — source [Sarna: Talos TLS-1E](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/168026/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=33936)
-- **Thunder Hawk II** — name and mass match; BV differs (Mordel 3238, ours 2416) — source [Sarna: Thunder Hawk II](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/182022/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=87714)
-- **Kraken (Bane) 5** — name and mass match; BV differs (Mordel 2854, ours 3167) — source [Sarna: Kraken (Bane) 5](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/183657/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=9423)
-- **SledgeHammer SLG-2A** — name and mass match; BV differs (Mordel 2083, ours 2092) — source [Sarna: SledgeHammer SLG-2A, a 100-ton Mech from The TechFactory made legal, 3067 Level 3](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/185723/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=8005)
-- **Centurion IIC** — name and mass match; BV differs (Mordel 1489, ours 1724) — source [Sarna: Centurion IIC](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/18676/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=16191)
-- **Hetzer Wheeled Assault Gun** — name and mass match; BV differs (Mordel 574, ours 473) — source [Sarna: Hetzer Wheeled Assault Gun (PPC)](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/187374/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=cv&id=1084)
-- **Blackjack IIC** — name and mass match; BV differs (Mordel 1532, ours 1133) — source [Sarna: Blackjack IIC](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/191743/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=28756)
-- **Panther** — name and mass match; BV differs (Mordel 825, ours 1023) — source [Sarna: Battletech Design Challenge Round 1](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/192148/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=51184)
-- **Hunchback HBK-4G** — name and mass match; BV differs (Mordel 1041, ours 1436) — source [Sarna: Hunchback HBK-5HH](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/194410/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=153)
-- **Brawler BR-1W** — name and mass match; source has no BV — source [Sarna: Brawler BR-1W](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/27467/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=1971)
-- **Rifleman RFL-4D2** — name and mass match; BV differs (Mordel 1172, ours 985) — source [Sarna: Don't like Riflemen? Try this one...](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/29045/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=45555)
-- **Rifleman RFL-3Q** — name and mass match; BV differs (Mordel 1500, ours 803) — source [Sarna: Another Rifleman.](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/29047/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=8811)
-- **Spector SPR-5F** — name and mass match; BV differs (Mordel 1183, ours 1141) — source [Sarna: Spectre](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/30815/type/thread) — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=532)
-- **Widowmaker** — name and mass match; source has no BV — source TRO: Lords of the Battlefield, p. 40 — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=81799)
-- **Crab IIC** — name and mass match; BV differs (Mordel 1434, ours 1774) — source TRO: Lords of the Battlefield, p. 48 — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=bm&id=1906)
-- **Heavy Gauss Carrier** — name and mass match; BV differs (Mordel 1440, ours 1210) — source TRO: Lords of the Battlefield, p. 88 — [Mordel entry](https://www.mordel.net/tro.php?a=vt&ut=cv&id=4805)
+37 name-and-mass matches were reviewed. None is a 100% match. 1 has the same designer in Mordel but no source BV; 36 have a different designer in Mordel. All 37 are kept. No partial match was removed as a duplicate.
 
-Not compared because Mordel has no matching type in the public API: Battle Armor, Aerospace, Support Vehicle, Infantry and Other.
+| Name | Source creator | Mordel designer | BV (source / Mordel) | Outcome |
+| --- | --- | --- | --- | --- |
+| Atlas AS7-D3 | Snowjeepney | groundpounder | 1948 / 1819 | Kept: Mordel lists a different designer (groundpounder; source Snowjeepney), and BV differs (Mordel 1819; source 1948); this is a distinct design, not a duplicate. |
+| Commando COM-9X | Prince | Kylo Kruis | 1202 / 674 | Kept: Mordel lists a different designer (Kylo Kruis; source Prince), and BV differs (Mordel 674; source 1202); this is a distinct design, not a duplicate. |
+| Clint IIC 2 | Lasergunner | Catalyst Game Labs | 1569 / 1890 | Kept: Mordel lists a different designer (Catalyst Game Labs; source Lasergunner), and BV differs (Mordel 1890; source 1569); this is a distinct design, not a duplicate. |
+| Marauder MAD-4D | Snowjeepney | Beaubot | 1726 / 1622 | Kept: Mordel lists a different designer (Beaubot; source Snowjeepney), and BV differs (Mordel 1622; source 1726); this is a distinct design, not a duplicate. |
+| Atlas AS9-D | Prince | StarRaven | 2221 / 2421 | Kept: Mordel lists a different designer (StarRaven; source Prince), and BV differs (Mordel 2421; source 2221); this is a distinct design, not a duplicate. |
+| Annihilator IIC | Prince | bpm49er | 1095 / 3235 | Kept: Mordel lists a different designer (bpm49er; source Prince), and BV differs (Mordel 3235; source 1095); this is a distinct design, not a duplicate. |
+| Urbanmech UM-R81 | Prince | user3025 | 927 / 804 | Kept: Mordel lists a different designer (user3025; source Prince), and BV differs (Mordel 804; source 927); this is a distinct design, not a duplicate. |
+| Stinger STG-6W | Prince | Marlo1029 | 1072 / 847 | Kept: Mordel lists a different designer (Marlo1029; source Prince), and BV differs (Mordel 847; source 1072); this is a distinct design, not a duplicate. |
+| Shadow Hawk SHD-5H | Prince | Ruger | 1355 / 1408 | Kept: Mordel lists a different designer (Ruger; source Prince), and BV differs (Mordel 1408; source 1355); this is a distinct design, not a duplicate. |
+| Albatross ALB-5U | Prince | Sleeping Dragon | 1882 / 1934 | Kept: Mordel lists a different designer (Sleeping Dragon; source Prince), and BV differs (Mordel 1934; source 1882); this is a distinct design, not a duplicate. |
+| Commando COM-8D | Prince | Wisecrack | 584 / 784 | Kept: Mordel lists a different designer (Wisecrack; source Prince), and BV differs (Mordel 784; source 584); this is a distinct design, not a duplicate. |
+| Catapult CPLT-C1c | SturmKrahe | Lord David | 1453 / 1658 | Kept: Mordel lists a different designer (Lord David; source SturmKrahe), and BV differs (Mordel 1658; source 1453); this is a distinct design, not a duplicate. |
+| Grasshopper GHR-6H | SturmKrahe | FlappyTheSpybot | 1676 / 1611 | Kept: Mordel lists a different designer (FlappyTheSpybot; source SturmKrahe), and BV differs (Mordel 1611; source 1676); this is a distinct design, not a duplicate. |
+| Banshee BNC-4S | SturmKrahe | Archilochus | 2290 / 2241 | Kept: Mordel lists a different designer (Archilochus; source SturmKrahe), and BV differs (Mordel 2241; source 2290); this is a distinct design, not a duplicate. |
+| Archer ARC-3R | SturmKrahe | Major Bludd | 1551 / 1528 | Kept: Mordel lists a different designer (Major Bludd; source SturmKrahe), and BV differs (Mordel 1528; source 1551); this is a distinct design, not a duplicate. |
+| Thunderbolt TDR-6S | SturmKrahe | Breadnaught | 1576 / 1767 | Kept: Mordel lists a different designer (Breadnaught; source SturmKrahe), and BV differs (Mordel 1767; source 1576); this is a distinct design, not a duplicate. |
+| Charger CGR-2A1 | SturmKrahe | D3stroy3r101 | 1785 / 2395 | Kept: Mordel lists a different designer (D3stroy3r101; source SturmKrahe), and BV differs (Mordel 2395; source 1785); this is a distinct design, not a duplicate. |
+| Uziel UZL-4S | Snowjeepney | Krulla\_Chief | 1564 / 1562 | Kept: Mordel lists a different designer (Krulla\_Chief; source Snowjeepney), and BV differs (Mordel 1562; source 1564); this is a distinct design, not a duplicate. |
+| Whitworth WTH-2K | Snowjeepney | Blackhand | 1108 / 883 | Kept: Mordel lists a different designer (Blackhand; source Snowjeepney), and BV differs (Mordel 883; source 1108); this is a distinct design, not a duplicate. |
+| Wolfhound IIC 3 | Snowjeepney | !Broz! | 2129 / 1573 | Kept: Mordel lists a different designer (!Broz!; source Snowjeepney), and BV differs (Mordel 1573; source 2129); this is a distinct design, not a duplicate. |
+| Hunchback | KitK, His\_Most\_Royal\_Highass\_Donkey | Tenuous\_Rook | 851 / 1996 | Kept: Mordel lists a different designer (Tenuous\_Rook; source KitK, His\_Most\_Royal\_Highass\_Donkey), and BV differs (Mordel 1996; source 851); this is a distinct design, not a duplicate. |
+| Talos TLS-1E | Accords12 | Jay Forster | 1087 / 1539 | Kept: Mordel lists a different designer (Jay Forster; source Accords12), and BV differs (Mordel 1539; source 1087); this is a distinct design, not a duplicate. |
+| Thunder Hawk II | happyguy49 | Oberst\_Klink | 2416 / 3238 | Kept: Mordel lists a different designer (Oberst\_Klink; source happyguy49), and BV differs (Mordel 3238; source 2416); this is a distinct design, not a duplicate. |
+| Kraken (Bane) 5 | Retry | 09-Tyba | 3167 / 2854 | Kept: Mordel lists a different designer (09-Tyba; source Retry), and BV differs (Mordel 2854; source 3167); this is a distinct design, not a duplicate. |
+| SledgeHammer SLG-2A | happyguy49 | The Grand Poobah | 2092 / 2083 | Kept: Mordel lists a different designer (The Grand Poobah; source happyguy49), and BV differs (Mordel 2083; source 2092); this is a distinct design, not a duplicate. |
+| Centurion IIC | Nightward, TRYCORP, realworldviews, Zwischy | Ruger | 1724 / 1489 | Kept: Mordel lists a different designer (Ruger; source Nightward, TRYCORP, realworldviews, Zwischy), and BV differs (Mordel 1489; source 1724); this is a distinct design, not a duplicate. |
+| Hetzer Wheeled Assault Gun | Retry | Catalyst Game Labs | 473 / 574 | Kept: Mordel lists a different designer (Catalyst Game Labs; source Retry), and BV differs (Mordel 574; source 473); this is a distinct design, not a duplicate. |
+| Blackjack IIC | Zaku | Oberst\_Klink | 1133 / 1532 | Kept: Mordel lists a different designer (Oberst\_Klink; source Zaku), and BV differs (Mordel 1532; source 1133); this is a distinct design, not a duplicate. |
+| Panther | CarcerKango | Redcup | 1023 / 825 | Kept: Mordel lists a different designer (Redcup; source CarcerKango), and BV differs (Mordel 825; source 1023); this is a distinct design, not a duplicate. |
+| Hunchback HBK-4G | Rotwang | Catalyst Game Labs | 1436 / 1041 | Kept: Mordel lists a different designer (Catalyst Game Labs; source Rotwang), and BV differs (Mordel 1041; source 1436); this is a distinct design, not a duplicate. |
+| Brawler BR-1W | Nightmare | Nightmare | none / 1861 | Kept: same designer as the Mordel entry, but the source gives no BV, so a 100% match cannot be confirmed. |
+| Rifleman RFL-4D2 | Bob\_Richter | Fherot | 985 / 1172 | Kept: Mordel lists a different designer (Fherot; source Bob\_Richter), and BV differs (Mordel 1172; source 985); this is a distinct design, not a duplicate. |
+| Rifleman RFL-3Q | Bob\_Richter | KrazyCaley | 803 / 1500 | Kept: Mordel lists a different designer (KrazyCaley; source Bob\_Richter), and BV differs (Mordel 1500; source 803); this is a distinct design, not a duplicate. |
+| Spector SPR-5F | Karagin | Catalyst Game Labs | 1141 / 1183 | Kept: Mordel lists a different designer (Catalyst Game Labs; source Karagin), and BV differs (Mordel 1183; source 1141); this is a distinct design, not a duplicate. |
+| Widowmaker | TRO: Lords of the Battlefield team | Syruusa | none / 1742 | Kept: Mordel lists a different designer (Syruusa; source TRO: Lords of the Battlefield team), and the source gives no BV, so a 100% match cannot be confirmed. |
+| Crab IIC | TRO: Lords of the Battlefield team | Kalo Osis | 1774 / 1434 | Kept: Mordel lists a different designer (Kalo Osis; source TRO: Lords of the Battlefield team), and BV differs (Mordel 1434; source 1774); this is a distinct design, not a duplicate. |
+| Heavy Gauss Carrier | TRO: Lords of the Battlefield team | groundpounder | 1210 / 1440 | Kept: Mordel lists a different designer (groundpounder; source TRO: Lords of the Battlefield team), and BV differs (Mordel 1440; source 1210); this is a distinct design, not a duplicate. |
+
+### Mordel coverage check for Battle Armor, Aerospace, Support Vehicles and Infantry
+
+Mordel's 57,492 public records contain only BattleMech, Combat Vehicle, IndustrialMech and ProtoMech. The API returns "Invalid type. Use one or more of bm, cv, im, pm, separated by commas." for other type codes. The All Designs filter lists only BattleMech, IndustrialMech, ProtoMech and Combat Vehicle. The force-unit listing returns 5,420 units; filters for Battle Armor, Aerospace, Support Vehicle and Infantry return 0.
+
+Every one of the 77 entries in these four categories was checked by normalized name against the full Mordel index. No same-type match exists. 4 entries collide with Mordel names of a different type:
+
+| Category | Entry | Mordel name collision | Mordel type |
+| --- | --- | --- | --- |
+| Battle Armor | Fox | Fox | BattleMech |
+| Battle Armor | Monolith | Monolith | BattleMech |
+| Battle Armor | Shredder | Shredder (2 entries) | BattleMech |
+| Battle Armor | Hedgehog | Hedgehog | BattleMech |
+
+Because the type differs, these are not duplicates. No entry was removed on a name-only match.
+
+### MUL cross-check (separate source, not Mordel)
+
+Because Mordel has no records for these types, the four categories were also checked against the public MUL-derived index published by Blake's Recognition Guide (mech.guide), downloaded 2026-12-15: 8,725 records, including 1,195 Battle Armor, 1,018 Aerospace, 446 Support Vehicles and 445 conventional Infantry. Rule: remove only when normalized name, mass, BV and tech (where present) match a record of the same type. Result: **0 exact matches among 77 entries**; all kept. No name-and-mass partial matches were found. This is a cross-check only; it is not Mordel data and does not change the Mordel removal count.
 
 ## Attribution and permission
 
@@ -272,6 +295,8 @@ Priority creators to contact first (4 or more kept items):
 | Diablo | 4 | Sarna | [open](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/29925/type/thread) |
 
 ## BattleMech (721)
+
+Mordel comparison applied: 5 exact matches removed.
 
 - **"Black Panther"** — 35 t; BV 1743 — creator: **Retry**; date: 2018-05-20; source: [Sarna: "Black Panther"](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/183950/type/thread) — permission: not granted.
 - **"Dragon Wagon" Tractor** — 20 t; BV 170; Standard (IS) — Alternate stat format; fields are best effort. — creator: **Retry**; date: 2018-06-15; source: [Sarna: High-Performance Tractor](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/184367/type/thread) — permission: not granted.
@@ -997,6 +1022,8 @@ Priority creators to contact first (4 or more kept items):
 
 ## Combat Vehicle (135)
 
+Mordel comparison applied: 0 exact matches removed.
+
 - **==Overview:==** — 100 t; Mixed Tech / 3052; Tracked Vehicle — weapons: 6 LRM 20s (C); 1 C³ Master Computer (IS); 2s\*(IS); 1 Angel ECM Suite (IS); 1 Anti-Missile System (IS) — Alternate stat format; fields are best effort. — creator: **Newtype**; date: 2008-12-19; source: [Sarna: Ankylosauras Periphery LRM Carrier](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/152984/type/thread) — permission: not granted.
 - **Airwolf (Standard)** — 25 t — weapons: 1 Battle Armor, Bay; 2 AP Gauss Rifle — creator: **CarcerKango**; date: 2018-08-28; source: [Sarna: Airwolf: Elemental Carrier VTOL](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/185155/type/thread) — permission: not granted.
 - **Airwolf 2** — 25 t — weapons: 2 Improved Heavy Laser, Medium; 2 Streak LRM 5 — creator: **CarcerKango**; date: 2018-08-28; source: [Sarna: Airwolf 2: Ground Attack VTOL](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/185156/type/thread) — permission: not granted.
@@ -1135,6 +1162,8 @@ Priority creators to contact first (4 or more kept items):
 
 ## Battle Armor (44)
 
+Mordel has no public records of this type. MUL cross-check: 0 exact matches removed.
+
 - **A Cursed Series of Battle Armours** — 1 t; BV 480 — Source lists 1000 kg. — creator: **Zaku**; date: 2022-03-29; source: [Sarna: A Cursed Series of Battle Armours](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/192356/type/thread) — permission: not granted.
 - **A Cursed Series of Battle Armours** — 1 t; BV 354 — Source lists 1000 kg. — creator: **Zaku**; date: 2022-04-10; source: [Sarna: A Cursed Series of Battle Armours](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/192356/type/thread) — permission: not granted.
 - **Alchemist** — mass not stated; Clan / Inner Sphere; Battle Armor — Overview in thread; extra Alpha Strike card in post 22. Stats and Alpha Strike cards are in thread attachments; not transcribed. — creator: **Thunder**; date: 2019-08-05; source: [Solaris7: Doing Small Harms, or How Machiavelli does not aprove of Battle Armor.](http://solaris7.com/thread/doing-small-harms-or-how-machiavelli-does-not-aprove-of-battle-armor/) — permission: not granted.
@@ -1182,6 +1211,8 @@ Priority creators to contact first (4 or more kept items):
 
 ## Aerospace (26)
 
+Mordel has no public records of this type. MUL cross-check: 0 exact matches removed.
+
 - **¨Erishkegal¨ ER-5G-4L** — 55 t; BV 1413 — creator: **Drasnighta**; date: 2009-03-07; source: [Sarna: Competition: 3069-era LAM's](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/153832/type/thread) — permission: not granted.
 - **As promised...** — 35 t; Inner Sphere Level 2 Custom — weapons: 1; Unknown; Unknown — creator: **LordChaos**; date: 2002-06-18; source: [Sarna: Need best LAM's you got](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/30523/type/thread) — permission: not granted.
 - **Autobot Warden** — 293 t; BV 388; Clan Tech F; Airship — weapons: 1 SCL/1; 3 Machine Guns; Guardian ECM Suite; Drone Operating System — Alpha Strike airship design; heat sinks and weapons listed in thread. Cost 1,435,358 C-bills. — creator: **Thunder**; date: 2019-07-17; source: [Solaris7: Airships, What could possibly go wrong?](http://solaris7.com/thread/airships-what-could-possibly-go-wrong/) — permission: not granted.
@@ -1211,6 +1242,8 @@ Priority creators to contact first (4 or more kept items):
 
 ## ProtoMech (17)
 
+Mordel comparison applied: 0 exact matches removed.
+
 - **Achillobator Ultraheavy Protomech** — 15 t; BV 590 — weapons: 2 AP Gauss Rifle; 1 Improved Heavy Medium Laser — creator: **Luxan**; date: 2019-03-25; source: [Solaris7: Achillobator Ultraheavy Protomech](http://solaris7.com/thread/achillobator-ultraheavy-protomech/) — permission: not granted.
 - **Basilisk 3 Society Biped Heavy Protomech** — 7 t; BV 289 — creator: **Prince**; date: 2019-09-16; source: [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
 - **Commando II-P Superheavy Protomech** — 15 t — creator: **Prince**; date: 2018-01-21; source: [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/); [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
@@ -1231,9 +1264,13 @@ Priority creators to contact first (4 or more kept items):
 
 ## IndustrialMech (1)
 
+Mordel comparison applied: 0 exact matches removed.
+
 - **Meteor MT-0** — 80 t; BV 1028; Inner Sphere; Biped IndustrialMech — weapons: None — creator: **Prince**; date: 2020-05-22; source: [Solaris7: Princely Products for your Personal, potential power- Prince's Designs megathread](http://solaris7.com/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/) — permission: not granted.
 
 ## Support Vehicle (5)
+
+Mordel has no public records of this type. MUL cross-check: 0 exact matches removed.
 
 - **Artic Hare** — 90 t; BV 1250 — creator: **Zaku**; date: 2022-05-16; source: [Sarna: Artic Hare (Cold Weather IFV - Support Vehicle)](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/192594/type/thread) — permission: not granted.
 - **Fixed Wing Support Vehicle** — 45 t; BV 205; Inner Sphere (Standard) — Alternate stat format; fields are best effort. — creator: **Zaku**; date: 2022-06-04; source: [Sarna: Swallow SSW-22 - Battle Armour VSTOL Transport](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/192723/type/thread) — permission: not granted.
@@ -1243,12 +1280,14 @@ Priority creators to contact first (4 or more kept items):
 
 ## Infantry & Other (2)
 
+Mordel has no public records of this type. MUL cross-check: 0 exact matches removed.
+
 - **Amphibious Hipposaur Infantry** — mass not stated; Conventional Infantry / Beast-mounted — Battle-trained hipposaurs with infantry; full stats and overview in thread. — creator: **Luxan**; date: 2017-11-15; source: [Solaris7: Amphibious Hipposaur Infantry](http://solaris7.com/thread/amphibious-hipposaur-infantry/) — permission: not granted.
 - **Cyborg Dinosaur Infantry (DinoRiders concept)** — mass not stated; Conventional Infantry concept — Rules/design concept for cyborg dinosaur infantry, not a finished unit record. — creator: **Thunder**; date: 2017-10-18; source: [Solaris7: DinoRiders](http://solaris7.com/thread/dinoriders/) — permission: not granted.
 
 ## Weapons and equipment
 
-Named custom weapons, equipment and proposals recovered from Solaris7 threads. These are not fully statted and are not compared with Mordel.
+Named custom weapons, equipment and proposals recovered from Solaris7 threads. These are not unit records and are outside the Mordel/MUL unit comparison.
 
 - **Rotary Laser family** — Weapon (recovered old Solaris7 design) — Three sizes existed. Smallest was probably Rotary Laser-3: 5 t, 2 crits. Chemical laser with ammo; Prince suggests Clan tech. Full rules were not recovered. — creator: **Lonely Coyote (posted and recovered by Thunder)**; date: 2020-04-12; source: [Solaris7: LosTech custom weapons](http://solaris7.com/thread/lostech-custom-weapons/) — permission: not granted.
 - **Gauss-enhanced Narc Launcher** — Weapon (recovered old Solaris7 design) — 10 t, 6 crits. Thought to fire beacons to longer range. Prince and Lycaon suggest an ER-iNarc direction. — creator: **Unknown original author (recovered by Thunder)**; date: 2020-04-12; source: [Solaris7: LosTech custom weapons](http://solaris7.com/thread/lostech-custom-weapons/) — permission: not granted.
