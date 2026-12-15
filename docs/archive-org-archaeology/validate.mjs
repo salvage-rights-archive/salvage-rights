@@ -28,6 +28,15 @@ const jumpExcluded = jumpAll.filter((x) => x.mordel?.status === 'excluded');
 const equipment = JSON.parse(fs.readFileSync(`${ROOT}/equipment-inventory.json`, 'utf8'));
 const siteChecks = JSON.parse(fs.readFileSync(`${ROOT}/site-checks.json`, 'utf8'));
 const cin = JSON.parse(fs.readFileSync(`${ROOT}/cin-inventory.json`, 'utf8'));
+const more = JSON.parse(fs.readFileSync(`${ROOT}/more-sites-inventory.json`, 'utf8'));
+const moreUnits = more.units;
+const moreEq = more.equipment;
+const moreRetained = moreUnits.filter((u) => u.mordel?.status === 'retained');
+const moreExcluded = moreUnits.filter((u) => u.mordel?.status === 'excluded');
+const moreNotCovered = moreUnits.filter((u) => u.mordel?.status === 'type-not-covered');
+const moreOverlapRetained = moreRetained.filter((u) => u.mordel.overlapTotal > 0);
+const moreEqExcluded = moreEq.filter((e) => e.mordel?.status === 'excluded');
+const moreEqRetained = moreEq.filter((e) => e.mordel?.status === 'retained');
 const cinUnits = cin.units;
 const cinTro = cinUnits.filter((x) => x.sourceSet === 'TRO 3031');
 const cinFasa = cinUnits.filter((x) => x.sourceSet !== 'TRO 3031');
@@ -85,10 +94,10 @@ const coreExcluded = ownExcluded.length + daExcluded.length + jumpExcluded.lengt
 const coreNonHs = [...own, ...creative, ...da, ...jumpKept];
 const coreNotCovered = coreNonHs.filter((x) => x.mordel?.status === 'type-not-covered').length + retained.filter((s) => !['BattleMech', 'Combat Vehicle', 'ProtoMech'].includes(s.category)).length;
 const coreRetainedCovered = coreNew - coreNotCovered;
-const totalRows = coreNew + coreExcluded + refs.length + additional.length + cinUnits.length;
-const totalRetained = coreRetainedCovered + refRetained + addRetained + cinRetained.length;
-const totalExcluded = coreExcluded + refExcluded + addExcluded + cinExcluded.length;
-const totalNotCovered = coreNotCovered + refNotCovered + addNotCovered + cinNotCovered.length;
+const totalRows = coreNew + coreExcluded + refs.length + additional.length + cinUnits.length + moreUnits.length;
+const totalRetained = coreRetainedCovered + refRetained + addRetained + cinRetained.length + moreRetained.length;
+const totalExcluded = coreExcluded + refExcluded + addExcluded + cinExcluded.length + moreExcluded.length;
+const totalNotCovered = coreNotCovered + refNotCovered + addNotCovered + cinNotCovered.length + moreNotCovered.length;
 const hsRetainedNames = new Set(retained.map((s) => s.name));
 const hsOverlapCount = Object.values(partials.hsByCat).flat().filter((n) => hsRetainedNames.has(n)).length;
 const partialCount = own.filter((x) => x.mordel?.base?.length).length + creative.filter((x) => x.mordel?.base?.length).length + da.filter((x) => x.mordel?.base?.length).length + jumpKept.filter((x) => x.mordel?.base?.length).length + hsOverlapCount;
@@ -118,7 +127,10 @@ check('summary without files', md.includes(`**${withoutFiles}** retained bases h
 check('summary reference rows', md.includes(`**${refs.length}** rows`));
 check('summary reference counts', md.includes(`**${refRetained} retained, ${refExcluded} excluded as Mordel duplicates, ${refNotCovered} type-not-covered.**`));
 check('summary additional files', md.includes(`**${additional.length}** files (${addRetained} retained, ${addExcluded} excluded as Mordel duplicates, ${addNotCovered} type-not-covered)`));
-check('summary total rows', md.includes(`**Catalog inventory rows (core + reference + additional builds + ci-n units):** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.**`), `${totalRows}/${totalRetained}/${totalExcluded}/${totalNotCovered}`);
+check('summary total rows', md.includes(`**Catalog inventory rows (core + reference + additional builds + ci-n units + new dead-site units):** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.**`), `${totalRows}/${totalRetained}/${totalExcluded}/${totalNotCovered}`);
+check('summary new dead-site unit counts', md.includes(`**New dead-site units (Moerdyk, Sampson, DBX Industries):** **${moreUnits.length}** rows: **${moreRetained.length} retained as new to Mordel, ${moreExcluded.length} excluded as Mordel duplicates, ${moreNotCovered.length} type-not-covered.**`) && md.includes('Moerdyk: 23 rows (4 retained, 15 excluded, 4 type-not-covered). Sampson: 29 rows (22 retained, 3 excluded, 4 type-not-covered). DBX Industries: 61 rows (57 retained, 4 excluded, 0 type-not-covered).'), `${moreUnits.length}/${moreRetained.length}/${moreExcluded.length}/${moreNotCovered.length}`);
+check('summary new dead-site equipment counts', md.includes(`**New dead-site equipment and weapons (Sampson):** **${moreEq.length}** rows from the Sampson New Equipment page: **${moreEqRetained.length} retained as new to Mordel, ${moreEqExcluded.length} excluded (Heavy Flamer exact match).**`), `${moreEq.length}/${moreEqRetained.length}/${moreEqExcluded.length}`);
+check('summary new dead-site overlap disclosure', md.includes(`New dead-site units: ${moreOverlapRetained.length} retained units share a chassis name with Mordel records; listed in section 13.5.`), String(moreOverlapRetained.length));
 check('summary status totals sum to rows', totalRetained + totalExcluded + totalNotCovered === totalRows, `${totalRetained}+${totalExcluded}+${totalNotCovered}=${totalRows}`);
 check('summary core counts split', md.includes(`**Core drafted units (base designs, after Mordel exclusions):** **${coreNew}** (${coreRetainedCovered} on Mordel-covered types, ${coreNotCovered} type-not-covered).`), `${coreNew}/${coreRetainedCovered}/${coreNotCovered}`);
 check('summary equipment terms', md.includes(`**Equipment and weapon terms:** **${equipment.length}** named terms`) && md.includes(`${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel (${eqRetainedNames}), ${eqCategory} sourcebook category labels`));
@@ -227,9 +239,9 @@ check('type-not-covered core rows match doc labels', coreStatusFail.length === 0
 const deadSites = siteChecks.filter((x) => x.status === 'dead');
 const liveSites = siteChecks.filter((x) => x.status === 'live-or-restricted');
 const notExcavatedSites = siteChecks.filter((x) => x.status === 'dead-not-excavated');
-check('site checks include 8 dead excavated sites', deadSites.length === 8, String(deadSites.length));
-check('site checks statuses valid and complete', siteChecks.length === 15 && liveSites.length === 7 && notExcavatedSites.length === 0 && deadSites.length === 8 && siteChecks.every((x) => x.id && x.site && x.originalUrl && x.status && x.checked === CHECK_DATE && x.check), `${siteChecks.length}/${liveSites.length}/${notExcavatedSites.length}`);
-check('dead site recoverable flags 5 yes / 3 no', deadSites.every((x) => typeof x.recoverable === 'boolean') && deadSites.filter((x) => x.recoverable).length === 5 && deadSites.filter((x) => !x.recoverable).length === 3, `${deadSites.filter((x) => x.recoverable).length}/${deadSites.filter((x) => !x.recoverable).length}`);
+check('site checks include 14 dead excavated sites', deadSites.length === 14, String(deadSites.length));
+check('site checks statuses valid and complete', siteChecks.length === 21 && liveSites.length === 7 && notExcavatedSites.length === 0 && deadSites.length === 14 && siteChecks.every((x) => x.id && x.site && x.originalUrl && x.status && x.checked === CHECK_DATE && x.check), `${siteChecks.length}/${liveSites.length}/${notExcavatedSites.length}`);
+check('dead site recoverable flags 11 yes / 3 no', deadSites.every((x) => typeof x.recoverable === 'boolean') && deadSites.filter((x) => x.recoverable).length === 11 && deadSites.filter((x) => !x.recoverable).length === 3, `${deadSites.filter((x) => x.recoverable).length}/${deadSites.filter((x) => !x.recoverable).length}`);
 const ciSite = siteChecks.find((x) => x.id === 'ci-n');
 check('ci-n site check records excavation and live mirror evidence', !!ciSite && ciSite.status === 'dead' && ciSite.excavated === true && ciSite.recoverable === true && ciSite.alternateUrl === 'http://www.ci-n.com/~jcampbel/rpgs/battletech/' && /no A record|DNS/i.test(ciSite.check) && /www\.ci-n\.com/.test(ciSite.check) && /Wayback/.test(ciSite.capture) && /324/.test(ciSite.recovered), ciSite ? ciSite.status : 'missing');
 const s2 = section('## 2. Link trail', '## 3.');
@@ -441,6 +453,93 @@ check('12.4 records Wayback coverage, House Rules gap, PNT-9S page, mirror, 528 
 const cinOverlapRetained = cinRetained.filter((u) => u.mordel.overlapTotal > 0);
 check('12.5 discloses shared-chassis overlaps for 93 retained ci-n units', cinOverlapRetained.length === 93 && s125.includes(`These ${cinOverlapRetained.length} retained units share a chassis name or leading chassis word`) && s125.includes('**TRO 3031 (92):**') && s125.includes('**FASA TRO 3025 (1):**') && cinOverlapRetained.every((u) => s125.includes(`${vesc(u.name)} (${u.mordel.overlapTotal} records)`)), `count=${cinOverlapRetained.length}`);
 check('summary ci-n wayback and overlap disclosures', md.includes(`Wayback captures cover ${cinCaptured.length} of ${cinUnits.length} stat pages; ${cinMirrorOnly.length} are mirror-only (section 12.4).`) && md.includes(`ci-n.com: ${cinOverlapRetained.length} retained units share a chassis name or leading chassis word with Mordel records; listed in section 12.5.`));
+
+// Additional dead-site inventory (Moerdyk, Sampson, DBX Industries) and section 13.
+const moreKeys = new Set(['moerdyk', 'sampson', 'dbx']);
+const moreSiteSets = new Set(['Calbrig Tech Readout', 'Vanguard Tech Readout', 'Vanguard Naval Group', 'Sampson design pages', 'Sampson NetMechs', 'DBX Spring 3061 catalog']);
+const moreCats = new Set(['BattleMech', 'Combat Vehicle', 'WarShip', 'DropShip', 'JumpShip', 'Aerospace Fighter']);
+const moreShapeFail = [];
+const moreMatchFail = [];
+for (const u of moreUnits) {
+  const m = u.mordel || {};
+  const t = m.type;
+  const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+  const overlapArr = Array.isArray(m.overlap) ? m.overlap : [];
+  const shapeOk = u.key && u.name && u.pageName && u.chassis != null && moreKeys.has(u.sourceSite) && moreSiteSets.has(u.sourceSet) && moreCats.has(u.category) && (u.tons === null || (Number.isFinite(u.tons) && u.tons > 0)) && typeof u.tech === 'string' && typeof u.loadout === 'string' && u.loadout && typeof u.originalUrl === 'string' && /^https?:\/\//.test(u.originalUrl) && typeof u.archiveUrl === 'string' && u.archiveUrl.startsWith('https://web.archive.org/web/') && typeof u.waybackCaptured === 'boolean' && typeof u.statPageRecovered === 'boolean' && validStatuses.has(m.status) && m.checked === CHECK_DATE && typeof m.reason === 'string' && Array.isArray(m.exact) && Array.isArray(m.model) && Array.isArray(m.base) && Array.isArray(m.overlap) && Number.isInteger(m.overlapTotal) && m.overlapTotal >= 0;
+  if (!shapeOk) { moreShapeFail.push(u.name + ': shape'); continue; }
+  const overlapOk = m.status === 'retained' ? (m.overlapTotal > 0 ? overlapArr.length === Math.min(3, m.overlapTotal) : overlapArr.length === 0) : (overlapArr.length === 0 && m.overlapTotal === 0);
+  if (!overlapOk) moreShapeFail.push(u.name + ': overlap');
+  const badOverlap = overlapArr.filter((s) => { const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/); const r = mm ? unitById.get(`${mm[1]}||${Number(mm[2])}`) : null; return !r || !String(s).startsWith(`${r.unit_type} id ${r.id} "${r.name}"`); });
+  if (badOverlap.length) moreMatchFail.push(u.name + ': bad overlap');
+  for (const key of ['exact', 'model', 'base']) for (const s of m[key] || []) {
+    const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+    const r = mm ? unitById.get(`${mm[1]}||${Number(mm[2])}`) : null;
+    if (!r || r.unit_type_short !== t || !String(s).startsWith(`${r.unit_type} id ${r.id} "${r.name}"`)) moreMatchFail.push(u.name + ': bad recorded match');
+  }
+  if (m.status === 'retained') {
+    if (matches.length) moreMatchFail.push(u.name + ': retained with match');
+    if (!['bm', 'cv'].includes(t) && (overlapArr.length || m.overlapTotal)) moreMatchFail.push(u.name + ': type-not-covered-like overlap');
+  } else if (m.status === 'excluded') {
+    if (!matches.length) moreMatchFail.push(u.name + ': excluded without match');
+    if (t !== 'bm' && t !== 'cv') moreMatchFail.push(u.name + ': excluded on uncovered type');
+  } else {
+    if (matches.length) moreMatchFail.push(u.name + ': type-not-covered with match');
+    if (t !== null) moreMatchFail.push(u.name + ': type-not-covered has covered type');
+  }
+}
+check('additional dead-site unit rows 113 with valid shape and recorded matches', moreUnits.length === 113 && new Set(moreUnits.map((u) => u.key)).size === 113 && moreShapeFail.length === 0 && moreMatchFail.length === 0, `${moreUnits.length}; shape=${moreShapeFail.slice(0, 3).join('; ')}; match=${moreMatchFail.slice(0, 3).join('; ')}`);
+const moreSiteCount = (site, status) => moreUnits.filter((u) => u.sourceSite === site && u.mordel.status === status).length;
+check('additional dead-site split 113 = 83/22/8 and site splits', moreRetained.length === 83 && moreExcluded.length === 22 && moreNotCovered.length === 8 && moreSiteCount('moerdyk', 'retained') === 4 && moreSiteCount('moerdyk', 'excluded') === 15 && moreSiteCount('moerdyk', 'type-not-covered') === 4 && moreSiteCount('sampson', 'retained') === 22 && moreSiteCount('sampson', 'excluded') === 3 && moreSiteCount('sampson', 'type-not-covered') === 4 && moreSiteCount('dbx', 'retained') === 57 && moreSiteCount('dbx', 'excluded') === 4 && moreSiteCount('dbx', 'type-not-covered') === 0, `${moreUnits.length} = ${moreRetained.length}/${moreExcluded.length}/${moreNotCovered.length}`);
+const moreName = (n) => moreUnits.find((u) => u.name === n);
+check('additional dead-site key spot checks', !!moreName('HUD-5Q Hudson') && moreName('HUD-5Q Hudson').mordel.status === 'retained' && !!moreName('LCT-6F Flyswatter') && moreName('LCT-6F Flyswatter').mordel.status === 'retained' && !!moreName('Halifax Exploratory Cruiser') && moreName('Halifax Exploratory Cruiser').mordel.status === 'type-not-covered' && !!moreName('STR-SCR2 Star Scream') && moreName('STR-SCR2 Star Scream').mordel.status === 'type-not-covered' && !!moreName('STR-FR3 Star Fire') && moreName('STR-FR3 Star Fire').mordel.status === 'type-not-covered' && !!moreName('AV-RO3 Arrow II') && moreName('AV-RO3 Arrow II').mordel.status === 'type-not-covered' && /Stealth Cloak/.test(moreName('AV-RO3 Arrow II').loadout) && !!moreName('BSK-1X Blue Streak') && moreName('BSK-1X Blue Streak').statPageRecovered === true && !!moreName('The Brick') && moreName('The Brick').statPageRecovered === true && !!moreName('The Wings of Doom (VTOLs)') && /SkyEye/.test(moreName('The Wings of Doom (VTOLs)').loadout) && !!moreName('Vandal') && moreName('Vandal').category === 'JumpShip' && /not currently available/i.test(moreName('Vandal').loadout));
+const moreExactChecks = ['HBK-1X Hunchback', 'BCT-1X Bobcat', 'RFL-6X Rifleman', 'BLR-1X BattleMaster', 'CPLT-C5 Catapult'];
+check('additional dead-site exact exclusions recorded', moreExactChecks.every((n) => { const u = moreName(n); return u && u.mordel.status === 'excluded' && u.mordel.exact.length > 0; }));
+check('additional dead-site conservative model/base exclusions recorded', ['CPLT-C7 Catapult AIV', 'Black Wolf', 'Bull Dog', 'Night Wolf', 'SL-Black Widow'].every((n) => { const u = moreName(n); return u && u.mordel.status === 'excluded' && [...u.mordel.exact, ...u.mordel.model, ...u.mordel.base].length > 0; }));
+check('additional dead-site 42 retained overlaps disclosed', moreOverlapRetained.length === 42 && moreSiteCount('moerdyk', 'retained') >= 4);
+const moreEqShapeFail = [];
+for (const e of moreEq) {
+  const m = e.mordel || {};
+  const shapeOk = e.name && (e.kind === 'weapon' || e.kind === 'equipment') && e.stats && e.originalUrl && e.sourceUrl && e.archiveUrl && e.archiveUrl.startsWith('https://web.archive.org/web/') && typeof e.waybackCaptured === 'boolean' && (m.status === 'retained' || m.status === 'excluded') && m.checked === CHECK_DATE && m.reason && Array.isArray(m.exact) && Array.isArray(m.model) && Array.isArray(m.base);
+  if (!shapeOk) { moreEqShapeFail.push(e.name + ': shape'); continue; }
+  const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+  if (m.status === 'excluded') {
+    if (!matches.length) moreEqShapeFail.push(e.name + ': excluded without match');
+    for (const s of matches) { const mm = String(s).match(/^Equipment id (\d+) "(.*?)"(?: \[.*\])?$/); const r = mm ? eqSnapshotById.get(Number(mm[1])) : null; if (!r || r.title !== mm[2]) moreEqShapeFail.push(e.name + ': bad match'); }
+  } else {
+    if (matches.length) moreEqShapeFail.push(e.name + ': retained with match');
+    if (equipmentSnapshot.some((r) => r.title.toLowerCase() === e.name.toLowerCase())) moreEqShapeFail.push(e.name + ': retained title in snapshot');
+    for (const s of m.related || []) { const mm = String(s).match(/^Equipment id (\d+) "(.*?)"(?: \[.*\])?$/); const r = mm ? eqSnapshotById.get(Number(mm[1])) : null; if (!r || r.title !== mm[2]) moreEqShapeFail.push(e.name + ': bad related'); }
+  }
+}
+check('additional dead-site equipment 19 = 18 retained / 1 excluded and Heavy Flamer excluded', moreEq.length === 19 && moreEqRetained.length === 18 && moreEqExcluded.length === 1 && moreEqExcluded[0].name === 'Heavy Flamer' && moreEqShapeFail.length === 0, `${moreEq.length}; ${moreEqShapeFail.slice(0, 3).join('; ')}`);
+check('additional dead-site equipment spot checks (Medium Flamer retained, Heavy Flamer exact)', (() => { const mf = moreEq.find((e) => e.name === 'Medium Flamer'); const hf = moreEq.find((e) => e.name === 'Heavy Flamer'); return mf && mf.mordel.status === 'retained' && (mf.mordel.related || []).some((s) => /"Flamer"/.test(s)) && (mf.mordel.related || []).some((s) => /"Heavy Flamer"/.test(s)) && hf && hf.mordel.status === 'excluded' && (hf.mordel.exact || []).some((s) => /"Heavy Flamer"/.test(s)); })());
+const moreSiteIds = ['moerdyk', 'sampson', 'dbx', 'david-low', 'tech-factory', 'company-store'];
+check('new site-check rows present dead and excavated', moreSiteIds.every((id) => { const s = siteChecks.find((x) => x.id === id); return s && s.status === 'dead' && s.excavated === true && s.recoverable === true && s.checked === CHECK_DATE; }));
+const s13 = section('## 13. Additional dead-site dig', '## Appendix A');
+const s131 = section('### 13.1 ', '### 13.2');
+const s132 = section('### 13.2 ', '### 13.3');
+const s133 = section('### 13.3 ', '### 13.4');
+const s134 = section('### 13.4 ', '### 13.5');
+const s135 = section('### 13.5 ', '## Appendix A');
+const moreRows = (text) => text.split('\n').filter((l) => l.startsWith('| **'));
+const moreDocFail = [];
+for (const [site, text, expected] of [['moerdyk', s131, 23], ['sampson', s132, 29], ['dbx', s134, 61]]) {
+  const rows = moreUnits.filter((u) => u.sourceSite === site);
+  if (moreRows(text).length !== expected) moreDocFail.push(`${site} rows ${moreRows(text).length}/${expected}`);
+  for (const u of rows) {
+    const row = text.split('\n').find((l) => l.startsWith(`| **${u.name}** |`));
+    if (!row) { moreDocFail.push(`${site} missing ${u.name}`); continue; }
+    const url = u.statPageRecovered ? (u.statPageArchiveUrl || u.archiveUrl) : u.archiveUrl;
+    if (!row.includes(url)) moreDocFail.push(`${site} url ${u.name}`);
+    const statusOk = u.mordel.status === 'type-not-covered' ? /Type not on Mordel - retained/.test(row) : u.mordel.status === 'excluded' ? /Excluded - /.test(row) : /Retained - /.test(row);
+    if (!statusOk) moreDocFail.push(`${site} status ${u.name}`);
+  }
+}
+check('section 13 unit rows and source links match JSON', !!s13 && s13.includes(`**Inventory (new dead-site units):** ${moreUnits.length} unit rows: **${moreRetained.length} retained as new to Mordel, ${moreExcluded.length} excluded as Mordel duplicates, ${moreNotCovered.length} type-not-covered.**`) && moreDocFail.length === 0, moreDocFail.slice(0, 5).join('; '));
+check('section 13 subsections and counts present', s13.includes('### 13.1 Moerdyk') && s13.includes('### 13.2 Sampson') && s13.includes('### 13.3 Sampson') && s13.includes('### 13.4 DBX Industries') && s13.includes('### 13.5 Reference-only sites') && s13.includes('26 of 28 design links') && s13.includes('22 single-design stat pages and 4 NetMechs compilation pages') && s13.includes('56 BattleMechs and 5 vehicle entries') && s13.includes('3 individual stat/description pages') && s13.includes('blwd-03.html') && s13.includes('conquer.htm') && s13.includes('STR-FR3 Star Fire') && s13.includes('AV-RO3 Arrow II') && s13.includes('no specifications on its archived page'));
+check('section 13.3 equipment rows 19 match JSON and Heavy Flamer excluded', moreRows(s133).length === moreEq.length && moreEq.every((e) => { const row = s133.split('\n').find((l) => l.startsWith(`| **${e.name}** |`)); return row && row.includes(e.archiveUrl) && (e.mordel.status === 'excluded' ? /Excluded - exact match/.test(row) : /Retained - no exact title match/.test(row)); }) && moreEqExcluded.every((e) => s133.includes(`**${e.name}**`) && /Excluded - exact match/.test(s133.split('\n').find((l) => l.startsWith(`| **${e.name}** |`)) || '')), `${moreRows(s133).length}/${moreEq.length}`);
+check('section 13.5 reference-only sites and gaps present', ['david-low', 'tech-factory', 'company-store'].every((id) => { const d = more.siteDetails[id]; return s135.includes(d.site) && s135.includes(d.originalUrl) && s135.includes(d.check); }) && s135.includes('**Gaps and qualifications.**'));
+check('section 13.5 shared-chassis overlaps 42 listed with counts', s135.includes(`**Shared-chassis overlaps.** ${moreOverlapRetained.length} retained units share a chassis name with Mordel records`) && moreOverlapRetained.every((u) => s135.includes(`${u.name} (${u.mordel.overlapTotal})`)) && s135.includes(`**Moerdyk (${moreOverlapRetained.filter((u) => u.sourceSite === 'moerdyk').length}):**`) && s135.includes(`**Sampson (${moreOverlapRetained.filter((u) => u.sourceSite === 'sampson').length}):**`) && s135.includes(`**DBX Industries (${moreOverlapRetained.filter((u) => u.sourceSite === 'dbx').length}):**`), String(moreOverlapRetained.length));
 
 // Spot checks: J-27, Mobile HQ and P.R.I. Aerospace reference rows.
 const j27Generic = extra.genericRows.find((x) => x.name === 'J-27 Ordnance Transport Tractor / Trailer');

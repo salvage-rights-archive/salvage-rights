@@ -16,6 +16,7 @@ const jumpAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'jump-parsed.json'), 
 const equipment = JSON.parse(fs.readFileSync(path.join(ROOT, 'equipment-inventory.json'), 'utf8'));
 const equipmentSnapshot = JSON.parse(fs.readFileSync(path.join(ROOT, 'mordel-equipment.json'), 'utf8'));
 const siteChecks = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-checks.json'), 'utf8'));
+const more = JSON.parse(fs.readFileSync(path.join(ROOT, 'more-sites-inventory.json'), 'utf8'));
 const rawMordel = fs.readFileSync(path.join(ROOT, 'mordel-index.jsonl.gz'));
 const mordel = zlib.gunzipSync(rawMordel).toString('utf8').trim().split('\n').map((l) => JSON.parse(l));
 
@@ -413,7 +414,74 @@ if (mhq.length !== 7 || mhq.some((x) => x.status !== 'excluded' || !mhqMatch(x))
 const pri = ownAll.filter((x) => ['Hellcat III HCT-PR1', 'Mako HCT-MA1'].includes(x.title));
 if (pri.length !== 2 || pri.some((x) => x.mordel?.status !== 'type-not-covered')) spotFail.push('P.R.I. Aerospace');
 report('J-27 / Mobile HQ / P.R.I. Aerospace spot-check failures:', spotFail);
+
+// Additional dead-site inventory (Moerdyk, Sampson, DBX Industries) and site/equipment counts.
+const moreFail = [];
+const moreCounts = {};
+for (const u of more.units) {
+  const m = u.mordel || {};
+  moreCounts[m.status] = (moreCounts[m.status] || 0) + 1;
+  const statusOk = ['retained', 'excluded', 'type-not-covered'].includes(m.status) && m.checked === '2026-12-15' && Array.isArray(m.exact) && Array.isArray(m.model) && Array.isArray(m.base) && Array.isArray(m.overlap) && Number.isInteger(m.overlapTotal) && m.overlapTotal >= 0;
+  const urlOk = typeof u.originalUrl === 'string' && /^https?:\/\//.test(u.originalUrl) && typeof u.archiveUrl === 'string' && u.archiveUrl.startsWith('https://web.archive.org/web/') && typeof u.waybackCaptured === 'boolean' && typeof u.statPageRecovered === 'boolean';
+  if (!u.key || !u.name || !statusOk || !urlOk || (u.tons !== null && !(Number.isFinite(u.tons) && u.tons > 0)) || typeof u.loadout !== 'string' || !u.loadout) { moreFail.push({ name: u.name, issue: 'bad shape/url' }); continue; }
+  const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+  for (const key of ['exact', 'model', 'base']) for (const s of m[key] || []) {
+    const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+    const r = mm ? mordelByKey.get(`${typeMap[mm[1]] || mm[1]}||${Number(mm[2])}`) : null;
+    if (!r || r.unit_type !== mm[1] || !String(s).startsWith(`${r.unit_type} id ${r.id} "${r.name}"`)) moreFail.push({ name: u.name, issue: 'bad recorded match', match: s });
+  }
+  for (const s of m.overlap || []) {
+    const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+    const r = mm ? mordelByKey.get(`${typeMap[mm[1]] || mm[1]}||${Number(mm[2])}`) : null;
+    if (!r || !String(s).startsWith(`${r.unit_type} id ${r.id} "${r.name}"`)) moreFail.push({ name: u.name, issue: 'bad overlap match', match: s });
+  }
+  const t = typeMap[u.category];
+  if (m.status === 'type-not-covered') {
+    if (t || matches.length || m.overlapTotal) moreFail.push({ name: u.name, issue: 'type-not-covered mismatch' });
+    continue;
+  }
+  if (!t) { moreFail.push({ name: u.name, issue: 'covered status on uncovered category' }); continue; }
+  const r = checkNames(t, [u.name]);
+  if (m.status === 'retained') {
+    if (matches.length || r.exact.length || r.model.length) moreFail.push({ name: u.name, issue: 'retained but independent exact/model hit', matches: [...r.exact, ...r.model].map((x) => x.name) });
+    if (m.overlapTotal > 0 ? m.overlap.length !== Math.min(3, m.overlapTotal) : m.overlap.length !== 0) moreFail.push({ name: u.name, issue: 'overlap shape' });
+  } else if (m.status === 'excluded') {
+    if (!matches.length) moreFail.push({ name: u.name, issue: 'excluded without recorded match' });
+    const codes = codeTokens(u.name).filter((c) => c.length >= 3 && /[a-z]/i.test(c) && /\d/.test(c));
+    const base = norm(u.name);
+    const baseHits = (byType[t] || []).filter((x) => x.full === base || x.bases.includes(base) || x.bases.some((b) => b.split(' ').length >= 2 && (` ${base} `).includes(` ${b} `)));
+    if (!(r.exact.length || r.model.length || (!codes.length && baseHits.length))) moreFail.push({ name: u.name, issue: 'excluded without independent match' });
+  } else moreFail.push({ name: u.name, issue: 'invalid status' });
+}
+report('additional dead-site unit rows with independent status/Mordel failure:', moreFail);
+const moreEqFail = [];
+for (const e of more.equipment) {
+  const m = e.mordel || {};
+  const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+  if (!e.name || !['weapon', 'equipment'].includes(e.kind) || !e.stats || !e.originalUrl || !e.sourceUrl || !e.archiveUrl || !e.archiveUrl.startsWith('https://web.archive.org/web/') || typeof e.waybackCaptured !== 'boolean' || !['retained', 'excluded'].includes(m.status) || m.checked !== '2026-12-15' || !m.reason) { moreEqFail.push({ name: e.name, issue: 'shape' }); continue; }
+  if (m.status === 'excluded') {
+    if (!matches.length || e.name !== 'Heavy Flamer') moreEqFail.push({ name: e.name, issue: 'excluded mismatch' });
+    for (const s of matches) { const mm = String(s).match(/^Equipment id (\d+) "(.*?)"(?: \[.*\])?$/); const r = mm ? eqSnapshotById.get(Number(mm[1])) : null; if (!r || r.title !== mm[2]) moreEqFail.push({ name: e.name, issue: 'bad snapshot match' }); }
+  } else {
+    if (matches.length) moreEqFail.push({ name: e.name, issue: 'retained with match' });
+    if (equipmentSnapshot.some((r) => r.title.toLowerCase() === e.name.toLowerCase())) moreEqFail.push({ name: e.name, issue: 'retained title in snapshot' });
+    for (const s of m.related || []) { const mm = String(s).match(/^Equipment id (\d+) "(.*?)"(?: \[.*\])?$/); const r = mm ? eqSnapshotById.get(Number(mm[1])) : null; if (!r || r.title !== mm[2]) moreEqFail.push({ name: e.name, issue: 'bad related match' }); }
+  }
+}
+report('additional dead-site equipment rows with independent status/match failure:', moreEqFail);
+const moreOverlapRetained = more.units.filter((u) => u.mordel?.status === 'retained' && u.mordel.overlapTotal > 0);
+const moreCountFail = [];
+const moreSite = (site, status) => more.units.filter((u) => u.sourceSite === site && u.mordel?.status === status).length;
+if (more.units.length !== 113 || moreCounts.retained !== 83 || moreCounts.excluded !== 22 || moreCounts['type-not-covered'] !== 8) moreCountFail.push({ units: more.units.length, counts: moreCounts });
+if (moreSite('moerdyk', 'retained') !== 4 || moreSite('moerdyk', 'excluded') !== 15 || moreSite('moerdyk', 'type-not-covered') !== 4 || moreSite('sampson', 'retained') !== 22 || moreSite('sampson', 'excluded') !== 3 || moreSite('sampson', 'type-not-covered') !== 4 || moreSite('dbx', 'retained') !== 57 || moreSite('dbx', 'excluded') !== 4 || moreSite('dbx', 'type-not-covered') !== 0) moreCountFail.push({ split: { moer: moreSite('moerdyk', 'retained'), samp: moreSite('sampson', 'retained'), dbx: moreSite('dbx', 'retained') } });
+if (moreOverlapRetained.length !== 42) moreCountFail.push({ overlaps: moreOverlapRetained.length });
+if (more.equipment.length !== 19 || more.equipment.filter((e) => e.mordel.status === 'retained').length !== 18 || more.equipment.filter((e) => e.mordel.status === 'excluded').length !== 1) moreCountFail.push({ equipment: more.equipment.length });
+const siteStatusCounts = siteChecks.reduce((a, s) => { a[s.status] = (a[s.status] || 0) + 1; return a; }, {});
+if (siteChecks.length !== 21 || siteStatusCounts.dead !== 14 || siteStatusCounts['live-or-restricted'] !== 7 || siteChecks.filter((s) => s.status === 'dead' && s.recoverable).length !== 11 || siteChecks.filter((s) => s.status === 'dead' && !s.recoverable).length !== 3) moreCountFail.push({ sites: siteChecks.length, siteStatusCounts });
+for (const id of ['moerdyk', 'sampson', 'dbx', 'david-low', 'tech-factory', 'company-store']) { const s = siteChecks.find((x) => x.id === id); if (!s || s.status !== 'dead' || s.excavated !== true || s.recoverable !== true || s.checked !== '2026-12-15') moreCountFail.push({ site: id }); }
+report('additional dead-site counts/site-check failures:', moreCountFail);
+console.log('additional dead-site statuses', moreCounts, 'equipment', more.equipment.length, 'site statuses', siteStatusCounts);
 console.log('ci-n statuses', cinCounts, 'ci-n equipment', cinEqCounts, 'ci-n total', cinUnits.length);
 
-console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, core items=${coreChecked}, equipment terms=${equipment.length}, ci-n units=${cinUnits.length}, ci-n equipment terms=${cinEq.length}, site checks=${siteChecks.length}, failures=${fail}`);
+console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, core items=${coreChecked}, equipment terms=${equipment.length}, ci-n units=${cinUnits.length}, ci-n equipment terms=${cinEq.length}, additional dead-site units=${more.units.length}, additional dead-site equipment=${more.equipment.length}, site checks=${siteChecks.length}, failures=${fail}`);
 process.exitCode = fail ? 1 : 0;
