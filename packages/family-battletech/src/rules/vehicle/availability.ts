@@ -2,7 +2,9 @@
 // work (rules/availability.ts and rules/levels.ts); a vehicle only says which unit type it is. Hide, do not mark: what the record does not
 // reach is not listed, and a record already using one keeps it listed (the rules check reports it).
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
+import type { RulesLevel } from "../../data/chassis";
 import { MOTIVES, VEHICLE_ARMOR, VEHICLE_ENGINES } from "../../data/vehicle";
+import type { MotiveRow } from "../../data/vehicle";
 import { equipmentAvailable, partAvailable, partPhase, datedLabel, vehiclePart } from "../availability";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
@@ -10,7 +12,7 @@ import { DEFAULT_LEVEL, levelAtLeast } from "../levels";
 import { partPrototype, partSpans } from "../time";
 import { own } from "../walk";
 import type { MechRecord } from "../mech";
-import { reachesListed, rulesetOf } from "../../data/rulesets";
+import { familyOffered, reachesListed, rulesetOf } from "../../data/rulesets";
 import { vehicleRulesOf } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
@@ -26,6 +28,12 @@ export const subjectOf = (record: Pick<VehicleRecord, "techBase" | "year" | "era
 });
 
 const level = (record: Pick<VehicleRecord, "rulesLevel">) => record.rulesLevel ?? DEFAULT_LEVEL;
+
+/** The motive types the new-unit form offers under an edition: its own Vehicle Table's where the book prints one, else the motive types at or below the level. */
+export function vehicleMotivesFor(editionId: string, rulesLevel: RulesLevel | undefined): MotiveRow[] {
+  const ruleset = rulesetOf(editionId);
+  return MOTIVES.filter((motive) => familyOffered(editionId, "vehicle") && (ruleset.rules?.vehicle ? ruleset.rules.vehicle.motives.includes(motive.id) : levelAtLeast(rulesLevel ?? DEFAULT_LEVEL, motive.level)));
+}
 
 /** An equipment row a vehicle may be offered: printed for vehicles, and at the record's level, tech base and time. `everything` lifts the tech base and time. */
 export function equipmentOffered(row: EquipmentRow, record: VehicleRecord, catalog: Catalog, everything = false): boolean {

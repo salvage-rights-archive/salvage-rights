@@ -3,15 +3,15 @@ import type { ChangeEvent } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType, RulesLevel } from "../data/chassis";
-import { apocryphalIn, asksLevels, baseOf, familyOffered, listedUnits, namesEras, partOffered, rulesetOf } from "../data/rulesets";
+import { apocryphalIn, asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
 import { newListedBattleArmor, platoonEntriesOffered, platoonName, suitBases } from "../rules/listed-units";
 import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
-import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
+import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, superheavyMechOffered, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
 import { eraChoice, eraFull, eraList, useEraRoom } from "./eraChoice";
 import { EraCaption, eraCaptionId, eraCaptionText } from "./eraCaption";
-import { levelAtLeast, levelIn, levelRow, techBaseChoices, withLevel } from "../rules/levels";
-import { UNLIMITED_NOTE, clanInTime, superheavyPhase } from "../rules/time";
+import { levelAtLeast, levelRow, techBaseChoices, withLevel } from "../rules/levels";
+import { UNLIMITED_NOTE, clanInTime } from "../rules/time";
 import { DEFAULT_AERO_EDITION } from "../data/aero";
 import { newAeroRecord } from "../rules/aero";
 import type { AeroType } from "../data/aero";
@@ -54,11 +54,12 @@ import TonnageLimit from "./TonnageLimit";
 import { protoNewOptions } from "./protomech/newOptions";
 import { editorHref as protoEditorHref } from "./protomech/routes";
 import { openProtoStorage } from "./protomech/storage";
-import { MOTIVES } from "../data/vehicle";
+
 import { newVehicleChassis, vehicleAllowed } from "../rules/vehicle/omni";
 import { newVehicleRecord } from "../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../rules/vehicle/vehicle";
 import { startTons as vehicleStartTons } from "./vehicle/edit";
+import { vehicleMotivesFor } from "../rules/vehicle/availability";
 import { vehicleEditorHref } from "./vehicle/routes";
 import { openVehicleStorage } from "./vehicle/storage";
 import VehicleShelf from "./vehicle/VehicleShelf";
@@ -85,6 +86,7 @@ import GamePicture from "./GamePicture";
 import ReadyMadeList from "./fourth-edition/ReadyMadeList";
 import { magazineListFor } from "../data/battletechnology-designs";
 import { pleiadesListFor } from "../data/pleiades-designs";
+import { teamSampleListFor } from "../data/team-samples";
 
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
@@ -439,8 +441,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
   // The edition's own weight range, where its book prints one (Battledroids' 5 to 100 tons, p. 23), else the 'Mech type's.
   const limits = ruleset.rules?.tonnage ?? mechTypeOf({ unitType }).tonnage;
   // Superheavy weights are offered where the type may be one, at Advanced rules (Experimental in its prototype years), in the Inner Sphere and in the body's years (hide, do not mark).
-  const heavyPhase = superheavyPhase({ year: yearTyped, era: eraChosen?.id, editionId: edition, unitType, configuration, tons: SUPERHEAVY.minTons });
-  const heavyOffered = mechTypeOf({ unitType }).superheavy === true && techBase === "inner-sphere" && heavyPhase !== null && levelAtLeast(level ?? "standard", levelIn(SUPERHEAVY.rulesLevel, heavyPhase)) && partOffered("cockpit", "superheavy", edition, level);
+  const heavyOffered = superheavyMechOffered({ ...typed, configuration });
   // A weight an older book allowed (Maximum Tech p. 64, plan 1998 task 6) is offered to a BattleMech that reaches Licensed non-canon.
   const apoWeights = unitType === "mech" && levelAtLeast(level ?? "standard", "licensed-noncanon") ? [...apocryphalIn(edition).keys()].filter((key) => key.startsWith("weight:")).map((key) => Number(key.slice("weight:".length))).filter((t) => Number.isFinite(t) && t > 0) : [];
   // The structure table's rows, plus the rows an edition's own book prints beyond it (Battledroids' 5-ton row, p. 24).
@@ -477,7 +478,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
 
   // The Combat Vehicles the rules level offers (hidden below, never marked). An edition with a vehicle book of its own offers the types on that book's Vehicle Table and cites that book.
   const vehicleBook = vehicleBookOf(edition);
-  const vehicleOptions = MOTIVES.filter((m) => familyOffered(edition, "vehicle") && (ruleset.rules?.vehicle ? ruleset.rules.vehicle.motives.includes(m.id) : levelAtLeast(level ?? "standard", m.level))).map((m) => ({
+  const vehicleOptions = vehicleMotivesFor(edition, level).map((m) => ({
     id: m.id,
     label: m.label,
     note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under ${vehicleBook === undefined ? "TechManual" : `${pageOf(vehicleBook, vehicleBook.typePage)},`} and opened in the vehicle editor.`,
@@ -1167,7 +1168,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
       <section className="bt-section" aria-labelledby="bt-add">
         <h2 id="bt-add">{`Add ${/^[aeiou]/i.test(here.one) ? "an" : "a"} ${here.one}`}</h2>
         {/* The box prints twenty-four sheets of its own: they are offered under that edition alone, and only the designs of the kind on show. */}
-        {(type === "mech" || type === "vehicle") && (ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0 || pleiadesListFor(edition).length > 0) && catalog !== undefined && (
+        {(type === "mech" || type === "vehicle") && (ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0 || pleiadesListFor(edition).length > 0 || teamSampleListFor(edition).length > 0) && catalog !== undefined && (
           <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} families={type === "mech" ? ["mech", "omni"] : ["vehicle"]} onAdd={(record) => void addReadyMade(record)} />
         )}
         {formReady ? (

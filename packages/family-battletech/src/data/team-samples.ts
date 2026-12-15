@@ -1,7 +1,9 @@
 // The Salvage Rights Archive Team's own transformable samples (data/fan-tro.ts): every figure the page prints, as a
 // Classic unit for each mode, so the Fan TROs links open a real record in Classic and a converted card in Alpha Strike.
-// The units are Fan-made level and never OFFICIAL. They are offered by the two current Classic editions.
+// The units are Fan-made level and never OFFICIAL. The two current Classic editions offer every sample; the older editions offer the
+// samples their builders and books support (docs/fan-tro-transformables.md section 9).
 import { CURRENT_EDITIONS } from "./editions";
+import { rulesetOf } from "./rulesets";
 import type { ReadyMadeDesign } from "./master-rules";
 import type { PrintedPlate } from "../rules/ready-made-mech";
 import type { VehiclePlaced } from "./battletechnology-designs";
@@ -239,17 +241,36 @@ export const teamSampleSpecOf = (id: string): TeamSampleSpec | undefined => TEAM
 
 export const teamSamplesForUnit = (unitId: string): readonly TeamSampleSpec[] => TEAM_SAMPLES.filter((one) => one.unitId === unitId);
 
+const OLDER_GABION_EDITIONS = ["master-rules-revised", "master-rules-1998", "rules-of-warfare", "compendium-1990"] as const;
+// The samples older editions offer: the same four vehicle editions offer the Gabion, Ravelin and Moat, and the Manual offers
+// the Ravelin and Moat without the Gabion (its tracked vehicle builder lacks Sniper and CASE). Every other sample is current only.
+const OLDER_SAMPLE_EDITIONS: Readonly<Record<string, readonly string[]>> = {
+  "gabion-gbn-2s": [...CURRENT_EDITIONS, ...OLDER_GABION_EDITIONS],
+  "ravelin-rvl-1": [...CURRENT_EDITIONS, ...OLDER_GABION_EDITIONS, "manual-1987"],
+  "moat-dvb-1": [...CURRENT_EDITIONS, ...OLDER_GABION_EDITIONS, "manual-1987"],
+};
+
+/** Whether an edition offers the sample unit (all its modes). */
+export const teamSampleOfferedIn = (unitId: string, editionId: string): boolean =>
+  (OLDER_SAMPLE_EDITIONS[unitId] ?? CURRENT_EDITIONS).includes(editionId);
+
+/** Whether an edition offers all samples: true for the two current editions only. */
 export const offersTeamSamples = (editionId: string): boolean => CURRENT_EDITIONS.includes(editionId);
+
+/** Whether an edition offers one sample spec, by its record id. */
+export const offersTeamSample = (id: string, editionId: string): boolean => {
+  const spec = teamSampleSpecOf(id);
+  return spec !== undefined && teamSampleOfferedIn(spec.unitId, editionId);
+};
 
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
   "team-buttress-bts-1-mech": ["The 'Mech sheet lists 79 tons of parts; the tracked vehicle frame weighs 1 ton more than the 'Mech frame (engine shielding), so 1 ton is unused in 'Mech mode."],
   "team-glacis-glc-1-mech": ["The 'Mech sheet lists 52 tons of standard parts; the VTOLAM class uses the shared 60-ton super-heavy frame (12 tons of structure) in both modes, which the standard 'Mech sheet does not draw as a separate line."],
 };
 
-/** The ready-made list rows the current Classic editions show: every sample with a Classic 'Mech or vehicle record. */
+/** The ready-made list rows an edition shows: each sample it offers that has a Classic 'Mech or vehicle record. */
 export function teamSampleListFor(editionId: string): readonly ReadyMadeDesign[] {
-  if (!offersTeamSamples(editionId)) return [];
-  return TEAM_SAMPLES.filter((spec): spec is TeamMechSpec | TeamVehicleSpec => spec.family !== "aero").map((spec) => {
+  return TEAM_SAMPLES.filter((spec): spec is TeamMechSpec | TeamVehicleSpec => spec.family !== "aero" && teamSampleOfferedIn(spec.unitId, editionId)).map((spec) => {
     const slips = TEAM_SAMPLE_SLIPS[spec.id];
     return {
       id: spec.id,
@@ -257,7 +278,7 @@ export function teamSampleListFor(editionId: string): readonly ReadyMadeDesign[]
       sheet: 1,
       book: TEAM_SAMPLE_BOOK,
       family: spec.family,
-      year: spec.year,
+      ...(rulesetOf(editionId).dated ? { year: spec.year } : {}),
       official: false,
       fanMade: true,
       ...(spec.mode === "" ? {} : { section: `${spec.name}: ${spec.mode}` }),

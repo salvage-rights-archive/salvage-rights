@@ -530,7 +530,10 @@ editions that will offer each transformable type, its builders and its samples.
 The test `packages/family-battletech/src/ui/fan-tro/FanTroBuilder.test.tsx` checks the builder
 choices, the Moat hull figures and the starting records. It also checks the Conversion Gear
 item: on offer at the Fan-made rules level, 1.5 tons at 5% on the 30-ton Moat hull, so the
-hull adds up to 30 tons with no free mass.
+hull adds up to 30 tons with no free mass. The focused test
+`packages/family-battletech/src/ui/fan-tro/team-samples-edition-matrix.test.ts` reads section 9 and
+checks its edition matrix against the builder choices, vehicle motives, tripod and superheavy
+configuration rules and Small Craft types.
 
 ## 7. Conversion gear price
 
@@ -566,23 +569,26 @@ modes.
 
 1. All seven SRAT TRO types have settled class rules, fluff write-ups and record sheets for
    every mode; the walker vehicle and the other pairings in section 2 still wait.
-2. Section 9 records the edition offering decision. The app still shows the ready-made SRAT
-   samples only in the two current Classic editions. The older editions that can build some
-   samples wait until those records are built with their own edition ids and pass their
-   checks; the other classes wait for their builders in those editions.
+2. Section 9 records the edition offering decision. The app now offers the samples in every
+   edition that section 9 lists: the two current editions offer all eight; Master Rules,
+   Revised; Master Rules (1998); Rules of Warfare; and the Compendium offer the Gabion,
+   Ravelin and Moat; the Manual offers the Ravelin and Moat. The other classes wait for
+   their builders in those editions.
 3. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.
 
-## 9. Editions that will offer the transformable types and builders
+## 9. Editions that offer the transformable types and builders
 
 Worked backwards from the current editions. The Classic editions are in the order the
 edition picker offers them, newest first. "Current" means Core Rulebook/TechManual
 (`bcr-tm`) and Total Warfare/TechManual (`total-warfare`). The samples are Fan-made level,
 so the gear needs the Fan-made level; tripods and superheavy 'Mechs need Advanced rules or
-higher, which the Fan-made level reaches.
+higher, which the Fan-made level reaches. The app offers each sample in the editions below;
+the focused test `packages/family-battletech/src/ui/fan-tro/team-samples-edition-matrix.test.ts`
+reads this section and checks it against the real builder choices.
 
 ### 9.1 By edition
 
-| Edition | Builders opened in the edition | Transformable types and samples it will offer | Limit |
+| Edition | Builders opened in the edition | Transformable types and samples it offers | Limit |
 | --- | --- | --- | --- |
 | Core Rulebook / TechManual (current) | 'Mech (biped, quad, tripod, superheavy); Vehicle (tracked, wheeled, hover, WiGE, VTOL, naval, hydrofoil, submarine; superheavy at Advanced); Aero (Small Craft and other aero types) | All seven types: emplacement vehicle (Gabion), VTOLAM (Ravelin, Glacis), motive-shift vehicle (Palisade), rotor-wing vehicle (Bartizan), tripod vehicle (Buttress), dive boat (Moat), shuttle LAM (Redoubt) | Fan-made level for the conversion gear; Advanced or higher for the tripod, superheavy 'Mech and superheavy VTOL frames |
 | Total Warfare / TechManual (current) | Same as the Core Rulebook edition | All seven types and all eight samples | Same as above |
@@ -596,6 +602,10 @@ higher, which the Fan-made level reaches.
 | BattleTech Second Edition (with CityTech) | 'Mech (biped); Vehicle (tracked, wheeled, hover only) | None | No VTOL, WiGE, hydrofoil or submarine; the tracked hull also lacks the Gabion's Sniper and CASE |
 | Battledroids | 'Mech (biped, quad); no vehicles, no aero | None | No second-mode builder |
 
+The older Gabion records carry 0.5 ton of cargo: the older engine table rounds its 320 XL
+engine to 17 tons, half a ton less than the current table, and the older book requires the
+weights to add up to the full tonnage.
+
 BattleTech: Gothic is a separate game with only biped and quad 'Mechs, so it offers none of
 these types. The separate AeroTech builder editions for the Redoubt's shuttle half are:
 Total Warfare/TechManual/Strategic Operations (current), AeroTech 2 and AeroTech 2 Revised
@@ -605,7 +615,7 @@ builder, so the Redoubt is offered only there.
 
 ### 9.2 By unit type
 
-| Unit type | Samples | Builders needed | Editions that will offer it |
+| Unit type | Samples | Builders needed | Editions that offer it |
 | --- | --- | --- | --- |
 | Emplacement vehicle | Gabion GBN-2S | Vehicle (tracked) | Current; Master Rules, Revised; Master Rules (1998); Rules of Warfare; Compendium |
 | VTOLAM | Ravelin RVL-1, Glacis GLC-1 | Ravelin: Vehicle (VTOL) + 'Mech (biped). Glacis: Vehicle (super-heavy VTOL) + 'Mech (biped) | Ravelin: current; Master Rules, Revised; Master Rules (1998); Rules of Warfare; Compendium; Manual. Glacis: current only |
@@ -620,6 +630,10 @@ In every case the Classic builders above are used: the 'Mech and vehicle builder
 shuttle record. The older editions' offers are based on the base builders and the listed
 equipment; they do not extend an edition's title beyond the books it follows.
 
-No older edition offering is live in the app yet: `offersTeamSamples` in
-`data/team-samples.ts` returns true only for the two current editions, and `FanTroBuilder`
-tests keep those two editions on every sample while recording the older-edition limits.
+The app offers these older editions now. `teamSampleOfferedIn` and `teamSampleListFor` in
+`data/team-samples.ts` hold the per-sample edition list, and `teamSampleRecordOf` builds the
+record with the edition's own id, year rules and checks. `offersTeamSamples` still answers
+true only for the two current editions, which offer every sample. The focused test
+`packages/family-battletech/src/ui/fan-tro/team-samples-edition-matrix.test.ts` reads this section
+and checks it against the real builder choices, vehicle motives, tripod and superheavy
+configuration rules and Small Craft types.
