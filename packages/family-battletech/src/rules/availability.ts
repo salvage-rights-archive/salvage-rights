@@ -23,7 +23,7 @@ import { SUPERHEAVY } from "../data/chassis";
 import { industrialRulesOf, mechTypeOf, primitiveRulesOf, requiredCockpit, superheavyOf } from "./mech";
 import type { MechRecord } from "./mech";
 import { mechOmni } from "./omni";
-import { datesText, eraOfRecord, eraOfYear, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, windowOf } from "./time";
+import { datesText, eraOfRecord, eraOfYear, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, superheavyPhase, windowOf } from "./time";
 import { marked } from "./time";
 import type { Outside, Phase, When, Window } from "./time";
 
@@ -324,6 +324,12 @@ function configurationOffered(key: string, record: Subject): RulesLevel | undefi
   if (!partOffered("configuration", key, record.editionId, record.rulesLevel)) return undefined; // not in the edition's book (and its lists not lifted at the level)
   const level = partLevel("configuration", key, row, rulesetOf(record.editionId));
   return levelAsked(record, level) ? level : undefined;
+}
+
+/** Whether the new-unit form offers superheavy weights for this 'Mech: the type may be one, the tech base is Inner Sphere, its dates and level allow it, and the edition lists the superheavy cockpit. The same rule the form uses for its tonnage list. */
+export function superheavyMechOffered(record: Subject & Pick<MechRecord, "unitType" | "configuration">): boolean {
+  const phase = superheavyPhase({ ...record, tons: SUPERHEAVY.minTons });
+  return mechTypeOf(record).superheavy === true && record.techBase === "inner-sphere" && phase !== null && levelAtLeast(record.rulesLevel ?? "standard", levelIn(SUPERHEAVY.rulesLevel, phase)) && partOffered("cockpit", "superheavy", record.editionId, record.rulesLevel);
 }
 
 /** A body configuration (biped, quad, tripod, LAM...). `everything` lifts the tech base and years, never the level; Unlimited lifts them too. */

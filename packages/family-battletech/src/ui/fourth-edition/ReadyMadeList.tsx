@@ -55,7 +55,7 @@ const sourceOf = (ruleset: Ruleset, editionId: string | undefined, families?: re
   // Pleiades Mechworks' r/NormalBattletech designs: offered by the two current Classic editions, never OFFICIAL.
   const pleiades = pleiadesListFor(id);
   const fromPleiades = pleiadesBuilder(id);
-  // The Salvage Rights Archive Team's transformable samples: offered by the two current Classic editions, never OFFICIAL.
+  // The Salvage Rights Archive Team's transformable samples: offered by each edition that supports them (data/team-samples.ts), never OFFICIAL.
   const teamSamples = teamSampleListFor(id);
   const fromTeamSamples = teamSamplesBuilder(id);
   if (own === undefined && fromMagazine === undefined && fromPleiades === undefined && fromTeamSamples === undefined) return undefined;

@@ -38,14 +38,33 @@ describe("the Salvage Rights Archive Team's samples", () => {
     }
   });
 
-  it("offers the samples only in the current editions, with their Classic 'Mech and vehicle rows", () => {
+  it("offers all samples only in the current editions, and the older books offer the samples they support", () => {
     expect(offersTeamSamples("total-warfare")).toBe(true);
     expect(offersTeamSamples("bcr-tm")).toBe(true);
+    expect(offersTeamSamples("master-rules-revised")).toBe(false);
     expect(offersTeamSamples("fourth-edition")).toBe(false);
     expect(teamSampleListFor("total-warfare")).toHaveLength(14);
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-gabion-gbn-2s");
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-buttress-bts-1-mech");
     expect(teamSampleListFor("total-warfare").map((row) => row.id)).not.toContain("team-redoubt-rdt-1-shuttle");
+    for (const editionId of ["master-rules-revised", "master-rules-1998", "rules-of-warfare", "compendium-1990"]) {
+      expect(teamSampleListFor(editionId).map((row) => row.id), editionId).toEqual([
+        "team-gabion-gbn-2s",
+        "team-ravelin-rvl-1-vtol",
+        "team-ravelin-rvl-1-mech",
+        "team-moat-dvb-1-hydrofoil",
+        "team-moat-dvb-1-submarine",
+      ]);
+      expect(teamSampleRecordOf("team-gabion-gbn-2s", editionId, catalog).editionId).toBe(editionId);
+    }
+    expect(teamSampleListFor("manual-1987").map((row) => row.id)).toEqual([
+      "team-ravelin-rvl-1-vtol",
+      "team-ravelin-rvl-1-mech",
+      "team-moat-dvb-1-hydrofoil",
+      "team-moat-dvb-1-submarine",
+    ]);
+    expect(teamSampleListFor("fourth-edition")).toEqual([]);
+    expect(() => teamSampleRecordOf("team-gabion-gbn-2s", "manual-1987", catalog)).toThrow();
     expect(() => teamSampleRecordOf("team-gabion-gbn-2s", "fourth-edition", catalog)).toThrow();
   });
 

@@ -14,11 +14,15 @@ import { conversionDraft } from "./as-convert";
 import { convertClassicMech, convertClassicVehicle } from "./as-convert-all";
 import { aeroConversionDraft, convertAero } from "./as-convert-aero";
 import type { AsUnit } from "./as-unit";
-import { DEFAULT_EDITION } from "../data/editions";
-import { TEAM_SAMPLE_BOOK, TEAM_SAMPLE_CREDIT, offersTeamSamples, teamSampleSpecOf } from "../data/team-samples";
-import type { TeamAeroSpec, TeamMechSpec, TeamSampleSpec, TeamVehicleSpec } from "../data/team-samples";
+import { CURRENT_EDITIONS, DEFAULT_EDITION } from "../data/editions";
+import { rulesetOf } from "../data/rulesets";
+import { TEAM_SAMPLE_BOOK, TEAM_SAMPLE_CREDIT, offersTeamSample, teamSampleSpecOf } from "../data/team-samples";
+import type { TeamAeroSpec, TeamMechSpec, TeamSampleBase, TeamSampleSpec, TeamVehicleSpec } from "../data/team-samples";
 
 export type TeamSampleRecord = MechRecord | VehicleRecord | AeroRecord;
+
+/** Older books name no years or eras, so a record built under them carries no year. */
+const sampleYear = (spec: TeamSampleBase, editionId: string): number | null => (rulesetOf(editionId).dated ? spec.year : null);
 
 const rowName = (catalog: Catalog, equipmentId: string, editionId: string): string => catalog.rowFor(equipmentId, editionId)?.name ?? catalog.byId(equipmentId)?.name ?? equipmentId;
 
@@ -74,7 +78,7 @@ function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): Me
   });
   unmarkOfficial(record);
   record.rulesLevel = "fan-made";
-  record.year = spec.year;
+  record.year = sampleYear(spec, editionId);
   if (spec.armorType !== undefined) record.chassis.armorType = spec.armorType;
   if (spec.gyro !== undefined) record.chassis.gyro = spec.gyro;
   if (spec.cockpit !== undefined) record.chassis.cockpit = spec.cockpit;
@@ -96,7 +100,7 @@ function vehicleRecord(spec: TeamVehicleSpec, editionId: string, catalog: Catalo
     techBase: "inner-sphere",
     tons: spec.tons,
     cruise: spec.cruise,
-    year: spec.year,
+    year: sampleYear(spec, editionId),
     rulesLevel: "fan-made",
   });
   record.engine = { type: spec.engine, ...(spec.engineRating === undefined ? {} : { rating: spec.engineRating }) };
@@ -111,6 +115,11 @@ function vehicleRecord(spec: TeamVehicleSpec, editionId: string, catalog: Catalo
     location,
     ...(amount === undefined ? {} : { amount }),
   }));
+  // The older engine table rounds the Gabion's 320 XL engine to 17 tons, half a ton less than the current table. The older
+  // record carries that half ton as cargo, so the sample still weighs its full 80 tons under the older book's exact-weight rule.
+  if (spec.id === "team-gabion-gbn-2s" && !CURRENT_EDITIONS.includes(editionId)) {
+    record.mounts.push({ id: "team-v-cargo", equipmentId: "cargo-standard-is", name: rowName(catalog, "cargo-standard-is", editionId), location: "body", amount: 0.5 });
+  }
   record.notes = {
     ...record.notes,
     overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,
@@ -128,7 +137,7 @@ function aeroRecord(spec: TeamAeroSpec, editionId: string, catalog: Catalog): Ae
     ...(spec.shape === undefined ? {} : { shape: spec.shape }),
     use: spec.use,
     techBase: "inner-sphere",
-    year: spec.year,
+    year: sampleYear(spec, aeroFiguresEdition(editionId)),
     rulesLevel: "fan-made",
     tons: spec.tons,
     safeThrust: spec.safeThrust,
@@ -165,7 +174,7 @@ function build(spec: TeamSampleSpec, editionId: string, catalog: Catalog): TeamS
 export function teamSampleRecordOf(id: string, editionId: string, catalog: Catalog): TeamSampleRecord {
   const spec = teamSampleSpecOf(id);
   if (spec === undefined) throw new Error(`${id}: not one of the Salvage Rights Archive Team's samples`);
-  if (!offersTeamSamples(editionId)) throw new Error(`${id}: ${editionId} does not offer the Salvage Rights Archive Team's samples`);
+  if (!offersTeamSample(id, editionId)) throw new Error(`${id}: ${editionId} does not offer ${spec.name}`);
   return build(spec, editionId, catalog);
 }
 
