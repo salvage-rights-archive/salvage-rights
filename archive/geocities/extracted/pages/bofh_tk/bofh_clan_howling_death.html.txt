@@ -1,0 +1,576 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/clan/howling_death.html
+WAYBACK CAPTURE: 20091027145134
+FILE: pages/bofh_tk/bofh_clan_howling_death.html
+
+BattleMech Technical Readout
+Type/Model:
+Howling Death (base)
+Tech:
+Clan / 3060
+Config:
+Biped OmniMech
+Rules:
+Level 2, Custom design
+Mass:
+95 tons
+Chassis:
+Standard
+Power Plant:
+285 XL Fusion
+Walking Speed:
+32.4 km/h
+Maximum Speed:
+54.0 km/h
+Jump Jets:
+3 Standard Jump Jets
+Jump Capacity:
+90 meters
+Armor Type:
+Standard
+Armament:
+None
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Clan Jade Falcon designed the Howling Death to be their premier assault class support OmniMech. Typically mounting a blistering array of autocannons and missiles, it isn't found too far from supply lines where its expended ammunition bins can be rapidly replaced with full ones. As the Howling Death and Turkina OmniMechs share many of their components, adding to their already modular nature, it also serves in driving down maintenance and construction costs.
+Capabilities:
+In its primary configuration, the Howling Death is best suited for medium-range where it can deploy its battery of Streak SRM 6s and medium pulse lasers in addition to its turret-like left arm, which packs three Ultra 5 autocannons. Because of the recoil caused, the left arm pod is designed with support struts that attach at Omni couplings on the torso, which prevents the 'Mech from shaking itself apart.
+Alternate configuration A gears the Howling Death towards long-range support. Two LRM 15s are mounted in the right torso pod, backed by the gauss rifle and Ultra 5 autocannon in the left arm pod. It isn't without a bite at short-range, however, mounting four medium pulse lasers in the right arm, and a fifth in the left torso.
+Alternate configuration B retains its long-range fire support role, but makes accurracy and self-sufficiency its priorities. Three large pulse lasers and four medium pulse lasers are slaved into a powerful targeting computer, making the already accurrate pulse lasers nearly unable to miss. For targets beyond the range of its large pulse lasers, it mounts two LRM 10s.
+Alternate configuration C is amongst the most common and feared. The arm weapon pods are paired LRM 20s slaved into Artemis IV FCS', with enough ammunition for twelve salvos per launcher. An extended-range large laser and three medium pulse lasers round out the 'Mechs payload.
+Alternate configuration D is the rarest of all, designed as an anti-aircraft platform. Each arm pod is designed similar to the primary configuration's autocannon pod, featuring multiple support struts and mounting three Ultra autocannons each. With twelve tons of ammunition, shortages are rare, even in extended campaigns away from supply lines.
+Alternate configuration E is the configuration is one that even those MechWarriors whom pilot it, fear it. Three extended-range PPCs and a gauss rifle provide excellent hitting power at long-range while two medium pulse lasers provide medium- to short-range point defense. While the gauss rifle only carries sixteen shots, this is of little concern to most MechWarriors.
+Battle History:
+During the Jade Falcon incursion of 3067, several Howling Death OmniMechs saw action against Lyran forces and accounted for several 'Mech, vechile, and aerospace fighter kills across the campaign.
+Deployment
+To date, the Howling Death has been found in small numbers in the Jade Falcon Command cluster, Delta galaxy, and Omega galaxy. Plans call for each front line assault cluster to recieve a minimum of a star of the base chassis by 3070, a schedule which is optimistic at best.
+Type/Model:
+Howling Death (base)
+Mass:
+95 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+145 pts Standard
+0
+9.50
+Engine:
+285 XL
+10
+8.50
+Walking MP:
+3
+Running MP:
+5
+Jumping MP:
+3
+Heat Sinks:
+15 Double [30]
+8
+5.00
+(Heat Sink Loc: 1 LT, 1 RT, 1 LL, 1 RL)
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Armor Factor:
+256 pts Standard
+0
+16.00
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+30
+39
+Center Torso (Rear):
+12
+L/R Side Torso:
+20
+26/26
+L/R Side Torso (Rear):
+7/7
+L/R Arm:
+16
+29/29
+L/R Leg:
+20
+36/36
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+3 Standard Jump Jets:
+3
+6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS:
+0
+42
+51.00
+Crits & Tons Left:
+36
+44.00
+Calculated Factors:
+Total Cost:
+22,655,344 C-Bills
+Battle Value:
+924
+Cost per BV:
+24,518.77
+Weapon Value:
+0 / 0 (Ratio = .00 / .00)
+Damage Factors:
+SRDmg = 1; MRDmg = 0; LRDmg = 0
+BattleForce2:
+MP: 3J, Armor/Structure: 6/5
+Damage PB/M/L: 2/-/-, Overheat: 0
+Class: MA, Point Value: 9
+Specials: omni
+Primary Configuration
+Equipment:
+Crits
+Mass
+Heat Sinks:
+16 Double [32]
+10
+6.00
+(Heat Sink Loc: 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+Actuators:
+L: Sh+UA, R: Sh+UA+LA+H
+14
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+4 Medium Pulse Lasers
+RA
+16
+4
+8.00
+3 Ultra AC/5s
+LA
+3
+120
+15
+27.00
+(Ammo Loc: 6 LT)
+2 Streak SRM 6s
+RT
+8
+30
+6
+8.00
+(Ammo Loc: 2 RT)
+3 Standard Jump Jets:
+3
+6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS:
+30
+71
+95.00
+Crits & Tons Left:
+7
+.00
+Calculated Factors:
+Total Cost:
+25,971,196 C-Bills
+Battle Value:
+2,528
+Cost per BV:
+10,273.42
+Weapon Value:
+4,744 / 4,336 (Ratio = 1.88 / 1.72)
+Damage Factors:
+SRDmg = 66; MRDmg = 39; LRDmg = 9
+BattleForce2:
+MP: 3J, Armor/Structure: 6/5
+Damage PB/M/L: 10/8/2, Overheat: 0
+Class: MA, Point Value: 25
+Specials: omni
+Configuration A
+Equipment:
+Crits
+Mass
+Heat Sinks:
+17 Double [34]
+12
+7.00
+(Heat Sink Loc: 1 RA, 2 LT, 1 RT, 1 LL, 1 RL)
+Actuators:
+L: Sh+UA, R: Sh+UA+LA+H
+14
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+4 Medium Pulse Lasers
+RA
+16
+4
+8.00
+1 Gauss Rifle
+LA
+1
+16
+8
+14.00
+(Ammo Loc: 2 LT)
+1 Ultra AC/5
+LA
+1
+40
+5
+9.00
+(Ammo Loc: 2 LT)
+2 LRM 15s
+RT
+10
+16
+6
+9.00
+(Ammo Loc: 2 RT)
+1 Medium Pulse Laser
+LT
+4
+1
+2.00
+3 Standard Jump Jets:
+3
+6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS:
+33
+72
+95.00
+Crits & Tons Left:
+6
+.00
+Calculated Factors:
+Total Cost:
+26,171,071 C-Bills
+Battle Value:
+2,863
+Cost per BV:
+9,141.14
+Weapon Value:
+5,578 / 5,578 (Ratio = 1.95 / 1.95)
+Damage Factors:
+SRDmg = 68; MRDmg = 49; LRDmg = 18
+BattleForce2:
+MP: 3J, Armor/Structure: 6/5
+Damage PB/M/L: 9/7/4, Overheat: 0
+Class: MA, Point Value: 29
+Specials: omni
+Configuration B
+Equipment:
+Crits
+Mass
+Heat Sinks:
+21 Double [42]
+20
+11.00
+(Heat Sink Loc: 2 LA, 2 RA, 1 LT, 3 RT, 1 LL, 1 RL)
+Actuators:
+L: Sh+UA, R: Sh+UA+LA+H
+14
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+4 Medium Pulse Lasers
+RA
+16
+4
+8.00
+3 Large Pulse Lasers
+LA
+30
+6
+18.00
+2 LRM 10s
+RT
+8
+12
+3
+6.00
+(Ammo Loc: 1 RT)
+1 Targeting Computer
+LT
+6
+6.00
+3 Standard Jump Jets:
+3
+6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS:
+54
+75
+95.00
+Crits & Tons Left:
+3
+.00
+Calculated Factors:
+Total Cost:
+25,466,633 C-Bills
+Battle Value:
+2,879
+Cost per BV:
+8,845.65
+Weapon Value:
+6,136 / 6,136 (Ratio = 2.13 / 2.13)
+Damage Factors:
+SRDmg = 56; MRDmg = 46; LRDmg = 27
+BattleForce2:
+MP: 3J, Armor/Structure: 6/5
+Damage PB/M/L: 8/6/4, Overheat: 2
+Class: MA, Point Value: 29
+Specials: omni
+Configuration C
+Equipment:
+Crits
+Mass
+Heat Sinks:
+17 Double [34]
+12
+7.00
+(Heat Sink Loc: 2 LT, 2 RT, 1 LL, 1 RL)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+2 LRM 20s w/ Artemis IV
+RA
+12
+48
+18
+20.00
+(Ammo Loc: 4 LT, 4 RT)
+2 LRM 20s w/ Artemis IV
+LA
+12
+10
+12.00
+1 Medium Pulse Laser
+RT
+4
+1
+2.00
+1 Medium Pulse Laser
+LT
+4
+1
+2.00
+1 ER Large Laser
+CT
+12
+1
+4.00
+1 Medium Pulse Laser
+HD
+4
+1
+2.00
+3 Standard Jump Jets:
+3
+6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS:
+48
+78
+95.00
+Crits & Tons Left:
+0
+.00
+Calculated Factors:
+Total Cost:
+28,437,094 C-Bills
+Battle Value:
+2,939
+Cost per BV:
+9,675.77
+Weapon Value:
+4,895 / 4,409 (Ratio = 1.67 / 1.50)
+Damage Factors:
+SRDmg = 64; MRDmg = 49; LRDmg = 28
+BattleForce2:
+MP: 3J, Armor/Structure: 6/5
+Damage PB/M/L: 8/7/5, Overheat: 4
+Class: MA, Point Value: 29
+Specials: omni, if
+Configuration D
+Equipment:
+Crits
+Mass
+Heat Sinks:
+15 Double [30]
+8
+5.00
+(Heat Sink Loc: 1 LT, 1 RT, 1 LL, 1 RL)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+3 Ultra AC/2s
+RA
+3
+225
+11
+20.00
+(Ammo Loc: 5 LT)
+3 Ultra AC/2s
+LA
+3
+6
+15.00
+1 ER Medium Laser
+CT
+5
+1
+1.00
+1 ER Medium Laser
+HD
+5
+1
+1.00
+1 Targeting Computer
+RT
+7
+7.00
+3 Standard Jump Jets:
+3
+6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS:
+22
+68
+95.00
+Crits & Tons Left:
+10
+.00
+Calculated Factors:
+Total Cost:
+25,105,031 C-Bills
+Battle Value:
+1,946
+Cost per BV:
+12,900.84
+Weapon Value:
+2,339 / 2,339 (Ratio = 1.20 / 1.20)
+Damage Factors:
+SRDmg = 27; MRDmg = 25; LRDmg = 14
+BattleForce2:
+MP: 3J, Armor/Structure: 6/5
+Damage PB/M/L: 5/4/2, Overheat: 0
+Class: MA, Point Value: 19
+Specials: omni
+Configuration E
+Equipment:
+Crits
+Mass
+Heat Sinks:
+24 Double [48]
+26
+14.00
+(Heat Sink Loc: 2 LA, 1 RA, 4 LT, 4 RT, 1 LL, 1 RL)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Gauss Rifle
+RA
+1
+16
+8
+14.00
+(Ammo Loc: 2 RA)
+3 ER PPCs
+LA
+45
+6
+18.00
+1 ER Medium Laser
+RT
+5
+1
+1.00
+1 ER Medium Laser
+LT
+5
+1
+1.00
+1 ECM Suite
+HD
+0
+1
+1.00
+3 Standard Jump Jets:
+3
+6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS:
+56
+77
+95.00
+Crits & Tons Left:
+1
+.00
+Calculated Factors:
+Total Cost:
+26,808,844 C-Bills
+Battle Value:
+3,216
+Cost per BV:
+8,336.08
+Weapon Value:
+4,952 / 4,952 (Ratio = 1.54 / 1.54)
+Damage Factors:
+SRDmg = 56; MRDmg = 44; LRDmg = 26
+BattleForce2:
+MP: 3J, Armor/Structure: 6/5
+Damage PB/M/L: 8/6/5, Overheat: 1
+Class: MA, Point Value: 32
+Specials: omni, ecm

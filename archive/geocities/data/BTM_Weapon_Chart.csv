@@ -1,0 +1,153 @@
+### SHEET: Introduction
+,Battletech Mercenaries Weapons Chart  By Daniel Leth
+### SHEET: Inner Sphere
+,Name,Heat,Damage,Minimum Range,Short Range,Med Range,Long Range,Weight,Ammo per Ton
+,Energy Weapons,,,,,,,,
+,ER Laser (Large),12.0,8.0,0.0,210.0,420.0,570.0,5.0,-
+,ER Laser (Medium),5.0,5.0,0.0,120.0,240.0,360.0,1.0,-
+,ER Laser (Small),2.0,3.0,0.0,60.0,120.0,150.0,0.5,-
+,Flamer,3.0,2.0,0.0,30.0,60.0,90.0,1.0,-
+,Laser (Large),8.0,8.0,0.0,150.0,300.0,450.0,5.0,-
+,Laser (Medium),3.0,5.0,0.0,90.0,180.0,270.0,1.0,-
+,Laser (Small),1.0,3.0,0.0,30.0,60.0,90.0,0.5,-
+,PPC,10.0,10.0,90.0,180.0,360.0,540.0,7.0,-
+,ER PPC,15.0,10.0,0.0,210.0,420.0,690.0,7.0,-
+,Pulse Laser (Large),10.0,9.0,0.0,90.0,210.0,300.0,7.0,-
+,Pulse Laser (Medium),4.0,6.0,0.0,60.0,120.0,180.0,2.0,-
+,Pulse Laser (Small),2.0,3.0,0.0,30.0,60.0,90.0,1.0,-
+,Ballistic Weapons,,,,,,,,
+,Anti-Missile System,1.0,0.0,0.0,-,-,45.0,1.0,12.0
+,Rotary AC /02,1.0,2.0,0.0,180.0,360.0,540.0,6.0,45.0
+,Rotary AC /05,1.0,5.0,0.0,150.0,300.0,450.0,8.0,20.0
+,Autocannon /02,1.0,2.0,120.0,240.0,480m,720.0,6.0,45.0
+,Autocannon /05,1.0,5.0,90.0,180.0,360.0,540.0,8.0,20.0
+,Autocannon /10,3.0,10.0,0.0,150.0,300.0,450.0,12.0,10.0
+,Autocannon /20,7.0,20.0,0.0,90.0,180.0,270.0,14.0,5.0
+,Gauss Rifle (Heavy),2.0,25/20/10,120.0,180.0,390.0,600.0,18.0,4.0
+,Gauss Rifle,1.0,15.0,60.0,210.0,450.0,660.0,15.0,8.0
+,Gauss Rifle (Light),1.0,8.0,90.0,240.0,510.0,750.0,12.0,16.0
+,LB 2-X AC,1.0,2.0,120.0,270.0,540.0,810.0,6.0,45.0
+,LB 5-X AC,1.0,5.0,90.0,210.0,420.0,630.0,8.0,20.0
+,LB 10-X AC,2.0,10.0,0.0,180.0,360.0,540.0,11.0,10.0
+,LB 20-X AC,6.0,20.0,0.0,120.0,240.0,360.0,14.0,5.0
+,Machine Gun,0.0,2.0,0.0,30.0,60.0,90.0,1.0,200.0
+,Ultra AC /02,1.0,2.0,90.0,240.0,510.0,750.0,7.0,45.0
+,Ultra AC /05,1.0,5.0,60.0,180.0,390.0,600.0,9.0,20.0
+,Ultra AC /10,4.0,10.0,0.0,180.0,360.0,540.0,13.0,10.0
+,Ultra AC /20,8.0,20.0,0.0,90.0,210.0,300m,15.0,5.0
+,"Specialty AC ammo: These munitions can only be used in standard autocannons. They are not available for LBX, Ultra or Rotary autocannons.",,,,,,,,
+,"Armor Piercing: Utilizing advances in High Explosive Armor Piercing munitions, AP rounds increase the chance of getting a critical hit, even if the internal structure was not damaged in the attack. The higher the calibre of Autocannon, the higher the chance of causing critical damage . Ammo/ton is half the normal value.",,,,,,,,
+,"Flechette: Designed for use against unarmored infantry, this ammo does half damage against all other units. Flechette ammo does double damage against standard infantry. If the infantry unit is not in cover, the flechette ammo does four times normal damage.",,,,,,,,
+,"Incendiary: Incendiary ammo combines magnesium and inferno technology, creating a fire that is difficult to put out. This type ammo does an additional 2 points of damage against unarmored infantry. This ammunition is very likely to cause fires in the surrounding area.",,,,,,,,
+,"Precision: A 'smart' munition using gyrojet shells, this round makes it easier to hit moving targets. Ammo/ton is half the usual amount.",,,,,,,,
+,Missile Weapons,,,,,,,,
+,Rocket Launcher /10,3.0,10.0,0.0,150.0,330.0,540.0,0.5,-
+,Rocket Launcher /15,4.0,15.0,0.0,120.0,270.0,450.0,1.0,-
+,Rocket Launcher /20,5.0,20.0,0.0,90.0,210.0,360.0,1.5,-
+,Long-Range Missile /05,2.0,1/missile,150.0,210.0,420.0,630.0,2.0,24.0
+,Long-Range Missile /10,4.0,1/missile,150.0,210.0,420.0,630.0,5.0,12.0
+,Long-Range Missile /15,5.0,1/missile,150.0,210.0,420.0,630.0,7.0,8.0
+,Long-Range Missile /20,6.0,1/missile,150.0,210.0,420.0,630.0,10.0,6.0
+,Medium-Range Missile /10,4.0,1/missile,0.0,90.0,240.0,450.0,3.0,24.0
+,Medium-Range Missile /20,6.0,1/missile,0.0,90.0,240.0,450.0,7.0,12.0
+,Medium-Range Missile /30,10.0,1/missile,0.0,90.0,240.0,450.0,10.0,8.0
+,Medium-Range Missile /40,12.0,1/missile,0.0,90.0,240.0,450.0,12.0,6.0
+,iNarc,0.0,0.0,0.0,120.0,270.0,450.0,5.0,4.0
+,NARC,0.0,0.0,0.0,90.0,180.0,270.0,3.0,6.0
+,Short-Range Missile /2,2.0,2/missile,0.0,90.0,180.0,270.0,1.0,50.0
+,Short-Range Missile /4,2.0,2/missile,0.0,90.0,180.0,270.0,2.0,25.0
+,Short-Range Missile /6,4.0,2/missile,0.0,90.0,180.0,270.0,3.0,15.0
+,Streak Short-Range Missile /2,2.0,2/missile,0.0,90.0,180.0,270.0,1.5,50.0
+,Streak Short-Range Missile /4,3.0,2/missile,0.0,90.0,180.0,270.0,3.0,25.0
+,Streak Short-Range Missile /6,4.0,2/missile,0.0,90.0,180.0,270.0,4.5,15.0
+,Specialty Munitions:,,,,,,,,
+,"Flare LRMs: Designed to make nighttime combat easier, Flare LRMs are aimed at a location rather than an enemy unit.  Flares illuminate a 90 meter area from point of impact. Flares from a LRM-5 last for 10 minutes; for 20 minutes from a LRM-10; 30 minutes from a LRM-15; and 40 minutes from a LRM-20.",,,,,,,,
+,"Fragmentation LRMs/SRMs:  Designed to combat unarmored infantry, Fragmentation LRMs disperse shrapnel across a wide area.  These missiles inflict double damage against unarmored infantry and have no effect on battle armored infantry, vehicles or 'Mechs. Fragmentation missiles can be used on both LRM and SRM missile systems.",,,,,,,,
+,"Incendiary LRMs: Incendiary LRMs are very likely to start fires in the surrounding area.  Incendiaries can be combined with Swarm or Semi-Guided missiles to make a more specialized munition. Only LRM-10, LRM-15 and LRM-20 racks are capable of using these combined munitions as the damage is reduced. An LRM-10 with combined munitions only does 5 pts of damage, a LRM-15 does 10 pts of damage, and an LRM-20 only inflicts 15 pts damage. Incendiaries cannot be combined with Thunder, Flare or Smoke munitions.  Due to the volatile nature of these LRM rounds, Incendiary missiles are subject to the same Heat scale rules as Inferno missiles.  If an incendiary round explodes, the entire magazine explodes, too. All damage from such an explosion is treated as a normal LRM explosion.",,,,,,,,
+,"Inferno SRMs: Inferno rounds release a cloud of flammable fluid across a wide area. This fluid bursts into flame upon contact with the air. The resultant fire affects everything it touches, including 'Mechs, vehicles and terrain (regardless of type).  Against 'Mechs, Inferno rounds raise the 'Mechs heat dramatically for several minutes. This effect is cummulative for each Inferno round the 'Mech is hit by.  If a vehicle is hit by an Inferno, it is likely to be destroyed as it's armor is not sufficient to protect agains the extreme heat.  'Mechs carrying Inferno rounds must take extra special care in regards to heat build-up to avoid cooking off the remaining rounds. If Inferno ammo explodes, the Mech automatically takes 30 Heat points along with the damage from a standard SRM-2 ammo explosion.",,,,,,,,
+,"Semi-Guided LRMs:  A recent innovation, Semi-Guided missiles use TAG to increase the accuracy of LRMs.  If successfully targeted by a TAG system, then the target will not be able to outrun or outmanuever the missiles. This also allows the LRM's to be fired indirectly.",,,,,,,,
+,Swarm LRMs:  Swarm LRMs attack all units (friendly or enemy) in a targeted area and several meters adjacent to it.,,,,,,,,
+,"Swarm-I LRMs:  An improved version of the Swarm missile, Swarm-I LRMs incorporate a IFF (Identify Friend or Foe) system to avoid attacking friendly units.  Friendly units with damaged sensors do not receive this bonus.",,,,,,,,
+,Thunder LRMs:  Thunder LRMs sow minefields in a target area.  The damage inflicted is comparable to the size of the LRM launcher.  Thunder minefields remain active until activated or cleared.,,,,,,,,
+,"Thunder-Augmented: Spreads mines over roughly 150 meters. LRM-20 does 10 points damage, LRM-15 does 8 points damage, LRM-10 does 5 points damage, LRM-5 does 3 points damage. Ammo/ton is halved.  Thunder-Inferno: Lays a inferno-bomb minefield over a 30 meter area. When triggered, the target vehicle is attacked with a number of inferno missiles according to the size of the luncher. An LRM-20 Thunder-Inferno minefield will launch twenty infernos if triggered. The entire area is also set on fire. Ammo/ton is halved.  Thunder-Vibrabomb: Acts using the Vibrabomb Minefield rules. Damage is according to the size of the launcher.   Thunder-Active: When a ground unit (friend or foe, Mech or infantry) using jump movement passes over target area, the minefield explodes, according to the size of the launcher, causing standard damage. Ammo/ton is halved.",,,,,,,,
+,Atillery Weapons,,,,,,,,
+,Arrow IV,10.0,20.0,0.0,-,-,5000.0,15.0,5.0
+,Long Tom,20.0,20.0,0.0,-,-,20000.0,30.0,5.0
+,Sniper,10.0,10.0,0.0,-,-,12000.0,20.0,10.0
+,Thumper,6.0,5.0,0.0,-,-,14000.0,15.0,20.0
+,"Arrow munitions:  FASCAM: Lays a 30-point minefield in the target area.  Inferno-IV: Inferno-IV missiles saturate their target area and the surrounding 150 meters, setting all on fire. If a BattleMech is hit, its heat level is raised by 10 points immediately. The fires will continue to burn for some time.  Vibrabomb-IV: Missile deploys a 20-point vibrabomb minefield.",,,,,,,,
+,Equipment,,,,,,,,
+,Artemis IV FCS,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+,Beagle Active Probe,0.0,0.0,0.0,0.0,0.0,120.0,1.5,-
+,CASE,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+,Guardian ECM Suite,0.0,0.0,0.0,0.0,0.0,180.0,1.5,-
+,Heat Sink (Double),-2.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+,Heat Sink (Single),-1.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+,Jump Jet,1.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+### SHEET: Clan
+,Name,Heat,Damage,Minimum Range,Short Range,Med Range,Long Range,Weight,Ammo per Ton
+,Energy Weapons,,,,,,,,
+,ER Laser (Large),12.0,10.0,0.0,240.0,450.0,750.0,4.0,-
+,ER Laser (Medium),5.0,7.0,0.0,150.0,300.0,450.0,1.0,-
+,ER Laser (Small),2.0,5.0,0.0,60.0,120.0,180.0,0.5,-
+,ER Laser (Micro),1.0,2.0,0.0,30.0,60.0,120.0,0.25,-
+,ER Pulse Laser (Large),13.0,10.0,0.0,210.0,450.0,690.0,6.0,-
+,ER Pulse Laser (Medium),6.0,7.0,0.0,150.0,270.0,420.0,2.0,-
+,ER Pulse Laser (Small),3.0,5.0,0.0,60.0,120.0,180.0,1.5,-
+,ER PPC,15.0,15.0,0.0,210.0,420.0,690.0,6.0,-
+,Flamer,3.0,2.0,0.0,30.0,60.0,80.0,0.5,-
+,Heavy Laser (Large),18.0,16.0,0.0,150.0,300.0,450.0,4.0,-
+,Heavy Laser (Medium),7.0,10.0,0.0,90.0,180.0,270.0,1.0,-
+,Heavy Laser (Small),3.0,6.0,0.0,30.0,60.0,90.0,0.5,-
+,Laser AMS,12.0,0.0,0.0,-,-,45 m,1.5,-
+,Pulse Laser (Large),10.0,10.0,0.0,180.0,420.0,600.0,6.0,-
+,Pulse Laser (Medium),4.0,7.0,0.0,120.0,240.0,360.0,2.0,-
+,Pulse Laser (Small),2.0,3.0,0.0,60.0,120.0,180.0,1.0,-
+,Pulse Laser (Micro),1.0,3.0,0.0,30.0,60.0,90.0,0.5,-
+,Ballistic Weapons,,,,,,,,
+,Anti Missile System,1.0,0.0,0.0,-,-,45 m,0.5,24.0
+,Gauss Rifle,1.0,15.0,60.0,210.0,450.0,660.0,12.0,8.0
+,LB 2-X AC,1.0,2.0,120.0,300.0,600.0,900.0,5.0,45.0
+,LB 5-X AC,1.0,5.0,90.0,240.0,450.0,720.0,7.0,20.0
+,LB 10-XAC,2.0,10.0,0.0,180.0,360.0,540.0,10.0,10.0
+,LB 20-X AC,6.0,20.0,0.0,120.0,240.0,360.0,12.0,5.0
+,Heavy Machine Gun,0.0,3.0,0.0,30.0,60.0,-,0.5,100.0
+,Machine Gun,0.0,2.0,0.0,30.0,60.0,90.0,0.25,200.0
+,Light Machine Gun,0.0,1.0,0.0,60.0,120.0,180.0,0.25,200.0
+,Ultra AC /02,1.0,2.0,60.0,270.0,540.0,810.0,5.0,45.0
+,Ultra AC /05,1.0,5.0,0.0,210.0,420.0,630.0,7.0,20.0
+,Ultra AC /10,3.0,10.0,0.0,180.0,360.0,540.0,10.0,10.0
+,Ultra AC /20,7.0,20.0,0.0,120.0,240.0,360.0,12.0,5.0
+,Missile Weapons,,,,,,,,
+,ATM /3,2.0,2/missile,120.0,150.0,300.0,450.0,1.5,20.0
+,ATM /6,2.0,2/missile,120.0,150.0,300.0,450.0,3.5,10.0
+,ATM /9,2.0,2/missile,120.0,150.0,300.0,450.0,5.0,7.0
+,ATM /12,2.0,2/missile,120.0,150.0,300.0,450.0,7.0,5.0
+,ATM Standard Ammo,AL,2/missile,4.0,150.0,300.0,450.0,As Launcher,As Launcher
+,ATM ER Ammo,AL,1/missile,4.0,270.0,540.0,810.0,As Launcher,As Launcher
+,ATM HE Ammo,AL,3/missile,-,90.0,180.0,270.0,As Launcher,As Launcher
+,Long-Range Missile /20,6.0,1/missile,0.0,210.0,420.0,630.0,5.0,6.0
+,NARC,0.0,0.0,0.0,120.0,240.0,360.0,1.0,6.0
+,Short-Range Missile /2,2.0,2/missile,0.0,90.0,180.0,270.0,0.5,50.0
+,Short-Range Missile /4,3.0,2/missile,0.0,90.0,180.0,270.0,1.0,25.0
+,Short-Range Missile /6,4.0,2/missile,0.0,90.0,180.0,270.0,1.5,15.0
+,Streak Short-Range Missile /2,2.0,2/missile,0.0,120.0,240.0,360.0,1.0,50.0
+,Streak Short-Range Missile /4,3.0,2/missile,0.0,120.0,240.0,360.0,2.0,25.0
+,Streak Short-Range Missile /6,4.0,2/missile,0.0,120.0,240.0,360.0,3.0,15.0
+,Atillery Weapons,,,,,,,,
+,Arrow IV,10.0,20.0,0.0,-,-,5000.0,15.0,5.0
+,Long Tom,20.0,20.0,0.0,-,-,20000.0,30.0,5.0
+,Sniper,10.0,10.0,0.0,-,-,12000.0,20.0,10.0
+,Thumper,6.0,5.0,0.0,-,-,14000.0,15.0,20.0
+,Equipment,,,,,,,,
+,Active Probe,0.0,0.0,0.0,0.0,0.0,150.0,1.0,-
+,Light Active Probe,0.0,0.0,0.0,0.0,0.0,90.0,0.5,-
+,Anti-Personel Pod,0.0,0.0,0.0,0.0,0.0,0.0,0.5,-
+,Artemis IV FCS,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+,CASE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-
+,ECM Suite,0.0,0.0,0.0,0.0,0.0,180.0,1.0,-
+,Heat Sink (Double),-2.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+,Heat Sink (Single),-1.0,0.0,0.0,0.0,0.0,0.0,1.0,-
+,TAG,0.0,0.0,0.0,150.0,270.0,450.0,1.0,-
+,Light TAG,0.0,0.0,0.0,90.0,180.0,270.0,0.5,-
+,Jump Jet,1.0,0.0,0.0,0.0,0.0,0.0,1.0,-

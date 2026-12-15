@@ -1,0 +1,538 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/fire_falcon_is.html
+WAYBACK CAPTURE: 20091027145141
+FILE: pages/bofh_tk/bofh_is_fire_falcon_is.html
+
+BattleMech Technical Readout
+Type/Model:
+Fire Falcon IS (base)
+Tech:
+Inner Sphere / 3062
+Config:
+Biped OmniMech
+Rules:
+Level 2, Custom design
+Mass:
+25 tons
+Chassis:
+Foundation Ultralight Endo Steel
+Power Plant:
+200 Nissan XL Fusion
+Walking Speed:
+86.4 km/h
+Maximum Speed:
+129.6 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+Lexington Limited Standard
+Armament:
+None
+Manufacturer: Coventry Metal Works
+Location: Coventry
+Communications System: Cyclops 14
+Targeting & Tracking System: Cyclops-Beagle
+Type/Model:
+Fire Falcon IS (base)
+Mass:
+25 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+43 pts Endo Steel
+14
+1.50
+(Endo Steel Loc: 3 LA, 3 RA, 4 LT, 4 RT)
+Engine:
+200 XL
+12
+4.50
+Walking MP:
+8
+Running MP:
+12
+Jumping MP:
+0
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Gyro:
+4
+2.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Armor Factor:
+80 pts Standard
+0
+5.00
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+8
+12
+Center Torso (Rear):
+3
+L/R Side Torso:
+6
+9/9
+L/R Side Torso (Rear):
+2/2
+L/R Arm:
+4
+6/6
+L/R Leg:
+6
+11/11
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+TOTALS:
+0
+53
+16.00
+Crits & Tons Left:
+25
+9.00
+Calculated Factors:
+Total Cost:
+3,837,239 C-Bills
+Battle Value:
+304
+Cost per BV:
+12,622.5
+Weapon Value:
+0 / 0 (Ratio = .00 / .00)
+Damage Factors:
+SRDmg = 0; MRDmg = 0; LRDmg = 0
+BattleForce2:
+MP: 8, Armor/Structure: 2/1
+Damage PB/M/L: 1/-/-, Overheat: 0
+Class: ML, Point Value: 3
+Specials: omni
+Primary Configuration
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+2 ER Medium Lasers
+RA
+10
+2
+2.00
+2 ER Small Lasers
+RA
+4
+2
+1.00
+1 Beagle Active Probe
+RT
+0
+2
+1.50
+2 Streak SRM 2s
+LT
+4
+50
+3
+4.00
+(Ammo Loc: 1 LT)
+CASE Equipment:
+LT
+1
+.50
+TOTALS:
+18
+63
+25.00
+Crits & Tons Left:
+15
+.00
+Calculated Factors:
+Total Cost:
+4,644,270 C-Bills
+Battle Value:
+715
+Cost per BV:
+6,495.48
+Weapon Value:
+483 / 447 (Ratio = .68 / .63)
+Damage Factors:
+SRDmg = 18; MRDmg = 4; LRDmg = 0
+BattleForce2:
+MP: 8, Armor/Structure: 2/1
+Damage PB/M/L: 3/2/-, Overheat: 0
+Class: ML, Point Value: 7
+Specials: omni, prb
+Configuration A
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER PPC
+RA
+15
+3
+7.00
+1 Targeting Computer
+CT
+2
+2.00
+TOTALS:
+15
+58
+25.00
+Crits & Tons Left:
+20
+.00
+Calculated Factors:
+Total Cost:
+4,337,239 C-Bills
+Battle Value:
+824
+Cost per BV:
+5,263.64
+Weapon Value:
+436 / 436 (Ratio = .53 / .53)
+Damage Factors:
+SRDmg = 10; MRDmg = 8; LRDmg = 6
+BattleForce2:
+MP: 8, Armor/Structure: 2/1
+Damage PB/M/L: 2/1/1, Overheat: 0
+Class: ML, Point Value: 8
+Specials: omni
+Configuration B
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+2 Machine Guns
+RA
+0
+100
+3
+1.50
+(Ammo Loc: 1 RT)
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 SRM 6
+LT
+4
+15
+3
+4.00
+(Ammo Loc: 1 LT)
+1 Beagle Active Probe
+CT
+0
+2
+1.50
+CASE Equipment:
+LT RT
+2
+1.00
+TOTALS:
+9
+64
+25.00
+Crits & Tons Left:
+14
+.00
+Calculated Factors:
+Total Cost:
+4,614,582 C-Bills
+Battle Value:
+543
+Cost per BV:
+8,498.31
+Weapon Value:
+302 / 302 (Ratio = .56 / .56)
+Damage Factors:
+SRDmg = 11; MRDmg = 3; LRDmg = 0
+BattleForce2:
+MP: 8, Armor/Structure: 2/1
+Damage PB/M/L: 2/1/-, Overheat: 0
+Class: ML, Point Value: 5
+Specials: omni, prb
+Configuration C
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Streak SRM 2
+RA
+2
+50
+2
+2.50
+(Ammo Loc: 1 RT)
+1 Narc Missile Beacon
+LA
+0
+6
+3
+4.00
+(Ammo Loc: 1 LA)
+1 ER Medium Laser
+RT
+5
+1
+1.00
+1 TAG
+HD
+0
+1
+1.00
+CASE Equipment:
+RT
+1
+.50
+TOTALS:
+7
+61
+25.00
+Crits & Tons Left:
+17
+.00
+Calculated Factors:
+Total Cost:
+4,391,926 C-Bills
+Battle Value:
+486
+Cost per BV:
+9,036.88
+Weapon Value:
+205 / 187 (Ratio = .42 / .38)
+Damage Factors:
+SRDmg = 7; MRDmg = 2; LRDmg = 0
+BattleForce2:
+MP: 8, Armor/Structure: 2/1
+Damage PB/M/L: 1/1/-, Overheat: 0
+Class: ML, Point Value: 5
+Specials: omni, tag
+Configuration D
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Medium Laser
+RA
+5
+1
+1.00
+2 ER Medium Lasers
+LA
+10
+2
+2.00
+1 SRM 4
+RT
+3
+25
+2
+3.00
+(Ammo Loc: 1 RT)
+1 SRM 4
+LT
+3
+1
+2.00
+1 ER Small Laser
+CT
+2
+1
+.50
+CASE Equipment:
+RT
+1
+.50
+TOTALS:
+23
+61
+25.00
+Crits & Tons Left:
+17
+.00
+Calculated Factors:
+Total Cost:
+4,537,630 C-Bills
+Battle Value:
+728
+Cost per BV:
+6,233.01
+Weapon Value:
+594 / 594 (Ratio = .82 / .82)
+Damage Factors:
+SRDmg = 20; MRDmg = 6; LRDmg = 0
+BattleForce2:
+MP: 8, Armor/Structure: 2/1
+Damage PB/M/L: 3/3/-, Overheat: 1
+Class: ML, Point Value: 7
+Specials: omni
+Configuration E
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Medium Laser
+RA
+5
+1
+1.00
+1 Medium Pulse Laser
+RA
+4
+1
+2.00
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 Medium Pulse Laser
+LA
+4
+1
+2.00
+1 Machine Gun
+RT
+0
+100
+2
+1.00
+(Ammo Loc: 1 RT)
+1 Guardian ECM
+CT
+0
+2
+1.50
+CASE Equipment:
+RT
+1
+.50
+TOTALS:
+18
+66
+25.00
+Crits & Tons Left:
+12
+.00
+Calculated Factors:
+Total Cost:
+4,684,114 C-Bills
+Battle Value:
+802
+Cost per BV:
+5,840.54
+Weapon Value:
+491 / 491 (Ratio = .61 / .61)
+Damage Factors:
+SRDmg = 18; MRDmg = 3; LRDmg = 0
+BattleForce2:
+MP: 8, Armor/Structure: 2/1
+Damage PB/M/L: 3/2/-, Overheat: 0
+Class: ML, Point Value: 8
+Specials: omni, ecm

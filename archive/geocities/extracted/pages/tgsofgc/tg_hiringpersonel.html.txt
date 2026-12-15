@@ -1,0 +1,61 @@
+SOURCE: http://geocities.com/tgsofgc/hiringpersonel.html
+WAYBACK CAPTURE: 20090829214107
+FILE: pages/tgsofgc/tg_hiringpersonel.html
+
+Hiring New Personel
+By: The Great Slayer of Gelatinous Cubes
+One of the most difficult things for new players and new game masters to manage when starting a new mercenary based campaign is finding a method that still incorporates the financial planning necessary to being a mercenary, and the limited availability of units and personel, with out mucking the game down in too much math or too few choices.
+To this extent I have developed this general set of rules concerning personel costs and availability as an alternative to other systems. It remains based heavily off of the mercenary handbook rules, the system also draws heavily from a number of other systems (or information) I have found online. These include:
+www.klargia.com/~pds/games/merc.html
+and
+www.sanctum.com/surfers/btech/working.html
+Availability:
+For deciding the number or personel available at any given time on Outreach I use the tables as provided on the klargia site. These tables require you to apply a number of modifiers to a single d10 dice roll to find the number of available personel.
+In addittion to this I made a few minor changes:
+1. Removed the -2 for "new untested units" (I found this to hamper players too much when creating new units)
+2. When the unit is first being created assume the player/s have been on planet for a full two weeks. (Note this is only for the first hiring, so that players can get their unit started).
+3. For the first such category of mechwarriors a player chooses to look into when creating the unit I gave the die roll another +1d4. (This was to compensate for things like history as a mercenary, and initial personel. I told the player I would award them a bonus 1d4, so many choose elite or veteran pilots. this is off set by limiting their initial funds.)
+4. If my players aren't intressted in taking an all out active roll in things like signing bonuses, I make the assumption that they are offering a standard signing bonus equal to one month of the offered salary. (this helped speed up hiring in many cases)
+5. For the first time the unit is hiring, creating the mercenary unit I ignored the -1 for the unit being under 1 company in size. On future attempts I gave the unit -2 if they were under a lance in size, -1 if they were between a lance and two lances, and -1 if the unit was over a company in size. (this was meant to allow me to control the units size and due to the lack of tactics my players were using I didn't want to have to run huge battles.)
+6. I occassionally awarded bonuses after succesful missions to the to hire roll. This would normally be +1 or +2, and I would tell the players in a subtle way as they entered Outreach. (An example is from when a unit was once placed in my Outreach report on a network show called "Mercenaries", highlighting their success in a recent raiding mision).
+7. Players could look for personel whom own their own mech of a specific weight class with the following modifiers in addittion to the -4 for owning their own mech. (light/medium: -1, heavy -2, and assault -4). For these I also ruled that when looking for the specific class there is still a 50% chance of getting applicants with near by classes. Such as, if a unit looked for medium mechs 50% would be medium, 25% would be lights of 30-35 tons, 25% would be heavys of 60-65 tons. (This allowed players intressted in specializing their forces to do so with out being overpowering)
+8. I also considered support crew such as technicians and pilots/mechwarriors as seperate resources. This meant for every 4-5 days they got a recruiting roll on the mechwarrior table and a recruiting roll on the technician table.
+I also recommend you communicate with players about what size of battles you would prefer to run. Most players are very understanding about not running extremely large games and will either curtail their expansion or split their unit into a number of smaller units to send on seperate missions. If this is the case a good idea is to have the players fill out another mechwarrior player as the sco of the division they aren't commanding. This second player can be built as the player likes but should have target numbers for gunnery and piloting the same as a previous mechwarrior in the units employ, and the name. This basically means the player gets to define what was previoussly a npc to act as a second player character.
+Remember that only 30% of pilots have their own mechs. Of this 30%, 30% are light mechs, 40% are medium, 20% are heavy, and 10% are assault.
+Cost:
+To determine the monthly salary of personel I used a system of multipliers and a base salary which is keyed to the personnel type.
+Base Salary:
+Mechwarrior: 1500 cbills
+Technician: 1800 cbills
+Astechs: 600 cbills
+Vehicle Crews: 1300 cbills (Note it is recommended you vary this number based on the size of the crew needed)
+Aerospace Pilot: 1300-1500 cbills (this varied by the roll the aerospace fighters play in the unit. when acting as support to mechs they make less money).
+Base Multipliers: (The base multipliers are universal for all personel, even astechs)
+Green: 0.75
+Regular: 1.0
+Veteran: 1.5
+Elite: 2.5 (I meant for elite pilots to prohibitively expensive)
+Combat Personel Multipliers: (Some multipliers assume the use of random skill levels as per max tech rules)
+The personel owns their own mech:
+Light Unit: (tonnage of the unit/100)+1.0 = the posative modifier (this is between 1.20-1.35 for light mechs)
+Medium Unit: (2 x (tonnage of the unit/100))+1.0 = the posative modifier (this is between 1.8-2.10 for medium mechs)
+Heavy Unit: (3 x (tonnage of the unit/100))+0.75 = the posative modifier (this is between 2.55-3.0 for heavy mechs)
+Assault Unit: (4 x (tonnage of the unit/100))+0.50 = the posative modifier (this is between 3.7-4.5 for assault mechs)
+Gunnery Adjustment based on Personel Quality: (These assume the use of random skill levels from max tech, I feel this gives personel character)
+Green:
+if gunnery < 5, +0.10 /skill level below 5
+if gunnery > 5, -0.05 /skill level above 5
+Regular:
+if gunnery < 4, +0.10 /skill level below 4
+if gunnery > 4, -0.05 /skill level above 4
+Veteran:
+if gunnery < 3, +0.10 /skill level below 3
+if gunnery > 3, -0.05 /skill level above 3
+Elite:
+if gunnery < 2, See Below
+if gunnery > 2, -0.05 /skill level above 2
+Exceptional Skills: (These represent extreme adjustments to severly discourage super-elite units, an alternative is to simply reroll extremely skilled warriors)
+if gunnery < 2, +2.0/skill point below 2
+if piloting < 3, +1.0/skill point below 3
+Personel Fame: (Wanna spice up with a famouse personel, they will obviouslly demand a higher salary)
++1d4 x .25 (I use this to occassionally give them arena pilots with colorful backstories)

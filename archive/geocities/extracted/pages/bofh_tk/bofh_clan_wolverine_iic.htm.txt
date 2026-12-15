@@ -1,0 +1,172 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/clan/wolverine_iic.htm
+WAYBACK CAPTURE: 20091027145136
+FILE: pages/bofh_tk/bofh_clan_wolverine_iic.htm
+
+BattleMech Technical Readout
+Type/Model:
+Wolverine IIC
+Tech:
+Clan / 3055
+Config:
+Biped BattleMech
+Rules:
+Level 2, Custom design
+Mass:
+55 tons
+Chassis:
+Endo Steel
+Power Plant:
+275 Fusion
+Walking Speed:
+54.0 km/h
+Maximum Speed:
+86.4 km/h
+Jump Jets:
+5 Standard Jump Jets
+Jump Capacity:
+150 meters
+Armor Type:
+Ferro-Fibrous
+Armament:
+1 ER Large Laser
+2 ER Medium Lasers
+1 ER Small Laser
+2 SRM 6s
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Wolverine, long a SLDF favourite medium BattleMech, was one of many that the Clans chose to refit not long after their founding. Designed by Clan Wolverine scientists, the Wolverine IIC quickly became the Clan's totem design, and combined the aspects from all its descendant's common variants, the 6K, 6M, and 6R.
+Capabilities:
+The Wolverine IIC, although being concieved from the three major variations of the Wolverine BattleMech, it resembles the 6K the most, mounting the chassis' near maximum capacity in ferro fibrous plating as well as focusing heavily on energy weapons. An extended-range large laser provides the design's long-range firepower, while two extended-range medium lasers and paired SRM-6 racks provide medium- to short-range punch. A single extended-range small laser acts as an anti-infantry deterrant weapon and to lend a small bit of extra punch at point-blank range during combat.
+With such a large array of weaponry and heavy armour, the Wolverine IIC still manages to retain the original's eighty-six kph top speed and jump capacity of one-hundred and fifty meters without having to resort to using a bulky, and expensive extralight fusion powerplant. This is due in part primarily to the 'Mech's advanced endo-steel chassis frame and ferro fibrous armour plating, both of which provide additional tensile strength for less weight.
+Battle History:
+The Wolverine IIC had seen action in almost every major action undertook by the Wolverine Clan up to their complete annihilation in 2823, including their final, desperate stand against the Wolf Clan in their twilight hours. The exact details of which have been lost over time due to the Grand Council's purge of any mentions of the Wolverine Clan.
+Deployment
+Not a single Wolverine IIC has been produced by the Clans since the annihilation of the Wolverine Clan in 2823. Any Wolverine IICs that had been in the toumans of other Clans or salvaged after the Wolverine's Trial of Annihilation were stripped and smelted down for raw materials and spare parts, leaving the Wolverine IIC little more than a memory in aging Clan warriors' memories.
+Type/Model:
+Wolverine IIC
+Mass:
+55 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+91 pts Endo Steel
+7
+3.00
+(Endo Steel Loc: 2 LA, 2 RA, 1 LT, 1 RT, 1 CT)
+Engine:
+275
+6
+15.50
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+5
+Heat Sinks:
+17 Double [34]
+12
+7.00
+(Heat Sink Loc: 2 LT, 2 RT, 1 LL, 1 RL)
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Armor Factor:
+182 pts Ferro-Fibrous
+7
+9.50
+(Armor Crit Loc: 2 LA, 2 RA, 1 LT, 2 RT)
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+18
+25
+Center Torso (Rear):
+10
+L/R Side Torso:
+13
+20/20
+L/R Side Torso (Rear):
+6/6
+L/R Arm:
+9
+18/18
+L/R Leg:
+13
+25/25
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Large Laser
+RA
+12
+1
+4.00
+1 ER Medium Laser
+RA
+5
+1
+1.00
+1 ER Small Laser
+RA
+2
+1
+.50
+2 SRM 6s
+LT
+8
+30
+4
+5.00
+(Ammo Loc: 2 LT)
+1 ER Medium Laser
+HD
+5
+1
+1.00
+5 Standard Jump Jets:
+5
+2.50
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+32
+70
+55.00
+Crits & Tons Left:
+8
+.00
+Calculated Factors:
+Total Cost:
+5,785,194 C-Bills
+Battle Value:
+1,920
+Cost per BV:
+3,013.12
+Weapon Value:
+2,275 / 2,275 (Ratio = 1.18 / 1.18)
+Damage Factors:
+SRDmg = 37; MRDmg = 17; LRDmg = 5
+BattleForce2:
+MP: 5J, Armor/Structure: 5/5
+Damage PB/M/L: 6/5/1, Overheat: 0
+Class: MM, Point Value: 19
+Created with HeavyMetal Pro

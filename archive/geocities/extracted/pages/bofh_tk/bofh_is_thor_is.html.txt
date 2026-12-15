@@ -1,0 +1,533 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/thor_is.html
+WAYBACK CAPTURE: 20091027145139
+FILE: pages/bofh_tk/bofh_is_thor_is.html
+
+BattleMech Technical Readout
+Type/Model:
+Thor IS (base)
+Tech:
+Inner Sphere / 3062
+Config:
+Biped OmniMech
+Rules:
+Level 2, Custom design
+Mass:
+70 tons
+Chassis:
+1A Type 14 Endo Steel
+Power Plant:
+350 Magna XL Fusion
+Walking Speed:
+54.0 km/h
+Maximum Speed:
+86.4 km/h
+Jump Jets:
+5 Swingline X-1000 Standard Jump Jets
+Jump Capacity:
+150 meters
+Armor Type:
+StarGuard II Standard
+Armament:
+None
+Manufacturer: Achernar BattleMechs, Robinson Standard BattleWorks
+Location: New Avalon, Robinson
+Communications System: Achernar Electronics HID-8.7
+Targeting & Tracking System: Federated Hunter Mk XX
+Type/Model:
+Thor IS (base)
+Mass:
+70 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+107 pts Endo Steel
+14
+3.50
+(Endo Steel Loc: 1 HD, 4 LA, 4 RA, 2 LT, 2 RT, 1 CT)
+Engine:
+350 XL
+12
+15.00
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+5
+Heat Sinks:
+10 Double [20]
+0
+.00
+Gyro:
+4
+4.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Armor Factor:
+184 pts Standard
+0
+11.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+22
+27
+Center Torso (Rear):
+8
+L/R Side Torso:
+15
+22/22
+L/R Side Torso (Rear):
+7/7
+L/R Arm:
+11
+17/17
+L/R Leg:
+15
+24/24
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS:
+0
+52
+42.00
+Crits & Tons Left:
+26
+28.00
+Calculated Factors:
+Total Cost:
+19,047,082 C-Bills
+Battle Value:
+674
+Cost per BV:
+28,259.77
+Weapon Value:
+0 / 0 (Ratio = .00 / .00)
+Damage Factors:
+SRDmg = 0; MRDmg = 0; LRDmg = 0
+BattleForce2:
+MP: 5J, Armor/Structure: 5/3
+Damage PB/M/L: 1/-/-, Overheat: 0
+Class: MH, Point Value: 7
+Specials: omni
+Primary Configuration
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+0
+.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER PPC
+RA
+15
+3
+7.00
+1 LB 10-X AC
+LA
+2
+10
+7
+12.00
+(Ammo Loc: 1 LT)
+1 ER Small Laser
+RT
+2
+1
+.50
+1 MRM 20
+LT
+6
+12
+4
+8.00
+(Ammo Loc: 1 LT)
+CASE Equipment:
+LT
+1
+.50
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS:
+25
+68
+70.00
+Crits & Tons Left:
+10
+.00
+Calculated Factors:
+Total Cost:
+20,966,489 C-Bills
+Battle Value:
+1,464
+Cost per BV:
+14,321.37
+Weapon Value:
+1,333 / 1,333 (Ratio = .91 / .91)
+Damage Factors:
+SRDmg = 24; MRDmg = 15; LRDmg = 7
+BattleForce2:
+MP: 5J, Armor/Structure: 5/3
+Damage PB/M/L: 4/2/2, Overheat: 1
+Class: MH, Point Value: 15
+Specials: omni
+Configuration A
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+0
+.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Large Laser
+RA
+12
+2
+5.00
+1 ER Small Laser
+RA
+2
+1
+.50
+1 Light Gauss Rifle
+LA
+1
+16
+6
+13.00
+(Ammo Loc: 1 LA)
+1 SRM 6
+LT
+4
+15
+3
+4.00
+(Ammo Loc: 1 LT)
+1 Targeting Computer
+RT
+5
+5.00
+CASE Equipment:
+LT
+1
+.50
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS:
+19
+70
+70.00
+Crits & Tons Left:
+8
+.00
+Calculated Factors:
+Total Cost:
+20,562,739 C-Bills
+Battle Value:
+1,508
+Cost per BV:
+13,635.77
+Weapon Value:
+1,461 / 1,461 (Ratio = .97 / .97)
+Damage Factors:
+SRDmg = 21; MRDmg = 14; LRDmg = 9
+BattleForce2:
+MP: 5J, Armor/Structure: 5/3
+Damage PB/M/L: 4/3/2, Overheat: 0
+Class: MH, Point Value: 15
+Specials: omni
+Configuration B
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+0
+.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 LRM 15 w/ Artemis IV
+RA
+5
+32
+8
+12.00
+(Ammo Loc: 2 LT, 2 RT)
+1 SRM 4
+RA
+3
+50
+3
+4.00
+(Ammo Loc: 1 LT, 1 RT)
+1 LRM 15 w/ Artemis IV
+LA
+5
+4
+8.00
+1 SRM 4
+LA
+3
+1
+2.00
+1 Medium Laser
+LT
+3
+1
+1.00
+CASE Equipment:
+LT RT
+2
+1.00
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS:
+19
+71
+70.00
+Crits & Tons Left:
+7
+.00
+Calculated Factors:
+Total Cost:
+21,393,082 C-Bills
+Battle Value:
+1,470
+Cost per BV:
+14,553.12
+Weapon Value:
+1,543 / 1,370 (Ratio = 1.05 / .93)
+Damage Factors:
+SRDmg = 17; MRDmg = 18; LRDmg = 9
+BattleForce2:
+MP: 5J, Armor/Structure: 5/3
+Damage PB/M/L: 4/4/2, Overheat: 0
+Class: MH, Point Value: 15
+Specials: omni, if
+Configuration C
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+0
+.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Large Laser
+RA
+12
+2
+5.00
+1 Medium Laser
+RA
+3
+1
+1.00
+1 Rotary AC/5
+LA
+1
+80
+10
+14.00
+(Ammo Loc: 4 LT)
+1 Guardian ECM
+RT
+0
+2
+1.50
+1 Streak SRM 6
+LT
+4
+15
+3
+5.50
+(Ammo Loc: 1 RT)
+CASE Equipment:
+LT RT
+2
+1.00
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS:
+25
+72
+70.00
+Crits & Tons Left:
+6
+.00
+Calculated Factors:
+Total Cost:
+21,250,707 C-Bills
+Battle Value:
+1,748
+Cost per BV:
+12,157.16
+Weapon Value:
+1,475 / 1,369 (Ratio = .84 / .78)
+Damage Factors:
+SRDmg = 31; MRDmg = 17; LRDmg = 4
+BattleForce2:
+MP: 5J, Armor/Structure: 5/3
+Damage PB/M/L: 5/3/1, Overheat: 1
+Class: MH, Point Value: 17
+Specials: omni, ecm
+Configuration D
+Equipment:
+Crits
+Mass
+Heat Sinks:
+12 Double [24]
+6
+2.00
+(Heat Sink Loc: 1 LA, 1 RA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Large Laser
+RA
+12
+2
+5.00
+1 ER Medium Laser
+RA
+5
+1
+1.00
+1 ER Large Laser
+LA
+12
+2
+5.00
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 Medium Pulse Laser
+RT
+4
+1
+2.00
+1 Guardian ECM
+RT
+0
+2
+1.50
+1 Medium Pulse Laser
+LT
+4
+1
+2.00
+2 Anti-Missile Systems
+LT
+2
+36
+5
+4.00
+(Ammo Loc: 3 LT)
+1 Targeting Computer
+RT
+4
+4.00
+CASE Equipment:
+LT
+1
+.50
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS:
+44
+78
+70.00
+Crits & Tons Left:
+0
+.00
+Calculated Factors:
+Total Cost:
+21,571,582 C-Bills
+Battle Value:
+1,625
+Cost per BV:
+13,274.82
+Weapon Value:
+1,387 / 1,387 (Ratio = .85 / .85)
+Damage Factors:
+SRDmg = 22; MRDmg = 14; LRDmg = 7
+BattleForce2:
+MP: 5J, Armor/Structure: 5/3
+Damage PB/M/L: 3/2/1, Overheat: 4
+Class: MH, Point Value: 16
+Specials: omni, ecm

@@ -1,0 +1,164 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/orion_on1-s.htm
+WAYBACK CAPTURE: 20091027145142
+FILE: pages/bofh_tk/bofh_is_orion_on1-s.htm
+
+BattleMech Technical Readout
+Type/Model:
+Orion ON1-S
+Tech:
+Inner Sphere / 3067
+Config:
+Biped BattleMech
+Rules:
+Level 2, Modified design
+Mass:
+75 tons
+Chassis:
+Kali Yama Chassis Standard
+Power Plant:
+300 Vlar XL Fusion
+Walking Speed:
+43.2 km/h
+Maximum Speed:
+64.8 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+Valiant Lamellor w. CASE Standard
+Armament:
+2 Diverse Optics ER Medium Lasers
+1 Zeus LRM 15
+1 Defiance Hammerfist Heavy Gauss Rifle
+1 Irian Weapons Works Class 4 SRM 4
+Manufacturer: Kali Yama Weapons Industries
+Location: Kalidasa
+Communications System: Irian Orator-5K
+Targeting & Tracking System: Wasat Aggressor Type 5
+Type/Model:
+Orion ON1-S
+Mass:
+75 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+114 pts Standard
+0
+7.50
+Engine:
+300 XL
+12
+9.50
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks:
+11 Double [22]
+0
+1.00
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA, R: Sh+UA+LA
+14
+.00
+Armor Factor:
+231 pts Standard
+0
+14.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+23
+36
+Center Torso (Rear):
+10
+L/R Side Torso:
+16
+22/22
+L/R Side Torso (Rear):
+10/10
+L/R Arm:
+12
+24/24
+L/R Leg:
+16
+32/32
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Medium Laser
+RA
+5
+1
+1.00
+1 LRM 15
+LA
+5
+16
+5
+9.00
+(Ammo Loc: 2 LT)
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 Heavy Gauss Rifle
+RT
+2
+16
+15
+22.00
+(Ammo Loc: 4 LT)
+1 SRM 4
+LT
+3
+25
+2
+3.00
+(Ammo Loc: 1 LT)
+CASE Equipment:
+LT
+1
+.50
+TOTALS:
+20
+60
+75.00
+Crits & Tons Left:
+18
+.00
+Calculated Factors:
+Total Cost:
+15,536,500 C-Bills
+Battle Value:
+1,610
+Cost per BV:
+9,650.0
+Weapon Value:
+2,212 / 2,212 (Ratio = 1.37 / 1.37)
+Damage Factors:
+SRDmg = 25; MRDmg = 24; LRDmg = 8
+BattleForce2:
+MP: 4, Armor/Structure: 6/3
+Damage PB/M/L: 5/5/2, Overheat: 0
+Class: MH, Point Value: 16
+Created with HeavyMetal Pro

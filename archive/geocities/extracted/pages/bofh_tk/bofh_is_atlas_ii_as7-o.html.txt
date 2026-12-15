@@ -1,0 +1,370 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/atlas_ii_as7-o.html
+WAYBACK CAPTURE: 20091027145142
+FILE: pages/bofh_tk/bofh_is_atlas_ii_as7-o.html
+
+BattleMech Technical Readout
+Type/Model:
+Atlas II AS7-O (base)
+Tech:
+Inner Sphere / 3067
+Config:
+Biped OmniMech
+Rules:
+Level 2, Custom design
+Mass:
+100 tons
+Chassis:
+Foundation Type 10X Standard
+Power Plant:
+300 Vlar Fusion
+Walking Speed:
+32.4 km/h
+Maximum Speed:
+54.0 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+Durallex Heavy Special with CASE Standard
+Armament:
+None
+Manufacturer: Defiance Industries of Hesperus II
+Location: Hesperus II
+Communications System: Angst Discom
+Targeting & Tracking System: Angst Accuracy
+Type/Model:
+Atlas II AS7-O (base)
+Mass:
+100 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+152 pts Standard
+0
+10.00
+Engine:
+300
+6
+19.00
+Walking MP:
+3
+Running MP:
+5
+Jumping MP:
+0
+Heat Sinks:
+10 Double [20]
+0
+.00
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Armor Factor:
+304 pts Standard
+0
+19.00
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+31
+47
+Center Torso (Rear):
+14
+L/R Side Torso:
+21
+32/32
+L/R Side Torso (Rear):
+10/10
+L/R Arm:
+17
+34/34
+L/R Leg:
+21
+41/41
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+TOTALS:
+0
+31
+54.00
+Crits & Tons Left:
+47
+46.00
+Calculated Factors:
+Total Cost:
+9,890,000 C-Bills
+Battle Value:
+1,123
+Cost per BV:
+8,806.77
+Weapon Value:
+0 / 0 (Ratio = .00 / .00)
+Damage Factors:
+SRDmg = 2; MRDmg = 0; LRDmg = 0
+BattleForce2:
+MP: 3, Armor/Structure: 8/8
+Damage PB/M/L: 2/-/-, Overheat: 0
+Class: MA, Point Value: 11
+Specials: omni
+Primary Configuration
+Equipment:
+Crits
+Mass
+Heat Sinks:
+11 Double [22]
+3
+1.00
+(Heat Sink Loc: 1 LA)
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Medium Laser
+RA
+5
+1
+1.00
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 Autocannon/20
+RT
+7
+15
+13
+17.00
+(Ammo Loc: 2 RT, 1 RL)
+1 LRM 20
+LT
+6
+12
+7
+12.00
+(Ammo Loc: 2 LT)
+1 Streak SRM 6
+LT
+4
+15
+3
+5.50
+(Ammo Loc: 1 LT)
+1 Streak SRM 4
+LT(R)
+3
+25
+2
+4.00
+(Ammo Loc: 1 LL)
+2 Medium Pulse Lasers
+CT(R)
+8
+2
+4.00
+CASE Equipment:
+LT
+1
+.50
+TOTALS:
+38
+64
+100.00
+Crits & Tons Left:
+14
+.00
+Calculated Factors:
+Total Cost:
+13,125,000 C-Bills
+Battle Value:
+1,699
+Cost per BV:
+7,725.13
+Weapon Value:
+2,280 / 2,090 (Ratio = 1.34 / 1.23)
+Damage Factors:
+SRDmg = 34; MRDmg = 15; LRDmg = 5
+BattleForce2:
+MP: 3, Armor/Structure: 8/8
+Damage PB/M/L: 6/5/1, Overheat: 1
+Class: MA, Point Value: 17
+Specials: omni, if
+Configuration A
+Equipment:
+Crits
+Mass
+Heat Sinks:
+13 Double [26]
+9
+3.00
+(Heat Sink Loc: 1 LA, 2 RA)
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Large Laser
+RA
+12
+2
+5.00
+1 ER Large Laser
+LA
+12
+2
+5.00
+1 Heavy Gauss Rifle
+RT
+2
+16
+15
+22.00
+(Ammo Loc: 2 LT, 2 CT)
+1 LRM 15 w/ Artemis IV
+LT
+5
+16
+6
+10.00
+(Ammo Loc: 2 LT)
+CASE Equipment:
+LT RT
+2
+1.00
+TOTALS:
+31
+67
+100.00
+Crits & Tons Left:
+11
+.00
+Calculated Factors:
+Total Cost:
+13,622,500 C-Bills
+Battle Value:
+2,012
+Cost per BV:
+6,770.63
+Weapon Value:
+2,745 / 2,645 (Ratio = 1.36 / 1.31)
+Damage Factors:
+SRDmg = 24; MRDmg = 27; LRDmg = 11
+BattleForce2:
+MP: 3, Armor/Structure: 8/8
+Damage PB/M/L: 5/4/3, Overheat: 0
+Class: MA, Point Value: 20
+Specials: omni
+Configuration B
+Equipment:
+Crits
+Mass
+Heat Sinks:
+14 Double [28]
+12
+4.00
+(Heat Sink Loc: 2 LA, 2 RA)
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Large Laser
+RA
+12
+2
+5.00
+1 ER Large Laser
+LA
+12
+2
+5.00
+1 Rotary AC/5
+RT
+1
+60
+9
+13.00
+(Ammo Loc: 3 RT)
+1 LRM 20 w/ Artemis IV
+LT
+6
+18
+9
+14.00
+(Ammo Loc: 3 LT)
+1 ER Medium Laser
+LT
+5
+1
+1.00
+1 Improved C� CPU
+CT
+0
+2
+2.50
+1 ER Small Laser
+HD
+2
+1
+.50
+CASE Equipment:
+LT RT
+2
+1.00
+TOTALS:
+43
+71
+100.00
+Crits & Tons Left:
+7
+.00
+Calculated Factors:
+Total Cost:
+15,405,624 C-Bills
+Battle Value:
+1,858 (+304 for C�)
+Cost per BV:
+8,291.51
+Weapon Value:
+2,639 / 2,539 (Ratio = 1.42 / 1.37)
+Damage Factors:
+SRDmg = 29; MRDmg = 25; LRDmg = 11
+BattleForce2:
+MP: 3, Armor/Structure: 8/8
+Damage PB/M/L: 5/4/2, Overheat: 2
+Class: MA, Point Value: 19
+Specials: omni, c3i

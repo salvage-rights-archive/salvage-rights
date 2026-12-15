@@ -1,0 +1,263 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/nda-2k.htm
+WAYBACK CAPTURE: 20000129035226
+FILE: pages/kioshii/q2_mechs__nda-2k.htm
+
+DCMS 4th NSDA
+NDA-2K No-Dachi II (Shi-Tenshi)
+Name: NDA-2K No-Dachi II
+Speed: 54kph (5MP)
+Max. Speed: 90kph (8MP)
+Jump: 150m (5MP)
+Op. Range: N/A
+Wp. Range: N/A
+MPG (Hwy): 19.6
+Weight: 75 tons
+Tech Base: 3058
+Class: Heavy
+Armor: 14.5 tons (231)
+Engine: 375 XL
+Role: Systematic Elimination
+2nd Role: Unsupported Raid
+Download .MEP file
+A complete rebuild of the brand-new No-Dachi NDA-1K, the
+Combine's answer to the Federated Commonwealth's hatchet carrying
+'mechs, the No-Dachi II was commisioned to serve the 4th
+NightStalkers. Unhappy with a mere variant, the Tai-sa of the
+Death's Angels redeisgned the BattleMech from scratch. The new
+Endo-Steel chassis mounted a heftier sword than the original and
+supported jump jets, a feature considered essential to the
+Fourth. Instead of the longer-range and brutal damage potential
+of the new Medium-Range Missiles, the No-Dachi II was outfitted
+with lasers to minimize the need for support. The difference in
+the cost of the lasers over the cost of fully-loaded missile
+racks was negligible, and the loss of range was made up for by
+the increased mobility that jump jets offered.
+The NDA-2K weighs in a full 5 tons heavier than the original
+No-Dachi. Half of that weight goes to durable Starshield armor.
+The No-Dachi II, weilding a 4-ton Katana, can easily put that
+extra weight to good use.
+The No-Dachi II is available with standard and Double Heat
+Sinks. Pilots who favor physical combat prefer the standard Heat
+Sinks to keep their 'mechs hot when range limits the use of the
+PPC. The Double Heat Sinks help keep the NDA-2K cool when its
+pilot takes advantage of its superior mobility, firing all 10
+energy weapons into an opponent. Should an opponent survive a
+full barrage from the No-Dachi II, the now-heated 'mech can
+easily close the gap finish the job with sword and lasers.
+Weapons Inventory
+Armor
+1
+ER-PPC
+HEAD
+9
+ML
+9
+1
+TSM
+FLT
+FCT
+FRT
+1
+Sword
+22
+36
+22
+RLT
+RCT
+RRT
+10
+10
+10
+LA
+RA
+24
+24
+LL
+RL
+32
+32
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+ER PPC
+4
+ML
+4
+Hand Actuator
+5
+ER PPC
+5
+Sensors
+5
+Sword
+6
+ER PPC
+6
+Life Support
+6
+Sword
+1
+TSM
+1
+Sword
+2
+TSM
+2
+Sword
+4-6
+3
+TSM
+4-6
+3
+Sword
+4
+TSM
+4
+Endo Steel
+5
+TSM
+5
+Endo Steel
+6
+TSM
+6
+Endo Steel
+Left Torso
+Center Torso
+Right Torso
+1
+XL Engine
+1
+Engine
+1
+XL Engine
+2
+XL Engine
+2
+Engine
+2
+XL Engine
+1-3
+3
+XL Engine
+1-3
+3
+Engine
+1-3
+3
+XL Engine
+4
+ML
+4
+Gyro
+4
+ML
+5
+ML
+5
+Gyro
+5
+ML
+6
+ML
+6
+Gyro
+6
+ML
+1
+Endo Steel
+1
+Gyro
+1
+Endo Steel
+2
+Endo Steel
+2
+Engine
+2
+Endo Steel
+4-6
+3
+Endo Steel
+4-6
+3
+Engine
+4-6
+3
+Endo Steel
+4
+Endo Steel
+4
+Engine
+4
+Endo Steel
+5
+Endo Steel
+5
+ML
+5
+Endo Steel
+6
+Jump Jet
+6
+ML
+6
+Endo Steel
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Jump Jet
+5
+Jump Jet
+6
+Jump Jet
+6
+Jump Jet
+Mech designed by Keisuke Kage
+to the Ishitandai MechWerks
+to Koichi's Mech Bay
+to the NSDA
+Mech Bay
+to the
+NSDA Main Hall (frames)
+Copyright � 1997-2000 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

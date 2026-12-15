@@ -1,0 +1,160 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/street_sweeper_ss-1m.htm
+WAYBACK CAPTURE: 20091027145150
+FILE: pages/bofh_tk/bofh_is_street_sweeper_ss-1m.htm
+
+BattleMech Technical Readout
+Type/Model:
+Street Sweeper SS-1M
+Tech:
+Inner Sphere / 3132
+Config:
+Biped BattleMech
+Rules:
+Level 3, Custom design
+Mass:
+30 tons
+Chassis:
+Irian Chassis Class 10 Standard
+Power Plant:
+60 Leenex I.C.E.
+Walking Speed:
+21.6 km/h
+Maximum Speed:
+32.4 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+ProtecTech 6 Standard
+Armament:
+2 Zippo Vehicular Flamer (Vehicle)s
+4 20mm Gatling Gun Machine Guns
+1 SureShot Mk VI SRM 6
+Manufacturer: Quickscell Company
+Location: Kalidasa
+Communications System: Basix 200
+Targeting & Tracking System: OptiSight-12
+Type/Model:
+Street Sweeper SS-1M
+Mass:
+30 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+51 pts Standard
+0
+3.00
+Engine:
+60 I.C.E.
+3
+3.00
+Walking MP:
+2
+Running MP:
+3
+Jumping MP:
+0
+Heat Sinks:
+5 Single
+5
+5.00
+(Heat Sink Loc: 1 HD, 2 LL, 2 RL)
+Gyro:
+4
+1.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Armor Factor:
+96 pts Standard
+0
+6.00
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+10
+11
+Center Torso (Rear):
+8
+L/R Side Torso:
+7
+8/8
+L/R Side Torso (Rear):
+4/4
+L/R Arm:
+5
+10/10
+L/R Leg:
+7
+12/12
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Flamer (Vehicle)
+RA
+3
+20
+2
+1.50
+(Ammo Loc: 1 RT)
+1 Flamer (Vehicle)
+LA
+3
+1
+.50
+2 Machine Guns
+RT
+0
+200
+3
+2.00
+(Ammo Loc: 1 RT)
+2 Machine Guns
+LT
+0
+2
+1.00
+1 SRM 6
+CT
+4
+15
+3
+4.00
+(Ammo Loc: 1 RT)
+TOTALS:
+10
+47
+30.00
+Crits & Tons Left:
+31
+.00
+Calculated Factors:
+Total Cost:
+1,249,040 C-Bills
+Battle Value:
+277
+Cost per BV:
+4,509.17
+Weapon Value:
+78 / 78 (Ratio = .28 / .28)
+Damage Factors:
+SRDmg = 8; MRDmg = 1; LRDmg = 0
+BattleForce2:
+MP: 2, Armor/Structure: 2/3
+Damage PB/M/L: 2/1/-, Overheat: 1
+Class: ML, Point Value: 3
+Created with HeavyMetal Pro

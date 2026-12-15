@@ -1,0 +1,314 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/rs/NIN-KX1rs.html
+WAYBACK CAPTURE: 20010427110212
+FILE: pages/kioshii/q2_rs__nin-kx1rs.html
+
+LEFT ARM
+CRITICAL HIT TABLE
+RIGHT ARM
+HEAD
+1.
+Shoulder
+1.
+Shoulder
+2.
+Upper Arm Actuator
+1.
+Life Support
+2.
+Upper Arm Actuator
+1
+3.
+Endo Steel
+2.
+Sensors
+1
+3.
+Endo Steel
+4.
+Gauss Ammo
+3.
+Cockpit
+4.
+Gauss Ammo
+5.
+Gauss Ammo
+4.
+ML
+5.
+Gauss Ammo
+6.
+Gauss Rifle
+5.
+Sensors
+6.
+Gauss Rifle
+6.
+Life Support
+1.
+Gauss Rifle
+1.
+Gauss Rifle
+2.
+Gauss Rifle
+2.
+Gauss Rifle
+2
+3.
+Gauss Rifle
+2
+3.
+Gauss Rifle
+4.
+Gauss Rifle
+4.
+Gauss Rifle
+5.
+Gauss Rifle
+5.
+Gauss Rifle
+6.
+Gauss Rifle
+6.
+Gauss Rifle
+LEFT TORSO
+RIGHT TORSO
+1.
+XL Engine
+1.
+XL Engine
+2.
+XL Engine
+2.
+XL Engine
+1
+3.
+XL Engine
+1
+3.
+XL Engine
+4.
+LL
+CENTER TORSO
+4.
+LL
+5.
+LL
+5.
+LL
+6.
+Jump Jet
+1.
+Engine
+6.
+Jump Jet
+2.
+Engine
+1.
+Endo Steel
+1
+3.
+Engine
+1.
+C3 Comp
+2.
+Endo Steel
+4.
+Gyro
+2.
+C3 Comp
+2
+3.
+Endo Steel
+5.
+Gyro
+2
+3.
+C3 Comp
+4.
+Endo Steel
+6.
+Gyro
+4.
+C3 Comp
+5.
+Endo Steel
+5.
+C3 Comp
+6.
+Jump Jet
+1.
+Gyro
+6.
+Endo Steel
+2.
+Engine
+LEFT LEG
+2
+3.
+Engine
+RIGHT LEG
+4.
+Engine
+1.
+Hip
+5.
+Jump Jet
+1.
+Hip
+2.
+Upper Leg Actuator
+6.
+Endo Steel
+2.
+Upper Leg Actuator
+3.
+Lower Leg Actuator
+3.
+Lower Leg Actuator
+4.
+Foot Actuator
+Engine
+Hits
+�
+�
+�
+4.
+Foot Actuator
+5.
+Endo Steel
+Gyro
+Hits
+�
+�
+5.
+Endo Steel
+6.
+Endo Steel
+Sensor
+Hits
+�
+�
+6.
+Endo Steel
+Mech Designed by Keisuke Kage
+BATTLETECH is a trademark of FASA Corporation.
+MECH DATA
+Type: NIN-KX1 Ninja-to
+Tonnage: 85 tons
+Movement Points:
+Walking: 3
+Running:
+5
+Jumping:
+3
+WEAPONS INVENTORY
+#
+Type
+Loc.
+1
+Gauss Rifle
+LA
+1
+Gauss Rifle
+RA
+1
+C3 Computer
+HD
+1
+LL
+LT
+1
+LL
+RT
+AMMO:
+AutoCannon Rounds
+M.G. Rounds
+S.R.M. Packs
+Missiles per pack
+L.R.M. Packs
+Missiles per pack
+TOTAL HEAT SINKS
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+WARRIOR DATA
+Name: _______________________________________
+Gunnery Skill: _________________________________
+Piloting Skill: _________________________________
+Hits Taken: (Consciousness Number)
+1 st
+2 nd
+3 rd
+4 th
+5 th
+6 th
+(3)
+(5)
+(7)
+(10)
+(11)
+(Dead)
+Heat
+Scale
+30
+Shutdown
+29
+28
+Ammo Explosion, avoid on 8+
+27
+26
+Shutdown, avoid on 10+
+25
+-5 Movement Points
+24
+-4 Modifier to Fire
+23
+Ammo Explosion, avoid on 6+
+22
+Shutdown, avoid on 8+
+21
+20
+-4 Movement Points
+19
+Ammo Explosion, avoid on 4+
+18
+Shutdown, avoid on 6+
+17
+-3 Modifier to Fire
+16
+15
+-3 Movement Points
+14
+Shutdown, avoid on 4+
+13
+-2 Modifier to Fire
+12
+11
+10
+-2 Movement Points
+9
+8
+-1 Modifier to Fire
+7
+6
+5
+-1 Movement Points
+4
+3
+2
+1
+to
+the Ishitandai MechWyrks | to Koichi's Mech Bay

@@ -1,0 +1,156 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/centurion_cn9-p.htm
+WAYBACK CAPTURE: 20091027145137
+FILE: pages/bofh_tk/bofh_is_centurion_cn9-p.htm
+
+BattleMech Technical Readout
+Type/Model:
+Centurion CN9-P
+Tech:
+Inner Sphere / 3025
+Config:
+Biped BattleMech
+Rules:
+Level 1, Modified design
+Mass:
+50 tons
+Chassis:
+Corean Model K7 Standard
+Power Plant:
+200 Nissan Fusion
+Walking Speed:
+43.2 km/h
+Maximum Speed:
+64.8 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+StarGuard III Standard
+Armament:
+1 Johnston Parti-Cannon PPC
+4 Photech 806c Medium Lasers
+1 Luxor 3R LRM 10
+Manufacturer: Corean Enterprises
+Location: Ramen II
+Communications System: Corean TransBand-J9
+Targeting & Tracking System: Corean B-Tech
+Type/Model:
+Centurion CN9-P
+Mass:
+50 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+83 pts Standard
+0
+5.00
+Engine:
+200
+6
+8.50
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks:
+15 Single
+7
+5.00
+(Heat Sink Loc: 2 LT, 1 RT, 2 LL, 2 RL)
+Gyro:
+4
+2.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA
+15
+.00
+Armor Factor:
+136 pts Standard
+0
+8.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+16
+18
+Center Torso (Rear):
+7
+L/R Side Torso:
+12
+13/13
+L/R Side Torso (Rear):
+6/6
+L/R Arm:
+8
+16/16
+L/R Leg:
+12
+16/16
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 PPC
+RA
+10
+3
+7.00
+2 Medium Lasers
+RT
+6
+2
+2.00
+1 LRM 10
+LT
+4
+24
+4
+7.00
+(Ammo Loc: 2 RT)
+1 Medium Laser
+CT
+3
+1
+1.00
+1 Medium Laser
+CT(R)
+3
+1
+1.00
+TOTALS:
+26
+48
+50.00
+Crits & Tons Left:
+30
+.00
+Calculated Factors:
+Total Cost:
+3,608,500 C-Bills
+Battle Value:
+830
+Cost per BV:
+4,347.59
+Weapon Value:
+840 / 840 (Ratio = 1.01 / 1.01)
+Damage Factors:
+SRDmg = 15; MRDmg = 11; LRDmg = 5
+BattleForce2:
+MP: 4, Armor/Structure: 3/4
+Damage PB/M/L: 3/2/1, Overheat: 1
+Class: MM, Point Value: 8
+Created with HeavyMetal Pro

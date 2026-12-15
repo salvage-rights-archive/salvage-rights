@@ -1,0 +1,36 @@
+SOURCE: http://geocities.com/tgsofgc/bccgmyproject.html
+WAYBACK CAPTURE: 20090830212101
+FILE: pages/tgsofgc/tg_bccgmyproject.html
+
+Battletech CCG: My Project
+Updates:
+7/20/03 - Created this section.
+Overview:
+I started this project in my free time because of renewed intresst in the classic Battletech universe, which eventually parlayed into the CCG. The card game was among the better ever released, along with Magic, Jyhad, Legend of the Five Rings, and Illuminati, though still had many poorly done features especially with respect to the board game. To this extent I wanted to rewrite the game so to speak. To this extent I have begun developing my own formulas to convert mechs from Battletech record sheets into cards, also I have been developing new unit types, unit abilities, and factions.
+Legal Disclaimer:
+Currently I am working on a complete reworking of the Battletech CCG, released by WotC a few years back. I am no was associated with WotC or Hasbro, also I have no direct association with FASA or WizKids. This project is being developed entirely for free use, primarily as a diversion. As per my understanding of copyright laws this falls under fair use, however if I am approached by a creditted individual associated with either the owners of the Battletech properties, or the associated Battletech properties I will delete this site promptly (contact at my email address).
+The Name:
+Currently this project doesn't have a name so don't be surprised if that changes, feel free to email me with suggestions.
+New Unit Abilities:
+These are new planned abilities that units can have, these mainly cover equipment the cards didn't adequately address.
+TAG - All units you control that assign artillery damage to a target during a mission invloving TAG deal +1 damage.
+Artillery [#] - Tap this unit to have it deal [#] damage to target mech or site. Use this ability only during a mission including the target, you must control at least one unit in the mission to use this ability.
+Active Probe - In any mission where you control at least one unit with active probe, all apposing units recieve -1 armor until the end of the mission. (Note this works like in the board game now, ecm and active probe cancelling each other out)
+Artemis IV - Treat all missile rolls made by this unit as if you have Munitions in play, even if you do not.
+Omni - If this unit is untapped during your deploy phase you may pay X to search your stockpile for any other variant of this Unit Name. Deploy that unit revealed and tapped, you may move any attatched pilots to the new unit, scrap the original unit. You may only play this ability if you have logistics in play.
+3x Strength Mynomer - If this unit has any damage counters on it, this unit attacks and blocks as one speed faster. If this unit has Hand to Hand, it gets +1 Hand to Hand also.
+Hand to Hand - These are the stats based on item types, and weight class.
+Hatchet: Light 1, Medium 1, Heavy 2, Assault 3
+Sword: Light 0, Medium 1, Heavy 1, Assault 2
+New Unit Types:
+These are the new planned unit types, note that mechs, vehicles, and battlearmor will remain.
+Aerospace - Aerospace fighters, including traditional aircraft, are a new unit type that are assigned to a mission after other units. Attackers assign aerospace fighters first, followed by the defender assigning aerospace fighters. Those familiar to Legend of the Five Rings will recognize this as the way calvary is handled.
+Infantry - These are traditional ground troops. Infantry is always a slow unit that has AP, also Infantry can never block unless guarding (because it is so slow). Infantry have extremely low armor and structure making them extremely vulnerable. Infantry units that survive a battle till after damage counters have been distributed may roll 1 die for each mech that it damaged. On a roll of 6 destroy that mech.
+New Pilot Abilities:
+Some of the older abilities from Mechwarrior will be converted into new abilities granted to units by pilots.
+Edge [#] - You may reroll up to [#] rolls you make during a mission involving the unit piloted by this pilot
+Also I plan to introduce pilots for other unit types, these use new terms:
+Vehicle - Crew
+Aerospace - Aerospace Pilot
+Infantry - Commander
+BattleArmor - Armor Commander

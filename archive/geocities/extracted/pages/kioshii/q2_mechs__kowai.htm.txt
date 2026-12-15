@@ -1,0 +1,258 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/kowai.htm
+WAYBACK CAPTURE: 20010415195358
+FILE: pages/kioshii/q2_mechs__kowai.htm
+
+Ishitandai MechWyrks
+Kowai
+Name: Kowai
+Speed: 43.2kph (4MP)
+Max. Speed: 64.8kph (6MP)
+Jump: 90m (3MP)
+Heat Sinks: 14 (28)
+Wp. Range: 570m
+Weight: 90 tons
+Tech Base: Level 2
+Class: Assault
+Armor: 17 tons (272)
+Engine: Hermes 360XL
+With the introduction of medium-range missile (MRM) platforms
+as a more cost effective means to deliver vast amounts of damage
+on the battlefield, MechWyrks engineers began designing new
+BattleMechs to possible replace the aging Urban Defnse Mech
+series. Specifically, the UDM-2A Hellstorm was targeted for the
+MRM redesign. Unfortunately, to make a lighter and faster version
+that could still support the massive missile platforms, designers
+would require expensive lostech.
+Since the UDM-2 Hellstorm project was already underway to
+upgrade Hellstorm production and return them nearly to their Star
+League glory, the MRM designs were scrapped.
+A young engineer, Yakamoto Keito, surveying the MRM racks that
+were purchased for possible 'mech prototypes, began designs of
+his own. Although his original design accommodated the Luthien
+produced missile racks in machine's chest, MechWyrks production
+models necessitated placing the weapons in the BattleMechs arms.
+With the missiles mounted in the arms, the new 'mech, dubbed
+Kowai, could fill an anti-aircraft role as well rotate the
+weapons to fire rearward if necessary. Having the ammunition
+stored outside the main body also helped to protect the
+BattleMech's interior in case of an internal explosion.
+Since the Kowai lacks the range of the Hellstorm, it is
+usually relegated to second-line defense in a defensive role. As
+a sweeper, the Kowai excels in destroying resistance pockets
+often with tremendous (but visually spectacular) collateral
+damage to buildings. Although the Kowai lacks hands to help it in
+physical combat, the threat of nearly 100 missiles launching
+simultaneously is enough to keep other BattleMechs at safer
+distances.
+Weapons Inventory
+Armor
+2
+MRM-40
+12 rds. ea
+HEAD
+1
+ERLL
+9
+2
+ERML
+FLT
+FCT
+FRT
+28
+43
+28
+RLT
+RCT
+RRT
+9
+14
+9
+LA
+RA
+29
+29
+LL
+RL
+37
+37
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+3
+Cockpit
+1-3
+3
+4
+MRM-40 Ammo
+4
+Endo Steel
+4
+MRM-40 Ammo
+5
+MRM-40 Ammo
+5
+Sensors
+5
+MRM-40 Ammo
+6
+MRM-40
+6
+Life Support
+6
+MRM-40
+1
+MRM-40
+1
+MRM-40
+2
+MRM-40
+2
+MRM-40
+4-6
+3
+MRM-40
+4-6
+3
+MRM-40
+4
+MRM-40
+4
+MRM-40
+5
+MRM-40
+5
+MRM-40
+6
+MRM-40
+6
+MRM-40
+Left Torso
+Center Torso
+Right Torso
+1
+Engine
+1
+Engine
+1
+Engine
+2
+Engine
+2
+Engine
+2
+Engine
+1-3
+3
+Engine
+1-3
+3
+Engine
+1-3
+3
+Engine
+4
+ERML
+4
+Gyro
+4
+ERLL
+5
+ERML
+5
+Gyro
+5
+ERLL
+6
+Jump Jet
+6
+Gyro
+6
+Jump Jet
+1
+Endo Steel
+1
+Gyro
+1
+Endo Steel
+2
+Endo Steel
+2
+Engine
+2
+Endo Steel
+4-6
+3
+Endo Steel
+4-6
+3
+Engine
+4-6
+3
+Endo Steel
+4
+Endo Steel
+4
+Engine
+4
+Endo Steel
+5
+Endo Steel
+5
+Jump Jet
+5
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Ferro Fibrous
+5
+Ferro Fibrous
+6
+Ferro Fibrous
+6
+This mech was designed by Jason Caesar.
+to the Ishitandai MechWyrks
+to Koichi's Mech Bay
+to
+the NSDA Mech Bay
+to the NSDA Main Hall (frames)
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

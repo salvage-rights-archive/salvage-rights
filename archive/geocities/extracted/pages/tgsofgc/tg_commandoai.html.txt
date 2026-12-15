@@ -1,0 +1,23 @@
+SOURCE: http://geocities.com/tgsofgc/commandoai.html
+WAYBACK CAPTURE: 20090830212101
+FILE: pages/tgsofgc/tg_commandoai.html
+
+COM-2Z Commando (Anti-Infantry Variant)
+By: The Great Slayer of Gelatinous Cubes
+email: alexwarner@hotmail.com
+The commando has long been the light mech work horse of the Lyran commonwealth, so it shouldn't be surprising that variants exist reffitted to serve in a support role as anti infantry mechs. The commando is relatively rare to find in this alternate variant, which was last used during the third succession war.
+Quite heavily armed in comparision to other specialty infantry killing mechs the majority of the refitted 2Zs surviving have become private property and are often quite treasured by their owners. The 2Z trades out the large srm six pack for a number of smaller weapons. To maintain its medium range punch such that it is still useful as a frontline light mech it adds a second medium laser in its central cavity. It also mounts a single additional heatsink to help with the increase of heat from the second laser. Finally in the left arm it mounts 3 small calibur auto-cannon infantry rifles. These highly modified machine guns give it a strong short range punch and more than ample ability to hunt down and decimate infantry.
+It is important to note that in the refit engineers managed to make this refit virtually indistinguishable from a number of other variants of earlier refits that replaced the left arm's medium laser with an SRM-4 quad pack. This most certainly gives a logistic advantage to 2Z pilots as opponents may unknowingly close the range gap to be hit by an unexpected barage of laser and machine gun fire.
+Lacking the greater possibility for strong offense as the original version the 2Z still performs remarkably well in mech battles and has proven to be an extremely versatile light mech. A number of Lyran commanders have petitioned the commander generals to reinstate the refit packages though this seems unlikely to happen anytime soon...
+Changes:
+SRM-6 (CT) - Removed
+SRM- 6 Ammo (LT) - Removed
+Machine Gun (LA) - Added
+Machine Gun (LA) - Added
+Machine Gun (LA) - Added
+MG Ammo 1/2 ton (CT) - Added
+Medium Laser (CT) - Added
+Heat Sink (LT) - Added
+Download the COM-2Z here...
+Drawing Board (11) AI mechs (Zipped)
+Back to the Battletech Page

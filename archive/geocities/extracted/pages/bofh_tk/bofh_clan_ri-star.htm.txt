@@ -1,0 +1,179 @@
+SOURCE: http://www.geocities.com:80/bofh_tk/battlemech/clan/ri-star.htm
+WAYBACK CAPTURE: 20050509041637
+FILE: pages/bofh_tk/bofh_clan_ri-star.htm
+
+BattleMech Technical Readout
+Type/Model:
+Ri-Star
+Tech:
+Clan / 3065
+Config:
+Biped BattleMech
+Rules:
+Level 2, Custom design
+Mass:
+80 tons
+Chassis:
+York Template 8 Endo Steel
+Power Plant:
+240 Fusion
+Walking Speed:
+32.4 km/h
+Maximum Speed:
+54.0 km/h
+Jump Jets:
+3 Clan Series Type 3 Assault Standard Jump Jets
+Jump Capacity:
+90 meters
+Armor Type:
+Compound 12A1 Standard
+Armament:
+3 Series 22a Heavy Medium Lasers
+3 Type 9 Ultra AC/10s
+Manufacturer: York BattleMech Y3 Facility
+Location: York
+Communications System: York Y3-Com
+Targeting & Tracking System: York Y3-T&T
+Overview:
+The Clans are well known for tooling production lines to produce their own
+versions of Star League BattleMechs, our Holy Order recognizes this, but finds
+a keen interest in a new second line 'Mech being produced by Clan Blood Spirit
+in the Kerensky cluster. It seems that Skobel MechWorks was not the only firm
+hard at work updating the Rising Star design, as word has come to us about a
+new BattleMech vaguely resembling the older model which evolved into our Holy
+Order's Legacy BattleMech. Word out of the Home Clans is difficult to come by,
+even by our vast intelligence networks. As such, the technical readout we have
+on this new BattleMech had to be bartered for from Clan Diamond Shark.
+Capabilities:
+According to the aquired technical specifications, the Ri-Star is something of
+an enigma within the Blood Spirit Touman. It employs a light-weight internal
+structure in its construction and is armed with several rapid-fire autocannons
+as well as heavy lasers. Its combination of ultra autocannon and heavy lasers
+give the Ri-Star incredible punch for its weight, but at the cost of heat
+efficiency. The Ri-Star also carries exceptionally heavy armour protection for
+its weight class and CASE protects the autocannon ammunition bins to improve
+survivability. In addition, the Ri-Star also mounts jump jets to let it
+traverse terrain that would hamper most other 'Mechs.
+Deployment
+Our Holy Order has no intelligence on the quantity or disposition of Ri-Stars
+within the Blood Spirit touman, but it is suspected that the 'Mech will be
+common amongst second line assault stars within two years.
+Type/Model:
+Ri-Star
+Mass:
+80 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+122 pts Endo Steel
+7
+4.00
+(Endo Steel Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+Engine:
+240
+6
+11.50
+Walking MP:
+3
+Running MP:
+5
+Jumping MP:
+3
+Heat Sinks:
+12 Double [24]
+6
+2.00
+(Heat Sink Loc: 1 LA, 1 LT, 1 RT)
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA, R: Sh+UA+LA+H
+14
+.00
+Armor Factor:
+232 pts Standard
+0
+14.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+25
+37
+Center Torso (Rear):
+12
+L/R Side Torso:
+17
+26/26
+L/R Side Torso (Rear):
+8/8
+L/R Arm:
+13
+26/26
+L/R Leg:
+17
+27/27
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+3 Heavy Medium Lasers
+RA
+21
+6
+3.00
+1 Ultra AC/10
+LA
+3
+60
+10
+16.00
+(Ammo Loc: 2 LA, 2 LT, 2 RT)
+1 Ultra AC/10
+RT
+3
+4
+10.00
+1 Ultra AC/10
+LT
+3
+4
+10.00
+3 Standard Jump Jets:
+3
+3.00
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL)
+TOTALS:
+39
+69
+80.00
+Crits & Tons Left:
+9
+.00
+Calculated Factors:
+Total Cost:
+8,646,120 C-Bills
+Battle Value:
+1,859
+Cost per BV:
+4,650.95
+Weapon Value:
+1,797 / 1,797 (Ratio = .97 / .97)
+Damage Factors:
+SRDmg = 40; MRDmg = 27; LRDmg = 10
+BattleForce2:
+MP: 3J, Armor/Structure: 6/6
+Damage PB/M/L: 6/5/3, Overheat: 3
+Class: MA, Point Value: 19
+Created with HeavyMetal Pro

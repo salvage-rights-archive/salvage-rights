@@ -1,0 +1,295 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/nin-kx1.htm
+WAYBACK CAPTURE: 20000129064208
+FILE: pages/kioshii/q2_mechs__nin-kx1.htm
+
+NSDA Mechworks
+NIN-KX1 Ninja-to
+Name: NIN-KX1 Ninja-to
+Speed: 35kph (3MP)
+Max. Speed: 51kph (5MP)
+Jump: 90m (3MP)
+Op. Range:
+Wp. Range: 660m
+Weight: 85 tons
+Tech Base: 3050
+Class: Heavy (Assault)
+Armor: 16 tons (256)
+Engine: Strand 255 XL
+Role: Command
+Download .MEP file
+OVERVIEW
+The Ninja-To project began in early 3050 after the successful
+demonstration of the C3 computer. The Bureau of Substitution felt
+that a specialized lance designed around the C3 computer should
+be looked at. After the Clan invasion interest in the program
+dramatically increased, the first result was the Ninja-To.
+Designed as a battle field support mech, it is capable of
+standing at long range and using targeting data from a spotter
+vehicle or mech to deliver powerfully accurate strikes.
+Independence Weaponry was selected to construct the Ninja-To in
+5052.
+CAPABILITIES
+Independence Weaponry decided to fit the Ninja-To with paired
+Gauss Rifles, the range and damage potential met the design
+requirements perfectly. The Gauss Rifles were also designed to
+rotate backwards to allow improved Anti-Aircraft defence and to
+protect the lightly armored rear of the Ninja-To. Although the
+Ninja-To is supplied with four tons of gauss ammo, designers felt
+that it should be able to continue to fight well after its
+ammunition was exhausted. Original designs called for a pair of
+ER-Large Lasers, but after a number of chronic overheating
+problems on the prototype, it was decided to use conventional
+large lasers instead.
+The Matabushi C3 computer is mounted in a modular compartment
+in the right torso, making it, appropriately, the heart of the
+mech. It is designed to be easily upgraded as new systems are
+developed, as well as replaced if damaged.
+Endo Steel is used throughout the structure using a design
+similar to the Star League Behemoth mech, even though the
+Ninja-to is 15 tons lighter it carries almost an identical
+weapons load. Protection is provided by 16 tons of standard armor
+with most of it on the front, although the back is lightly
+armored, tests have shown it not to be a major factor.
+Another unusual feature was the use of high-boron steel in the
+construction of the cockpit liner and mechwarrior seat. Rumors
+persist that Independence Weaponry may be trying to develop a new
+type of battlemech armor, however the current output of their
+experimental facility on Quentin, is inadequate for anything more
+that a handful of mechs. For now this technology will likely only
+be used in the most vital areas of mech construction.
+DEPLOYMENT
+Originally, the Ninja-To was to be produced at a new
+Independence Weaponry facility on Luthien. However recoil
+suppression problems delayed the start of production. When the
+attack on Luthien came, only the prototype was ready and although
+it performed spectacularly, the production line was severely
+damaged and Independence Weaponry decided to rebuild the new line
+on Quentin. After the Clan truce, product mangers decided to
+redesign the arms to solve the recoil problem and the first
+production run of 6 Ninja-To's were delayed till December of
+3058. They currently serve in the 2nd Genyosha.
+VARIANTS
+Although a new design, 2 different variants of the Ninja-To
+currently exist. The first is a command variant which replaces
+the Large Lasers with another C3 computer to allow company sized
+coordination and a command couch for improved battlefield
+operation. The second, an assault variant mounts an Ultra AC/20
+instead of a Gauss cannon and large lasers. The prototype
+Ninja-To has also been fitted with an experimental anti-aircraft
+targeting computer and an improved C3 computer allowing up to 5
+links and better ECCM.
+Weapons Inventory
+Armor
+2
+Gauss Rifle
+16 rds ea
+HEAD
+2
+LL
+9
+1
+C3 Computer
+FLT
+FCT
+FRT
+30
+44
+30
+RLT
+RCT
+RRT
+6
+10
+6
+LA
+RA
+28
+28
+LL
+RL
+33
+32
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Endo Steel
+3
+Cockpit
+1-3
+3
+Endo Steel
+4
+Gauss Ammo
+4
+Endo Steel
+4
+Gauss Ammo
+5
+Gauss Ammo
+5
+Sensors
+5
+Gauss Ammo
+6
+Gauss Rifle
+6
+Life Support
+6
+Gauss Rifle
+1
+Gauss Rifle
+1
+Gauss Rifle
+2
+Gauss Rifle
+2
+Gauss Rifle
+4-6
+3
+Gauss Rifle
+4-6
+3
+Gauss Rifle
+4
+Gauss Rifle
+4
+Gauss Rifle
+5
+Gauss Rifle
+5
+Gauss Rifle
+6
+Gauss Rifle
+6
+Gauss Rifle
+Left Torso
+Center Torso
+Right Torso
+1
+XL Engine
+1
+Engine
+1
+XL Engine
+2
+XL Engine
+2
+Engine
+2
+XL Engine
+1-3
+3
+XL Engine
+1-3
+3
+Engine
+1-3
+3
+XL Engine
+4
+LL
+4
+Gyro
+4
+LL
+5
+LL
+5
+Gyro
+5
+LL
+6
+Jump Jet
+6
+Gyro
+6
+Jump Jet
+1
+1
+Gyro
+1
+C3 Comp
+2
+Endo Steel
+2
+Engine
+2
+C3 Comp
+4-6
+3
+Endo Steel
+4-6
+3
+Engine
+4-6
+3
+C3 Comp
+4
+Endo Steel
+4
+Engine
+4
+C3 Comp
+5
+Endo Steel
+5
+Jump Jet
+5
+C3 Comp
+6
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Endo Steel
+5
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+Mech designed by Asagi Yashimiro.
+to the Ishitandai MechWyrks
+to Koichi's Mech Bay
+to the NSDA
+Mech Bay
+to the
+NSDA Main Hall (frames)
+Copyright � 1997-2000 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

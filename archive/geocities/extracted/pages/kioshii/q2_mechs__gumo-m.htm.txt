@@ -1,0 +1,258 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/gumo-m.htm
+WAYBACK CAPTURE: 20010415192514
+FILE: pages/kioshii/q2_mechs__gumo-m.htm
+
+Ishitandai MechWyrks
+GUMO-M Mizu-Gumo 2
+Name: GUMO-M Mizu-Gumo 2
+Speed: 43.2kph (4MP)
+Max. Speed: 64.8kph-87kph (6-8MP)
+Jump: 0m (0MP)
+Wp. Range: 960m
+Weight: 100 tons
+Tech Base: 3050
+Class: Assault
+Armor: 20 tons (320)
+Engine: LTV 400 XL
+Role: Ambush
+2nd Role: Defense
+MZG-1 Mizo-Gumo (3025)
+Water Spider (Clan)
+"She might not be the fastest thang you
+ever saw, but she'll be the lastest."
+--MechWarrior Steve Hatfield
+"Thought I was king of the battlefield
+until I came across one of those water spiders. Almost walked
+right into his trap, too. He had hunkered down in a small pond
+and set up portable jammers around his camp. I was just outside
+his weapons range when the alarms started. Lucky for me, it's
+hard to hide a 100-ton 'mech.
+"My Atlas had him matched for tonnage, but
+he had range and no ammo restrictions. I figured my 'mech could
+survive his first volley as closed to take advantage of my guns.
+Even sitting in water, all those PPCs would shutdown that 'mech
+if he was gonna keep using them. Assault 'mechs don't go fast,
+and he wasn't leaving without losing the pond's cooling effect. I
+decided to rush him.
+"Just as I thought, he fired all four guns
+at me before I could even get within range. My Altas absorbed the
+damage with a shudder. I get goin' full throttle.
+"His 'mech had disappeared in a cloud of
+steam. My sensors easily locked on to him; with that much mass
+and that much heat, he couldn't hide even ducked down into that
+pond. I opened up with my long range weapons, a fair response to
+his attack. However, within moments I would have more guns at my
+disposal.
+"Victory was mine. He was overheating and
+couldn't run away. He couldn't even fire his guns without
+shutting down. I grabbed the com mic and began to order his
+surrender.
+"Then he moved.
+"I don't know what surprised me more: that
+he left the pond or how fast he did it. And he was still firing!
+Two, sometimes three, guns at a time.
+"Armor was melting off my Atlas in
+streams, and not only was he getting away from me, he was
+outflanking me. I started firing what weapons I could before I
+lost them. My own 'mech was overheating and slowing down. I
+couldn't turn fast enough to prevent exposing my back to him.
+"Sure, there was almost three tons of
+armor back there, but against PPCs, may as well have been tin
+foil. Next thing I know I'm falling forward with my ears ringing
+from the sound of 200 tons of metal colliding. It took a second
+before I could hear rhe voice coming over the com demanding my
+surrender.
+Damn Dracs."
+--Capt. David Katz
+The advent of tripple-strength myomers was a
+godsend to the designers on the Mizu-Gumo 2 project, even more
+than the new double heat sinks. Trying to mount as much armour as
+physically possible required a quadrapedal chassis. The quad
+design had limitted space for autocannon but offered an excellent
+platform to mount powerful energy weapons. Unfortunately, the
+frame was ill-suited for mounting the double heat sinks that a
+large battery of PPCs would require. The extreme heat would
+cripple the battlemech's mobility, leaving it an easy, albeit
+well-armoured, target. Tripple-strength myomers gave the
+Mizu-Gumo superior mobility to most assault 'mechs and 4 ERPPCs
+gave it the intense heat required to take advantage of the new
+myomers.
+Weapons Inventory
+Armor
+4
+ERPPC
+HEAD
+1
+SL
+9
+3X myomer
+FLT
+FCT
+FRT
+36
+56
+36
+RLT
+RCT
+RRT
+5
+5
+5
+LFL
+RFL
+42
+42
+LRL
+RRL
+42
+42
+Critical Hit Table
+Left Front Leg
+Head
+Right Front Leg
+1
+Hip
+1
+Life Support
+1
+Hip
+2
+Upper Leg Actuator
+2
+Sensors
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Cockpit
+3
+Lower Leg Actuator
+4
+Foot
+4
+SL
+4
+Foot
+5
+TSM
+5
+Sensors
+5
+TSM
+6
+6
+Life Support
+6
+Left Torso
+Center Torso
+Right Torso
+1
+XL Engine
+1
+Engine
+1
+XL Engine
+2
+XL Engine
+2
+Engine
+2
+XL Engine
+1-3
+3
+XL Engine
+1-3
+3
+Engine
+1-3
+3
+XL Engine
+4
+ERPPC
+4
+Gyro
+4
+ERPPC
+5
+ERPPC
+5
+Gyro
+5
+ERPPC
+6
+ERPPC
+6
+Gyro
+6
+ERPPC
+1
+ERPPC
+1
+Gyro
+1
+ERPPC
+2
+ERPPC
+2
+Engine
+2
+ERPPC
+4-6
+3
+ERPPC
+4-6
+3
+Engine
+4-6
+3
+ERPPC
+4
+2X Heat Sink
+4
+Engine
+4
+2X Heat Sink
+5
+2X Heat Sink
+5
+5
+2X Heat Sink
+6
+2X Heat Sink
+6
+6
+2X Heat Sink
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+TSM
+5
+TSM
+6
+TSM
+6
+TSM
+Mech designed by Koichi Ishitandai and Jason
+Caesar
+to the Ishitandai MechWerks
+to Koichi's Mech Bay
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

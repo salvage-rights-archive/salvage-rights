@@ -1,0 +1,248 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/udm-6a.htm
+WAYBACK CAPTURE: 20010415212620
+FILE: pages/kioshii/q2_mechs__udm-6a.htm
+
+Ishitandai MechWyrks
+UDM-6A Six-Shooter
+Name: UDM-6A Six-Shooter
+Speed: 32.4kph (3MP)
+Max. Speed: 54kph (5MP)
+Jump: 30m (1MP)
+Heat Sinks: 28
+Wp. Range: 270m
+Weight: 100 tons
+Tech Base: 2790
+Class: Assault
+Armor: 16.5 tons (264)
+Engine: Vlar 300
+Role: Urban Assault
+"The Primus wants a suicide 'mech!"
+In 2790 Ishitandai MechWyrks was comissioned to design a
+battlemech to be used in the last line of defense in case ComStar
+was attacked. The design called a 'mech that could drop from a
+hiding place into a group of enemy 'mechs. Speed and mobility
+were not a concern, only firepower mattered. There was no
+discussion as to whether the 'mech should drop into or behind
+a group of 'mechs, because ComStar refused to discuss any battle
+tactics. When Ishitandai MechWyrks offered a design with machine
+guns, the Primus was outraged. It took several days to convince
+him that, although they did little damage, they were excellent
+weapons for the purpose for which the 'mech was intended. Machine
+guns could devastate 'mech support units and, since they
+generated no heat, could be constantly fired upon enemy 'mechs,
+disorienting their pilots.
+Variants:
+UDM-6H "Six-Slasher" UDM-6S COM-AC Bulldog
+Holdout
+Weapons Inventory
+Armor
+7
+SRM-6
+60 rds
+HEAD
+6
+MG
+100 rds
+9
+FLT
+FCT
+FRT
+30
+42
+30
+RLT
+RCT
+RRT
+12
+14
+12
+LA
+RA
+32
+32
+LL
+RL
+30
+30
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+Hand Actuator
+4
+MG Ammo
+4
+Hand Actuator
+5
+SRM-6
+5
+Sensors
+5
+SRM-6
+6
+SRM-6
+6
+Life Support
+6
+SRM-6
+1
+SRM-6
+1
+SRM-6
+2
+SRM-6
+2
+SRM-6
+4-6
+3
+SRM-6 Ammo
+4-6
+3
+SRM-6 Ammo
+4
+MG
+4
+MG
+5
+HS
+5
+HS
+6
+HS
+6
+HS
+Left Torso
+Center Torso
+Right Torso
+1
+SRM-6
+1
+Engine
+1
+SRM-6
+2
+SRM-6
+2
+Engine
+2
+SRM-6
+1-3
+3
+SRM-6 (R)
+1-3
+3
+Engine
+1-3
+3
+MG (R)
+4
+SRM-6(R)
+4
+Gyro
+4
+MG (R)
+5
+SRM-6 Ammo
+5
+Gyro
+5
+SRM-6 Ammo
+6
+MG
+6
+Gyro
+6
+MG
+1
+HS
+1
+Gyro
+1
+HS
+2
+HS
+2
+Engine
+2
+HS
+4-6
+3
+HS
+4-6
+3
+Engine
+4-6
+3
+HS
+4
+HS
+4
+Engine
+4
+HS
+5
+HS
+5
+Jump Jet
+5
+HS
+6
+6
+SRM-6 Ammo
+6
+HS
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+5
+6
+6
+This mech was designed by Jason Caesar and
+Kioshi Ishitandai based on an idea from Koichi Ishitandai
+to
+the Ishitandai MechWyrks
+to
+Koichi's Mech Bay
+to
+the NSDA Mech Bay
+to the NSDA Main Hall (frames)
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

@@ -1,0 +1,21 @@
+SOURCE: http://geocities.com/tgsofgc/urbanmechai.html
+WAYBACK CAPTURE: 20090829113325
+FILE: pages/tgsofgc/tg_urbanmechai.html
+
+UM-R35-10Z Urbanmech (Anti-Infantry Variant)
+By: The Great Slayer of Gelatinous Cubes
+email: alexwarner@hotmail.com
+Capellian forces have long been in a precarious position, while controlling only a small state it is incrediablly rich in working manufacturing plants. The result of this is that there is only a limited number of designs available locally. To this end house Liao has constantly been attempting to refit and create variants of these easily obtainable desings, allowing them the variety of the other major houses.
+One of these such redesigns is the UM-R35-10Z built on the venerable Urbanmech chasis. The design has yet to see full scale production, and consequentially there are believed to be fewer than 20 currently in service. The design remains a slow urban fighter but removes the single large ballistic cannon. In its place engineers developed an extremely innovative rotational arm cannon. this cannon basically allows many smaller weapons mounted there to act like a mech sized gattling gun.
+This version uses 10 smaller machine guns in this gattling arm, giving it nearly the attack power of the AC-20 version of the mech with much greater ammo capactity. Unfortunately this comes at a huge cost in range with the small machine guns requiring targets to be nearly adjacent.
+The weight freed by this innovative refitting also allowed engineers to correct an ancient problem installing a larger laser in the left arm. This does much to balance the weight load of the mech while only slightly changing its profile. This secondary laser is a more than capable support weapon for a light mech allowing it to still pose a tacit threat to most mechs, while beingiany infantry commander's worst nightmare.
+Changes:
+AC-10 (RA) - Removed
+AC-10 Ammo 1 ton (RA) - Removed
+Machine Gun x10 (RA) -Added
+MG Ammo 2 tons (RT) - Added
+Large Laser (LA) - Added
+Heat Sink (LA) - Added
+Download the UM-R35-10Z here...
+Drawing Board (11) AI mechs (Zipped)
+Back to the Battletech Page

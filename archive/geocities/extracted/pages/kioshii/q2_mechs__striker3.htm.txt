@@ -1,0 +1,237 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/striker3.htm
+WAYBACK CAPTURE: 20000129150844
+FILE: pages/kioshii/q2_mechs__striker3.htm
+
+NSDA MechWyrks
+Striker III
+Name: (Striker III: prototype)
+Speed: 54kph (5MP)
+Max. Speed: 86kph (8MP)
+Jump: 150m (5MP)
+Heat Sinks: 15 (30)
+Wp. Range: 690m
+Weight: 75 tons
+Tech Base: 3057
+Class: Heavy
+Armor: 14.5 tons (231)
+Engine: 375 XL
+Role:
+View as
+FASA-style Record Sheet
+Download .MEP file
+Weapons Inventory
+Armor
+1
+ER PPC
+HEAD
+6
+ML
+9
+TSM
+FLT
+FCT
+FRT
+Angel ECM
+22
+36
+22
+Beagle Probe
+RLT
+RCT
+RRT
+TAG (Arrow IV)
+10
+10
+10
+LA
+RA
+24
+24
+LL
+RL
+32
+32
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+ERPPC
+4
+4
+Hand
+5
+ERPPC
+5
+Sensors
+5
+Endo Steel
+6
+ERPPC
+6
+Life Support
+6
+Endo Steel
+1
+TSM
+1
+Endo Steel
+2
+TSM
+2
+Endo Steel
+4-6
+3
+TSM
+4-6
+3
+Endo Steel
+4
+TSM
+4
+Endo Steel
+5
+TSM
+5
+Endo Steel
+6
+TSM
+6
+Endo Steel
+Left Torso
+Center Torso
+Right Torso
+1
+XL Engine
+1
+Engine
+1
+XL Engine
+2
+XL Engine
+2
+Engine
+2
+XL Engine
+1-3
+3
+XL Engine
+1-3
+3
+Engine
+1-3
+3
+XL Engine
+4
+Angel ECM
+4
+Gyro
+4
+Beagle Probe
+5
+Angel ECM
+5
+Gyro
+5
+Beagle Probe
+6
+ML
+6
+Gyro
+6
+ML
+1
+ML
+1
+Gyro
+1
+ML
+2
+ML
+2
+Engine
+2
+ML
+4-6
+3
+TAG (Arrow IV)
+4-6
+3
+Engine
+4-6
+3
+Jump Jet
+4
+Jump Jet
+4
+Engine
+4
+Jump Jet
+5
+Jump Jet
+5
+ML
+5
+Jump Jet
+6
+Endo Steel
+6
+ML
+6
+Endo Steel
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Endo Steel
+5
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+This mech was designed by Keisuke Kage
+to the Ishitandai MechWyrks
+to Koichi's Mech Bay
+to the NSDA
+Mech Bay
+to the
+NSDA Main Hall (frames)
+Copyright � 1997-2000 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

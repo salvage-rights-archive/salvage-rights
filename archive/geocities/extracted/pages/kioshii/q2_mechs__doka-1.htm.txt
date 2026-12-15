@@ -1,0 +1,207 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/doka-1.htm
+WAYBACK CAPTURE: 20010415190438
+FILE: pages/kioshii/q2_mechs__doka-1.htm
+
+Ishitandai Mechwyrks
+DOKA-1 Doka
+Name: DOKA-1 Doka
+Speed: 32kph (3MP)
+Max. Speed: 54kph (5MP)
+Jump: 90m (3MP)
+Wp. Range: 540m
+Weight: 100 tons
+Tech Base: 2569
+Class: Assault
+Armor: 19 tons (304)
+Engine: Kagoshima 300
+Role: Incendiary Tactics
+Download .MEP file
+Whether the role was to clear forests or perform
+urban-renewal, the Doka BattleMech has served Inner Sphere
+garrisons well for centuries. High mobility
+Weapons Inventory
+Armor
+2
+PPC
+HEAD
+12
+Flamer
+9
+FLT
+FCT
+FRT
+32
+47
+32
+RLT
+RCT
+RRT
+9
+14
+9
+LA
+RA
+34
+34
+LL
+RL
+42
+42
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+Hand Actuator
+4
+ML
+4
+Hand Actuator
+5
+5
+Sensors
+5
+6
+6
+Life Support
+6
+1
+HS
+1
+HS
+2
+HS
+2
+HS
+4-6
+3
+4-6
+3
+4
+4
+5
+5
+6
+6
+Left Torso
+Center Torso
+Right Torso
+1
+1
+Engine
+1
+2
+2
+Engine
+2
+1-3
+3
+1-3
+3
+Engine
+1-3
+3
+4
+4
+Gyro
+4
+5
+5
+Gyro
+5
+6
+6
+Gyro
+6
+1
+1
+Gyro
+1
+2
+PPC
+2
+Engine
+2
+4-6
+3
+PPC
+4-6
+3
+Engine
+4-6
+3
+HS
+4
+PPC
+4
+Engine
+4
+HS
+5
+HS
+5
+5
+HS
+6
+HS
+6
+Ammo
+6
+HS
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+HS
+5
+HS
+6
+HS
+6
+HS
+This mech was designed by Jason Caesar.
+to
+the Ishitandai MechWyrks
+to
+Koichi's Mech Bay
+to
+the NSDA Mech Bay
+to the NSDA Main Hall (frames)
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

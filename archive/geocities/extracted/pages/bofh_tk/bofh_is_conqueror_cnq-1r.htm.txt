@@ -1,0 +1,178 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/conqueror_cnq-1r.htm
+WAYBACK CAPTURE: 20091027145144
+FILE: pages/bofh_tk/bofh_is_conqueror_cnq-1r.htm
+
+BattleMech Technical Readout
+Type/Model:
+Conqueror CNQ-1R
+Tech:
+Inner Sphere / 3025
+Config:
+Biped BattleMech
+Rules:
+Level 1, Custom design
+Mass:
+100 tons
+Chassis:
+Foundation Type 10X Standard
+Power Plant:
+300 Pitban Fusion
+Walking Speed:
+32.4 km/h
+Maximum Speed:
+54.0 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+Durallex Heavy Standard
+Armament:
+2 Donal PPCs
+5 Defiance B3M Medium Lasers
+2 TharHes Maxi SRM 6s
+1 Defiance B-1A Small Laser
+Manufacturer: Defiance Industries
+Location: Hesperus II
+Communications System: Angst Discom
+Targeting & Tracking System: Angst Accuracy
+Overview:
+Defiance Industries, reknowned across the Inner Sphere for its heavy and assault 'Mechs, has now implimented the Lyran "bigger is better" theory to the popular Warhammer BattleMech. Weighing in at a massive one-hundred tons, its amongst the largest and most heavily armed BattleMechs to walk the battlefields of the 31st century. Because it's built on a modified Atlas chassis, it bears a close resemblance that often, at a distance, it's confused with an AS7-D Atlas by many a MechWarrior.
+Capabilities:
+The arms of the CNQ-1R Conqueror have been specially re-designed to accommodate the reliable and commonly used Donal particle projection cannon, the same as used on the Warhammer BattleMech common in so many successor state armies. Providing exceptional firepower at long range, its preferred in many cases over its ballistic cousin, the AC/10, for its lack of ammunition.
+The torso has also seen immense redesign in order to accommodate the twin SRM-6 racks and blistering array of medium lasers. A single rear-mounted small laser provides a meager defense against any 'Mech, vehicle, or infantry platoon daring enough to try and sneak up on the Conqueror.
+Even though the Conqueror mounts an impressive 28 heat sinks, overuse of the 'Mech's weapon systems can quickly overwhelm its ability to dissipate waste heat.
+Type/Model:
+Conqueror CNQ-1R
+Mass:
+100 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+152 pts Standard
+0
+10.00
+Engine:
+300
+6
+19.00
+Walking MP:
+3
+Running MP:
+5
+Jumping MP:
+0
+Heat Sinks:
+28 Single
+16
+18.00
+(Heat Sink Loc: 6 LT, 6 RT, 2 LL, 2 RL)
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA, R: Sh+UA+LA
+14
+.00
+Armor Factor:
+307 pts Standard
+0
+19.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+31
+46
+Center Torso (Rear):
+16
+L/R Side Torso:
+21
+32/32
+L/R Side Torso (Rear):
+10/10
+L/R Arm:
+17
+34/34
+L/R Leg:
+21
+42/42
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 PPC
+RA
+10
+3
+7.00
+1 PPC
+LA
+10
+3
+7.00
+2 Medium Lasers
+RT
+6
+2
+2.00
+1 SRM 6
+RT
+4
+30
+4
+5.00
+(Ammo Loc: 1 LT, 1 RT)
+2 Medium Lasers
+LT
+6
+2
+2.00
+1 SRM 6
+LT
+4
+2
+3.00
+1 Medium Laser
+CT
+3
+1
+1.00
+1 Small Laser
+HD(R)
+1
+1
+.50
+TOTALS:
+44
+63
+100.00
+Crits & Tons Left:
+15
+.00
+Calculated Factors:
+Total Cost:
+9,492,500 C-Bills
+Battle Value:
+1,563
+Cost per BV:
+6,073.26
+Weapon Value:
+2,504 / 2,504 (Ratio = 1.60 / 1.60)
+Damage Factors:
+SRDmg = 32; MRDmg = 14; LRDmg = 5
+BattleForce2:
+MP: 3, Armor/Structure: 8/8
+Damage PB/M/L: 5/4/1, Overheat: 3
+Class: MA, Point Value: 16
+Created with HeavyMetal Pro

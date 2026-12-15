@@ -1,0 +1,80 @@
+SOURCE: http://www.hyperaviator.com/Battletech/program/btgm.htm
+WAYBACK CAPTURE: 20050102235647
+FILE: pages/hyperaviator/hy_btgm.htm
+
+Refresh
+ATTACKER
+Gunnery Skill:
+0 (Elite)
+1 (Elite)
+2 (Elite)
+3 (Veteran)
+4 (Regular)
+5 (Green)
+6 (Green)
+7 (Green)
+Movement:
+Stationary
+Walked
+Ran
+Jumped
+VTOL
+Heat Scale:
+0 - 7
+8 - 12
+13 - 16
+17 - 23
+24 - 32
+33 - 40
+41 - 47
+48+
+Gunnery Modifiers:
+Sensors Hit
+Prone
+Shoulder Joint
+Upper Arm Actuator
+Lower Arm Actuator
+DEFENDER
+Piloting Skill:
+0 (Elite)
+1 (Elite)
+2 (Elite)
+3 (Elite)
+4 (Veteran)
+5 (Regular)
+6 (Green)
+7 (Green)
+Movement:
+0 - 2
+3 - 4
+5 - 6
+7 - 9
+10 - 13
+14 - 18
+19 - 24
+25+
+Attack Direction:
+Front
+Back
+Right
+Left
+Piloting Modifiers:
+Jumped
+Prone
+Partial Cover
+Secondary Target
+Immobile
+Number in Salvo
+Short
+Medium
+Long
+Weapon Modifiers
+Front
+Right
+Left
+Back
+Copyright � 1998 Fenris@flash.net .
+BTGM Version 1.10 (09/04/98)
+This "program" may be reproduced and distributed freely as long as the contents and the page itself is not altered in any way.
+" BattleTech ," related materials, and game rules reproduced without permission.
+BattleTech� is a registered trademark of FASA Corporation. Copyright � 1998 FASA Corporation . All rights reserved.

@@ -1,0 +1,21 @@
+SOURCE: http://geocities.com/tgsofgc/hermes2ai.html
+WAYBACK CAPTURE: 20090829214107
+FILE: pages/tgsofgc/tg_hermes2ai.html
+
+HER-2X Hermes II (Anti-Infantry Variant)
+By: The Great Slayer of Gelatinous Cubes
+email: alexwarner@hotmail.com
+One of the more odd mechs refitted to serve in anti-infantry support style roles. the hermes II is considerably heavier than most such mechs weighing in at a hefty 40 tons. Still the mech's natural manueverability makes it ideal to serve as an urban infantry hunter.
+The hermes II underwent extensive field testing to settle on an ideal refit to make the most of the mechs speed and durability. The original plan called for 2 large lasers, supported by machine guns, this however proven to produce unacceptably high amounts of heat.
+Eventually engineers settled on an innovative method of replacing the long range ac 5, mech snipe ballistic cannon with a Phase-Right PPC. This freed up a considerable amount of weight, approximately 2 tons, which were immediatly re-invested to ensure propper cooling.
+As a result of these modifications the Hermes II has gained widespread acceptance as the ppc provides a greater anti mech punch while the flamer and machine guns are dtrong against fleshy infantry. However a small number of conservative generals opposed the new design, pointing to the need for light long range units to maintain the military's diversity of ranges
+Changes:
+Medium Laser (RA) - Removed
+Machine Gun x3 (RA) - Added
+Ac-5 (RT) - Removed
+Ac-5 Ammo 1 ton (LT) - Removed
+PPC (RT) - Added
+MG Ammo 1/2 ton (LT) - Added
+Download the HER-2X here...
+Drawing Board (11) AI mechs (Zipped)
+Back to the Battletech Page

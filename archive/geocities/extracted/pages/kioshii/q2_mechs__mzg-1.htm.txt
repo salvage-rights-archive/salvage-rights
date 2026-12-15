@@ -1,0 +1,210 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/mzg-1.htm
+WAYBACK CAPTURE: 20010415205035
+FILE: pages/kioshii/q2_mechs__mzg-1.htm
+
+Ishitandai MechWyrks
+MZG-1 Mizu-Gumo
+Name: MZG-1 Mizu-Gumo
+Speed: 32kph (3MP)
+Max. Speed: 54kph (5MP)
+Jump: 0m (0MP)
+Wp. Range: 540m
+Heat Sinks: 26
+Weight: 100 tons
+Tech Base: 3025
+Class: Assault
+Armor: 20 tons (320)
+Engine: LTV 400 XL
+Role: Defense
+GUMO-M Mizo-Gumo 2 (3050)
+Water Spider (Clan)
+The Mizu-Gumo was designed to take advantage of leg-mounted
+heat sinks on quad 'mechs. With 20 tons of armour and no
+ammunition restrictions, the MZG-1 could defend like a fixed gun
+emplacement, but still be moved as necessary. The Mizu-Gumo's
+mobility also meant it could reinforce a weakening line or even
+be hidden nearby to belie base defense strength.
+Quadruple PPCs not only gave the Mizu-Gumo ample firepower,
+but enough range to keep from falling easily to fire lances.
+Overheating was not considered a major design problem. The
+garrison would simply have to dig small ponds for the MZG-1 to
+stand in and cool down at an accelerated rate. Designers also
+felt that incoming 'mechs would be so damaged by the initial
+volley, that the pilot would not have to continuously fire all
+four guns. Also, the Mizu-Gumo could continue fighting even if
+several PPCs were damaged or destroyed by a determined assault.
+This would account for the Mizu-Gumo's relative lack of
+close-support weapons.
+Weapons Inventory
+Armor
+4
+ERPPC
+HEAD
+1
+ML
+9
+FLT
+FCT
+FRT
+36
+56
+36
+RLT
+RCT
+RRT
+5
+5
+5
+LFL
+RFL
+42
+42
+LRL
+RRL
+42
+42
+Critical Hit Table
+Left Front Leg
+Head
+Right Front Leg
+1
+Hip
+1
+Life Support
+1
+Hip
+2
+Upper Leg Actuator
+2
+Sensors
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Cockpit
+3
+Lower Leg Actuator
+4
+Foot
+4
+4
+Foot
+5
+Heat Sink
+5
+Sensors
+5
+Heat Sink
+6
+Heat Sink
+6
+Life Support
+6
+Heat Sink
+Left Torso
+Center Torso
+Right Torso
+1
+PPC
+1
+Engine
+1
+PPC
+2
+PPC
+2
+Engine
+2
+PPC
+1-3
+3
+PPC
+1-3
+3
+Engine
+1-3
+3
+PPC
+4
+PPC
+4
+Gyro
+4
+PPC
+5
+PPC
+5
+Gyro
+5
+PPC
+6
+PPC
+6
+Gyro
+6
+PPC
+1
+Heat Sink
+1
+Gyro
+1
+Heat Sink
+2
+Heat Sink
+2
+Engine
+2
+Heat Sink
+4-6
+3
+Heat Sink
+4-6
+3
+Engine
+4-6
+3
+Heat Sink
+4
+4
+Engine
+4
+5
+5
+ML
+5
+6
+6
+6
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Heat Sink
+5
+Heat Sink
+6
+Heat Sink
+6
+Heat Sink
+Mech designed by Jason Caesar
+to the Ishitandai MechWerks
+to Koichi's Mech Bay
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

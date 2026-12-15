@@ -1,0 +1,233 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/monolith.htm
+WAYBACK CAPTURE: 20010415194539
+FILE: pages/kioshii/q2_mechs__monolith.htm
+
+Ishitandai MechWyrks
+Monolith
+Name: Monolith
+Speed: 43.2kph (3MP)
+Max. Speed: 64.8kph (6MP)
+Jump: 0m (0MP)
+Heat Sinks: 20 (40)
+Wp. Range: 570m
+Weight: 100 tons
+Tech Base: Level 2
+Class: Assault
+Armor: 19.5 tons (312)
+Engine: 400XL
+Weapons Inventory
+Armor
+2
+ERPPC
+HEAD
+2
+ERLL
+9
+2
+ERML
+FLT
+FCT
+FRT
+3
+Med. Pulse Lasers
+32
+48
+32
+RLT
+RCT
+RRT
+10
+14
+10
+LA
+RA
+34
+34
+LL
+RL
+42
+42
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+Hand Actuator
+4
+Endo Steel
+4
+Hand Actuator
+5
+Endo Steel
+5
+Sensors
+5
+ERLL
+6
+Endo Steel
+6
+Life Support
+6
+ERLL
+1
+Endo Steel
+1
+Double Heat Sink
+2
+Endo Steel
+2
+Double Heat Sink
+4-6
+3
+Endo Steel
+4-6
+3
+Double Heat Sink
+4
+Double Heat Sink
+4
+Double Heat Sink
+5
+Double Heat Sink
+5
+Double Heat Sink
+6
+Double Heat Sink
+6
+Double Heat Sink
+Left Torso
+Center Torso
+Right Torso
+1
+Engine
+1
+Engine
+1
+Engine
+2
+Engine
+2
+Engine
+2
+Engine
+1-3
+3
+Engine
+1-3
+3
+Engine
+1-3
+3
+Engine
+4
+ERPPC
+4
+Gyro
+4
+ERPPC
+5
+ERPPC
+5
+Gyro
+5
+ERPPC
+6
+ERPPC
+6
+Gyro
+6
+ERPPC
+1
+ERLL
+1
+Gyro
+1
+Med. Pulse Laser
+2
+ERLL
+2
+Engine
+2
+Med. Pulse Laser
+4-6
+3
+ERML
+4-6
+3
+Engine
+4-6
+3
+Med. Pulse Laser
+4
+ERML
+4
+Engine
+4
+Double Heat Sink
+5
+Endo Steel
+5
+Jump Jet
+5
+Double Heat Sink
+6
+Endo Steel
+6
+Endo Steel
+6
+Double Heat Sink
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Endo Steel
+5
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+This mech was designed by Koichi.
+to the Ishitandai MechWyrks
+to Koichi's Mech Bay
+to
+the NSDA Mech Bay
+to the NSDA Main Hall (frames)
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

@@ -1,0 +1,238 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/eta-1.htm
+WAYBACK CAPTURE: 20010415192841
+FILE: pages/kioshii/q2_mechs__eta-1.htm
+
+NSDA Mechworks
+ETA-1 Denzaemon
+Name: ETA-1 Denzaemon
+Speed: 32.4 kph (3MP)
+Max. Speed: 54 kph (5MP)
+Jump: 0m (0MP)
+Op. Range:
+Wp. Range: 750m
+Weight: 100 tons
+Tech Base: 3050
+Class: Assault
+Armor: 16.5 tons (264)
+Engine: 300 XL
+Role:
+OVERVIEW
+CAPABILITIES
+DEPLOYMENT
+VARIANTS
+Weapons Inventory
+Armor
+2
+Gauss Rifles
+8 rds ea
+HEAD
+2
+Light Gauss Rifles
+16 rds ea
+9
+FLT
+FCT
+FRT
+27
+40
+27
+RLT
+RCT
+RRT
+9
+13
+9
+LA
+RA
+29
+29
+LL
+RL
+36
+36
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Endo Steel
+3
+Cockpit
+1-3
+3
+Endo Steel
+4
+Endo Steel
+4
+4
+Endo Steel
+5
+Endo Steel
+5
+Sensors
+5
+Endo Steel
+6
+Endo Steel
+6
+Life Support
+6
+Endo Steel
+1
+Ammo Lt. Gauss Rifle
+1
+Ammo Lt. Gauss Rifle
+2
+Lt. Gauss Rifle
+2
+Lt. Gauss Rifle
+4-6
+3
+Lt. Gauss Rifle
+4-6
+3
+Lt. Gauss Rifle
+4
+Lt. Gauss Rifle
+4
+Lt. Gauss Rifle
+5
+Lt. Gauss Rifle
+5
+Lt. Gauss Rifle
+6
+Lt. Gauss Rifle
+6
+Lt. Gauss Rifle
+Left Torso
+Center Torso
+Right Torso
+1
+XL Engine
+1
+Engine
+1
+XL Engine
+2
+XL Engine
+2
+Engine
+2
+XL Engine
+1-3
+3
+XL Engine
+1-3
+3
+Engine
+1-3
+3
+XL Engine
+4
+Gauss Rifle
+4
+Gyro
+4
+Gauss Rifle
+5
+Gauss Rifle
+5
+Gyro
+5
+Gauss Rifle
+6
+Gauss Rifle
+6
+Gyro
+6
+Gauss Rifle
+1
+Gauss Rifle
+1
+Gyro
+1
+Gauss Rifle
+2
+Gauss Rifle
+2
+Engine
+2
+Gauss Rifle
+4-6
+3
+Gauss Rifle
+4-6
+3
+Engine
+4-6
+3
+Gauss Rifle
+4
+Gauss Rifle
+4
+Engine
+4
+Gauss Rifle
+5
+Ammo Gauss Rifle
+5
+ERLL
+5
+Ammo Gauss Rifle
+6
+Endo Steel
+6
+ERLL
+6
+Endo Steel
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Endo Steel
+5
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+Mech designed by Kioshi
+to
+the Ishitandai MechWyrks
+to
+Koichi's Mech Bay
+to the NSDA
+Mech Bay
+to the
+NSDA Main Hall (frames)
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

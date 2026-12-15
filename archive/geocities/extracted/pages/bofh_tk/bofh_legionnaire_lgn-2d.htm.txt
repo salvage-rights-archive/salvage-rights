@@ -1,0 +1,144 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/legionnaire_lgn-2d.htm
+WAYBACK CAPTURE: 20091027145129
+FILE: pages/bofh_tk/bofh_legionnaire_lgn-2d.htm
+
+BattleMech Technical Readout
+Type/Model:
+Legionnaire LGN-2D
+Tech:
+Inner Sphere / 3132
+Config:
+Biped BattleMech
+Rules:
+Level 2, Standard design
+Mass:
+50 tons
+Chassis:
+2A Type 15 Endo Steel
+Power Plant:
+350 Magna XL Fusion
+Walking Speed:
+75.6 km/h
+Maximum Speed:
+118.8 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+StarGuard II Standard
+Armament:
+1 Mydron Model RC Rotary AC/5
+Manufacturer: Achernar BattleMechs
+Location: New Avalon
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Legionnaire was one of the final new designs to be mass produced by the Achernar BattleMechs factory of the Federated Suns, before the plant was scaled back following the end of the war against the Word of Blake and the formation of the Republic of the Sphere. Nevertheless, the Legionnaire is a powerful design that combines exceptional speed and firepower into a potent package.
+Capabilities:
+With a top speed of a hundred kilometers an hour, the fifty ton Legionnaire is one of the fastest medium 'Mechs in existence, and can keep up with the majority of light 'Mechs. This speed allows the pilot of a Legionnaire to quickly bring to bear its only armament, a Mydron Model RC Rotary Autocannon 5. With its horrific rate of fire slaved to an advanced targeting system, the 'Mech's autocannon has the ability to deal extensive, accurate firepower. If need be, the Legionnaire can then quickly slip away before the target can return effective counterfire.
+Battle History:
+Critics of the design note the autocannon's lethality, but cite the fact that it is the only weapon system the 'Mech mounts. Nevertheless, the Legionnaire has proven itself in numerous battles, most notably the third battle of New Avalon during the Word of Blake Jihad.
+Type/Model:
+Legionnaire LGN-2D
+Mass:
+50 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+83 pts Endo Steel
+14
+2.50
+(Endo Steel Loc: 1 LA, 1 RA, 6 LT, 2 CT, 2 LL, 2 RL)
+Engine:
+350 XL
+12
+15.00
+Walking MP:
+7
+Running MP:
+11
+Jumping MP:
+0
+Heat Sinks:
+10 Double [20]
+0
+.00
+Gyro:
+4
+4.00
+Cockpit, Life Support:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Armor Factor:
+152 pts Standard
+0
+9.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+16
+20
+Center Torso (Rear):
+7
+L/R Side Torso:
+12
+16/16
+L/R Side Torso (Rear):
+6/6
+L/R Arm:
+8
+14/14
+L/R Leg:
+12
+22/22
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Rotary AC/5
+RT
+1
+60
+9
+13.00
+(Ammo Loc: 3 RT)
+1 Targeting Computer
+LT
+3
+3.00
+TOTALS:
+6
+63
+50.00
+Crits & Tons Left:
+15
+.00
+Calculated Factors:
+Total Cost:
+10,426,000 C-Bills
+Battle Value:
+1,184
+Cost per BV:
+8,805.74
+Weapon Value:
+813 / 813 (Ratio = .69 / .69)
+Damage Factors:
+SRDmg = 20; MRDmg = 14; LRDmg = 2
+BattleForce2:
+MP: 7, Armor/Structure: 4/2
+Damage PB/M/L: 3/2/-, Overheat: 0
+Class: MM, Point Value: 12
+Created with HeavyMetal Pro
