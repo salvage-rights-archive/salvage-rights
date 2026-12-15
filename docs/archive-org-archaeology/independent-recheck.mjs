@@ -14,6 +14,7 @@ const creative = JSON.parse(fs.readFileSync(path.join(ROOT, 'creative-parsed.jso
 const daAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'da-parsed.json'), 'utf8'));
 const jumpAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'jump-parsed.json'), 'utf8'));
 const equipment = JSON.parse(fs.readFileSync(path.join(ROOT, 'equipment-inventory.json'), 'utf8'));
+const equipmentSnapshot = JSON.parse(fs.readFileSync(path.join(ROOT, 'mordel-equipment.json'), 'utf8'));
 const siteChecks = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-checks.json'), 'utf8'));
 const rawMordel = fs.readFileSync(path.join(ROOT, 'mordel-index.jsonl.gz'));
 const mordel = zlib.gunzipSync(rawMordel).toString('utf8').trim().split('\n').map((l) => JSON.parse(l));
@@ -93,7 +94,7 @@ const refRows = refGroups.flatMap(([group, rows]) => rows.filter((x) => x.status
 const refs = refRows.map((r) => r.x);
 const refConfig = new Set(['prime', 'primary', 'pri', 'standard', 'base', 'omni', 'custom', 'prototype', 'variant', 'refit', 'mod', 'mk', 'mark', 'old', 'new', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x']);
 const refPrefixes = new Set(['cmv', 'ecv', 'fotv']);
-const refAliases = { heli: 'helicopter', reconnaisance: 'reconnaissance', navel: 'naval', transpo: 'transport', trans: 'transport', spotte: 'spotter', assaul: 'assault', supp: 'support', carr: 'carrier', fig: 'fighting', med: 'medium', hvy: 'heavy', lt: 'light', tan: 'tank', harraser: 'harasser', glave: 'glaive', miss: 'missile', plat: 'platform', veh: 'vehicle', schreck: 'schrek' };
+const refAliases = { heli: 'helicopter', reconnaisance: 'reconnaissance', navel: 'naval', transpo: 'transport', trans: 'transport', spotte: 'spotter', assaul: 'assault', supp: 'support', carr: 'carrier', fig: 'fighting', med: 'medium', hvy: 'heavy', lt: 'light', tan: 'tank', harraser: 'harasser', glave: 'glaive', miss: 'missile', plat: 'platform', veh: 'vehicle', schreck: 'schrek', hq: 'headquarters' };
 const refGeneric = new Set(['heavy', 'light', 'medium', 'large', 'assault', 'transport', 'tank', 'combat', 'vehicle', 'support', 'mobile', 'artillery', 'artill', 'carrier', 'hover', 'hovertank', 'tracked', 'wheeled', 'vtol', 'scout', 'drone', 'laser', 'aerospace', 'fighter', 'infantry', 'attack', 'gun', 'gunship', 'submarine', 'hydrofoil', 'troop', 'truck', 'trailer', 'tractor', 'recovery', 'command', 'machine', 'rocket', 'srm', 'lrm', 'mrm', 'mml', 'ac', 'lbx', 'ppc', 'armored', 'personnel', 'vessel', 'helicopter', 'reconnaissance', 'fire', 'fire-support', 'engineer', 'supply', 'repair', 'ambulance', 'cargo', 'passenger', 'salvage', 'construction']);
 const stripRefCodes = (name) => String(name || '').replace(/[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*/g, (tok) => (/[A-Za-z]/.test(tok) && /\d/.test(tok) && tok.length >= 3 ? ' ' : tok));
 const refBaseTokens = (name) => {
@@ -166,12 +167,24 @@ for (const { x, group } of refRows) {
     }
   }
   const bh = exactAlias.length || modelHits.length ? null : refBaseHit(t, x.name);
-  const baseOk = enhancedRefGroups.has(group) && bh && (codes.length === 0 || refCodeInName(bh, codes)) ? bh : null;
+  const isJ27 = /^j-27 ordnance transport\b/i.test(x.name);
+  const baseOk = (enhancedRefGroups.has(group) || isJ27) && bh && (codes.length === 0 || refCodeInName(bh, codes)) ? bh : null;
   if (r.exact.length || r.model.length || chassis.length || exactAlias.length || modelHits.length || baseOk) {
     refHits.push({ name: x.name, source: x.source, type: t, exact: [...r.exact, ...exactAlias.map((i) => i.u)].map((u) => u.name), model: [...r.model, ...modelHits.map((i) => i.u)].map((u) => u.name), chassis: chassis.map((u) => u.name), base: baseOk ? [baseOk.u.name] : [] });
   }
 }
 report('retained reference rows with independent same-type exact/model/chassis hit:', refHits);
+const refMatchFail = [];
+const mordelByKey = new Map(mordel.map((u) => [`${u.unit_type_short}||${u.id}`, u]));
+for (const { x } of refGroups.flatMap(([group, rows]) => rows.map((row) => ({ x: row, group })))) {
+  if (x.status !== 'excluded') continue;
+  for (const s of [...(x.exact || []), ...(x.model || []), ...(x.base || [])]) {
+    const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+    const u = mm ? mordelByKey.get(`${typeMap[mm[1]] || mm[1]}||${Number(mm[2])}`) : null;
+    if (!u || u.unit_type !== mm[1] || u.unit_type_short !== x.type || !String(s).startsWith(`${u.unit_type} id ${u.id} "${u.name}"`)) refMatchFail.push({ name: x.name, match: s });
+  }
+}
+report('excluded reference rows with invalid recorded match:', refMatchFail);
 
 // 4. Every core drafted/excluded/type-not-covered item and equipment/site status.
 const cleanCat = (c) => String(c || '').replace(/\s*\([^)]*\)\s*/g, ' ').trim();
@@ -216,8 +229,30 @@ for (const set of coreSets) {
 report('core rows with independent status/Mordel failure:', coreFail);
 const siteFail = siteChecks.filter((s) => !s.id || !s.site || !s.originalUrl || !s.status || s.checked !== '2026-12-15' || !s.check);
 report('site check rows incomplete:', siteFail);
-const equipFail = equipment.filter((e) => !e.name || !e.kind || e.mordel?.status !== 'type-not-covered' || e.mordel?.checked !== '2026-12-15' || !e.mordel?.reason || e.mordel?.exact?.length || e.mordel?.model?.length || e.mordel?.base?.length);
-report('equipment rows without type-not-covered status:', equipFail);
+const eqSnapshotById = new Map(equipmentSnapshot.map((r) => [r.id, r]));
+const equipStatuses = new Set(['excluded', 'retained', 'not-a-single-item']);
+const equipFail = equipment.filter((e) => {
+  const m = e.mordel || {};
+  if (!e.name || !e.kind || !equipStatuses.has(m.status) || m.checked !== '2026-12-15' || !m.reason) return true;
+  if (!Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base)) return true;
+  const matches = [...m.exact, ...m.model, ...m.base];
+  if (m.status === 'excluded') {
+    if (!matches.length) return true;
+    for (const s of matches) {
+      const mm = String(s).match(/^Equipment id (\d+) "(.*?)"(?: \[.*\])?$/);
+      const r = mm ? eqSnapshotById.get(Number(mm[1])) : null;
+      if (!r || r.title !== mm[2]) return true;
+    }
+  } else if (matches.length) return true;
+  if (m.status === 'retained') {
+    const stem = norm(e.name.replace(/ ?armor$/i, ''));
+    if (equipmentSnapshot.some((r) => norm(r.title).includes(stem))) return true;
+  }
+  return false;
+});
+report('equipment rows without valid independent status/match:', equipFail);
+const equipCounts = equipment.reduce((a, e) => { a[e.mordel?.status] = (a[e.mordel?.status] || 0) + 1; return a; }, {});
+console.log('equipment statuses', equipCounts, 'snapshot', equipmentSnapshot.length, 'site statuses', siteChecks.reduce((a, s) => { a[s.status] = (a[s.status] || 0) + 1; return a; }, {}));
 
 console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, core items=${coreChecked}, equipment terms=${equipment.length}, site checks=${siteChecks.length}, failures=${fail}`);
 process.exitCode = fail ? 1 : 0;

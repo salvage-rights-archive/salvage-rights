@@ -146,7 +146,7 @@
     "originalUrl": "http://ci-n.com/~jcampbel/rpgs/battletech/",
     "status": "dead-not-excavated",
     "checked": "2026-12-15",
-    "check": "DNS lookup fails; not excavated in this pass",
+    "check": "DNS lookup fails; Wayback CDX unavailable on 2026-12-15 (Internet Archive temporarily offline); not excavated.",
     "excavated": false
   }
 ]
