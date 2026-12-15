@@ -32,6 +32,7 @@ const builds = load('builds-parsed.json');
 const extra = load('extra-inventory.json');
 const equipment = load('equipment-inventory.json');
 const siteChecks = load('site-checks.json');
+const cin = load('cin-inventory.json');
 
 const hsBase = hs.filter((x) => x.isBase);
 const hsRetained = hsStatus.filter((s) => s.status === 'none');
@@ -85,10 +86,29 @@ const refRows = extra.supportRows.length + extra.genericRows.length + extra.retr
 const refRetained = [...extra.supportRows, ...extra.genericRows, ...extra.retroAero, ...extra.retroVehicle, ...extra.trlAssault, ...extra.trlNonmech].filter((x) => x.status === 'retained').length;
 const refExcluded = [...extra.supportRows, ...extra.genericRows, ...extra.retroAero, ...extra.retroVehicle, ...extra.trlAssault, ...extra.trlNonmech].filter((x) => x.status === 'excluded').length;
 const refNotCovered = refRows - refRetained - refExcluded;
-const totalRows = coreNew + coreExcluded + refRows + additionalBuilds.length;
-const totalRetained = coreRetainedCovered + refRetained + addRetained;
-const totalExcluded = coreExcluded + refExcluded + addExcluded;
-const totalNotCovered = coreNotCovered + refNotCovered + addNotCovered;
+const cinUnits = cin.units;
+const cinTro = cinUnits.filter((x) => x.sourceSet === 'TRO 3031');
+const cinFasa = cinUnits.filter((x) => x.sourceSet !== 'TRO 3031');
+const cinRetained = cinUnits.filter((x) => x.mordel.status === 'retained');
+const cinExcluded = cinUnits.filter((x) => x.mordel.status === 'excluded');
+const cinNotCovered = cinUnits.filter((x) => x.mordel.status === 'type-not-covered');
+const cinTroRetained = cinTro.filter((x) => x.mordel.status === 'retained');
+const cinTroExcluded = cinTro.filter((x) => x.mordel.status === 'excluded');
+const cinTroNotCovered = cinTro.filter((x) => x.mordel.status === 'type-not-covered');
+const cinFasaRetained = cinFasa.filter((x) => x.mordel.status === 'retained');
+const cinFasaExcluded = cinFasa.filter((x) => x.mordel.status === 'excluded');
+const cinEq = cin.equipment;
+const cinEqExcluded = cinEq.filter((e) => e.mordel.status === 'excluded').length;
+const cinEqRetained = cinEq.filter((e) => e.mordel.status === 'retained').length;
+const cinEqNotSingle = cinEq.filter((e) => e.mordel.status === 'not-a-single-item').length;
+const deadSites = siteChecks.filter((x) => x.status === 'dead');
+const deadRecoverable = deadSites.filter((x) => x.recoverable).length;
+const liveSitesCount = siteChecks.filter((x) => x.status === 'live-or-restricted').length;
+const notExcavatedCount = siteChecks.filter((x) => x.status === 'dead-not-excavated').length;
+const totalRows = coreNew + coreExcluded + refRows + additionalBuilds.length + cinUnits.length;
+const totalRetained = coreRetainedCovered + refRetained + addRetained + cinRetained.length;
+const totalExcluded = coreExcluded + refExcluded + addExcluded + cinExcluded.length;
+const totalNotCovered = coreNotCovered + refNotCovered + addNotCovered + cinNotCovered.length;
 const eqExcluded = equipment.filter((e) => e.mordel?.status === 'excluded').length;
 const eqRetained = equipment.filter((e) => e.mordel?.status === 'retained').length;
 const eqCategory = equipment.filter((e) => e.mordel?.status === 'not-a-single-item').length;
@@ -141,13 +161,34 @@ const equipmentStatusLabel = (e) => {
   if (m.status === 'retained') return 'Retained - no Mordel equipment record (new to Mordel)';
   return 'Category label - not a single equipment record';
 };
+const cinMordelLabel = (u) => {
+  const m = u.mordel || {};
+  if (m.status === 'excluded') {
+    const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+    return `Excluded - ${matches[0] || 'Mordel match'}${matches.length > 1 ? ` (+${matches.length - 1} more)` : ''}`;
+  }
+  if (m.status === 'type-not-covered') return `Type not on Mordel - retained (${u.category} absent from index)`;
+  return 'Not on Mordel - retained';
+};
+const cinEquipLabel = (e) => {
+  const m = e.mordel || {};
+  if (m.status === 'excluded') {
+    const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+    return `Excluded - ${matches[0] || 'Mordel equipment match'}${matches.length > 1 ? ` (+${matches.length - 1} more)` : ''}`;
+  }
+  if (m.status === 'type-not-covered') return 'Type not on Mordel - retained';
+  if (m.status === 'not-a-single-item') return 'Not a single equipment record - cargo annotation';
+  return 'Not on Mordel - retained';
+};
+const cinTypeLabel = (u) => u.categoryRaw && u.categoryRaw !== u.category ? `${u.category} (${u.categoryRaw})` : u.category;
+const cinTechLabel = (t) => t === 'Clan' ? 'Clan Tech' : (t != null ? `Level ${t}` : 'n/s');
 
 // ---------- summary ----------
 let summary = '';
 const addS = (s = '') => { summary += s + '\n'; };
 addS('## 1. Summary');
 addS();
-addS(`- **Dead sites / dead link targets checked:** ${siteChecks.filter((x) => x.status === 'dead').length} (four had recoverable content or indexes; three were splash/expired pages only). Site status for every checked site is recorded in \`data/site-checks.json\` (${siteChecks.filter((x) => x.status === 'live-or-restricted').length} live/access-restricted and ${siteChecks.filter((x) => x.status === 'dead-not-excavated').length} dead but not excavated).`);
+addS(`- **Dead sites / dead link targets checked:** ${deadSites.length} (${deadRecoverable} had recoverable content or indexes; ${deadSites.length - deadRecoverable} were splash/expired pages only). Site status for every checked site is recorded in \`data/site-checks.json\` (${liveSitesCount} live/access-restricted and ${notExcavatedCount} dead but not excavated).`);
 addS('- **Mordel index snapshot used:** 57,492 records: 50,958 BattleMech, 5,531 Combat Vehicle, 586 IndustrialMech, 417 ProtoMech.');
 addS('- **Mordel coverage limit:** mordel.net has no Aerospace Fighter, Battle Armor, DropShip, JumpShip, WarShip/War Frigate, Small Craft or Space Station records in this index. Those types have no type-matched Mordel duplicate; same-name units of other types are not counted as duplicates.');
 addS('- **Mordel match rule:** excluded when the normalized full name, a same-type model code, or a same-type base chassis with no distinct new code is on Mordel; a shared chassis name alone is retained only when the archived design has a distinct code absent from Mordel (partial-overlap disclosure in section 8.3). The base-chassis rule is applied conservatively to every inventory, including Support Units, Generic Military, RetroTech vehicles and TRO Legends.');
@@ -157,15 +198,17 @@ addS(`  - Dropship Irregulars creative designs: **${creative.length}** (4 Battle
 addS(`  - RetroTech MWDA-to-Classic conversions: **${da.length}** (7 BattleMech, 3 IndustrialMech, 5 Combat Vehicle, 2 Battle Armor; ${daExcluded.length} archived conversions excluded as Mordel duplicates: Demon Medium Tank, SM1 Tank Destroyer and Hatchetman HCT-6D; Tundra Wolf TDWF-1A retained as a partial chassis overlap).`);
 addS(`  - Pirate Jump Point TRO 3025 Revised/Reloaded: **${jumpKept ? 1 : 0}** (Locust LCT-1H; ${jumpExcluded.length} models matched Mordel and were excluded).`);
 addS(`  - Human Sphere (Pryde Rock): **${hsRetained.length}** retained base designs / **${hsRetainedLinks}** links including configuration variants (${hsExcludedBases} base designs / ${hsExcludedLinks} links excluded: ${hsExact} exact name matches, ${hsModel} model-code matches and ${hsChassis} conservative chassis-only matches).`);
+addS(`- **ci-n.com recovered units:** **${cinUnits.length} unit stat pages**: **${cinRetained.length} retained as new to Mordel** (${cinTroRetained.length} TRO 3031 custom units and ${cinFasaRetained.length} FASA TRO 3025 unit), **${cinExcluded.length} excluded as Mordel duplicates, ${cinNotCovered.length} type-not-covered.** TRO 3031 (172 pages): ${cinTroRetained.length} retained, ${cinTroExcluded.length} excluded, ${cinTroNotCovered.length} type-not-covered. FASA TRO 3025/3060 (152 pages): ${cinFasaRetained.length} retained, ${cinFasaExcluded.length} excluded.`);
 addS(`- **Recovered HeavyMetal build files parsed:** **${builds.length}** design files (189 HeavyMetal Pro, 240 HeavyMetal Vee, 261 HeavyMetal Aero, 57 HeavyMetal BattleArmor, 20 HeavyMetal Lite). The five zips also contain 42 .hm- files that are GIF/JPEG images, not designs; they are not counted as build files.`);
 addS(`- **Human Sphere build coverage:** **${retainedHsBasesWithFiles} of ${hsRetained.length}** retained base designs have at least one recovered build file. **${retainedHsBuilds.length}** retained build rows are shown in section 7.3: ${parsedHsBuilds.length} with recovered loadouts (${partialHmba} HMBA partial), ${emptyHsBuilds.length} parsed base chassis with empty pod space, and ${unreadableHsBuilds.length} flagged unreadable per entry. **${retainedHsBasesWithoutFiles}** retained bases have no recovered build file and remain name/tonnage/source rows in section 7.2.`);
 addS(`- **Reference-list inventories:** **${refRows}** rows across Support Units (${extra.supportRows.length}), Generic Military (${extra.genericRows.length}), RetroTech aero (${extra.retroAero.length}), RetroTech vehicles (${extra.retroVehicle.length}) and TRO Legends (${extra.trlAssault.length} assault + ${extra.trlNonmech.length} non-Mech). **${refRetained} retained, ${refExcluded} excluded as Mordel duplicates, ${refNotCovered} type-not-covered.**`);
 addS(`- **Equipment and weapon terms:** **${equipment.length}** named terms from the Human Sphere technology page are inventoried in data/equipment-inventory.json and checked against the full 690-record mordel.net Weapons & Equipment database (snapshot: data/mordel-equipment.json, checked ${eqChecked}): **${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel (${eqRetainedNames}), ${eqCategory} sourcebook category labels (not single equipment records).**`);
+addS(`- **ci-n.com weapon and equipment terms:** **${cinEq.length}** normalized terms from the TRO 3031 loadout tables are inventoried in data/cin-inventory.json and checked against the same 690-record mordel.net Weapons & Equipment database on ${eqChecked}: **${cinEqExcluded} excluded as already on Mordel, ${cinEqRetained} retained as new to Mordel, ${cinEqNotSingle} cargo capacity annotations (not single equipment records).**`);
 addS(`- **Additional recovered build files not in the Human Sphere master list:** **${additionalBuilds.length}** files (${addRetained} retained, ${addExcluded} excluded as Mordel duplicates, ${addNotCovered} type-not-covered), listed in section 7.4.`);
-addS(`- **Catalog inventory rows (core + reference + additional builds):** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.** Core exclusions: ${ownExcluded.length} own contest unit, ${daExcluded.length} RetroTech conversions, ${jumpExcluded.length} TRO 3025 models, ${hsExcludedBases} Human Sphere bases = ${coreExcluded}. Reference-list exclusions: ${refExcluded}. Additional-build exclusions: ${addExcluded}. Excluded Human Sphere build configurations on retained or excluded bases: ${excludedHsBuilds.length} (${excludedHsBuildsOwnMatch} matched the configuration itself, ${excludedHsBuilds.length - excludedHsBuildsOwnMatch} inherit an excluded base; listed in section 8.4).`);
+addS(`- **Catalog inventory rows (core + reference + additional builds + ci-n units):** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.** Core exclusions: ${ownExcluded.length} own contest unit, ${daExcluded.length} RetroTech conversions, ${jumpExcluded.length} TRO 3025 models, ${hsExcludedBases} Human Sphere bases = ${coreExcluded}. Reference-list exclusions: ${refExcluded}. Additional-build exclusions: ${addExcluded}. ci-n exclusions: ${cinExcluded.length}. Excluded Human Sphere build configurations on retained or excluded bases: ${excludedHsBuilds.length} (${excludedHsBuildsOwnMatch} matched the configuration itself, ${excludedHsBuilds.length - excludedHsBuildsOwnMatch} inherit an excluded base; listed in section 8.4).`);
 addS(`- **Partial overlaps disclosed:** ${partialCount} retained core designs share a base chassis/name with a Mordel record but carry a distinct code absent from Mordel; listed in section 8.3. Human Sphere partial bases: ${hsOverlapCount}.`);
 addS('- **Mordel matcher regression cases:** all pass (section 8.5): Hatchetman HCT-6D excluded, Jenner JR7-R excluded, JagerMech IV JM7-D excluded, JagerMech IV JM7-N retained, Tundra Wolf TDWF-1A retained.');
-addS('- **Other material recovered:** full Human Sphere faction-technology table (section 9.1), Pirate Jump Point rules/essay links, RetroTech aero and vehicle reference tables, TRO Legends index pages, Human Sphere support/generic reference lists, and a link trail into additional dead GeoCities pages.');
+addS('- **Other material recovered:** full Human Sphere faction-technology table (section 9.1), Pirate Jump Point rules/essay links, RetroTech aero and vehicle reference tables, TRO Legends index pages, Human Sphere support/generic reference lists, the ci-n.com legacy TRO/FASA stat pages, construction notes, House Rules and sourcebook/intelligence/production pages (section 12), and a link trail into additional dead GeoCities pages.');
 addS();
 
 // ---------- section 7 intro ----------
@@ -401,9 +444,10 @@ add10('- This is a draft catalogue of recovered archived material, not a republi
 add10(`- **Build-file coverage:** ${builds.length} actual HeavyMetal design files were parsed. The 42 \`.hm-\` files in the zips are GIF/JPEG images, not designs. ${retainedHsBasesWithFiles} of ${hsRetained.length} retained Human Sphere bases have at least one build file; ${retainedHsBasesWithoutFiles} retained bases have none and remain name/tonnage/source rows. ${unreadableHsBuilds.length} HMBA files are flagged unreadable and ${partialHmba} more are marked partial because their suit systems are numeric-coded and the recovered format notes do not map those codes; ${partialOther} retained Human Sphere HMA/HMV rows, ${partialOtherAdd} additional HMA rows and ${partialOtherEx} excluded configuration rows are marked partial for unresolved equipment codes; ${emptyHsBuilds.length} parsed base chassis have empty pod space. Battle Armor mass is taken from the archived master-list page (shown in tons). HMA mass comes from the master list where present and otherwise from the matching archived Human Sphere stat page; ${builds.filter((b) => b.kind === 'hma' && b.mass == null).length} historical HMA files have no recovered stat page and keep an explicit per-entry mass n/s reason. HMBA tech base comes from each suit's archived stat page (56 of 57); P-6000 PowerLoader has no recovered stat page and keeps an explicit per-entry tech n/s reason. HMV custom equipment IDs 0x1AF+ are decoded from each file's embedded custom-definition records.`);
 add10(`- **Additional build files:** ${additionalBuilds.length} files do not map to the current master list (historical WarShips, DropShips, support vehicles and a few unlisted chassis). They are listed in section 7.4 with their recovered loadouts and Mordel status: ${addRetained} retained, ${addExcluded} excluded as Mordel duplicates, ${addNotCovered} type-not-covered.`);
 add10(`- **Reference inventories:** Support Units, Generic Military, RetroTech aero/vehicle tables and TRO Legends index rows are inventoried in section 9. The RetroTech tables and TRO Legends rows are reference/index data, not recovered build files; their weapons columns are transcribed, not reconstructed. TRO Legends individual stat pages were not recovered in this pass.`);
-add10(`- **Site and equipment checks:** site-by-site dead/live status is recorded in data/site-checks.json (${siteChecks.filter((x) => x.status === 'dead').length} dead excavated, ${siteChecks.filter((x) => x.status === 'live-or-restricted').length} live/restricted not excavated, ${siteChecks.filter((x) => x.status === 'dead-not-excavated').length} dead but not excavated). Equipment and weapon terms are recorded in data/equipment-inventory.json (${equipment.length} terms checked against the 690-record mordel.net equipment database: ${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel, ${eqCategory} sourcebook category labels).`);
-add10('- **Wayback gaps:** Three of the 23 RetroTech DA2CBT unit pages could not be recovered in the checked 2002-2009 captures. The Human Sphere master list also links two record-sheet PDFs that were not parsed. Some HMA historical designs have no master-list page and are therefore in section 7.4 rather than section 7.2.');
-add10('- **Suggested next steps:** contact Medron Pryde / P.R.I. about permission, decode the HMBA numeric suit-system table if a format reference is recovered, retry Wayback for the three missing DA2CBT pages, the unarchived TRO Legends stat pages, and the dead ci-n.com pages, and inspect the remaining live/archived link targets in the P.R.I. links page.');
+add10(`- **Site and equipment checks:** site-by-site dead/live status is recorded in data/site-checks.json (${deadSites.length} dead excavated, ${liveSitesCount} live/restricted not excavated, ${notExcavatedCount} dead but not excavated). Weapon and equipment terms are recorded in data/equipment-inventory.json (${equipment.length} Human Sphere terms checked against the 690-record mordel.net equipment database: ${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel, ${eqCategory} sourcebook category labels) and data/cin-inventory.json (${cinEq.length} ci-n terms: ${cinEqExcluded} excluded, ${cinEqRetained} retained, ${cinEqNotSingle} cargo capacity annotations).`);
+add10(`- **ci-n.com coverage:** ${cin.site.pages.totalHtml} recovered HTML pages: ${cin.site.pages.troStats} TRO 3031 stat pages, ${cin.site.pages.troConstruct} construction pages, ${cin.site.pages.troOtherHtml} TRO informational/fluff pages, ${cin.site.pages.fasa3025Stats} FASA TRO 3025 stat pages, ${cin.site.pages.fasa3060Stats} FASA TRO 3060 stat pages and ${cin.site.pages.otherSiteHtml} site/sourcebook/intelligence/production/House Rules pages. All ${cinUnits.length} stat pages are inventoried in section 12; ${cinRetained.length} are retained as new to Mordel, ${cinExcluded.length} excluded and ${cinNotCovered.length} type-not-covered. The 164 construction pages carry construction notes for the same TRO 3031 units, not separate designs. The 122 KB House Rules page covers optional rules, skills, repair/unit creation and scenario tables; it adds no new units or standalone equipment records. No outbound external BattleTech links were found in the 528 pages.`);
+add10(`- **Wayback gaps:** One linked TRO 3031 stat page (\`PNT-9S-Panther-stats.html\`) returns HTTP 404 on the ci-n mirror and has no Wayback snapshot; its index entry has no recovered stat block. Three of the 23 RetroTech DA2CBT unit pages could not be recovered in the checked 2002-2009 captures. The Human Sphere master list also links two record-sheet PDFs that were not parsed. Some HMA historical designs have no master-list page and are therefore in section 7.4 rather than section 7.2.`);
+add10('- **Suggested next steps:** contact Medron Pryde / P.R.I. about permission, decode the HMBA numeric suit-system table if a format reference is recovered, retry Wayback for the one missing ci-n PNT-9S page, the three missing DA2CBT pages and the unarchived TRO Legends stat pages, and inspect the remaining live/archived link targets in the P.R.I. links page.');
 add10();
 
 // ---------- section 11 ----------
@@ -422,8 +466,60 @@ add11('- TRO Legends: ' + link('root 2009', 'https://web.archive.org/web/2009010
 add11('- The Pirate Jump Point: ' + link('index 2007', 'https://web.archive.org/web/20071217170122/http://rt000pui.eresmas.net/Battletech/Jump-point.html'));
 add11('- Hall of Khans splash: ' + link('2009 capture', 'https://web.archive.org/web/20091027065807/http://www.geocities.com/~cgonzal1/stranamechty/Home.htm') + '; Matt\'s BattleTrek War Room: ' + link('2001 splash', 'https://web.archive.org/web/20010722035606/http://www.geocities.com/Area51/Rampart/6967/'));
 add11('- Chaos March: ' + link('2010 expired-domain page', 'https://web.archive.org/web/20100306173551/http://www.chaosmarch.com/'));
+add11('- ci-n.com: ' + link('archived root 2016', 'https://web.archive.org/web/20160317093340/http://www.ci-n.com/~jcampbel/rpgs/battletech/') + ', ' + link('archived TRO 3031 index 2016', 'https://web.archive.org/web/20160215202026/http://www.ci-n.com/~jcampbel/rpgs/battletech/techreadout/') + ', ' + link('archived FASA TRO 3025 index', 'https://web.archive.org/web/2016/http://www.ci-n.com/~jcampbel/rpgs/battletech/FASA/3025/') + ', ' + link('archived FASA TRO 3060 index', 'https://web.archive.org/web/2016/http://www.ci-n.com/~jcampbel/rpgs/battletech/FASA/3060/') + ', ' + link('archived House Rules', 'https://web.archive.org/web/2016/http://www.ci-n.com/~jcampbel/rpgs/battletech/campaigns/BTech%20House%20Rules.html') + '; live legacy mirror: ' + link('www.ci-n.com mirror', 'http://www.ci-n.com/~jcampbel/rpgs/battletech/'));
 add11('- Mordel unit index snapshot: ' + link('All Designs', 'https://www.mordel.net/tro.php?a=v') + '; equipment database: ' + link('Weapons & Equipment', 'https://www.mordel.net/equipment.php?a=v'));
 add11();
+
+// ---------- section 12 ----------
+let s12 = '';
+const add12 = (s = '') => { s12 += s + '\n'; };
+add12('## 12. ci-n.com legacy BattleTech pages (Confederation of Worlds)');
+add12();
+add12(`Source: ${link('archived root capture (2016-03-17)', 'https://web.archive.org/web/20160317093340/http://www.ci-n.com/~jcampbel/rpgs/battletech/')} and the ${link('www.ci-n.com legacy mirror', 'http://www.ci-n.com/~jcampbel/rpgs/battletech/')}. The tracked original URL \`http://ci-n.com/~jcampbel/rpgs/battletech/\` is dead (bare host has no A record; DNS lookup fails). The same unchanged static 2002 content remains served at \`www.ci-n.com\` (HTTP 200, 68.238.62.83); Wayback captures exist and sampled captures are byte-identical to the mirror. Rights: no reuse permission found on the site; **not granted.**`);
+add12();
+add12(`**Inventory:** ${cinUnits.length} unit stat pages: **${cinRetained.length} retained as new to Mordel (${cinTroRetained.length} TRO 3031 custom units and ${cinFasaRetained.length} FASA TRO 3025 unit), ${cinExcluded.length} excluded as Mordel duplicates, ${cinNotCovered.length} type-not-covered.** TRO 3031 pages: ${cinTro.length} rows, ${cinTroRetained.length} retained, ${cinTroExcluded.length} excluded, ${cinTroNotCovered.length} type-not-covered. FASA TRO 3025 and TRO 3060 pages: ${cinFasa.length} rows, ${cinFasaRetained.length} retained, ${cinFasaExcluded.length} excluded. Three TRO 3031 pages are excluded conservatively by exact same-type model code with a different Mordel chassis: CAT-1A Manx (Catapult IIC CAT-1A), CAT-4B Siamese (Catapult CAT-4B) and CRD-3L Crusader LAM (Crusader CRD-3L).`);
+add12();
+add12(`**Page coverage:** ${cin.site.pages.totalHtml} recovered HTML pages: ${cin.site.pages.troStats} TRO 3031 stat pages, ${cin.site.pages.troConstruct} construction pages, ${cin.site.pages.troOtherHtml} TRO informational/fluff pages (20 unit fluff pages plus index, tech, units, costs and bv pages), ${cin.site.pages.fasa3025Stats} FASA TRO 3025 stat pages and ${cin.site.pages.fasa3025Index} index page, ${cin.site.pages.fasa3060Stats} FASA TRO 3060 stat pages and ${cin.site.pages.fasa3060OtherHtml} index/tech pages, and ${cin.site.pages.otherSiteHtml} site/sourcebook/intelligence/personnel/production/House Rules pages. No outbound external BattleTech links were found in the crawled pages (${cin.site.pages.externalLinks} external links).`);
+add12();
+const cinCatOrder = ['BattleMech', 'Combat Vehicle', 'Land AirMech', 'Aerospace Fighter', 'Conventional Fighter', 'Naval Vessel'];
+const sortCin = (arr) => [...arr].sort((a, b) => cinCatOrder.indexOf(a.category) - cinCatOrder.indexOf(b.category) || a.name.localeCompare(b.name));
+const cinUnitRow = (u) => `| **${esc(u.name)}** | ${esc(cinTypeLabel(u))} | ${u.tons} t | ${esc(cinTechLabel(u.techLevel))} | ${esc(u.loadout || 'None listed on stats page')} | ${esc(cinMordelLabel(u))} | ${link('stats', u.archiveUrl)} |`;
+add12(`### 12.1 TRO 3031 recovered units (${cinTro.length} pages)`);
+add12();
+add12(`**${cinTro.length} rows: ${cinTroRetained.length} retained, ${cinTroExcluded.length} excluded, ${cinTroNotCovered.length} type-not-covered.** Loadouts are transcribed from each archived stats page; ammunition labels stay with their weapon bins.`);
+add12();
+add12('| Unit | Type | Tons | Tech | Loadout | Mordel status | Source page |');
+add12('| --- | --- | --- | --- | --- | --- | --- |');
+for (const u of sortCin(cinTro)) add12(cinUnitRow(u));
+add12();
+add12(`### 12.2 FASA TRO 3025 and TRO 3060 stat pages (${cinFasa.length} pages)`);
+add12();
+add12(`**${cinFasa.length} rows: ${cinFasaRetained.length} retained, ${cinFasaExcluded.length} excluded.** These are canon Technical Readout pages hosted by ci-n.com; all but CTF-2C Cataphract match Mordel records.`);
+add12();
+add12('| Unit | Type | Tons | Tech | Loadout | Mordel status | Source page |');
+add12('| --- | --- | --- | --- | --- | --- | --- |');
+for (const u of sortCin(cinFasa)) add12(cinUnitRow(u));
+add12();
+add12('### 12.3 Weapon and equipment terms in TRO 3031 loadouts');
+add12();
+add12(`The TRO 3031 stats pages use ${cin.site.rawLoadoutTerms} unique raw loadout labels. ${cin.site.ammoTerms} are ammunition-bin labels (for example LRM Ammo [24]) recorded in the loadouts above and not counted as standalone equipment records. The remaining labels normalize to ${cinEq.length} terms checked against the 690-record mordel.net Weapons & Equipment database (snapshot: data/mordel-equipment.json) on ${eqChecked}.`);
+add12();
+add12(`**${cinEq.length} rows: ${cinEqExcluded} excluded, ${cinEqRetained} retained, ${cinEqNotSingle} not-a-single-item.**`);
+add12();
+add12('| Term | Kind | Source labels | Pages | Mordel status | Example page |');
+add12('| --- | --- | --- | --- | --- | --- |');
+for (const e of cinEq) add12(`| ${esc(e.name)} | ${esc(e.kind)} | ${esc(e.sourceTerms.join(', '))} | ${e.sourceFiles} | ${esc(cinEquipLabel(e))} | ${link('stats', e.archiveUrl)} |`);
+add12();
+add12('### 12.4 ci-n.com page inventory, gaps and archive evidence');
+add12();
+add12(`- **Recovered pages:** ${cin.site.pages.totalHtml} HTML pages in total: ${cin.site.pages.troStats} TRO 3031 stats + ${cin.site.pages.troConstruct} TRO 3031 construction notes + ${cin.site.pages.troOtherHtml} TRO 3031 fluff/index/reference pages + ${cin.site.pages.fasa3025Stats} FASA TRO 3025 stats + ${cin.site.pages.fasa3025Index} FASA TRO 3025 index + ${cin.site.pages.fasa3060Stats} FASA TRO 3060 stats + ${cin.site.pages.fasa3060OtherHtml} FASA TRO 3060 index/tech pages + ${cin.site.pages.otherSiteHtml} root, House Rules, intelligence, personnel, production, R&D and sourcebook pages.`);
+add12(`- **TRO 3031 variants:** the TRO 3031 index contains 158 HTML links, including 141 stats-page URLs (one, PNT-9S, is missing). The 172 recovered stats pages are 140 index-linked pages plus 32 additional variants reached from fluff, construction, bv, costs, units, production and sourcebook pages (for example ARC-3Z, FOX-1E, SHD-2A/B/K, VTR-11CX/LX).`);
+add12('- **Construction and House Rules:** the 164 construction pages give construction notes for the same TRO 3031 units and add no separate designs. The 122 KB House Rules page covers optional rules, skills, repair/unit creation and scenario tables; it adds no new units or standalone equipment records. The sourcebook, intelligence and production pages give faction history, technology availability tables and production data; they add no separate units.');
+add12(`- **Missing linked page:** \`${cin.site.missingPages[0].file}\` is linked from the TRO 3031 index, returns HTTP 404 on the live mirror, and has no Wayback snapshot (${link('Wayback availability query', 'https://archive.org/wayback/available?url=www.ci-n.com/~jcampbel/rpgs/battletech/techreadout/PNT-9S-Panther-stats.html')} returns an empty snapshot list, checked ${cin.site.checked}). No stat data for PNT-9S was recovered.`);
+add12('- **Wayback evidence:**');
+for (const w of cin.site.waybackEvidence) add12(`  - ${esc(w.label)}: ${link('Wayback capture', w.snapshotUrl)}${w.byteMatchWithMirror ? ` - fetched HTTP 200; SHA-256 \`${w.sha256}\` equals the mirror copy` : ` - ${esc(w.note || 'capture metadata')}`}.`);
+add12(`- **Live mirror status:** bare \`ci-n.com\` fails DNS (no A record), but \`www.ci-n.com\` resolves to 68.238.62.83 and serves the unchanged static 2002 pages over HTTP 200 (Apache/2.4.52 PHP/7.4.33; Last-Modified 2002/2017). The site is recorded as dead for its original tracked URL, with the live mirror disclosed in section 2 and data/site-checks.json. Permission: no reuse permission found; **not granted.**`);
+add12();
 
 // ---------- appendix ----------
 let app = '';
@@ -463,7 +559,7 @@ const old9to93 = old.slice(old.indexOf('## 9. Rules, equipment, weapons'), old.i
 const equipNote = `\n**Mordel check (equipment and weapons):** Checked against the full 690-record mordel.net Weapons & Equipment database (equipment.php, snapshot: data/mordel-equipment.json) on ${eqChecked}: **${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel, ${eqCategory} sourcebook category labels (not single equipment records).**\n\n` + equipment.map((e) => `- ${e.name} (${e.kind}): ${equipmentStatusLabel(e)}.`).join('\n') + '\n';
 const old9to93WithEquip = old9to93.replace(/(Equipment and weapon terms named in the table include[^\n]*\n)/, `$1${equipNote}`);
 const header = old.slice(0, old.indexOf('## 1. Summary'));
-const md = (header + summary + sec2to6 + s7 + old71 + s72 + s8 + old9to93WithEquip + s9 + s10 + s11 + app).replace(/\(9 examples within the retained \d+\)/, `(9 examples within the retained ${hsRetained.length})`);
+const md = (header + summary + sec2to6 + s7 + old71 + s72 + s8 + old9to93WithEquip + s9 + s10 + s11 + s12 + app).replace(/\(9 examples within the retained \d+\)/, `(9 examples within the retained ${hsRetained.length})`);
 fs.writeFileSync(OUT, md, 'utf8');
 console.log('wrote', OUT, md.length, 'chars', md.split('\n').length, 'lines');
-console.log({ coreNew, coreExcluded, refRows, refRetained, refExcluded, refNotCovered, additionalBuilds: additionalBuilds.length, addRetained, addExcluded, addNotCovered, totalRows, totalRetained, totalExcluded, totalNotCovered, retainedHsBasesWithFiles, retainedHsBuilds: retainedHsBuilds.length, parsedHsBuilds: parsedHsBuilds.length, unreadableHsBuilds: unreadableHsBuilds.length, emptyHsBuilds: emptyHsBuilds.length, retainedHsBasesWithoutFiles });
+console.log({ coreNew, coreExcluded, refRows, refRetained, refExcluded, refNotCovered, additionalBuilds: additionalBuilds.length, addRetained, addExcluded, addNotCovered, cinUnits: cinUnits.length, cinRetained: cinRetained.length, cinExcluded: cinExcluded.length, cinNotCovered: cinNotCovered.length, cinEquipment: cinEq.length, totalRows, totalRetained, totalExcluded, totalNotCovered, retainedHsBasesWithFiles, retainedHsBuilds: retainedHsBuilds.length, parsedHsBuilds: parsedHsBuilds.length, unreadableHsBuilds: unreadableHsBuilds.length, emptyHsBuilds: emptyHsBuilds.length, retainedHsBasesWithoutFiles });
