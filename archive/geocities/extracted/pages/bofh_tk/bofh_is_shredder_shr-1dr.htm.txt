@@ -1,0 +1,169 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/shredder_shr-1dr.htm
+WAYBACK CAPTURE: 20091027145148
+FILE: pages/bofh_tk/bofh_is_shredder_shr-1dr.htm
+
+BattleMech Technical Readout
+Type/Model:
+Shredder SHR-1DR
+Tech:
+Inner Sphere / 3058
+Config:
+Biped BattleMech
+Rules:
+Level 2, Custom design
+Mass:
+80 tons
+Chassis:
+Chariot Type IV Endo Steel
+Power Plant:
+320 Pitban Fusion
+Walking Speed:
+43.2 km/h
+Maximum Speed:
+64.8 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+StarSlab/9.5 Mk II Standard
+Armament:
+2 Imperator Code Red LB 10-X ACs
+3 Harmon Starclass Medium Lasers
+1 Delta Dart LRM 5
+Manufacturer: StarCorps Industries
+Location: Son Hoa, Loburg
+Communications System: O/P 3000 COMSET
+Targeting & Tracking System: Starlight LX-1
+Overview:
+The SHR-1DR Shredder was designed to be a heavy fire support platform capable of acting in a multitude of roles. The newly developed LB-10X autocannon allowed for just such tactical flexability, able to carry standard autocannon rounds, or specially designed shotgun-like cluster rounds. Depending on the allotment of ammunition types, the Shredder can work anything from line fighting to AAA. With a maximum ground speed of roughly 65 kph, the Shredder is still more nimble than most assault 'Mechs despite its thick hide, approximately thirteen and a half tons of StarSlab armour plating. The lack of jump jets prevent the Shredder from truely being as flexable as the original specifications called for, however, it did not stop the Star League from having over a thousand built prior to the Amaris Civil War.
+During the First Succession War, however, the factories on Son Hoa and Loburg that produced the Shredder were damaged badly and were shut down indefinitely, as there was nobody with the technical expertise to restore them. However, in 3058, StarCorps Industries announced that the original factories had finally been restored to useable condition, and began to once again produce the Shredder.
+Capabilities:
+Two shotgun-style LB-10X autocannons make up the Shredder's primary armament, one mounted in each arm. Not only can they fire regular autocannon shells or cluster shells, the LB-10X autocannon also weighs less, builds up less heat than the more common standard autocannons found on many Star League BattleMechs, like the popular Orion, and can fire its projectiles as far out as 540 meters. An array of three Harmon Starclass medium lasers and a single Delta Dart LRM-5 provide support for the LB-10Xs, and insure that the Shredder can engage its foes at any range and at any time. Like the larger and highly successful Highlander design, many feel that the Shredder's heavy reliance on ammunition marks it at a severe disadvantage in extended campaigns, where resupply might not occur for weeks at a time.
+Deployment
+The bulk of modern day Shredders are held in the hands of Com Star or Word of Blake, but with StarCorps Industries having resumed production, many Lyran regiments are starting to field this cutting edge BattleMech. Although the Free Worlds League military has requested to purchase several battalions worth, StarCorps to date has denied their request, citing their ties to the Word of Blake splinter faction.
+Type/Model:
+Shredder SHR-1DR
+Mass:
+80 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+122 pts Endo Steel
+14
+4.00
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine:
+320
+6
+22.50
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks:
+10 Double [20]
+0
+.00
+Gyro:
+4
+4.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA, R: Sh+UA+LA
+14
+.00
+Armor Factor:
+216 pts Standard
+0
+13.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+25
+31
+Center Torso (Rear):
+10
+L/R Side Torso:
+17
+22/22
+L/R Side Torso (Rear):
+8/8
+L/R Arm:
+13
+23/23
+L/R Leg:
+17
+30/30
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 LB 10-X AC
+RA
+2
+40
+10
+15.00
+(Ammo Loc: 2 LT, 2 RT)
+1 LB 10-X AC
+LA
+2
+6
+11.00
+2 Medium Lasers
+LT
+6
+2
+2.00
+1 LRM 5
+CT
+2
+24
+2
+3.00
+(Ammo Loc: 1 RT)
+1 Medium Laser
+HD
+3
+1
+1.00
+CASE Equipment:
+LT RT
+2
+1.00
+TOTALS:
+15
+66
+80.00
+Crits & Tons Left:
+12
+.00
+Calculated Factors:
+Total Cost:
+9,013,801 C-Bills
+Battle Value:
+1,462
+Cost per BV:
+6,165.39
+Weapon Value:
+2,155 / 2,155 (Ratio = 1.47 / 1.47)
+Damage Factors:
+SRDmg = 30; MRDmg = 17; LRDmg = 6
+BattleForce2:
+MP: 4, Armor/Structure: 5/6
+Damage PB/M/L: 5/4/2, Overheat: 0
+Class: MA, Point Value: 15
+Created with HeavyMetal Pro

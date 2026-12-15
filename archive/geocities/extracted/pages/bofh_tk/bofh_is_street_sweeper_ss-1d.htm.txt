@@ -1,0 +1,157 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/street_sweeper_ss-1d.htm
+WAYBACK CAPTURE: 20091027145149
+FILE: pages/bofh_tk/bofh_is_street_sweeper_ss-1d.htm
+
+BattleMech Technical Readout
+Type/Model:
+Street Sweeper SS-1D
+Tech:
+Inner Sphere / 3132
+Config:
+Biped BattleMech
+Rules:
+Level 3, Custom design
+Mass:
+30 tons
+Chassis:
+Corean Model 1AA Standard
+Power Plant:
+60 GM I.C.E.
+Walking Speed:
+21.6 km/h
+Maximum Speed:
+32.4 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+ProtecTech 6 Standard
+Armament:
+1 Mydron Model C Light AC/5
+1 Zippo Vehicular Flamer (Vehicle)
+4 20mm Gatling Gun Machine Guns
+Manufacturer: Quickscell Company
+Location: Layover
+Communications System: Communicator
+Targeting & Tracking System: OptiSight-12
+Type/Model:
+Street Sweeper SS-1D
+Mass:
+30 tons
+Const. Options:
+Fractional Accounting
+Equipment:
+Crits
+Mass
+Internal Structure:
+51 pts Standard
+0
+3.00
+Engine:
+60 I.C.E.
+3
+3.00
+Walking MP:
+2
+Running MP:
+3
+Jumping MP:
+0
+Heat Sinks:
+4 Single
+4
+4.00
+(Heat Sink Loc: 1 HD, 1 LL, 2 RL)
+Gyro:
+4
+1.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA
+15
+.00
+Armor Factor:
+96 pts Standard
+0
+6.00
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+10
+11
+Center Torso (Rear):
+8
+L/R Side Torso:
+7
+8/8
+L/R Side Torso (Rear):
+4/4
+L/R Arm:
+5
+10/10
+L/R Leg:
+7
+12/12
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Light AC/5
+RA
+1
+20
+3
+6.00
+(Ammo Loc: 1 RT)
+1 Flamer (Vehicle)
+LA
+3
+10
+2
+1.00
+(Ammo Loc: 1 RT)
+2 Machine Guns
+RT
+0
+200
+3
+2.00
+(Ammo Loc: 1 RT)
+2 Machine Guns
+LT
+0
+2
+1.00
+TOTALS:
+4
+44
+30.00
+Crits & Tons Left:
+34
+.00
+Calculated Factors:
+Total Cost:
+1,295,320 C-Bills
+Battle Value:
+322
+Cost per BV:
+4,022.73
+Weapon Value:
+112 / 112 (Ratio = .35 / .35)
+Damage Factors:
+SRDmg = 7; MRDmg = 3; LRDmg = 0
+BattleForce2:
+MP: 2, Armor/Structure: 2/3
+Damage PB/M/L: 2/1/-, Overheat: 0
+Class: ML, Point Value: 3
+Created with HeavyMetal Pro

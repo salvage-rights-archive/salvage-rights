@@ -1,0 +1,184 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/suppressor_spr-1.htm
+WAYBACK CAPTURE: 20091027145138
+FILE: pages/bofh_tk/bofh_is_suppressor_spr-1.htm
+
+BattleMech Technical Readout
+Type/Model:
+Suppressor SPR-1
+Tech:
+Inner Sphere / 3058
+Config:
+Biped BattleMech
+Rules:
+Level 2, Custom design
+Mass:
+55 tons
+Chassis:
+Destraa 55 Standard
+Power Plant:
+275 CoreTek Fusion
+Walking Speed:
+54.0 km/h
+Maximum Speed:
+86.4 km/h
+Jump Jets:
+5 Rawlings 55 Standard Jump Jets
+Jump Capacity:
+150 meters
+Armor Type:
+Kallon Unity Weave w. CASE Ferro-Fibrous
+Armament:
+1 Lord's Light PPC
+2 Sperry Browning Machine Guns
+4 Diverse Optics Type 18 Medium Lasers
+1 Beagle Active Probe
+1 Holly SRM 2
+Manufacturer: Destraa Industries
+Location: (Unknown)
+Communications System: O/P 300 COMSET
+Targeting & Tracking System: Octagon Tartrac System E with Beagle Active Probe
+Overview:
+The SPR-1 Suppressor is Destraa Industries first major foray into BattleMech design since their founding in late 3055 as a wholesale arms merchant. Utilizing their bulk-buy power to drive down costs for parts, and utilize local factories to produce 'Mech chassis', they began marketing their "new" 'Mech to militias across the Inner Sphere that normally wouldn't be able to purchase a Griffin, Shadow Hawk, or Wolverine.
+Capabilities:
+Standardization is the key to the Suppressor's marketability, making use of stockpiled weaponry and equipment to drive down 'Mech production costs as well as increase parts availability.
+At the heart of the machine is a refurbished CoreTek 275 fusion engine, the same as used on three of the most popular medium 'Mechs ever, the Griffin, Shadow Hawk, and Wolverine. This allows the Supressor to achieve running speeds up to 86 kilometers and hour, letting it get from one hot spot to the next, an incredibly valuable asset for militias that might be fighting on several fronts at once. Five Rawlings 55 jump jets, used by older Griffin models, allows the Supressor to make leaps up to 150 meters.
+The Suppressor's main weapon is a Lord's Light particle projector cannon, bought wholesale during the early 3050s when House Kurita retooled its Panther 'Mech lines to use new Lord's Light 2 extended-range models. This low-cost weapon gives the Suppressor the same heavy-hitting power as either the Panther or popular Griffin medium 'Mech. Four Diverse Optics 18 medium lasers and a Holly SRM-2 make up the Suppressor's short-range firepower, allowing it to go toe-to-toe with many 'Mechs its own weight or lighter at ranges where the PPC would be ineffective. If heavy vehicle threats are expected, the Holly SRM system is usually outfitted with inferno missiles. Twin SperryBrowning machine guns were also included to handle enemy infantry squads that the Beagle Active Probe sniffs out.
+Variants:
+The SPR-1R removes the SperryBrowning machineguns, Holly SRM launcher, Beagle Active Probe and CASE ammunition bins for an additional two Diverse Optics 18 medium lasers, a heat sink, a Guardian ECM suite, and another ton of ferro-fibrous armour plating. This configuration is often used where supplies are scarce, or as a long-term raiding unit.
+Deployment
+A large portion of Suppressor's constructed are sent out to the various provinces of the Free Worlds League as the political instability and ever-present threat of civil war within that region makes for prime sales of inexpensive militia weapons. Militias along the Clan and periphery borders also have been known to purchase the Suppressor in large quantities to replace losses incurred during the Clan Invasion and against pirate raids.
+Type/Model:
+Suppressor SPR-1
+Mass:
+55 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+91 pts Standard
+0
+5.50
+Engine:
+275
+6
+15.50
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+5
+Heat Sinks:
+10 Double [20]
+0
+.00
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Armor Factor:
+161 pts Ferro-Fibrous
+14
+9.00
+(Armor Crit Loc: 1 HD, 4 LA, 3 RA, 3 LT, 3 RT)
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+18
+24
+Center Torso (Rear):
+8
+L/R Side Torso:
+13
+18/18
+L/R Side Torso (Rear):
+6/6
+L/R Arm:
+9
+16/16
+L/R Leg:
+13
+20/20
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 PPC
+RA
+10
+3
+7.00
+2 Machine Guns
+LA
+0
+100
+3
+1.50
+(Ammo Loc: 1 LT)
+2 Medium Lasers
+RT
+6
+2
+2.00
+1 Beagle Active Probe
+RT
+0
+2
+1.50
+2 Medium Lasers
+LT
+6
+2
+2.00
+1 SRM 2
+CT
+2
+50
+2
+2.00
+(Ammo Loc: 1 LT)
+CASE Equipment:
+LT
+1
+.50
+5 Standard Jump Jets:
+5
+2.50
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS:
+24
+65
+55.00
+Crits & Tons Left:
+13
+.00
+Calculated Factors:
+Total Cost:
+5,636,781 C-Bills
+Battle Value:
+1,299
+Cost per BV:
+4,339.32
+Weapon Value:
+1,058 / 1,058 (Ratio = .81 / .81)
+Damage Factors:
+SRDmg = 21; MRDmg = 8; LRDmg = 2
+BattleForce2:
+MP: 5J, Armor/Structure: 4/5
+Damage PB/M/L: 4/3/1, Overheat: 0
+Class: MM, Point Value: 13
+Specials: prb
+Created with HeavyMetal Pro

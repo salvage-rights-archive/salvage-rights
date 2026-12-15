@@ -1,0 +1,225 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/udm-2a.htm
+WAYBACK CAPTURE: 20010415205615
+FILE: pages/kioshii/q2_mechs__udm-2a.htm
+
+Ishitandai Mechwyrks
+UDM-2A Hellstorm
+Name: UDM-2A Hellstorm
+Speed: 21kph (2MP)
+Max. Speed: 32kph (3MP)
+Op. Range: 0km
+Wp. Range: 640m
+Role: Installation Defense
+Weight: 100 tons
+Tech Base: 2571
+Class: Assault
+Armor: 19.5 tons (307)
+Engine: Nissan 200
+2nd Role: Secondary Fire Support
+Download .MEP file
+The UDM-2A Hellstorm, is the second design of the Urban
+Defense Mech series. Originally based on the UDM-1M
+missile-variant of the Urban Defender, the Hellstorm uses the
+same chassis.
+This page still under construction.
+Weapons Inventory
+Armor
+4
+LRM20
+HEAD
+2
+LRM10
+9
+FLT
+FCT
+FRT
+32
+50
+32
+RLT
+RCT
+RRT
+10
+12
+10
+LA
+RA
+34
+34
+LL
+RL
+42
+42
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+Hand Actuator
+4
+4
+Hand Actuator
+5
+5
+Sensors
+5
+6
+6
+Life Support
+6
+1
+LRM10
+1
+LRM10
+2
+LRM10
+2
+LRM10
+4-6
+3
+4-6
+3
+4
+4
+5
+5
+6
+LRM10 Ammo
+6
+LRM10 Ammo
+Left Torso
+Center Torso
+Right Torso
+1
+LRM20
+1
+Engine
+1
+LRM20
+2
+LRM20
+2
+Engine
+2
+LRM20
+1-3
+3
+LRM20
+1-3
+3
+Engine
+1-3
+3
+LRM20
+4
+LRM20
+4
+Gyro
+4
+LRM20
+5
+LRM20
+5
+Gyro
+5
+LRM20
+6
+LRM20 Ammo
+6
+Gyro
+6
+LRM20 Ammo
+1
+LRM20 Ammo
+1
+Gyro
+1
+LRM20 Ammo
+2
+LRM20
+2
+Engine
+2
+LRM20
+4-6
+3
+LRM20
+4-6
+3
+Engine
+4-6
+3
+LRM20
+4
+LRM20
+4
+Engine
+4
+LRM20
+5
+LRM20
+5
+5
+LRM20
+6
+LRM20
+6
+ML
+6
+LRM20
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Heat Sink
+5
+Heat Sink
+6
+6
+This mech was designed by Jason Caesar and
+Kioshi Ishitandai
+to
+the Ishitandai MechWyrks
+to
+Koichi's Mech Bay
+to
+the NSDA Mech Bay
+to the NSDA Main Hall (frames)
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

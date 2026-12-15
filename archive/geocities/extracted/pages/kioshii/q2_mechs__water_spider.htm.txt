@@ -1,0 +1,199 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/water_spider.htm
+WAYBACK CAPTURE: 20030521030758
+FILE: pages/kioshii/q2_mechs__water_spider.htm
+
+Ishitandai MechWyrks
+Water Spider
+Name: Water Spider
+Speed: 43.2kph (4MP)
+Max. Speed: 64.8kph(6MP)
+Jump: 0m (0MP)
+Wp. Range: 960m
+Heat Sinks: 22 (44)
+Weight: 100 tons
+Tech Base: Clan
+Class: Assault
+Armor: 20 tons (320)
+Engine: 400 XL
+Role: Ambush
+2nd Role: Defense
+MZG-1 Mizo-Gumo (3025)
+GUMO-M Mizo-Gumo 2 (3050)
+"More bang for your buck--if y'all don'
+mind standin' in swamp. I'll keep ol' Betsy jus' the same."
+--MechWarrior Steve Hatfield
+Weapons Inventory
+Armor
+4
+ERPPC
+HEAD
+1
+ERSL
+9
+FLT
+FCT
+FRT
+34
+49
+34
+RLT
+RCT
+RRT
+8
+10
+8
+LFL
+RFL
+42
+42
+LRL
+RRL
+42
+42
+Critical Hit Table
+Left Front Leg
+Head
+Right Front Leg
+1
+Hip
+1
+Life Support
+1
+Hip
+2
+Upper Leg Actuator
+2
+Sensors
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Cockpit
+3
+Lower Leg Actuator
+4
+Foot
+4
+4
+Foot
+5
+2X Heat Sink
+5
+Sensors
+5
+2X Heat Sink
+6
+2X Heat Sink
+6
+Life Support
+6
+2X Heat Sink
+Left Torso
+Center Torso
+Right Torso
+1
+XL Engine
+1
+Engine
+1
+XL Engine
+2
+XL Engine
+2
+Engine
+2
+XL Engine
+1-3
+3
+1-3
+3
+Engine
+1-3
+3
+4
+ERPPC
+4
+Gyro
+4
+ERPPC
+5
+ERPPC
+5
+Gyro
+5
+ERPPC
+6
+ERPPC
+6
+Gyro
+6
+ERPPC
+1
+ERPPC
+1
+Gyro
+1
+ERPPC
+2
+ERPPC
+2
+Engine
+2
+ERPPC
+4-6
+3
+ERPPC
+4-6
+3
+Engine
+4-6
+3
+ERPPC
+4
+2X Heat Sink
+4
+Engine
+4
+2X Heat Sink
+5
+2X Heat Sink
+5
+ERSL
+5
+2X Heat Sink
+6
+6
+6
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+2X Heat Sink
+5
+2X Heat Sink
+6
+2X Heat Sink
+6
+2X Heat Sink
+Mech designed by Jason Caesar
+to the Ishitandai MechWerks
+to Koichi's Mech Bay
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

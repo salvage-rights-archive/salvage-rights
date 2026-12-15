@@ -1,0 +1,283 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/udm-1a.htm
+WAYBACK CAPTURE: 20010415205310
+FILE: pages/kioshii/q2_mechs__udm-1a.htm
+
+Ishitandai Mechwyrks
+UDM-1A Urban Defender
+Name: UDM-1A Urban Defender
+Speed: 23kph (2MP)
+Max. Speed: 32kph (3MP)
+Jump: 60m (2MP)
+Op. Range: 0km
+Wp. Range: 640m
+Weight: 100 tons
+Tech Base: 2569
+Class: Assault
+Armor: 19.5 tons (307)
+Engine: Nissan 200
+Role: Urban Defense
+Download .MEP file
+After the Ares Conventions were signed in 2412, battles ran
+rampant across the galaxy. In 2439, the face of war changed; the
+BattleMech now dominated the field. It was at this time
+Ishitandai MechWyrks switched from construction equipment to
+armored war machines. Although technology and resources abounded,
+most BattleMechs had specific weaknesses that could be easily
+exploited. None of the major manufacturers were able to come up
+with the "perfect" 'mech. Generals were forced to group
+their BattleMechs into small groups called lances to balance
+equipment weaknesses. While most manufacturers were content to
+slow research and development in favor of building more 'mechs,
+Ishitandai MechWyrks launched a bold new plan. Since capturing
+strategic planets was the goal of the warring powers, and
+capturing planets meant capturing cities; Ishitandai MechWyrks
+decide to introduce a city defender. Their flagship, a 100-ton
+behemoth with immense firepower and armor, captured the attention
+of the entire galaxy.
+The Urban Defender gained immediate popularity with worlds on
+the rim. The colonies on the edge of known space had to fight not
+only the major powers, but bandits and even themselves. The major
+powers, marveled at the size of the monsters and purchased as
+many as they could.
+Unfortunately, the major powers did not use the UDM-1A for its
+intended mission. Although heavily armed and armored, the Urban
+Defenders were easily cut off from support in battle. The
+unwieldy giants were also too slow to advance on heavy
+fortifications, and would often run out of ammo before reaching
+the target.
+Since the Great Houses experienced many losses, UDM's are
+rarely seen except on the periphery. There have been rumors,
+however, that ComStar has these 'mechs stationed outside of key
+facilities. These 'mechs have also been appearing in the Draconis
+Combine in surprisingly mint condition.
+The Urban Defender is well suited to defending a city or area
+where there is ample access to supplies. It's armor is strong
+enough to withstand sniper fire from 'mechs with long range
+autocannons, relying on faster support 'mechs to deal with such
+annoyances. The UDM-1A has enough firepower to destroy most other
+mechs before they can come within weapons range.
+Weapons Inventory
+Armor
+2
+LRM20
+12 rds ea
+HEAD
+2
+LRM5
+12 rds ea
+9
+1
+PPC
+FLT
+FCT
+FRT
+5
+ML
+32
+50
+32
+4
+MG
+50 rds ea
+RLT
+RCT
+RRT
+10
+12
+10
+LA
+RA
+34
+34
+LL
+RL
+42
+42
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+Hand Actuator
+4
+ML
+4
+Hand Actuator
+5
+LRM 5
+5
+Sensors
+5
+LRM 5
+6
+ML
+6
+Life Support
+6
+ML
+1
+HS
+1
+HS
+2
+HS
+2
+HS
+4-6
+3
+MG
+4-6
+3
+MG
+4
+MG
+4
+MG
+5
+MG Ammo
+5
+MG Ammo
+6
+6
+Left Torso
+Center Torso
+Right Torso
+1
+LRM20
+1
+Engine
+1
+LRM20
+2
+LRM20
+2
+Engine
+2
+LRM20
+1-3
+3
+LRM20
+1-3
+3
+Engine
+1-3
+3
+LRM20
+4
+LRM20
+4
+Gyro
+4
+LRM20
+5
+LRM20
+5
+Gyro
+5
+LRM20
+6
+LRM20 Ammo
+6
+Gyro
+6
+LRM20 Ammo
+1
+LRM20 Ammo
+1
+Gyro
+1
+LRM20 Ammo
+2
+PPC
+2
+Engine
+2
+ML
+4-6
+3
+PPC
+4-6
+3
+Engine
+4-6
+3
+HS
+4
+PPC
+4
+Engine
+4
+HS
+5
+HS
+5
+ML
+5
+HS
+6
+HS
+6
+LRM5 Ammo
+6
+HS
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Jump Jet
+5
+Jump Jet
+6
+HS
+6
+This mech was designed by Jason
+Caesar. It is designed with the convention of
+"overbuying" armor for 'mechs that do not support an
+upper limit of armor that is divisible by 8. If your GM insists
+that all armor must be used in amounts divisible by 8, remove 1/2
+ton of armor (only 3pts) and replace one of the MGs (with a ML,
+Flamer, or LRM Ammo) or add 1/2 ton of MG Ammo. Or use your own
+replacements. For those who use "double armor" (where
+the front and rear torsos can support the full ISx2 amount
+of armor), by scrapping the arm-mounted weapons, you can easily
+mount the other 10 tons.
+to the Ishitandai MechWyrks
+to Koichi's Mech Bay
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

@@ -1,0 +1,165 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/centurion_cn10-d.htm
+WAYBACK CAPTURE: 20091027145137
+FILE: pages/bofh_tk/bofh_is_centurion_cn10-d.htm
+
+BattleMech Technical Readout
+Type/Model:
+Centurion CN10-D
+Tech:
+Inner Sphere / 3050
+Config:
+Biped BattleMech
+Rules:
+Level 2, Modified design
+Mass:
+50 tons
+Chassis:
+Corean Model KL77 Endo Steel
+Power Plant:
+250 GM Fusion
+Walking Speed:
+54.0 km/h
+Maximum Speed:
+86.4 km/h
+Jump Jets:
+4 McCloud Specials Standard Jump Jets
+Jump Capacity:
+120 meters
+Armor Type:
+StarGuard CIV w. CASE Ferro-Fibrous
+Armament:
+1 Johnston High Speed ER PPC
+4 Photech 806c Medium Lasers
+1 Luxor 3R LRM 10
+Manufacturer: Corean Enterprises, Jalastar Aerospace
+Location: New Avalon (CE), Panpour (JA)
+Communications System: Corean TransBand-J9
+Targeting & Tracking System: Corean B-Tech
+Type/Model:
+Centurion CN10-D
+Mass:
+50 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+83 pts Endo Steel
+14
+2.50
+(Endo Steel Loc: 7 LT, 7 RT)
+Engine:
+250
+6
+12.50
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+4
+Heat Sinks:
+10 Double [20]
+0
+.00
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA
+15
+.00
+Armor Factor:
+152 pts Ferro-Fibrous
+14
+8.50
+(Armor Crit Loc: 1 HD, 6 LA, 4 RA, 3 LT)
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+16
+24
+Center Torso (Rear):
+7
+L/R Side Torso:
+12
+18/18
+L/R Side Torso (Rear):
+6/6
+L/R Arm:
+8
+16/16
+L/R Leg:
+12
+16/16
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER PPC
+RA
+15
+3
+7.00
+2 Medium Lasers
+RT
+6
+2
+2.00
+1 LRM 10
+LT
+4
+24
+4
+7.00
+(Ammo Loc: 2 RT)
+1 Medium Laser
+CT
+3
+1
+1.00
+1 Medium Laser
+CT(R)
+3
+1
+1.00
+CASE Equipment:
+RT
+1
+.50
+4 Standard Jump Jets:
+4
+2.00
+(Jump Jet Loc: 2 LL, 2 RL)
+TOTALS:
+31
+74
+50.00
+Crits & Tons Left:
+4
+.00
+Calculated Factors:
+Total Cost:
+5,066,000 C-Bills
+Battle Value:
+1,315
+Cost per BV:
+3,852.47
+Weapon Value:
+974 / 974 (Ratio = .74 / .74)
+Damage Factors:
+SRDmg = 19; MRDmg = 12; LRDmg = 7
+BattleForce2:
+MP: 5, Armor/Structure: 4/4
+Damage PB/M/L: 3/2/1, Overheat: 1
+Class: MM, Point Value: 13
+Created with HeavyMetal Pro

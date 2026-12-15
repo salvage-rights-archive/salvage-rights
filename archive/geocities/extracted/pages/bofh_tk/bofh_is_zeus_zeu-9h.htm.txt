@@ -1,0 +1,164 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/zeus_zeu-9h.htm
+WAYBACK CAPTURE: 20091027145148
+FILE: pages/bofh_tk/bofh_is_zeus_zeu-9h.htm
+
+BattleMech Technical Readout
+Type/Model:
+Zeus ZEU-9H
+Tech:
+Inner Sphere / 3067
+Config:
+Biped BattleMech
+Rules:
+Level 3, Standard design
+Mass:
+80 tons
+Chassis:
+Chariot Type IV Endo Steel
+Power Plant:
+320 Pitban XL Fusion
+Walking Speed:
+43.2 km/h
+Maximum Speed:
+54.0 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+Glasgow Limited Hardened
+Armament:
+1 Coventry Star Fire LRM 15
+1 Defiance Disintegrator LB 10-X AC
+1 Defiance 1001 ER PPC
+1 Defiance B3M Medium Laser
+1 Ramtech 1500Z ER Medium Laser
+Manufacturer: Defiance Industries of Hesperus II
+Location: Hesperus II
+Communications System: TharHes Calliope ZE-2
+Targeting & Tracking System: TharHes Ares-7
+Type/Model:
+Zeus ZEU-9H
+Mass:
+80 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+122 pts Endo Steel
+14
+4.00
+(Endo Steel Loc: 2 RA, 7 RT, 1 CT, 2 LL, 2 RL)
+Engine:
+320 XL
+12
+11.50
+Walking MP:
+4
+Running MP:
+5
+Jumping MP:
+0
+Heat Sinks:
+12 Double [24]
+0
+2.00
+Gyro:
+4
+4.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA, R: Sh+UA+LA
+14
+.00
+Armor Factor:
+188 pts Hardened
+0
+23.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+25
+26
+Center Torso (Rear):
+9
+L/R Side Torso:
+17
+20/20
+L/R Side Torso (Rear):
+6/6
+L/R Arm:
+13
+22/22
+L/R Leg:
+17
+24/24
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 LRM 15
+RA
+5
+8
+4
+8.00
+(Ammo Loc: 1 RT)
+1 LB 10-X AC
+LA
+2
+20
+8
+13.00
+(Ammo Loc: 2 LT)
+1 ER PPC
+LT
+15
+3
+7.00
+1 Medium Laser
+LT(R)
+3
+1
+1.00
+1 ER Medium Laser
+CT
+5
+1
+1.00
+CASE II Equipment:
+2
+2.00
+(CASE II Loc: 1 LT, 1 RT)
+TOTALS:
+30
+68
+80.00
+Crits & Tons Left:
+10
+.00
+Calculated Factors:
+Total Cost:
+19,130,701 C-Bills
+Battle Value:
+1,574
+Cost per BV:
+12,154.19
+Weapon Value:
+3,333 / 3,333 (Ratio = 2.12 / 2.12)
+Damage Factors:
+SRDmg = 24; MRDmg = 20; LRDmg = 11
+BattleForce2:
+MP: 4, Armor/Structure: 5/3
+Damage PB/M/L: 4/3/3, Overheat: 0
+Class: MA, Point Value: 16
+Created with HeavyMetal Pro

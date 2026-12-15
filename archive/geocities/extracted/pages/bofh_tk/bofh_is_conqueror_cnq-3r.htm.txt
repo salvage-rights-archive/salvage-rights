@@ -1,0 +1,185 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/conqueror_cnq-3r.htm
+WAYBACK CAPTURE: 20091027145143
+FILE: pages/bofh_tk/bofh_is_conqueror_cnq-3r.htm
+
+BattleMech Technical Readout
+Type/Model:
+Conqueror CNQ-3R
+Tech:
+Inner Sphere / 3050
+Config:
+Biped BattleMech
+Rules:
+Level 2, Standard design
+Mass:
+100 tons
+Chassis:
+Foundation Type 10X Standard
+Power Plant:
+300 Pitban Fusion
+Walking Speed:
+32.4 km/h
+Maximum Speed:
+54.0 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+Durallex Heavy Standard
+Armament:
+2 Defiance 1001 ER PPCs
+5 Defiance P5M Medium Pulse Lasers
+6 Coventry T4H Streak SRM 2s
+1 Defiance B3M Medium Laser
+1 Defiance B-1A Small Laser
+Manufacturer: Defiance Industries
+Location: Hesperus II
+Communications System: Angst Discom
+Targeting & Tracking System: Angst Accuracy
+Overview:
+The CNQ-3R Conqueror is a merger of recovered Star League technology and a proven assault 'Mech of the Lyran state. Double-strength heat sinks help reduce chassis weight while more efficiently keeping heat levels on the Conqueror in-check, allowing for two sets of three Streak SRM-2 launchers with Cellular Ammunition Storage Equipment to replace the older SRM-6 racks. Highly-accurate medium pulse lasers now comprise the bulk of its close-range weaponry while extended-range PPCs provide the Conqueror with an un-ignorable ranged touch.
+The CNQ-3R is currently only available factory-made to Federated Commonwealth armed forces or as an upgrade kit for older CNQ-1R Conquerors, which is available to most mercenary units.
+Type/Model:
+Conqueror CNQ-3R
+Mass:
+100 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+152 pts Standard
+0
+10.00
+Engine:
+300
+6
+19.00
+Walking MP:
+3
+Running MP:
+5
+Jumping MP:
+0
+Heat Sinks:
+18 Double [36]
+18
+8.00
+(Heat Sink Loc: 2 LA, 2 RA, 1 LT, 1 RT)
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA, R: Sh+UA+LA
+14
+.00
+Armor Factor:
+307 pts Standard
+0
+19.50
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+31
+46
+Center Torso (Rear):
+16
+L/R Side Torso:
+21
+32/32
+L/R Side Torso (Rear):
+10/10
+L/R Arm:
+17
+34/34
+L/R Leg:
+21
+42/42
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER PPC
+RA
+15
+3
+7.00
+1 ER PPC
+LA
+15
+3
+7.00
+2 Medium Pulse Lasers
+RT
+8
+2
+4.00
+3 Streak SRM 2s
+RT
+6
+100
+5
+6.50
+(Ammo Loc: 1 LT, 1 RT)
+2 Medium Pulse Lasers
+LT
+8
+2
+4.00
+3 Streak SRM 2s
+LT
+6
+3
+4.50
+1 Medium Pulse Laser
+CT
+4
+1
+2.00
+1 Medium Laser
+CT
+3
+1
+1.00
+1 Small Laser
+HD(R)
+1
+1
+.50
+CASE Equipment:
+LT RT
+2
+1.00
+TOTALS:
+66
+70
+100.00
+Crits & Tons Left:
+8
+.00
+Calculated Factors:
+Total Cost:
+10,484,500 C-Bills
+Battle Value:
+1,725
+Cost per BV:
+6,077.97
+Weapon Value:
+2,654 / 2,495 (Ratio = 1.54 / 1.45)
+Damage Factors:
+SRDmg = 41; MRDmg = 16; LRDmg = 8
+BattleForce2:
+MP: 3, Armor/Structure: 8/8
+Damage PB/M/L: 6/5/1, Overheat: 4
+Class: MA, Point Value: 17
+Created with HeavyMetal Pro

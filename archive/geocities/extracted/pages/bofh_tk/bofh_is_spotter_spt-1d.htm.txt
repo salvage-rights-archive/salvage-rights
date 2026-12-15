@@ -1,0 +1,164 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/is/spotter_spt-1d.htm
+WAYBACK CAPTURE: 20091027145143
+FILE: pages/bofh_tk/bofh_is_spotter_spt-1d.htm
+
+BattleMech Technical Readout
+Type/Model:
+Spotter SPT-1D
+Tech:
+Inner Sphere / 3058
+Config:
+Biped BattleMech
+Rules:
+Level 2, Custom design
+Mass:
+35 tons
+Chassis:
+Chariot Type 1.5 Endo Steel
+Power Plant:
+245 Magna Fusion
+Walking Speed:
+75.6 km/h
+Maximum Speed:
+118.8 km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+New Samarkand Royal Ferro-Fibrous
+Armament:
+2 Argra 3L Medium Lasers
+1 Diplan Beagle Active Probe
+1 Victory Nickel Alloy ER Large Laser
+Manufacturer: Diplan Mechyards
+Location: Luthien
+Communications System: Dawson III
+Targeting & Tracking System: Beagle Active Probe w/ TAG
+Overview:
+The Spotter, designed and constructed by Diplan Mechyards, was meant to be a heavier, yet better armed and armoured counterpart to their already popular Mongoose BattleMech. With a top speed of about 119 kph, the Spotter is well suited for its role as an artillery spotter, as well as for reconnisance or raiding. Unless operating behind enemy lines on recon or strike duties, the Spotter was never otherwise assigned to standard light lances. Instead, they were deployed either ahead of the main strike force (or along side with) to spot for friendly artillery, or deployed back in the rear area with the artillery company they were attached to in order to protect against enemy breakthroughs.
+During the succession wars, as Star League era technology and the ability to manufacture it was lost, the Spotter was eventually redesigned into the Kuritan Jenner, allowing Diplan's damaged Spotter BattleMech lines to undergo repairs and continue to produce a combat worthy 'Mech instead of go to waste.
+Capabilities:
+Six and a half tons of New Samarkand ferro fibrous armour allow the Spotter to survive a direct hit from a particle projection cannon to the torso or its limbs without taking any structural damage, while an extra-light Chariot type 1.5 endo steel II frame allows the 'Mech to gross at thirty-five tons while only have its frame weigh two tons.
+For its armament, the Spotter wields six Argra 3L medium lasers, two in each arm with a fith in the center torso and sixth in the head. While reliance on purely lasers normally means that a 'Mech will have severe heat problems, the Spotter's use of double heat sinks allows it to run as cool as a home refridgeration unit. The centerpiece of the 'Mech's arsenal, however, is actually a Forward-1 target acquisition laser, mounted directly above the center torso medium laser.
+To detect hidden and shutdown units (as well as other targets permissible for an artillery strike), the Spotter mounts a Diplan Beagle active probe in its left torso.
+Variants:
+The 1D variant of the Spotter makes it a slower, but more durable and better armed Hussar by stripping it of the TAG as well as four of the medium lasers and replacing them with a centrally mounted extended-range large laser. It also swaps the beagle active probe for a Guardian ECM suite.
+Deployment
+During the height of the old Star League, almost every artillery company within the Star League Defense Forces had a lance's worth (sometimes more) of Spotters. The heaviest concentration of Spotters were found in the Star League's independant Light Horse regiments, while the heavy assault line regiments fielded the second highest in number. Of those that survived the bloody Amaris Civil War, many followed Kerensky into exodus, while the remainders found their way into Com Star and the DCMS.
+To date, no Inner Sphere house produces the Spotter, but with the reformation of the Star League and growing relations between House Kurita and Com Star, Diplan Mechyards may retool a Jenner production line to begin renewed construction of the Spotter.
+Type/Model:
+Spotter SPT-1D
+Mass:
+35 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+58 pts Endo Steel
+14
+2.00
+(Endo Steel Loc: 5 LA, 5 RA, 2 LT, 2 RT)
+Engine:
+245
+6
+12.00
+Walking MP:
+7
+Running MP:
+11
+Jumping MP:
+0
+Heat Sinks:
+10 Double [20]
+3
+.00
+(Heat Sink Loc: 1 RT)
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Armor Factor:
+115 pts Ferro-Fibrous
+14
+6.50
+(Armor Crit Loc: 5 LT, 5 RT, 2 LL, 2 RL)
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+11
+16
+Center Torso (Rear):
+6
+L/R Side Torso:
+8
+11/11
+L/R Side Torso (Rear):
+5/5
+L/R Arm:
+6
+12/12
+L/R Leg:
+8
+14/14
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Medium Laser
+RA
+3
+1
+1.00
+1 Medium Laser
+LA
+3
+1
+1.00
+1 Beagle Active Probe
+LT
+0
+2
+1.50
+1 ER Large Laser
+CT
+12
+2
+5.00
+TOTALS:
+18
+64
+35.00
+Crits & Tons Left:
+14
+.00
+Calculated Factors:
+Total Cost:
+3,535,875 C-Bills
+Battle Value:
+959
+Cost per BV:
+3,687.04
+Weapon Value:
+680 / 680 (Ratio = .71 / .71)
+Damage Factors:
+SRDmg = 15; MRDmg = 7; LRDmg = 2
+BattleForce2:
+MP: 7, Armor/Structure: 3/3
+Damage PB/M/L: 3/2/1, Overheat: 0
+Class: ML, Point Value: 10
+Specials: prb
+Created with HeavyMetal Pro

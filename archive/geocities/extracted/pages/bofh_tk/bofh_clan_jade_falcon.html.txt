@@ -1,0 +1,698 @@
+SOURCE: http://geocities.com/bofh_tk/battlemech/clan/jade_falcon.html
+WAYBACK CAPTURE: 20091027145133
+FILE: pages/bofh_tk/bofh_clan_jade_falcon.html
+
+BattleMech Technical Readout
+Type/Model:
+Jade Falcon (base)
+Tech:
+Clan / 3062
+Config:
+Biped OmniMech
+Rules:
+Level 2, Custom design
+Mass:
+60 tons
+Chassis:
+Endo Steel
+Power Plant:
+300 XL Fusion
+Walking Speed:
+54.0 km/h
+Maximum Speed:
+86.4 km/h
+Jump Jets:
+5 Standard Jump Jets
+Jump Capacity:
+150 meters
+Armor Type:
+Ferro-Fibrous
+Armament:
+None
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+During the years following the devastating Refusal War, Khan Marthe Pryde of Clan Jade Falcon called for a new generation of Omni-Mechs to be developed for her Clan. Like with the Cougar design, she had the scientist caste modify and redesign an already proven design into a deadlier machine of war. This time, the Falcon scientists drew upon the Clan Mad Dog (code named Vulture by the armies of the Inner Sphere), they managed to field the new heavy Omni-Mech in just over half the time it would have taken to design, construct, and test a new heavy design. One of the largest delays in the final stages of designing the 'Mech came in naming the chassis design itself.
+Interestingly enough, the redesign of the Mad Dog chassis gave it an uncanny resemblance to the Eden Falcon, for which the Clan was named. This accidental similarity would bring the design to be christened the Jade Falcon, and revered as the un-official symbol of the Clan's endurance.
+Khan Marthe Pryde herself has even aquired a unit for her own personal use, arming it with an array of weapons almost mirroring her Mad Cat.
+Capabilities:
+Regardless of its weapons configuration, the Jade Falcon is a drastic change from its parent design. The primary configuration mounts a box-like pod on each arm which houses an extended-range particle projection cannon, an extended-range medium laser, and a pair of double-strength heat sinks. Mounted in the torso to support its primary firepower are a pair of Streak type IV missile launchers.
+The A variant of the Jade Falcon is one of its rare fire-support variants. The left arm sports a pair of extended-range large lasers while the right arm features a large long-range missile battery consisting of two LRM-10s linked to a duet of Artemis IV flight control systems. For anti-infantry and anti-mech short-range defenses, the Jade Falcon A mounts a pair of standard machineguns in the left torso and a medium pulse laser in the right.
+Unlike the Jade Falcon A, the B configuration is tooled to act as a fire-support 'Mech deployed relatively close to a supply outpost or well-supplied base. Its primary long-range firepower comes in the form of symmetrical long-range 15-tube missile racks in each torso. Backing these are a type V ultra autocannon and a large pulse laser, giving the Jade Falcon B a nasty sting when it can't use its missile racks.
+For medium-range saturation fire, the Jade Falcon's C configuration mounts a pair of advanced tactical missile launchers in each arm, a 3-tube and 6-tube respectively. Each launcher carries an impressive twenty salvos, insuring that the Jade Falcon C would not run dry on ammunition shortly after engaging the enemy. Supplementing these massive missile batteries is a pair of extended-range medium lasers slung under the missile arrays themselves and a pair of torso-mounted medium pulse lasers.
+The Jade Falcon's D configuration has commonly been nicknamed the "Jade Falcon sniper" from its pair of primary weapons, an extended-range particle projection cannon mounted in the left arm and a massive gauss rifle mounted in the right, with enough ammunition for twenty-four consecutive shots. Should any 'Mech survive the D configuration's long-range brutality, it can finish off it's opponent with a paired duet of extended-range medium lasers and extended-range small lasers.
+Like most other Clan Jade Falcon 'Mechs, the E configuration of their new Jade Falcon Omni-Mech represents their new outlook on 'Mech combat since Tukayyid. The 'Mechs left arm pod is packed with a pair of extended-range medium lasers, immediately slung below them is a massive large pulse laser. The right arm resembles the fearsome array that the Clan Nova (Black Hawk as referred to in the Inner Sphere), only it drops two of the extended-range medium lasers. Packed into the torso of the E configuration is a symmetrical 10-Tube LRM launcher and extended-range small laser.
+The H variant also represents the Clan Jade Falcon's more energy biased combat views after the tremendous ammunition shortages they suffered on Tukayyid. The Omni-Mech's left arm pod is suffered with a large heavy laser and an extended-range medium laser while the right is packed in with an extended-range large laser and medium pulse laser. Giving support to its primary weapons in the arm pods, the Jade Falcon H carries a pair of LRM 10 racks for long-range attacks and two extended-range small lasers for anti-infantry or close-range punch.
+Deployment
+The Jade Falcon has quickly become a favourite 'Mech of Clan Jade Falcon front-line mechwarriors, and has been so successful that nearly all galaxies within the Clan, whether they be front-line or second-like, contain the Clan's symbolic Omni-Mech. In what few skirmishes this new 'Mech has had with Inner Sphere forces, it has proven itself a superior machine in the face of even the new Inner Sphere BattleMechs and Omni-Mechs.
+Type/Model:
+Jade Falcon (base)
+Mass:
+60 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+99 pts Endo Steel
+7
+3.00
+(Endo Steel Loc: 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine:
+300 XL
+10
+9.50
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+5
+Heat Sinks:
+12 Double [24]
+0
+2.00
+Gyro:
+4
+3.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+Actuators:
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+16
+.00
+Armor Factor:
+163 pts Ferro-Fibrous
+7
+8.50
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+Internal
+Armor
+Structure
+Value
+Head:
+3
+9
+Center Torso:
+20
+26
+Center Torso (Rear):
+8
+L/R Side Torso:
+14
+16/16
+L/R Side Torso (Rear):
+5/5
+L/R Arm:
+10
+17/17
+L/R Leg:
+14
+22/22
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+0
+54
+34.00
+Crits & Tons Left:
+24
+26.00
+Calculated Factors:
+Total Cost:
+13,795,200 C-Bills
+Battle Value:
+647
+Cost per BV:
+21,321.79
+Weapon Value:
+0 / 0 (Ratio = .00 / .00)
+Damage Factors:
+SRDmg = 1; MRDmg = 0; LRDmg = 0
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 1/-/-, Overheat: 0
+Class: MH, Point Value: 6
+Specials: omni
+Primary Configuration
+Equipment:
+Crits
+Mass
+Heat Sinks:
+18 Double [36]
+12
+8.00
+(Heat Sink Loc: 2 LA, 2 RA, 1 LT, 1 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER PPC
+RA
+15
+2
+6.00
+1 ER Medium Laser
+RA
+5
+1
+1.00
+1 ER PPC
+LA
+15
+2
+6.00
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 Streak SRM 4
+RT
+3
+50
+3
+4.00
+(Ammo Loc: 1 LT, 1 RT)
+1 Streak SRM 4
+LT
+3
+1
+2.00
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+46
+72
+60.00
+Crits & Tons Left:
+6
+.00
+Calculated Factors:
+Total Cost:
+16,132,000 C-Bills
+Battle Value:
+2,721
+Cost per BV:
+5,928.7
+Weapon Value:
+2,574 / 2,405 (Ratio = .95 / .88)
+Damage Factors:
+SRDmg = 43; MRDmg = 28; LRDmg = 13
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 6/5/2, Overheat: 1
+Class: MH, Point Value: 27
+Specials: omni
+Configuration A
+Equipment:
+Crits
+Mass
+Heat Sinks:
+18 Double [36]
+12
+8.00
+(Heat Sink Loc: 2 LA, 1 RA, 1 LT, 2 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+2 LRM 10s w/ Artemis IV
+RA
+8
+24
+6
+9.00
+(Ammo Loc: 2 RA)
+2 ER Large Lasers
+LA
+24
+2
+8.00
+1 Medium Pulse Laser
+RT
+4
+1
+2.00
+2 Machine Guns
+LT
+0
+100
+3
+1.00
+(Ammo Loc: 1 LT)
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+36
+74
+60.00
+Crits & Tons Left:
+4
+.00
+Calculated Factors:
+Total Cost:
+16,017,000 C-Bills
+Battle Value:
+2,338
+Cost per BV:
+6,850.73
+Weapon Value:
+2,640 / 2,498 (Ratio = 1.13 / 1.07)
+Damage Factors:
+SRDmg = 40; MRDmg = 30; LRDmg = 16
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 6/4/4, Overheat: 0
+Class: MH, Point Value: 23
+Specials: omni
+Configuration B
+Equipment:
+Crits
+Mass
+Heat Sinks:
+14 Double [28]
+4
+4.00
+(Heat Sink Loc: 2 LA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Ultra AC/5
+RA
+1
+40
+5
+9.00
+(Ammo Loc: 2 RA)
+1 Large Pulse Laser
+LA
+10
+2
+6.00
+1 LRM 15
+RT
+5
+16
+4
+5.50
+(Ammo Loc: 1 LT, 1 RT)
+1 LRM 15
+LT
+5
+2
+3.50
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+22
+67
+60.00
+Crits & Tons Left:
+11
+.00
+Calculated Factors:
+Total Cost:
+15,694,000 C-Bills
+Battle Value:
+2,238
+Cost per BV:
+7,012.51
+Weapon Value:
+2,121 / 2,121 (Ratio = .95 / .95)
+Damage Factors:
+SRDmg = 34; MRDmg = 28; LRDmg = 17
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 4/3/3, Overheat: 0
+Class: MH, Point Value: 22
+Specials: omni
+Configuration C
+Equipment:
+Crits
+Mass
+Heat Sinks:
+16 Double [32]
+8
+6.00
+(Heat Sink Loc: 2 LT, 2 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Adv. Tact. Msl. 6
+RA
+4
+40
+7
+7.50
+(Ammo Loc: 2 LA, 2 RA)
+1 Adv. Tact. Msl. 3
+RA
+2
+40
+4
+3.50
+(Ammo Loc: 1 LA, 1 RA)
+1 ER Medium Laser
+RA
+5
+1
+1.00
+1 Adv. Tact. Msl. 6
+LA
+4
+3
+3.50
+1 Adv. Tact. Msl. 3
+LA
+2
+2
+1.50
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 Medium Pulse Laser
+RT
+4
+1
+2.00
+1 Medium Pulse Laser
+LT
+4
+1
+2.00
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+30
+78
+60.00
+Crits & Tons Left:
+0
+.00
+Calculated Factors:
+Total Cost:
+16,172,000 C-Bills
+Battle Value:
+2,340
+Cost per BV:
+6,911.11
+Weapon Value:
+2,533 / 2,533 (Ratio = 1.08 / 1.08)
+Damage Factors:
+SRDmg = 36; MRDmg = 28; LRDmg = 2
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 8/6/1, Overheat: 0
+Class: MH, Point Value: 23
+Specials: omni
+Configuration D
+Equipment:
+Crits
+Mass
+Heat Sinks:
+14 Double [28]
+4
+4.00
+(Heat Sink Loc: 2 LA)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Gauss Rifle
+RA
+1
+24
+9
+15.00
+(Ammo Loc: 3 RA)
+1 ER PPC
+LA
+15
+2
+6.00
+1 ER Medium Laser
+RT
+5
+1
+1.00
+1 ER Small Laser
+RT
+2
+1
+.50
+1 ER Medium Laser
+LT
+5
+1
+1.00
+1 ER Small Laser
+LT
+2
+1
+.50
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+30
+69
+60.00
+Crits & Tons Left:
+9
+.00
+Calculated Factors:
+Total Cost:
+15,573,000 C-Bills
+Battle Value:
+2,619
+Cost per BV:
+5,946.16
+Weapon Value:
+2,372 / 2,372 (Ratio = .91 / .91)
+Damage Factors:
+SRDmg = 40; MRDmg = 29; LRDmg = 14
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 6/5/3, Overheat: 0
+Class: MH, Point Value: 26
+Specials: omni
+Configuration E
+Equipment:
+Crits
+Mass
+Heat Sinks:
+18 Double [36]
+12
+8.00
+(Heat Sink Loc: 2 LA, 2 RA, 2 LT)
+Actuators:
+L: Sh+UA+LA, R: Sh+UA+LA
+14
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+4 ER Medium Lasers
+RA
+20
+4
+4.00
+1 Large Pulse Laser
+LA
+10
+2
+6.00
+2 ER Medium Lasers
+LA
+10
+2
+2.00
+2 LRM 10s
+RT
+8
+24
+4
+7.00
+(Ammo Loc: 2 RT)
+1 ER Small Laser
+RT
+2
+1
+.50
+1 ER Small Laser
+LT
+2
+1
+.50
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+52
+78
+60.00
+Crits & Tons Left:
+0
+.00
+Calculated Factors:
+Total Cost:
+15,823,000 C-Bills
+Battle Value:
+2,522
+Cost per BV:
+6,273.99
+Weapon Value:
+2,809 / 2,809 (Ratio = 1.11 / 1.11)
+Damage Factors:
+SRDmg = 47; MRDmg = 31; LRDmg = 13
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 6/5/2, Overheat: 3
+Class: MH, Point Value: 25
+Specials: omni, if
+Configuration F
+Equipment:
+Crits
+Mass
+Heat Sinks:
+19 Double [38]
+14
+9.00
+(Heat Sink Loc: 2 LA, 3 RA, 1 LT, 1 RT)
+Actuators:
+L: Sh+UA+LA, R: Sh+UA+LA
+14
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Large Laser
+RA
+12
+1
+4.00
+1 Medium Pulse Laser
+RA
+4
+1
+2.00
+1 Heavy Large Laser
+LA
+18
+3
+4.00
+1 ER Medium Laser
+LA
+5
+1
+1.00
+1 LRM 10
+RT
+4
+24
+3
+4.50
+(Ammo Loc: 1 LT, 1 RT)
+1 ER Small Laser
+RT
+2
+1
+.50
+1 LRM 10
+LT
+4
+1
+2.50
+1 ER Small Laser
+LT
+2
+1
+.50
+5 Standard Jump Jets:
+5
+5.00
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS:
+51
+78
+60.00
+Crits & Tons Left:
+0
+.00
+Calculated Factors:
+Total Cost:
+15,805,000 C-Bills
+Battle Value:
+2,257
+Cost per BV:
+7,002.66
+Weapon Value:
+2,324 / 2,324 (Ratio = 1.03 / 1.03)
+Damage Factors:
+SRDmg = 41; MRDmg = 25; LRDmg = 11
+BattleForce2:
+MP: 5J, Armor/Structure: 4/4
+Damage PB/M/L: 5/5/2, Overheat: 2
+Class: MH, Point Value: 23
+Specials: omni, if

@@ -1,0 +1,436 @@
+SOURCE: http://www.geocities.com:80/bofh_tk/battlemech/is/dasher_is.html
+WAYBACK CAPTURE: 20050530075348
+FILE: pages/bofh_tk/bofh_is_dasher_is.html
+
+BattleMech Technical Readout
+Type/Model:
+Dasher IS (base)
+Tech:
+Inner Sphere / 3060
+Config:
+Biped OmniMech
+Rules:
+Level 2, Standard design
+Mass:
+20 tons
+Chassis:
+Chariot Type Ia Endo Steel
+Power Plant:
+200 Nissan XL Fusion
+Walking Speed:
+108.0 km/h
+Maximum Speed:
+162.0 [216.0] km/h
+Jump Jets:
+None
+Jump Capacity:
+0 meters
+Armor Type:
+New Samarkand Royal Ferro-Fibrous
+Armament:
+None
+Manufacturer: Luthien Armor Works - OmniMech Production Facility
+Location: Luthien
+Communications System: Sipher OmniComm 5C
+Targeting & Tracking System: Tanadi VersaTrack/R
+Type/Model:
+Dasher IS (base)
+Mass:
+20 tons
+Equipment:
+Crits
+Mass
+Internal Structure:
+33 pts Endo Steel
+14
+1.00
+(Endo Steel Loc: 1 HD, 3 LA, 3 RA, 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine:
+200 XL
+12
+4.50
+Walking MP:
+10
+Running MP:
+15 [20]
+Jumping MP:
+0
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LT, 1 RT)
+Gyro:
+4
+2.00
+Cockpit, Life Support, Sensors:
+5
+3.00
+MASC:
+1
+1.00
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Armor Factor:
+44 pts Ferro-Fibrous
+14
+2.50
+(Armor Crit Loc: 5 LA, 5 RA, 2 LT, 2 RT)
+Internal
+Armor
+Structure
+Value
+Head:
+3
+5
+Center Torso:
+6
+5
+Center Torso (Rear):
+2
+L/R Side Torso:
+5
+4/4
+L/R Side Torso (Rear):
+2/2
+L/R Arm:
+3
+4/4
+L/R Leg:
+4
+6/6
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+TOTALS:
+0
+68
+14.00
+Crits & Tons Left:
+10
+6.00
+Calculated Factors:
+Total Cost:
+3,535,001 C-Bills
+Battle Value:
+186
+Cost per BV:
+19,005.38
+Weapon Value:
+0 / 0 (Ratio = .00 / .00)
+Damage Factors:
+SRDmg = 0; MRDmg = 0; LRDmg = 0
+BattleForce2:
+MP: 10, Armor/Structure: 1/1
+Damage PB/M/L: -/-/-, Overheat: 0
+Class: ML, Point Value: 2
+Specials: omni
+Primary Configuration
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LT, 1 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 ER Small Laser
+RA
+2
+1
+.50
+2 ER Medium Lasers
+LA
+10
+2
+2.00
+1 SRM 4
+RT
+3
+25
+2
+3.00
+(Ammo Loc: 1 RT)
+CASE Equipment:
+RT
+1
+.50
+TOTALS:
+15
+74
+20.00
+Crits & Tons Left:
+4
+.00
+Calculated Factors:
+Total Cost:
+3,997,375 C-Bills
+Battle Value:
+609
+Cost per BV:
+6,563.83
+Weapon Value:
+246 / 246 (Ratio = .40 / .40)
+Damage Factors:
+SRDmg = 14; MRDmg = 4; LRDmg = 0
+BattleForce2:
+MP: 10, Armor/Structure: 1/1
+Damage PB/M/L: 2/2/-, Overheat: 0
+Class: ML, Point Value: 6
+Specials: omni
+Configuration A
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LT, 1 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 TAG
+RA
+0
+1
+1.00
+1 Beagle Active Probe
+LA
+0
+2
+1.50
+1 SRM 4
+RT
+3
+25
+2
+3.00
+(Ammo Loc: 1 RT)
+CASE Equipment:
+RT
+1
+.50
+TOTALS:
+3
+74
+20.00
+Crits & Tons Left:
+4
+.00
+Calculated Factors:
+Total Cost:
+4,115,501 C-Bills
+Battle Value:
+290
+Cost per BV:
+14,191.38
+Weapon Value:
+54 / 54 (Ratio = .19 / .19)
+Damage Factors:
+SRDmg = 4; MRDmg = 1; LRDmg = 0
+BattleForce2:
+MP: 10, Armor/Structure: 1/1
+Damage PB/M/L: 1/1/-, Overheat: 0
+Class: ML, Point Value: 3
+Specials: omni, tag, prb
+Configuration B
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LT, 1 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 Guardian ECM
+RA
+0
+2
+1.50
+1 Medium Pulse Laser
+LA
+4
+1
+2.00
+1 ER Small Laser
+LA
+2
+1
+.50
+1 Medium Pulse Laser
+RT
+4
+1
+2.00
+TOTALS:
+10
+73
+20.00
+Crits & Tons Left:
+5
+.00
+Calculated Factors:
+Total Cost:
+4,031,875 C-Bills
+Battle Value:
+547
+Cost per BV:
+7,370.89
+Weapon Value:
+140 / 140 (Ratio = .26 / .26)
+Damage Factors:
+SRDmg = 11; MRDmg = 0; LRDmg = 0
+BattleForce2:
+MP: 10, Armor/Structure: 1/1
+Damage PB/M/L: 2/2/-, Overheat: 0
+Class: ML, Point Value: 5
+Specials: omni, ecm
+Configuration C
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LT, 1 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+1 LRM 5
+RA
+2
+48
+3
+4.00
+(Ammo Loc: 1 LA, 1 RA)
+1 LRM 5
+LA
+2
+1
+2.00
+TOTALS:
+4
+72
+20.00
+Crits & Tons Left:
+6
+.00
+Calculated Factors:
+Total Cost:
+3,715,001 C-Bills
+Battle Value:
+379
+Cost per BV:
+9,802.11
+Weapon Value:
+106 / 106 (Ratio = .28 / .28)
+Damage Factors:
+SRDmg = 1; MRDmg = 5; LRDmg = 3
+BattleForce2:
+MP: 10, Armor/Structure: 1/1
+Damage PB/M/L: 1/1/1, Overheat: 0
+Class: ML, Point Value: 4
+Specials: omni, if
+Configuration D
+Equipment:
+Crits
+Mass
+Heat Sinks:
+10 Double [20]
+6
+.00
+(Heat Sink Loc: 1 LT, 1 RT)
+Actuators:
+L: Sh+UA, R: Sh+UA
+12
+.00
+Weapons & Equipment:
+Loc
+Heat
+Ammo
+Crits
+Mass
+2 ER Medium Lasers
+RA
+10
+2
+2.00
+2 ER Medium Lasers
+LA
+10
+2
+2.00
+1 ER Medium Laser
+RT
+5
+1
+1.00
+1 Flamer
+RT
+3
+1
+1.00
+TOTALS:
+28
+74
+20.00
+Crits & Tons Left:
+4
+.00
+Calculated Factors:
+Total Cost:
+4,146,251 C-Bills
+Battle Value:
+758
+Cost per BV:
+5,469.99
+Weapon Value:
+330 / 330 (Ratio = .44 / .44)
+Damage Factors:
+SRDmg = 18; MRDmg = 7; LRDmg = 0
+BattleForce2:
+MP: 10, Armor/Structure: 1/1
+Damage PB/M/L: 2/2/-, Overheat: 1
+Class: ML, Point Value: 8
+Specials: omni

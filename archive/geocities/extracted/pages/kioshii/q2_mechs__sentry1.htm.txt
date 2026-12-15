@@ -1,0 +1,288 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/sentry1.htm
+WAYBACK CAPTURE: 20000129093200
+FILE: pages/kioshii/q2_mechs__sentry1.htm
+
+NSDA MechWyrks
+Sentry I
+Name: (Sentry I: prototype)
+Speed: 43kph (4MP)
+Max. Speed: 65kph (6MP)
+Jump: 120m (4MP)
+Heat Sinks: 16 (32)
+Wp. Range: 690m
+Weight: 100 tons
+Tech Base: 3057
+Class: Assault
+Armor: 19.5 tons (307)
+Engine: 400 XL
+Role: Defensive
+View as
+FASA-style Record Sheet
+Download .ZIP archive of .MEP files
+OVERVIEW
+The rediscovery of many Star League technologies spawned a new
+era of 'mech construction. Rediscovered materials and
+construction techniques allowed for engineers to refit and
+redesign and make more potent their deadly machines. New
+BattleMech designs (previously quite rare due to the effort
+required to design and build all-new machines) began pouring out
+of factories that had been little more that repair shops a few
+years before. The medium sized 'mechs, the true workhorses of the
+great armies, were now able to be as powerful as machines nearly
+twice their size.
+The giant 'mechs, however, didn't benefit as much from this new
+technology. The new engine designs, at half the weight but nearly
+twice the size, allowed the assault 'mechs moderate gains in
+speed. Although the new technologies were much lighter, the were
+also quite bulky. Designers soon discovered that there is only so
+much space in a BattleMech to cram guns, even in a 100-ton
+monster. They also learned that there is a definite limit to the
+amount of armor a BattleMech's infrastructure could support.
+Tai-sa Keisuke Kage, leader of the DCMS 4th NSDA, embraced the
+rediscovered technologies to help fulfil his team's special role
+for House Kurita. The 4th NightStalkers, or Death's Angels as
+they are more commonly refered to, were trained for precision
+strikes into enemy forces. Although medium 'mechs offered the
+necessary speed, they lacked both the firepower and endurance
+needed for the Fourth's missions. With the new technologies, Kage
+could outfit his regiment with heavier 'mechs. Still, there were
+few assault 'mechs available to help support his forces without
+becoming liabilities or very expensive distractions.
+CAPABILITIES
+The Sentry I was designed around an Endo Steel internal
+structure. Endo Steel is rarely used for such large BattleMechs
+since it provides minimal weight savings. The extremely bulky
+Endo Steel takes up so much internal space on a 'mech, it's
+difficult to find room for the multiple weapons associated with
+assault 'mechs. Also, Endo Steel is extremely expensive,
+especially in huge 100-ton monsterous 'mechs.
+One of the greater advantages of the Sentry I design is its
+mammoth 400XL powerplant. Although made of ultra-light materials,
+the engine still weighs about as much as many light 'mechs!
+Coupled with massive 2-ton jump jets, the Sentry I has amazing
+mobility for a BattleMech of its size.
+Amazingly, the huge engine doesn't prevent the Sentry I from not
+only mounting massive amounts of armor but enough firepower to
+tear another 'mech in half with a single volley. While the Sentry
+I may seem prone to overheating, Tai-sa Kage took advantage of
+the potential weakness; he utilized Triple Strength Myomers which
+perform better under extreme heat. With the TSM, not only was the
+Sentry I faster, but also deadlier in physical combat. In either
+case, the gigantic cooling system of the engine allows the 'mech
+to fire intense barrages with its Medium Lasers without raising
+the temperature of the machine.
+Weapons Inventory
+Armor
+2
+ER PPC
+HEAD
+1
+ER LL
+9
+9
+ML
+FLT
+FCT
+FRT
+32
+52
+32
+RLT
+RCT
+RRT
+10
+10
+10
+LA
+RA
+34
+34
+LL
+RL
+42
+42
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+Lower Arm Actuator
+3
+Cockpit
+1-3
+3
+Lower Arm Actuator
+4
+Hand
+4
+Medium Laser
+4
+Hand
+5
+Endo Steel
+5
+Sensors
+5
+TSM
+6
+Endo Steel
+6
+Life Support
+6
+TSM
+1
+Endo Steel
+1
+TSM
+2
+Endo Steel
+2
+TSM
+4-6
+3
+Endo Steel
+4-6
+3
+TSM
+4
+Endo Steel
+4
+TSM
+5
+Endo Steel
+5
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+Left Torso
+Center Torso
+Right Torso
+1
+XL Engine
+1
+Engine
+1
+XL Engine
+2
+XL Engine
+2
+Engine
+2
+XL Engine
+1-3
+3
+XL Engine
+1-3
+3
+Engine
+1-3
+3
+XL Engine
+4
+Medium Laser
+4
+Gyro
+4
+Medium Laser
+5
+Medium Laser
+5
+Gyro
+5
+Medium Laser
+6
+Medium Laser
+6
+Gyro
+6
+Medium Laser
+1
+Medium Laser
+1
+Gyro
+1
+Medium Laser
+2
+ER PPC
+2
+Engine
+2
+ER PPC
+4-6
+3
+ER PPC
+4-6
+3
+Engine
+4-6
+3
+ER PPC
+4
+ER PPC
+4
+Engine
+4
+ER PPC
+5
+Jump Jet
+5
+ER Large Laser
+5
+Jump Jet
+6
+Jump Jet
+6
+ER Large Laser
+6
+Jump Jet
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+Endo Steel
+5
+Endo Steel
+6
+Endo Steel
+6
+Endo Steel
+This mech was designed by Keisuke Kage
+to the Ishitandai MechWyrks
+to Koichi's Mech Bay
+to the NSDA
+Mech Bay
+to the
+NSDA Main Hall (frames)
+Copyright � 1997-2000 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

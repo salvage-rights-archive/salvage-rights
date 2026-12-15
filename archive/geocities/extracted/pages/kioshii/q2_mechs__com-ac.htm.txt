@@ -1,0 +1,272 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/com-ac.htm
+WAYBACK CAPTURE: 20010415185602
+FILE: pages/kioshii/q2_mechs__com-ac.htm
+
+Ishitandai MechWyrks
+COM-AC Bulldog Holdout
+Name: COM-AC Bulldog Holdout
+Speed: 21.2kph (2MP)
+Max. Speed: 32.5kph (3MP)
+Jump: 30m (1MP)
+Heat Sinks: 10
+Wp. Range: 270m
+Weight: 100 tons
+Tech Base: 2820
+Class: Assault
+Armor: 14.5 tons (232)
+Engine: Nissan 200
+Role: Ambush
+As an alternative to the UDM-6 class Six-Shooter 'mechs,
+Ishitandai released the unwieldy Bulldog Holdout. Any one of this
+'mechs huge cannon could easily wipe out a light 'mech in a
+single shot. The soft backs of most 'mechs would provide almost
+no protection. Even the heartiest of assault 'mechs attacking
+head-on would be ripped to shreds by the combined firepower. The
+Bulldog Holdout had the mettle to take down several 'mechs at
+once.
+Since this was a commissioned design, very few were produced
+outside of the original orders. ComStar was not yet a key player,
+but did need to garrison its vital installations. Although the
+Primus would have rather kept the design secret, mass producing
+100 ton behemoths was difficult to hide. The lure of "lots
+of big guns" caused the entire production line to sell out
+completely. These 'mechs are rare, being hidden by ComStar and,
+until the recent re-awakening, nearly unservicable in the field
+due to the Star League design. The COM-AC was designed to fire
+its weapons in pairs, but did allow for 1 alpha strike without
+shutting down the reactor. If necessary, the COM-AC could aim its
+arm-mounted cannon backwards thanks to the 360 degree rotation
+system at the shoulders.
+ComStar officials inquired into removing the jump jet to provide
+a little more armor, but designers noted that the extra armor
+would probably have to go to the legs to help the 'mech survived
+an uncontrolled leap to the ground. Leaping down without jets
+would almost certainly cause the 'mech to fall leaving it
+helpless. Ishitandai MechWyrks did mention that the 'mech could
+crash through a wall at street level, since a ramp cabale of
+supporting a 100-ton battlemech would take too long to deploy.
+The designers also pointed out that an unarmored wall might be
+uncovered by stray fire as the battle progressed onto a base.
+Of the few COM-AC Bulldog Holdouts that exist today, very few
+maintain their original configuration. Most mechwarriors have
+removed at least one autocannon (which offers a source for spare
+parts). While some have mounted long-range weapons like missiles
+and PPCs, many have been outfitted with shorter-ranged weapons to
+maintain the role of bushwhacker. Shorter-ranged variants usually
+have the Guardian ECM Suite installed to foil enemy scanners.
+While ComStar never "officially" deployed 'mech
+forces, except in the protection of its most key sites, several
+of these BattleMechs are rumored to be cached in Unity City,
+perhaps long forgotten by ComStar.
+Weapons Inventory
+Armor
+4
+AC/20
+5 rds. ea
+HEAD
+9
+FLT
+FCT
+FRT
+30
+40
+30
+RLT
+RCT
+RRT
+8
+9
+8
+LA
+RA
+29
+29
+LL
+RL
+20
+20
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+AC/20
+3
+Cockpit
+1-3
+3
+AC/20
+4
+AC/20
+4
+AC/20 Ammo
+4
+AC/20
+5
+AC/20
+5
+Sensors
+5
+AC/20
+6
+AC/20
+6
+Life Support
+6
+AC/20
+1
+AC/20
+1
+AC/20
+2
+AC/20
+2
+AC/20
+4-6
+3
+AC/20
+4-6
+3
+AC/20
+4
+AC/20
+4
+AC/20
+5
+AC/20
+5
+AC/20
+6
+AC/20
+6
+AC/20
+Left Torso
+Center Torso
+Right Torso
+1
+Heat Sink
+1
+Engine
+1
+Heat Sink
+2
+2
+Engine
+2
+1-3
+3
+AC/20
+1-3
+3
+Engine
+1-3
+3
+AC/20
+4
+AC/20
+4
+Gyro
+4
+AC/20
+5
+AC/20
+5
+Gyro
+5
+AC/20
+6
+AC/20
+6
+Gyro
+6
+AC/20
+1
+AC/20
+1
+Gyro
+1
+AC/20
+2
+AC/20
+2
+Engine
+2
+AC/20
+4-6
+3
+AC/20
+4-6
+3
+Engine
+4-6
+3
+AC/20
+4
+AC/20
+4
+Engine
+4
+AC/20
+5
+AC/20
+5
+Jump Jet
+5
+AC/20
+6
+AC/20
+6
+AC/20 Ammo
+6
+AC/20
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+AC/20 Ammo
+5
+AC/20 Ammo
+6
+6
+This mech was designed by Jason Caesar. It was
+revised by Jason Caesar and Kioshi Ishitandai
+Variant: remove AC/20. Add 2 LRM-5(1 ammo), LL, and 3.5t (56)
+armor.
+to
+the Ishitandai MechWyrks
+to
+Koichi's Mech Bay
+to
+the NSDA Mech Bay
+to the NSDA Main Hall (frames)
+Copyright � 1997-2001 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

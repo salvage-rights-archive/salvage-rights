@@ -1,0 +1,24 @@
+SOURCE: http://geocities.com/tgsofgc/javelinai.html
+WAYBACK CAPTURE: 20090829113516
+FILE: pages/tgsofgc/tg_javelinai.html
+
+JVN-6N Javelin (Anti-Infantry Variant)
+By: The Great Slayer of Gelatinous Cubes
+email: e-mail-removed
+The 6N is a mildly popular refit of the more common 10N. This version downgrades both SRM racks from SRM-6s to SRM-4s. This has allowed the 6N to pack more ammunition in its limited stores, now having nearly 25 shots per missle launcher. Also the downgrade from the powerful six racks freed up enough weight to allow engineers to mount a somewhat haphazard right arm gun.
+This gun draws heavily from that carried by the Stinger. This hand held weapon contains 3 machine guns arranged in a triangular barrel. The gun has magnetic clips that attatch it to the ammo which is fed through the shoulder. This was done to allow Javelins that need a free hand to drop the expensive weapon. Unfortunately this magnetic lock system has continually cause problems such as ammo fee troubles.
+The mechs most obvious flaw however is its newly shoulder fed machine gun ammunition. While non-explosive, a single shot can often jam ammunition in the shoulder. Unfortunately due to the Javelin's unique actuator architecture these ammunition jams occassionally cause the entire arm to become inoperable, needing a full tech crew to clear the jam.
+Changes:
+SRM-6 (RT) - Removed
+SRM-6 (LT) - Removed
+SRM-6 Ammo 1 ton (RT) - Removed
+SRM-6 Ammo 1 ton (LT) - Removed
+SRM-4 (RT) - Added
+SRM-4 (LT) - Added
+SRM-4 Ammo 1 ton (RT) - Added
+SRM-4 Ammo 1 ton (LT) - Added
+Machine Gun x3 (RA) - Added
+MG Ammo 1/2 ton (RT) - Added
+Download the JVN-6N here...
+Drawing Board (11) AI mechs (Zipped)
+Back to the Battletech Page

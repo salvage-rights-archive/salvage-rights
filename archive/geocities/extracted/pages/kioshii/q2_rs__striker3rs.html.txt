@@ -1,0 +1,321 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/rs/Striker3rs.html
+WAYBACK CAPTURE: 20010427134147
+FILE: pages/kioshii/q2_rs__striker3rs.html
+
+LEFT ARM
+CRITICAL HIT TABLE
+RIGHT ARM
+HEAD
+1.
+Shoulder
+1.
+Shoulder
+2.
+Upper Arm Actuator
+1.
+Life Support
+2.
+Upper Arm Actuator
+1
+3.
+Lower Arm Actuator
+2.
+Sensors
+1
+3.
+Lower Arm Actuator
+4.
+ERPPC
+3.
+Cockpit
+4.
+Hand Actuator
+5.
+ERPPC
+4.
+5.
+Endo Steel
+6.
+ERPPC
+5.
+Sensors
+6.
+Endo Steel
+6.
+Life Support
+1.
+TSM
+1.
+Endo Steel
+2.
+TSM
+2.
+Endo Steel
+2
+3.
+TSM
+2
+3.
+Endo Steel
+4.
+TSM
+4.
+Endo Steel
+5.
+TSM
+5.
+Endo Steel
+6.
+TSM
+6.
+Endo Steel
+LEFT TORSO
+RIGHT TORSO
+1.
+XL Engine
+1.
+XL Engine
+2.
+XL Engine
+2.
+XL Engine
+1
+3.
+XL Engine
+1
+3.
+XL Engine
+4.
+Angel ECM
+CENTER TORSO
+4.
+Beagle
+5.
+Angel ECM
+5.
+Beagle
+6.
+ML
+1.
+Engine
+6.
+ML
+2.
+Engine
+1.
+ML
+1
+3.
+Engine
+1.
+ML
+2.
+ML
+4.
+Gyro
+2.
+ML
+2
+3.
+TAG (Arrow IV)
+5.
+Gyro
+2
+3.
+Jump Jet
+4.
+Jump Jet
+6.
+Gyro
+4.
+Jump Jet
+5.
+Jump Jet
+5.
+Jump Jet
+6.
+Endo Steel
+1.
+Gyro
+6.
+Endo Steel
+2.
+Engine
+LEFT LEG
+2
+3.
+Engine
+RIGHT LEG
+4.
+Engine
+1.
+Hip
+5.
+ML
+1.
+Hip
+2.
+Upper Leg Actuator
+6.
+ML
+2.
+Upper Leg Actuator
+3.
+Lower Leg Actuator
+3.
+Lower Leg Actuator
+4.
+Foot Actuator
+Engine
+Hits
+�
+�
+�
+4.
+Foot Actuator
+5.
+Endo Steel
+Gyro
+Hits
+�
+�
+5.
+Endo Steel
+6.
+Endo Steel
+Sensor
+Hits
+�
+�
+6.
+Endo Steel
+BATTLETECH is a trademark of FASA
+Corporation.
+MECH DATA
+Type: Striker III: prototype
+Tonnage: 75 tons
+Movement Points:
+Walking: 5
+Running:
+8
+Jumping:
+5
+WEAPONS INVENTORY
+#
+Type
+Loc.
+1
+ERPPC
+LA
+1
+Angel ECM
+LT
+1
+Beagle Active Probe
+RT
+4
+ML
+LT
+4
+ML
+RT
+1
+TAG (Arrow IV)
+LT
+AMMO:
+AutoCannon Rounds
+_______________
+M.G. Rounds
+_______________
+S.R.M. Packs
+_______________
+Missiles per pack
+_______________
+L.R.M. Packs
+_______________
+Missiles per pack
+_______________
+TOTAL HEAT SINKS
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+�
+WARRIOR DATA
+Name: _______________________________________
+Gunnery Skill: _________________________________
+Piloting Skill: _________________________________
+Hits Taken: (Consciousness Number)
+1 st
+2 nd
+3 rd
+4 th
+5 th
+6 th
+(3)
+(5)
+(7)
+(10)
+(11)
+(Dead)
+Heat
+Scale
+30
+Shutdown
+29
+28
+Ammo Explosion, avoid on 8+
+27
+26
+Shutdown, avoid on 10+
+25
+-5 Movement Points
+24
+-4 Modifier to Fire
+23
+Ammo Explosion, avoid on 6+
+22
+Shutdown, avoid on 8+
+21
+20
+-4 Movement Points
+19
+Ammo Explosion, avoid on 4+
+18
+Shutdown, avoid on 6+
+17
+-3 Modifier to Fire
+16
+15
+-3 Movement Points
+14
+Shutdown, avoid on 4+
+13
+-2 Modifier to Fire
+12
+11
+10
+-2 Movement Points
+9
+8
+-1 Modifier to Fire
+7
+6
+5
+-1 Movement Points
+4
+3
+2
+1
+to
+the Ishitandai MechWyrks | to Koichi's Mech Bay

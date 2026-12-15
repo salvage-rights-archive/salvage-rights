@@ -1,0 +1,195 @@
+SOURCE: http://www.geocities.com:80/Tokyo/Flats/3025/koichi/mechs/cplt-c1.htm
+WAYBACK CAPTURE: 20000128011018
+FILE: pages/kioshii/q2_mechs__cplt-c1.htm
+
+DCMS 4th NSDA
+Welcome to
+Prefered Mechs of the 4th NSDA
+CPLT-C1 Catapult
+CPLT-C1
+Name: CPLT-C1
+Speed: 43.2kph (4MP)
+Max. Speed: 64.8kph (6MP)
+Jump: 120m (4MP)
+Heat Sinks: 15
+Wp. Range: 640m
+Weight: 65 tons
+Tech Base: 2561
+Class: Heavy
+Armor: 10 tons
+Engine: Magna 260
+Role: Fire Support
+2nd Role: Team Strike
+Weapons Inventory
+Armor
+2
+LRM15
+8 rds ea
+HEAD
+4
+ML
+9
+FLT
+FCT
+FRT
+19
+24
+19
+RLT
+RCT
+RRT
+8
+11
+8
+LA
+RA
+13
+13
+LL
+RL
+18
+18
+Critical Hit Table
+Left Arm
+Head
+Right Arm
+1
+Shoulder
+1
+Life Support
+1
+Shoulder
+2
+Upper Arm Actuator
+2
+Sensors
+2
+Upper Arm Actuator
+1-3
+3
+LRM-15
+3
+Cockpit
+1-3
+3
+LRM-15
+4
+LRM-15
+4
+4
+LRM-15
+5
+LRM-15
+5
+Sensors
+5
+LRM-15
+6
+Ammo LRM-15
+6
+Life Support
+6
+Ammo LRM-15
+1
+1
+2
+2
+4-6
+3
+4-6
+3
+4
+4
+5
+5
+6
+6
+Left Torso
+Center Torso
+Right Torso
+1
+ML
+1
+Engine
+1
+ML
+2
+2
+Engine
+2
+1-3
+3
+1-3
+3
+Engine
+1-3
+3
+4
+4
+Gyro
+4
+5
+5
+Gyro
+5
+6
+6
+Gyro
+6
+1
+1
+Gyro
+1
+2
+2
+Engine
+2
+4-6
+3
+4-6
+3
+Engine
+4-6
+3
+4
+4
+Engine
+4
+5
+5
+ML
+5
+6
+6
+ML
+6
+Left Leg
+Right Leg
+1
+Hip
+1
+Hip
+2
+Upper Leg Actuator
+2
+Upper Leg Actuator
+3
+Lower Leg Actuator
+3
+Lower Leg Actuator
+4
+Foot Actuator
+4
+Foot Actuator
+5
+5
+6
+6
+to the Ishitandai MechWyrks
+to Koichi's Mech Bay
+to
+the NSDA Mech Bay
+to the NSDA Main Hall (frames)
+Copyright � 1997-2000 by Koichi
+Ishitandai, Kioshi Ishitandai, and Jason Caesar. All rights
+reserved.

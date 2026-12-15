@@ -1,0 +1,21 @@
+SOURCE: http://geocities.com/tgsofgc/valkyrieai.html
+WAYBACK CAPTURE: 20090829112744
+FILE: pages/tgsofgc/tg_valkyrieai.html
+
+VLK-QA-2 Valkyrie (Anti-Infantry Variant)
+By: The Great Slayer of Gelatinous Cubes
+email: e-mail-removed
+The Valkyrie is becoming increasingly common on modern battlefields as a number of undamaged factories have continued to step up production to fill the roles of many older mechs that are no longer in active production.
+One of the rare variants manufactured in limited numbers in the Federated Suns is the QA-2. The mech is a redesign of the common QA base configuration that was meant to preserve the mechs capabilities to act in the role of fire support while also allowing it to actively combat any infantry that may be actively resisting with in an urban environment.
+To accomplish its mission engineers radically restructured the mech's launch systems dividing the ten long range missles between two smaller systems. This allowed them to cut back on the weight of the fire control systems. With the extra weight engineers redesigned the Valkyrie's classic blunt arm laser with a pair of machine guns. unfortunatelly the complicated ammunition feed running through the mechs should is routinely jamming and many feel has caused far too many ammo explosions for the design to be considered feasable.
+Opponents of the QA-2 got their wish when the Federated suns announced the end of its production when they introduced their secret and far more feasible refit that simple replaced the laser with a flamer. Still a number of commanders weight on the refit kits with these QA-2s that few mechwarriors are willing to pilot.
+Changes:
+LRM-10 (LT) - Removed
+LRM-10 Ammo (RT) - Removed
+2 LRM-5 (LT) - Added
+2 Machine Guns (RA) - Added
+LRM-5 Ammo (LT) - Added
+MG Ammo 1 ton (RT) - Added
+Download the VLK-QA-2 here...
+Drawing Board (11) AI mechs (Zipped)
+Back to the Battletech Page
