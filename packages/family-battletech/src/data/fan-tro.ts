@@ -45,7 +45,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
   name: "Salvage Rights Archive Team",
   intro:
-    "Our own fan units: the lockdown artillery vehicle and the first transformable samples. Each entry says what is settled and what is still a draft. These are fan works, not official units.",
+    "Our own fan units: the lockdown artillery vehicle and the transformable samples. Each entry says what is settled and what is still a draft. These are fan works, not official units.",
   licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
   units: [
     {
@@ -214,6 +214,94 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       notes: [
         "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
         "The name is checked: no canon unit called Palisade was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+    {
+      id: "bartizan-btz-1",
+      name: "Bartizan BTZ-1",
+      line: "Rotor-wing vehicle (VTOL vehicle to WiGE), 30 tons, Inner Sphere, ilClan (3152)",
+      status: DRAFT,
+      summary:
+        "A 30-ton scout VTOL that folds its rotor flat into a stub wing and skims the ground effect as a WiGE. One hull, one engine and one weapon fit in both modes.",
+      fields: [
+        { label: "Type", value: "Rotor-wing vehicle (RWV): VTOL vehicle to WiGE" },
+        { label: "Mass", value: "30 tons in both modes" },
+        { label: "VTOL mode", value: "Cruise 8, flank 12; rotor" },
+        { label: "WiGE mode", value: "Cruise 6, flank 9; stub wing" },
+        { label: "Engine", value: "100 standard fusion, 4.5 tons" },
+        { label: "Rotor and wing", value: "3 tons (10% of mass), one assembly" },
+        { label: "Conversion gear", value: "1.5 tons (5% of mass), body" },
+        { label: "Armament", value: "2 medium lasers, 1 SRM-6, 1 TAG, 1 Beagle active probe" },
+        { label: "Ammunition", value: "1 ton SRM-6 (15 shots)" },
+        { label: "Armour", value: "8 tons standard (128 points)" },
+        { label: "Battle Value", value: "Not set yet" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Bartizan is a scout that does not have to choose between air and ground. In VTOL mode it flies, hovers and spots for artillery. On the ground the rotor mast folds flat and the blades lock side by side as a stub wing, and it rides the ground effect as a WiGE. The crew of one drives both modes.",
+        },
+        {
+          heading: "Modes",
+          text: "In VTOL mode the Bartizan has cruise 8 and flank 12. Its 100-rated engine also gives WiGE mode cruise 6 and flank 9, because a 30-ton WiGE has a lower suspension factor (80) than a 30-ton VTOL (140). A WiGE cannot hover or pass through woods and hills, but it has no exposed rotor.",
+        },
+        {
+          heading: "Why this class is new",
+          text: "A VTOL is limited to 30 tons and is fragile around its rotor. A WiGE can be heavier and has no rotor, and the two motives share the same 10 percent lift assembly: the rotor and the wing are the same parts. The class costs only 5 percent more mass for conversion gear.",
+        },
+        {
+          heading: "Mode lock",
+          text: "The conversion gear is one critical slot. A critical hit on it jams the current mode for the rest of the game, as on a LAM. The change happens on the ground and takes one turn with no movement and no fire.",
+        },
+      ],
+      notes: [
+        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "The name is checked: no canon unit called Bartizan was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+    {
+      id: "buttress-bts-1",
+      name: "Buttress BTS-1",
+      line: "Tripod vehicle (tripod BattleMech to tracked recovery vehicle), 80 tons, Inner Sphere, ilClan (3152)",
+      status: DRAFT,
+      summary:
+        "An 80-ton tripod support 'Mech that folds its legs into track frames and becomes a tracked recovery vehicle. It walks where tracks cannot go, lifts with its hoist, and hauls the load on its bed.",
+      fields: [
+        { label: "Type", value: "Tripod vehicle (TV): tripod BattleMech to tracked recovery vehicle" },
+        { label: "Mass", value: "80 tons in both modes" },
+        { label: "'Mech mode", value: "Tripod; walk 4, run 6; 360-degree torso twist" },
+        { label: "Vehicle mode", value: "Tracked; cruise 4, flank 6; no turret" },
+        { label: "Engine", value: "320 standard fusion, 22.5 tons" },
+        { label: "Chassis", value: "9 tons tripod structure, 4-ton tripod cockpit (2 crew), 4-ton gyro" },
+        { label: "Conversion gear", value: "8 tons (10% of mass), one critical slot in each leg" },
+        { label: "Armament", value: "2 medium lasers, 2 machine guns" },
+        { label: "Ammunition", value: "0.5 ton machine gun (100 shots)" },
+        { label: "Equipment", value: "1 lift hoist (lifts up to 40 tons), 12-ton cargo bay" },
+        { label: "Armour", value: "14 tons standard (224 points)" },
+        { label: "Battle Value", value: "Not set yet" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Buttress is a recovery machine. In 'Mech mode its three legs carry it over broken ground and water, and its arms and lift hoist lift a wrecked 'Mech or a cargo container. To move the load, it folds its side legs back as track frames, folds its center leg flat under the nose and folds its arms forward as a boom. It then rolls on tracks as an 80-ton recovery vehicle.",
+        },
+        {
+          heading: "Modes",
+          text: "The same 320-rated engine gives walk 4, run 6 in 'Mech mode and cruise 4, flank 6 in tracked mode. The tripod chassis gives the 'Mech mode a 360-degree torso twist and a steadier stance. The tracked mode has no turret and carries its cargo on the bed behind the boom.",
+        },
+        {
+          heading: "Why this class is new",
+          text: "The QuadVee proves that a 'Mech can fold into a tracked vehicle for 10 percent of its mass. A tripod adds a third leg, which gives a stable base for lifting and a 360-degree torso. The support role earns the gear: the machine lifts and carries loads that a tank cannot reach, then hauls them on tracks.",
+        },
+        {
+          heading: "Mode lock",
+          text: "A critical hit on the conversion gear jams the current mode for the rest of the game, as on a LAM. The change takes one turn with no movement and no fire.",
+        },
+      ],
+      notes: [
+        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "Uses the core rules for tripod 'Mechs (Interstellar Operations: Alternate Eras) and the QuadVee conversion-gear model.",
+        "The name is checked: no canon unit called Buttress was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },
   ],
