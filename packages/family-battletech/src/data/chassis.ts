@@ -10,6 +10,7 @@
 import type { LocationCode } from "../rules/mech";
 import type { EditionLamMode, EditionLamTable, LamMovement } from "./master-rules";
 import { IO_AE_LAM_TABLES } from "./lam-tables";
+import { PLEIADES_PILOT_SUIT } from "./pleiades-books";
 import type { GameId } from "./rulesets";
 import type { UnitId } from "./units";
 
@@ -651,6 +652,22 @@ export const COCKPITS: Sourced & { types: Record<string, CockpitType> } = {
       sensors: [2, 5],
       lifeSupport: [1, 6],
       rules: "Seats a pilot and a gunner.",
+    },
+    // Pleiades Mechworks' Pilot Suit interface cockpit (r/NormalBattletech, 2026-11-15): 5 tons including the suit, a full-head
+    // ejection system, -1 to Piloting and Gunnery for a pilot in the suit, no gyro required. The post prints no price: the price is
+    // ours. Homebrew: Pleiades Mechworks (idea and printed rules) and the Salvage Rights Archive Team (slot layout, price and level work), CC BY-NC 4.0.
+    "pilot-suit": {
+      name: "Pilot Suit Interface",
+      tons: 5,
+      techBase: "inner-sphere",
+      rulesLevel: "experimental",
+      availability: [{ from: 3151 }],
+      cite: { book: PLEIADES_PILOT_SUIT, page: 1 },
+      checked: "text",
+      cockpit: [3],
+      sensors: [2, 5],
+      lifeSupport: [1, 6],
+      rules: "5 tons with the pilot suit and a full-head ejection system. A pilot in the suit gets -1 to Piloting and Gunnery; the 'Mech cannot be piloted without the suit and needs no gyro (the app still weighs the standard gyro). Homebrew: Pleiades Mechworks and the Salvage Rights Archive Team, CC BY-NC 4.0.",
     },
     // Superheavy 'Mech cockpits (Interstellar Operations: Alternate Eras, rules printed p.156, Add Cockpit; costs and dates the Additional Alternate
     // Era table, printed p.215 for the first two and p.217 for the tripod's; Advanced rules level, the table's Rules Level column). A superheavy

@@ -12,7 +12,7 @@
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
 import type { Cite, Checked } from "./chassis";
-import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM } from "./pleiades-mechworks";
+import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT } from "./pleiades-books";
 
 const TM = "TechManual" as const;
 const IO = "Interstellar Operations: Alternate Eras" as const;
@@ -94,6 +94,8 @@ export const COCKPIT_COST: Sourced & { rows: Record<string, { cost: number; cite
     superheavy: { cost: 300_000, cite: { book: IO, page: 215 } },
     "superheavy-industrial": { cost: 200_000, cite: { book: IO, page: 215 } },
     quadvee: { cost: 375_000, cite: { book: IO, page: 215 } },
+    // Pleiades Mechworks' Pilot Suit interface cockpit: 5 tons with the suit. The post prints no price; the price is ours.
+    "pilot-suit": { cost: 1_500_000, cite: { book: PLEIADES_PILOT_SUIT, page: 1 } },
   },
 };
 export const LIFE_SUPPORT_COST: Sourced & { cost: number } = { cite: { book: TM, page: 277 }, checked: "page", cost: 50_000 };
@@ -289,6 +291,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
   { cite: { book: PLEIADES_GRAB_BAG, page: 1 }, checked: "text", prices: { "recoilless-rifle-vehicle": 8_000 } },
   { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", prices: { "personal-ecm-suite": 200_000 } },
   { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", prices: { "advanced-ammunition-feed": 75_000 } },
+  // The Light and Rotary Autocannons: the post's table prints their prices.
+  { cite: { book: PLEIADES_AUTOCANNONS, page: 1 }, checked: "text", prices: { "light-ac-10": 250_000, "light-ac-20": 350_000, "rac-10": 400_000, "rac-20": 550_000 } },
+  // Blue Saviour, Alcyone and the Recon Drone: the posts print no price; these prices are ours (the Salvage Rights Archive Team with Pleiades Mechworks).
+  { cite: { book: PLEIADES_BLUE_SAVIOUR, page: 1 }, checked: "text", prices: { "blue-saviour-dispersion-field": 1_500_000 } },
+  { cite: { book: PLEIADES_ALCYONE, page: 1 }, checked: "text", prices: { "alcyone-targeting-system": 150_000 } },
+  { cite: { book: PLEIADES_GRAB_BAG, page: 1 }, checked: "text", prices: { "recon-drone": 10_000 } },
   {
     // BattleTechnology issue 21 p. 47 (an advertisement): the Arrow IV Miser Missile Artillery System, "ARRM System 450,000 C-bills".
     cite: { book: "BattleTechnology Issue 21", page: 47 },

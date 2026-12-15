@@ -1,9 +1,9 @@
 # Pleiades Mechworks content
 
-The file `pleiades-mechworks.ts` in this folder holds homebrew equipment from the
-r/NormalBattletech posts by **u/PleiadesMechworks** (Pleiades Mechworks). The author has
-authorised its use under the **Creative Commons Attribution-NonCommercial 4.0
-International** licence (CC BY-NC 4.0).
+The files `pleiades-mechworks.ts`, `pleiades-designs.ts` and `pleiades-books.ts` in this
+folder hold homebrew equipment and ready-made designs from the r/NormalBattletech posts by
+**u/PleiadesMechworks** (Pleiades Mechworks). The author has authorised its use under the
+**Creative Commons Attribution-NonCommercial 4.0 International** licence (CC BY-NC 4.0).
 
 - Author: PleiadesMechworks (Reddit), <https://www.reddit.com/user/PleiadesMechworks/>
 - Subreddit: r/NormalBattletech, <https://www.reddit.com/r/NormalBattletech/>
@@ -12,19 +12,77 @@ International** licence (CC BY-NC 4.0).
 
 ## Posts used
 
+Equipment:
+
 - Concept Equipment - Improved Weaponry, 27 September 2026
 - Concept Equipment - Autocannon 12, 12 July 2026
 - Concept Equipment - Equipment Grab Bag, 6 December 2026
 - Concept Equipment - "Personal" ECM Suite, 1 March 2026
 - Concept Equipment - Advanced Ammunition Feed, 17 February 2026
+- Concept Equipment - Blue Saviour Dispersion Field, 31 May 2026
+- Concept Equipment - Alcyone Targeting System, 23 August 2026
+- Concept Equipment - Boosted Autocannon Rounds, 10 May 2026
+- Concept Equipment - Pilot Suit and Cockpit, 15 November 2026
+- Concept Equipment - Autocannons, 23 November 2026
+
+'Mechs:
+
+- Journeyman, 14 December 2025
+- Bishop, 26 July 2026
+- Cavalier, 16 May 2026
+- Sparrow, 25 October 2026
+- Pack Huntress, 11 January 2026
+- Atlas Killer, 7 December 2025
+- Sliver, 15 November 2025
+- Bumblebee, 18 April 2026
+- Hyas, 4 January 2026
+- Piper, 22 December 2025
+- Rhino, 1 December 2025
+- Glassfish Trainer, 13 December 2026
+- Gonfalcon, 8 November 2026
+- Thagomizer 2, 11 October 2026
+
+Vehicles:
+
+- Dart, 7 June 2026
+- Cyclone, 29 November 2026
+- Lugger VTOL, 1 November 2026
+- Weasel Light Weapon Carrier, 18 October 2026
+- Bullseye Strike Tank, 4 October 2026
 
 ## What was changed
 
-The app keeps only the game figures the posts print (weight, critical slots, heat,
-damage, range, shots a ton, cost, Battle Value and year) in its own data format. No
-prose, artwork or record-sheet images from the posts are copied. Where a post prints no
-year, the app uses an inferred year and marks it in the row. Items whose rules the app
-cannot apply are left out and named in the file's header.
+The app keeps only the game figures the posts and their record sheets print (weight,
+critical slots, heat, damage, range, shots a ton, cost, Battle Value, year, armor and
+equipment) in its own data format. No prose, artwork or record-sheet images from the posts
+are copied. Where a post prints no year, the app uses an inferred year and marks it in the
+row.
+
+The unit designs are offered as ready-made units by the two current Classic editions
+(Total Warfare / TechManual and the Core Rulebook / TechManual), at Fan-made level and never
+OFFICIAL. Each keeps the record sheet's figures, and the list shows our credit line with
+every design. Where a sheet does not add up, the design carries a note that says what the
+construction check reports, and the printed figure stays. The Bishop's armor factor, the
+Glassfish's unused tonnage, the Thagomizer 2's weight (58 tons on a 55-ton frame) and its
+3 single heat sinks with no printed slot, the Lugger's industrial armor and the Weasel's
+half-ton magazine are the sheets that do not add up. Four vehicle sheets print no year: the app's year for them (3025) is our choice,
+said in the design's note and credited to both teams.
+
+## Attribution
+
+Each equipment row names its maker in `credit`. Where a post prints every figure a row
+needs, the row is Pleiades Mechworks' alone. Where the post prints none (a price, a slot
+count, a heat figure, the shots a ton) or leaves a rule to be settled, the figure or rule is
+ours, worked out by the Salvage Rights Archive Team together with Pleiades Mechworks, and
+the credit names both teams. The same holds for the unit designs: the idea, the record
+sheets and their figures are Pleiades Mechworks'; the rules work that turns a sheet into a
+unit of the app, and any figure the sheet leaves out, is the Salvage Rights Archive Team's.
+
+## Rules work
+
+The app builds designs and checks their construction. The play rules of these items (damage
+halving, ECM, cluster modifiers, failure rolls and so on) are kept as printed notes on the
+rows; the app does not play them out in a game of fire.
 
 ## Where this material may go
 

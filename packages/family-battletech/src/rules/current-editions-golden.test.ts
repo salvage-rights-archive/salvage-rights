@@ -52,6 +52,10 @@ const ADDED_SINCE = new Set([
   // Pleiades Mechworks (r/NormalBattletech, CC BY-NC 4.0), held by rules/pleiades-mechworks.test.ts.
   "improved-large-laser-is", "improved-ppc-is", "improved-ac-2-is", "improved-ac-5-is", "improved-ac-10-is", "improved-ac-20-is",
   "ac-12-is", "ammo-ac-12-is", "recoilless-rifle-vehicle-is", "ammo-recoilless-rifle-vehicle-is", "personal-ecm-suite-is", "advanced-ammunition-feed-is",
+  "blue-saviour-dispersion-field-is", "alcyone-targeting-system-is", "recon-drone-is",
+  "ammo-boosted-ac-2-is", "ammo-boosted-ac-5-is", "ammo-boosted-ac-10-is", "ammo-boosted-ac-12-is", "ammo-boosted-ac-20-is",
+  "ammo-spitfire-lrm-is", "ammo-beehive-lrm-is",
+  "light-ac-10-is", "light-ac-20-is", "rac-10-is", "rac-20-is", "ammo-light-ac-10-is", "ammo-light-ac-20-is", "ammo-rac-10-is", "ammo-rac-20-is",
 ]);
 const baseline = (edition?: string) => catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);

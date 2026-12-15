@@ -1,0 +1,127 @@
+// Pleiades Mechworks' designs (r/NormalBattletech, CC BY-NC 4.0): the two current Classic editions offer them as Fan-made
+// ready-made units, at the printed figures, with a slip wherever a sheet does not add up.
+import { beforeAll, describe, expect, it } from "vitest";
+import { PLEIADES_DESIGNS, offersPleiadesDesigns, pleiadesDesignId, pleiadesListFor } from "../data/pleiades-designs";
+import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
+import { loadCatalog } from "./catalog";
+import type { Catalog } from "./catalog";
+import { runChecks } from "./checks";
+import { officialState } from "./official";
+import { totalHeatSinks } from "./mech";
+import { pleiadesDesignOf } from "./pleiades-designs";
+import { pleiadesBuilder, readyMadeBuilder } from "./ready-made";
+import { checkVehicle, vehicleOfficialState } from "./vehicle/checks";
+import type { MechRecord } from "./mech";
+import type { VehicleRecord } from "./vehicle/vehicle";
+
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+const EDITIONS = ["total-warfare", "bcr-tm"];
+const MECHS = PLEIADES_DESIGNS.filter((spec): spec is PleiadesMechSpec => spec.family === "mech");
+const VEHICLES = PLEIADES_DESIGNS.filter((spec): spec is PleiadesVehicleSpec => spec.family === "vehicle");
+const armorSum = (spec: PleiadesMechSpec): number =>
+  Object.values(spec.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0);
+
+describe("where Pleiades Mechworks' designs are offered", () => {
+  it("offers all nineteen to the two current Classic editions and none to any other", () => {
+    expect(PLEIADES_DESIGNS).toHaveLength(19);
+    expect([MECHS.length, VEHICLES.length]).toEqual([14, 5]);
+    for (const edition of EDITIONS) {
+      expect(pleiadesListFor(edition), edition).toHaveLength(19);
+      expect(pleiadesBuilder(edition), edition).toBeDefined();
+    }
+    for (const edition of ["master-rules-revised", "master-rules-1998", "fourth-edition", "battledroids", "gothic"]) {
+      expect(pleiadesListFor(edition), edition).toHaveLength(0);
+      expect(pleiadesBuilder(edition), edition).toBeUndefined();
+    }
+    expect(offersPleiadesDesigns("total-warfare")).toBe(true);
+    expect(readyMadeBuilder("total-warfare")).toBeUndefined();
+  });
+
+  it("lists each design under its post at page 1, never OFFICIAL, with its year and price", () => {
+    for (const design of pleiadesListFor("total-warfare")) {
+      expect([design.official, design.sheet, (design.book ?? "").length > 0]).toEqual([false, 1, true]);
+      const spec = PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === design.id);
+      expect([design.name, design.family, design.year, design.cost]).toEqual([spec?.name, spec?.family, spec?.year, spec?.cost]);
+    }
+    expect(pleiadesListFor("bcr-tm").map((design) => design.name)).toEqual(pleiadesListFor("total-warfare").map((design) => design.name));
+  });
+});
+
+describe("the designs as units", () => {
+  it("builds every design under both editions at Fan-made level, never OFFICIAL, with the post as its source", () => {
+    for (const edition of EDITIONS) {
+      for (const design of pleiadesListFor(edition)) {
+        const unit = pleiadesDesignOf(design.id, edition, catalog);
+        expect([edition, design.id, unit.editionId, unit.rulesLevel]).toEqual([edition, design.id, edition, "fan-made"]);
+        if (!("motive" in unit)) expect(unit.source?.kind === "book" ? unit.source.cite : undefined, design.id).toEqual({ book: design.book, page: 1 });
+        const state = "motive" in unit ? vehicleOfficialState(unit) : officialState(unit);
+        expect([edition, design.id, state.official]).toEqual([edition, design.id, false]);
+      }
+    }
+  });
+
+  it("keeps the printed figures: tons, engine, heat sinks, armor and mounts", () => {
+    for (const edition of EDITIONS) {
+      for (const spec of PLEIADES_DESIGNS) {
+        const unit = pleiadesDesignOf(pleiadesDesignId(spec), edition, catalog);
+        if (spec.family === "mech") {
+          const mech = unit as MechRecord;
+          expect([spec.name, mech.tons, mech.chassis.engine.rating]).toEqual([spec.name, spec.tons, spec.engine]);
+          expect([spec.name, totalHeatSinks(mech.chassis.heatSinks)]).toEqual([spec.name, spec.heatSinks + (spec.heatSinkExtra?.count ?? 0)]);
+          const points = Object.values(mech.armor).reduce((sum, plate) => sum + (plate?.front ?? 0) + (plate?.rear ?? 0), 0);
+          expect([spec.name, points, spec.armorFactor]).toEqual([spec.name, armorSum(spec), spec.armorFactor]);
+          const mounts = mech.mounts.filter((mount) => mount.part === undefined && mount.equipmentId !== "heat-sink-is" && mount.equipmentId !== "jump-jet-is").map((mount) => mount.equipmentId).sort();
+          const printed = [...spec.mounts.flatMap(([id, , count = 1]) => Array.from({ length: count }, () => id)), ...(spec.heatSinkExtra === undefined ? [] : [])].sort();
+          expect([spec.name, mounts]).toEqual([spec.name, printed]);
+        } else {
+          const vehicle = unit as VehicleRecord;
+          const points = Object.values(vehicle.armor.points).reduce((sum, n) => sum + (n ?? 0), 0);
+          expect([spec.name, vehicle.tons, vehicle.cruise, points, vehicle.armor.tons]).toEqual([spec.name, spec.tons, spec.cruise, Object.values(spec.armor).reduce((sum, n) => sum + n, 0), spec.armorTons]);
+          expect([spec.name, vehicle.mounts.map((mount) => mount.equipmentId).sort()]).toEqual([spec.name, spec.mounts.map(([id]) => id).sort()]);
+        }
+      }
+    }
+  });
+
+  it("flags nothing but what a slip says: the print is kept and the slip names it", () => {
+    const flagged: string[] = [];
+    const missing: string[] = [];
+    const flaggedDesigns = new Set<string>();
+    for (const edition of EDITIONS) {
+      for (const design of pleiadesListFor(edition)) {
+        const unit = pleiadesDesignOf(design.id, edition, catalog);
+        const found = ("motive" in unit ? checkVehicle(unit, catalog) : runChecks(unit, catalog)).filter((finding) => finding.level !== "note");
+        for (const finding of found) flagged.push(`${edition} ${design.name} ${finding.check}: ${finding.message}`);
+        if (found.length > 0) flaggedDesigns.add(`${edition} ${design.name}`);
+        if (found.length > 0 && (design.slips?.length ?? 0) === 0) missing.push(`${edition} ${design.name}`);
+      }
+    }
+    expect([...flaggedDesigns].sort()).toEqual([
+      "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Thagomizer 2", "bcr-tm Weasel",
+      "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Thagomizer 2", "total-warfare Weasel",
+    ]);
+    // The sheet's own slot layout is kept: no mount shares a cell.
+    expect(flagged.filter((line) => line.includes("slots:"))).toEqual([]);
+    // The Thagomizer 2's 10 double and 3 single heat sinks give 23 points of cooling and 58 tons of parts on its 55-ton frame.
+    expect(flagged.filter((line) => line.includes("Thagomizer 2"))).toEqual([
+      "total-warfare Thagomizer 2 weight: The parts weigh 58 tons, over the 55 tons this 'Mech may weigh.",
+      "total-warfare Thagomizer 2 heat-sinks: 0 heat sinks are placed and the engine can hold 10, which makes 10; the chassis lists 13.",
+      "bcr-tm Thagomizer 2 weight: The parts weigh 58 tons, over the 55 tons this 'Mech may weigh.",
+      "bcr-tm Thagomizer 2 heat-sinks: 0 heat sinks are placed and the engine can hold 10, which makes 10; the chassis lists 13.",
+    ]);
+    for (const line of flagged.filter((one) => one.includes("Glassfish GFH"))) expect(line).toContain("unused");
+    for (const line of flagged.filter((one) => one.includes("Lugger Repair VTOL"))) expect(line).toContain("armor");
+    for (const line of flagged.filter((one) => one.includes("Weasel"))) expect(line).toContain("no ammunition");
+    expect(missing).toEqual([]);
+  });
+
+  it("adds each armor factor up as printed, except the Bishop, whose slip says the sheet's own sum is short", () => {
+    const off = MECHS.filter((spec) => armorSum(spec) !== spec.armorFactor).map((spec) => spec.name);
+    expect(off).toEqual(["Bishop BSP-1"]);
+    for (const spec of MECHS.filter((one) => armorSum(one) !== one.armorFactor)) expect(spec.slips?.some((slip) => slip.includes("128")), spec.name).toBe(true);
+  });
+});
