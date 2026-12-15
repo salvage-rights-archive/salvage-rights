@@ -14,6 +14,8 @@ import battlespaceIcon from "./battlespace-icon.jpg";
 import emptyBay from "./empty-bay.jpg";
 import gothic from "./gothic-skull-mech.jpg";
 import gothicIcon from "./gothic-icon.jpg";
+import fanTros from "./fan-tros-pages.jpg";
+import fanTrosIcon from "./fan-tros-icon.jpg";
 import nova from "./nova-combat-desert-salvo.jpg";
 import novaIcon from "./nova-combat-icon.jpg";
 import rpg from "./mechwarrior-rpg-bench-repair.jpg";
@@ -40,6 +42,7 @@ const dreamUp = madeWith("DeviantArt DreamUp", "on or before 2026-11-25");
 const creen = madeWith("creen.ai", "2026-11-26");
 const freegen = madeWith("freegen.app", "2026-11-26");
 const nanoBanana = madeWith("Nano Banana 2", "2026-11-24");
+const freebuff = madeWith("Freebuff image generator", "2026-12-15");
 
 const TILE_ICON = "Beside the game's name in the BattleTech tile on the landing page.";
 const NOT_SHOWN = "Not shown on a page yet; kept for the game's own page.";
@@ -185,6 +188,28 @@ export const BATTLETECH_IMAGES: ImageCredit[] = [
     prompt: "dark grimdark gothic sci fi art set in battletech gothic with a menacing war mech with ornate cathe",
     ...START_ONLY,
     note: "Cut from the same original as the Gothic picture.",
+  }),
+  freebuff({
+    id: "fan-tros",
+    title: "Fan TROs picture",
+    file: "fan-tros-pages.jpg",
+    src: fanTros,
+    alt: "A desk lamp lights a stack of binder-clipped technical readout sheets with machine sketches, beside a small weathered model of a walking war machine on a cluttered workshop bench.",
+    appears: "The top of the Fan TROs home page.",
+    prompt:
+      "1980s retro sci-fi painted book cover art: a cluttered salvage workshop bench with a stack of worn binder-clipped technical readout sheets and blueprints, a small painted model of a custom battle machine beside them, desk lamp glow, warm rust, cream and teal tones, cinematic, no text, no logos, no readable lettering.",
+    note: "Cropped from 3:2 to 4:3 and resized.",
+  }),
+  freebuff({
+    id: "fan-tros-icon",
+    title: "Fan TROs icon",
+    file: "fan-tros-icon.jpg",
+    src: fanTrosIcon,
+    alt: "",
+    appears: TILE_ICON,
+    prompt:
+      "Square painted icon, 1980s retro sci-fi style: a single worn technical readout binder with a simple stamped emblem of a walking war machine on its cover, resting on a scratched metal desk, warm rust and cream tones, bold simple shapes that read small, no text, no logos, no readable lettering.",
+    note: "Made as its own square picture and resized to 128 by 128.",
   }),
   creen({
     id: "nova-combat",

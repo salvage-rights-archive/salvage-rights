@@ -1,0 +1,49 @@
+import { cleanup, render, screen } from "@testing-library/react";
+import { afterEach, describe, expect, it } from "vitest";
+import { GAME_ART } from "../../artwork/games";
+import { battletechImage } from "../../artwork/images";
+import { PLEIADES_DESIGNS } from "../../data/pleiades-designs";
+import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
+import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import manifest from "../../index";
+import FanTroHomePage from "./FanTroHomePage";
+
+afterEach(cleanup);
+
+describe("Fan TROs home", () => {
+  it("is a ready game on the BattleTech tile, with its picture and icon", () => {
+    const game = manifest.games.find((candidate) => candidate.id === "fan-tros");
+    expect(game?.shortName).toBe("Fan TROs");
+    expect(game?.ready).toBe(true);
+    expect(game?.routes[0]?.path).toBe("home");
+    expect(GAME_ART["fan-tros"]?.icon).toBe(battletechImage("fan-tros-icon").src);
+    expect(GAME_ART["fan-tros"]?.artwork.alt.endsWith("(AI-generated)")).toBe(true);
+  });
+
+  it("lists every Pleiades Mechworks design and equipment row, and the team's own units", () => {
+    render(<FanTroHomePage />);
+    expect(screen.getByRole("heading", { level: 1, name: "Fan TROs" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 2, name: "Pleiades Mechworks" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 2, name: "Salvage Rights Archive Team" })).toBeTruthy();
+
+    const listed = [...document.querySelectorAll(".ft-entry__name")].map((node) => node.textContent);
+    const equipment = PLEIADES_EQUIPMENT.flatMap((group) => group.items);
+    expect(listed).toHaveLength(PLEIADES_DESIGNS.length + equipment.length);
+    for (const spec of PLEIADES_DESIGNS) expect(listed).toContain(spec.name);
+    for (const item of equipment) expect(listed).toContain(item.name);
+
+    for (const unit of SALVAGE_RIGHTS_PUBLISHER.units) {
+      expect(screen.getByRole("heading", { level: 3, name: unit.name })).toBeTruthy();
+    }
+    expect(screen.getByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeTruthy();
+    expect(screen.getAllByText(/Sniper artillery piece/).length).toBeGreaterThan(0);
+    expect(screen.getByRole("heading", { level: 3, name: "Ravelin RVL-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 3, name: "Redoubt RDT-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 3, name: "Palisade PLS-1" })).toBeTruthy();
+    for (const name of ["Gabion", "Ravelin", "Redoubt", "Palisade"]) {
+      expect(
+        screen.getByText(`The name is checked: no canon unit called ${name} was found on Sarna, mech.guide or Mordel.Net.`),
+      ).toBeTruthy();
+    }
+  });
+});
