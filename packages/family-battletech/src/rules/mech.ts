@@ -210,6 +210,8 @@ export interface MechRecord {
   combatValue?: number;
   tons: number;
   configuration: string; // "biped" | "quad" | "tripod" | the source's own word
+  /** A paper-doll variant for a 'Mech whose mode folds a rotor across its back (a VTOLAM); absent on other records. */
+  paperDoll?: "vtolam";
   chassis: {
     engine: { type: string; rating: number };
     gyro: string;

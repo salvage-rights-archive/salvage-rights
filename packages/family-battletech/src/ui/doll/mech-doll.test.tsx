@@ -286,6 +286,7 @@ describe("the paper doll", () => {
     ["Land-Air 'Mech", "biped", { lam: "lam" }, { hd: "head-canopy" }, ["wing-folded-left", "wing-folded-right", "fighter-inset"]],
     ["bimodal Land-Air 'Mech", "biped", { lam: "bimodal" }, { hd: "head-canopy" }, ["wing-folded-left", "wing-folded-right", "fighter-inset"]],
     ["VTOL Land-Air 'Mech", "biped", { lam: "vtol" }, { hd: "head-canopy" }, ["rotor"]],
+    ["VTOLAM 'Mech", "biped", { vtolam: true }, { hd: "head" }, ["rotor"]],
     ["Partial-wing 'Mech", "biped", { lam: "partial-wing" }, { hd: "head-canopy" }, ["wing-fixed-left", "wing-fixed-right"]],
     ["QuadVee on tracks", "quad", { pods: "tracks" }, { fll: "quad-leg-front" }, ["pod-fll", "pod-frl", "pod-rll", "pod-rrl"]],
     ["QuadVee on wheels", "quad", { pods: "wheels" }, { rrl: "quad-leg-rear" }, ["pod-fll", "pod-frl", "pod-rll", "pod-rrl"]],

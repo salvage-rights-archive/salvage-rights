@@ -82,6 +82,7 @@ function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): Me
   if (spec.armorType !== undefined) record.chassis.armorType = spec.armorType;
   if (spec.gyro !== undefined) record.chassis.gyro = spec.gyro;
   if (spec.cockpit !== undefined) record.chassis.cockpit = spec.cockpit;
+  if (spec.paperDoll !== undefined) record.paperDoll = spec.paperDoll;
   record.notes = {
     ...record.notes,
     overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,

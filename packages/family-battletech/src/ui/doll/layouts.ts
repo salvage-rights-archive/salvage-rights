@@ -94,6 +94,8 @@ export interface IDollVariant {
     arms?: 2 | 4;
     /** The Land-Air 'Mech family, on the biped: canopy head and folded wings (LAM, bimodal), a rotor (VTOL), fixed wings. */
     lam?: "lam" | "bimodal" | "vtol" | "partial-wing";
+    /** A VTOLAM's folded rotor across the back, on the biped; the head stays the standard one. */
+    vtolam?: boolean;
     /** A shield carried on the left arm, the right arm or both, on any layout with arms: a shield location beside the arm
      * (of four arms, beside the outer one on that side). */
     shields?: { left?: boolean; right?: boolean };
@@ -491,7 +493,7 @@ export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {
     const max = maxArmor(record), structure = structurePoints(record), ownRear = rearArmorOwnMaximum(record);
     return {
         layoutId,
-        variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...(record.configuration === "quadvee" ? { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? ("wheels" as const) : ("tracks" as const) } : {}), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}),
+        variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...(record.configuration === "quadvee" ? { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? ("wheels" as const) : ("tracks" as const) } : {}), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}), ...(record.paperDoll === "vtolam" ? { vtolam: true } : {}),
             ...(shields.left || shields.right ? { shields: { left: Boolean(shields.left), right: Boolean(shields.right) } } : {}),
             // A rear that may be as full as the front is drawn as large as the front; every other design keeps the small rear torsos.
             ...(ownRear ? { fullRear: true } : {}),
