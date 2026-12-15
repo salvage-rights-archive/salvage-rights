@@ -168,7 +168,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "mech", id: "team-glacis-glc-1-mech", unitId: "glacis-glc-1", mode: "'Mech mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode. Shared 60-ton super-heavy frame: 12 tons of structure in both modes; the standard 'Mech sheet lists 3 tons of structure.",
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode. Shared 60-ton super-heavy frame: 12 tons of structure in both modes; the standard 'Mech sheet lists 6 tons of structure.",
     engine: 240, engineType: "xl", heatSinks: 10,
     armor: { HD: 9, CT: { front: 26, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: 16, RA: 16, LL: 25, RL: 24 },
     mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2], ["tag-is", "CT"], [GEAR, "CT", 1, undefined, 15]],
@@ -224,8 +224,8 @@ export const teamSamplesForUnit = (unitId: string): readonly TeamSampleSpec[] =>
 export const offersTeamSamples = (editionId: string): boolean => CURRENT_EDITIONS.includes(editionId);
 
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
-  "team-buttress-bts-1-vehicle": ["The sheet prints 80 tons; the listed parts come to 87 tons (a vehicle's 320 standard fusion engine weighs 34 tons, and the 12-ton cargo bay is full). The printed figures are kept."],
-  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 49 tons of standard parts; the VTOLAM class uses the shared 60-ton super-heavy frame (12 tons of structure) in both modes, which the standard 'Mech sheet does not draw as a separate line."],
+  "team-buttress-bts-1-vehicle": ["The sheet prints 80 tons; the listed parts come to 86.5 tons (a vehicle's 320 standard fusion engine weighs 34 tons, and the 12-ton cargo bay is full). The printed figures are kept."],
+  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 52 tons of standard parts; the VTOLAM class uses the shared 60-ton super-heavy frame (12 tons of structure) in both modes, which the standard 'Mech sheet does not draw as a separate line."],
   "team-redoubt-rdt-1-mech": ["The sheet is a draft: the listed parts come to 123 tons of 150 tons, and the 20-slot Sniper is mounted in one torso."],
   "team-buttress-bts-1-mech": ["The sheet is a draft: the cargo bay, the conversion gear and the fixed engine and gyro share the center torso slots as printed."],
 };

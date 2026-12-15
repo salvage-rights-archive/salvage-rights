@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
@@ -36,11 +36,11 @@ describe("Fan TROs home", () => {
     expect(pleiades.getAttribute("aria-expanded")).toBe("false");
     expect(team.getAttribute("aria-expanded")).toBe("false");
     expect(document.querySelectorAll(".ft-entry")).toHaveLength(0);
-    expect(screen.queryByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeNull();
+    expect(screen.queryByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeNull();
 
     await user.click(pleiades);
     expect(pleiades.getAttribute("aria-expanded")).toBe("true");
-    expect(screen.queryByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeNull();
+    expect(screen.queryByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeNull();
     expect(pleiades.getAttribute("aria-controls")).toBe("ft-tro-pleiades-body");
     expect(document.querySelectorAll(".ft-entry")).toHaveLength(
       PLEIADES_DESIGNS.length + PLEIADES_EQUIPMENT.flatMap((group) => group.items).length,
@@ -49,12 +49,12 @@ describe("Fan TROs home", () => {
     await user.click(team);
     expect(team.getAttribute("aria-expanded")).toBe("true");
     expect(team.getAttribute("aria-controls")).toBe("ft-tro-srat-body");
-    expect(screen.getByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeTruthy();
 
     await user.click(pleiades);
     expect(pleiades.getAttribute("aria-expanded")).toBe("false");
     expect(document.querySelectorAll(".ft-entry")).toHaveLength(0);
-    expect(screen.getByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeTruthy();
   });
 
   it("lists every Pleiades Mechworks design and equipment row, and the team's own units", async () => {
@@ -74,18 +74,18 @@ describe("Fan TROs home", () => {
     for (const item of equipment) expect(listed).toContain(item.name);
 
     for (const unit of SALVAGE_RIGHTS_PUBLISHER.units) {
-      expect(screen.getByRole("heading", { level: 3, name: unit.name })).toBeTruthy();
+      expect(screen.getByRole("heading", { level: 5, name: unit.name })).toBeTruthy();
     }
-    expect(screen.getByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeTruthy();
     expect(screen.getAllByText(/Sniper artillery piece/).length).toBeGreaterThan(0);
     expect(screen.getByText(/320 XL fusion, 17\.5 tons/)).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 3, name: "Ravelin RVL-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 3, name: "Glacis GLC-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 3, name: "Redoubt RDT-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 3, name: "Palisade PLS-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 3, name: "Bartizan BTZ-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 3, name: "Buttress BTS-1" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 3, name: "Moat DVB-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Ravelin RVL-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Glacis GLC-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Redoubt RDT-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Palisade PLS-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Bartizan BTZ-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Buttress BTS-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 5, name: "Moat DVB-1" })).toBeTruthy();
     expect(screen.getByText("90 standard fusion, 4.5 tons")).toBeTruthy();
     for (const name of ["Gabion", "Ravelin", "Redoubt", "Palisade", "Bartizan", "Buttress", "Moat"]) {
       expect(
@@ -93,6 +93,31 @@ describe("Fan TROs home", () => {
       ).toBeTruthy();
     }
     expect(screen.getByText("The name is checked on 15 December 2026: no canon unit called Glacis was found on Sarna.")).toBeTruthy();
+  });
+
+  it("gives every SRAT unit class its own fluff and rules write-up, with its chassis under it", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <FanTroHomePage />
+      </MemoryRouter>,
+    );
+    await user.click(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ }));
+    const classIds = new Set(SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => type.id));
+    for (const unit of SALVAGE_RIGHTS_PUBLISHER.units) expect(classIds.has(unit.classId), unit.id).toBe(true);
+    for (const type of SALVAGE_RIGHTS_PUBLISHER.classes) {
+      const heading = screen.getByRole("heading", { level: 3, name: type.name });
+      const section = heading.closest("section");
+      if (section === null) throw new Error(`${type.id} has no section`);
+      expect(within(section).getByRole("heading", { level: 4, name: "Fluff" })).toBeTruthy();
+      expect(within(section).getByRole("heading", { level: 4, name: "Rules" })).toBeTruthy();
+      expect(within(section).getByText(type.summary)).toBeTruthy();
+      expect(type.fluff.length, type.id).toBeGreaterThan(0);
+      expect(type.rules.length, type.id).toBeGreaterThan(0);
+      const chassis = SALVAGE_RIGHTS_PUBLISHER.units.filter((unit) => unit.classId === type.id);
+      expect(chassis.length, type.id).toBeGreaterThan(0);
+      for (const unit of chassis) expect(within(section).getByRole("heading", { level: 5, name: unit.name })).toBeTruthy();
+    }
   });
 
   it("links every Pleiades design to its Classic build and its Alpha Strike card", async () => {
