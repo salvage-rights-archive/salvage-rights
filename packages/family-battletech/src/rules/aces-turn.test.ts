@@ -9,6 +9,7 @@ import {
   applyInitiativeOrders,
   currentStep,
   initiativeSummary,
+  modeLabel,
   moveContext,
   moveInstruction,
   ordersState,
@@ -144,6 +145,15 @@ describe("Aces Initiative and Movement", () => {
     expect(second.decide.target).toBe("p2");
     expect(moveInstruction(second.decide, b.name, (id) => unitById(game, id)?.name ?? id)).toBe("Move B: Aggressive, target M2, Ground");
     expect(second.decide.filters.map((f) => f.number)).toEqual(["1"]);
+  });
+
+  it("words a wet-navy unit's Move as on or under the water, never as Ground on land", () => {
+    const base = cardOf("Brawler", 20);
+    const hydrofoil = { ...base, type: "CV", move: [{ inches: 16, mode: "n" }] };
+    const submarine = { ...base, type: "CV", move: [{ inches: 8, mode: "s" }] };
+    expect([modeLabel("ground", hydrofoil), modeLabel("sprint", hydrofoil), modeLabel("standstill", hydrofoil)]).toEqual(["On water", "Sprint on water", "Standstill"]);
+    expect([modeLabel("ground", submarine), modeLabel("sprint", submarine)]).toEqual(["Underwater", "Sprint underwater"]);
+    expect([modeLabel("ground", base), modeLabel("sprint", base)]).toEqual(["Ground", "Sprint"]);
   });
 
   it("front loaded and Quick-Start unequal numbers differ as the books say", () => {

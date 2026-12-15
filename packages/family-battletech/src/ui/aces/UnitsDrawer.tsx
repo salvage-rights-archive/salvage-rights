@@ -5,18 +5,16 @@ import { isConversionCard } from "../../data/as-conversion";
 import type { AcesGame, ForceName, GameUnit } from "../../rules/aces-game";
 import { isEmplacement } from "../../rules/aces-game";
 import { damageByHand, leaveTable } from "../../rules/aces-combat";
-import { crippled, currentTmm } from "../../rules/as-play";
+import { crippled, currentTmm, isSubmergedCard, isWaterOnly } from "../../rules/as-play";
 import { modeLabel } from "../../rules/aces-turn";
 import type { Apply } from "./ActivationCard";
 import type { UnitChip } from "./QuestionView";
-
-const MOVE_WORDS = { standstill: "Standstill", ground: "Ground", jump: "Jump", sprint: "Sprint" } as const;
 
 /** How a unit stands: gone, or Armor and Structure left, then how it moved this turn (a target reads TMM from it). */
 export function unitFacts(u: GameUnit): string {
   if (u.play.destroyed) return "destroyed";
   if (u.play.escaped) return "escaped";
-  const moved = u.play.moved ? `moved: ${modeLabel(u.play.moved.mode)}, TMM ${String(u.play.moved.tmm)}` : "not moved";
+  const moved = u.play.moved ? `moved: ${modeLabel(u.play.moved.mode, u.card)}, TMM ${String(u.play.moved.tmm)}` : "not moved";
   return `Armor ${String(u.play.armor)}/${String(u.card.armor)}, Structure ${String(u.play.structure)}/${String(u.card.structure)}, ${moved}`;
 }
 
@@ -72,6 +70,7 @@ function Row({ u, force, apply }: { u: GameUnit; force: ForceName; apply: Apply 
       <span className="bt-row__text">
         <strong>{u.name}</strong>
         {isConversionCard(u.card) && <span className="bt-tag">UNOFFICIAL</span>}
+        {isWaterOnly(u.card) && <span className="bt-tag">{isSubmergedCard(u.card) ? "Water-only: underwater" : "Water-only: surface"}</span>}
         <span className="bt-tag">{force === "player" ? (u.flags.automated ? "Yours, automated" : "Yours") : "Automated"}</span>
         {u.flags.withdrawing && <span className="bt-tag">F, withdrawing</span>}
         {u.flags.fleeing && <span className="bt-tag">Fleeing</span>}
@@ -86,7 +85,7 @@ function Row({ u, force, apply }: { u: GameUnit; force: ForceName; apply: Apply 
           {`, heat ${String(u.play.heat)}`}
           {crits.length ? `, ${crits.join(", ")}` : ""}
           {u.edge === undefined ? "" : `, Edge ${String(u.edge)}`}
-          {u.play.moved ? `, moved ${MOVE_WORDS[u.play.moved.mode]} (TMM ${String(u.play.moved.tmm)})` : tmm === null ? "" : `, not moved (TMM ${String(tmm)})`}
+          {u.play.moved ? `, moved ${modeLabel(u.play.moved.mode, u.card)} (TMM ${String(u.play.moved.tmm)})` : tmm === null ? "" : `, not moved (TMM ${String(tmm)})`}
         </span>
       )}
       {!gone && apply && <HandActions u={u} apply={apply} />}

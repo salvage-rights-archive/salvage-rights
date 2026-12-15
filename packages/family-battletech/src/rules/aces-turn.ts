@@ -16,7 +16,8 @@ import type { AcesGame, ForceName, GameLogLine, GameUnit, TurnState } from "./ac
 import { objectiveStats } from "./aces-special";
 import { logText, step } from "./aces-resolve";
 import type { InitiativeContext, InitiativeDecision, LogLine, MoveContext, MoveDecision, Question, TableUnit } from "./aces-resolve";
-import { isImmobile, recordMove } from "./as-play";
+import { isImmobile, isSubmergedCard, isWaterOnly, recordMove } from "./as-play";
+import type { AsCard } from "./as-unit";
 
 export const TURN_CITE = {
   reveal: { cite: "Aces p. 10", checked: "page" },
@@ -338,7 +339,16 @@ export function recordMoved(game: AcesGame, unitId: string, mode: MoveMode): Ace
 // ---- Words for a decision ------------------------------------------------------------------------------------------------------
 
 const labelOf = (list: readonly { id: string; label: string }[], id: string): string => list.find((x) => x.id === id)?.label ?? id;
-export const modeLabel = (mode: MoveMode): string => labelOf(ACES_VALUES.mode, mode);
+
+/** A water-only unit keeps its water words: its Ground and Sprint Move are on the surface or under it, never on land. */
+export function modeLabel(mode: MoveMode, card?: Pick<AsCard, "move">): string {
+  if (card && isWaterOnly(card) && (mode === "ground" || mode === "sprint")) {
+    const submerged = isSubmergedCard(card);
+    if (mode === "ground") return submerged ? "Underwater" : "On water";
+    return submerged ? "Sprint underwater" : "Sprint on water";
+  }
+  return labelOf(ACES_VALUES.mode, mode);
+}
 
 /** The phase's name as the table screen and the games list show it. */
 export const PHASE_WORDS: Record<AcesGame["phase"], string> = { setup: "Setup", initiative: "Initiative", movement: "Movement", combat: "Combat", end: "End Phase", over: "Game over" };
@@ -347,11 +357,11 @@ export const PHASE_WORDS: Record<AcesGame["phase"], string> = { setup: "Setup", 
 export const decidedMode = (d: MoveDecision): MoveMode => (d.hold || d.readCard ? "ground" : d.mode);
 
 /** The instruction pinned over the filters, in our words, e.g. "Move Locust 4: Balanced, target Phoenix Hawk, Ground (Jump if needed)". */
-export function moveInstruction(d: MoveDecision, unitName: string, targetName: (id: string) => string): string {
+export function moveInstruction(d: MoveDecision, unitName: string, targetName: (id: string) => string, card?: Pick<AsCard, "move">): string {
   if (d.readCard) return `${unitName}: read its printed Aces card for the part we do not have.`;
-  if (d.hold) return `${unitName} holds position and counts as moved by Ground.`;
+  if (d.hold) return `${unitName} holds position and counts as moved by ${modeLabel("ground", card)}.`;
   const column = d.column === null ? "" : d.column === "forced-withdrawal" || d.column === "fleeing" ? labelOf(ACES_SPECIAL_ORDERS, d.column) : labelOf(ACES_VALUES.column, d.column);
   const target = d.target === null ? "" : `target ${targetName(d.target)}`;
-  const how = `${modeLabel(d.mode)}${d.alt ? ` (${modeLabel(d.alt)} if needed)` : ""}`;
+  const how = `${modeLabel(d.mode, card)}${d.alt ? ` (${modeLabel(d.alt, card)} if needed)` : ""}`;
   return `Move ${unitName}: ${[column, target, how].filter((s) => s !== "").join(", ")}`;
 }

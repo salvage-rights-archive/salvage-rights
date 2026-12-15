@@ -36,7 +36,7 @@ import { renderFilter, renderUse } from "./aces-card";
 import type { AcesCard, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TargetRule, TokenUse } from "./aces-card";
 import { physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackerMove, AttackResult, TargetMove } from "./as-attack";
-import { crippled, currentDamage, currentIf, currentMove, currentOv, isImmobile, newPlayState, tracksHeat } from "./as-play";
+import { attackDamage, canUseIf, crippled, currentIf, currentMove, currentOv, isImmobile, newPlayState, tracksHeat } from "./as-play";
 import type { PlayState } from "./as-play";
 import type { AsCard, AsDamage } from "./as-unit";
 
@@ -378,11 +378,11 @@ function choose(run: Run, units: TableUnit[], text: string): TableUnit {
 /** Minimal damage (0*) ranks between 0 and 1. */
 const damageValue = (d: AsDamage): number => (d === null ? 0 : d.minimal ? 0.5 : d.value);
 
-/** A unit's damage at the range bracket of a distance; 0 beyond Long. */
+/** A unit's damage at the range bracket of a distance; 0 beyond Long. A submerged submarine fires only its turret values. */
 export function damageAt(u: TableUnit, distance: number): number {
   const bracket = rangeBracket(distance);
   if (bracket === null || bracket === "E") return 0;
-  const d = currentDamage(u.play, u.card);
+  const d = attackDamage(u.play, u.card);
   return damageValue(bracket === "S" ? d.s : bracket === "M" ? d.m : d.l);
 }
 
@@ -411,7 +411,7 @@ function stat(run: Run, u: TableUnit, id: StatId): number | null {
     case "damage-s":
     case "damage-m":
     case "damage-l": {
-      const d = currentDamage(play, card);
+      const d = attackDamage(play, card);
       return damageValue(id === "damage-s" ? d.s : id === "damage-m" ? d.m : d.l);
     }
     case "damage":
@@ -591,7 +591,7 @@ function clause(run: Run, c: TokenUse): boolean {
     case "enemy-without-armor":
       return living(run.ctx.enemies).some((e) => e.play.armor === 0);
     case "no-ally-indirect":
-      return !living(run.ctx.allies).some((a) => has(a.card, "IF"));
+      return !living(run.ctx.allies).some((a) => canUseIf(a.card));
   }
   return yesNo(run, `yes:${text}`, text);
 }
@@ -1112,7 +1112,7 @@ function decideAttack(run: Run, ctx: CombatContext): AttackDecision {
 /** No enemy in its attack range: an indirect attack on the target the Indirect Attacks order chose, with its spotter (pp. 18, 20; conflict 48). */
 function decideIndirect(run: Run, ctx: CombatContext, rows: readonly OvRow[], done: (rest: Partial<AttackDecision>) => AttackDecision): AttackDecision {
   const u = run.unit;
-  if (!has(u.card, "IF")) {
+  if (!canUseIf(u.card)) {
     note(run, "no-attack-target");
     return done({ reason: "no-target" });
   }
