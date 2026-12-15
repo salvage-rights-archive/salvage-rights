@@ -15,6 +15,7 @@ import {
   PV_OFFENSE_SPECIALS,
   PV_OVERHEAT,
   PV_ARTILLERY,
+  PV_ARTILLERY_CANNONS,
   PV_PAGES,
   PV_RHS,
   PV_ROUND_HALF,
@@ -128,7 +129,7 @@ export function pointValue(card: AsCard): PointValue {
   const artilleryParts: { sp: AsSpecial; count: number; each: number; detail: string }[] = [];
   for (const sp of artillery) {
     const family = sp.code.slice(3);
-    const figures = Object.hasOwn(AERO_ARTILLERY, family) ? AERO_ARTILLERY[family] : undefined;
+    const figures = Object.hasOwn(AERO_ARTILLERY, family) ? AERO_ARTILLERY[family] : Object.hasOwn(PV_ARTILLERY_CANNONS, family) ? PV_ARTILLERY_CANNONS[family] : undefined;
     if (figures === undefined) {
       findings.push({ code: "pv-artillery", message: `The book's factor for ${sp.raw} needs the weapon's damage and blast radius, and the artillery table we follow has no row for it; we leave the Point Value unset.`, cite: PV_PAGES.offenseTable });
       return out(null, null, null, null);

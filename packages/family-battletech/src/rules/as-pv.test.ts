@@ -86,8 +86,16 @@ describe("Point Value of a ground unit (ASC pp. 138-141, errata v1.6)", () => {
     expect((pointValue(tom).value ?? 0) > (plain.value ?? 0)).toBe(true);
   });
 
+  it("artillery cannons use their own rows: Thumper Cannon 0* (3), Sniper Cannon 1 (6), Long Tom Cannon 2 (12)", () => {
+    const base = { size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-" };
+    expect(detail(card({ ...base, specials: "ARTTC-1" }), "Artillery factor")).toContain("0.5 x 6 = 3");
+    expect(detail(card({ ...base, specials: "ARTSC-1" }), "Artillery factor")).toContain("1 x 6 = 6");
+    expect(detail(card({ ...base, specials: "ARTLTC-1" }), "Artillery factor")).toContain("2 x 6 = 12");
+    expect(pointValue(card({ ...base, specials: "ARTTC-1" })).findings.some((f) => f.code === "pv-artillery")).toBe(false);
+  });
+
   it("an artillery weapon missing from the table leaves the value unset, with a finding", () => {
-    const result = pointValue(card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-", specials: "ARTLTC-1" }));
+    const result = pointValue(card({ size: 3, move: `6"`, armor: 5, structure: 5, damage: "2/2/-", specials: "ARTZZ-1" }));
     expect(result.value).toBeNull();
     expect(result.findings[0]?.code).toBe("pv-artillery");
   });

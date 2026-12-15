@@ -79,6 +79,14 @@ export const PV_RHS = { noOv: 0.25, withOv: 0.5, withOvl: 1 };
 /** An artillery weapon's factor is its damage times this (errata v1.6, p. 139); the second damage value and the blast radius add more. */
 export const PV_ARTILLERY = { perInner: 6, perOuter: 3, perTwoInchesOver: 3, freeRadius: 2 };
 
+/** Ground-unit artillery cannons (errata v1.6, p. 111, and the Area of Effect in inches, p. 28): the errata gives the Thumper Cannon 0*, the
+ * Sniper Cannon 1 and the Long Tom Cannon 2, each with a 2" blast radius. 0* counts as half a point of damage in the Point Value. */
+export const PV_ARTILLERY_CANNONS: Record<string, { damage: number; outer?: number; radius: number; cite: AscCite }> = {
+  TC: { damage: 0.5, radius: 2, cite: pv(111, true) },
+  SC: { damage: 1, radius: 2, cite: pv(111, true) },
+  LTC: { damage: 2, radius: 2, cite: pv(111, true) },
+};
+
 /** The blanket multipliers (p. 139, errata v1.6): the base is 1; the variable-range targeting special adds this much; each special that
  * gives the unit a +1 to be hit by its own attacks takes this much away (BFC, SHLD); an IndustrialMech without AFC or BFC takes this. */
 export const PV_BLANKET = {
