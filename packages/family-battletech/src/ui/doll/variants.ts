@@ -77,6 +77,12 @@ const pair = (id: string, decor: IDecor, behind: boolean): IDollExtra[] => [
     { id: `${id}-right`, decor, at: { x: 0, y: 0, mirror: true }, behind, uses: [...ALL_USES] },
 ];
 
+/** The rotor blades, edge on, across the back behind the head. */
+const rotorBehind = (): IDollExtra => ({ id: "rotor", decor: ROTOR, at: { x: 0, y: 0 }, behind: true, uses: [...ALL_USES] });
+
+/** A VTOLAM: the biped with the folded rotor across its back, keeping the standard head. */
+const vtolam = (layout: IDollLayout): IDollLayout => ({ ...layout, extras: [...(layout.extras ?? []), rotorBehind()] });
+
 /** The Land-Air 'Mech family, on the biped: a canopy head, and wings, a rotor or a fighter-mode picture beside the figure.
  * The wings and the rotor stand out above the arms' labels, which move out to leave them room. */
 const landAir = (layout: IDollLayout, kind: NonNullable<IDollVariant["lam"]>): IDollLayout => {
@@ -97,7 +103,7 @@ const landAir = (layout: IDollLayout, kind: NonNullable<IDollVariant["lam"]>): I
     // The fighter-mode picture stands right of the figure: beside the leg, under the shield, when the right arm carries one.
     const insetDown = layout.front.some((location) => location.loc === "rsh") ? INSET_UNDER_SHIELD : 0;
     const extras: IDollExtra[] =
-        kind === "vtol" ? [{ id: "rotor", decor: ROTOR, at: { x: 0, y: 0 }, behind: true, uses: [...ALL_USES] }]
+        kind === "vtol" ? [rotorBehind()]
         : kind === "partial-wing" ? pair("wing-fixed", FIXED_WING, true)
         : [...pair("wing-folded", FOLDED_WING, true), { id: "fighter-inset", decor: FIGHTER_INSET, at: { x: 0, y: insetDown }, behind: false, uses: ["armor"] }];
     return { ...landed, extras: [...(layout.extras ?? []), ...extras] };
@@ -451,6 +457,7 @@ export const applyVariant = (layout: IDollLayout, variant: IDollVariant): IDollL
     if (variant.superheavy && (layout.id === "biped" || layout.id === "tripod")) out = superheavy(out);
     if (armless) out = withParts(out, swapped({ arm: "arm-cap" }));
     if (variant.lam && layout.id === "biped") out = landAir(out, variant.lam);
+    if (variant.vtolam && layout.id === "biped") out = vtolam(out);
     if (variant.pods) out = withPods(out, variant.pods);
     // Last, so that the backs are those of the torsos as every other swap left them, where every other move left the rear torsos.
     if (variant.fullRear) out = withFullRear(out);

@@ -13,7 +13,7 @@ import type { VehiclePlaced } from "./battletechnology-designs";
 export type TeamMechMount = readonly [id: string, location: string, count?: number, rear?: true, amount?: number, slot?: number];
 
 type Torso = "HD" | "CT" | "LT" | "RT";
-type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate>>;
+type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate> & { CL?: PrintedPlate }>;
 
 export const TEAM_SAMPLE_BOOK = "Salvage Rights Archive Team: Fan TROs";
 export const TEAM_SAMPLE_CREDIT = "Salvage Rights Archive Team (Salvage Rights Archive Team: Fan TROs). Fan-made sample; never OFFICIAL.";
@@ -43,6 +43,8 @@ export interface TeamMechSpec extends TeamSampleBase {
   engineType?: "standard" | "xl";
   gyro?: string;
   cockpit?: string;
+  /** The paper-doll variant for a VTOLAM 'Mech: its biped with the folded rotor across its back. */
+  paperDoll?: "vtolam";
   heatSinks: number;
   armorType?: string;
   armor: Armor;
@@ -114,7 +116,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   {
     family: "mech", id: "team-ravelin-rvl-1-mech", unitId: "ravelin-rvl-1", mode: "'Mech mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
     tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode.",
-    engine: 120, heatSinks: 10, armor: { HD: 6, CT: { front: 14, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 8, RA: 8, LL: 14, RL: 14 },
+    engine: 120, heatSinks: 10, paperDoll: "vtolam", armor: { HD: 6, CT: { front: 14, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 8, RA: 8, LL: 14, RL: 14 },
     mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["srm-4-is", "RT"], ["machine-gun-is", "LT"], ["ammo-srm-4-is", "RT"], ["ammo-machine-gun-half-is", "LT"], [GEAR, "CT", 1, undefined, 15]],
     jump: 3,
   },
@@ -186,7 +188,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   {
     family: "mech", id: "team-glacis-glc-1-mech", unitId: "glacis-glc-1", mode: "'Mech mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
     tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode. Shared 60-ton super-heavy frame: 12 tons of structure in both modes; the standard 'Mech sheet lists 6 tons of structure.",
-    engine: 240, engineType: "xl", heatSinks: 10,
+    engine: 240, engineType: "xl", heatSinks: 10, paperDoll: "vtolam",
     armor: { HD: 9, CT: { front: 26, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: 16, RA: 16, LL: 25, RL: 24 },
     mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2], ["tag-is", "CT"], [GEAR, "CT", 1, undefined, 15]],
     jump: 4,
@@ -195,7 +197,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   {
     family: "mech", id: "team-buttress-bts-1-mech", unitId: "buttress-bts-1", mode: "'Mech mode", name: "Buttress BTS-1", chassis: "Buttress", model: "BTS-1",
     tons: 80, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit in any leg jams the current mode; a hit during a change fails it. A missing leg or destroyed hip or leg actuator prevents a change. The lift hoist and cargo bay work in both modes; the 360-degree torso twist applies only in 'Mech mode.", configuration: "tripod", engine: 320, engineType: "xl", cockpit: "tripod", heatSinks: 10,
-    armor: { HD: 9, CT: { front: 33, rear: 8 }, LT: { front: 24, rear: 8 }, RT: { front: 24, rear: 8 }, LA: 21, RA: 21, LL: 34, RL: 34 },
+    armor: { HD: 9, CT: { front: 29, rear: 8 }, LT: { front: 22, rear: 8 }, RT: { front: 22, rear: 8 }, LA: 17, RA: 17, LL: 28, RL: 28, CL: 28 },
     mounts: [
       ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
       ["machine-gun-is", "LT", 1, undefined, undefined, 3], ["machine-gun-is", "RT", 1, undefined, undefined, 3], ["ammo-machine-gun-half-is", "LT", 1, undefined, undefined, 4],

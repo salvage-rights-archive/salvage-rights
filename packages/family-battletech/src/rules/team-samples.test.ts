@@ -68,6 +68,16 @@ describe("the Salvage Rights Archive Team's samples", () => {
     expect(() => teamSampleRecordOf("team-gabion-gbn-2s", "fourth-edition", catalog)).toThrow();
   });
 
+  it("marks the VTOLAM 'Mechs for their folded-rotor paper doll and keeps the Buttress center leg armored", () => {
+    for (const id of ["team-ravelin-rvl-1-mech", "team-glacis-glc-1-mech"]) {
+      expect((teamSampleRecordOf(id, "total-warfare", catalog) as MechRecord).paperDoll, id).toBe("vtolam");
+    }
+    const buttress = teamSampleRecordOf("team-buttress-bts-1-mech", "total-warfare", catalog) as MechRecord;
+    expect(buttress.armor.CL).toEqual({ front: 28 });
+    const armor = Object.values(buttress.armor).reduce((sum, entry) => sum + (entry?.front ?? 0) + (entry?.rear ?? 0), 0);
+    expect(armor).toBe(224);
+  });
+
   it("has no rules errors on every built team record sheet", () => {
     for (const spec of TEAM_SAMPLES.filter((one) => one.recordSheet === true)) {
       const record = teamSampleRecordOf(spec.id, "total-warfare", catalog);

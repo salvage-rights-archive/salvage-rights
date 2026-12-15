@@ -5,9 +5,11 @@ import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
+import { TEAM_SAMPLES } from "../../data/team-samples";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import EditorPage from "../EditorPage";
 import SheetPage from "../SheetPage";
+import AeroSheetPage from "../aero/AeroSheetPage";
 import AsUnitPage from "../as/AsUnitPage";
 import { openAsStorage } from "../as/storage";
 import { openFamilyStorage } from "../storage";
@@ -210,6 +212,36 @@ describe("Pleiades design links", () => {
       expect(drawn, id).toContain("NOT OFFICIAL");
       expect(screen.queryByText(/rules error/), id).toBeNull();
       expect(await (await openFamilyStorage()).get(id), id).toBeUndefined();
+      cleanup();
+    }
+  });
+
+  it("prints every team sample record sheet with its paper doll or armor diagram", async () => {
+    const routes = [
+      { path: "/battletech/classic/sheet", element: <SheetPage /> },
+      { path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> },
+      { path: "/battletech/aerotech/sheet", element: <AeroSheetPage /> },
+    ];
+    for (const spec of TEAM_SAMPLES) {
+      const route = spec.family === "mech" ? "/battletech/classic/sheet" : spec.family === "vehicle" ? "/battletech/classic/vehicle-sheet" : "/battletech/aerotech/sheet";
+      const router = createMemoryRouter(routes, { initialEntries: [`${route}?id=${encodeURIComponent(spec.id)}`] });
+      render(<RouterProvider router={router} />);
+      expect(await screen.findByRole("heading", { level: 1, name: `${spec.name} record sheet` }), spec.id).toBeTruthy();
+      expect(screen.queryByText(/rules error/), spec.id).toBeNull();
+      const page = document.querySelector(".bt-sheetpage") ?? document.body;
+      if (spec.family === "mech") {
+        const doll = page.querySelector('[data-testid="mech-doll"]');
+        expect(doll, spec.id).not.toBeNull();
+        expect(doll?.getAttribute("data-layout"), spec.id).toBe(spec.configuration === "tripod" ? "tripod" : "biped");
+        if (spec.paperDoll === "vtolam") expect(page.querySelector('[data-decor="rotor"]'), spec.id).not.toBeNull();
+        if (spec.id === "team-buttress-bts-1-mech") expect(page.querySelector('[data-loc="cl"]'), spec.id).not.toBeNull();
+      } else if (spec.family === "vehicle") {
+        const doll = page.querySelector('[data-testid="vehicle-doll"]');
+        expect(doll, spec.id).not.toBeNull();
+        expect(doll?.getAttribute("data-layout"), spec.id).toBe(spec.motive);
+      } else {
+        expect(page.querySelector('[data-diagram=""]'), spec.id).not.toBeNull();
+      }
       cleanup();
     }
   });
