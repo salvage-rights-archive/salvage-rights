@@ -152,6 +152,32 @@ or Buttress.
   critical hit on the gear locks the mode (the LAM rule).
 - **Name:** checked; no canon unit uses it.
 
+### 3.6 Moat DVB-1 (dive boat)
+
+- **Type:** hydrofoil combat vehicle to submarine.
+- **Mass:** 30 tons in both modes.
+- **Hydrofoil mode:** cruise 8, flank 12; lift equipment.
+- **Submarine mode:** cruise 4, flank 6; dive equipment.
+- **Engine:** 90 standard fusion, 4.5 tons (3 tons on the Master Engine Table, times
+  1.5 for vehicle shielding).
+- **Lift and dive assembly:** 3 tons (10% of mass), one assembly for foils, dive planes
+  and ballast tanks.
+- **Conversion gear:** 1.5 tons (5%), one critical slot in the body.
+- **Turret:** 0.5 ton for 2 medium lasers.
+- **Armament:** 2 medium lasers, 1 SRM-4, 1 LRM-5; 1 ton SRM-4, 1 ton LRM-5.
+- **Armour:** 8 tons standard, 128 points (the most a 30-ton vehicle may mount is 145).
+- **Mass:** 3 structure + 1.5 controls + 4.5 engine + 3 lift and dive + 1.5 gear +
+  0.5 turret + 2 medium lasers + 2 SRM-4 + 2 LRM-5 + 1 SRM ammo + 1 LRM ammo +
+  8 armour = 30 tons.
+- **Idea:** in hydrofoil mode it runs fast on the surface, spots and strikes. The foils
+  fold into dive planes, and the ballast tanks take it under as a submarine. In submarine
+  mode it hides from aircraft and artillery, then surfaces to fight or flee.
+- **Rules to settle:** switching modes in water of depth 1 or more; whether weapons may
+  fire from under the surface; torpedo use; a critical hit on the gear or the shared
+  assembly locks the mode (the LAM rule).
+- **Name:** checked 15 December 2026; no canon unit called Moat was found on Sarna,
+  mech.guide or Mordel.Net.
+
 ## 4. Wet navy convertibles
 
 BattleTech has three water-only vehicle motives: displacement hull (up to 300 tons),
@@ -161,7 +187,7 @@ dive equipment. No canon unit changes between wet navy motives.
 
 | Pairing | Working class name | Mass band | Verdict |
 | --- | --- | --- | --- |
-| Hydrofoil to submarine | Dive boat | 20 to 100 t | **Strongest wet navy option.** Same water hexes, same 100-ton band, one 10% assembly for foils and dive planes. |
+| Hydrofoil to submarine | Dive boat | 20 to 100 t | **Strongest wet navy option.** Approved and designed. Same water hexes, same 100-ton band, one 10% assembly for foils and dive planes. Sample: Moat DVB-1. |
 | Hydrofoil to WiGE | Flying boat | 20 to 100 t | Possible, but it repeats the Palisade and Bartizan jobs. A second hull, not a new class. |
 | Displacement hull to submarine | Dive ship | 20 to 300 t | Weak. The displacement hull is already slow, so diving trades little. |
 | Submersible to superheavy 'Mech | none | 105 to 200 t | No. 'Mechs can already mount UMUs, and the two modes share little role. |
@@ -181,14 +207,39 @@ on the surface, dives to hide from aircraft and artillery, and surfaces to fight
 It is still a niche. Most BattleTech maps have little deep water, and the class needs
 rules for switching modes in water, firing from under the surface and torpedo use.
 
-**Recommendation:** build the dive boat only if a wet navy class is wanted. Do not start
-a sample until it is approved. The flying boat is the weaker second option.
+**Decision:** approved and designed. The sample is Moat DVB-1 (section 3.6). The flying
+boat is the weaker second option and is not approved.
 
-## 5. What happens next
+## 5. Builder check
+
+The samples use base unit types. All of them can be chosen and started in the Classic
+BattleTech builder in every edition whose books print them:
+
+| Sample | Base unit types | Editions that build them |
+| --- | --- | --- |
+| Gabion GBN-2S | tracked combat vehicle | every vehicle edition |
+| Ravelin RVL-1 | VTOL, biped 'Mech | VTOL: every vehicle edition except Second Edition; biped: every edition |
+| Palisade PLS-1 | hover, WiGE | hover: every vehicle edition; WiGE: current editions |
+| Bartizan BTZ-1 | VTOL, WiGE | VTOL: every vehicle edition except Second Edition; WiGE: current editions |
+| Buttress BTS-1 | tripod 'Mech, tracked vehicle | tripod: current editions at Advanced rules; tracked: every vehicle edition |
+| Redoubt RDT-1 | Small Craft, superheavy 'Mech | current editions |
+| Moat DVB-1 | hydrofoil, submarine | every vehicle edition except Second Edition |
+
+The current editions are Total Warfare/TechManual and Core Rulebook/TechManual. Master Rules
+Revised, Master Rules (1998), Rules of Warfare, the Compendium and the Manual print seven
+vehicle types with no WiGE. Second Edition's CityTech prints only tracked, wheeled and hover.
+Third Edition, Fourth Edition and Battledroids build no vehicles. The current editions build
+tripods and superheavy 'Mechs at Advanced rules, and Small Craft; the older books do not
+print those parts.
+
+The test `packages/family-battletech/src/ui/fan-tro/FanTroBuilder.test.tsx` checks the builder
+choices, the Moat hull figures and the starting records. The Moat base hull leaves 1.5 tons
+free because the builder has no conversion gear item yet.
+
+## 6. What happens next
 
 1. Settle the construction rules for one class at a time, starting with the VTOLAM and the
    rotor-wing vehicle.
 2. Price conversion gear in C-bills and Battle Value.
 3. Build the record sheets, then add the samples to the Classic builder if the rules hold.
-4. Decide if the dive boat is approved for design.
-5. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.
+4. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.
