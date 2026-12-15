@@ -4,6 +4,9 @@ import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
+import { DEFAULT_EDITION } from "../../data/editions";
+import { pleiadesSpecOf } from "../../data/pleiades-designs";
+import { pleiadesDesignOf } from "../../rules/pleiades-designs";
 import { vehicleOmni } from "../../rules/vehicle/omni";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { checkVehicle } from "../../rules/vehicle/checks";
@@ -45,8 +48,11 @@ function SheetLoader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openVehicleStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
-        else if (entry.chassis) {
+        if (!entry) {
+          const spec = pleiadesSpecOf(id);
+          if (spec?.family === "vehicle") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
+          else setLoaded({ state: "missing" });
+        } else if (entry.chassis) {
           // An OmniVehicle chassis prints one configuration, or the base (c=base); the Primary where the address names none.
           const wanted = configuration === BASE || entry.chassis.configurations.some((c) => c.id === configuration) ? configuration : primaryOf(entry.chassis)?.id;
           const record = vehicleOmni.resolve(entry.chassis, wanted ?? BASE) ?? vehicleOmni.resolve(entry.chassis, BASE);

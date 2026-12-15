@@ -10,7 +10,7 @@ import { unmarkOfficial } from "./official";
 import { mountIds, placedMounts, readyMadeMech } from "./ready-made-mech";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
-import { PLEIADES_DESIGNS, offersPleiadesDesigns, pleiadesDesignId } from "../data/pleiades-designs";
+import { offersPleiadesDesigns, pleiadesDesignId, pleiadesSpecOf } from "../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
 
 const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog): MechRecord => {
@@ -110,7 +110,7 @@ const vehicleRecord = (spec: PleiadesVehicleSpec, editionId: string, catalog: Ca
 
 /** One of Pleiades Mechworks' designs as a unit of `editionId`, found by the id the list offers. */
 export function pleiadesDesignOf(designId: string, editionId: string, catalog: Catalog): MechRecord | VehicleRecord {
-  const spec = PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === designId);
+  const spec = pleiadesSpecOf(designId);
   if (spec === undefined) throw new Error(`${designId}: not one of Pleiades Mechworks' designs`);
   if (!offersPleiadesDesigns(editionId)) throw new Error(`${designId}: ${editionId} does not offer Pleiades Mechworks' designs`);
   return spec.family === "vehicle" ? vehicleRecord(spec, editionId, catalog) : mechRecord(spec, editionId, catalog);

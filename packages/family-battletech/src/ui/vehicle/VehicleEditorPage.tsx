@@ -41,7 +41,9 @@ import type { MadeCopy, VehicleOnEdit } from "./edit";
 import { downloadVehicle, openVehicleStorage } from "./storage";
 import type { VehicleStorage } from "./storage";
 import "./vehicle.scss";
-import { bvLabel, bvSpelled, bvWord, editionName } from "../../data/editions";
+import { DEFAULT_EDITION, bvLabel, bvSpelled, bvWord, editionName } from "../../data/editions";
+import { pleiadesSpecOf } from "../../data/pleiades-designs";
+import { pleiadesDesignOf } from "../../rules/pleiades-designs";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
 
 /** What the editor holds: a plain vehicle, or an OmniVehicle chassis whose selected configuration (or base) is shown as a record. */
@@ -53,7 +55,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: VehicleStorage; catalog: Catalog; doc: Doc };
+  | { state: "ready"; storage: VehicleStorage; catalog: Catalog; doc: Doc; unsaved?: boolean };
 
 /** The editor for the vehicle named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function VehicleEditorPage() {
@@ -76,8 +78,12 @@ function Loader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openVehicleStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
-        else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
+        if (!entry) {
+          // A Pleiades design opens as a preview in Classic when it is not saved on this device yet.
+          const spec = pleiadesSpecOf(id);
+          if (spec?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
+          else setLoaded({ state: "missing" });
+        } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: entry.record });
       } catch {
@@ -89,7 +95,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the vehicle's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -128,8 +134,8 @@ export function targetFor(where: Finding["where"], record: VehicleRecord): strin
   return undefined;
 }
 
-function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?: string; catalog: Catalog; storage: VehicleStorage }) {
-  const { record: doc, saved, dirty, canUndo, canRedo, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory<Doc>(initial, (d) => (isOmni(d) ? storage.saveChassis(d) : storage.save(d)));
+function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc; unsaved?: boolean; startAt?: string; catalog: Catalog; storage: VehicleStorage }) {
+  const { record: doc, saved, dirty, neverSaved, canUndo, canRedo, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory<Doc>(initial, (d) => (isOmni(d) ? storage.saveChassis(d) : storage.save(d)), unsaved === true);
   const [weightOpen, setWeightOpen] = useState(false);
   const [selectedArmor, setSelectedArmor] = useState<string>();
   /** An OmniVehicle chassis shows one of its configurations, or the base, as a record; this is which. */
@@ -333,7 +339,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
             ))}
           </ul>
         )}
-        {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        {dirty && <p className="bt-hint">{neverSaved ? "This vehicle is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
         {notes.length > 0 && (
           <details className="bt-notes" aria-labelledby={notesId}>
             <summary id={notesId}>{notesTitle}</summary>

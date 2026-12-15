@@ -4,7 +4,9 @@
 import { mechQuirkSubject, quirkTotals, quirkWeapons } from "../rules/quirk-checks";
 import { defineQuirk } from "../rules/quirks";
 import QuirksPanel from "./editor/QuirksPanel";
-import { editionName } from "../data/editions";
+import { DEFAULT_EDITION, editionName } from "../data/editions";
+import { pleiadesSpecOf } from "../data/pleiades-designs";
+import { pleiadesDesignOf } from "../rules/pleiades-designs";
 import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
@@ -455,8 +457,14 @@ function EditorLoader() {
         }
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
-        else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
+        if (!entry) {
+          // A Pleiades design opens as a preview in Classic when it is not saved on this device yet.
+          const spec = pleiadesSpecOf(id);
+          if (spec?.family === "mech") {
+            const record = pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord;
+            setLoaded({ state: "ready", storage, catalog, doc: withLevel(record, catalog), unsaved: true });
+          } else setLoaded({ state: "missing" });
+        } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: withLevel(entry.record, catalog) });
       } catch {

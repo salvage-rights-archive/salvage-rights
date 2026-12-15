@@ -223,6 +223,9 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
 /** A design's record id: "pleiades-" and the name in lower-case words. */
 export const pleiadesDesignId = (spec: Pick<PleiadesSpec, "name">): string => `pleiades-${spec.name.toLowerCase().replaceAll(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
 
+/** The Pleiades design with this record id, when there is one. */
+export const pleiadesSpecOf = (designId: string): PleiadesSpec | undefined => PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === designId);
+
 /** Whether an edition offers Pleiades Mechworks' designs. */
 export const offersPleiadesDesigns = (editionId: string): boolean => CURRENT_EDITIONS.includes(editionId);
 

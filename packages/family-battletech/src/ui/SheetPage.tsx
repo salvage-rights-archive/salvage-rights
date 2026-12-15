@@ -8,6 +8,9 @@ import type { MechRecord } from "../rules/mech";
 import { BASE, configurationTitle, primaryOf, resolveBase, resolveConfiguration } from "../rules/omni";
 import type { OmniChassis } from "../rules/omni";
 import { baseOf, gameBase, gameOfPath, RULESETS, rulesetOf } from "../data/rulesets";
+import { DEFAULT_EDITION } from "../data/editions";
+import { pleiadesSpecOf } from "../data/pleiades-designs";
+import { pleiadesDesignOf } from "../rules/pleiades-designs";
 import RecordBoundary from "./RecordBoundary";
 import RecordSheet from "./sheet/RecordSheet";
 import { printHint, QuirksInPlayBox } from "./sheet/QuirkPage";
@@ -50,8 +53,11 @@ function SheetLoader() {
         const [storage, catalog] = await Promise.all([openFamilyStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
-        else if (entry.chassis) {
+        if (!entry) {
+          const spec = pleiadesSpecOf(id);
+          if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
+          else setLoaded({ state: "missing" });
+        } else if (entry.chassis) {
           // An OmniMech prints one configuration at a time: the one named in the address, else the Primary; `c=base` is the unloaded base.
 
           const primary = primaryOf(entry.chassis);
