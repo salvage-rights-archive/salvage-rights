@@ -51,7 +51,11 @@ const coreRetainedCovered = coreNew - coreNotCovered;
 const hsRetainedNameSet = new Set(hsRetained.map((s) => s.name));
 const hsOverlapByCat = Object.fromEntries(Object.entries(partials.hsByCat).map(([c, arr]) => [c, arr.filter((n) => hsRetainedNameSet.has(n))]).filter(([, arr]) => arr.length));
 const hsOverlapCount = Object.values(hsOverlapByCat).flat().length;
-const partialCount = 23 + 4 + 10 + 1 + hsOverlapCount;
+const partialOwn = own.filter((x) => x.mordel?.base?.length).length;
+const partialCreative = creative.filter((x) => x.mordel?.base?.length).length;
+const partialDa = da.filter((x) => x.mordel?.base?.length).length;
+const partialJump = (jumpKept && jumpKept.mordel?.base?.length) ? 1 : 0;
+const partialCount = partialOwn + partialCreative + partialDa + partialJump + hsOverlapCount;
 const hsOtherBases = hsBase.filter((x) => !['BattleMech', 'Combat Vehicle', 'ProtoMech'].includes(x.category)).length;
 
 const hsKeys = new Set(hsStatus.map((s) => s.category + '||' + s.name));
@@ -85,6 +89,11 @@ const totalRows = coreNew + coreExcluded + refRows + additionalBuilds.length;
 const totalRetained = coreRetainedCovered + refRetained + addRetained;
 const totalExcluded = coreExcluded + refExcluded + addExcluded;
 const totalNotCovered = coreNotCovered + refNotCovered + addNotCovered;
+const eqExcluded = equipment.filter((e) => e.mordel?.status === 'excluded').length;
+const eqRetained = equipment.filter((e) => e.mordel?.status === 'retained').length;
+const eqCategory = equipment.filter((e) => e.mordel?.status === 'not-a-single-item').length;
+const eqRetainedNames = equipment.filter((e) => e.mordel?.status === 'retained').map((e) => e.name).join(', ');
+const eqChecked = equipment[0]?.mordel?.checked || '';
 
 const zipName = { hmp: 'hmp_human_sphere.zip', hmv: 'hmv_human_sphere.zip', hma: 'hma_human_sphere.zip', hmba: 'hmba_human_sphere.zip', hml: 'hml_human_sphere.zip' };
 const zipUrl = (kind) => `https://web.archive.org/web/2016id_/http://www.pryderockindustries.com/humansphere/ddb/files/${zipName[kind] || 'hmp_human_sphere.zip'}`;
@@ -123,6 +132,15 @@ const mordelCell = (row) => {
   if (row.status === 'type-not-covered') return 'Type not on Mordel - retained';
   return 'Not on Mordel - retained';
 };
+const equipmentStatusLabel = (e) => {
+  const m = e.mordel || {};
+  if (m.status === 'excluded') {
+    const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+    return `Excluded - ${matches[0] || 'Mordel equipment match'}${matches.length > 1 ? ` (+${matches.length - 1} more records)` : ''}`;
+  }
+  if (m.status === 'retained') return 'Retained - no Mordel equipment record (new to Mordel)';
+  return 'Category label - not a single equipment record';
+};
 
 // ---------- summary ----------
 let summary = '';
@@ -142,9 +160,9 @@ addS(`  - Human Sphere (Pryde Rock): **${hsRetained.length}** retained base desi
 addS(`- **Recovered HeavyMetal build files parsed:** **${builds.length}** design files (189 HeavyMetal Pro, 240 HeavyMetal Vee, 261 HeavyMetal Aero, 57 HeavyMetal BattleArmor, 20 HeavyMetal Lite). The five zips also contain 42 .hm- files that are GIF/JPEG images, not designs; they are not counted as build files.`);
 addS(`- **Human Sphere build coverage:** **${retainedHsBasesWithFiles} of ${hsRetained.length}** retained base designs have at least one recovered build file. **${retainedHsBuilds.length}** retained build rows are shown in section 7.3: ${parsedHsBuilds.length} with recovered loadouts (${partialHmba} HMBA partial), ${emptyHsBuilds.length} parsed base chassis with empty pod space, and ${unreadableHsBuilds.length} flagged unreadable per entry. **${retainedHsBasesWithoutFiles}** retained bases have no recovered build file and remain name/tonnage/source rows in section 7.2.`);
 addS(`- **Reference-list inventories:** **${refRows}** rows across Support Units (${extra.supportRows.length}), Generic Military (${extra.genericRows.length}), RetroTech aero (${extra.retroAero.length}), RetroTech vehicles (${extra.retroVehicle.length}) and TRO Legends (${extra.trlAssault.length} assault + ${extra.trlNonmech.length} non-Mech). **${refRetained} retained, ${refExcluded} excluded as Mordel duplicates, ${refNotCovered} type-not-covered.**`);
-addS(`- **Equipment and weapon terms:** **${equipment.length}** named terms from the Human Sphere technology page are inventoried in \`data/equipment-inventory.json\` and checked. The local mordel.net index has unit records only, so all ${equipment.length} are type-not-covered (new to Mordel), not duplicates.`);
+addS(`- **Equipment and weapon terms:** **${equipment.length}** named terms from the Human Sphere technology page are inventoried in data/equipment-inventory.json and checked against the full 690-record mordel.net Weapons & Equipment database (snapshot: data/mordel-equipment.json, checked ${eqChecked}): **${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel (${eqRetainedNames}), ${eqCategory} sourcebook category labels (not single equipment records).**`);
 addS(`- **Additional recovered build files not in the Human Sphere master list:** **${additionalBuilds.length}** files (${addRetained} retained, ${addExcluded} excluded as Mordel duplicates, ${addNotCovered} type-not-covered), listed in section 7.4.`);
-addS(`- **Rows in all tables:** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.** Core exclusions: ${ownExcluded.length} own contest unit, ${daExcluded.length} RetroTech conversions, ${jumpExcluded.length} TRO 3025 models, ${hsExcludedBases} Human Sphere bases = ${coreExcluded}. Reference-list exclusions: ${refExcluded}. Additional-build exclusions: ${addExcluded}. Excluded Human Sphere build configurations on retained or excluded bases: ${excludedHsBuilds.length} (${excludedHsBuildsOwnMatch} matched the configuration itself, ${excludedHsBuilds.length - excludedHsBuildsOwnMatch} inherit an excluded base; listed in section 8.4).`);
+addS(`- **Catalog inventory rows (core + reference + additional builds):** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.** Core exclusions: ${ownExcluded.length} own contest unit, ${daExcluded.length} RetroTech conversions, ${jumpExcluded.length} TRO 3025 models, ${hsExcludedBases} Human Sphere bases = ${coreExcluded}. Reference-list exclusions: ${refExcluded}. Additional-build exclusions: ${addExcluded}. Excluded Human Sphere build configurations on retained or excluded bases: ${excludedHsBuilds.length} (${excludedHsBuildsOwnMatch} matched the configuration itself, ${excludedHsBuilds.length - excludedHsBuildsOwnMatch} inherit an excluded base; listed in section 8.4).`);
 addS(`- **Partial overlaps disclosed:** ${partialCount} retained core designs share a base chassis/name with a Mordel record but carry a distinct code absent from Mordel; listed in section 8.3. Human Sphere partial bases: ${hsOverlapCount}.`);
 addS('- **Mordel matcher regression cases:** all pass (section 8.5): Hatchetman HCT-6D excluded, Jenner JR7-R excluded, JagerMech IV JM7-D excluded, JagerMech IV JM7-N retained, Tundra Wolf TDWF-1A retained.');
 addS('- **Other material recovered:** full Human Sphere faction-technology table (section 9.1), Pirate Jump Point rules/essay links, RetroTech aero and vehicle reference tables, TRO Legends index pages, Human Sphere support/generic reference lists, and a link trail into additional dead GeoCities pages.');
@@ -266,10 +284,10 @@ add8('### 8.3 Chassis/base-name overlaps retained as new variants');
 add8();
 add8(`These ${partialCount} retained entries share a chassis or base name with a Mordel record but have a distinct model or configuration code absent from Mordel. They are not duplicates; they are retained and disclosed here.`);
 add8();
-add8('- **Pryde Rock own designs (23):** Beagle Light Hover Scout PR1; Beowulf BEO-PR1; Champion CHP-PR1; Chaparral Light Artillery Tank PR1; Chevalier Light Tank PR1; Cyrano Gunship VTOL PR1; Deputy DPT-PR1; Flashman FLS-PR1; Gabriel Light Hover Tank PR1; Guillotine GLT-PR1; Highlander HGN-PR1; Hussar HSR-PR1; King Crab KGC-PR1; Lancelot LNC-PR1; Lightning Medium Hover Tank PR1; Mercury MCY-PR1; Pinto Attack VTOL PR1; Puma Assault Tank PR1; Rhino Assault Tank PR1; Ripper Light VTOL PR1; Snapper ISV; Thug THG-PR1; Viking VKG-PR1. Their PR1 or ISV codes are absent from Mordel.');
-add8('- **Dropship Irregulars creative (4):** Shadow Hawk SHD-WOTD1 LAM (partial Shadow Hawk LAM SHD-X1/X2); Cheetah CHT-1RS-MS (Cheetah chassis); Archer IIC ARC-00K (Archer IIC chassis); Snow Raven LAM (shares base name only with Mordel custom Snow Raven, 75 t, which is not a LAM).');
-add8('- **RetroTech DA2CBT (10 retained):** AgroMech AGR-1A and AgroMech (Modified) AGR-1B (share Mordel base name AgroMech id 520, 50 t); Atlas AS7-DA1; Catapult CPLT-DA1; ForestryMech FRST-7A; Jupiter JPT-01A; Legionaire LGN-01A; Mad Cat Mk.III; Spider II SDR-10DA; Tundra Wolf TDWF-1A. Each carries a model code absent from Mordel.');
-add8('- **Pirate Jump Point (1):** LCT-1H Locust (Locust chassis on Mordel; LCT-1H absent).');
+add8(`- **Pryde Rock own designs (${partialOwn}):** Beagle Light Hover Scout PR1; Beowulf BEO-PR1; Champion CHP-PR1; Chaparral Light Artillery Tank PR1; Chevalier Light Tank PR1; Cyrano Gunship VTOL PR1; Deputy DPT-PR1; Flashman FLS-PR1; Gabriel Light Hover Tank PR1; Guillotine GLT-PR1; Highlander HGN-PR1; Hussar HSR-PR1; King Crab KGC-PR1; Lancelot LNC-PR1; Lightning Medium Hover Tank PR1; Mercury MCY-PR1; Pinto Attack VTOL PR1; Puma Assault Tank PR1; Rhino Assault Tank PR1; Ripper Light VTOL PR1; Snapper ISV; Thug THG-PR1; Viking VKG-PR1. Their PR1 or ISV codes are absent from Mordel.`);
+add8(`- **Dropship Irregulars creative (${partialCreative}):** Shadow Hawk SHD-WOTD1 LAM (partial Shadow Hawk LAM SHD-X1/X2); Cheetah CHT-1RS-MS (Cheetah chassis); Archer IIC ARC-00K (Archer IIC chassis); Snow Raven LAM (shares base name only with Mordel custom Snow Raven, 75 t, which is not a LAM).`);
+add8(`- **RetroTech DA2CBT (${partialDa} retained):** AgroMech AGR-1A and AgroMech (Modified) AGR-1B (share Mordel base name AgroMech id 520, 50 t); Atlas AS7-DA1; Catapult CPLT-DA1; ForestryMech FRST-7A; Jupiter JPT-01A; Legionaire LGN-01A; Mad Cat Mk.III; Spider II SDR-10DA; Tundra Wolf TDWF-1A. Each carries a model code absent from Mordel.`);
+add8(`- **Pirate Jump Point (${partialJump}):** LCT-1H Locust (Locust chassis on Mordel; LCT-1H absent).`);
 const hsOverlapList = Object.entries(hsOverlapByCat).sort((a, b) => hsCatOrder.indexOf(a[0]) - hsCatOrder.indexOf(b[0])).map(([c, arr]) => `**${c} (${arr.length}):** ${arr.join(', ')}`).join('; ');
 add8(`- **Human Sphere (${hsOverlapCount}):** ${hsOverlapList}. These retain distinct model/configuration codes absent from Mordel (for example JagerMech IV JM7-N; the master-list label JM7-D was a typo).`);
 add8();
@@ -383,9 +401,9 @@ add10('- This is a draft catalogue of recovered archived material, not a republi
 add10(`- **Build-file coverage:** ${builds.length} actual HeavyMetal design files were parsed. The 42 \`.hm-\` files in the zips are GIF/JPEG images, not designs. ${retainedHsBasesWithFiles} of ${hsRetained.length} retained Human Sphere bases have at least one build file; ${retainedHsBasesWithoutFiles} retained bases have none and remain name/tonnage/source rows. ${unreadableHsBuilds.length} HMBA files are flagged unreadable and ${partialHmba} more are marked partial because their suit systems are numeric-coded and the recovered format notes do not map those codes; ${partialOther} retained Human Sphere HMA/HMV rows, ${partialOtherAdd} additional HMA rows and ${partialOtherEx} excluded configuration rows are marked partial for unresolved equipment codes; ${emptyHsBuilds.length} parsed base chassis have empty pod space. Battle Armor mass is taken from the archived master-list page (shown in tons). HMA mass comes from the master list where present and otherwise from the matching archived Human Sphere stat page; ${builds.filter((b) => b.kind === 'hma' && b.mass == null).length} historical HMA files have no recovered stat page and keep an explicit per-entry mass n/s reason. HMBA tech base comes from each suit's archived stat page (56 of 57); P-6000 PowerLoader has no recovered stat page and keeps an explicit per-entry tech n/s reason. HMV custom equipment IDs 0x1AF+ are decoded from each file's embedded custom-definition records.`);
 add10(`- **Additional build files:** ${additionalBuilds.length} files do not map to the current master list (historical WarShips, DropShips, support vehicles and a few unlisted chassis). They are listed in section 7.4 with their recovered loadouts and Mordel status: ${addRetained} retained, ${addExcluded} excluded as Mordel duplicates, ${addNotCovered} type-not-covered.`);
 add10(`- **Reference inventories:** Support Units, Generic Military, RetroTech aero/vehicle tables and TRO Legends index rows are inventoried in section 9. The RetroTech tables and TRO Legends rows are reference/index data, not recovered build files; their weapons columns are transcribed, not reconstructed. TRO Legends individual stat pages were not recovered in this pass.`);
-add10(`- **Site and equipment checks:** site-by-site dead/live status is recorded in \`data/site-checks.json\` (${siteChecks.filter((x) => x.status === 'dead').length} dead excavated, ${siteChecks.filter((x) => x.status === 'live-or-restricted').length} live/restricted not excavated, ${siteChecks.filter((x) => x.status === 'dead-not-excavated').length} dead but not excavated). Equipment and weapon terms are recorded in \`data/equipment-inventory.json\` (${equipment.length} terms, all type-not-covered because mordel.net has no equipment or weapon records).`);
+add10(`- **Site and equipment checks:** site-by-site dead/live status is recorded in data/site-checks.json (${siteChecks.filter((x) => x.status === 'dead').length} dead excavated, ${siteChecks.filter((x) => x.status === 'live-or-restricted').length} live/restricted not excavated, ${siteChecks.filter((x) => x.status === 'dead-not-excavated').length} dead but not excavated). Equipment and weapon terms are recorded in data/equipment-inventory.json (${equipment.length} terms checked against the 690-record mordel.net equipment database: ${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel, ${eqCategory} sourcebook category labels).`);
 add10('- **Wayback gaps:** Three of the 23 RetroTech DA2CBT unit pages could not be recovered in the checked 2002-2009 captures. The Human Sphere master list also links two record-sheet PDFs that were not parsed. Some HMA historical designs have no master-list page and are therefore in section 7.4 rather than section 7.2.');
-add10('- **Suggested next steps:** contact Medron Pryde / P.R.I. about permission, decode the HMBA numeric suit-system table if a format reference is recovered, retry Wayback for the three missing DA2CBT pages and the unarchived TRO Legends stat pages, and inspect the remaining live/archived link targets in the P.R.I. links page.');
+add10('- **Suggested next steps:** contact Medron Pryde / P.R.I. about permission, decode the HMBA numeric suit-system table if a format reference is recovered, retry Wayback for the three missing DA2CBT pages, the unarchived TRO Legends stat pages, and the dead ci-n.com pages, and inspect the remaining live/archived link targets in the P.R.I. links page.');
 add10();
 
 // ---------- section 11 ----------
@@ -404,6 +422,7 @@ add11('- TRO Legends: ' + link('root 2009', 'https://web.archive.org/web/2009010
 add11('- The Pirate Jump Point: ' + link('index 2007', 'https://web.archive.org/web/20071217170122/http://rt000pui.eresmas.net/Battletech/Jump-point.html'));
 add11('- Hall of Khans splash: ' + link('2009 capture', 'https://web.archive.org/web/20091027065807/http://www.geocities.com/~cgonzal1/stranamechty/Home.htm') + '; Matt\'s BattleTrek War Room: ' + link('2001 splash', 'https://web.archive.org/web/20010722035606/http://www.geocities.com/Area51/Rampart/6967/'));
 add11('- Chaos March: ' + link('2010 expired-domain page', 'https://web.archive.org/web/20100306173551/http://www.chaosmarch.com/'));
+add11('- Mordel unit index snapshot: ' + link('All Designs', 'https://www.mordel.net/tro.php?a=v') + '; equipment database: ' + link('Weapons & Equipment', 'https://www.mordel.net/equipment.php?a=v'));
 add11();
 
 // ---------- appendix ----------
@@ -441,7 +460,7 @@ addA();
 const sec2to6 = old.slice(old.indexOf('## 2. Link trail'), old.indexOf('## 7. The Human Sphere'));
 const old71 = old.slice(old.indexOf('### 7.1 Human Sphere spotlight stat pages'), old.indexOf('### 7.2 Human Sphere full inventory'));
 const old9to93 = old.slice(old.indexOf('## 9. Rules, equipment, weapons'), old.indexOf('### 9.4 Human Sphere support units'));
-const equipNote = `\n**Mordel check (equipment and weapons):** The local mordel.net index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); it has no equipment or weapon records. All ${equipment.length} named terms below are checked and **retained as type-not-covered** (new to Mordel, not duplicates):\n\n` + equipment.map((e) => `- ${e.name} (${e.kind}): Type not on Mordel - not covered; retained.`).join('\n') + '\n';
+const equipNote = `\n**Mordel check (equipment and weapons):** Checked against the full 690-record mordel.net Weapons & Equipment database (equipment.php, snapshot: data/mordel-equipment.json) on ${eqChecked}: **${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel, ${eqCategory} sourcebook category labels (not single equipment records).**\n\n` + equipment.map((e) => `- ${e.name} (${e.kind}): ${equipmentStatusLabel(e)}.`).join('\n') + '\n';
 const old9to93WithEquip = old9to93.replace(/(Equipment and weapon terms named in the table include[^\n]*\n)/, `$1${equipNote}`);
 const header = old.slice(0, old.indexOf('## 1. Summary'));
 const md = (header + summary + sec2to6 + s7 + old71 + s72 + s8 + old9to93WithEquip + s9 + s10 + s11 + app).replace(/\(9 examples within the retained \d+\)/, `(9 examples within the retained ${hsRetained.length})`);

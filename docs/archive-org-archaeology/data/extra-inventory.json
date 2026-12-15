@@ -1139,10 +1139,13 @@
       "sourceUrl": "https://web.archive.org/web/20140910080623/http://www.pryderockindustries.com/humansphere/ddb/generic_military.php",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 208 \"J-27 Ordnance Transport\" [Catalyst Game Labs] 10t",
+        "Combat Vehicle id 211 \"J-27 Ordnance Transport (Trailer)\" [Catalyst Game Labs] 10t"
+      ]
     },
     {
       "name": "Ammunition Carrier",
@@ -8250,10 +8253,17 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 388 \"Mobile Headquarters\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 389 \"Mobile Headquarters (ICE - LL)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 390 \"Mobile Headquarters (ICE - LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 391 \"Mobile Headquarters (ICE)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 394 \"Mobile Headquarters (LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 395 \"Mobile Headquarters (LL)\" [Catalyst Game Labs] 25t"
+      ]
     },
     {
       "name": "Mobile HQ (La. Laser)",
@@ -8269,10 +8279,17 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 388 \"Mobile Headquarters\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 389 \"Mobile Headquarters (ICE - LL)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 390 \"Mobile Headquarters (ICE - LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 391 \"Mobile Headquarters (ICE)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 394 \"Mobile Headquarters (LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 395 \"Mobile Headquarters (LL)\" [Catalyst Game Labs] 25t"
+      ]
     },
     {
       "name": "Mobile HQ (LRM)",
@@ -8288,10 +8305,17 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 388 \"Mobile Headquarters\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 389 \"Mobile Headquarters (ICE - LL)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 390 \"Mobile Headquarters (ICE - LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 391 \"Mobile Headquarters (ICE)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 394 \"Mobile Headquarters (LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 395 \"Mobile Headquarters (LL)\" [Catalyst Game Labs] 25t"
+      ]
     },
     {
       "name": "Coolant Truck K-135",
@@ -14336,10 +14360,17 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 388 \"Mobile Headquarters\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 389 \"Mobile Headquarters (ICE - LL)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 390 \"Mobile Headquarters (ICE - LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 391 \"Mobile Headquarters (ICE)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 394 \"Mobile Headquarters (LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 395 \"Mobile Headquarters (LL)\" [Catalyst Game Labs] 25t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14351,10 +14382,17 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 388 \"Mobile Headquarters\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 389 \"Mobile Headquarters (ICE - LL)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 390 \"Mobile Headquarters (ICE - LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 391 \"Mobile Headquarters (ICE)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 394 \"Mobile Headquarters (LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 395 \"Mobile Headquarters (LL)\" [Catalyst Game Labs] 25t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14366,10 +14404,17 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 388 \"Mobile Headquarters\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 389 \"Mobile Headquarters (ICE - LL)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 390 \"Mobile Headquarters (ICE - LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 391 \"Mobile Headquarters (ICE)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 394 \"Mobile Headquarters (LRM)\" [Catalyst Game Labs] 25t",
+        "Combat Vehicle id 395 \"Mobile Headquarters (LL)\" [Catalyst Game Labs] 25t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {

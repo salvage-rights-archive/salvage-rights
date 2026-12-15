@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { regression } from './matcher-lib.mjs';
 
@@ -26,6 +27,14 @@ const jumpKept = jumpAll.filter((x) => x.mordel?.status === 'retained');
 const jumpExcluded = jumpAll.filter((x) => x.mordel?.status === 'excluded');
 const equipment = JSON.parse(fs.readFileSync(`${ROOT}/equipment-inventory.json`, 'utf8'));
 const siteChecks = JSON.parse(fs.readFileSync(`${ROOT}/site-checks.json`, 'utf8'));
+const equipmentSnapshot = JSON.parse(fs.readFileSync(`${ROOT}/mordel-equipment.json`, 'utf8'));
+const eqSnapshotById = new Map(equipmentSnapshot.map((r) => [r.id, r]));
+const unitIndex = zlib.gunzipSync(fs.readFileSync(`${ROOT}/mordel-index.jsonl.gz`)).toString('utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
+const unitById = new Map(unitIndex.map((u) => [`${u.unit_type}||${u.id}`, u]));
+const eqExcluded = equipment.filter((e) => e.mordel?.status === 'excluded').length;
+const eqRetained = equipment.filter((e) => e.mordel?.status === 'retained').length;
+const eqCategory = equipment.filter((e) => e.mordel?.status === 'not-a-single-item').length;
+const eqRetainedNames = equipment.filter((e) => e.mordel?.status === 'retained').map((e) => e.name).join(', ');
 
 const base = hs.filter((x) => x.isBase);
 const retained = st.filter((x) => x.status === 'none');
@@ -91,10 +100,10 @@ check('summary without files', md.includes(`**${withoutFiles}** retained bases h
 check('summary reference rows', md.includes(`**${refs.length}** rows`));
 check('summary reference counts', md.includes(`**${refRetained} retained, ${refExcluded} excluded as Mordel duplicates, ${refNotCovered} type-not-covered.**`));
 check('summary additional files', md.includes(`**${additional.length}** files (${addRetained} retained, ${addExcluded} excluded as Mordel duplicates, ${addNotCovered} type-not-covered)`));
-check('summary total rows', md.includes(`**Rows in all tables:** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.**`), `${totalRows}/${totalRetained}/${totalExcluded}/${totalNotCovered}`);
+check('summary total rows', md.includes(`**Catalog inventory rows (core + reference + additional builds):** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.**`), `${totalRows}/${totalRetained}/${totalExcluded}/${totalNotCovered}`);
 check('summary status totals sum to rows', totalRetained + totalExcluded + totalNotCovered === totalRows, `${totalRetained}+${totalExcluded}+${totalNotCovered}=${totalRows}`);
 check('summary core counts split', md.includes(`**Core drafted units (base designs, after Mordel exclusions):** **${coreNew}** (${coreRetainedCovered} on Mordel-covered types, ${coreNotCovered} type-not-covered).`), `${coreNew}/${coreRetainedCovered}/${coreNotCovered}`);
-check('summary equipment terms', md.includes(`**Equipment and weapon terms:** **${equipment.length}** named terms`));
+check('summary equipment terms', md.includes(`**Equipment and weapon terms:** **${equipment.length}** named terms`) && md.includes(`${eqExcluded} excluded as already on Mordel, ${eqRetained} retained as new to Mordel (${eqRetainedNames}), ${eqCategory} sourcebook category labels`));
 check('summary site checks', md.includes('Site status for every checked site is recorded in `data/site-checks.json`') && md.includes(`${siteChecks.filter((x) => x.status === 'dead').length} (four had recoverable content`));
 check('summary partial overlaps', md.includes(`**Partial overlaps disclosed:** ${partialCount}`));
 check('summary HS counts', md.includes(`**${retained.length}** retained base designs`) && md.includes(`${hsExcludedBases} base designs / `));
@@ -185,6 +194,14 @@ for (const { label, x } of coreEntries) {
   if (!archived || !original) badUrls.push(label + ' missing/bad URL');
 }
 check('every drafted core item has source and archive URLs', badUrls.length === 0, badUrls.join('; '));
+const coreStatusFail = [];
+for (const { label, x } of coreEntries) {
+  if (x.mordel?.status !== 'type-not-covered') continue;
+  const name = x.title || x.unit;
+  const rows = md.slice(md.indexOf('## 3.'), md.indexOf('## 7.')).split('\n').filter((l) => l.startsWith(`| **${name}**`));
+  if (!rows.length || !rows.some((l) => /Mordel:.*type not covered/i.test(l))) coreStatusFail.push(label + ' ' + name);
+}
+check('type-not-covered core rows match doc labels', coreStatusFail.length === 0, coreStatusFail.join('; '));
 
 // Site checks.
 const deadSites = siteChecks.filter((x) => x.status === 'dead');
@@ -203,11 +220,38 @@ const sourceHosts = [...ownAll, ...creative, ...daAll, ...jumpAll].flatMap((x) =
 const unconfirmedHosts = [...new Set(sourceHosts)].filter((h) => !siteHosts.has(h));
 check('every core source host has a dead-site check', unconfirmedHosts.length === 0, unconfirmedHosts.join(','));
 
-// Equipment and weapon inventory checks.
-const badEquipment = equipment.filter((e) => !e.name || !e.kind || e.mordel?.status !== 'type-not-covered' || e.mordel?.checked !== CHECK_DATE || !Array.isArray(e.mordel.exact) || !Array.isArray(e.mordel.model) || !Array.isArray(e.mordel.base) || e.mordel.exact.length || e.mordel.model.length || e.mordel.base.length || !e.mordel.reason);
-check('equipment inventory complete with type-not-covered status', equipment.length > 0 && badEquipment.length === 0, `${equipment.length} terms; bad=${badEquipment.length}`);
+// Equipment and weapon inventory checks against the full Mordel equipment snapshot.
+const validEquipmentStatuses = new Set(['excluded', 'retained', 'not-a-single-item']);
+const equipmentMatchFail = [];
+const badEquipment = equipment.filter((e) => {
+  const m = e.mordel;
+  if (!e.name || !e.kind || !m || !validEquipmentStatuses.has(m.status) || m.checked !== CHECK_DATE || !m.reason) { equipmentMatchFail.push(e.name + ': shape/status'); return true; }
+  for (const key of ['exact', 'model', 'base']) if (!Array.isArray(m[key])) { equipmentMatchFail.push(e.name + ': ' + key); return true; }
+  const matches = [...m.exact, ...m.model, ...m.base];
+  if (m.status === 'excluded') {
+    if (!matches.length) { equipmentMatchFail.push(e.name + ': excluded without match'); return true; }
+    for (const s of matches) {
+      const mm = String(s).match(/^Equipment id (\d+) "(.*?)"(?: \[.*\])?$/);
+      const r = mm ? eqSnapshotById.get(Number(mm[1])) : null;
+      if (!r || r.title !== mm[2]) { equipmentMatchFail.push(e.name + ': bad match ' + s); return true; }
+    }
+  } else if (matches.length) { equipmentMatchFail.push(e.name + ': non-excluded with match'); return true; }
+  if (m.status === 'retained') {
+    const stem = e.name.toLowerCase().replace(/ ?armor$/i, '');
+    if (equipmentSnapshot.some((r) => r.title.toLowerCase().includes(stem))) { equipmentMatchFail.push(e.name + ': retained term appears in snapshot'); return true; }
+  }
+  return false;
+});
+check('equipment inventory complete with recorded Mordel status', equipmentSnapshot.length === 690 && equipment.length === 47 && badEquipment.length === 0, `${equipment.length} terms; snapshot=${equipmentSnapshot.length}; bad=${equipmentMatchFail.join('; ')}`);
+check('equipment status split 43 excluded / 2 retained / 2 category labels', eqExcluded === 43 && eqRetained === 2 && eqCategory === 2, `${eqExcluded}/${eqRetained}/${eqCategory}`);
 const s91 = section('## 9. Rules, equipment, weapons', '### 9.2');
-check('9.1 equipment terms each carry Mordel status', s91.includes(`All ${equipment.length} named terms`) && equipment.every((e) => s91.includes(`- ${e.name} (${e.kind}): Type not on Mordel - not covered; retained.`)));
+const equipLineOk = (e) => {
+  const m = e.mordel;
+  if (m.status === 'excluded') return s91.includes(`- ${e.name} (${e.kind}): Excluded - `);
+  if (m.status === 'retained') return s91.includes(`- ${e.name} (${e.kind}): Retained - no Mordel equipment record (new to Mordel).`);
+  return s91.includes(`- ${e.name} (${e.kind}): Category label - not a single equipment record.`);
+};
+check('9.1 equipment terms each carry Mordel status', s91.includes('full 690-record mordel.net Weapons & Equipment database') && equipment.every(equipLineOk), '');
 
 // Every table row in the catalog sections carries a Mordel status.
 const coreRows = md.slice(md.indexOf('## 3.'), md.indexOf('## 7.')).split('\n').filter((l) => l.startsWith('| **'));
@@ -228,7 +272,15 @@ statusRows('9.5', s95, extra.genericRows.length);
 statusRows('9.6', s96, extra.retroAero.length + extra.retroVehicle.length);
 statusRows('9.7', s97, extra.trlAssault.length + extra.trlNonmech.length);
 check('all reference rows have valid status', refs.every((x) => validStatuses.has(x.status)));
-check('all excluded reference rows have recorded match', refs.filter((x) => x.status === 'excluded').every((x) => (x.exact && x.exact.length) || (x.model && x.model.length) || (x.base && x.base.length)));
+const badRefMatches = [];
+for (const x of refs.filter((r) => r.status === 'excluded')) {
+  for (const s of [...(x.exact || []), ...(x.model || []), ...(x.base || [])]) {
+    const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+    const u = mm ? unitById.get(`${mm[1]}||${Number(mm[2])}`) : null;
+    if (!u || u.unit_type_short !== x.type || !String(s).startsWith(`${u.unit_type} id ${u.id} "${u.name}"`)) badRefMatches.push(`${x.name}: ${s}`);
+  }
+}
+check('all excluded reference rows have recorded match', refs.filter((x) => x.status === 'excluded').every((x) => (x.exact && x.exact.length) || (x.model && x.model.length) || (x.base && x.base.length)) && badRefMatches.length === 0, badRefMatches.slice(0, 3).join('; '));
 check('all build rows have valid status', builds.every((b) => validStatuses.has(b.buildStatus)));
 check('excluded build rows have recorded match', builds.filter((b) => b.buildStatus === 'excluded').every((b) => Array.isArray(b.buildMatches) ? b.buildMatches.length > 0 : true));
 check('8.5 regression PASS rows 5', (section('### 8.5', '## 9.').match(/\| PASS -/g) || []).length === 5);
