@@ -1,12 +1,18 @@
 import { describe, expect, it } from "vitest";
 import { CURRENT_EDITIONS } from "../data/editions";
 import { TEAM_SAMPLES, offersTeamSamples, teamSampleListFor } from "../data/team-samples";
-import { sampleUnits } from "./aces-samples";
+import { acesSamples, sampleUnits } from "./aces-samples";
+import { isAcesGame, newAcesGame, unitFromRoster } from "./aces-game";
+import type { AcesCard, CommandCard } from "./aces-card";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
 import { checkAero } from "./aero-checks";
 import { checkVehicle } from "./vehicle/checks";
 import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
+import { isUnofficialUnit, printCard, printRoster } from "./as-print";
+import { newAsForce } from "./as-force";
+import { unitFindings, unitTitle } from "./as-unit";
+import { isConversionCard, TRANSFORMABLE_CLASS_OF } from "../data/as-conversion";
 import { teamSampleCardOf, teamSampleRecordOf } from "./team-samples";
 import type { MechRecord } from "./mech";
 import type { VehicleRecord } from "./vehicle/vehicle";
@@ -103,7 +109,65 @@ describe("the Salvage Rights Archive Team's samples", () => {
       expect(unit?.sample).toBe(true);
       expect(unit?.card).toEqual(teamSampleCardOf(spec.id, catalog).card);
       expect(unit?.name).toEqual({ chassis: spec.chassis, model: spec.model });
+      expect(unit?.mode).toBe(spec.mode === "" ? undefined : spec.mode);
+      expect(unit?.notes).toContain("UNOFFICIAL");
     }
+  });
+
+  it("converts every mode with the unofficial CONV ability, a mode label, no findings and an UNOFFICIAL printed card", () => {
+    const units = sampleUnits();
+    for (const spec of TEAM_SAMPLES) {
+      const card = teamSampleCardOf(spec.id, catalog);
+      const unit = units.find((one) => one.id === `sample-${spec.id}`);
+      expect(card.rulesLevel, spec.id).toBe("fan-made");
+      expect(isConversionCard(card.card), spec.id).toBe(true);
+      expect(card.card.specials.some((s) => s.code === "CONV"), spec.id).toBe(true);
+      expect(unitFindings(card), spec.id).toEqual([]);
+      expect(unitFindings(unit!), spec.id).toEqual([]);
+      expect(card.mode, spec.id).toBe(spec.mode === "" ? undefined : spec.mode);
+      expect(unitTitle(card), spec.id).toContain(card.mode ?? "");
+      expect(isUnofficialUnit(card), spec.id).toBe(true);
+      const printed = printCard(unit!, 4);
+      expect(printed.unofficial, spec.id).toBe(true);
+      expect(printed.title, spec.id).toContain(card.mode ?? "");
+      expect(printed.specialsFit.more, spec.id).toBe(false);
+      expect(card.notes, spec.id).toContain("UNOFFICIAL");
+      expect(card.notes, spec.id).toContain(TRANSFORMABLE_CLASS_OF[spec.unitId] === "vtolam" ? "VTOLAM" : "rule");
+    }
+  });
+
+  it("puts all fifteen team cards in a readable Alpha Strike force and its printed roster", () => {
+    const units = sampleUnits().filter((u) => u.id.startsWith("sample-team-"));
+    expect(units).toHaveLength(15);
+    const force = { ...newAsForce("team-force", "Team force"), members: units.map((u) => ({ unitId: u.id, skill: 4 })) };
+    const roster = printRoster(force, new Map(units.map((u) => [u.id, u])));
+    expect(roster.rows).toHaveLength(15);
+    expect(roster.missing).toBe(0);
+    expect(roster.total).toBeGreaterThan(0);
+    expect(roster.rows.every((r) => r.unofficial)).toBe(true);
+    expect(new Set(roster.rows.map((r) => r.title)).size).toBeGreaterThanOrEqual(14);
+  });
+
+  it("sets up an Aces game with all fifteen team mode cards on a side", () => {
+    const units = sampleUnits();
+    const team = units.filter((u) => u.id.startsWith("sample-team-"));
+    const records = acesSamples("2026-01-01T00:00:00Z");
+    const cards = records.filter((r): r is AcesCard => r.kind === "aces-card");
+    const commands = records.filter((r): r is CommandCard => r.kind === "aces-command");
+    const game = newAcesGame({
+      id: "team-game",
+      name: "Team transformables",
+      seed: 7,
+      at: "2026-01-01T00:00:00Z",
+      player: { units: team.map((u) => unitFromRoster(u)) },
+      automated: { units: [unitFromRoster(units[0]!)] },
+      cards,
+      commandCards: commands,
+    });
+    expect(isAcesGame(game)).toBe(true);
+    expect(game.sides.player.units).toHaveLength(15);
+    expect(game.sides.player.units.every((u) => u.card.specials.some((s) => s.code === "CONV"))).toBe(true);
+    expect(game.sides.player.units.map((u) => u.name).filter((name) => name.includes("mode")).length).toBe(14);
   });
 
   it("keeps Conversion Gear on offer as fan-made custom content for Mechs, vehicles and Small Craft", () => {

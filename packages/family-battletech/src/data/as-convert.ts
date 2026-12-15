@@ -15,6 +15,9 @@ export interface AscCite {
   errata?: "v1.6" | "heat-v1.3";
   checked: "page";
 }
+
+/** A citation a converter may carry: a Companion page, or a fan-made rules page for our custom CONV ability. */
+export type ConversionCite = AscCite | { book: string; page: number; checked: "text" };
 const asc = (page: number, errata?: "v1.6" | "heat-v1.3"): AscCite => (errata ? { book: "Alpha Strike Companion", page, errata, checked: "page" } : { book: "Alpha Strike Companion", page, checked: "page" });
 
 /** The pages the steps read. */

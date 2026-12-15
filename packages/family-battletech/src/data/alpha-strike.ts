@@ -151,9 +151,10 @@ export const AS_AMMO_SAFE = ["CASEII", "ENE"] as const;
 
 /**
  * Specials an emplacement card carries: CF is its construction factor (ASCE p. 72), IMMOBILE marks a unit that never moves (Aces
- * p. 6). The books we hold print the idea on those pages but not the code IMMOBILE itself, so it is kept as our identifier.
+ * p. 6). CONV is our unofficial code for a fan-made transformable unit with Conversion Gear. The books we hold print the ideas but
+ * not these codes, so they are kept as our identifiers.
  */
-export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE"];
+export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE", "CONV"];
 /** Special-ability codes the Alpha Strike Companion's aerospace conversion prints (pp. 116-133) that the Commander's Edition table does not: kept as written, never reported unknown. */
 export const AS_AERO_SPECIAL_CODES = ["FUEL", "DT", "SPC", "KF", "LF", "ATMO", "SDS", "CAP", "SCAP", "MSL", "TELE", "NC3"];
 // ==== PLAY-2: attack core rows (own block; the table-state and Aces pieces add theirs elsewhere in this file) ==================

@@ -20,7 +20,7 @@ const GRID = { left: 10, top: 42, width: 330, height: 172, gap: 6 };
 /** What the back says in words, for a reader who does not see the drawing. */
 export function backLabel(card: PrintCard): string {
   const arcs = card.arcs.map((a) => `${a.name}: ${a.rows.length === 0 ? "no weapons" : a.rows.map((r) => `${r.cls} ${r.s}/${r.m}/${r.l}/${r.e}`).join(", ")}${a.specials === "" ? "" : `, special ${a.specials}`}`);
-  return `${card.title || "Unnamed unit"}, back of the card, firing arcs. ${arcs.join("; ")}`;
+  return `${card.title || "Unnamed unit"}${card.unofficial ? ", UNOFFICIAL" : ""}, back of the card, firing arcs. ${arcs.join("; ")}`;
 }
 
 function ArcBox({ arc, x, y, width, height, notes }: { arc: PrintArc; x: number; y: number; width: number; height: number; notes: boolean }) {
@@ -92,6 +92,9 @@ export default function AsCardBack({ card }: { card: PrintCard }) {
     <svg className="as-cardback" viewBox={`0 0 ${String(CARD_WIDTH)} ${String(CARD_HEIGHT)}`} role="img" aria-label={backLabel(card)} data-unit={card.unitId}>
       <rect x={2} y={2} width={346} height={246} rx={9} fill="#fff" stroke="#000" strokeWidth={3} />
       <text x={13} y={15} fontSize={6.5} fontWeight={700} letterSpacing={0.8}>UNIT NAME</text>
+      {card.unofficial && (
+        <text x={340} y={15} fontSize={6.2} fontWeight={800} letterSpacing={0.6} textAnchor="end" className="as-cardback__unofficial">UNOFFICIAL</text>
+      )}
       <Fit text={title} x={13} y={34} size={16} max={324} weight={800} />
       {arcs.map((arc, i) => (
         <ArcBox key={arc.name} arc={arc} x={GRID.left + (i % 2) * (boxWidth + GRID.gap)} y={GRID.top + Math.floor(i / 2) * (boxHeight + GRID.gap)} width={boxWidth} height={boxHeight} notes={notes} />

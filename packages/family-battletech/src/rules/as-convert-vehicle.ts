@@ -15,7 +15,7 @@ import {
   WEAPON_ROW_OF,
   WEAPON_RULES,
 } from "../data/as-convert";
-import type { AsWeaponRow, AscCite, DamageValue } from "../data/as-convert";
+import type { AsWeaponRow, ConversionCite, DamageValue } from "../data/as-convert";
 import {
   ALSO_EARNS,
   ARMOR_SPECIALS,
@@ -45,6 +45,7 @@ import type { Catalog, EquipmentRow } from "./catalog";
 import type { VehicleMount, VehicleRecord } from "./vehicle/vehicle";
 import { armorLocations, structurePoints } from "./vehicle/vehicle";
 import { formatDamage, formatSpecial } from "./as-unit";
+import { CONVERSION_WORKING, hasConversionGear } from "./as-convert-transformable";
 import type { AsDamage, AsSpecial } from "./as-unit";
 import { own, roundHalfUp, stemOf, tidy } from "./walk";
 
@@ -496,8 +497,8 @@ function pickFor(code: string, l: VehicleLine): RangeSet | null {
 export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, conversion: MechConversion): Step<AsSpecial[]> {
   const working: Working[] = [];
   const findings: Finding[] = [];
-  const earned = new Map<string, { special: AsSpecial; because: string; cite: AscCite }>();
-  const add = (special: AsSpecial, because: string, cite: AscCite) => {
+  const earned = new Map<string, { special: AsSpecial; because: string; cite: ConversionCite }>();
+  const add = (special: AsSpecial, because: string, cite: ConversionCite) => {
     if (earned.has(special.code)) return;
     earned.set(special.code, { special, because, cite });
     working.push({ step: "special", rule: `${special.raw}: ${because}`, detail: "", cite });
@@ -521,6 +522,9 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
   }
   if (hasAny(MELEE_IDS)) add(make("MEL"), "a melee item (having more than one adds nothing)", MELEE_CITE);
   if (hasAny(STEALTH_IDS)) add(make("STL"), "a stealth system", ARMOR_SPECIALS.stealth!.cite);
+  if (hasConversionGear(record)) {
+    add(make("CONV"), "fan-made Conversion Gear: the card uses the unofficial transformable rules", CONVERSION_WORKING.cite);
+  }
 
   // ---- Armor, engine, size, Omni ----
   const armorType = record.armor.type;

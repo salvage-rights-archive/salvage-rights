@@ -69,7 +69,7 @@ function Roster({ roster }: { roster: PrintRoster }) {
           <tbody>
             {roster.rows.map((r, i) => (
               <tr key={i}>
-                <th scope="row">{r.title}</th>
+                <th scope="row">{r.title}{r.unofficial && <span className="as-sheet__unofficial">UNOFFICIAL</span>}</th>
                 <td>{r.type}</td>
                 <td>{String(r.size)}</td>
                 <td>{r.move}</td>

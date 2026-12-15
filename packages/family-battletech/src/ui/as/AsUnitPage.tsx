@@ -24,7 +24,8 @@ import { usePlaySettings } from "./playSettings";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { readPicture } from "../picture";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
-import { printArcs } from "../../rules/as-print";
+import { isUnofficialUnit, printArcs } from "../../rules/as-print";
+import { AS_CONVERSION_GENERAL, isConversionCard } from "../../data/as-conversion";
 import AsArcsTable from "./AsArcsTable";
 import { GlossSwitch, SpecialLinks } from "./AsSpecials";
 import { downloadUnit, isAsUnit, openAsStorage } from "./storage";
@@ -179,6 +180,8 @@ function SelectField({ id, label, value, onChange, children }: { id: string; lab
 function Preview({ unit }: { unit: AsUnit }) {
   const { card } = unit;
   const type = AS_UNIT_TYPES.find((t) => t.code === card.type);
+  const unofficial = isUnofficialUnit(unit);
+  const conversion = isConversionCard(card);
   const range = (label: string, value: AsDamage) => (
     <div className="as-card__cell">
       <dt>{label}</dt>
@@ -190,6 +193,7 @@ function Preview({ unit }: { unit: AsUnit }) {
       <h2 id="as-card-heading">Card preview</h2>
       <div className="as-card__head">
         <strong className="as-card__name">{unitTitle(unit) || "Unnamed unit"}</strong>
+        {unofficial && <span className="as-card__unofficial">UNOFFICIAL</span>}
         <span className="as-card__pv">{`PV ${String(card.pv)}`}</span>
       </div>
       <dl className="as-card__grid">
@@ -222,6 +226,11 @@ function Preview({ unit }: { unit: AsUnit }) {
         <SpecialLinks specials={card.specials} />
         {card.specials.length > 0 && <GlossSwitch id="as-card-gloss" />}
       </div>
+      {conversion && (
+        <p className="as-card__conversion">
+          <strong>UNOFFICIAL conversion rules.</strong> {AS_CONVERSION_GENERAL}
+        </p>
+      )}
       {unit.picture && <img className="as-card__picture" src={unit.picture.dataUrl} alt="" />}
     </section>
   );
@@ -406,6 +415,7 @@ function UnitForm({ initial, isNew, review, storage }: { initial: AsUnit; isNew:
           <p className="bt-credit">{`Source: ${base.source.kind === "mordel" ? "mordel.net" : base.source.kind === "mul-export" ? "Master Unit List" : base.source.kind}${base.source.credit ? `. ${base.source.credit}` : ""}${base.source.ref ? ` (${base.source.ref})` : ""}`}</p>
         )}
         <p className="bt-credit">{asOfficialMark(unit).text}</p>
+        {isUnofficialUnit(unit) && <p className="bt-credit"><strong>UNOFFICIAL</strong> card. It prints with an UNOFFICIAL mark.</p>}
         <div className="bt-actions">
           <button type="button" className="bt-button" disabled={!dirty || invalid} onClick={() => void save()}>
             Save

@@ -50,8 +50,10 @@ const FROM_RULES = [
 describe("special abilities table", () => {
   it("covers every code the conversion can produce, and every artillery type", () => {
     // Screen Launchers (SCR#) is a large-craft ability of the Companion (p. 130) that ASCE does not print, so the ASCE table has no row for it.
+    // CONV is our own play code for fan-made Conversion Gear, kept in AS_PLAY_SPECIAL_CODES rather than the published table.
     const companionOnly = ["SCR"];
-    const missing = [...new Set([...FROM_TABLES, ...FROM_RULES])].filter((code) => !findSpecial(code) && !companionOnly.includes(code));
+    const customPlay = ["CONV"];
+    const missing = [...new Set([...FROM_TABLES, ...FROM_RULES])].filter((code) => !findSpecial(code) && !companionOnly.includes(code) && !customPlay.includes(code));
     expect(missing).toEqual([]);
     for (const code of Object.values(ARTILLERY_CODES)) expect(findSpecial(`ART${code}`)?.code).toBe("ARTX");
   });

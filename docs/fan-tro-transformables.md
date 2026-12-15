@@ -636,3 +636,63 @@ true only for the two current editions, which offer every sample. The focused te
 `packages/family-battletech/src/ui/fan-tro/team-samples-edition-matrix.test.ts` reads this section
 and checks it against the real builder choices, vehicle motives, tripod and superheavy
 configuration rules and Small Craft types.
+
+## 10. Alpha Strike and Aces conversion rules
+
+Every mode of all eight samples has an Alpha Strike card and an Aces roster entry, converted
+by the same Classic-to-Alpha Strike rules as any other unit (`rules/as-convert.ts`,
+`rules/as-convert-vehicle.ts`, `rules/as-convert-aero.ts`). No separate game path is used.
+All of these cards are **UNOFFICIAL**: the Fan TRO units and Conversion Gear are fan-made, not
+published or Master Unit List designs. Every card prints an UNOFFICIAL mark under its name
+(and on the back of a small craft card), carries our custom `CONV` ability, has its mode in
+its title, and the unit list, force roster, print roster and Aces unit list mark it
+UNOFFICIAL. The same cards are in the Alpha Strike unit roster, force builder, print sheets
+and the Aces sample roster.
+
+### 10.1 Shared conversion and tabletop rule
+
+- **Cards and mode names:** each two-mode sample has one Alpha Strike card for each mode,
+  with that mode's type, Move or Thrust, TMM, armor, structure, damage, specials and PV. The
+  mode is part of the title, for example `Ravelin RVL-1 (VTOL mode)` and
+  `Ravelin RVL-1 ('Mech mode)`. The Gabion GBN-2S has one card for both its mobile and
+  locked modes.
+- **Starting mode and PV:** choose the mode a unit starts in and use that card; its PV is the
+  cost of the unit in that mode. A force or campaign force can include the other mode as a
+  separate saved record, but only the card in play is used for its figures. A scenario that
+  lets a unit change mode uses both saved cards by agreement; the other card is not bought
+  again. In Aces, the sample roster holds each mode as its own sample unit (`sample-<record
+  id>`), so every mode can be picked in a game or campaign.
+- **Changing mode:** a unit changes mode only where its class allows (on the ground, or for
+  the Moat in water Depth 1+). The change takes one full turn: the unit stays in place, makes
+  no attack, and uses the old mode's card for that whole turn. At the end of the turn it uses
+  the new mode's card in the same spot and facing. It cannot sprint, jump or take any other
+  action during the change.
+- **Damage and criticals:** carry over all damage points marked off (armor and structure), heat,
+  critical and motive results, and forced withdrawal status. Apply each result using the new
+  card; for example, a rotor hit applies only while in VTOL mode and a jump jet only in 'Mech
+  mode. A critical hit taken during the change turn fails the change and leaves the unit in
+  its old mode; the turn is spent. A jammed Conversion Gear or a destroyed limb, rotor, lift
+  assembly, landing frame or shuttle wing locks the current mode until repaired. A unit
+  destroyed or crashed before it can change is destroyed.
+- **Our custom CONV ability:** `CONV` is our own identifier, not a published Alpha Strike code.
+  It is accepted by the card editor and findings with no warning, shown with a short note on
+  the play aids page, and is included in `special` and printed SPECIAL lines. The unit page
+  shows the full house rule and the card notes repeat the class rule.
+
+### 10.2 By class
+
+| Class and samples | Cards and PV | Alpha Strike / Aces mode rule |
+| --- | --- | --- |
+| Emplacement vehicle: Gabion GBN-2S | One `CV` card, `CONV`, `ARTS-1`, PV 38 | Mobile: normal 8"t Move; the Sniper fires as a short charge. Locked: treat as `IMMOBILE`; direct-fire attacks against it take TN +4 and may be aimed shots, and the Sniper fires as full artillery. Locking or unlocking takes a full turn with no Move or attack on the ground. A gear critical hit locks the current mode. |
+| VTOLAM: Ravelin RVL-1 | `CV` VTOL 16"v PV 25; `BM` 'Mech 8"/6"j PV 18 | Change only on the ground, full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage, heat and criticals. Rotor hits and the rotor apply only in VTOL mode; jump jets only in 'Mech mode. Destroyed rotor crashes it; a survivor may change to 'Mech mode on the ground but cannot return until the rotor is repaired. |
+| VTOLAM: Glacis GLC-1 | `CV` VTOL 14"v PV 38; `BM` 'Mech 8"j PV 28 | Same VTOLAM rule as the Ravelin. The 60-ton super-heavy VTOL frame is shared in both modes. |
+| Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 27; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
+| Motive-shift vehicle: Palisade PLS-1 | `CV` Hover 16"h PV 39; `CV` WiGE 12"g PV 33 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage and critical/motive results. Destroyed lift assembly or motive system locks the mode. |
+| Rotor-wing vehicle: Bartizan BTZ-1 | `CV` VTOL 16"v PV 32; `CV` WiGE 12"g PV 27 | Change only on the ground; full turn, no Move or attack, old mode's card, same spot and facing. Rotor hits apply only in VTOL mode; destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift locks the mode. |
+| Tripod vehicle: Buttress BTS-1 | `BM` 'Mech 8" PV 27; `CV` Vehicle 8"t PV 24 | Change only on the ground; full turn, no Move or attack, old mode's card. Carry over damage, heat and critical/motive results. A missing leg or destroyed hip or leg actuator prevents a change; a destroyed leg immobilises it and prevents a change. 360-degree torso twist only in 'Mech mode; no turret in vehicle mode. |
+| Dive boat: Moat DVB-1 | `CV` Hydrofoil 16"n PV 29; `CV` Submarine 8"s PV 18 | Change only in water Depth 1+; full turn, no Move or attack, counting as a surface vessel during the change. Carry over damage and criticals. Submerged, only the turret medium lasers may fire; SRM and LRM (and their IF attack) cannot fire underwater. Destroyed lift or dive equipment locks the mode. |
+
+For every class, a critical hit taken during the change fails it and spends the turn; a
+Conversion Gear hit jams the current mode until repaired. Jump jets listed on a 'Mech mode
+card work only in 'Mech mode. All cards keep the normal Alpha Strike critical, heat,
+emplacement and Aces rules alongside these conversion rules.

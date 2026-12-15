@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link } from "react-router";
 import { asOfficialMark } from "../../rules/as-mul";
+import { isUnofficialUnit } from "../../rules/as-print";
 import { unitTitle } from "../../rules/as-unit";
 import { eraOfYear } from "../../rules/time";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadJson } from "../storage";
@@ -197,6 +198,7 @@ export default function AsHomePage() {
                     {typeof unit.year === "number" && <span className="bt-row__credit">{`${String(unit.year)}${eraOfYear(unit.year) ? `, ${eraOfYear(unit.year)?.name ?? ""}` : ""}`}</span>}
                     {unit.source.kind !== "manual" && unit.source.credit && <span className="bt-row__credit">{unit.source.credit}</span>}
                     {unit.sample === true && <span className="bt-row__credit">Sample</span>}
+                    {isUnofficialUnit(unit) && <span className="bt-tag">UNOFFICIAL</span>}
                     <span className="bt-row__credit">{asOfficialMark(unit).text}</span>
                   </span>
                   <span className="bt-row__actions">

@@ -3,6 +3,7 @@
 import { ARTX_FAMILY, AS_EDITION } from "../data/alpha-strike";
 import type { RulesLevel } from "../data/chassis";
 import { AS_GLOSSES } from "../data/as-glosses";
+import { AS_PLAY_GLOSSES, AS_PLAY_NAMES } from "../data/as-conversion";
 import { AS_INTRODUCTORY_CODES, AS_SPECIALS } from "../data/as-specials";
 import type { AsSpecialRow } from "../data/as-specials";
 
@@ -33,6 +34,10 @@ export function specialsFor(level: RulesLevel, unitType?: string): AsSpecialRow[
 
 /** The note in our words, or none when we wrote none. */
 export const glossOf = (row: AsSpecialRow): string | undefined => AS_GLOSSES[row.code];
+
+/** The name and note of one of our play codes (CF, IMMOBILE, CONV), or none for an official code. */
+export const playGlossOf = (code: string): string | undefined => AS_PLAY_GLOSSES[code];
+export const playNameOf = (code: string): string | undefined => AS_PLAY_NAMES[code];
 
 /** "Alpha Strike: Commander's Edition, p. 78" with the errata named where it changes the entry. */
 export const specialCite = (row: AsSpecialRow): string => `${AS_EDITION.name}, p. ${String(row.page)}${row.errata ? ", errata v7.02" : ""}`;

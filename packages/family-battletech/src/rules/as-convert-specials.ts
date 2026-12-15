@@ -33,10 +33,11 @@ import {
   TURRET_IDS,
 } from "../data/as-convert-specials";
 import { ASC_PAGES } from "../data/as-convert";
-import type { AscCite } from "../data/as-convert";
+import type { ConversionCite } from "../data/as-convert";
 import { convertMovementHeat, finalAbilityDamage, heatModifiedDamage } from "./as-convert";
 import type { Finding, HeatRange, HeatState, MechConversion, RangeSet, Step, Working, WeaponLine } from "./as-convert";
 import { formatDamage, formatSpecial, parseSpecials } from "./as-unit";
+import { CONVERSION_WORKING, hasConversionGear } from "./as-convert-transformable";
 import type { AsDamage, AsSpecial } from "./as-unit";
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
@@ -53,7 +54,7 @@ const dmgText = (d: AsDamage) => formatDamage(d);
 interface Earned {
   special: AsSpecial;
   because: string;
-  cite: AscCite;
+  cite: ConversionCite;
 }
 
 /** The special abilities a 'Mech record earns, sorted by code as a card prints them. The value is null only when a step the damage
@@ -62,7 +63,7 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   const working: Working[] = [];
   const findings: Finding[] = [];
   const earned = new Map<string, Earned>();
-  const add = (special: AsSpecial, because: string, cite: AscCite) => {
+  const add = (special: AsSpecial, because: string, cite: ConversionCite) => {
     if (earned.has(special.code)) return;
     earned.set(special.code, { special, because, cite });
     working.push({ step: "special", rule: `${special.raw}: ${because}`, detail: "", cite });
@@ -87,6 +88,9 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   }
   if (hasAny(MELEE_IDS)) add(make("MEL"), "a melee item (having more than one adds nothing)", MELEE_CITE);
   if (hasAny(STEALTH_IDS)) add(make("STL"), "a stealth system", ARMOR_SPECIALS.stealth!.cite);
+  if (hasConversionGear(record)) {
+    add({ code: "CONV", values: [], raw: "CONV" }, "fan-made Conversion Gear: the card uses the unofficial transformable rules", CONVERSION_WORKING.cite);
+  }
 
   // ---- Armor, engine, cockpit, size ----
   const armorSpecial = Object.hasOwn(ARMOR_SPECIALS, record.chassis.armorType) ? ARMOR_SPECIALS[record.chassis.armorType] : undefined;

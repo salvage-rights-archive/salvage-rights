@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router";
-import { AS_UNIT_TYPES } from "../../data/alpha-strike";
+import { AS_PLAY_SPECIAL_CODES, AS_UNIT_TYPES } from "../../data/alpha-strike";
 import { playLevel } from "../../rules/as-force";
-import { findSpecial, glossOf, specialAnchor, specialCite, specialsFor } from "../../rules/as-specials";
+import { findSpecial, glossOf, playGlossOf, playNameOf, specialAnchor, specialCite, specialsFor } from "../../rules/as-specials";
 import { formatSpecial } from "../../rules/as-unit";
 import type { AsSpecial } from "../../rules/as-unit";
 import { usePlaySettings } from "./playSettings";
@@ -41,6 +41,7 @@ export function SpecialLinks({ specials }: { specials: AsSpecial[] }) {
         const row = findSpecial(s.code);
         const text = formatSpecial(s);
         const note = row && glosses ? glossOf(row) : undefined;
+        const customNote = row ? undefined : glosses ? playGlossOf(s.code) : undefined;
         return (
           <li key={`${text}-${String(index)}`}>
             {row ? (
@@ -52,7 +53,10 @@ export function SpecialLinks({ specials }: { specials: AsSpecial[] }) {
                 {note && <span className="as-specials__note">{` ${note}`}</span>}
               </>
             ) : (
-              text
+              <>
+                {text}
+                {customNote && <span className="as-specials__note">{` ${customNote}`}</span>}
+              </>
             )}
           </li>
         );
@@ -115,6 +119,23 @@ export function SpecialsAid() {
               {` ${row.name}, ${specialCite(row)}`}
               {row.also ? `; also p. ${row.also.join(", ")}` : ""}
               {row.types ? `. Limited to ${row.types.join(", ")}` : ""}
+              {note && <span className="as-spec__note">{note}</span>}
+            </li>
+          );
+        })}
+      </ul>
+      <h3>Our own play codes</h3>
+      <p className="bt-hint">
+        Codes we keep for cards the book does not spell out. They are not printed abilities from the book; each is our own identifier or
+        house rule (CF and IMMOBILE for emplacements, CONV for the unofficial transformable cards).
+      </p>
+      <ul className="bt-list as-specials-aid">
+        {AS_PLAY_SPECIAL_CODES.map((code) => {
+          const note = glosses ? playGlossOf(code) : undefined;
+          return (
+            <li key={code} className="as-spec">
+              <strong>{code}</strong>
+              {playNameOf(code) ? ` ${playNameOf(code) ?? ""}` : ""}
               {note && <span className="as-spec__note">{note}</span>}
             </li>
           );

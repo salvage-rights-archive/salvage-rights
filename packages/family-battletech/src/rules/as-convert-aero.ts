@@ -36,7 +36,7 @@ import {
   WEAPON_ROW_OF,
   WEAPON_RULES,
 } from "../data/as-convert";
-import type { AsWeaponRow, AscCite, DamageValue } from "../data/as-convert";
+import type { AsWeaponRow, AscCite, ConversionCite, DamageValue } from "../data/as-convert";
 import { CURRENT_EDITIONS } from "../data/editions";
 import { ALSO_EARNS, ARTILLERY_CODES, CASE_RULE, DAMAGE_SPECIALS, ENGINE_SPECIALS, EQUIPMENT_SPECIALS, EXPLOSIVE } from "../data/as-convert-specials";
 import { DEFAULT_AERO_EDITION, aeroFiguresEdition, craftBayFigure, figureOf, CAPITAL_FIGURES } from "../data/aero";
@@ -46,6 +46,7 @@ import type { Finding, HeatRange, HeatState, PartialAsUnit, RangeSet, Working } 
 import { aeroPointValue } from "./as-pv-aero";
 import type { PointValue } from "./as-pv";
 import { formatDamage, formatSpecial, newAsUnit } from "./as-unit";
+import { CONVERSION_WORKING, hasConversionGear } from "./as-convert-transformable";
 import type { AsArc, AsArcClass, AsCard, AsDamage, AsSpecial, AsUnit } from "./as-unit";
 import {
   capitalCrew,
@@ -816,11 +817,14 @@ function damageAbilities(parts: Contribution[], hs: HeatState, heatKnown: boolea
 function convertAeroSpecials(record: AeroRecord, catalog: Catalog, code: AeroCode, collected: Collected, result: AeroConversion): AsSpecial[] {
   const { working, findings } = result;
   const specials: AsSpecial[] = [];
-  const add = (s: AsSpecial, because: string, cite: AscCite) => {
+  const add = (s: AsSpecial, because: string, cite: ConversionCite) => {
     if (specials.some((x) => x.raw === s.raw)) return;
     specials.push(s);
     working.push({ step: "special", rule: `${s.raw}: ${because}`, detail: s.raw, cite });
   };
+  if (hasConversionGear(record)) {
+    add(make("CONV"), "fan-made Conversion Gear: the card uses the unofficial transformable rules", CONVERSION_WORKING.cite);
+  }
   const small = code === "AF" || code === "CF";
   const large = !small;
   const ids = record.mounts.map((m) => m.equipmentId ?? "");

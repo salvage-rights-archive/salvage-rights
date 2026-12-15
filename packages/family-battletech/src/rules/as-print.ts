@@ -5,12 +5,15 @@ import { AS_CARD_AIR, AS_CARD_CRITS, AS_CARD_LAYOUT_OF, AS_UNIT_TYPES } from "..
 import type { CardCritRow, CardLayout } from "../data/alpha-strike";
 import { findFormation, findOverlay, findSpa, forceTotals, groupsOf, memberSpas, skillAdjustedPv, spaCost } from "./as-force";
 import type { AsForce, AsMember } from "./as-force";
+import { isConversionCard } from "../data/as-conversion";
 import { formatDamage, formatMove, formatSpecials, unitTitle } from "./as-unit";
 import type { AsUnit } from "./as-unit";
 
 export interface PrintCard {
   unitId: string;
   title: string;
+  /** Fan-made or unofficial conversion cards print an UNOFFICIAL mark. */
+  unofficial: boolean;
   type: string;
   size: number;
   layout: CardLayout;
@@ -67,6 +70,9 @@ const BRACKETS = [
   { key: "e", bracket: "E (+6)" },
 ] as const;
 
+/** True for a fan-made unit or a card carrying our unofficial CONV ability. */
+export const isUnofficialUnit = (unit: Pick<AsUnit, "rulesLevel" | "card">): boolean => unit.rulesLevel === "fan-made" || isConversionCard(unit.card);
+
 /** One unit's card at a Skill: every field the blank card has, as text, with the Skill-adjusted PV (ASCE p. 29) and the base PV beside it. */
 export function printCard(unit: AsUnit, skill: number, pilot = ""): PrintCard {
   const card = unit.card;
@@ -76,6 +82,7 @@ export function printCard(unit: AsUnit, skill: number, pilot = ""): PrintCard {
   return {
     unitId: unit.id,
     title: unitTitle(unit),
+    unofficial: isUnofficialUnit(unit),
     type: card.type,
     size: card.size,
     layout,
@@ -197,6 +204,7 @@ export function forceCards(force: AsForce, roster: ReadonlyMap<string, AsUnit>):
 
 export interface RosterRow {
   title: string;
+  unofficial: boolean;
   type: string;
   size: number;
   move: string;
@@ -237,6 +245,7 @@ export function printRoster(force: AsForce, roster: ReadonlyMap<string, AsUnit>)
       ? [
           {
             title: unitTitle(line.unit) || "Unnamed unit",
+            unofficial: isUnofficialUnit(line.unit),
             type: line.unit.card.type,
             size: line.unit.card.size,
             move: line.unit.card.move.length === 0 && line.unit.card.thrust !== undefined ? `THR ${String(line.unit.card.thrust)}` : formatMove(line.unit.card.move),
