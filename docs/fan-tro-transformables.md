@@ -93,8 +93,7 @@ or Buttress.
   (two 1-ton bins).
 - **Armour:** 18 tons standard, 288 points.
 - **Idea:** an assault shuttle that lands, folds its wings and stands up as a superheavy
-  'Mech. The Sniper ties it to the Gabion: short charge on the move, full artillery when it
-  stands still.
+  'Mech. The Sniper gives the slow 'Mech full artillery support when it stands still.
 - **Rules settled:** Shuttle LAM rules are in section 5.6: 100 to 200 tons at Advanced
   rules, 15% conversion gear, shared hull and gear, one power plant for walk MP and thrust,
   four crew (three to run the craft and one gunner), and a turret that traverses in 'Mech
