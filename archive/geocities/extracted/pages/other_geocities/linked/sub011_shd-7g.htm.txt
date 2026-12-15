@@ -1,0 +1,135 @@
+SOURCE: http://geocities.com/the_devillin/btech/shd-7g.htm
+WAYBACK CAPTURE: 20091026192347
+FILE: pages/other_geocities/linked/sub011_shd-7g.htm
+
+SHD-7G Shadow Hawk
+General Data
+Tonnage:
+55 tons
+Chassis:
+Earthwerk SHD II Endo Steel
+Power Plant:
+Unknown 275 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Luxor Load Lifters
+Jump Capacity:
+150 meters
+Armor:
+Standard with CASE II
+Armament:
+1 ER Large Laser
+1 Light Gauss Rifle
+1 MRM 10
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Unknown
+Overview
+Even in these days of ever advancing mech designs, some of the original Battlemechs are having a new renaissance. Among the models seeing rejuvenation is the Shadow Hawk. This model of the Shadow Hawk, the G-model, uses every trick of the new technology to fit in its Light Gauss Rifle, ER Large Laser, Medium Range Missile Rack, and maximum armor for its chassis. While it is very heavily dependent on ammunition, it is still able to strike fast and retreat before an opponent can react to it.
+Capabilities
+The Shadow Hawk is designed with hit-and-run tactics in mind. As such, its armor, jump jets, and speed allow it to strike at an opponent and have hopes of getting away.
+Deployment
+This model is being used to replace or upgrade many of the older models of Shadow Hawks.
+Battle History
+None at this time.
+Variants
+None.
+Technology Base: - Inner Sphere - Level 3
+Equipment
+Mass
+Internal Structure: EndoSteel
+2.75
+Engine:
+275 XL
+7.75
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+5
+Heat Sinks: Double
+10(20)
+0
+Gyro:
+3
+Cockpit:
+3
+Armor Factor:
+185
+11.56
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+18
+27
+Center Torso(rear)
+9
+R/L Torso
+13
+20
+R/L Torso(rear)
+6
+R/L Arm
+9
+18
+R/L Leg
+13
+26
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ER Large Laser
+LA
+2
+5
+Light Gauss Rifle
+LT
+5
+12
+Light Gauss Rifle Ammo
+LT
+1
+1
+CASE II
+LT
+1
+1
+Jump Jet
+LL
+2
+0.5
+Jump Jet
+RL
+2
+0.5
+MRM 10
+RT
+2
+3
+MRM 10 Ammo
+RT
+1
+1
+CASE II
+RT
+1
+1
+Jump Jet
+CT
+1
+0.5

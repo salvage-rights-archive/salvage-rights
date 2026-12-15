@@ -131,12 +131,92 @@ Wayback capture: 20091027030746 — raw file `pages/collection-search/tr_reideme
 
 ---
 
-## Other foreign-language hits (not fetched/translated in full)
+## 4. `geocities.com/Area51/2941/Battle.htm` (German)
 
-The collection search also showed these non-English BattleTech pages; they are listed with archive links in `collection-search/other-pages.md`:
+Source: http://geocities.com/Area51/2941/Battle.htm  
+Wayback capture: 20090729195402 — raw file `pages/other_geocities/og46_geocities.com_battletech_german.html` (fetched in the second pass from the 47-page list)
 
-- `geocities.com/Area51/2941/Battle.htm` (German BattleTech page; capture failed with HTTP 429 when fetched).
-- `geocities.com/Area51/Hollow/5070/BattleTech-AG/bt-ag-home.html` and the rest of the BattleTech-AG des Nice Dice e.V. pages (German).
+### Original (Deutsch)
+
+> Hallo dies ist meine Battletechseite  
+> Es gibt sicherlich viele die sich über die vielen englischen Seiten ärgern deshalb will ich mal eine deutsche schreiben  
+> Zu den Clan Wappen  
+> **Mech des Monats: Behemoth**  
+> **Daten:**  
+> Tonnage: 100  
+> Interne Struktur: 10t  
+> Reaktor: Vlar 300  
+> BP Gehen: 3  
+> Bp Laufen: 5  
+> Bp Sprung: 3  
+> Waermetauscher: 20  
+> Panzerwert: 288
+>
+> | Zone | Interne Struktur | Panzerwert |
+> |---|---|---|
+> | Kopf | 3 | 9 |
+> | Torso | 31 | 46/15 |
+> | Lk./Rt. Torso | 21 | 27/14 |
+> | Lk./Rt. Arm | 17 | 32 |
+> | Lk./Rt. Bein | 21 | 36 |
+>
+> **Bewaffnung und Munition:**
+>
+> | Art | Zone | Zeilen |
+> |---|---|---|
+> | Gauss | RT | 6 |
+> | Gauss | LT | 6 |
+> | S. Puls Laser | RA | 2 |
+> | S. Puls Laser | LA | 2 |
+> | L.Puls Laser | Kopf | 1 |
+> | Gauss Munition 2*8 | LT | 2 |
+> | Gauss Munition 2*8 | RT | 2 |
+
+### English translation
+
+> Hello, this is my BattleTech page.  
+> There are certainly many people who are annoyed by the many English pages, so I will write a German one.  
+> To the Clan crests  
+> **Mech of the Month: Behemoth**  
+> **Data:**  
+> Tonnage: 100  
+> Internal structure: 10 t  
+> Reactor: Vlar 300  
+> Movement points, walk: 3  
+> Movement points, run: 5  
+> Movement points, jump: 3  
+> Heat sinks: 20  
+> Armour value: 288
+>
+> | Location | Internal structure | Armour value |
+> |---|---|---|
+> | Head | 3 | 9 |
+> | Torso | 31 | 46/15 |
+> | Left/right torso | 21 | 27/14 |
+> | Left/right arm | 17 | 32 |
+> | Left/right leg | 21 | 36 |
+>
+> **Weapons and ammunition:**
+>
+> | Type | Location | Critical slots |
+> |---|---|---|
+> | Gauss | RT | 6 |
+> | Gauss | LT | 6 |
+> | Small pulse laser | RA | 2 |
+> | Small pulse laser | LA | 2 |
+> | Large pulse laser | Head | 1 |
+> | Gauss ammunition 2*8 | LT | 2 |
+> | Gauss ammunition 2*8 | RT | 2 |
+
+---
+
+## Other foreign-language hits (not fetched/translated in full in the first pass)
+
+The collection search also showed these non-English BattleTech pages; they are listed with archive links in `collection-search/other-pages.md`. In the second pass, the BattleTech-AG Nice Dice e.V. German pages and the Spanish Compendium FAQ (`geocities.com/TimesSquare/Realm/3764/Faq2.htm`, 15 KB) were fetched and saved under `pages/other_geocities/` (and its linked subpages), but their full text was not translated in this pass:
+
+- `geocities.com/Area51/Hollow/5070/BattleTech-AG/` and its pages (German club; fetched in the second pass, not fully translated).
+- `geocities.com/TimesSquare/Realm/3764/Faq2.htm` (Spanish translation of the BattleTech Compendium FAQ; fetched in the second pass, 15 KB, not fully translated).
+- `geocities.com/Area51/2941/Battle.htm` (German BattleTech page) — now fetched and translated above.
 - `de.geocities.com/reidemei/bt/` — Jan Reidemeister's German mech/vehicle/book database (31 hits; the Atlas page above is a sample).
 - `de.geocities.com/brother_bs/battletech/` (German directory/index).
 - `geocities.com/Area51/Meteor/8371/GURPSfr.html` (German/French GURPS & BattleTech).

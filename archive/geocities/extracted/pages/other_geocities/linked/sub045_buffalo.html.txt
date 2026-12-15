@@ -1,0 +1,38 @@
+SOURCE: http://www.geocities.com/Area51/6179/buffalo.html
+WAYBACK CAPTURE: 20090729201422
+FILE: pages/other_geocities/linked/sub045_buffalo.html
+
+Keith's Mechs--Buffalo
+Buffalo
+Type:3058 (Quad Mech)
+Tonnage: 95 tons
+Internal Structure: 9.5
+Engine: (380 XL) 20.5
+Heat Sinks 10(20) 0
+Walk: 4
+Run: 6
+Jump: 0
+Cockpit: 3
+Gyro: 4
+Armor: 280--17.5 tons
+Internal Armor
+Head 3 9
+Center Torso 30 42/14
+R/L Torso 20 28/12
+R/L Front Leg 20 34
+R/L Rear Leg 20 34
+Weapons and Ammo Loc Crit Tons
+Gauss Rifle RT 7 15
+Streak SRM 6 LT 2 4.5
+Streak SRM 6 LT 2 4.5
+MRM 20 LT 3 7
+Medium Pulse Laser LT 1 2
+Medium Pulse Laser H 1 2
+Anti-Missile System RFL 1 .5
+Ammo (Gauss)16 RRL 2 2
+Ammo (SRM Streak) 30 CT 2 2
+Ammo (MRM) 12 LRL 1 1
+Ammo (Anti-Missile)24 RT 2 2
+� 1997 Keith Johnson
+This page hosted by Get your own Free Home Page
+Back to the BattleTech Page

@@ -1,0 +1,156 @@
+SOURCE: http://geocities.com/the_devillin/btech/dev-1c.htm
+WAYBACK CAPTURE: 20091026192400
+FILE: pages/other_geocities/linked/sub015_dev-1c.htm
+
+DEV-1C Devillin
+General Data
+Chassis:
+Endo Steel
+Power Plant:
+XL 350 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+120 meters
+Armor:
+StarSlab/9.5 Mk II with CASE
+Armament:
+1 ER PPC
+1 Ultra AC/5
+2 LRM 5s
+1 SRM 6
+2 ER Medium Lasers
+1 AMS
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Suyoi Conference, Periphery
+Communications System:
+Polytechnic Optimus NavComm Model 2 with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Surveyor Mk II
+Overview
+The Devillin is the oldest design of the Company, having been in use for more than two centuries. It first saw action with the Headhunters, and still serves today with the Bounty Hunters. The Clan version of the Devillin is a lot deadlier than the Inner Sphere version. Besides having heavier weapons, the weapons and armor placement of the Clan version makes it much more survivable, even without an anti-missile system.
+Capabilities
+While the Devillin is a decent overall mech, it doesn't really excell in any one field. It is good for medium range hunting, fast raiding, and anti-infantry operations, but it isn't really an expert in any of those fields. That is probably the one thing that has kept it on the battlefield for so long, the fact that it can be called on to do any type of job.
+Deployment
+While it is exclusive to the Head Hunters, several have been sold to various Clan second-line units.
+Battle History
+Much.
+Variants
+None at this time.
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+3.5
+Engine:
+350 XL
+15
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+4
+Heat Sinks: Double
+14(28)
+4
+Gyro:
+4
+Cockpit:
+3
+Armor Factor: Ferro-Fibrous
+217
+11.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+22
+33
+Center Torso(rear)
+11
+R/L Torso
+15
+23
+R/L Torso(rear)
+7
+R/L Arm
+11
+22
+R/L Leg
+15
+30
+Weapons and Ammo
+Location
+Critical
+Tonnage
+Ultra AC/5
+LA
+3
+7
+Ultra AC/5 Ammo
+LA
+1
+1
+ER PPC
+LT
+2
+6
+Jump Jet
+LT
+2
+1
+ER Medium Laser
+RT
+1
+1
+ER Medium Laser
+RT
+1
+1
+Jump Jet
+RT
+2
+1
+AMS
+RA
+1
+0.5
+AMS Ammo
+RA
+1
+1
+LRM 5
+RA
+1
+1
+LRM 5
+RA
+1
+1
+LRM 5 Ammo
+RA
+2
+2
+SRM 6
+CT
+1
+1.5
+SRM 6 Ammo
+CT
+1
+1
+ECM Suite
+H
+1
+1

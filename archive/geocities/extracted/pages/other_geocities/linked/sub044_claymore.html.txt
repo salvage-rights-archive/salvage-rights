@@ -1,0 +1,37 @@
+SOURCE: http://www.geocities.com/Area51/6179/claymore.html
+WAYBACK CAPTURE: 20090729201422
+FILE: pages/other_geocities/linked/sub044_claymore.html
+
+Keith's Mechs--Claymore
+Claymore
+Type: 3058
+Tonnage: 100 tons
+Internal (Endo Steel): 5
+Engine: 400 XL 26.25
+Walk: 4
+Run: 6
+Jump: 0
+Heat Sinks: 16(32) 6
+Cockpit: 3
+Gyro: 4
+Armor: 304--19 tons
+Internal Armor
+Head 3 9
+Center Torso 31 48/13
+R/L Torso 21 34/10
+R/L Arm 17 34
+R/L Leg 21 41
+Weapons and Ammo Loc Crit Tons
+Gauss Rifle RT 7 15
+Large Pulse Laser RA 2 7
+Large Pulse Laser LA 2 7
+Medium Laser H 1 1
+Medium Laser CT 1 1
+Medium Laser CT 1 1
+Angel ECM LT 2 1.5
+Null Signature Syst
+7 0
+Ammo (Gauss) 24 LT 3 3
+� 1997 Keith Johnson
+This page hosted by Get your own Free Home Page
+Back to the BattleTech Page

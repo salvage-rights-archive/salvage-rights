@@ -1,0 +1,41 @@
+SOURCE: http://www.geocities.com/Area51/6179/excelsior.html
+WAYBACK CAPTURE: 20090729201423
+FILE: pages/other_geocities/linked/sub046_excelsior.html
+
+Keith's Mechs--Excelsior
+Excelsior
+Type: 3058
+Tonnage: 85 tons
+Internal Structure: (Endo Steel) 4.25
+Engine: (340 XL) 13.5
+Walk: 4
+Run: 6
+Jump: 0
+Heat Sinks: 13(26) 3
+Cockpit: 3
+Gyro: 4
+Armor: 264--16.5 tons
+Internal Armor
+Head 3 9
+Center Torso 27 42/12
+R/L Torso 18 28/8
+R/L Arm 14 28
+R/L Leg 18 36
+Weapons and Ammo Loc Crit Tons
+Gauss Rifle RT 7 15
+LR DFM 15 LT 3 7
+Streak SRM 6 LT 2 4.5
+Medium Pulse Laser RA 1 2
+Medium Pulse Laser LA 1 2
+ER Medium Laser RA 1 1
+ER Medium Laser LA 1 1
+Angel ECM LL 2 1.5
+Ammo (Gauss) 8 RT 1 1
+Ammo (Gauss) 8 CT 1 1
+Ammo (Gauss) 8 RL 1 1
+Ammo (LR DFM) 16 LT 2 2
+Ammo (Streak SRM) 15 LT 1 1
+CASE LT 1 .5
+© 1997 Keith Johnson
+This page hosted by Get your own Free Home Page
+Back to the BattleTech Page

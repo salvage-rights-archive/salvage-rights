@@ -1,0 +1,144 @@
+SOURCE: http://geocities.com/the_devillin/btech/dev-1v.htm
+WAYBACK CAPTURE: 20091026192348
+FILE: pages/other_geocities/linked/sub006_dev-1v.htm
+
+DEV-1V Devillin
+General Data
+Chassis:
+Standard
+Power Plant:
+XL 350 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+90 meters
+Armor:
+Durallex Heavy
+Armament:
+1 ER PPC
+1 SRM 6
+2 Medium Pulse Lasers
+1 LB 5-X AC
+1 ER Medium Laser
+1 ER Small Laser
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Suyoi Conference, Periphery
+Communications System:
+Polytechnic Realistic NavComm Model 2
+Targeting and Tracking System:
+Polytechnic Scantron 2
+Overview
+The Devillin is the oldest design of the Company, having been in use for more than two centuries. It first saw action with the Headhunters, and still serves today with the Bounty Hunters.
+Capabilities
+While the Devillin is a decent overall mech, it doesn't really excell in any one field. It is good for medium range hunting, fast raiding, and anti-infantry operations, but it isn't really an expert in any of those fields. That is probably the one thing that has kept it on the battlefield for so long, the fact that it can be called on to do any type of job.
+Deployment
+While it has been deployed with the Bounty Hunters, it has been bought by many House and mercenary units as a support mech.
+Battle History
+Much.
+Variants
+Besides the pre-upgrade version of the Devillin that is still available in some planetary militias, there is version that replaces some of the weaponry for more armor and an anti-missile system.
+Technology Base: - Inner Sphere - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+3.5
+Engine:
+350 XL
+15
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+3
+Heat Sinks: Double
+12(24)
+2
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+208
+13
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+22
+30
+Center Torso(rear)
+11
+R/L Torso
+15
+21
+R/L Torso(rear)
+7
+R/L Arm
+11
+21
+R/L Leg
+15
+30
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ER PPC
+LA
+3
+7
+LB 5-X AC
+LT
+5
+8
+LB 5-X AC Ammo - Cluster
+LT
+1
+1
+LB 5-X AC Ammo - Slug
+LT
+1
+1
+SRM 6 Ammo
+LT
+1
+1
+Jump Jet
+LT
+1
+1
+ER Medium Laser
+RT
+1
+1
+Jump Jet
+RT
+2
+1
+Medium Pulse Laser
+RA
+1
+2
+Medium Pulse Laser
+RA
+1
+2
+SRM 6
+CT
+2
+3
+ER Small Laser
+H
+1
+0.5

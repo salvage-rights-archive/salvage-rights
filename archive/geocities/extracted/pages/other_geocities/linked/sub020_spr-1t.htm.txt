@@ -1,0 +1,150 @@
+SOURCE: http://geocities.com/the_devillin/btech/spr-1t.htm
+WAYBACK CAPTURE: 20091026192347
+FILE: pages/other_geocities/linked/sub020_spr-1t.htm
+
+SPR-1T Sprite
+General Data
+Tonnage:
+25 tons
+Chassis:
+Unknown
+Power Plant:
+Unknown 200 XL
+Cruising Speed:
+86
+Maximum Speed:
+129
+Jump Jets:
+Polytechnic Pixie-dusters
+Jump Capacity:
+240 meters
+Armor:
+Ferro-Fibrous with CASE
+Armament:
+4 ER Small Lasers
+4 Machine Guns
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Surveyor Mk I
+Overview
+The Sprite is designed as an escort for the Gnome scout mech. While it is lighter than the Gnome, its weapon systems and speed make it an excellent companion. It has been designed to fight other scout mechs, and any present infantry units.
+Capabilities
+Its weapons layout makes it ideal for handling infantry problems.
+Deployment
+Sprites can be found anywhere Gnomes are deployed.
+Battle History
+Limited.
+Variants
+None.
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+1.5
+Engine:
+200 XL
+4.5
+Walking MP:
+8
+Running MP:
+12
+Jumping MP:
+8
+Heat Sinks:
+10
+0
+Gyro:
+2
+Cockpit:
+3
+Armor Factor: Ferro-Fibrous
+89
+5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+8
+12
+Center Torso(rear)
+4
+R/L Torso
+6
+9
+R/L Torso(rear)
+3
+R/L Arm
+4
+8
+R/L Leg
+6
+12
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ER Small Laser
+LA
+1
+0.5
+Machine Gun
+LA
+1
+0.25
+Machine Gun
+LA
+1
+0.25
+Machine Gun Ammo (1/2 ton)
+LA
+1
+0.5
+Jump Jet
+LT
+4
+0.5
+A-Pod
+LL
+1
+0.5
+A-Pod
+RL
+1
+0.5
+Jump Jet
+RT
+4
+0.5
+ER Small Laser
+RA
+1
+0.5
+Machine Gun
+RA
+1
+0.25
+Machine Gun
+RA
+1
+0.25
+Machine Gun Ammo (1/2 ton)
+RA
+1
+0.5
+ER Small Laser
+CT
+1
+0.5
+ER Small Laser
+CT
+1
+0.5

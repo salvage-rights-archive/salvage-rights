@@ -1,0 +1,148 @@
+SOURCE: http://geocities.com/the_devillin/btech/phn-1x.htm
+WAYBACK CAPTURE: 20091026192354
+FILE: pages/other_geocities/linked/sub025_phn-1x.htm
+
+PHN-1X Pheonix
+General Data
+Tonnage:
+55 tons
+Chassis:
+Pheonix Endo Steel
+Power Plant:
+Unknown 275 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+150 meters
+Armor:
+Durallex Heavy Special with CASE
+Armament:
+1 ER Large Laser
+2 ER Medium Lasers
+1 ATM-6
+1 Streak LRM 5
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Surveyor Mk XX with Variable-Range Targeting
+Overview
+The Pheonix is an extremely experimental model of the P-Buster series of mechs. Everything from its weapons to its armor is experimental.
+Capabilities
+Designed as a Land-Air Mech, the Pheonix is more than capable of swooping onto its victims and destroying them quickly. In those cases where changing modes would not be its best interest, the Pheonix has been designed to engage an enemy at extremely long ranges.
+Deployment
+Limited.
+Battle History
+None.
+Variants
+None.
+Technology Base: - Clan - Level 3 (Land-Air Mech)
+Equipment
+Mass
+Internal Structure: EndoSteel
+3
+Engine:
+275 XL
+8
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+5
+Heat Sinks: Double
+12(24)
+2
+Gyro:
+3
+Cockpit:
+2
+Armor Factor: Reactive
+185
+12
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+18
+27
+Center Torso(rear)
+9
+R/L Torso
+13
+20
+R/L Torso(rear)
+6
+R/L Arm
+9
+18
+R/L Leg
+13
+26
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ATM-6
+LA
+3
+3.5
+ATM-6 Ammo
+LA
+1
+1
+ATM-6 ER Ammo
+LA
+1
+1
+ATM-6 HE Ammo
+LA
+1
+1
+ER Medium Laser
+LT
+1
+1
+Jump Jet
+LT
+2
+0.5
+ER Medium Laser
+RT
+1
+1
+Jump Jet
+RT
+2
+0.5
+Streak LRM 5
+RA
+1
+2
+Streak LRM 5 Ammo
+RA
+1
+1
+ER Large Laser
+CT
+1
+4
+Jump Jet
+CT
+1
+0.5
+ECM Suite
+H
+1
+1

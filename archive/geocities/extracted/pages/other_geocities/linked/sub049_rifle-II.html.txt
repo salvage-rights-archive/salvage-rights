@@ -1,0 +1,36 @@
+SOURCE: http://www.geocities.com/Area51/6179/rifle-II.html
+WAYBACK CAPTURE: 20090729201423
+FILE: pages/other_geocities/linked/sub049_rifle-II.html
+
+Keith's Mechs--Rifleman II
+Rifleman II
+Type: 3058
+Tonnage: 75 tons
+Internal Structure (Endo Steel): 3.75
+Engine (300 XL): 9.5
+Walk: 4
+Run: 6
+Jump: 0
+Heat Sinks: 15(30) 5
+Cockpit: 3
+Gyro: 3
+Armor: 200--12.5 tons
+Internal Armor
+Head 3 9
+Center Torso 23 34/9
+R/L Torso 16 22/8
+R/L Arm 12 22
+R/L Leg 16 22
+Weapons and Ammo Loc Crit Tons
+Light Gauss Rifle RA 5 12
+Light Gauss Rifle LA 7 12
+ER Large Laser RA 2 5
+ER Large Laser LA 2 5
+Medium Laser H 1 1
+Ammo (Light Gauss) 16 RT 1 1
+Ammo (Light Gauss) 16 LT 1 1
+Ammo (Light Gauss) 16 RT 1 1
+© 1997 Keith Johnson
+This page hosted by
+Get your own Free Home Page
+Back to BattleTech Page

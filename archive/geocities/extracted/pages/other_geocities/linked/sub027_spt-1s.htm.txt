@@ -1,0 +1,147 @@
+SOURCE: http://geocities.com/the_devillin/btech/spt-1s.htm
+WAYBACK CAPTURE: 20091026192354
+FILE: pages/other_geocities/linked/sub027_spt-1s.htm
+
+SPT-1S Spitting Spider
+General Data
+Tonnage:
+100 tons
+Chassis:
+QuadMaster 100
+Power Plant:
+Unknown 400 XXL
+Cruising Speed:
+43
+Maximum Speed:
+64.5
+Jump Jets:
+none
+Jump Capacity:
+none
+Armor:
+Standard with CASE
+Armament:
+2 ATM-12s
+2 ER Small Pulse Lasers
+2 ER Large Lasers
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Surveyor Mk III
+Overview
+The Spitting Spider is a new quad mech designed to take the place of the venerable Harbringer for those Clan units who want a technology edge when it comes to combatting their opponents. It carries many examples of cutting edge Clan technology, including a XXL Engine, Compact Gyros, Supercharger, and Laser Heat Sinks. To go along with this advanced equipment, the Spitting Spider also mounts one of the best new Clan weapons, the Advanced Tactical Missile System. For those close range encounters, the Spider also mounts a pair of ER Large Lasers and rear mounted small pulse lasers. Hunched down behind an embankment, or crawling across a battlefield, the Spitting Spider is a sight to behold.
+Capabilities
+The Spitting spider is able to hunch down behind terrain and use its stabilized platform to launch wave after wave of long, medium, or short range missiles from its dual ATM racks. Its other weapons provide defense once its missile ammunition runs out.
+Deployment
+The Spitting Spider is pretty being used in those units wishing to upgrade from the older Harbringer designs.
+Battle History
+None.
+Variants
+None.
+Technology Base: - Clan - Level 3
+Equipment
+Mass
+Internal Structure:
+10
+Engine:
+400 XX
+L 17.5
+Walking MP:
+4[8]
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks: Laser
+20(40)
+10
+Gyro:
+6
+Cockpit:
+3
+Armor Factor:
+323
+20.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+31
+47
+Center Torso(rear)
+15
+R/L Torso
+21
+32
+R/L Torso(rear)
+10
+R/L Arm
+21
+42
+R/L Leg
+21
+42
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ATM-12
+LT
+5
+7
+ATM-12 Ammo
+LT
+1
+1
+ATM-12 ER Ammo
+LT
+1
+1
+ER Large Laser
+LT
+1
+4
+ATM-12
+RT
+5
+7
+ATM-12 Ammo
+RT
+1
+1
+ATM-12 HE Ammo
+RT
+1
+1
+ER Large Laser
+RT
+1
+4
+ATM-12 Ammo
+CT
+1
+1
+ER Small Pulse Laser
+CT
+1
+1.5
+ER Small Pulse Laser
+CT
+1
+1.5
+Supercharger
+CT
+1
+2
+ECM Suite
+H
+1
+1

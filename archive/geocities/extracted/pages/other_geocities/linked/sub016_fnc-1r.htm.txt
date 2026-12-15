@@ -1,0 +1,156 @@
+SOURCE: http://geocities.com/the_devillin/btech/fnc-1r.htm
+WAYBACK CAPTURE: 20091026192348
+FILE: pages/other_geocities/linked/sub016_fnc-1r.htm
+
+FNC-1R Fencer
+General Data
+Chassis:
+Endo Steel
+Power Plant:
+XL 300 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+120 meters
+Armor:
+Ferro-Fibrous with CASE
+Armament:
+1 ER PPC
+2 Medium Pulse Lasers
+2 Streak SRM 2s
+1 LRM 20
+1 AMS
+1 ER Small Laser
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Suyoi Conference, Periphery
+Communications System:
+Polytechnic Optimus NavComm Model 2 with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Surveyor Mk II
+Overview
+The Fencer is designed as a long range dueling mech, built to complement the Warlock, but quite capable on its own. While the Warlock is built to bombard multiple targets, the Fencer is designed to take out one target at a time.
+Capabilities
+The Fencer is able to pound a target from long range to medium with LRM 20 and ER PPC, then dance around it on its jumpjets as it slashes it to death at short ranges with its other weapons.
+Deployment
+While some have been sold as second line Clan mechs, most are used exclusively with the Head Hunters.
+Battle History
+Limited Engagements Only.
+Variants
+None.
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+3
+Engine:
+300 XL
+9.5
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+4
+Heat Sinks: Double
+13(26)
+3
+Gyro:
+3
+Cockpit:
+3
+Armor Factor: Ferro-Fibrous
+201
+10.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+20
+30
+Center Torso(rear)
+10
+R/L Torso
+14
+21
+R/L Torso(rear)
+7
+R/L Arm
+10
+20
+R/L Leg
+14
+28
+Weapons and Ammo
+Location
+Critical
+Tonnage
+AMS
+LA
+1
+0.5
+AMS Ammo
+LA
+1
+1
+ER PPC
+LA
+2
+6
+Medium Pulse Laser
+LT
+1
+2
+Streak SRM 2
+LT
+1
+1
+Jump Jet
+LL
+2
+1
+Jump Jet
+RL
+2
+1
+Medium Pulse Laser
+RT
+1
+2
+Streak SRM 2
+RT
+1
+1
+LRM 20
+RA
+4
+5
+LRM 20 Ammo
+RA
+2
+2
+Artemis IV
+RA
+1
+1
+ER Small Laser
+CT
+1
+0.5
+Streak SRM 2 Ammo
+CT
+1
+1
+ECM Suite
+H
+1
+1

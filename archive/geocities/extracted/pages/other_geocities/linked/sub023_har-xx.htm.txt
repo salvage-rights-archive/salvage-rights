@@ -1,0 +1,168 @@
+SOURCE: http://geocities.com/the_devillin/btech/har-xx.htm
+WAYBACK CAPTURE: 20091026192405
+FILE: pages/other_geocities/linked/sub023_har-xx.htm
+
+HAR-XX Harbringer XX
+General Data
+Tonnage:
+100 tons
+Chassis:
+QuadMaster 100
+Power Plant:
+Unknown 400 XXL
+Cruising Speed:
+43
+Maximum Speed:
+64.5
+Jump Jets:
+none
+Jump Capacity:
+none
+Armor:
+StarGuard IV with CASE and CASE II
+Armament:
+2 ER PPCs
+4 Medium Pulse Lasers
+4 Heavy Machine Guns
+2 ATM-6s
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Surveyor Mk XX with Variable-Range Targeting
+Overview
+The Harbringer XX is an experimental version of the popular Harbringer series. It mounts several experimental systems for testing to see if they can be incorporated into existing mechs. Other than the lance made for combat testing, no Harbringer XXs have been made, or plan to be made.
+Capabilities
+The Harbringer XX has very strong medium and long range firepower ratings due to the new ATM system it mounts, plus standard ER PPCs. For short range work, the HAR-XX also carries heavy machine guns.
+Deployment
+Currently only one lance has been made for testing purposes.
+Battle History
+None.
+Variants
+None
+Technology Base: - Clan - Level 3
+Equipment
+Mass
+Internal Structure:
+10
+Engine:
+400 XX
+L 17.5
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks: Double
+16(32)
+6
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+323
+20.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+31
+47
+Center Torso(rear)
+15
+R/L Torso
+21
+32
+R/L Torso(rear)
+10
+R/L Arm
+21
+42
+R/L Leg
+21
+42
+Weapons and Ammo
+Location
+Critical
+Tonnage
+Heavy Machine Gun
+LA
+1
+0.5
+Heavy Machine Gun Ammo
+LA
+1
+1
+ATM-6
+LT
+3
+3.5
+ATM-6 Ammo
+LT
+1
+1
+ATM-6 HE Ammo
+LT
+1
+1
+ER PPC
+LT
+2
+6
+Heavy Machine Gun
+LL
+1
+0.5
+Medium Pulse Laser
+LL
+1
+2
+Heavy Machine Gun
+RL
+1
+0.5
+Medium Pulse Laser
+RL
+1
+2
+ATM-6
+RT
+3
+3.5
+ATM-6 Ammo
+RT
+1
+1
+ATM-6 HE Ammo
+RT
+1
+1
+ER PPC
+RT
+2
+6
+ATM-6 ER Ammo
+RA
+1
+1
+Heavy Machine Gun
+RA
+1
+0.5
+Medium Pulse Laser
+CT
+1
+2
+Medium Pulse Laser
+CT
+1
+2

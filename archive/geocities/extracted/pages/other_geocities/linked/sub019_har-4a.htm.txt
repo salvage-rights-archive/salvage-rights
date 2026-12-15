@@ -1,0 +1,168 @@
+SOURCE: http://geocities.com/the_devillin/btech/har-4a.htm
+WAYBACK CAPTURE: 20091026192351
+FILE: pages/other_geocities/linked/sub019_har-4a.htm
+
+HAR-4A Harbringer 4A
+General Data
+Tonnage:
+100 tons
+Chassis:
+QuadMaster 100 Endo Steel
+Power Plant:
+XL 400 XL
+Cruising Speed:
+43
+Maximum Speed:
+64.5
+Jump Jets:
+none
+Jump Capacity:
+none
+Armor:
+StarGuard IV with CASE
+Armament:
+2 ATM-6s
+4 Medium Pulse Lasers
+2 ER PPCs
+2 Flamers
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Surveyor Mk III
+Overview
+Fourth in a long line of Harbringer Quad Mechs, the Harbringer 4A brings a new technology to the Harbringer family, the ATM Missile System. By mounting two ATM-6 launchers, space is freed up from having to carry separate long range and short range missile systems. While it does mount rear facing medium pulse lasers, the Harbringer 4A also carries anti-personnel protection in the form of two flamers and two anti-personnel pods. As orders come in, the Harbringer 4A will be replace many of the older models still present in House and Clan armies.
+Capabilities
+The Harbringer 4A is a quad mech capable of travelling in almost all kinds of terrain with rock steady stability. It is an excellent long range and short range fighter.
+Deployment
+The Harbringer 4A is available to anyone who can afford its price tag.
+Battle History
+Other than its testing, the Harbringer 4A has yet to see large scale combat.
+Variants
+None
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+5
+Engine:
+400 XL
+26.5
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks: Double
+16(32)
+6
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+323
+20.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+31
+47
+Center Torso(rear)
+15
+R/L Torso
+21
+32
+R/L Torso(rear)
+10
+R/L Arm
+21
+42
+R/L Leg
+21
+42
+Weapons and Ammo
+Location
+Critical
+Tonnage
+A-Pod
+LA
+1
+0.5
+Flamer
+LA
+1
+0.5
+ATM-6
+LT
+3
+3.5
+ATM-6 Ammo
+LT
+1
+1
+ATM-6 HE Ammo
+LT
+1
+1
+ER PPC
+LT
+2
+6
+ATM-6 ER Ammo
+LL
+1
+1
+Medium Pulse Laser
+LL
+1
+2
+Medium Pulse Laser
+RL
+1
+2
+ATM-6
+RT
+3
+3.5
+ATM-6 Ammo
+RT
+1
+1
+ATM-6 HE Ammo
+RT
+1
+1
+ER PPC
+RT
+2
+6
+A-Pod
+RA
+1
+0.5
+Flamer
+RA
+1
+0.5
+Medium Pulse Laser
+CT
+1
+2
+Medium Pulse Laser
+CT
+1
+2
+ECM Suite
+H
+1
+1

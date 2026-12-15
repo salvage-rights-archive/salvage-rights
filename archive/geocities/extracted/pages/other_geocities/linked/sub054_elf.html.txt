@@ -1,0 +1,35 @@
+SOURCE: http://www.geocities.com/Area51/6179/elf.html
+WAYBACK CAPTURE: 20090729201423
+FILE: pages/other_geocities/linked/sub054_elf.html
+
+Keith's Mechs--Elf
+Elf
+Type: 3058
+Tonnage: 35 tons
+Internal Structure (Endo Steel): 1.75
+Engine (280 XL): 8
+Walk: 8
+Run: 12(16)
+Jump: 0
+Heat Sinks: 12(24) 2
+Cockpit: 3
+Gyro: 3
+Armor (Ferro-Fibrous): 116--6 tons
+Internal Armor
+Head 3 9
+Center Torso 11 16/5
+R/L Torso 8 12/4
+R/L Arm 6 12
+R/L Leg 8 15
+Weapons and Ammo Loc Crit Tons
+ER Large Laser RA 2 5
+Medium Laser RT 1 1
+ER Medium Laser CT 1 1
+Medium Laser LT 1 1
+Supercharger LT 1 1
+Anti-Missile System RT 1 .5
+Ammo (Anti-Missile) 12 RT 1 1
+© 1997 Keith Johnson
+This page hosted by
+Get your own Free Home Page
+Back to BattleTech Page

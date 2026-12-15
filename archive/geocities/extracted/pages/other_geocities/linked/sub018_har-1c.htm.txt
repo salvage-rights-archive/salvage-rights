@@ -1,0 +1,152 @@
+SOURCE: http://geocities.com/the_devillin/btech/har-1c.htm
+WAYBACK CAPTURE: 20091026192351
+FILE: pages/other_geocities/linked/sub018_har-1c.htm
+
+HAR-1C Harbringer-1C
+General Data
+Tonnage:
+100 tons
+Chassis:
+QuadMaster 100 Endo Steel
+Power Plant:
+Unknown 400 XL
+Cruising Speed:
+43
+Maximum Speed:
+64.5
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+120 meters
+Armor:
+Standard with CASE
+Armament:
+2 ER PPCs
+2 LRM 10s
+2 SRM 6s
+2 ER Medium Lasers
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Surveyor Mk I
+Overview
+This is the first Clan model of the Harbringer. Most likely designed at the same time as the Inner Sphere version, this model has also been a featured mech of the various Clan armies. Besides being an over all upgrade of the Inner Sphere version, this model also features a device that makes this model much feared, jump jets. While the jump jets do give it much needed manueverability on the battlefield, the Harbringer is better known to use it for the most feared of physical attacks, Death From Above. Many a Mechwarrior's last sight of the Harbringer has been seeing it crash through their cockpit armor.
+Capabilities
+Like all quads, the Harbringers offer rock steady stability, and the ability to hunker down behind terrain.
+Deployment
+First deployed in the early 3000's, the Harbringers can be found in many of the armies of the Clans.
+Battle History
+While the Harbringer is considered a second line mech, it has seen combat in everything from raids on other Clans to hunting down illegally armed bandits. From short raids, to planetary assaults, they have been seen in every major conflict since their conception.
+Variants
+Besides the Inner Sphere model, there is a second Clan variant that takes out the jumpjets and replaces them with an Ultra AC/5 and a ton of ammunition for it. This model is usually given to pilots not experienced enough to use the jumpjets on the original model.
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+5
+Engine:
+400 XL
+26.5
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+4
+Heat Sinks: Double
+17(34)
+7
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+323
+20.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+31
+47
+Center Torso(rear)
+15
+R/L Torso
+21
+32
+R/L Torso(rear)
+10
+R/L Arm
+21
+42
+R/L Leg
+21
+42
+Weapons and Ammo
+Location
+Critical
+Tonnage
+SRM 6
+LA
+1
+1.5
+SRM 6 Ammo
+LA
+1
+1
+ER PPC
+LT
+2
+6
+LRM 10
+LT
+1
+2.5
+LRM 10 Ammo
+LT
+1
+1
+Jump Jet
+LT
+2
+2
+ER PPC
+RT
+2
+6
+LRM 10
+RT
+1
+2.5
+LRM 10 Ammo
+RT
+1
+1
+Jump Jet
+RT
+2
+2
+SRM 6
+RA
+1
+1.5
+SRM 6 Ammo
+RA
+1
+1
+ER Medium Laser
+CT
+1
+1
+ER Medium Laser
+CT
+1
+1

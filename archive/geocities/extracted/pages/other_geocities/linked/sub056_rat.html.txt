@@ -1,0 +1,31 @@
+SOURCE: http://www.geocities.com/Area51/6179/rat.html
+WAYBACK CAPTURE: 20091020004519
+FILE: pages/other_geocities/linked/sub056_rat.html
+
+Keith's Mechs--Rat
+Rat
+Type: 3058
+Tonnage: 20 tons
+Internal Structure (Endo Steel): 1
+Engine (240 XL): 5.75
+Walk: 12
+Run: 18(24)
+Jump: 0
+Heat Sinks: 10 (20)--0 tons
+Cockpit: 3
+Gyro: 3
+Armor (Ferro-Fibrous): 54--3 tons
+Internal Armor
+Head 3 9
+Center Torso 6 8/3
+R/L Torso 5 6/2
+R/L Arm 3 3
+R/L Leg 4 6
+Weapons and Ammo Loc Crit Tons
+ER Medium Laser CT 1 1
+ER Medium Laser CT 1 1
+Supercharger RT 1 .5
+Angel ECM LT 1 1
+© 1997 Keith Johnson
+This page hosted by Get your own Free Home Page
+Back to the BattleTech Page

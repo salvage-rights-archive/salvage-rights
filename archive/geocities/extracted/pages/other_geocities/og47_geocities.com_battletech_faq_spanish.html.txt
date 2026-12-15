@@ -1,0 +1,125 @@
+SOURCE: http://geocities.com/TimesSquare/Realm/3764/Faq2.htm
+WAYBACK CAPTURE: 20090830200418
+FILE: pages/other_geocities/og47_geocities.com_battletech_faq_spanish.html
+
+Icebot Manda
+Icebot Desea
+Aqu� ten�is el FAQ del Battletech Compendium: Las Reglas de la Guerra traducido al espa�ol que os recomiendo que le�is dado que es muy interesante y aclara unos cuantos puntos oscuros del Battletech Compendium: Las reglas de la Guerra. Si dese�is ver el original en ingles:
+www.fasa.com/Battletech/Information/FAQ.html
+Si no entiendes algo o crees que no esta bien traducido (El Gran Icebot reconoce que se puede haber equivocado en las traducciones), por favor m�ndame un E-Mail explicando el problema a:
+icebot2@mailcity.com
+Battletech Compendium: Las reglas de la Guerra
+�LAS PREGUNTAS M�S FRECUENTES (FREQUENTLY ASKED QUESTIONS)!
+Las respuestas de este FAQ(Frequently Asked Questions) est�n basadas en las reglas m�s corrientes de BattleTech que se encuentran en el Battletech Compendium: Las reglas de la Guerra , Tercera Edici�n (tapa blanda). Cada pregunta aparece bajo el nombre del capitulo que contiene la informaci�n m�s cercana relacionada con la respuesta.
+/ Desarrollo del Juego / Movimiento / Combate / Ataques F�sicos / Veh�culos /
+/ Infanter�a / Construcci�n / Equipo / Reglas para Casos Especiales /
+DESARROLLO DEL JUEGO
+Iniciativa
+P: �Puede un jugador mover m�s de una unidad despu�s de que su oponente haya acabado de mover todas sus unidades?
+R: S�. Cuando un bando tiene menos miembros que el otro, el jugador con mas unidades acabara moviendo M�S unidades al final si gana la iniciativa.
+MOVIMIENTO
+Ca�das
+P: �Tengo que a�adir todos los modificadores normales cuando realizo un Chequeo de pilotaje para evitar la herida del piloto durante la ca�da?
+R: S�. Es una tirada de Chequeo de pilotaje, y por lo tanto se le aplican todos los modificadores normales.
+P: Cuando intento levantarme, �cu�ndo tengo que elegir cual ser� mi encaramiento?
+R: Cuando intentas levantarte, puedes elegir cual ser� tu encaramiento solo despu�s de haber conseguido levantarte. Si fallas tu Chequeo de Pilotaje mientras intentas levantarte, tu 'Mech mantendr� el mismo encaramiento que tenia antes de realizar el intento, por efecto de la tirada en la tabla de Encaramiento Tras una Ca�da.
+Patinar
+P: �Puede una unidad, despu�s de haber patinado, continuar su movimiento normal si posee PM sobrantes?
+R: No. Con el patinaje acaba el movimiento de la unidad, incluso si posee PM sobrantes.
+P: Si mi 'Mech ha ca�do esta patinando y se interpone un edificio o monta�a antes de que pare, �recibo alg�n tipo de da�o por la carga?
+R: No. El edificio o la monta�a paran tu patinaje, sin contar el tama�o ni el factor de resistencia del obst�culo o construcci�n. Sin embargo el edificio recibir�a da�o del 'Mech que patina mediante las reglas normales de la Carga.
+COMBATE
+Da�os Cr�ticos
+P: � Se considera destruido el reactor de un 'Mech de la Esfera Interior equipado con un reactor XL si pierde toda su estructura interna en su torso derecho o izquierdo? �Que ocurre si se produce una explosi�n de munici�n en uno de esas localizaciones y esta equipado con DACM?
+R: S�. Sin importar donde recibe un reactor sus 3 impactos-en la derecha, centro o izquierda-si un reactor recibe 3 impactos cr�ticos esta destruido.
+Ataques con Armas
+P: Si uno de los brazos de mi 'Mech esta destruido, �puedo apoyar mi 'Mech ca�do con el otro brazo y disparar mis armas montadas en el torso?
+R: No. Un 'Mech debe tener sus dos brazos intactos para poder disparar mientras esta en el suelo. Mientras este en el suelo, puede disparar con los arcos de fuego normales, pero no puede girar el torso.
+P: �Cuanta munici�n gasta exactamente un lanza-misiles cuando dispara?
+R: Cuando disparas misiles, tacha solo un disparo por cada andanada. Por ejemplo, disparar un AMLA/15 solo consumir�a un disparo, no 15.
+P: �Cuanta munici�n gasta exactamente una ametralladora cuando dispara?
+R: Cuando disparas una ametralladora, tacha solo un disparo cada vez que dispares el arma. Disparar una ametralladora consume un solo disparo, no varios.
+P: Estoy intentando usar una Computadora de Tiro para impactar en un �rea especifica. Si mi disparo falla, �tengo entonces que hacer una tirada normal en la tabla de Localizaci�n de Impactos?
+R: No. Si fallas tu tirada de impactar mientras intentas impactar en una determinada zona con una Computadora de Tiro, tu disparo simplemente falla.
+Calor
+P: �Que ocurre cuando mi 'Mech se desconecta?
+R: Cuando un 'Mech se desconecta, no puede moverse o girar su torso. Adem�s, todos sus sistemas, incluidas armas y todos los sistemas electr�nicos-Computadora y Modulo C3, CME, etc.- se consideran inoperativos hasta que el 'Mech se activa.
+P: �Que ocurre con el exceso de calor cuando mi 'Mech se desconecta? Por ejemplo, salto y disparo la totalidad de los 12 L�seres Medios AE del Black Hawk Prime durante 2 turnos consecutivos. Durante la Fase Final del segundo turno, mi calor es de 58 y me desconecto. La escala de calor solo llega a 30. �Que ocurre?
+R: A pesar de lo alto que suba tu calor, nunca pasara por encima de 30. Una vez que llegas a 30 puntos de Calor durante la Fase Final, tu 'Mech se desconecta y todo el exceso de calor es ignorado.
+L�nea de Visi�n
+P: Si mi unidad esta disparando a otra unidad que tiene cobertura parcial pero estoy en un nivel elevaci�n mayor que �l, �tiene todav�a cobertura parcial?
+R: No. Ninguna unidad puede tener cobertura parcial para una unidad atacante que esta en un nivel de elevaci�n superior.
+P: Si un 'Mech en terreno de Nivel 0 esta tumbado y adyacente a una colina de Nivel 1, �esta el 'Mech en una zona muerta?
+R: S�. Solo un 'Mech DE PIE a�ade 1 a su elevaci�n para la LDV; los 'Mech tumbados no.
+P: �La cobertura parcial proporcionada por permanecer en el agua es eliminada si la unidad enemiga esta en una elevaci�n superior que mi unidad?
+R: No.
+ATAQUES FISICOS
+P: �Puede m�s de una unidad hacer una Muerte Desde el Cielo o una Carga contra la misma unidad enemiga en el mismo turno?
+R: No. Una vez que una unidad ha declarado una Carga o una Muerte Desde el Cielo contra otra unidad, ninguna unidad puede declarar otra Carga o Muerte Desde el Cielo contra esa unidad.
+P: �Impacta un ataque con Garrote o Hacha en la Tabla de Localizaci�n de Pu�etazos en el BattleMech?
+R: No. Usa la Tabla de Localizaci�n de Impactos de BattleMech para determinar en que zona impacta el Hacha o Garrote. Sin embargo, los ataques con Hacha o Garrotes est�n sujetos a las reglas de Diferentes Elevaciones, normalmente.
+P: Si cargo o empujo a un BattleMech que, cuando desplazado, le mover�a a un hex�gono que es mas de 3 niveles de elevaci�n mayor, �podr�a moverse all�?
+R: No. Una unidad sujeta a un Empuj�n, Carga o Muerte Desde el Cielo ser� siempre desplazada a menos que las reglas prohiban ese desplazamiento, por ejemplo, un BattleMech cambiando a un nivel de 3 niveles superior. En tales situaciones, ninguna unidad puede mover. Si el ataque es una Carga o una Muerte Desde el Cielo, solo se asignar�a el da�o normal por ese tipo de ataque. No se producir�a ning�n da�o adicional. Recuerda que una unidad PUEDE ser empujada hacia abajo mas elevaciones que las reglas permiten para el movimiento normal-el cual resultar�a en una ca�da accidental.
+P: Si anuncio una Carga o Muerte desde el Cielo contra un 'Mech que se encuentra tumbado, �recibir� el modificador -2 al impacto por estar en un hex�gono adyacente al 'Mech objetivo tumbado?
+R: S�. Aunque empieces tu ataque en la Fase de Movimiento, al principio de la Fase de Ataques F�sicos que es cuando haces la tirada para impactar, estas adyacente al objetivo.
+P: Mi BattleMech fue dise�ado sin actuadores manos o actuadores antebrazo (por ejemplo el BK-M10 O- Bakemono ). �Recibo todav�a los modificadores negativos para la tirada de impactar y cuando golpeo?
+R: S�. Sin embargo, el 'Mech no sufre penalizaci�n para los ataques con Armas de esos brazos.
+P: Cuando hago una Carga, �c�mo se calcula exactamente el da�o al objetivo?
+R: La unidad defensora recibe como da�o el equivalente al peso de la unidad atacante, dividido por 10, por el numero de hex�gonos movidos. No se redondea hacia arriba hasta no haber terminado los c�lculos. Por ejemplo, un Shadow Hawk pesa 55 Tm. Cuando realiza una Carga, el Shadow Hawk infligir� 5.5 puntos de da�o por hex�gono movido. Por lo que, si el 'Mech cargo durante 7 hex�gonos realizar�a 39 puntos de da�o (38.5 redondea do hacia arriba 39).P: �Puede un BattleMech que es el sujeto de una Carga o Muerte Desde el Cielo hacer un ataque f�sico-un pu�etazo o una patada-contra la unidad atacante?
+R: S�, para una Carga, no para una Muerte Desde el Cielo.
+VEHICULOS
+P: �Que es lo que ocurre cuando se obtiene un resultado "critico" en al Tabla de Localizaci�n de Impactos de Veh�culos?
+R: Como en un resultado de critico en la Tabla de Localizaci�n de impactos de BattleMech, es una oportunidad de uno o m�s impactos cr�ticos. Tira la Tabla de Posibilidad de Impactos Critico. Si consigues algunos impactos cr�ticos, determina sus efectos en la Tabla de Impactos Cr�ticos de Veh�culos.
+INFANTERIA
+P: �Puede una armadura de combate entrar en agua de Profundidad 1 o mayor?
+R: No. Las unidades de armadura de combate deben seguir las mismas reglas como otra unidad de infanter�a considerando el movimiento y las restricciones de movimiento, excepto las que espec�ficamente se dicen en las reglas.
+P: Cuando una unidad de infanter�a-normal o blindada-desmonta de una unidad al final de la Fase de Movimiento, �reciben el modificador por movimiento debido al movimiento de la unidad que los transportaban cuando se resuelven los disparos?
+R: No.
+P: �Reciben da�o las armaduras de combate por lanzallamas o fuego?
+R: S�. Aunque en algunos relatos de Battletech se indica que las armaduras de combate son inmunes al fuego, las actuales reglas dicen que no son inmunes a este.
+P: Mi punta de elementales entra en un hex�gono minado y explota. �Cada elemental recibe da�o por separado o es a la unidad tomada como un todo la que recibe el da�o?
+R: Los elementales como una unidad (Punta) reciben el da�o.
+P: Mi unidad de armadura de combate esta en un hex�gono que es impactado por la artiller�a. �C�mo es asignado el da�o?
+R: Una unidad de armadura de combate es considerada una sola unidad. Esto significa que el da�o no es asignado a cada soldado individualmente, pero el da�o ser� dividido en los grupos de 5 normales y entonces las localizaciones de los impactos son tiradas por cada grupo.
+P: �Puede una unidad de armaduras de la Esfera Interior montar en Omni'Mech de Esfera Interior de la misma forma que los Elementales en los Omni'Mech del Clan?
+R: S�.
+P: �Que ocurre a mi unidad de infanter�a que esta trepando por un BattleMech cuando la unidad entra y finaliza su Fase de Movimiento en un hex�gono que esta en llamas?
+R: La unidad de infanter�a que trepa tendr�a que realizar dos tiradas en 2D6 y sacar un 8 o m�s para evitar ser destruida-una por entrar en un hex�gono ardiendo y otra por finalizar su Fase de Movimiento en un hex�gono ardiendo.
+P: �Sufre alg�n da�o la unidad de infanter�a que esta trepando cuando la unidad a la que trepan recibe da�o por las armas o los ataques f�sicos del enemigo?
+R: No.
+P: �Cuantas unidades de infanter�a anti-BattleMech pueden trepar a un BattleMech al mismo tiempo?
+R: Por la regla de Apilamiento de al pagina 24 del BattleTech Compendium: Las reglas de la Guerra , deber�as tener un BattleMech y dos unidades de infanter�a en el hex�gono sin violar la regla de apilamiento. Por lo que, solo dos unidades podr�an trepar a una unidad a la vez.
+CONSTRUCCION
+P: �Puedo montar dos reactores en un BattleMech o veh�culo?
+R: No.
+P: �Puedo dise�ar un BattleMech con un chasis mas pesado (Estructura Interna) que la requerida? Por ejemplo, estoy dise�ando un 'Mech de 55 Tm. y deseo equiparlo con un chasis de 6 Tm.
+R: No.
+P: Cuando construyo un 'Mech, �puedo localizar el Miomero de Triple Fuerza en cualquier lugar del 'Mech y repartir los cr�ticos entre las diferentes localizaciones?
+R: S�.
+P: Cuando construyo un 'Mech, �puedo localizar el CASM en cualquier lugar del 'Mech y repartir los cr�ticos entre las diferentes localizaciones?
+R: El CASM puede ser localizado en cualquier lugar del 'Mech pero los cr�ticos no pueden ser repartidas entre las distintas localizaciones.
+EQUIPO
+P: Cuando construllo un BattleMech, �puedo equiparlo con mas de una Computadora de Tiro?
+R: No.
+P: Cuando uso una red C3, �afectan las distancias m�nimas al modificador para impactar? Por ejemplo, tengo un Archer y un Venom conectados en una red C3. El Archer esta a 21 hex�gonos de distancia de al unidad enemiga, mientras que el Venom esta a solo 2 hex�gonos de distancia. Cuando calculo el modificador para impactar, �tendr�a que incluir el +4 por la distancia m�nima de los AMLA?
+R: No. La distancia m�nima necesita ser incluida en el modificador solo cuando la propia arma este a distancia m�nima.
+P: �Puede el sistema anti-misiles ser usado contra un misil Arrow IV?
+R: No. A pesar de su nombre, el Arrow IV es un arma de artiller�a, no un misil. Un sistema anti-misil solo es efectivo contra armas de misil. La categor�a de misil esta listada en la Tabla de Armamento y Equipo, e incluye MLA, MCA, MCA Focales y Radio Baliza Narc.
+P: Cuando construyo un 'Mech del Clan con una Computadora de tiro, �tengo que elegir todas las armas de fuego-directas para que sean controladas por la Computadora de Tiro?
+R: S�. Recuerda que las Ametralladoras no son armas que puedas elegir; solo L�seres, CPP, Rifle Gauss y Ca�ones Autom�ticos.
+P: �Que es lo que ocurre cuando se impacta en una l�nea de critico de un CASM?
+R: Por las reglas normales de equipo, a pesar del numero de l�neas de cr�ticos que ocupe el CASM, el primer impacto critico lo destruye.
+P: Si yo tengo un SAM y mi oponente dispara m�ltiples afustes de misiles a mi 'Mech, �puedo elegir cual intento evitar? �Que ocurre si tengo varios SAM?
+R: No. Cualquier afuste que tu oponente declare primero-incluso si tienes varios SAM-es al que todos tus SAM dispararan.
+P: Si mi 'Mech tiene un Rifle Gauss en una localizaci�n que posee DCAM, �proteger�a el DCAM al 'Mech del da�o como si se tratara de una explosi�n de munici�n?
+R: S�. Acu�rdate de que el piloto sufrir� 2 heridas, como si se tratara de una explosi�n de munici�n.
+P: Tengo dos 'Mech conectados mediante una computadora C3. Uno de mis 'Mechs esta lejos, mientras que mi otro 'Mech esta cerca de un 'Mech mi oponente (el cual tiene un CME guardi�n). Si estoy intentando impactar en el 'Mech de mi oponente usando la computadora C3, �la bloqueara el CME Guardi�n?
+R: Todo depende de si uno de los dos 'Mech atacantes entra en ese momento en la "burbuja" del CME Guardi�n o no; en otras palabras, si la unidad m�s cercana esta entre los 6 hex�gonos de alcance del CME Guardi�n, su "conexi�n"; con el otro 'Mech se rompe. Sin embargo, si la unidad esta a 7 hex�gonos o m�s lejos de la unidad equipada con CME Guardi�n, su "conexi�n" permanece intacta y el primer 'Mech puede usar la computadora C3 para disparar a su oponente.
+REGLAS PARA CASOS ESPECIALES
+P: �Puedo invertir los brazos de mi 'Mech cuando esta ca�do en el suelo?
+R: No.
+P: �Puedo levantarme despu�s de una ca�da, a pesar de que los brazos de mi 'Mech han sido destruidos?
+R: S�.
+Traducci�n: El Gran Icebot.
+Si deseas ver la p�gina original en ingles:
+www.fasa.com/Battletech/Information/FAQ.html
