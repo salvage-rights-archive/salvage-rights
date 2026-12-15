@@ -409,6 +409,13 @@ export function crewOutcome(u: SortieUnit): CrewResult {
   return u.crewRoll <= AFTER_SORTIE.crewWoundedMax ? "wounded" : "unscathed";
 }
 
+const clearStarted = (c: AcesCampaign, number: number): AcesCampaign => {
+  if (c.started?.number !== number) return c;
+  const rest = { ...c };
+  delete rest.started;
+  return rest;
+};
+
 const MECH_TYPES = ["BM", "IM"];
 /** BattleMechs count their full Size for repairs, every other type half (p. 34). An IndustrialMech is read as a BattleMech: the sortie log says non-'Mechs count half. */
 export const repairSize = (u: Pick<SortieUnit, "type" | "size">): number => (MECH_TYPES.includes(u.type) ? u.size : u.size / 2);
@@ -636,7 +643,7 @@ export function settleSortie(c: AcesCampaign, input: AfterSortieInput): Settleme
     ...(input.next === undefined ? {} : { next: input.next }),
   };
   const campaign: AcesCampaign = {
-    ...c,
+    ...clearStarted(c, input.number),
     roster: c.roster.map((r) => (lost.has(r.unitId) && r.status === "active" ? { ...r, status: "destroyed" as const } : r)),
     pilots,
     ledger,
@@ -668,7 +675,7 @@ export function failSortie(c: AcesCampaign, input: { number: number; date: strin
     shares: 0,
     keywords: [],
   };
-  return { ...c, sorties: [...c.sorties, record] };
+  return { ...clearStarted(c, input.number), sorties: [...c.sorties, record] };
 }
 
 /** Sets the keywords gained and the sortie to play next on a recorded sortie (steps 2 and 7). */
