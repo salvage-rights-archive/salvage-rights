@@ -5185,10 +5185,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1 \"Ferret Light Scout VTOL\" [Catalyst Game Labs] 5t"
+      ]
     },
     {
       "name": "Ferret (Armored)",
@@ -5204,10 +5206,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1 \"Ferret Light Scout VTOL\" [Catalyst Game Labs] 5t"
+      ]
     },
     {
       "name": "Ferret (Cargo)",
@@ -5223,10 +5227,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1 \"Ferret Light Scout VTOL\" [Catalyst Game Labs] 5t"
+      ]
     },
     {
       "name": "Ripper",
@@ -5266,10 +5272,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1566 \"Sprint Scout Helicopter\" [Catalyst Game Labs] 10t"
+      ]
     },
     {
       "name": "Sprint (Transport)",
@@ -5285,10 +5293,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1566 \"Sprint Scout Helicopter\" [Catalyst Game Labs] 10t"
+      ]
     },
     {
       "name": "Sprint (Laser)",
@@ -5304,10 +5314,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1566 \"Sprint Scout Helicopter\" [Catalyst Game Labs] 10t"
+      ]
     },
     {
       "name": "Sprint (C3)",
@@ -5323,10 +5335,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1566 \"Sprint Scout Helicopter\" [Catalyst Game Labs] 10t"
+      ]
     },
     {
       "name": "Mantis Light Attack",
@@ -5363,9 +5377,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 1574 \"Warrior Attack Helicopter H-8\" [Catalyst Game Labs] 20t"
+      ],
       "base": []
     },
     {
@@ -5382,9 +5398,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 1574 \"Warrior Attack Helicopter H-8\" [Catalyst Game Labs] 20t"
+      ],
       "base": []
     },
     {
@@ -5401,8 +5419,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 1209 \"Donar Assault Helicopter\" [Peter Sullivan (Sully)] 22t",
+        "Combat Vehicle id 3015 \"Donar Assault Helicopter\" [Catalyst Game Labs] 21t"
+      ],
       "model": [],
       "base": []
     },
@@ -5420,9 +5441,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 260 \"Warrior Attack Helicopter H-7\" [Catalyst Game Labs] 21t",
+        "Combat Vehicle id 8472 \"Warrior IIC Attack Helicopter H-7-IIC\" [Ruger] 21t"
+      ],
       "base": []
     },
     {
@@ -5439,9 +5463,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 262 \"Warrior Attack Helicopter H-7A\" [Catalyst Game Labs] 21t"
+      ],
       "base": []
     },
     {
@@ -5458,9 +5484,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 263 \"Warrior Attack Helicopter H-7C\" [Catalyst Game Labs] 21t"
+      ],
       "base": []
     },
     {
@@ -5477,10 +5505,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 833 \"Cavalry Attack VTOL (MRM) \"Proxy\"\" [MCCurtisDavion3050] 25t"
+      ]
     },
     {
       "name": "Cavalry (SRM)",
@@ -5496,10 +5526,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 833 \"Cavalry Attack VTOL (MRM) \"Proxy\"\" [MCCurtisDavion3050] 25t"
+      ]
     },
     {
       "name": "Cavalry (Infantry)",
@@ -5515,10 +5547,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 833 \"Cavalry Attack VTOL (MRM) \"Proxy\"\" [MCCurtisDavion3050] 25t"
+      ]
     },
     {
       "name": "Hawk Moth Gunship",
@@ -5583,10 +5617,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1457 \"Nightshade ECM VTOL\" [Catalyst Game Labs] 25t"
+      ]
     },
     {
       "name": "Anhur Transport",
@@ -5626,10 +5662,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1467 \"Cyrano Gunship\" [Catalyst Game Labs] 30t"
+      ]
     },
     {
       "name": "Karnov UR Transport",
@@ -5791,10 +5829,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2187 \"(Production) Yellow Jacket\" [AD] 30t"
+      ]
     },
     {
       "name": "Hi-Scout Drone",
@@ -5810,10 +5850,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1247 \"Hi-Scout Drone Carrier\" [Catalyst Game Labs] 60t"
+      ]
     },
     {
       "name": "Gabriel",
@@ -5939,10 +5981,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3002 \"Shamash Reconnaissance Vehicle\" [Catalyst Game Labs] 11t"
+      ]
     },
     {
       "name": "Beagle",
@@ -5981,10 +6025,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 511 \"Falcon Hover Tank\" [Catalyst Game Labs] 50t"
+      ]
     },
     {
       "name": "Maultier",
@@ -6000,10 +6046,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1552 \"Maultier Hover APC\" [Catalyst Game Labs] 15t"
+      ]
     },
     {
       "name": "Maultier (Old Tech)",
@@ -6019,10 +6067,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1552 \"Maultier Hover APC\" [Catalyst Game Labs] 15t"
+      ]
     },
     {
       "name": "Ashur Artillery Spotte",
@@ -6114,10 +6164,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3167 \"Minion Advanced Tactical Vehicle\" [Catalyst Game Labs] 20t"
+      ]
     },
     {
       "name": "Minion (Tag)",
@@ -6133,10 +6185,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3167 \"Minion Advanced Tactical Vehicle\" [Catalyst Game Labs] 20t"
+      ]
     },
     {
       "name": "Minion (Target. Comp)",
@@ -6152,10 +6206,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3167 \"Minion Advanced Tactical Vehicle\" [Catalyst Game Labs] 20t"
+      ]
     },
     {
       "name": "Blizzard",
@@ -6193,8 +6249,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 284 \"Harasser Missile Platform\" [Catalyst Game Labs] 25t"
+      ],
       "model": [],
       "base": []
     },
@@ -6212,10 +6270,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 7177 \"Harasser AC/2 Variant\" [Eric.personal1317] 25t"
+      ]
     },
     {
       "name": "Harraser (Laser)",
@@ -6231,10 +6291,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 7177 \"Harasser AC/2 Variant\" [Eric.personal1317] 25t"
+      ]
     },
     {
       "name": "Harraser (S. Laser)",
@@ -6250,10 +6312,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 7177 \"Harasser AC/2 Variant\" [Eric.personal1317] 25t"
+      ]
     },
     {
       "name": "Harraser (Flamer)",
@@ -6269,10 +6333,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 7177 \"Harasser AC/2 Variant\" [Eric.personal1317] 25t"
+      ]
     },
     {
       "name": "Harraser (Comms)",
@@ -6288,10 +6354,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 7177 \"Harasser AC/2 Variant\" [Eric.personal1317] 25t"
+      ]
     },
     {
       "name": "J. Edgar Light Tank",
@@ -6307,10 +6375,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 222 \"J. Edgar\" [Farmanimalofwar] 25t"
+      ]
     },
     {
       "name": "J. Edgar (MG)",
@@ -6452,10 +6522,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3421 \"Hephaestus Scout Tank [BASE]\" [Catalyst Game Labs] 30t"
+      ]
     },
     {
       "name": "Hephaestus A",
@@ -6471,10 +6543,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3421 \"Hephaestus Scout Tank [BASE]\" [Catalyst Game Labs] 30t"
+      ]
     },
     {
       "name": "Lightning",
@@ -6512,10 +6586,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 440 \"Pegasus- Missile variant\" [Gwarior] 35t"
+      ]
     },
     {
       "name": "Pegasus (LRM)",
@@ -6636,10 +6712,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 439 \"Saladin\" [Gwarior] 35t"
+      ]
     },
     {
       "name": "Saladin (LB-X Var.)",
@@ -6707,10 +6785,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 588 \"Saracen Medium Hover Tank 3026\" [Peter Sullivan (Sully)] 35t"
+      ]
     },
     {
       "name": "Saracen (MRM)",
@@ -6747,10 +6827,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 279 \"Scimitar Mk 7\" [Ruger] 35t"
+      ]
     },
     {
       "name": "Scimitar (TAG)",
@@ -6788,10 +6870,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3096 \"Svantovit Infantry Fighting Vehicle\" [Catalyst Game Labs] 35t"
+      ]
     },
     {
       "name": "Air Car",
@@ -6826,10 +6910,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 912 \"Gladius Medium Hovertank\" [Blackstargate] 40t"
+      ]
     },
     {
       "name": "Stygian",
@@ -6845,10 +6931,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2167 \"Stygian C\" [AD] 40t"
+      ]
     },
     {
       "name": "Zephyr",
@@ -6887,10 +6975,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 49 \"Regulator CCL\" [Peter Sullivan (Sully)] 49t"
+      ]
     },
     {
       "name": "Tyr",
@@ -6906,10 +6996,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3427 \"Tyr Infantry Support Tank\" [Catalyst Game Labs] 45t"
+      ]
     },
     {
       "name": "Bandit Prime",
@@ -6925,10 +7017,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1915 \"Bandit A\" [patrick] 50t"
+      ]
     },
     {
       "name": "Bandit A",
@@ -7095,10 +7189,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1915 \"Bandit A\" [patrick] 50t"
+      ]
     },
     {
       "name": "Bandit (Clan)",
@@ -7114,10 +7210,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1915 \"Bandit A\" [patrick] 50t"
+      ]
     },
     {
       "name": "Bandit (Clan 2)",
@@ -7133,10 +7231,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1915 \"Bandit A\" [patrick] 50t"
+      ]
     },
     {
       "name": "Condor Heavy Tank",
@@ -7152,10 +7252,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 497 \"Condor Heavy Hover Tank (Ultra)\" [Catalyst Game Labs] 50t"
+      ]
     },
     {
       "name": "Condor (Davion)",
@@ -7240,10 +7342,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 612 \"Drillson Heavy Hover Tank\" [Peter Sullivan (Sully)] 50t"
+      ]
     },
     {
       "name": "Drillson (SRM)",
@@ -7259,10 +7363,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 612 \"Drillson Heavy Hover Tank\" [Peter Sullivan (Sully)] 50t"
+      ]
     },
     {
       "name": "Drillson (Streak)",
@@ -7278,10 +7384,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 612 \"Drillson Heavy Hover Tank\" [Peter Sullivan (Sully)] 50t"
+      ]
     },
     {
       "name": "Epona Pursuit Tank-Pri",
@@ -7297,10 +7405,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3122 \"Epona Pursuit Tank [BASE]\" [Catalyst Game Labs] 50t"
+      ]
     },
     {
       "name": "Epona Pursuit Tank-A",
@@ -7379,10 +7489,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2343 \"Fulcrum II Heavy Hovertank\" [bigdumbear] 50t"
+      ]
     },
     {
       "name": "KGA-2B Kanga",
@@ -7417,10 +7529,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 712 \"Maxim Heavy Hover Transport (Escort)\" [Catalyst Game Labs] 50t"
+      ]
     },
     {
       "name": "Maxim (SRM)",
@@ -7564,10 +7678,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3197 \"Musketeer Hover Tank\" [Catalyst Game Labs] 50t"
+      ]
     },
     {
       "name": "Ground Car",
@@ -7697,10 +7813,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 88 \"Swift Wind Scout Car\" [Catalyst Game Labs] 8t"
+      ]
     },
     {
       "name": "Flatbed Truck",
@@ -7743,10 +7861,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2813 \"Flatbed Truck\" [Catalyst Game Labs] 10t"
+      ]
     },
     {
       "name": "FOTv Flatbed Truck (Armor)",
@@ -7762,10 +7882,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2813 \"Flatbed Truck\" [Catalyst Game Labs] 10t"
+      ]
     },
     {
       "name": "J-27 Ordnance Trans.",
@@ -7781,8 +7903,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 208 \"J-27 Ordnance Transport\" [Catalyst Game Labs] 10t"
+      ],
       "model": [],
       "base": []
     },
@@ -7979,10 +8103,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3491 \"MASH SLDFu\" [Dr. B, Banzai] 50t"
+      ]
     },
     {
       "name": "Odin Scout Tank",
@@ -8082,10 +8208,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1441 \"Rotunda Scout Vehicle RND-J-1-11\" [Catalyst Game Labs] 20t"
+      ]
     },
     {
       "name": "Skulker Scout Tank",
@@ -8101,10 +8229,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 256 \"Skulker Wheeled Scout Tank\" [Catalyst Game Labs] 20t"
+      ]
     },
     {
       "name": "Mobile HQ",
@@ -8177,10 +8307,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 401 \"Coolant Truck 135-K \"Lifesaver\"\" [Catalyst Game Labs] 30t"
+      ]
     },
     {
       "name": "Chevalier Light Tank",
@@ -8265,8 +8397,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 3021 \"Indra Infantry Transport\" [Catalyst Game Labs] 35t"
+      ],
       "model": [],
       "base": []
     },
@@ -8514,10 +8648,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 558 \"Hetzer Wheeled Assault Gun (Cell)\" [Catalyst Game Labs] 40t"
+      ]
     },
     {
       "name": "Hetzer (LB20X)",
@@ -8581,10 +8717,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 882 \"Glaive Medium Tank Downgrade\" [Blackstargate] 45t"
+      ]
     },
     {
       "name": "BattleMech Recovery V",
@@ -8600,10 +8738,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1116 \"Battlemech Transport Truck\" [Blackstargate] 20t"
+      ]
     },
     {
       "name": "Ku Wheeled Assault Tan",
@@ -8619,8 +8759,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 3144 \"Ku Wheeled Assault Tank\" [Catalyst Game Labs] 50t"
+      ],
       "model": [],
       "base": []
     },
@@ -8638,10 +8780,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1505 \"Thor Artillery Vehicle\" [Catalyst Game Labs] 55t"
+      ]
     },
     {
       "name": "Demon",
@@ -8679,10 +8823,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1511 \"Demon Tank (Horned Demon)\" [Catalyst Game Labs] 60t"
+      ]
     },
     {
       "name": "Morningstar",
@@ -8698,10 +8844,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2131 \"Morningstar Urban Assault Tank\" [Khayman] 60t"
+      ]
     },
     {
       "name": "Morningstar (Co. Cmd)",
@@ -8717,10 +8865,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2131 \"Morningstar Urban Assault Tank\" [Khayman] 60t"
+      ]
     },
     {
       "name": "Morningstar (Laser)",
@@ -8736,10 +8886,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2131 \"Morningstar Urban Assault Tank\" [Khayman] 60t"
+      ]
     },
     {
       "name": "Tokugawa",
@@ -8776,10 +8928,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1846 \"Ishtar\" [patrick] 65t"
+      ]
     },
     {
       "name": "Hvy B'mech Recovery V",
@@ -8795,10 +8949,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 885 \"Heavy BattleMech Recovery Vehicle Technical\" [Blackstargate] 70t"
+      ]
     },
     {
       "name": "Pilum",
@@ -8858,10 +9014,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3432 \"Shoden Assault Vehicle\" [Catalyst Game Labs] 70t"
+      ]
     },
     {
       "name": "Typhoon",
@@ -8877,10 +9035,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 868 \"Typhoon Urban Assault Vehicle Downgrade\" [Blackstargate] 70t"
+      ]
     },
     {
       "name": "Typhoon (RAC)",
@@ -8896,10 +9056,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 868 \"Typhoon Urban Assault Vehicle Downgrade\" [Blackstargate] 70t"
+      ]
     },
     {
       "name": "Fortune",
@@ -8936,10 +9098,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2992 \"Schiltron Mobile Fire-Support Platform [BASE]\" [Catalyst Game Labs] 80t"
+      ]
     },
     {
       "name": "Schiltron-A",
@@ -8955,10 +9119,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2992 \"Schiltron Mobile Fire-Support Platform [BASE]\" [Catalyst Game Labs] 80t"
+      ]
     },
     {
       "name": "Schiltron-B",
@@ -8974,10 +9140,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2992 \"Schiltron Mobile Fire-Support Platform [BASE]\" [Catalyst Game Labs] 80t"
+      ]
     },
     {
       "name": "Schiltron-C",
@@ -8993,10 +9161,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2992 \"Schiltron Mobile Fire-Support Platform [BASE]\" [Catalyst Game Labs] 80t"
+      ]
     },
     {
       "name": "Schiltron-D",
@@ -9012,10 +9182,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2992 \"Schiltron Mobile Fire-Support Platform [BASE]\" [Catalyst Game Labs] 80t"
+      ]
     },
     {
       "name": "Jet Sled",
@@ -9054,10 +9226,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1247 \"Hi-Scout Drone Carrier\" [Catalyst Game Labs] 60t"
+      ]
     },
     {
       "name": "Tracked APC",
@@ -9294,9 +9468,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 1870 \"Galleon Light Tank GAL-100\" [Catalyst Game Labs] 30t",
+        "Combat Vehicle id 581 \"Galleon Light Tank  3025 GAL-100\" [Peter Sullivan (Sully)] 30t"
+      ],
       "base": []
     },
     {
@@ -9313,9 +9490,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 1873 \"Galleon Light Tank GAL-200\" [Catalyst Game Labs] 30t"
+      ],
       "base": []
     },
     {
@@ -9332,9 +9511,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 1870 \"Galleon Light Tank GAL-100\" [Catalyst Game Labs] 30t; archived name adds a plus suffix to GAL-100"
+      ],
       "base": []
     },
     {
@@ -9351,10 +9532,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2348 \"Main Gauche Light Support Tank\" [bigdumbear] 30t"
+      ]
     },
     {
       "name": "Main Gauche (C3)",
@@ -9370,10 +9553,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2348 \"Main Gauche Light Support Tank\" [bigdumbear] 30t"
+      ]
     },
     {
       "name": "Main Gauche (XL)",
@@ -9389,10 +9574,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 2348 \"Main Gauche Light Support Tank\" [bigdumbear] 30t"
+      ]
     },
     {
       "name": "Badger Transport Pri.",
@@ -9408,10 +9595,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 921 \"Badger Tracked Transport F Badger Tracked Transport\" [OneZoneOver] 30t"
+      ]
     },
     {
       "name": "Badger Transport A",
@@ -9427,10 +9616,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 921 \"Badger Tracked Transport F Badger Tracked Transport\" [OneZoneOver] 30t"
+      ]
     },
     {
       "name": "Badger Transport B",
@@ -9446,10 +9637,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 921 \"Badger Tracked Transport F Badger Tracked Transport\" [OneZoneOver] 30t"
+      ]
     },
     {
       "name": "Badger Transport C",
@@ -9465,10 +9658,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 921 \"Badger Tracked Transport F Badger Tracked Transport\" [OneZoneOver] 30t"
+      ]
     },
     {
       "name": "Badger Transport D",
@@ -9484,10 +9679,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 921 \"Badger Tracked Transport F Badger Tracked Transport\" [OneZoneOver] 30t"
+      ]
     },
     {
       "name": "Badger Transport E",
@@ -9503,10 +9700,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 921 \"Badger Tracked Transport F Badger Tracked Transport\" [OneZoneOver] 30t"
+      ]
     },
     {
       "name": "Badger Transport F",
@@ -9522,10 +9721,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 921 \"Badger Tracked Transport F Badger Tracked Transport\" [OneZoneOver] 30t"
+      ]
     },
     {
       "name": "Badger (Clan)",
@@ -9583,10 +9784,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 471 \"Hunter Light Support Tank (Cell)\" [Catalyst Game Labs] 35t"
+      ]
     },
     {
       "name": "Hunter+ Light Support",
@@ -9602,10 +9805,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 471 \"Hunter Light Support Tank (Cell)\" [Catalyst Game Labs] 35t"
+      ]
     },
     {
       "name": "Zorya Light Tank",
@@ -9680,10 +9885,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1146 \"Myrmidon Tank \"Proxy\"\" [MCCurtisDavion3050] 40t"
+      ]
     },
     {
       "name": "Goblin Med. Tank",
@@ -9699,8 +9906,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 1137 \"Goblin Medium Tank\" [Catalyst Game Labs] 45t"
+      ],
       "model": [],
       "base": []
     },
@@ -9832,10 +10041,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1843 \"Hachiman\" [patrick] 50t"
+      ]
     },
     {
       "name": "Vedette Med. Tank",
@@ -9851,8 +10062,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 1035 \"Vedette Medium Tank\" [Blackstargate] 50t",
+        "Combat Vehicle id 1186 \"Vedette Medium Tank\" [Catalyst Game Labs] 50t"
+      ],
       "model": [],
       "base": []
     },
@@ -9896,10 +10110,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1188 \"Vedette Medium Tank (Liao)\" [Catalyst Game Labs] 50t"
+      ]
     },
     {
       "name": "Vedette+",
@@ -10009,10 +10225,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3398 \"Enyo Strike Tank XR\" [Catalyst Game Labs] 55t"
+      ]
     },
     {
       "name": "Prowler",
@@ -10056,8 +10274,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 1229 \"Bulldog Medium Tank\" [Catalyst Game Labs] 60t"
+      ],
       "model": [],
       "base": []
     },
@@ -10075,10 +10295,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 4 \"Bulldog Fuel C3ll\" [Krulla_Chief] 60t"
+      ]
     },
     {
       "name": "Bulldog LRM",
@@ -10094,10 +10316,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 4 \"Bulldog Fuel C3ll\" [Krulla_Chief] 60t"
+      ]
     },
     {
       "name": "Carrier, LRM",
@@ -10176,10 +10400,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1649 \"AC Carrier (Royal)\" [Dr. B, Banzai] 80t"
+      ]
     },
     {
       "name": "Carrier, LBX",
@@ -10256,8 +10482,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 1247 \"Hi-Scout Drone Carrier\" [Catalyst Game Labs] 60t"
+      ],
       "model": [],
       "base": []
     },
@@ -10425,10 +10653,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 569 \"Pike Support Vehicle (LB-X)\" [Catalyst Game Labs] 60t"
+      ]
     },
     {
       "name": "Pike (Clan)",
@@ -10444,10 +10674,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 569 \"Pike Support Vehicle (LB-X)\" [Catalyst Game Labs] 60t"
+      ]
     },
     {
       "name": "Po",
@@ -10510,9 +10742,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 1249 \"Mobile Long Tom Artillery LT-MOB-25\" [Catalyst Game Labs] 75t"
+      ],
       "base": []
     },
     {
@@ -10588,10 +10822,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 520 \"Patton Tank (Taurian)\" [Catalyst Game Labs] 65t"
+      ]
     },
     {
       "name": "Patton (Ultra)",
@@ -10720,10 +10956,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3316 \"Manteuffel Prime\" [Ultracolt] 70t"
+      ]
     },
     {
       "name": "Manteuffel B",
@@ -10739,10 +10977,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3316 \"Manteuffel Prime\" [Ultracolt] 70t"
+      ]
     },
     {
       "name": "Typhoon (Tracked)",
@@ -10758,10 +10998,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 868 \"Typhoon Urban Assault Vehicle Downgrade\" [Blackstargate] 70t"
+      ]
     },
     {
       "name": "Athena Combat Vehicle",
@@ -10826,10 +11068,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1952 \"Brutus (heavy tank)\" [patrick] 75t"
+      ]
     },
     {
       "name": "CMv Brutus (PPC)",
@@ -10845,10 +11089,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1952 \"Brutus (heavy tank)\" [patrick] 75t"
+      ]
     },
     {
       "name": "Burke",
@@ -10907,9 +11153,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 579 \"Von Luckner Heavy Tank VNL-K65N\" [Peter Sullivan (Sully)] 75t",
+        "Combat Vehicle id 1326 \"Von Luckner Heavy Tank VNL-K65N\" [Catalyst Game Labs] 75t"
+      ],
       "base": []
     },
     {
@@ -10926,9 +11175,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 672 \"Von Luckner Heavy Tank VNL-K75N\" [Catalyst Game Labs] 75t"
+      ],
       "base": []
     },
     {
@@ -10945,9 +11196,11 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 1325 \"Von Luckner Heavy Tank VNL-K100\" [Catalyst Game Labs] 75t"
+      ],
       "base": []
     },
     {
@@ -11186,10 +11439,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 36 \"Fury CCL-01\" [Peter Sullivan (Sully)] 80t"
+      ]
     },
     {
       "name": "Heavy LRM Carrier",
@@ -11321,10 +11576,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 434 \"Partisan LAC/5\" [Krulla_Chief] 80t"
+      ]
     },
     {
       "name": "Partisan+",
@@ -11520,10 +11777,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3312 \"Glory Heavy Fire Support Vehicle\" [Catalyst Game Labs] 85t"
+      ]
     },
     {
       "name": "Glory (Light Gauss)",
@@ -11539,10 +11798,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3312 \"Glory Heavy Fire Support Vehicle\" [Catalyst Game Labs] 85t"
+      ]
     },
     {
       "name": "Huitzilopochtli Assaul",
@@ -11558,10 +11819,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3153 \"Huitzilopochtli Assault Tank \"Huey\"\" [Catalyst Game Labs] 85t"
+      ]
     },
     {
       "name": "Sturmfeur Heavy Tank",
@@ -11635,10 +11898,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 422 \"Ajax AJX-1A\" [Gwarior] 90t"
+      ]
     },
     {
       "name": "Ajax A",
@@ -11654,10 +11919,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 422 \"Ajax AJX-1A\" [Gwarior] 90t"
+      ]
     },
     {
       "name": "Ajax B",
@@ -11673,10 +11940,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 422 \"Ajax AJX-1A\" [Gwarior] 90t"
+      ]
     },
     {
       "name": "Challenger X MBT",
@@ -11713,10 +11982,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3639 \"Alacorn Mk VIb\" [Dr. B, Banzai] 95t"
+      ]
     },
     {
       "name": "Alacorn Mk VII",
@@ -11732,10 +12003,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3639 \"Alacorn Mk VIb\" [Dr. B, Banzai] 95t"
+      ]
     },
     {
       "name": "Heimdall Prime",
@@ -11772,10 +12045,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 3298 \"Heimdall (Ghost)\" [AD] 95t"
+      ]
     },
     {
       "name": "Ontos Heavy Tank",
@@ -11836,10 +12111,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 562 \"Ontos Heavy Tank (Chemical Laser)\" [Catalyst Game Labs] 95t"
+      ]
     },
     {
       "name": "Ontos+",
@@ -12018,10 +12295,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 487 \"Demolisher Heavy Tank (Cell)\" [Catalyst Game Labs] 80t"
+      ]
     },
     {
       "name": "Mars Assault Vehicle",
@@ -12071,8 +12350,10 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
-      "exact": [],
+      "status": "excluded",
+      "exact": [
+        "Combat Vehicle id 1324 \"Monitor Naval Vessel\" [Catalyst Game Labs] 75t"
+      ],
       "model": [],
       "base": []
     },
@@ -12090,10 +12371,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1147 \"Sea Skimmer Hydrofoil\" [Catalyst Game Labs] 25t"
+      ]
     },
     {
       "name": "Sea Skimmer SRM2",
@@ -12180,10 +12463,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1276 \"Neptune Submarine (Hunter-Killer)\" [Catalyst Game Labs] 100t"
+      ]
     },
     {
       "name": "Neptune SRM",
@@ -12199,10 +12484,12 @@
       "category": "Combat Vehicle",
       "type": "cv",
       "sourceUrl": "https://web.archive.org/web/2009/http://www.schwag.org/~rocky/btech/Listings/Vehicles.html",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": []
+      "base": [
+        "Combat Vehicle id 1276 \"Neptune Submarine (Hunter-Killer)\" [Catalyst Game Labs] 100t"
+      ]
     }
   ],
   "trlAssault": [
@@ -12518,10 +12805,12 @@
       "section": "Assault BattleMechs",
       "category": "BattleMech",
       "type": "bm",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "BattleMech id 16639 \"Rifleman (\"Legend Killer\") RFL-3N\" [BMR85K5] 80t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlassault.htm"
     },
     {
@@ -13653,10 +13942,12 @@
       "section": "Assault BattleMechs",
       "category": "BattleMech",
       "type": "bm",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "BattleMech id 702 \"Supernova\" [Catalyst Game Labs] 90t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlassault.htm"
     },
     {
@@ -13690,10 +13981,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 88 \"Swift Wind Scout Car\" [Catalyst Game Labs] 8t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -13794,10 +14087,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 1552 \"Maultier Hover APC\" [Catalyst Game Labs] 15t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -13924,9 +14219,11 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
-      "model": [],
+      "model": [
+        "Combat Vehicle id 7534 \"Skulker Wheeled Scout Tank C J-110\" [DoctorThunder$11] 20t; model code J-110 match and Rotunda base chassis also on Mordel (id 1441)"
+      ],
       "base": [],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
@@ -13939,10 +14236,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 256 \"Skulker Wheeled Scout Tank\" [Catalyst Game Labs] 20t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -13954,10 +14253,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 256 \"Skulker Wheeled Scout Tank\" [Catalyst Game Labs] 20t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14305,10 +14606,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 3165 \"Thorizer Hovertank\" [Eric.personal1317] 35t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14533,10 +14836,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 1511 \"Demon Tank (Horned Demon)\" [Catalyst Game Labs] 60t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14548,10 +14853,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 1247 \"Hi-Scout Drone Carrier\" [Catalyst Game Labs] 60t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14634,10 +14941,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 868 \"Typhoon Urban Assault Vehicle Downgrade\" [Blackstargate] 70t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14689,10 +14998,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 50 \"Padilla CCL\" [Peter Sullivan (Sully)] 55t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14786,10 +15097,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 36 \"Fury CCL-01\" [Peter Sullivan (Sully)] 80t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14821,10 +15134,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 1987 \"Schrek II-HL\" [Krulla_Chief] 100t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14836,10 +15151,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 1987 \"Schrek II-HL\" [Krulla_Chief] 100t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14883,10 +15200,12 @@
       "section": "Vehicles",
       "category": "Combat Vehicle",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 1847 \"Mars XL\" [patrick] 100t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {
@@ -14913,10 +15232,12 @@
       "section": "VTOLs",
       "category": "Combat Vehicle (VTOL)",
       "type": "cv",
-      "status": "retained",
+      "status": "excluded",
       "exact": [],
       "model": [],
-      "base": [],
+      "base": [
+        "Combat Vehicle id 2 \"Ferret Light Scout VTOL (Armor) \"Wild Weasel\"\" [Catalyst Game Labs] 5t"
+      ],
       "sourceUrl": "https://web.archive.org/web/2009/http://trl.dubrin.net/trlnm.htm"
     },
     {

@@ -9,13 +9,19 @@ const ROOT = path.join(HERE, 'data');
 const builds = JSON.parse(fs.readFileSync(path.join(ROOT, 'builds-parsed.json'), 'utf8'));
 const st = JSON.parse(fs.readFileSync(path.join(ROOT, 'hs-mordel-status.json'), 'utf8'));
 const extra = JSON.parse(fs.readFileSync(path.join(ROOT, 'extra-inventory.json'), 'utf8'));
+const ownAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'own-parsed.json'), 'utf8'));
+const creative = JSON.parse(fs.readFileSync(path.join(ROOT, 'creative-parsed.json'), 'utf8'));
+const daAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'da-parsed.json'), 'utf8'));
+const jumpAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'jump-parsed.json'), 'utf8'));
+const equipment = JSON.parse(fs.readFileSync(path.join(ROOT, 'equipment-inventory.json'), 'utf8'));
+const siteChecks = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-checks.json'), 'utf8'));
 const rawMordel = fs.readFileSync(path.join(ROOT, 'mordel-index.jsonl.gz'));
 const mordel = zlib.gunzipSync(rawMordel).toString('utf8').trim().split('\n').map((l) => JSON.parse(l));
 
 const cleanHs = (s) => String(s || '').replace(/\((?:human sphere|human_sphere)\)/ig, ' ').replace(/\[(?:human sphere|human_sphere)\]/ig, ' ').replace(/\s+/g, ' ').trim();
 const norm = (s) => String(s || '').toLowerCase().replace(/&/g, ' and ').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const sorted = (s) => norm(s).split(' ').filter(Boolean).sort().join(' ');
-const codeOf = (s) => (String(s || '').match(/\b([a-z]{2,}\d+(?:-[a-z0-9]+)*)\b/i)?.[1] || '').toLowerCase();
+const codeTokens = (s) => String(s || '').toLowerCase().match(/[a-z0-9]+(?:-[a-z0-9]+)*/g)?.filter((t) => /[a-z]/.test(t) && /\d/.test(t)) || [];
 const generic = new Set(['base', 'standard', 'prime', 'a', 'b', 'c', 'd', '2', '3', '4', '5', '6', '7', '8', '9', '0', 'x', 'omni', 'custom', 'none', 'prototype']);
 const byType = {};
 for (const u of mordel) {
@@ -33,9 +39,9 @@ const checkNames = (type, names) => {
   const list = byType[type] || [];
   const ns = names.map(norm).filter(Boolean);
   const ss = names.map(sorted).filter(Boolean);
-  const codes = [...new Set(names.map(codeOf).filter(Boolean))];
+  const codes = [...new Set(names.flatMap(codeTokens))];
   const exact = list.filter((u) => ns.includes(u.full) || ss.includes(u.sorted));
-  const model = list.filter((u) => u.codeLike && codes.some((c) => u.modelRaw === c || u.modelRaw.startsWith(c + '-')));
+  const model = list.filter((u) => u.codeLike && u.bases.some((b) => b.length >= 3 && ns.some((n) => (` ${n} `).includes(` ${b} `))) && codes.some((c) => u.modelRaw === c || u.modelRaw.startsWith(c + '-')));
   return { exact, model };
 };
 let fail = 0;
@@ -81,17 +87,137 @@ for (const b of retainedBuilds) {
 report('retained build configurations with independent same-type exact/model-code hit:', buildHits);
 
 // 3. Every retained reference row (support/generic/retrotech/TRO).
-const refs = [...extra.supportRows, ...extra.genericRows, ...extra.retroAero, ...extra.retroVehicle, ...extra.trlAssault, ...extra.trlNonmech].filter((x) => x.status === 'retained');
+const refGroups = [['supportRows', extra.supportRows], ['genericRows', extra.genericRows], ['retroAero', extra.retroAero], ['retroVehicle', extra.retroVehicle], ['trlAssault', extra.trlAssault], ['trlNonmech', extra.trlNonmech]];
+const enhancedRefGroups = new Set(['retroVehicle', 'trlAssault', 'trlNonmech']);
+const refRows = refGroups.flatMap(([group, rows]) => rows.filter((x) => x.status === 'retained').map((x) => ({ x, group })));
+const refs = refRows.map((r) => r.x);
+const refConfig = new Set(['prime', 'primary', 'pri', 'standard', 'base', 'omni', 'custom', 'prototype', 'variant', 'refit', 'mod', 'mk', 'mark', 'old', 'new', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x']);
+const refPrefixes = new Set(['cmv', 'ecv', 'fotv']);
+const refAliases = { heli: 'helicopter', reconnaisance: 'reconnaissance', navel: 'naval', transpo: 'transport', trans: 'transport', spotte: 'spotter', assaul: 'assault', supp: 'support', carr: 'carrier', fig: 'fighting', med: 'medium', hvy: 'heavy', lt: 'light', tan: 'tank', harraser: 'harasser', glave: 'glaive', miss: 'missile', plat: 'platform', veh: 'vehicle', schreck: 'schrek' };
+const refGeneric = new Set(['heavy', 'light', 'medium', 'large', 'assault', 'transport', 'tank', 'combat', 'vehicle', 'support', 'mobile', 'artillery', 'artill', 'carrier', 'hover', 'hovertank', 'tracked', 'wheeled', 'vtol', 'scout', 'drone', 'laser', 'aerospace', 'fighter', 'infantry', 'attack', 'gun', 'gunship', 'submarine', 'hydrofoil', 'troop', 'truck', 'trailer', 'tractor', 'recovery', 'command', 'machine', 'rocket', 'srm', 'lrm', 'mrm', 'mml', 'ac', 'lbx', 'ppc', 'armored', 'personnel', 'vessel', 'helicopter', 'reconnaissance', 'fire', 'fire-support', 'engineer', 'supply', 'repair', 'ambulance', 'cargo', 'passenger', 'salvage', 'construction']);
+const stripRefCodes = (name) => String(name || '').replace(/[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*/g, (tok) => (/[A-Za-z]/.test(tok) && /\d/.test(tok) && tok.length >= 3 ? ' ' : tok));
+const refBaseTokens = (name) => {
+  const raw = String(name || '');
+  const initials = new Set([...raw.matchAll(/\b([A-Za-z])\./g)].map((m) => m[1].toLowerCase()));
+  const noParen = raw.replace(/\bb\s*['’]?\s*mech\b/gi, 'battlemech').replace(/\([^)]*\)/g, ' ');
+  const noSingle = noParen.replace(/(^|[^A-Za-z0-9.])([A-Za-z])(?![A-Za-z0-9.])/g, '$1 ');
+  return norm(stripRefCodes(noSingle)).split(' ').map((t) => refAliases[t] ?? t).filter((t) => (t.length > 1 || initials.has(t)) && !refConfig.has(t) && !refPrefixes.has(t));
+};
+const refFullTokens = (name) => norm(String(name || '').replace(/\bb\s*['’]?\s*mech\b/gi, 'battlemech').replace(/\([^)]*\)/g, ' ')).split(' ').map((t) => refAliases[t] ?? t).filter(Boolean);
+const refTokenMatch = (a, b) => a === b || (a.length >= 4 && b.length >= 4 && (a.startsWith(b) || b.startsWith(a)));
+const refSortedKey = (arr) => [...new Set(arr)].sort().join(' ');
+const refInfos = {};
+for (const u of mordel) {
+  const t = u.unit_type_short;
+  if (!typeMap || !['bm', 'cv', 'im', 'pm'].includes(t)) continue;
+  const baseRaw = String(u.name_parts?.name || '').replace(/\([^)]*\)/g, ' ');
+  const altRaw = String(u.name_parts?.alternate_name || '').replace(/\([^)]*\)/g, ' ');
+  const baseToks = [...new Set([...norm(baseRaw).split(' '), ...norm(altRaw).split(' ')].filter(Boolean))];
+  const fullToks = [...new Set(norm(u.name).split(' ').filter(Boolean))];
+  const parens = [...String(u.name || '').matchAll(/\(([^)]+)\)/g)].map((m) => norm(m[1]));
+  (refInfos[t] ||= []).push({ u, mr: String(u.name_parts?.model || '').toLowerCase().replace(/[^a-z0-9-]/g, ''), baseToks, fullToks, parens, firstBase: norm(baseRaw).split(' ').filter(Boolean)[0] || '', firstAlt: norm(altRaw).split(' ').filter(Boolean)[0] || '' });
+}
+const refBaseHit = (t, name) => {
+  const toks = refBaseTokens(name);
+  if (!toks.length) return null;
+  const distinctive = toks.filter((x) => !refGeneric.has(x));
+  const exactKey = refSortedKey(toks);
+  for (const info of refInfos[t] || []) {
+    if (refSortedKey(info.baseToks) === exactKey || refSortedKey(info.fullToks) === exactKey) return info;
+  }
+  if (!distinctive.length) return null;
+  for (const info of refInfos[t] || []) {
+    const firsts = new Set([info.firstBase, info.firstAlt].filter(Boolean));
+    if (!firsts.has(toks[0])) continue;
+    if (distinctive.every((x) => info.baseToks.some((b) => refTokenMatch(x, b)))) return info;
+    if (toks.length >= 2 && distinctive.every((x) => info.fullToks.some((b) => refTokenMatch(x, b)))) return info;
+  }
+  if (distinctive.length >= 2) {
+    for (const info of refInfos[t] || []) {
+      if (info.parens.includes(toks.join(' '))) return info;
+      if (distinctive.every((x) => info.fullToks.some((b) => refTokenMatch(x, b)))) return info;
+    }
+  }
+  return null;
+};
+const refCodeInName = (info, codes) => {
+  const chunks = codes.flatMap((c) => c.split('-').filter(Boolean));
+  return chunks.length > 0 && chunks.every((c) => info.fullToks.some((w) => w === c || (c.length >= 4 && w.length >= 4 && (c.startsWith(w) || w.startsWith(c)))));
+};
 const refHits = [];
-for (const x of refs) {
+for (const { x, group } of refRows) {
   const t = x.type;
-  if (!t) continue;
+  if (!t || !refInfos[t]) continue;
   const baseName = norm(x.name.replace(/\([^)]*\)/g, ' ').replace(/\s+\/\s+.*$/, ' '));
   const r = checkNames(t, [x.name]);
   const chassis = (byType[t] || []).filter((u) => baseName.length >= 3 && (baseName === u.full || u.bases.includes(baseName)));
-  if (r.exact.length || r.model.length || chassis.length) refHits.push({ name: x.name, source: x.source, type: t, exact: r.exact.map((u) => u.name), model: r.model.map((u) => u.name), chassis: chassis.map((u) => u.name) });
+  const codes = [...new Set(codeTokens(x.name).filter((c) => c.length >= 3))];
+  const aliasKey = refSortedKey(refFullTokens(x.name));
+  const exactAlias = refInfos[t].filter((info) => refSortedKey(info.fullToks) === aliasKey || refSortedKey(info.baseToks) === aliasKey);
+  const modelHits = [];
+  for (const tok of codes) {
+    for (const info of refInfos[t]) {
+      if (!info.mr) continue;
+      const sortedMr = info.mr.split('-').filter(Boolean).sort().join('-');
+      const sortedTok = tok.split('-').filter(Boolean).sort().join('-');
+      if (info.mr === tok || info.mr.startsWith(tok + '-') || (tok.includes('-') && tok.length >= 4 && sortedMr === sortedTok)) {
+        if (tok.length >= 4 || refBaseHit(t, x.name)) modelHits.push(info);
+      }
+    }
+  }
+  const bh = exactAlias.length || modelHits.length ? null : refBaseHit(t, x.name);
+  const baseOk = enhancedRefGroups.has(group) && bh && (codes.length === 0 || refCodeInName(bh, codes)) ? bh : null;
+  if (r.exact.length || r.model.length || chassis.length || exactAlias.length || modelHits.length || baseOk) {
+    refHits.push({ name: x.name, source: x.source, type: t, exact: [...r.exact, ...exactAlias.map((i) => i.u)].map((u) => u.name), model: [...r.model, ...modelHits.map((i) => i.u)].map((u) => u.name), chassis: chassis.map((u) => u.name), base: baseOk ? [baseOk.u.name] : [] });
+  }
 }
 report('retained reference rows with independent same-type exact/model/chassis hit:', refHits);
 
-console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, failures=${fail}`);
+// 4. Every core drafted/excluded/type-not-covered item and equipment/site status.
+const cleanCat = (c) => String(c || '').replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+const coreType = (cat, daMode = false) => {
+  const c = cleanCat(cat);
+  if (c === 'BattleMech' || c === 'Land AirMech') return 'bm';
+  if (c === 'Combat Vehicle') return 'cv';
+  if (c === 'IndustrialMech') return 'im';
+  if (c === 'ProtoMech') return 'pm';
+  if (daMode && (c === 'Vehicle' || c === 'Unknown')) return 'cv';
+  return null;
+};
+const coreSets = [
+  { label: 'own', rows: ownAll, type: (x) => coreType(x.category), names: (x) => [x.title, x.typeModel].filter(Boolean) },
+  { label: 'creative', rows: creative, type: (x) => coreType(x.category), names: (x) => [x.title, x.typeModel].filter(Boolean) },
+  { label: 'da', rows: daAll, type: (x) => coreType(x.category, true), names: (x) => [x.designation] },
+  { label: 'jump', rows: jumpAll, type: () => 'bm', names: (x) => [x.title] },
+];
+let coreChecked = 0;
+const coreFail = [];
+for (const set of coreSets) {
+  for (const x of set.rows) {
+    coreChecked++;
+    const key = x.key || x.file;
+    const status = x.mordel?.status;
+    if (!['retained', 'excluded', 'type-not-covered'].includes(status)) { coreFail.push({ set: set.label, key, issue: 'missing/invalid mordel status' }); continue; }
+    const t = set.type(x);
+    if (status === 'type-not-covered') {
+      if (t) coreFail.push({ set: set.label, key, issue: 'type-not-covered but type is covered: ' + t });
+      continue;
+    }
+    if (!t) { coreFail.push({ set: set.label, key, issue: status + ' on uncovered type' }); continue; }
+    const r = checkNames(t, set.names(x));
+    const matches = [...r.exact, ...r.model].map((u) => u.name);
+    if (status === 'excluded') {
+      if (!matches.length) coreFail.push({ set: set.label, key, issue: 'excluded but no independent match' });
+    } else if (matches.length) {
+      coreFail.push({ set: set.label, key, issue: 'retained but independent same-type exact/model hit', matches });
+    }
+  }
+}
+report('core rows with independent status/Mordel failure:', coreFail);
+const siteFail = siteChecks.filter((s) => !s.id || !s.site || !s.originalUrl || !s.status || s.checked !== '2026-12-15' || !s.check);
+report('site check rows incomplete:', siteFail);
+const equipFail = equipment.filter((e) => !e.name || !e.kind || e.mordel?.status !== 'type-not-covered' || e.mordel?.checked !== '2026-12-15' || !e.mordel?.reason || e.mordel?.exact?.length || e.mordel?.model?.length || e.mordel?.base?.length);
+report('equipment rows without type-not-covered status:', equipFail);
+
+console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, core items=${coreChecked}, equipment terms=${equipment.length}, site checks=${siteChecks.length}, failures=${fail}`);
 process.exitCode = fail ? 1 : 0;

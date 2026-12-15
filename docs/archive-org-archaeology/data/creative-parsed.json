@@ -28,7 +28,15 @@
     "cost": "17,388,000 C-Bills",
     "bv": "3,072",
     "sourceFile": "creative-zero-lam.html",
-    "archiveUrl": "https://web.archive.org/web/20080516084224/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_medron_zero_lam.html"
+    "archiveUrl": "https://web.archive.org/web/20080516084224/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_medron_zero_lam.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_medron_zero_lam.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "creative-shadowhawk-lam",
@@ -62,7 +70,18 @@
     "cost": "17,997,799 C-Bills",
     "bv": "1,979",
     "sourceFile": "creative-shadowhawk-lam.html",
-    "archiveUrl": "https://web.archive.org/web/20080516092025/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_fokker_shadow_hawk_lam.html"
+    "archiveUrl": "https://web.archive.org/web/20080516092025/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_fokker_shadow_hawk_lam.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_fokker_shadow_hawk_lam.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 5168 \"Shadow Hawk LAM SHD-X1\" [Catalyst Game Labs] 55t",
+        "BattleMech id 5169 \"Shadow Hawk LAM SHD-X2\" [Catalyst Game Labs] 55t; archived SHD-WOTD1 code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "creative-snowraven-lam",
@@ -96,7 +115,17 @@
     "cost": "27,535,401 C-Bills",
     "bv": "2,901",
     "sourceFile": "creative-snowraven-lam.html",
-    "archiveUrl": "https://web.archive.org/web/20080517024028/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_marcus_hunter_snow_raven_lam.html"
+    "archiveUrl": "https://web.archive.org/web/20080517024028/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_marcus_hunter_snow_raven_lam.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/wotd_marcus_hunter_snow_raven_lam.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 36725 \"Snow Raven\" [Dr. B, Banzai] 75t is not a LAM; base-name overlap only"
+      ]
+    }
   },
   {
     "key": "creative-stingray",
@@ -129,7 +158,15 @@
     "cost": "8,852,480 C-Bills",
     "bv": "2,284",
     "sourceFile": "creative-stingray.html",
-    "archiveUrl": "https://web.archive.org/web/20080516083251/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/10th_starlost_rednecks_steelfang_stingray.html"
+    "archiveUrl": "https://web.archive.org/web/20080516083251/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/10th_starlost_rednecks_steelfang_stingray.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/10th_starlost_rednecks_steelfang_stingray.html",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "creative-cheetah",
@@ -162,7 +199,17 @@
     "cost": "18,841,485 C-Bills",
     "bv": "974",
     "sourceFile": "creative-cheetah.html",
-    "archiveUrl": "https://web.archive.org/web/20080516083914/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_motown_cheetah_cht_1rs_ms.html"
+    "archiveUrl": "https://web.archive.org/web/20080516083914/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_motown_cheetah_cht_1rs_ms.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_motown_cheetah_cht_1rs_ms.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "Cheetah chassis on Mordel; CHT-1RS-MS code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "creative-defiler",
@@ -198,7 +245,15 @@
     "cost": "28,712,500 C-Bills",
     "bv": "3,044",
     "sourceFile": "creative-defiler.html",
-    "archiveUrl": "https://web.archive.org/web/20080516100212/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_bowtie_bob_defiler_keg_stand.html"
+    "archiveUrl": "https://web.archive.org/web/20080516100212/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_bowtie_bob_defiler_keg_stand.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/bom_bowtie_bob_defiler_keg_stand.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "creative-archer",
@@ -232,7 +287,17 @@
     "cost": "20,656,899 C-Bills",
     "bv": "2,190",
     "sourceFile": "creative-archer.html",
-    "archiveUrl": "https://web.archive.org/web/20080516091842/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/204th_major_tom_archer.html"
+    "archiveUrl": "https://web.archive.org/web/20080516091842/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/204th_major_tom_archer.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/204th_major_tom_archer.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "Archer IIC chassis on Mordel; ARC-00K code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "creative-johnny",
@@ -266,6 +331,14 @@
     "cost": "",
     "bv": "",
     "sourceFile": "creative-johnny.html",
-    "archiveUrl": "https://web.archive.org/web/20080516083959/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/barrel_of_monkeys_greys_shadow_and_heeeeeres_johnny.html"
+    "archiveUrl": "https://web.archive.org/web/20080516083959/http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/barrel_of_monkeys_greys_shadow_and_heeeeeres_johnny.html",
+    "originalUrl": "http://www.pryderockindustries.com/downloads/creative/dropship_irregulars/barrel_of_monkeys_greys_shadow_and_heeeeeres_johnny.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   }
 ]

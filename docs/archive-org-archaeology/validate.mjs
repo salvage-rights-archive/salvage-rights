@@ -12,12 +12,20 @@ const st = JSON.parse(fs.readFileSync(`${ROOT}/hs-mordel-status.json`, 'utf8'));
 const builds = JSON.parse(fs.readFileSync(`${ROOT}/builds-parsed.json`, 'utf8'));
 const extra = JSON.parse(fs.readFileSync(`${ROOT}/extra-inventory.json`, 'utf8'));
 const partials = JSON.parse(fs.readFileSync(`${ROOT}/partials.json`, 'utf8'));
-const own = JSON.parse(fs.readFileSync(`${ROOT}/own-parsed.json`, 'utf8')).filter((x) => x.key !== 'deputy_dpt_y2');
+const CHECK_DATE = '2026-12-15';
+const validStatuses = new Set(['retained', 'excluded', 'type-not-covered']);
+const ownAll = JSON.parse(fs.readFileSync(`${ROOT}/own-parsed.json`, 'utf8'));
+const own = ownAll.filter((x) => x.mordel?.status !== 'excluded');
+const ownExcluded = ownAll.filter((x) => x.mordel?.status === 'excluded');
 const creative = JSON.parse(fs.readFileSync(`${ROOT}/creative-parsed.json`, 'utf8'));
 const daAll = JSON.parse(fs.readFileSync(`${ROOT}/da-parsed.json`, 'utf8'));
-const daExcludedNames = new Set(['Demon Medium Tank', 'SM1 Tank Destroyer', 'Hatchetman']);
-const da = daAll.filter((x) => !daExcludedNames.has(x.unit));
-const daExcluded = daAll.filter((x) => daExcludedNames.has(x.unit));
+const da = daAll.filter((x) => x.mordel?.status !== 'excluded');
+const daExcluded = daAll.filter((x) => x.mordel?.status === 'excluded');
+const jumpAll = JSON.parse(fs.readFileSync(`${ROOT}/jump-parsed.json`, 'utf8'));
+const jumpKept = jumpAll.filter((x) => x.mordel?.status === 'retained');
+const jumpExcluded = jumpAll.filter((x) => x.mordel?.status === 'excluded');
+const equipment = JSON.parse(fs.readFileSync(`${ROOT}/equipment-inventory.json`, 'utf8'));
+const siteChecks = JSON.parse(fs.readFileSync(`${ROOT}/site-checks.json`, 'utf8'));
 
 const base = hs.filter((x) => x.isBase);
 const retained = st.filter((x) => x.status === 'none');
@@ -45,15 +53,18 @@ const refs = [...extra.supportRows, ...extra.genericRows, ...extra.retroAero, ..
 const refRetained = refs.filter((x) => x.status === 'retained').length;
 const refExcluded = refs.filter((x) => x.status === 'excluded').length;
 const refNotCovered = refs.length - refRetained - refExcluded;
-const coreNew = own.length + creative.length + da.length + 1 + retained.length;
-const coreExcluded = 1 + daExcluded.length + 13 + hsExcludedBases;
+const coreNew = own.length + creative.length + da.length + jumpKept.length + retained.length;
+const coreExcluded = ownExcluded.length + daExcluded.length + jumpExcluded.length + hsExcludedBases;
+const coreNonHs = [...own, ...creative, ...da, ...jumpKept];
+const coreNotCovered = coreNonHs.filter((x) => x.mordel?.status === 'type-not-covered').length + retained.filter((s) => !['BattleMech', 'Combat Vehicle', 'ProtoMech'].includes(s.category)).length;
+const coreRetainedCovered = coreNew - coreNotCovered;
 const totalRows = coreNew + coreExcluded + refs.length + additional.length;
-const totalRetained = coreNew + refRetained + addRetained;
+const totalRetained = coreRetainedCovered + refRetained + addRetained;
 const totalExcluded = coreExcluded + refExcluded + addExcluded;
-const totalNotCovered = refNotCovered + addNotCovered;
+const totalNotCovered = coreNotCovered + refNotCovered + addNotCovered;
 const hsRetainedNames = new Set(retained.map((s) => s.name));
 const hsOverlapCount = Object.values(partials.hsByCat).flat().filter((n) => hsRetainedNames.has(n)).length;
-const partialCount = 23 + 4 + 10 + 1 + hsOverlapCount;
+const partialCount = own.filter((x) => x.mordel?.base?.length).length + creative.filter((x) => x.mordel?.base?.length).length + da.filter((x) => x.mordel?.base?.length).length + jumpKept.filter((x) => x.mordel?.base?.length).length + hsOverlapCount;
 
 let fails = 0;
 function check(name, ok, detail = '') { console.log((ok ? 'PASS' : 'FAIL'), name, detail); if (!ok) fails++; }
@@ -81,6 +92,10 @@ check('summary reference rows', md.includes(`**${refs.length}** rows`));
 check('summary reference counts', md.includes(`**${refRetained} retained, ${refExcluded} excluded as Mordel duplicates, ${refNotCovered} type-not-covered.**`));
 check('summary additional files', md.includes(`**${additional.length}** files (${addRetained} retained, ${addExcluded} excluded as Mordel duplicates, ${addNotCovered} type-not-covered)`));
 check('summary total rows', md.includes(`**Rows in all tables:** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.**`), `${totalRows}/${totalRetained}/${totalExcluded}/${totalNotCovered}`);
+check('summary status totals sum to rows', totalRetained + totalExcluded + totalNotCovered === totalRows, `${totalRetained}+${totalExcluded}+${totalNotCovered}=${totalRows}`);
+check('summary core counts split', md.includes(`**Core drafted units (base designs, after Mordel exclusions):** **${coreNew}** (${coreRetainedCovered} on Mordel-covered types, ${coreNotCovered} type-not-covered).`), `${coreNew}/${coreRetainedCovered}/${coreNotCovered}`);
+check('summary equipment terms', md.includes(`**Equipment and weapon terms:** **${equipment.length}** named terms`));
+check('summary site checks', md.includes('Site status for every checked site is recorded in `data/site-checks.json`') && md.includes(`${siteChecks.filter((x) => x.status === 'dead').length} (four had recoverable content`));
 check('summary partial overlaps', md.includes(`**Partial overlaps disclosed:** ${partialCount}`));
 check('summary HS counts', md.includes(`**${retained.length}** retained base designs`) && md.includes(`${hsExcludedBases} base designs / `));
 
@@ -143,6 +158,79 @@ check('8.2 exact sum matches', sum(exactM) === hsExact, `${sum(exactM)} vs ${hsE
 check('8.2 model sum matches', sum(modelM) === hsModel, `${sum(modelM)} vs ${hsModel}`);
 check('8.2 chassis sum matches', sum(chassisM) === hsChassis, `${sum(chassisM)} vs ${hsChassis}`);
 check('8.4 excluded HS build rows listed', excludedBuilds.every((b) => s84.includes(`| ${fileCell(b.file)} |`)));
+
+// Core drafted entries, statuses, URLs and exclusion/type split.
+const coreEntries = [
+  ...ownAll.map((x) => ({ label: 'own/' + x.key, x })),
+  ...creative.map((x) => ({ label: 'creative/' + x.key, x })),
+  ...daAll.map((x) => ({ label: 'da/' + x.file, x })),
+  ...jumpAll.map((x) => ({ label: 'jump/' + x.key, x })),
+];
+const badMordel = [];
+for (const { label, x } of coreEntries) {
+  const m = x.mordel;
+  if (!m || !validStatuses.has(m.status) || m.checked !== CHECK_DATE || !Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base)) { badMordel.push(label + ' shape/date'); continue; }
+  if (m.status === 'excluded' && !(m.exact.length || m.model.length)) badMordel.push(label + ' excluded without match');
+  if (m.status === 'type-not-covered' && (m.exact.length || m.model.length || m.base.length)) badMordel.push(label + ' type-not-covered with match');
+  if (m.status === 'retained' && (m.exact.length || m.model.length)) badMordel.push(label + ' retained with exact/model match');
+}
+check('every core item has recorded Mordel status', coreEntries.length === 74 && badMordel.length === 0, `${coreEntries.length} items; ${badMordel.join('; ')}`);
+check('core status split 1/3/13 excluded', ownExcluded.length === 1 && daExcluded.length === 3 && jumpExcluded.length === 13, `${ownExcluded.length}/${daExcluded.length}/${jumpExcluded.length}`);
+check('core non-HS type-not-covered split 2/1/2/0', own.filter((x) => x.mordel?.status === 'type-not-covered').length === 2 && creative.filter((x) => x.mordel?.status === 'type-not-covered').length === 1 && da.filter((x) => x.mordel?.status === 'type-not-covered').length === 2 && jumpKept.filter((x) => x.mordel?.status === 'type-not-covered').length === 0);
+const badUrls = [];
+for (const { label, x } of coreEntries) {
+  const archived = typeof x.archiveUrl === 'string' && x.archiveUrl.startsWith('https://web.archive.org/web/');
+  const original = typeof x.originalUrl === 'string' && /^https?:\/\//.test(x.originalUrl);
+  if (x.mordel?.status === 'excluded') { if (x.archiveUrl && !archived) badUrls.push(label + ' bad archiveUrl'); continue; }
+  if (!archived || !original) badUrls.push(label + ' missing/bad URL');
+}
+check('every drafted core item has source and archive URLs', badUrls.length === 0, badUrls.join('; '));
+
+// Site checks.
+const deadSites = siteChecks.filter((x) => x.status === 'dead');
+const liveSites = siteChecks.filter((x) => x.status === 'live-or-restricted');
+const notExcavatedSites = siteChecks.filter((x) => x.status === 'dead-not-excavated');
+check('site checks include 7 dead excavated sites', deadSites.length === 7, String(deadSites.length));
+check('site checks statuses valid and complete', siteChecks.length === 15 && liveSites.length === 7 && notExcavatedSites.length === 1 && siteChecks.every((x) => x.id && x.site && x.originalUrl && x.status && x.checked === CHECK_DATE && x.check), `${siteChecks.length}/${liveSites.length}/${notExcavatedSites.length}`);
+const s2 = section('## 2. Link trail', '## 3.');
+const missingSites = siteChecks.filter((s) => !s2.includes(s.originalUrl.replace(/^https?:\/\//, '')) || (s.alternateUrl && !s2.includes(s.alternateUrl.replace(/^https?:\/\//, ''))));
+check('every checked site URL appears in section 2', missingSites.length === 0, missingSites.map((s) => s.id).join(','));
+const deadLines = s2.split('\n').filter((l) => l.startsWith('|'));
+const badDeadRows = deadSites.filter((s) => !deadLines.some((l) => /dead/i.test(l) && l.includes(s.originalUrl.replace(/^https?:\/\//, ''))));
+check('dead site rows show confirmed dead status', badDeadRows.length === 0, badDeadRows.map((s) => s.id).join(','));
+const siteHosts = new Set(deadSites.flatMap((s) => [s.originalUrl, s.alternateUrl].filter(Boolean).map((u) => new URL(u).hostname.replace(/^www\./, ''))));
+const sourceHosts = [...ownAll, ...creative, ...daAll, ...jumpAll].flatMap((x) => [x.originalUrl].filter(Boolean)).map((u) => new URL(u).hostname.replace(/^www\./, ''));
+const unconfirmedHosts = [...new Set(sourceHosts)].filter((h) => !siteHosts.has(h));
+check('every core source host has a dead-site check', unconfirmedHosts.length === 0, unconfirmedHosts.join(','));
+
+// Equipment and weapon inventory checks.
+const badEquipment = equipment.filter((e) => !e.name || !e.kind || e.mordel?.status !== 'type-not-covered' || e.mordel?.checked !== CHECK_DATE || !Array.isArray(e.mordel.exact) || !Array.isArray(e.mordel.model) || !Array.isArray(e.mordel.base) || e.mordel.exact.length || e.mordel.model.length || e.mordel.base.length || !e.mordel.reason);
+check('equipment inventory complete with type-not-covered status', equipment.length > 0 && badEquipment.length === 0, `${equipment.length} terms; bad=${badEquipment.length}`);
+const s91 = section('## 9. Rules, equipment, weapons', '### 9.2');
+check('9.1 equipment terms each carry Mordel status', s91.includes(`All ${equipment.length} named terms`) && equipment.every((e) => s91.includes(`- ${e.name} (${e.kind}): Type not on Mordel - not covered; retained.`)));
+
+// Every table row in the catalog sections carries a Mordel status.
+const coreRows = md.slice(md.indexOf('## 3.'), md.indexOf('## 7.')).split('\n').filter((l) => l.startsWith('| **'));
+check('core inventory rows 57', coreRows.length === 57, String(coreRows.length));
+check('every core inventory row has Mordel status', coreRows.every((l) => /Mordel:/.test(l)));
+const s71 = section('### 7.1 ', '### 7.2');
+const rows71 = s71.split('\n').filter((l) => l.startsWith('| **'));
+check('7.1 rows 9 with Mordel status', rows71.length === 9 && rows71.every((l) => /Mordel:/.test(l)), String(rows71.length));
+const statusRows = (label, text, expected) => {
+  const rows = text.split('\n').filter((l) => l.startsWith('| ') && !l.includes('| --- |') && !/^\|\s*(Name|Unit|Base design|File|Source|Case)\b/.test(l));
+  check(`${label} rows ${expected} with Mordel status`, rows.length === expected && rows.every((l) => /(Mordel|Type not on Mordel|\bretained\b|\bexcluded\b|type-not-covered)/i.test(l)), String(rows.length));
+};
+statusRows('7.2', s72, 389);
+statusRows('7.3', s73, retainedBuilds.length);
+statusRows('7.4', s74, additional.length);
+statusRows('9.4', s94, extra.supportRows.length);
+statusRows('9.5', s95, extra.genericRows.length);
+statusRows('9.6', s96, extra.retroAero.length + extra.retroVehicle.length);
+statusRows('9.7', s97, extra.trlAssault.length + extra.trlNonmech.length);
+check('all reference rows have valid status', refs.every((x) => validStatuses.has(x.status)));
+check('all excluded reference rows have recorded match', refs.filter((x) => x.status === 'excluded').every((x) => (x.exact && x.exact.length) || (x.model && x.model.length) || (x.base && x.base.length)));
+check('all build rows have valid status', builds.every((b) => validStatuses.has(b.buildStatus)));
+check('excluded build rows have recorded match', builds.filter((b) => b.buildStatus === 'excluded').every((b) => Array.isArray(b.buildMatches) ? b.buildMatches.length > 0 : true));
 check('8.5 regression PASS rows 5', (section('### 8.5', '## 9.').match(/\| PASS -/g) || []).length === 5);
 for (const r of regression()) check('regression ' + r.names.join('/'), r.hit === r.expectHit, r.matches.join('; '));
 

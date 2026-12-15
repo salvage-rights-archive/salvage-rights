@@ -31,7 +31,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-beagle_light_hover_scout_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/beagle_light_hover_scout_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/beagle_light_hover_scout_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/beagle_light_hover_scout_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "beowulf_beo_pr1",
@@ -67,7 +76,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-beowulf_beo_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/beowulf_beo_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/beowulf_beo_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/beowulf_beo_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "champion_chp_pr1",
@@ -103,7 +121,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-champion_chp_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/champion_chp_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/champion_chp_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/champion_chp_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "chaparral_light_artillery_tank_pr1",
@@ -138,7 +165,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-chaparral_light_artillery_tank_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/chaparral_light_artillery_tank_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/chaparral_light_artillery_tank_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/chaparral_light_artillery_tank_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "chevalier_light_tank_pr1",
@@ -172,7 +208,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-chevalier_light_tank_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/chevalier_light_tank_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/chevalier_light_tank_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/chevalier_light_tank_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "cyrano_gunship_vtol_pr1",
@@ -206,7 +251,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-cyrano_gunship_vtol_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/cyrano_gunship_vtol_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/cyrano_gunship_vtol_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/cyrano_gunship_vtol_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "deputy_dpt_pr1",
@@ -240,7 +294,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-deputy_dpt_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/deputy_dpt_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/deputy_dpt_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/deputy_dpt_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "deputy_dpt_y2",
@@ -274,7 +337,16 @@
     "creator": "Russel (contest winner; hosted by P.R.I.)",
     "sourceFile": "own-deputy_dpt_y2.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/contests/deputy_dpt_y2.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/deputy_dpt_y2.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/deputy_dpt_y2.html",
+    "mordel": {
+      "status": "excluded",
+      "checked": "2026-12-15",
+      "exact": [
+        "BattleMech id 95010 \"Deputy DPT-Y2\" [ZaneOlric] 65t"
+      ],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "flashman_fls_pr1",
@@ -310,7 +382,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-flashman_fls_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/flashman_fls_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/flashman_fls_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/flashman_fls_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "gabriel_light_hover_tank_pr1",
@@ -343,7 +424,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-gabriel_light_hover_tank_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/gabriel_light_hover_tank_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/gabriel_light_hover_tank_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/gabriel_light_hover_tank_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "garnison_grn_pr1",
@@ -377,7 +467,14 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-garnison_grn_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/garnison_grn_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/garnison_grn_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/garnison_grn_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "garrison_gn_1",
@@ -411,7 +508,14 @@
     "creator": "JackMC (contest winner; hosted by P.R.I.)",
     "sourceFile": "own-garrison_gn_1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/contests/garrison_gn_1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/garrison_gn_1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/garrison_gn_1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "guillotine_glt_pr1",
@@ -446,7 +550,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-guillotine_glt_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/guillotine_glt_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/guillotine_glt_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/guillotine_glt_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "hellcat_III_hct_pr1",
@@ -481,7 +594,14 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-hellcat_III_hct_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/aerospace/hellcat_III_hct_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/aerospace/hellcat_III_hct_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/aerospace/hellcat_III_hct_pr1.html",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "highlander_hgn_pr1",
@@ -517,7 +637,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-highlander_hgn_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/highlander_hgn_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/highlander_hgn_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/highlander_hgn_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "hussar_hsr_pr1",
@@ -550,7 +679,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-hussar_hsr_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/hussar_hsr_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/hussar_hsr_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/hussar_hsr_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "kanga_heavy_hover-jump_tank_pr1",
@@ -585,7 +723,14 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-kanga_heavy_hover-jump_tank_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/kanga_heavy_hover-jump_tank_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/kanga_heavy_hover-jump_tank_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/kanga_heavy_hover-jump_tank_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "king_crab_kgc_pr1",
@@ -620,7 +765,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-king_crab_kgc_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/king_crab_kgc_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/king_crab_kgc_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/king_crab_kgc_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "lancelot_lnc_pr1",
@@ -655,7 +809,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-lancelot_lnc_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/lancelot_lnc_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/lancelot_lnc_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/lancelot_lnc_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "lightning_medium_hover_tank_pr1",
@@ -689,7 +852,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-lightning_medium_hover_tank_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/lightning_medium_hover_tank_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/lightning_medium_hover_tank_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/lightning_medium_hover_tank_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "mako_hct_ma1",
@@ -724,7 +896,14 @@
     "creator": "Tenkawa Akito (contest winner; hosted by P.R.I.)",
     "sourceFile": "own-mako_hct_ma1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/contests/mako_hct_ma1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/mako_hct_ma1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/mako_hct_ma1.html",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "mercury_mcy_pr1",
@@ -758,7 +937,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-mercury_mcy_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/mercury_mcy_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/mercury_mcy_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/mercury_mcy_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "nightshade_combat_interference_vtol_pr1",
@@ -793,7 +981,14 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-nightshade_combat_interference_vtol_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/nightshade_combat_interference_vtol_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/nightshade_combat_interference_vtol_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/nightshade_combat_interference_vtol_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "pinto_attack_vtol_pr1",
@@ -827,7 +1022,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-pinto_attack_vtol_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/pinto_attack_vtol_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/pinto_attack_vtol_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/pinto_attack_vtol_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "puma_assault_tank_pr1",
@@ -865,7 +1069,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-puma_assault_tank_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/puma_assault_tank_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/puma_assault_tank_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/puma_assault_tank_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "puyal_pn_1",
@@ -898,7 +1111,14 @@
     "creator": "Magic Pack (contest winner; hosted by P.R.I.)",
     "sourceFile": "own-puyal_pn_1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/contests/puyal_pn_1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/puyal_pn_1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/puyal_pn_1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "rhino_assault_tank_pr1",
@@ -932,7 +1152,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-rhino_assault_tank_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/rhino_assault_tank_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/rhino_assault_tank_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/rhino_assault_tank_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "ripper_light_vtol_pr1",
@@ -965,7 +1194,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-ripper_light_vtol_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/vehicles/ripper_light_vtol_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/ripper_light_vtol_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/vehicles/ripper_light_vtol_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "serra_pryde_srp_pr3",
@@ -1005,7 +1243,14 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-serra_pryde_srp_pr3.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/serra_pryde_srp_pr3.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/serra_pryde_srp_pr3.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/serra_pryde_srp_pr3.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "key": "snapper_isv",
@@ -1038,7 +1283,16 @@
     "creator": "Grey's Shadow (contest winner; hosted by P.R.I.)",
     "sourceFile": "own-snapper_isv.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/contests/snapper_isv.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/snapper_isv.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/contests/snapper_isv.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "thug_thg_pr1",
@@ -1074,7 +1328,16 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-thug_thg_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/thug_thg_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/thug_thg_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/thug_thg_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   },
   {
     "key": "viking_vkg_pr1",
@@ -1109,6 +1372,15 @@
     "creator": "Pryde Rock Industries / Medron Pryde",
     "sourceFile": "own-viking_vkg_pr1.html",
     "originalUrl": "http://www.pryderockindustries.com/pryderockindustries/mechs/viking_vkg_pr1.html",
-    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/viking_vkg_pr1.html"
+    "archiveUrl": "https://web.archive.org/web/20110720002415/http://www.pryderockindustries.com/pryderockindustries/mechs/viking_vkg_pr1.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "shares a Mordel base/chassis name; distinct PR1/ISV code absent from Mordel"
+      ]
+    }
   }
 ]

@@ -1,0 +1,660 @@
+[
+  {
+    "name": "Multi-Missile Launchers",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Rocket Launchers",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "MRMs",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Extended LRMs",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Thunderbolt missiles",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Hyper-Velocity Autocannon/ACs",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "THB Ultra ACs",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "THB LBX",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Light ACs",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "RACs",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Light Gauss Rifle",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Heavy Gauss Rifle",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Anti-Personnel Gauss",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Hyper-assault Gauss",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Light/Heavy Machine Guns",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Plasma Rifle",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Laser AMS",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Heavy/Light/Snub Nose PPC",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "targeting computers",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "TSM",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "C3",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "C3i",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Bloodhound",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Light Engines",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Compact Engines",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Heavy Ferro-fibrous",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Light Ferro-fibrous",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Hardened Armor",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Blazer Armor",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Glazed Armor",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Stealth Armor",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Compact Gyro",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Heavy-Duty Gyro",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Improved Jump Jets",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Claw",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Mace",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Pulse Lasers",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Streak SRMs",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "DHS",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Light PCs",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Anti-Battle Armor Pods [B Pods]",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "ProtoMech Myomer Booster",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Laser Heat Sinks",
+    "kind": "equipment",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "MechForce UK RACS",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Plasma cannons",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Tactical Handbook weapons",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  },
+  {
+    "name": "Max Tech weapons",
+    "kind": "weapon",
+    "source": "Human Sphere Technology page",
+    "sourceUrl": "https://web.archive.org/web/20081015123300/http://www.pryderockindustries.com/humansphere/ddb/technology.php",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [],
+      "reason": "Mordel index has unit records only (BattleMech, Combat Vehicle, IndustrialMech, ProtoMech); no equipment or weapon records."
+    }
+  }
+]
