@@ -5,6 +5,7 @@ import type { AcesCard, CommandCard } from "./aces-card";
 import {
   buildSortieGame,
   checkFielding,
+  failSortie,
   newCampaign,
   newPilot,
   matchOpposingUnit,
@@ -99,6 +100,8 @@ describe("Starting a sortie", () => {
     expect(warchest(startSortie(started, { number: 2, gameId: "g2", recon: [], omni: fees }))).toBe(400 - 215);
     const settled = settleSortie(started, { number: 2, date: "2026-01-02", units: [], primarySp: 600, otherSp: 0, recon: reconPaid(started, 2), waypointSp: 0, hired: [], shareCap: 0, keywords: [] });
     expect(settled.record.recon).toEqual([{ label: "Reconnaissance 02-Y", sp: 60 }]);
+    expect(settled.campaign.started).toBeUndefined();
+    expect(failSortie(started, { number: 2, date: "2026-01-03" }).started).toBeUndefined();
     expect(reconPaid(started, 3)).toEqual([]);
   });
 
