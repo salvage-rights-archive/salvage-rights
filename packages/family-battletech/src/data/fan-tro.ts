@@ -3,7 +3,7 @@
 // design and item the Classic ready-made list offers is listed there from the same data.
 //
 // Everything here is fan work, never official. The Gabion is the house-rule unit of docs/house-rule-lockdown-artillery.md;
-// the transformable samples are the design work of docs/fan-tro-transformables.md; the dive boat rules are settled.
+// the transformable samples are the design work of docs/fan-tro-transformables.md; the VTOLAM and dive boat rules are settled.
 
 export interface FanTroField {
   /** The left column: what the figure is, such as "Mass". */
@@ -101,12 +101,13 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "ravelin-rvl-1",
       name: "Ravelin RVL-1",
       line: "VTOLAM (VTOL vehicle to light 'Mech), 30 tons, Inner Sphere, ilClan (3152)",
-      status: DRAFT,
+      status: RULES_SETTLED,
       summary:
-        "A 30-ton scout VTOL that lands, folds its rotor mast and stands up as a light 'Mech. It keeps one weapon fit in both modes. This is the team's own VTOLAM: a new design, not the forum VTOLAM by any other maker.",
+        "A 30-ton scout VTOL that lands, folds its rotor mast and stands up as a light 'Mech. It keeps one weapon fit in both modes. The class runs from 20 to 60 tons, with super-heavy VTOL rules for 35 tons and up. This is the team's own VTOLAM: a new design, not the forum VTOLAM by any other maker.",
       fields: [
         { label: "Type", value: "VTOLAM: VTOL vehicle to biped 'Mech" },
         { label: "Mass", value: "30 tons in both modes" },
+        { label: "Class limits", value: "20 to 60 tons; 20-30 standard VTOL, 35-60 super-heavy VTOL (Advanced rules)" },
         { label: "VTOL mode", value: "Cruise 8, flank 12; rotor" },
         { label: "'Mech mode", value: "Walk 4, run 6, jump 4" },
         { label: "Conversion gear", value: "4.5 tons (15% of mass), body" },
@@ -122,19 +123,20 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Modes",
-          text: "In VTOL mode the Ravelin scouts, spots for artillery and strikes from above. In 'Mech mode it walks, jumps and fights like a light 'Mech. The weapon fit is the same in both modes.",
+          text: "In VTOL mode the Ravelin scouts, spots for artillery and strikes from above. In 'Mech mode it walks, jumps and fights like a light 'Mech. The 120-rated engine gives cruise 8 and flank 12 in VTOL mode, and walk 4 and run 6 in 'Mech mode. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode and gives no jump MP.",
         },
         {
           heading: "Mode lock",
-          text: "The conversion gear follows the LAM rule: a critical hit on it jams the current mode for the rest of the game. A hit while flying can force the Ravelin to land before it can change.",
+          text: "The 4.5-ton conversion gear is one critical slot in the body and follows the LAM rule: a critical hit on it jams the current mode for the rest of the game, and a hit during a change fails the change. The change happens on the ground and takes one full turn with no movement and no fire. Rotor damage applies only in VTOL mode: a destroyed rotor forces a crash, and a survivor can change to 'Mech mode on the ground if the gear works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground.",
         },
         {
           heading: "Why this class is new",
-          text: "The LAM tops out at 55 tons and the QuadVee is a quad 'Mech that becomes a vehicle. A VTOL that becomes a biped 'Mech is neither. It fits the light scout role the LAM cannot fill at low mass.",
+          text: "The LAM tops out at 55 tons and the QuadVee is a quad 'Mech that becomes a vehicle. A VTOL that becomes a biped 'Mech is neither. The standard class fits the light scout role the LAM cannot fill at low mass. With the super-heavy VTOL rules (TO:AUE p. 190), VTOLAM mass reaches 60 tons: 20 to 30 tons use standard VTOL rules, and 35 to 60 tons use super-heavy VTOL rules at Advanced rules. 'Mech mode is always a standard biped 'Mech, never a superheavy 'Mech. Above 30 tons the shared frame uses the super-heavy vehicle's 20% structure share in both modes.",
         },
       ],
       notes: [
-        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "Approved class with settled VTOLAM rules (docs/fan-tro-transformables.md section 5.1). Figures are a sample; no record sheet yet.",
+        "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Ravelin is a 30-ton standard-rules sample.",
         "The name is checked: no canon unit called Ravelin was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },
@@ -248,7 +250,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Why this class is new",
-          text: "A VTOL is limited to 30 tons and is fragile around its rotor. A WiGE can be heavier and has no rotor, and the two motives share the same 10 percent lift assembly: the rotor and the wing are the same parts. The class costs only 5 percent more mass for conversion gear.",
+          text: "Under standard rules a VTOL is limited to 30 tons and is fragile around its rotor. The super-heavy VTOL rules (TO:AUE p. 190) raise that ceiling to 60 tons; a WiGE can weigh 80 tons standard and 160 tons super-heavy, so the VTOL remains the limiting mode. The class band becomes 10 to 60 tons: 10 to 30 standard, 35 to 60 super-heavy at Advanced rules, with a fifth of mass for structure in both modes above 30 tons. A WiGE has no rotor, and the two motives share the same 10 percent lift assembly: the rotor and the wing are the same parts. The class costs only 5 percent more mass for conversion gear.",
         },
         {
           heading: "Mode lock",
@@ -256,7 +258,8 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "Sample only. No record sheet yet; the figures above are a sketch and the rotor-wing vehicle rules are not settled.",
+        "Mass band: 10 to 60 tons. 10 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Bartizan is a 30-ton standard-rules sample.",
         "The name is checked: no canon unit called Bartizan was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },

@@ -1,5 +1,5 @@
 // The base unit types of the team's transformable samples must be choosable and startable in the Classic builder under
-// every edition whose books print them. See docs/fan-tro-transformables.md section 5.
+// every edition whose books print them. See docs/fan-tro-transformables.md section 6.
 import "fake-indexeddb/auto";
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
