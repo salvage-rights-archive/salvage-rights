@@ -8,6 +8,8 @@ import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs"
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { teamSamplesForUnit } from "../../data/team-samples";
+import type { TeamSampleSpec } from "../../data/team-samples";
 import type { FanTroField, FanTroUnit } from "../../data/fan-tro";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
@@ -147,13 +149,39 @@ function EquipmentEntry({ row }: { row: EquipmentRow }) {
   );
 }
 
+const classicHrefOf = (variant: TeamSampleSpec): string => {
+  const id = encodeURIComponent(variant.id);
+  if (variant.family === "mech") return `/battletech/classic/editor?id=${id}`;
+  if (variant.family === "vehicle") return `/battletech/classic/vehicle-editor?id=${id}`;
+  return `/battletech/aerotech/editor?id=${id}`;
+};
+
 function UnitEntry({ unit }: { unit: FanTroUnit }) {
+  const variants = teamSamplesForUnit(unit.id);
   return (
     <article className="ft-unit" aria-labelledby={`ft-unit-${unit.id}`}>
       <h3 id={`ft-unit-${unit.id}`}>{unit.name}</h3>
       <p className="ft-unit__line">{unit.line}</p>
       <p className="ft-unit__status">{unit.status}</p>
       <p>{unit.summary}</p>
+      {variants.map((variant) => {
+        const suffix = variants.length > 1 ? ` (${variant.mode})` : "";
+        const key = variant.id;
+        return (
+          <p key={key} className="ft-links">
+            <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Open in Classic${suffix}`} to={classicHrefOf(variant)}>
+              {`Open in Classic${suffix}`}
+            </Link>
+            <Link
+              className="bt-button bt-button--secondary"
+              aria-label={`${unit.name}: Alpha Strike card${suffix}`}
+              to={`/battletech/alpha-strike/unit?id=${encodeURIComponent(variant.id)}`}
+            >
+              {`Alpha Strike card${suffix}`}
+            </Link>
+          </p>
+        );
+      })}
       <Fields fields={unit.fields} />
       {unit.sections?.map((section) => (
         <section key={section.heading} className="ft-unit__section">
@@ -183,8 +211,8 @@ export default function FanTroHomePage() {
       <p className="ft-lead">
         Fan technical readouts: units and equipment made by the community, kept under the name of the maker. Everything
         here is fan work, not an official BattleTech book or unit. Open an entry to read its figures. Every Pleiades design
-        links to its built-out Classic unit and to its Alpha Strike card. A link opens a preview: nothing is saved until
-        you press Save.
+        and every Salvage Rights Archive Team sample links to its built-out Classic unit and to its Alpha Strike card. A
+        link opens a preview: nothing is saved until you press Save.
       </p>
 
       <section className="bt-section ft-publisher" aria-labelledby="ft-pleiades">

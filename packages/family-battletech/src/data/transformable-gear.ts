@@ -16,7 +16,7 @@ export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
   {
     defaults: {
       kind: "other", techBase: "inner-sphere", rulesLevel: "fan-made", credit: TRANSFORMABLE_CREDIT, checked: "text",
-      units: ["mech", "industrialmech", "vehicle"], cite: TRANSFORMABLE_BOOK,
+      units: ["mech", "industrialmech", "vehicle", "smallcraft"], cite: TRANSFORMABLE_BOOK,
     },
     items: [
       {

@@ -1,0 +1,74 @@
+import { describe, expect, it } from "vitest";
+import { CURRENT_EDITIONS } from "../data/editions";
+import { TEAM_SAMPLES, offersTeamSamples, teamSampleListFor } from "../data/team-samples";
+import { sampleUnits } from "./aces-samples";
+import { loadCatalog } from "./catalog";
+import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
+import { teamSampleCardOf, teamSampleRecordOf } from "./team-samples";
+import type { MechRecord } from "./mech";
+import type { VehicleRecord } from "./vehicle/vehicle";
+import type { AeroRecord } from "./aero";
+
+const catalog = await loadCatalog();
+
+describe("the Salvage Rights Archive Team's samples", () => {
+  it("builds a Classic record for every mode in both current editions, at Fan-made level, with its Conversion Gear", () => {
+    expect(TEAM_SAMPLES).toHaveLength(13);
+    for (const editionId of CURRENT_EDITIONS) {
+      for (const spec of TEAM_SAMPLES) {
+        const record = teamSampleRecordOf(spec.id, editionId, catalog);
+        expect(record.id).toBe(spec.id);
+        expect(record.name).toEqual({ chassis: spec.chassis, model: spec.model });
+        expect(record.rulesLevel).toBe("fan-made");
+        expect(record.year).toBe(spec.year);
+        expect(record.official?.status).not.toBe("official");
+        if (spec.family === "aero") {
+          expect((record as AeroRecord).editionId).toBe("tw-tm-so");
+          expect((record as AeroRecord).unitType).toBe("small-craft");
+        }
+        if (spec.family === "mech") expect((record as MechRecord).tons).toBe(spec.tons);
+        if (spec.family === "vehicle") expect((record as VehicleRecord).tons).toBe(spec.tons);
+        const gear = record.mounts.find((mount) => mount.equipmentId === "conversion-gear-is");
+        expect(gear, spec.id).toBeTruthy();
+        expect(gear?.amount).toBeGreaterThanOrEqual(5);
+      }
+    }
+  });
+
+  it("offers the samples only in the current editions, with their Classic 'Mech and vehicle rows", () => {
+    expect(offersTeamSamples("total-warfare")).toBe(true);
+    expect(offersTeamSamples("bcr-tm")).toBe(true);
+    expect(offersTeamSamples("fourth-edition")).toBe(false);
+    expect(teamSampleListFor("total-warfare")).toHaveLength(12);
+    expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-gabion-gbn-2s");
+    expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-buttress-bts-1-mech");
+    expect(teamSampleListFor("total-warfare").map((row) => row.id)).not.toContain("team-redoubt-rdt-1-shuttle");
+    expect(() => teamSampleRecordOf("team-gabion-gbn-2s", "fourth-edition", catalog)).toThrow();
+  });
+
+  it("keeps the Alpha Strike card of every variant in step with the live conversion", () => {
+    expect(TEAM_SAMPLE_CARDS).toHaveLength(TEAM_SAMPLES.length);
+    for (const spec of TEAM_SAMPLES) {
+      const entry = TEAM_SAMPLE_CARDS.find((card) => card.id === spec.id);
+      expect(entry, spec.id).toBeTruthy();
+      expect(entry?.card).toEqual(teamSampleCardOf(spec.id, catalog).card);
+    }
+  });
+
+  it("puts every team sample in the Aces roster samples, each flagged as a sample", () => {
+    const units = sampleUnits();
+    for (const spec of TEAM_SAMPLES) {
+      const unit = units.find((one) => one.id === `sample-${spec.id}`);
+      expect(unit, spec.id).toBeTruthy();
+      expect(unit?.sample).toBe(true);
+      expect(unit?.card).toEqual(teamSampleCardOf(spec.id, catalog).card);
+      expect(unit?.name).toEqual({ chassis: spec.chassis, model: spec.model });
+    }
+  });
+
+  it("keeps Conversion Gear on offer as fan-made custom content for Mechs, vehicles and Small Craft", () => {
+    const row = catalog.all().find((one) => one.id === "conversion-gear-is");
+    expect(row?.rulesLevel).toBe("fan-made");
+    expect(row?.units).toEqual(expect.arrayContaining(["mech", "vehicle", "smallcraft"]));
+  });
+});

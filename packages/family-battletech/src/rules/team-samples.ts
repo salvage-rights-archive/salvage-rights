@@ -1,0 +1,179 @@
+// The Salvage Rights Archive Team's transformable samples as Classic records (data/team-samples.ts), and as converted
+// Alpha Strike cards. The records carry the figures the Fan TROs page prints, are Fan-made level and never OFFICIAL.
+import type { Catalog } from "./catalog";
+import type { MechRecord, Mount } from "./mech";
+import { placedMounts, readyMadeMech } from "./ready-made-mech";
+import { unmarkOfficial } from "./official";
+import { newAeroRecord } from "./aero";
+import { aeroFiguresEdition } from "../data/aero";
+import type { AeroRecord } from "./aero";
+import { newVehicleRecord } from "./vehicle/vehicle";
+import type { VehicleRecord } from "./vehicle/vehicle";
+import { conversionDraft } from "./as-convert";
+import { convertClassicMech, convertClassicVehicle } from "./as-convert-all";
+import { aeroConversionDraft, convertAero } from "./as-convert-aero";
+import type { AsUnit } from "./as-unit";
+import { DEFAULT_EDITION } from "../data/editions";
+import { TEAM_SAMPLE_BOOK, TEAM_SAMPLE_CREDIT, offersTeamSamples, teamSampleSpecOf } from "../data/team-samples";
+import type { TeamAeroSpec, TeamMechSpec, TeamSampleSpec, TeamVehicleSpec } from "../data/team-samples";
+
+export type TeamSampleRecord = MechRecord | VehicleRecord | AeroRecord;
+
+const rowName = (catalog: Catalog, equipmentId: string, editionId: string): string => catalog.rowFor(equipmentId, editionId)?.name ?? catalog.byId(equipmentId)?.name ?? equipmentId;
+
+/** Loose 'Mech placement: each item starts after the one before it in its location. The samples print a cargo bay and a
+ * superheavy turret gun larger than one location's free slots; the record keeps the printed fit and the check reports the fit. */
+function looseMechMounts(spec: TeamMechSpec, editionId: string, catalog: Catalog): Mount[] {
+  const next = new Map<string, number>();
+  const mounts: Mount[] = [];
+  let seq = 0;
+  for (const [equipmentId, location, count = 1, rear, amount] of spec.mounts) {
+    const row = catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
+    const slots = typeof row?.slots === "string" ? Math.max(1, Math.ceil(amount ?? 1)) : Math.max(1, Number(row?.slots ?? 1) || 1);
+    for (let i = 0; i < count; i++) {
+      seq += 1;
+      const slot = next.get(location) ?? 0;
+      next.set(location, slot + slots);
+      mounts.push({
+        id: `team-${String(seq)}`,
+        equipmentId,
+        name: rowName(catalog, equipmentId, editionId),
+        techBase: "inner-sphere",
+        location: location as Mount["location"],
+        slot,
+        ...(rear === true ? { rear: true as const } : {}),
+        ...(amount === undefined ? {} : { amount }),
+      });
+    }
+  }
+  return mounts;
+}
+
+function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): MechRecord {
+  const record = readyMadeMech({
+    id: spec.id,
+    editionId,
+    chassis: spec.chassis,
+    model: spec.model,
+    techBase: "inner-sphere",
+    tons: spec.tons,
+    configuration: spec.configuration ?? "biped",
+    engine: { type: "standard", rating: spec.engine },
+    heatSinks: { type: "single", count: spec.heatSinks },
+    armor: spec.armor,
+    mounts: spec.id === "team-ravelin-rvl-1-mech"
+      ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: spec.jump, heatSinks: spec.heatSinks, engine: spec.engine })
+      : looseMechMounts(spec, editionId, catalog),
+    cite: { book: TEAM_SAMPLE_BOOK, page: 1 },
+    official: { book: TEAM_SAMPLE_BOOK, page: 1 },
+  });
+  unmarkOfficial(record);
+  record.rulesLevel = "fan-made";
+  record.year = spec.year;
+  if (spec.armorType !== undefined) record.chassis.armorType = spec.armorType;
+  if (spec.gyro !== undefined) record.chassis.gyro = spec.gyro;
+  if (spec.cockpit !== undefined) record.chassis.cockpit = spec.cockpit;
+  record.notes = {
+    ...record.notes,
+    overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,
+  };
+  return record;
+}
+
+function vehicleRecord(spec: TeamVehicleSpec, editionId: string, catalog: Catalog): VehicleRecord {
+  const record = newVehicleRecord({
+    id: spec.id,
+    editionId,
+    chassis: spec.chassis,
+    model: spec.model,
+    motive: spec.motive,
+    techBase: "inner-sphere",
+    tons: spec.tons,
+    cruise: spec.cruise,
+    year: spec.year,
+    rulesLevel: "fan-made",
+  });
+  record.engine = { type: spec.engine };
+  record.turret = spec.turret;
+  if (spec.armorTons > 0) record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };
+  record.heatSinks = { count: 10 };
+  record.mounts = spec.mounts.map(([equipmentId, location, amount], i) => ({
+    id: `team-v${String(i + 1)}`,
+    equipmentId,
+    name: rowName(catalog, equipmentId, editionId),
+    location,
+    ...(amount === undefined ? {} : { amount }),
+  }));
+  record.notes = {
+    ...record.notes,
+    overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,
+  };
+  return record;
+}
+
+function aeroRecord(spec: TeamAeroSpec, editionId: string, catalog: Catalog): AeroRecord {
+  const record = newAeroRecord({
+    id: spec.id,
+    chassis: spec.chassis,
+    model: spec.model,
+    unitType: spec.unitType,
+    ...(spec.shape === undefined ? {} : { shape: spec.shape }),
+    use: spec.use,
+    techBase: "inner-sphere",
+    year: spec.year,
+    rulesLevel: "fan-made",
+    tons: spec.tons,
+    safeThrust: spec.safeThrust,
+  }, editionId);
+  record.si = spec.si;
+  record.fuelTons = spec.fuelTons;
+  record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };
+  record.heatSinks = { type: "single", count: 10 };
+  record.crew = 3;
+  record.mounts = spec.mounts.map(([arc, equipmentId, amount], i) => ({
+    id: `team-a${String(i + 1)}`,
+    equipmentId,
+    name: rowName(catalog, equipmentId, editionId),
+    arc,
+    ...(amount === undefined ? {} : { amount }),
+  }));
+  record.notes = {
+    ...record.notes,
+    overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,
+  };
+  return record;
+}
+
+function build(spec: TeamSampleSpec, editionId: string, catalog: Catalog): TeamSampleRecord {
+  if (spec.family === "mech") return mechRecord(spec, editionId, catalog);
+  if (spec.family === "vehicle") return vehicleRecord(spec, editionId, catalog);
+  return aeroRecord(spec, aeroFiguresEdition(editionId), catalog);
+}
+
+/** One of the team's transformable samples as a Classic record of `editionId`, found by its id. */
+export function teamSampleRecordOf(id: string, editionId: string, catalog: Catalog): TeamSampleRecord {
+  const spec = teamSampleSpecOf(id);
+  if (spec === undefined) throw new Error(`${id}: not one of the Salvage Rights Archive Team's samples`);
+  if (!offersTeamSamples(editionId)) throw new Error(`${id}: ${editionId} does not offer the Salvage Rights Archive Team's samples`);
+  return build(spec, editionId, catalog);
+}
+
+/** One of the team's samples as a converted Alpha Strike card draft, for the unit page (never saved until Save). */
+export function teamSampleCardOf(id: string, catalog: Catalog, editionId: string = DEFAULT_EDITION): AsUnit {
+  const spec = teamSampleSpecOf(id);
+  if (spec === undefined) throw new Error(`${id}: not one of the Salvage Rights Archive Team's samples`);
+  const record = build(spec, editionId, catalog);
+  const now = new Date().toISOString();
+  const draft = spec.family === "aero"
+    ? aeroConversionDraft(record as AeroRecord, convertAero(record as AeroRecord, catalog), spec.id, now)
+    : spec.family === "vehicle"
+      ? conversionDraft(record as VehicleRecord, convertClassicVehicle(record as VehicleRecord, catalog), spec.id, now)
+      : conversionDraft(record as MechRecord, convertClassicMech(record as MechRecord, catalog), spec.id, now);
+  const gear = spec.family === "aero" ? spec.mounts.some((entry) => entry[1] === "conversion-gear-is") : spec.mounts.some((entry) => entry[0] === "conversion-gear-is");
+  const note = [
+    spec.mode,
+    "Fan-made Salvage Rights Archive Team sample.",
+    gear ? "Conversion Gear is fan-made custom equipment; check its mass share and mode rules in Classic." : "",
+  ].filter((part) => part !== "").join(" ");
+  return { ...draft, notes: draft.notes === undefined || draft.notes === "" ? note : `${draft.notes} ${note}` };
+}
