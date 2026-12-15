@@ -59,6 +59,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "raw": "CASE"
         },
         {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
+        {
           "code": "PNT",
           "values": [
             "1"
@@ -111,6 +116,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "structure": 2,
       "specials": [
         {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
+        {
           "code": "PNT",
           "values": [
             "1"
@@ -156,7 +166,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "ov": 0,
       "armor": 3,
       "structure": 3,
-      "specials": []
+      "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        }
+      ]
     }
   },
   {
@@ -193,6 +209,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "armor": 10,
       "structure": 8,
       "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
         {
           "code": "SPC",
           "values": [],
@@ -304,6 +325,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "raw": "ARTS-1"
         },
         {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
+        {
           "code": "LG",
           "values": [],
           "raw": "LG"
@@ -343,7 +369,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "ov": 0,
       "armor": 6,
       "structure": 2,
-      "specials": []
+      "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        }
+      ]
     }
   },
   {
@@ -378,7 +410,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "ov": 0,
       "armor": 6,
       "structure": 2,
-      "specials": []
+      "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        }
+      ]
     }
   },
   {
@@ -414,6 +452,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "armor": 4,
       "structure": 2,
       "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
         {
           "code": "PRB",
           "values": [],
@@ -465,6 +508,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "armor": 4,
       "structure": 2,
       "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
         {
           "code": "PRB",
           "values": [],
@@ -519,6 +567,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "structure": 3,
       "specials": [
         {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
+        {
           "code": "IF",
           "values": [
             "1"
@@ -569,6 +622,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "structure": 3,
       "specials": [
         {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
+        {
           "code": "IF",
           "values": [
             "1"
@@ -615,7 +673,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "ov": 0,
       "armor": 7,
       "structure": 4,
-      "specials": []
+      "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        }
+      ]
     }
   },
   {
@@ -651,6 +715,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "armor": 7,
       "structure": 4,
       "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
         {
           "code": "PNT",
           "values": [
@@ -697,6 +766,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "armor": 4,
       "structure": 2,
       "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
         {
           "code": "IF",
           "values": [
@@ -753,6 +827,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "armor": 4,
       "structure": 2,
       "specials": [
+        {
+          "code": "CONV",
+          "values": [],
+          "raw": "CONV"
+        },
         {
           "code": "IF",
           "values": [

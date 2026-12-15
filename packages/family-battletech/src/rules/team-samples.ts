@@ -17,6 +17,8 @@ import type { AsUnit } from "./as-unit";
 import { CURRENT_EDITIONS, DEFAULT_EDITION } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
 import { TEAM_SAMPLE_BOOK, TEAM_SAMPLE_CREDIT, offersTeamSample, teamSampleSpecOf } from "../data/team-samples";
+import { AS_CONVERSION_GENERAL, TRANSFORMABLE_CLASSES, transformableClassOf, transformableModeOf } from "../data/as-conversion";
+import { hasConversionGear } from "./as-convert-transformable";
 import type { TeamAeroSpec, TeamMechSpec, TeamSampleBase, TeamSampleSpec, TeamVehicleSpec } from "../data/team-samples";
 
 export type TeamSampleRecord = MechRecord | VehicleRecord | AeroRecord;
@@ -190,11 +192,20 @@ export function teamSampleCardOf(id: string, catalog: Catalog, editionId: string
     : spec.family === "vehicle"
       ? conversionDraft(record as VehicleRecord, convertClassicVehicle(record as VehicleRecord, catalog), spec.id, now)
       : conversionDraft(record as MechRecord, convertClassicMech(record as MechRecord, catalog), spec.id, now);
-  const gear = spec.family === "aero" ? spec.mounts.some((entry) => entry[1] === "conversion-gear-is") : spec.mounts.some((entry) => entry[0] === "conversion-gear-is");
+  const gear = hasConversionGear(record);
+  const mode = transformableModeOf(spec.unitId, spec.mode);
+  const classId = transformableClassOf(spec.unitId);
+  const classRule = classId === undefined ? undefined : TRANSFORMABLE_CLASSES[classId];
   const note = [
-    spec.mode,
-    "Fan-made Salvage Rights Archive Team sample.",
-    gear ? "Conversion Gear is fan-made custom equipment; check its mass share and mode rules in Classic." : "",
+    mode === "" ? "" : `${mode}.`,
+    "Fan-made Salvage Rights Archive Team sample (UNOFFICIAL).",
+    classRule === undefined ? "" : `${classRule.name} rule: ${classRule.summary}`,
+    gear ? AS_CONVERSION_GENERAL : "",
   ].filter((part) => part !== "").join(" ");
-  return { ...draft, notes: draft.notes === undefined || draft.notes === "" ? note : `${draft.notes} ${note}` };
+  return {
+    ...draft,
+    ...(mode === "" ? {} : { mode }),
+    rulesLevel: "fan-made",
+    notes: draft.notes === undefined || draft.notes === "" ? note : `${draft.notes} ${note}`,
+  };
 }

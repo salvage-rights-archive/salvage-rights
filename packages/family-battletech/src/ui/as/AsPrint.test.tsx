@@ -116,6 +116,29 @@ describe("Alpha Strike printed card", () => {
     expect(textOf(s)).toContain("DS only");
   });
 
+  it("marks a fan-made or CONV card UNOFFICIAL on the card face, in its label and on the roster, and leaves an ordinary card unmarked", () => {
+    const ordinary = mech();
+    const plain = render(<AsCardFace card={printCard(ordinary, 4)} />).container;
+    expect(plain.textContent).not.toContain("UNOFFICIAL");
+    expect(plain.querySelector(".as-cardface__unofficial")).toBeNull();
+    cleanup();
+    const fan = mech();
+    fan.mode = "VTOL mode";
+    fan.rulesLevel = "fan-made";
+    fan.card.specials = parseSpecials("CONV, IF1");
+    const card = printCard(fan, 4);
+    const marked = render(<AsCardFace card={card} />).container;
+    expect(card.unofficial).toBe(true);
+    expect(card.title).toBe("Thunderbolt TDR-5S (VTOL mode)");
+    expect(marked.querySelector(".as-cardface__unofficial")?.textContent).toBe("UNOFFICIAL");
+    expect(marked.querySelector("svg")?.getAttribute("aria-label")).toContain("UNOFFICIAL");
+    expect(marked.textContent).toContain("CONV");
+    const force = { ...newAsForce("f", "Mixed"), members: [{ unitId: "m1", skill: 4 }] };
+    const roster = printRoster(force, new Map([["m1", fan]]));
+    expect(roster.rows[0]?.unofficial).toBe(true);
+    expect(roster.rows[0]?.title).toBe("Thunderbolt TDR-5S (VTOL mode)");
+  });
+
   it("totals the roster at each member's Skill and leaves out a unit the roster no longer holds", () => {
     const force = { ...newAsForce("f", "Strike lance"), pvLimit: 60, members: [{ unitId: "m1", skill: 3 }, { unitId: "v1", skill: 5, pilot: "Ash" }, { unitId: "gone", skill: 4 }] };
     const roster = printRoster(force, new Map([["m1", mech()], ["v1", vehicle()]]));

@@ -281,7 +281,7 @@ export default function CardLibraryPage() {
         <section className="bt-section" aria-labelledby="aces-samples">
           <h2 id="aces-samples">Try our sample cards</h2>
           <p>
-            You have no cards yet. We can add a small set of our own invention, two behaviour decks, a command deck, the five special orders, two support cards and a sample lance of four units, so you can try a sortie and a game straight away. They are marked Sample, stay out of your library file, and you can remove them at any time.
+            You have no cards yet. We can add a small set of our own invention, two behaviour decks, a command deck, the five special orders, two support cards, a sample lance of four units and the Salvage Rights Archive Team's fifteen transformable mode cards (UNOFFICIAL), so you can try a sortie and a game straight away. They are marked Sample, stay out of your library file, and you can remove them at any time.
           </p>
           <p>
             <button type="button" className="bt-button" onClick={() => void addSamples()}>

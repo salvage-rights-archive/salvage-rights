@@ -5,6 +5,7 @@ import { clampSkill, duplicateForce, forceTotals, groupsOf, inPlay, playLevel } 
 import { levelAtLeast } from "../../rules/levels";
 import type { AsForce, PlayFilter } from "../../rules/as-force";
 import { asOfficialMark } from "../../rules/as-mul";
+import { isUnofficialUnit } from "../../rules/as-print";
 import { unitTitle } from "../../rules/as-unit";
 import { GlossSwitch, SpecialLinks } from "./AsSpecials";
 import type { AsUnit } from "../../rules/as-unit";
@@ -279,6 +280,7 @@ function ForceEditor({ initial, roster, filter, storage }: { initial: AsForce; r
                         <span className="bt-row__text as-member__name">
                           <strong>{name}</strong>
                           {` ${line.unit.card.type}, base PV ${String(line.base)}`}
+                          {isUnofficialUnit(line.unit) && <span className="bt-tag">UNOFFICIAL</span>}
                           <span className="bt-row__credit">{asOfficialMark(line.unit).text}</span>
                         </span>
                         <span className="as-member__pv">{`PV ${String(line.adjusted)}`}</span>

@@ -86,6 +86,8 @@ export interface AsUnit {
   year?: number | null;
   era?: string;
   notes?: string;
+  /** The mode of a transformable unit (for example "VTOL mode"); shown in the title so its two cards read apart. */
+  mode?: string;
   picture?: { dataUrl: string };
   /** Set on our own sample units (rules/aces-samples.ts); they are never exported as the player's own. */
   sample?: true;
@@ -248,4 +250,4 @@ export function unitFindings(unit: AsUnit): AsFinding[] {
   return out;
 }
 
-export const unitTitle = (unit: AsUnit): string => `${unit.name.chassis} ${unit.name.model}`.trim();
+export const unitTitle = (unit: AsUnit): string => `${`${unit.name.chassis} ${unit.name.model}`.trim()}${unit.mode ? ` (${unit.mode})` : ""}`;

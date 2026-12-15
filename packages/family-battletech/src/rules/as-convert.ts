@@ -40,7 +40,7 @@ import {
   WEAPON_RULES,
 } from "../data/as-convert";
 import { TARGETING_COMPUTER_IDS } from "../data/bv";
-import type { AsWeaponRow, AscCite, DamageValue } from "../data/as-convert";
+import type { AsWeaponRow, AscCite, ConversionCite, DamageValue } from "../data/as-convert";
 import { newAsUnit } from "./as-unit";
 import type { AsCard, AsDamage, AsMove, AsUnit } from "./as-unit";
 import type { Catalog } from "./catalog";
@@ -55,7 +55,7 @@ export interface Working {
   step: "type" | "size" | "movement" | "tmm" | "armor" | "structure" | "weapons" | "heat" | "damage" | "overheat" | "special" | "role" | "points";
   rule: string;
   detail: string;
-  cite: AscCite;
+  cite: ConversionCite;
 }
 
 /** A part of the record the book has no conversion for (or a figure it does not settle). Our own wording. */
@@ -64,7 +64,7 @@ export interface Finding {
   /** What in the record it is about, as the player knows it. */
   part: string;
   message: string;
-  cite?: AscCite;
+  cite?: ConversionCite;
 }
 
 export interface Step<T> {

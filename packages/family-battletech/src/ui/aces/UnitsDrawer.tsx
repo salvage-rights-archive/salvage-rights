@@ -1,6 +1,7 @@
 // Every unit in the game with the figures a player looks for at the table: Armor and Structure left, heat, critical hits, how it moved
 // this turn, and an F for forced withdrawal. On a phone it opens and closes; from about 900 px wide it is the left column and always open.
 import { useState } from "react";
+import { isConversionCard } from "../../data/as-conversion";
 import type { AcesGame, ForceName, GameUnit } from "../../rules/aces-game";
 import { isEmplacement } from "../../rules/aces-game";
 import { damageByHand, leaveTable } from "../../rules/aces-combat";
@@ -70,6 +71,7 @@ function Row({ u, force, apply }: { u: GameUnit; force: ForceName; apply: Apply 
     <li className="bt-row aces-drawer__row">
       <span className="bt-row__text">
         <strong>{u.name}</strong>
+        {isConversionCard(u.card) && <span className="bt-tag">UNOFFICIAL</span>}
         <span className="bt-tag">{force === "player" ? (u.flags.automated ? "Yours, automated" : "Yours") : "Automated"}</span>
         {u.flags.withdrawing && <span className="bt-tag">F, withdrawing</span>}
         {u.flags.fleeing && <span className="bt-tag">Fleeing</span>}

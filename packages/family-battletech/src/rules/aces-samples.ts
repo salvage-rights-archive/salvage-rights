@@ -7,7 +7,8 @@
 import { ACES_LETTERS } from "../data/aces-vocab";
 import type { ColumnId, CommandLetter } from "../data/aces-vocab";
 import { deckKey } from "./aces-card";
-import { newAsUnit } from "./as-unit";
+import { newAsUnit, unitTitle } from "./as-unit";
+import { transformableModeOf } from "../data/as-conversion";
 import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
 import type { AsUnit } from "./as-unit";
 import type { AcesCard, AcesRecord, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TokenUse } from "./aces-card";
@@ -214,14 +215,16 @@ export function sampleUnits(): AsUnit[] {
   });
   const team = TEAM_SAMPLE_CARDS.map((entry): AsUnit => {
     const base = newAsUnit(`sample-${entry.id}`);
+    const mode = transformableModeOf(entry.unitId, entry.mode);
     return {
       ...base,
       sample: true,
       name: { chassis: entry.chassis, model: entry.model },
+      ...(mode === "" ? {} : { mode }),
       card: structuredClone(entry.card),
       rulesLevel: "fan-made",
       year: entry.year,
-      notes: `${entry.mode === "" ? "" : `${entry.mode}. `}Fan-made Salvage Rights Archive Team sample, converted from its Classic record. Conversion Gear is fan-made custom equipment.`,
+      notes: `${mode === "" ? "" : `${mode}. `}Fan-made Salvage Rights Archive Team sample (UNOFFICIAL), converted from its Classic record. Conversion Gear is fan-made custom equipment; see its Fan TRO page for the class rule.`,
     };
   });
   return [...lance, ...team];
@@ -237,7 +240,7 @@ export function withoutSample<T extends { sample?: true }>(record: T): T {
 
 /** Roster units to offer: a sample unit steps aside where the player saved one under the same name. */
 export function withoutShadowedSampleUnits(units: readonly AsUnit[]): AsUnit[] {
-  const name = (u: AsUnit): string => `${u.name.chassis} ${u.name.model}`.trim().toLowerCase();
+  const name = (u: AsUnit): string => unitTitle(u).trim().toLowerCase();
   const own = new Set(units.filter((u) => u.sample !== true).map(name));
   return units.filter((u) => u.sample !== true || !own.has(name(u)));
 }

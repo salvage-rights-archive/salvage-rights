@@ -102,13 +102,19 @@ export default function AsCardFace({ card }: { card: PrintCard }) {
   const bubbles = bubbleLayout(card.armor, card.structure, bubbleWidth, 26);
   const rowY = (row: number) => 148 + row * bubbles.pitch + bubbles.diameter / 2;
   const fit = card.specialsFit;
-  const label = `${title}: PV ${String(card.pv)} at Skill ${String(card.skill)}, armor ${String(card.armor)}, structure ${String(card.structure)}`;
+  const label = `${title}${card.unofficial ? ", UNOFFICIAL" : ""}: PV ${String(card.pv)} at Skill ${String(card.skill)}, armor ${String(card.armor)}, structure ${String(card.structure)}`;
   return (
     <svg className="as-cardface" viewBox={`0 0 ${String(CARD_WIDTH)} ${String(CARD_HEIGHT)}`} role="img" aria-label={label} data-unit={card.unitId}>
       <rect x={2} y={2} width={346} height={246} rx={9} fill="#fff" stroke="#000" strokeWidth={3} />
 
       <text x={13} y={15} fontSize={6.5} fontWeight={700} letterSpacing={0.8}>UNIT NAME</text>
       <Fit text={title} x={13} y={38} size={19} max={214} weight={800} />
+      {card.unofficial && (
+        <g className="as-cardface__unofficial">
+          <rect x={13} y={42} width={67} height={8.5} rx={1.5} fill="#fff" stroke="#000" strokeWidth={0.9} />
+          <text x={16} y={48.5} fontSize={6.2} fontWeight={800} letterSpacing={0.6}>UNOFFICIAL</text>
+        </g>
+      )}
 
       <path d="M240 6 L340 6 L340 44 L252 44 Z" fill="#d4d4d4" stroke="#000" strokeWidth={1} />
       <text x={254} y={34} fontSize={13} fontWeight={800}>PV:</text>
