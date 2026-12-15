@@ -6,6 +6,7 @@ import { battletechImage } from "../../artwork/images";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
+import { TEAM_SAMPLES } from "../../data/team-samples";
 import manifest from "../../index";
 import FanTroHomePage from "./FanTroHomePage";
 
@@ -68,6 +69,26 @@ describe("Fan TROs home", () => {
       const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });
       expect(classic.getAttribute("href")).toBe(`/battletech/classic/${spec.family === "mech" ? "editor" : "vehicle-editor"}?id=${id}`);
       const card = screen.getByRole("link", { name: `${spec.name}: Alpha Strike card` });
+      expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
+    }
+  });
+
+  it("links every team sample mode to its Classic record and its Alpha Strike card", () => {
+    render(
+      <MemoryRouter>
+        <FanTroHomePage />
+      </MemoryRouter>,
+    );
+    for (const spec of TEAM_SAMPLES) {
+      const unit = SALVAGE_RIGHTS_PUBLISHER.units.find((one) => one.id === spec.unitId);
+      if (unit === undefined) throw new Error(`${spec.unitId} is missing`);
+      const count = TEAM_SAMPLES.filter((one) => one.unitId === spec.unitId).length;
+      const suffix = count > 1 ? ` (${spec.mode})` : "";
+      const id = encodeURIComponent(spec.id);
+      const classicRoute = spec.family === "mech" ? "/battletech/classic/editor" : spec.family === "vehicle" ? "/battletech/classic/vehicle-editor" : "/battletech/aerotech/editor";
+      const classic = screen.getByRole("link", { name: `${unit.name}: Open in Classic${suffix}` });
+      expect(classic.getAttribute("href")).toBe(`${classicRoute}?id=${id}`);
+      const card = screen.getByRole("link", { name: `${unit.name}: Alpha Strike card${suffix}` });
       expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
     }
   });

@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 import { exportStore, openStore } from "@salvage-rights/shared";
 import { isSample, newAcesCard } from "../../rules/aces-card";
 import type { AcesCard, SupportCard } from "../../rules/aces-card";
-import { acesSamples, withoutSample } from "../../rules/aces-samples";
+import { acesSamples, sampleUnits, withoutSample } from "../../rules/aces-samples";
 import { openAsStorage } from "../as/storage";
 import { emptyLibrary, fromLibraryFile, libraryOf, openAcesStorage, planLibraryImport, toLibraryFile } from "./storage";
 
@@ -64,7 +64,7 @@ describe("Aces card storage", () => {
     expect(records.filter((r) => !isSample(r)).map((r) => r.id)).toEqual(["c1"]);
     const file = toLibraryFile(libraryOf(records));
     expect([...file.cards, ...file.commands, ...file.orders, ...file.supports].map((r) => r.id)).toEqual(["c1"]);
-    expect((await (await openAsStorage()).list()).map((e) => e.unit?.sample)).toEqual([true, true, true, true]);
+    expect((await (await openAsStorage()).list()).map((e) => e.unit?.sample)).toEqual(sampleUnits().map(() => true));
     expect(Object.keys((await exportStore(await openStore("battletech"))).entries)).toEqual(["aces-card:c1"]);
 
     // An edited sample is the player's own once saved from an editor, and a force naming a sample unit loses that member on removal.

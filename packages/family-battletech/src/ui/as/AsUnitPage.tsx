@@ -12,6 +12,8 @@ import { loadCatalog } from "../../rules/catalog";
 import type { MechRecord } from "../../rules/mech";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { pleiadesDesignOf } from "../../rules/pleiades-designs";
+import { teamSampleSpecOf } from "../../data/team-samples";
+import { teamSampleCardOf } from "../../rules/team-samples";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
 import type { AsDamage, AsUnit } from "../../rules/as-unit";
 import { asOfficialMark } from "../../rules/as-mul";
@@ -252,14 +254,19 @@ export default function AsUnitPage() {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) {
-          // A Pleiades design (BattleMech or Combat Vehicle) opens as a converted card for review when it is not saved on this device yet.
+          // A Pleiades design (BattleMech or Combat Vehicle) or a team sample opens as a converted card for review when it is not saved on this device yet.
           const spec = pleiadesSpecOf(id);
-          if (spec !== undefined) {
+          const team = teamSampleSpecOf(id);
+          if (spec !== undefined || team !== undefined) {
             const catalog = await loadCatalog();
             if (!live) return;
-            const record = pleiadesDesignOf(id, DEFAULT_EDITION, catalog);
-            const conversion = spec.family === "vehicle" ? convertClassicVehicle(record as VehicleRecord, catalog) : convertClassicMech(record as MechRecord, catalog);
-            setLoaded({ state: "ready", storage, unit: conversionDraft(record, conversion, id, new Date().toISOString()), isNew: true, review: true });
+            if (team !== undefined) {
+              setLoaded({ state: "ready", storage, unit: teamSampleCardOf(id, catalog, DEFAULT_EDITION), isNew: true, review: true });
+            } else {
+              const record = pleiadesDesignOf(id, DEFAULT_EDITION, catalog);
+              const conversion = spec!.family === "vehicle" ? convertClassicVehicle(record as VehicleRecord, catalog) : convertClassicMech(record as MechRecord, catalog);
+              setLoaded({ state: "ready", storage, unit: conversionDraft(record, conversion, id, new Date().toISOString()), isNew: true, review: true });
+            }
           } else setLoaded({ state: "missing" });
         } else if (!entry.unit) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, unit: entry.unit, isNew: false });

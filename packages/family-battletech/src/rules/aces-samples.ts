@@ -8,6 +8,7 @@ import { ACES_LETTERS } from "../data/aces-vocab";
 import type { ColumnId, CommandLetter } from "../data/aces-vocab";
 import { deckKey } from "./aces-card";
 import { newAsUnit } from "./as-unit";
+import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
 import type { AsUnit } from "./as-unit";
 import type { AcesCard, AcesRecord, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TokenUse } from "./aces-card";
 
@@ -199,9 +200,9 @@ const LANCE: UnitPlan[] = [
   { chassis: "Sample Reach", model: "SR-3", role: "Sniper", size: 2, tmm: 1, inches: 6, pv: 28, damage: [1, 2, 3], armor: 3, structure: 4 },
 ];
 
-/** The sample lance, ready to save as roster units, each flagged as a sample. */
+/** The sample lance, plus the Salvage Rights Archive Team's own samples, ready to save as roster units, each flagged as a sample. */
 export function sampleUnits(): AsUnit[] {
-  return LANCE.map((p) => {
+  const lance = LANCE.map((p): AsUnit => {
     const base = newAsUnit(`sample-${p.model.toLowerCase()}`);
     const [s, m, l] = p.damage.map((value) => ({ value }));
     return {
@@ -211,6 +212,19 @@ export function sampleUnits(): AsUnit[] {
       card: { ...base.card, type: "BM", size: p.size, tmm: p.tmm, move: [{ inches: p.inches, mode: "" }], role: p.role, pv: p.pv, damage: { s: s!, m: m!, l: l! }, ov: 1, armor: p.armor, structure: p.structure },
     };
   });
+  const team = TEAM_SAMPLE_CARDS.map((entry): AsUnit => {
+    const base = newAsUnit(`sample-${entry.id}`);
+    return {
+      ...base,
+      sample: true,
+      name: { chassis: entry.chassis, model: entry.model },
+      card: structuredClone(entry.card),
+      rulesLevel: "fan-made",
+      year: entry.year,
+      notes: `${entry.mode === "" ? "" : `${entry.mode}. `}Fan-made Salvage Rights Archive Team sample, converted from its Classic record. Conversion Gear is fan-made custom equipment.`,
+    };
+  });
+  return [...lance, ...team];
 }
 
 /** The record as the player owns it: the sample flag cleared. Used wherever a player saves, edits or imports a card or unit. */

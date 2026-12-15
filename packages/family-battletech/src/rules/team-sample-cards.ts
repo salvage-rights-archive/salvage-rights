@@ -1,0 +1,658 @@
+// The Salvage Rights Archive Team's samples as converted Alpha Strike cards for the Aces sample roster.
+// Generated from rules/team-samples.ts and kept in step by rules/team-samples.test.ts; edit the Classic sample, not this file.
+import type { AsCard } from "./as-unit";
+
+export interface TeamSampleCardEntry {
+  id: string;
+  unitId: string;
+  mode: string;
+  name: string;
+  chassis: string;
+  model: string;
+  year: number;
+  card: AsCard;
+}
+
+export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
+  {
+    "id": "team-gabion-gbn-2s",
+    "unitId": "gabion-gbn-2s",
+    "mode": "",
+    "name": "Gabion GBN-2S",
+    "chassis": "Gabion",
+    "model": "GBN-2S",
+    "year": 3151,
+    "card": {
+      "type": "CV",
+      "size": 4,
+      "tmm": 1,
+      "move": [
+        {
+          "inches": 8,
+          "mode": "t"
+        }
+      ],
+      "role": "Brawler",
+      "pv": 38,
+      "damage": {
+        "s": {
+          "value": 0,
+          "minimal": true
+        },
+        "m": null,
+        "l": null
+      },
+      "ov": 0,
+      "armor": 10,
+      "structure": 4,
+      "specials": [
+        {
+          "code": "ARTS",
+          "values": [
+            "1"
+          ],
+          "raw": "ARTS-1"
+        },
+        {
+          "code": "CASE",
+          "values": [],
+          "raw": "CASE"
+        },
+        {
+          "code": "PNT",
+          "values": [
+            "1"
+          ],
+          "raw": "PNT1"
+        },
+        {
+          "code": "REAR",
+          "values": [
+            "0*",
+            "-",
+            "-"
+          ],
+          "raw": "REAR0*/-/-"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-ravelin-rvl-1-vtol",
+    "unitId": "ravelin-rvl-1",
+    "mode": "VTOL mode",
+    "name": "Ravelin RVL-1",
+    "chassis": "Ravelin",
+    "model": "RVL-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 1,
+      "tmm": 3,
+      "move": [
+        {
+          "inches": 16,
+          "mode": "v"
+        }
+      ],
+      "role": "Scout",
+      "pv": 25,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 3,
+      "structure": 2,
+      "specials": [
+        {
+          "code": "PNT",
+          "values": [
+            "1"
+          ],
+          "raw": "PNT1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-ravelin-rvl-1-mech",
+    "unitId": "ravelin-rvl-1",
+    "mode": "'Mech mode",
+    "name": "Ravelin RVL-1",
+    "chassis": "Ravelin",
+    "model": "RVL-1",
+    "year": 3152,
+    "card": {
+      "type": "BM",
+      "size": 1,
+      "tmm": 1,
+      "move": [
+        {
+          "inches": 8,
+          "mode": "j"
+        }
+      ],
+      "role": "Brawler",
+      "pv": 18,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 3,
+      "structure": 3,
+      "specials": []
+    }
+  },
+  {
+    "id": "team-redoubt-rdt-1-shuttle",
+    "unitId": "redoubt-rdt-1",
+    "mode": "Shuttle mode",
+    "name": "Redoubt RDT-1",
+    "chassis": "Redoubt",
+    "model": "RDT-1",
+    "year": 3152,
+    "card": {
+      "type": "SC",
+      "size": 1,
+      "tmm": null,
+      "move": [
+        {
+          "inches": 3,
+          "mode": "a"
+        }
+      ],
+      "role": null,
+      "pv": 27,
+      "damage": {
+        "s": {
+          "value": 1
+        },
+        "m": {
+          "value": 1
+        },
+        "l": null,
+        "e": null
+      },
+      "ov": 0,
+      "armor": 10,
+      "structure": 8,
+      "specials": [
+        {
+          "code": "SPC",
+          "values": [],
+          "raw": "SPC"
+        },
+        {
+          "code": "VSTOL",
+          "values": [],
+          "raw": "VSTOL"
+        },
+        {
+          "code": "LG",
+          "values": [],
+          "raw": "LG"
+        },
+        {
+          "code": "ARTS",
+          "values": [
+            "1"
+          ],
+          "raw": "ARTS-1"
+        }
+      ],
+      "thrust": 3,
+      "threshold": 1,
+      "arcs": [
+        {
+          "name": "Nose",
+          "classes": {
+            "std": {
+              "s": {
+                "value": 1
+              },
+              "m": {
+                "value": 1
+              },
+              "l": null,
+              "e": null
+            }
+          }
+        },
+        {
+          "name": "Left Wing",
+          "classes": {}
+        },
+        {
+          "name": "Right Wing",
+          "classes": {}
+        },
+        {
+          "name": "Aft",
+          "classes": {}
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-redoubt-rdt-1-mech",
+    "unitId": "redoubt-rdt-1",
+    "mode": "'Mech mode",
+    "name": "Redoubt RDT-1",
+    "chassis": "Redoubt",
+    "model": "RDT-1",
+    "year": 3152,
+    "card": {
+      "type": "BM",
+      "size": 4,
+      "tmm": 0,
+      "move": [
+        {
+          "inches": 4,
+          "mode": ""
+        }
+      ],
+      "role": "Juggernaut",
+      "pv": 49,
+      "damage": {
+        "s": {
+          "value": 1
+        },
+        "m": {
+          "value": 1
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 10,
+      "structure": 11,
+      "specials": [
+        {
+          "code": "ARTS",
+          "values": [
+            "1"
+          ],
+          "raw": "ARTS-1"
+        },
+        {
+          "code": "LG",
+          "values": [],
+          "raw": "LG"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-palisade-pls-1-hover",
+    "unitId": "palisade-pls-1",
+    "mode": "Hover mode",
+    "name": "Palisade PLS-1",
+    "chassis": "Palisade",
+    "model": "PLS-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 2,
+      "tmm": 3,
+      "move": [
+        {
+          "inches": 16,
+          "mode": "h"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 36,
+      "damage": {
+        "s": {
+          "value": 3
+        },
+        "m": {
+          "value": 3
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 5,
+      "structure": 2,
+      "specials": []
+    }
+  },
+  {
+    "id": "team-palisade-pls-1-wige",
+    "unitId": "palisade-pls-1",
+    "mode": "WiGE mode",
+    "name": "Palisade PLS-1",
+    "chassis": "Palisade",
+    "model": "PLS-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 2,
+      "tmm": 2,
+      "move": [
+        {
+          "inches": 12,
+          "mode": "g"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 30,
+      "damage": {
+        "s": {
+          "value": 3
+        },
+        "m": {
+          "value": 3
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 5,
+      "structure": 2,
+      "specials": []
+    }
+  },
+  {
+    "id": "team-bartizan-btz-1-vtol",
+    "unitId": "bartizan-btz-1",
+    "mode": "VTOL mode",
+    "name": "Bartizan BTZ-1",
+    "chassis": "Bartizan",
+    "model": "BTZ-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 1,
+      "tmm": 3,
+      "move": [
+        {
+          "inches": 16,
+          "mode": "v"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 32,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 4,
+      "structure": 2,
+      "specials": [
+        {
+          "code": "PRB",
+          "values": [],
+          "raw": "PRB"
+        },
+        {
+          "code": "RCN",
+          "values": [],
+          "raw": "RCN"
+        },
+        {
+          "code": "TAG",
+          "values": [],
+          "raw": "TAG"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-bartizan-btz-1-wige",
+    "unitId": "bartizan-btz-1",
+    "mode": "WiGE mode",
+    "name": "Bartizan BTZ-1",
+    "chassis": "Bartizan",
+    "model": "BTZ-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 1,
+      "tmm": 2,
+      "move": [
+        {
+          "inches": 12,
+          "mode": "g"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 27,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 4,
+      "structure": 2,
+      "specials": [
+        {
+          "code": "PRB",
+          "values": [],
+          "raw": "PRB"
+        },
+        {
+          "code": "RCN",
+          "values": [],
+          "raw": "RCN"
+        },
+        {
+          "code": "TAG",
+          "values": [],
+          "raw": "TAG"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-buttress-bts-1-mech",
+    "unitId": "buttress-bts-1",
+    "mode": "'Mech mode",
+    "name": "Buttress BTS-1",
+    "chassis": "Buttress",
+    "model": "BTS-1",
+    "year": 3152,
+    "card": {
+      "type": "BM",
+      "size": 4,
+      "tmm": 1,
+      "move": [
+        {
+          "inches": 8,
+          "mode": ""
+        }
+      ],
+      "role": "Brawler",
+      "pv": 29,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 1
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 7,
+      "structure": 6,
+      "specials": []
+    }
+  },
+  {
+    "id": "team-buttress-bts-1-vehicle",
+    "unitId": "buttress-bts-1",
+    "mode": "Vehicle mode",
+    "name": "Buttress BTS-1",
+    "chassis": "Buttress",
+    "model": "BTS-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 4,
+      "tmm": 1,
+      "move": [
+        {
+          "inches": 8,
+          "mode": "t"
+        }
+      ],
+      "role": "Brawler",
+      "pv": 24,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 1
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 7,
+      "structure": 4,
+      "specials": [
+        {
+          "code": "PNT",
+          "values": [
+            "1"
+          ],
+          "raw": "PNT1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-moat-dvb-1-hydrofoil",
+    "unitId": "moat-dvb-1",
+    "mode": "Hydrofoil mode",
+    "name": "Moat DVB-1",
+    "chassis": "Moat",
+    "model": "DVB-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 1,
+      "tmm": 3,
+      "move": [
+        {
+          "inches": 16,
+          "mode": "n"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 29,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": {
+          "value": 0,
+          "minimal": true
+        }
+      },
+      "ov": 0,
+      "armor": 4,
+      "structure": 2,
+      "specials": [
+        {
+          "code": "IF",
+          "values": [
+            "0*"
+          ],
+          "raw": "IF0*"
+        },
+        {
+          "code": "TUR",
+          "values": [
+            "1",
+            "1",
+            "0"
+          ],
+          "raw": "TUR(1/1/0)",
+          "inner": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-moat-dvb-1-submarine",
+    "unitId": "moat-dvb-1",
+    "mode": "Submarine mode",
+    "name": "Moat DVB-1",
+    "chassis": "Moat",
+    "model": "DVB-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 1,
+      "tmm": 1,
+      "move": [
+        {
+          "inches": 8,
+          "mode": "s"
+        }
+      ],
+      "role": "Brawler",
+      "pv": 18,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": {
+          "value": 0,
+          "minimal": true
+        }
+      },
+      "ov": 0,
+      "armor": 4,
+      "structure": 2,
+      "specials": [
+        {
+          "code": "IF",
+          "values": [
+            "0*"
+          ],
+          "raw": "IF0*"
+        },
+        {
+          "code": "TUR",
+          "values": [
+            "1",
+            "1",
+            "0"
+          ],
+          "raw": "TUR(1/1/0)",
+          "inner": []
+        }
+      ]
+    }
+  }
+];

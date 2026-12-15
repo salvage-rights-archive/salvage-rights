@@ -38,7 +38,7 @@ describe("Aces sample cards", () => {
       startLetter: "A",
     });
     expect(isAcesGame(game)).toBe(true);
-    expect(lance.map((u) => defaultDeck(u.card, recordedDecks(cards)).key)).toEqual(["Brawler", "Brawler", "Sniper", "Sniper"]);
+    expect(lance.slice(0, 4).map((u) => defaultDeck(u.card, recordedDecks(cards)).key)).toEqual(["Brawler", "Brawler", "Sniper", "Sniper"]);
   });
 
   it("give way to a deck, commander, order or support card the player records themselves, and to nothing else", () => {
@@ -51,9 +51,12 @@ describe("Aces sample cards", () => {
   });
 
   it("make a lance of four flagged units whose roles match the two decks, and a sample unit steps aside for the player's own of the same name", () => {
-    expect(lance.map((u) => [u.sample, u.card.role])).toEqual([[true, "Brawler"], [true, "Brawler"], [true, "Sniper"], [true, "Sniper"]]);
+    expect(lance.slice(0, 4).map((u) => [u.sample, u.card.role])).toEqual([[true, "Brawler"], [true, "Brawler"], [true, "Sniper"], [true, "Sniper"]]);
+    expect(lance.length).toBe(17);
+    expect(lance.every((u) => u.sample === true)).toBe(true);
+    expect(new Set(lance.map((u) => u.id)).size).toBe(lance.length);
     const mine: AsUnit = { ...structuredClone(lance[0]!), id: "mine" };
     delete mine.sample;
-    expect(withoutShadowedSampleUnits([...lance, mine]).map((u) => u.id)).toEqual([lance[1]!.id, lance[2]!.id, lance[3]!.id, "mine"]);
+    expect(withoutShadowedSampleUnits([...lance, mine]).map((u) => u.id)).toEqual([...lance.slice(1).map((u) => u.id), "mine"]);
   });
 });

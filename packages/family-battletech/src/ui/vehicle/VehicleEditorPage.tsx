@@ -44,6 +44,8 @@ import "./vehicle.scss";
 import { DEFAULT_EDITION, bvLabel, bvSpelled, bvWord, editionName } from "../../data/editions";
 import { pleiadesSpecOf } from "../../data/pleiades-designs";
 import { pleiadesDesignOf } from "../../rules/pleiades-designs";
+import { teamSampleRecordOf } from "../../rules/team-samples";
+import { teamSampleSpecOf } from "../../data/team-samples";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
 
 /** What the editor holds: a plain vehicle, or an OmniVehicle chassis whose selected configuration (or base) is shown as a record. */
@@ -82,7 +84,11 @@ function Loader({ id }: { id: string }) {
           // A Pleiades design opens as a preview in Classic when it is not saved on this device yet.
           const spec = pleiadesSpecOf(id);
           if (spec?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
-          else setLoaded({ state: "missing" });
+          else {
+            const team = teamSampleSpecOf(id);
+            if (team?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
+            else setLoaded({ state: "missing" });
+          }
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: entry.record });

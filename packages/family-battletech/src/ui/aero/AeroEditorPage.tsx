@@ -5,6 +5,9 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { aeroEditionName } from "../../data/aero";
+import { DEFAULT_EDITION } from "../../data/editions";
+import { teamSampleRecordOf } from "../../rules/team-samples";
+import { teamSampleSpecOf } from "../../data/team-samples";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { toAeroBlk } from "../../rules/aero-blk";
@@ -48,7 +51,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: AeroStorage; catalog: Catalog; doc: Doc };
+  | { state: "ready"; storage: AeroStorage; catalog: Catalog; doc: Doc; unsaved?: boolean };
 
 /** The editor for the unit named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function AeroEditorPage() {
@@ -71,8 +74,13 @@ function Loader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openAeroStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
-        else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
+        if (!entry) {
+          const team = teamSampleSpecOf(id);
+          if (team?.family === "aero") {
+            const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as AeroRecord;
+            setLoaded({ state: "ready", storage, catalog, doc: record, unsaved: true });
+          } else setLoaded({ state: "missing" });
+        } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, doc: entry.record });
       } catch {
@@ -84,7 +92,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -139,8 +147,8 @@ export function targetFor(where: AeroFinding["where"], record: AeroRecord): stri
   return undefined;
 }
 
-function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?: string; catalog: Catalog; storage: AeroStorage }) {
-  const { record: doc, saved, dirty, canUndo, canRedo, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory<Doc>(initial, (d) => (isOmni(d) ? storage.saveChassis(d) : storage.save(d)));
+function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc; unsaved?: boolean; startAt?: string; catalog: Catalog; storage: AeroStorage }) {
+  const { record: doc, saved, dirty, neverSaved, canUndo, canRedo, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory<Doc>(initial, (d) => (isOmni(d) ? storage.saveChassis(d) : storage.save(d)), unsaved === true);
   const [weightOpen, setWeightOpen] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
   /** An OmniFighter chassis shows one of its configurations, or the base, as a record; this is which. */
@@ -325,7 +333,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
 
       <div className="bt-editor__info">
         {weightOpen && tally && <WeightLines lines={tally.lines} />}
-        {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        {dirty && <p className="bt-hint">{neverSaved ? "This unit is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
         <CopyNotes headingRef={headingRef} />
       </div>
 

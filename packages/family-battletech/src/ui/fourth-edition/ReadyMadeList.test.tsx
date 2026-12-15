@@ -5,6 +5,7 @@ import { render, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeAll, describe, expect, it, vi } from "vitest";
 import { ALL_MAGAZINE_DESIGNS } from "../../data/battletechnology-designs";
+import { TEAM_SAMPLES } from "../../data/team-samples";
 import { rulesetOf } from "../../data/rulesets";
 import type { Ruleset } from "../../data/rulesets";
 import { loadCatalog } from "../../rules/catalog";
@@ -192,10 +193,12 @@ describe("the designs of BattleTechnology magazine", () => {
     const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
     // Total Warfare builds every design but the Land-Air Mech, whose book is the Compendium (its own rules ask another build).
     const OFFERED_TW = ALL_MAGAZINE_DESIGNS.filter((spec) => spec.family !== "mech" || spec.configuration !== "lam" || spec.chassis === "Sandman").length;
-    // The two current editions also offer Pleiades Mechworks' 19 designs, Fan-made and never OFFICIAL.
-    expect(within(current.container).getAllByRole("listitem")).toHaveLength(OFFERED_TW + 19);
+    // The two current editions also offer Pleiades Mechworks' 19 designs and the Salvage Rights Archive Team's 12 Classic sample modes, Fan-made and never OFFICIAL.
+    const TEAM_CLASSIC = TEAM_SAMPLES.filter((spec) => spec.family !== "aero").length;
+    expect(TEAM_CLASSIC).toBe(12);
+    expect(within(current.container).getAllByRole("listitem")).toHaveLength(OFFERED_TW + 19 + TEAM_CLASSIC);
     expect(within(current.container).getAllByText(/Licensed non-canon here, not OFFICIAL/)).toHaveLength(OFFERED_TW);
-    expect(within(current.container).getAllByText(/Fan-made, not OFFICIAL/)).toHaveLength(19);
+    expect(within(current.container).getAllByText(/Fan-made, not OFFICIAL/)).toHaveLength(19 + TEAM_CLASSIC);
     await user.click(within(current.container).getByRole("button", { name: "Add FLC-4N Falcon" }));
     const falcon = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([falcon?.editionId, falcon?.rulesLevel, falcon?.official]).toEqual(["total-warfare", "licensed-noncanon", undefined]);
