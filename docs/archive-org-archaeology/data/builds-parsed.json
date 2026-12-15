@@ -23045,7 +23045,7 @@
     "model": null,
     "mass": 745000,
     "tech": "Clan",
-    "year": null,
+    "year": 2372,
     "status": "parsed",
     "loadout": "2x NAC/35, 24 rounds [Nose]; 5x ER Large Laser [Nose]; 2x NAC/35, 22 rounds [Sides/Wings]; 3x White Shark capital missile, 30 rounds [Sides/Wings]; 5x Large Pulse Laser [Sides/Wings]; 3x NAC/20, 30 rounds [Broadside]; 3x NAC/20, 30 rounds [Broadside]; 2x NAC/35, 22 rounds [Broadside]; 2x NAC/35, 22 rounds [Broadside]; 3x Naval Laser 55 [Broadside]; 1x Barracuda capital missile, 10 rounds [Broadside]; 5x ER Large Laser [Broadside]; 3x NAC/20, 30 rounds [Aft sides]; 3x NAC/20, 30 rounds [Aft sides]; 3x Naval Laser 55 [Aft sides]; 1x Barracuda capital missile, 10 rounds [Aft sides]; 5x Large Pulse Laser [Aft sides]; 2x NAC/35, 22 rounds [Aft]; 2x NAC/35, 22 rounds [Aft]; 4x Naval Laser 45 [Aft]; 2x White Shark capital missile, 20 rounds [Aft]; 5x ER Large Laser [Aft]",
     "weapons": [
@@ -23769,7 +23769,7 @@
     "model": null,
     "mass": 802000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2691,
     "status": "parsed",
     "loadout": "2x NAC/30, 46 rounds [Nose]; 2x NAC/30, 46 rounds [Nose]; 4x White Shark capital missile, 40 rounds [Sides/Wings]; 1x Barracuda capital missile, 10 rounds [Sides/Wings]; 2x NAC/30, 44 rounds [Sides/Wings]; 2x NAC/30, 44 rounds [Sides/Wings]; 3x NAC/20, 36 rounds [Broadside]; 3x NAC/20, 36 rounds [Broadside]; 2x NAC/20, 24 rounds [Broadside]; 1x Barracuda capital missile, 10 rounds [Broadside]; 3x NAC/20, 39 rounds [Aft sides]; 3x NAC/20, 39 rounds [Aft sides]; 2x NAC/20, 26 rounds [Aft sides]; 1x Barracuda capital missile, 10 rounds [Aft sides]; 2x NAC/30, 44 rounds [Aft]; 2x NAC/30, 44 rounds [Aft]; 2x NAC/30, 44 rounds [Aft]",
     "weapons": [
@@ -23950,7 +23950,7 @@
     "model": null,
     "mass": 12500,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2790,
     "status": "parsed",
     "loadout": "1x Large Laser [Nose]; 1x LRM 20, 12 rounds [Nose]; 1x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x LRM 20, 30 rounds [Sides/Wings]; 1x Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 1x LRM 20, 30 rounds [Aft sides]; 1x Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -23992,7 +23992,7 @@
     "model": null,
     "mass": 12500,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2790,
     "status": "parsed",
     "loadout": "1x Large Laser [Nose]; 3x PPC [Nose]; 1x LRM 20, 12 rounds [Nose]; 1x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x PPC [Sides/Wings]; 1x LRM 20, 30 rounds [Sides/Wings]; 1x Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 1x PPC [Aft sides]; 1x LRM 20, 30 rounds [Aft sides]; 1x Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -24229,7 +24229,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3066,
     "status": "parsed",
     "loadout": "1x Screen Launcher, 10 rounds [Nose]; 1x Comstar ER PPC [Nose]; 2x Gauss Rifle, 24 rounds [Nose]; 2x LRM 20, 24 rounds [Nose]; 2x Medium Laser [Nose]; 1x Comstar ER PPC [Sides/Wings]; 2x Gauss Rifle, 24 rounds [Sides/Wings]; 2x LRM 20, 24 rounds [Sides/Wings]; 2x ER Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 2x ER Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 1x Screen Launcher, 10 rounds [Aft]; 2x ER Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -24270,7 +24270,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3066,
     "status": "parsed",
     "loadout": "1x NL55, 10 rounds [Nose]; 1x Screen Launcher, 10 rounds [Nose]; 2x Comstar ER PPC [Nose]; 4x Gauss Rifle, 48 rounds [Nose]; 3x LRM 20, 36 rounds [Nose]; 1x Medium Laser [Nose]; 2x Comstar ER PPC [Sides/Wings]; 4x Gauss Rifle, 48 rounds [Sides/Wings]; 2x LRM 20, 24 rounds [Sides/Wings]; 2x ER Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 2x ER Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 1x Screen Launcher, 10 rounds [Aft]; 2x ER Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -24313,7 +24313,7 @@
     "model": null,
     "mass": 1400,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3054,
     "status": "parsed",
     "loadout": "1x ER Large Laser [Nose]; 2x Medium Laser [Nose]; 1x LRM 20, 12 rounds [Nose]; 1x ER PPC [Nose]; 1x Large Pulse Laser [Nose]; 2x Medium Pulse Laser [Nose]; 1x Streak SRM 2, 50 rounds [Nose]; 1x LB 10-X AC, 10 rounds [Nose]; 1x Large Laser [Sides/Wings]; 1x LRM 10, 12 rounds [Sides/Wings]; 1x LB 10-X AC, 10 rounds [Sides/Wings]; 1x Large Laser [Aft sides]; 1x Medium Laser [Aft sides]; 1x Streak SRM 2, 50 rounds [Aft sides]; 1x LRM 20, 12 rounds [Aft]; 2x Small Pulse Laser [Aft]; 1x ER PPC [Aft]; 1x Large Pulse Laser [Aft]; 1x LB 10-X AC, 10 rounds [Aft]",
     "weapons": [
@@ -24425,7 +24425,7 @@
     "model": null,
     "mass": 4500,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2801,
     "status": "parsed",
     "loadout": "1x PPC [Nose]; 1x AC/5, 40 rounds [Nose]; 1x LRM 15, 24 rounds [Nose]; 2x Medium Laser [Nose]; 1x AC/5, 20 rounds [Sides/Wings]; 2x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -24466,7 +24466,7 @@
     "model": null,
     "mass": 4500,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3054,
     "status": "parsed",
     "loadout": "1x ER PPC [Nose]; 1x AC/5, 40 rounds [Nose]; 1x LRM 15, 24 rounds [Nose]; 2x Medium Laser [Nose]; 1x AC/5, 20 rounds [Sides/Wings]; 2x ER Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x ER Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -24507,7 +24507,7 @@
     "model": null,
     "mass": 760000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2542,
     "status": "parsed",
     "loadout": "1x Killer Whale capital missile, 10 rounds [Nose]; 1x LRM 20, 12 rounds [Nose]; 2x NAC/30, 50 rounds [Sides/Wings]; 2x Ultra AC/20, 100 rounds [Sides/Wings]; 1x White Shark capital missile, 10 rounds [Broadside]; 2x NAC/10, 74 rounds [Broadside]; 2x ER Large Laser [Broadside]; 1x LRM 20, 12 rounds [Broadside]; 2x Ultra AC/20, 150 rounds [Broadside]; 1x NAC/30, 25 rounds [Aft sides]; 2x NAC/10, 76 rounds [Aft sides]; 2x ER Large Laser [Aft sides]; 3x Ultra AC/20, 200 rounds [Aft sides]; 2x NAC/30, 50 rounds [Aft]; 2x Ultra AC/20, 100 rounds [Aft]",
     "weapons": [
@@ -24967,7 +24967,7 @@
     "model": null,
     "mass": 16000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "3x Kraken-T capital missile, 30 rounds [Nose]; 2x MRM 40, 36 rounds [Nose]; 5x SRM 6, 75 rounds [Nose]; 3x MRM 30, 32 rounds [Sides/Wings]; 2x AC/10, 30 rounds [Sides/Wings]; 2x LRM 20, 36 rounds [Sides/Wings]; 5x PPC [Sides/Wings]; 1x Screen Launcher, 20 rounds [Aft sides]; 5x AC/10, 200 rounds [Aft sides]; 3x SRM 4, 75 rounds [Aft sides]; 3x Medium Laser [Aft sides]; 7x Large Laser [Aft]",
     "weapons": [
@@ -25234,7 +25234,7 @@
     "model": null,
     "mass": 612000,
     "tech": "Clan",
-    "year": null,
+    "year": 2711,
     "status": "parsed",
     "loadout": "2x NAC/20, 32 rounds [Nose]; 5x ER Large Laser [Nose]; 3x Anti-Missile System, 240 rounds [Nose]; 3x NAC/20, 51 rounds [Sides/Wings]; 1x Barracuda capital missile, 10 rounds [Sides/Wings]; 3x Large Pulse Laser [Sides/Wings]; 2x CLStreak LRM5 (OS) [Broadside]; 2x Naval Laser 35 [Broadside]; 5x ER Large Laser [Broadside]; 3x Anti-Missile System, 240 rounds [Broadside]; 2x CLStreak LRM5 (OS) [Aft sides]; 2x Naval Laser 35 [Aft sides]; 3x Large Pulse Laser [Aft sides]; 2x NAC/20, 32 rounds [Aft]; 2x NAC/20, 34 rounds [Aft]; 1x Barracuda capital missile, 10 rounds [Aft]; 5x ER Large Laser [Aft]; 3x Anti-Missile System, 240 rounds [Aft]",
     "weapons": [
@@ -25284,7 +25284,7 @@
     "model": null,
     "mass": 16000,
     "tech": "Clan",
-    "year": null,
+    "year": 3080,
     "status": "parsed",
     "loadout": "1x Heavy NPPC [Nose]; 1x Rotary AC/5 (UK), 80 rounds [Nose]; 1x ATM 12, 15 rounds [Nose]; 1x Medium Pulse Laser [Nose]; 1x ER PPC [Sides/Wings]; 2x ATM 9, 42 rounds [Sides/Wings]; 2x Medium Pulse Laser [Sides/Wings]; 1x ER Large Laser [Aft sides]; 2x Medium Pulse Laser [Aft sides]; 1x ER Large Laser [Aft]; 2x Medium Pulse Laser [Aft]",
     "weapons": [
@@ -25327,7 +25327,7 @@
     "model": null,
     "mass": 16000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2786,
     "status": "parsed",
     "loadout": "1x AC/5, 20 rounds [Nose]; 1x LRM 10, 24 rounds [Nose]; 1x Medium Laser [Nose]; 1x PPC [Sides/Wings]; 2x LRM 10, 24 rounds [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 1x Large Laser [Aft]; 1x Medium Laser [Aft]",
     "weapons": [
@@ -25369,7 +25369,7 @@
     "model": null,
     "mass": 16000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3056,
     "status": "parsed",
     "loadout": "1x AC/5, 20 rounds [Nose]; 1x LRM 10, 24 rounds [Nose]; 1x Medium Pulse Laser [Nose]; 1x ER PPC [Sides/Wings]; 2x LRM 10, 24 rounds [Sides/Wings]; 2x Medium Pulse Laser [Sides/Wings]; 1x ER Large Laser [Aft sides]; 2x Medium Pulse Laser [Aft sides]; 1x ER Large Laser [Aft]; 2x Medium Pulse Laser [Aft]",
     "weapons": [
@@ -25905,7 +25905,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3087,
     "status": "parsed",
     "loadout": "2x ER PPC [Nose]; 6x LRM 20, 180 rounds [Nose]; 4x Anti-Missile System, 480 rounds [Nose]; 2x ER PPC [Sides/Wings]; 4x Large Pulse Laser [Sides/Wings]; 2x LB 20-X AC, 60 rounds [Sides/Wings]; 4x LRM 20, 120 rounds [Sides/Wings]; 2x ER PPC [Aft sides]; 4x Large Pulse Laser [Aft sides]; 2x LB 20-X AC, 60 rounds [Aft sides]; 4x LRM 20, 120 rounds [Aft sides]; 2x ER PPC [Aft]; 6x LRM 20, 180 rounds [Aft]; 4x Anti-Missile System, 480 rounds [Aft]",
     "weapons": [
@@ -26018,7 +26018,7 @@
     "model": null,
     "mass": 8000,
     "tech": "Clan",
-    "year": null,
+    "year": 3092,
     "status": "parsed",
     "loadout": "1x Heavy NPPC [Nose]; 7x ER PPC [Nose]; 6x ATM 12, 60 rounds [Nose]; 1x Rotary AC/5 (UK), 60 rounds [Nose]; 2x Rotary AC/20 (UK), 120 rounds [Sides/Wings]; 4x ER Large Laser [Sides/Wings]; 2x Small Pulse Laser [Sides/Wings]; 4x Medium Pulse Laser [Aft sides]; 3x ATM 12, 30 rounds [Aft sides]; 4x Medium Pulse Laser [Aft]; 3x ATM 12, 30 rounds [Aft]",
     "weapons": [
@@ -26063,7 +26063,7 @@
     "model": null,
     "mass": 8000,
     "tech": "Clan",
-    "year": null,
+    "year": 3095,
     "status": "parsed",
     "loadout": "7x ER PPC [Nose]; 4x ER Large Laser [Sides/Wings]; 2x Small Pulse Laser [Sides/Wings]; 4x Medium Pulse Laser [Aft sides]; 4x Medium Pulse Laser [Aft]",
     "weapons": [
@@ -26100,7 +26100,7 @@
     "model": null,
     "mass": 8000,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "7x ER PPC [Nose]; 6x ATM 12, 60 rounds [Nose]; 1x Rotary AC/5 (UK), 60 rounds [Nose]; 2x Rotary AC/20 (UK), 120 rounds [Sides/Wings]; 4x ER Large Laser [Sides/Wings]; 2x Small Pulse Laser [Sides/Wings]; 4x Medium Pulse Laser [Aft sides]; 3x ATM 12, 30 rounds [Aft sides]; 4x Medium Pulse Laser [Aft]; 3x ATM 12, 30 rounds [Aft]",
     "weapons": [
@@ -26599,7 +26599,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "1x Screen Launcher, 10 rounds [Nose]; 2x Comstar ER PPC [Nose]; 2x LRM 20, 24 rounds [Nose]; 5x Gauss Rifle, 56 rounds [Nose]; 3x Medium Laser [Nose]; 20x Mortar/2 (THB) [Nose]; 1x LRM 20, 12 rounds [Sides/Wings]; 2x ER Large Laser [Sides/Wings]; 1x Medium Laser [Sides/Wings]; 20x Mortar/2 (THB) [Sides/Wings]; 1x ER Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 1x Screen Launcher, 10 rounds [Aft]; 1x ER Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -26750,7 +26750,7 @@
     "model": null,
     "mass": 3000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2655,
     "status": "parsed",
     "loadout": "1x PPC [Nose]; 1x LRM 20, 18 rounds [Nose]; 1x AC/5, 20 rounds [Nose]; 2x Medium Laser [Nose]; 1x PPC [Sides/Wings]; 1x LRM 20, 18 rounds [Sides/Wings]; 1x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 2x PPC [Aft sides]; 1x AC/10, 20 rounds [Aft sides]; 1x AC/5, 20 rounds [Aft sides]; 2x SRM 6, 45 rounds [Aft sides]; 4x Medium Laser [Aft sides]; 1x LRM 20, 12 rounds [Aft]; 2x Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -26798,7 +26798,7 @@
     "model": null,
     "mass": 3000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3056,
     "status": "parsed",
     "loadout": "1x ER PPC [Nose]; 1x LRM 20, 12 rounds [Nose]; 1x Ultra AC/5, 60 rounds [Nose]; 2x Medium Pulse Laser [Nose]; 1x ER PPC [Sides/Wings]; 1x LRM 20, 12 rounds [Sides/Wings]; 1x Large Pulse Laser [Sides/Wings]; 2x Medium Pulse Laser [Sides/Wings]; 2x ER PPC [Aft sides]; 1x Gauss Rifle, 16 rounds [Aft sides]; 2x SRM 6, 45 rounds [Aft sides]; 4x Medium Pulse Laser [Aft sides]; 1x LRM 20, 12 rounds [Aft]; 2x ER Large Laser [Aft]; 2x Medium Pulse Laser [Aft]",
     "weapons": [
@@ -27002,7 +27002,7 @@
     "model": null,
     "mass": 70,
     "tech": "Clan",
-    "year": null,
+    "year": 3016,
     "status": "parsed",
     "loadout": "1x -Empty-, 12800 rounds",
     "weapons": [
@@ -27037,7 +27037,7 @@
     "model": null,
     "mass": 70,
     "tech": "Clan",
-    "year": null,
+    "year": 3016,
     "status": "parsed",
     "loadout": "1x LRM 20, 12 rounds [Nose]; 1x ER PPC [Sides/Wings]; 1x Large Pulse Laser [Sides/Wings]; 1x Large Pulse Laser [Aft]",
     "weapons": [
@@ -27075,7 +27075,7 @@
     "model": null,
     "mass": 70,
     "tech": "Clan",
-    "year": null,
+    "year": 3016,
     "status": "parsed",
     "loadout": "1x Ultra AC/20, 20 rounds [Nose]; 1x ER PPC [Nose]; 1x Streak SRM 6, 30 rounds [Sides/Wings]; 1x ER Large Laser [Aft]",
     "weapons": [
@@ -27113,7 +27113,7 @@
     "model": null,
     "mass": 70,
     "tech": "Clan",
-    "year": null,
+    "year": 3016,
     "status": "parsed",
     "loadout": "2x Gauss Rifle, 32 rounds [Nose]; 1x ER Large Laser [Sides/Wings]; 1x ER Medium Laser [Aft]; 1x Medium Pulse Laser [Aft]",
     "weapons": [
@@ -27151,7 +27151,7 @@
     "model": null,
     "mass": 70,
     "tech": "Clan",
-    "year": null,
+    "year": 3016,
     "status": "parsed",
     "loadout": "2x ER Large Laser [Nose]; 1x LB 20-X AC, 10 rounds [Nose]; 1x LRM 10, 24 rounds [Sides/Wings]; 1x ER Large Laser [Aft]; 1x Large Pulse Laser [Aft]",
     "weapons": [
@@ -27190,7 +27190,7 @@
     "model": null,
     "mass": 70,
     "tech": "Clan",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "2x ATM 12, 15 rounds [Nose]; 1x Gauss Rifle, 16 rounds [Nose]; 1x ER Large Laser [Sides/Wings]",
     "weapons": [
@@ -27227,7 +27227,7 @@
     "model": null,
     "mass": 80,
     "tech": "Clan",
-    "year": null,
+    "year": 3032,
     "status": "parsed",
     "loadout": "1x -Empty-, 16128 rounds",
     "weapons": [
@@ -27254,7 +27254,7 @@
     "model": null,
     "mass": 80,
     "tech": "Clan",
-    "year": null,
+    "year": 3032,
     "status": "parsed",
     "loadout": "1x ER PPC [Nose]; 1x LB 10-X AC, 10 rounds [Nose]; 1x Medium Pulse Laser [Nose]; 1x ER Small Laser [Nose]; 1x Large Pulse Laser [Sides/Wings]; 1x Medium Pulse Laser [Sides/Wings]; 1x SRM 6, 30 rounds [Sides/Wings]; 1x Medium Pulse Laser [Aft]; 1x ECM Suite [Aft]",
     "weapons": [
@@ -27289,7 +27289,7 @@
     "model": null,
     "mass": 80,
     "tech": "Clan",
-    "year": null,
+    "year": 3032,
     "status": "parsed",
     "loadout": "2x ER PPC [Nose]; 2x Large Pulse Laser [Sides/Wings]; 1x ER Small Laser [Aft]",
     "weapons": [
@@ -27318,7 +27318,7 @@
     "model": null,
     "mass": 80,
     "tech": "Clan",
-    "year": null,
+    "year": 3032,
     "status": "parsed",
     "loadout": "1x Gauss Rifle, 24 rounds [Nose]; 2x ER Medium Laser [Nose]; 1x ER PPC [Sides/Wings]; 1x LRM 20, 12 rounds [Sides/Wings]; 1x ER Small Laser [Aft]",
     "weapons": [
@@ -27349,7 +27349,7 @@
     "model": null,
     "mass": 80,
     "tech": "Clan",
-    "year": null,
+    "year": 3032,
     "status": "parsed",
     "loadout": "3x Streak SRM 6, 45 rounds [Nose]; 1x LB 20-X AC, 20 rounds [Sides/Wings]; 1x Streak SRM 4, 25 rounds [Aft]; 1x ER Small Laser [Aft]",
     "weapons": [
@@ -27379,7 +27379,7 @@
     "model": null,
     "mass": 80,
     "tech": "Clan",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "1x LRM 20, 12 rounds [Nose]; 2x CLHeavy Large Laser [Nose]; 1x ER Large Laser [Sides/Wings]; 1x ER Medium Laser [Sides/Wings]; 1x Streak SRM 6, 30 rounds [Sides/Wings]; 1x ER Small Laser [Aft]",
     "weapons": [
@@ -27614,7 +27614,7 @@
     "model": null,
     "mass": 780000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "4x Large Laser [Nose]; 6x Small Laser [Nose]; 4x CLStreak LRM10 (OS) [Nose]; 4x CLStreak LRM10 (OS) [Nose]; 4x Large Laser [Sides/Wings]; 6x Small Laser [Sides/Wings]; 2x CLStreak LRM10 (OS) [Sides/Wings]; 6x Small Laser [Broadside]; 4x CLStreak LRM5 (OS) [Broadside]; 4x CLStreak LRM5 (OS) [Broadside]; 4x CLStreak LRM5 (OS) [Broadside]; 4x Large Laser [Aft sides]; 6x Small Laser [Aft sides]; 2x CLStreak LRM10 (OS) [Aft sides]; 11x Large Laser [Aft]; 6x Small Laser [Aft]; 2x NAC/10, 40 rounds [Aft]",
     "weapons": [
@@ -27663,7 +27663,7 @@
     "model": null,
     "mass": null,
     "tech": "Clan",
-    "year": null,
+    "year": 2372,
     "status": "parsed",
     "loadout": "2x NAC/35, 24 rounds [Nose]; 5x ER Large Laser [Nose]; 2x NAC/35, 22 rounds [Sides/Wings]; 3x White Shark capital missile, 30 rounds [Sides/Wings]; 5x Large Pulse Laser [Sides/Wings]; 2x NAC/35, 22 rounds [Broadside]; 2x NAC/35, 22 rounds [Broadside]; 3x NAC/20, 30 rounds [Broadside]; 3x NAC/20, 30 rounds [Broadside]; 3x Naval Laser 55 [Broadside]; 1x Barracuda capital missile, 10 rounds [Broadside]; 5x ER Large Laser [Broadside]; 3x NAC/20, 30 rounds [Aft sides]; 3x NAC/20, 30 rounds [Aft sides]; 3x Naval Laser 55 [Aft sides]; 1x Barracuda capital missile, 10 rounds [Aft sides]; 5x Large Pulse Laser [Aft sides]; 2x NAC/35, 22 rounds [Aft]; 2x NAC/35, 22 rounds [Aft]; 4x Naval Laser 45 [Aft]; 2x White Shark capital missile, 20 rounds [Aft]; 5x ER Large Laser [Aft]",
     "weapons": [
@@ -27750,7 +27750,7 @@
     "model": null,
     "mass": 790000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3061,
     "status": "parsed",
     "loadout": "2x ER Large Laser [Nose]; 2x Small Pulse Laser [Nose]; 2x ER PPC [Nose]; 4x Large Pulse Laser [Nose]; 4x Medium Pulse Laser [Nose]; 1x NAC/25, 100 rounds [Nose]; 2x Light NPPC [Nose]; 2x CLStreak LRM5 (OS) [Nose]; 2x ER Large Laser [Sides/Wings]; 2x Small Pulse Laser [Sides/Wings]; 2x ER PPC [Sides/Wings]; 4x Large Pulse Laser [Sides/Wings]; 4x Medium Pulse Laser [Sides/Wings]; 1x NAC/30, 100 rounds [Sides/Wings]; 2x NAC/20, 100 rounds [Sides/Wings]; 2x Naval Laser 45 [Sides/Wings]; 2x CLStreak LRM5 (OS) [Sides/Wings]; 2x ER Large Laser [Broadside]; 2x Small Pulse Laser [Broadside]; 2x ER PPC [Broadside]; 4x Large Pulse Laser [Broadside]; 4x Medium Pulse Laser [Broadside]; 2x Naval Laser 45 [Broadside]; 2x CLStreak LRM5 (OS) [Broadside]; 1x Heavy N-Gauss, 100 rounds [Broadside]; 2x ER Large Laser [Aft sides]; 2x Small Pulse Laser [Aft sides]; 2x ER PPC [Aft sides]; 4x Large Pulse Laser [Aft sides]; 4x Medium Pulse Laser [Aft sides]; 1x NAC/30, 100 rounds [Aft sides]; 2x NAC/20, 100 rounds [Aft sides]; 2x Naval Laser 45 [Aft sides]; 2x CLStreak LRM5 (OS) [Aft sides]; 2x ER Large Laser [Aft]; 2x Small Pulse Laser [Aft]; 2x ER PPC [Aft]; 4x Large Pulse Laser [Aft]; 4x Medium Pulse Laser [Aft]; 1x NAC/25, 100 rounds [Aft]; 2x CLStreak LRM5 (OS) [Aft]",
     "weapons": [
@@ -28217,7 +28217,7 @@
     "model": null,
     "mass": 678000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2662,
     "status": "parsed",
     "loadout": "2x Naval Laser 55 [Nose]; 2x ER Large Laser [Nose]; 2x ER Medium Laser [Nose]; 2x ER Small Laser [Nose]; 3x Naval Laser 55 [Sides/Wings]; 1x White Shark capital missile, 10 rounds [Sides/Wings]; 4x Large Pulse Laser [Sides/Wings]; 4x NAC/10, 100 rounds [Broadside]; 1x Naval Laser 45 [Broadside]; 2x Barracuda capital missile, 20 rounds [Broadside]; 3x ER Large Laser [Broadside]; 4x Ultra AC/20, 80 rounds [Broadside]; 4x NAC/10, 100 rounds [Aft sides]; 1x Naval Laser 45 [Aft sides]; 5x Large Pulse Laser [Aft sides]; 4x Naval Laser 55 [Aft]; 1x Barracuda capital missile, 10 rounds [Aft]; 2x ER Large Laser [Aft]; 2x ER Medium Laser [Aft]; 2x ER Small Laser [Aft]",
     "weapons": [
@@ -28269,7 +28269,7 @@
     "model": null,
     "mass": 65,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2583,
     "status": "parsed",
     "loadout": "1x Large Laser [Nose]; 1x Large Laser [Nose]; 1x SRM 6, 15 rounds [Nose]; 1x LRM 20, 6 rounds [Nose]; 1x Small Laser [Sides/Wings]; 1x Small Laser [Sides/Wings]; 1x Medium Laser [Aft]",
     "weapons": [
@@ -29277,7 +29277,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3080,
     "status": "parsed",
     "loadout": "8x Light ER PPC [Nose]; 3x ELRM-20 (THB), 32 rounds [Nose]; 12x Large Laser [Nose]; 2x Anti-Missile System, 24 rounds [Nose]; 4x Light ER PPC [Sides/Wings]; 1x ELRM-20 (THB), 24 rounds [Sides/Wings]; 5x Large Laser [Sides/Wings]; 4x Medium Pulse Laser [Sides/Wings]; 2x Anti-Missile System, 24 rounds [Sides/Wings]; 2x Medium Pulse Laser [Aft sides]; 2x Anti-Missile System, 24 rounds [Aft sides]; 4x Light ER PPC [Aft]; 1x ELRM-20 (THB), 24 rounds [Aft]; 2x Medium Pulse Laser [Aft]; 2x Anti-Missile System, 24 rounds [Aft]",
     "weapons": [
@@ -29517,7 +29517,7 @@
     "model": null,
     "mass": 4200,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3056,
     "status": "parsed",
     "loadout": "1x AC/20, 10 rounds [Nose]; 1x AC/10, 20 rounds [Nose]; 1x Large Laser [Nose]; 5x Medium Laser [Nose]; 1x LRM 20, 12 rounds [Nose]; 1x SRM 6, 15 rounds [Nose]; 1x AC/5, 20 rounds [Sides/Wings]; 1x Large Laser [Sides/Wings]; 3x Medium Laser [Sides/Wings]; 1x SRM 4, 25 rounds [Sides/Wings]; 1x Large Laser [Aft sides]; 3x Medium Laser [Aft sides]; 1x LRM 15, 16 rounds [Aft sides]; 1x AC/20, 10 rounds [Aft]; 1x Large Laser [Aft]; 1x Medium Laser [Aft]; 1x SRM 6, 15 rounds [Aft]",
     "weapons": [
@@ -29614,7 +29614,7 @@
     "model": null,
     "mass": 16000,
     "tech": "Clan",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "3x Kraken-T capital missile, 30 rounds [Nose]; 2x ATM 12, 35 rounds [Nose]; 5x Streak SRM 6, 75 rounds [Nose]; 3x ATM 12, 30 rounds [Sides/Wings]; 2x Gauss Rifle, 32 rounds [Sides/Wings]; 2x LRM 20, 36 rounds [Sides/Wings]; 5x ER PPC [Sides/Wings]; 1x Screen Launcher, 20 rounds [Aft sides]; 5x LB 10-X AC, 200 rounds [Aft sides]; 3x Streak SRM 4, 75 rounds [Aft sides]; 3x ER Medium Laser [Aft sides]; 7x Large Pulse Laser [Aft]",
     "weapons": [
@@ -29720,7 +29720,7 @@
     "model": null,
     "mass": 65,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "1x -Empty-, 13312 rounds",
     "weapons": [
@@ -29755,7 +29755,7 @@
     "model": null,
     "mass": 65,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "1x ER PPC [Nose]; 1x LRM 20, 18 rounds [Nose]; 2x ER Medium Laser [Sides/Wings]; 1x Medium Pulse Laser [Sides/Wings]; 2x ER Small Laser [Aft]",
     "weapons": [
@@ -29794,7 +29794,7 @@
     "model": null,
     "mass": 65,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "1x Large Pulse Laser [Nose]; 2x Medium Pulse Laser [Nose]; 2x ER Small Laser [Nose]; 1x ATM 9, 21 rounds [Sides/Wings]; 2x ER Medium Laser [Aft]",
     "weapons": [
@@ -29833,7 +29833,7 @@
     "model": null,
     "mass": 65,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "1x ER Large Laser [Nose]; 2x ER Medium Laser [Nose]; 1x ER Large Laser [Sides/Wings]; 1x ER Medium Laser [Sides/Wings]",
     "weapons": [
@@ -29871,7 +29871,7 @@
     "model": null,
     "mass": 65,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "2x LRM 20, 36 rounds [Nose]; 2x Medium Pulse Laser [Nose]; 2x Medium Pulse Laser [Sides/Wings]; 1x Small Pulse Laser [Aft]",
     "weapons": [
@@ -29909,7 +29909,7 @@
     "model": null,
     "mass": 65,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "1x ER PPC [Nose]; 2x ER Medium Laser [Nose]; 1x Large Pulse Laser [Sides/Wings]",
     "weapons": [
@@ -29946,7 +29946,7 @@
     "model": null,
     "mass": 65,
     "tech": "Clan",
-    "year": null,
+    "year": 3082,
     "status": "parsed",
     "loadout": "1x Gauss Rifle, 32 rounds [Nose]; 1x ER Large Laser [Sides/Wings]; 1x ER Medium Laser [Sides/Wings]; 2x ER Small Laser [Aft]",
     "weapons": [
@@ -30120,7 +30120,7 @@
     "model": null,
     "mass": 4500,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3055,
     "status": "parsed",
     "loadout": "3x Large Laser [Nose]; 2x Medium Laser [Nose]; 1x LRM 20, 12 rounds [Nose]; 1x PPC [Nose]; 1x SRM 6, 15 rounds [Nose]; 1x Large Laser [Sides/Wings]; 1x Medium Laser [Sides/Wings]; 1x LRM 20, 12 rounds [Sides/Wings]; 1x PPC [Sides/Wings]; 1x SRM 6, 15 rounds [Sides/Wings]; 2x Large Laser [Aft sides]; 1x LRM 10, 12 rounds [Aft sides]; 1x Large Laser [Aft]; 1x LRM 10, 12 rounds [Aft]; 2x SRM 2, 100 rounds [Aft]",
     "weapons": [
@@ -30232,7 +30232,7 @@
     "model": null,
     "mass": 55,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3072,
     "status": "parsed",
     "loadout": "1x MRM 30, 16 rounds [Nose]; 1x Medium Laser [Nose]; 1x Medium Laser [Sides/Wings]",
     "weapons": [
@@ -30419,7 +30419,7 @@
     "model": null,
     "mass": 9700,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2762,
     "status": "parsed",
     "loadout": "2x PPC [Nose]; 2x AC/20, 30 rounds [Nose]; 2x AC/5, 40 rounds [Nose]; 2x Medium Laser [Nose]; 1x PPC [Sides/Wings]; 1x AC/5, 40 rounds [Sides/Wings]; 1x LRM 20, 30 rounds [Sides/Wings]; 1x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x PPC [Aft sides]; 1x Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 2x AC/5, 80 rounds [Aft]; 1x LRM 20, 36 rounds [Aft]; 2x Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -30467,7 +30467,7 @@
     "model": null,
     "mass": 9700,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3056,
     "status": "parsed",
     "loadout": "2x ER PPC [Nose]; 3x Gauss Rifle, 48 rounds [Nose]; 1x Gauss Rifle, 16 rounds [Sides/Wings]; 1x LRM 20, 30 rounds [Sides/Wings]; 1x ER Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x ER PPC [Aft sides]; 1x ER Large Laser [Aft sides]; 2x Medium Pulse Laser [Aft sides]; 1x Gauss Rifle, 16 rounds [Aft]; 1x LRM 20, 36 rounds [Aft]; 2x ER Large Laser [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -30512,7 +30512,7 @@
     "model": null,
     "mass": 11550,
     "tech": "Clan",
-    "year": null,
+    "year": 2818,
     "status": "parsed",
     "loadout": "1x Ultra AC/5, 20 rounds [Nose]; 1x ER Large Laser [Nose]; 2x LRM 20, 60 rounds [Nose]; 2x ER PPC [Nose]; 1x Large Pulse Laser [Nose]; 4x Medium Pulse Laser [Nose]; 1x Ultra AC/20, 25 rounds [Sides/Wings]; 1x Ultra AC/5, 40 rounds [Sides/Wings]; 1x ER Large Laser [Sides/Wings]; 1x ER PPC [Sides/Wings]; 1x Large Pulse Laser [Sides/Wings]; 2x Medium Pulse Laser [Sides/Wings]; 1x Ultra AC/5, 40 rounds [Aft sides]; 2x Medium Pulse Laser [Aft sides]; 1x Ultra AC/5, 20 rounds [Aft]; 1x LRM 20, 36 rounds [Aft]; 2x ER PPC [Aft]",
     "weapons": [
@@ -30561,7 +30561,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3091,
     "status": "parsed",
     "loadout": "2x Heavy NPPC [Nose]; 2x AR10 Launcher [Nose]; Unresolved HMA equipment (AR10 Launcher ammunition; 20 rounds; HMA code 0x13e; exact capital missile type not distinguished in archived stat page) [Nose]; Unresolved HMA equipment (AR10 Launcher ammunition; 20 rounds; HMA code 0x13f; exact capital missile type not distinguished in archived stat page) [Nose]; Unresolved HMA equipment (AR10 Launcher ammunition; 40 rounds; HMA code 0x140; exact capital missile type not distinguished in archived stat page) [Nose]; 6x LRM 20, 60 rounds [Nose]; 10x ER Large Laser [Nose]; 10x Large Pulse Laser [Nose]; 10x Laser AMS [Nose]; 6x ER Large Laser [Sides/Wings]; 5x Large Pulse Laser [Sides/Wings]; 4x Laser AMS [Sides/Wings]; 3x ER Large Laser [Aft sides]; 2x Medium Laser [Aft sides]; 2x Large Pulse Laser [Aft sides]; 3x Laser AMS [Aft sides]; 3x ER Large Laser [Aft]; 2x Medium Laser [Aft]; 2x Large Pulse Laser [Aft]; 4x Laser AMS [Aft]",
     "weapons": [
@@ -31044,7 +31044,7 @@
     "model": null,
     "mass": 750000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3067,
     "status": "parsed",
     "loadout": "1x CLStreak LRM10 (OS) [Nose]; 1x Naval Laser 55 [Nose]; 2x NAC/30, 100 rounds [Nose]; 1x CLStreak LRM10 (OS) [Sides/Wings]; 2x Naval Laser 55 [Sides/Wings]; 2x NAC/30, 100 rounds [Sides/Wings]; 1x CLStreak LRM10 (OS) [Broadside]; 2x Naval Laser 55 [Broadside]; 2x NAC/30, 100 rounds [Broadside]; 1x CLStreak LRM10 (OS) [Aft sides]; 2x Naval Laser 55 [Aft sides]; 2x NAC/30, 100 rounds [Aft sides]; 1x CLStreak LRM10 (OS) [Aft]; 2x Naval Laser 55 [Aft]",
     "weapons": [
@@ -31247,7 +31247,7 @@
     "model": null,
     "mass": 16000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3054,
     "status": "parsed",
     "loadout": "1x AC/10, 20 rounds [Nose]; 2x Large Laser [Nose]; 2x Medium Laser [Nose]; 1x LRM 15, 16 rounds [Nose]; 2x PPC [Nose]; 2x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x Medium Laser [Aft sides]; 1x LRM 15, 16 rounds [Aft sides]; 2x Medium Laser [Aft]; 1x LRM 15, 16 rounds [Aft]; 1x PPC [Aft]",
     "weapons": [
@@ -31459,7 +31459,7 @@
     "model": null,
     "mass": 50,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3084,
     "status": "parsed",
     "loadout": "2x Light PPC [Nose]; 1x Medium Laser [Nose]; 1x Medium Laser [Sides/Wings]; 1x Medium Laser [Aft]",
     "weapons": [
@@ -31499,7 +31499,7 @@
     "model": null,
     "mass": null,
     "tech": "Clan",
-    "year": null,
+    "year": 3074,
     "status": "parsed",
     "loadout": "1x Rotary AC/5 (UK), 120 rounds [Nose]; 2x ER Large Laser [Nose]; 1x Streak LRM 20, 18 rounds [Nose]; 2x Large Pulse Laser [Nose]; 6x Medium Pulse Laser [Nose]; 2x Streak SRM 6, 60 rounds [Nose]; 2x Plasma Rifle (UK) [Nose]; 1x ER Large Laser [Sides/Wings]; 1x Streak LRM 20, 18 rounds [Sides/Wings]; 2x Medium Pulse Laser [Sides/Wings]; 1x Streak SRM 6, 30 rounds [Sides/Wings]; 1x LB 10-X AC, 20 rounds [Sides/Wings]; 1x Rotary AC/5 (UK), 120 rounds [Aft sides]; 1x ER Large Laser [Aft sides]; 2x Medium Pulse Laser [Aft sides]; 1x Streak LRM 20, 18 rounds [Aft]; 2x Large Pulse Laser [Aft]; 2x Medium Pulse Laser [Aft]; 1x ER Large Laser [Aft]",
     "weapons": [
@@ -31542,7 +31542,7 @@
     "model": null,
     "mass": null,
     "tech": "Clan",
-    "year": null,
+    "year": 3074,
     "status": "parsed",
     "loadout": "1x NL55, 10 rounds [Nose]; 1x Rotary AC/5 (UK), 120 rounds [Nose]; 2x ER Large Laser [Nose]; 1x Streak LRM 20, 18 rounds [Nose]; 2x Large Pulse Laser [Nose]; 1x Medium Pulse Laser [Nose]; 2x Streak SRM 6, 60 rounds [Nose]; 2x Plasma Rifle (UK) [Nose]; 1x ER Large Laser [Sides/Wings]; 1x Streak LRM 20, 18 rounds [Sides/Wings]; 2x Medium Pulse Laser [Sides/Wings]; 1x Streak SRM 6, 30 rounds [Sides/Wings]; 1x LB 10-X AC, 20 rounds [Sides/Wings]; 1x Rotary AC/5 (UK), 120 rounds [Aft sides]; 1x ER Large Laser [Aft sides]; 2x Medium Pulse Laser [Aft sides]; 1x Streak LRM 20, 18 rounds [Aft]; 2x Large Pulse Laser [Aft]; 2x Medium Pulse Laser [Aft]; 1x ER Large Laser [Aft]",
     "weapons": [
@@ -31836,7 +31836,7 @@
     "model": null,
     "mass": 20,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3067,
     "status": "parsed",
     "loadout": "2x ER Medium Laser [Nose]; 1x ER Medium Laser [Sides/Wings]",
     "weapons": [
@@ -31872,7 +31872,7 @@
     "model": null,
     "mass": 65,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2780,
     "status": "parsed",
     "loadout": "1x LRM 20, 12 rounds [Nose]; 1x Large Laser [Nose]; 1x Medium Laser [Sides/Wings]; 1x SRM 4, 25 rounds [Aft]",
     "weapons": [
@@ -32101,7 +32101,7 @@
     "model": null,
     "mass": 80,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2754,
     "status": "parsed",
     "loadout": "1x AC/10, 20 rounds [Nose]; 1x Medium Laser [Nose]; 1x Medium Laser [Sides/Wings]; 1x Medium Laser [Sides/Wings]; 1x Medium Laser [Aft]",
     "weapons": [
@@ -32448,7 +32448,7 @@
     "model": null,
     "mass": 540000,
     "tech": "Clan",
-    "year": null,
+    "year": 3062,
     "status": "parsed",
     "loadout": "3x CLStreak LRM10 (OS) [Nose]; 1x NAC/40, 100 rounds [Nose]; 1x NAC/40, 100 rounds [Nose]; 4x ER Large Laser [Nose]; 2x Gauss Rifle, 64 rounds [Nose]; 2x LRM 20, 48 rounds [Nose]; 3x Small Pulse Laser [Nose]; 3x Naval Laser 45 [Sides/Wings]; 4x ER Large Laser [Sides/Wings]; 1x CLStreak LRM5 (OS) [Broadside]; 2x NAC/20, 200 rounds [Broadside]; 2x LRM 20, 48 rounds [Broadside]; 3x Small Pulse Laser [Broadside]; 3x Naval Laser 45 [Aft sides]; 4x ER Large Laser [Aft sides]; 1x NAC/40, 100 rounds [Aft]; 1x NAC/40, 100 rounds [Aft]; 4x ER Large Laser [Aft]; 2x Gauss Rifle, 64 rounds [Aft]; 2x LRM 20, 48 rounds [Aft]; 3x Small Pulse Laser [Aft]",
     "weapons": [
@@ -32501,7 +32501,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "6x Light ER PPC [Nose]; 1x ELRM-20 (THB), 20 rounds [Nose]; 3x Medium Pulse Laser [Nose]; 3x Anti-Missile System, 96 rounds [Nose]; 1x Barracuda capital missile, 10 rounds [Sides/Wings]; 1x ELRM-20 (THB), 20 rounds [Sides/Wings]; 3x Large Pulse Laser [Sides/Wings]; 3x Medium Pulse Laser [Sides/Wings]; 3x Anti-Missile System, 96 rounds [Sides/Wings]; 3x Medium Pulse Laser [Aft sides]; 1x Anti-Missile System, 24 rounds [Aft sides]; 1x Large Pulse Laser [Aft]; 4x Medium Pulse Laser [Aft]; 1x Anti-Missile System, 24 rounds [Aft]",
     "weapons": [
@@ -32541,7 +32541,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "6x Light ER PPC [Nose]; 1x ELRM-20 (THB), 20 rounds [Nose]; 3x Medium Pulse Laser [Nose]; 3x Anti-Missile System, 96 rounds [Nose]; 1x Barracuda capital missile, 10 rounds [Sides/Wings]; 1x ELRM-20 (THB), 20 rounds [Sides/Wings]; 3x Large Pulse Laser [Sides/Wings]; 3x Medium Pulse Laser [Sides/Wings]; 3x Anti-Missile System, 96 rounds [Sides/Wings]; 3x Medium Pulse Laser [Aft sides]; 1x Anti-Missile System, 24 rounds [Aft sides]; 1x Large Pulse Laser [Aft]; 4x Medium Pulse Laser [Aft]; 1x Anti-Missile System, 24 rounds [Aft]",
     "weapons": [
@@ -32722,7 +32722,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "1x MRM 10, 24 rounds [Nose]; 1x Medium Laser [Nose]; 1x Medium Laser [Nose]; 1x Snub-Nose PPC [Sides/Wings]; 1x Medium Laser [Sides/Wings]; 1x MRM 10, 24 rounds [Aft]",
     "weapons": [
@@ -32764,7 +32764,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "No weapon/equipment records found in recovered file (unarmed design or only systems/crew/fluff present)",
     "weapons": [],
@@ -32794,7 +32794,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "2x PPC [Nose]; 4x Medium Laser [Sides/Wings]",
     "weapons": [
@@ -32830,7 +32830,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "1x AC/10, 10 rounds [Nose]; 1x LRM 15, 24 rounds [Sides/Wings]; 1x Medium Laser [Sides/Wings]",
     "weapons": [
@@ -32867,7 +32867,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "4x SRM 4, 50 rounds [Nose]; 1x MRM 20, 24 rounds [Sides/Wings]",
     "weapons": [
@@ -32903,7 +32903,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "1x Heavy PPC [Sides/Wings]",
     "weapons": [
@@ -32940,7 +32940,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "1x Heavy AC/10 (THB), 32 rounds [Sides/Wings]",
     "weapons": [
@@ -32975,7 +32975,7 @@
     "model": null,
     "mass": 70,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3078,
     "status": "parsed",
     "loadout": "2x Medium Laser [Nose]; 1x Heavy AC/5 (THB), 60 rounds [Sides/Wings]; 1x Medium Laser [Sides/Wings]",
     "weapons": [
@@ -33354,7 +33354,7 @@
     "model": null,
     "mass": 5600,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2593,
     "status": "parsed",
     "loadout": "1x PPC [Nose]; 1x AC/10, 20 rounds [Nose]; 1x LRM 20, 18 rounds [Nose]; 2x Medium Laser [Nose]; 1x AC/5, 20 rounds [Sides/Wings]; 1x LRM 15, 16 rounds [Sides/Wings]; 1x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 2x Medium Laser [Aft]; 1x LRM 10, 12 rounds [Aft]",
     "weapons": [
@@ -33437,7 +33437,7 @@
     "model": null,
     "mass": null,
     "tech": "Clan",
-    "year": null,
+    "year": 3071,
     "status": "parsed",
     "loadout": "1x Gauss Rifle, 16 rounds [Nose]; 1x ER Large Laser [Nose]; 2x Streak LRM 20, 36 rounds [Nose]; 2x Large Pulse Laser [Nose]; 4x Medium Pulse Laser [Nose]; 2x Gauss Rifle, 32 rounds [Sides/Wings]; 1x ER Large Laser [Sides/Wings]; 1x Large Pulse Laser [Sides/Wings]; 2x Medium Pulse Laser [Sides/Wings]; 1x Medium Pulse Laser [Aft sides]; 1x Gauss Rifle, 16 rounds [Aft]; 1x Streak LRM 20, 18 rounds [Aft]; 1x Large Pulse Laser [Aft]; 2x Medium Pulse Laser [Aft]",
     "weapons": [
@@ -33475,7 +33475,7 @@
     "model": null,
     "mass": null,
     "tech": "Clan",
-    "year": null,
+    "year": 3074,
     "status": "parsed",
     "loadout": "1x NL55, 10 rounds [Nose]; 2x Gauss Rifle, 32 rounds [Nose]; 2x ER Large Laser [Nose]; 4x Plasma Rifle (UK) [Nose]; 4x Streak LRM 20, 72 rounds [Nose]; 4x Large Pulse Laser [Nose]; 8x Medium Pulse Laser [Nose]; 4x Gauss Rifle, 64 rounds [Sides/Wings]; 2x ER Large Laser [Sides/Wings]; 2x Large Pulse Laser [Sides/Wings]; 4x Medium Pulse Laser [Sides/Wings]; 2x Medium Pulse Laser [Aft sides]; 2x Gauss Rifle, 32 rounds [Aft]; 1x Streak LRM 20, 18 rounds [Aft]; 1x Large Pulse Laser [Aft]; 2x Medium Pulse Laser [Aft]",
     "weapons": [
@@ -33517,7 +33517,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "4x Light ER PPC [Nose]; 2x Heavy AC/5 (THB), 30 rounds [Nose]; 2x ELRM-20 (THB), 32 rounds [Nose]; 1x Large Pulse Laser [Nose]; 4x Light ER PPC [Sides/Wings]; 2x Heavy AC/5 (THB), 30 rounds [Sides/Wings]; 2x ELRM-20 (THB), 32 rounds [Sides/Wings]; 2x Large Pulse Laser [Sides/Wings]; 2x Large Pulse Laser [Aft sides]; 2x Large Pulse Laser [Aft]",
     "weapons": [
@@ -33553,7 +33553,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "1x Barracuda capital missile, 10 rounds [Nose]; 4x Light ER PPC [Nose]; 2x Heavy AC/5 (THB), 30 rounds [Nose]; 2x ELRM-20 (THB), 32 rounds [Nose]; 1x Large Pulse Laser [Nose]; 4x Light ER PPC [Sides/Wings]; 2x Heavy AC/5 (THB), 30 rounds [Sides/Wings]; 2x ELRM-20 (THB), 32 rounds [Sides/Wings]; 2x Large Pulse Laser [Sides/Wings]; 2x Large Pulse Laser [Aft sides]; 2x Large Pulse Laser [Aft]",
     "weapons": [
@@ -33590,7 +33590,7 @@
     "model": null,
     "mass": null,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "1x NL55, 10 rounds [Nose]; 1x Barracuda capital missile, 10 rounds [Nose]; 4x Light ER PPC [Nose]; 2x Heavy AC/5 (THB), 30 rounds [Nose]; 2x ELRM-20 (THB), 32 rounds [Nose]; 2x Large Pulse Laser [Nose]; 4x Light ER PPC [Sides/Wings]; 2x Heavy AC/5 (THB), 30 rounds [Sides/Wings]; 2x ELRM-20 (THB), 32 rounds [Sides/Wings]; 2x Large Pulse Laser [Sides/Wings]; 2x Large Pulse Laser [Aft sides]; 2x Large Pulse Laser [Aft]",
     "weapons": [
@@ -33629,7 +33629,7 @@
     "model": null,
     "mass": 10000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2782,
     "status": "parsed",
     "loadout": "1x Large Laser [Nose]; 2x Medium Laser [Nose]; 1x Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x PPC [Aft sides]; 2x LRM 20, 36 rounds [Aft sides]; 1x AC/5, 20 rounds [Aft sides]; 1x Large Laser [Aft sides]; 4x Medium Laser [Aft sides]; 1x AC/5, 20 rounds [Aft]; 1x LRM 10, 12 rounds [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -33673,7 +33673,7 @@
     "model": null,
     "mass": 11000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3056,
     "status": "parsed",
     "loadout": "1x ER Large Laser [Nose]; 2x Medium Laser [Nose]; 1x Gauss Rifle, 16 rounds [Nose]; 1x ER Large Laser [Sides/Wings]; 2x Medium Laser [Sides/Wings]; 1x ER PPC [Aft sides]; 2x LRM 20, 36 rounds [Aft sides]; 1x ER Large Laser [Aft sides]; 4x Medium Laser [Aft sides]; 1x AC/5, 40 rounds [Aft]; 1x LRM 10, 12 rounds [Aft]; 2x Medium Laser [Aft]",
     "weapons": [
@@ -33848,7 +33848,7 @@
     "model": null,
     "mass": 412000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 2432,
     "status": "parsed",
     "loadout": "2x Kraken-T capital missile, 20 rounds [Nose]; 4x Light Gauss Rifle, 48 rounds [Nose]; 3x MRM 40, 30 rounds [Nose]; 3x CLStreak LRM10 (OS) [Sides/Wings]; 1x NAC/30, 50 rounds [Sides/Wings]; 5x LRM 20, 54 rounds [Sides/Wings]; 10x Large Laser [Sides/Wings]; 3x CLStreak LRM10 (OS) [Broadside]; 1x NAC/30, 50 rounds [Broadside]; 4x Light Gauss Rifle, 48 rounds [Broadside]; 10x Large Laser [Broadside]; 3x MRM 40, 30 rounds [Broadside]; 5x LRM 20, 54 rounds [Aft sides]; 10x Large Laser [Aft sides]; 4x Light Gauss Rifle, 48 rounds [Aft]; 3x MRM 40, 30 rounds [Aft]",
     "weapons": [
@@ -33896,7 +33896,7 @@
     "model": null,
     "mass": 412000,
     "tech": "Inner Sphere",
-    "year": null,
+    "year": 3065,
     "status": "parsed",
     "loadout": "2x Barracuda capital missile, 100 rounds [Nose]; 10x Light ER PPC [Nose]; 14x Medium Pulse Laser [Nose]; 4x Anti-Missile System, 204 rounds [Nose]; 2x NAC/30, 100 rounds [Sides/Wings]; 2x Naval Laser 45 [Sides/Wings]; 7x Light ER PPC [Sides/Wings]; 8x ELRM-20 (THB), 400 rounds [Sides/Wings]; 10x Heavy AC/5 (THB), 495 rounds [Sides/Wings]; 8x Large Laser [Sides/Wings]; 6x Medium Pulse Laser [Sides/Wings]; 4x Anti-Missile System, 204 rounds [Sides/Wings]; 2x NAC/30, 100 rounds [Broadside]; 2x Naval Laser 45 [Broadside]; 7x Light ER PPC [Broadside]; 8x ELRM-20 (THB), 400 rounds [Broadside]; 10x Heavy AC/5 (THB), 495 rounds [Broadside]; 8x Large Laser [Broadside]; 10x Medium Pulse Laser [Broadside]; 4x Anti-Missile System, 204 rounds [Broadside]; 2x Naval Laser 45 [Aft sides]; 7x Light ER PPC [Aft sides]; 6x Medium Pulse Laser [Aft sides]; 4x Anti-Missile System, 204 rounds [Aft sides]; 11x Light ER PPC [Aft]; 15x Medium Pulse Laser [Aft]; 4x Anti-Missile System, 204 rounds [Aft]",
     "weapons": [
@@ -36363,7 +36363,7 @@
     "model": "[Human Sphere]",
     "mass": 7,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  9 0 5 5 1- 4 | LRM 3 (2 rounds); ER Medium Laser",
     "weapons": [
@@ -36396,7 +36396,7 @@
     "model": "[Human Sphere]",
     "mass": 3,
     "tech": "Clan",
-    "year": null,
+    "year": 3067,
     "status": "parsed",
     "loadout": "Profile P  4 0 1 1 -- 9 | ER Micro Laser",
     "weapons": [
@@ -36428,7 +36428,7 @@
     "model": "[Human Sphere]",
     "mass": 5,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  5 0 4 4 1- 6 | ER Micro Laser; SRM 2 (10 rounds); LRM 3 (8 rounds)",
     "weapons": [
@@ -36462,7 +36462,7 @@
     "model": "[Human Sphere]",
     "mass": 6,
     "tech": "Clan",
-    "year": null,
+    "year": 3062,
     "status": "parsed",
     "loadout": "Profile P  7 0 4 4 -- 6 | ER Micro Laser; ER Micro Laser; ER Micro Laser; ER Micro Laser",
     "weapons": [
@@ -36497,7 +36497,7 @@
     "model": "[Human Sphere]",
     "mass": 9,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P 10 0 4 4 -- 5J | Medium Pulse Laser",
     "weapons": [
@@ -36529,7 +36529,7 @@
     "model": "[Human Sphere]",
     "mass": 5,
     "tech": "Clan",
-    "year": null,
+    "year": 3071,
     "status": "parsed",
     "loadout": "Profile P  6 0 4 2 2- 8J | Small Laser; RL 1 (1 salvo); RL 1 (1 salvo); RL 1 (1 salvo)",
     "weapons": [
@@ -36562,7 +36562,7 @@
     "model": "[Human Sphere]",
     "mass": 2,
     "tech": "Clan",
-    "year": null,
+    "year": 3067,
     "status": "parsed",
     "loadout": "Profile P  2 0 1 1 -- 5 | ER Micro Laser",
     "weapons": [
@@ -36594,7 +36594,7 @@
     "model": "[Human Sphere]",
     "mass": 8,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  9 0 4 4 3- 4 if | LRM 10 (12 rounds); ER Micro Laser",
     "weapons": [
@@ -36627,7 +36627,7 @@
     "model": "[Human Sphere]",
     "mass": 2,
     "tech": "Clan",
-    "year": null,
+    "year": 3062,
     "status": "parsed",
     "loadout": "Profile P  3 0 1 1 -- 5 | Machine Gun (10 rounds)",
     "weapons": [
@@ -36659,7 +36659,7 @@
     "model": "[Human Sphere]",
     "mass": 6,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  8 0 5 3 -- 4 | Streak SRM 3 (10 rounds); Micro Pulse Laser",
     "weapons": [
@@ -36692,7 +36692,7 @@
     "model": "[Human Sphere]",
     "mass": 7,
     "tech": "Clan",
-    "year": null,
+    "year": 3075,
     "status": "parsed",
     "loadout": "Profile P  9 0 4 4 1- 5J | Medium Laser; RL 3 (1 salvo)",
     "weapons": [
@@ -36723,7 +36723,7 @@
     "model": "[Human Sphere]",
     "mass": 9,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  9 0 7 7 -- 3J | ER Medium Laser; ER Medium Laser",
     "weapons": [
@@ -36756,7 +36756,7 @@
     "model": "[Human Sphere]",
     "mass": 4,
     "tech": "Clan",
-    "year": null,
+    "year": 3067,
     "status": "parsed",
     "loadout": "Profile P  5 0 6 6 -- 6 | SRM 1 (5 rounds); SRM 1 (5 rounds); SRM 1 (5 rounds); SRM 1 (5 rounds)",
     "weapons": [
@@ -36791,7 +36791,7 @@
     "model": "[Human Sphere]",
     "mass": 5,
     "tech": "Clan",
-    "year": null,
+    "year": 3067,
     "status": "parsed",
     "loadout": "Profile P  5 0 5 5 -- 5 | ER Small Laser; ER Small Laser",
     "weapons": [
@@ -36824,7 +36824,7 @@
     "model": "[Human Sphere]",
     "mass": 7,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  8 0 4 4 -- 5J | ER Medium Laser",
     "weapons": [
@@ -36856,7 +36856,7 @@
     "model": "[Human Sphere]",
     "mass": 4,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  4 0 3 3 -- 7 prb | ER Small Laser; Light Active Probe",
     "weapons": [
@@ -36889,7 +36889,7 @@
     "model": "[Human Sphere]",
     "mass": 9,
     "tech": "Clan",
-    "year": null,
+    "year": 3071,
     "status": "parsed",
     "loadout": "Profile P 11 0 7 5 2- 4J | Medium Laser; Machine Gun (50 rounds); Small Laser; RL 3 (1 salvo); RL 3 (1 salvo)",
     "weapons": [
@@ -36923,7 +36923,7 @@
     "model": "[Human Sphere]",
     "mass": 3,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P  3 0 4 4 -- 8 | SRM 1 (10 rounds); SRM 1 (10 rounds)",
     "weapons": [
@@ -36956,7 +36956,7 @@
     "model": "[Human Sphere]",
     "mass": 8,
     "tech": "Clan",
-    "year": null,
+    "year": 3060,
     "status": "parsed",
     "loadout": "Profile P 10 0 6 6 2- 4J | LRM 3 (12 rounds); ER Micro Laser; ER Micro Laser; ER Small Laser",
     "weapons": [
@@ -36991,7 +36991,7 @@
     "model": "[Human Sphere]",
     "mass": 8,
     "tech": "Clan",
-    "year": null,
+    "year": 3070,
     "status": "parsed",
     "loadout": "Profile P 10 0 6 6 1- 3 | RL 1 (1 salvo); Medium Laser; Medium Laser",
     "weapons": [
