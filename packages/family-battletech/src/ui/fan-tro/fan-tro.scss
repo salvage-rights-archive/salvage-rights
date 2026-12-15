@@ -81,6 +81,39 @@
   margin: var(--sr-space-3) 0 var(--sr-space-2);
 }
 
+.ft-class {
+  margin-top: var(--sr-space-4);
+  padding-top: var(--sr-space-3);
+  border-top: var(--sr-border) solid var(--sr-line);
+
+  h3 {
+    margin: 0;
+  }
+
+  &__line {
+    margin-bottom: 0;
+    font-weight: 700;
+  }
+
+  &__status {
+    margin-top: 0;
+    color: var(--sr-ink-muted);
+  }
+
+  &__writeup {
+    margin-top: var(--sr-space-2);
+
+    h4 {
+      margin: var(--sr-space-3) 0 0;
+    }
+
+    p {
+      max-width: 70rem;
+      margin: var(--sr-space-2) 0;
+    }
+  }
+}
+
 .ft-entries {
   display: grid;
   gap: var(--sr-space-2);
@@ -169,7 +202,7 @@
   border: var(--sr-border) solid var(--sr-line);
   border-radius: var(--sr-radius);
 
-  h3 {
+  h5 {
     margin-top: 0;
   }
 

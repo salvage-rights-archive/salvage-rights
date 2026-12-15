@@ -3,7 +3,8 @@
 // design and item the Classic ready-made list offers is listed there from the same data.
 //
 // Everything here is fan work, never official. The Gabion is the house-rule unit of docs/house-rule-lockdown-artillery.md;
-// the transformable samples are the design work of docs/fan-tro-transformables.md; the VTOLAM, dive boat and rotor-wing rules are settled.
+// the transformable classes and samples are the design work of docs/fan-tro-transformables.md. Each class has its own
+// rules and fluff write-up, and every chassis is listed under its class.
 
 export interface FanTroField {
   /** The left column: what the figure is, such as "Mass". */
@@ -17,8 +18,25 @@ export interface FanTroSection {
   readonly text: string;
 }
 
+export interface FanTroClass {
+  readonly id: string;
+  /** The class name, such as "VTOLAM". */
+  readonly name: string;
+  /** The short class code or working name. */
+  readonly short: string;
+  /** How settled the class rules are. */
+  readonly status: string;
+  readonly summary: string;
+  /** The background and fluff of the class, as paragraphs. */
+  readonly fluff: readonly string[];
+  /** The construction and play rules of the class, as paragraphs. */
+  readonly rules: readonly string[];
+}
+
 export interface FanTroUnit {
   readonly id: string;
+  /** The class write-up this chassis appears under. */
+  readonly classId: string;
   readonly name: string;
   /** One line under the name: the unit class, mass, tech base and year. */
   readonly line: string;
@@ -35,22 +53,157 @@ export interface FanTroPublisher {
   readonly name: string;
   readonly intro: string;
   readonly licence: string;
+  readonly classes: readonly FanTroClass[];
   readonly units: readonly FanTroUnit[];
 }
 
-/** The team's working name for a transformable unit, and the class it belongs to. */
-const DRAFT = "Sample design; figures in draft.";
+/** The status of the three chassis that have settled class rules but still wait for final figures and sheets. */
+const FIGURES_DRAFT = "Approved class; rules settled. Chassis figures in draft; no record sheet yet.";
 const RULES_SETTLED = "Approved class; rules settled. Record sheets are built.";
 
 export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
   name: "Salvage Rights Archive Team",
   intro:
-    "Our own fan units: the lockdown artillery vehicle and the transformable samples. Each entry says what is settled and what is still a draft. These are fan works, not official units.",
+    "Our own fan units: each new unit class has its own rules and fluff write-up, followed by the chassis built under it. The Gabion is our production emplacement vehicle; the transformable samples show what is settled and what is still in draft. These are fan works, not official units.",
   licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
+  classes: [
+    {
+      id: "emplacement-vehicle",
+      name: "Emplacement Vehicle (EV)",
+      short: "EV",
+      status: "House rule; production unit.",
+      summary: "A tracked or wheeled gun that drives to the fight, braces, and becomes a fixed artillery piece.",
+      fluff: [
+        "The emplacement vehicle is the oldest idea in the SRAT TRO: a gun that carries its own spades. The Star League built a prototype in 2694 and dropped it, and the Word of Blake built a small run from 3078 to 3085 during the Jihad. Clan Hell's Horses made the idea practical in 3149 by adapting the QuadVee conversion frame, and the Lyran Commonwealth licensed the Gabion two years later.",
+        "A crew fights in two rhythms. On the move it fires a short charge like an artillery cannon. When the line holds, it drops its outriggers and lets the same tube throw full artillery. Crews call the two states rolling and dug in. The trade is the point: a dug-in gun is easy to hit and easy to silence, so it never works alone.",
+      ],
+      rules: [
+        "Mass and hull: a tracked or wheeled combat vehicle of 20 to 100 tons. Emplacement gear costs 5% of mass, rounded up (minimum 1 ton), and takes one critical slot in the body; it cannot be pod-mounted. The unit carries one tube artillery piece (Thumper, Sniper or Long Tom) and one ammunition bin. Arrow IV is not allowed.",
+        "Mobile mode: the gun fires a reduced charge as direct fire, using the matching artillery cannon's range and damage. It cannot fire indirect, but it works while moving and in a turret. Locked mode: the turret locks and the tube fires full artillery, with full range, blast, scatter and flight time, into the locked arc.",
+        "Locking: spend 0 MP, keep your facing, and declare at the end of the Movement Phase. A locked unit cannot fire that turn, move, turn, be towed or be carried. Unlocking takes one full turn immobile with no fire. Every direct-fire attack on a locked unit gets -4 to hit and may be an aimed shot.",
+        "Damage and Battle Value: a motive hit while locked keeps the unit locked until repaired; losing the gun does not trap it. A critical hit on the gear jams the current mode. Emplacement gear adds 10% of the unit's base Battle Value.",
+      ],
+    },
+    {
+      id: "vtolam",
+      name: "VTOLAM",
+      short: "VTOL vehicle to biped 'Mech",
+      status: "Approved class; rules settled.",
+      summary: "A VTOL vehicle that lands, folds its rotor mast and stands up as a biped BattleMech.",
+      fluff: [
+        "The VTOLAM answers a simple question: why should a VTOL land and wait for a transport? Its rotor mast folds across the back and feeds the jump jets, and the hull stands up as a biped BattleMech. The class fills the gap below the 55-ton LAM and above the QuadVee's vehicle frame.",
+        "Ravelin crews fly the 30-ton chassis as a scout and spotter, walk through cover that a rotor would draw fire to, and jump out. The 60-ton Glacis is the line version: a super-heavy rotor gunship that sets down with a TAG and an LRM rack and fights on foot. Both pay the same tax: conversion gear takes 15% of mass, and above 30 tons the shared frame pays a fifth of mass for structure in both modes.",
+      ],
+      rules: [
+        "Mass and rules level: 20 to 60 tons in 5-ton steps. A 20 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy combat vehicle rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment p. 190) and needs Advanced rules. The 'Mech mode is always a standard biped BattleMech, never a superheavy 'Mech.",
+        "Shared chassis: both modes use the same mass, engine, armour tonnage, weapons, ammunition, heat sinks and gear. Structure is 10% of mass at 20 to 30 tons and a fifth of mass at 35 to 60 tons, counted in both modes.",
+        "Conversion gear: 15% of mass, rounded up to the half ton, in one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
+        "Engine and movement: one engine serves both modes. 'Mech walk MP sets the engine rating (tons x walk MP, rounded up to the next 5, cap 400). VTOL cruise is floor((rating + suspension factor) / tons); flank is 1.5 x cruise, rounded up. VTOL suspension is 95 at 20 tons, 140 at 25 to 30 tons, 185 at 35 to 50 tons and 230 at 55 to 60 tons.",
+        "Jump jets and rotor: jump jets are standard BattleMech jump jets and work only in 'Mech mode. The rotor works only in VTOL mode and gives no jump MP. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if its gear works, but cannot return to VTOL mode until repaired.",
+        "Mode change: a scenario starts the unit in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A forced landing leaves it in VTOL mode on the ground.",
+        "Crew, heat and fire arcs: one crewman pilots and fights in both modes. The unit uses the BattleMech heat scale in both modes. Weapons, ammunition and armour are shared, and firing arcs and locations follow the record sheet of the current mode.",
+      ],
+    },
+    {
+      id: "shuttle-lam",
+      name: "Shuttle LAM",
+      short: "Assault shuttle to superheavy 'Mech",
+      status: "Approved class; rules settled; chassis figures in draft.",
+      summary: "An aerodyne assault shuttle of 100 to 200 tons that lands, folds its wings and stands as a superheavy BattleMech.",
+      fluff: [
+        "A Small Craft and a superheavy BattleMech share the 100 to 200-ton band. The shuttle LAM uses that overlap: an assault shuttle lands, folds its wings into its back and stands up as a superheavy biped 'Mech. It needs no 'Mech bay and walks off the landing zone under its own power.",
+        "The Redoubt prototype carries a turreted Sniper and a five-ton bay; its crews train to land beyond the guns, stand up, and fight as a slow artillery 'Mech. The class is rare because both halves are expensive: a shuttle hull and a superheavy chassis share one frame, and conversion gear takes 15% of the mass.",
+      ],
+      rules: [
+        "Mass and rules level: 100 to 200 tons in 5-ton steps, at Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a superheavy biped BattleMech. Both modes use the same mass.",
+        "Shared frame: both modes use the same armour tonnage, weapons, ammunition, heat sinks, crew and gear. Conversion gear costs 15% of mass, rounded up to the half ton, and takes the center torso slot in 'Mech mode and the landing frame in shuttle mode. A critical hit jams the current mode; a hit during a change fails the change.",
+        "Movement: one power plant serves both modes. It gives 1 to 3 Walking MP in 'Mech mode and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5) in shuttle mode; both figures are fixed when the hull is laid down. No jump jets are mounted unless bought as BattleMech equipment, and they work only in 'Mech mode.",
+        "Crew, heat and turret: three crew serve in both modes. The unit uses the BattleMech heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it fires only into the nose arc. Weapons, ammunition and armour are shared, and firing arcs follow the record sheet of the current mode.",
+        "Mode change: a scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A shuttle cannot change mode in flight.",
+        "Mode damage: a critical hit on the conversion gear jams the current mode; a hit during a change fails the change. Destroying the landing frame or the shuttle wings locks the unit in its current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it can change.",
+      ],
+    },
+    {
+      id: "motive-shift-vehicle",
+      name: "Motive-shift vehicle",
+      short: "Hover vehicle to WiGE",
+      status: "Approved class; rules settled; chassis figures in draft.",
+      summary: "A combat vehicle that changes its motive type from hover to WiGE without changing its hull or gun fit.",
+      fluff: [
+        "Hover tanks own open flat ground and stop at rough ground, woods and water that is too deep or too shallow. The motive-shift vehicle adds stub wings and interlocks to the same hull: the skirts lift, the wings unfold and the tank rides the ground effect as a WiGE. The trade is speed: a hover tank is quicker, while a WiGE clears broken ground and water.",
+        "The Palisade PLS-1 is the first chassis. Crews use hover mode on roads and open plains and switch to WiGE mode to cross rivers, marshes and cratered ground. It is a scout and raider, not a line tank: conversion gear and the shared lift assembly leave less mass for armour than a pure hover tank.",
+      ],
+      rules: [
+        "Mass and rules level: a combat vehicle of 20 to 50 tons in 5-ton steps, at standard rules. Hover mode and WiGE mode share the mass, structure, controls, engine, armour, weapons, ammunition, heat sinks and gear. Structure is 10% of mass and the shared lift assembly is 10% of mass; the hover skirts and lift fans become the WiGE's lift equipment and stub wings.",
+        "Conversion gear: 5% of mass, rounded up to the half ton, in one critical slot in the body. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
+        "Engine and movement: one engine serves both modes. Its rating gives each mode's cruising MP from that mode's suspension factor: cruising MP is floor((rating + suspension factor) / tons); flank MP is 1.5 x cruising, rounded up. A WiGE needs at least 5 cruising MP. Example: a 50-ton hull with a 175-rated engine has hover cruise 8 and flank 12, and WiGE cruise 6 and flank 9.",
+        "Mode change: a scenario starts the unit in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A WiGE in flight cannot change mode.",
+        "Damage, crew and heat: motive hits apply in the current mode. A destroyed lift assembly or motive system locks the current mode until repaired; a unit on the ground can still change if its conversion gear works. The crew is the standard vehicle crew, the unit uses vehicle heat rules in both modes, and firing arcs follow the record sheet of the current mode.",
+      ],
+    },
+    {
+      id: "rotor-wing-vehicle",
+      name: "Rotor-wing vehicle (RWV)",
+      short: "VTOL vehicle to WiGE",
+      status: "Approved class; rules settled.",
+      summary: "A VTOL whose rotor mast folds flat into a stub wing, so the same hull can hover or skim the ground effect.",
+      fluff: [
+        "A VTOL can hover and land almost anywhere, but its rotor is fragile. A WiGE skims on a fixed wing and carries more, but cannot hover. The rotor-wing vehicle joins them: the rotor mast folds flat, the blades lock side by side as a stub wing, and the same lift assembly works in both modes.",
+        "The 30-ton Bartizan is the first chassis, built to scout and spot. It flies in as a VTOL, sets down, folds the rotor into a wing and skims away over rough ground or water. Crews value the choice: the exposed rotor is traded for a ground-effect wing only when the crew wants it. The cost is 5% of mass in conversion gear and a wing assembly that stays vulnerable in both modes.",
+      ],
+      rules: [
+        "Mass and rules level: 10 to 60 tons in 5-ton steps. A 10 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy combat vehicle rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment p. 190) and needs Advanced rules. The WiGE mode stays within the WiGE table's limits.",
+        "Shared chassis: both modes use the same mass, engine, armour tonnage, weapons, ammunition, heat sinks and gear. Structure is 10% of mass at 10 to 30 tons and a fifth of mass at 35 to 60 tons, counted in both modes. The shared rotor and wing assembly is 10% of mass, rounded up to the half ton, and has no critical slot of its own.",
+        "Conversion gear: 5% of mass, rounded up to the half ton, in one critical slot in the body. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
+        "Engine and movement: one engine serves both modes. Cruising MP is floor((rating + suspension factor) / tons) for the current mode; flank MP is 1.5 x cruising, rounded up. A WiGE needs at least 5 cruising MP. At 35 to 60 tons the VTOL suspension factors are 185 at 35 to 50 tons and 230 at 55 to 60 tons; the WiGE factor comes from the WiGE table.",
+        "Mode change: a scenario starts the unit in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A forced landing leaves it on the ground in VTOL mode.",
+        "Rotor, wing and mode damage: rotor hits apply only in VTOL mode; a destroyed rotor forces a standard VTOL crash. A survivor may change to WiGE mode on the ground if its gear works, but cannot return to VTOL mode until repaired. The rotor and wing are one assembly: keep its damage marked on both sheets, and a destroyed rotor or lift assembly locks the current mode until repaired.",
+        "Crew, heat and fire arcs: one crewman drives and fights in both modes. The unit uses vehicle heat rules in both modes; weapons, ammunition and armour are shared, and firing arcs follow the record sheet of the current mode.",
+      ],
+    },
+    {
+      id: "tripod-vehicle",
+      name: "Tripod vehicle (TV)",
+      short: "Tripod BattleMech to tracked vehicle",
+      status: "Approved class; rules settled; chassis figures in draft.",
+      summary: "A tripod support BattleMech that folds its legs into track frames and becomes a tracked recovery vehicle.",
+      fluff: [
+        "A recovery crew needs a machine that can walk into a wreck site and then carry the wreck home. The tripod vehicle uses the three-legged BattleMech as its walking form: a wide, steady stance, a 360-degree torso and two arms for lifting. When the load is ready, the side legs fold back as track frames, the center leg folds flat under the nose and the arms fold forward as a recovery boom.",
+        "The 80-ton Buttress carries a lift hoist and a cargo deck. It is a support machine, not a line fighter: its two medium lasers and two machine guns cover the crew while it works. QuadVee engineering made the folding leg practical; the tripod's third leg gives the vehicle a stable towing platform and the 'Mech a base that does not tip under a lifted load.",
+      ],
+      rules: [
+        "Mass and rules level: 55 to 100 tons in 5-ton steps, at Advanced rules. BattleMech mode is a standard tripod; vehicle mode is a tracked combat vehicle. Both modes use the same mass, engine, armour, weapons, ammunition, heat sinks and gear.",
+        "Chassis and gear: the tripod's structure is 10% of mass plus 10%, rounded up to the half ton; it has a two-crew tripod cockpit and a standard gyro. Conversion gear is 10% of mass, rounded up to the half ton, and takes one critical slot in each leg. A critical hit on any gear slot jams the current mode; a hit during a change fails the change.",
+        "Engine and movement: one engine serves both modes. Walk MP is floor(rating / tons), run MP is 1.5 x walk; tracked cruise MP is floor(rating / tons), flank MP is 1.5 x cruise. The two movement rates therefore match. Example: an 80-ton hull with a 320-rated engine has walk 4, run 6 and cruise 4, flank 6.",
+        "Mode change: a scenario starts in either mode. The change happens on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode.",
+        "Torso, arms and equipment: in 'Mech mode the torso twists 360 degrees; in vehicle mode there is no turret and weapons fire in the arcs printed on the sheet. A lift hoist, cargo bay and other support gear work in both modes with the same capacity. Arms fold forward as the recovery boom in vehicle mode.",
+        "Damage, crew and heat: two crew serve in both modes. The unit uses the BattleMech heat scale in both modes. Armour and critical damage carry over; a leg hit in 'Mech mode counts as a motive hit in vehicle mode. A destroyed leg in 'Mech mode immobilizes the unit until repaired and prevents a mode change.",
+      ],
+    },
+    {
+      id: "dive-boat",
+      name: "Dive boat",
+      short: "Hydrofoil to submarine",
+      status: "Approved class; rules settled.",
+      summary: "A hydrofoil combat vehicle that folds its foils into dive planes and becomes a submarine.",
+      fluff: [
+        "A hydrofoil runs fast on the surface and cannot hide; a submarine hides and cannot run. The dive boat shares one 10% assembly: the foils that lift the hull become dive planes, and ballast tanks take it under. The Moat DVB-1 is the team's 30-ton sample.",
+        "Scouts and raiders use the class on river, lake and coastal maps. It runs fast on the surface, dives to hide from aircraft and artillery, and surfaces to strike. The price is a niche: it needs water of Depth 1 or more to change mode, and its standard missiles cannot fire underwater unless the design swaps them for torpedoes.",
+      ],
+      rules: [
+        "Mass and rules level: a hydrofoil combat vehicle of 20 to 100 tons that can become a submarine. Both modes use the same mass, engine, armour, weapons, ammunition, heat sinks and gear. The shared lift and dive assembly is 10% of mass, rounded up to the half ton; conversion gear is 5% of mass in one critical slot in the body.",
+        "Mode change: a scenario starts in either mode. The crew changes mode in a water hex of Depth 1 or more. The change takes one full turn with no movement and no fire; during that turn the boat counts as a surface vessel. At the end it is in the new mode in the same hex, on the surface as a hydrofoil or at a chosen depth of 1 or more as a submarine. It cannot change on land or in Depth 0 water.",
+        "Underwater combat: a submarine at Depth 1 or more is submerged and uses the standard underwater combat rules (Total Warfare pp. 108-109 and 121). Only weapons on the Underwater Weapon Ranges table or torpedoes can fire underwater. A submerged boat can attack or be attacked only by another unit underwater, except with torpedoes; an attack against a surface vessel can always be made.",
+        "Torpedoes: a dive boat may mount torpedo launchers (SRT or LRT) in place of standard SRM or LRM launchers, with torpedo ammunition. Each mount is one or the other, never both, at the same mass and slots. Torpedoes fire only from or into a water hex of Depth 1 or more, with line of sight through water of Depth 1 or more (Total Warfare p. 138).",
+        "Damage and mode lock: a critical hit on the conversion gear jams the current mode; a hit during a change fails the change. The shared lift and dive assembly has no critical slot of its own, but a critical hit that destroys the lift or dive equipment locks the boat in its current mode until repaired.",
+      ],
+    },
+  ],
   units: [
     {
       id: "gabion-gbn-2s",
+      classId: "emplacement-vehicle",
       name: "Gabion GBN-2S",
       line: "Emplacement Vehicle (EV), tracked combat vehicle, 80 tons, Inner Sphere, ilClan (3151)",
       status: "House-rule production unit. Checked against Total Warfare, TechManual and Tactical Operations.",
@@ -99,6 +252,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
     },
     {
       id: "ravelin-rvl-1",
+      classId: "vtolam",
       name: "Ravelin RVL-1",
       line: "VTOLAM (VTOL vehicle to light 'Mech), 30 tons, Inner Sphere, ilClan (3152)",
       status: RULES_SETTLED,
@@ -142,6 +296,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
     },
     {
       id: "glacis-glc-1",
+      classId: "vtolam",
       name: "Glacis GLC-1",
       line: "VTOLAM (VTOL vehicle to heavy 'Mech), 60 tons, Inner Sphere, ilClan (3152)",
       status: RULES_SETTLED,
@@ -194,9 +349,10 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
     },
     {
       id: "redoubt-rdt-1",
+      classId: "shuttle-lam",
       name: "Redoubt RDT-1",
       line: "Shuttle LAM (assault shuttle Small Craft to superheavy 'Mech), 150 tons, Inner Sphere, ilClan (3152)",
-      status: DRAFT,
+      status: FIGURES_DRAFT,
       summary:
         "A 150-ton assault shuttle that lands, folds its wings and stands up as a 150-ton superheavy 'Mech. In shuttle mode it carries a squad or cargo. In 'Mech mode it carries a turret gun and heavy armour.",
       fields: [
@@ -229,16 +385,17 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
-        "Beyond the 55-ton LAM limit: this class needs its own construction rules, begun in docs/fan-tro-transformables.md.",
+        "Approved class with settled Shuttle LAM rules (docs/fan-tro-transformables.md section 5.6). Chassis is a prototype; no record sheet yet and the figures above are in draft.",
+        "Beyond the 55-ton LAM limit: the class has its own construction rules for 100 to 200-ton assault shuttles that stand as superheavy 'Mechs.",
         "The name is checked: no canon unit called Redoubt was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },
     {
       id: "palisade-pls-1",
+      classId: "motive-shift-vehicle",
       name: "Palisade PLS-1",
       line: "Motive-shift vehicle (hover to WiGE), 50 tons, Inner Sphere, ilClan (3152)",
-      status: DRAFT,
+      status: FIGURES_DRAFT,
       summary:
         "A 50-ton hover tank that lifts its skirts and spreads stub wings to ride the ground effect as a WiGE. One hull, one gun fit, two ways to move.",
       fields: [
@@ -263,16 +420,17 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Mode lock",
-          text: "The conversion gear is a critical slot: a critical hit on it locks the vehicle in its current mode until repaired. The LAM mode-lock rule is the model.",
+          text: "The 2.5-ton conversion gear is one critical slot in the body. A critical hit jams the current mode for the rest of the game, as on a LAM; a hit during a change fails the change. The change happens on the ground and takes one full turn with no movement and no fire. The shared lift assembly is 10 percent of mass and serves both modes.",
         },
       ],
       notes: [
-        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "Approved class with settled motive-shift rules (docs/fan-tro-transformables.md section 5.4). Chassis is a prototype; no record sheet yet and the figures above are in draft.",
         "The name is checked: no canon unit called Palisade was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },
     {
       id: "bartizan-btz-1",
+      classId: "rotor-wing-vehicle",
       name: "Bartizan BTZ-1",
       line: "Rotor-wing vehicle (VTOL vehicle to WiGE), 30 tons, Inner Sphere, ilClan (3152)",
       status: RULES_SETTLED,
@@ -318,9 +476,10 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
     },
     {
       id: "buttress-bts-1",
+      classId: "tripod-vehicle",
       name: "Buttress BTS-1",
       line: "Tripod vehicle (tripod BattleMech to tracked recovery vehicle), 80 tons, Inner Sphere, ilClan (3152)",
-      status: DRAFT,
+      status: FIGURES_DRAFT,
       summary:
         "An 80-ton tripod support 'Mech that folds its legs into track frames and becomes a tracked recovery vehicle. It walks where tracks cannot go, lifts with its hoist, and hauls the load on its bed.",
       fields: [
@@ -352,17 +511,18 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Mode lock",
-          text: "A critical hit on the conversion gear jams the current mode for the rest of the game, as on a LAM. The change takes one turn with no movement and no fire.",
+          text: "The 8-ton conversion gear takes one critical slot in each leg. A critical hit on any gear slot jams the current mode for the rest of the game, as on a LAM; a hit during a change fails the change. The change takes one full turn on the ground with no movement and no fire. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode.",
         },
       ],
       notes: [
-        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "Approved class with settled tripod vehicle rules (docs/fan-tro-transformables.md section 5.5). Chassis is a prototype; no record sheet yet and the figures above are in draft.",
         "Uses the core rules for tripod 'Mechs (Interstellar Operations: Alternate Eras) and the QuadVee conversion-gear model.",
         "The name is checked: no canon unit called Buttress was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },
     {
       id: "moat-dvb-1",
+      classId: "dive-boat",
       name: "Moat DVB-1",
       line: "Dive boat (hydrofoil to submarine), 30 tons, Inner Sphere, ilClan (3152)",
       status: RULES_SETTLED,

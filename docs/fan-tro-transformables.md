@@ -2,8 +2,9 @@
 
 The first entries for the **Salvage Rights Archive Team** section of the Fan TROs page. This
 file is the design work behind them: the unit types that can be made to change shape, the
-samples we are starting, and their rules. The VTOLAM, dive boat and rotor-wing vehicle
-rules are settled; the other classes still need theirs.
+samples we are starting, and their rules. All seven types in the team's TRO now have their
+own rules and fluff write-ups: the emplacement vehicle, VTOLAM, shuttle LAM, motive-shift
+vehicle, rotor-wing vehicle, tripod vehicle and dive boat.
 
 The lockdown artillery rule is in `docs/house-rule-lockdown-artillery.md`. Its first unit,
 the Gabion GBN-2S, shares the Fan TROs page with these samples.
@@ -27,11 +28,11 @@ earns its gear weight.
 | Pairing | Working class name | Mass band | Verdict |
 | --- | --- | --- | --- |
 | VTOL vehicle to biped 'Mech | VTOLAM | 20 to 60 t: 20 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Fills a gap below the 55-ton LAM; super-heavy VTOL doubles its ceiling. Rules settled in section 5.1. Samples: Ravelin RVL-1 (30 t) and Glacis GLC-1 (60 t). |
-| Small Craft (assault shuttle) to superheavy 'Mech | Shuttle LAM | 100 to 200 t | **Strong.** The only aerospace type that shares a mass band with superheavy 'Mechs. Sample: Redoubt RDT-1. |
-| Hover vehicle to WiGE | Motive-shift vehicle | 20 to 50 t | **Strong.** Same hull, same gun, different terrain. Sample: Palisade PLS-1. |
+| Small Craft (assault shuttle) to superheavy 'Mech | Shuttle LAM | 100 to 200 t | **Strong.** The only aerospace type that shares a mass band with superheavy 'Mechs. Rules settled in section 5.6. Sample: Redoubt RDT-1 (prototype chassis). |
+| Hover vehicle to WiGE | Motive-shift vehicle | 20 to 50 t | **Strong.** Same hull, same gun, different terrain. Rules settled in section 5.4. Sample: Palisade PLS-1 (prototype chassis). |
 | Tracked or wheeled vehicle to biped 'Mech | Walker vehicle | 20 to 55 t | Possible, but close to the QuadVee and the LAM. Wait. |
 | VTOL vehicle to WiGE | Rotor-wing vehicle (RWV) | 10 to 60 t: 10 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Approved; rules settled in section 5.3. Sample: Bartizan BTZ-1. |
-| Tripod BattleMech to tracked vehicle | Tripod vehicle (TV) | 55 to 100 t | **Strong.** Approved and designed. Sample: Buttress BTS-1. |
+| Tripod BattleMech to tracked vehicle | Tripod vehicle (TV) | 55 to 100 t | **Strong.** Approved and designed. Rules settled in section 5.5. Sample: Buttress BTS-1 (prototype chassis). |
 | IndustrialMech to support vehicle | SupportMech | 20 to 100 t | Possible. A work machine that folds into a truck is a civilian niche, not a war unit. |
 | Battle armor to ProtoMech | ProtoSuit | 2 to 5 t | Weak. The pilot interfaces do not match. Skip unless a story needs it. |
 | Conventional fighter to 'Mech | AirMech | 20 to 50 t | No. The LAM already does this and gains space flight too. |
@@ -47,10 +48,11 @@ below.
 ## 3. The samples
 
 Each sample is a short Technical Readout entry on the Fan TROs page (data in
-`packages/family-battletech/src/data/fan-tro.ts`). The Gabion and the settled samples
-(Ravelin, Bartizan, Glacis and Moat) have a record sheet for each mode; the draft samples
-(Redoubt, Palisade and Buttress) do not yet. The Ravelin, Bartizan, Glacis and Moat have
-settled rules; the others are first sketches.
+`packages/family-battletech/src/data/fan-tro.ts`). Every type has its own class write-up
+for rules and fluff on the page, and the chassis appear under their type. The Gabion and
+the settled samples (Ravelin, Bartizan, Glacis and Moat) have a record sheet for each
+mode; the prototype chassis (Redoubt, Palisade and Buttress) have settled class rules but
+their figures are still in draft and they do not have record sheets yet.
 
 The names were checked on 15 December 2026 against Sarna, mech.guide and Mordel.Net (all
 public designs, canon and custom). No canon unit uses Ravelin, Redoubt, Palisade, Bartizan
@@ -89,9 +91,10 @@ or Buttress.
 - **Idea:** an assault shuttle that lands, folds its wings and stands up as a superheavy
   'Mech. The Sniper ties it to the Gabion: short charge on the move, full artillery when it
   stands still.
-- **Rules to settle:** which superheavy construction rules apply; how the LAM's 55-ton
-  limit is raised for this class; crew and cockpit mass in both modes; how the turret works
-  while the unit is a shuttle.
+- **Rules settled:** Shuttle LAM rules are in section 5.6: 100 to 200 tons at Advanced
+  rules, 15% conversion gear, shared hull and gear, one power plant for walk MP and thrust,
+  three crew, and a turret that traverses in 'Mech mode but fires only into the nose arc in
+  shuttle mode. The Redoubt chassis figures remain in draft.
 - **Name:** checked; no canon unit uses it. Canon uses "Redoubt" for fortified sites (such as
   Redoubt Sydney) and has a DropShip named Redoubtable, but no unit is called Redoubt.
 
@@ -106,8 +109,10 @@ or Buttress.
 - **Armour:** 9 tons standard.
 - **Idea:** the skirts lift and stub wings unfold, and the hover tank rides the ground
   effect as a WiGE.
-- **Rules to settle:** the engine rating must fit both motive types; the change takes one
-  turn with no fire; a hit on the gear locks the mode.
+- **Rules settled:** motive-shift rules are in section 5.4: 20 to 50 tons, one engine
+  rated to give both modes' speeds, a shared 10% lift assembly, and 5% conversion gear in
+  one body slot. The change takes one full turn on the ground with no move or fire, and a
+  gear hit jams the mode. The Palisade chassis figures remain in draft.
 - **Name:** checked; no canon unit uses it.
 
 ### 3.4 Bartizan BTZ-1 (rotor-wing vehicle)
@@ -161,9 +166,11 @@ or Buttress.
 - **Idea:** the tripod walks where tracks cannot go. Its arms and lift hoist lift a wrecked
   'Mech or a cargo container. To haul the load, the side legs fold back as track frames,
   the center leg folds flat under the nose, and the arms fold forward as a recovery boom.
-- **Rules to settle:** can a tripod with a missing leg still convert; how the torso twist
-  and the steady stance work in vehicle mode; how the lift hoist works in both modes; a
-  critical hit on the gear locks the mode (the LAM rule).
+- **Rules settled:** tripod vehicle rules are in section 5.5: 55 to 100 tons, 10%
+  conversion gear in one slot in each leg, shared engine and gear, 360-degree torso twist
+  in 'Mech mode, no turret in vehicle mode, and a missing leg or destroyed leg actuator
+  prevents a mode change. A gear hit jams the current mode. The Buttress chassis figures
+  remain in draft.
 - **Name:** checked; no canon unit uses it.
 
 ### 3.6 Moat DVB-1 (dive boat)
@@ -280,11 +287,12 @@ boat is the weaker second option and is not approved.
   lift and dive assembly has no critical slot of its own. A critical hit that destroys the
   vehicle's lift or dive equipment also locks the boat in its current mode until repaired.
 
-## 5. VTOLAM and the super-heavy VTOL
+## 5. Transformable class rules
 
-The VTOLAM and the rotor-wing vehicle are approved with the rules below. Section 5.1
-settles the VTOLAM; section 5.2 shows what the super-heavy VTOL rules do to the class
-limits and to the rotor-wing vehicle; section 5.3 settles the rotor-wing vehicle.
+All of the transformable classes are approved with the rules below. Section 5.1 settles
+the VTOLAM; section 5.2 shows what the super-heavy VTOL rules do to the class limits and
+to the rotor-wing vehicle; section 5.3 settles the rotor-wing vehicle; sections 5.4 to 5.6
+settle the motive-shift vehicle, the tripod vehicle and the shuttle LAM.
 
 ### 5.1 VTOLAM rules
 
@@ -394,6 +402,83 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   mode. In VTOL mode the unit has four vehicle facings plus its rotor; in WiGE mode it has
   standard WiGE facings and no rotor hit location.
 
+### 5.4 Motive-shift vehicle rules
+
+- **Mass and rules level:** A motive-shift vehicle weighs 20 to 50 tons in 5-ton steps and
+  uses standard rules. Hover mode and WiGE mode share the same mass, structure, controls,
+  engine, armour, weapons, ammunition, heat sinks and gear. Structure is 10% of mass and
+  the shared lift assembly is 10% of mass; the hover skirts and lift fans become the WiGE's
+  lift equipment and stub wings.
+- **Conversion gear:** 5% of mass, rounded up to the half ton, in one critical slot in the
+  body. A critical hit on it jams the current mode for the rest of the game. A hit during a
+  change fails the change and leaves the unit in its old mode.
+- **Engine and movement:** One engine serves both modes. Its rating gives each mode's
+  cruising MP from that mode's suspension factor: cruising MP is (rating + suspension
+  factor) / tons, rounded down; flank MP is 1.5 x cruising, rounded up. A WiGE still needs
+  at least 5 cruising MP. Example: a 50-ton hull with a 175-rated engine has hover cruise 8
+  and flank 12, and WiGE cruise 6 and flank 9.
+- **Mode change:** A scenario starts the unit in either mode. The unit changes mode only on
+  the ground and never in flight. The change takes one full turn with no movement and no
+  fire; during that turn it uses the rules of its old mode. At the end of the turn it is in
+  the new mode in the same hex with the same facing. A WiGE in flight cannot change mode.
+- **Damage, crew and heat:** Motive hits apply in the current mode. A destroyed lift
+  assembly or motive system locks the current mode until repaired; a unit on the ground may
+  still change if its conversion gear works. The crew is the standard vehicle crew, the
+  unit uses vehicle heat rules in both modes, and firing arcs follow the record sheet of the
+  current mode.
+
+### 5.5 Tripod vehicle rules
+
+- **Mass and rules level:** A tripod vehicle weighs 55 to 100 tons in 5-ton steps and needs
+  Advanced rules. BattleMech mode is a standard tripod; vehicle mode is a tracked combat
+  vehicle. Both modes use the same mass, engine, armour, weapons, ammunition, heat sinks
+  and gear.
+- **Chassis and conversion gear:** The tripod's structure is 10% of mass plus 10%, rounded
+  up to the half ton; it has a two-crew tripod cockpit and a standard gyro. Conversion gear
+  is 10% of mass, rounded up to the half ton, and takes one critical slot in each leg. A
+  critical hit on any gear slot jams the current mode; a hit during a change fails the
+  change. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode.
+- **Engine and movement:** One engine serves both modes. Walk MP is (rating / tons), rounded
+  down, and run MP is 1.5 x walk; tracked cruise MP is (rating / tons), rounded down, and
+  flank MP is 1.5 x cruise. Example: an 80-ton hull with a 320-rated engine has walk 4, run
+  6 and cruise 4, flank 6.
+- **Mode change:** A scenario starts the unit in either mode. The unit changes mode only on
+  the ground. The change takes one full turn with no movement and no fire; during that turn
+  it uses the rules of its old mode. At the end of the turn it is in the new mode in the
+  same hex with the same facing.
+- **Torso, arms and equipment:** In 'Mech mode the torso twists 360 degrees. In vehicle mode
+  there is no turret; weapons fire in the arcs printed on the sheet. A lift hoist, cargo bay
+  and other support gear work in both modes with the same capacity. The arms fold forward
+  as the recovery boom in vehicle mode.
+- **Damage, crew and heat:** Two crew serve in both modes. The unit uses the BattleMech heat
+  scale in both modes. Armour and critical damage carry over; a leg hit in 'Mech mode counts
+  as a motive hit in vehicle mode. A destroyed leg in 'Mech mode immobilises the unit until
+  repaired and prevents a mode change.
+
+### 5.6 Shuttle LAM rules
+
+- **Mass and rules level:** A shuttle LAM weighs 100 to 200 tons in 5-ton steps and needs
+  Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a
+  superheavy biped BattleMech. Both modes use the same mass.
+- **Shared frame:** Both modes use the same armour tonnage, weapons, ammunition, heat sinks,
+  crew and gear. Conversion gear costs 15% of mass, rounded up to the half ton, and takes
+  the center torso slot in 'Mech mode and the landing frame in shuttle mode. A critical hit
+  jams the current mode; a hit during a change fails the change.
+- **Movement:** One power plant serves both modes. It gives 1 to 3 Walking MP in 'Mech mode
+  and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5) in shuttle mode; both figures are fixed when
+  the hull is laid down. No jump jets are mounted unless bought as BattleMech equipment, and
+  they work only in 'Mech mode.
+- **Crew, heat and turret:** Three crew serve in both modes. The unit uses the BattleMech
+  heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it
+  fires only into the nose arc. Weapons, ammunition and armour are shared, and firing arcs
+  follow the record sheet of the current mode.
+- **Mode change and damage:** A scenario starts in either mode. The unit changes mode only
+  on the ground; the change takes one full turn with no movement and no fire, using the old
+  mode's rules, and ends in the new mode in the same hex and facing. A shuttle cannot change
+  mode in flight. Destroying the landing frame or the shuttle wings locks the unit in its
+  current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it
+  can change.
+
 ## 6. Builder check
 
 The samples use base unit types. All of them can be chosen and started in the Classic
@@ -456,10 +541,9 @@ modes.
 
 ## 8. What happens next
 
-1. Settle the construction rules for one class at a time. The VTOLAM, dive boat and
-   rotor-wing vehicle are settled; the tripod vehicle, shuttle LAM, motive-shift vehicle and
-   walker vehicle still need their rules.
-2. Build the record sheets for the other settled samples. The Gabion and the Ravelin,
-   Bartizan, Glacis and Moat record sheets are built for every mode; the draft samples wait
-   for their rules.
+1. All seven SRAT TRO types now have class rules and fluff write-ups; the walker vehicle
+   and the other pairings in section 2 still wait.
+2. Finish the prototype chassis for the shuttle LAM, motive-shift vehicle and tripod
+   vehicle, then build their record sheets. The Gabion and the Ravelin, Bartizan, Glacis and
+   Moat record sheets are built for every mode.
 3. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.

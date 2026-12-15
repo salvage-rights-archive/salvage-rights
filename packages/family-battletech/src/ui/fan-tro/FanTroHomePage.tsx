@@ -11,7 +11,7 @@ import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
-import type { FanTroField, FanTroUnit } from "../../data/fan-tro";
+import type { FanTroClass, FanTroField, FanTroUnit } from "../../data/fan-tro";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import GamePicture from "../GamePicture";
@@ -157,11 +157,39 @@ const classicHrefOf = (variant: TeamSampleSpec): string => {
   return `/battletech/aerotech/editor?id=${id}`;
 };
 
+function ClassEntry({ type }: { type: FanTroClass }) {
+  const chassis = SALVAGE_RIGHTS_PUBLISHER.units.filter((unit) => unit.classId === type.id);
+  return (
+    <section className="ft-class" aria-labelledby={`ft-class-${type.id}`}>
+      <h3 id={`ft-class-${type.id}`}>{type.name}</h3>
+      <p className="ft-class__line">{type.short}</p>
+      <p className="ft-class__status">{type.status}</p>
+      <p>{type.summary}</p>
+      <section className="ft-class__writeup" aria-label={`${type.name} fluff`}>
+        <h4>Fluff</h4>
+        {type.fluff.map((text) => (
+          <p key={text}>{text}</p>
+        ))}
+      </section>
+      <section className="ft-class__writeup" aria-label={`${type.name} rules`}>
+        <h4>Rules</h4>
+        {type.rules.map((text) => (
+          <p key={text}>{text}</p>
+        ))}
+      </section>
+      <h4 className="ft-kind">{`Chassis (${String(chassis.length)})`}</h4>
+      {chassis.map((unit) => (
+        <UnitEntry key={unit.id} unit={unit} />
+      ))}
+    </section>
+  );
+}
+
 function UnitEntry({ unit }: { unit: FanTroUnit }) {
   const variants = teamSamplesForUnit(unit.id);
   return (
     <article className="ft-unit" aria-labelledby={`ft-unit-${unit.id}`}>
-      <h3 id={`ft-unit-${unit.id}`}>{unit.name}</h3>
+      <h5 id={`ft-unit-${unit.id}`}>{unit.name}</h5>
       <p className="ft-unit__line">{unit.line}</p>
       <p className="ft-unit__status">{unit.status}</p>
       <p>{unit.summary}</p>
@@ -252,10 +280,11 @@ export default function FanTroHomePage() {
       <GamePicture game="fan-tros" />
       <p className="ft-lead">
         Fan technical readouts: units and equipment made by the community, kept under the name of the maker. Everything
-        here is fan work, not an official BattleTech book or unit. Open a TRO subcard to see its contents, then open an
-        entry to read its figures. Every Pleiades design and every Salvage Rights Archive Team sample links to its
-        built-out Classic unit and to its Alpha Strike card; every settled sample and the Gabion also links to its
-        record sheet. A link opens a preview: nothing is saved until you press Save.
+        here is fan work, not an official BattleTech book or unit. Open a TRO subcard to see its contents. The Salvage
+        Rights Archive Team section describes each new unit class with its own fluff and rules, then lists the chassis
+        built under them with their figures and links. Every Pleiades design and every Salvage Rights Archive Team sample
+        links to its built-out Classic unit and to its Alpha Strike card; every settled sample and the Gabion also links
+        to its record sheet. A link opens a preview: nothing is saved until you press Save.
       </p>
 
       <div className="ft-tros">
@@ -306,13 +335,13 @@ export default function FanTroHomePage() {
         <TroCard
           id="srat"
           title={SALVAGE_RIGHTS_PUBLISHER.name}
-          meta={`${String(SALVAGE_RIGHTS_PUBLISHER.units.length)} units`}
+          meta={`${String(SALVAGE_RIGHTS_PUBLISHER.classes.length)} classes, ${String(SALVAGE_RIGHTS_PUBLISHER.units.length)} units`}
         >
           <div className="ft-publisher">
             <p>{SALVAGE_RIGHTS_PUBLISHER.intro}</p>
             <p className="bt-hint">{SALVAGE_RIGHTS_PUBLISHER.licence}</p>
-            {SALVAGE_RIGHTS_PUBLISHER.units.map((unit) => (
-              <UnitEntry key={unit.id} unit={unit} />
+            {SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => (
+              <ClassEntry key={type.id} type={type} />
             ))}
           </div>
         </TroCard>
