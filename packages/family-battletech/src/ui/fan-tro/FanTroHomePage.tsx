@@ -1,9 +1,10 @@
 // The Fan TROs page: fan-made units and equipment, kept under the maker's name.
 // Pleiades Mechworks' designs and homebrew equipment come straight from the Classic ready-made data, so every design
 // and item the app offers is listed here. The Salvage Rights Archive Team's own units and transformable samples come
-// from data/fan-tro.ts. Nothing here is saved: it is an archive to read and to look at.
+// from data/fan-tro.ts. Nothing here is saved: links open previews, and a preview saves only when Save is pressed.
 import { Fragment } from "react";
-import { PLEIADES_DESIGNS } from "../../data/pleiades-designs";
+import { Link } from "react-router";
+import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
@@ -99,6 +100,9 @@ function Notes({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec }) {
 function DesignEntry({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec }) {
   const kind = spec.family === "mech" ? mechKind(spec) : `Vehicle, ${motiveLabel(spec.motive)}`;
   const year = spec.year === undefined ? "" : `, ${String(spec.year)}`;
+  const id = encodeURIComponent(pleiadesDesignId(spec));
+  const classicHref = spec.family === "mech" ? `/battletech/classic/editor?id=${id}` : `/battletech/classic/vehicle-editor?id=${id}`;
+  const alphaStrikeHref = `/battletech/alpha-strike/unit?id=${id}`;
   return (
     <details className="ft-entry">
       <summary>
@@ -106,6 +110,18 @@ function DesignEntry({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec })
         <span className="ft-entry__meta">{`${kind}, ${String(spec.tons)} t${year}, BV ${spec.bv.toLocaleString("en-US")}`}</span>
       </summary>
       <div className="ft-entry__body">
+        <p className="ft-links">
+          <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={classicHref}>
+            Open in Classic
+          </Link>
+          {spec.family === "mech" ? (
+            <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={alphaStrikeHref}>
+              Alpha Strike card
+            </Link>
+          ) : (
+            <span className="bt-hint">Alpha Strike conversion covers 'Mechs only.</span>
+          )}
+        </p>
         <Fields fields={spec.family === "mech" ? mechFields(spec) : vehicleFields(spec)} />
         <Notes spec={spec} />
       </div>
@@ -170,7 +186,9 @@ export default function FanTroHomePage() {
       <GamePicture game="fan-tros" />
       <p className="ft-lead">
         Fan technical readouts: units and equipment made by the community, kept under the name of the maker. Everything
-        here is fan work, not an official BattleTech book or unit. Open an entry to read its figures.
+        here is fan work, not an official BattleTech book or unit. Open an entry to read its figures. Every Pleiades design
+        links to its built-out Classic unit, and every BattleMech also links to its Alpha Strike card. A link opens a
+        preview: nothing is saved until you press Save.
       </p>
 
       <section className="bt-section ft-publisher" aria-labelledby="ft-pleiades">

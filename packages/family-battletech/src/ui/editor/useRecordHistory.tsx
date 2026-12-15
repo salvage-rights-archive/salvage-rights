@@ -45,17 +45,18 @@ function writeDraft(id: string, record: unknown): void {
   }
 }
 
-/** `store` writes the record to the device; a failure is shown as the problem line and the record stays unsaved. */
-export function useRecordHistory<R extends { id: string }>(initial: R, store: (record: R) => Promise<void>) {
+/** `store` writes the record to the device; a failure is shown as the problem line and the record stays unsaved. `unsaved` opens a new record that is not on the device yet. */
+export function useRecordHistory<R extends { id: string }>(initial: R, store: (record: R) => Promise<void>, unsaved = false) {
   const [history, setHistory] = useState<History<R>>({ past: [], present: initial, future: [] });
   const [saved, setSaved] = useState(initial);
+  const [neverSaved, setNeverSaved] = useState(unsaved);
   const [justSaved, setJustSaved] = useState(false);
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
   // Unsaved changes from an earlier visit, offered until the player takes them, drops them or starts editing.
   const [found, setFound] = useState(() => readDraft(initial));
   const record = history.present;
-  const dirty = !same(record, saved);
+  const dirty = neverSaved || !same(record, saved);
 
   /** Replaces what is held by what `change` makes of it (a new document, the held one untouched). Edits with the same `field` in a row (one visit to a field) are one Undo step. */
   const apply = (change: (current: R) => R, field?: string) => {
@@ -81,6 +82,7 @@ export function useRecordHistory<R extends { id: string }>(initial: R, store: (r
   const reset = (next: R) => {
     setHistory({ past: [], present: next, future: [] });
     setSaved(next);
+    setNeverSaved(false);
     setFound(undefined);
     setJustSaved(false);
   };
@@ -109,6 +111,7 @@ export function useRecordHistory<R extends { id: string }>(initial: R, store: (r
     }
     setProblem("");
     setSaved(toSave);
+    setNeverSaved(false);
     setJustSaved(true);
   };
   /** Leaving a field ends the run of edits that make one Undo step. */
@@ -119,8 +122,8 @@ export function useRecordHistory<R extends { id: string }>(initial: R, store: (r
   // The draft follows the record: kept while there are unsaved changes, cleared once saved or undone. While an earlier
   // draft is still on offer it is left alone.
   useEffect(() => {
-    if (found === undefined) writeDraft(initial.id, dirty ? record : undefined);
-  }, [found, dirty, record, initial.id]);
+    if (found === undefined) writeDraft(initial.id, dirty && !(neverSaved && same(record, saved)) ? record : undefined);
+  }, [found, dirty, record, initial.id, neverSaved, saved]);
 
   const draft: Draft | undefined = found && {
     // One Undo step, so Undo goes back to what is saved.
@@ -147,7 +150,7 @@ export function useRecordHistory<R extends { id: string }>(initial: R, store: (r
     };
   }, [dirty]);
 
-  return { record, saved, dirty, canUndo: history.past.length > 0, canRedo: history.future.length > 0, edit, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft };
+  return { record, saved, dirty, neverSaved, canUndo: history.past.length > 0, canRedo: history.future.length > 0, edit, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft };
 }
 
 /** The offer shown at the top of an editor when unsaved changes from an earlier visit were found. */

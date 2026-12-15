@@ -1,8 +1,9 @@
 import { cleanup, render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { GAME_ART } from "../../artwork/games";
 import { battletechImage } from "../../artwork/images";
-import { PLEIADES_DESIGNS } from "../../data/pleiades-designs";
+import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import manifest from "../../index";
@@ -21,7 +22,11 @@ describe("Fan TROs home", () => {
   });
 
   it("lists every Pleiades Mechworks design and equipment row, and the team's own units", () => {
-    render(<FanTroHomePage />);
+    render(
+      <MemoryRouter>
+        <FanTroHomePage />
+      </MemoryRouter>,
+    );
     expect(screen.getByRole("heading", { level: 1, name: "Fan TROs" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 2, name: "Pleiades Mechworks" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 2, name: "Salvage Rights Archive Team" })).toBeTruthy();
@@ -49,6 +54,22 @@ describe("Fan TROs home", () => {
       expect(
         screen.getByText(`The name is checked: no canon unit called ${name} was found on Sarna, mech.guide or Mordel.Net.`),
       ).toBeTruthy();
+    }
+  });
+
+  it("links every Pleiades design to its Classic build and every BattleMech to its Alpha Strike card", () => {
+    render(
+      <MemoryRouter>
+        <FanTroHomePage />
+      </MemoryRouter>,
+    );
+    for (const spec of PLEIADES_DESIGNS) {
+      const id = encodeURIComponent(pleiadesDesignId(spec));
+      const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });
+      expect(classic.getAttribute("href")).toBe(`/battletech/classic/${spec.family === "mech" ? "editor" : "vehicle-editor"}?id=${id}`);
+      const card = screen.queryByRole("link", { name: `${spec.name}: Alpha Strike card` });
+      if (spec.family === "mech") expect(card?.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
+      else expect(card).toBeNull();
     }
   });
 });
