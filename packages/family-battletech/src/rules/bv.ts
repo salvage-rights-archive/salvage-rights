@@ -60,6 +60,7 @@ import type { Catalog, EquipmentRow } from "./catalog";
 import { armorPoints, equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, movementPenalty, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
 import type { Item } from "./walk";
 import { chosenMunition, dispenserBv } from "./munitions";
+import { conversionGearBvFactor, conversionGearShareOf } from "./conversion-gear";
 
 export interface PilotSkills {
   gunnery: number;
@@ -137,8 +138,8 @@ export interface BvResult {
     /** Battle Value 1 only: the heat adjustment's X and Y and their sum, present when maximum potential heat exceeds the heat sink capacity. */
     heatAdjusted?: { x: number; y: number; rating: number };
   };
-  /** `controlSystem`: the robotic or drone control system's multiplier on the whole BV (IO:AE p. 190), where the unit carries one. */
-  modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean; controlSystem?: number };
+  /** `controlSystem`: the robotic or drone control system's multiplier on the whole BV (IO:AE p. 190), where the unit carries one; `conversionGear` is the fan-made conversion gear's multiplier on the base BV. */
+  modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean; controlSystem?: number; conversionGear?: number };
   unvalued: Unvalued[];
   /** Items of the record that an older edition lists and this one dropped, each valued by a derived rule (plan 1998, reading 2). */
   derivedItems?: string[];
@@ -771,7 +772,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   // A drone operating system: the final BV is multiplied by 0.95 and no cockpit modifier applies (TO:AUE p. 193).
   // A robotic or drone control system multiplies the whole BV (IO:AE p. 190); one drives a unit, so the lowest of those it carries.
   const controlSystem = items.reduce((least, i) => Math.min(least, own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(i.row.id)) ?? 1), 1);
-  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits * controlSystem;
+  const gearFactor = conversionGearBvFactor(conversionGearShareOf(record.mounts, catalog));
+  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits * controlSystem * gearFactor;
   const baseBv = roundHalfUp(sum);
   // Pilot interfaces take steps off the skills for the lookup (once per unit), never below 0.
   const steps = [SKILL_MODIFIERS.cockpits[chassis.cockpit], ...[...new Set(items.map((i) => i.row.id))].map((id) => SKILL_MODIFIERS.items[id])].filter((x) => x !== undefined);
@@ -809,7 +811,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       speedFactor: speed,
       rating: tidy(offensiveRating),
     },
-    modifiers: { smallCockpit, torsoCockpit, tsm, industrialTsm, noFireControl, ...(controlSystem === 1 ? {} : { controlSystem }) },
+    modifiers: { smallCockpit, torsoCockpit, tsm, industrialTsm, noFireControl, ...(controlSystem === 1 ? {} : { controlSystem }), ...(gearFactor === 1 ? {} : { conversionGear: gearFactor }) },
     unvalued,
     ...(derivedItems.length === 0 ? {} : { derivedItems, derived }),
     zeroByRule,

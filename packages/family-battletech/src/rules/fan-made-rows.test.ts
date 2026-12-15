@@ -1,5 +1,5 @@
 // Owner ruling 13 (2026-12-03): Fan-made rows and above go to every edition, at their own figures. A catalog row whose level is Fan-made is on offer at the Fan-made level and above in every edition whose ladder has that
-// level, whatever game or list the row came with. Nothing else about what an edition or game offers changes. The catalog holds no Fan-made row today, so the rows here are made for the test.
+// level, whatever game or list the row came with. Nothing else about what an edition or game offers changes. The rows here are made for the test; a later test checks the real catalog rows.
 import { describe, expect, it } from "vitest";
 import { rowOffered } from "../data/rulesets";
 import type { RulesLevel } from "../data/chassis";
@@ -50,10 +50,11 @@ describe("a Fan-made row", () => {
     expect(offered("gothic", "standard")).toContain("plain-gothic-is");
     expect(offered(MR, "unlimited")).toContain("licensed-gun-is");
   });
-  it("is the Pleiades Mechworks rows in today's catalog, and no other", async () => {
+  it("is the Pleiades Mechworks and transformable rows in today's catalog, and no other", async () => {
     const { loadCatalog } = await import("./catalog");
     const { PLEIADES_EQUIPMENT } = await import("../data/pleiades-mechworks");
-    const expected = PLEIADES_EQUIPMENT.flatMap((group) => group.items.map((item) => item.id)).sort();
+    const { TRANSFORMABLE_EQUIPMENT } = await import("../data/transformable-gear");
+    const expected = [...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT].flatMap((group) => group.items.map((item) => item.id)).sort();
     expect((await loadCatalog()).all().filter((r) => r.rulesLevel === "fan-made").map((r) => r.id).sort()).toEqual(expected);
   });
   it("is not refused by the availability check at Fan-made and is refused below it, and the level it asks is Fan-made, not Unlimited", () => {

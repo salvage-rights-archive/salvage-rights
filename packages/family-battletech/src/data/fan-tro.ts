@@ -3,7 +3,7 @@
 // design and item the Classic ready-made list offers is listed there from the same data.
 //
 // Everything here is fan work, never official. The Gabion is the house-rule unit of docs/house-rule-lockdown-artillery.md;
-// the transformable samples are drafts that begin the design work of docs/fan-tro-transformables.md.
+// the transformable samples are the design work of docs/fan-tro-transformables.md; the dive boat rules are settled.
 
 export interface FanTroField {
   /** The left column: what the figure is, such as "Mass". */
@@ -40,6 +40,7 @@ export interface FanTroPublisher {
 
 /** The team's working name for a transformable unit, and the class it belongs to. */
 const DRAFT = "Sample design; figures in draft.";
+const RULES_SETTLED = "Approved class; rules settled. Figures in draft.";
 
 export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
@@ -308,7 +309,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "moat-dvb-1",
       name: "Moat DVB-1",
       line: "Dive boat (hydrofoil to submarine), 30 tons, Inner Sphere, ilClan (3152)",
-      status: DRAFT,
+      status: RULES_SETTLED,
       summary:
         "A 30-ton hydrofoil that folds its foils into dive planes and becomes a submarine. On the surface it runs fast and spots for the line. Under water it hides from aircraft and artillery, and surfaces to strike.",
       fields: [
@@ -318,12 +319,12 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Submarine mode", value: "Cruise 4, flank 6; dive equipment" },
         { label: "Engine", value: "90 standard fusion, 4.5 tons" },
         { label: "Lift and dive assembly", value: "3 tons (10% of mass), shared foils and dive planes" },
-        { label: "Conversion gear", value: "1.5 tons (5% of mass), body" },
+        { label: "Conversion gear", value: "1.5 tons (5% of mass), 1 body slot" },
         { label: "Turret", value: "0.5 ton" },
         { label: "Armament", value: "2 medium lasers in the turret, 1 SRM-4, 1 LRM-5" },
         { label: "Ammunition", value: "1 ton SRM-4 (25 shots), 1 ton LRM-5 (24 shots)" },
         { label: "Armour", value: "8 tons standard (128 points)" },
-        { label: "Battle Value", value: "Not set yet" },
+        { label: "Battle Value", value: "669 base; 736 with the conversion gear's +10% modifier" },
       ],
       sections: [
         {
@@ -332,7 +333,15 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Modes",
-          text: "In hydrofoil mode the Moat has cruise 8 and flank 12. Its 90-rated engine also gives submarine mode cruise 4 and flank 6, because a 30-ton hydrofoil has suspension factor 150 and a 30-ton submarine has 30. On the surface it scouts and runs past shoals. Under water it hides from aircraft and artillery, and surfaces to strike.",
+          text: "In hydrofoil mode the Moat has cruise 8 and flank 12. Its 90-rated engine also gives submarine mode cruise 4 and flank 6, because a 30-ton hydrofoil has suspension factor 150 and a 30-ton submarine has 30. On the surface it scouts and runs past shoals. Under water it hides from aircraft and artillery, and surfaces to strike. A scenario starts it in either mode. To change mode it must be in water of Depth 1 or more and spend one full turn with no movement and no fire; during that turn it counts as a surface vessel. At the end of the turn it is in the new mode in the same hex, on the surface as a hydrofoil or at a chosen depth of 1 or more as a submarine.",
+        },
+        {
+          heading: "Underwater combat",
+          text: "A submarine at Depth 1 or more is submerged and uses the standard underwater combat rules (Total Warfare pp. 108-109 and 121). Only weapons on the Underwater Weapon Ranges table or torpedoes can fire underwater. The Moat's two medium lasers fire there at ranges 0/1-2/3-4/5-6; its standard SRM-4 and LRM-5 cannot. A submerged boat can attack or be attacked only by another unit underwater, except with torpedoes; an attack against a surface vessel can always be made.",
+        },
+        {
+          heading: "Torpedoes",
+          text: "A dive boat may mount torpedo launchers (SRT or LRT) in place of standard SRM or LRM launchers, with torpedo ammunition. Each mount is one or the other, never both, at the same mass and slots. Torpedoes fire only from or into a water hex of Depth 1 or more, with a line of sight through water of Depth 1 or more (Total Warfare p. 138). The Moat sample keeps its standard SRM-4 and LRM-5, so only its medium lasers fire underwater.",
         },
         {
           heading: "Why this class is new",
@@ -340,12 +349,12 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Mode lock",
-          text: "The conversion gear is one critical slot in the body. A critical hit on it jams the current mode for the rest of the game, as on a LAM. The change takes one turn in water of depth 1 or more, with no movement and no fire.",
+          text: "The conversion gear is one critical slot in the body. A critical hit on it jams the current mode for the rest of the game, as on a LAM. A hit during a mode change fails the change and leaves the boat in its old mode. The shared 3-ton lift and dive assembly has no critical slot of its own. A critical hit that destroys the vehicle's lift or dive equipment also locks the boat in its current mode until repaired.",
         },
       ],
       notes: [
-        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
-        "Base hulls only: the Classic builder can start both the hydrofoil and the submarine hull in every edition that prints them. The 1.5-ton conversion gear is not a builder item yet, so the base record leaves 1.5 tons free.",
+        "Approved class with settled dive boat rules (docs/fan-tro-transformables.md section 4.2). Figures are a sample; no record sheet yet.",
+        "The Classic builder starts both the hydrofoil and the submarine hull in every edition that prints them, and offers Conversion Gear at the Fan-made rules level. At 5%, the gear weighs 1.5 tons and fills the 30-ton hull.",
         "The name is checked: no canon unit called Moat was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },

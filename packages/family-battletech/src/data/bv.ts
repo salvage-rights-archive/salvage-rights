@@ -851,6 +851,8 @@ export const EQUIPMENT_BV: BvGroup[] = [
   { cite: { book: PLEIADES_BOOSTED_AMMO, page: 1 }, checked: "text", rows: [["ammo-boosted-ac-2-is", 0, 6, { ammo: ["ammo-boosted-ac-2-is"] }], ["ammo-boosted-ac-5-is", 0, 12, { ammo: ["ammo-boosted-ac-5-is"] }], ["ammo-boosted-ac-10-is", 0, 21, { ammo: ["ammo-boosted-ac-10-is"] }], ["ammo-boosted-ac-12-is", 0, 22, { ammo: ["ammo-boosted-ac-12-is"] }], ["ammo-boosted-ac-20-is", 0, 29, { ammo: ["ammo-boosted-ac-20-is"] }]] },
   // A QuadVee's wheels add nothing: the unit is valued as a standard quad BattleMech with no further modifiers (IO:AE printed p.187).
   { cite: { book: IO, page: 187 }, checked: "page", rows: [["wheels-clan", 0]] },
+  // Conversion gear adds nothing as an item: its share of the unit's base BV is applied in rules/bv.ts and rules/vehicle/bv.ts.
+  { cite: { book: "Salvage Rights Archive Team: Transformable Units", page: 1 }, checked: "text", rows: [["conversion-gear-is", 0]] },
   {
     cite: { book: TM, page: 317 },
     checked: "page",

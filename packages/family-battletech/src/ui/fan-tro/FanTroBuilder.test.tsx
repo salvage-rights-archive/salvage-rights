@@ -8,7 +8,10 @@ import { MemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
 import { checkVehicle } from "../../rules/vehicle/checks";
-import { engineRating, engineWeight, flankMP, liftTons, newVehicleRecord, vehicleTally } from "../../rules/vehicle/vehicle";
+import { engineRating, engineWeight, flankMP, itemFacts, liftTons, newVehicleRecord, vehicleTally } from "../../rules/vehicle/vehicle";
+import { vehicleCost } from "../../rules/vehicle/cost";
+import { vehicleBv } from "../../rules/vehicle/bv";
+import { offeredEquipment } from "../vehicle/edit";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import HomePage from "../HomePage";
 import { openAeroStorage } from "../aero/storage";
@@ -96,7 +99,7 @@ describe("Fan TROs samples in the Classic builder", () => {
           tons: 30,
           cruise,
           year: CURRENT.includes(editionId) ? 3152 : null,
-          rulesLevel: "standard",
+          rulesLevel: "fan-made",
         });
         const record: VehicleRecord = {
           ...base,
@@ -110,16 +113,15 @@ describe("Fan TROs samples in the Classic builder", () => {
             { id: "srm-ammo", equipmentId: "ammo-srm-4-is", name: "SRM 4 Ammo", location: "body", amount: 1 },
             { id: "lrm-5", equipmentId: "lrm-5-is", name: "LRM 5", location: "f" },
             { id: "lrm-ammo", equipmentId: "ammo-lrm-5-is", name: "LRM 5 Ammo", location: "body", amount: 1 },
+            { id: "conversion-gear", equipmentId: "conversion-gear-is", name: "Conversion Gear", location: "body", amount: 5 },
           ],
         };
         expect(engineRating(record), `${editionId} ${motive}`).toBe(90);
         expect(engineWeight(record), `${editionId} ${motive}`).toBe(4.5);
         expect(liftTons(record), `${editionId} ${motive}`).toBe(3);
         expect(flankMP(record), `${editionId} ${motive}`).toBe(flank);
-        expect(vehicleTally(record, catalog).total + 1.5, `${editionId} ${motive}`).toBe(30);
-        const errors = checkVehicle(record, catalog).filter(
-          (finding) => finding.level === "error" && !/tons are not used/i.test(finding.message),
-        );
+        expect(vehicleTally(record, catalog).total, `${editionId} ${motive}`).toBe(30);
+        const errors = checkVehicle(record, catalog).filter((finding) => finding.level === "error");
         expect(errors, `${editionId} ${motive}`).toEqual([]);
       }
     }
@@ -164,6 +166,52 @@ describe("Fan TROs samples in the Classic builder", () => {
       const [entry] = await (await openFamilyStorage()).list();
       expect(entry?.record).toMatchObject({ editionId: edition, tons: 150, name: { chassis: "Redoubt" } });
     });
+  });
+
+  it.each(BOAT_EDITIONS)("%s offers Conversion Gear at Fan-made level for the Moat's hulls", async (edition) => {
+    const catalog = await loadCatalog();
+    const base = newVehicleRecord({ editionId: edition, motive: "hydrofoil", tons: 30, cruise: 8, year: CURRENT.includes(edition) ? 3152 : null, rulesLevel: "fan-made" });
+    expect(offeredEquipment(base, catalog).map((row) => row.id)).toContain("conversion-gear-is");
+    expect(offeredEquipment({ ...base, rulesLevel: "standard" }, catalog).map((row) => row.id)).not.toContain("conversion-gear-is");
+  });
+
+  it("weights Conversion Gear at 5, 10 or 15 percent of the hull, rounded up to the half ton", async () => {
+    const catalog = await loadCatalog();
+    for (const [hullTons, share, gearTons] of [[30, 5, 1.5], [50, 5, 2.5], [80, 10, 8], [150, 15, 22.5]] as const) {
+      const record = newVehicleRecord({ editionId: "total-warfare", motive: "tracked", tons: hullTons, cruise: 4, year: 3152, rulesLevel: "fan-made" });
+      const mount = { id: "gear", equipmentId: "conversion-gear-is", name: "Conversion Gear", location: "body", amount: share };
+      expect([hullTons, share, itemFacts(mount, record, catalog).tons, itemFacts(mount, record, catalog).slots]).toEqual([hullTons, share, gearTons, 1]);
+    }
+  });
+
+  it("prices Conversion Gear and its Battle Value by the gear's mass share", async () => {
+    const catalog = await loadCatalog();
+    const hull = newVehicleRecord({ editionId: "total-warfare", motive: "hydrofoil", tons: 30, cruise: 8, year: 3152, rulesLevel: "fan-made" });
+    const plain: VehicleRecord = {
+      ...hull,
+      engine: { type: "standard" }, turret: true,
+      armor: { type: "standard", tons: 8, points: { f: 36, l: 24, r: 24, b: 20, t: 24 } },
+      mounts: [
+        { id: "ml-1", equipmentId: "medium-laser-is", name: "Medium Laser", location: "t" },
+        { id: "ml-2", equipmentId: "medium-laser-is", name: "Medium Laser", location: "t" },
+        { id: "srm-4", equipmentId: "srm-4-is", name: "SRM 4", location: "f" },
+        { id: "srm-ammo", equipmentId: "ammo-srm-4-is", name: "SRM 4 Ammo", location: "body", amount: 1 },
+        { id: "lrm-5", equipmentId: "lrm-5-is", name: "LRM 5", location: "f" },
+        { id: "lrm-ammo", equipmentId: "ammo-lrm-5-is", name: "LRM 5 Ammo", location: "body", amount: 1 },
+      ],
+    };
+    const geared: VehicleRecord = { ...plain, mounts: [...plain.mounts, { id: "gear", equipmentId: "conversion-gear-is", name: "Conversion Gear", location: "body", amount: 5 }] };
+    const plainCost = vehicleCost(plain, catalog);
+    const gearCost = vehicleCost(geared, catalog);
+    const line = gearCost.lines.find((l) => l.label === "Conversion gear");
+    expect(line?.cost).toBeCloseTo(0.25 * (plainCost.total / plainCost.multiplier), 2);
+    expect(gearCost.total / plainCost.total).toBeCloseTo(1.25, 2);
+    expect(gearCost.unpriced.map((u) => u.name)).toEqual(["SRM 4 Ammo", "LRM 5 Ammo"]);
+    const plainBv = vehicleBv(plain, catalog);
+    const gearBv = vehicleBv(geared, catalog);
+    expect(gearBv.lines.find((l) => l.label === "Conversion gear")).toMatchObject({ value: 1.1 });
+    expect(gearBv.total / plainBv.total).toBeCloseTo(1.1, 2);
+    expect(gearBv.complete).toBe(true);
   });
 
   it("starts a 150-ton Small Craft under the current rules", async () => {
