@@ -1,0 +1,220 @@
+// Fan TROs: the Salvage Rights Archive Team's own fan units and samples, shown on the Fan TROs page.
+// The Pleiades Mechworks half of the page reads pleiades-designs.ts and pleiades-mechworks.ts directly, so every
+// design and item the Classic ready-made list offers is listed there from the same data.
+//
+// Everything here is fan work, never official. The Gabion is the house-rule unit of docs/house-rule-lockdown-artillery.md;
+// the transformable samples are drafts that begin the design work of docs/fan-tro-transformables.md.
+
+export interface FanTroField {
+  /** The left column: what the figure is, such as "Mass". */
+  readonly label: string;
+  /** The figure or note, as plain text. */
+  readonly value: string;
+}
+
+export interface FanTroSection {
+  readonly heading: string;
+  readonly text: string;
+}
+
+export interface FanTroUnit {
+  readonly id: string;
+  readonly name: string;
+  /** One line under the name: the unit class, mass, tech base and year. */
+  readonly line: string;
+  /** How settled the entry is: a house-rule production unit, or a sample with figures in draft. */
+  readonly status: string;
+  readonly summary: string;
+  readonly fields: readonly FanTroField[];
+  readonly sections?: readonly FanTroSection[];
+  readonly notes?: readonly string[];
+}
+
+export interface FanTroPublisher {
+  readonly id: string;
+  readonly name: string;
+  readonly intro: string;
+  readonly licence: string;
+  readonly units: readonly FanTroUnit[];
+}
+
+/** The team's working name for a transformable unit, and the class it belongs to. */
+const DRAFT = "Sample design; figures in draft.";
+
+export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
+  id: "salvage-rights-archive-team",
+  name: "Salvage Rights Archive Team",
+  intro:
+    "Our own fan units: the lockdown artillery vehicle and the first transformable samples. Each entry says what is settled and what is still a draft. These are fan works, not official units.",
+  licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
+  units: [
+    {
+      id: "gabion-gbn-2s",
+      name: "Gabion GBN-2S",
+      line: "Emplacement Vehicle (EV), tracked combat vehicle, 80 tons, Inner Sphere, ilClan (3151)",
+      status: "House-rule production unit. Checked against Total Warfare, TechManual and Tactical Operations.",
+      summary:
+        "A defensive gun that can escort itself. It drives there on its tracks, lowers its outriggers and spades, and fires its Sniper as full artillery. On the move it fires the same gun with a short charge, like a Sniper artillery cannon.",
+      fields: [
+        { label: "Type", value: "Combat vehicle, tracked, Inner Sphere" },
+        { label: "Mass", value: "80 tons" },
+        { label: "Chassis", value: "Arcturan HVT-8 standard" },
+        { label: "Engine", value: "320 standard fusion, 22.5 tons" },
+        { label: "Speed", value: "Cruise 4, flank 6 (64 km/h)" },
+        { label: "Armour", value: "13 tons standard, 208 points: front 50, sides 36/36, rear 30, turret 56" },
+        { label: "Turret", value: "2 tons" },
+        { label: "Armament", value: "1 Sniper artillery piece, 3 machine guns" },
+        { label: "Ammunition", value: "4 tons Sniper (40 rounds), 0.5 ton machine gun (100 rounds)" },
+        { label: "Emplacement gear", value: "4 tons (5%), 1 critical slot in the body" },
+        { label: "Battle Value", value: "834 base; 917 with the house rule's +10% gear modifier" },
+        { label: "Manufacturer", value: "Arcturan Heavy Vehicles, Arcturus" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "Arcturan Heavy Vehicles sells the Gabion as a defensive gun that can also escort itself. The sales line is simple: it drives there, it digs in, it reaches out. The Lyran Commonwealth buys it for static defence of repair depots and drop ports from 3151.",
+        },
+        {
+          heading: "Capabilities",
+          text: "In mobile mode the Gabion moves 4/6 and its turret traverses. The Sniper fires a short charge: 10 damage out to 12 hexes, with a minimum range of 2. To lock, the crew spends one turn with no movement and no fire. The gear drops four outriggers and two recoil spades, and the turret pins forward. From the next turn the Sniper fires as artillery: 18 mapsheets, with full blast, scatter and flight time. While locked, every direct-fire attack on the Gabion gets -4 to hit and may be an aimed shot.",
+        },
+        {
+          heading: "Infantry defence",
+          text: "Three machine guns cover the hull: two forward and one rear, with 100 rounds in a CASE-protected bin. The rear gun covers the arc the Sniper cannot reach when locked.",
+        },
+        {
+          heading: "Other hulls",
+          text: "Each chassis carries one tube type. The Thumper hull and the Long Tom hull are separate designs with their own record sheets, not variants of the Gabion.",
+        },
+        {
+          heading: "Notable",
+          text: "Sergeant Vela Ortiz of the 12th Donegal Guards held a river crossing for six hours with two Gabions. She used the short charge at 10 hexes to hold back a hover tank company, then the full charge to break the follow-up.",
+        },
+      ],
+      notes: [
+        "House rule: lockdown artillery vehicles (docs/house-rule-lockdown-artillery.md).",
+        "The name is checked: no canon unit called Gabion was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+    {
+      id: "ravelin-rvl-1",
+      name: "Ravelin RVL-1",
+      line: "VTOLAM (VTOL vehicle to light 'Mech), 30 tons, Inner Sphere, ilClan (3152)",
+      status: DRAFT,
+      summary:
+        "A 30-ton scout VTOL that lands, folds its rotor mast and stands up as a light 'Mech. It keeps one weapon fit in both modes. This is the team's own VTOLAM: a new design, not the forum VTOLAM by any other maker.",
+      fields: [
+        { label: "Type", value: "VTOLAM: VTOL vehicle to biped 'Mech" },
+        { label: "Mass", value: "30 tons in both modes" },
+        { label: "VTOL mode", value: "Cruise 8, flank 12; rotor" },
+        { label: "'Mech mode", value: "Walk 4, run 6, jump 4" },
+        { label: "Conversion gear", value: "4.5 tons (15% of mass), body" },
+        { label: "Armament", value: "2 medium lasers, 1 SRM-4, 1 machine gun" },
+        { label: "Ammunition", value: "1 ton SRM-4 (25 shots), 0.5 ton machine gun (100 shots)" },
+        { label: "Armour", value: "6 tons standard" },
+        { label: "Battle Value", value: "Not set yet" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Ravelin takes the rotor off a scout VTOL and turns it into a jump pack. In vehicle mode it flies like any other 30-ton VTOL. In 'Mech mode the mast folds across the back and the hull stands on two legs. The crew of one doubles as pilot and driver.",
+        },
+        {
+          heading: "Modes",
+          text: "In VTOL mode the Ravelin scouts, spots for artillery and strikes from above. In 'Mech mode it walks, jumps and fights like a light 'Mech. The weapon fit is the same in both modes.",
+        },
+        {
+          heading: "Mode lock",
+          text: "The conversion gear follows the LAM rule: a critical hit on it jams the current mode for the rest of the game. A hit while flying can force the Ravelin to land before it can change.",
+        },
+        {
+          heading: "Why this class is new",
+          text: "The LAM tops out at 55 tons and the QuadVee is a quad 'Mech that becomes a vehicle. A VTOL that becomes a biped 'Mech is neither. It fits the light scout role the LAM cannot fill at low mass.",
+        },
+      ],
+      notes: [
+        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "The name is checked: no canon unit called Ravelin was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+    {
+      id: "redoubt-rdt-1",
+      name: "Redoubt RDT-1",
+      line: "Shuttle LAM (assault shuttle Small Craft to superheavy 'Mech), 150 tons, Inner Sphere, ilClan (3152)",
+      status: DRAFT,
+      summary:
+        "A 150-ton assault shuttle that lands, folds its wings and stands up as a 150-ton superheavy 'Mech. In shuttle mode it carries a squad or cargo. In 'Mech mode it carries a turret gun and heavy armour.",
+      fields: [
+        { label: "Type", value: "Shuttle LAM: Small Craft (assault shuttle) to superheavy 'Mech" },
+        { label: "Mass", value: "150 tons in both modes" },
+        { label: "Shuttle mode", value: "Thrust 3/5; crew 3; 5-ton troop bay or cargo" },
+        { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis" },
+        { label: "Conversion gear", value: "22.5 tons (15% of mass)" },
+        { label: "Armament", value: "1 Sniper artillery piece in a turret, 2 medium lasers" },
+        { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
+        { label: "Armour", value: "18 tons standard" },
+        { label: "Battle Value", value: "Not set yet" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Redoubt is an assault shuttle that does not need a 'Mech bay. It lands on the edge of the fight, folds its wings into its back and stands up on two legs. It then fights as a superheavy 'Mech and walks off under its own power.",
+        },
+        {
+          heading: "Why a shuttle",
+          text: "A Small Craft and a superheavy 'Mech share the 100 to 200 ton band. That overlap makes the Small Craft the one aerospace unit that can become a ground 'Mech without new mass classes. A DropShip is far too heavy.",
+        },
+        {
+          heading: "Modes",
+          text: "In shuttle mode the Redoubt flies at thrust 3/5 and can carry a five-ton bay. In 'Mech mode it walks 2 and runs 3. Its Sniper can fire full artillery when the 'Mech stands still, or a short charge on the move, like the Gabion.",
+        },
+        {
+          heading: "Mode lock",
+          text: "The LAM mode-lock rule applies: a critical hit on the conversion gear jams the current mode. A jam in shuttle mode leaves a grounded shuttle. A jam in 'Mech mode leaves a slow superheavy 'Mech.",
+        },
+      ],
+      notes: [
+        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "Beyond the 55-ton LAM limit: this class needs its own construction rules, begun in docs/fan-tro-transformables.md.",
+        "The name is checked: no canon unit called Redoubt was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+    {
+      id: "palisade-pls-1",
+      name: "Palisade PLS-1",
+      line: "Motive-shift vehicle (hover to WiGE), 50 tons, Inner Sphere, ilClan (3152)",
+      status: DRAFT,
+      summary:
+        "A 50-ton hover tank that lifts its skirts and spreads stub wings to ride the ground effect as a WiGE. One hull, one gun fit, two ways to move.",
+      fields: [
+        { label: "Type", value: "Motive-shift combat vehicle: hover to WiGE" },
+        { label: "Mass", value: "50 tons" },
+        { label: "Hover mode", value: "Cruise 8, flank 12" },
+        { label: "WiGE mode", value: "Cruise 6, flank 9" },
+        { label: "Conversion gear", value: "2.5 tons (5% of mass)" },
+        { label: "Armament", value: "1 large laser, 2 medium lasers, 1 SRM-4" },
+        { label: "Ammunition", value: "1 ton SRM-4 (25 shots)" },
+        { label: "Armour", value: "9 tons standard" },
+        { label: "Battle Value", value: "Not set yet" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Palisade moves like a fast hover tank on roads and open ground. Over rough ground or water it lifts its skirts and spreads stub wings, and it flies as a WiGE. The change takes one turn. The gun fit stays the same.",
+        },
+        {
+          heading: "Modes",
+          text: "Hover mode is fast and cheap to run. WiGE mode clears terrain that would stop a hover tank. The WiGE mode is less nimble, so the crew picks the mode before the battle line closes.",
+        },
+        {
+          heading: "Mode lock",
+          text: "The conversion gear is a critical slot: a critical hit on it locks the vehicle in its current mode until repaired. The LAM mode-lock rule is the model.",
+        },
+      ],
+      notes: [
+        "Sample only. No record sheet yet; the figures above are a sketch and the rules are not settled.",
+        "The name is checked: no canon unit called Palisade was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+  ],
+};

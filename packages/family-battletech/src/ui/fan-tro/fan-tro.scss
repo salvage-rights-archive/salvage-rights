@@ -1,0 +1,128 @@
+// Styles for the Fan TROs page. Theme tokens only; every class starts with ft-.
+
+.ft-lead {
+  max-width: 60rem;
+}
+
+.ft-publisher {
+  h3 {
+    margin-top: var(--sr-space-4);
+  }
+}
+
+.ft-kind {
+  margin: var(--sr-space-3) 0 var(--sr-space-2);
+}
+
+.ft-entries {
+  display: grid;
+  gap: var(--sr-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ft-entry {
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line);
+  border-radius: var(--sr-radius);
+
+  summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--sr-space-2);
+    min-height: 44px;
+    padding: var(--sr-space-2) var(--sr-space-3);
+    cursor: pointer;
+  }
+
+  &[open] summary {
+    border-bottom: var(--sr-border) solid var(--sr-line);
+  }
+
+  &__name {
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  &__meta {
+    color: var(--sr-ink-muted);
+    overflow-wrap: anywhere;
+  }
+
+  &__body {
+    padding: var(--sr-space-2) var(--sr-space-3) var(--sr-space-3);
+
+    p {
+      margin: var(--sr-space-2) 0 0;
+    }
+  }
+}
+
+.ft-fields {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: var(--sr-space-2) var(--sr-space-3);
+  margin: var(--sr-space-2) 0 0;
+
+  dt {
+    font-weight: 700;
+  }
+
+  dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 34rem) {
+  .ft-fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sr-space-1, 0.25rem);
+
+    dd {
+      margin-bottom: var(--sr-space-2);
+    }
+  }
+}
+
+.ft-unit {
+  margin-top: var(--sr-space-3);
+  padding: var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line);
+  border-radius: var(--sr-radius);
+
+  h3 {
+    margin-top: 0;
+  }
+
+  h4 {
+    margin-bottom: 0;
+  }
+
+  p {
+    margin: var(--sr-space-2) 0;
+  }
+
+  &__line {
+    margin-bottom: 0;
+    font-weight: 700;
+  }
+
+  &__status {
+    margin-top: 0;
+    color: var(--sr-ink-muted);
+  }
+
+  &__section {
+    margin-top: var(--sr-space-3);
+  }
+}
+
+.ft-notes {
+  margin: var(--sr-space-2) 0 0;
+  padding-left: var(--sr-space-4);
+  color: var(--sr-ink-muted);
+}

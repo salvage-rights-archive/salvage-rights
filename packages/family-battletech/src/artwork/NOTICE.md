@@ -57,6 +57,18 @@ picture and shares its prompt.
   before 2026-11-25, cropped and resized.
 - Prompt: "dark grimdark gothic sci fi art set in battletech gothic with a menacing war mech with ornate cathe..."
 
+## fan-tros-pages.jpg and fan-tros-icon.jpg
+
+- The Fan TROs home page picture and its tile icon. Made by the Salvage Rights team with an AI image tool (Freebuff image
+  generator) on 2026-12-15. The picture was cropped from 3:2 to 4:3; the icon was made as its own square picture and
+  resized to 128 by 128.
+- Prompt (picture): "1980s retro sci-fi painted book cover art: a cluttered salvage workshop bench with a stack of worn
+  binder-clipped technical readout sheets and blueprints, a small painted model of a custom battle machine beside them,
+  desk lamp glow, warm rust, cream and teal tones, cinematic, no text, no logos, no readable lettering."
+- Prompt (icon): "Square painted icon, 1980s retro sci-fi style: a single worn technical readout binder with a simple
+  stamped emblem of a walking war machine on its cover, resting on a scratched metal desk, warm rust and cream tones,
+  bold simple shapes that read small, no text, no logos, no readable lettering."
+
 ## nova-combat-desert-salvo.jpg and nova-combat-icon.jpg
 
 - The Nova Combat tile entry (coming soon) and its icon. Made by the Salvage Rights team with an AI image tool

@@ -18,6 +18,7 @@ export const GAME_ART: Record<string, { artwork: Artwork; icon: string }> = {
   aces: game("aces"),
   aerotech: game("aerotech"),
   gothic: game("gothic"),
+  "fan-tros": game("fan-tros"),
   // Coming soon: these tiles have no pages yet (the MechWarrior RPG tile has its first page now; it is listed here with its picture).
   "nova-combat": game("nova-combat"),
   "mechwarrior-rpg": game("mechwarrior-rpg"),
