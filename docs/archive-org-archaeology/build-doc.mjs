@@ -593,6 +593,9 @@ addA();
 let s13 = '';
 const add13 = (s = '') => { s13 += s + '\n'; };
 const moreArchiveUrl = (u) => u.statPageRecovered ? (u.statPageArchiveUrl || u.archiveUrl) : u.archiveUrl;
+const dbxRows = moreUnits.filter((u) => u.sourceSite === 'dbx');
+const dbxRecovered = dbxRows.filter((u) => u.statPageRecovered).length;
+const dbxCatalogOnly = dbxRows.length - dbxRecovered;
 const moreMatchLabel = (u) => {
   const m = u.mordel || {};
   if (m.status === 'type-not-covered') return `Type not on Mordel - retained (${u.category} absent from index)`;
@@ -650,7 +653,7 @@ for (const e of moreEq) {
 add13();
 add13('### 13.4 DBX Industries: Spring 3061 catalog (61 unit rows)');
 add13();
-add13('Source: archived `www.winternet.com/~davion/` pages (catalog capture 1999-11-27; stat pages 1999). The Spring 3061 catalog lists 61 entries: 56 BattleMechs and 5 vehicle entries. 3 individual stat/description pages were recovered: BSK-1X Blue Streak (`blue.html`), The Brick (`brick.html`) and The Wings of Doom VTOLs (`vtols.html`, covering SkyEye, Silver Streak and Skyblaster configurations). The other 58 catalog rows carry catalog-index data only; their stat pages were not recovered in this pass. Four catalog entries are excluded as exact Mordel matches: HBK-1X Hunchback, BCT-1X Bobcat, RFL-6X Rifleman and BLR-1X BattleMaster. Rights: catalog disclaimer says BattleTech/FASA terms are FASA property and DBX Industries is the owner\'s creation; no reuse permission found; not granted.');
+add13(`Source: archived \`www.winternet.com/~davion/\` pages (catalog capture 1999-11-27; stat pages captured 1999-2000). The Spring 3061 catalog lists 61 entries: 56 BattleMechs and 5 vehicle entries. ${dbxRecovered} of 61 individual stat/description pages were recovered: each linked in the table below with loadout, configuration, Battle Value and recovered overview/capability text where present. Only ${dbxCatalogOnly} of 61 catalog rows remain catalog-index only; their stat pages were not recovered in this pass. Four catalog entries are excluded as exact Mordel matches: HBK-1X Hunchback, BCT-1X Bobcat, RFL-6X Rifleman and BLR-1X BattleMaster. LRM Carrier II is excluded conservatively as a no-code base-chassis overlap (section 13.5). Rights: catalog disclaimer says BattleTech/FASA terms are FASA property and DBX Industries is the owner's creation; no reuse permission found; not granted.`);
 add13();
 add13('| Unit | Type / mass / tech | Loadout / stats | Notes | Source / archive | Mordel check |');
 add13('| --- | --- | --- | --- | --- | --- |');
@@ -663,13 +666,14 @@ add13();
 add13('| Site | Original URL | Check | Capture used | Recovered / disposition |');
 add13('| --- | --- | --- | --- | --- |');
 for (const id of ['david-low', 'tech-factory', 'company-store']) {
-  const d = more.siteDetails[id];
-  add13(`| ${esc(d.site)} | ${esc(d.originalUrl)} | ${esc(d.check)} | ${esc(d.capture)} | ${esc(d.recovered)} ${esc(d.permission)} |`);
+  const d = siteChecks.find((x) => x.id === id);
+  const links = (d.archivedLinks || []).map((l) => link(l.label, l.url)).join(', ');
+  add13(`| ${esc(d.site)} | ${esc(d.originalUrl)} | ${esc(d.check)} | ${esc(d.capture)} | ${esc(d.recovered)} ${esc(d.permission)}${links ? ` Links: ${links}.` : ''} |`);
 }
 add13();
-add13('**Gaps and qualifications.** Sampson catalog links not recovered: `blwd-03.html` (Black Widow) and `conquer.htm` (Conqueror DropShip). Moerdyk Vandal (JumpShip) has no specifications on its archived page. DBX has catalog index data only for 58 of 61 entries. Several Moerdyk and Sampson pages do not state tech base or tonnage; those fields are left as n/s. All counts are from the recovered pages as listed; no page text is filled from another design.');
+add13(`**Gaps and qualifications.** Sampson catalog links not recovered: \`blwd-03.html\` (Black Widow) and \`conquer.htm\` (Conqueror DropShip). Moerdyk Vandal (JumpShip) has no specifications on its archived page. DBX has catalog index data only for ${dbxCatalogOnly} of 61 entries; the remaining stat pages had no usable capture or failed to load in this pass. Four no-code variants with shared base chassis (Akuma Y, Pillager-2, Stone Rhino I2 and LRM Carrier II) are excluded conservatively as base-chassis matches under the match rule. Several Moerdyk and Sampson pages do not state tech base or tonnage; those fields are left as n/s. All counts are from the recovered pages as listed; no page text is filled from another design.`);
 add13();
-add13(`**Shared-chassis overlaps.** ${moreOverlapRetained.length} retained units share a chassis name with Mordel records but carry distinct model codes (or named suffixes) absent from Mordel; they are retained with disclosure. **Moerdyk (${moreOverlapRetained.filter((u) => u.sourceSite === 'moerdyk').length}):** ${moreOverlapRetained.filter((u) => u.sourceSite === 'moerdyk').map((u) => `${esc(u.name)} (${u.mordel.overlapTotal})`).join(', ')}. **Sampson (${moreOverlapRetained.filter((u) => u.sourceSite === 'sampson').length}):** ${moreOverlapRetained.filter((u) => u.sourceSite === 'sampson').map((u) => `${esc(u.name)} (${u.mordel.overlapTotal})`).join(', ')}. **DBX Industries (${moreOverlapRetained.filter((u) => u.sourceSite === 'dbx').length}):** ${moreOverlapRetained.filter((u) => u.sourceSite === 'dbx').map((u) => `${esc(u.name)} (${u.mordel.overlapTotal})`).join(', ')}.`);
+add13(`**Shared-chassis overlaps.** ${moreOverlapRetained.length} retained units share a chassis name with Mordel records but carry distinct model codes absent from Mordel; they are retained with disclosure. Overlap counts use full normalized base-chassis name equality against Mordel records. **Moerdyk (${moreOverlapRetained.filter((u) => u.sourceSite === 'moerdyk').length}):** ${moreOverlapRetained.filter((u) => u.sourceSite === 'moerdyk').map((u) => `${esc(u.name)} (${u.mordel.overlapTotal})`).join(', ')}. **Sampson (${moreOverlapRetained.filter((u) => u.sourceSite === 'sampson').length}):** ${moreOverlapRetained.filter((u) => u.sourceSite === 'sampson').map((u) => `${esc(u.name)} (${u.mordel.overlapTotal})`).join(', ')}. **DBX Industries (${moreOverlapRetained.filter((u) => u.sourceSite === 'dbx').length}):** ${moreOverlapRetained.filter((u) => u.sourceSite === 'dbx').map((u) => `${esc(u.name)} (${u.mordel.overlapTotal})`).join(', ')}.`);
 add13();
 
 const sec2to6 = old.slice(old.indexOf('## 2. Link trail'), old.indexOf('## 7. The Human Sphere'));

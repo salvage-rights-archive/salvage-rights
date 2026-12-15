@@ -199,8 +199,8 @@
     "status": "dead",
     "checked": "2026-12-15",
     "check": "Original preview page returns HTTP 404 on www.winternet.com (checked 2026-12-15).",
-    "capture": "Spring 3061 catalog (mechs.html) capture 1999-11-27; main/preview captures 2000-03-02 and earlier.",
-    "recovered": "Recovered Spring 3061 catalog with 61 entries (56 BattleMechs and 5 vehicle entries) and 3 individual stat/description pages (Blue Streak, The Brick and The Wings of Doom VTOLs). 61 catalog unit rows checked: 57 retained, 4 excluded as Mordel duplicates, 0 type-not-covered. Individual stat pages were not all recovered; catalog rows without a recovered page show catalog-index data only.",
+    "capture": "Spring 3061 catalog (mechs.html) capture 1999-11-27; stat pages captured 1999-2000 (60 of 61 recovered; marauder.html has no usable capture).",
+    "recovered": "Recovered Spring 3061 catalog with 61 entries (56 BattleMechs and 5 vehicle entries) and 60 individual stat/description pages linked in section 13.4 (including Blue Streak, The Brick, The Wings of Doom VTOLs, Petrel, Elf, Urchin, Phoenix Hawk, Hunchback, Electron, Rogue and others). 61 catalog unit rows checked: 56 retained, 5 excluded as Mordel duplicates (HBK-1X Hunchback, BCT-1X Bobcat, RFL-6X Rifleman, BLR-1X BattleMaster and LRM Carrier II conservatively as a no-code base-chassis overlap), 0 type-not-covered. One catalog row (Marauder) remains catalog-index only; marauder.html has no usable capture.",
     "permission": "Catalog disclaimer says BattleTech/FASA terms are FASA property and DBX Industries is the owner's creation; no reuse permission found; not granted.",
     "recoverable": true,
     "excavated": true
@@ -213,10 +213,32 @@
     "checked": "2026-12-15",
     "check": "DNS lookup fails for www.kurasc.kyoto-u.ac.jp (checked 2026-12-15).",
     "capture": "Root capture 2002-06-08; directory listing 2002-06-08; Complete BattleMech Listing v2.5.1 capture 2002-06-20; flavour/200-ton pages 2002-02-03.",
-    "recovered": "Recovered reference pages only: Complete BattleMech Listing v2.5.1 (about 90 KB canon listing), 200-ton design notes, flavour page and directory listing. No custom unit or equipment stat pages were recovered; reference-only lead.",
+    "recovered": "Recovered reference pages only (all linked below): Complete BattleMech Listing v2.5.1 (about 90 KB canon listing), directory listing, 200-ton design article and flavour article. No custom unit or equipment stat pages were recovered; reference-only lead.",
     "permission": "No reuse permission found; not granted. Recovered material is a canon reference listing.",
     "recoverable": true,
-    "excavated": true
+    "excavated": true,
+    "archivedLinks": [
+      {
+        "label": "archived root 2002",
+        "url": "https://web.archive.org/web/20020608011641/http://www.kurasc.kyoto-u.ac.jp/~dlow/btech.html"
+      },
+      {
+        "label": "archived directory listing",
+        "url": "https://web.archive.org/web/20020608123605/http://www.kurasc.kyoto-u.ac.jp/~dlow/Btech/"
+      },
+      {
+        "label": "archived Complete BattleMech Listing v2.5.1",
+        "url": "https://web.archive.org/web/20020620190959/http://www.kurasc.kyoto-u.ac.jp/~dlow/Btech/mechlist.html"
+      },
+      {
+        "label": "archived \"Not 200 Tons Again!\" article",
+        "url": "https://web.archive.org/web/20020203164526/http://www.kurasc.kyoto-u.ac.jp/~dlow/Btech/Wordproc/200tons.html"
+      },
+      {
+        "label": "archived \"Flavoured BattleTech\" article",
+        "url": "https://web.archive.org/web/20020203174549/http://www.kurasc.kyoto-u.ac.jp/~dlow/Btech/Wordproc/flavour.html"
+      }
+    ]
   },
   {
     "id": "tech-factory",
@@ -225,11 +247,29 @@
     "status": "dead",
     "checked": "2026-12-15",
     "check": "DNS lookup fails for webusers.anet-stl.com (checked 2026-12-15).",
-    "capture": "Home page 2002-12-13; selected fanzine issue pages 1999-2000 captures (tf4 2000-02-29, tf6 1999-10-22, bpv 1999-10-13).",
-    "recovered": "Recovered home page and link list for fanzine issues/BPV pages; no individual unit or equipment stat pages were parsed in this pass. Reference/lead only (fanzine links recorded in section 13).",
+    "capture": "Home page 2002-12-13; selected fanzine issue/BPV pages 1999-2000 captures (tf4doc 2000-02-29, tf6doc 1999-10-22, bpv 1999-10-13).",
+    "recovered": "Recovered 2002 home page (1998 closure notice, site description and external link list). Three issue/BPV page captures are linked below (Issue #4 tf4doc, Issue #6 tf6doc, Tech Factory BattleTech BPV bpv) but were not parsed for unit or equipment drafts in this pass. No individual unit or equipment stat pages were parsed; reference/lead only.",
     "permission": "No reuse permission found; not granted.",
     "recoverable": true,
-    "excavated": true
+    "excavated": true,
+    "archivedLinks": [
+      {
+        "label": "archived home page 2002",
+        "url": "https://web.archive.org/web/20021213121227/http://webusers.anet-stl.com/~gdieck/tfhome.html"
+      },
+      {
+        "label": "archived Issue #4 page (tf4doc)",
+        "url": "https://web.archive.org/web/20000229113350/http://webusers.anet-stl.com/~gdieck/tf4doc.html"
+      },
+      {
+        "label": "archived Issue #6 page (tf6doc)",
+        "url": "https://web.archive.org/web/19991022044849/http://webusers.anet-stl.com/~gdieck/tf6doc.html"
+      },
+      {
+        "label": "archived BattleTech BPV page (bpv)",
+        "url": "https://web.archive.org/web/19991013023919/http://webusers.anet-stl.com/~gdieck/bpv.html"
+      }
+    ]
   },
   {
     "id": "company-store",
@@ -239,9 +279,15 @@
     "checked": "2026-12-15",
     "check": "DNS lookup fails for www.magpage.com (checked 2026-12-15); later 2025 Wayback capture is a parked page.",
     "capture": "Functional site capture 1999-01-17; later 2025 capture is a parked domain page.",
-    "recovered": "Recovered 1999 home page with History, ISCS, Bookstore and TO&E navigation links. No unit or equipment stat pages recovered in this pass; reference-only lead.",
+    "recovered": "Recovered 1999 home page with History, ISCS, Bookstore and TO&E navigation links and site notices. Archived subpages were not recovered in this pass. No unit or equipment stat pages recovered; reference-only lead.",
     "permission": "No reuse permission found; site footer says FASA material used without permission; not granted to this archive.",
     "recoverable": true,
-    "excavated": true
+    "excavated": true,
+    "archivedLinks": [
+      {
+        "label": "archived home page 1999",
+        "url": "https://web.archive.org/web/19990117092929/http://www.magpage.com/~flynnmj/TCS.html"
+      }
+    ]
   }
 ]
