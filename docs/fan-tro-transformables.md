@@ -47,8 +47,9 @@ below.
 ## 3. The samples
 
 Each sample is a short Technical Readout entry on the Fan TROs page (data in
-`packages/family-battletech/src/data/fan-tro.ts`). None has a record sheet yet. The Ravelin
-RVL-1 and Moat DVB-1 have settled rules; the others are first sketches.
+`packages/family-battletech/src/data/fan-tro.ts`). The Moat DVB-1 has a record sheet for
+each mode; the other samples do not yet. The Ravelin RVL-1 and Moat DVB-1 have settled
+rules; the others are first sketches.
 
 The names were checked on 15 December 2026 against Sarna, mech.guide and Mordel.Net (all
 public designs, canon and custom). No canon unit uses Ravelin, Redoubt, Palisade, Bartizan
@@ -178,6 +179,9 @@ or Buttress.
   mode it hides from aircraft and artillery, then surfaces to fight or flee.
 - **Rules settled:** switching modes in water of Depth 1 or more, underwater fire, torpedo
   use and gear damage are in section 4.2.
+- **Record sheet:** built for both modes (hydrofoil and submarine), using the Classic
+  vehicle record sheet. Each sheet prints the dive boat rules in its notes box, and the
+  Fan TROs entry links to both sheets.
 - **Name:** checked 15 December 2026; no canon unit called Moat was found on Sarna,
   mech.guide or Mordel.Net.
 
@@ -363,13 +367,16 @@ Value, before the skill multiplier: 5% adds 10% (the same modifier as emplacemen
 QuadVee's wheels; the share is applied to the unit's total.
 
 For the Moat at 5%, the gear fills the last 1.5 tons of the 30-ton hull. Its base cost is
-537,500 C-bills, so the gear adds 134,375 C-bills before the final 1.4 multiplier and the
-unit costs 940,625 C-bills. Its 669 base BV becomes 736.
+537,500 C-bills, so the gear adds 134,375 C-bills before the final multiplier. The
+hydrofoil uses the 1.4 multiplier (75 divisor) and costs 940,625 C-bills; the submarine
+uses 1.6 (50 divisor) and costs 1,075,000 C-bills. Its 669 base BV becomes 736 in both
+modes.
 
 ## 8. What happens next
 
 1. Settle the construction rules for one class at a time. The VTOLAM and dive boat are
    settled; the rotor-wing vehicle, tripod vehicle, shuttle LAM, motive-shift vehicle and
    walker vehicle still need their rules.
-2. Build the record sheets, then add the samples to the Classic builder if the rules hold.
+2. Build the record sheets for the other settled samples. The Moat DVB-1 record sheets are
+   built for both modes.
 3. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.

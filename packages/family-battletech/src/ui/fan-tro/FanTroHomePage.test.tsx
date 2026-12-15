@@ -129,6 +129,9 @@ describe("Fan TROs home", () => {
       expect(classic.getAttribute("href")).toBe(`${classicRoute}?id=${id}`);
       const card = screen.getByRole("link", { name: `${unit.name}: Alpha Strike card${suffix}` });
       expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
+      const sheet = screen.queryByRole("link", { name: `${unit.name}: Record sheet${suffix}` });
+      if (spec.recordSheet === true) expect(sheet?.getAttribute("href")).toBe(`/battletech/classic/vehicle-sheet?id=${id}`);
+      else expect(sheet).toBeNull();
     }
   });
 });

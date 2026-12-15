@@ -356,7 +356,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "Approved class with settled dive boat rules (docs/fan-tro-transformables.md section 4.2). Figures are a sample; no record sheet yet.",
+        "Approved class with settled dive boat rules (docs/fan-tro-transformables.md section 4.2). Record sheets are built for both modes; use the Record sheet buttons above.",
         "The Classic builder starts both the hydrofoil and the submarine hull in every edition that prints them, and offers Conversion Gear at the Fan-made rules level. At 5%, the gear weighs 1.5 tons and fills the 30-ton hull.",
         "The name is checked: no canon unit called Moat was found on Sarna, mech.guide or Mordel.Net.",
       ],

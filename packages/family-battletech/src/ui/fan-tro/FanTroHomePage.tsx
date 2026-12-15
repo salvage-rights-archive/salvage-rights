@@ -180,6 +180,15 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
             >
               {`Alpha Strike card${suffix}`}
             </Link>
+            {variant.recordSheet === true && variant.family === "vehicle" && (
+              <Link
+                className="bt-button bt-button--secondary"
+                aria-label={`${unit.name}: Record sheet${suffix}`}
+                to={`/battletech/classic/vehicle-sheet?id=${encodeURIComponent(variant.id)}`}
+              >
+                {`Record sheet${suffix}`}
+              </Link>
+            )}
           </p>
         );
       })}
