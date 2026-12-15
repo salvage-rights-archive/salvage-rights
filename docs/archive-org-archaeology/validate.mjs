@@ -123,7 +123,6 @@ const sc = regCounts('support', extra.supportRows, s94);
 const gc = regCounts('generic', extra.genericRows, s95);
 const aeroText = s96.slice(0, s96.indexOf('**Vehicles:'));
 const vehText = s96.slice(s96.indexOf('**Vehicles:'));
-const ac = regCounts('retro aero', extra.retroAero, aeroText);
 const vc = regCounts('retro vehicle', extra.retroVehicle, vehText);
 const tas = s97.slice(0, s97.indexOf('**Non-Mech:'));
 const tnm = s97.slice(s97.indexOf('**Non-Mech:'));
