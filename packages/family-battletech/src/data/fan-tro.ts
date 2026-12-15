@@ -40,7 +40,7 @@ export interface FanTroUnit {
   readonly name: string;
   /** One line under the name: the unit class, mass, tech base and year. */
   readonly line: string;
-  /** How settled the entry is: a house-rule production unit, or a sample with figures in draft. */
+  /** How settled the entry is: a house-rule production unit, or a settled transformable sample. */
   readonly status: string;
   readonly summary: string;
   readonly fields: readonly FanTroField[];
@@ -57,15 +57,14 @@ export interface FanTroPublisher {
   readonly units: readonly FanTroUnit[];
 }
 
-/** The status of the three chassis that have settled class rules but still wait for final figures and sheets. */
-const FIGURES_DRAFT = "Approved class; rules settled. Chassis figures in draft; no record sheet yet.";
+/** The status of a sample whose class rules are settled and whose record sheets are built. */
 const RULES_SETTLED = "Approved class; rules settled. Record sheets are built.";
 
 export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
   name: "Salvage Rights Archive Team",
   intro:
-    "Our own fan units: each new unit class has its own rules and fluff write-up, followed by the chassis built under it. The Gabion is our production emplacement vehicle; the transformable samples show what is settled and what is still in draft. These are fan works, not official units.",
+    "Our own fan units: each new unit class has its own rules and fluff write-up, followed by the chassis built under it. The Gabion is our production emplacement vehicle; the transformable samples show our seven transformable classes and their record sheets. These are fan works, not official units.",
   licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
   classes: [
     {
@@ -109,17 +108,17 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "shuttle-lam",
       name: "Shuttle LAM",
       short: "Assault shuttle to superheavy 'Mech",
-      status: "Approved class; rules settled; chassis figures in draft.",
+      status: "Approved class; rules settled.",
       summary: "An aerodyne assault shuttle of 100 to 200 tons that lands, folds its wings and stands as a superheavy BattleMech.",
       fluff: [
         "A Small Craft and a superheavy BattleMech share the 100 to 200-ton band. The shuttle LAM uses that overlap: an assault shuttle lands, folds its wings into its back and stands up as a superheavy biped 'Mech. It needs no 'Mech bay and walks off the landing zone under its own power.",
-        "The Redoubt prototype carries a turreted Sniper and a five-ton bay; its crews train to land beyond the guns, stand up, and fight as a slow artillery 'Mech. The class is rare because both halves are expensive: a shuttle hull and a superheavy chassis share one frame, and conversion gear takes 15% of the mass.",
+        "The Redoubt carries a turreted Sniper, a five-ton troop bay and a small cargo hold; its crews train to land beyond the guns, stand up, and fight as a slow artillery 'Mech. The class is rare because both halves are expensive: a shuttle hull and a superheavy chassis share one frame, and conversion gear takes 15% of the mass.",
       ],
       rules: [
         "Mass and rules level: 100 to 200 tons in 5-ton steps, at Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a superheavy biped BattleMech. Both modes use the same mass.",
         "Shared frame: both modes use the same armour tonnage, weapons, ammunition, heat sinks, crew and gear. Conversion gear costs 15% of mass, rounded up to the half ton, and takes the center torso slot in 'Mech mode and the landing frame in shuttle mode. A critical hit jams the current mode; a hit during a change fails the change.",
         "Movement: one power plant serves both modes. It gives 1 to 3 Walking MP in 'Mech mode and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5) in shuttle mode; both figures are fixed when the hull is laid down. No jump jets are mounted unless bought as BattleMech equipment, and they work only in 'Mech mode.",
-        "Crew, heat and turret: three crew serve in both modes. The unit uses the BattleMech heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it fires only into the nose arc. Weapons, ammunition and armour are shared, and firing arcs follow the record sheet of the current mode.",
+        "Crew, heat and turret: four crew serve in both modes: three to run the craft and one gunner. The unit uses the BattleMech heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it fires only into the nose arc. Weapons, ammunition and armour are shared, and firing arcs follow the record sheet of the current mode.",
         "Mode change: a scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A shuttle cannot change mode in flight.",
         "Mode damage: a critical hit on the conversion gear jams the current mode; a hit during a change fails the change. Destroying the landing frame or the shuttle wings locks the unit in its current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it can change.",
       ],
@@ -128,7 +127,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "motive-shift-vehicle",
       name: "Motive-shift vehicle",
       short: "Hover vehicle to WiGE",
-      status: "Approved class; rules settled; chassis figures in draft.",
+      status: "Approved class; rules settled.",
       summary: "A combat vehicle that changes its motive type from hover to WiGE without changing its hull or gun fit.",
       fluff: [
         "Hover tanks own open flat ground and stop at rough ground, woods and water that is too deep or too shallow. The motive-shift vehicle adds stub wings and interlocks to the same hull: the skirts lift, the wings unfold and the tank rides the ground effect as a WiGE. The trade is speed: a hover tank is quicker, while a WiGE clears broken ground and water.",
@@ -166,7 +165,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "tripod-vehicle",
       name: "Tripod vehicle (TV)",
       short: "Tripod BattleMech to tracked vehicle",
-      status: "Approved class; rules settled; chassis figures in draft.",
+      status: "Approved class; rules settled.",
       summary: "A tripod support BattleMech that folds its legs into track frames and becomes a tracked recovery vehicle.",
       fluff: [
         "A recovery crew needs a machine that can walk into a wreck site and then carry the wreck home. The tripod vehicle uses the three-legged BattleMech as its walking form: a wide, steady stance, a 360-degree torso and two arms for lifting. When the load is ready, the side legs fold back as track frames, the center leg folds flat under the nose and the arms fold forward as a recovery boom.",
@@ -352,18 +351,18 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "shuttle-lam",
       name: "Redoubt RDT-1",
       line: "Shuttle LAM (assault shuttle Small Craft to superheavy 'Mech), 150 tons, Inner Sphere, ilClan (3152)",
-      status: FIGURES_DRAFT,
+      status: RULES_SETTLED,
       summary:
         "A 150-ton assault shuttle that lands, folds its wings and stands up as a 150-ton superheavy 'Mech. In shuttle mode it carries a squad or cargo. In 'Mech mode it carries a turret gun and heavy armour.",
       fields: [
         { label: "Type", value: "Shuttle LAM: Small Craft (assault shuttle) to superheavy 'Mech" },
         { label: "Mass", value: "150 tons in both modes" },
-        { label: "Shuttle mode", value: "Thrust 3/5; crew 3; 5-ton troop bay or cargo" },
-        { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis" },
+        { label: "Shuttle mode", value: "Thrust 3/5; crew 4 (3 to run, 1 gunner); 5-ton troop bay, 2.5-ton cargo hold, steerage quarters for 4" },
+        { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis; 26.5-ton cargo hold" },
         { label: "Conversion gear", value: "22.5 tons (15% of mass)" },
         { label: "Armament", value: "1 Sniper artillery piece in a turret, 2 medium lasers" },
         { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
-        { label: "Armour", value: "18 tons standard" },
+        { label: "Armour", value: "18 tons standard (288 points)" },
         { label: "Battle Value", value: "Not set yet" },
       ],
       sections: [
@@ -377,7 +376,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Modes",
-          text: "In shuttle mode the Redoubt flies at thrust 3/5 and can carry a five-ton bay. In 'Mech mode it walks 2 and runs 3. Its Sniper can fire full artillery when the 'Mech stands still, or a short charge on the move, like the Gabion.",
+          text: "In shuttle mode the Redoubt flies at thrust 3/5 and carries a five-ton troop bay, a 2.5-ton cargo hold and steerage quarters for four. In 'Mech mode it walks 2 and runs 3 and carries a 26.5-ton cargo hold. Its Sniper can fire full artillery when the 'Mech stands still, or a short charge on the move, like the Gabion. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it traverses as a turret under the class rule.",
         },
         {
           heading: "Mode lock",
@@ -385,7 +384,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "Approved class with settled Shuttle LAM rules (docs/fan-tro-transformables.md section 5.6). Chassis is a prototype; no record sheet yet and the figures above are in draft.",
+        "Approved class with settled Shuttle LAM rules (docs/fan-tro-transformables.md section 5.6). Record sheets are built for both modes; use the Record sheet buttons above. Crew 4: three to run the craft and one gunner.",
         "Beyond the 55-ton LAM limit: the class has its own construction rules for 100 to 200-ton assault shuttles that stand as superheavy 'Mechs.",
         "The name is checked: no canon unit called Redoubt was found on Sarna, mech.guide or Mordel.Net.",
       ],
@@ -395,18 +394,19 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "motive-shift-vehicle",
       name: "Palisade PLS-1",
       line: "Motive-shift vehicle (hover to WiGE), 50 tons, Inner Sphere, ilClan (3152)",
-      status: FIGURES_DRAFT,
+      status: RULES_SETTLED,
       summary:
         "A 50-ton hover tank that lifts its skirts and spreads stub wings to ride the ground effect as a WiGE. One hull, one gun fit, two ways to move.",
       fields: [
         { label: "Type", value: "Motive-shift combat vehicle: hover to WiGE" },
         { label: "Mass", value: "50 tons" },
+        { label: "Engine", value: "175 standard fusion, 10.5 tons; 14 single heat sinks (4 tons added)" },
         { label: "Hover mode", value: "Cruise 8, flank 12" },
         { label: "WiGE mode", value: "Cruise 6, flank 9" },
         { label: "Conversion gear", value: "2.5 tons (5% of mass)" },
         { label: "Armament", value: "1 large laser, 2 medium lasers, 1 SRM-4" },
         { label: "Ammunition", value: "1 ton SRM-4 (25 shots)" },
-        { label: "Armour", value: "9 tons standard" },
+        { label: "Armour", value: "10.5 tons standard (168 points)" },
         { label: "Battle Value", value: "Not set yet" },
       ],
       sections: [
@@ -416,7 +416,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Modes",
-          text: "Hover mode is fast and cheap to run. WiGE mode clears terrain that would stop a hover tank. The WiGE mode is less nimble, so the crew picks the mode before the battle line closes.",
+          text: "The 175-rated engine gives both modes: hover cruise 8 and flank 12, WiGE cruise 6 and flank 9. Hover mode is fast and cheap to run. WiGE mode clears terrain that would stop a hover tank. The WiGE mode is less nimble, so the crew picks the mode before the battle line closes.",
         },
         {
           heading: "Mode lock",
@@ -424,7 +424,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "Approved class with settled motive-shift rules (docs/fan-tro-transformables.md section 5.4). Chassis is a prototype; no record sheet yet and the figures above are in draft.",
+        "Approved class with settled motive-shift rules (docs/fan-tro-transformables.md section 5.4). Record sheets are built for both modes; use the Record sheet buttons above.",
         "The name is checked: no canon unit called Palisade was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },
@@ -479,7 +479,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "tripod-vehicle",
       name: "Buttress BTS-1",
       line: "Tripod vehicle (tripod BattleMech to tracked recovery vehicle), 80 tons, Inner Sphere, ilClan (3152)",
-      status: FIGURES_DRAFT,
+      status: RULES_SETTLED,
       summary:
         "An 80-ton tripod support 'Mech that folds its legs into track frames and becomes a tracked recovery vehicle. It walks where tracks cannot go, lifts with its hoist, and hauls the load on its bed.",
       fields: [
@@ -487,12 +487,12 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Mass", value: "80 tons in both modes" },
         { label: "'Mech mode", value: "Tripod; walk 4, run 6; 360-degree torso twist" },
         { label: "Vehicle mode", value: "Tracked; cruise 4, flank 6; no turret" },
-        { label: "Engine", value: "320 standard fusion, 22.5 tons" },
+        { label: "Engine", value: "320 XL fusion engine: 17.5 tons in vehicle mode, 11.5 tons in 'Mech mode" },
         { label: "Chassis", value: "9 tons tripod structure, 4-ton tripod cockpit (2 crew), 4-ton gyro" },
         { label: "Conversion gear", value: "8 tons (10% of mass), one critical slot in each leg" },
         { label: "Armament", value: "2 medium lasers, 2 machine guns" },
         { label: "Ammunition", value: "0.5 ton machine gun (100 shots)" },
-        { label: "Equipment", value: "1 lift hoist (lifts up to 40 tons), 12-ton cargo bay" },
+        { label: "Equipment", value: "1 lift hoist (lifts up to 40 tons), 22-ton cargo bay" },
         { label: "Armour", value: "14 tons standard (224 points)" },
         { label: "Battle Value", value: "Not set yet" },
       ],
@@ -503,7 +503,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Modes",
-          text: "The same 320-rated engine gives walk 4, run 6 in 'Mech mode and cruise 4, flank 6 in tracked mode. The tripod chassis gives the 'Mech mode a 360-degree torso twist and a steadier stance. The tracked mode has no turret and carries its cargo on the bed behind the boom.",
+          text: "The same 320-rated XL engine gives walk 4, run 6 in 'Mech mode and cruise 4, flank 6 in tracked mode. The tripod chassis gives the 'Mech mode a 360-degree torso twist and a steadier stance. The tracked mode has no turret and carries its cargo on the bed behind the boom. The shared 80-ton hull leaves 1 ton unused on the 'Mech sheet because the tracked vehicle frame and shielding weigh 1 ton more than the 'Mech frame.",
         },
         {
           heading: "Why this class is new",
@@ -515,7 +515,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "Approved class with settled tripod vehicle rules (docs/fan-tro-transformables.md section 5.5). Chassis is a prototype; no record sheet yet and the figures above are in draft.",
+        "Approved class with settled tripod vehicle rules (docs/fan-tro-transformables.md section 5.5). Record sheets are built for both modes; use the Record sheet buttons above.",
         "Uses the core rules for tripod 'Mechs (Interstellar Operations: Alternate Eras) and the QuadVee conversion-gear model.",
         "The name is checked: no canon unit called Buttress was found on Sarna, mech.guide or Mordel.Net.",
       ],

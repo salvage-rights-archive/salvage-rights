@@ -3,6 +3,7 @@
 import type { Catalog } from "./catalog";
 import type { MechRecord, Mount } from "./mech";
 import { placedMounts, readyMadeMech } from "./ready-made-mech";
+import type { PlacedItem } from "./ready-made-mech";
 import { unmarkOfficial } from "./official";
 import { newAeroRecord } from "./aero";
 import { aeroFiguresEdition } from "../data/aero";
@@ -21,29 +22,33 @@ export type TeamSampleRecord = MechRecord | VehicleRecord | AeroRecord;
 
 const rowName = (catalog: Catalog, equipmentId: string, editionId: string): string => catalog.rowFor(equipmentId, editionId)?.name ?? catalog.byId(equipmentId)?.name ?? equipmentId;
 
-/** Loose 'Mech placement: each item starts after the one before it in its location. The samples print a cargo bay and a
- * superheavy turret gun larger than one location's free slots; the record keeps the printed fit and the check reports the fit. */
-function looseMechMounts(spec: TeamMechSpec, editionId: string, catalog: Catalog): Mount[] {
-  const next = new Map<string, number>();
+/** 'Mech placement at the first slots the sheet prints: the superheavy and tripod samples place every item
+ * around their fixed engine, gyro, cockpit and actuators. */
+function locatedMechMounts(spec: TeamMechSpec, editionId: string, catalog: Catalog): Mount[] {
   const mounts: Mount[] = [];
   let seq = 0;
-  for (const [equipmentId, location, count = 1, rear, amount] of spec.mounts) {
+  for (const [equipmentId, location, count = 1, rear, amount, first] of spec.mounts) {
+    if (first === undefined) throw new Error(`${spec.id}: ${equipmentId} has no slot`);
     const row = catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
-    const slots = typeof row?.slots === "string" ? Math.max(1, Math.ceil(amount ?? 1)) : Math.max(1, Number(row?.slots ?? 1) || 1);
+    const step = typeof row?.slots === "string" ? Math.max(1, Math.ceil(amount ?? 1)) : Math.max(1, Number(row?.slots ?? 1) || 1);
     for (let i = 0; i < count; i++) {
       seq += 1;
-      const slot = next.get(location) ?? 0;
-      next.set(location, slot + slots);
-      mounts.push({
+      // A tripod vehicle's conversion gear is one item in one slot of each of the three legs.
+      const mount: Mount = {
         id: `team-${String(seq)}`,
         equipmentId,
         name: rowName(catalog, equipmentId, editionId),
         techBase: "inner-sphere",
         location: location as Mount["location"],
-        slot,
+        slot: first + i * step,
         ...(rear === true ? { rear: true as const } : {}),
         ...(amount === undefined ? {} : { amount }),
-      });
+      };
+      if (equipmentId === "conversion-gear-is" && spec.configuration === "tripod") {
+        mount.split = { location: "RL", slot: first, slots: 1 };
+        mount.spread = [{ location: "CL", slot: first, slots: 1 }];
+      }
+      mounts.push(mount);
     }
   }
   return mounts;
@@ -62,8 +67,8 @@ function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): Me
     heatSinks: { type: "single", count: spec.heatSinks },
     armor: spec.armor,
     mounts: spec.id === "team-ravelin-rvl-1-mech" || spec.id === "team-glacis-glc-1-mech"
-      ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: spec.jump, heatSinks: spec.heatSinks, engine: spec.engine, sideEngine: spec.engineType === "xl" ? 3 : 0 })
-      : looseMechMounts(spec, editionId, catalog),
+      ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts.map(([id, location, count, rear, amount]) => [id, location, count, rear, amount] as PlacedItem), jump: spec.jump, heatSinks: spec.heatSinks, engine: spec.engine, sideEngine: spec.engineType === "xl" ? 3 : 0 })
+      : locatedMechMounts(spec, editionId, catalog),
     cite: { book: TEAM_SAMPLE_BOOK, page: 1 },
     official: { book: TEAM_SAMPLE_BOOK, page: 1 },
   });
@@ -131,8 +136,10 @@ function aeroRecord(spec: TeamAeroSpec, editionId: string, catalog: Catalog): Ae
   record.si = spec.si;
   record.fuelTons = spec.fuelTons;
   record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };
-  record.heatSinks = { type: "single", count: 10 };
-  record.crew = 3;
+  record.heatSinks = { type: "single", count: spec.heatSinks ?? 10 };
+  record.crew = spec.crew ?? 3;
+  if (spec.bays !== undefined) record.bays = spec.bays.map((bay) => ({ ...bay }));
+  if (spec.quarters !== undefined) record.quarters = { ...spec.quarters };
   record.mounts = spec.mounts.map(([arc, equipmentId, amount], i) => ({
     id: `team-a${String(i + 1)}`,
     equipmentId,

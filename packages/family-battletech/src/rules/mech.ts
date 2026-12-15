@@ -628,6 +628,8 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
 export function slotsTaken(mount: Mount, record: MechRecord, factsOf: FactsOf): number {
   if (mount.part) return 1;
   if (mount.heldIn !== undefined) return 0; // carried in a hand-held weapon, not in the 'Mech
+  // The fan-made tripod vehicle's conversion gear takes one slot in each of the tripod's three legs.
+  if (mount.equipmentId === "conversion-gear-is" && record.configuration === "tripod") return 3;
   const slots = factsOf(mount, record)?.slots ?? mount.slots ?? 1;
   // A superheavy 'Mech's equipment takes half the cells it would on a standard one, rounded up (IO:AE printed p.157).
   return slotsFor(record, slots);

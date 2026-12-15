@@ -26,7 +26,7 @@ export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
         tons: "conversion-gear-tons",
         slots: 1,
         amount: { unit: "% of mass", min: 5, max: 15, step: 5 },
-        availability: [{ from: 3152 }],
+        availability: [{ from: 3150 }],
         yearsInferred: true,
         bvInferred: true,
         printedNote:

@@ -607,6 +607,7 @@ export function aeroItemTons(id: string, record: Pick<AeroRecord, "editionId" | 
   const figure = (aeroWeaponFigures(catalog, id, record.editionId) ?? aeroCatalogFigures(catalog, id))?.tons;
   if (figure !== undefined) return figure;
   const formula = catalog.byId(id)?.tons;
+  if (formula === "conversion-gear-tons") return Math.ceil(tidy((record.tons * (drones ?? 10)) / 100) * 2) / 2;
   return typeof formula === "string" ? controlSystemTons(formula, record.tons, record.unitType, drones) : undefined;
 }
 

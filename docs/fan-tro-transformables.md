@@ -28,11 +28,11 @@ earns its gear weight.
 | Pairing | Working class name | Mass band | Verdict |
 | --- | --- | --- | --- |
 | VTOL vehicle to biped 'Mech | VTOLAM | 20 to 60 t: 20 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Fills a gap below the 55-ton LAM; super-heavy VTOL doubles its ceiling. Rules settled in section 5.1. Samples: Ravelin RVL-1 (30 t) and Glacis GLC-1 (60 t). |
-| Small Craft (assault shuttle) to superheavy 'Mech | Shuttle LAM | 100 to 200 t | **Strong.** The only aerospace type that shares a mass band with superheavy 'Mechs. Rules settled in section 5.6. Sample: Redoubt RDT-1 (prototype chassis). |
-| Hover vehicle to WiGE | Motive-shift vehicle | 20 to 50 t | **Strong.** Same hull, same gun, different terrain. Rules settled in section 5.4. Sample: Palisade PLS-1 (prototype chassis). |
+| Small Craft (assault shuttle) to superheavy 'Mech | Shuttle LAM | 100 to 200 t | **Strong.** The only aerospace type that shares a mass band with superheavy 'Mechs. Rules settled in section 5.6. Sample: Redoubt RDT-1. |
+| Hover vehicle to WiGE | Motive-shift vehicle | 20 to 50 t | **Strong.** Same hull, same gun, different terrain. Rules settled in section 5.4. Sample: Palisade PLS-1. |
 | Tracked or wheeled vehicle to biped 'Mech | Walker vehicle | 20 to 55 t | Possible, but close to the QuadVee and the LAM. Wait. |
 | VTOL vehicle to WiGE | Rotor-wing vehicle (RWV) | 10 to 60 t: 10 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Approved; rules settled in section 5.3. Sample: Bartizan BTZ-1. |
-| Tripod BattleMech to tracked vehicle | Tripod vehicle (TV) | 55 to 100 t | **Strong.** Approved and designed. Rules settled in section 5.5. Sample: Buttress BTS-1 (prototype chassis). |
+| Tripod BattleMech to tracked vehicle | Tripod vehicle (TV) | 55 to 100 t | **Strong.** Approved and designed. Rules settled in section 5.5. Sample: Buttress BTS-1. |
 | IndustrialMech to support vehicle | SupportMech | 20 to 100 t | Possible. A work machine that folds into a truck is a civilian niche, not a war unit. |
 | Battle armor to ProtoMech | ProtoSuit | 2 to 5 t | Weak. The pilot interfaces do not match. Skip unless a story needs it. |
 | Conventional fighter to 'Mech | AirMech | 20 to 50 t | No. The LAM already does this and gains space flight too. |
@@ -49,10 +49,9 @@ below.
 
 Each sample is a short Technical Readout entry on the Fan TROs page (data in
 `packages/family-battletech/src/data/fan-tro.ts`). Every type has its own class write-up
-for rules and fluff on the page, and the chassis appear under their type. The Gabion and
-the settled samples (Ravelin, Bartizan, Glacis and Moat) have a record sheet for each
-mode; the prototype chassis (Redoubt, Palisade and Buttress) have settled class rules but
-their figures are still in draft and they do not have record sheets yet.
+for rules and fluff on the page, and the chassis appear under their type. Every sample,
+including the former prototypes (Redoubt, Palisade and Buttress), now has settled figures
+and a record sheet for each mode.
 
 The names were checked on 15 December 2026 against Sarna, mech.guide and Mordel.Net (all
 public designs, canon and custom). No canon unit uses Ravelin, Redoubt, Palisade, Bartizan
@@ -83,36 +82,51 @@ or Buttress.
 
 - **Type:** Small Craft assault shuttle to superheavy 'Mech.
 - **Mass:** 150 tons in both modes.
-- **Shuttle mode:** thrust 3/5, crew 3, a 5-ton troop bay or cargo.
-- **'Mech mode:** walk 2, run 3, superheavy chassis.
-- **Conversion gear:** 22.5 tons (15%).
-- **Armament:** 1 Sniper artillery piece in a turret, 2 medium lasers; 2 tons Sniper.
-- **Armour:** 18 tons standard.
+- **Shuttle mode:** thrust 3/5; crew 4 (3 to run the craft, 1 gunner); 5-ton infantry bay
+  (one foot platoon), 2.5-ton cargo bay and steerage quarters for 4 (20 tons); 18 tons
+  armour (288 points).
+- **'Mech mode:** walk 2, run 3, superheavy chassis; 10 single heat sinks; 18 tons armour
+  (288 points); 26.5-ton cargo hold.
+- **Conversion gear:** 22.5 tons (15%), center torso in 'Mech mode and landing frame in
+  shuttle mode.
+- **Armament:** 1 Sniper artillery piece in a turret, 2 medium lasers; 2 tons Sniper
+  (two 1-ton bins).
+- **Armour:** 18 tons standard, 288 points.
 - **Idea:** an assault shuttle that lands, folds its wings and stands up as a superheavy
   'Mech. The Sniper ties it to the Gabion: short charge on the move, full artillery when it
   stands still.
 - **Rules settled:** Shuttle LAM rules are in section 5.6: 100 to 200 tons at Advanced
   rules, 15% conversion gear, shared hull and gear, one power plant for walk MP and thrust,
-  three crew, and a turret that traverses in 'Mech mode but fires only into the nose arc in
-  shuttle mode. The Redoubt chassis figures remain in draft.
+  four crew (three to run the craft and one gunner), and a turret that traverses in 'Mech
+  mode but fires only into the nose arc in shuttle mode. The shuttle and the 'Mech mode
+  each weigh exactly 150 tons.
+- **Record sheet:** built for both modes (Small Craft and superheavy 'Mech), using the
+  Classic aero and superheavy 'Mech sheets. Each sheet prints the shuttle LAM rules in
+  its notes box, and the Fan TROs entry links to both sheets.
 - **Name:** checked; no canon unit uses it. Canon uses "Redoubt" for fortified sites (such as
   Redoubt Sydney) and has a DropShip named Redoubtable, but no unit is called Redoubt.
 
 ### 3.3 Palisade PLS-1 (motive-shift vehicle)
 
 - **Type:** combat vehicle, hover to WiGE.
-- **Mass:** 50 tons.
+- **Mass:** 50 tons in both modes.
 - **Hover mode:** cruise 8, flank 12.
 - **WiGE mode:** cruise 6, flank 9.
+- **Engine:** 175 standard fusion, 10.5 tons; 14 single heat sinks (4 tons added).
 - **Conversion gear:** 2.5 tons (5%), one critical slot in the body.
 - **Armament:** 1 large laser, 2 medium lasers, 1 SRM-4; 1 ton SRM-4.
-- **Armour:** 9 tons standard.
+- **Armour:** 10.5 tons standard, 168 points (front 52, sides 41/41, rear 34).
+- **Mass:** 5 structure + 2.5 controls + 10.5 engine + 5 lift + 2.5 gear + 4 heat sinks
+  + 10.5 armour + 5 large laser + 2 medium lasers + 2 SRM-4 + 1 SRM ammo = 50 tons.
 - **Idea:** the skirts lift and stub wings unfold, and the hover tank rides the ground
   effect as a WiGE.
 - **Rules settled:** motive-shift rules are in section 5.4: 20 to 50 tons, one engine
   rated to give both modes' speeds, a shared 10% lift assembly, and 5% conversion gear in
   one body slot. The change takes one full turn on the ground with no move or fire, and a
-  gear hit jams the mode. The Palisade chassis figures remain in draft.
+  gear hit jams the mode.
+- **Record sheet:** built for both modes (hover and WiGE), using the Classic vehicle
+  sheet. Each sheet prints the motive-shift rules in its notes box, and the Fan TROs entry
+  links to both sheets.
 - **Name:** checked; no canon unit uses it.
 
 ### 3.4 Bartizan BTZ-1 (rotor-wing vehicle)
@@ -153,24 +167,29 @@ or Buttress.
 - **Mass:** 80 tons in both modes.
 - **'Mech mode:** tripod; walk 4, run 6; 360-degree torso twist; two arms.
 - **Vehicle mode:** tracked; cruise 4, flank 6; no turret.
-- **Engine:** 320 standard fusion, 22.5 tons. It gives walk 4 in 'Mech mode and cruise 4
-  in tracked mode.
+- **Engine:** 320 XL fusion: 17.5 tons in vehicle mode, 11.5 tons in 'Mech mode. It
+  gives walk 4 in 'Mech mode and cruise 4 in tracked mode. Ten single heat sinks.
 - **Chassis:** 9 tons tripod structure (8 tons plus 10%, rounded up to the half ton),
   4-ton tripod cockpit (two crew), 4-ton gyro.
 - **Conversion gear:** 8 tons (10%), one critical slot in each leg.
 - **Armament:** 2 medium lasers, 2 machine guns; 0.5 ton machine gun ammo (100 shots).
-- **Equipment:** 1 lift hoist (3 tons; lifts up to 40 tons), 12-ton cargo bay.
+- **Equipment:** 1 lift hoist (3 tons; lifts up to 40 tons), 22-ton cargo bay.
 - **Armour:** 14 tons standard, 224 points.
-- **Mass:** 9 structure + 4 cockpit + 22.5 engine + 4 gyro + 8 gear + 2 medium lasers
-  + 1 machine guns + 0.5 ammo + 3 hoist + 12 cargo + 14 armour = 80 tons.
+- **Mass (vehicle mode):** 8 structure + 4 controls + 17.5 engine + 8 gear + 3 weapons
+  + 0.5 ammo + 3 hoist + 22 cargo + 14 armour = 80 tons.
+- **Mass ('Mech mode):** 9 structure + 4 cockpit + 11.5 engine + 4 gyro + 8 gear
+  + 3 weapons + 0.5 ammo + 3 hoist + 22 cargo + 14 armour = 79 tons; 1 ton is unused
+  because the tracked vehicle frame and shielding weigh 1 ton more than the 'Mech frame.
 - **Idea:** the tripod walks where tracks cannot go. Its arms and lift hoist lift a wrecked
   'Mech or a cargo container. To haul the load, the side legs fold back as track frames,
   the center leg folds flat under the nose, and the arms fold forward as a recovery boom.
 - **Rules settled:** tripod vehicle rules are in section 5.5: 55 to 100 tons, 10%
   conversion gear in one slot in each leg, shared engine and gear, 360-degree torso twist
   in 'Mech mode, no turret in vehicle mode, and a missing leg or destroyed leg actuator
-  prevents a mode change. A gear hit jams the current mode. The Buttress chassis figures
-  remain in draft.
+  prevents a mode change. A gear hit jams the current mode.
+- **Record sheet:** built for both modes (tripod 'Mech and tracked vehicle), using the
+  Classic sheets. The 'Mech sheet notes that 1 ton is unused; each sheet prints the tripod
+  vehicle rules in its notes box, and the Fan TROs entry links to both sheets.
 - **Name:** checked; no canon unit uses it.
 
 ### 3.6 Moat DVB-1 (dive boat)
@@ -468,8 +487,8 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5) in shuttle mode; both figures are fixed when
   the hull is laid down. No jump jets are mounted unless bought as BattleMech equipment, and
   they work only in 'Mech mode.
-- **Crew, heat and turret:** Three crew serve in both modes. The unit uses the BattleMech
-  heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it
+- **Crew, heat and turret:** Four crew serve in both modes (three to run the craft and
+  one gunner). The unit uses the BattleMech heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it
   fires only into the nose arc. Weapons, ammunition and armour are shared, and firing arcs
   follow the record sheet of the current mode.
 - **Mode change and damage:** A scenario starts in either mode. The unit changes mode only
@@ -500,9 +519,13 @@ Revised, Master Rules (1998), Rules of Warfare, the Compendium and the Manual pr
 vehicle types with no WiGE. Second Edition's CityTech prints only tracked, wheeled and hover.
 Third Edition, Fourth Edition and Battledroids build no vehicles. The current editions build
 tripods and superheavy 'Mechs at Advanced rules, and Small Craft; the older books do not
-print those parts. A 35 to 60-ton VTOLAM or rotor-wing vehicle starts from the current
-editions' super-heavy VTOL hull at Advanced rules; its other mode is still a standard 'Mech
-or WiGE.
+print those parts at their normal rules levels. Their Unlimited level lifts the list and
+shows tripod and superheavy weights, but that is not an offer at the Fan-made level the
+samples use. A 35 to 60-ton VTOLAM or rotor-wing vehicle starts from the current editions'
+super-heavy VTOL hull at Advanced rules; its other mode is still a standard 'Mech or WiGE.
+
+This table checks that the base hull types can be started. Section 9 records the exact
+editions that will offer each transformable type, its builders and its samples.
 
 The test `packages/family-battletech/src/ui/fan-tro/FanTroBuilder.test.tsx` checks the builder
 choices, the Moat hull figures and the starting records. It also checks the Conversion Gear
@@ -541,9 +564,62 @@ modes.
 
 ## 8. What happens next
 
-1. All seven SRAT TRO types now have class rules and fluff write-ups; the walker vehicle
-   and the other pairings in section 2 still wait.
-2. Finish the prototype chassis for the shuttle LAM, motive-shift vehicle and tripod
-   vehicle, then build their record sheets. The Gabion and the Ravelin, Bartizan, Glacis and
-   Moat record sheets are built for every mode.
+1. All seven SRAT TRO types have settled class rules, fluff write-ups and record sheets for
+   every mode; the walker vehicle and the other pairings in section 2 still wait.
+2. Section 9 records the edition offering decision. The app still shows the ready-made SRAT
+   samples only in the two current Classic editions. The older editions that can build some
+   samples wait until those records are built with their own edition ids and pass their
+   checks; the other classes wait for their builders in those editions.
 3. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.
+
+## 9. Editions that will offer the transformable types and builders
+
+Worked backwards from the current editions. The Classic editions are in the order the
+edition picker offers them, newest first. "Current" means Core Rulebook/TechManual
+(`bcr-tm`) and Total Warfare/TechManual (`total-warfare`). The samples are Fan-made level,
+so the gear needs the Fan-made level; tripods and superheavy 'Mechs need Advanced rules or
+higher, which the Fan-made level reaches.
+
+### 9.1 By edition
+
+| Edition | Builders opened in the edition | Transformable types and samples it will offer | Limit |
+| --- | --- | --- | --- |
+| Core Rulebook / TechManual (current) | 'Mech (biped, quad, tripod, superheavy); Vehicle (tracked, wheeled, hover, WiGE, VTOL, naval, hydrofoil, submarine; superheavy at Advanced); Aero (Small Craft and other aero types) | All seven types: emplacement vehicle (Gabion), VTOLAM (Ravelin, Glacis), motive-shift vehicle (Palisade), rotor-wing vehicle (Bartizan), tripod vehicle (Buttress), dive boat (Moat), shuttle LAM (Redoubt) | Fan-made level for the conversion gear; Advanced or higher for the tripod, superheavy 'Mech and superheavy VTOL frames |
+| Total Warfare / TechManual (current) | Same as the Core Rulebook edition | All seven types and all eight samples | Same as above |
+| Master Rules, Revised | 'Mech (biped, quad); Vehicle (tracked, wheeled, hover, VTOL, naval, hydrofoil, submarine; no WiGE); no Small Craft builder | Emplacement vehicle (Gabion), VTOLAM at 20 to 30 tons (Ravelin), dive boat (Moat) | No WiGE; no tripod, superheavy 'Mech, super-heavy VTOL or Small Craft; the 60-ton Glacis is not offered |
+| Master Rules (1998) | Same as Master Rules, Revised | Emplacement vehicle (Gabion), VTOLAM at 20 to 30 tons (Ravelin), dive boat (Moat) | Same as Master Rules, Revised |
+| BattleTech Fourth Edition | 'Mech (biped); no vehicles, no aero | None | All seven types need a vehicle, aero or superheavy mode that this edition does not build |
+| Rules of Warfare (1995) | 'Mech (biped, quad); Vehicle (tracked, wheeled, hover, VTOL, naval, hydrofoil, submarine; no WiGE); no Small Craft builder | Emplacement vehicle (Gabion), VTOLAM at 20 to 30 tons (Ravelin), dive boat (Moat) | Same limits as Master Rules, Revised |
+| BattleTech Third Edition | 'Mech (biped); no vehicles, no aero | None | No second-mode builder |
+| The BattleTech Compendium (1990) | 'Mech (biped, quad, LAM); Vehicle (tracked, wheeled, hover, VTOL, naval, hydrofoil, submarine; no WiGE); aero builder builds fighters only | Emplacement vehicle (Gabion), VTOLAM at 20 to 30 tons (Ravelin), dive boat (Moat) | No WiGE, tripod, superheavy 'Mech or Small Craft |
+| The BattleTech Manual (1987) | 'Mech (biped, LAM); Vehicle (tracked, wheeled, hover, VTOL, naval, hydrofoil, submarine; no WiGE); aero builder builds fighters only | VTOLAM at 20 to 30 tons (Ravelin), dive boat (Moat) | Tracked vehicle builder exists, but the Gabion's CASE is not listed; no WiGE, tripod, superheavy 'Mech or Small Craft |
+| BattleTech Second Edition (with CityTech) | 'Mech (biped); Vehicle (tracked, wheeled, hover only) | None | No VTOL, WiGE, hydrofoil or submarine; the tracked hull also lacks the Gabion's Sniper and CASE |
+| Battledroids | 'Mech (biped, quad); no vehicles, no aero | None | No second-mode builder |
+
+BattleTech: Gothic is a separate game with only biped and quad 'Mechs, so it offers none of
+these types. The separate AeroTech builder editions for the Redoubt's shuttle half are:
+Total Warfare/TechManual/Strategic Operations (current), AeroTech 2 and AeroTech 2 Revised
+build Small Craft; AeroTech (1986), the Manual and Compendium aero pages, and BattleSpace
+do not. Only the current editions pair that Small Craft builder with a superheavy 'Mech
+builder, so the Redoubt is offered only there.
+
+### 9.2 By unit type
+
+| Unit type | Samples | Builders needed | Editions that will offer it |
+| --- | --- | --- | --- |
+| Emplacement vehicle | Gabion GBN-2S | Vehicle (tracked) | Current; Master Rules, Revised; Master Rules (1998); Rules of Warfare; Compendium |
+| VTOLAM | Ravelin RVL-1, Glacis GLC-1 | Ravelin: Vehicle (VTOL) + 'Mech (biped). Glacis: Vehicle (super-heavy VTOL) + 'Mech (biped) | Ravelin: current; Master Rules, Revised; Master Rules (1998); Rules of Warfare; Compendium; Manual. Glacis: current only |
+| Motive-shift vehicle | Palisade PLS-1 | Vehicle (hover and WiGE) | Current only (WiGE is absent from the older vehicle tables) |
+| Rotor-wing vehicle | Bartizan BTZ-1 | Vehicle (VTOL and WiGE) | Current only (WiGE is absent from the older vehicle tables) |
+| Tripod vehicle | Buttress BTS-1 | 'Mech (tripod) + Vehicle (tracked) | Current only (tripods are not printed in the older books) |
+| Dive boat | Moat DVB-1 | Vehicle (hydrofoil and submarine) | Current; Master Rules, Revised; Master Rules (1998); Rules of Warfare; Compendium; Manual |
+| Shuttle LAM | Redoubt RDT-1 | Aero (Small Craft) + 'Mech (superheavy) | Current only |
+
+In every case the Classic builders above are used: the 'Mech and vehicle builders for the
+'Mech and vehicle modes, and the AeroTech editor with the current rules for the Redoubt's
+shuttle record. The older editions' offers are based on the base builders and the listed
+equipment; they do not extend an edition's title beyond the books it follows.
+
+No older edition offering is live in the app yet: `offersTeamSamples` in
+`data/team-samples.ts` returns true only for the two current editions, and `FanTroBuilder`
+tests keep those two editions on every sample while recording the older-edition limits.

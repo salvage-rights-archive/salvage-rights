@@ -64,8 +64,8 @@ OFFICIAL. Each keeps the record sheet's figures, and the list shows our credit l
 every design. Where a sheet does not add up, the design carries a note that says what the
 construction check reports, and the printed figure stays. The Bishop's armor factor, the
 Glassfish's unused tonnage, the Thagomizer 2's weight (58 tons on a 55-ton frame) and its
-3 single heat sinks with no printed slot, the Lugger's industrial armor and the Weasel's
-half-ton magazine are the sheets that do not add up. Four vehicle sheets print no year: the app's year for them (3025) is our choice,
+3 single heat sinks with no printed slot, and the Lugger's industrial armor are the sheets
+that do not add up. Four vehicle sheets print no year: the app's year for them (3025) is our choice,
 said in the design's note and credited to both teams.
 
 ## Attribution

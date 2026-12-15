@@ -4,6 +4,7 @@ import { TEAM_SAMPLES, offersTeamSamples, teamSampleListFor } from "../data/team
 import { sampleUnits } from "./aces-samples";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
+import { checkAero } from "./aero-checks";
 import { checkVehicle } from "./vehicle/checks";
 import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
 import { teamSampleCardOf, teamSampleRecordOf } from "./team-samples";
@@ -51,7 +52,7 @@ describe("the Salvage Rights Archive Team's samples", () => {
   it("has no rules errors on every built team record sheet", () => {
     for (const spec of TEAM_SAMPLES.filter((one) => one.recordSheet === true)) {
       const record = teamSampleRecordOf(spec.id, "total-warfare", catalog);
-      const errors = spec.family === "mech" ? runChecks(record as MechRecord, catalog) : spec.family === "vehicle" ? checkVehicle(record as VehicleRecord, catalog) : [];
+      const errors = spec.family === "mech" ? runChecks(record as MechRecord, catalog) : spec.family === "vehicle" ? checkVehicle(record as VehicleRecord, catalog) : checkAero(record as AeroRecord, catalog);
       expect(errors.filter((finding) => finding.level === "error"), spec.id).toEqual([]);
     }
   });

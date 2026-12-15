@@ -1642,6 +1642,8 @@ function splitCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   for (const mount of record.mounts) {
     if (mount.split === undefined) continue;
+    // Conversion gear on a tripod vehicle is one item in one slot of each of the three legs (our fan-made class rule).
+    if (mount.equipmentId === "conversion-gear-is" && record.configuration === "tripod") continue;
     const split = splitOf(mount);
     const where = { location: mount.location ?? undefined, mountId: mount.id };
     const taken = slotsTaken(mount, record, catalog.factsOf);
