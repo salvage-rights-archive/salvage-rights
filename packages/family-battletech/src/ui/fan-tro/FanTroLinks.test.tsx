@@ -104,4 +104,23 @@ describe("Pleiades design links", () => {
       expect((await (await openAsStorage()).get(id))?.unit).toBeTruthy();
     });
   });
+
+  it("opens a Pleiades vehicle Alpha Strike card as an unsaved preview, and saves it only on Save", async () => {
+    const user = userEvent.setup();
+    const id = pleiadesDesignId(VEHICLE);
+    const router = createMemoryRouter([{ path: "/battletech/alpha-strike/unit", element: <AsUnitPage /> }], {
+      initialEntries: [`/battletech/alpha-strike/unit?id=${id}`],
+    });
+    render(<RouterProvider router={router} />);
+    expect(await screen.findByRole("heading", { level: 1, name: VEHICLE.name })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 2, name: "Card preview" })).toBeTruthy();
+    expect(await (await openAsStorage()).get(id)).toBeUndefined();
+    const save = screen.getByRole<HTMLButtonElement>("button", { name: "Save" });
+    expect(save.disabled).toBe(false);
+    await user.click(save);
+    await waitFor(async () => {
+      const saved = (await (await openAsStorage()).get(id))?.unit;
+      expect(saved?.card.type).toBe("CV");
+    });
+  });
 });

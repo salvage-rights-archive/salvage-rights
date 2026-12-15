@@ -57,7 +57,7 @@ describe("Fan TROs home", () => {
     }
   });
 
-  it("links every Pleiades design to its Classic build and every BattleMech to its Alpha Strike card", () => {
+  it("links every Pleiades design to its Classic build and its Alpha Strike card", () => {
     render(
       <MemoryRouter>
         <FanTroHomePage />
@@ -67,9 +67,8 @@ describe("Fan TROs home", () => {
       const id = encodeURIComponent(pleiadesDesignId(spec));
       const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });
       expect(classic.getAttribute("href")).toBe(`/battletech/classic/${spec.family === "mech" ? "editor" : "vehicle-editor"}?id=${id}`);
-      const card = screen.queryByRole("link", { name: `${spec.name}: Alpha Strike card` });
-      if (spec.family === "mech") expect(card?.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
-      else expect(card).toBeNull();
+      const card = screen.getByRole("link", { name: `${spec.name}: Alpha Strike card` });
+      expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
     }
   });
 });

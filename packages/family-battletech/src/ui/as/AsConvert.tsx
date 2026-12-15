@@ -1,21 +1,24 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
 import { conversionDraft } from "../../rules/as-convert";
-import { convertClassicMech } from "../../rules/as-convert-all";
+import { convertClassicMech, convertClassicVehicle } from "../../rules/as-convert-all";
 import type { FullConversion } from "../../rules/as-convert-all";
 import { formatSpecials } from "../../rules/as-unit";
 import { loadCatalog } from "../../rules/catalog";
 import type { MechRecord } from "../../rules/mech";
 import { configurationTitle, resolveAll } from "../../rules/omni";
+import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { STORAGE_READ_FAILED, openFamilyStorage } from "../storage";
+import { openVehicleStorage } from "../vehicle/storage";
 
 interface Choice {
   id: string;
   name: string;
-  record: MechRecord;
+  record: MechRecord | VehicleRecord;
+  family: "mech" | "vehicle";
 }
 
-const nameOf = (record: MechRecord) => `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed 'Mech";
+const nameOf = (record: MechRecord | VehicleRecord) => `${record.name.chassis} ${record.name.model}`.trim() || ("motive" in record ? "Unnamed vehicle" : "Unnamed 'Mech");
 
 /**
  * "Convert a Classic 'Mech" on the Alpha Strike home: the player's own saved Classic designs and each configuration of a saved OmniMech chassis,
@@ -34,19 +37,22 @@ export default function AsConvert() {
     void (async () => {
       try {
         const entries = await (await openFamilyStorage()).list();
-        const plain = entries.flatMap((e) => (e.game === "classic" && e.kind === "mech" && e.record ? [{ id: e.id, name: nameOf(e.record), record: e.record }] : []));
+        const plain: Choice[] = entries.flatMap((e) => (e.game === "classic" && e.kind === "mech" && e.record ? [{ id: e.id, name: nameOf(e.record), record: e.record, family: "mech" as const }] : []));
         // Each configuration of a saved OmniMech chassis converts directly, with no need to save it as a plain 'Mech first. The base chassis
         // (no pods) is not a unit, so it is not offered.
-        const omni = entries.flatMap((e) => {
+        const omni: Choice[] = entries.flatMap((e) => {
           const chassis = e.game === "classic" && e.kind === "omni" ? e.chassis : undefined;
           if (!chassis) return [];
           return resolveAll(chassis).flatMap((record) => {
             const configuration = chassis.configurations.find((c) => record.id === `${chassis.id}:${c.id}`);
             const title = configuration ? configurationTitle(configuration) : record.name.model;
-            return [{ id: record.id, name: `${chassis.name.chassis} ${title} (OmniMech configuration)`.trim(), record }];
+            return [{ id: record.id, name: `${chassis.name.chassis} ${title} (OmniMech configuration)`.trim(), record, family: "mech" as const }];
           });
         });
-        setChoices([...plain, ...omni]);
+        // Saved Classic Combat Vehicles are converted by the same steps, with their motive letter and no heat.
+        const vehicleEntries = await (await openVehicleStorage()).list();
+        const vehicles: Choice[] = vehicleEntries.flatMap((e) => (e.record ? [{ id: e.id, name: nameOf(e.record), record: e.record, family: "vehicle" as const }] : []));
+        setChoices([...plain, ...omni, ...vehicles]);
       } catch {
         setProblem(STORAGE_READ_FAILED);
       }
@@ -59,9 +65,9 @@ export default function AsConvert() {
     setProblem("");
     try {
       const catalog = await loadCatalog();
-      setResult({ choice, conversion: convertClassicMech(choice.record, catalog) });
+      setResult({ choice, conversion: choice.family === "vehicle" ? convertClassicVehicle(choice.record as VehicleRecord, catalog) : convertClassicMech(choice.record as MechRecord, catalog) });
     } catch {
-      setProblem("We could not load the equipment table to convert that 'Mech.");
+      setProblem("We could not load the equipment table to convert that unit.");
     }
   };
 
@@ -76,21 +82,21 @@ export default function AsConvert() {
   const point = result?.conversion.point?.value ?? null;
   return (
     <section className="bt-section" aria-labelledby="as-convert">
-      <h2 id="as-convert">Convert a Classic 'Mech</h2>
+      <h2 id="as-convert">Convert a Classic unit</h2>
       <p>
-        Pick one of your own Classic designs, or one configuration of an OmniMech. We work out its type, size, movement, armor, structure, damage, Overheat Value, abilities, role and Point Value from the Alpha Strike
-        Companion's steps, and open the card for you to check. A converted card is NOT OFFICIAL: only the Master Unit List makes a card official.
+        Pick one of your own Classic 'Mechs or Combat Vehicles, or one configuration of an OmniMech. We work out its type, size, movement, armor, structure, damage, Overheat Value, abilities, role and
+        Point Value from the Alpha Strike Companion's steps, and open the card for you to check. A converted card is NOT OFFICIAL: only the Master Unit List makes a card official.
       </p>
       <div role="alert" className="bt-problem">
         {problem}
       </div>
       {choices === undefined ? (
-        <p role="status">Loading your saved Classic &apos;Mechs.</p>
+        <p role="status">Loading your saved Classic units.</p>
       ) : choices.length === 0 ? (
-        <p>You have no saved Classic 'Mechs to convert yet.</p>
+        <p>You have no saved Classic units to convert yet.</p>
       ) : (
         <div className="bt-field">
-          <label htmlFor="as-convert-pick">Classic 'Mech</label>
+          <label htmlFor="as-convert-pick">Classic unit</label>
           <select
             id="as-convert-pick"
             value={picked}

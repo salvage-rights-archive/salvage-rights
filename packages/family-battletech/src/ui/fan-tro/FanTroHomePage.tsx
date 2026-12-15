@@ -114,13 +114,9 @@ function DesignEntry({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec })
           <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={classicHref}>
             Open in Classic
           </Link>
-          {spec.family === "mech" ? (
-            <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={alphaStrikeHref}>
-              Alpha Strike card
-            </Link>
-          ) : (
-            <span className="bt-hint">Alpha Strike conversion covers 'Mechs only.</span>
-          )}
+          <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={alphaStrikeHref}>
+            Alpha Strike card
+          </Link>
         </p>
         <Fields fields={spec.family === "mech" ? mechFields(spec) : vehicleFields(spec)} />
         <Notes spec={spec} />
@@ -187,8 +183,8 @@ export default function FanTroHomePage() {
       <p className="ft-lead">
         Fan technical readouts: units and equipment made by the community, kept under the name of the maker. Everything
         here is fan work, not an official BattleTech book or unit. Open an entry to read its figures. Every Pleiades design
-        links to its built-out Classic unit, and every BattleMech also links to its Alpha Strike card. A link opens a
-        preview: nothing is saved until you press Save.
+        links to its built-out Classic unit and to its Alpha Strike card. A link opens a preview: nothing is saved until
+        you press Save.
       </p>
 
       <section className="bt-section ft-publisher" aria-labelledby="ft-pleiades">
