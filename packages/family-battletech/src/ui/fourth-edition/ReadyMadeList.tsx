@@ -7,8 +7,9 @@
 import type { ReadyMadeDesign } from "../../data/master-rules";
 import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
-import { magazineBuilder, readyMadeBuilder } from "../../rules/ready-made";
+import { magazineBuilder, pleiadesBuilder, readyMadeBuilder } from "../../rules/ready-made";
 import { magazineListFor } from "../../data/battletechnology-designs";
+import { pleiadesListFor } from "../../data/pleiades-designs";
 import type { ReadyMadeUnit } from "../../rules/ready-made";
 import { correctionsOfDesign } from "../../rules/ready-made-print-corrections";
 import { isPrintCorrection } from "../../data/print-correction";
@@ -50,10 +51,14 @@ const sourceOf = (ruleset: Ruleset, editionId: string | undefined, families?: re
   // The designs BattleTechnology magazine prints: offered by the FASA-era books printed in or after the issue's year (canon) and by the later books (apocryphal).
   const magazine = magazineListFor(id);
   const fromMagazine = magazineBuilder(id);
-  if (own === undefined && fromMagazine === undefined) return undefined;
+  // Pleiades Mechworks' r/NormalBattletech designs: offered by the two current Classic editions, never OFFICIAL.
+  const pleiades = pleiadesListFor(id);
+  const fromPleiades = pleiadesBuilder(id);
+  if (own === undefined && fromMagazine === undefined && fromPleiades === undefined) return undefined;
   const magazineIds = new Set(magazine.map((design) => design.id));
+  const pleiadesIds = new Set(pleiades.map((design) => design.id));
   const build = (designId: string, catalog: Catalog): ReadyMadeUnit => {
-    const made = magazineIds.has(designId) ? fromMagazine : own;
+    const made = pleiadesIds.has(designId) ? fromPleiades : magazineIds.has(designId) ? fromMagazine : own;
     if (made === undefined) throw new Error(`${designId}: no builder in ${id}`);
     return made(designId, catalog);
   };
@@ -62,7 +67,7 @@ const sourceOf = (ruleset: Ruleset, editionId: string | undefined, families?: re
   return {
     edition: id,
     designs: (own === undefined ? [] : (ruleset.rules?.readyMade ?? [])).filter(shown),
-    otherDesigns: [...(own === undefined ? [] : (ruleset.rules?.otherDesigns ?? [])), ...magazine].filter(shown),
+    otherDesigns: [...(own === undefined ? [] : (ruleset.rules?.otherDesigns ?? [])), ...magazine, ...pleiades].filter(shown),
     build,
   };
 };
@@ -117,6 +122,7 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
+                {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
                 {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
                 {[...correctionsOfDesign(design), ...checked(design)].map((line) => (
                   <p key={line} className="bt-hint">
@@ -140,11 +146,12 @@ export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd
               <li key={design.id}>
                 <span className="bt-row__text">
                   <strong>{design.name}</strong>, {design.book ?? ""}, p. {String(design.sheet)}
-                  {design.official === false ? (design.apocryphal === true ? ", Licensed non-canon here, not OFFICIAL" : "") : ", OFFICIAL"}
+                  {design.fanMade === true ? ", Fan-made, not OFFICIAL" : design.official === false ? (design.apocryphal === true ? ", Licensed non-canon here, not OFFICIAL" : "") : ", OFFICIAL"}
                 </span>
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
+                {design.note !== undefined && <p className="bt-hint">{design.note}</p>}
                 {kept(design).length > 0 && <p className="bt-hint">{`Kept as printed: ${kept(design).join(" ")}`}</p>}
                 {correctionsOfDesign(design).map((line) => (
                   <p key={line} className="bt-hint">

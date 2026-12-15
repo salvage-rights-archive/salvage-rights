@@ -7,7 +7,7 @@
 // The equipment figures are keyed by catalog row id (rules/catalog.ts) and grouped, so a weapon and its ammunition are one
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
-import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-mechworks";
+import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-books";
 
 export interface BvCite {
   book: string;
@@ -328,6 +328,10 @@ export const UNFIXED: Record<string, string> = {
   "docking-collar-post-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   // Items whose BV is a modifier or a figure that depends on the unit, which the BV rules here do not compute (TO:AUE pp.192-197).
   "blue-shield-is": "it adds 0.2 to the armor type modifier and counts as a Gauss weapon for the defensive rating (TO:AUE pp.192, 194)",
+  // Pleiades Mechworks homebrew with no figure of its own: the effect is not one the Battle Value tables price.
+  "blue-saviour-dispersion-field-is": "the dispersion field (halving energy damage, an anti-missile system and an ECM suite in one) is not an effect the Battle Value tables price, and the post prints no value",
+  "alcyone-targeting-system-is": "it changes the cluster roll and the target's movement penalty for the launchers it fits, which the Battle Value tables do not price, and the post prints no value",
+  "recon-drone-is": "it has no weapon or defensive effect in the construction game, and the post prints no value",
   "ram-plate-clan": "the scenario rule that introduces it prints no Battle Value (Operational Turning Points: Hanseatic Crusade p. 30)",
   "jump-pack-is": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "jump-pack-clan": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
@@ -459,7 +463,7 @@ export const MINEFIELD_BV: Sourced & { dispenser: { shots: number; pointsPerShot
 export const LAUNCHER_MUNITIONS: Sourced & { stems: string[] } = {
   cite: { book: TM, page: 303 },
   checked: "page",
-  stems: ["ammo-artemis-capable", "ammo-artemis-v-capable", "ammo-er-atm", "ammo-he-atm"],
+  stems: ["ammo-artemis-capable", "ammo-artemis-v-capable", "ammo-er-atm", "ammo-he-atm", "ammo-spitfire-lrm", "ammo-beehive-lrm"],
 };
 /** Equipment introduced in TechManual or in Tactical Operations: Advanced Units and Equipment that is in none of their BV tables counts as 0 (TO:AUE printed p. 192). */
 export const UNLISTED_IS_ZERO: Sourced & { books: string[] } = { cite: { book: TO, page: 192 }, checked: "page", books: [TM, TO] };
@@ -617,6 +621,12 @@ export const WEAPON_BV: BvGroup[] = [
     cite: { book: PLEIADES_GRAB_BAG, page: 1 },
     checked: "text",
     rows: [["recoilless-rifle-vehicle-is", 10, 1]],
+  },
+  {
+    // The paper project's Light and Rotary Autocannons: BV and ammunition BV a ton as the post's table prints them.
+    cite: { book: PLEIADES_AUTOCANNONS, page: 1 },
+    checked: "text",
+    rows: [["light-ac-10-is", 103, 14], ["light-ac-20-is", 148, 20], ["rac-10-is", 421, 53], ["rac-20-is", 615, 77]],
   },
   {
     cite: { book: TM, page: 317 },
@@ -837,6 +847,8 @@ export const WEAPON_BV: BvGroup[] = [
 export const EQUIPMENT_BV: BvGroup[] = [
   { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", rows: [["personal-ecm-suite-is", 20, undefined, { defensive: true }]] },
   { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", rows: [["advanced-ammunition-feed-is", 10]] },
+  // Boosted autocannon rounds: the ammunition BV a ton the post's table prints, the entry that values the bin (kind ammunition rows are not added as equipment).
+  { cite: { book: PLEIADES_BOOSTED_AMMO, page: 1 }, checked: "text", rows: [["ammo-boosted-ac-2-is", 0, 6, { ammo: ["ammo-boosted-ac-2-is"] }], ["ammo-boosted-ac-5-is", 0, 12, { ammo: ["ammo-boosted-ac-5-is"] }], ["ammo-boosted-ac-10-is", 0, 21, { ammo: ["ammo-boosted-ac-10-is"] }], ["ammo-boosted-ac-12-is", 0, 22, { ammo: ["ammo-boosted-ac-12-is"] }], ["ammo-boosted-ac-20-is", 0, 29, { ammo: ["ammo-boosted-ac-20-is"] }]] },
   // A QuadVee's wheels add nothing: the unit is valued as a standard quad BattleMech with no further modifiers (IO:AE printed p.187).
   { cite: { book: IO, page: 187 }, checked: "page", rows: [["wheels-clan", 0]] },
   {

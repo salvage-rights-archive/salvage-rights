@@ -12,7 +12,7 @@ import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
 import { THIRD_EDITION as THIRD_EDITION_DIFF } from "./third-edition";
 import type { GameId } from "./rulesets";
 import { BATTLETECHNOLOGY_NEW_BOOKS, BATTLETECHNOLOGY_NEW_ISSUES } from "./battletechnology-16-21";
-import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-mechworks";
+import { PLEIADES_BOOKS } from "./pleiades-books";
 
 export interface Edition {
   id: string;
@@ -319,11 +319,7 @@ export interface BookDates {
 export const BOOKS: Record<string, BookDates> = {
   // Pleiades Mechworks: one book per r/NormalBattletech post by u/PleiadesMechworks, dated by the post. CC BY-NC 4.0; see
   // NOTICE.md in this package's src/data folder and THIRD_PARTY.md at the repository root.
-  [PLEIADES_IMPROVED]: { printing: "r/NormalBattletech post", printed: "2026-09" },
-  [PLEIADES_AC12]: { printing: "r/NormalBattletech post", printed: "2026-07" },
-  [PLEIADES_GRAB_BAG]: { printing: "r/NormalBattletech post", printed: "2026-12" },
-  [PLEIADES_PERSONAL_ECM]: { printing: "r/NormalBattletech post", printed: "2026-03" },
-  [PLEIADES_AMMO_FEED]: { printing: "r/NormalBattletech post", printed: "2026-02" },
+  ...Object.fromEntries(Object.entries(PLEIADES_BOOKS).map(([book, printed]) => [book, { printing: "r/NormalBattletech post", printed }])),
   "Total Warfare": { printing: "corrected eleventh printing", printed: "2024-11", approx: true, errata: "v11.01", errataDated: "2023-09-17" },
   TechManual: { printing: "corrected sixth printing", printed: "2022-02", errata: "v8.0", errataDated: "2024-08-22" },
   "TechManual Battle Value v4.1": { printing: "v4.1 replacement pages", printed: "2021-06-06", errata: "v8.0 (the TechManual's)", errataDated: "2024-08-22" },

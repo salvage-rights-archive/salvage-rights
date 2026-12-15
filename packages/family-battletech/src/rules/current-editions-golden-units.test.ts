@@ -97,6 +97,10 @@ const ADDED_SINCE = new Set([
   // Pleiades Mechworks (r/NormalBattletech, CC BY-NC 4.0), held by rules/pleiades-mechworks.test.ts.
   "improved-large-laser-is", "improved-ppc-is", "improved-ac-2-is", "improved-ac-5-is", "improved-ac-10-is", "improved-ac-20-is",
   "ac-12-is", "ammo-ac-12-is", "recoilless-rifle-vehicle-is", "ammo-recoilless-rifle-vehicle-is", "personal-ecm-suite-is", "advanced-ammunition-feed-is",
+  "blue-saviour-dispersion-field-is", "alcyone-targeting-system-is", "recon-drone-is",
+  "ammo-boosted-ac-2-is", "ammo-boosted-ac-5-is", "ammo-boosted-ac-10-is", "ammo-boosted-ac-12-is", "ammo-boosted-ac-20-is",
+  "ammo-spitfire-lrm-is", "ammo-beehive-lrm-is",
+  "light-ac-10-is", "light-ac-20-is", "rac-10-is", "rac-20-is", "ammo-light-ac-10-is", "ammo-light-ac-20-is", "ammo-rac-10-is", "ammo-rac-20-is",
 ]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];
@@ -207,9 +211,10 @@ const GOLDEN: Golden = {
   // Rows retaken on 2026-12-12 for both current editions (GOLDEN_DUMP at the branch point and at the fix pass, diffed): the Arrow IV Miser rows (BattleTechnology issue 21, p. 47) gained the page's rules as data,
   // `hitEffects: { fires: false, rubble: false }` on the weapon and `missSalvage: { share: 0.8, costPerTon: 200 }` and `reloadCostPerTon: 18000` on its rounds. Those two lines are the only ones that moved
   // (same count, parts and sample units as they were); every figure of every other row, and the weight, slots, heat and damage of the Miser, is unchanged.
-  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1619, "a1d6255e42c8f13f"], units: [73, "c731d92fc77fa095"] },
+  // Parts retaken on 2026-12-14: the Pleiades Mechworks pilot suit cockpit (5 tons, full-head ejection, no gyro) is one more part row; the rows and the sample units are unchanged.
+  "total-warfare": { parts: [83, "a85106f4f5c88b08"], rows: [1619, "a1d6255e42c8f13f"], units: [73, "c731d92fc77fa095"] },
   // Rows retaken (bcr-tm only, same count, units unchanged): the Artemis-capable ammunition row feeds the Extended LRM under the Core Rulebook (errata v0.2 p. 5).
-  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1619, "825da6893eed1bcd"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [83, "a85106f4f5c88b08"], rows: [1619, "825da6893eed1bcd"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.

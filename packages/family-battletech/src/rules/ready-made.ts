@@ -4,6 +4,8 @@
 import { battledroidDesignOf as battledroidsReadyMadeOf } from "./battledroids-extra";
 import { magazineDesignOf } from "./battletechnology-designs";
 import { magazineListFor } from "../data/battletechnology-designs";
+import { pleiadesListFor } from "../data/pleiades-designs";
+import { pleiadesDesignOf } from "./pleiades-designs";
 import type { Catalog } from "./catalog";
 import { readyMadeOf as fourthEditionReadyMadeOf } from "./fourth-edition-ready-made";
 import type { MechRecord } from "./mech";
@@ -31,3 +33,7 @@ export const readyMadeBuilder = (editionId: string | undefined): ((designId: str
  * It is no edition's own list (the magazine is not the edition's book), so it is kept apart from `readyMadeBuilder`. */
 export const magazineBuilder = (editionId: string | undefined): ((designId: string, catalog: Catalog) => ReadyMadeUnit) | undefined =>
   editionId === undefined || magazineListFor(editionId).length === 0 ? undefined : (designId, catalog) => magazineDesignOf(designId, editionId, catalog);
+
+/** The builder of Pleiades Mechworks' designs (data/pleiades-designs.ts), which the two current Classic editions offer, or undefined for any other edition. */
+export const pleiadesBuilder = (editionId: string | undefined): ((designId: string, catalog: Catalog) => ReadyMadeUnit) | undefined =>
+  editionId === undefined || pleiadesListFor(editionId).length === 0 ? undefined : (designId, catalog) => pleiadesDesignOf(designId, editionId, catalog);

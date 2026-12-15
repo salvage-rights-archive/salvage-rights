@@ -50,9 +50,11 @@ describe("a Fan-made row", () => {
     expect(offered("gothic", "standard")).toContain("plain-gothic-is");
     expect(offered(MR, "unlimited")).toContain("licensed-gun-is");
   });
-  it("has no row in today's catalog, so no edition offers anything more for it", async () => {
+  it("is the Pleiades Mechworks rows in today's catalog, and no other", async () => {
     const { loadCatalog } = await import("./catalog");
-    expect((await loadCatalog()).all().filter((r) => r.rulesLevel === "fan-made")).toEqual([]);
+    const { PLEIADES_EQUIPMENT } = await import("../data/pleiades-mechworks");
+    const expected = PLEIADES_EQUIPMENT.flatMap((group) => group.items.map((item) => item.id)).sort();
+    expect((await loadCatalog()).all().filter((r) => r.rulesLevel === "fan-made").map((r) => r.id).sort()).toEqual(expected);
   });
   it("is not refused by the availability check at Fan-made and is refused below it, and the level it asks is Fan-made, not Unlimited", () => {
     const at = (level: RulesLevel) => bipedRecord({ editionId: MR, year: null, rulesLevel: level, mounts: [mount("f", "fan-gun-is", "RA", 4)] });

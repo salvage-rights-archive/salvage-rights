@@ -1,0 +1,117 @@
+// Pleiades Mechworks' designs as units of the two current Classic editions (data/pleiades-designs.ts). The record is the
+// sheet's: a standard biped (or the vehicle's own hull) with the printed armor, engine, heat sinks and mounts, at Fan-made
+// level and never OFFICIAL, its source the post at page 1. The structure's and armor's critical slots are laid into what the
+// sheet's items leave free, as BattleTechnology's designs do.
+import type { Catalog } from "./catalog";
+import type { MechRecord } from "./mech";
+import { layout } from "./mech";
+import { setPartType } from "./part-mounts";
+import { unmarkOfficial } from "./official";
+import { mountIds, placedMounts, readyMadeMech } from "./ready-made-mech";
+import { newVehicleRecord } from "./vehicle/vehicle";
+import type { VehicleRecord } from "./vehicle/vehicle";
+import { PLEIADES_DESIGNS, offersPleiadesDesigns, pleiadesDesignId } from "../data/pleiades-designs";
+import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
+
+const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog): MechRecord => {
+  const clan = spec.techBase === "mixed";
+  const sinks = spec.heatSinkType === "double-clan" ? "double-heat-sink-clan" : spec.heatSinkType === "double" ? "double-heat-sink-is" : "heat-sink-is";
+  const arms = spec.arms === undefined ? {} : { arms: structuredClone(spec.arms) as NonNullable<MechRecord["arms"]> };
+  const record = readyMadeMech({
+    id: pleiadesDesignId(spec),
+    editionId,
+    chassis: spec.chassis,
+    model: spec.model,
+    techBase: spec.techBase ?? "inner-sphere",
+    tons: spec.tons,
+    engine: { type: spec.engineType ?? "standard", rating: spec.engine },
+    heatSinks: { type: spec.heatSinkType ?? "single", count: spec.heatSinks, ...(spec.heatSinkExtra === undefined ? {} : { extra: [spec.heatSinkExtra] }) },
+    ...(spec.structure === undefined ? {} : { structure: spec.structure }),
+    ...(spec.armorType === undefined ? {} : { armorType: spec.armorType }),
+    ...arms,
+    armor: spec.armor,
+    mounts: placedMounts({
+      model: spec.model === "" ? spec.chassis : spec.model, editionId, catalog, items: spec.mounts, jump: spec.jump, heatSinks: spec.heatSinks + (spec.heatSinkExtra?.count ?? 0), engine: spec.engine, sinkId: sinks,
+      sideEngine: spec.engineType === "xl" ? 3 : spec.engineType === "xl-clan" ? 2 : 0, ...arms,
+    }),
+    cite: { book: spec.book, page: 1 },
+    official: { book: spec.book, page: 1 },
+    cost: spec.cost,
+  });
+  // A homebrew design is never OFFICIAL: take off the mark the shared builder puts on, keep its source line and price.
+  unmarkOfficial(record);
+  record.rulesLevel = "fan-made";
+  record.year = spec.year;
+  if (spec.myomer !== undefined) record.chassis.myomer = spec.myomer;
+  if (spec.cockpit !== undefined) record.chassis.cockpit = spec.cockpit;
+  if (spec.unitType !== undefined) record.unitType = spec.unitType;
+  if (spec.overview !== undefined) record.notes = { ...record.notes, overview: spec.overview };
+  // A mixed-tech record carries each Clan row at the Clan tech base.
+  if (clan) {
+    for (const mount of record.mounts) {
+      const row = mount.equipmentId ? (catalog.rowFor(mount.equipmentId, editionId) ?? catalog.byId(mount.equipmentId)) : undefined;
+      if (row?.techBase === "clan") mount.techBase = "clan";
+    }
+  }
+  // The structure's and the armor's slots go into what the sheet's items leave free; what finds no slot stays unplaced.
+  for (const [part, type] of [["structure", spec.structure], ["armor", spec.armorType]] as const) {
+    if (type === undefined) continue;
+    setPartType(record, part, type);
+    for (const mount of record.mounts.filter((one) => one.part === part)) {
+      const { slots } = layout(record, catalog.factsOf);
+      for (const [location, cells] of Object.entries(slots) as [NonNullable<MechRecord["mounts"][number]["location"]>, { kind: string }[]][]) {
+        const free = cells.findIndex((cell) => cell.kind === "empty");
+        if (free < 0) continue;
+        mount.location = location;
+        mount.slot = free;
+        break;
+      }
+    }
+  }
+  // Slots the sheet prints where the builder's own placement would put them elsewhere (the hatchet's four cells, the improved jump jets).
+  const used = new Set<string>();
+  for (const [equipmentId, location, slot] of spec.printedSlots ?? []) {
+    const mount = record.mounts.find((one) => one.equipmentId === equipmentId && !used.has(one.id));
+    if (mount === undefined) continue;
+    used.add(mount.id);
+    mount.location = location;
+    mount.slot = slot;
+  }
+  return record;
+};
+
+const vehicleRecord = (spec: PleiadesVehicleSpec, editionId: string, catalog: Catalog): VehicleRecord => {
+  const record = newVehicleRecord({
+    id: pleiadesDesignId(spec),
+    editionId,
+    chassis: spec.chassis,
+    model: spec.model,
+    motive: spec.motive,
+    techBase: "inner-sphere",
+    tons: spec.tons,
+    cruise: spec.cruise,
+    rulesLevel: "fan-made",
+    ...(spec.year === undefined ? {} : { year: spec.year }),
+  });
+  record.engine = { type: spec.engine };
+  record.turret = spec.turret;
+  record.armor = { type: spec.armorType ?? "standard", tons: spec.armorTons, points: { ...spec.armor } };
+  record.heatSinks = { count: spec.heatSinks };
+  const idOf = mountIds();
+  record.mounts = spec.mounts.map(([equipmentId, location, tons]) => ({
+    id: idOf(equipmentId),
+    equipmentId,
+    name: catalog.rowFor(equipmentId, editionId)?.name ?? catalog.byId(equipmentId)?.name ?? equipmentId,
+    location,
+    ...(tons === undefined ? {} : { amount: tons }),
+  }));
+  return record;
+};
+
+/** One of Pleiades Mechworks' designs as a unit of `editionId`, found by the id the list offers. */
+export function pleiadesDesignOf(designId: string, editionId: string, catalog: Catalog): MechRecord | VehicleRecord {
+  const spec = PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === designId);
+  if (spec === undefined) throw new Error(`${designId}: not one of Pleiades Mechworks' designs`);
+  if (!offersPleiadesDesigns(editionId)) throw new Error(`${designId}: ${editionId} does not offer Pleiades Mechworks' designs`);
+  return spec.family === "vehicle" ? vehicleRecord(spec, editionId, catalog) : mechRecord(spec, editionId, catalog);
+}

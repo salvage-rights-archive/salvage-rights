@@ -84,6 +84,7 @@ import { imageAlt } from "@salvage-rights/shared";
 import GamePicture from "./GamePicture";
 import ReadyMadeList from "./fourth-edition/ReadyMadeList";
 import { magazineListFor } from "../data/battletechnology-designs";
+import { pleiadesListFor } from "../data/pleiades-designs";
 
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
@@ -1166,7 +1167,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
       <section className="bt-section" aria-labelledby="bt-add">
         <h2 id="bt-add">{`Add ${/^[aeiou]/i.test(here.one) ? "an" : "a"} ${here.one}`}</h2>
         {/* The box prints twenty-four sheets of its own: they are offered under that edition alone, and only the designs of the kind on show. */}
-        {(type === "mech" || type === "vehicle") && (ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0) && catalog !== undefined && (
+        {(type === "mech" || type === "vehicle") && (ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0 || pleiadesListFor(edition).length > 0) && catalog !== undefined && (
           <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} families={type === "mech" ? ["mech", "omni"] : ["vehicle"]} onAdd={(record) => void addReadyMade(record)} />
         )}
         {formReady ? (

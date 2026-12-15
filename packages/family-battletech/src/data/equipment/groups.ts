@@ -30,13 +30,13 @@ export const EQUIPMENT_GROUPS: GroupRule[] = [
   { id: "command", label: "Command consoles and modules", match: words("cockpit-command-console|collapsible-command-module|remote-drone-command-console") },
   { id: "defensive", label: "Defensive equipment", match: words("chain-drape|ams|case|shield|laser-anti-missile|pds|armored-component|canister-armor|modular-armor|armored-motive-system|harjel|harjel-ii|harjel-iii|full-head-ejection-system|aquatic-survival-system") },
   { id: "heat", label: "Heat and movement equipment", match: words("icewind-cooling|heat-sink|jump-jet|jump-pack|mechanical-jump-booster|partial-wing|umu|supercharger|masc|tsm|triple-strength|super-cooled|coolant|laser-insulator|lam") },
-  { id: "electronics", label: "Electronics and targeting", match: words("gunnery-targeting-equipment|c3|ecm|probe|imager|tag|cews|electronic-warfare|recon-camera|remote-sensor|remote-sensors|apollo|targeting-computer|long-range-targeting|short-range-targeting|variable-range-targeting|anti-aircraft-targeting|multi-trac|enhanced-satellite-uplink|artemis|viral-jammer|chaff|drone-operating-system") },
+  { id: "electronics", label: "Electronics and targeting", match: words("gunnery-targeting-equipment|c3|ecm|probe|imager|tag|cews|electronic-warfare|recon-camera|remote-sensor|remote-sensors|apollo|targeting-computer|long-range-targeting|short-range-targeting|variable-range-targeting|anti-aircraft-targeting|multi-trac|enhanced-satellite-uplink|artemis|viral-jammer|chaff|drone-operating-system|alcyone|blue-saviour|recon-drone") },
   { id: "aerospace", label: "Bombs and aerospace equipment", match: words("bomb|bay-door|look-down-radar|flight-deck|helipad|landing-deck|service-refueling-arm") },
   { id: "special", label: "Anti-personnel and special weapons", match: words("booby-trap|machine-gun|machine-gun-array|a-pods|b-pods|grenade|mine|mine-dispenser|taser|fluid-gun|m-pod") },
   { id: "physical", label: "Physical weapons", match: words("melee|claws|battleclaw-mk4|mace|lance|talons|hatchet|sword|retractable-blade|chain-whip|myomer-whip|flail|spikes|ram-plate|vibroblade") },
   { id: "missile", label: "Missile weapons", match: words("fusillade|lrm|srm|srt|lrt|mrm|mml|atm|rocket-launcher|narc|thunderbolt|mortar") },
   { id: "energy", label: "Energy weapons", match: words("laser|ppc|plasma|flamer|tsemp|binary|blazer|bombast|centurion|capacitor|chemical") },
-  { id: "ballistic", label: "Ballistic weapons", match: words("ac|lb|gauss|rifle|rotary|ultra|magshot|advanced-ammunition-feed") },
+  { id: "ballistic", label: "Ballistic weapons", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|advanced-ammunition-feed") },
 ];
 export const OTHER_GROUP = { id: "other", label: "Other equipment" };
 
@@ -44,8 +44,8 @@ export const OTHER_GROUP = { id: "other", label: "Other equipment" };
 export const AMMO_GROUPS: GroupRule[] = [
   { id: "ammo-other", label: "Ammunition: machine guns, flamers and other", match: words("plasma|chemical|flamer|machine-gun|nail-rivet|fluid-gun|taser|ams|c3-remote-sensor-launcher|pds|tear-gas|remote-sensor-dispenser") },
   { id: "ammo-artillery", label: "Ammunition: artillery", match: words("arrow-iv|thumper|sniper|long-tom|artillery|air-defense-arrow|inferno-iv|active-iv|vibrabomb-iv|cruise-missile-50|cruise-missile-70|cruise-missile-90|cruise-missile-120") },
-  { id: "ammo-missile", label: "Ammunition: missile", match: words("fusillade|lrm|srm|srt|lrt|mrm|mml|atm|narc|thunder|thunderbolt|inferno|swarm|swarm-i|semi-guided|harpoon|artemis|mortar|streak|rocket") },
-  { id: "ammo-ballistic", label: "Ammunition: ballistic", match: words("ac|lb|gauss|rifle|rotary|ultra|magshot|armor-piercing|flechette|precision|fragmentation") },
+  { id: "ammo-missile", label: "Ammunition: missile", match: words("fusillade|lrm|srm|srt|lrt|mrm|mml|atm|narc|thunder|thunderbolt|inferno|swarm|swarm-i|semi-guided|harpoon|artemis|mortar|streak|rocket|spitfire|beehive") },
+  { id: "ammo-ballistic", label: "Ammunition: ballistic", match: words("ac|rac|lb|gauss|rifle|rotary|ultra|magshot|armor-piercing|flechette|precision|fragmentation|boosted") },
 ];
 export const AMMO_OTHER_GROUP = { id: "ammo-other", label: "Ammunition: machine guns, flamers and other" };
 
