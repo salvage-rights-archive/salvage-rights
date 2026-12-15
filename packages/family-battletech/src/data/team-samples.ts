@@ -34,6 +34,7 @@ export interface TeamMechSpec extends TeamSampleBase {
   family: "mech";
   configuration?: "biped" | "tripod";
   engine: number;
+  engineType?: "standard" | "xl";
   gyro?: string;
   cockpit?: string;
   heatSinks: number;
@@ -48,6 +49,10 @@ export interface TeamVehicleSpec extends TeamSampleBase {
   motive: "tracked" | "wheeled" | "hover" | "vtol" | "wige" | "hydrofoil" | "submarine";
   cruise: number;
   engine: "standard" | "xl";
+  /** A shared-chassis rating kept where the mode's own cruise asks for a lower one. */
+  engineRating?: number;
+  heatSinks?: number;
+  crew?: number;
   turret: boolean;
   armorTons: number;
   armor: Readonly<Record<string, number>>;
@@ -76,28 +81,31 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Gabion GBN-2S: tracked emplacement vehicle, 80 tons ------------------------------------------------
   {
     family: "vehicle", id: "team-gabion-gbn-2s", unitId: "gabion-gbn-2s", mode: "", name: "Gabion GBN-2S", chassis: "Gabion", model: "GBN-2S",
-    tons: 80, year: 3151, motive: "tracked", cruise: 4, engine: "xl", turret: true, armorTons: 18,
+    tons: 80, year: 3151, recordSheet: true, sheetNote: "Emplacement vehicle. Mobile mode: moves and fires the Sniper as a short charge. Locking takes one full turn with no movement and no fire; while locked, direct-fire attacks on the Gabion get -4 to hit and may be aimed shots, and the Sniper fires as full artillery (18 mapsheets, full blast, scatter and flight time).",
+    motive: "tracked", cruise: 4, engine: "xl", turret: true, armorTons: 18,
     armor: { f: 70, l: 50, r: 50, b: 40, t: 78 },
     mounts: [
       ["sniper-artillery-is", "t"], ["machine-gun-is", "f", undefined], ["machine-gun-is", "f", undefined], ["machine-gun-is", "b", undefined],
-      ["ammo-sniper-artillery-is", "body", 4], ["ammo-machine-gun-half-is", "body", 1], ["case-is", "body", undefined], [GEAR, "body", 5],
+      ["ammo-sniper-artillery-is", "body", 4], ["ammo-machine-gun-half-is", "body", 0.5], ["case-is", "body", undefined], [GEAR, "body", 5],
     ],
   },
   // ---- Ravelin RVL-1: VTOL to biped 'Mech, 30 tons ---------------------------------------------------------
   {
     family: "vehicle", id: "team-ravelin-rvl-1-vtol", unitId: "ravelin-rvl-1", mode: "VTOL mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, motive: "vtol", cruise: 8, engine: "standard", turret: false, armorTons: 6,
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "VTOL mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Jump jets work only in 'Mech mode.",
+    motive: "vtol", cruise: 8, engine: "standard", engineRating: 120, crew: 1, turret: false, armorTons: 6,
     armor: { f: 30, l: 22, r: 22, b: 20, rot: 2 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-4-is", "f"], ["machine-gun-is", "f"],
-      ["ammo-srm-4-is", "body", 1], ["ammo-machine-gun-half-is", "body", 1], [GEAR, "body", 15],
+      ["ammo-srm-4-is", "body", 1], ["ammo-machine-gun-half-is", "body", 0.5], [GEAR, "body", 15],
     ],
   },
   {
     family: "mech", id: "team-ravelin-rvl-1-mech", unitId: "ravelin-rvl-1", mode: "'Mech mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, engine: 120, heatSinks: 10, armor: { HD: 6, CT: { front: 14, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 8, RA: 8, LL: 14, RL: 14 },
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode.",
+    engine: 120, heatSinks: 10, armor: { HD: 6, CT: { front: 14, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 8, RA: 8, LL: 14, RL: 14 },
     mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["srm-4-is", "RT"], ["machine-gun-is", "LT"], ["ammo-srm-4-is", "RT"], ["ammo-machine-gun-half-is", "LT"], [GEAR, "CT", 1, undefined, 15]],
-    jump: 4,
+    jump: 3,
   },
   // ---- Redoubt RDT-1: Small Craft to superheavy 'Mech, 150 tons --------------------------------------------
   {
@@ -129,7 +137,8 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Bartizan BTZ-1: VTOL to WiGE, 30 tons -----------------------------------------------------------------
   {
     family: "vehicle", id: "team-bartizan-btz-1-vtol", unitId: "bartizan-btz-1", mode: "VTOL mode", name: "Bartizan BTZ-1", chassis: "Bartizan", model: "BTZ-1",
-    tons: 30, year: 3152, motive: "vtol", cruise: 8, engine: "standard", turret: false, armorTons: 8,
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "VTOL mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. The rotor and wing are one shared assembly.",
+    motive: "vtol", cruise: 8, engine: "standard", crew: 1, turret: false, armorTons: 8,
     armor: { f: 38, l: 30, r: 30, b: 28, rot: 2 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-6-is", "f"], ["tag-is", "f"],
@@ -138,12 +147,32 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "vehicle", id: "team-bartizan-btz-1-wige", unitId: "bartizan-btz-1", mode: "WiGE mode", name: "Bartizan BTZ-1", chassis: "Bartizan", model: "BTZ-1",
-    tons: 30, year: 3152, motive: "wige", cruise: 6, engine: "standard", turret: false, armorTons: 8,
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "WiGE mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. The rotor and wing are one shared assembly; rotor hits apply only in VTOL mode. Destroyed rotor or lift assembly locks the mode until repaired.",
+    motive: "wige", cruise: 6, engine: "standard", crew: 1, turret: false, armorTons: 8,
     armor: { f: 38, l: 30, r: 30, b: 28 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-6-is", "f"], ["tag-is", "f"],
       ["beagle-active-probe-is", "body", undefined], ["ammo-srm-6-is", "body", 1], [GEAR, "body", 5],
     ],
+  },
+  // ---- Glacis GLC-1: VTOL to biped 'Mech, 60 tons ---------------------------------------------------------
+  {
+    family: "vehicle", id: "team-glacis-glc-1-vtol", unitId: "glacis-glc-1", mode: "VTOL mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "VTOL mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Shared 60-ton super-heavy frame: 12 tons of structure in both modes. Jump jets work only in 'Mech mode.",
+    motive: "vtol", cruise: 7, engine: "xl", engineRating: 240, crew: 1, turret: false, armorTons: 11,
+    armor: { f: 58, l: 44, r: 44, b: 28, rot: 2 },
+    mounts: [
+      ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["lrm-10-is", "f"], ["tag-is", "f"],
+      ["ammo-lrm-10-is", "body", 2], [GEAR, "body", 15],
+    ],
+  },
+  {
+    family: "mech", id: "team-glacis-glc-1-mech", unitId: "glacis-glc-1", mode: "'Mech mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode. Shared 60-ton super-heavy frame: 12 tons of structure in both modes; the standard 'Mech sheet lists 3 tons of structure.",
+    engine: 240, engineType: "xl", heatSinks: 10,
+    armor: { HD: 9, CT: { front: 26, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: 16, RA: 16, LL: 25, RL: 24 },
+    mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2], ["tag-is", "CT"], [GEAR, "CT", 1, undefined, 15]],
+    jump: 4,
   },
   // ---- Buttress BTS-1: tripod to tracked recovery vehicle, 80 tons ------------------------------------------
   {
@@ -162,7 +191,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
     armor: { f: 70, l: 55, r: 55, b: 44 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["machine-gun-is", "f"], ["machine-gun-is", "l"],
-      ["ammo-machine-gun-half-is", "body", 1], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 12], [GEAR, "body", 10],
+      ["ammo-machine-gun-half-is", "body", 0.5], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 12], [GEAR, "body", 10],
     ],
   },
   // ---- Moat DVB-1: hydrofoil to submarine, 30 tons -----------------------------------------------------------
@@ -195,9 +224,8 @@ export const teamSamplesForUnit = (unitId: string): readonly TeamSampleSpec[] =>
 export const offersTeamSamples = (editionId: string): boolean => CURRENT_EDITIONS.includes(editionId);
 
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
-  "team-gabion-gbn-2s": ["The sheet prints 80 tons; the listed parts with CASE come to 80.5 tons. The printed figures are kept."],
   "team-buttress-bts-1-vehicle": ["The sheet prints 80 tons; the listed parts come to 87 tons (a vehicle's 320 standard fusion engine weighs 34 tons, and the 12-ton cargo bay is full). The printed figures are kept."],
-  "team-ravelin-rvl-1-mech": ["The sheet is a draft: the listed parts come to 28.5 tons of 30 tons."],
+  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 49 tons of standard parts; the VTOLAM class uses the shared 60-ton super-heavy frame (12 tons of structure) in both modes, which the standard 'Mech sheet does not draw as a separate line."],
   "team-redoubt-rdt-1-mech": ["The sheet is a draft: the listed parts come to 123 tons of 150 tons, and the 20-slot Sniper is mounted in one torso."],
   "team-buttress-bts-1-mech": ["The sheet is a draft: the cargo bay, the conversion gear and the fixed engine and gyro share the center torso slots as printed."],
 };

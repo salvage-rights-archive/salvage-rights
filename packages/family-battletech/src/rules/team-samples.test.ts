@@ -3,6 +3,8 @@ import { CURRENT_EDITIONS } from "../data/editions";
 import { TEAM_SAMPLES, offersTeamSamples, teamSampleListFor } from "../data/team-samples";
 import { sampleUnits } from "./aces-samples";
 import { loadCatalog } from "./catalog";
+import { runChecks } from "./checks";
+import { checkVehicle } from "./vehicle/checks";
 import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
 import { teamSampleCardOf, teamSampleRecordOf } from "./team-samples";
 import type { MechRecord } from "./mech";
@@ -13,7 +15,7 @@ const catalog = await loadCatalog();
 
 describe("the Salvage Rights Archive Team's samples", () => {
   it("builds a Classic record for every mode in both current editions, at Fan-made level, with its Conversion Gear", () => {
-    expect(TEAM_SAMPLES).toHaveLength(13);
+    expect(TEAM_SAMPLES).toHaveLength(15);
     for (const editionId of CURRENT_EDITIONS) {
       for (const spec of TEAM_SAMPLES) {
         const record = teamSampleRecordOf(spec.id, editionId, catalog);
@@ -39,11 +41,19 @@ describe("the Salvage Rights Archive Team's samples", () => {
     expect(offersTeamSamples("total-warfare")).toBe(true);
     expect(offersTeamSamples("bcr-tm")).toBe(true);
     expect(offersTeamSamples("fourth-edition")).toBe(false);
-    expect(teamSampleListFor("total-warfare")).toHaveLength(12);
+    expect(teamSampleListFor("total-warfare")).toHaveLength(14);
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-gabion-gbn-2s");
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-buttress-bts-1-mech");
     expect(teamSampleListFor("total-warfare").map((row) => row.id)).not.toContain("team-redoubt-rdt-1-shuttle");
     expect(() => teamSampleRecordOf("team-gabion-gbn-2s", "fourth-edition", catalog)).toThrow();
+  });
+
+  it("has no rules errors on every built team record sheet", () => {
+    for (const spec of TEAM_SAMPLES.filter((one) => one.recordSheet === true)) {
+      const record = teamSampleRecordOf(spec.id, "total-warfare", catalog);
+      const errors = spec.family === "mech" ? runChecks(record as MechRecord, catalog) : spec.family === "vehicle" ? checkVehicle(record as VehicleRecord, catalog) : [];
+      expect(errors.filter((finding) => finding.level === "error"), spec.id).toEqual([]);
+    }
   });
 
   it("keeps the Alpha Strike card of every variant in step with the live conversion", () => {

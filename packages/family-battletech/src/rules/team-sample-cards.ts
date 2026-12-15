@@ -135,6 +135,10 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "move": [
         {
           "inches": 8,
+          "mode": ""
+        },
+        {
+          "inches": 6,
           "mode": "j"
         }
       ],
@@ -456,6 +460,106 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "code": "RCN",
           "values": [],
           "raw": "RCN"
+        },
+        {
+          "code": "TAG",
+          "values": [],
+          "raw": "TAG"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-glacis-glc-1-vtol",
+    "unitId": "glacis-glc-1",
+    "mode": "VTOL mode",
+    "name": "Glacis GLC-1",
+    "chassis": "Glacis",
+    "model": "GLC-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 3,
+      "tmm": 3,
+      "move": [
+        {
+          "inches": 14,
+          "mode": "v"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 38,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": {
+          "value": 1
+        }
+      },
+      "ov": 0,
+      "armor": 6,
+      "structure": 3,
+      "specials": [
+        {
+          "code": "IF",
+          "values": [
+            "1"
+          ],
+          "raw": "IF1"
+        },
+        {
+          "code": "TAG",
+          "values": [],
+          "raw": "TAG"
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-glacis-glc-1-mech",
+    "unitId": "glacis-glc-1",
+    "mode": "'Mech mode",
+    "name": "Glacis GLC-1",
+    "chassis": "Glacis",
+    "model": "GLC-1",
+    "year": 3152,
+    "card": {
+      "type": "BM",
+      "size": 3,
+      "tmm": 1,
+      "move": [
+        {
+          "inches": 8,
+          "mode": "j"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 28,
+      "damage": {
+        "s": {
+          "value": 2
+        },
+        "m": {
+          "value": 2
+        },
+        "l": {
+          "value": 1
+        }
+      },
+      "ov": 0,
+      "armor": 6,
+      "structure": 3,
+      "specials": [
+        {
+          "code": "IF",
+          "values": [
+            "1"
+          ],
+          "raw": "IF1"
         },
         {
           "code": "TAG",

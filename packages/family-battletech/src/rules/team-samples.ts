@@ -58,11 +58,11 @@ function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): Me
     techBase: "inner-sphere",
     tons: spec.tons,
     configuration: spec.configuration ?? "biped",
-    engine: { type: "standard", rating: spec.engine },
+    engine: { type: spec.engineType ?? "standard", rating: spec.engine },
     heatSinks: { type: "single", count: spec.heatSinks },
     armor: spec.armor,
-    mounts: spec.id === "team-ravelin-rvl-1-mech"
-      ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: spec.jump, heatSinks: spec.heatSinks, engine: spec.engine })
+    mounts: spec.id === "team-ravelin-rvl-1-mech" || spec.id === "team-glacis-glc-1-mech"
+      ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts, jump: spec.jump, heatSinks: spec.heatSinks, engine: spec.engine, sideEngine: spec.engineType === "xl" ? 3 : 0 })
       : looseMechMounts(spec, editionId, catalog),
     cite: { book: TEAM_SAMPLE_BOOK, page: 1 },
     official: { book: TEAM_SAMPLE_BOOK, page: 1 },
@@ -76,6 +76,7 @@ function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): Me
   record.notes = {
     ...record.notes,
     overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,
+    ...(spec.sheetNote === undefined ? {} : { notes: spec.sheetNote }),
   };
   return record;
 }
@@ -93,10 +94,11 @@ function vehicleRecord(spec: TeamVehicleSpec, editionId: string, catalog: Catalo
     year: spec.year,
     rulesLevel: "fan-made",
   });
-  record.engine = { type: spec.engine };
+  record.engine = { type: spec.engine, ...(spec.engineRating === undefined ? {} : { rating: spec.engineRating }) };
   record.turret = spec.turret;
   if (spec.armorTons > 0) record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };
-  record.heatSinks = { count: 10 };
+  record.heatSinks = { count: spec.heatSinks ?? 10 };
+  if (spec.crew !== undefined) record.crew = spec.crew;
   record.mounts = spec.mounts.map(([equipmentId, location, amount], i) => ({
     id: `team-v${String(i + 1)}`,
     equipmentId,
@@ -141,6 +143,7 @@ function aeroRecord(spec: TeamAeroSpec, editionId: string, catalog: Catalog): Ae
   record.notes = {
     ...record.notes,
     overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,
+    ...(spec.sheetNote === undefined ? {} : { notes: spec.sheetNote }),
   };
   return record;
 }

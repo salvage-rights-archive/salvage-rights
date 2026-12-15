@@ -180,11 +180,11 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
             >
               {`Alpha Strike card${suffix}`}
             </Link>
-            {variant.recordSheet === true && variant.family === "vehicle" && (
+            {variant.recordSheet === true && (
               <Link
                 className="bt-button bt-button--secondary"
                 aria-label={`${unit.name}: Record sheet${suffix}`}
-                to={`/battletech/classic/vehicle-sheet?id=${encodeURIComponent(variant.id)}`}
+                to={`${variant.family === "mech" ? "/battletech/classic/sheet" : variant.family === "vehicle" ? "/battletech/classic/vehicle-sheet" : "/battletech/aerotech/sheet"}?id=${encodeURIComponent(variant.id)}`}
               >
                 {`Record sheet${suffix}`}
               </Link>
@@ -254,8 +254,8 @@ export default function FanTroHomePage() {
         Fan technical readouts: units and equipment made by the community, kept under the name of the maker. Everything
         here is fan work, not an official BattleTech book or unit. Open a TRO subcard to see its contents, then open an
         entry to read its figures. Every Pleiades design and every Salvage Rights Archive Team sample links to its
-        built-out Classic unit and to its Alpha Strike card. A link opens a preview: nothing is saved until you press
-        Save.
+        built-out Classic unit and to its Alpha Strike card; every settled sample and the Gabion also links to its
+        record sheet. A link opens a preview: nothing is saved until you press Save.
       </p>
 
       <div className="ft-tros">

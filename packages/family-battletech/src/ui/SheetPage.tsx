@@ -11,6 +11,8 @@ import { baseOf, gameBase, gameOfPath, RULESETS, rulesetOf } from "../data/rules
 import { DEFAULT_EDITION } from "../data/editions";
 import { pleiadesSpecOf } from "../data/pleiades-designs";
 import { pleiadesDesignOf } from "../rules/pleiades-designs";
+import { teamSampleSpecOf } from "../data/team-samples";
+import { teamSampleRecordOf } from "../rules/team-samples";
 import RecordBoundary from "./RecordBoundary";
 import RecordSheet from "./sheet/RecordSheet";
 import { printHint, QuirksInPlayBox } from "./sheet/QuirkPage";
@@ -55,7 +57,9 @@ function SheetLoader() {
         if (!live) return;
         if (!entry) {
           const spec = pleiadesSpecOf(id);
+          const team = teamSampleSpecOf(id);
           if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
+          else if (team?.family === "mech" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else setLoaded({ state: "missing" });
         } else if (entry.chassis) {
           // An OmniMech prints one configuration at a time: the one named in the address, else the Primary; `c=base` is the unloaded base.

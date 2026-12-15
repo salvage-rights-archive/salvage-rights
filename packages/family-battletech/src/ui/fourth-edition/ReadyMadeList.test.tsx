@@ -193,9 +193,9 @@ describe("the designs of BattleTechnology magazine", () => {
     const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
     // Total Warfare builds every design but the Land-Air Mech, whose book is the Compendium (its own rules ask another build).
     const OFFERED_TW = ALL_MAGAZINE_DESIGNS.filter((spec) => spec.family !== "mech" || spec.configuration !== "lam" || spec.chassis === "Sandman").length;
-    // The two current editions also offer Pleiades Mechworks' 19 designs and the Salvage Rights Archive Team's 12 Classic sample modes, Fan-made and never OFFICIAL.
+    // The two current editions also offer Pleiades Mechworks' 19 designs and the Salvage Rights Archive Team's 14 Classic sample modes, Fan-made and never OFFICIAL.
     const TEAM_CLASSIC = TEAM_SAMPLES.filter((spec) => spec.family !== "aero").length;
-    expect(TEAM_CLASSIC).toBe(12);
+    expect(TEAM_CLASSIC).toBe(14);
     expect(within(current.container).getAllByRole("listitem")).toHaveLength(OFFERED_TW + 19 + TEAM_CLASSIC);
     expect(within(current.container).getAllByText(/Licensed non-canon here, not OFFICIAL/)).toHaveLength(OFFERED_TW);
     expect(within(current.container).getAllByText(/Fan-made, not OFFICIAL/)).toHaveLength(19 + TEAM_CLASSIC);
