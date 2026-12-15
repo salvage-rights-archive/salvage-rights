@@ -1,0 +1,159 @@
+SOURCE: http://geocities.com/the_devillin/btech/mdd-1b.htm
+WAYBACK CAPTURE: 20091026192404
+FILE: pages/other_geocities/linked/sub024_mdd-1b.htm
+
+MDD-1B Maud'Dib
+General Data
+Chassis:
+Pheonix XL Endo Steel
+Power Plant:
+Unknown 270 XXL
+Cruising Speed:
+64.5
+Maximum Speed:
+96.75
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+180 meters
+Armor:
+Ferro-Fibrous with CASE
+Armament:
+1 LRM 15
+2 SRM 6s
+1 Narc Missile Beacon
+2 ER Medium Lasers
+1 Laser AMS
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Surveyor Mk XX with Variable-Range Targeting
+Overview
+The Maud'Dib was the personal mech of one of the commanders of the Company's mercenary forces. This commander had a love for ancient novels, and decided to name his mech after one of his favorite characters. Fond of hit-and-run tactics, he believed that Land-Air Mechs are the ultimate in mobility. As such, fully a quarter of his company was composed of LAMs. To keep with the theme of his company, his personal mech was designed as a LAM as well. While he no longer commands the Sky Tigers, his son has upgraded his mech to the newest technologies available.
+Capabilities
+Besides being a LAM, Maud'Dib features many of the newest Clan construction technologies.
+Deployment
+Unique.
+Battle History
+Over the past 40 years, the Maud'Dib has seen combat all throughout the Inner Sphere and the periphery.
+Variants
+None.
+Technology Base: - Clan - Level 3 (Land-Air Mech)
+Equipment
+Mass
+Internal Structure: EndoSteel
+2.5
+Engine:
+270 XX
+L 5
+Walking MP:
+6
+Running MP:
+9
+Jumping MP:
+6
+Heat Sinks: Double
+11(22)
+1
+Gyro:
+1.5
+Cockpit:
+2
+Armor Factor: Ferro-Fibrous
+153
+8
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+14
+21
+Center Torso(rear)
+7
+R/L Torso
+11
+17
+R/L Torso(rear)
+5
+R/L Arm
+7
+14
+R/L Leg
+11
+22
+Weapons and Ammo
+Location
+Critical
+Tonnage
+Narc Missile Beacon
+LA
+1
+2
+Narc Missile Beacon Ammo
+LA
+1
+1
+SRM 6
+LA
+1
+1.5
+SRM 6 Ammo - Narc
+LA
+1
+1
+ER Medium Laser
+LT
+1
+1
+Laser AMS
+LT
+2
+1.5
+Jump Jet
+LT
+1
+0.5
+Jump Jet
+LL
+2
+0.5
+Jump Jet
+RL
+2
+0.5
+ER Medium Laser
+RT
+1
+1
+Jump Jet
+RT
+1
+0.5
+LRM 15
+RA
+2
+3.5
+LRM 15 Ammo - Narc
+RA
+1
+1
+SRM 6
+RA
+1
+1.5
+SRM 6 Ammo - Narc
+RA
+1
+1
+ECM Suite
+H
+1
+1

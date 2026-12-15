@@ -1,0 +1,143 @@
+SOURCE: http://geocities.com/the_devillin/btech/spt-2s.htm
+WAYBACK CAPTURE: 20091026192349
+FILE: pages/other_geocities/linked/sub028_spt-2s.htm
+
+SPT-2S Spitting Spider
+General Data
+Tonnage:
+100 tons
+Chassis:
+QuadMaster 100
+Power Plant:
+Unknown 400 XXL
+Cruising Speed:
+43
+Maximum Speed:
+64.5
+Jump Jets:
+none
+Jump Capacity:
+none
+Armor:
+Standard with CASE
+Armament:
+2 Streak LRM 15s
+2 SRM 6s
+2 Large Heavy Lasers
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Surveyor Mk III
+Overview
+The Spitting Spider is a new quad mech designed to take the place of the venerable Harbringer for those Clan units who want a technology edge when it comes to combatting their opponents. It carries many examples of cutting edge Clan technology, including a XXL Engine, Compact Gyros, Supercharger, and Laser Heat Sinks. To go along with this advanced equipment, the Spitting Spider also mounts some of best Clan weaponry, including Streak LRMs and Heavy Lasers. For those closer range encounters, the Spider also mounts a pair of SRM racks. Hunched down behind an embankment, or crawling across a battlefield, the Spitting Spider is a sight to behold.
+Capabilities
+Besides hunching behind obstacles, the Spitting Spider is also able to perform short bursts of speed across a battlefield.
+Deployment
+The Spitting Spider is pretty being used in those units wishing to upgrade from the older Harbringer designs.
+Battle History
+None.
+Variants
+None.
+Technology Base: - Clan - Level 3
+Equipment
+Mass
+Internal Structure:
+10
+Engine:
+400 XX
+L 17.5
+Walking MP:
+4[8]
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks: Laser
+20(40)
+10
+Gyro:
+6
+Cockpit:
+3
+Armor Factor:
+323
+20.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+31
+47
+Center Torso(rear)
+15
+R/L Torso
+21
+32
+R/L Torso(rear)
+10
+R/L Arm
+21
+42
+R/L Leg
+21
+42
+Weapons and Ammo
+Location
+Critical
+Tonnage
+Large Heavy Laser
+LT
+3
+4
+SRM 6
+LT
+1
+1.5
+Streak LRM 15
+LT
+3
+7
+Streak LRM 15 Ammo
+LT
+1
+1
+Large Heavy Laser
+RT
+3
+4
+SRM 6
+RT
+1
+1.5
+Streak LRM 15
+RT
+3
+7
+Streak LRM 15 Ammo
+RT
+1
+1
+SRM 6 Ammo
+CT
+2
+2
+Streak LRM 15 Ammo
+CT
+1
+1
+Supercharger
+CT
+1
+2
+Streak LRM 15 Ammo
+H
+1
+1

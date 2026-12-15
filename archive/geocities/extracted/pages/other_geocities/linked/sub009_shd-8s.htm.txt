@@ -1,0 +1,147 @@
+SOURCE: http://geocities.com/the_devillin/btech/shd-8s.htm
+WAYBACK CAPTURE: 20091026192352
+FILE: pages/other_geocities/linked/sub009_shd-8s.htm
+
+SHD-8S Shadow Hawk
+General Data
+Tonnage:
+55 tons
+Chassis:
+Earthwerk SHD II Endo Steel
+Power Plant:
+Unknown 330 XL
+Cruising Speed:
+64.5
+Maximum Speed:
+96.75
+Jump Jets:
+Luxor Load Lifters
+Jump Capacity:
+180 meters
+Armor:
+Standard with CASE
+Armament:
+1 ER Large Laser
+1 MRM 20
+1 ER Small Laser
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Unknown with TAG, Beagle Active Probe, C3
+Overview
+The Scout model of the Shadow Hawk is the latest variant to be produced for the Inner Sphere. While it does feature awesome medium range firepower due to its MRM-20 Missile System, its most important features are its Beagle Active probe for finding hidden units, and its C3 Slave unit to report back its findings to company command. It also carries a TAG unit for targetting artillery strikes. It is heavier and slower than most Scout Mechs, but its capacity to sustain and dish out damage more than makes up for this.
+Capabilities
+The Shadow Hawk Scout is able to find hidden units and report its findings back to its commanders. It also features a TAG unit for targeting artillery strikes.
+Deployment
+Limited to replacement for older Shadow Hawks and other medium weight mechs.
+Battle History
+None.
+Variants
+None.
+Technology Base: - Inner Sphere - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+3
+Engine:
+330 XL
+12.5
+Walking MP:
+6
+Running MP:
+9
+Jumping MP:
+6
+Heat Sinks: Double
+10(20)
+0
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+185
+12
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+18
+27
+Center Torso(rear)
+9
+R/L Torso
+13
+20
+R/L Torso(rear)
+6
+R/L Arm
+9
+18
+R/L Leg
+13
+26
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ER Large Laser
+LA
+2
+5
+Beagle Active Probe
+LT
+2
+1.5
+C3 Slave
+LT
+1
+1
+TAG
+LT
+1
+1
+Jump Jet
+LT
+1
+0.5
+Jump Jet
+LL
+1
+0.5
+Jump Jet
+RL
+1
+0.5
+MRM 20
+RT
+3
+7
+MRM 20 Ammo
+RT
+1
+1
+CASE
+RT
+1
+0.5
+Jump Jet
+RT
+1
+0.5
+Jump Jet
+CT
+2
+0.5
+ER Small Laser
+H
+1
+0.5

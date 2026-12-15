@@ -1,0 +1,141 @@
+SOURCE: http://geocities.com/the_devillin/btech/wrl-1a.htm
+WAYBACK CAPTURE: 20091026192401
+FILE: pages/other_geocities/linked/sub010_wrl-1a.htm
+
+WRL-1A Warlock
+General Data
+Tonnage:
+75 tons
+Chassis:
+Unknown
+Power Plant:
+Unknown 375 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+120 meters
+Armor:
+Unknown
+Armament:
+1 ER PPC
+2 ER Medium Lasers
+1 SRM 6
+1 LRM 5
+1 LRM 10
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Scantron 2
+Overview
+Second of Polytechnic's self-designed and built Battlemechs, the Warlock has enjoyed a long and illustrious history. While the original Inner Sphere model is no longer being made, it has spawned several follow-up models. The most ironic thing about its success is that models of the Inner Sphere and Clan Warlocks have faced each other across the various battlefields of the Inner Sphere.
+Capabilities
+The Warlock is designed as a fast reaction bombardment mech. Its jumpjets give it impressive mobility on the battlefield, while its LRMs bombard an opponent from a distance.
+Deployment
+The Inner Sphere model of the Warlock has been deployed by several House Armies and Mercenary Groups.
+Battle History
+The Inner Sphere model of the Warlock has been seen on many frontline units of the Houses, battling the Clans and various pirate groups.
+Variants
+None.
+Technology Base: - Inner Sphere - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+4
+Engine:
+375 XL
+19.5
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+4
+Heat Sinks: Double
+14(28)
+4
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+231
+14.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+23
+35
+Center Torso(rear)
+11
+R/L Torso
+16
+24
+R/L Torso(rear)
+8
+R/L Arm
+12
+24
+R/L Leg
+16
+32
+Weapons and Ammo
+Location
+Critical
+Tonnage
+LRM 5
+LA
+1
+2
+LRM 5 Ammo
+LA
+1
+1
+ER PPC
+LT
+3
+7
+Jump Jet
+LT
+2
+1
+SRM 6 Ammo
+RL
+1
+1
+ER Medium Laser
+RT
+1
+1
+ER Medium Laser
+RT
+1
+1
+Jump Jet
+RT
+2
+1
+LRM 10
+RA
+2
+5
+LRM 10 Ammo
+RA
+1
+1
+SRM 6
+CT
+2
+3

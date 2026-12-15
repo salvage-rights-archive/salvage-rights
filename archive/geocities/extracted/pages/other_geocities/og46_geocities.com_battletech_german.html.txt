@@ -1,0 +1,39 @@
+SOURCE: http://geocities.com/Area51/2941/Battle.htm
+WAYBACK CAPTURE: 20090729195402
+FILE: pages/other_geocities/og46_geocities.com_battletech_german.html
+
+Hallo dies ist meine Battletechseite
+Es gibt sicherlich viele die sich über die vielen
+englischen Seiten ärgern deshalb will ich mal eine deutsche
+schreiben
+Zu den Clan Wappen
+Mech des Monats:
+Behemoth
+Daten:
+Tonnage:100
+Interne Struktur: 10t
+Reaktor:Vlar 300
+BP Gehen:3
+Bp Laufen:5
+Bp Sprung:3
+Waermetauscher:20
+Panzerwert:288
+Zone: | Interne Struktur
+Panzerwert
+Kopf: | 3 | 9
+Torso | 31 | 46/15
+Lk:/Rt. Torso | 21 | 27/14
+Lk:/Rt.Arm | 17 | 32
+Lk:/Rt.Bein | 21 | 36
+Bewaffnung und Munition::
+Art | Zone
+Zeilen
+Gauss | RT | 6
+Gauss | LT | 6
+S. Puls Laser | RA | 2
+S. Puls Laser | LA | 2
+L.Puls Laser | Kopf | 1
+Gauss Munition 2*8 | LT
+2
+Gauss Munition 2*8 | RT
+2

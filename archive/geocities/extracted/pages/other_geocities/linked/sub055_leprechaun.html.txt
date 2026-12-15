@@ -1,0 +1,36 @@
+SOURCE: http://www.geocities.com/Area51/6179/leprechaun.html
+WAYBACK CAPTURE: 20090729201423
+FILE: pages/other_geocities/linked/sub055_leprechaun.html
+
+Keith's Mechs--Leprechaun
+Leprechaun
+Type: 3058
+Tonnage: 30 tons
+Internal Structure (Endo Steel): 1.5
+Engine (210 XL): 4.5 tons
+Walk: 7
+Run: 11
+Jump: 0
+Heat Sinks: 10(20) 0
+Cockpit: 3
+Gyro: 3
+Armor: 104--6.5 tons
+Internal Armor
+Head 3 9
+Center Torso 10 14/5
+R/L Torso 7 10/4
+R/L Arm 5 10
+R/L Leg 7 14
+Weapons and Ammo Loc Crit Tons
+Medium Pulse Laser RA 1 2
+ER Medium Laser LT 1 1
+ER Medium Laser LT 1 1
+ER Medium Laser RT 1 1
+TAG RT 1 1
+Buzzsaw LA 2 4
+Angel ECM LT 2 1.5
+Null Signature Syst
+7 0
+© 1997 Keith Johnson
+This page hosted by Get your own Free Home Page
+Back to the BattleTech Page

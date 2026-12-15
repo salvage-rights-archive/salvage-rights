@@ -1,0 +1,146 @@
+design,tonnage,source_file,line
+Archer Nova,70,textfiles/omegatch.txt,99
+ARC-4XL Archer,70,textfiles/omegatch.txt,139
+ASN-23EF Assassin,40,textfiles/omegatch.txt,182
+AS-7XL Atlas,100,textfiles/omegatch.txt,222
+AWS-9XL Awesome,80,textfiles/omegatch.txt,267
+BNC-5CM Banshee,95,textfiles/omegatch.txt,303
+BLR-3CM Battlemaster,85,textfiles/omegatch.txt,343
+BLR-3CR Battlemaster,85,textfiles/omegatch.txt,388
+Battlemaster Nova,85,textfiles/omegatch.txt,431
+BLR-3XL Battlemaster,85,textfiles/omegatch.txt,473
+Behemoth,100,textfiles/omegatch.txt,519
+Black Hawk Chassis,50,textfiles/omegatch.txt,554
+Black Hawk Primary,50,textfiles/omegatch.txt,581
+BKN-77CR Black Knight,75,textfiles/omegatch.txt,627
+BJ-2EF Blackjack,45,textfiles/omegatch.txt,662
+BBD-4XL Bombardier,80,textfiles/omegatch.txt,699
+CTF-3EF Cataphract,70,textfiles/omegatch.txt,740
+CAT-3XL Catapult,70,textfiles/omegatch.txt,776
+CN-9CR Centurion,50,textfiles/omegatch.txt,814
+CDA-2XL Cicada,40,textfiles/omegatch.txt,851
+CLNT-23XL Clint,40,textfiles/omegatch.txt,887
+COM-5XL Commando,25,textfiles/omegatch.txt,923
+CRB-27EF Crab,50,textfiles/omegatch.txt,959
+CRD-5CM Crusader,65,textfiles/omegatch.txt,997
+CP-11CM Cyclops,90,textfiles/omegatch.txt,1040
+Daishi Alternate A,100,textfiles/omegatch.txt,1080
+Daishi Alternate B,100,textfiles/omegatch.txt,1121
+Daishi Alternate C,100,textfiles/omegatch.txt,1165
+Daishi Chassis,100,textfiles/omegatch.txt,1205
+Daishi Primary,100,textfiles/omegatch.txt,1232
+Dasher Alternate A,20,textfiles/omegatch.txt,1275
+Dasher Chassis,20,textfiles/omegatch.txt,1307
+Dasher Primary,20,textfiles/omegatch.txt,1334
+DV-7CM Dervish,55,textfiles/omegatch.txt,1367
+DRG-5EF Dragon,60,textfiles/omegatch.txt,1409
+DRG-5XL Dragon,60,textfiles/omegatch.txt,1447
+DRG-5XM Dragon,60,textfiles/omegatch.txt,1483
+DRG-5XN Dragon,60,textfiles/omegatch.txt,1519
+DRG-5XO Dragon,60,textfiles/omegatch.txt,1553
+Dragonfly Alternate A,40,textfiles/omegatch.txt,1592
+Dragonfly Alternate B,40,textfiles/omegatch.txt,1633
+Dragonfly Alternate C,40,textfiles/omegatch.txt,1674
+Dragonfly Alternate D,40,textfiles/omegatch.txt,1715
+Dragonfly Chassis,40,textfiles/omegatch.txt,1752
+Dragonfly Primary,40,textfiles/omegatch.txt,1782
+EXT-4CM Exterminator,80,textfiles/omegatch.txt,1822
+Fenris Alternate A,45,textfiles/omegatch.txt,1864
+Fenris Chassis,45,textfiles/omegatch.txt,1905
+Fenris Primary,45,textfiles/omegatch.txt,1932
+FS9-XL Firestarter,35,textfiles/omegatch.txt,1977
+Gladiator Alternate A,95,textfiles/omegatch.txt,2014
+Gladiator Chassis,95,textfiles/omegatch.txt,2054
+Gladiator Primary,95,textfiles/omegatch.txt,2081
+GOL-3XL Goliath,80,textfiles/omegatch.txt,2119
+GRF-3XL Griffin,55,textfiles/omegatch.txt,2156
+HTO-11CM Hatamoto-Chi,80,textfiles/omegatch.txt,2190
+HTC-5XL Hatchetman,45,textfiles/omegatch.txt,2228
+HGN-723XL Highlander,85,textfiles/omegatch.txt,2265
+HBK-5XL Hunchback,50,textfiles/omegatch.txt,2308
+JM6-XL Jagermech,75,textfiles/omegatch.txt,2345
+JVN-10XL Javelin,30,textfiles/omegatch.txt,2380
+JVN-12XM Javelin,30,textfiles/omegatch.txt,2413
+Jenner Nova,35,textfiles/omegatch.txt,2445
+JR7-XL Jenner,35,textfiles/omegatch.txt,2489
+JR8-XM Jenner,35,textfiles/omegatch.txt,2529
+KGC-000XL King Crab,100,textfiles/omegatch.txt,2570
+KTO-20EF Kintaro,55,textfiles/omegatch.txt,2612
+Koshi Chassis,25,textfiles/omegatch.txt,2655
+Koshi Primary,25,textfiles/omegatch.txt,2682
+LCT-3XL Locust,20,textfiles/omegatch.txt,2717
+Loki Alternate A,65,textfiles/omegatch.txt,2750
+Loki Alternate B,65,textfiles/omegatch.txt,2787
+Loki Chassis,65,textfiles/omegatch.txt,2826
+Loki Primary,65,textfiles/omegatch.txt,2853
+LGB-2XL Longbow,75,textfiles/omegatch.txt,2890
+Mad Cat Alternate A,75,textfiles/omegatch.txt,2931
+Mad Cat Alternate B,75,textfiles/omegatch.txt,2973
+Mad Cat Alternate C,75,textfiles/omegatch.txt,3018
+Mad Cat Chassis,75,textfiles/omegatch.txt,3056
+Mad Cat Primary,75,textfiles/omegatch.txt,3083
+Man O' War Chassis,80,textfiles/omegatch.txt,3125
+Man O' War Primary,80,textfiles/omegatch.txt,3152
+MAD-5CR Marauder,75,textfiles/omegatch.txt,3191
+MAD-5EF Marauder,75,textfiles/omegatch.txt,3231
+Marauder Nova,75,textfiles/omegatch.txt,3274
+MAD-5XR Marauder,75,textfiles/omegatch.txt,3318
+MAD-5XS Marauder,75,textfiles/omegatch.txt,3358
+MRD-2XL MarauderII,100,textfiles/omegatch.txt,3397
+MRD-2XR MarauderII,100,textfiles/omegatch.txt,3433
+MRD-2XS MarauderII,100,textfiles/omegatch.txt,3470
+MRD-2XT MarauderII,100,textfiles/omegatch.txt,3510
+Masakari Alternate A,85,textfiles/omegatch.txt,3546
+Masakari Alternate B,85,textfiles/omegatch.txt,3589
+Masakari Chassis,85,textfiles/omegatch.txt,3629
+Masakari Primary,85,textfiles/omegatch.txt,3656
+MAL-2XL Mauler,90,textfiles/omegatch.txt,3696
+MAL-2XM Mauler,90,textfiles/omegatch.txt,3738
+MCR1-XR Mercury,20,textfiles/omegatch.txt,3807
+Odin,100,textfiles/omegatch.txt,3839
+ON1-CM Orion,75,textfiles/omegatch.txt,3874
+OSR-2XL Ostroc,60,textfiles/omegatch.txt,3913
+PNT-10XL Panther,35,textfiles/omegatch.txt,3952
+PXH-5XF Phoenix Hawk LAM,50,textfiles/omegatch.txt,3985
+Phoenix Hawk Nova,45,textfiles/omegatch.txt,4028
+PXH-3XL Phoenix Hawk,45,textfiles/omegatch.txt,4067
+Puma Chassis,35,textfiles/omegatch.txt,4103
+Puma Primary,35,textfiles/omegatch.txt,4130
+RVN-3EF Raven,35,textfiles/omegatch.txt,4170
+RFL-5XL Rifleman,60,textfiles/omegatch.txt,4209
+Ryoken Alternate A,55,textfiles/omegatch.txt,4244
+Ryoken Alternate B,55,textfiles/omegatch.txt,4283
+Ryoken Chassis,55,textfiles/omegatch.txt,4329
+Ryoken Primary,55,textfiles/omegatch.txt,4356
+SCP-10EF Scorpion,55,textfiles/omegatch.txt,4395
+STN-3XL Sentinel,40,textfiles/omegatch.txt,4428
+Shadow Hawk Nova,55,textfiles/omegatch.txt,4463
+SHD-5XL Shadow Hawk,55,textfiles/omegatch.txt,4508
+SNP-1XL Sniper,40,textfiles/omegatch.txt,4550
+STG-9XR Stinger LAM,30,textfiles/omegatch.txt,4582
+Thor Alternate A,70,textfiles/omegatch.txt,4618
+Thor Alternate B,70,textfiles/omegatch.txt,4656
+Thor Chassis,70,textfiles/omegatch.txt,4709
+Thor Primary,70,textfiles/omegatch.txt,4736
+THG-11XL Thug,75,textfiles/omegatch.txt,4780
+TBT-5XL Trebuchet,50,textfiles/omegatch.txt,4819
+Uller Chassis,30,textfiles/omegatch.txt,4859
+Uller Primary,30,textfiles/omegatch.txt,4886
+UM-63XL UrbanMech,30,textfiles/omegatch.txt,4920
+VAL-9XL Valkyrie,30,textfiles/omegatch.txt,4955
+VTR-9CM Victor,80,textfiles/omegatch.txt,4990
+VT-5XL Vulcan,40,textfiles/omegatch.txt,5031
+Vulture Alternate A,60,textfiles/omegatch.txt,5072
+Vulture Alternate B,60,textfiles/omegatch.txt,5111
+Vulture Chassis,60,textfiles/omegatch.txt,5158
+Vulture Primary,60,textfiles/omegatch.txt,5185
+WHM-7EF Warhammer,70,textfiles/omegatch.txt,5223
+Warhammer Nova,70,textfiles/omegatch.txt,5258
+WHM-7XR Warhammer,70,textfiles/omegatch.txt,5294
+Wasp Nova,20,textfiles/omegatch.txt,5335
+WSP-3XL Wasp,20,textfiles/omegatch.txt,5369
+WSP-3XR Wasp,20,textfiles/omegatch.txt,5403
+WHT-1XL Whitworth,40,textfiles/omegatch.txt,5435
+WFT-1XL Wolf Trap,45,textfiles/omegatch.txt,5472
+WVR-7XL Wolverine,55,textfiles/omegatch.txt,5512
+ZEU-9CM Zeus,80,textfiles/omegatch.txt,5552

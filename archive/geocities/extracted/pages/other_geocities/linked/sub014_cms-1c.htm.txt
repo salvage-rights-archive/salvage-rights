@@ -1,0 +1,141 @@
+SOURCE: http://geocities.com/the_devillin/btech/cms-1c.htm
+WAYBACK CAPTURE: 20091026192401
+FILE: pages/other_geocities/linked/sub014_cms-1c.htm
+
+CMS-1C CityMaster (C)
+General Data
+Chassis:
+QuadMaster 85
+Power Plant:
+XL 340 XL
+Cruising Speed:
+43
+Maximum Speed:
+64.5
+Jump Jets:
+none
+Jump Capacity:
+none
+Armor:
+Protech Tech 6 with CASE
+Armament:
+1 Ultra AC/20
+2 Streak SRM 6s
+4 Medium Pulse Lasers
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Suyoi Conference, Periphery
+Communications System:
+Polytechnic Optimus NavComm Model 1
+Targeting and Tracking System:
+Polytechnic Surveyor Mk I
+Overview
+The CityMaster is the Company's attempt to make an assault mech that would perform admirably inside of a city. The goal was to replace the Urbanmech's dominance in this field. The success of this endeavor has yet to be seen.
+Capabilities
+While its jumpjets give the CityMaster unprecedented manueverability inside of a city, its weapons load will make any aggressor think twice about engaging it in short or medium range combat.
+Deployment
+So far the CityMaster has seen limited deployment outside of Conference space.
+Battle History
+None.
+Variants
+Following the Company's policy of making Inner Sphere versions of most of its mech designs, there is also an Inner Sphere variant of this mech.
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure:
+8.5
+Engine:
+340 XL
+13.5
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+0
+Heat Sinks: Double
+17(34)
+7
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+279
+17.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+27
+41
+Center Torso(rear)
+13
+R/L Torso
+18
+27
+R/L Torso(rear)
+9
+R/L Arm
+18
+36
+R/L Leg
+18
+36
+Weapons and Ammo
+Location
+Critical
+Tonnage
+A-Pod
+LA
+1
+0.5
+Medium Pulse Laser
+LA
+1
+2
+Ultra AC/20
+LT
+8
+12
+Ultra AC/20 Ammo
+LT
+2
+2
+Streak SRM 6
+RT
+2
+3
+Streak SRM 6
+RT
+2
+3
+Streak SRM 6 Ammo
+RT
+2
+2
+A-Pod
+RA
+1
+0.5
+Medium Pulse Laser
+RA
+1
+2
+Medium Pulse Laser
+CT
+1
+2
+Medium Pulse Laser
+CT
+1
+2
+Light TAG
+H
+1
+0.5

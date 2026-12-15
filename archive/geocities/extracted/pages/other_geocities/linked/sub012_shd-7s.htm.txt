@@ -1,0 +1,131 @@
+SOURCE: http://geocities.com/the_devillin/btech/shd-7s.htm
+WAYBACK CAPTURE: 20091026192350
+FILE: pages/other_geocities/linked/sub012_shd-7s.htm
+
+SHD-7S Shadow Hawk
+General Data
+Tonnage:
+55 tons
+Chassis:
+Earthwerk SHD II Endo Steel
+Power Plant:
+Unknown 275 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Luxor Load Lifters
+Jump Capacity:
+150 meters
+Armor:
+Standard with CASE II
+Armament:
+1 Sniper Cannon
+1 ER Large Laser
+2 ER Small Lasers
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Unknown
+Overview
+Yet another variant of the Shadow Hawk, the Sniper model gives up most of its short and intermediate range weaponry to mount a massive Sniper Artillery Cannon. The speed and mobility of this new Shadow Hawk variant makes it an attractive alternative to using vehicle mounted artillery pieces. Despite its focus on long range firepower, the Sniper Shadow Hawk still mounts adequate laser weaponry to protect it against closer mechs.
+Capabilities
+Besides its superb long range attack provided by the Sniper Artillery Cannon, this Shadow Hawk alsohas short range defense provide by 2 Small ER Lasers and a Large ER Laser.
+Deployment
+It is slowly being phased in.
+Battle History
+None.
+Variants
+None.
+Technology Base: - Inner Sphere - Level 3
+Equipment
+Mass
+Internal Structure: EndoSteel
+2.75
+Engine:
+275 XL
+7.75
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+5
+Heat Sinks: Double
+10(20)
+0
+Gyro:
+3
+Cockpit:
+3
+Armor Factor:
+185
+11.56
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+18
+27
+Center Torso(rear)
+9
+R/L Torso
+13
+20
+R/L Torso(rear)
+6
+R/L Arm
+9
+18
+R/L Leg
+13
+26
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ER Large Laser
+LA
+2
+5
+Sniper Cannon
+LT/LA
+0/0
+15
+Sniper Cannon Ammo
+LT
+2
+2
+CASE II
+LT
+1
+1
+Jump Jet
+LL
+2
+0.5
+Jump Jet
+RL
+2
+0.5
+ER Small Laser
+RT
+1
+0.5
+ER Small Laser
+RT
+1
+0.5
+Jump Jet
+CT
+1
+0.5

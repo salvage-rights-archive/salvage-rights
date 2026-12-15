@@ -1,0 +1,139 @@
+SOURCE: http://geocities.com/the_devillin/btech/dev-1n.htm
+WAYBACK CAPTURE: 20091026192353
+FILE: pages/other_geocities/linked/sub005_dev-1n.htm
+
+DEV-1N Devillin
+General Data
+Chassis:
+Standard
+Power Plant:
+XL 350 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+90 meters
+Armor:
+Durallex Heavy
+Armament:
+1 ER PPC
+2 ER Medium Lasers
+1 Autocannon/5
+1 SRM 6
+1 AMS
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Suyoi Conference, Periphery
+Communications System:
+Polytechnic Realistic NavComm Model 2
+Targeting and Tracking System:
+Polytechnic Scantron 2
+Overview
+The Devillin is the oldest design of the Company, having been in use for more than two centuries. It first saw action with the Headhunters, and still serves today with the Bounty Hunters.
+Capabilities
+While the Devillin is a decent overall mech, it doesn't really excell in any one field. It is good for medium range hunting, fast raiding, and anti-infantry operations, but it isn't really an expert in any of those fields. That is probably the one thing that has kept it on the battlefield for so long, the fact that it can be called on to do any type of job.
+Deployment
+While it has been deployed with the Bounty Hunters, it has been bought by many House and mercenary units as a support mech.
+Battle History
+Much.
+Variants
+Besides the pre-upgrade version of the Devillin that is still available in some planetary militias, there is version that replaces the Anti-Missile System and some of the armor for additional weaponry.
+Technology Base: - Inner Sphere - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+3.5
+Engine:
+350 XL
+15
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+3
+Heat Sinks: Double
+14(28)
+4
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+217
+14
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+22
+33
+Center Torso(rear)
+11
+R/L Torso
+15
+23
+R/L Torso(rear)
+7
+R/L Arm
+11
+22
+R/L Leg
+15
+30
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ER PPC
+LA
+3
+7
+Autocannon/5
+LT
+4
+8
+Autocannon/5 Ammo
+LT
+1
+1
+SRM 6 Ammo
+LT
+1
+1
+Jump Jet
+LT
+1
+1
+AMS
+RT
+1
+0.5
+AMS Ammo
+RT
+1
+1
+Jump Jet
+RT
+2
+1
+ER Medium Laser
+RA
+1
+1
+ER Medium Laser
+RA
+1
+1
+SRM 6
+CT
+2
+3

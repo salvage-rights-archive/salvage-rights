@@ -1,0 +1,148 @@
+SOURCE: http://geocities.com/the_devillin/btech/trc-2b.htm
+WAYBACK CAPTURE: 20091026192402
+FILE: pages/other_geocities/linked/sub004_trc-2b.htm
+
+TRC-2B Chameleon B
+General Data
+Tonnage:
+50 tons
+Chassis:
+Standard
+Power Plant:
+Unknown 300 XL
+Cruising Speed:
+64.5
+Maximum Speed:
+96.75
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+180 meters
+Armor:
+Standard
+Armament:
+1 SRM 4
+2 ER Medium Lasers
+1 Autocannon/5
+1 LRM 5
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Scantron
+Overview
+The Chameleon is the Company's standard training mech. It's wide range of weaponry allows a trainee to practice combat at all ranges, while its ample heat sinks frees it from heat worries. While models have sometimes been sold to the Inner Sphere and the Clans, they are very rare and far between.
+Capabilities
+While not heavy in weaponry, it does have wide range for training purposes.
+Deployment
+None.
+Battle History
+None, other than training missions.
+Variants
+None.
+Technology Base: - Inner Sphere - Level 2
+Equipment
+Mass
+Internal Structure:
+5
+Engine:
+300 XL
+9.5
+Walking MP:
+6
+Running MP:
+9
+Jumping MP:
+6
+Heat Sinks: Double
+10(20)
+0
+Gyro:
+3
+Cockpit:
+3
+Armor Factor:
+128
+8
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+16
+20
+Center Torso(rear)
+5
+R/L Torso
+12
+15
+R/L Torso(rear)
+4
+R/L Arm
+8
+12
+R/L Leg
+12
+16
+Weapons and Ammo
+Location
+Critical
+Tonnage
+SRM 4
+LA
+1
+2
+SRM 4 Ammo
+LA
+1
+1
+Autocannon/5
+LT
+4
+8
+Autocannon/5 Ammo
+LT
+1
+1
+Jump Jet
+LT
+1
+0.5
+Jump Jet
+LL
+2
+0.5
+Jump Jet
+RL
+2
+0.5
+ER Medium Laser
+RT
+1
+1
+ER Medium Laser
+RT
+1
+1
+Jump Jet
+RT
+1
+0.5
+LRM 5
+RA
+1
+2
+LRM 5 Ammo
+RA
+1
+1
+Guardian ECM Suite
+CT
+2
+1.5

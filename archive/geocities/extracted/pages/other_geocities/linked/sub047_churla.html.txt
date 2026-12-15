@@ -1,0 +1,40 @@
+SOURCE: http://www.geocities.com/Area51/6179/churla.html
+WAYBACK CAPTURE: 20090729201422
+FILE: pages/other_geocities/linked/sub047_churla.html
+
+Keith's Mechs--Churla
+Churla
+Type: 3058
+Tonnage: 75 tons
+Internal Structure: 7.5
+Engine (300 XL): 9.5
+Walk: 4
+Run: 6
+Jump: 0
+Heat Sinks: 11(22) 1
+Cockpit: 3
+Gyro: 3
+Armor: (Light Ferro-Fibrous) 229--14 tons
+Internal Armor
+Head 3 9
+Center Torso 23 36/10
+R/L Torso 16 24/8
+R/L Arm 12 24
+R/L Leg 16 31
+Weapons and Ammo Loc Crit Tons
+Sword RA 5 4
+LB 10-X RT 6 11
+Ultra AC/10 LT 7 13
+ER Medium Laser LA 1 1
+ER Medium Laser LA 1 1
+Medium Laser RL 1 1
+Medium Laser LL 1 1
+Ammo (LB-X) 20 RT 2 2
+Ammo (Ultra) 10 LT 1 1
+Ammo (Ultra) 10 LL 1 1
+CASE II RT 1 1
+CASE LT 1 .5
+Historical Background: This Mech is named for (in)famous National Hockey League defenseman/enforcer Shane Churla,who set records for penalties, fights, and penalty minutes. This Mech, like its namesake, carries a big stick!!
+� 1997 Keith Johnson
+This page hosted by Get your own Free Home Page
+Back to the BattleTech Page

@@ -1,0 +1,149 @@
+SOURCE: http://geocities.com/the_devillin/btech/wrl-1c.htm
+WAYBACK CAPTURE: 20091026192403
+FILE: pages/other_geocities/linked/sub021_wrl-1c.htm
+
+WRL-1C Warlock
+General Data
+Tonnage:
+75 tons
+Chassis:
+Unknown
+Power Plant:
+Unknown 375 XL
+Cruising Speed:
+53.75
+Maximum Speed:
+86
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+120 meters
+Armor:
+Unknown with CASE
+Armament:
+1 ER PPC
+2 ER Medium Lasers
+1 LRM 15
+1 LRM 20
+1 SRM 6
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Surveyor Mk III
+Overview
+Second of Polytechnic's self-designed and built Battlemechs, the Warlock has enjoyed a long and illustrious history. While the original Inner Sphere model is no longer being made, it has spawned several follow-up models. The most ironic thing about its success is that models of the Inner Sphere and Clan Warlocks have faced each other across the various battlefields of the Inner Sphere.
+Capabilities
+The Warlock is designed as a fast reaction bombardment mech. Its jumpjets give it impressive mobility on the battlefield, while its LRMs bombard an opponent from a distance.
+Deployment
+The Clan model of the Warlock is usually deployed as second line for various Clans.
+Battle History
+The Clan Warlock has seen action all throughout Clan Space and in the Periphery of the Inner Sphere.
+Variants
+None
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure: EndoSteel
+4
+Engine:
+375 XL
+19.5
+Walking MP:
+5
+Running MP:
+8
+Jumping MP:
+4
+Heat Sinks: Double
+15(30)
+5
+Gyro:
+4
+Cockpit:
+3
+Armor Factor: Ferro-Fibrous
+202
+10.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+23
+35
+Center Torso(rear)
+10
+R/L Torso
+16
+21
+R/L Torso(rear)
+8
+R/L Arm
+12
+20
+R/L Leg
+16
+25
+Weapons and Ammo
+Location
+Critical
+Tonnage
+LRM 20
+LA
+4
+5
+LRM 20 Ammo - Artemis IV
+LA
+2
+2
+Artemis IV
+LA
+1
+1
+ER PPC
+LT
+2
+6
+Jump Jet
+LT
+2
+1
+ER Medium Laser
+RT
+1
+1
+ER Medium Laser
+RT
+1
+1
+Jump Jet
+RT
+2
+1
+LRM 15
+RA
+2
+3.5
+LRM 15 Ammo - Artemis IV
+RA
+2
+2
+Artemis IV
+RA
+1
+1
+SRM 6
+CT
+1
+1.5
+SRM 6 Ammo
+CT
+1
+1

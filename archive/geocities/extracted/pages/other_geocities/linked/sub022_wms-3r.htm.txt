@@ -1,0 +1,169 @@
+SOURCE: http://geocities.com/the_devillin/btech/wms-3r.htm
+WAYBACK CAPTURE: 20091026192345
+FILE: pages/other_geocities/linked/sub022_wms-3r.htm
+
+WMS-3R WarMaster
+General Data
+Tonnage:
+85 tons
+Chassis:
+QuadMaster 85
+Power Plant:
+Unknown 340 XL
+Cruising Speed:
+43
+Maximum Speed:
+64.5
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+90 meters
+Armor:
+Unknown with CASE
+Armament:
+2 ER PPCs
+2 ER Small Lasers
+2 AMSs
+1 Streak SRM 4
+2 LRM 10s
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown with Guardian ECM Suite
+Targeting and Tracking System:
+Polytechnic Surveyor Mk III
+Overview
+Another in the long series of Polytechnic's Quad Mechs, the Warmaster distinguishes itself in all ranges of combat. Its impressive array of weaponry makes it deadly from long range to point blank range.
+Capabilities
+The WarMaster's jumpjets give it unheard of mobility for a mech of its size. The rock steadiness of being a Quad enable the average pilot to achieve hits at any range of combat.
+Deployment
+The WarMaster has been deplyed by several Clans as secondline mechs on the outskirts of the Inner Sphere.
+Battle History
+.
+Variants
+None
+Technology Base: - Clan - Level 2
+Equipment
+Mass
+Internal Structure:
+8.5
+Engine:
+340 XL
+13.5
+Walking MP:
+4
+Running MP:
+6
+Jumping MP:
+3
+Heat Sinks: Double
+18(36)
+8
+Gyro:
+4
+Cockpit:
+3
+Armor Factor:
+272
+17
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+27
+38
+Center Torso(rear)
+13
+R/L Torso
+18
+26
+R/L Torso(rear)
+9
+R/L Arm
+18
+35
+R/L Leg
+18
+36
+Weapons and Ammo
+Location
+Critical
+Tonnage
+AMS
+LT
+1
+0.5
+AMS Ammo
+LT
+2
+2
+ER PPC
+LT
+2
+6
+ER Small Laser
+LT
+1
+0.5
+LRM 10
+LT
+1
+2.5
+LRM 10 Ammo
+LT
+1
+1
+Streak SRM 4
+LT
+1
+2
+Jump Jet
+LT
+1
+1
+AMS
+RT
+1
+0.5
+AMS Ammo
+RT
+1
+1
+ER PPC
+RT
+2
+6
+ER Small Laser
+RT
+1
+0.5
+LRM 10
+RT
+1
+2.5
+LRM 10 Ammo
+RT
+1
+1
+Jump Jet
+RT
+1
+1
+Streak SRM 4 Ammo
+CT
+1
+1
+Jump Jet
+CT
+1
+1
+ECM Suite
+H
+1
+1

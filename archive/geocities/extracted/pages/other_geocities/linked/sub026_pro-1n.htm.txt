@@ -1,0 +1,123 @@
+SOURCE: http://geocities.com/the_devillin/btech/pro-1n.htm
+WAYBACK CAPTURE: 20091026192405
+FILE: pages/other_geocities/linked/sub026_pro-1n.htm
+
+PRO-1N Protonite
+General Data
+Tonnage:
+10 tons
+Chassis:
+Unknown
+Power Plant:
+Unknown 100 XXL
+Cruising Speed:
+107.5
+Maximum Speed:
+161.25
+Jump Jets:
+none
+Jump Capacity:
+none
+Armor:
+Unknown with CASE
+Armament:
+1 Medium Heavy Laser
+2 Micro Pulse Lasers
+1 ER Micro Laser
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Unknown
+Overview
+The Protonite is an experimental model of the Clan Proto-Mechs. At this time, it is pretty much on a prototype.
+Capabilities
+The Protonite is designed to be fast and deadly.
+Deployment
+None. Prototypes only.
+Battle History
+None.
+Variants
+None.
+Technology Base: - Clan - Level 3
+Equipment
+Mass
+Internal Structure: Composite
+0.5
+Engine:
+100 XX
+L 1
+Walking MP:
+10[20]
+Running MP:
+15
+Jumping MP:
+0
+Heat Sinks: Double
+10(20)
+0
+Gyro:
+0.5
+Cockpit:
+2
+Armor Factor:
+41
+2.56
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+4
+6
+Center Torso(rear)
+2
+R/L Torso
+3
+5
+R/L Torso(rear)
+1
+R/L Arm
+1
+2
+R/L Leg
+2
+4
+Weapons and Ammo
+Location
+Critical
+Tonnage
+Medium Heavy Laser
+LA
+2
+1
+Supercharger
+LT
+1
+0.1
+ER Micro Laser
+RA
+1
+0.25
+Micro Pulse Laser
+RA
+1
+0.5
+Micro Pulse Laser
+RA
+1
+0.5
+Light Active Probe
+H
+1
+0.5
+Light TAG
+H
+1
+0.5

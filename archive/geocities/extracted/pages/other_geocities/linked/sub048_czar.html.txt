@@ -1,0 +1,37 @@
+SOURCE: http://www.geocities.com/Area51/6179/czar.html
+WAYBACK CAPTURE: 20090729201423
+FILE: pages/other_geocities/linked/sub048_czar.html
+
+Keith's Mechs--Czar
+Keith's Mechs--Czar
+Czar
+Type: 3058
+Tonnage: 75 tons
+Internal Structure (Endo Steel): 3.75
+Engine (375 XL): 19.25
+Walk: 5
+Run: 8
+Jump: 0
+Heat Sinks: 12(24) 2
+Cockpit: 3
+Gyro: 4
+Armor: (Light Ferro-Fibrous) 229--14 points
+Internal Armor
+Head 3 9
+Center Torso 23 35/11
+R/L Torso 16 24/8
+R/L Arm 12 24
+R/L Leg 16 31
+Weapons and Ammo Loc Crit Tons
+LB 10-X LT 6 11
+Large Pulse Laser RA 2 7
+Streak SRM 6 RT 2 4.5
+Medium Laser LA 1 1
+Medium Laser CT 1 1
+Medium Laser RT 1 1
+Ammo (LB-X) 20 RT 2 2
+Ammo (Streak SRM) 15 RT 1 1
+CASE II RT 1 1
+© 1997 Keith Johnson
+This page hosted by Get your own Free Home Page
+Back to the BattleTech Page

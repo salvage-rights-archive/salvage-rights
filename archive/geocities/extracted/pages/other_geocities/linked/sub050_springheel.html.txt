@@ -1,0 +1,46 @@
+SOURCE: http://www.geocities.com/Area51/6179/springheel.html
+WAYBACK CAPTURE: 20090729201424
+FILE: pages/other_geocities/linked/sub050_springheel.html
+
+Keith's Mechs--Springheel
+Springheel
+Type: 3058
+Tonnage: 70 tons
+Internal Structure: 7
+Engine (280 XL): 8
+Walk: 4
+Run: 6
+Jump: 4
+Heat Sinks: 15(30) 5
+Cockpit: 3
+Gyro: 3
+Armor: 208--13 tons
+Internal Armor
+Head 3 9
+Center Torso 22 34/9
+R/L Torso 15 22/8
+R/L Arm 11 22
+R/L Leg 15 26
+Weapons and Ammo Loc Crit Tons
+ER PPC RA 3 7
+Streak SRM 6 RT 2 4.5
+Streak SRM 6 LT 2 4.5
+Medium Laser CT 1 1
+Medium Laser CT 1 1
+Medium Laser RA 1 1
+Medium Laser LA 1 1
+Angel ECM LT 2 1.5
+Anti-Missile System H 1 .5
+Jump Jets LL 2 2
+Jump Jets RL 2 2
+Ammo (Streak SRM) 15 RT 1 1
+Ammo (Streak SRM) 15 LT 1 1
+Ammo (Anti-Missile)24 RT 2 2
+CASE RT 1 .5
+CASE LT 1 .5
+(Note: The original Springheel design was created by Steve
+Couch and improved on by Yours Truly)
+© 1993 by Steve Couch and Keith Johnson
+This page hosted by
+Get your own Free Home Page
+Back to the BattleTech Page

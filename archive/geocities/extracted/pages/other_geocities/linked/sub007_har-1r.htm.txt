@@ -1,0 +1,149 @@
+SOURCE: http://geocities.com/the_devillin/btech/har-1r.htm
+WAYBACK CAPTURE: 20091026192401
+FILE: pages/other_geocities/linked/sub007_har-1r.htm
+
+HAR-1R Harbringer-1R
+General Data
+Tonnage:
+100 tons
+Chassis:
+QuadMaster 100
+Power Plant:
+Unknown 300
+Cruising Speed:
+32.25
+Maximum Speed:
+53.75
+Jump Jets:
+none
+Jump Capacity:
+none
+Armor:
+StarGuard IV
+Armament:
+2 ER PPCs
+2 LRM 10s
+2 Streak SRM 6s
+1 Medium Pulse Laser
+1 ER Medium Laser
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Scantron 2
+Overview
+An over all upgrade of the original Harbringer, besides featuring the newer ER PPC and Streak SRM-6 systems, this model also features the use of double heat sinks, which dramatically improve its usability in a firefight. Besides featuring improved rear protection with the upgraded lasers, this new model of Harbringer also features an anti-personnel pod to protect it from infantry attacks.
+Capabilities
+Like all quads, the Harbringers offer rock steady stability, and the ability to hunker down behind terrain.
+Deployment
+As this is a general equipment upgrade of the original Harbringer, it has seen the same deployment as the original.
+Battle History
+Harbringers have been seen in action all over the inner Sphere. From short raids, to planetary assaults, they have been seen in every major conflict since their conception.
+Variants
+The only other variant of this model is the original Inner Sphere model.
+Technology Base: - Inner Sphere - Level 2
+Equipment
+Mass
+Internal Structure:
+10
+Engine:
+300
+19
+Walking MP:
+3
+Running MP:
+5
+Jumping MP:
+0
+Heat Sinks: Double
+14(28)
+4
+Gyro:
+3
+Cockpit:
+3
+Armor Factor:
+323
+20.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+31
+47
+Center Torso(rear)
+15
+R/L Torso
+21
+32
+R/L Torso(rear)
+10
+R/L Arm
+21
+42
+R/L Leg
+21
+42
+Weapons and Ammo
+Location
+Critical
+Tonnage
+Streak SRM 6
+LA
+2
+4.5
+ER PPC
+LT
+3
+7
+LRM 10
+LT
+2
+5
+LRM 10 Ammo
+LT
+1
+1
+Streak SRM 6 Ammo
+LT
+1
+1
+A-Pod
+LL
+1
+0.5
+ER PPC
+RT
+3
+7
+LRM 10
+RT
+2
+5
+LRM 10 Ammo
+RT
+1
+1
+Streak SRM 6 Ammo
+RT
+1
+1
+Streak SRM 6
+RA
+2
+4.5
+ER Medium Laser
+CT
+1
+1
+Medium Pulse Laser
+CT
+1
+2

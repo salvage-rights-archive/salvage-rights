@@ -1,0 +1,186 @@
+SOURCE: http://geocities.com/the_devillin/btech/har-2a.htm
+WAYBACK CAPTURE: 20091026192406
+FILE: pages/other_geocities/linked/sub008_har-2a.htm
+
+HAR-2A Harbringer 2
+General Data
+Tonnage:
+100 tons
+Chassis:
+Unknown
+Power Plant:
+Unknown 300 XL
+Cruising Speed:
+32.25
+Maximum Speed:
+53.75
+Jump Jets:
+Polytechnic Star-dusters
+Jump Capacity:
+90 meters
+Armor:
+StarGuard IV with CASE
+Armament:
+2 ER PPCs
+2 LRM 15s
+2 LRM 5s
+1 Narc Missile Beacon
+2 ER Medium Lasers
+4 ER Small Lasers
+Manufacturer:
+Polytechnic Weapons and Armor Company
+Primary Factory:
+Unknown
+Communications System:
+Unknown
+Targeting and Tracking System:
+Polytechnic Scantron 2
+Overview
+After the debut of the Harbringer mech, many generals of the Inner Sphere decided that they wanted a standard biped version of the mech. As such, a biped version was made that had the main features of the original model, doubled up weapon systems and good rear defense. In that regard, the mech was an overwhelming success. However, even with all of the improvements this model offers over the quad models, the company decided that any further Harbringers would be quads only. As a Harbringer, the second model is a dead-end, but as the beginning of a separate line of mechs, it is a good beginning.
+Capabilities
+Besides the protection offered from its armored shell and the CASE system, the Harbringer 2 also relies on its jumpjets to keep it out of harms way. The Harbringer 2 offers a tremendous bombardment ability with its 4 long range missile systems. While it doesn't have any short range missiles, its array of small lasers, ER PPCs, and rear facing ER medium lasers will keep its enemies at bay. To improve its aim, the HAR-2A also carries a Narc Missile Beacon.
+Deployment
+While it has been deployed far and wide, in recent years they are becoming harder to find since the manufacturer has since moved onto other, non-biped models of the Harbringer.
+Battle History
+The Harbringers have been seen in action all over the inner Sphere. From short raids, to planetary assaults, they have been seen in every major conflict since their conception.
+Variants
+None
+Technology Base: - Inner Sphere - Level 2
+Equipment
+Mass
+Internal Structure:
+10
+Engine:
+300 XL
+9.5
+Walking MP:
+3
+Running MP:
+5
+Jumping MP:
+3
+Heat Sinks: Double
+14(28)
+4
+Gyro:
+3
+Cockpit:
+3
+Armor Factor:
+307
+19.5
+Internal
+Structure
+Armor
+Value
+Head
+3
+9
+Center Torso
+31
+47
+Center Torso(rear)
+15
+R/L Torso
+21
+32
+R/L Torso(rear)
+10
+R/L Arm
+17
+34
+R/L Leg
+21
+42
+Weapons and Ammo
+Location
+Critical
+Tonnage
+ER PPC
+LA
+3
+7
+ER Small Laser
+LA
+1
+0.5
+ER Small Laser
+LA
+1
+0.5
+LRM 15
+LT
+3
+7
+LRM 15 Ammo - Narc
+LT
+1
+1
+LRM 5
+LT
+1
+2
+LRM 5 Ammo - Narc
+LT
+1
+1
+Narc Missile Beacon
+LT
+2
+3
+CASE
+LT
+1
+0.5
+Jump Jet
+LL
+2
+2
+Jump Jet
+RL
+1
+2
+LRM 15
+RT
+3
+7
+LRM 15 Ammo - Narc
+RT
+1
+1
+LRM 5
+RT
+1
+2
+LRM 5 Ammo - Narc
+RT
+1
+1
+Narc Missile Beacon Ammo
+RT
+1
+1
+CASE
+RT
+1
+0.5
+ER PPC
+RA
+3
+7
+ER Small Laser
+RA
+1
+0.5
+ER Small Laser
+RA
+1
+0.5
+ER Medium Laser
+CT
+1
+1
+ER Medium Laser
+CT
+1
+1
