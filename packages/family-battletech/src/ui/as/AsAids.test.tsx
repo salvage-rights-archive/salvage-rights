@@ -7,6 +7,9 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { bipedRecord, mount } from "../../rules/fixtures";
 import { splitRecord } from "../../rules/omni";
 import { openFamilyStorage } from "../storage";
+import { openVehicleStorage } from "../vehicle/storage";
+import { newVehicleRecord } from "../../rules/vehicle/vehicle";
+import { DEFAULT_EDITION } from "../../data/editions";
 import AsAidsPage from "./AsAidsPage";
 import AsConvert from "./AsConvert";
 import { resetPlayFilter } from "./playSettings";
@@ -61,7 +64,7 @@ function Where() {
   return <p data-testid="draft">{JSON.stringify(state?.draft ? { kind: state.draft.source.kind, ref: state.draft.source.ref, type: state.draft.card.type } : null)}</p>;
 }
 
-describe("Convert a Classic 'Mech", () => {
+describe("Convert a Classic unit", () => {
   it("lists the saved Classic 'Mechs and opens the converted card for review without saving it", async () => {
     const user = userEvent.setup();
     const record = bipedRecord();
@@ -74,7 +77,7 @@ describe("Convert a Classic 'Mech", () => {
         </Routes>
       </MemoryRouter>,
     );
-    const pick = await screen.findByLabelText("Classic 'Mech");
+    const pick = await screen.findByLabelText("Classic unit");
     await waitFor(() => { expect(pick.querySelectorAll("option").length).toBe(2); });
     await user.selectOptions(pick, record.id);
     await user.click(screen.getByRole("button", { name: "Convert" }));
@@ -95,12 +98,38 @@ describe("Convert a Classic 'Mech", () => {
         </Routes>
       </MemoryRouter>,
     );
-    const pick = await screen.findByLabelText("Classic 'Mech");
+    const pick = await screen.findByLabelText("Classic unit");
     await waitFor(() => { expect(pick.querySelectorAll("option").length).toBe(2); });
     await user.selectOptions(pick, `omni-1:${configurationId}`);
     await user.click(screen.getByRole("button", { name: "Convert" }));
     expect(await screen.findByText(/Point Value \d+/)).toBeTruthy();
     await user.click(screen.getByRole("button", { name: "Open the card to review" }));
     expect(JSON.parse((await screen.findByTestId("draft")).textContent)).toMatchObject({ kind: "converted", ref: `omni-1:${configurationId}` });
+  });
+
+  it("lists a saved Classic vehicle and opens its converted Combat Vehicle card", async () => {
+    const user = userEvent.setup();
+    const record = newVehicleRecord({ id: "tank-1", editionId: DEFAULT_EDITION, chassis: "Tank", model: "T1", motive: "tracked", techBase: "inner-sphere", tons: 20, cruise: 6, rulesLevel: "standard" });
+    record.engine = { type: "standard" };
+    record.heatSinks = { count: 10 };
+    record.armor = { type: "standard", tons: 5, points: { f: 20, l: 15, r: 15, b: 14, t: 20 } };
+    record.turret = true;
+    record.mounts = [{ id: "m1", equipmentId: "large-laser-is", name: "Large Laser", location: "t" }];
+    await (await openVehicleStorage()).save(record);
+    render(
+      <MemoryRouter initialEntries={["/home"]}>
+        <Routes>
+          <Route path="/home" element={<AsConvert />} />
+          <Route path="*" element={<Where />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    const pick = await screen.findByLabelText("Classic unit");
+    await waitFor(() => { expect(pick.querySelectorAll("option").length).toBe(2); });
+    await user.selectOptions(pick, record.id);
+    await user.click(screen.getByRole("button", { name: "Convert" }));
+    expect(await screen.findByRole("button", { name: "Open the card to review" })).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "Open the card to review" }));
+    expect(JSON.parse((await screen.findByTestId("draft")).textContent)).toEqual({ kind: "converted", ref: record.id, type: "CV" });
   });
 });

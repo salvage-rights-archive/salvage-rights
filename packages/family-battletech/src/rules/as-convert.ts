@@ -46,6 +46,7 @@ import type { AsCard, AsDamage, AsMove, AsUnit } from "./as-unit";
 import type { Catalog } from "./catalog";
 import { mechTypeOf, walkMP } from "./mech";
 import type { MechRecord } from "./mech";
+import type { VehicleRecord } from "./vehicle/vehicle";
 import { armorPoints, equipmentItems, jumpMP, mascOf, movementPenalty, own, roundHalfUp, stemOf, tidy } from "./walk";
 import type { Item } from "./walk";
 
@@ -86,7 +87,7 @@ export function convertType(record: MechRecord): Step<"BM" | "IM"> {
   return done(row.type, [{ step: "type", rule: "unit type by kind of 'Mech", detail: `${kind} is ${row.type}`, cite: row.cite }]);
 }
 
-export function convertSize(record: MechRecord): Step<number> {
+export function convertSize(record: Pick<MechRecord, "tons">): Step<number> {
   if (!(record.tons > 0)) return stuck({ code: "tons", part: "weight", message: "The weight is not a positive number of tons, so there is no size class.", cite: ASC_PAGES.size });
   const row = MECH_SIZE_CLASSES.find((r) => r.under === null || record.tons < r.under);
   if (!row) return stuck({ code: "tons", part: "weight", message: "No size class covers this weight.", cite: ASC_PAGES.size });
@@ -1012,7 +1013,7 @@ export function convertMech(record: MechRecord, catalog: Catalog): MechConversio
  * Point Value), everything else as a blank card leaves it, so the player checks it and saves. Nothing is guessed to fill a gap. It is NOT OFFICIAL:
  * the mark rests only on the Master Unit List (rules/as-mul.ts). `source.values` keeps the card as converted, to compare with later edits.
  */
-export function conversionDraft(record: MechRecord, conversion: MechConversion, id: string, now: string): AsUnit {
+export function conversionDraft(record: MechRecord | VehicleRecord, conversion: { unit: PartialAsUnit }, id: string, now: string): AsUnit {
   const blank = newAsUnit(id);
   const { card, source, ...rest } = conversion.unit;
   const whole: AsCard = { ...blank.card, ...card };

@@ -22,6 +22,7 @@ import {
   PV_STRUCTURE_MULTIPLIER,
   PV_SUBTOTAL,
   PV_TYPE_MODIFIERS,
+  PV_VEHICLE_TYPE_MODIFIER,
 } from "../data/as-pv";
 import { AERO_ARTILLERY } from "../data/as-convert-aero";
 import type { AscCite } from "../data/as-convert";
@@ -96,6 +97,22 @@ export function overheatFactor(ov: number): number {
   return tidy(PV_OVERHEAT.first + (ov - 1) * PV_OVERHEAT.perExtraPoint);
 }
 
+/** The Armor Factor multiplier (p. 140): "All non-Vehicle Units" is 2.0; a vehicle uses its motive type's row, adds 0.1 for an Armored
+ * Motive System, and the BAR special halves the result. */
+function armorMultiplierFor(card: AsCard, specials: AsSpecial[]): number {
+  const bar = has(specials, "BAR");
+  let base = PV_ARMOR_MULTIPLIER.nonVehicle;
+  if (card.type === "CV" || card.type === "SV") {
+    const mode = card.move[0]?.mode ?? "";
+    if (mode === "t" || mode === "n" || mode === "s") base = PV_ARMOR_MULTIPLIER.trackedOrNaval;
+    else if (mode === "w" || mode === "h") base = PV_ARMOR_MULTIPLIER.wheeledOrHover;
+    else if (mode === "v" || mode === "g") base = PV_ARMOR_MULTIPLIER.vtolOrWige;
+    else base = PV_ARMOR_MULTIPLIER.trackedOrNaval;
+    if (has(specials, "ARS")) base = tidy(base + PV_ARMOR_MULTIPLIER.armoredMotiveBonus);
+  }
+  return tidy(base * (bar ? PV_ARMOR_MULTIPLIER.barHalves : 1));
+}
+
 export function pointValue(card: AsCard): PointValue {
   const working: PvLine[] = [];
   const findings: PvFinding[] = [];
@@ -126,11 +143,19 @@ export function pointValue(card: AsCard): PointValue {
   }
   
 
+  // A 'Mech or ProtoMech adds half its Size; all other unit types add no Size Factor (p. 138).
+  const hasSizeFactor = card.type === "BM" || card.type === "IM" || card.type === "PM";
+  const armorMultiplier = armorMultiplierFor(card, specials);
+
   // ---- Step 1: Offensive Value ----
   const adf = tidy(s + m + l + m);
   working.push({ rule: "Attack Damage Factor: Short, Medium and Long, plus Medium again; 0* counts as 0.5", detail: `${fmt(s)} + ${fmt(m)} + ${fmt(l)} + ${fmt(m)} = ${fmt(adf)}`, cite: PV_PAGES.offense });
-  const size = tidy(card.size * PV_SIZE_FACTOR);
-  working.push({ rule: "Unit Size Factor: half the Size of a 'Mech", detail: `${String(card.size)} x ${String(PV_SIZE_FACTOR)} = ${fmt(size)}`, cite: PV_PAGES.offense });
+  const size = hasSizeFactor ? tidy(card.size * PV_SIZE_FACTOR) : 0;
+  working.push({
+    rule: hasSizeFactor ? "Unit Size Factor: half the Size of a 'Mech or ProtoMech" : "Unit Size Factor: none for a unit that is not a 'Mech or ProtoMech",
+    detail: hasSizeFactor ? `${String(card.size)} x ${String(PV_SIZE_FACTOR)} = ${fmt(size)}` : "0",
+    cite: PV_PAGES.offense,
+  });
   let ovf = overheatFactor(card.ov);
   const shortOnly = delivers(card.damage.s) && !delivers(card.damage.m) && !delivers(card.damage.l);
   if (ovf > 0 && shortOnly) ovf = tidy(ovf / PV_OVERHEAT.shortOnlyDivisor);
@@ -210,7 +235,6 @@ export function pointValue(card: AsCard): PointValue {
   }
   if (defenseParts.length > 0) working.push({ rule: "Defensive special ability factors", detail: `${defenseParts.join(", ")} = ${fmt(defensiveSpecials)}`, cite: PV_PAGES.defenseTable });
 
-  const armorMultiplier = tidy(PV_ARMOR_MULTIPLIER.nonVehicle * (bar ? PV_ARMOR_MULTIPLIER.barHalves : 1));
   const armorFactor = tidy(card.armor * armorMultiplier);
   const structureMultiplier = industrial || bar ? PV_STRUCTURE_MULTIPLIER.industrialOrBar : PV_STRUCTURE_MULTIPLIER.other;
   const structureFactor = tidy(card.structure * structureMultiplier);
@@ -242,6 +266,11 @@ export function pointValue(card: AsCard): PointValue {
   if (mimetic > target) {
     target = mimetic;
     targetParts.push(`mimetic armor +${String(mimetic)} used instead`);
+  }
+  const primaryMode = card.move[0]?.mode ?? "";
+  if ((card.type === "CV" || card.type === "SV") && PV_VEHICLE_TYPE_MODIFIER.codes.includes(primaryMode)) {
+    target += PV_VEHICLE_TYPE_MODIFIER.value;
+    targetParts.push(`VTOL or WiGE vehicle +${String(PV_VEHICLE_TYPE_MODIFIER.value)}`);
   }
   const df = defenseFactor(target);
   const dir = nearestHalf((armorFactor + structureFactor) * df);

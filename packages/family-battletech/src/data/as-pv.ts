@@ -120,6 +120,9 @@ export const PV_DEFENSE_SPECIALS: Record<string, { factor: DefenseFactor; halved
   SHLD: { factor: { kind: "perThreeArmor", each: 1 }, halvedByBar: true },
 };
 
+/** The Type and Feature Modifiers a ground unit can have beyond the 'Mech rows: a VTOL or WiGE vehicle adds +1 (p. 140). */
+export const PV_VEHICLE_TYPE_MODIFIER = { codes: ["v", "g"], value: 1 };
+
 /** The Movement Modifier by best Move rate in inches (p. 140). */
 export const PV_MOVEMENT_MODIFIER: { from: number; to: number | null; modifier: number }[] = [
   { from: 0, to: 4, modifier: 0 },
@@ -146,9 +149,18 @@ export const PV_TYPE_MODIFIERS = {
  * 1; above 2 a quarter more than 1. */
 export const PV_DEFENSE_FACTOR = { negativeEach: 0.1, lowEach: 0.1, lowUpTo: 2, highEach: 0.25 };
 
-/** The Armor and Structure Factor multipliers (p. 140): the Armor Factor is the Armor value times 2.0 for a unit that is not a vehicle,
- * halved by the BAR special; the Structure Factor is the Structure value times 0.5 for an IndustrialMech or a BAR unit (not twice). */
-export const PV_ARMOR_MULTIPLIER = { nonVehicle: 2, barHalves: 0.5 };
+/** The Armor Rating Multipliers Table (p. 140): the Armor Factor is the Armor value times 2.0 for a unit that is not a vehicle, times
+ * 1.8 for a tracked or naval vehicle, 1.7 for a wheeled or hover vehicle and 1.5 for a VTOL or WiGE vehicle; an Armored Motive System
+ * adds 0.1, and the BAR special halves it. The Structure Factor is the Structure value times 0.5 for an IndustrialMech or a BAR unit (not
+ * twice); all other unit types, vehicles included, use 1. */
+export const PV_ARMOR_MULTIPLIER = {
+  nonVehicle: 2,
+  trackedOrNaval: 1.8,
+  wheeledOrHover: 1.7,
+  vtolOrWige: 1.5,
+  armoredMotiveBonus: 0.1,
+  barHalves: 0.5,
+};
 export const PV_STRUCTURE_MULTIPLIER = { industrialOrBar: 0.5, other: 1 };
 
 /** The Defensive Interaction Rating is rounded to the nearest half point (errata v1.6, p. 141). */
