@@ -2,8 +2,8 @@
 
 The first entries for the **Salvage Rights Archive Team** section of the Fan TROs page. This
 file is the design work behind them: the unit types that can be made to change shape, the
-samples we are starting, and their rules. The VTOLAM and dive boat rules are settled; the
-other classes still need theirs.
+samples we are starting, and their rules. The VTOLAM, dive boat and rotor-wing vehicle
+rules are settled; the other classes still need theirs.
 
 The lockdown artillery rule is in `docs/house-rule-lockdown-artillery.md`. Its first unit,
 the Gabion GBN-2S, shares the Fan TROs page with these samples.
@@ -26,11 +26,11 @@ earns its gear weight.
 
 | Pairing | Working class name | Mass band | Verdict |
 | --- | --- | --- | --- |
-| VTOL vehicle to biped 'Mech | VTOLAM | 20 to 60 t: 20 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Fills a gap below the 55-ton LAM; super-heavy VTOL doubles its ceiling. Rules settled in section 5.1. Sample: Ravelin RVL-1. |
+| VTOL vehicle to biped 'Mech | VTOLAM | 20 to 60 t: 20 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Fills a gap below the 55-ton LAM; super-heavy VTOL doubles its ceiling. Rules settled in section 5.1. Samples: Ravelin RVL-1 (30 t) and Glacis GLC-1 (60 t). |
 | Small Craft (assault shuttle) to superheavy 'Mech | Shuttle LAM | 100 to 200 t | **Strong.** The only aerospace type that shares a mass band with superheavy 'Mechs. Sample: Redoubt RDT-1. |
 | Hover vehicle to WiGE | Motive-shift vehicle | 20 to 50 t | **Strong.** Same hull, same gun, different terrain. Sample: Palisade PLS-1. |
 | Tracked or wheeled vehicle to biped 'Mech | Walker vehicle | 20 to 55 t | Possible, but close to the QuadVee and the LAM. Wait. |
-| VTOL vehicle to WiGE | Rotor-wing vehicle (RWV) | 10 to 60 t: 10 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Approved and designed. Sample: Bartizan BTZ-1. |
+| VTOL vehicle to WiGE | Rotor-wing vehicle (RWV) | 10 to 60 t: 10 to 30 standard; 35 to 60 super-heavy VTOL (Advanced) | **Strong.** Approved; rules settled in section 5.3. Sample: Bartizan BTZ-1. |
 | Tripod BattleMech to tracked vehicle | Tripod vehicle (TV) | 55 to 100 t | **Strong.** Approved and designed. Sample: Buttress BTS-1. |
 | IndustrialMech to support vehicle | SupportMech | 20 to 100 t | Possible. A work machine that folds into a truck is a civilian niche, not a war unit. |
 | Battle armor to ProtoMech | ProtoSuit | 2 to 5 t | Weak. The pilot interfaces do not match. Skip unless a story needs it. |
@@ -47,9 +47,10 @@ below.
 ## 3. The samples
 
 Each sample is a short Technical Readout entry on the Fan TROs page (data in
-`packages/family-battletech/src/data/fan-tro.ts`). The Moat DVB-1 has a record sheet for
-each mode; the other samples do not yet. The Ravelin RVL-1 and Moat DVB-1 have settled
-rules; the others are first sketches.
+`packages/family-battletech/src/data/fan-tro.ts`). The Gabion and the settled samples
+(Ravelin, Bartizan, Glacis and Moat) have a record sheet for each mode; the draft samples
+(Redoubt, Palisade and Buttress) do not yet. The Ravelin, Bartizan, Glacis and Moat have
+settled rules; the others are first sketches.
 
 The names were checked on 15 December 2026 against Sarna, mech.guide and Mordel.Net (all
 public designs, canon and custom). No canon unit uses Ravelin, Redoubt, Palisade, Bartizan
@@ -60,8 +61,8 @@ or Buttress.
 - **Type:** VTOL vehicle to biped 'Mech.
 - **Mass:** 30 tons in both modes.
 - **VTOL mode:** cruise 8, flank 12.
-- **'Mech mode:** walk 4, run 6, jump 4.
-- **Conversion gear:** 4.5 tons (15%), one critical slot in the body.
+- **'Mech mode:** walk 4, run 6, jump 3.
+- **Conversion gear:** 4.5 tons (15%), one body slot in VTOL mode and one center torso slot in 'Mech mode.
 - **Armament:** 2 medium lasers, 1 SRM-4, 1 machine gun; 1 ton SRM-4, 0.5 ton machine gun.
 - **Armour:** 6 tons standard.
 - **Idea:** the rotor mast folds across the back and feeds the jump jets. In flight it is a
@@ -70,6 +71,9 @@ or Buttress.
   and gives no jump MP; jump jets are standard 'Mech jump jets and work only in 'Mech mode.
   Rotor damage applies only in VTOL mode. A forced landing leaves the unit in VTOL mode on
   the ground, where it can change later if its gear works.
+- **Record sheet:** built for both modes (VTOL and 'Mech), using the Classic vehicle and
+  biped 'Mech sheets. The VTOL sheet prints the VTOLAM rules in its notes box, and the Fan
+  TROs entry links to both sheets.
 - **Name:** checked; no canon unit uses it. It is not the VTOLAM posted by Bishop Steiner or
   by any other maker.
 
@@ -128,9 +132,14 @@ or Buttress.
   into a stub wing, and it skims the ground effect as a WiGE. The WiGE mode cannot hover
   or pass through woods and hills, but it has no exposed rotor. The 10% rotor and lift
   assembly is the same in both modes, so the conversion gear costs only 5% more.
-- **Rules to settle:** rotor hits in VTOL mode (the rotor is part of the wing assembly);
-  the change needs the unit on the ground and takes one turn with no move or fire; a
-  critical hit on the gear or wing assembly locks the mode.
+- **Rules settled:** rotor-wing vehicle rules are in section 5.3. Rotor hits apply only in
+  VTOL mode; the rotor and wing are one shared assembly. The change needs the unit on the
+  ground and takes one turn with no move or fire. A critical hit on the gear locks the
+  current mode, and a destroyed rotor or lift assembly also locks the mode until repaired.
+- **Crew:** one crewman drives and fights in both modes.
+- **Record sheet:** built for both modes (VTOL and WiGE), using the Classic vehicle sheet.
+  Each sheet prints the rotor-wing rules in its notes box, and the Fan TROs entry links to
+  both sheets.
 - **Name:** checked; no canon unit uses it.
 
 ### 3.5 Buttress BTS-1 (tripod vehicle)
@@ -184,6 +193,35 @@ or Buttress.
   Fan TROs entry links to both sheets.
 - **Name:** checked 15 December 2026; no canon unit called Moat was found on Sarna,
   mech.guide or Mordel.Net.
+
+### 3.7 Glacis GLC-1 (VTOLAM)
+
+- **Type:** VTOL vehicle to biped 'Mech.
+- **Mass:** 60 tons in both modes.
+- **VTOL mode:** cruise 7, flank 11; 60-ton super-heavy VTOL frame (12 tons structure,
+  3 tons controls, 6 tons rotors).
+- **'Mech mode:** walk 4, run 6, jump 4.
+- **Engine:** 240 XL fusion. Vehicle shielding makes it 9 tons in VTOL mode; the 'Mech
+  engine is 6 tons.
+- **Conversion gear:** 9 tons (15%), one body slot in VTOL mode and one center torso slot
+  in 'Mech mode.
+- **Heat sinks:** 10 single.
+- **Armament:** 2 medium lasers, 1 LRM-10, 1 TAG; 2 tons LRM-10 (24 shots).
+- **Armour:** 11 tons standard, 176 points.
+- **Mass (VTOL mode):** 12 structure + 3 controls + 6 rotors + 9 engine + 9 gear + 11
+  armour + 2 medium lasers + 5 LRM-10 + 1 TAG + 2 LRM ammo = 60 tons. The standard 'Mech
+  sheet lists 52 tons of standard parts; the shared 60-ton frame is 12 tons of structure
+  in both modes, a fifth of the hull, as the class rule requires.
+- **Idea:** the heavy VTOLAM: a super-heavy rotor gunship that lands and stands as a
+  60-ton biped 'Mech. The TAG spots for the LRM-10 and the rest of the line; the medium
+  lasers cover close defence.
+- **Rules settled:** VTOLAM rules are in section 5.1 and the super-heavy VTOL limits are
+  in section 5.2. At 60 tons the engine gives walk 4 in 'Mech mode and VTOL cruise
+  floor((240 + 230) / 60) = 7; flank is ceil(7 x 1.5) = 11.
+- **Record sheet:** built for both modes (VTOL and 'Mech), using the Classic super-heavy
+  VTOL vehicle sheet and the standard biped 'Mech sheet. The VTOL sheet prints the class
+  rules in its notes box, and the Fan TROs entry links to both sheets.
+- **Name:** checked 15 December 2026; no canon unit called Glacis was found on Sarna.
 
 ## 4. Wet navy convertibles
 
@@ -244,8 +282,9 @@ boat is the weaker second option and is not approved.
 
 ## 5. VTOLAM and the super-heavy VTOL
 
-The VTOLAM is approved with the rules below. Section 5.1 settles the class; section 5.2
-shows what the super-heavy VTOL rules do to the class limits and to the rotor-wing vehicle.
+The VTOLAM and the rotor-wing vehicle are approved with the rules below. Section 5.1
+settles the VTOLAM; section 5.2 shows what the super-heavy VTOL rules do to the class
+limits and to the rotor-wing vehicle; section 5.3 settles the rotor-wing vehicle.
 
 ### 5.1 VTOLAM rules
 
@@ -311,7 +350,49 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
 - **Unchanged:** the LAM stays at 55 tons, shuttle LAM 100 to 200 tons, motive-shift
   vehicle 20 to 50 tons, tripod vehicle 55 to 100 tons, dive boat 20 to 100 tons, and the
   standard-rules ceiling of both VTOL pairings stays 30 tons. The Ravelin and Bartizan stay
-  30-ton standard-rules samples; no sample figures change.
+  30-ton standard-rules samples; the Glacis is the 60-ton Advanced-rules VTOLAM sample.
+
+### 5.3 Rotor-wing vehicle rules
+
+- **Mass and rules level:** A rotor-wing vehicle weighs 10 to 60 tons in 5-ton steps. A 10
+  to 30-ton hull uses standard VTOL rules. A 35 to 60-ton hull uses the super-heavy
+  combat vehicle rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment
+  p. 190), so it needs Advanced rules. Its WiGE mode stays within the standard 80-ton WiGE
+  limit (160 tons super-heavy); the VTOL side is the limiting half.
+- **Shared chassis:** Both modes use the same mass, engine, armour tonnage, weapons,
+  ammunition, heat sinks and gear. Above 30 tons the shared frame uses the super-heavy
+  vehicle's structure share (a fifth of mass) in both modes; at 10 to 30 tons it uses the
+  standard tenth.
+- **Rotor and wing assembly:** The rotor and the wing are one shared assembly of 10% of
+  mass, rounded up to the half ton. It is the rotor in VTOL mode and the lift equipment and
+  stub wing in WiGE mode; it has no critical slot of its own.
+- **Conversion gear:** 5% of mass, rounded up to the half ton, in one critical slot in the
+  body. A critical hit on it jams the current mode for the rest of the game. A hit during a
+  change fails the change and leaves the unit in its old mode.
+- **Engine and movement:** One engine serves both modes. Its rating gives each mode's
+  cruising MP from that mode's suspension factor: cruising MP is (rating + suspension
+  factor) / tons, rounded down; flank MP is 1.5 x cruising, rounded up. A WiGE still needs
+  at least 5 cruising MP. Example: a 30-ton hull with a 100-rated engine has suspension
+  factor 140 as a VTOL, so (100 + 140) / 30 = 8, cruise 8 and flank 12; as a WiGE it has
+  suspension factor 80, so (100 + 80) / 30 = 6, cruise 6 and flank 9. At 35 to 60 tons the
+  VTOL suspension factors are 185 at 35 to 50 tons and 230 at 55 to 60 tons; the WiGE factor
+  comes from the WiGE table.
+- **Mode change:** A scenario starts the unit in either mode. The unit changes mode only on
+  the ground, never in the air. The change takes one full turn with no movement and no fire;
+  during that turn it uses the rules of its old mode. At the end of the turn it is in the
+  new mode in the same hex with the same facing. A forced landing leaves a VTOL-mode unit
+  on the ground; it may change later if its gear works.
+- **Rotor, wing and mode damage:** Rotor hits apply only in VTOL mode. A destroyed rotor
+  forces a standard VTOL crash. A surviving unit may still change to WiGE mode on the
+  ground if its gear works, but it cannot return to VTOL mode until the rotor is repaired.
+  The rotor and wing are one shared assembly: keep its damage marked on both sheets. A
+  critical hit that destroys the rotor or lift assembly also locks the current mode until
+  repaired.
+- **Crew, heat and fire arcs:** One crewman drives and fights in both modes, as on the
+  Bartizan. The unit uses the vehicle heat rules in both modes; weapons, ammunition and
+  armour are shared, and firing arcs and locations follow the record sheet of the current
+  mode. In VTOL mode the unit has four vehicle facings plus its rotor; in WiGE mode it has
+  standard WiGE facings and no rotor hit location.
 
 ## 6. Builder check
 
@@ -324,6 +405,7 @@ BattleTech builder in every edition whose books print them:
 | Ravelin RVL-1 | VTOL, biped 'Mech | VTOL: every vehicle edition except Second Edition; biped: every edition |
 | Palisade PLS-1 | hover, WiGE | hover: every vehicle edition; WiGE: current editions |
 | Bartizan BTZ-1 | VTOL, WiGE | VTOL: every vehicle edition except Second Edition; WiGE: current editions |
+| Glacis GLC-1 | super-heavy VTOL, biped 'Mech | current editions at Advanced rules |
 | Buttress BTS-1 | tripod 'Mech, tracked vehicle | tripod: current editions at Advanced rules; tracked: every vehicle edition |
 | Redoubt RDT-1 | Small Craft, superheavy 'Mech | current editions |
 | Moat DVB-1 | hydrofoil, submarine | every vehicle edition except Second Edition |
@@ -374,9 +456,10 @@ modes.
 
 ## 8. What happens next
 
-1. Settle the construction rules for one class at a time. The VTOLAM and dive boat are
-   settled; the rotor-wing vehicle, tripod vehicle, shuttle LAM, motive-shift vehicle and
+1. Settle the construction rules for one class at a time. The VTOLAM, dive boat and
+   rotor-wing vehicle are settled; the tripod vehicle, shuttle LAM, motive-shift vehicle and
    walker vehicle still need their rules.
-2. Build the record sheets for the other settled samples. The Moat DVB-1 record sheets are
-   built for both modes.
+2. Build the record sheets for the other settled samples. The Gabion and the Ravelin,
+   Bartizan, Glacis and Moat record sheets are built for every mode; the draft samples wait
+   for their rules.
 3. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.

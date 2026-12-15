@@ -80,6 +80,7 @@ describe("Fan TROs home", () => {
     expect(screen.getAllByText(/Sniper artillery piece/).length).toBeGreaterThan(0);
     expect(screen.getByText(/320 XL fusion, 17\.5 tons/)).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Ravelin RVL-1" })).toBeTruthy();
+    expect(screen.getByRole("heading", { level: 3, name: "Glacis GLC-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Redoubt RDT-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Palisade PLS-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Bartizan BTZ-1" })).toBeTruthy();
@@ -91,6 +92,7 @@ describe("Fan TROs home", () => {
         screen.getByText(`The name is checked: no canon unit called ${name} was found on Sarna, mech.guide or Mordel.Net.`),
       ).toBeTruthy();
     }
+    expect(screen.getByText("The name is checked on 15 December 2026: no canon unit called Glacis was found on Sarna.")).toBeTruthy();
   });
 
   it("links every Pleiades design to its Classic build and its Alpha Strike card", async () => {
@@ -130,7 +132,8 @@ describe("Fan TROs home", () => {
       const card = screen.getByRole("link", { name: `${unit.name}: Alpha Strike card${suffix}` });
       expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
       const sheet = screen.queryByRole("link", { name: `${unit.name}: Record sheet${suffix}` });
-      if (spec.recordSheet === true) expect(sheet?.getAttribute("href")).toBe(`/battletech/classic/vehicle-sheet?id=${id}`);
+      const sheetRoute = spec.family === "mech" ? "/battletech/classic/sheet" : spec.family === "vehicle" ? "/battletech/classic/vehicle-sheet" : "/battletech/aerotech/sheet";
+      if (spec.recordSheet === true) expect(sheet?.getAttribute("href")).toBe(`${sheetRoute}?id=${id}`);
       else expect(sheet).toBeNull();
     }
   });

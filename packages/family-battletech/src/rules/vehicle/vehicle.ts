@@ -57,8 +57,10 @@ export interface VehicleRecord {
   tons: number;
   /** Cruising MP; the engine rating, the flank MP and the weight follow from it. */
   cruise: number;
-  /** The engine type id (ENGINE_TYPES in data/chassis.ts); the rating and weight are derived. */
-  engine: { type: string; /** The engine weight a book prints, kept as printed where it is not the rules' (a design of the BattleTechnology magazine); absent: the weight follows from the rating. */ tons?: number };
+  /** The engine type id (ENGINE_TYPES in data/chassis.ts); the rating and weight are derived, or kept as printed from a shared-chassis design. */
+  engine: { type: string; /** The engine weight a book prints, kept as printed where it is not the rules' (a design of the BattleTechnology magazine); absent: the weight follows from the rating. */ tons?: number; /** A shared-chassis rating that differs from the rating its own mode's cruise asks for (a VTOLAM or rotor-wing vehicle); absent: derived from cruise. */ rating?: number };
+  /** Crew on a design whose class sets it (a LAM-style one-crewman transformable); absent: one for every 15 tons or part of 15. */
+  crew?: number;
   turret: boolean;
   /** The weight of the turret, fixed: set on an OmniVehicle's base and its configurations, never worked out from what the turret holds (TechManual p. 108). Absent on every other vehicle. */
   turretTons?: number;
@@ -270,7 +272,11 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
     year: isNumber(v.year) ? v.year : null,
     tons: num(v.tons, 0),
     cruise: num(v.cruise, 0),
-    engine: part<VehicleRecord["engine"]>(v.engine, ["type"], (o) => ({ type: str(o.type, "standard") })),
+    engine: part<VehicleRecord["engine"]>(v.engine, ["type", "tons", "rating"], (o) => ({
+      type: str(o.type, "standard"),
+      ...(isNumber(o.tons) ? { tons: o.tons } : {}),
+      ...(isNumber(o.rating) ? { rating: o.rating } : {}),
+    })),
     turret: v.turret === true,
     armor: part<VehicleRecord["armor"]>(v.armor, ["type", "tons", "points"], (o) => ({
       type: str(o.type, "standard"),
@@ -289,6 +295,7 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
   if (levelThree !== undefined) record.levelThree = levelThree;
   if (isNumber(v.turretTons)) record.turretTons = v.turretTons;
   if (isNumber(v.turret2Tons)) record.turret2Tons = v.turret2Tons;
+  if (isNumber(v.crew) && v.crew > 0) record.crew = v.crew;
   if (v.quirks !== undefined && isUnitQuirks(v.quirks)) record.quirks = structuredClone(v.quirks as UnitQuirk[]);
   const custom = Array.isArray(v.customQuirks) ? v.customQuirks.filter(isCustomQuirk) : [];
   if (custom.length > 0) record.customQuirks = structuredClone(custom as CustomQuirk[]);
@@ -349,6 +356,7 @@ export function suspensionFactor(record: Pick<VehicleRecord, "motive" | "tons"> 
 /** Engine Rating: tons x cruising MP less the suspension factor, up to a multiple of 5, held to 10..400 (p. 100). null where the suspension factor is not printed. */
 export function engineRating(record: Pick<VehicleRecord, "motive" | "tons" | "cruise"> & Partial<Pick<VehicleRecord, "editionId" | "engine" | "mounts">>): number | null {
   if (unpowered(record)) return 0;
+  if (typeof record.engine?.rating === "number" && Number.isFinite(record.engine.rating)) return record.engine.rating;
   const suspension = suspensionFactor(record);
   if (suspension === null) return null;
   const { min, max, step } = VEHICLE_RULES.engine;
@@ -493,7 +501,8 @@ export const LIFT_LABELS = { lift: "Lift equipment", dive: "Dive equipment", rot
 export const controlTons = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "cruise" | "motive" | "mounts" | "engine">>): number => (unpowered(record) ? 0 : ceilHalf(record.tons * VEHICLE_RULES.controls.share));
 
 /** One crewman for every 15 tons or part of 15 (p. 103); none for a trailer (p. 99). */
-export const crewOf = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "cruise" | "motive" | "mounts" | "engine">>): number => (unpowered(record) ? 0 : Math.ceil(tidy(record.tons / VEHICLE_RULES.crew.perTons)));
+export const crewOf = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "cruise" | "motive" | "mounts" | "engine" | "crew">>): number =>
+  unpowered(record) ? 0 : typeof record.crew === "number" && Number.isFinite(record.crew) && record.crew > 0 ? record.crew : Math.ceil(tidy(record.tons / VEHICLE_RULES.crew.perTons));
 
 // ---- Armor ----------------------------------------------------------------------------------------------------------------------
 

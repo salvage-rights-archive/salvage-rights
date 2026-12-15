@@ -164,6 +164,56 @@ describe("Pleiades design links", () => {
     }
   });
 
+  it("prints the Gabion, Ravelin, Bartizan and Glacis record sheets from their ids before they are saved", async () => {
+    const vehicles = [
+      ["team-gabion-gbn-2s", "Gabion GBN-2S", 80, "Tracked, with a turret", 4, 6, 18, 8, 6, "Emplacement vehicle."],
+      ["team-ravelin-rvl-1-vtol", "Ravelin RVL-1", 30, "VTOL", 8, 12, 6, 3, 1, "VTOL mode. VTOLAM:"],
+      ["team-bartizan-btz-1-vtol", "Bartizan BTZ-1", 30, "VTOL", 8, 12, 8, 3, 1, "VTOL mode. Rotor-wing vehicle:"],
+      ["team-bartizan-btz-1-wige", "Bartizan BTZ-1", 30, "Wing-in-Ground Effect (WiGE)", 6, 9, 8, 3, 1, "WiGE mode. Rotor-wing vehicle:"],
+      ["team-glacis-glc-1-vtol", "Glacis GLC-1", 60, "VTOL", 7, 11, 11, 6, 1, "VTOL mode. VTOLAM:"],
+    ] as const;
+    for (const [id, title, tons, type, cruise, flank, armorTons, structure, crew, note] of vehicles) {
+      const router = createMemoryRouter([{ path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> }], {
+        initialEntries: [`/battletech/classic/vehicle-sheet?id=${id}`],
+      });
+      render(<RouterProvider router={router} />);
+      expect(await screen.findByRole("heading", { level: 1, name: `${title} record sheet` })).toBeTruthy();
+      const sheet = screen.getByRole("img", { name: `${title} record sheet` });
+      const row = (label: string): string | null | undefined => screen.queryByText(label, { selector: "dt" })?.nextElementSibling?.textContent;
+      expect(row("Type"), id).toBe(type);
+      expect(row("Tonnage"), id).toBe(`${String(tons)} tons`);
+      expect(row("Cruising MP"), id).toBe(String(cruise));
+      expect(row("Flank MP"), id).toBe(String(flank));
+      expect(row("Armor"), id).toBe(`Standard, ${String(armorTons)} tons`);
+      expect(row("Structure"), id).toBe(`${String(structure)} points a location`);
+      expect(row("Crew"), id).toBe(String(crew));
+      expect(row("Weight used"), id).toBe(`${String(tons)} of ${String(tons)} tons`);
+      if (id === "team-ravelin-rvl-1-vtol") expect(row("Engine")).toContain("rating 120");
+      if (id === "team-glacis-glc-1-vtol") expect(row("Engine")).toContain("rating 240");
+      const drawn = [...sheet.querySelectorAll("text")].map((t) => t.textContent ?? "").join(" ");
+      expect(drawn, id).toContain(note);
+      expect(drawn, id).toContain("NOT OFFICIAL");
+      expect(screen.queryByText(/rules error/), id).toBeNull();
+      expect(await (await openVehicleStorage()).get(id), id).toBeUndefined();
+      cleanup();
+    }
+    for (const [id, title] of [["team-ravelin-rvl-1-mech", "Ravelin RVL-1"], ["team-glacis-glc-1-mech", "Glacis GLC-1"]] as const) {
+      const router = createMemoryRouter([{ path: "/battletech/classic/sheet", element: <SheetPage /> }], {
+        initialEntries: [`/battletech/classic/sheet?id=${id}`],
+      });
+      render(<RouterProvider router={router} />);
+      expect(await screen.findByRole("heading", { level: 1, name: `${title} record sheet` })).toBeTruthy();
+      const sheet = screen.getByRole("img", { name: `${title} record sheet` });
+      const drawn = [...sheet.querySelectorAll("text")].map((t) => t.textContent ?? "").join(" ");
+      expect(drawn, id).toContain("Medium Laser");
+      expect(drawn, id).toContain("Conversion Gear");
+      expect(drawn, id).toContain("NOT OFFICIAL");
+      expect(screen.queryByText(/rules error/), id).toBeNull();
+      expect(await (await openFamilyStorage()).get(id), id).toBeUndefined();
+      cleanup();
+    }
+  });
+
   it("opens a team aerospace sample in Classic as an unsaved preview, and saves it only on Save", async () => {
     const user = userEvent.setup();
     const id = "team-redoubt-rdt-1-shuttle";

@@ -3,7 +3,7 @@
 // design and item the Classic ready-made list offers is listed there from the same data.
 //
 // Everything here is fan work, never official. The Gabion is the house-rule unit of docs/house-rule-lockdown-artillery.md;
-// the transformable samples are the design work of docs/fan-tro-transformables.md; the VTOLAM and dive boat rules are settled.
+// the transformable samples are the design work of docs/fan-tro-transformables.md; the VTOLAM, dive boat and rotor-wing rules are settled.
 
 export interface FanTroField {
   /** The left column: what the figure is, such as "Mass". */
@@ -40,7 +40,7 @@ export interface FanTroPublisher {
 
 /** The team's working name for a transformable unit, and the class it belongs to. */
 const DRAFT = "Sample design; figures in draft.";
-const RULES_SETTLED = "Approved class; rules settled. Figures in draft.";
+const RULES_SETTLED = "Approved class; rules settled. Record sheets are built.";
 
 export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
@@ -93,7 +93,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "House rule: lockdown artillery vehicles (docs/house-rule-lockdown-artillery.md).",
+        "House rule: lockdown artillery vehicles (docs/house-rule-lockdown-artillery.md). Record sheet is built; use the Record sheet button above.",
         "The name is checked: no canon unit called Gabion was found on Sarna, mech.guide or Mordel.Net.",
       ],
     },
@@ -109,12 +109,12 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Mass", value: "30 tons in both modes" },
         { label: "Class limits", value: "20 to 60 tons; 20-30 standard VTOL, 35-60 super-heavy VTOL (Advanced rules)" },
         { label: "VTOL mode", value: "Cruise 8, flank 12; rotor" },
-        { label: "'Mech mode", value: "Walk 4, run 6, jump 4" },
+        { label: "'Mech mode", value: "Walk 4, run 6, jump 3" },
         { label: "Conversion gear", value: "4.5 tons (15% of mass), body" },
         { label: "Armament", value: "2 medium lasers, 1 SRM-4, 1 machine gun" },
         { label: "Ammunition", value: "1 ton SRM-4 (25 shots), 0.5 ton machine gun (100 shots)" },
         { label: "Armour", value: "6 tons standard" },
-        { label: "Battle Value", value: "Not set yet" },
+        { label: "Battle Value", value: "VTOL 743; 'Mech 776" },
       ],
       sections: [
         {
@@ -135,9 +135,61 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "Approved class with settled VTOLAM rules (docs/fan-tro-transformables.md section 5.1). Figures are a sample; no record sheet yet.",
+        "Approved class with settled VTOLAM rules (docs/fan-tro-transformables.md section 5.1). Record sheets are built for both modes; use the Record sheet buttons above.",
         "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Ravelin is a 30-ton standard-rules sample.",
         "The name is checked: no canon unit called Ravelin was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+    {
+      id: "glacis-glc-1",
+      name: "Glacis GLC-1",
+      line: "VTOLAM (VTOL vehicle to heavy 'Mech), 60 tons, Inner Sphere, ilClan (3152)",
+      status: RULES_SETTLED,
+      summary:
+        "A 60-ton VTOLAM: a super-heavy VTOL that lands, folds its rotor mast and stands up as a 60-ton biped 'Mech. It carries a TAG, an LRM-10 and two medium lasers to spot and strike for the line.",
+      fields: [
+        { label: "Type", value: "VTOLAM: VTOL vehicle to biped 'Mech" },
+        { label: "Mass", value: "60 tons in both modes" },
+        { label: "Class limits", value: "20 to 60 tons; 60-ton super-heavy VTOL (Advanced rules)" },
+        { label: "VTOL mode", value: "Cruise 7, flank 11; 60-ton super-heavy VTOL frame" },
+        { label: "'Mech mode", value: "Walk 4, run 6, jump 4" },
+        { label: "Engine", value: "240 XL fusion: 9 tons with vehicle shielding, 6 tons in 'Mech mode" },
+        { label: "Structure", value: "12 tons (20%) in both modes; standard 'Mech sheet lists 6 tons" },
+        { label: "Conversion gear", value: "9 tons (15% of mass), body in VTOL mode, center torso in 'Mech mode" },
+        { label: "Heat sinks", value: "10 single" },
+        { label: "Armament", value: "2 medium lasers, 1 LRM-10, 1 TAG" },
+        { label: "Ammunition", value: "2 tons LRM-10 (24 shots)" },
+        { label: "Armour", value: "11 tons standard (176 points)" },
+        { label: "Battle Value", value: "VTOL 1,197; 'Mech 1,272" },
+        { label: "Cost", value: "VTOL 23,992,500; 'Mech 16,395,680 C-bills" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Glacis is the 60-ton VTOLAM sample. Its super-heavy VTOL rotor assembly folds into the back of a 60-ton biped 'Mech. In VTOL mode it carries a TAG, an LRM-10 and two medium lasers; in 'Mech mode it walks, jumps and fights with the same weapons.",
+        },
+        {
+          heading: "Modes",
+          text: "In VTOL mode the 240 XL engine gives cruise 7 and flank 11; in 'Mech mode it gives walk 4, run 6 and 4 jump jets. The 60-ton super-heavy frame is 12 tons of structure in both modes, a fifth of the hull. The standard 'Mech sheet lists 6 tons of structure for a 60-ton 'Mech; the class rule uses the shared frame instead. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode and gives no jump MP.",
+        },
+        {
+          heading: "Why this class is new",
+          text: "The LAM stops at 55 tons. The super-heavy VTOL rules (TO:AUE p. 190) let a VTOL reach 60 tons at Advanced rules. With the same frame standing as a standard biped 'Mech, the class covers 20 to 60 tons: 20 to 30 standard rules, 35 to 60 super-heavy VTOL at Advanced rules. Above 30 tons the shared frame pays 20 percent of mass for structure in both modes.",
+        },
+        {
+          heading: "Mode lock",
+          text: "The 9-ton conversion gear is one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A critical hit on it jams the current mode for the rest of the game; a hit during a change fails the change. The change takes one full turn on the ground with no movement and no fire, using the old mode. Rotor damage applies only in VTOL mode: a destroyed rotor forces a crash, and a survivor can change to 'Mech mode on the ground if the gear works but cannot return to VTOL mode until repaired.",
+        },
+        {
+          heading: "Record sheets",
+          text: "Built for both modes: the super-heavy VTOL vehicle sheet and the standard biped 'Mech sheet. The VTOL sheet prints the VTOLAM rules in its notes box. Both sheets carry the same weapons and the same 176 armor points.",
+        },
+      ],
+      notes: [
+        "Approved class with settled VTOLAM rules (docs/fan-tro-transformables.md section 5.1). Record sheets are built for both modes; use the Record sheet buttons above.",
+        "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Glacis is the 60-ton Advanced-rules sample.",
+        "The 'Mech sheet lists 52 tons of standard parts; the shared 60-ton frame's 12 tons of structure is a class rule and is not a separate line on the standard 'Mech sheet.",
+        "The name is checked on 15 December 2026: no canon unit called Glacis was found on Sarna.",
       ],
     },
     {
@@ -223,7 +275,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "bartizan-btz-1",
       name: "Bartizan BTZ-1",
       line: "Rotor-wing vehicle (VTOL vehicle to WiGE), 30 tons, Inner Sphere, ilClan (3152)",
-      status: DRAFT,
+      status: RULES_SETTLED,
       summary:
         "A 30-ton scout VTOL that folds its rotor flat into a stub wing and skims the ground effect as a WiGE. One hull, one engine and one weapon fit in both modes.",
       fields: [
@@ -237,7 +289,8 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armament", value: "2 medium lasers, 1 SRM-6, 1 TAG, 1 Beagle active probe" },
         { label: "Ammunition", value: "1 ton SRM-6 (15 shots)" },
         { label: "Armour", value: "8 tons standard (128 points)" },
-        { label: "Battle Value", value: "Not set yet" },
+        { label: "Battle Value", value: "VTOL 767; WiGE 655" },
+        { label: "Cost", value: "VTOL 2,137,500; WiGE 2,186,250 C-bills" },
       ],
       sections: [
         {
@@ -254,11 +307,11 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Mode lock",
-          text: "The conversion gear is one critical slot. A critical hit on it jams the current mode for the rest of the game, as on a LAM. The change happens on the ground and takes one turn with no movement and no fire.",
+          text: "The rotor-wing vehicle rules are in docs/fan-tro-transformables.md section 5.3. The 1.5-ton conversion gear is one critical slot in the body. A critical hit on it jams the current mode for the rest of the game, as on a LAM; a hit during a change fails the change and leaves the old mode. The change happens on the ground and takes one full turn with no movement and no fire. The rotor and wing are one shared assembly: rotor hits apply only in VTOL mode, and a destroyed rotor or lift assembly locks the current mode until repaired.",
         },
       ],
       notes: [
-        "Sample only. No record sheet yet; the figures above are a sketch and the rotor-wing vehicle rules are not settled.",
+        "Approved class with settled rotor-wing vehicle rules (docs/fan-tro-transformables.md section 5.3). Record sheets are built for both modes; use the Record sheet buttons above.",
         "Mass band: 10 to 60 tons. 10 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Bartizan is a 30-ton standard-rules sample.",
         "The name is checked: no canon unit called Bartizan was found on Sarna, mech.guide or Mordel.Net.",
       ],
