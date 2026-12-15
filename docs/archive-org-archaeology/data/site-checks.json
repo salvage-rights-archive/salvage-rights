@@ -8,7 +8,8 @@
     "check": "Dead content. HTTP 404 on www and bare host; HTTPS handshake fails. Domain resolves (65.73.197.83) but serves nginx 404. Recent Wayback captures are an unrelated server error; earlier captures used.",
     "capture": "Own designs: Wayback captures 2008-2011; Human Sphere master list: 2016 capture; tech page: 2008-10-15",
     "recovered": "32 own design pages, Human Sphere 455 design links (389 base designs), HeavyMetal zips, tech and support pages.",
-    "permission": "Not granted. Footer says Copyright 2003 P.R.I., all rights reserved, reproduction without written permission prohibited."
+    "permission": "Not granted. Footer says Copyright 2003 P.R.I., all rights reserved, reproduction without written permission prohibited.",
+    "recoverable": true
   },
   {
     "id": "retrotech",
@@ -19,7 +20,8 @@
     "check": "Dead. DNS lookup fails for schwag.org and www.schwag.org.",
     "capture": "Home/listings 2009 capture; DA2CBT pages 2002-2003 captures",
     "recovered": "23 MWDA-to-Classic conversion entries (20 archived stat pages recovered; 3 pages missing from checked captures), aero list, vehicle list, BattleForce/card-game misc pages.",
-    "permission": "Not granted. Footer says copyrighted material used without permission."
+    "permission": "Not granted. Footer says copyrighted material used without permission.",
+    "recoverable": true
   },
   {
     "id": "tro-legends",
@@ -31,7 +33,8 @@
     "check": "Dead. trl.dubrin.net / dubrin.net DNS lookup fails. wolfhound.ca/cbtlist returns HTTP 404.",
     "capture": "TRO Legends root 2009-01-09; CBTList mirror 2003-08-11",
     "recovered": "TRO Legends index pages: 29 assault BattleMech entries and 105 non-Mech index entries; CBTList notes. Index only; used as leads, not drafted.",
-    "permission": "Not granted. CBTList states WizKids gave Dave Smith limited permission for that site, not to us."
+    "permission": "Not granted. CBTList states WizKids gave Dave Smith limited permission for that site, not to us.",
+    "recoverable": true
   },
   {
     "id": "pirate-jump-point",
@@ -42,7 +45,8 @@
     "check": "Dead. DNS resolves to 62.37.237.59, TCP connection times out; eresmas.net DNS fails.",
     "capture": "Root snapshot 2007-12-17",
     "recovered": "Update 2004-01-02. TRO 3025 Revised/Reloaded pages (14 design pages), rules/essay links.",
-    "permission": "Not granted. No explicit reuse permission found."
+    "permission": "Not granted. No explicit reuse permission found.",
+    "recoverable": true
   },
   {
     "id": "hall-of-khans",
@@ -53,7 +57,8 @@
     "check": "Dead. GeoCities closed; original URL redirects to Yahoo (HTTP 200 closure page).",
     "capture": "Splash 2009-10-27",
     "recovered": "Splash page only; hall.html opened by JavaScript was not captured in usable form (2009 capture is the GeoCities closure page). No units recovered.",
-    "permission": "Owner Carlos Gonzalez; no units recovered."
+    "permission": "Owner Carlos Gonzalez; no units recovered.",
+    "recoverable": false
   },
   {
     "id": "chaos-march",
@@ -64,7 +69,8 @@
     "check": "Original site dead. Domain now parked and offered for sale; HTTP 200 from parking page.",
     "capture": "2010-03-06 archive is an expired-domain parking page",
     "recovered": "Credited by RetroTech lists as a 3067 data source. No original pages or units recovered in checked captures.",
-    "permission": "Not stated."
+    "permission": "Not stated.",
+    "recoverable": false
   },
   {
     "id": "battletek-war-room",
@@ -75,7 +81,8 @@
     "check": "Dead. GeoCities closed.",
     "capture": "Splash 2001-07-22",
     "recovered": "Linked from Hall of Khans webring; splash page only. No units recovered.",
-    "permission": "No units recovered."
+    "permission": "No units recovered.",
+    "recoverable": false
   },
   {
     "id": "ajfroggie",
@@ -142,11 +149,16 @@
   },
   {
     "id": "ci-n",
-    "site": "ci-n.com BattleTech pages",
+    "site": "ci-n.com BattleTech pages (Confederation of Worlds Military Information Network)",
     "originalUrl": "http://ci-n.com/~jcampbel/rpgs/battletech/",
-    "status": "dead-not-excavated",
+    "status": "dead",
     "checked": "2026-12-15",
-    "check": "DNS lookup fails; Wayback CDX unavailable on 2026-12-15 (Internet Archive temporarily offline); not excavated.",
-    "excavated": false
+    "check": "Tracked original URL dead: bare ci-n.com has no A record (DNS lookup fails). The unchanged static 2002 content is still served by the www.ci-n.com legacy mirror (HTTP 200, 68.238.62.83); Wayback captures exist and match the mirror on sampled pages. Excavated from the recovered pages; mirror remains live and unchanged, with no reuse permission.",
+    "excavated": true,
+    "alternateUrl": "http://www.ci-n.com/~jcampbel/rpgs/battletech/",
+    "capture": "Wayback captures 2000-2020; TRO 3031 index 2016-02-15, FOX-1A 2020-01-19 and FASA AS7-D 2016-12-13 fetched and byte-identical (SHA-256) to the live mirror; root capture 2016-03-17 recorded.",
+    "recovered": "324 unit stat pages (172 TRO 3031 custom units, 57 FASA TRO 3025, 95 FASA TRO 3060), 164 construction pages, 25 TRO informational/fluff pages, FASA indexes, 12 site/sourcebook/house-rules pages; 125 retained as new to Mordel (124 TRO 3031 + 1 FASA), 182 excluded as Mordel duplicates, 17 type-not-covered; 52 weapon/equipment terms checked against equipment snapshot (50 excluded, 0 retained, 2 cargo annotations).",
+    "permission": "No reuse permission found on the site; not granted.",
+    "recoverable": true
   }
 ]

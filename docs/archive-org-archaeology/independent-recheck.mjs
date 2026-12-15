@@ -254,5 +254,127 @@ report('equipment rows without valid independent status/match:', equipFail);
 const equipCounts = equipment.reduce((a, e) => { a[e.mordel?.status] = (a[e.mordel?.status] || 0) + 1; return a; }, {});
 console.log('equipment statuses', equipCounts, 'snapshot', equipmentSnapshot.length, 'site statuses', siteChecks.reduce((a, s) => { a[s.status] = (a[s.status] || 0) + 1; return a; }, {}));
 
-console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, core items=${coreChecked}, equipment terms=${equipment.length}, site checks=${siteChecks.length}, failures=${fail}`);
+// 5. ci-n.com excavated units and equipment, checked independently against the index and snapshot.
+const cin = JSON.parse(fs.readFileSync(path.join(ROOT, 'cin-inventory.json'), 'utf8'));
+const cinUnits = cin.units;
+const cinEq = cin.equipment;
+const cinCanon = (s) => {
+  let x = String(s || '').toLowerCase().replace(/[’']/g, '');
+  x = x.replace(/[a-z0-9]+/g, (seg) => seg.replace(/^([a-z]+)(\d+)$/, '$1-$2'));
+  return x.replace(/[^a-z0-9]+/g, ' ').trim();
+};
+const cinSorted = (s) => cinCanon(s).split(' ').filter(Boolean).sort().join(' ');
+const cinCodes = (s) => (String(s || '').match(/\b[a-z0-9]+(?:-[a-z0-9]+)+\b/gi) || []).map((c) => cinCanon(c).split(' ').join('-')).filter((c) => /[a-z]/.test(c) && /\d/.test(c) && c.length >= 3);
+const cinGeneric = new Set(['base', 'standard', 'prime', 'a', 'b', 'c', 'd', '2', '3', '4', '5', '6', '7', '8', '9', '0', 'x', 'omni', 'custom', 'none', 'prototype']);
+const cinType = (cat) => cat === 'BattleMech' || cat === 'Land AirMech' ? 'bm' : cat === 'Combat Vehicle' ? 'cv' : null;
+const cinUncovered = new Set(['Aerospace Fighter', 'Conventional Fighter', 'Naval Vessel']);
+const cinIndex = { bm: [], cv: [] };
+for (const u of mordel) {
+  if (!['bm', 'cv'].includes(u.unit_type_short)) continue;
+  const np = u.name_parts || {};
+  const base = String(np.name || '').replace(/^\([^)]*\)\s*/, '');
+  const alt = String(np.alternate_name || '').replace(/^\([^)]*\)\s*/, '');
+  const bases = [...new Set([base, alt, base.replace(/\([^)]*\)/g, ' '), alt.replace(/\([^)]*\)/g, ' ')].map(cinCanon).filter(Boolean))];
+  const mk = String(np.model || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
+  const modelCanon = mk ? cinCanon(mk).split(' ').join('-') : '';
+  const modelUsable = !!mk && /[a-z]/i.test(mk) && /\d/.test(mk) && modelCanon.length >= 3 && !cinGeneric.has(cinCanon(mk).replace(/ /g, '-'));
+  cinIndex[u.unit_type_short].push({ id: u.id, unit_type_short: u.unit_type_short, unit_type: u.unit_type, name: u.name, full: cinCanon(u.name), sorted: cinSorted(u.name), bases, modelCanon, modelUsable });
+}
+const cinAliases = (u) => {
+  const n = u.name || u.pageName || '';
+  if (n === 'Gladius Medium Tank') return ['Gladius Medium Hovertank'];
+  if (n === 'Huitzilopochtli Assault Tank') return ['Huitzilopochtli Assault Tank "Huey"'];
+  if (n.startsWith('Epona ')) return ['Epona Pursuit Tank ' + n.slice(6)];
+  if (n.startsWith('Schiltron ')) return ['Schiltron Mobile Fire-Support Platform ' + n.slice(10), 'Schiltron Mobile Fire Support Platform ' + n.slice(10)];
+  return [];
+};
+const cinHits = (u) => {
+  const t = cinType(u.category);
+  if (!t) return { exact: [], model: [], base: [] };
+  const names = [...new Set([u.name, u.pageName, ...cinAliases(u)].filter(Boolean))];
+  const nms = names.map(cinCanon);
+  const ss = names.map(cinSorted);
+  const codes = [...new Set(names.flatMap(cinCodes))];
+  const exact = [], model = [], base = [];
+  for (const r of cinIndex[t]) {
+    if (nms.includes(r.full) || ss.includes(r.sorted)) exact.push(r);
+    if (r.modelUsable && codes.includes(r.modelCanon)) model.push(r);
+    if (!codes.length && (r.full === nms[0] || r.bases.includes(nms[0]))) base.push(r);
+  }
+  return { exact, model, base };
+};
+const cinFail = [];
+const cinCounts = {};
+for (const u of cinUnits) {
+  const m = u.mordel || {};
+  const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+  cinCounts[m.status] = (cinCounts[m.status] || 0) + 1;
+  if (!['retained', 'excluded', 'type-not-covered'].includes(m.status) || m.checked !== '2026-12-15' || !Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base)) { cinFail.push({ name: u.name, issue: 'invalid status shape' }); continue; }
+  const t = cinType(u.category);
+  if (m.status === 'type-not-covered') {
+    if (t || !cinUncovered.has(u.category) || matches.length) cinFail.push({ name: u.name, issue: 'type-not-covered on covered/wrong type' });
+    continue;
+  }
+  if (!t) { cinFail.push({ name: u.name, issue: 'covered status on uncovered type' }); continue; }
+  const h = cinHits(u);
+  const hitNames = [...h.exact, ...h.model, ...h.base].map((x) => x.name);
+  if (m.status === 'retained') {
+    if (matches.length || hitNames.length) cinFail.push({ name: u.name, issue: 'retained but independent match', matches: hitNames });
+  } else {
+    if (!matches.length) cinFail.push({ name: u.name, issue: 'excluded without recorded match' });
+    if (!hitNames.length) cinFail.push({ name: u.name, issue: 'excluded without independent match' });
+    for (const s of matches) {
+      const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+      const r = mm ? mordelByKey.get(`${typeMap[mm[1]] || mm[1]}||${Number(mm[2])}`) : null;
+      if (!r || r.unit_type_short !== t || !String(s).startsWith(`${r.unit_type} id ${r.id} "${r.name}"`)) cinFail.push({ name: u.name, issue: 'invalid recorded match', match: s });
+    }
+  }
+}
+report('ci-n unit rows with independent status/Mordel failure:', cinFail);
+const cinCountFail = [];
+if (cinUnits.length !== 324 || cinCounts.retained !== 125 || cinCounts.excluded !== 182 || cinCounts['type-not-covered'] !== 17) cinCountFail.push({ total: cinUnits.length, counts: cinCounts });
+const cinTro = cinUnits.filter((u) => u.sourceSet === 'TRO 3031');
+const cinFasa = cinUnits.filter((u) => u.sourceSet !== 'TRO 3031');
+if (cinTro.length !== 172 || cinTro.filter((u) => u.mordel.status === 'retained').length !== 124 || cinTro.filter((u) => u.mordel.status === 'excluded').length !== 31 || cinTro.filter((u) => u.mordel.status === 'type-not-covered').length !== 17) cinCountFail.push({ tro: cinTro.length });
+if (cinFasa.length !== 152 || cinFasa.filter((u) => u.mordel.status === 'retained').length !== 1 || cinFasa.filter((u) => u.mordel.status === 'excluded').length !== 151) cinCountFail.push({ fasa: cinFasa.length });
+for (const n of ['CAT-1A Manx', 'CAT-4B Siamese', 'CRD-3L Crusader LAM']) { const u = cinUnits.find((x) => x.name === n); if (!u || u.mordel.status !== 'excluded' || !u.mordel.model.length) cinCountFail.push({ modelExclusion: n }); }
+report('ci-n unit count/model-exclusion failures:', cinCountFail);
+
+const cinEqStatuses = new Set(['excluded', 'retained', 'not-a-single-item']);
+const cinEqFail = [];
+for (const e of cinEq) {
+  const m = e.mordel || {};
+  const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
+  if (!e.name || !e.kind || !cinEqStatuses.has(m.status) || m.checked !== '2026-12-15' || !m.reason || !Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base)) { cinEqFail.push({ name: e.name, issue: 'shape' }); continue; }
+  if (m.status === 'excluded') {
+    if (!matches.length) { cinEqFail.push({ name: e.name, issue: 'excluded without match' }); continue; }
+    for (const s of matches) {
+      const mm = String(s).match(/^Equipment id (\d+) "(.*?)"(?: \[.*\])?$/);
+      const r = mm ? eqSnapshotById.get(Number(mm[1])) : null;
+      if (!r || r.title !== mm[2]) cinEqFail.push({ name: e.name, issue: 'invalid equipment match', match: s });
+    }
+  } else if (matches.length) cinEqFail.push({ name: e.name, issue: 'non-excluded with match' });
+  if (m.status === 'not-a-single-item' && !/^Cargo \(/.test(e.name)) cinEqFail.push({ name: e.name, issue: 'unexpected category annotation' });
+  if (m.status === 'retained' && equipmentSnapshot.some((r) => r.title.toLowerCase() === e.name.toLowerCase())) cinEqFail.push({ name: e.name, issue: 'retained term in snapshot' });
+}
+const cinEqCounts = cinEq.reduce((a, e) => { a[e.mordel?.status] = (a[e.mordel?.status] || 0) + 1; return a; }, {});
+if (cinEq.length !== 52 || cinEqCounts.excluded !== 50 || (cinEqCounts.retained || 0) !== 0 || cinEqCounts['not-a-single-item'] !== 2) cinEqFail.push({ issue: 'counts', counts: cinEqCounts });
+report('ci-n equipment rows without valid independent status/match:', cinEqFail);
+
+const ciSiteCheck = siteChecks.find((s) => s.id === 'ci-n');
+const ciSiteFail = [];
+if (!ciSiteCheck || ciSiteCheck.status !== 'dead' || ciSiteCheck.excavated !== true || ciSiteCheck.recoverable !== true || ciSiteCheck.checked !== '2026-12-15' || !ciSiteCheck.alternateUrl || !/www\.ci-n\.com/.test(ciSiteCheck.check || '') || !/Wayback/.test(ciSiteCheck.capture || '') || !/324/.test(ciSiteCheck.recovered || '')) ciSiteFail.push(ciSiteCheck || 'missing ci-n site check');
+report('ci-n site check status/evidence failures:', ciSiteFail);
+const spotFail = [];
+const j27 = extra.genericRows.find((x) => x.name === 'J-27 Ordnance Transport Tractor / Trailer');
+if (!j27 || j27.status !== 'excluded' || !(j27.base || []).some((s) => s.startsWith('Combat Vehicle id 208 "J-27 Ordnance Transport"')) || !(j27.base || []).some((s) => s.startsWith('Combat Vehicle id 211 "J-27 Ordnance Transport (Trailer)"'))) spotFail.push('J-27');
+const mhq = [...extra.genericRows, ...extra.retroVehicle, ...extra.trlNonmech].filter((x) => x.name === 'Mobile Headquarters' || /^Mobile HQ\b/.test(x.name));
+const mhqMatch = (x) => [...(x.exact || []), ...(x.model || []), ...(x.base || [])].some((s) => s.startsWith('Combat Vehicle id 388 "Mobile Headquarters"'));
+if (mhq.length !== 7 || mhq.some((x) => x.status !== 'excluded' || !mhqMatch(x))) spotFail.push('Mobile HQ');
+const pri = ownAll.filter((x) => ['Hellcat III HCT-PR1', 'Mako HCT-MA1'].includes(x.title));
+if (pri.length !== 2 || pri.some((x) => x.mordel?.status !== 'type-not-covered')) spotFail.push('P.R.I. Aerospace');
+report('J-27 / Mobile HQ / P.R.I. Aerospace spot-check failures:', spotFail);
+console.log('ci-n statuses', cinCounts, 'ci-n equipment', cinEqCounts, 'ci-n total', cinUnits.length);
+
+console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, core items=${coreChecked}, equipment terms=${equipment.length}, ci-n units=${cinUnits.length}, ci-n equipment terms=${cinEq.length}, site checks=${siteChecks.length}, failures=${fail}`);
 process.exitCode = fail ? 1 : 0;
