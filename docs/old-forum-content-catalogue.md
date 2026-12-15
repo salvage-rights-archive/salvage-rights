@@ -12,7 +12,7 @@ Compiled 2026-12-15 for Salvage Rights. This is a research snapshot. It is not a
 | Combat Vehicle | 129 | 0 | not used | Mordel comparison applied |
 | Battle Armor | 31 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
 | Aerospace | 41 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
-| ProtoMech | 20 | 0 | not used | Mordel comparison applied |
+| ProtoMech | 22 | 0 | not used | Mordel comparison applied |
 | IndustrialMech | 2 | 0 | not used | Mordel comparison applied |
 | Support Vehicle | 14 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
 | Infantry & Other | 2 | 0 (no records) | 0 | Mordel has no records of this type; MUL cross-check applied |
@@ -21,7 +21,7 @@ Compiled 2026-12-15 for Salvage Rights. This is a research snapshot. It is not a
 | Scenarios and campaigns | 86 official forum topics + 5 Solaris7 threads + 0 Sarna threads | not applicable | not applicable | Official thread text mostly blocked; listing data kept |
 | Recovered old Solaris7 design index | 93 names | not applicable | not applicable | Names, designer/armory and tons only; no stats |
 
-Total entries kept: **838** (36 equipment records and 802 unit records). Removed as 100% Mordel matches: **5**. Partial Mordel matches settled: **37 kept, 0 removed**. MUL cross-check exact matches removed: **0** (88 entries checked).
+Total entries kept: **840** (36 equipment records and 804 unit records). Removed as 100% Mordel matches: **5**. Partial Mordel matches settled: **37 kept, 0 removed**. MUL cross-check exact matches removed: **0** (88 entries checked).
 
 ## Sources and method
 
@@ -68,7 +68,8 @@ This build reclassified or removed the parse artifacts found in the source recor
 | Duplicate stat-block parses in the same thread (alternate-format duplicates of the same design) | Removed 64 duplicate entries and merged missing BV, weapons and notes into the kept entry. |
 | Maus (Super Heavy Tank) validation and artifact records (185, 90, 95, 100 and 40 t) | Removed 5 records; the six named Maus, Maus II, Maus III, Pretender Maus I, Pretender Maus II and Pretender Maus III variants remain. |
 | Other duplicate and artifact records (Fortress II BattleMech duplicate, Light Combat IFV (Standard), Unnamed Re-Engineered medium Laser platform, Kite alternate, Hornet duplicate, Post your favorite player made designs! 185 t duplicate, Fuel Cell duplicate, Another entry..., An etc. etc. Thoughts?, D'OH!, Odd 'Mech, odd name..., Something I had to do..., Back to 3025!!!!) | Removed 13 records. |
-| Duplicate entries and metadata artifacts (Thank you, As promised..., UNDISTRIBUTED, Thunderstorm, Harrier LAM, Clan Mortar Carrier (Custom), Swallow BattleMech, 180 t Mews duplicate, 7/12/10 t unit-mass artifacts, Below are the stats for FASA Spector, Experimental 3070, Protomechs! 15 t, Walk MP: 9 5 t, Image, Comparisions, PROBLEM) | Removed 18 records. |
+| Duplicate entries and metadata artifacts (Thank you, As promised..., UNDISTRIBUTED, Thunderstorm, Harrier LAM, Clan Mortar Carrier (Custom), Swallow BattleMech, 180 t Mews duplicate, 7/12/10 t unit-mass artifacts, Below are the stats for FASA Spector, Experimental 3070, Image, Comparisions, PROBLEM) | Removed 16 records. |
+| Legitimate ProtoMech records labelled as metadata ("Protomechs!" 15 t, "Walk MP: 9" 5 t) | Restored 2 ProtoMech entries: Thunder Superheavy Protomech and Vapor Raven Protomech (Caddage revision). |
 
 ### Limits
 
@@ -186,7 +187,7 @@ Version 1.00, February 2006. Design, writing and artwork: Ace Darkfire, Ava Mang
 | Creator | Items | Sources | First source link |
 | --- | ---: | --- | --- |
 | l0rDn0o8sKiLlZ | 72 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/181793/type/thread) |
-| Prince | 59 | Solaris7 | [link](http://solaris7.com/thread/exterminator-ext-xx/) |
+| Prince | 60 | Solaris7 | [link](http://solaris7.com/thread/exterminator-ext-xx/) |
 | Retry | 55 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/168326/type/thread) |
 | Zaku | 48 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/190973/type/thread) |
 | TRO: Lords of the Battlefield team | 42 | TRO |  |
@@ -238,6 +239,7 @@ Version 1.00, February 2006. Design, writing and artwork: Ace Darkfire, Ava Mang
 | Tripod | 2 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/148811/type/thread) |
 | Tron | 2 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/27856/type/thread) |
 | Apoc | 1 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/29634/type/thread) |
+| Caddage | 1 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/76158/type/thread) |
 | DrunkenSufi | 1 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/29577/type/thread) |
 | DSS | 1 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/194058/type/thread) |
 | eilif | 1 | Sarna | [link](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/27856/type/thread) |
@@ -296,7 +298,7 @@ Priority creators to contact first (4 or more kept items):
 | Creator | Items | Sources | Thread link |
 | --- | ---: | --- | --- |
 | l0rDn0o8sKiLlZ | 72 | Sarna | [open](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/181793/type/thread) |
-| Prince | 59 | Solaris7 | [open](http://solaris7.com/thread/exterminator-ext-xx/) |
+| Prince | 60 | Solaris7 | [open](http://solaris7.com/thread/exterminator-ext-xx/) |
 | Retry | 55 | Sarna | [open](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/168326/type/thread) |
 | Zaku | 48 | Sarna | [open](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/190973/type/thread) |
 | Thunder | 40 | Solaris7 | [open](http://solaris7.com/thread/obsidian-idol/) |
@@ -1118,7 +1120,7 @@ Mordel has no public records of this type. MUL cross-check: 0 exact matches remo
 - **Unnamed 300-ton small pulse laser airship** — 300 t; Tech D; Airship — weapons: 33 Inner Sphere Small Pulse Lasers; Targeting Computer — Steam engine; 90 points BAR 5 armor; 30 t cargo bay. — creator: **Thunder**; date: 2019-07-24; source: [Solaris7: Airships, What could possibly go wrong?](http://solaris7.com/thread/airships-what-could-possibly-go-wrong/) — permission: not granted.
 - **YJT-3AM** — 35 t; Inner Sphere Level 2 Custom — weapons: 1; Unknown; Unknown — Alternate stat format; fields are best effort. — creator: **LordChaos**; date: 2002-06-18; source: [Sarna: Need best LAM's you got](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/30523/type/thread) — permission: not granted.
 
-## ProtoMech (20)
+## ProtoMech (22)
 
 Mordel comparison applied: 0 exact matches removed.
 
@@ -1140,8 +1142,10 @@ Mordel comparison applied: 0 exact matches removed.
 - **Svartalfa 3 Superheavy Protomech** — 15 t — creator: **Prince**; date: 2018-01-20; source: [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
 - **Thunder Quad 2- THIS TIME FOR REAL YO Superheavy Protoquad** — 15 t — creator: **Prince**; date: 2020-02-16; source: [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
 - **Thunder Quad Superheavy Protoquad** — 15 t — creator: **Prince**; date: 2020-02-16; source: [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
+- **Thunder Superheavy Protomech** — 15 t; Clan (Wars of Reaving); Bipedal — weapons: 1 ER Large Laser; 1 Light Machine Gun — Restored as a ProtoMech entry; source stat block names it "thunder Superheavy Protomech" (15 t, 3/5/3, ER Large Laser and Light Machine Gun). — creator: **Prince**; date: 2020-02-09; source: [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
 - **Urbanmech Proto Superheavy Protomech (12 t)** — 12 t — creator: **Prince**; date: 2020-02-06; source: [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
 - **Urbanmech Proto Superheavy Protomech (15 t)** — 15 t — creator: **Prince**; date: 2020-02-04; source: [Solaris7: Protomechs!](http://solaris7.com/thread/protomechs/) — permission: not granted.
+- **Vapor Raven Protomech (Caddage revision)** — 5 t — weapons: 1 ER Small Laser; 1 SRM 1 — Alternate stat format; fields are best effort. Restored as a ProtoMech entry; revised 5 t variant posted by Caddage in the Vapor Raven Protomech thread. Source gives Walk MP 9, Run MP 14, Jump MP 9, ER Small Laser and SRM-1; no separate design name. — creator: **Caddage**; date: 2003-11-14; source: [Sarna: Vapor Raven Protomech](https://www.sarna.net/forums/printthread.php/Board/btdesigns/main/76158/type/thread) — permission: not granted.
 
 ## IndustrialMech (2)
 
