@@ -181,7 +181,7 @@ itself. The sales line is simple: "It drives there, it digs in, it reaches out."
 fires a short charge: 10 damage out to 12 hexes with a minimum range of 2. That keeps scout
 vehicles and infantry away, and it needs no second gun. To lock, the crew spends one turn
 with no movement and no fire. The gear drops four outriggers and two recoil spades, and the
-turret pins forward. From the next turn the Sniper fires as artillery: 18 mapsheets, full
+turret locks with the hull. From the next turn the Sniper fires as artillery: 18 mapsheets, full
 blast, scatter and flight time. While locked, every direct-fire attack on the Gabion gets
 −4 to hit and may be an aimed shot, so the crew wants hull-down ground and a friend to
 watch the flanks.

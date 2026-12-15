@@ -66,8 +66,8 @@ or Buttress.
 - **Conversion gear:** 4.5 tons (15%), one body slot in VTOL mode and one center torso slot in 'Mech mode.
 - **Armament:** 2 medium lasers, 1 SRM-4, 1 machine gun; 1 ton SRM-4, 0.5 ton machine gun.
 - **Armour:** 6 tons standard.
-- **Idea:** the rotor mast folds across the back and feeds the jump jets. In flight it is a
-  scout VTOL. On the ground it is a light 'Mech.
+- **Idea:** the rotor mast folds across the back and locks; standard jump jets give the
+  jump MP. In flight it is a scout VTOL. On the ground it is a light 'Mech.
 - **Rules settled:** VTOLAM rules are in section 5.1. The rotor works only in VTOL mode
   and gives no jump MP; jump jets are standard 'Mech jump jets and work only in 'Mech mode.
   Rotor damage applies only in VTOL mode. A forced landing leaves the unit in VTOL mode on
