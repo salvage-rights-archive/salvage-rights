@@ -32,6 +32,7 @@ describe("Combat Vehicle Alpha Strike conversion (ASC pp. 91-101)", () => {
     expect(formatMove(cyclone.unit.card.move ?? [])).toBe('14"h');
     expect(formatSpecials(cyclone.unit.card.specials ?? [])).toContain("ARTTC-1");
     expect(formatSpecials(cyclone.unit.card.specials ?? [])).toContain("EE");
+    expect(cyclone.unit.card.pv).toBe(20);
 
     const lugger = convert("Lugger Repair VTOL");
     expect(lugger.unit.card).toMatchObject({ type: "CV", size: 1, tmm: 1, armor: 1, structure: 2 });
