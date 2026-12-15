@@ -37,12 +37,15 @@ describe("Fan TROs home", () => {
     }
     expect(screen.getByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeTruthy();
     expect(screen.getAllByText(/Sniper artillery piece/).length).toBeGreaterThan(0);
+    expect(screen.getByText(/320 XL fusion, 17\.5 tons/)).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Ravelin RVL-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Redoubt RDT-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Palisade PLS-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Bartizan BTZ-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 3, name: "Buttress BTS-1" })).toBeTruthy();
-    for (const name of ["Gabion", "Ravelin", "Redoubt", "Palisade", "Bartizan", "Buttress"]) {
+    expect(screen.getByRole("heading", { level: 3, name: "Moat DVB-1" })).toBeTruthy();
+    expect(screen.getByText("90 standard fusion, 4.5 tons")).toBeTruthy();
+    for (const name of ["Gabion", "Ravelin", "Redoubt", "Palisade", "Bartizan", "Buttress", "Moat"]) {
       expect(
         screen.getByText(`The name is checked: no canon unit called ${name} was found on Sarna, mech.guide or Mordel.Net.`),
       ).toBeTruthy();

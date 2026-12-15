@@ -140,27 +140,35 @@ designs: canon and custom; name search returned 0 units).
 | Type | Combat vehicle, tracked, Inner Sphere |
 | Mass | 80 tons |
 | Chassis | Arcturan HVT-8 standard |
-| Engine | 320 standard fusion, 22.5 tons |
+| Engine | 320 XL fusion, 17.5 tons |
 | Cruising / flank | 4 / 6 (64 km/h) |
-| Armour | 13 tons standard, 208 points: front 50, sides 36/36, rear 30, turret 56 |
-| Armour maximum | 320 points (3.5 × 80 + 40). 208 is legal. |
+| Armour | 18 tons standard, 288 points: front 70, sides 50/50, rear 40, turret 78 |
+| Armour maximum | 320 points (3.5 × 80 + 40). 288 is legal. |
 | Turret | 2 tons (10% of the 20-ton Sniper, rounded up) |
 | Armament | 1 Sniper artillery piece, 3 machine guns |
 | Ammunition | 4 tons Sniper (40 rounds), 0.5 ton machine gun (100 rounds) |
 | Emplacement gear | 4 tons (5%), 1 critical slot in the body |
-| Battle Value | 834 base, 917 with the rule's +10% gear modifier |
+| Battle Value | 1046 base, 1151 with the rule's +10% gear modifier |
 | Manufacturer | Arcturan Heavy Vehicles, Arcturus |
 
-**Mass:** 8 structure + 4 controls + 22.5 engine + 2 turret + 20 gun + 4 gun ammo + 1.5
-machine guns + 0.5 machine gun ammo + 0.5 CASE + 4 gear + 13 armour = 80 tons.
+**Engine shielding:** A combat vehicle's fusion engine weighs 1.5 times the Master Engine
+Table weight for shielding (TechManual p. 101). A 320 standard fusion engine weighs 34 tons
+(22.5 × 1.5 = 33.75, rounded up to the half ton), which does not fit this 80-ton design.
+The 320 XL fusion engine weighs 17.5 tons with shielding (11.5 × 1.5 = 17.25, rounded up
+to the half ton). The hull keeps its speed, gun and gear, and uses the 5 tons saved for
+more armour.
+
+**Mass:** 8 structure + 4 controls + 17.5 engine + 2 turret + 20 gun + 4 gun ammo + 1.5
+machine guns + 0.5 machine gun ammo + 0.5 CASE + 4 gear + 18 armour = 80 tons.
 
 **Battle Value:**
-- Defensive: 208 × 2.5 = 520, plus 40 structure points × 1.5 = 60. Total 580, × 0.9 for
-  tracked (TechManual p. 316), × 1.2 for the +2 target modifier at flank speed = 626.
-- Offensive: Sniper 85, its ammo 44 (Tactical Operations p. 383), three machine guns 15,
-  their ammo 1, plus 40 for half the tonnage = 185, × 1.12 for flank 6 = 207.
-- Total 833.6, rounded to 834. With the rule's +10% gear modifier: 834 × 1.1 = 917.4,
-  rounded to 917.
+- Defensive: 288 × 2.5 = 720, plus 40 structure points × 1.5 = 60. Total 780, × 0.9 for
+  tracked (TechManual p. 316), × 1.2 for the +2 target modifier at flank speed = 842.4.
+- Offensive: Sniper 85, its ammo 44 (Tactical Operations p. 383), two forward machine guns
+  10, one rear machine gun 2.5 (rear weapons count half), their ammo 0.5, plus 40 for half
+  the tonnage = 182, × 1.12 for flank 6 = 203.84.
+- Total 1046.24, rounded to 1046. With the rule's +10% gear modifier: 1046 × 1.1 = 1150.6,
+  rounded to 1151.
 
 TechManual does not list artillery BV. The Sniper values (85 for the piece, 11 per ton of
 ammunition) come from Tactical Operations p. 383.
