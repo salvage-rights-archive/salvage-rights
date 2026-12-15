@@ -172,9 +172,8 @@ or Buttress.
 - **Idea:** in hydrofoil mode it runs fast on the surface, spots and strikes. The foils
   fold into dive planes, and the ballast tanks take it under as a submarine. In submarine
   mode it hides from aircraft and artillery, then surfaces to fight or flee.
-- **Rules to settle:** switching modes in water of depth 1 or more; whether weapons may
-  fire from under the surface; torpedo use; a critical hit on the gear or the shared
-  assembly locks the mode (the LAM rule).
+- **Rules settled:** switching modes in water of Depth 1 or more, underwater fire, torpedo
+  use and gear damage are in section 4.2.
 - **Name:** checked 15 December 2026; no canon unit called Moat was found on Sarna,
   mech.guide or Mordel.Net.
 
@@ -204,11 +203,36 @@ A 90-rated engine gives hydrofoil cruise 8 and submarine cruise 4.
 
 Why it makes sense: it fills a real role on maps with rivers, lakes or coasts. It runs fast
 on the surface, dives to hide from aircraft and artillery, and surfaces to fight or flee.
-It is still a niche. Most BattleTech maps have little deep water, and the class needs
-rules for switching modes in water, firing from under the surface and torpedo use.
+It is still a niche. Most BattleTech maps have little deep water. The rules below settle
+switching modes in water, firing from under the surface and torpedo use.
 
 **Decision:** approved and designed. The sample is Moat DVB-1 (section 3.6). The flying
 boat is the weaker second option and is not approved.
+
+### 4.2 Dive boat rules
+
+- **Mode change:** A scenario starts the dive boat in either mode. The crew changes mode
+  in a water hex of Depth 1 or more. The change takes one full turn with no movement and
+  no fire. During that turn the boat counts as a surface vessel. At the end of the turn it
+  is in the new mode in the same hex: on the surface as a hydrofoil, or at a chosen depth
+  of 1 or more as a submarine. It cannot change mode on land or in Depth 0 water.
+- **Underwater combat:** A submarine at Depth 1 or more is submerged and uses the standard
+  underwater combat rules (Total Warfare pp. 108-109 and 121). Only weapons on the
+  Underwater Weapon Ranges table or torpedoes can fire underwater. The Moat's two medium
+  lasers can fire there at ranges 0/1-2/3-4/5-6; its standard SRM-4 and LRM-5 cannot. A
+  submerged boat can attack or be attacked only by another unit underwater, except with
+  torpedoes; an attack against a surface vessel can always be made.
+- **Torpedoes:** A dive boat design may mount torpedo launchers (SRT or LRT) in place of
+  standard SRM or LRM launchers, with torpedo ammunition. Each mount is one or the other,
+  never both, at the same mass and slots. Torpedoes follow the standard rules (Total
+  Warfare p. 138): fire only from or into a water hex of Depth 1 or more, and the line of
+  sight must pass through water of Depth 1 or more. The Moat sample keeps its standard
+  SRM-4 and LRM-5, so only its medium lasers fire underwater.
+- **Gear and assembly damage:** The conversion gear is one critical slot in the body. A
+  critical hit on it jams the current mode for the rest of the game, as on a LAM. A hit
+  during a change fails the change and leaves the boat in its old mode. The shared 3-ton
+  lift and dive assembly has no critical slot of its own. A critical hit that destroys the
+  vehicle's lift or dive equipment also locks the boat in its current mode until repaired.
 
 ## 5. Builder check
 
@@ -233,13 +257,41 @@ tripods and superheavy 'Mechs at Advanced rules, and Small Craft; the older book
 print those parts.
 
 The test `packages/family-battletech/src/ui/fan-tro/FanTroBuilder.test.tsx` checks the builder
-choices, the Moat hull figures and the starting records. The Moat base hull leaves 1.5 tons
-free because the builder has no conversion gear item yet.
+choices, the Moat hull figures and the starting records. It also checks the Conversion Gear
+item: on offer at the Fan-made rules level, 1.5 tons at 5% on the 30-ton Moat hull, so the
+hull adds up to 30 tons with no free mass.
 
-## 6. What happens next
+## 6. Conversion gear price
+
+The Classic builder has one Fan-made item, **Conversion Gear** (`conversion-gear-is`), in
+`data/transformable-gear.ts`. Choose a size of 5%, 10% or 15% of the unit's mass. The item
+weighs that share rounded up to the half ton and takes one critical slot (the body on a
+vehicle, one in each leg on a tripod 'Mech). It is on offer at the Fan-made rules level.
+
+| Gear size | Mass share | C-bill cost | Battle Value |
+| --- | --- | --- | --- |
+| 5% | 5% | 0.25 x base cost | +10% of base BV |
+| 10% | 10% | 0.5 x base cost | +20% of base BV |
+| 15% | 15% | 0.75 x base cost | +30% of base BV |
+
+**C-bills:** conversion gear costs 5 times its mass share of the unit's base cost, added
+before the final multiplier. This matches the published classes: 10% gear costs 0.5 times
+the base cost, as on the QuadVee, and 15% gear costs 0.75 times, as on a standard LAM.
+"Base cost" is the structural, weapon and equipment total before the gear is added and
+before the final multiplier.
+
+**Battle Value:** conversion gear adds twice its mass share to the unit's base Battle
+Value, before the skill multiplier: 5% adds 10% (the same modifier as emplacement gear),
+10% adds 20%, and 15% adds 30%. The item itself shows 0 BV in the item table, like the
+QuadVee's wheels; the share is applied to the unit's total.
+
+For the Moat at 5%, the gear fills the last 1.5 tons of the 30-ton hull. Its base cost is
+537,500 C-bills, so the gear adds 134,375 C-bills before the final 1.4 multiplier and the
+unit costs 940,625 C-bills. Its 669 base BV becomes 736.
+
+## 7. What happens next
 
 1. Settle the construction rules for one class at a time, starting with the VTOLAM and the
    rotor-wing vehicle.
-2. Price conversion gear in C-bills and Battle Value.
-3. Build the record sheets, then add the samples to the Classic builder if the rules hold.
-4. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.
+2. Build the record sheets, then add the samples to the Classic builder if the rules hold.
+3. Ask Pleiades Mechworks whether they want a transformable entry in their half of the page.

@@ -8,6 +8,7 @@ import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
 import { apocryphalIn } from "../../data/rulesets";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, munitionModifier, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
+import { conversionGearBvFactor, conversionGearShareOf } from "../conversion-gear";
 import type { DerivedBv } from "../bv";
 import { bvWithMunition, chosenMunition, grenadeExtraBv } from "../munitions";
 import type { PilotSkills } from "../bv";
@@ -219,6 +220,8 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   // A robotic or drone control system multiplies the whole BV (IO:AE p. 190); one drives a unit, so the lowest of those it carries.
   const controlSystem = record.mounts.reduce((least, m) => Math.min(least, (m.equipmentId === null ? undefined : own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(m.equipmentId))) ?? 1), 1);
   if (controlSystem !== 1) lines.push({ label: "Control system", value: controlSystem, note: "robotic or drone control system: the whole Battle Value (IO:AE p. 190)" });
-  const total = roundHalfUp((defensive + offensive + grenades) * controlSystem * multiplier);
+  const gearFactor = conversionGearBvFactor(conversionGearShareOf(record.mounts, catalog));
+  if (gearFactor !== 1) lines.push({ label: "Conversion gear", value: gearFactor, note: `+${String(Math.round((gearFactor - 1) * 100))}% of the unit's Battle Value` });
+  const total = roundHalfUp((defensive + offensive + grenades) * controlSystem * gearFactor * multiplier);
   return { total, defensive: tidy(defensive), offensive: tidy(offensive), skillMultiplier: multiplier, lines, unvalued, complete: unvalued.length === 0, ...(derivedItems.length === 0 ? {} : { derived, derivedItems }) };
 }

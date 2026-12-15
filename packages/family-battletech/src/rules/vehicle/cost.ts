@@ -6,6 +6,8 @@
 // bought at the price list's price a ton (the list's weapon prices are "unloaded", and Maximum Tech, Revised prints costs that include the rounds), and there is no OmniVehicle factor, which p. 150
 // does not print.
 import { quirksOffered, reputationFactor } from "../quirks";
+import { CONVERSION_GEAR_COST } from "../../data/transformable-gear";
+import { conversionGearCost, conversionGearShareOf, isConversionGear } from "../conversion-gear";
 import { ARMOR_COST, ENGINE_COST, NON_FUSION_ENGINES } from "../../data/cost";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { COST_FORMULA_CITE, VEHICLE_CHASSIS_COST, VEHICLE_COST } from "../../data/vehicle";
@@ -101,6 +103,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
       unpriced.push({ name: m.name || "an unnamed item", why: "not in our equipment table" });
       continue;
     }
+    // Fan-made conversion gear is priced below, as a share of the base cost, in every edition with cost tables.
+    if (isConversionGear(row)) continue;
     if (edition && row.kind === "ammunition") {
       // The price a ton, or "N x normal" (p. 151): the one shared function the 'Mech cost reads too.
       const items = record.mounts.flatMap((w) => {
@@ -131,6 +135,11 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
     else if ("perRating" in found.price) add(row.name, found.price.perRating * (engineRating(record) ?? 0), `${money(found.price.perRating)} x ${String(engineRating(record) ?? 0)}`, at);
     else if ("perAmount" in found.price) add(row.name, found.price.perAmount * (m.amount ?? row.amount?.min ?? 0), `${money(found.price.perAmount)} x ${String(m.amount ?? row.amount?.min ?? 0)}`, at);
     else unpriced.push({ name: row.name, why: "its price depends on the 'Mech's engine" });
+  }
+  const gearShare = conversionGearShareOf(record.mounts, catalog);
+  if (gearShare > 0) {
+    const base = lines.reduce((sum, line) => sum + line.cost, 0);
+    add("Conversion gear", conversionGearCost(gearShare, base), `${String(CONVERSION_GEAR_COST.costFactorPerShare)} x ${String(Math.round(gearShare * 100))}% x ${money(base)}`, CONVERSION_GEAR_COST.cite);
   }
   // p. 150 prints no OmniVehicle factor, so under the book a vehicle marked Omni costs as any other (the edition's `omni.costFactor`).
   // A book with no OmniVehicle rules (the Rules of Warfare) has no Omni factor.

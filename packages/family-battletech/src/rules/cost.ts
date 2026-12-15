@@ -6,6 +6,8 @@
 // and the OmniMech's quarter is its own "OmniMech conversion" line (Master Rules, Revised p. 149; The BattleTech Compendium p. 128) where the
 // current books multiply the whole sum by 1.25.
 import { quirksOffered, reputationFactor } from "./quirks";
+import { CONVERSION_GEAR_COST } from "../data/transformable-gear";
+import { conversionGearCost, conversionGearShareOf, isConversionGear } from "./conversion-gear";
 import { ENGINE_TYPES, LAM } from "../data/chassis";
 import type { Cite, Checked } from "../data/chassis";
 import type { BookPage } from "../data/vehicle";
@@ -70,7 +72,7 @@ export interface UnitCost {
   lines: CostLine[];
   structural: number;
   equipment: number;
-  /** The conversion cost added before the final multiplier: a Land-Air 'Mech's, or an OmniMech's under an edition whose book prices it so (Master Rules, Revised p. 149); 0 for any other. */
+  /** The conversion cost added before the final multiplier: a Land-Air 'Mech's, an OmniMech's under an edition whose book prices it so (Master Rules, Revised p. 149), or fan-made conversion gear; 0 for any other. */
   conversion: number;
   /** The Omni conversion factor times (1 + tons / 100), applied to the sum of the lines; under Master Rules, Revised only (1 + tons / 100), the Omni part being `conversion`. */
   multiplier: number;
@@ -454,6 +456,8 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const boosters: Mount[] = [];
   const pricedOnce = new Set<string>();
   for (const { mount, row, tons: mountTons } of items) {
+    // Fan-made conversion gear is priced below, as a share of the base cost, in every edition with cost tables.
+    if (isConversionGear(row)) continue;
     // Under an edition with its own list a row the book does not offer is priced by no rule below, special-cased or not (its ammunition is never bought for the cost).
     if (edition && row.kind !== "ammunition" && !rowOffered(row, record.editionId)) {
       skip(mount.name, `${edition.name} does not list it`, row.id);
@@ -627,13 +631,19 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // Master Rules, Revised prices the OmniMech as a conversion cost, a quarter of the structural, weapon and equipment cost, added before the final multiplier (p. 149): the same
   // sum as the current 1.25 on the whole, shown as the book shows it.
   const omniShare = edition && omni && !industrial && special?.conversion === undefined ? FINAL_COST.omniFactor - 1 : undefined;
-  const conversion = special?.conversion !== undefined ? conversionCost(special.conversion, structuralTotal + equipmentTotal) : omniShare !== undefined ? conversionCost(omniShare, structuralTotal + equipmentTotal) : 0;
-  const conversionLines: CostLine[] =
-    special?.conversion !== undefined
-      ? [{ label: "Conversion equipment", cost: conversion, how: `${special.conversion} x ${money(structuralTotal + equipmentTotal)}`, cite: special.cite, checked: special.checked }]
-      : pricing && omniShare !== undefined
-        ? [{ label: "OmniMech conversion", cost: conversion, how: `${omniShare} x ${money(structuralTotal + equipmentTotal)}`, cite: { book: pricing.book, page: pricing.cost.tables.mech }, checked: "page" }]
-        : [];
+  const baseConversion = special?.conversion !== undefined ? conversionCost(special.conversion, structuralTotal + equipmentTotal) : omniShare !== undefined ? conversionCost(omniShare, structuralTotal + equipmentTotal) : 0;
+  const gearShare = conversionGearShareOf(record.mounts, catalog);
+  const gearCost = tonsKnown ? conversionGearCost(gearShare, structuralTotal + equipmentTotal) : 0;
+  const conversion = baseConversion + gearCost;
+  const conversionLines: CostLine[] = [];
+  if (special?.conversion !== undefined) {
+    conversionLines.push({ label: "Conversion equipment", cost: baseConversion, how: `${special.conversion} x ${money(structuralTotal + equipmentTotal)}`, cite: special.cite, checked: special.checked });
+  } else if (pricing && omniShare !== undefined) {
+    conversionLines.push({ label: "OmniMech conversion", cost: baseConversion, how: `${omniShare} x ${money(structuralTotal + equipmentTotal)}`, cite: { book: pricing.book, page: pricing.cost.tables.mech }, checked: "page" });
+  }
+  if (gearShare > 0 && tonsKnown) {
+    conversionLines.push({ label: "Conversion gear", cost: gearCost, how: `${String(CONVERSION_GEAR_COST.costFactorPerShare)} x ${String(Math.round(gearShare * 100))}% x ${money(structuralTotal + equipmentTotal)}`, cite: CONVERSION_GEAR_COST.cite, checked: CONVERSION_GEAR_COST.checked });
+  }
 
   // An IndustrialMech: the tonnage is divided by 400 and there is no Omni factor (printed p.285).
   const multiplier = tonsKnown ? (industrial ? finalMultiplier(tons, false, INDUSTRIAL_COST.tonsDivisor) : finalMultiplier(tons, omni && omniShare === undefined)) : 1;

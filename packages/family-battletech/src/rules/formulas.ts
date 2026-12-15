@@ -96,6 +96,8 @@ const SCALED: Record<string, Scaled> = {
 
 export const FORMULAS: Record<string, Formula> = {
   ...Object.fromEntries(Object.entries(SCALED).map(([name, spec]) => [name, scaled(spec)])),
+  // Conversion gear (docs/fan-tro-transformables.md): the chosen share of the unit's mass, rounded up to the half ton.
+  "conversion-gear-tons": (row, record, _catalog, mount) => ceilHalf((record.tons * (mount?.amount ?? row.amount?.min ?? 10)) / 100),
   // Jump pack (TO:AUE p. 105): the tons the player chose.
   "chosen-tons": (row, _record, _catalog, mount) => mount?.amount ?? row.amount?.min ?? 0,
   // One slot for each ton of the chosen size or fraction of one (cargo, communications equipment and fuel tanks on a 'Mech, TM pp. 212, 239, 244).
