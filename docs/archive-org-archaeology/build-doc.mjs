@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { findMatches, short, regression } from './matcher-lib.mjs';
+import { short, regression } from './matcher-lib.mjs';
 
 // Run from the repo root: node docs/archive-org-archaeology/build-doc.mjs
 // Reads committed parsed data from ./data and writes ../archive-org-archaeology-dig.md.
@@ -22,8 +22,6 @@ const daAll = load('da-parsed.json');
 const daExcludedNames = new Set(['Demon Medium Tank', 'SM1 Tank Destroyer', 'Hatchetman']);
 const da = daAll.filter((x) => !daExcludedNames.has(x.unit));
 const daExcluded = daAll.filter((x) => daExcludedNames.has(x.unit));
-const jumpAll = load('jump-parsed.json');
-const jumpKept = jumpAll.find((x) => x.key === 'locust1h');
 const hs = load('hs-clean.json');
 const hsStatus = load('hs-mordel-status.json');
 const partials = load('partials.json');
@@ -60,12 +58,9 @@ const parsedHsBuilds = retainedHsBuilds.filter((b) => b.status !== 'unreadable' 
 const partialHmba = retainedHsBuilds.filter((b) => b.kind === 'hmba' && b.status !== 'unreadable').length;
 const partialCodeRe = /Unknown Weapon|UnknownWeapon|Unknown HMA|Unresolved HMA|Naval system \(HMA|AR10 Launcher ammunition/;
 const partialOther = retainedHsBuilds.filter((b) => partialCodeRe.test(b.loadout || '')).length;
-const partialOtherAll = builds.filter((b) => partialCodeRe.test(b.loadout || '')).length;
 const partialOtherEx = excludedHsBuilds.filter((b) => partialCodeRe.test(b.loadout || '')).length;
 
 const extraBuilds = builds.filter((b) => !b.hs || !hsKeys.has(b.hs.category + '||' + b.hs.baseName));
-const supportBuilds = extraBuilds.filter((b) => b.hs?.source === 'Human Sphere Support Units');
-const genericBuilds = extraBuilds.filter((b) => b.hs?.source === 'Human Sphere Generic Military');
 const additionalBuilds = extraBuilds.filter((b) => !b.hs || (b.hs.source !== 'Human Sphere Support Units' && b.hs.source !== 'Human Sphere Generic Military'));
 const partialOtherAdd = additionalBuilds.filter((b) => partialCodeRe.test(b.loadout || '')).length;
 for (const b of additionalBuilds) b._mordel = { status: b.buildStatus === 'excluded' ? 'excluded' : b.buildStatus === 'type-not-covered' ? 'type-not-covered' : 'retained', hits: (b.buildMatches || []).map((m) => ({ name: m })) };
@@ -86,7 +81,6 @@ const zipName = { hmp: 'hmp_human_sphere.zip', hmv: 'hmv_human_sphere.zip', hma:
 const zipUrl = (kind) => `https://web.archive.org/web/2016id_/http://www.pryderockindustries.com/humansphere/ddb/files/${zipName[kind] || 'hmp_human_sphere.zip'}`;
 const kindLabel = { hmp: 'HeavyMetal Pro', hmv: 'HeavyMetal Vee', hma: 'HeavyMetal Aero', hmba: 'HeavyMetal BattleArmor', hml: 'HeavyMetal Lite' };
 const sourceFile = (b) => `${link(b.file, zipUrl(b.kind))}`;
-const statusText = (s) => s === 'retained' ? 'Not on Mordel - retained' : s === 'excluded' ? 'Mordel match - excluded' : 'Type not on Mordel - retained';
 const buildLoadout = (b) => {
   if (b.status === 'unreadable') return `Unreadable: ${b.error || 'no readable weapon/equipment labels'}`;
   if (!b.loadout) return 'No weapons/equipment recorded (base chassis; empty pod space)';
@@ -120,14 +114,6 @@ const mordelCell = (row) => {
   if (row.status === 'type-not-covered') return 'Type not on Mordel - retained';
   return 'Not on Mordel - retained';
 };
-
-function replaceSection(text, start, end, replacement) {
-  const i = text.indexOf(start);
-  if (i < 0) throw new Error('missing start ' + start);
-  const j = end ? text.indexOf(end, i) : -1;
-  if (end && j < 0) throw new Error('missing end ' + end);
-  return text.slice(0, i) + replacement + (end ? text.slice(j) : '');
-}
 
 // ---------- summary ----------
 let summary = '';

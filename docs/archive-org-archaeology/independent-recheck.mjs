@@ -7,7 +7,6 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(HERE, 'data');
 const builds = JSON.parse(fs.readFileSync(path.join(ROOT, 'builds-parsed.json'), 'utf8'));
-const hs = JSON.parse(fs.readFileSync(path.join(ROOT, 'hs-clean.json'), 'utf8'));
 const st = JSON.parse(fs.readFileSync(path.join(ROOT, 'hs-mordel-status.json'), 'utf8'));
 const extra = JSON.parse(fs.readFileSync(path.join(ROOT, 'extra-inventory.json'), 'utf8'));
 const rawMordel = fs.readFileSync(path.join(ROOT, 'mordel-index.jsonl.gz'));
