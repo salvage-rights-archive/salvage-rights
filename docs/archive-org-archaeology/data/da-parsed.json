@@ -18,8 +18,17 @@
     "armament": [],
     "manufacturer": "Bannson MechWorks",
     "notes": "Missing Left Hand Actuator. Tiller does 3 points of damage in hand-to-hand combat, and breaks on an attack roll of 2 or 3. It builds up 1 point of heat when used. The Reinforced Hand enables the AgroMech to make punch attacks without the standard IndustrialMech modifiers or critical hit rolls",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/AgroMech.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/AgroMech.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "IndustrialMech id 520 \"AgroMech\" [Dr. B, Banzai] 50t"
+      ]
+    }
   },
   {
     "file": "da-agromechmod.html",
@@ -42,8 +51,17 @@
     ],
     "manufacturer": "Bannson MechWorks",
     "notes": "Missing Left and Right Hand Actuators. Tiller does 3 points of damage in hand-to-hand combat, and breaks on an attack roll of 2 or 3. It generates 1 point of heat per use. Clan Rotary Autocannon/2 has the same range profile as a Clan Ultra Autocannon/2 but follows the same rules as Inner Sphere Rotary Autocannons.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/AgroMechMod.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/AgroMechMod.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "IndustrialMech id 520 \"AgroMech\" [Dr. B, Banzai] 50t"
+      ]
+    }
   },
   {
     "file": "da-atlas.html",
@@ -68,8 +86,17 @@
     ],
     "manufacturer": "Unknown",
     "notes": "None.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/Atlas.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/Atlas.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 72 \"Atlas AS7-D\" [Catalyst Game Labs] 100t"
+      ]
+    }
   },
   {
     "file": "da-catapult.html",
@@ -93,8 +120,17 @@
     ],
     "manufacturer": "Unknown",
     "notes": "None.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/Catapult.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/Catapult.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 95 \"Catapult CPLT-C1\" [Catalyst Game Labs] 65t"
+      ]
+    }
   },
   {
     "file": "da-demon.html",
@@ -120,7 +156,16 @@
     "manufacturer": "Unknown",
     "notes": "Due to advances in technology, vehicles may now mount double heat sinks.",
     "archiveUrl": "",
-    "originalUrl": ""
+    "originalUrl": "",
+    "mordel": {
+      "status": "excluded",
+      "checked": "2026-12-15",
+      "exact": [
+        "Combat Vehicle id 6507 \"Demon Medium Tank\" [Catalyst Game Labs] 45t"
+      ],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-forestrymech.html",
@@ -143,8 +188,17 @@
     ],
     "manufacturer": "EarthWerks",
     "notes": "Missing Left Hand Actuator. Chainsaw does 1d6+1 points of damage in hand-to-hand combat, and breaks on an attack roll of 2 or 3. It builds up 1 point of heat when used. The Reinforced Hand enables the ForestryMech to make punch attacks without the standard IndustrialMech modifiers or critical hit rolls",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/ForestryMech.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/ForestryMech.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "IndustrialMech id 81 \"ForestryMech ED-X3\" [Catalyst Game Labs] 25t"
+      ]
+    }
   },
   {
     "file": "da-gnomeba.html",
@@ -165,8 +219,15 @@
     "armament": [],
     "manufacturer": "",
     "notes": "When rolling to determine the number of missile hits, roll on the standard Battle Armor Missiles Table. If an odd number of missiles are called for, add one missile to the result. For example, with five point members active, a roll of 3 would indicate 3 missiles hit. However, because Gnome Battle Armor mounts advanced missiles, the result",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/GnomeBA.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/GnomeBA.html",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-hatchetman.html",
@@ -191,7 +252,16 @@
     "manufacturer": "Unknown",
     "notes": "Same as Hatchetman in Record Sheets: Upgrades",
     "archiveUrl": "",
-    "originalUrl": ""
+    "originalUrl": "",
+    "mordel": {
+      "status": "excluded",
+      "checked": "2026-12-15",
+      "exact": [
+        "BattleMech id 1142 \"Hatchetman HCT-6D\" [Catalyst Game Labs] 45t"
+      ],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-humhov.html",
@@ -215,8 +285,15 @@
     ],
     "manufacturer": "Unknown",
     "notes": "None.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/HumHov.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/HumHov.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-jesii.html",
@@ -242,8 +319,15 @@
     ],
     "manufacturer": "Unknown",
     "notes": "Hint: Use iLRMs from Field Manual: Free World's League to simulate indirect fire capabilities of the MW:DA unit.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/JESII.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/JESII.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-jupiter.html",
@@ -268,8 +352,17 @@
     ],
     "manufacturer": "Bannson MechWerks",
     "notes": "Revised 2002-07-23, based on stats published in PC Gamer Issue 101",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/Jupiter.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/Jupiter.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 1968 \"Jupiter\" [Catalyst Game Labs] 100t"
+      ]
+    }
   },
   {
     "file": "da-legionaire.html",
@@ -292,8 +385,17 @@
     ],
     "manufacturer": "Unknown",
     "notes": "Clan Rotary Autocannon/10 has the same range profile as a Clan Ultra Autocannon/10 but follows the same rules as Inner Sphere Rotary Autocannons. Each shot from a Clan Rotary Autocannon/10 generates 3 points of heat.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/Legionaire.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/Legionaire.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 1434 \"Legionaire\" [-Mud] 35t"
+      ]
+    }
   },
   {
     "file": "da-madcat.html",
@@ -318,8 +420,17 @@
     ],
     "manufacturer": "Unknown",
     "notes": "None.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/MadCat.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/MadCat.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "Mad Cat chassis/base-name overlap on Mordel; Mad Cat Mk III code not on Mordel"
+      ]
+    }
   },
   {
     "file": "da-marksman.html",
@@ -349,8 +460,15 @@
     ],
     "manufacturer": "Unknown",
     "notes": "The Clan Gauss Rifle has the same range profile as the Inner Sphere Gauss Rifle, weights 15 tons and takes up 10 critical spaces. Each ton of ammunition provides 4 shots, and each shot generates 2 points of heat. Unlike the Inner Sphere Gauss Rifle, it can be mounted in turrets.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/Marksman.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/Marksman.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-mobilehq.html",
@@ -373,8 +491,15 @@
     ],
     "manufacturer": "Unknown",
     "notes": "None.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/MobileHQ.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/MobileHQ.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-purifierba.html",
@@ -395,8 +520,15 @@
     "armament": [],
     "manufacturer": "",
     "notes": "The Light Narc unit has the same range profile as a Clan ER Small Laser, and carries 2 rounds. Unlike standard Battle Armor, the controlling player can choose to fire Narc missiles with some or all of the Purifiers in a unit, marking off ammunition expenditure",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/PurifierBA.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/PurifierBA.html",
+    "mordel": {
+      "status": "type-not-covered",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-shandra.html",
@@ -419,8 +551,15 @@
     ],
     "manufacturer": "Unknown",
     "notes": "None.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/Shandra.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/Shandra.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-sm1tankdestroyer.html",
@@ -444,7 +583,16 @@
     "manufacturer": "Unknown",
     "notes": "The Clan Advanced Ultra/20 Autocannon (A-UAC/20) has the same range profile as an Inner Sphere LRM system (including minimum range modifiers). An A-UAC/20 system weights 15 tons and takes up 8 critical slot spaces, and generates 8 points of heat per shot. It follows standard rules for Ultra",
     "archiveUrl": "",
-    "originalUrl": ""
+    "originalUrl": "",
+    "mordel": {
+      "status": "excluded",
+      "checked": "2026-12-15",
+      "exact": [
+        "Combat Vehicle id 2337 \"SM1 Tank Destroyer\" [bigdumbear] 50t"
+      ],
+      "model": [],
+      "base": []
+    }
   },
   {
     "file": "da-spiderii.html",
@@ -467,8 +615,17 @@
     ],
     "manufacturer": "Unknown",
     "notes": "Renamed to Spider II becuase there is no way that this thing looks anything like a Classic Battletech Spider!",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/SpiderII.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/SpiderII.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 6448 \"Spider II (Black Watch) SDR-5Vrb\" [WC65nelson] 30t"
+      ]
+    }
   },
   {
     "file": "da-tundrawolf.html",
@@ -495,7 +652,16 @@
     ],
     "manufacturer": "Unknown",
     "notes": "Missing Right and Left Hand Actuators.",
-    "archiveUrl": "",
-    "originalUrl": ""
+    "archiveUrl": "https://web.archive.org/web/2002/http://www.schwag.org/~rocky/btech/DA2CBT/TundraWolf.html",
+    "originalUrl": "http://www.schwag.org/~rocky/btech/DA2CBT/TundraWolf.html",
+    "mordel": {
+      "status": "retained",
+      "checked": "2026-12-15",
+      "exact": [],
+      "model": [],
+      "base": [
+        "BattleMech id 2741 \"Tundra Wolf\" [Catalyst Game Labs] 75t"
+      ]
+    }
   }
 ]
