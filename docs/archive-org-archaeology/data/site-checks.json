@@ -153,12 +153,17 @@
     "originalUrl": "http://ci-n.com/~jcampbel/rpgs/battletech/",
     "status": "dead",
     "checked": "2026-12-15",
-    "check": "Tracked original URL dead: bare ci-n.com has no A record (DNS lookup fails). The unchanged static 2002 content is still served by the www.ci-n.com legacy mirror (HTTP 200, 68.238.62.83); Wayback captures exist and match the mirror on sampled pages. Excavated from the recovered pages; mirror remains live and unchanged, with no reuse permission.",
+    "check": "Tracked original URL dead: bare ci-n.com has no A record (DNS lookup fails). The unchanged static 2002 content is still served by the www.ci-n.com legacy mirror (HTTP 200, 68.238.62.83). Pages were excavated from that mirror, with Wayback captures verifying 176 of 324 unit stat pages and sampled pages. Mirror remains live and unchanged; no reuse permission found.",
     "excavated": true,
     "alternateUrl": "http://www.ci-n.com/~jcampbel/rpgs/battletech/",
-    "capture": "Wayback captures 2000-2020; TRO 3031 index 2016-02-15, FOX-1A 2020-01-19 and FASA AS7-D 2016-12-13 fetched and byte-identical (SHA-256) to the live mirror; root capture 2016-03-17 recorded.",
-    "recovered": "324 unit stat pages (172 TRO 3031 custom units, 57 FASA TRO 3025, 95 FASA TRO 3060), 164 construction pages, 25 TRO informational/fluff pages, FASA indexes, 12 site/sourcebook/house-rules pages; 125 retained as new to Mordel (124 TRO 3031 + 1 FASA), 182 excluded as Mordel duplicates, 17 type-not-covered; 52 weapon/equipment terms checked against equipment snapshot (50 excluded, 0 retained, 2 cargo annotations).",
+    "capture": "Wayback CDX/availability checks on 2026-12-15: 176 of 324 unit stat pages have captures (TRO 3031 166/172, FASA TRO 3025 4/57, FASA TRO 3060 6/95); TRO 3031 index 2016-02-15, FOX-1A fluff 2020-01-19 and FASA AS7-D 2016-12-13 are byte-identical (SHA-256) to the mirror. 148 stat pages, House Rules and 2 equipment example pages are mirror-only with no Wayback snapshot; PNT-9S stat page is 404 and has no snapshot.",
+    "recovered": "Recovered from live www.ci-n.com mirror: 528 HTML pages including 324 unit stat pages (172 TRO 3031 custom units, 57 FASA TRO 3025, 95 FASA TRO 3060), 164 construction pages, 25 TRO informational/fluff pages, FASA indexes and 12 site/sourcebook/house-rules pages. 176 stat pages also have Wayback captures; 148 are mirror-only. 125 retained as new to Mordel (124 TRO 3031 + 1 FASA), 182 excluded as Mordel duplicates, 17 type-not-covered; 52 weapon/equipment terms checked against equipment snapshot (50 excluded, 0 retained, 2 cargo annotations).",
     "permission": "No reuse permission found on the site; not granted.",
-    "recoverable": true
+    "recoverable": true,
+    "mirrorLive": true,
+    "mirrorHttpStatus": 200,
+    "waybackCapturedStats": 176,
+    "waybackMirrorOnlyStats": 148,
+    "waybackHouseRulesCaptured": false
   }
 ]
