@@ -258,6 +258,12 @@ console.log('equipment statuses', equipCounts, 'snapshot', equipmentSnapshot.len
 const cin = JSON.parse(fs.readFileSync(path.join(ROOT, 'cin-inventory.json'), 'utf8'));
 const cinUnits = cin.units;
 const cinEq = cin.equipment;
+const cinBaseUrl = 'http://www.ci-n.com/~jcampbel/rpgs/battletech/';
+const cinArchivePattern = /^https:\/\/web\.archive\.org\/web\/(\d{14})\/http:\/\/www\.ci-n\.com\/~jcampbel\/rpgs\/battletech\//;
+const cinArchiveOk = (url, originalUrl) => {
+  const m = typeof url === 'string' ? url.match(cinArchivePattern) : null;
+  return !!m && url === `https://web.archive.org/web/${m[1]}/${originalUrl}`;
+};
 const cinCanon = (s) => {
   let x = String(s || '').toLowerCase().replace(/[’']/g, '');
   x = x.replace(/[a-z0-9]+/g, (seg) => seg.replace(/^([a-z]+)(\d+)$/, '$1-$2'));
@@ -309,7 +315,12 @@ for (const u of cinUnits) {
   const m = u.mordel || {};
   const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
   cinCounts[m.status] = (cinCounts[m.status] || 0) + 1;
-  if (!['retained', 'excluded', 'type-not-covered'].includes(m.status) || m.checked !== '2026-12-15' || !Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base)) { cinFail.push({ name: u.name, issue: 'invalid status shape' }); continue; }
+  const orig = cinBaseUrl + u.sourceFile;
+  const urlOk = u.originalUrl === orig && typeof u.waybackCaptured === 'boolean' && (u.waybackCaptured ? cinArchiveOk(u.archiveUrl, orig) : u.archiveUrl === null);
+  const overlapArr = Array.isArray(m.overlap) ? m.overlap : null;
+  const overlapTot = Number.isInteger(m.overlapTotal) && m.overlapTotal >= 0;
+  const overlapOk = overlapArr && overlapTot && (m.status === 'retained' ? (m.overlapTotal > 0 ? overlapArr.length === Math.min(3, m.overlapTotal) : overlapArr.length === 0) : (overlapArr.length === 0 && m.overlapTotal === 0));
+  if (!['retained', 'excluded', 'type-not-covered'].includes(m.status) || m.checked !== '2026-12-15' || !Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base) || !urlOk || !overlapOk) { cinFail.push({ name: u.name, issue: 'invalid status/url/overlap shape' }); continue; }
   const t = cinType(u.category);
   if (m.status === 'type-not-covered') {
     if (t || !cinUncovered.has(u.category) || matches.length) cinFail.push({ name: u.name, issue: 'type-not-covered on covered/wrong type' });
@@ -338,14 +349,39 @@ const cinFasa = cinUnits.filter((u) => u.sourceSet !== 'TRO 3031');
 if (cinTro.length !== 172 || cinTro.filter((u) => u.mordel.status === 'retained').length !== 124 || cinTro.filter((u) => u.mordel.status === 'excluded').length !== 31 || cinTro.filter((u) => u.mordel.status === 'type-not-covered').length !== 17) cinCountFail.push({ tro: cinTro.length });
 if (cinFasa.length !== 152 || cinFasa.filter((u) => u.mordel.status === 'retained').length !== 1 || cinFasa.filter((u) => u.mordel.status === 'excluded').length !== 151) cinCountFail.push({ fasa: cinFasa.length });
 for (const n of ['CAT-1A Manx', 'CAT-4B Siamese', 'CRD-3L Crusader LAM']) { const u = cinUnits.find((x) => x.name === n); if (!u || u.mordel.status !== 'excluded' || !u.mordel.model.length) cinCountFail.push({ modelExclusion: n }); }
-report('ci-n unit count/model-exclusion failures:', cinCountFail);
+const cinCaptured = cinUnits.filter((u) => u.waybackCaptured);
+const cinMirrorOnly = cinUnits.filter((u) => !u.waybackCaptured);
+const cinTroCaptured = cinTro.filter((u) => u.waybackCaptured).length;
+const cin3025Captured = cinFasa.filter((u) => u.sourceSet === 'FASA TRO 3025' && u.waybackCaptured).length;
+const cin3060Captured = cinFasa.filter((u) => u.sourceSet === 'FASA TRO 3060' && u.waybackCaptured).length;
+const cinMirrorTro = cinMirrorOnly.filter((u) => u.sourceSet === 'TRO 3031').map((u) => u.sourceFile).sort();
+const cinMirrorTroExpected = ['techreadout/DTH-2S-DeathHawk-stats.html', 'techreadout/PLD-2N-Paladin-stats.html', 'techreadout/S-UH8-Storm-stats.html', 'techreadout/SHD-2K-ShadowHawk-stats.html', 'techreadout/TRT-1E-Turtle-stats.html', 'techreadout/Tarawa-stats.html'].sort();
+const cinFasaCaptured = cinFasa.filter((u) => u.waybackCaptured).map((u) => u.name).sort();
+const cinFasaCapturedExpected = ['AS7-D Atlas', 'LCT-1V Locust', 'VND-1R Vindicator', 'WHM-6R Warhammer', 'Ares Medium Tank', 'Epona Prime', 'Ku Wheeled Assault Tank', 'Mars Assault Vehicle', 'Odin Scout Tank', 'Oro Heavy Tank'].sort();
+const wb = cin.site?.wayback || {};
+if (cinCaptured.length !== 176 || cinMirrorOnly.length !== 148 || cinTroCaptured !== 166 || cin3025Captured !== 4 || cin3060Captured !== 6 || JSON.stringify(cinMirrorTro) !== JSON.stringify(cinMirrorTroExpected) || JSON.stringify(cinFasaCaptured) !== JSON.stringify(cinFasaCapturedExpected)) cinCountFail.push({ wayback: { captured: cinCaptured.length, mirrorOnly: cinMirrorOnly.length, tro: cinTroCaptured, y3025: cin3025Captured, y3060: cin3060Captured } });
+if (wb.unitStatPages?.total !== 324 || wb.unitStatPages.captured !== 176 || wb.unitStatPages.mirrorOnly !== 148 || wb.unitStatPages.bySet?.['TRO 3031']?.captured !== 166 || wb.unitStatPages.bySet?.['TRO 3031']?.mirrorOnly !== 6 || wb.unitStatPages.bySet?.['FASA TRO 3025']?.captured !== 4 || wb.unitStatPages.bySet?.['FASA TRO 3025']?.mirrorOnly !== 53 || wb.unitStatPages.bySet?.['FASA TRO 3060']?.captured !== 6 || wb.unitStatPages.bySet?.['FASA TRO 3060']?.mirrorOnly !== 89 || wb.equipmentExamplePages?.captured !== 50 || wb.equipmentExamplePages?.mirrorOnly !== 2 || wb.houseRulesCaptured !== false || !/\[\]/.test(wb.houseRulesEvidence || '') || !/Wayback CDX/.test(wb.source || '') || cin.stats?.wayback?.unitsCaptured !== 176 || cin.stats.wayback.unitsMirrorOnly !== 148 || cin.stats.wayback.equipmentCaptured !== 50 || cin.stats.wayback.equipmentMirrorOnly !== 2 || cin.site.mirrorLive !== true || cin.site.mirrorHttpStatus !== 200) cinCountFail.push({ waybackSite: wb });
+report('ci-n unit count/model-exclusion/Wayback provenance failures:', cinCountFail);
+const cinOverlapFail = [];
+const cinRetainedOverlap = cinUnits.filter((u) => u.mordel.status === 'retained' && u.mordel.overlapTotal > 0);
+if (cinRetainedOverlap.length !== 93) cinOverlapFail.push({ count: cinRetainedOverlap.length });
+for (const u of cinUnits.filter((x) => x.mordel.status === 'retained' && x.mordel.overlapTotal > 0)) {
+  const t = cinType(u.category);
+  for (const s of u.mordel.overlap) {
+    const mm = String(s).match(/^(BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+    const r = mm ? mordelByKey.get(`${typeMap[mm[1]] || mm[1]}||${Number(mm[2])}`) : null;
+    if (!r || r.unit_type_short !== t || !String(s).startsWith(`${r.unit_type} id ${r.id} "${r.name}"`)) cinOverlapFail.push({ name: u.name, match: s });
+  }
+}
+report('ci-n shared-chassis overlap disclosure failures:', cinOverlapFail);
 
 const cinEqStatuses = new Set(['excluded', 'retained', 'not-a-single-item']);
 const cinEqFail = [];
 for (const e of cinEq) {
   const m = e.mordel || {};
   const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
-  if (!e.name || !e.kind || !cinEqStatuses.has(m.status) || m.checked !== '2026-12-15' || !m.reason || !Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base)) { cinEqFail.push({ name: e.name, issue: 'shape' }); continue; }
+  const eqUrlOk = e.sourceUrl === cinBaseUrl + String(e.sourceUrl || '').split('/battletech/')[1] && typeof e.waybackCaptured === 'boolean' && (e.waybackCaptured ? cinArchiveOk(e.archiveUrl, e.sourceUrl) : e.archiveUrl === null);
+  if (!e.name || !e.kind || !cinEqStatuses.has(m.status) || m.checked !== '2026-12-15' || !m.reason || !Array.isArray(m.exact) || !Array.isArray(m.model) || !Array.isArray(m.base) || !eqUrlOk) { cinEqFail.push({ name: e.name, issue: 'shape' }); continue; }
   if (m.status === 'excluded') {
     if (!matches.length) { cinEqFail.push({ name: e.name, issue: 'excluded without match' }); continue; }
     for (const s of matches) {
@@ -359,11 +395,14 @@ for (const e of cinEq) {
 }
 const cinEqCounts = cinEq.reduce((a, e) => { a[e.mordel?.status] = (a[e.mordel?.status] || 0) + 1; return a; }, {});
 if (cinEq.length !== 52 || cinEqCounts.excluded !== 50 || (cinEqCounts.retained || 0) !== 0 || cinEqCounts['not-a-single-item'] !== 2) cinEqFail.push({ issue: 'counts', counts: cinEqCounts });
+const cinEqCaptured = cinEq.filter((e) => e.waybackCaptured);
+const cinEqMirrorOnly = cinEq.filter((e) => !e.waybackCaptured).map((e) => e.name).sort();
+if (cinEqCaptured.length !== 50 || JSON.stringify(cinEqMirrorOnly) !== JSON.stringify(['Cargo (150 tons)', 'Laser Anti-Missile System'])) cinEqFail.push({ issue: 'wayback provenance', captured: cinEqCaptured.length, mirrorOnly: cinEqMirrorOnly });
 report('ci-n equipment rows without valid independent status/match:', cinEqFail);
 
 const ciSiteCheck = siteChecks.find((s) => s.id === 'ci-n');
 const ciSiteFail = [];
-if (!ciSiteCheck || ciSiteCheck.status !== 'dead' || ciSiteCheck.excavated !== true || ciSiteCheck.recoverable !== true || ciSiteCheck.checked !== '2026-12-15' || !ciSiteCheck.alternateUrl || !/www\.ci-n\.com/.test(ciSiteCheck.check || '') || !/Wayback/.test(ciSiteCheck.capture || '') || !/324/.test(ciSiteCheck.recovered || '')) ciSiteFail.push(ciSiteCheck || 'missing ci-n site check');
+if (!ciSiteCheck || ciSiteCheck.status !== 'dead' || ciSiteCheck.excavated !== true || ciSiteCheck.recoverable !== true || ciSiteCheck.checked !== '2026-12-15' || !ciSiteCheck.alternateUrl || !/www\.ci-n\.com/.test(ciSiteCheck.check || '') || !/Wayback/.test(ciSiteCheck.capture || '') || !/176/.test(ciSiteCheck.capture || '') || !/148/.test(ciSiteCheck.capture || '') || !/mirror-only/.test(ciSiteCheck.capture || '') || !/324/.test(ciSiteCheck.recovered || '') || ciSiteCheck.mirrorLive !== true || ciSiteCheck.mirrorHttpStatus !== 200 || ciSiteCheck.waybackCapturedStats !== 176 || ciSiteCheck.waybackMirrorOnlyStats !== 148 || ciSiteCheck.waybackHouseRulesCaptured !== false) ciSiteFail.push(ciSiteCheck || 'missing ci-n site check');
 report('ci-n site check status/evidence failures:', ciSiteFail);
 const spotFail = [];
 const j27 = extra.genericRows.find((x) => x.name === 'J-27 Ordnance Transport Tractor / Trailer');
