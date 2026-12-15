@@ -1,4 +1,4 @@
-// The vehicle record sheet page: one saved Combat Vehicle as the sheet to print at the table, with a short bar above it (not printed).
+// The vehicle record sheet page: one saved Combat Vehicle, a built-in Pleiades design or a team sample with a built sheet, as the sheet to print at the table, with a short bar above it (not printed).
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
@@ -7,6 +7,8 @@ import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { pleiadesSpecOf } from "../../data/pleiades-designs";
 import { pleiadesDesignOf } from "../../rules/pleiades-designs";
+import { teamSampleSpecOf } from "../../data/team-samples";
+import { teamSampleRecordOf } from "../../rules/team-samples";
 import { vehicleOmni } from "../../rules/vehicle/omni";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { checkVehicle } from "../../rules/vehicle/checks";
@@ -51,7 +53,11 @@ function SheetLoader({ id }: { id: string }) {
         if (!entry) {
           const spec = pleiadesSpecOf(id);
           if (spec?.family === "vehicle") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
-          else setLoaded({ state: "missing" });
+          else {
+            const team = teamSampleSpecOf(id);
+            if (team?.family === "vehicle" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
+            else setLoaded({ state: "missing" });
+          }
         } else if (entry.chassis) {
           // An OmniVehicle chassis prints one configuration, or the base (c=base); the Primary where the address names none.
           const wanted = configuration === BASE || entry.chassis.configurations.some((c) => c.id === configuration) ? configuration : primaryOf(entry.chassis)?.id;

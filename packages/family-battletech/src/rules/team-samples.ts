@@ -107,6 +107,7 @@ function vehicleRecord(spec: TeamVehicleSpec, editionId: string, catalog: Catalo
   record.notes = {
     ...record.notes,
     overview: spec.mode === "" ? TEAM_SAMPLE_CREDIT : `${spec.mode}. ${TEAM_SAMPLE_CREDIT}`,
+    ...(spec.sheetNote === undefined ? {} : { notes: spec.sheetNote }),
   };
   return record;
 }

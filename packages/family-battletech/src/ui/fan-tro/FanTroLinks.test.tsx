@@ -134,6 +134,36 @@ describe("Pleiades design links", () => {
     });
   });
 
+  it("prints the Moat's hydrofoil and submarine record sheets from their ids before they are saved", async () => {
+    for (const [id, mode, motive, cruise, flank, cost] of [
+      ["team-moat-dvb-1-hydrofoil", "Hydrofoil", "hydrofoil", "8", "12", "940,625 C-bills"],
+      ["team-moat-dvb-1-submarine", "Submarine", "submarine", "4", "6", "1,075,000 C-bills"],
+    ] as const) {
+      const router = createMemoryRouter([{ path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> }], {
+        initialEntries: [`/battletech/classic/vehicle-sheet?id=${id}`],
+      });
+      render(<RouterProvider router={router} />);
+      expect(await screen.findByRole("heading", { level: 1, name: "Moat DVB-1 record sheet" })).toBeTruthy();
+      const sheet = screen.getByRole("img", { name: "Moat DVB-1 record sheet" });
+      const row = (label: string): string | null | undefined => screen.queryByText(label, { selector: "dt" })?.nextElementSibling?.textContent;
+      expect(row("Type")).toBe(`Naval (${motive}), with a turret`);
+      expect(row("Tonnage")).toBe("30 tons");
+      expect(row("Cruising MP")).toBe(cruise);
+      expect(row("Flank MP")).toBe(flank);
+      expect(row("Armor")).toBe("Standard, 8 tons");
+      expect(row("Structure")).toBe("3 points a location");
+      expect(row("Crew")).toBe("2");
+      expect(row("Weight used")).toBe("30 of 30 tons");
+      expect(row("Cost")).toBe(cost);
+      const drawn = [...sheet.querySelectorAll("text")].map((t) => t.textContent ?? "").join(" ");
+      expect(drawn).toContain(`${mode} mode. Dive boat: change mode only in water Depth 1+`);
+      expect(drawn).toContain("NOT OFFICIAL");
+      expect(drawn).not.toContain("OFFICIAL:");
+      expect(await (await openVehicleStorage()).get(id)).toBeUndefined();
+      cleanup();
+    }
+  });
+
   it("opens a team aerospace sample in Classic as an unsaved preview, and saves it only on Save", async () => {
     const user = userEvent.setup();
     const id = "team-redoubt-rdt-1-shuttle";
