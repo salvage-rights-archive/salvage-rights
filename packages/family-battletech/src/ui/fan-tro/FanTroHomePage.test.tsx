@@ -1,4 +1,5 @@
 import { cleanup, render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { GAME_ART } from "../../artwork/games";
@@ -22,15 +23,49 @@ describe("Fan TROs home", () => {
     expect(GAME_ART["fan-tros"]?.artwork.alt.endsWith("(AI-generated)")).toBe(true);
   });
 
-  it("lists every Pleiades Mechworks design and equipment row, and the team's own units", () => {
+  it("keeps each TRO behind its own clickable subcard", async () => {
+    const user = userEvent.setup();
     render(
       <MemoryRouter>
         <FanTroHomePage />
       </MemoryRouter>,
     );
     expect(screen.getByRole("heading", { level: 1, name: "Fan TROs" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 2, name: "Pleiades Mechworks" })).toBeTruthy();
-    expect(screen.getByRole("heading", { level: 2, name: "Salvage Rights Archive Team" })).toBeTruthy();
+    const pleiades = screen.getByRole("button", { name: /^Pleiades Mechworks/ });
+    const team = screen.getByRole("button", { name: /^Salvage Rights Archive Team/ });
+    expect(pleiades.getAttribute("aria-expanded")).toBe("false");
+    expect(team.getAttribute("aria-expanded")).toBe("false");
+    expect(document.querySelectorAll(".ft-entry")).toHaveLength(0);
+    expect(screen.queryByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeNull();
+
+    await user.click(pleiades);
+    expect(pleiades.getAttribute("aria-expanded")).toBe("true");
+    expect(screen.queryByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeNull();
+    expect(pleiades.getAttribute("aria-controls")).toBe("ft-tro-pleiades-body");
+    expect(document.querySelectorAll(".ft-entry")).toHaveLength(
+      PLEIADES_DESIGNS.length + PLEIADES_EQUIPMENT.flatMap((group) => group.items).length,
+    );
+
+    await user.click(team);
+    expect(team.getAttribute("aria-expanded")).toBe("true");
+    expect(team.getAttribute("aria-controls")).toBe("ft-tro-srat-body");
+    expect(screen.getByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeTruthy();
+
+    await user.click(pleiades);
+    expect(pleiades.getAttribute("aria-expanded")).toBe("false");
+    expect(document.querySelectorAll(".ft-entry")).toHaveLength(0);
+    expect(screen.getByRole("heading", { level: 3, name: "Gabion GBN-2S" })).toBeTruthy();
+  });
+
+  it("lists every Pleiades Mechworks design and equipment row, and the team's own units", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <FanTroHomePage />
+      </MemoryRouter>,
+    );
+    await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
+    await user.click(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ }));
 
     const listed = [...document.querySelectorAll(".ft-entry__name")].map((node) => node.textContent);
     const equipment = PLEIADES_EQUIPMENT.flatMap((group) => group.items);
@@ -58,12 +93,14 @@ describe("Fan TROs home", () => {
     }
   });
 
-  it("links every Pleiades design to its Classic build and its Alpha Strike card", () => {
+  it("links every Pleiades design to its Classic build and its Alpha Strike card", async () => {
+    const user = userEvent.setup();
     render(
       <MemoryRouter>
         <FanTroHomePage />
       </MemoryRouter>,
     );
+    await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
     for (const spec of PLEIADES_DESIGNS) {
       const id = encodeURIComponent(pleiadesDesignId(spec));
       const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });
@@ -73,12 +110,14 @@ describe("Fan TROs home", () => {
     }
   });
 
-  it("links every team sample mode to its Classic record and its Alpha Strike card", () => {
+  it("links every team sample mode to its Classic record and its Alpha Strike card", async () => {
+    const user = userEvent.setup();
     render(
       <MemoryRouter>
         <FanTroHomePage />
       </MemoryRouter>,
     );
+    await user.click(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ }));
     for (const spec of TEAM_SAMPLES) {
       const unit = SALVAGE_RIGHTS_PUBLISHER.units.find((one) => one.id === spec.unitId);
       if (unit === undefined) throw new Error(`${spec.unitId} is missing`);

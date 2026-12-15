@@ -2,7 +2,8 @@
 // Pleiades Mechworks' designs and homebrew equipment come straight from the Classic ready-made data, so every design
 // and item the app offers is listed here. The Salvage Rights Archive Team's own units and transformable samples come
 // from data/fan-tro.ts. Nothing here is saved: links open previews, and a preview saves only when Save is pressed.
-import { Fragment } from "react";
+import { Fragment, useState } from "react";
+import type { ReactNode } from "react";
 import { Link } from "react-router";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
@@ -200,6 +201,38 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
   );
 }
 
+function TroCard({ id, title, meta, children }: { id: string; title: string; meta: string; children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  const titleId = `ft-tro-${id}-title`;
+  const bodyId = `ft-tro-${id}-body`;
+  return (
+    <section className="ft-tro" aria-labelledby={titleId}>
+      <h2 className="ft-tro__title" id={titleId}>
+        <button
+          type="button"
+          className="ft-tro__toggle"
+          aria-expanded={open}
+          aria-controls={bodyId}
+          onClick={() => {
+            setOpen(!open);
+          }}
+        >
+          <span className="ft-tro__name">{title}</span>
+          <span className="ft-tro__meta">{meta}</span>
+          <span className="ft-tro__action" aria-hidden="true">
+            {open ? "Close" : "Open"}
+          </span>
+        </button>
+      </h2>
+      {open && (
+        <div className="ft-tro__body" id={bodyId}>
+          {children}
+        </div>
+      )}
+    </section>
+  );
+}
+
 export default function FanTroHomePage() {
   const mechs = PLEIADES_DESIGNS.filter((spec): spec is PleiadesMechSpec => spec.family === "mech");
   const vehicles = PLEIADES_DESIGNS.filter((spec): spec is PleiadesVehicleSpec => spec.family === "vehicle");
@@ -210,58 +243,71 @@ export default function FanTroHomePage() {
       <GamePicture game="fan-tros" />
       <p className="ft-lead">
         Fan technical readouts: units and equipment made by the community, kept under the name of the maker. Everything
-        here is fan work, not an official BattleTech book or unit. Open an entry to read its figures. Every Pleiades design
-        and every Salvage Rights Archive Team sample links to its built-out Classic unit and to its Alpha Strike card. A
-        link opens a preview: nothing is saved until you press Save.
+        here is fan work, not an official BattleTech book or unit. Open a TRO subcard to see its contents, then open an
+        entry to read its figures. Every Pleiades design and every Salvage Rights Archive Team sample links to its
+        built-out Classic unit and to its Alpha Strike card. A link opens a preview: nothing is saved until you press
+        Save.
       </p>
 
-      <section className="bt-section ft-publisher" aria-labelledby="ft-pleiades">
-        <h2 id="ft-pleiades">Pleiades Mechworks</h2>
-        <p>
-          Homebrew equipment and ready-made designs from the r/NormalBattletech posts by u/PleiadesMechworks. The
-          Classic BattleTech home offers the same designs as ready-made units under the two current editions.
-        </p>
-        <p className="bt-hint">
-          Used with permission under CC BY-NC 4.0. The idea and the printed figures are Pleiades Mechworks'; the rules
-          work and any figure a post leaves out are the Salvage Rights Archive Team's. Never OFFICIAL.
-        </p>
+      <div className="ft-tros">
+        <TroCard
+          id="pleiades"
+          title="Pleiades Mechworks"
+          meta={`${String(designers)} designs, ${String(PLEIADES_ROWS.length)} equipment rows`}
+        >
+          <div className="ft-publisher">
+            <p>
+              Homebrew equipment and ready-made designs from the r/NormalBattletech posts by u/PleiadesMechworks. The
+              Classic BattleTech home offers the same designs as ready-made units under the two current editions.
+            </p>
+            <p className="bt-hint">
+              Used with permission under CC BY-NC 4.0. The idea and the printed figures are Pleiades Mechworks'; the
+              rules work and any figure a post leaves out are the Salvage Rights Archive Team's. Never OFFICIAL.
+            </p>
 
-        <h3 id="ft-pleiades-designs">{`Designs (${String(designers)})`}</h3>
-        <h4 className="ft-kind">{`BattleMechs (${String(mechs.length)})`}</h4>
-        <ul className="ft-entries" aria-labelledby="ft-pleiades-designs">
-          {mechs.map((spec) => (
-            <li key={spec.name}>
-              <DesignEntry spec={spec} />
-            </li>
-          ))}
-        </ul>
-        <h4 className="ft-kind">{`Vehicles (${String(vehicles.length)})`}</h4>
-        <ul className="ft-entries">
-          {vehicles.map((spec) => (
-            <li key={spec.name}>
-              <DesignEntry spec={spec} />
-            </li>
-          ))}
-        </ul>
+            <h3 id="ft-pleiades-designs">{`Designs (${String(designers)})`}</h3>
+            <h4 className="ft-kind">{`BattleMechs (${String(mechs.length)})`}</h4>
+            <ul className="ft-entries" aria-labelledby="ft-pleiades-designs">
+              {mechs.map((spec) => (
+                <li key={spec.name}>
+                  <DesignEntry spec={spec} />
+                </li>
+              ))}
+            </ul>
+            <h4 className="ft-kind">{`Vehicles (${String(vehicles.length)})`}</h4>
+            <ul className="ft-entries">
+              {vehicles.map((spec) => (
+                <li key={spec.name}>
+                  <DesignEntry spec={spec} />
+                </li>
+              ))}
+            </ul>
 
-        <h3 id="ft-pleiades-equipment">{`Equipment (${String(PLEIADES_ROWS.length)})`}</h3>
-        <ul className="ft-entries" aria-labelledby="ft-pleiades-equipment">
-          {PLEIADES_ROWS.map((row) => (
-            <li key={row.id}>
-              <EquipmentEntry row={row} />
-            </li>
-          ))}
-        </ul>
-      </section>
+            <h3 id="ft-pleiades-equipment">{`Equipment (${String(PLEIADES_ROWS.length)})`}</h3>
+            <ul className="ft-entries" aria-labelledby="ft-pleiades-equipment">
+              {PLEIADES_ROWS.map((row) => (
+                <li key={row.id}>
+                  <EquipmentEntry row={row} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </TroCard>
 
-      <section className="bt-section ft-publisher" aria-labelledby="ft-srat">
-        <h2 id="ft-srat">{SALVAGE_RIGHTS_PUBLISHER.name}</h2>
-        <p>{SALVAGE_RIGHTS_PUBLISHER.intro}</p>
-        <p className="bt-hint">{SALVAGE_RIGHTS_PUBLISHER.licence}</p>
-        {SALVAGE_RIGHTS_PUBLISHER.units.map((unit) => (
-          <UnitEntry key={unit.id} unit={unit} />
-        ))}
-      </section>
+        <TroCard
+          id="srat"
+          title={SALVAGE_RIGHTS_PUBLISHER.name}
+          meta={`${String(SALVAGE_RIGHTS_PUBLISHER.units.length)} units`}
+        >
+          <div className="ft-publisher">
+            <p>{SALVAGE_RIGHTS_PUBLISHER.intro}</p>
+            <p className="bt-hint">{SALVAGE_RIGHTS_PUBLISHER.licence}</p>
+            {SALVAGE_RIGHTS_PUBLISHER.units.map((unit) => (
+              <UnitEntry key={unit.id} unit={unit} />
+            ))}
+          </div>
+        </TroCard>
+      </div>
     </div>
   );
 }
