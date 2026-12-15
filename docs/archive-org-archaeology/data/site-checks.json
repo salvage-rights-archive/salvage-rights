@@ -165,5 +165,83 @@
     "waybackCapturedStats": 176,
     "waybackMirrorOnlyStats": 148,
     "waybackHouseRulesCaptured": false
+  },
+  {
+    "id": "moerdyk",
+    "site": "Marauder's BattleTech Web Site (Jeff Moerdyk)",
+    "originalUrl": "http://www.csc.calpoly.edu/~jmoerdyk/Btech/btech.html",
+    "status": "dead",
+    "checked": "2026-12-15",
+    "check": "Original URL redirects to users.csc.calpoly.edu and returns HTTP 404 (checked 2026-12-15).",
+    "capture": "Main page capture 2001-12-17; Calbrig/Vanguard tech pages captured 1999-2000 and 2001; Vanguard Naval Group page 2001-01-11; Vanguard main page 2000-04-12.",
+    "recovered": "19 recovered design pages (10 Vanguard configuration pages, 9 Calbrig custom variants) plus the Vanguard Naval Group page with 4 vessel entries (Arctic Wolf, Victory, Achillies-C, Vandal; Vandal specs missing). 23 unit rows: 4 retained as new to Mordel, 15 excluded as Mordel duplicates, 4 type-not-covered.",
+    "permission": "No reuse permission found on the recovered pages; not granted.",
+    "recoverable": true,
+    "excavated": true
+  },
+  {
+    "id": "sampson",
+    "site": "Sampson Mechanized Industries (Nic's BattleTech Page)",
+    "originalUrl": "http://infoweb.magi.com/~chopla/nicholas/NIC2.html",
+    "status": "dead",
+    "checked": "2026-12-15",
+    "check": "DNS lookup fails for infoweb.magi.com (checked 2026-12-15).",
+    "capture": "Main page 2000-02-29; catalog 1999-11-04; equipment page 2000-02-08; recovered design pages captured 1999-2000 (Star Fire 2000-12-14, Arrow II 2000-04-10).",
+    "recovered": "Recovered site home, 28-link design catalog, 9 New Equipment sections and 26 of 28 design links (22 single-design stat pages plus 4 NetMechs compilation pages containing 7 designs). 29 unit rows: 22 retained, 3 excluded, 4 type-not-covered; 19 equipment rows: 18 retained, 1 excluded. Two catalog links were not recovered: blwd-03.html (Black Widow) and conquer.htm (Conqueror DropShip).",
+    "permission": "No reuse permission found on the recovered pages; not granted.",
+    "recoverable": true,
+    "excavated": true
+  },
+  {
+    "id": "dbx",
+    "site": "DBX Industries",
+    "originalUrl": "http://www.winternet.com/~davion/preview.html",
+    "status": "dead",
+    "checked": "2026-12-15",
+    "check": "Original preview page returns HTTP 404 on www.winternet.com (checked 2026-12-15).",
+    "capture": "Spring 3061 catalog (mechs.html) capture 1999-11-27; main/preview captures 2000-03-02 and earlier.",
+    "recovered": "Recovered Spring 3061 catalog with 61 entries (56 BattleMechs and 5 vehicle entries) and 3 individual stat/description pages (Blue Streak, The Brick and The Wings of Doom VTOLs). 61 catalog unit rows checked: 57 retained, 4 excluded as Mordel duplicates, 0 type-not-covered. Individual stat pages were not all recovered; catalog rows without a recovered page show catalog-index data only.",
+    "permission": "Catalog disclaimer says BattleTech/FASA terms are FASA property and DBX Industries is the owner's creation; no reuse permission found; not granted.",
+    "recoverable": true,
+    "excavated": true
+  },
+  {
+    "id": "david-low",
+    "site": "David Low's BattleTech Page",
+    "originalUrl": "http://www.kurasc.kyoto-u.ac.jp/~dlow/btech.html",
+    "status": "dead",
+    "checked": "2026-12-15",
+    "check": "DNS lookup fails for www.kurasc.kyoto-u.ac.jp (checked 2026-12-15).",
+    "capture": "Root capture 2002-06-08; directory listing 2002-06-08; Complete BattleMech Listing v2.5.1 capture 2002-06-20; flavour/200-ton pages 2002-02-03.",
+    "recovered": "Recovered reference pages only: Complete BattleMech Listing v2.5.1 (about 90 KB canon listing), 200-ton design notes, flavour page and directory listing. No custom unit or equipment stat pages were recovered; reference-only lead.",
+    "permission": "No reuse permission found; not granted. Recovered material is a canon reference listing.",
+    "recoverable": true,
+    "excavated": true
+  },
+  {
+    "id": "tech-factory",
+    "site": "The Tech Factory (Gregg Dieckhaus)",
+    "originalUrl": "http://webusers.anet-stl.com/~gdieck/tfhome.html",
+    "status": "dead",
+    "checked": "2026-12-15",
+    "check": "DNS lookup fails for webusers.anet-stl.com (checked 2026-12-15).",
+    "capture": "Home page 2002-12-13; selected fanzine issue pages 1999-2000 captures (tf4 2000-02-29, tf6 1999-10-22, bpv 1999-10-13).",
+    "recovered": "Recovered home page and link list for fanzine issues/BPV pages; no individual unit or equipment stat pages were parsed in this pass. Reference/lead only (fanzine links recorded in section 13).",
+    "permission": "No reuse permission found; not granted.",
+    "recoverable": true,
+    "excavated": true
+  },
+  {
+    "id": "company-store",
+    "site": "The Company Store (Michael Flynn)",
+    "originalUrl": "http://www.magpage.com/~flynnmj/TCS.html",
+    "status": "dead",
+    "checked": "2026-12-15",
+    "check": "DNS lookup fails for www.magpage.com (checked 2026-12-15); later 2025 Wayback capture is a parked page.",
+    "capture": "Functional site capture 1999-01-17; later 2025 capture is a parked domain page.",
+    "recovered": "Recovered 1999 home page with History, ISCS, Bookstore and TO&E navigation links. No unit or equipment stat pages recovered in this pass; reference-only lead.",
+    "permission": "No reuse permission found; site footer says FASA material used without permission; not granted to this archive.",
+    "recoverable": true,
+    "excavated": true
   }
 ]
