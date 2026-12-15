@@ -421,8 +421,14 @@ const equipmentCheck: VehicleCheck = {
       if (row.kind === "weapon") weapons.add(row.id);
       if (row.kind === "ammunition") ammo.add(row.id);
     }
+    const hasBin = (weaponId: string): boolean => {
+      const base = ammoIdOf(weaponId);
+      if (ammo.has(base)) return true;
+      const half = base.replace(/-is$/, "-half-is").replace(/-clan$/, "-half-clan");
+      return weaponId.includes("machine-gun") && ammo.has(half);
+    };
     for (const id of weapons) {
-      if (!edition && catalog.byId(ammoIdOf(id)) !== undefined && !ammo.has(ammoIdOf(id))) out.push(finding("equipment", "warning", `${catalog.byId(id)?.name ?? id} has no ammunition on the unit.`, { where: { field: "mounts" }, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
+      if (!edition && catalog.byId(ammoIdOf(id)) !== undefined && !hasBin(id)) out.push(finding("equipment", "warning", `${catalog.byId(id)?.name ?? id} has no ammunition on the unit.`, { where: { field: "mounts" }, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
     }
     for (const id of ammo) {
       const weapon = id.replace(/^ammo-/, "");

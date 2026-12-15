@@ -212,7 +212,6 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
   {
     family: "vehicle", book: PLEIADES_WEASEL, name: "Weasel", chassis: "Weasel Light Weapon Carrier", model: "", tons: 8, year: 3025, note: CREDIT_NOTE + YEAR_OURS, cost: 84_240, bv: 150, motive: "tracked", cruise: 7, engine: "ice", turret: false,
     armor: { f: 10, l: 10, r: 10, b: 10 }, armorTons: 2.5, heatSinks: 0, mounts: [["machine-gun-is", "f"], ["ammo-machine-gun-half-is", "body", 0.5]],
-    slips: ["The sheet's half-ton magazine is the Machine Gun Ammo (Half Ton) row; the ammunition check pairs a gun only with its full-ton row, so it reports the gun as unloaded. The print is kept."],
   },
   {
     family: "vehicle", book: PLEIADES_BULLSEYE, name: "Bullseye BST-1", chassis: "Bullseye", model: "BST-1", tons: 20, year: 3025, note: CREDIT_NOTE + YEAR_OURS, cost: 483_000, bv: 474, motive: "tracked", cruise: 6, engine: "standard", turret: true,

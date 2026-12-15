@@ -177,7 +177,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "mode": "a"
         }
       ],
-      "role": null,
+      "role": "Transport",
       "pv": 27,
       "damage": {
         "s": {
@@ -207,6 +207,20 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "code": "LG",
           "values": [],
           "raw": "LG"
+        },
+        {
+          "code": "IT",
+          "values": [
+            "5"
+          ],
+          "raw": "IT5"
+        },
+        {
+          "code": "CT",
+          "values": [
+            "2.5-D1"
+          ],
+          "raw": "CT2.5-D1"
         },
         {
           "code": "ARTS",
@@ -316,7 +330,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Skirmisher",
-      "pv": 36,
+      "pv": 39,
       "damage": {
         "s": {
           "value": 3
@@ -327,7 +341,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         "l": null
       },
       "ov": 0,
-      "armor": 5,
+      "armor": 6,
       "structure": 2,
       "specials": []
     }
@@ -351,7 +365,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Skirmisher",
-      "pv": 30,
+      "pv": 33,
       "damage": {
         "s": {
           "value": 3
@@ -362,7 +376,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         "l": null
       },
       "ov": 0,
-      "armor": 5,
+      "armor": 6,
       "structure": 2,
       "specials": []
     }
@@ -588,7 +602,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Brawler",
-      "pv": 29,
+      "pv": 27,
       "damage": {
         "s": {
           "value": 2
@@ -600,7 +614,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       },
       "ov": 0,
       "armor": 7,
-      "structure": 6,
+      "structure": 4,
       "specials": []
     }
   },

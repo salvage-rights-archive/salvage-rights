@@ -3,8 +3,12 @@
 // The units are Fan-made level and never OFFICIAL. They are offered by the two current Classic editions.
 import { CURRENT_EDITIONS } from "./editions";
 import type { ReadyMadeDesign } from "./master-rules";
-import type { PlacedItem, PrintedPlate } from "../rules/ready-made-mech";
+import type { PrintedPlate } from "../rules/ready-made-mech";
 import type { VehiclePlaced } from "./battletechnology-designs";
+
+/** [id, location, count (default 1), rear, amount, first slot]. The slot is for the superheavy and tripod samples,
+ * whose fixed parts leave no room for the loose placement order. */
+export type TeamMechMount = readonly [id: string, location: string, count?: number, rear?: true, amount?: number, slot?: number];
 
 type Torso = "HD" | "CT" | "LT" | "RT";
 type Armor = Readonly<Record<Torso | "LA" | "RA" | "LL" | "RL", PrintedPlate>>;
@@ -40,7 +44,7 @@ export interface TeamMechSpec extends TeamSampleBase {
   heatSinks: number;
   armorType?: string;
   armor: Armor;
-  mounts: readonly PlacedItem[];
+  mounts: readonly TeamMechMount[];
   jump: number;
 }
 
@@ -69,6 +73,11 @@ export interface TeamAeroSpec extends TeamSampleBase {
   si: number;
   armorTons: number;
   armor: Readonly<Record<string, number>>;
+  /** Heat sinks added beyond the engine's free ones (default 10). */
+  heatSinks?: number;
+  crew?: number;
+  bays?: readonly { kind: string; capacity: number; doors: number }[];
+  quarters?: Readonly<Record<string, number>>;
   /** [arc, item id, amount] */
   mounts: readonly (readonly [string, string, number?])[];
 }
@@ -110,28 +119,34 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Redoubt RDT-1: Small Craft to superheavy 'Mech, 150 tons --------------------------------------------
   {
     family: "aero", id: "team-redoubt-rdt-1-shuttle", unitId: "redoubt-rdt-1", mode: "Shuttle mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
-    tons: 150, year: 3152, unitType: "small-craft", shape: "aerodyne", use: "military", safeThrust: 3, fuelTons: 5, si: 15, armorTons: 18,
-    armor: { NO: 80, LW: 70, RW: 70, AF: 68 },
+    tons: 150, year: 3152, recordSheet: true, sheetNote: "Shuttle mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. The Sniper fires only into the nose arc in shuttle mode; in 'Mech mode it may traverse as a turret as the class rule and fire full artillery when standing still or a short charge on the move. Crew 4: three to run the craft and one gunner.", unitType: "small-craft", shape: "aerodyne", use: "military", safeThrust: 3, fuelTons: 5, si: 15, armorTons: 18,
+    armor: { NO: 80, LW: 70, RW: 70, AF: 68 }, crew: 4, heatSinks: 10,
+    bays: [{ kind: "infantry-foot", capacity: 1, doors: 0 }, { kind: "cargo", capacity: 2.5, doors: 1 }],
+    quarters: { steerage: 4 },
     mounts: [["NO", "sniper-artillery-is"], ["NO", "medium-laser-is"], ["NO", "medium-laser-is"], ["NO", "ammo-sniper-artillery-is", 2], ["NO", GEAR, 15]],
   },
   {
     family: "mech", id: "team-redoubt-rdt-1-mech", unitId: "redoubt-rdt-1", mode: "'Mech mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
-    tons: 150, year: 3152, engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
-    armor: { HD: 12, CT: { front: 48, rear: 15 }, LT: { front: 40, rear: 12 }, RT: { front: 40, rear: 12 }, LA: 26, RA: 26, LL: 29, RL: 30 },
-    mounts: [["sniper-artillery-is", "RT"], ["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["ammo-sniper-artillery-is", "LT", 1, undefined, 2], [GEAR, "CT", 1, undefined, 15]],
+    tons: 150, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. In 'Mech mode the Sniper may traverse as a turret as the class rule and fire full artillery when standing still or a short charge on the move. The 26.5-ton cargo hold carries cargo or troops; the 4 crew include the gunner.", engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
+    armor: { HD: 12, CT: { front: 48, rear: 15 }, LT: { front: 40, rear: 12 }, RT: { front: 40, rear: 12 }, LA: 26, RA: 26, LL: 29, RL: 28 },
+    mounts: [
+      ["sniper-artillery-is", "RT", 1, undefined, undefined, 0], ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
+      ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 0], ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 1], [GEAR, "CT", 1, undefined, 15, 5],
+      ["cargo-standard-is", "CT", 1, undefined, 12, 6], ["cargo-standard-is", "LT", 1, undefined, 14.5, 2],
+    ],
     jump: 0,
   },
   // ---- Palisade PLS-1: hover to WiGE, 50 tons ---------------------------------------------------------------
   {
     family: "vehicle", id: "team-palisade-pls-1-hover", unitId: "palisade-pls-1", mode: "Hover mode", name: "Palisade PLS-1", chassis: "Palisade", model: "PLS-1",
-    tons: 50, year: 3152, motive: "hover", cruise: 8, engine: "standard", turret: false, armorTons: 9,
-    armor: { f: 45, l: 35, r: 35, b: 29 },
+    tons: 50, year: 3152, recordSheet: true, sheetNote: "Hover mode. Motive-shift vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. A destroyed lift assembly locks the current mode until repaired.", motive: "hover", cruise: 8, engine: "standard", engineRating: 175, heatSinks: 14, turret: false, armorTons: 10.5,
+    armor: { f: 52, l: 41, r: 41, b: 34 },
     mounts: [["large-laser-is", "f"], ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-4-is", "f"], ["ammo-srm-4-is", "body", 1], [GEAR, "body", 5]],
   },
   {
     family: "vehicle", id: "team-palisade-pls-1-wige", unitId: "palisade-pls-1", mode: "WiGE mode", name: "Palisade PLS-1", chassis: "Palisade", model: "PLS-1",
-    tons: 50, year: 3152, motive: "wige", cruise: 6, engine: "standard", turret: false, armorTons: 9,
-    armor: { f: 45, l: 35, r: 35, b: 29 },
+    tons: 50, year: 3152, recordSheet: true, sheetNote: "WiGE mode. Motive-shift vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. A destroyed lift assembly locks the current mode until repaired.", motive: "wige", cruise: 6, engine: "standard", engineRating: 175, heatSinks: 14, turret: false, armorTons: 10.5,
+    armor: { f: 52, l: 41, r: 41, b: 34 },
     mounts: [["large-laser-is", "f"], ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-4-is", "f"], ["ammo-srm-4-is", "body", 1], [GEAR, "body", 5]],
   },
   // ---- Bartizan BTZ-1: VTOL to WiGE, 30 tons -----------------------------------------------------------------
@@ -177,21 +192,24 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Buttress BTS-1: tripod to tracked recovery vehicle, 80 tons ------------------------------------------
   {
     family: "mech", id: "team-buttress-bts-1-mech", unitId: "buttress-bts-1", mode: "'Mech mode", name: "Buttress BTS-1", chassis: "Buttress", model: "BTS-1",
-    tons: 80, year: 3152, configuration: "tripod", engine: 320, cockpit: "tripod", heatSinks: 10,
+    tons: 80, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit in any leg jams the current mode; a hit during a change fails it. A missing leg or destroyed hip or leg actuator prevents a change. The lift hoist and cargo bay work in both modes; the 360-degree torso twist applies only in 'Mech mode.", configuration: "tripod", engine: 320, engineType: "xl", cockpit: "tripod", heatSinks: 10,
     armor: { HD: 9, CT: { front: 33, rear: 8 }, LT: { front: 24, rear: 8 }, RT: { front: 24, rear: 8 }, LA: 21, RA: 21, LL: 34, RL: 34 },
     mounts: [
-      ["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["machine-gun-is", "LT"], ["machine-gun-is", "RT"], ["ammo-machine-gun-half-is", "LT"],
-      ["lift-hoist-is", "RT"], ["cargo-standard-is", "CT", 1, undefined, 12], [GEAR, "CT", 1, undefined, 10],
+      ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
+      ["machine-gun-is", "LT", 1, undefined, undefined, 3], ["machine-gun-is", "RT", 1, undefined, undefined, 3], ["ammo-machine-gun-half-is", "LT", 1, undefined, undefined, 4],
+      ["lift-hoist-is", "RT", 1, undefined, undefined, 4], [GEAR, "LL", 1, undefined, 10, 4],
+      ["cargo-standard-is", "CT", 1, undefined, 2, 10], ["cargo-standard-is", "LT", 1, undefined, 7, 5], ["cargo-standard-is", "RT", 1, undefined, 5, 7],
+      ["cargo-standard-is", "LA", 1, undefined, 7, 5], ["cargo-standard-is", "RA", 1, undefined, 1, 5],
     ],
     jump: 0,
   },
   {
     family: "vehicle", id: "team-buttress-bts-1-vehicle", unitId: "buttress-bts-1", mode: "Vehicle mode", name: "Buttress BTS-1", chassis: "Buttress", model: "BTS-1",
-    tons: 80, year: 3152, motive: "tracked", cruise: 4, engine: "standard", turret: false, armorTons: 14,
+    tons: 80, year: 3152, recordSheet: true, sheetNote: "Vehicle mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit jams the current mode; a hit during a change fails it. The lift hoist and cargo bay work in both modes; there is no turret and no torso twist in vehicle mode.", motive: "tracked", cruise: 4, engine: "xl", engineRating: 320, turret: false, armorTons: 14,
     armor: { f: 70, l: 55, r: 55, b: 44 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["machine-gun-is", "f"], ["machine-gun-is", "l"],
-      ["ammo-machine-gun-half-is", "body", 0.5], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 12], [GEAR, "body", 10],
+      ["ammo-machine-gun-half-is", "body", 0.5], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 22], [GEAR, "body", 10],
     ],
   },
   // ---- Moat DVB-1: hydrofoil to submarine, 30 tons -----------------------------------------------------------
@@ -224,10 +242,8 @@ export const teamSamplesForUnit = (unitId: string): readonly TeamSampleSpec[] =>
 export const offersTeamSamples = (editionId: string): boolean => CURRENT_EDITIONS.includes(editionId);
 
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
-  "team-buttress-bts-1-vehicle": ["The sheet prints 80 tons; the listed parts come to 86.5 tons (a vehicle's 320 standard fusion engine weighs 34 tons, and the 12-ton cargo bay is full). The printed figures are kept."],
+  "team-buttress-bts-1-mech": ["The 'Mech sheet lists 79 tons of parts; the tracked vehicle frame weighs 1 ton more than the 'Mech frame (engine shielding), so 1 ton is unused in 'Mech mode."],
   "team-glacis-glc-1-mech": ["The 'Mech sheet lists 52 tons of standard parts; the VTOLAM class uses the shared 60-ton super-heavy frame (12 tons of structure) in both modes, which the standard 'Mech sheet does not draw as a separate line."],
-  "team-redoubt-rdt-1-mech": ["The sheet is a draft: the listed parts come to 123 tons of 150 tons, and the 20-slot Sniper is mounted in one torso."],
-  "team-buttress-bts-1-mech": ["The sheet is a draft: the cargo bay, the conversion gear and the fixed engine and gyro share the center torso slots as printed."],
 };
 
 /** The ready-made list rows the current Classic editions show: every sample with a Classic 'Mech or vehicle record. */

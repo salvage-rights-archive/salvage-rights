@@ -101,8 +101,8 @@ describe("the designs as units", () => {
       }
     }
     expect([...flaggedDesigns].sort()).toEqual([
-      "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Thagomizer 2", "bcr-tm Weasel",
-      "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Thagomizer 2", "total-warfare Weasel",
+      "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Thagomizer 2",
+      "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Thagomizer 2",
     ]);
     // The sheet's own slot layout is kept: no mount shares a cell.
     expect(flagged.filter((line) => line.includes("slots:"))).toEqual([]);
@@ -115,7 +115,6 @@ describe("the designs as units", () => {
     ]);
     for (const line of flagged.filter((one) => one.includes("Glassfish GFH"))) expect(line).toContain("unused");
     for (const line of flagged.filter((one) => one.includes("Lugger Repair VTOL"))) expect(line).toContain("armor");
-    for (const line of flagged.filter((one) => one.includes("Weasel"))) expect(line).toContain("no ammunition");
     expect(missing).toEqual([]);
   });
 

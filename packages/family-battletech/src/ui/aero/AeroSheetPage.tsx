@@ -3,7 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { aeroEditionName } from "../../data/aero";
+import { DEFAULT_EDITION } from "../../data/editions";
 import { sheetProfileFor } from "../../data/aero-sheet";
+import { teamSampleSpecOf } from "../../data/team-samples";
+import { teamSampleRecordOf } from "../../rules/team-samples";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { AeroRecord } from "../../rules/aero";
@@ -48,8 +51,11 @@ function SheetLoader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openAeroStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
-        else if (entry.chassis) {
+        if (!entry) {
+          const team = teamSampleSpecOf(id);
+          if (team?.family === "aero" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as AeroRecord, savedId: id, chassis: false });
+          else setLoaded({ state: "missing" });
+        } else if (entry.chassis) {
           // An OmniFighter chassis prints one configuration, or the base (c=base); the Primary where the address names none.
           const wanted = configuration === BASE || entry.chassis.configurations.some((c) => c.id === configuration) ? configuration : primaryOf(entry.chassis)?.id;
           const record = fighterOmni.resolve(entry.chassis, wanted ?? BASE) ?? fighterOmni.resolve(entry.chassis, BASE);

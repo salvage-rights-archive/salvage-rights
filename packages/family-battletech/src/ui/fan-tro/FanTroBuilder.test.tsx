@@ -148,6 +148,16 @@ describe("Fan TROs samples in the Classic builder", () => {
     });
   });
 
+  it.each(["master-rules-revised", "master-rules-1998"])("%s does not offer superheavy weights at Experimental rules", async (edition) => {
+    const user = userEvent.setup();
+    renderHome("?type=mech");
+    await user.selectOptions(await screen.findByLabelText("Edition"), edition);
+    const form = await screen.findByRole("form", { name: "Build a new one" });
+    await user.selectOptions(within(form).getByLabelText("Rules level"), "experimental");
+    const tons = within(form).getByLabelText<HTMLSelectElement>("Tonnage");
+    expect([...tons.options].map((option) => option.value)).not.toContain("150");
+  });
+
   it.each(CURRENT)("%s starts a 150-ton superheavy 'Mech at Advanced rules", async (edition) => {
     const user = userEvent.setup();
     renderHome("?type=mech");

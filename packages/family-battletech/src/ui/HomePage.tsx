@@ -3,7 +3,7 @@ import type { ChangeEvent } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType, RulesLevel } from "../data/chassis";
-import { apocryphalIn, asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
+import { apocryphalIn, asksLevels, baseOf, familyOffered, listedUnits, namesEras, partOffered, rulesetOf } from "../data/rulesets";
 import { newListedBattleArmor, platoonEntriesOffered, platoonName, suitBases } from "../rules/listed-units";
 import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
@@ -440,7 +440,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
   const limits = ruleset.rules?.tonnage ?? mechTypeOf({ unitType }).tonnage;
   // Superheavy weights are offered where the type may be one, at Advanced rules (Experimental in its prototype years), in the Inner Sphere and in the body's years (hide, do not mark).
   const heavyPhase = superheavyPhase({ year: yearTyped, era: eraChosen?.id, editionId: edition, unitType, configuration, tons: SUPERHEAVY.minTons });
-  const heavyOffered = mechTypeOf({ unitType }).superheavy === true && techBase === "inner-sphere" && heavyPhase !== null && levelAtLeast(level ?? "standard", levelIn(SUPERHEAVY.rulesLevel, heavyPhase));
+  const heavyOffered = mechTypeOf({ unitType }).superheavy === true && techBase === "inner-sphere" && heavyPhase !== null && levelAtLeast(level ?? "standard", levelIn(SUPERHEAVY.rulesLevel, heavyPhase)) && partOffered("cockpit", "superheavy", edition, level);
   // A weight an older book allowed (Maximum Tech p. 64, plan 1998 task 6) is offered to a BattleMech that reaches Licensed non-canon.
   const apoWeights = unitType === "mech" && levelAtLeast(level ?? "standard", "licensed-noncanon") ? [...apocryphalIn(edition).keys()].filter((key) => key.startsWith("weight:")).map((key) => Number(key.slice("weight:".length))).filter((t) => Number.isFinite(t) && t > 0) : [];
   // The structure table's rows, plus the rows an edition's own book prints beyond it (Battledroids' 5-ton row, p. 24).
