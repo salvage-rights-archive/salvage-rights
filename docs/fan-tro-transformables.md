@@ -29,15 +29,35 @@ Checked on 16 December 2026 against the rulebooks in the archive, oldest first:
   'Mech, AirMech and fighter.
 - **The BattleTech Manual: Rules of Warfare (FASA, 1987)**: the same 10%.
 - **Interstellar Operations: Alternate Eras (Catalyst)**: a standard (three-mode) LAM still
-  needs 10%; the bimodal LAM ('Mech and fighter, no AirMech) needs 15%. The book calls the
-  bimodal LAM the first attempt, built before the makers perfected the three-mode LAM, so
-  the 15% is a deliberate rule for cruder early hardware, not a slip. The QuadVee's gear in
-  the same book is 10%.
+  needs 10%; the bimodal LAM ('Mech and fighter, no AirMech) needs 15%, both rounded up to
+  the whole ton. The bimodal LAM was the Terran Hegemony's first attempt (Allied AeroSpace,
+  after the SLDF's 2680 commission); only a handful were built before the makers perfected
+  the standard LAM. So the 15% is a deliberate rule for cruder early hardware, not a slip.
+  The QuadVee's gear in the same book is 10%.
 
-So canon charges less gear for more modes only because the two-mode LAM is written as the
-older, worse machine. **The team's rule for its own designs is simpler: conversion gear is
-5% of mass for each mode the unit has, so 10% for two modes and 15% for three.** It is
-rounded up to the half ton, as before.
+Canon charges less gear for more modes only because the two-mode LAM is the early prototype.
+Note what the LAM's gear does not hold: its flight drive. A LAM flies on its jump jets,
+bought as ordinary 'Mech equipment.
+
+**The team's rule (owner, 16 December 2026).** Conversion equipment is two parts:
+
+1. **The new mode's drive**, weighed as that unit type weighs it: a VTOL rotor is 10% of mass
+   (canon), 'Mech tracks 10% (canon), a shuttle's flight drive 10% (team rule, like the
+   rotor). A mode that needs no new drive pays nothing here.
+2. **The conversion gear**, by era and number of modes:
+
+| Gear | Share |
+| --- | --- |
+| Early bimodal prototype (the 2680s Hegemony LAMs and anything built that way) | 15% |
+| Modern three-mode unit (the standard LAM) | 10% |
+| Modern two-mode unit | 5% |
+
+So a modern two-mode VTOLAM pays 10% rotor + 5% gear = **15%**. A three-mode VTOLAM (for
+example one that can also hover with its legs out under the rotor) uses the same rotor and
+the same legs, so its drive stays 10%, but its gear is the three-mode 10%: **20%** in all.
+15% would make the third mode free, against both the canon LAM and the per-mode logic. The
+same rule already gives the vehicle-to-vehicle classes their figures: a shared 10% lift or
+rotor assembly plus 5% gear (Palisade, Bartizan, Moat). The team rounds to the half ton.
 
 ### 1.2 One build, as a LAM is built
 
@@ -50,12 +70,12 @@ the same way:
 - The other mode's record sheet is a **mode sheet** of that build. It keeps the build's
   armour points, weapons, ammunition and heat sinks for play, and its weight is the
   build's. The builder does not weigh it on its own (`modeSheetOf` on the record).
-- The conversion gear carries what the other mode adds: the rotor, flight controls and
-  drive of a VTOL, the landing frame of a shuttle, the track frames of a tripod. No
+- The conversion equipment carries what the other mode adds: the rotor of a VTOL, the
+  flight drive, wings and landing frame of a shuttle, the tracks of a tripod. No
   vehicle structure, engine shielding or controls are weighed on top, as the LAM pays no
   fighter cockpit or fuselage.
-- Items only one mode can use still count in the build: the 'Mech's jump jets, gyro and
-  shields are part of the build in both modes. That is the price of the conversion.
+- Items only one mode can use still count in the build: the 'Mech's gyro and shields, and
+  the VTOL's jet booster, are part of the build in both modes. That is the price of the conversion.
 - **Balance:** anything that flies carries its weight evenly. Put the same mass in each arm
   and in each side torso, within half a ton, so the hull hangs level in the air.
 
@@ -67,8 +87,8 @@ VTOL; a sheet may call it twin or co-axial, but that is description. The rotor c
 the vehicle's mass, rounded up to the half ton, so it grows with the hull. The extra weight
 is carried by that larger rotor, the super-heavy 20% structure share and the higher
 suspension factor (185 at 35 to 50 tons, 230 at 55 to 60). No second rotor and no extra
-rotor mass are required. On a VTOLAM the conversion gear covers the rotor, and the VTOL
-mode only takes its movement from the super-heavy table.
+rotor mass are required. On a VTOLAM the rotor is the 10% part of the conversion
+equipment, and the VTOL mode only takes its movement from the super-heavy table.
 
 ## 2. Every pairing worth trying
 
@@ -112,20 +132,20 @@ or Buttress.
 - **Type:** VTOL vehicle to biped 'Mech.
 - **Mass:** 30 tons in both modes.
 - **VTOL mode:** cruise 8, flank 12.
-- **'Mech mode:** walk 4, run 6, jump 3.
+- **'Mech mode:** walk 4, run 6; no jump jets.
+- **Jet booster:** none, so the sheet serves the older rulebooks that offer the Ravelin.
 - **Build:** one build, as a 30-ton biped 'Mech (standard 120 fusion, 11 single heat sinks);
   the VTOL sheet is its mode sheet (section 1.2).
-- **Conversion gear:** 3 tons (10%: two modes), one body slot in VTOL mode and one center
+- **Conversion equipment:** 4.5 tons (15%: rotor 3 tons, gear 1.5 tons), one body slot in VTOL mode and one center
   torso slot in 'Mech mode.
 - **Armament:** 2 medium lasers, 1 SRM-4, 1 machine gun; 1 ton SRM-4, 0.5 ton machine gun.
   The SRM-4 sits in the right torso and its ammunition in the left with the machine gun:
   two tons a side, level in flight.
 - **Armour:** 6.5 tons standard, 104 points on both sheets.
-- **Battle Value and cost:** BV 745 in 'Mech mode, 711 in VTOL mode; 2,969,460 C-bills.
-- **Idea:** the rotor mast folds across the back and locks; standard jump jets give the
-  jump MP. In flight it is a scout VTOL. On the ground it is a light 'Mech.
+- **Battle Value and cost:** BV 751 in 'Mech mode, 770 in VTOL mode; 3,341,520 C-bills.
+- **Idea:** the rotor mast folds across the back and locks. In flight it is a scout VTOL. On the ground it is a light 'Mech.
 - **Rules settled:** VTOLAM rules are in section 5.1. The rotor works only in VTOL mode
-  and gives no jump MP; jump jets are standard 'Mech jump jets and work only in 'Mech mode.
+  and gives no jump MP; a VTOLAM mounts no jump jets.
   Rotor damage applies only in VTOL mode. A forced landing leaves the unit in VTOL mode on
   the ground, where it can change later if its gear works.
 - **Record sheet:** built for both modes (VTOL and 'Mech), using the Classic vehicle and
@@ -147,7 +167,7 @@ or Buttress.
 - **'Mech mode:** walk 2, run 3, superheavy chassis with 30 tons of structure; 10 single
   heat sinks; 18 tons armour (288 points); a 34-ton hold that carries the shuttle's bays
   (10 tons), quarters (20 tons) and 4 tons of fuel.
-- **Conversion gear:** 15 tons (10%: two modes), center torso in 'Mech mode and landing
+- **Conversion equipment:** 15 tons (15%: flight drive 10%, gear 5%), center torso in 'Mech mode and landing
   frame in shuttle mode. It carries the wings, landing frame, avionics, fuel pumps and the
   first ton of fuel, as a LAM's gear does.
 - **Structural Integrity:** the build's 30 tons of structure read at the Small Craft rate:
@@ -163,7 +183,7 @@ or Buttress.
 - **Idea:** an assault shuttle that lands, folds its wings and stands up as a superheavy
   'Mech. The Sniper gives the slow 'Mech full artillery support when it stands still.
 - **Rules settled:** Shuttle LAM rules are in section 5.6: 100 to 200 tons at Advanced
-  rules, 10% conversion gear, one build, SI from the build's frame, one power plant for walk
+  rules, 15% conversion equipment, one build, SI from the build's frame, one power plant for walk
   MP and thrust, four crew (three to run the craft and one gunner), and a turret that
   traverses in 'Mech mode but fires only into the nose arc in shuttle mode. The 'Mech build
   weighs exactly 150 tons; the shuttle sheet is not weighed on its own.
@@ -240,23 +260,23 @@ or Buttress.
   tracked mode. Ten single heat sinks.
 - **Chassis:** 9 tons tripod structure (8 tons plus 10%, rounded up to the half ton),
   4-ton tripod cockpit (two crew), 4-ton gyro.
-- **Conversion gear:** 8 tons (10%: two modes), one critical slot in each leg.
+- **Conversion gear:** 4 tons (5%: a modern two-mode unit), one critical slot in each leg.
 - **Tracks:** 8 tons (10%, the canon 'Mech tracks), one critical slot in each of the
   three legs.
 - **Armament:** 2 medium lasers, 2 machine guns; 0.5 ton machine gun ammo (100 shots).
-- **Equipment:** 1 lift hoist (3 tons; lifts up to 40 tons), 15-ton cargo bay.
+- **Equipment:** 1 lift hoist (3 tons; lifts up to 40 tons), 19-ton cargo bay.
 - **Armour:** 14 tons standard, 224 points.
-- **Mass (the build):** 9 structure + 4 cockpit + 11.5 engine + 4 gyro + 8 gear + 8 tracks
-  + 3 weapons + 0.5 ammo + 3 hoist + 15 cargo + 14 armour = 80 tons. No vehicle structure,
+- **Mass (the build):** 9 structure + 4 cockpit + 11.5 engine + 4 gyro + 4 gear + 8 tracks
+  + 3 weapons + 0.5 ammo + 3 hoist + 19 cargo + 14 armour = 80 tons. No vehicle structure,
   controls or engine shielding are weighed: as on a QuadVee, the gear and tracks pay for
   the tracked mode. (The earlier figures weighed each mode on its own and gave 22 tons of
-  cargo; the one-build rule costs 7 tons of it.)
-- **Battle Value and cost:** BV 1,238 in 'Mech mode, 979 in vehicle mode; 25,397,640
+  cargo; the one-build rule costs 3 tons of it.)
+- **Battle Value and cost:** BV 1,135 in 'Mech mode, 898 in vehicle mode; 21,164,700
   C-bills.
 - **Idea:** the tripod walks where tracks cannot go. Its arms and lift hoist lift a wrecked
   'Mech or a cargo container. To haul the load, the side legs fold back as track frames,
   the center leg folds flat under the nose, and the arms fold forward as a recovery boom.
-- **Rules settled:** tripod vehicle rules are in section 5.5: 55 to 100 tons, 10%
+- **Rules settled:** tripod vehicle rules are in section 5.5: 55 to 100 tons, 5%
   conversion gear and 10% tracks, each one slot in each leg, one build, 360-degree torso twist
   in 'Mech mode, no turret in vehicle mode, and a missing leg or destroyed leg actuator
   prevents a mode change. A gear hit jams the current mode.
@@ -298,25 +318,27 @@ or Buttress.
 - **Type:** VTOL vehicle to biped 'Mech.
 - **Mass:** 60 tons in both modes.
 - **VTOL mode:** cruise 7, flank 11, moving as a 60-ton super-heavy VTOL.
-- **'Mech mode:** walk 4, run 6, jump 4.
+- **'Mech mode:** walk 4, run 6; no jump jets.
+- **Jet booster:** VTOL Jet Booster, 1 ton (a tenth of the 6-ton engine, rounded up),
+  center torso; VTOL mode only.
 - **Build:** one build, as a 60-ton biped 'Mech; the VTOL sheet is its mode sheet
   (section 1.2).
 - **Engine:** 240 XL fusion, 6 tons. The XL frees the tonnage for the second shield.
-- **Conversion gear:** 6 tons (10%: two modes), one body slot in VTOL mode and one center
+- **Conversion equipment:** 9 tons (15%: rotor 6 tons, gear 3 tons), one body slot in VTOL mode and one center
   torso slot in 'Mech mode. It carries the rotor, flight controls and drive.
-- **Heat sinks:** 14 single.
+- **Heat sinks:** 15 single.
 - **Armament:** 2 medium lasers, 1 LRM-10, 1 TAG; 3 tons LRM-10 (36 shots) with CASE in
   both side torsos. A small shield on each arm (2 tons, 3 slots each; Experimental
   equipment on this custom design); in VTOL mode they stow against the hull.
-- **Armour:** 12 tons standard, 192 points on both sheets.
-- **Mass (the build):** 6 structure + 6 engine + 3 gyro + 3 cockpit + 4 jump jets + 6 gear
-  + 12 armour + 2 medium lasers + 5 LRM-10 + 1 TAG + 3 LRM ammo + 1 CASE (two) + 4 shields
-  + 4 heat sinks = 60 tons (14 heat sinks, 10 of them free: nine inside the engine, five
-  placed in the head, center torso and left torso).
+- **Armour:** 11 tons standard, 176 points on both sheets.
+- **Mass (the build):** 6 structure + 6 engine + 3 gyro + 3 cockpit + 1 jet booster + 9 rotor and gear
+  + 11 armour + 2 medium lasers + 5 LRM-10 + 1 TAG + 3 LRM ammo + 1 CASE (two) + 4 shields
+  + 5 heat sinks = 60 tons (15 heat sinks, 10 of them free: nine inside the engine, six
+  placed in the head, both legs and the left torso).
 - **Balance:** each arm holds a shield and a medium laser (3 tons); each side torso holds
   6.5 tons: the LRM-10, 1 ton of ammunition and CASE on the right, the TAG, 2 tons of
   ammunition, CASE and three heat sinks on the left.
-- **Battle Value and cost:** BV 1,373 in 'Mech mode, 1,179 in VTOL mode; 14,576,640
+- **Battle Value and cost:** BV 1,335 in 'Mech mode, 1,223 in VTOL mode; 16,446,080
   C-bills.
 - **Idea:** the heavy VTOLAM: a super-heavy rotor gunship that lands and stands as a
   60-ton biped 'Mech. The TAG spots for the LRM-10 and the rest of the line; the medium
@@ -404,7 +426,7 @@ settle the motive-shift vehicle, the tripod vehicle and the shuttle LAM.
   record is a mode sheet with the same armour points, weapons, ammunition and heat sinks.
   No vehicle structure, engine shielding, controls or rotor are weighed: the conversion
   gear carries them, whatever the mass band. Spread the weight evenly for flight.
-- **Conversion gear:** 10% of mass (5% for each of the two modes, section 1.1), rounded up
+- **Conversion equipment:** 15% of mass (section 1.1): the rotor, 10%, and the gear, 5% for a modern two-mode unit (a three-mode VTOLAM pays 10% gear, 20% in all), rounded up
   to the half ton, in one critical slot: the body in VTOL mode and the center torso in
   'Mech mode. A critical hit
   jams the current mode for the rest of the game. A hit during a change fails the change
@@ -415,9 +437,13 @@ settle the motive-shift vehicle, the tripod vehicle and the shuttle LAM.
   up. The suspension factor is 95 at 20 tons, 140 at 25 to 30 tons, 185 at 35 to 50 tons
   and 230 at 55 to 60 tons. Example: the 30-ton Ravelin has a 120-rated engine;
   (120 + 140) / 30 = 8.67, so cruise 8 and flank 12.
-- **Jump jets and rotor:** Jump jets are standard 'Mech jump jets and work only in 'Mech
-  mode. The rotor works only in VTOL mode and gives no jump MP. A hit that destroys jump
-  jets does not reduce rotor MP; rotor damage does not reduce jump MP.
+- **Rotor and jet booster:** A VTOLAM mounts no jump jets: the rotor gives its lift, and
+  it works only in VTOL mode. For speed it may mount a VTOL Jet Booster (Tactical
+  Operations: Advanced Units and Equipment p. 162, Experimental): a tenth of the 'Mech
+  build's engine weight, rounded up to the half ton, in one torso slot (the fan-made
+  VTOLAM Jet Booster item on the 'Mech sheet, the canon booster on the VTOL sheet). It
+  works only in VTOL mode, as MASC does for a 'Mech. The booster needs the current rules;
+  a VTOLAM offered in the older rulebooks (the Ravelin) carries none.
 - **Rotor and mode damage:** Rotor damage applies only in VTOL mode. A destroyed rotor
   forces a standard VTOL crash. A surviving VTOLAM may still change to 'Mech mode on the
   ground if its gear works, and it cannot return to VTOL mode until the rotor is repaired.
@@ -449,7 +475,7 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
 - **VTOLAM:** the ceiling doubles from 30 to 60 tons and the class spans 20 to 60 tons in
   5-ton steps. The 35 to 60-ton band overlaps the 35 to 55-ton LAM, but has no space or
   fighter mode. It cannot become a superheavy 'Mech, since those start at 105 tons. The
-  super-heavy table sets only the VTOL movement: the unit is built as the 'Mech, and its 10%
+  super-heavy table sets only the VTOL movement: the unit is built as the 'Mech, and its 15%
   conversion gear carries the rotor (section 1.3). Example at 60 tons: a walk-4 'Mech needs a 240-rated engine, so
   VTOL cruise is floor((240 + 230) / 60) = 7 and flank is ceil(7 x 1.5) = 11.
 - **Rotor-wing vehicle:** the ceiling rises from 30 to 60 tons because the VTOL mode is the
@@ -536,7 +562,7 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   ammunition, heat sinks and gear.
 - **Chassis, conversion gear and tracks:** The tripod's structure is 10% of mass plus 10%,
   rounded up to the half ton; it has a two-crew tripod cockpit and a standard gyro.
-  Conversion gear is 10% of mass (two modes), rounded up to the half ton, and takes one
+  Conversion gear is 5% of mass (a modern two-mode unit), rounded up to the half ton, and takes one
   critical slot in each leg. Tracks are 10% of mass, one slot in each of the three legs,
   as on a QuadVee; no vehicle structure, controls or engine shielding are weighed. A
   critical hit on any gear slot jams the current mode; a hit during a change fails the
@@ -573,7 +599,7 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   for an aerodyne (x 500 for a spheroid), rounded down, within the Small Craft's SI range.
   So the SI weighs what the frame weighs. Like any Small Craft, it adds its SI to the armour
   of each facing free (TechManual pp. 190-191).
-- **Conversion gear:** 10% of mass (5% for each of the two modes), rounded up to the half
+- **Conversion equipment:** 15% of mass (section 1.1): the flight drive, 10%, and the gear, 5% for a modern two-mode unit, rounded up to the half
   ton, in the center torso slot in 'Mech mode and the landing frame in shuttle mode. It
   carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. A critical hit
   jams the current mode; a hit during a change fails the change.
@@ -632,7 +658,7 @@ configuration rules and Small Craft types.
 ## 7. Conversion gear price
 
 The Classic builder has one Fan-made item, **Conversion Gear** (`conversion-gear-is`), in
-`data/transformable-gear.ts`. Choose a size of 5%, 10% or 15% of the unit's mass. The item
+`data/transformable-gear.ts`. Choose a size of 5%, 10%, 15% or 20% of the unit's mass. The item
 weighs that share rounded up to the half ton and takes one critical slot (the body on a
 vehicle, one in each leg on a tripod 'Mech). It is on offer at the Fan-made rules level.
 
@@ -641,6 +667,7 @@ vehicle, one in each leg on a tripod 'Mech). It is on offer at the Fan-made rule
 | 5% | 5% | 0.25 x base cost | +10% of base BV |
 | 10% | 10% | 0.5 x base cost | +20% of base BV |
 | 15% | 15% | 0.75 x base cost | +30% of base BV |
+| 20% | 20% | 1 x base cost | +40% of base BV |
 
 **C-bills:** conversion gear costs 5 times its mass share of the unit's base cost, added
 before the final multiplier: 10% gear (two modes) costs 0.5 times the base cost and 15%
@@ -651,7 +678,7 @@ before the final multiplier.
 
 **Battle Value:** conversion gear adds twice its mass share to the unit's base Battle
 Value, before the skill multiplier: 5% adds 10% (the same modifier as emplacement gear),
-10% adds 20%, and 15% adds 30%. The item itself shows 0 BV in the item table, like the
+10% adds 20%, 15% adds 30% and 20% adds 40%. The item itself shows 0 BV in the item table, like the
 QuadVee's wheels; the share is applied to the unit's total.
 
 For the Moat at 5%, the gear fills the last 1.5 tons of the 30-ton hull. Its base cost is
@@ -780,7 +807,7 @@ and the Aces sample roster.
 | Class and samples | Cards and PV | Alpha Strike / Aces mode rule |
 | --- | --- | --- |
 | Emplacement vehicle: Gabion GBN-2S | One `CV` card, `CONV`, `ARTS-1`, PV 38 | Mobile: normal 8"t Move; the Sniper fires as a short charge. Locked: treat as `IMMOBILE`; direct-fire attacks against it take TN +4 and may be aimed shots, and the Sniper fires as full artillery. Locking or unlocking takes a full turn with no Move or attack on the ground. A gear critical hit locks the current mode. |
-| VTOLAM: Ravelin RVL-1 | `CV` VTOL 16"v PV 25; `BM` 'Mech 8"/6"j PV 18 | Change only on the ground, full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage, heat and criticals. Rotor hits and the rotor apply only in VTOL mode; jump jets only in 'Mech mode. Destroyed rotor crashes it; a survivor may change to 'Mech mode on the ground but cannot return until the rotor is repaired. |
+| VTOLAM: Ravelin RVL-1 | `CV` VTOL 16"v PV 25; `BM` 'Mech 8"/6"j PV 18 | Change only on the ground, full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage, heat and criticals. Rotor hits, the rotor and the jet booster apply only in VTOL mode; no jump jets. Destroyed rotor crashes it; a survivor may change to 'Mech mode on the ground but cannot return until the rotor is repaired. |
 | VTOLAM: Glacis GLC-1 | `CV` VTOL 14"v PV 38; `BM` 'Mech 8"j PV 29, `SHLD` | Same VTOLAM rule as the Ravelin. Built once as the 'Mech; the VTOL card moves as a 60-ton super-heavy VTOL. |
 | Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 50; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
 | Motive-shift vehicle: Palisade PLS-1 | `CV` Hover 16"h PV 39; `CV` WiGE 12"g PV 33 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage and critical/motive results. Destroyed lift assembly or motive system locks the mode. |

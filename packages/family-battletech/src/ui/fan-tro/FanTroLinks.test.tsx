@@ -172,7 +172,7 @@ describe("Pleiades design links", () => {
       ["team-ravelin-rvl-1-vtol", "Ravelin RVL-1", 30, "VTOL", 8, 12, 6.5, 3, 1, "VTOL mode of the Ravelin"],
       ["team-bartizan-btz-1-vtol", "Bartizan BTZ-1", 30, "VTOL", 8, 12, 8, 3, 1, "VTOL mode. Rotor-wing vehicle:"],
       ["team-bartizan-btz-1-wige", "Bartizan BTZ-1", 30, "Wing-in-Ground Effect (WiGE)", 6, 9, 8, 3, 1, "WiGE mode. Rotor-wing vehicle:"],
-      ["team-glacis-glc-1-vtol", "Glacis GLC-1", 60, "VTOL", 7, 11, 12, 6, 1, "VTOL mode of the Glacis"],
+      ["team-glacis-glc-1-vtol", "Glacis GLC-1", 60, "VTOL", 7, 11, 11, 6, 1, "VTOL mode of the Glacis"],
     ] as const;
     for (const [id, title, tons, type, cruise, flank, armorTons, structure, crew, note] of vehicles) {
       const router = createMemoryRouter([{ path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> }], {

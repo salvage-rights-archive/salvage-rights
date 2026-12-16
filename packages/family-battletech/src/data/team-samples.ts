@@ -107,26 +107,26 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Ravelin RVL-1: VTOL to biped 'Mech, 30 tons. Built once, as the 'Mech; the VTOL sheet is its mode sheet. ------
   {
     family: "vehicle", id: "team-ravelin-rvl-1-vtol", unitId: "ravelin-rvl-1", mode: "VTOL mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, recordSheet: true, modeSheetOf: "team-ravelin-rvl-1-mech", sheetNote: "VTOL mode of the Ravelin 'Mech build: the 10% conversion equipment is the rotor, flight controls and drive. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Jump jets work only in 'Mech mode.",
+    tons: 30, year: 3152, recordSheet: true, modeSheetOf: "team-ravelin-rvl-1-mech", sheetNote: "VTOL mode of the Ravelin 'Mech build: 15% conversion equipment, the rotor (10%) and the conversion gear (5%). VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. No jump jets: the rotor gives lift, and the VTOL Jet Booster works in VTOL mode only.",
     motive: "vtol", cruise: 8, engine: "standard", engineRating: 120, heatSinks: 11, crew: 1, turret: false, armorTons: 6.5,
     armor: { f: 32, l: 24, r: 24, b: 22, rot: 2 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-4-is", "f"], ["machine-gun-is", "f"],
-      ["ammo-srm-4-is", "body", 1], ["ammo-machine-gun-half-is", "body", 0.5], [GEAR, "body", 10],
+      ["ammo-srm-4-is", "body", 1], ["ammo-machine-gun-half-is", "body", 0.5], [GEAR, "body", 15],
     ],
   },
   {
     family: "mech", id: "team-ravelin-rvl-1-mech", unitId: "ravelin-rvl-1", mode: "'Mech mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Ravelin's one build. 10% conversion equipment (two modes) carries the rotor, flight controls and drive for VTOL mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode.",
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Ravelin's one build. 15% conversion equipment: the rotor (10%) and the conversion gear (5%) for VTOL mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. No jump jets: the rotor gives lift; the rotor and jet booster work only in VTOL mode.",
     engine: 120, heatSinks: 11, paperDoll: "vtolam", armor: { HD: 8, CT: { front: 16, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 10, RA: 10, LL: 14, RL: 14 },
     // The SRM-4 sits in the right torso and its ammunition in the left with the machine gun: 2 tons a side, level in flight.
-    mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["srm-4-is", "RT"], ["machine-gun-is", "LT"], ["ammo-srm-4-is", "LT"], ["ammo-machine-gun-half-is", "LT"], [GEAR, "CT", 1, undefined, 10]],
-    jump: 3,
+    mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["srm-4-is", "RT"], ["machine-gun-is", "LT"], ["ammo-srm-4-is", "LT"], ["ammo-machine-gun-half-is", "LT"], [GEAR, "CT", 1, undefined, 15]],
+    jump: 0,
   },
   // ---- Redoubt RDT-1: Small Craft to superheavy 'Mech, 150 tons --------------------------------------------
   {
     family: "aero", id: "team-redoubt-rdt-1-shuttle", unitId: "redoubt-rdt-1", mode: "Shuttle mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
-    tons: 150, year: 3152, recordSheet: true, modeSheetOf: "team-redoubt-rdt-1-mech", sheetNote: "Shuttle mode of the Redoubt 'Mech build: the 10% conversion gear is the wings, landing frame, avionics and fuel pumps, with 1 ton of fuel; SI 40 is the build's 30-ton frame at the Small Craft rate. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. The Sniper fires only into the nose arc in shuttle mode; in 'Mech mode it may traverse as a turret as the class rule and fire full artillery when standing still. Crew 4: three to run the craft and one gunner.", unitType: "small-craft", shape: "aerodyne", use: "military", safeThrust: 3, fuelTons: 5, si: 40, armorTons: 18,
+    tons: 150, year: 3152, recordSheet: true, modeSheetOf: "team-redoubt-rdt-1-mech", sheetNote: "Shuttle mode of the Redoubt 'Mech build: 15% conversion equipment, the flight drive (10%) and the conversion gear (5%: wings, landing frame, avionics and fuel pumps, with 1 ton of fuel); SI 40 is the build's 30-ton frame at the Small Craft rate. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. The Sniper fires only into the nose arc in shuttle mode; in 'Mech mode it may traverse as a turret as the class rule and fire full artillery when standing still. Crew 4: three to run the craft and one gunner.", unitType: "small-craft", shape: "aerodyne", use: "military", safeThrust: 3, fuelTons: 5, si: 40, armorTons: 18,
     // 288 points bought (the build's 18 tons) and the Small Craft's free SI 40 on each facing.
     armor: { NO: 120, LW: 110, RW: 110, AF: 108 }, crew: 4, heatSinks: 10,
     bays: [{ kind: "infantry-foot", capacity: 1, doors: 0 }, { kind: "cargo", capacity: 5, doors: 1 }],
@@ -135,7 +135,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "mech", id: "team-redoubt-rdt-1-mech", unitId: "redoubt-rdt-1", mode: "'Mech mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
-    tons: 150, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. In 'Mech mode the Sniper may traverse as a turret as the class rule and fire full artillery when standing still. The 34-ton hold is the shuttle's bays, quarters and 4 tons of fuel; the 4 crew include the gunner. 10% conversion gear (two modes) carries the wings, landing frame, avionics and 1 ton of fuel.", engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
+    tons: 150, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. In 'Mech mode the Sniper may traverse as a turret as the class rule and fire full artillery when standing still. The 34-ton hold is the shuttle's bays, quarters and 4 tons of fuel; the 4 crew include the gunner. 15% conversion equipment: the flight drive (10%) and the conversion gear (5%: wings, landing frame, avionics and 1 ton of fuel).", engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
     armor: { HD: 12, CT: { front: 48, rear: 15 }, LT: { front: 40, rear: 12 }, RT: { front: 40, rear: 12 }, LA: 26, RA: 26, LL: 29, RL: 28 },
     mounts: [
       ["sniper-artillery-is", "RT", 1, undefined, undefined, 0], ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
@@ -181,41 +181,41 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Glacis GLC-1: VTOL to biped 'Mech, 60 tons. Built once, as the 'Mech; the VTOL sheet is its mode sheet. -------
   {
     family: "vehicle", id: "team-glacis-glc-1-vtol", unitId: "glacis-glc-1", mode: "VTOL mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, modeSheetOf: "team-glacis-glc-1-mech", sheetNote: "VTOL mode of the Glacis 'Mech build: the 10% conversion equipment is the rotor, flight controls and drive. The two arm shields stow against the hull and give no protection in this mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Jump jets work only in 'Mech mode.",
-    motive: "vtol", cruise: 7, engine: "xl", engineRating: 240, heatSinks: 14, crew: 1, turret: false, armorTons: 12,
-    armor: { f: 58, l: 44, r: 44, b: 44, rot: 2 },
+    tons: 60, year: 3152, recordSheet: true, modeSheetOf: "team-glacis-glc-1-mech", sheetNote: "VTOL mode of the Glacis 'Mech build: 15% conversion equipment, the rotor (10%) and the conversion gear (5%). The two arm shields stow against the hull and give no protection in this mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. No jump jets: the rotor gives lift, and the VTOL Jet Booster works in VTOL mode only.",
+    motive: "vtol", cruise: 7, engine: "xl", engineRating: 240, heatSinks: 15, crew: 1, turret: false, armorTons: 11,
+    armor: { f: 52, l: 40, r: 40, b: 42, rot: 2 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["lrm-10-is", "f"], ["tag-is", "f"],
-      ["ammo-lrm-10-is", "body", 3], ["case-is", "body"], [GEAR, "body", 10],
+      ["ammo-lrm-10-is", "body", 3], ["case-is", "body"], [GEAR, "body", 15], ["vtol-jet-booster-is", "body"],
     ],
   },
   {
     family: "mech", id: "team-glacis-glc-1-mech", unitId: "glacis-glc-1", mode: "'Mech mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Glacis's one build. 10% conversion equipment (two modes) carries the rotor, flight controls and drive for VTOL mode. A small shield on each arm (Experimental equipment on this custom design) keeps the weight level for flight. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode.",
-    engine: 240, engineType: "xl", heatSinks: 14, paperDoll: "vtolam",
-    armor: { HD: 9, CT: { front: 30, rear: 7 }, LT: { front: 22, rear: 6 }, RT: { front: 22, rear: 6 }, LA: 19, RA: 19, LL: 26, RL: 26 },
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Glacis's one build. 15% conversion equipment: the rotor (10%) and the conversion gear (5%) for VTOL mode. A small shield on each arm (Experimental equipment on this custom design) keeps the weight level for flight. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. No jump jets: the rotor gives lift; the rotor and jet booster work only in VTOL mode.",
+    engine: 240, engineType: "xl", heatSinks: 15, paperDoll: "vtolam",
+    armor: { HD: 8, CT: { front: 28, rear: 6 }, LT: { front: 20, rear: 5 }, RT: { front: 20, rear: 5 }, LA: 18, RA: 18, LL: 24, RL: 24 },
     // Level in flight: each arm a shield and a medium laser (3 tons); each side torso 6.5 tons (the LRM-10, 1 ton of
     // ammunition and CASE on the right; the TAG, 2 tons of ammunition, CASE and three heat sinks on the left).
     mounts: [
       ["shield-small-is", "LA"], ["medium-laser-is", "LA"], ["shield-small-is", "RA"], ["medium-laser-is", "RA"],
       ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT"], ["case-is", "RT"],
       ["tag-is", "LT"], ["ammo-lrm-10-is", "LT", 2], ["case-is", "LT"], ["heat-sink-is", "LT", 3],
-      ["heat-sink-is", "CT"], ["heat-sink-is", "HD"], [GEAR, "CT", 1, undefined, 10],
+      ["vtolam-jet-booster-is", "CT"], ["heat-sink-is", "HD"], ["heat-sink-is", "LL"], ["heat-sink-is", "RL"], [GEAR, "CT", 1, undefined, 15],
     ],
-    jump: 4,
+    jump: 0,
   },
   // ---- Buttress BTS-1: tripod to tracked recovery vehicle, 80 tons ------------------------------------------
   {
     family: "mech", id: "team-buttress-bts-1-mech", unitId: "buttress-bts-1", mode: "'Mech mode", name: "Buttress BTS-1", chassis: "Buttress", model: "BTS-1",
-    tons: 80, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Buttress's one build, on the QuadVee model. 10% conversion gear (two modes) and 10% tracks (one slot in each leg) give the tracked mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit in any leg jams the current mode; a hit during a change fails it. A missing leg or destroyed hip or leg actuator prevents a change. The lift hoist and cargo bay work in both modes; the 360-degree torso twist applies only in 'Mech mode.", configuration: "tripod", engine: 320, engineType: "xl", cockpit: "tripod", heatSinks: 10,
+    tons: 80, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Buttress's one build, on the QuadVee model. 10% tracks and 5% conversion gear (a modern two-mode unit), each one slot in every leg, give the tracked mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit in any leg jams the current mode; a hit during a change fails it. A missing leg or destroyed hip or leg actuator prevents a change. The lift hoist and cargo bay work in both modes; the 360-degree torso twist applies only in 'Mech mode.", configuration: "tripod", engine: 320, engineType: "xl", cockpit: "tripod", heatSinks: 10,
     armor: { HD: 9, CT: { front: 29, rear: 8 }, LT: { front: 22, rear: 8 }, RT: { front: 22, rear: 8 }, LA: 17, RA: 17, LL: 28, RL: 28, CL: 28 },
     mounts: [
       ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
       ["machine-gun-is", "LT", 1, undefined, undefined, 3], ["machine-gun-is", "RT", 1, undefined, undefined, 3], ["ammo-machine-gun-half-is", "LT", 1, undefined, undefined, 4],
-      ["lift-hoist-is", "RT", 1, undefined, undefined, 4], [GEAR, "LL", 1, undefined, 10, 4],
+      ["lift-hoist-is", "RT", 1, undefined, undefined, 4], [GEAR, "LL", 1, undefined, 5, 4],
       ["tracks-is", "LL", 1, undefined, undefined, 5], ["tracks-is", "RL", 1, undefined, undefined, 5], ["tracks-is", "CL", 1, undefined, undefined, 5],
       ["cargo-standard-is", "CT", 1, undefined, 2, 10], ["cargo-standard-is", "LT", 1, undefined, 7, 5], ["cargo-standard-is", "RT", 1, undefined, 5, 7],
-      ["cargo-standard-is", "LA", 1, undefined, 0.5, 5], ["cargo-standard-is", "RA", 1, undefined, 0.5, 5],
+      ["cargo-standard-is", "LA", 1, undefined, 2.5, 5], ["cargo-standard-is", "RA", 1, undefined, 2.5, 5],
     ],
     jump: 0,
   },
@@ -225,7 +225,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
     armor: { f: 70, l: 55, r: 55, b: 44 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["machine-gun-is", "f"], ["machine-gun-is", "l"],
-      ["ammo-machine-gun-half-is", "body", 0.5], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 15], [GEAR, "body", 10],
+      ["ammo-machine-gun-half-is", "body", 0.5], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 19], [GEAR, "body", 5],
     ],
   },
   // ---- Moat DVB-1: hydrofoil to submarine, 30 tons -----------------------------------------------------------

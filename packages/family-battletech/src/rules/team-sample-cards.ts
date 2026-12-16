@@ -146,10 +146,6 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         {
           "inches": 8,
           "mode": ""
-        },
-        {
-          "inches": 6,
-          "mode": "j"
         }
       ],
       "role": "Brawler",
@@ -545,12 +541,12 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "tmm": 3,
       "move": [
         {
-          "inches": 14,
+          "inches": 18,
           "mode": "v"
         }
       ],
       "role": "Skirmisher",
-      "pv": 38,
+      "pv": 39,
       "damage": {
         "s": {
           "value": 2
@@ -606,10 +602,10 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "move": [
         {
           "inches": 8,
-          "mode": "j"
+          "mode": ""
         }
       ],
-      "role": "Skirmisher",
+      "role": "Brawler",
       "pv": 29,
       "damage": {
         "s": {

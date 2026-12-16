@@ -47,7 +47,7 @@ export const TRANSFORMABLE_CLASSES: Readonly<Record<TransformableClassId, Transf
     name: "VTOLAM",
     modes: ["VTOL mode", "'Mech mode"],
     summary:
-      "Separate VTOL and 'Mech cards. Change mode only on the ground: a full turn with no Move and no attack, using the old mode, ending in the new mode in the same spot and facing. Carry over damage, heat and critical results; rotor hits and the rotor apply only in VTOL mode, jump jets only in 'Mech mode. A destroyed rotor crashes it; a surviving unit may still change to 'Mech mode on the ground but cannot return until the rotor is repaired. A critical hit during a change fails it; a gear hit jams the current mode.",
+      "Separate VTOL and 'Mech cards. Change mode only on the ground: a full turn with no Move and no attack, using the old mode, ending in the new mode in the same spot and facing. Carry over damage, heat and critical results; rotor hits, the rotor and any jet booster apply only in VTOL mode; a VTOLAM has no jump jets. A destroyed rotor crashes it; a surviving unit may still change to 'Mech mode on the ground but cannot return until the rotor is repaired. A critical hit during a change fails it; a gear hit jams the current mode.",
   },
   "shuttle-lam": {
     name: "Shuttle LAM",

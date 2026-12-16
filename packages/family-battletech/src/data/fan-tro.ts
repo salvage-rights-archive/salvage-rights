@@ -95,17 +95,17 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       summary: "A VTOL aircraft that lands, folds its rotor mast and stands up as a biped BattleMech.",
       fluff: [
         "A VTOLAM is a VTOL aircraft that can land, fold its rotor mast and stand up as a biped BattleMech. It joins two machines that already work in the same weight class: a rotor craft that can hover and a ground 'Mech that can walk through cover. The class fills the gap below the 55-ton LAM and above the QuadVee's vehicle frame.",
-        "The change is mechanical. The rotor mast folds across the back of the hull, the rotor locks, and the same hull stands on two legs. One engine serves both modes. The crewman who flies the craft also pilots the 'Mech. The rotor works only in VTOL mode and gives no jump MP; standard 'Mech jump jets work only in 'Mech mode. Weapons, ammunition, armour and heat sinks stay with the hull in both modes.",
-        "The class is built in two bands. A 20 to 30-ton hull uses standard VTOL rules. A 35 to 60-ton hull uses the super-heavy VTOL rules and needs Advanced rules, because a standard VTOL stops at 30 tons. The 'Mech half is always a standard biped 'Mech, never a superheavy 'Mech. The unit is built once, as the 'Mech, as a LAM is: the conversion gear (10% of mass, 5% for each of its two modes) carries the rotor, the flight controls and the drive that VTOL mode needs, so no vehicle structure, engine shielding or controls are weighed on top.",
-        "The Ravelin RVL-1 is the 30-ton scout and spotter. It flies at cruise 8 and flank 12, lands on the ground, walks at 4 and runs at 6, and jumps 3. The crew can fly over a ridge, set down behind cover, and walk out as a light 'Mech when a rotor would draw fire. The Glacis GLC-1 is the 60-ton line version. It is a super-heavy rotor gunship with a TAG, an LRM-10 and two medium lasers; it lands and stands as a 60-ton biped 'Mech with walk 4, run 6 and jump 4.",
-        "The class pays for its choice. Conversion gear takes 10% of mass and one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A critical hit on the gear jams the current mode, and a hit during a change fails the change. A destroyed rotor forces a crash; a survivor may change to 'Mech mode on the ground if the gear still works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing.",
+        "The change is mechanical. The rotor mast folds across the back of the hull, the rotor locks, and the same hull stands on two legs. One engine serves both modes. The crewman who flies the craft also pilots the 'Mech. A VTOLAM mounts no jump jets: the rotor gives its lift, and a VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162) adds speed in VTOL mode as MASC does for a 'Mech. Weapons, ammunition, armour and heat sinks stay with the hull in both modes.",
+        "The class is built in two bands. A 20 to 30-ton hull uses standard VTOL rules. A 35 to 60-ton hull uses the super-heavy VTOL rules and needs Advanced rules, because a standard VTOL stops at 30 tons. The 'Mech half is always a standard biped 'Mech, never a superheavy 'Mech. The unit is built once, as the 'Mech, as a LAM is: its conversion equipment (15% of mass: the rotor, 10% as on any VTOL, and the conversion gear, 5% for a modern two-mode unit) carries what VTOL mode needs, so no vehicle structure, engine shielding or controls are weighed on top.",
+        "The Ravelin RVL-1 is the 30-ton scout and spotter. It flies at cruise 8 and flank 12, lands on the ground, walks at 4 and runs at 6, and has no jump jets: the rotor gives its lift. The crew can fly over a ridge, set down behind cover, and walk out as a light 'Mech when a rotor would draw fire. The Glacis GLC-1 is the 60-ton line version. It is a super-heavy rotor gunship with a TAG, an LRM-10 and two medium lasers; it lands and stands as a 60-ton biped 'Mech with walk 4 and run 6.",
+        "The class pays for its choice. The rotor and conversion gear take 15% of mass and one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A critical hit on the gear jams the current mode, and a hit during a change fails the change. A destroyed rotor forces a crash; a survivor may change to 'Mech mode on the ground if the gear still works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing.",
       ],
       rules: [
         "Mass and rules level: 20 to 60 tons in 5-ton steps. A 20 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy combat vehicle rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment p. 190) and needs Advanced rules. The 'Mech mode is always a standard biped BattleMech, never a superheavy 'Mech.",
         "One build: the unit is built once, under the BattleMech rules, as a LAM is. The 'Mech record is the build of record; the VTOL record is a mode sheet of it, with the same armour points, weapons, ammunition and heat sinks, and its weight is the build's. Nothing VTOL mode needs is weighed apart from the conversion gear: no vehicle structure, engine shielding, controls or second rotor. A super-heavy VTOL has one rotor location, like any VTOL; its rotor rises with mass inside the gear.", "Balance: a flier carries its weight evenly. Put the same mass in each arm and in each side torso, within half a ton, so the hull hangs level under the rotor.",
-        "Conversion gear: 10% of mass (5% for each of the two modes), rounded up to the half ton, in one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
+        "Conversion equipment: 15% of mass, rounded up to the half ton: the rotor (10%, as on any VTOL) and the conversion gear (5% for a modern two-mode unit; 10% for a three-mode one, so 20% in all). It takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
         "Engine and movement: one engine serves both modes. 'Mech walk MP sets the engine rating (tons x walk MP, rounded up to the next 5, cap 400). VTOL cruise is floor((rating + suspension factor) / tons); flank is 1.5 x cruise, rounded up. VTOL suspension is 95 at 20 tons, 140 at 25 to 30 tons, 185 at 35 to 50 tons and 230 at 55 to 60 tons.",
-        "Jump jets and rotor: jump jets are standard BattleMech jump jets and work only in 'Mech mode. The rotor works only in VTOL mode and gives no jump MP. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if its gear works, but cannot return to VTOL mode until repaired.",
+        "Rotor and jet booster: a VTOLAM mounts no jump jets; the rotor gives its lift. For speed it may mount a VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162, Experimental), a tenth of the 'Mech build's engine weight rounded up to the half ton, in one torso slot; it works only in VTOL mode. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if its gear works, but cannot return to VTOL mode until repaired.",
         "Mode change: a scenario starts the unit in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A forced landing leaves it in VTOL mode on the ground.",
         "Crew, heat and fire arcs: one crewman pilots and fights in both modes. The unit uses the BattleMech heat scale in both modes. Weapons, ammunition and armour are shared, and firing arcs and locations follow the record sheet of the current mode.",
       ],
@@ -118,14 +118,14 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       summary: "An assault shuttle that lands, folds its wings into its back and stands up as a superheavy BattleMech.",
       fluff: [
         "A Shuttle LAM is an assault shuttle that lands, folds its wings into its back and stands up as a superheavy BattleMech. It uses the one mass band that a Small Craft and a superheavy 'Mech share: 100 to 200 tons. A DropShip is far heavier than any 'Mech, so the Small Craft is the only aerospace craft that can make this change without a new weight class.",
-        "The class shares one frame across both modes. The wings fold into the back and the same hull stands on two legs. One power plant serves the shuttle's thrust and the 'Mech's walk. The unit is built once, as the superheavy 'Mech, the way a LAM is built; the shuttle stays a true Small Craft, with Structural Integrity. Conversion gear costs 10% of mass (5% for each mode), rounded up to the half ton, in the center torso in 'Mech mode and in the landing frame in shuttle mode; it carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. Four crew serve in both modes: three run the craft and one serves the gun. Heat uses the BattleMech scale in both modes.",
+        "The class shares one frame across both modes. The wings fold into the back and the same hull stands on two legs. One power plant serves the shuttle's thrust and the 'Mech's walk. The unit is built once, as the superheavy 'Mech, the way a LAM is built; the shuttle stays a true Small Craft, with Structural Integrity. Conversion equipment costs 15% of mass, rounded up to the half ton, in the center torso in 'Mech mode and in the landing frame in shuttle mode: the flight drive (10%) and the conversion gear (5% for a modern two-mode unit), which carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. Four crew serve in both modes: three run the craft and one serves the gun. Heat uses the BattleMech scale in both modes.",
         "The Redoubt RDT-1 is the team's 150-ton sample. In shuttle mode it flies at thrust 3/5 with SI 40 and carries a five-ton infantry bay, a 5-ton cargo hold and steerage quarters for four. In 'Mech mode it walks 2 and runs 3 and mounts a turreted Sniper artillery piece; the shuttle's bays, quarters and 4 tons of fuel ride in a 34-ton hold. The Sniper fires only into the nose arc in shuttle mode; in 'Mech mode it may traverse as a turret. Both modes carry the same 18 tons of armour and the same two medium lasers.",
-        "The class is expensive because both halves are expensive. The superheavy chassis is the whole build: its frame is the shuttle's structure, and the conversion gear takes another 10% of the mass. The reward is independence: the shuttle needs no 'Mech bay, can land beyond the guns, stand up and walk to the fight, or use its cargo hold to bring supplies and troops. Crews train to land, stand up and fight as a slow artillery 'Mech.",
+        "The class is expensive because both halves are expensive. The superheavy chassis is the whole build: its frame is the shuttle's structure, and the flight drive and conversion gear take another 15% of the mass. The reward is independence: the shuttle needs no 'Mech bay, can land beyond the guns, stand up and walk to the fight, or use its cargo hold to bring supplies and troops. Crews train to land, stand up and fight as a slow artillery 'Mech.",
         "The rules keep the change on the ground. A shuttle cannot change mode in flight, and the change takes one full turn with no movement and no fire. A critical hit on the conversion gear jams the current mode; a hit during a change fails the change. Destroying the landing frame or the shuttle wings locks the unit in its current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it can change.",
       ],
       rules: [
         "Mass and rules level: 100 to 200 tons in 5-ton steps, at Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a superheavy biped BattleMech. Both modes use the same mass.",
-        "One build: the unit is built once, as the superheavy 'Mech, and weighs exactly its mass. The shuttle record is a mode sheet of that build: the same armour tonnage, weapons, ammunition, heat sinks, crew and gear, not weighed on its own. The shuttle's bays, quarters and fuel beyond the gear's free ton are weighed in the build as hold space.", "Structural Integrity: the shuttle stays a Small Craft. Its SI is the build's internal structure read at the Small Craft rate: SI = structure tons x 200 / tons for an aerodyne (x 500 for a spheroid), rounded down. Like any Small Craft it adds its SI to the armour of each facing free.", "Conversion gear: 10% of mass (5% for each of the two modes), rounded up to the half ton, in the center torso slot in 'Mech mode and the landing frame in shuttle mode. It carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. A critical hit jams the current mode; a hit during a change fails the change.",
+        "One build: the unit is built once, as the superheavy 'Mech, and weighs exactly its mass. The shuttle record is a mode sheet of that build: the same armour tonnage, weapons, ammunition, heat sinks, crew and gear, not weighed on its own. The shuttle's bays, quarters and fuel beyond the gear's free ton are weighed in the build as hold space.", "Structural Integrity: the shuttle stays a Small Craft. Its SI is the build's internal structure read at the Small Craft rate: SI = structure tons x 200 / tons for an aerodyne (x 500 for a spheroid), rounded down. Like any Small Craft it adds its SI to the armour of each facing free.", "Conversion equipment: 15% of mass, rounded up to the half ton: the flight drive (10%, as a VTOLAM's rotor) and the conversion gear (5% for a modern two-mode unit). It takes the center torso slot in 'Mech mode and the landing frame in shuttle mode. It carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. A critical hit jams the current mode; a hit during a change fails the change.",
         "Movement: one power plant serves both modes. It gives 1 to 3 Walking MP in 'Mech mode and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5) in shuttle mode; both figures are fixed when the hull is laid down. No jump jets are mounted unless bought as BattleMech equipment, and they work only in 'Mech mode.",
         "Crew, heat and turret: four crew serve in both modes: three to run the craft and one gunner. The unit uses the BattleMech heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it fires only into the nose arc. Weapons, ammunition and armour are shared, and firing arcs follow the record sheet of the current mode.",
         "Mode change: a scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A shuttle cannot change mode in flight.",
@@ -185,13 +185,13 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       fluff: [
         "A tripod vehicle is a tripod support BattleMech that can fold its legs into track frames and become a tracked recovery vehicle. It is a working machine, not a line fighter. A recovery crew needs a unit that can walk into a wreck site, lift a load and carry it home; the tripod vehicle does both jobs with one hull.",
         "The walking form is a standard tripod BattleMech. Three legs give it a wide, steady stance, the torso twists 360 degrees, and two arms give it room to lift. When the load is ready, the side legs fold back as track frames, the center leg folds flat under the nose and the arms fold forward as a recovery boom. In vehicle mode the unit rolls on tracks, carries its cargo on the bed and has no turret. A lift hoist, cargo bay and other support gear keep their full capacity in both modes.",
-        "The class covers 55 to 100 tons and needs Advanced rules. One engine serves both modes, and the two movement rates match. The Buttress BTS-1 is the 80-ton sample: a 320-rated XL engine gives walk 4, run 6 in 'Mech mode and cruise 4, flank 6 in tracked mode. It carries a lift hoist that can lift up to 40 tons and a 15-ton cargo bay, with two medium lasers and two machine guns for defence.",
-        "The class is built for recovery and logistics. It walks over broken ground and water that would stop a truck, lifts a wrecked 'Mech or a cargo container, then folds and hauls the load on tracks. The wide tripod stance keeps the 'Mech from tipping under a lifted load, and the third leg gives the tracked mode a stable towing platform. QuadVee engineering made the folding leg practical. The class pays for the change as a QuadVee does: 10% of its mass in conversion gear and another 10% in tracks, each with one critical slot in each leg.",
+        "The class covers 55 to 100 tons and needs Advanced rules. One engine serves both modes, and the two movement rates match. The Buttress BTS-1 is the 80-ton sample: a 320-rated XL engine gives walk 4, run 6 in 'Mech mode and cruise 4, flank 6 in tracked mode. It carries a lift hoist that can lift up to 40 tons and a 19-ton cargo bay, with two medium lasers and two machine guns for defence.",
+        "The class is built for recovery and logistics. It walks over broken ground and water that would stop a truck, lifts a wrecked 'Mech or a cargo container, then folds and hauls the load on tracks. The wide tripod stance keeps the 'Mech from tipping under a lifted load, and the third leg gives the tracked mode a stable towing platform. QuadVee engineering made the folding leg practical. The class pays for the change: 10% of its mass in tracks, as a QuadVee, and 5% in conversion gear, the share of a modern two-mode unit, each with one critical slot in each leg.",
         "The change happens on the ground and takes one full turn with no movement and no fire. Two crew serve in both modes, and the unit uses the BattleMech heat scale in both modes. Armour and critical damage carry over; a leg hit in 'Mech mode counts as a motive hit in vehicle mode. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode. A destroyed leg in 'Mech mode also immobilizes the unit until repaired and prevents a mode change. A critical hit on any gear slot jams the current mode.",
       ],
       rules: [
         "Mass and rules level: 55 to 100 tons in 5-ton steps, at Advanced rules. BattleMech mode is a standard tripod; vehicle mode is a tracked combat vehicle. The unit is built once, as the tripod 'Mech, on the QuadVee model; the vehicle record is a mode sheet of that build with the same armour points, weapons, ammunition, heat sinks and gear, and is not weighed on its own.",
-        "Chassis and gear: the tripod's structure is 10% of mass plus 10%, rounded up to the half ton; it has a two-crew tripod cockpit and a standard gyro. Conversion gear is 10% of mass (5% for each of the two modes), rounded up to the half ton, and takes one critical slot in each leg. Tracks are 10% of mass, one slot in each of the three legs, as on a QuadVee. No vehicle structure, engine shielding or controls are weighed. A critical hit on any gear slot jams the current mode; a hit during a change fails the change.",
+        "Chassis and gear: the tripod's structure is 10% of mass plus 10%, rounded up to the half ton; it has a two-crew tripod cockpit and a standard gyro. Conversion gear is 5% of mass (a modern two-mode unit), rounded up to the half ton, and takes one critical slot in each leg. Tracks are 10% of mass, one slot in each of the three legs, as on a QuadVee. No vehicle structure, engine shielding or controls are weighed. A critical hit on any gear slot jams the current mode; a hit during a change fails the change.",
         "Engine and movement: one engine serves both modes. Walk MP is floor(rating / tons), run MP is 1.5 x walk; tracked cruise MP is floor(rating / tons), flank MP is 1.5 x cruise. The two movement rates therefore match. Example: an 80-ton hull with a 320-rated engine has walk 4, run 6 and cruise 4, flank 6.",
         "Mode change: a scenario starts in either mode. The change happens on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode.",
         "Torso, arms and equipment: in 'Mech mode the torso twists 360 degrees; in vehicle mode there is no turret and weapons fire in the arcs printed on the sheet. A lift hoist, cargo bay and other support gear work in both modes with the same capacity. Arms fold forward as the recovery boom in vehicle mode.",
@@ -291,16 +291,16 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Mass", value: "30 tons in both modes" },
         { label: "Class limits", value: "20 to 60 tons; 20-30 standard VTOL, 35-60 super-heavy VTOL (Advanced rules)" },
         { label: "VTOL mode", value: "Cruise 8, flank 12; rotor" },
-        { label: "'Mech mode", value: "Walk 4, run 6, jump 3" },
+        { label: "'Mech mode", value: "Walk 4, run 6; no jump jets" },
         { label: "Build", value: "One build, as the 'Mech; the VTOL record is its mode sheet" },
-        { label: "Conversion gear", value: "3 tons (10% of mass: 5% for each mode), body in VTOL mode, center torso in 'Mech mode" },
+        { label: "Conversion equipment", value: "4.5 tons (15% of mass: rotor 10%, conversion gear 5%), body in VTOL mode, center torso in 'Mech mode" },
         { label: "Engine", value: "120 standard fusion" },
         { label: "Heat sinks", value: "11 single" },
         { label: "Armament", value: "2 medium lasers, 1 SRM-4, 1 machine gun" },
         { label: "Ammunition", value: "1 ton SRM-4 (25 shots), 0.5 ton machine gun (100 shots)" },
         { label: "Armour", value: "6.5 tons standard (104 points)" },
-        { label: "Battle Value", value: "VTOL 711; 'Mech 745" },
-        { label: "Cost", value: "2,969,460 C-bills" },
+        { label: "Battle Value", value: "VTOL 770; 'Mech 751" },
+        { label: "Cost", value: "3,341,520 C-bills" },
       ],
       sections: [
         {
@@ -309,7 +309,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Capabilities",
-          text: "In VTOL mode the 120-rated engine gives cruise 8 and flank 12. In 'Mech mode it gives walk 4 and run 6, and three standard jump jets give jump 3. The rotor works only in VTOL mode and gives no jump MP; the jump jets work only in 'Mech mode. The Ravelin carries two medium lasers, an SRM-4 with 1 ton of ammunition (25 shots) and a machine gun with 0.5 ton of ammunition (100 shots). Six and a half tons of standard armour (104 points) cover the hull, and weapons, ammunition, armour and eleven heat sinks stay with the unit in both modes. The SRM-4 sits in the right torso and its ammunition in the left with the machine gun, two tons a side, so the hull hangs level under the rotor. The unit is built once, as the 'Mech; the 3-ton conversion gear carries the rotor, flight controls and drive, and nothing else is weighed for VTOL mode. The unit uses the BattleMech heat scale in both modes. Battle Value is 711 in VTOL mode and 745 in 'Mech mode; the cost is 2,969,460 C-bills.",
+          text: "In VTOL mode the 120-rated engine gives cruise 8 and flank 12. In 'Mech mode it gives walk 4 and run 6. It mounts no jump jets: the rotor gives its lift. It carries no jet booster, so the same sheet serves the older rulebooks that offer the Ravelin. The Ravelin carries two medium lasers, an SRM-4 with 1 ton of ammunition (25 shots) and a machine gun with 0.5 ton of ammunition (100 shots). Six and a half tons of standard armour (104 points) cover the hull, and weapons, ammunition, armour and eleven heat sinks stay with the unit in both modes. The SRM-4 sits in the right torso and its ammunition in the left with the machine gun, two tons a side, so the hull hangs level under the rotor. The unit is built once, as the 'Mech; the 4.5 tons of conversion equipment are the rotor (3 tons, 10%) and the conversion gear (1.5 tons, 5%), and nothing else is weighed for VTOL mode. The unit uses the BattleMech heat scale in both modes. Battle Value is 770 in VTOL mode and 751 in 'Mech mode; the cost is 3,341,520 C-bills.",
         },
         {
           heading: "Mode change and damage",
@@ -317,11 +317,11 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Deployment",
-          text: "Scout and spotter units use the Ravelin to fly ahead, watch ground, and spot for artillery and the line. When a rotor would draw fire, the crew lands behind cover, folds the mast and walks or jumps out as a light 'Mech. The light armour and weapon fit make it a scout, not a line fighter.",
+          text: "Scout and spotter units use the Ravelin to fly ahead, watch ground, and spot for artillery and the line. When a rotor would draw fire, the crew lands behind cover, folds the mast and walks out as a light 'Mech. The light armour and weapon fit make it a scout, not a line fighter.",
         },
         {
           heading: "Class limits",
-          text: "The VTOLAM class covers 20 to 60 tons in 5-ton steps. A 20 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy VTOL rules and needs Advanced rules. The 'Mech mode is always a standard biped 'Mech, never a superheavy 'Mech. The unit is built once, as the 'Mech, and conversion gear takes 10% of mass, rounded up to the half ton. The LAM tops out at 55 tons and the QuadVee is a quad 'Mech that becomes a vehicle; a VTOL that becomes a biped 'Mech is neither. The Ravelin is a 30-ton standard-rules sample and the team's own VTOLAM, not the forum VTOLAM by any other maker.",
+          text: "The VTOLAM class covers 20 to 60 tons in 5-ton steps. A 20 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy VTOL rules and needs Advanced rules. The 'Mech mode is always a standard biped 'Mech, never a superheavy 'Mech. The unit is built once, as the 'Mech; the rotor and conversion gear take 15% of mass, rounded up to the half ton. The LAM tops out at 55 tons and the QuadVee is a quad 'Mech that becomes a vehicle; a VTOL that becomes a biped 'Mech is neither. The Ravelin is a 30-ton standard-rules sample and the team's own VTOLAM, not the forum VTOLAM by any other maker.",
         },
       ],
       notes: [
@@ -337,23 +337,24 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       line: "VTOLAM (VTOL vehicle to heavy 'Mech), 60 tons, Inner Sphere, ilClan (3152)",
       status: RULES_SETTLED,
       summary:
-        "A 60-ton line VTOLAM. It flies as a super-heavy VTOL with a TAG, an LRM-10 and two medium lasers, lands, folds its rotor mast and stands up as a 60-ton biped 'Mech with the same weapons and four jump jets.",
+        "A 60-ton line VTOLAM. It flies as a super-heavy VTOL with a TAG, an LRM-10 and two medium lasers, lands, folds its rotor mast and stands up as a 60-ton biped 'Mech with the same weapons.",
       fields: [
         { label: "Type", value: "VTOLAM: VTOL vehicle to biped 'Mech" },
         { label: "Mass", value: "60 tons in both modes" },
         { label: "Class limits", value: "20 to 60 tons; 60-ton super-heavy VTOL (Advanced rules)" },
         { label: "VTOL mode", value: "Cruise 7, flank 11; 60-ton super-heavy VTOL frame" },
-        { label: "'Mech mode", value: "Walk 4, run 6, jump 4" },
+        { label: "'Mech mode", value: "Walk 4, run 6; no jump jets" },
         { label: "Build", value: "One build, as the 'Mech; the VTOL record is its mode sheet" },
         { label: "Engine", value: "240 XL fusion (6 tons)" },
         { label: "Structure", value: "6 tons standard" },
-        { label: "Conversion gear", value: "6 tons (10% of mass: 5% for each mode), body in VTOL mode, center torso in 'Mech mode" },
-        { label: "Heat sinks", value: "14 single" },
+        { label: "Conversion equipment", value: "9 tons (15% of mass: rotor 10%, conversion gear 5%), body in VTOL mode, center torso in 'Mech mode" },
+        { label: "Jet booster", value: "VTOL Jet Booster, 1 ton, center torso; VTOL mode only" },
+        { label: "Heat sinks", value: "15 single" },
         { label: "Armament", value: "2 medium lasers, 1 LRM-10, 1 TAG; a small shield on each arm in 'Mech mode" },
         { label: "Ammunition", value: "3 tons LRM-10 (36 shots), with CASE in both side torsos" },
-        { label: "Armour", value: "12 tons standard (192 points)" },
-        { label: "Battle Value", value: "VTOL 1,179; 'Mech 1,373" },
-        { label: "Cost", value: "14,576,640 C-bills" },
+        { label: "Armour", value: "11 tons standard (176 points)" },
+        { label: "Battle Value", value: "VTOL 1,223; 'Mech 1,335" },
+        { label: "Cost", value: "16,446,080 C-bills" },
       ],
       sections: [
         {
@@ -362,7 +363,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Capabilities",
-          text: "The Glacis is built once, as a 60-ton 'Mech. The 240-rated XL fusion engine (6 tons) gives 'Mech walk 4 and run 6 and VTOL cruise 7 and flank 11. Four jump jets give jump 4 in 'Mech mode; no jump MP comes from the rotor. The 6-ton conversion gear carries the rotor, flight controls and drive, and nothing else is weighed for VTOL mode. The Glacis carries two medium lasers, an LRM-10 with 3 tons of ammunition (36 shots) behind CASE and a TAG, with 12 tons of standard armour (192 points) and 14 single heat sinks. The weight hangs level for flight: each arm holds a small shield and a medium laser, and each side torso holds 6.5 tons (the LRM-10 and a ton of ammunition on the right; the TAG, two tons of ammunition and three heat sinks on the left). In 'Mech mode the two small shields (Damage Absorption 3, Damage Capacity 11 each) are sloped plates, the glacis the machine is named for; in VTOL mode they stow against the hull. Both record sheets carry the same weapons and the same 192 armour points. Battle Value is 1,179 in VTOL mode and 1,373 in 'Mech mode.",
+          text: "The Glacis is built once, as a 60-ton 'Mech. The 240-rated XL fusion engine (6 tons) gives 'Mech walk 4 and run 6 and VTOL cruise 7 and flank 11. It mounts no jump jets: the rotor gives its lift, and a 1-ton VTOL Jet Booster in the center torso gives a burst of speed in VTOL mode. The 9 tons of conversion equipment are the rotor (6 tons, 10%) and the conversion gear (3 tons, 5%), and nothing else is weighed for VTOL mode. The Glacis carries two medium lasers, an LRM-10 with 3 tons of ammunition (36 shots) behind CASE and a TAG, with 11 tons of standard armour (176 points) and 15 single heat sinks, one in each leg. The weight hangs level for flight: each arm holds a small shield and a medium laser, and each side torso holds 6.5 tons (the LRM-10 and a ton of ammunition on the right; the TAG, two tons of ammunition and three heat sinks on the left). In 'Mech mode the two small shields (Damage Absorption 3, Damage Capacity 11 each) are sloped plates, the glacis the machine is named for; in VTOL mode they stow against the hull. Both record sheets carry the same weapons and the same 176 armour points. Battle Value is 1,223 in VTOL mode and 1,335 in 'Mech mode.",
         },
         {
           heading: "Mode change and damage",
@@ -370,7 +371,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Deployment",
-          text: "Line companies use the Glacis as a flying spotter and fire-support gunship. The TAG marks a target for the LRM-10 and for the rest of the line, while the two medium lasers cover close defence. It can set down behind cover and stand up as a 60-ton 'Mech with four jump jets. The XL engine frees the tonnage for the second shield and the third ton of ammunition, at a price: the Glacis costs 14,576,640 C-bills.",
+          text: "Line companies use the Glacis as a flying spotter and fire-support gunship. The TAG marks a target for the LRM-10 and for the rest of the line, while the two medium lasers cover close defence. It can set down behind cover and stand up as a 60-ton 'Mech. The XL engine frees the tonnage for the second shield and the third ton of ammunition, at a price: the Glacis costs 16,446,080 C-bills.",
         },
         {
           heading: "Class limits",
@@ -380,7 +381,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       notes: [
         "Approved class with settled VTOLAM rules (docs/fan-tro-transformables.md section 5.1). Record sheets are built for both modes; use the Record sheet buttons above.",
         "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL movement at Advanced rules. The Glacis is the 60-ton Advanced-rules sample.",
-        "The 'Mech sheet weighs exactly 60 tons and is the build of record. The VTOL sheet is its mode sheet and is not weighed on its own: a super-heavy VTOL has one rotor, sized at 10% of mass, and here the conversion gear covers it.",
+        "The 'Mech sheet weighs exactly 60 tons and is the build of record. The VTOL sheet is its mode sheet and is not weighed on its own: a super-heavy VTOL has one rotor, sized at 10% of mass, and it is the larger part of the 15% conversion equipment.",
         "The name is checked on 15 December 2026: no canon unit called Glacis was found on Sarna.",
       ],
     },
@@ -398,7 +399,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Build", value: "One build, as the superheavy 'Mech; the shuttle record is its mode sheet" },
         { label: "Shuttle mode", value: "Thrust 3/5; SI 40; 5 tons of fuel; crew 4 (3 to run, 1 gunner); 5-ton troop bay, 5-ton cargo hold, steerage quarters for 4" },
         { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis (30 tons of structure); 34-ton hold for the shuttle's bays, quarters and fuel" },
-        { label: "Conversion gear", value: "15 tons (10% of mass: 5% for each mode), landing frame in shuttle mode, center torso in 'Mech mode" },
+        { label: "Conversion equipment", value: "15 tons (15% of mass: flight drive 10%, conversion gear 5%), landing frame in shuttle mode, center torso in 'Mech mode" },
         { label: "Armament", value: "1 Sniper artillery piece in a turret, 2 medium lasers" },
         { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
         { label: "Armour", value: "18 tons standard: 288 points in 'Mech mode; 448 in shuttle mode, where a Small Craft adds its SI (40) to each of its four facings free" },
@@ -416,7 +417,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Mode change and damage",
-          text: "Conversion gear is 15 tons (10% of mass, 5% for each mode): the landing frame in shuttle mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in flight, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode; a hit during a change fails it. Destroying the landing frame or the shuttle wings locks the unit in its current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it can change.",
+          text: "Conversion equipment is 15 tons (15% of mass: the flight drive, 10%, and the conversion gear, 5%): the landing frame in shuttle mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in flight, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode; a hit during a change fails it. Destroying the landing frame or the shuttle wings locks the unit in its current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it can change.",
         },
         {
           heading: "Why a shuttle",
@@ -424,7 +425,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Deployment",
-          text: "Assault forces use the Redoubt to land beyond the guns, stand up and fight as a slow artillery 'Mech, or to bring supplies and troops forward without a 'Mech bay. The class is rare because the superheavy chassis is expensive, and conversion gear takes another 10% of the mass. Crews train to land, stand up and fight as a slow artillery 'Mech.",
+          text: "Assault forces use the Redoubt to land beyond the guns, stand up and fight as a slow artillery 'Mech, or to bring supplies and troops forward without a 'Mech bay. The class is rare because the superheavy chassis is expensive, and the flight drive and conversion gear take another 15% of the mass. Crews train to land, stand up and fight as a slow artillery 'Mech.",
         },
       ],
       notes: [
@@ -542,15 +543,15 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Build", value: "One build, as the tripod 'Mech; the vehicle record is its mode sheet" },
         { label: "Engine", value: "320 XL fusion engine (11.5 tons)" },
         { label: "Chassis", value: "9 tons tripod structure, 4-ton tripod cockpit (2 crew), 4-ton gyro" },
-        { label: "Conversion gear", value: "8 tons (10% of mass: 5% for each mode), one critical slot in each leg" },
+        { label: "Conversion gear", value: "4 tons (5% of mass, a modern two-mode unit), one critical slot in each leg" },
         { label: "Tracks", value: "8 tons (10% of mass), one critical slot in each leg" },
         { label: "Armament", value: "2 medium lasers, 2 machine guns" },
         { label: "Ammunition", value: "0.5 ton machine gun (100 shots)" },
-        { label: "Equipment", value: "1 lift hoist (lifts up to 40 tons), 15-ton cargo bay" },
+        { label: "Equipment", value: "1 lift hoist (lifts up to 40 tons), 19-ton cargo bay" },
         { label: "Armour", value: "14 tons standard (224 points)" },
         { label: "Heat sinks", value: "10 single" },
-        { label: "Battle Value", value: "'Mech 1,238; vehicle 979" },
-        { label: "Cost", value: "25,397,640 C-bills" },
+        { label: "Battle Value", value: "'Mech 1,135; vehicle 898" },
+        { label: "Cost", value: "21,164,700 C-bills" },
       ],
       sections: [
         {
@@ -559,15 +560,15 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Capabilities",
-          text: "One 320-rated XL fusion engine (11.5 tons) serves both modes. It gives walk 4 and run 6 in 'Mech mode, and cruise 4 and flank 6 in tracked mode, as a QuadVee's tracks give cruise equal to walk. The tripod chassis has 9 tons of structure, a 4-ton two-crew cockpit and a 4-ton gyro. The Buttress carries two medium lasers and two machine guns with 0.5 ton of ammunition (100 shots), 14 tons of standard armour (224 points), a lift hoist that can lift up to 40 tons and a 15-ton cargo bay. Ten single heat sinks serve both modes. Eight tons of conversion gear and eight tons of tracks, each one slot in every leg, make the tracked mode; nothing else is weighed for it. The lift hoist, cargo bay and other support gear work in both modes with the same capacity. In vehicle mode there is no turret and weapons fire in the arcs printed on the sheet; in 'Mech mode the torso twists 360 degrees. Armour and critical damage carry over between modes; a leg hit in 'Mech mode counts as a motive hit in vehicle mode.",
+          text: "One 320-rated XL fusion engine (11.5 tons) serves both modes. It gives walk 4 and run 6 in 'Mech mode, and cruise 4 and flank 6 in tracked mode, as a QuadVee's tracks give cruise equal to walk. The tripod chassis has 9 tons of structure, a 4-ton two-crew cockpit and a 4-ton gyro. The Buttress carries two medium lasers and two machine guns with 0.5 ton of ammunition (100 shots), 14 tons of standard armour (224 points), a lift hoist that can lift up to 40 tons and a 19-ton cargo bay. Ten single heat sinks serve both modes. Four tons of conversion gear and eight tons of tracks, each one slot in every leg, make the tracked mode; nothing else is weighed for it. The lift hoist, cargo bay and other support gear work in both modes with the same capacity. In vehicle mode there is no turret and weapons fire in the arcs printed on the sheet; in 'Mech mode the torso twists 360 degrees. Armour and critical damage carry over between modes; a leg hit in 'Mech mode counts as a motive hit in vehicle mode.",
         },
         {
           heading: "Mode change and damage",
-          text: "Conversion gear is 8 tons (10% of mass, 5% for each mode) and takes one critical slot in each leg. A scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on any gear slot jams the current mode; a hit during a change fails the change. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode. A destroyed leg in 'Mech mode immobilizes the unit until repaired and prevents a mode change. Two crew serve in both modes, and the unit uses the BattleMech heat scale in both modes.",
+          text: "Conversion gear is 4 tons (5% of mass, a modern two-mode unit) and takes one critical slot in each leg. A scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on any gear slot jams the current mode; a hit during a change fails the change. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode. A destroyed leg in 'Mech mode immobilizes the unit until repaired and prevents a mode change. Two crew serve in both modes, and the unit uses the BattleMech heat scale in both modes.",
         },
         {
           heading: "Why this class is new",
-          text: "The QuadVee proves that a 'Mech can fold into a tracked vehicle for 10 percent of its mass in conversion equipment and 10 percent in tracks. A tripod adds a third leg, which gives a stable base for lifting and a 360-degree torso. The support role earns the gear: the machine lifts and carries loads that a tank cannot reach, then hauls them on tracks. The class covers 55 to 100 tons in 5-ton steps at Advanced rules: 'Mech mode is a standard tripod, and vehicle mode is a tracked combat vehicle. The tripod's structure is 10% of mass plus 10%, rounded up to the half ton, and it uses a two-crew tripod cockpit and a standard gyro.",
+          text: "The QuadVee proves that a 'Mech can fold into a tracked vehicle for 10 percent of its mass in conversion equipment and 10 percent in tracks; a modern two-mode design needs only half that gear. A tripod adds a third leg, which gives a stable base for lifting and a 360-degree torso. The support role earns the gear: the machine lifts and carries loads that a tank cannot reach, then hauls them on tracks. The class covers 55 to 100 tons in 5-ton steps at Advanced rules: 'Mech mode is a standard tripod, and vehicle mode is a tracked combat vehicle. The tripod's structure is 10% of mass plus 10%, rounded up to the half ton, and it uses a two-crew tripod cockpit and a standard gyro.",
         },
         {
           heading: "Deployment",
