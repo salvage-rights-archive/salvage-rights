@@ -206,24 +206,25 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Buttress BTS-1: tripod to tracked recovery vehicle, 80 tons ------------------------------------------
   {
     family: "mech", id: "team-buttress-bts-1-mech", unitId: "buttress-bts-1", mode: "'Mech mode", name: "Buttress BTS-1", chassis: "Buttress", model: "BTS-1",
-    tons: 80, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit in any leg jams the current mode; a hit during a change fails it. A missing leg or destroyed hip or leg actuator prevents a change. The lift hoist and cargo bay work in both modes; the 360-degree torso twist applies only in 'Mech mode.", configuration: "tripod", engine: 320, engineType: "xl", cockpit: "tripod", heatSinks: 10,
+    tons: 80, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Buttress's one build, on the QuadVee model. 10% conversion gear (two modes) and 10% tracks (one slot in each leg) give the tracked mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit in any leg jams the current mode; a hit during a change fails it. A missing leg or destroyed hip or leg actuator prevents a change. The lift hoist and cargo bay work in both modes; the 360-degree torso twist applies only in 'Mech mode.", configuration: "tripod", engine: 320, engineType: "xl", cockpit: "tripod", heatSinks: 10,
     armor: { HD: 9, CT: { front: 29, rear: 8 }, LT: { front: 22, rear: 8 }, RT: { front: 22, rear: 8 }, LA: 17, RA: 17, LL: 28, RL: 28, CL: 28 },
     mounts: [
       ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
       ["machine-gun-is", "LT", 1, undefined, undefined, 3], ["machine-gun-is", "RT", 1, undefined, undefined, 3], ["ammo-machine-gun-half-is", "LT", 1, undefined, undefined, 4],
       ["lift-hoist-is", "RT", 1, undefined, undefined, 4], [GEAR, "LL", 1, undefined, 10, 4],
+      ["tracks-is", "LL", 1, undefined, undefined, 5], ["tracks-is", "RL", 1, undefined, undefined, 5], ["tracks-is", "CL", 1, undefined, undefined, 5],
       ["cargo-standard-is", "CT", 1, undefined, 2, 10], ["cargo-standard-is", "LT", 1, undefined, 7, 5], ["cargo-standard-is", "RT", 1, undefined, 5, 7],
-      ["cargo-standard-is", "LA", 1, undefined, 7, 5], ["cargo-standard-is", "RA", 1, undefined, 1, 5],
+      ["cargo-standard-is", "LA", 1, undefined, 0.5, 5], ["cargo-standard-is", "RA", 1, undefined, 0.5, 5],
     ],
     jump: 0,
   },
   {
     family: "vehicle", id: "team-buttress-bts-1-vehicle", unitId: "buttress-bts-1", mode: "Vehicle mode", name: "Buttress BTS-1", chassis: "Buttress", model: "BTS-1",
-    tons: 80, year: 3152, recordSheet: true, sheetNote: "Vehicle mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit jams the current mode; a hit during a change fails it. The lift hoist and cargo bay work in both modes; there is no turret and no torso twist in vehicle mode.", motive: "tracked", cruise: 4, engine: "xl", engineRating: 320, turret: false, armorTons: 14,
+    tons: 80, year: 3152, recordSheet: true, modeSheetOf: "team-buttress-bts-1-mech", sheetNote: "Vehicle mode of the Buttress 'Mech build: the tracks and conversion gear give this mode. Tripod vehicle: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex. Conversion gear hit jams the current mode; a hit during a change fails it. The lift hoist and cargo bay work in both modes; there is no turret and no torso twist in vehicle mode.", motive: "tracked", cruise: 4, engine: "xl", engineRating: 320, heatSinks: 10, turret: false, armorTons: 14,
     armor: { f: 70, l: 55, r: 55, b: 44 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["machine-gun-is", "f"], ["machine-gun-is", "l"],
-      ["ammo-machine-gun-half-is", "body", 0.5], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 22], [GEAR, "body", 10],
+      ["ammo-machine-gun-half-is", "body", 0.5], ["lift-hoist-is", "body", undefined], ["cargo-standard-is", "body", 15], [GEAR, "body", 10],
     ],
   },
   // ---- Moat DVB-1: hydrofoil to submarine, 30 tons -----------------------------------------------------------
@@ -275,8 +276,8 @@ export const offersTeamSample = (id: string, editionId: string): boolean => {
   return spec !== undefined && teamSampleOfferedIn(spec.unitId, editionId);
 };
 
+// A known slip on a sample sheet, shown beside it in the list; none at present.
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
-  "team-buttress-bts-1-mech": ["The 'Mech sheet lists 79 tons of parts; the tracked vehicle frame weighs 1 ton more than the 'Mech frame (engine shielding), so 1 ton is unused in 'Mech mode."],
 };
 
 /** The ready-made list rows an edition shows: each sample it offers that has a Classic 'Mech or vehicle record. */

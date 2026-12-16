@@ -224,29 +224,35 @@ or Buttress.
 - **Mass:** 80 tons in both modes.
 - **'Mech mode:** tripod; walk 4, run 6; 360-degree torso twist; two arms.
 - **Vehicle mode:** tracked; cruise 4, flank 6; no turret.
-- **Engine:** 320 XL fusion: 17.5 tons in vehicle mode, 11.5 tons in 'Mech mode. It
-  gives walk 4 in 'Mech mode and cruise 4 in tracked mode. Ten single heat sinks.
+- **Build:** one build, as the tripod 'Mech, on the QuadVee model; the vehicle sheet is
+  its mode sheet (section 1.2).
+- **Engine:** 320 XL fusion, 11.5 tons. It gives walk 4 in 'Mech mode and cruise 4 in
+  tracked mode. Ten single heat sinks.
 - **Chassis:** 9 tons tripod structure (8 tons plus 10%, rounded up to the half ton),
   4-ton tripod cockpit (two crew), 4-ton gyro.
-- **Conversion gear:** 8 tons (10%), one critical slot in each leg.
+- **Conversion gear:** 8 tons (10%: two modes), one critical slot in each leg.
+- **Tracks:** 8 tons (10%, the canon 'Mech tracks), one critical slot in each of the
+  three legs.
 - **Armament:** 2 medium lasers, 2 machine guns; 0.5 ton machine gun ammo (100 shots).
-- **Equipment:** 1 lift hoist (3 tons; lifts up to 40 tons), 22-ton cargo bay.
+- **Equipment:** 1 lift hoist (3 tons; lifts up to 40 tons), 15-ton cargo bay.
 - **Armour:** 14 tons standard, 224 points.
-- **Mass (vehicle mode):** 8 structure + 4 controls + 17.5 engine + 8 gear + 3 weapons
-  + 0.5 ammo + 3 hoist + 22 cargo + 14 armour = 80 tons.
-- **Mass ('Mech mode):** 9 structure + 4 cockpit + 11.5 engine + 4 gyro + 8 gear
-  + 3 weapons + 0.5 ammo + 3 hoist + 22 cargo + 14 armour = 79 tons; 1 ton is unused
-  because the tracked vehicle frame and shielding weigh 1 ton more than the 'Mech frame.
+- **Mass (the build):** 9 structure + 4 cockpit + 11.5 engine + 4 gyro + 8 gear + 8 tracks
+  + 3 weapons + 0.5 ammo + 3 hoist + 15 cargo + 14 armour = 80 tons. No vehicle structure,
+  controls or engine shielding are weighed: as on a QuadVee, the gear and tracks pay for
+  the tracked mode. (The earlier figures weighed each mode on its own and gave 22 tons of
+  cargo; the one-build rule costs 7 tons of it.)
+- **Battle Value and cost:** BV 1,238 in 'Mech mode, 979 in vehicle mode; 25,397,640
+  C-bills.
 - **Idea:** the tripod walks where tracks cannot go. Its arms and lift hoist lift a wrecked
   'Mech or a cargo container. To haul the load, the side legs fold back as track frames,
   the center leg folds flat under the nose, and the arms fold forward as a recovery boom.
 - **Rules settled:** tripod vehicle rules are in section 5.5: 55 to 100 tons, 10%
-  conversion gear in one slot in each leg, shared engine and gear, 360-degree torso twist
+  conversion gear and 10% tracks, each one slot in each leg, one build, 360-degree torso twist
   in 'Mech mode, no turret in vehicle mode, and a missing leg or destroyed leg actuator
   prevents a mode change. A gear hit jams the current mode.
 - **Record sheet:** built for both modes (tripod 'Mech and tracked vehicle), using the
-  Classic sheets. The 'Mech sheet notes that 1 ton is unused; each sheet prints the tripod
-  vehicle rules in its notes box, and the Fan TROs entry links to both sheets.
+  Classic sheets. The 'Mech sheet is the build; the vehicle sheet is its mode sheet. Each
+  sheet prints the tripod vehicle rules in its notes box, and the Fan TROs entry links to both sheets.
 - **Name:** checked; no canon unit uses it.
 
 ### 3.6 Moat DVB-1 (dive boat)
@@ -515,11 +521,14 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
 
 - **Mass and rules level:** A tripod vehicle weighs 55 to 100 tons in 5-ton steps and needs
   Advanced rules. BattleMech mode is a standard tripod; vehicle mode is a tracked combat
-  vehicle. Both modes use the same mass, engine, armour, weapons, ammunition, heat sinks
-  and gear.
-- **Chassis and conversion gear:** The tripod's structure is 10% of mass plus 10%, rounded
-  up to the half ton; it has a two-crew tripod cockpit and a standard gyro. Conversion gear
-  is 10% of mass, rounded up to the half ton, and takes one critical slot in each leg. A
+  vehicle. The unit is built once, as the tripod 'Mech, on the QuadVee model (section
+  1.2); the vehicle record is a mode sheet with the same armour points, weapons,
+  ammunition, heat sinks and gear.
+- **Chassis, conversion gear and tracks:** The tripod's structure is 10% of mass plus 10%,
+  rounded up to the half ton; it has a two-crew tripod cockpit and a standard gyro.
+  Conversion gear is 10% of mass (two modes), rounded up to the half ton, and takes one
+  critical slot in each leg. Tracks are 10% of mass, one slot in each of the three legs,
+  as on a QuadVee; no vehicle structure, controls or engine shielding are weighed. A
   critical hit on any gear slot jams the current mode; a hit during a change fails the
   change. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode.
 - **Engine and movement:** One engine serves both modes. Walk MP is (rating / tons), rounded
