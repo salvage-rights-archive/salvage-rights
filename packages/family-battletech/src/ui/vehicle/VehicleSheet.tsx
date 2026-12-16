@@ -176,10 +176,11 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
     ["Structure", `${String(structurePoints(record))} points a location`],
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],
-    ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
+    // A convertible's mode sheet is not weighed or priced on its own: its weight and cost are those of its one build.
+    ["Weight used", record.modeSheetOf === undefined ? `${String(tally.total)} of ${String(record.tons)} tons` : `${String(record.tons)} tons, the build's`],
     ...(bvRow === undefined ? [] : [bvRow]),
     ...(beside === undefined ? [] : [["BV1", `${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`] as [string, string]]),
-    ["Cost", cost.none === true ? "not printed" : `${cost.total.toLocaleString("en-US")} C-bills`],
+    ["Cost", record.modeSheetOf !== undefined ? "the build's" : cost.none === true ? "not printed" : `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   // The data frame holds fourteen rows at 50 units; one more (the edition's level) takes them closer.
   const rowGap = data.length > 14 ? 46 : 50;

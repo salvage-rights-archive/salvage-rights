@@ -55,6 +55,9 @@ export interface VehicleRecord {
   era?: string;
   rulesLevel?: RulesLevel;
   tons: number;
+  /** A fan-made convertible's second-mode sheet: the id of the record that is the unit's one build (its 'Mech). The
+   * sheet keeps that build's armour, weapons and heat sinks for play; its weight is the build's, so it is not weighed on its own. */
+  modeSheetOf?: string;
   /** Cruising MP; the engine rating, the flank MP and the weight follow from it. */
   cruise: number;
   /** The engine type id (ENGINE_TYPES in data/chassis.ts); the rating and weight are derived, or kept as printed from a shared-chassis design. */

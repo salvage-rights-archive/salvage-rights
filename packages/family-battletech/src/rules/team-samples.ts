@@ -60,6 +60,9 @@ function locatedMechMounts(spec: TeamMechSpec, editionId: string, catalog: Catal
   return mounts;
 }
 
+/** Heat sinks a sample places itself, so their weight sits where it balances the unit in flight. */
+const placedSinks = (spec: TeamMechSpec): number => spec.mounts.reduce((n, [id, , count = 1]) => n + (id === "heat-sink-is" ? count : 0), 0);
+
 function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): MechRecord {
   const record = readyMadeMech({
     id: spec.id,
@@ -73,7 +76,7 @@ function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): Me
     heatSinks: { type: "single", count: spec.heatSinks },
     armor: spec.armor,
     mounts: spec.id === "team-ravelin-rvl-1-mech" || spec.id === "team-glacis-glc-1-mech"
-      ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts.map(([id, location, count, rear, amount]) => [id, location, count, rear, amount] as PlacedItem), jump: spec.jump, heatSinks: spec.heatSinks, engine: spec.engine, sideEngine: spec.engineType === "xl" ? 3 : 0 })
+      ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts.map(([id, location, count, rear, amount]) => [id, location, count, rear, amount] as PlacedItem), jump: spec.jump, heatSinks: spec.heatSinks - placedSinks(spec), engine: spec.engine, sideEngine: spec.engineType === "xl" ? 3 : 0 })
       : locatedMechMounts(spec, editionId, catalog),
     cite: { book: TEAM_SAMPLE_BOOK, page: 1 },
     official: { book: TEAM_SAMPLE_BOOK, page: 1 },
@@ -106,6 +109,7 @@ function vehicleRecord(spec: TeamVehicleSpec, editionId: string, catalog: Catalo
     year: sampleYear(spec, editionId),
     rulesLevel: "fan-made",
   });
+  if (spec.modeSheetOf !== undefined) record.modeSheetOf = spec.modeSheetOf;
   record.engine = { type: spec.engine, ...(spec.engineRating === undefined ? {} : { rating: spec.engineRating }) };
   record.turret = spec.turret;
   if (spec.armorTons > 0) record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };
@@ -145,6 +149,7 @@ function aeroRecord(spec: TeamAeroSpec, editionId: string, catalog: Catalog): Ae
     tons: spec.tons,
     safeThrust: spec.safeThrust,
   }, editionId);
+  if (spec.modeSheetOf !== undefined) record.modeSheetOf = spec.modeSheetOf;
   record.si = spec.si;
   record.fuelTons = spec.fuelTons;
   record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };

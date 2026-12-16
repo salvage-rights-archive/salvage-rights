@@ -169,10 +169,10 @@ describe("Pleiades design links", () => {
   it("prints the Gabion, Ravelin, Bartizan and Glacis record sheets from their ids before they are saved", async () => {
     const vehicles = [
       ["team-gabion-gbn-2s", "Gabion GBN-2S", 80, "Tracked, with a turret", 4, 6, 18, 8, 6, "Emplacement vehicle."],
-      ["team-ravelin-rvl-1-vtol", "Ravelin RVL-1", 30, "VTOL", 8, 12, 6, 3, 1, "VTOL mode. VTOLAM:"],
+      ["team-ravelin-rvl-1-vtol", "Ravelin RVL-1", 30, "VTOL", 8, 12, 6.5, 3, 1, "VTOL mode of the Ravelin"],
       ["team-bartizan-btz-1-vtol", "Bartizan BTZ-1", 30, "VTOL", 8, 12, 8, 3, 1, "VTOL mode. Rotor-wing vehicle:"],
       ["team-bartizan-btz-1-wige", "Bartizan BTZ-1", 30, "Wing-in-Ground Effect (WiGE)", 6, 9, 8, 3, 1, "WiGE mode. Rotor-wing vehicle:"],
-      ["team-glacis-glc-1-vtol", "Glacis GLC-1", 60, "VTOL", 7, 11, 11, 6, 1, "VTOL mode. VTOLAM:"],
+      ["team-glacis-glc-1-vtol", "Glacis GLC-1", 60, "VTOL", 7, 11, 12, 6, 1, "VTOL mode of the Glacis"],
     ] as const;
     for (const [id, title, tons, type, cruise, flank, armorTons, structure, crew, note] of vehicles) {
       const router = createMemoryRouter([{ path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> }], {
@@ -189,7 +189,7 @@ describe("Pleiades design links", () => {
       expect(row("Armor"), id).toBe(`Standard, ${String(armorTons)} tons`);
       expect(row("Structure"), id).toBe(`${String(structure)} points a location`);
       expect(row("Crew"), id).toBe(String(crew));
-      expect(row("Weight used"), id).toBe(`${String(tons)} of ${String(tons)} tons`);
+      expect(row("Weight used"), id).toBe(id.endsWith("-vtol") && !id.includes("bartizan") ? `${String(tons)} tons, the build's` : `${String(tons)} of ${String(tons)} tons`);
       if (id === "team-ravelin-rvl-1-vtol") expect(row("Engine")).toContain("rating 120");
       if (id === "team-glacis-glc-1-vtol") expect(row("Engine")).toContain("rating 240");
       const drawn = [...sheet.querySelectorAll("text")].map((t) => t.textContent ?? "").join(" ");

@@ -135,6 +135,7 @@ const typeCheck: VehicleCheck = {
 const weightCheck: VehicleCheck = {
   id: "weight",
   run({ record, catalog }) {
+    if (record.modeSheetOf !== undefined) return [finding("weight", "note", `This is a mode sheet of the convertible built as ${record.modeSheetOf}: its weight is that build's (the conversion equipment carries what this mode adds), so it is not weighed on its own.`, { where: { field: "tons" } })];
     const tally = vehicleTally(record, catalog);
     const out: Finding[] = [];
     if (tally.unknown.length > 0) out.push(finding("weight", "warning", `We could not weigh ${tally.unknown.join(", ")}, so the total leaves them out.`, { where: { field: "mounts" } }));

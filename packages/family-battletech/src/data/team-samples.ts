@@ -34,6 +34,8 @@ export interface TeamSampleBase {
   recordSheet?: true;
   /** A mode note printed in the record sheet's notes box (the class rules a player needs at the table). */
   sheetNote?: string;
+  /** A second-mode sheet of a unit built once (as a 'Mech): the id of that build. Its weight is the build's. */
+  modeSheetOf?: string;
 }
 
 export interface TeamMechSpec extends TeamSampleBase {
@@ -102,22 +104,23 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
       ["ammo-sniper-artillery-is", "body", 4], ["ammo-machine-gun-half-is", "body", 0.5], ["case-is", "body", undefined], [GEAR, "body", 5],
     ],
   },
-  // ---- Ravelin RVL-1: VTOL to biped 'Mech, 30 tons ---------------------------------------------------------
+  // ---- Ravelin RVL-1: VTOL to biped 'Mech, 30 tons. Built once, as the 'Mech; the VTOL sheet is its mode sheet. ------
   {
     family: "vehicle", id: "team-ravelin-rvl-1-vtol", unitId: "ravelin-rvl-1", mode: "VTOL mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "VTOL mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Jump jets work only in 'Mech mode.",
-    motive: "vtol", cruise: 8, engine: "standard", engineRating: 120, crew: 1, turret: false, armorTons: 6,
-    armor: { f: 30, l: 22, r: 22, b: 20, rot: 2 },
+    tons: 30, year: 3152, recordSheet: true, modeSheetOf: "team-ravelin-rvl-1-mech", sheetNote: "VTOL mode of the Ravelin 'Mech build: the 10% conversion equipment is the rotor, flight controls and drive. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Jump jets work only in 'Mech mode.",
+    motive: "vtol", cruise: 8, engine: "standard", engineRating: 120, heatSinks: 11, crew: 1, turret: false, armorTons: 6.5,
+    armor: { f: 32, l: 24, r: 24, b: 22, rot: 2 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-4-is", "f"], ["machine-gun-is", "f"],
-      ["ammo-srm-4-is", "body", 1], ["ammo-machine-gun-half-is", "body", 0.5], [GEAR, "body", 15],
+      ["ammo-srm-4-is", "body", 1], ["ammo-machine-gun-half-is", "body", 0.5], [GEAR, "body", 10],
     ],
   },
   {
     family: "mech", id: "team-ravelin-rvl-1-mech", unitId: "ravelin-rvl-1", mode: "'Mech mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode.",
-    engine: 120, heatSinks: 10, paperDoll: "vtolam", armor: { HD: 6, CT: { front: 14, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 8, RA: 8, LL: 14, RL: 14 },
-    mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["srm-4-is", "RT"], ["machine-gun-is", "LT"], ["ammo-srm-4-is", "RT"], ["ammo-machine-gun-half-is", "LT"], [GEAR, "CT", 1, undefined, 15]],
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Ravelin's one build. 10% conversion equipment (two modes) carries the rotor, flight controls and drive for VTOL mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode.",
+    engine: 120, heatSinks: 11, paperDoll: "vtolam", armor: { HD: 8, CT: { front: 16, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 10, RA: 10, LL: 14, RL: 14 },
+    // The SRM-4 sits in the right torso and its ammunition in the left with the machine gun: 2 tons a side, level in flight.
+    mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["srm-4-is", "RT"], ["machine-gun-is", "LT"], ["ammo-srm-4-is", "LT"], ["ammo-machine-gun-half-is", "LT"], [GEAR, "CT", 1, undefined, 10]],
     jump: 3,
   },
   // ---- Redoubt RDT-1: Small Craft to superheavy 'Mech, 150 tons --------------------------------------------
@@ -174,23 +177,30 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
       ["beagle-active-probe-is", "body", undefined], ["ammo-srm-6-is", "body", 1], [GEAR, "body", 5],
     ],
   },
-  // ---- Glacis GLC-1: VTOL to biped 'Mech, 60 tons ---------------------------------------------------------
+  // ---- Glacis GLC-1: VTOL to biped 'Mech, 60 tons. Built once, as the 'Mech; the VTOL sheet is its mode sheet. -------
   {
     family: "vehicle", id: "team-glacis-glc-1-vtol", unitId: "glacis-glc-1", mode: "VTOL mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, sheetNote: "VTOL mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Shared 60-ton super-heavy frame: 12 tons of structure in both modes. Jump jets work only in 'Mech mode.",
-    motive: "vtol", cruise: 7, engine: "xl", engineRating: 240, crew: 1, turret: false, armorTons: 11,
-    armor: { f: 58, l: 44, r: 44, b: 28, rot: 2 },
+    tons: 60, year: 3152, recordSheet: true, modeSheetOf: "team-glacis-glc-1-mech", sheetNote: "VTOL mode of the Glacis 'Mech build: the 10% conversion equipment is the rotor, flight controls and drive. The two arm shields stow against the hull and give no protection in this mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. Jump jets work only in 'Mech mode.",
+    motive: "vtol", cruise: 7, engine: "xl", engineRating: 240, heatSinks: 14, crew: 1, turret: false, armorTons: 12,
+    armor: { f: 58, l: 44, r: 44, b: 44, rot: 2 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["lrm-10-is", "f"], ["tag-is", "f"],
-      ["ammo-lrm-10-is", "body", 2], [GEAR, "body", 15],
+      ["ammo-lrm-10-is", "body", 3], ["case-is", "body"], [GEAR, "body", 10],
     ],
   },
   {
     family: "mech", id: "team-glacis-glc-1-mech", unitId: "glacis-glc-1", mode: "'Mech mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode. Shared 60-ton super-heavy frame: 12 tons of structure in both modes; the standard 'Mech sheet lists 6 tons of structure. Small shield in the left arm ('Mech mode only; Experimental equipment on this custom design).",
-    engine: 240, engineType: "xl", heatSinks: 10, paperDoll: "vtolam",
-    armor: { HD: 9, CT: { front: 26, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: 16, RA: 16, LL: 25, RL: 24 },
-    mounts: [["shield-small-is", "LA"], ["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2], ["tag-is", "CT"], [GEAR, "CT", 1, undefined, 15]],
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Glacis's one build. 10% conversion equipment (two modes) carries the rotor, flight controls and drive for VTOL mode. A small shield on each arm (Experimental equipment on this custom design) keeps the weight level for flight. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode.",
+    engine: 240, engineType: "xl", heatSinks: 14, paperDoll: "vtolam",
+    armor: { HD: 9, CT: { front: 30, rear: 7 }, LT: { front: 22, rear: 6 }, RT: { front: 22, rear: 6 }, LA: 19, RA: 19, LL: 26, RL: 26 },
+    // Level in flight: each arm a shield and a medium laser (3 tons); each side torso 6.5 tons (the LRM-10, 1 ton of
+    // ammunition and CASE on the right; the TAG, 2 tons of ammunition, CASE and three heat sinks on the left).
+    mounts: [
+      ["shield-small-is", "LA"], ["medium-laser-is", "LA"], ["shield-small-is", "RA"], ["medium-laser-is", "RA"],
+      ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT"], ["case-is", "RT"],
+      ["tag-is", "LT"], ["ammo-lrm-10-is", "LT", 2], ["case-is", "LT"], ["heat-sink-is", "LT", 3],
+      ["heat-sink-is", "CT"], ["heat-sink-is", "HD"], [GEAR, "CT", 1, undefined, 10],
+    ],
     jump: 4,
   },
   // ---- Buttress BTS-1: tripod to tracked recovery vehicle, 80 tons ------------------------------------------
@@ -267,7 +277,6 @@ export const offersTeamSample = (id: string, editionId: string): boolean => {
 
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
   "team-buttress-bts-1-mech": ["The 'Mech sheet lists 79 tons of parts; the tracked vehicle frame weighs 1 ton more than the 'Mech frame (engine shielding), so 1 ton is unused in 'Mech mode."],
-  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 54 tons, with the 2-ton small shield. The shared 60-ton super-heavy frame adds 6 tons of structure (12 in all) as a class rule, for 60 tons. The shield is a 'Mech-mode item: the VTOL-only parts (rotor 6, controls 3, vehicle engine shielding 3) weigh 2 tons more than the other 'Mech-only parts (gyro 3, cockpit 3, jump jets 4), and the shield takes those 2 tons."],
 };
 
 /** The ready-made list rows an edition shows: each sample it offers that has a Classic 'Mech or vehicle record. */

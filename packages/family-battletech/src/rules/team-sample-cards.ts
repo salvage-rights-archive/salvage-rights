@@ -567,6 +567,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "structure": 3,
       "specials": [
         {
+          "code": "CASE",
+          "values": [],
+          "raw": "CASE"
+        },
+        {
           "code": "CONV",
           "values": [],
           "raw": "CONV"
@@ -621,6 +626,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "armor": 6,
       "structure": 3,
       "specials": [
+        {
+          "code": "CASE",
+          "values": [],
+          "raw": "CASE"
+        },
         {
           "code": "CONV",
           "values": [],
