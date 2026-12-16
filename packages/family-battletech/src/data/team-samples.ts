@@ -107,7 +107,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Ravelin RVL-1: VTOL to biped 'Mech, 30 tons. Built once, as the 'Mech; the VTOL sheet is its mode sheet. ------
   {
     family: "vehicle", id: "team-ravelin-rvl-1-vtol", unitId: "ravelin-rvl-1", mode: "VTOL mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, recordSheet: true, modeSheetOf: "team-ravelin-rvl-1-mech", sheetNote: "VTOL mode of the Ravelin 'Mech build: 15% conversion equipment, the rotor (10%) and the conversion gear (5%). VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. No jump jets: the rotor gives lift, and the VTOL Jet Booster works in VTOL mode only.",
+    tons: 30, year: 3152, recordSheet: true, modeSheetOf: "team-ravelin-rvl-1-mech", sheetNote: "VTOL mode of the Ravelin 'Mech build: 15% conversion equipment, the rotor (10%) and the conversion gear (5%). VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. No jump jets: the rotor gives lift, and the VTOL Jet Booster works in VTOL mode only. Thin air (house rule): no VTOL flight in trace atmosphere or vacuum; in thin atmosphere VTOL mode loses 2 Cruising MP, and if under 3 Cruising MP are left it cannot take off and must land at once.",
     motive: "vtol", cruise: 8, engine: "standard", engineRating: 120, heatSinks: 11, crew: 1, turret: false, armorTons: 6.5,
     armor: { f: 32, l: 24, r: 24, b: 22, rot: 2 },
     mounts: [
@@ -117,7 +117,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "mech", id: "team-ravelin-rvl-1-mech", unitId: "ravelin-rvl-1", mode: "'Mech mode", name: "Ravelin RVL-1", chassis: "Ravelin", model: "RVL-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Ravelin's one build. 15% conversion equipment: the rotor (10%) and the conversion gear (5%) for VTOL mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. No jump jets: the rotor gives lift; the rotor and jet booster work only in VTOL mode.",
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Ravelin's one build. 15% conversion equipment: the rotor (10%) and the conversion gear (5%) for VTOL mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. No jump jets: the rotor gives lift; the rotor and jet booster work only in VTOL mode. Thin air (house rule): VTOL mode is barred in trace atmosphere or vacuum, and in thin atmosphere whenever it would be left with under 3 Cruising MP; the unit then stays in 'Mech mode.",
     engine: 120, heatSinks: 11, paperDoll: "vtolam", armor: { HD: 8, CT: { front: 16, rear: 4 }, LT: { front: 10, rear: 4 }, RT: { front: 10, rear: 4 }, LA: 10, RA: 10, LL: 14, RL: 14 },
     // The SRM-4 sits in the right torso and its ammunition in the left with the machine gun: 2 tons a side, level in flight.
     mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["srm-4-is", "RT"], ["machine-gun-is", "LT"], ["ammo-srm-4-is", "LT"], ["ammo-machine-gun-half-is", "LT"], [GEAR, "CT", 1, undefined, 15]],
@@ -160,7 +160,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Bartizan BTZ-1: VTOL to WiGE, 30 tons -----------------------------------------------------------------
   {
     family: "vehicle", id: "team-bartizan-btz-1-vtol", unitId: "bartizan-btz-1", mode: "VTOL mode", name: "Bartizan BTZ-1", chassis: "Bartizan", model: "BTZ-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "VTOL mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. The rotor and wing are one shared assembly.",
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "VTOL mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. The rotor and wing are one shared assembly. Thin air (house rule): no VTOL flight in trace atmosphere or vacuum; in thin atmosphere VTOL mode loses 2 Cruising MP, and if under 3 Cruising MP are left it cannot take off and must land at once.",
     motive: "vtol", cruise: 8, engine: "standard", crew: 1, turret: false, armorTons: 8,
     armor: { f: 38, l: 30, r: 30, b: 28, rot: 2 },
     mounts: [
@@ -181,7 +181,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Glacis GLC-1: VTOL to biped 'Mech, 60 tons. Built once, as the 'Mech; the VTOL sheet is its mode sheet. -------
   {
     family: "vehicle", id: "team-glacis-glc-1-vtol", unitId: "glacis-glc-1", mode: "VTOL mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, modeSheetOf: "team-glacis-glc-1-mech", sheetNote: "VTOL mode of the Glacis 'Mech build: 15% conversion equipment, the rotor (10%) and the conversion gear (5%). The two arm shields stow against the hull and give no protection in this mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. No jump jets: the rotor gives lift, and the VTOL Jet Booster works in VTOL mode only.",
+    tons: 60, year: 3152, recordSheet: true, modeSheetOf: "team-glacis-glc-1-mech", sheetNote: "VTOL mode of the Glacis 'Mech build: 15% conversion equipment, the rotor (10%) and the conversion gear (5%). The two arm shields stow against the hull and give no protection in this mode. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. No jump jets: the rotor gives lift, and the VTOL Jet Booster works in VTOL mode only. Thin air (house rule): no VTOL flight in trace atmosphere or vacuum; in thin atmosphere VTOL mode loses 2 Cruising MP, and if under 3 Cruising MP are left it cannot take off and must land at once.",
     motive: "vtol", cruise: 7, engine: "xl", engineRating: 240, heatSinks: 15, crew: 1, turret: false, armorTons: 11,
     armor: { f: 52, l: 40, r: 40, b: 42, rot: 2 },
     mounts: [
@@ -191,7 +191,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "mech", id: "team-glacis-glc-1-mech", unitId: "glacis-glc-1", mode: "'Mech mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Glacis's one build. 15% conversion equipment: the rotor (10%) and the conversion gear (5%) for VTOL mode. A small shield on each arm (Experimental equipment on this custom design) keeps the weight level for flight. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. No jump jets: the rotor gives lift; the rotor and jet booster work only in VTOL mode.",
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode: the Glacis's one build. 15% conversion equipment: the rotor (10%) and the conversion gear (5%) for VTOL mode. A small shield on each arm (Experimental equipment on this custom design) keeps the weight level for flight. VTOLAM: Change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. No jump jets: the rotor gives lift; the rotor and jet booster work only in VTOL mode. Thin air (house rule): VTOL mode is barred in trace atmosphere or vacuum, and in thin atmosphere whenever it would be left with under 3 Cruising MP; the unit then stays in 'Mech mode.",
     engine: 240, engineType: "xl", heatSinks: 15, paperDoll: "vtolam",
     armor: { HD: 8, CT: { front: 28, rear: 6 }, LT: { front: 20, rear: 5 }, RT: { front: 20, rear: 5 }, LA: 18, RA: 18, LL: 24, RL: 24 },
     // Level in flight: each arm a shield and a medium laser (3 tons); each side torso 6.5 tons (the LRM-10, 1 ton of
@@ -203,6 +203,17 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
       ["vtolam-jet-booster-is", "CT"], ["heat-sink-is", "HD"], ["heat-sink-is", "LL"], ["heat-sink-is", "RL"], [GEAR, "CT", 1, undefined, 15],
     ],
     jump: 0,
+  },
+  // ---- Barbican BRB-1: tandem-rotor super-heavy VTOL transport, 60 tons ------------------------------------
+  {
+    family: "vehicle", id: "team-barbican-brb-1", unitId: "barbican-brb-1", mode: "", name: "Barbican BRB-1", chassis: "Barbican", model: "BRB-1",
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "Tandem-rotor VTOL (house rule): no tail rotor. Thin atmosphere: -1 Cruising MP instead of -2. A VTOL left with under 3 Cruising MP by the atmosphere cannot take off, and one in the air must land at once. No VTOL flies in trace atmosphere or vacuum.",
+    motive: "vtol", cruise: 6, engine: "standard", crew: 3, turret: false, armorTons: 9,
+    armor: { f: 44, l: 36, r: 36, b: 26, rot: 2 },
+    mounts: [
+      ["medium-laser-is", "f"], ["machine-gun-is", "f"], ["machine-gun-is", "b"], ["ammo-machine-gun-half-is", "body", 0.5],
+      ["tandem-rotor-is", "body"], ["compartment-infantry-is", "body", 4], ["cargo-standard-is", "body", 15],
+    ],
   },
   // ---- Buttress BTS-1: tripod to tracked recovery vehicle, 80 tons ------------------------------------------
   {

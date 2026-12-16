@@ -17,7 +17,7 @@ import type { AsUnit } from "./as-unit";
 import { CURRENT_EDITIONS, DEFAULT_EDITION } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
 import { TEAM_SAMPLE_BOOK, TEAM_SAMPLE_CREDIT, offersTeamSample, teamSampleSpecOf } from "../data/team-samples";
-import { AS_CONVERSION_GENERAL, TRANSFORMABLE_CLASSES, transformableClassOf, transformableModeOf } from "../data/as-conversion";
+import { AS_CONVERSION_GENERAL, TANDEM_ROTOR_RULE, THIN_AIR_RULE, TRANSFORMABLE_CLASSES, transformableClassOf, transformableModeOf } from "../data/as-conversion";
 import { hasConversionGear } from "./as-convert-transformable";
 import type { TeamAeroSpec, TeamMechSpec, TeamSampleBase, TeamSampleSpec, TeamVehicleSpec } from "../data/team-samples";
 
@@ -201,11 +201,16 @@ export function teamSampleCardOf(id: string, catalog: Catalog, editionId: string
   const mode = transformableModeOf(spec.unitId, spec.mode);
   const classId = transformableClassOf(spec.unitId);
   const classRule = classId === undefined ? undefined : TRANSFORMABLE_CLASSES[classId];
+  // Every card that can fly on rotors carries the thin-air house rule: a VTOL, or a VTOLAM's 'Mech mode.
+  const flies = (spec.family === "vehicle" && spec.motive === "vtol") || classId === "vtolam";
+  const tandem = record.mounts.some((mount) => mount.equipmentId === "tandem-rotor-is");
   const note = [
     mode === "" ? "" : `${mode}.`,
     "Fan-made Salvage Rights Archive Team sample (UNOFFICIAL).",
     classRule === undefined ? "" : `${classRule.name} rule: ${classRule.summary}`,
     gear ? AS_CONVERSION_GENERAL : "",
+    flies ? `${THIN_AIR_RULE.name}: ${THIN_AIR_RULE.summary}` : "",
+    tandem ? `${TANDEM_ROTOR_RULE.name}: ${TANDEM_ROTOR_RULE.summary}` : "",
   ].filter((part) => part !== "").join(" ");
   return {
     ...draft,

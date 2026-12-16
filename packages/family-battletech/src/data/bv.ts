@@ -853,7 +853,7 @@ export const EQUIPMENT_BV: BvGroup[] = [
   { cite: { book: IO, page: 187 }, checked: "page", rows: [["wheels-clan", 0]] },
   // Conversion gear adds nothing as an item: its share of the unit's base BV is applied in rules/bv.ts and rules/vehicle/bv.ts.
   // The VTOLAM Jet Booster is the VTOL booster as the 'Mech build carries it: it does nothing in 'Mech mode, so the 'Mech sheet values it at 0.
-  { cite: { book: "Salvage Rights Archive Team: Transformable Units", page: 1 }, checked: "text", rows: [["conversion-gear-is", 0], ["vtolam-jet-booster-is", 0]] },
+  { cite: { book: "Salvage Rights Archive Team: Transformable Units", page: 1 }, checked: "text", rows: [["conversion-gear-is", 0], ["vtolam-jet-booster-is", 0], ["tandem-rotor-is", 0]] },
   {
     cite: { book: TM, page: 317 },
     checked: "page",

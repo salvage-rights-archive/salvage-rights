@@ -50,6 +50,20 @@ export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
         printedNote:
           "Fan-made: a VTOLAM's VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162) as its 'Mech build carries it. A tenth of the engine's weight, rounded up to the half ton; one slot in a torso. It works only in VTOL mode, as the canon booster; in 'Mech mode it does nothing. A VTOLAM mounts no jump jets: the rotor gives its lift.",
       },
+      {
+        // The tandem rotor of docs/house-rule-thin-atmosphere.md: no tail rotor, so more of the engine's power lifts; a VTOL only.
+        id: "tandem-rotor-is",
+        name: "Tandem Rotor",
+        aliases: ["Tandem Rotors"],
+        tons: "tandem-rotor-tons",
+        slots: 1,
+        units: ["vehicle"],
+        availability: [{ from: 3150 }],
+        yearsInferred: true,
+        bvInferred: true,
+        printedNote:
+          "Fan-made, VTOL only: a second rotor head and sync shaft turn the rotor into a fore-and-aft tandem pair with no tail rotor. 2.5% of the vehicle's mass, rounded up to the half ton, on top of the 10% rotor; one slot in the body. The rotor is still one location. In a thin atmosphere the VTOL loses 1 Cruising MP instead of 2 (2\" of Move instead of 4\" in Alpha Strike).",
+      },
     ],
   },
 ];

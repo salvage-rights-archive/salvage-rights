@@ -81,6 +81,19 @@ export const TRANSFORMABLE_CLASSES: Readonly<Record<TransformableClassId, Transf
   },
 };
 
+/** The team's thin-atmosphere house rule (docs/house-rule-thin-atmosphere.md): the card note of every unit that can fly on rotors. */
+export const THIN_AIR_RULE = {
+  name: "Thin air (house rule)",
+  summary:
+    "No VTOL flies in vacuum or trace atmosphere (for rotors, ground above about 8,000 m counts as trace). In thin atmosphere (about 3,000 to 8,000 m) a VTOL takes -4\" Move (-2 Cruising MP in Classic). If that leaves under 6\" of Move (3 Cruising MP), it cannot take off, and one in the air lands at once; a VTOLAM cannot change to VTOL mode.",
+} as const;
+
+/** The fan-made tandem rotor's edge in thin air (docs/house-rule-thin-atmosphere.md), noted on the card of a unit that mounts one. */
+export const TANDEM_ROTOR_RULE = {
+  name: "Tandem rotor (house rule)",
+  summary: "In thin atmosphere this VTOL takes -2\" Move instead of -4\" (-1 Cruising MP instead of -2 in Classic).",
+} as const;
+
 /** Short notes for our own play codes and house-rule conversion cards, shown behind the short-notes switch. */
 export const AS_PLAY_NAMES: Readonly<Record<string, string>> = {
   CF: "Construction factor",

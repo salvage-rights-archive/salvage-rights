@@ -57,7 +57,7 @@ const ADDED_SINCE = new Set([
   "ammo-spitfire-lrm-is", "ammo-beehive-lrm-is",
   "light-ac-10-is", "light-ac-20-is", "rac-10-is", "rac-20-is", "ammo-light-ac-10-is", "ammo-light-ac-20-is", "ammo-rac-10-is", "ammo-rac-20-is",
   // Conversion gear (docs/fan-tro-transformables.md section 7), held by rules/fan-made-rows.test.ts and ui/fan-tro/FanTroBuilder.test.tsx.
-  "conversion-gear-is", "vtolam-jet-booster-is",
+  "conversion-gear-is", "vtolam-jet-booster-is", "tandem-rotor-is",
 ]);
 const baseline = (edition?: string) => catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
