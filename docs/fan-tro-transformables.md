@@ -233,16 +233,17 @@ or Buttress.
 - **Conversion gear:** 9 tons (15%), one body slot in VTOL mode and one center torso slot
   in 'Mech mode.
 - **Heat sinks:** 10 single.
-- **Armament:** 2 medium lasers, 1 LRM-10, 1 TAG; 2 tons LRM-10 (24 shots).
+- **Armament:** 2 medium lasers, 1 LRM-10, 1 TAG; 2 tons LRM-10 (24 shots). In 'Mech mode, a
+  small shield in the left arm (2 tons, 3 slots; Experimental equipment on this custom design).
 - **Armour:** 11 tons standard, 176 points.
 - **Mass (VTOL mode):** 12 structure + 3 controls + 6 rotors + 9 engine + 9 gear + 11
   armour + 2 medium lasers + 5 LRM-10 + 1 TAG + 2 LRM ammo = 60 tons.
 - **Mass ('Mech mode):** 12 structure + 6 engine + 3 gyro + 3 cockpit + 4 jump jets + 9 gear + 11
-  armour + 2 medium lasers + 5 LRM-10 + 1 TAG + 2 LRM ammo = 58 tons; 2 tons are unused. The
-  standard 'Mech sheet lists 52 tons, because it draws 6 tons of structure; the shared frame is
+  armour + 2 medium lasers + 5 LRM-10 + 1 TAG + 2 LRM ammo + 2 small shield = 60 tons. The
+  standard 'Mech sheet lists 54 tons, because it draws 6 tons of structure; the shared frame is
   12 tons, a fifth of the hull, as the class rule requires. The VTOL-only parts (rotor 6,
-  controls 3, vehicle engine shielding 3) weigh 2 tons more than the 'Mech-only parts (gyro 3,
-  cockpit 3, jump jets 4), as on the Buttress.
+  controls 3, vehicle engine shielding 3) weigh 2 tons more than the other 'Mech-only parts
+  (gyro 3, cockpit 3, jump jets 4); the shield, a 'Mech-mode item, takes those 2 tons.
 - **Idea:** the heavy VTOLAM: a super-heavy rotor gunship that lands and stands as a
   60-ton biped 'Mech. The TAG spots for the LRM-10 and the rest of the line; the medium
   lasers cover close defence.
@@ -691,7 +692,7 @@ and the Aces sample roster.
 | --- | --- | --- |
 | Emplacement vehicle: Gabion GBN-2S | One `CV` card, `CONV`, `ARTS-1`, PV 38 | Mobile: normal 8"t Move; the Sniper fires as a short charge. Locked: treat as `IMMOBILE`; direct-fire attacks against it take TN +4 and may be aimed shots, and the Sniper fires as full artillery. Locking or unlocking takes a full turn with no Move or attack on the ground. A gear critical hit locks the current mode. |
 | VTOLAM: Ravelin RVL-1 | `CV` VTOL 16"v PV 25; `BM` 'Mech 8"/6"j PV 18 | Change only on the ground, full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage, heat and criticals. Rotor hits and the rotor apply only in VTOL mode; jump jets only in 'Mech mode. Destroyed rotor crashes it; a survivor may change to 'Mech mode on the ground but cannot return until the rotor is repaired. |
-| VTOLAM: Glacis GLC-1 | `CV` VTOL 14"v PV 38; `BM` 'Mech 8"j PV 28 | Same VTOLAM rule as the Ravelin. The 60-ton super-heavy VTOL frame is shared in both modes. |
+| VTOLAM: Glacis GLC-1 | `CV` VTOL 14"v PV 38; `BM` 'Mech 8"j PV 29, `SHLD` | Same VTOLAM rule as the Ravelin. The 60-ton super-heavy VTOL frame is shared in both modes. |
 | Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 30; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
 | Motive-shift vehicle: Palisade PLS-1 | `CV` Hover 16"h PV 39; `CV` WiGE 12"g PV 33 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage and critical/motive results. Destroyed lift assembly or motive system locks the mode. |
 | Rotor-wing vehicle: Bartizan BTZ-1 | `CV` VTOL 16"v PV 32; `CV` WiGE 12"g PV 27 | Change only on the ground; full turn, no Move or attack, old mode's card, same spot and facing. Rotor hits apply only in VTOL mode; destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift locks the mode. |

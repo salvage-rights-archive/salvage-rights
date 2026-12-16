@@ -605,7 +605,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Skirmisher",
-      "pv": 28,
+      "pv": 29,
       "damage": {
         "s": {
           "value": 2
@@ -632,6 +632,16 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
             "1"
           ],
           "raw": "IF1"
+        },
+        {
+          "code": "MEL",
+          "values": [],
+          "raw": "MEL"
+        },
+        {
+          "code": "SHLD",
+          "values": [],
+          "raw": "SHLD"
         },
         {
           "code": "TAG",
