@@ -92,6 +92,13 @@ describe("the Salvage Rights Archive Team's samples", () => {
     }
   });
 
+  it("matches half-ton machine gun ammo to the machine guns on every vehicle sheet", () => {
+    for (const spec of TEAM_SAMPLES.filter((one) => one.family === "vehicle")) {
+      const findings = checkVehicle(teamSampleRecordOf(spec.id, "total-warfare", catalog) as VehicleRecord, catalog);
+      expect(findings.filter((finding) => /no weapon on the unit|no ammunition on the unit/.test(finding.message)), spec.id).toEqual([]);
+    }
+  });
+
   it("keeps the Alpha Strike card of every variant in step with the live conversion", () => {
     expect(TEAM_SAMPLE_CARDS).toHaveLength(TEAM_SAMPLES.length);
     for (const spec of TEAM_SAMPLES) {

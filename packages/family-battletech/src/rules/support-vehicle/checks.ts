@@ -329,9 +329,11 @@ const equipmentCheck: SvCheck = {
       if (row.kind === "weapon") weapons.add(row.id);
       if (row.kind === "ammunition") ammo.add(row.id);
     }
-    for (const id of weapons) if (catalog.byId(ammoIdOf(id)) !== undefined && !ammo.has(ammoIdOf(id))) out.push(finding("equipment", "warning", `${catalog.byId(id)?.name ?? id} has no ammunition on the unit.`, { where: { field: "mounts" }, cite: { book: "TechManual", page: 137 } }));
+    // A half-ton bin (ammo-machine-gun-half-is) feeds the same weapon as the full ton.
+    const halfOf = (ammoId: string): string => ammoId.replace(/-is$/, "-half-is").replace(/-clan$/, "-half-clan");
+    for (const id of weapons) if (catalog.byId(ammoIdOf(id)) !== undefined && !ammo.has(ammoIdOf(id)) && !ammo.has(halfOf(ammoIdOf(id)))) out.push(finding("equipment", "warning", `${catalog.byId(id)?.name ?? id} has no ammunition on the unit.`, { where: { field: "mounts" }, cite: { book: "TechManual", page: 137 } }));
     for (const id of ammo) {
-      const weapon = id.replace(/^ammo-/, "");
+      const weapon = id.replace(/^ammo-/, "").replace(/-half-(is|clan)$/, "-$1");
       if (![...weapons].some((w) => w === weapon || catalog.byId(id)?.feeds !== undefined)) out.push(finding("equipment", "note", `${catalog.byId(id)?.name ?? id} has no weapon on the unit that fires it.`, { where: { field: "mounts" } }));
     }
     return out;
