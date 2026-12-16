@@ -4,7 +4,8 @@ import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { AS_PLAY_CITES } from "../../data/alpha-strike";
 import type { AsForce } from "../../rules/as-force";
-import { endTurn, fitTable, isTable, newTable } from "../../rules/as-table";
+import { endTurn, fitTable, isTable, newTable, withAtmosphere } from "../../rules/as-table";
+import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import type { TableState } from "../../rules/as-table";
 import { newAsUnit, unitTitle } from "../../rules/as-unit";
 import type { AsCard, AsUnit } from "../../rules/as-unit";
@@ -115,6 +116,19 @@ function Table({ store, force, units, table: initial }: { store: Store; force: A
         </label>
       </p>
       {awake.on && !awake.supported && <p className="bt-hint">This browser cannot keep the screen on for us.</p>}
+      <p>
+        <label htmlFor="as-table-air">Atmosphere</label>{" "}
+        <select id="as-table-air" value={table.atmosphere ?? "standard"} aria-describedby="as-table-air-hint" onChange={(event) => { if (isAtmosphere(event.target.value)) change(withAtmosphere(table, event.target.value)); }}>
+          {ATMOSPHERES.map((air) => (
+            <option key={air.id} value={air.id}>
+              {air.label}
+            </option>
+          ))}
+        </select>
+        <span className="bt-hint" id="as-table-air-hint">
+          {" VTOL, WiGE and hover units: none can move in vacuum or trace air; thin air takes 4\" of Move (2\" for a tandem rotor), and a VTOL left under 6\" cannot take off; high pressure adds 2\". Canon, with the team's thin-air rule."}
+        </span>
+      </p>
       <p className="bt-row__actions">
         <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, roll2d6, force.members.map((m) => (m.spas ?? []).map((p) => p.id)))); }}>
           End the turn
@@ -130,7 +144,7 @@ function Table({ store, force, units, table: initial }: { store: Store; force: A
         <div className="bt-confirm" role="group" aria-label="Confirm reset" onKeyDown={(event) => { if (event.key === "Escape") setConfirming(false); }}>
           <p>Start the game over from turn 1? Every unit goes back to full armor and structure.</p>
           <span className="bt-row__actions">
-            <button type="button" className="bt-button" onClick={() => { setConfirming(false); setUndo([]); change(newTable(force.id, cards), false); }}>
+            <button type="button" className="bt-button" onClick={() => { setConfirming(false); setUndo([]); change(withAtmosphere(newTable(force.id, cards), table.atmosphere), false); }}>
               Reset
             </button>
             <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={() => { setConfirming(false); }}>

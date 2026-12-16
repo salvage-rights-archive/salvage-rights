@@ -5,6 +5,7 @@ import type { CritKind } from "../data/alpha-strike";
 import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, stage, tracksHeat } from "./as-play";
 import type { MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
 import { formatDamage } from "./as-unit";
+import type { Atmosphere } from "./atmosphere";
 import type { AsCard } from "./as-unit";
 
 export interface TableUnit {
@@ -28,6 +29,8 @@ export interface TableState {
   units: TableUnit[];
   /** What the last End Phase did, by member index. */
   last: { index: number; event: PlayEvent }[];
+  /** The air the game is played in (rules/atmosphere.ts). Absent: standard. */
+  atmosphere?: Atmosphere;
 }
 
 const fresh = (card: AsCard): TableUnit => ({ play: newPlayState(card), attacked: false, overheat: 0, external: 0, deliberate: false });
@@ -38,7 +41,22 @@ export function newTable(forceId: string, cards: readonly AsCard[]): TableState 
 
 /** A saved table kept to the force as it is now: a member added since gets a fresh state, a removed one drops off the end. */
 export function fitTable(table: TableState, cards: readonly AsCard[]): TableState {
-  return { ...table, units: cards.map((card, i) => ({ ...fresh(card), ...table.units[i] })) };
+  return withAtmosphere({ ...table, units: cards.map((card, i) => ({ ...fresh(card), ...table.units[i] })) }, table.atmosphere);
+}
+
+/** The table played in this air: kept on the table and copied onto every unit's play state, where Move reads it. */
+export function withAtmosphere(table: TableState, atmosphere: Atmosphere | undefined): TableState {
+  const air = atmosphere === "standard" ? undefined : atmosphere;
+  const units = table.units.map((u) => {
+    const play = { ...u.play };
+    if (air === undefined) delete play.atmosphere;
+    else play.atmosphere = air;
+    return { ...u, play };
+  });
+  const next: TableState = { ...table, units };
+  if (air === undefined) delete next.atmosphere;
+  else next.atmosphere = air;
+  return next;
 }
 
 /** Whether a stored value is a table state this code can use. */
@@ -106,7 +124,8 @@ export function crippleChecks(play: PlayState, card: AsCard): CrippleCheck[] {
   const limit = Math.ceil(card.structure / 2);
   const started = zeroNow(card.damage.m) && zeroNow(card.damage.l);
   const start = card.move[0]?.inches ?? 0;
-  const left = currentMove({ ...play, heat: 0, shutdown: false }, card)[0]?.inches ?? 0;
+  // The air is not damage: a VTOL grounded by thin air is not crippled by it.
+  const left = currentMove({ ...play, heat: 0, shutdown: false, atmosphere: undefined }, card)[0]?.inches ?? 0;
   const checks: CrippleCheck[] = [
     { id: "structure", met: play.armor === 0 && play.structure <= limit, text: `Armor ${String(play.armor)}, structure ${String(play.structure)}: crippled at no armor and structure ${String(limit)} or less` },
   ];

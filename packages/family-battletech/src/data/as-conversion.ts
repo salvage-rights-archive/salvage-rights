@@ -99,12 +99,14 @@ export const AS_PLAY_NAMES: Readonly<Record<string, string>> = {
   CF: "Construction factor",
   IMMOBILE: "Immobile emplacement",
   CONV: "Conversion Gear (unofficial)",
+  TNDM: "Tandem rotor (unofficial)",
 };
 
 export const AS_PLAY_GLOSSES: Readonly<Record<string, string>> = {
   CF: "Construction factor of an armed building; use the building rules for its armor, structure and attacks (ASCE p. 72).",
   IMMOBILE: "Never moves; counts as an emplacement (Aces p. 6).",
   CONV: "Unofficial transformable unit: use the card of its current mode. Changing mode takes a full turn with no Move or attack, on the ground (dive boats in water Depth 1+). A dive boat operates only in water Depth 1+, on the surface or submerged, never on land. See its Fan TRO page for the class rule.",
+  TNDM: "Unofficial tandem rotor: in thin atmosphere this VTOL takes -2\" Move instead of -4\", and it still cannot take off with under 6\" left. See docs/house-rule-thin-atmosphere.md.",
 };
 
 /** True when a card carries our unofficial transformable Conversion Gear ability. */

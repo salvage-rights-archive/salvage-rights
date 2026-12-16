@@ -15,10 +15,12 @@ describe("the optional rules panel", () => {
     render(<PlayOptionsPanel edition="total-warfare" selection={NO_SELECTION} onChange={vi.fn()} />);
     expect(screen.getByRole("heading", { name: "Optional rules" })).toBeTruthy();
     const boxes = screen.getAllByRole("checkbox") as HTMLInputElement[];
-    expect(boxes).toHaveLength(3);
+    expect(boxes).toHaveLength(4);
     expect(boxes.every((box) => !box.checked)).toBe(true);
     expect(screen.getAllByText(/Licensed non-canon: this edition's book came after the rule\. BattleTechnology Issue 0201, variant 0103-/)).toHaveLength(3);
-    expect(screen.queryByText(/OFFICIAL/)).toBeNull();
+    // The team's atmosphere house rule is Fan-made and says it is never OFFICIAL; nothing claims to be OFFICIAL.
+    expect(screen.getAllByText(/Fan-made house rule of the Salvage Rights Archive Team, never OFFICIAL/)).toHaveLength(1);
+    expect(screen.queryByText(/(?<!never )OFFICIAL/)).toBeNull();
     expect(screen.getByLabelText(EXTENDED)).toBeTruthy();
   });
 

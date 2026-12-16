@@ -5,6 +5,7 @@ import { AS_AMMO_SAFE, AS_CRIT_TABLES, AS_CRIT_TABLE_OF, AS_HEAT, AS_MOTIVE_MODI
 import type { CritKind, PlayVariant } from "../data/alpha-strike";
 import { formatSpecial } from "./as-unit";
 import type { AsCard, AsDamage, AsMove } from "./as-unit";
+import { asAtmosphereInches, asAtmosphereProblem, hasTandemRotor, type Atmosphere } from "./atmosphere";
 
 export type { CritKind, PlayVariant };
 
@@ -40,6 +41,8 @@ export interface PlayState {
   shutdown: boolean;
   destroyed: boolean;
   escaped: boolean;
+  /** The air of the game, copied onto each unit by the table or the Aces game (rules/atmosphere.ts). Absent: standard. */
+  atmosphere?: Atmosphere;
 }
 
 export type MoveMode = "standstill" | "ground" | "jump" | "sprint";
@@ -244,13 +247,19 @@ export const effectiveHeat = (state: PlayState, spas: readonly string[] = []): n
 export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = []): AsMove[] {
   const used = withSpaHits(state, spas);
   const demon = spas.includes("speed-demon") && !AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace);
+  const tandem = hasTandemRotor(card);
   return card.move.map((m) => {
-    const hit = afterCrits(m.inches + (demon && m.inches > 0 ? 2 : 0), used, card, variant, "move");
+    const damaged = afterCrits(m.inches + (demon && m.inches > 0 ? 2 : 0), used, card, variant, "move");
+    // The air acts on what the damage leaves (rules/atmosphere.ts): thin air slows a VTOL, WiGE or hover and may ground a VTOL.
+    const hit = damaged > 0 ? asAtmosphereInches(m.mode, damaged, tandem, state.atmosphere).inches : damaged;
     if (state.shutdown) return { ...m, inches: 0 };
     const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * effectiveHeat(state, spas) : 0;
     return { ...m, inches: Math.max(0, hit - heat) };
   });
 }
+
+/** Why the game's air keeps this unit from moving, or null (rules/atmosphere.ts). */
+export const atmosphereProblem = (state: PlayState, card: AsCard): string | null => asAtmosphereProblem(card, state.atmosphere);
 
 /** A unit that cannot move now: Move 0 (any cause), shut down, a stunned crew, or an emplacement (ASCE pp. 32, 53; Aces p. 6). */
 export function isImmobile(state: PlayState, card: AsCard, variant: PlayVariant = "asce"): boolean {

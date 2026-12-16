@@ -223,7 +223,7 @@ describe("the Salvage Rights Archive Team's samples", () => {
     const card = teamSampleCardOf("team-barbican-brb-1", catalog);
     expect(card.notes).toContain(THIN_AIR_RULE.name);
     expect(card.notes).toContain(TANDEM_ROTOR_RULE.name);
-    expect(card.card.specials.map((special) => special.code)).toContain("IT");
+    expect(card.card.specials.map((special) => special.raw)).toEqual(expect.arrayContaining(["IT4", "CT15", "TNDM"]));
     // The tandem rotor is a VTOL rotor layout: another motive type may not mount it.
     const hover = { ...record, motive: "hover" as const };
     expect(checkVehicle(hover, catalog).some((finding) => finding.message === "A tandem rotor is for VTOLs only.")).toBe(true);

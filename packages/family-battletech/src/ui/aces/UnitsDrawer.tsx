@@ -5,7 +5,7 @@ import { isConversionCard } from "../../data/as-conversion";
 import type { AcesGame, ForceName, GameUnit } from "../../rules/aces-game";
 import { isEmplacement } from "../../rules/aces-game";
 import { damageByHand, leaveTable } from "../../rules/aces-combat";
-import { crippled, currentTmm, isSubmergedCard, isWaterOnly } from "../../rules/as-play";
+import { atmosphereProblem, crippled, currentTmm, isSubmergedCard, isWaterOnly } from "../../rules/as-play";
 import { modeLabel } from "../../rules/aces-turn";
 import type { Apply } from "./ActivationCard";
 import type { UnitChip } from "./QuestionView";
@@ -75,6 +75,7 @@ function Row({ u, force, apply }: { u: GameUnit; force: ForceName; apply: Apply 
         {u.flags.withdrawing && <span className="bt-tag">F, withdrawing</span>}
         {u.flags.fleeing && <span className="bt-tag">Fleeing</span>}
         {u.play.shutdown && <span className="bt-tag">Shut down</span>}
+        {!gone && atmosphereProblem(u.play, u.card) !== null && <span className="bt-tag" title={atmosphereProblem(u.play, u.card) ?? undefined}>Grounded by the air</span>}
         {!gone && crippled(u.play, u.card, "aces") && <span className="bt-tag">Crippled</span>}
         {gone && <span className="bt-tag">{u.play.destroyed ? "Destroyed" : "Escaped"}</span>}
       </span>

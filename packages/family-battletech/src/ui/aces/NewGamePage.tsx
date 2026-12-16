@@ -9,6 +9,7 @@ import type { AcesCard, CommandCard, SupportCard } from "../../rules/aces-card";
 import { withoutShadowedSampleUnits, withoutShadowedSamples } from "../../rules/aces-samples";
 import { DEFAULT_RULES, difficultyAids, newAcesGame, recordedDecks, shiftSkill } from "../../rules/aces-game";
 import type { AcesRules } from "../../rules/aces-game";
+import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import type { AsForce } from "../../rules/as-force";
 import type { AsUnit } from "../../rules/as-unit";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -251,6 +252,17 @@ export default function NewGamePage() {
         <div className="bt-field">
           <label htmlFor="ng-limit">Last turn of the sortie (leave empty for no limit)</label>
           <input id="ng-limit" inputMode="numeric" value={turnLimit} onChange={(e) => { setTurnLimit(e.target.value); }} />
+        </div>
+        <div className="bt-field">
+          <label htmlFor="ng-air">Atmosphere</label>
+          <select id="ng-air" value={rules.atmosphere ?? "standard"} aria-describedby="ng-air-hint" onChange={(e) => { if (isAtmosphere(e.target.value)) setRule("atmosphere", e.target.value); }}>
+            {ATMOSPHERES.map((air) => (
+              <option key={air.id} value={air.id}>
+                {air.label}
+              </option>
+            ))}
+          </select>
+          <p className="bt-hint" id="ng-air-hint">VTOL, WiGE and hover units cannot move in vacuum or trace air. Thin air takes 4&quot; of Move (2&quot; for a tandem rotor), and a VTOL left under 6&quot; cannot take off. High pressure adds 2&quot;.</p>
         </div>
         <div className="bt-field">
           <label htmlFor="ng-withdraw">Forced withdrawal for crippled units</label>

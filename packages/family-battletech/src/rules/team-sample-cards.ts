@@ -326,6 +326,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "raw": "CONV"
         },
         {
+          "code": "CT",
+          "values": [
+            "34"
+          ],
+          "raw": "CT34"
+        },
+        {
           "code": "LG",
           "values": [],
           "raw": "LG"
@@ -691,6 +698,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       "structure": 3,
       "specials": [
         {
+          "code": "CT",
+          "values": [
+            "15"
+          ],
+          "raw": "CT15"
+        },
+        {
           "code": "IT",
           "values": [
             "4"
@@ -712,6 +726,11 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
             "-"
           ],
           "raw": "REAR0*/-/-"
+        },
+        {
+          "code": "TNDM",
+          "values": [],
+          "raw": "TNDM"
         }
       ]
     }
@@ -753,6 +772,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "code": "CONV",
           "values": [],
           "raw": "CONV"
+        },
+        {
+          "code": "CT",
+          "values": [
+            "19"
+          ],
+          "raw": "CT19"
         }
       ]
     }
@@ -794,6 +820,13 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "code": "CONV",
           "values": [],
           "raw": "CONV"
+        },
+        {
+          "code": "CT",
+          "values": [
+            "19"
+          ],
+          "raw": "CT19"
         },
         {
           "code": "PNT",

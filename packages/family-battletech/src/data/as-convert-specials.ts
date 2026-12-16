@@ -165,6 +165,18 @@ export const MHQ_ITEMS: { ids: string[]; points: number; perTon?: boolean }[] = 
 ];
 export const MHQ_CITE = sp(127, true);
 
+/**
+ * Cargo Transport (CT, p. 122): the tons of cargo space a ground unit carries, written as CT and the tons. The cargo items weigh what
+ * they hold; a cargo container holds its 10 tons. Alpha Strike gives a ground unit's cargo no rule of its own: the number is a note
+ * for a scenario that moves cargo.
+ */
+export const CARGO_TRANSPORT = {
+  byAmount: ["cargo-standard-is", "cargo-standard-clan", "cargo-liquid-is", "cargo-liquid-clan", "cargo-insulated-is", "cargo-insulated-clan"],
+  containers: ["cargo-container-is", "cargo-container-clan"],
+  containerTons: 10,
+  cite: sp(122),
+} as const;
+
 /** Artillery: the special's code by weapon (p. 111) and the page of the table. */
 export const ARTILLERY_CODES: Record<string, string> = {
   "arrow-iv-is": "AIS",

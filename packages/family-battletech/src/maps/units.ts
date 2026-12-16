@@ -153,6 +153,8 @@ export interface VehicleState {
   ammo?: number;
   /** True when it carries CASE: an ammunition explosion goes on the rear armor instead (p. 194). */
   case?: boolean;
+  /** True for a VTOL with the fan-made tandem rotor, which loses less speed in thin air (rules/atmosphere.ts). */
+  tandemRotor?: boolean;
 }
 
 /** A platoon's troopers: how many are left of how many, its damage divisor, and whether it is mechanized (p. 216). */
@@ -533,6 +535,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
       ...(v.immobile === true ? { immobile: true } : {}),
       ...((count(v.ammo) ?? 0) > 0 ? { ammo: count(v.ammo) } : {}),
       ...(v.case === true ? { case: true } : {}),
+      ...(v.tandemRotor === true ? { tandemRotor: true } : {}),
     };
   }
   if (isObject(value.troopers)) {

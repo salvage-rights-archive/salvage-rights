@@ -11,10 +11,15 @@ import { standingInEdition, type RuleStanding } from "../data/optional-rules";
 import { EXTENDED_RANGE } from "./options/extended-range";
 import { LOW_GRAVITY } from "./options/gravity";
 import { VACUUM } from "./options/vacuum";
+import { ATMOSPHERE } from "./options/atmosphere";
+import { CURRENT_EDITIONS } from "../data/editions";
 import { readSelection, resolveSettings, scopeOf, type ActiveOption, type PlayOption, type PlayOptionSelection, type PlayRules } from "./play-options";
 
 /** Every option the app ships, in the order the panel lists them. */
-export const PLAY_OPTIONS: PlayOption[] = [EXTENDED_RANGE, LOW_GRAVITY, VACUUM];
+export const PLAY_OPTIONS: PlayOption[] = [EXTENDED_RANGE, LOW_GRAVITY, VACUUM, ATMOSPHERE];
+
+/** How an option stands: canon, Licensed non-canon, or the team's own Fan-made house rule. */
+export type PlayOptionStanding = RuleStanding | "fan-made";
 
 export const playOption = (id: string): PlayOption | undefined => PLAY_OPTIONS.find((option) => option.id === id);
 
@@ -28,13 +33,15 @@ export function registerPlayOption(option: PlayOption): () => void {
 }
 
 /** How an option stands in an edition: canon, Licensed non-canon, or undefined where the edition is older than the rule. An option made from outside figures is Licensed non-canon everywhere. */
-export function playOptionStanding(option: PlayOption, editionId: string | undefined): RuleStanding | undefined {
+export function playOptionStanding(option: PlayOption, editionId: string | undefined): PlayOptionStanding | undefined {
+  // A house rule is the team's own: Fan-made in the current editions, which the team's content is built for, and nowhere else.
+  if (option.houseRule === true) return editionId !== undefined && (CURRENT_EDITIONS as readonly string[]).includes(editionId) ? "fan-made" : undefined;
   const standing = standingInEdition(option.year, editionId);
   return standing === undefined ? undefined : option.reconstructed === true ? "licensed-noncanon" : standing;
 }
 
 /** The options an edition offers, with each one's standing. */
-export function playOptionsFor(editionId: string | undefined): { option: PlayOption; standing: RuleStanding }[] {
+export function playOptionsFor(editionId: string | undefined): { option: PlayOption; standing: PlayOptionStanding }[] {
   return PLAY_OPTIONS.flatMap((option) => {
     const standing = playOptionStanding(option, editionId);
     return standing === undefined ? [] : [{ option, standing }];
