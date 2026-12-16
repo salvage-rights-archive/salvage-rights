@@ -91,7 +91,7 @@ readme = []
 A = readme.append
 
 A('# Geocities BattleTech archive\n')
-A('Archive of old fan-made BattleTech pages saved through the Wayback Machine, built from Chris\'s "Old Geocities content" list (9 named sites + the Geocities collection search for BattleTech). Everything new lives under `archive/geocities/`; no existing repo files were changed.\n')
+A('Archive of old fan-made BattleTech pages saved through the Wayback Machine, built from the owner\'s "Old Geocities content" list (9 named sites + the Geocities collection search for BattleTech). Everything new lives under `archive/geocities/`; no existing repo files were changed.\n')
 A('**Date of work:** 2026-12-15. **Method:** raw Wayback copies fetched as `https://web.archive.org/web/{capture}id_/{original}`; capture timestamps are kept in the manifests and in the extracted-text headers. Followed links inside pages and checked the Wayback CDX index for unlinked pages and missing assets. Unit types and canon status checked against the Mordel\'s Bar & Grill catalogue (mordel.net API, 57,501 records).\n')
 A('This report was extended in a second pass on the same day: the **47 other Geocities BattleTech pages** listed in `collection-search/other-pages.md` were fetched (with key linked subpages), and old BattleTech text files were sought on **textfiles.com**. A follow-up pass downloaded the archived gallery, miniature, model and CCG images plus the remaining page graphics, unit pictures, maps and covers from those pages, and translated the Spanish Compendium FAQ and German BattleTech-AG club pages. Only BattleTech / MechWarrior / related material was kept; Star Trek, Star Wars, D&D and other unrelated pages were skipped.\n')
 
