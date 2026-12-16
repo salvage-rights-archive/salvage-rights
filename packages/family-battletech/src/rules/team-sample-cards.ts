@@ -194,7 +194,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Transport",
-      "pv": 27,
+      "pv": 30,
       "damage": {
         "s": {
           "value": 1
@@ -206,7 +206,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         "e": null
       },
       "ov": 0,
-      "armor": 10,
+      "armor": 12,
       "structure": 8,
       "specials": [
         {

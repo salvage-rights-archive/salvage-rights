@@ -124,7 +124,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   {
     family: "aero", id: "team-redoubt-rdt-1-shuttle", unitId: "redoubt-rdt-1", mode: "Shuttle mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
     tons: 150, year: 3152, recordSheet: true, sheetNote: "Shuttle mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. The Sniper fires only into the nose arc in shuttle mode; in 'Mech mode it may traverse as a turret as the class rule and fire full artillery when standing still. Crew 4: three to run the craft and one gunner.", unitType: "small-craft", shape: "aerodyne", use: "military", safeThrust: 3, fuelTons: 5, si: 15, armorTons: 18,
-    armor: { NO: 80, LW: 70, RW: 70, AF: 68 }, crew: 4, heatSinks: 10,
+    armor: { NO: 95, LW: 85, RW: 85, AF: 83 }, crew: 4, heatSinks: 10,
     bays: [{ kind: "infantry-foot", capacity: 1, doors: 0 }, { kind: "cargo", capacity: 2.5, doors: 1 }],
     quarters: { steerage: 4 },
     mounts: [["NO", "sniper-artillery-is"], ["NO", "medium-laser-is"], ["NO", "medium-laser-is"], ["NO", "ammo-sniper-artillery-is", 2], ["NO", GEAR, 15]],
@@ -267,7 +267,7 @@ export const offersTeamSample = (id: string, editionId: string): boolean => {
 
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
   "team-buttress-bts-1-mech": ["The 'Mech sheet lists 79 tons of parts; the tracked vehicle frame weighs 1 ton more than the 'Mech frame (engine shielding), so 1 ton is unused in 'Mech mode."],
-  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 52 tons of standard parts; the VTOLAM class uses the shared 60-ton super-heavy frame (12 tons of structure) in both modes, which the standard 'Mech sheet does not draw as a separate line."],
+  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 52 tons of standard parts. The shared 60-ton super-heavy frame adds 6 tons of structure (12 in all) as a class rule, for 58 tons; the last 2 tons are unused in 'Mech mode, because the VTOL-only parts (rotor 6, controls 3, vehicle engine shielding 3) weigh 2 tons more than the 'Mech-only parts (gyro 3, cockpit 3, jump jets 4)."],
 };
 
 /** The ready-made list rows an edition shows: each sample it offers that has a Classic 'Mech or vehicle record. */
