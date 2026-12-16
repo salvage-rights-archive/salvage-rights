@@ -1,0 +1,1066 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-gb" xml:lang="en-gb">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta http-equiv="content-language" content="en-gb" />
+<meta http-equiv="content-style-type" content="text/css" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="resource-type" content="document" />
+<meta name="distribution" content="global" />
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+
+<title>Lords of the Battlefield &bull; View forum - News and Announcements</title>
+
+<link rel="alternate" type="application/atom+xml" title="Feed - Lords of the Battlefield" href="http://www.lordsofthebattlefield.com/forum/feed.php" /><link rel="alternate" type="application/atom+xml" title="Feed - New Topics" href="http://www.lordsofthebattlefield.com/forum/feed.php?mode=topics" /><link rel="alternate" type="application/atom+xml" title="Feed - Forum - News and Announcements" href="http://www.lordsofthebattlefield.com/forum/feed.php?f=44" />
+
+<link rel="stylesheet" href="./style.php?id=3&amp;lang=en&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" type="text/css" />
+
+<script type="text/javascript">
+// <![CDATA[
+
+
+function popup(url, width, height, name)
+{
+	if (!name)
+	{
+		name = '_popup';
+	}
+
+	window.open(url.replace(/&amp;/g, '&'), name, 'height=' + height + ',resizable=yes,scrollbars=yes,width=' + width);
+	return false;
+}
+
+function jumpto()
+{
+	var page = prompt('Enter the page number you wish to go to:', '1');
+	var per_page = '30';
+	var base_url = './viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1';
+
+	if (page !== null && !isNaN(page) && page == Math.floor(page) && page > 0)
+	{
+		if (base_url.indexOf('?') == -1)
+		{
+			document.location.href = base_url + '?start=' + ((page - 1) * per_page);
+		}
+		else
+		{
+			document.location.href = base_url.replace(/&amp;/g, '&') + '&start=' + ((page - 1) * per_page);
+		}
+	}
+}
+
+/**
+* Find a member
+*/
+function find_username(url)
+{
+	popup(url, 760, 570, '_usersearch');
+	return false;
+}
+
+/**
+* Mark/unmark checklist
+* id = ID of parent container, name = name prefix, state = state [true/false]
+*/
+function marklist(id, name, state)
+{
+	var parent = document.getElementById(id);
+	if (!parent)
+	{
+		eval('parent = document.' + id);
+	}
+
+	if (!parent)
+	{
+		return;
+	}
+
+	var rb = parent.getElementsByTagName('input');
+	
+	for (var r = 0; r < rb.length; r++)
+	{
+		if (rb[r].name.substr(0, name.length) == name)
+		{
+			rb[r].checked = state;
+		}
+	}
+}
+
+
+
+// ]]>
+</script>
+</head>
+<body class="ltr">
+
+<a name="top"></a>
+
+<div id="wrapheader">
+
+	<div id="logodesc">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td><a href="./index.php?sid=b19cbf2c2dc1980d11ded2eb62490cf1"><img src="./styles/subsilver2/imageset/site_logo.gif" width="170" height="94" alt="" title="" /></a></td>
+			<td width="100%" align="center"><h1>Lords of the Battlefield</h1><span class="gen">an online battletech community specializing in miniatures, mech design and tactical superiority.</span></td>
+		</tr>
+		</table>
+	</div>
+
+	<div id="menubar">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td class="genmed">
+				<a href="./ucp.php?mode=login&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1"><img src="./styles/subsilver2/theme/images/icon_mini_login.gif" width="12" height="13" alt="*" /> Login</a>&nbsp; &nbsp;<a href="./ucp.php?mode=register&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1"><img src="./styles/subsilver2/theme/images/icon_mini_register.gif" width="12" height="13" alt="*" /> Register</a>
+					
+			</td>
+			<td class="genmed" align="right">
+				<a href="./faq.php?sid=b19cbf2c2dc1980d11ded2eb62490cf1"><img src="./styles/subsilver2/theme/images/icon_mini_faq.gif" width="12" height="13" alt="*" /> FAQ</a>
+				&nbsp; &nbsp;<a href="./search.php?sid=b19cbf2c2dc1980d11ded2eb62490cf1"><img src="./styles/subsilver2/theme/images/icon_mini_search.gif" width="12" height="13" alt="*" /> Search</a>
+			</td>
+		</tr>
+		</table>
+	</div>
+
+	<div id="datebar">
+		<table width="100%" cellspacing="0">
+		<tr>
+			<td class="gensmall"></td>
+			<td class="gensmall" align="right">It is currently Tue Jan 19, 2016 7:27 am<br /></td>
+		</tr>
+		</table>
+	</div>
+
+</div>
+
+<div id="wrapcentre">
+
+	
+	<p class="searchbar">
+		<span style="float: left;"><a href="./search.php?search_id=unanswered&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">View unanswered posts</a> | <a href="./search.php?search_id=active_topics&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">View active topics</a></span>
+		
+	</p>
+	
+
+	<br style="clear: both;" />
+
+	<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="./index.php?sid=b19cbf2c2dc1980d11ded2eb62490cf1">Board index</a> &#187; <a href="./viewforum.php?f=45&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">LOTB Community</a> &#187; <a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">News and Announcements</a></p>
+			<p class="datetime">All times are UTC - 6 hours [ <abbr title="Daylight Saving Time">DST</abbr> ]</p>
+		</td>
+	</tr>
+	</table>
+
+	<br />
+	<div id="pageheader">
+		<h2><a class="titles" href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">News and Announcements</a></h2>
+
+		
+	</div>
+
+	<br clear="all" /><br />
+
+
+<div id="pagecontent">
+
+
+		<table width="100%" cellspacing="1">
+		<tr>
+			
+				<td align="left" valign="middle"><a href="./posting.php?mode=post&amp;f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1"><img src="./styles/subsilver2/imageset/en/button_topic_new.gif" alt="Post new topic" title="Post new topic" /></a></td>
+			
+				<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Page <strong>1</strong> of <strong>3</strong><br /></td>
+				<td class="gensmall" nowrap="nowrap">&nbsp;[ 84 topics ]&nbsp;</td>
+				<td class="gensmall" width="100%" align="right" nowrap="nowrap"><b><a href="#" onclick="jumpto(); return false;" title="Click to jump to page…">Go to page</a> <strong>1</strong><span class="page-sep">, </span><a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1&amp;start=30">2</a><span class="page-sep">, </span><a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1&amp;start=60">3</a> &nbsp;<a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1&amp;start=30">Next</a></b></td>
+			
+		</tr>
+		</table>
+	
+		<table class="tablebg" width="100%" cellspacing="1">
+		<tr>
+			<td class="cat" colspan="6">
+				<table width="100%" cellspacing="0">
+				<tr class="nav">
+					<td valign="middle">&nbsp;</td>
+					<td align="right" valign="middle">&nbsp;</td>
+				</tr>
+				</table>
+			</td>
+		</tr>
+
+		<tr>
+			
+				<th colspan="2">&nbsp;Topics&nbsp;</th>
+			
+			<th>&nbsp;Author&nbsp;</th>
+			<th>&nbsp;Replies&nbsp;</th>
+			<th>&nbsp;Views&nbsp;</th>
+			<th>&nbsp;Last post&nbsp;</th>
+		</tr>
+
+		
+				<tr>
+					<td class="row3" colspan="6"><b class="gensmall">Announcements</b></td>
+				</tr>
+			
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/announce_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Wed Sep 02, 2015 11:05 am" href="./viewtopic.php?f=44&amp;t=40927&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">A Call to War!</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=31&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">koga ross</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">3</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">616</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Wed Sep 09, 2015 6:40 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=51657&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">Markd1976</a>
+						<a href="./viewtopic.php?f=44&amp;t=40927&amp;p=399335&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p399335"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/announce_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Thu Jul 03, 2008 9:59 pm" href="./viewtopic.php?f=44&amp;t=30893&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">New Accounts and Updating Your Email Address</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">1350</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Thu Jul 03, 2008 9:59 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=30893&amp;p=307150&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p307150"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+				<tr>
+					<td class="row3" colspan="6"><b class="gensmall">Topics</b></td>
+				</tr>
+			
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/sticky_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Fri Oct 23, 2009 4:40 pm" href="./viewtopic.php?f=44&amp;t=33032&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">LOTB Hats!</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">2</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">1036</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Mon Oct 26, 2009 8:56 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=33032&amp;p=325927&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p325927"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Thu Oct 01, 2015 5:24 pm" href="./viewtopic.php?f=44&amp;t=40948&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Another Big Week for BattleTech!</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">203</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Thu Oct 01, 2015 5:24 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=40948&amp;p=399520&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p399520"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Wed Jul 29, 2015 4:47 pm" href="./viewtopic.php?f=44&amp;t=40892&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Tactical 'Mech Combat Returns to the PC</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">181</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Wed Jul 29, 2015 4:47 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=40892&amp;p=398945&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p398945"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Fri Jul 24, 2015 7:26 pm" href="./viewtopic.php?f=44&amp;t=40890&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Interstellar Operations Beta Released + Plus Other Big News!</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">95</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Fri Jul 24, 2015 7:26 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=40890&amp;p=398895&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p398895"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Mon Jul 20, 2015 5:42 pm" href="./viewtopic.php?f=44&amp;t=40882&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">New BattleTech PRINT NOVELS!</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">153</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Mon Jul 20, 2015 5:42 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=40882&amp;p=398811&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p398811"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Sat Nov 15, 2014 4:30 pm" href="./viewtopic.php?f=44&amp;t=40594&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Field Report 2765: Periphery &amp; XTRO: Primitives IV</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">245</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sat Nov 15, 2014 4:30 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=40594&amp;p=396235&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p396235"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Fri Jul 04, 2014 11:12 am" href="./viewtopic.php?f=44&amp;t=40306&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Alpha Strike Companion + 2765 Field Report: LCAF</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">247</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Fri Jul 04, 2014 11:12 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=40306&amp;p=393340&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p393340"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Mon Jun 02, 2014 4:48 pm" href="./viewtopic.php?f=44&amp;t=40250&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Introductory Box Set Reprint &amp; Lance Packs</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">369</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Mon Jun 02, 2014 4:48 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=40250&amp;p=392645&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p392645"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Thu Apr 05, 2012 4:33 pm" href="./viewtopic.php?f=44&amp;t=37766&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">LotB now FTL?</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">2</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">1598</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Mon Nov 19, 2012 9:32 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=37766&amp;p=379057&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p379057"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Thu Jan 26, 2012 1:17 am" href="./viewtopic.php?f=44&amp;t=37421&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Server maint this weekend</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">312</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Thu Jan 26, 2012 1:17 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=37421&amp;p=366772&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p366772"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Sat Nov 12, 2011 9:09 am" href="./viewtopic.php?f=44&amp;t=37057&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Individual BattleForce minis &amp; online exclusives @ IWM</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">1072</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sat Nov 12, 2011 9:09 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=37057&amp;p=363614&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p363614"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Mon Oct 31, 2011 8:44 pm" href="./viewtopic.php?f=44&amp;t=36993&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Piranha Games Announces MechWarrior Online!</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">732</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Mon Oct 31, 2011 8:44 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=36993&amp;p=363116&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p363116"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Sat Oct 29, 2011 9:40 am" href="./viewtopic.php?f=44&amp;t=36973&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Small re-organization (Fan Fiction and Dark Age forums)</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">349</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sat Oct 29, 2011 9:40 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=36973&amp;p=362997&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p362997"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Wed Sep 21, 2011 3:44 pm" href="./viewtopic.php?f=44&amp;t=36732&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">BVT facebook page</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=812&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">BVtraders</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">785</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Wed Sep 21, 2011 3:44 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=812&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">BVtraders</a>
+						<a href="./viewtopic.php?f=44&amp;t=36732&amp;p=361038&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p361038"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Thu Sep 08, 2011 8:00 am" href="./viewtopic.php?f=44&amp;t=36647&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Server Down time</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">3</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">415</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sun Sep 11, 2011 5:45 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=36647&amp;p=360511&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p360511"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Tue Jul 26, 2011 5:57 am" href="./viewtopic.php?f=44&amp;t=36385&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Mecha Unit Builder</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=3&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">inrepose</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">968</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Tue Jul 26, 2011 5:57 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=3&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">inrepose</a>
+						<a href="./viewtopic.php?f=44&amp;t=36385&amp;p=357793&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p357793"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Fri Jul 22, 2011 4:18 am" href="./viewtopic.php?f=44&amp;t=36364&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Gruntz 15mm Mecha</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=3&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">inrepose</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">1</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">965</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Tue Jul 26, 2011 2:43 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=3&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">inrepose</a>
+						<a href="./viewtopic.php?f=44&amp;t=36364&amp;p=357790&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p357790"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Thu Jul 14, 2011 10:15 am" href="./viewtopic.php?f=44&amp;t=36316&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Master Unit List: Tracking Piloting &amp; Gunnery Skills</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">424</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Thu Jul 14, 2011 10:15 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=36316&amp;p=356989&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p356989"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Wed Jul 13, 2011 9:27 pm" href="./viewtopic.php?f=44&amp;t=36309&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Would you purchase new 28mm BattleArmor for A Time of War?</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">614</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Wed Jul 13, 2011 9:27 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=36309&amp;p=356919&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p356919"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Tue Jul 12, 2011 3:38 pm" href="./viewtopic.php?f=44&amp;t=36296&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">New Bounty Hunter lance and BA coming soon!</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">680</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Tue Jul 12, 2011 3:38 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=36296&amp;p=356812&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p356812"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Wed Apr 13, 2011 7:55 pm" href="./viewtopic.php?f=44&amp;t=35794&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">IWM Price increase coming...</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">1</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">790</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Thu Apr 14, 2011 9:27 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=35794&amp;p=351867&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p351867"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Mon Jan 10, 2011 9:27 am" href="./viewtopic.php?f=44&amp;t=35230&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Server issues</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">2</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">433</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Wed Apr 13, 2011 7:51 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=35230&amp;p=351762&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p351762"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Mon Mar 28, 2011 6:06 pm" href="./viewtopic.php?f=44&amp;t=35711&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Handbook: House Liao Print Pre-order &amp; PDF Available</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">1111</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Mon Mar 28, 2011 6:06 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=35711&amp;p=350993&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p350993"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Wed Mar 23, 2011 6:34 pm" href="./viewtopic.php?f=44&amp;t=35686&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">BattleTech: Master Unit List Battle Values PDF Now Available</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">542</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Wed Mar 23, 2011 6:34 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=35686&amp;p=350778&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p350778"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Fri Jan 21, 2011 4:02 am" href="./viewtopic.php?f=44&amp;t=35296&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Classic CBT Forum Hacked</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=5609&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">Paint it Pink</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">13</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">1409</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sat Jan 22, 2011 10:54 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=35296&amp;p=347436&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p347436"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read_locked.gif" width="19" height="18" alt="This topic is locked, you cannot edit posts or make further replies." title="This topic is locked, you cannot edit posts or make further replies." /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Fri Jan 21, 2011 9:12 am" href="./viewtopic.php?f=44&amp;t=35299&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">CBT.com forums are down</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=10237&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">MemphisMark</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">3</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">499</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sat Jan 22, 2011 10:31 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=10091&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">RacerX</a>
+						<a href="./viewtopic.php?f=44&amp;t=35299&amp;p=347434&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p347434"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read_locked.gif" width="19" height="18" alt="This topic is locked, you cannot edit posts or make further replies." title="This topic is locked, you cannot edit posts or make further replies." /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Fri Jan 21, 2011 4:22 am" href="./viewtopic.php?f=44&amp;t=35298&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">CBT down from hackers??</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=3480&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">garhkal</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">4</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">531</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sat Jan 22, 2011 6:46 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=3548&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">Challenger</a>
+						<a href="./viewtopic.php?f=44&amp;t=35298&amp;p=347427&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p347427"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Tue Nov 30, 2010 12:26 am" href="./viewtopic.php?f=44&amp;t=35072&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">Server will be down &quot;Soon&quot;</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">5</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">591</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sat Jan 08, 2011 12:29 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=130&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">BlueWeasel</a>
+						<a href="./viewtopic.php?f=44&amp;t=35072&amp;p=346738&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p346738"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Wed Nov 10, 2010 9:13 am" href="./viewtopic.php?f=44&amp;t=34982&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">End of Year MMC Announced</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=2775&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">tbeals</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">449</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Wed Nov 10, 2010 9:13 am</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=2775&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">tbeals</a>
+						<a href="./viewtopic.php?f=44&amp;t=34982&amp;p=344180&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p344180"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+
+			<tr>
+				<td class="row1" width="25" align="center"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				
+				<td class="row1">
+					
+					 <a title="Posted: Sun Jul 18, 2010 1:27 pm" href="./viewtopic.php?f=44&amp;t=34440&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" class="topictitle">New PDFs from Catalyst</a>
+					
+				</td>
+				<td class="row2" width="130" align="center"><p class="topicauthor"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a></p></td>
+				<td class="row1" width="50" align="center"><p class="topicdetails">0</p></td>
+				<td class="row2" width="50" align="center"><p class="topicdetails">837</p></td>
+				<td class="row1" width="140" align="center">
+					<p class="topicdetails" style="white-space: nowrap;">Sun Jul 18, 2010 1:27 pm</p>
+					<p class="topicdetails"><a href="./memberlist.php?mode=viewprofile&amp;u=14&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" style="color: #AA0000;" class="username-coloured">CacheUSA</a>
+						<a href="./viewtopic.php?f=44&amp;t=34440&amp;p=339133&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1#p339133"><img src="./styles/subsilver2/imageset/icon_topic_latest.gif" width="18" height="9" alt="View the latest post" title="View the latest post" /></a>
+					</p>
+				</td>
+			</tr>
+
+		
+		<tr align="center">
+			
+				<td class="cat" colspan="6">
+			
+					<form method="post" action="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1"><span class="gensmall">Display topics from previous:</span>&nbsp;<select name="st" id="st"><option value="0" selected="selected">All Topics</option><option value="1">1 day</option><option value="7">7 days</option><option value="14">2 weeks</option><option value="30">1 month</option><option value="90">3 months</option><option value="180">6 months</option><option value="365">1 year</option></select>&nbsp;<span class="gensmall">Sort by</span> <select name="sk" id="sk"><option value="a">Author</option><option value="t" selected="selected">Post time</option><option value="r">Replies</option><option value="s">Subject</option><option value="v">Views</option></select> <select name="sd" id="sd"><option value="a">Ascending</option><option value="d" selected="selected">Descending</option></select>&nbsp;<input class="btnlite" type="submit" name="sort" value="Go" /></form>
+				</td>
+		</tr>
+		
+		</table>
+	
+		<table width="100%" cellspacing="1">
+		<tr>
+			
+				<td align="left" valign="middle"><a href="./posting.php?mode=post&amp;f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1"><img src="./styles/subsilver2/imageset/en/button_topic_new.gif" alt="Post new topic" title="Post new topic" /></a></td>
+			
+				<td class="nav" valign="middle" nowrap="nowrap">&nbsp;Page <strong>1</strong> of <strong>3</strong><br /></td>
+				<td class="gensmall" nowrap="nowrap">&nbsp;[ 84 topics ]&nbsp;</td>
+				<td class="gensmall" width="100%" align="right" nowrap="nowrap"><b><a href="#" onclick="jumpto(); return false;" title="Click to jump to page…">Go to page</a> <strong>1</strong><span class="page-sep">, </span><a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1&amp;start=30">2</a><span class="page-sep">, </span><a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1&amp;start=60">3</a> &nbsp;<a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1&amp;start=30">Next</a></b></td>
+			
+		</tr>
+		</table>
+	
+
+		<br clear="all" />
+</div>
+
+<table class="tablebg" width="100%" cellspacing="1" cellpadding="0" style="margin-top: 5px;">
+	<tr>
+		<td class="row1">
+			<p class="breadcrumbs"><a href="./index.php?sid=b19cbf2c2dc1980d11ded2eb62490cf1">Board index</a> &#187; <a href="./viewforum.php?f=45&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">LOTB Community</a> &#187; <a href="./viewforum.php?f=44&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1">News and Announcements</a></p>
+			<p class="datetime">All times are UTC - 6 hours [ <abbr title="Daylight Saving Time">DST</abbr> ]</p>
+		</td>
+	</tr>
+	</table>
+	<br clear="all" />
+
+	<table class="tablebg" width="100%" cellspacing="1">
+	<tr>
+		<td class="cat"><h4>Who is online</h4></td>
+	</tr>
+	<tr>
+		<td class="row1"><p class="gensmall">Users browsing this forum: No registered users and 1 guest</p></td>
+	</tr>
+	</table>
+
+	<br clear="all" />
+
+	<table width="100%" cellspacing="0">
+	<tr>
+		<td align="left" valign="top">
+			<table cellspacing="3" cellpadding="0" border="0">
+			<tr>
+				<td width="20" style="text-align: center;"><img src="./styles/subsilver2/imageset/topic_unread.gif" width="19" height="18" alt="Unread posts" title="Unread posts" /></td>
+				<td class="gensmall">Unread posts</td>
+				<td>&nbsp;&nbsp;</td>
+				<td width="20" style="text-align: center;"><img src="./styles/subsilver2/imageset/topic_read.gif" width="19" height="18" alt="No unread posts" title="No unread posts" /></td>
+				<td class="gensmall">No unread posts</td>
+				<td>&nbsp;&nbsp;</td>
+				<td width="20" style="text-align: center;"><img src="./styles/subsilver2/imageset/announce_read.gif" width="19" height="18" alt="Announce" title="Announce" /></td>
+				<td class="gensmall">Announcement</td>
+			</tr>
+			<tr>
+				<td style="text-align: center;"><img src="./styles/subsilver2/imageset/topic_unread_hot.gif" width="19" height="18" alt="Unread posts [ Popular ]" title="Unread posts [ Popular ]" /></td>
+				<td class="gensmall">Unread posts [ Popular ]</td>
+				<td>&nbsp;&nbsp;</td>
+				<td style="text-align: center;"><img src="./styles/subsilver2/imageset/topic_read_hot.gif" width="19" height="18" alt="No unread posts [ Popular ]" title="No unread posts [ Popular ]" /></td>
+				<td class="gensmall">No unread posts [ Popular ]</td>
+				<td>&nbsp;&nbsp;</td>
+				<td style="text-align: center;"><img src="./styles/subsilver2/imageset/sticky_read.gif" width="19" height="18" alt="Sticky" title="Sticky" /></td>
+				<td class="gensmall">Sticky</td>
+			</tr>
+			<tr>
+				<td style="text-align: center;"><img src="./styles/subsilver2/imageset/topic_unread_locked.gif" width="19" height="18" alt="Unread posts [ Locked ]" title="Unread posts [ Locked ]" /></td>
+				<td class="gensmall">Unread posts [ Locked ]</td>
+				<td>&nbsp;&nbsp;</td>
+				<td style="text-align: center;"><img src="./styles/subsilver2/imageset/topic_read_locked.gif" width="19" height="18" alt="No unread posts [ Locked ]" title="No unread posts [ Locked ]" /></td>
+				<td class="gensmall">No unread posts [ Locked ]</td>
+				<td>&nbsp;&nbsp;</td>
+				<td style="text-align: center;"><img src="./styles/subsilver2/imageset/topic_moved.gif" width="19" height="18" alt="Moved topic" title="Moved topic" /></td>
+				<td class="gensmall">Moved topic</td>
+			</tr>
+			</table>
+		</td>
+		<td align="right"><span class="gensmall">You <strong>cannot</strong> post new topics in this forum<br />You <strong>cannot</strong> reply to topics in this forum<br />You <strong>cannot</strong> edit your posts in this forum<br />You <strong>cannot</strong> delete your posts in this forum<br />You <strong>cannot</strong> post attachments in this forum<br /></span></td>
+	</tr>
+	</table>
+
+
+<br clear="all" />
+
+<table width="100%" cellspacing="0">
+<tr>
+	<td><form method="get" name="search" action="./search.php?sid=b19cbf2c2dc1980d11ded2eb62490cf1"><span class="gensmall">Search for:</span> <input class="post" type="text" name="keywords" size="20" /> <input class="btnlite" type="submit" value="Go" /><input type="hidden" name="fid[0]" value="44" />
+<input type="hidden" name="sid" value="b19cbf2c2dc1980d11ded2eb62490cf1" />
+</form></td>
+	<td align="right">
+	<form method="post" name="jumpbox" action="./viewforum.php?sid=b19cbf2c2dc1980d11ded2eb62490cf1" onsubmit="if(document.jumpbox.f.value == -1){return false;}">
+
+	<table cellspacing="0" cellpadding="0" border="0">
+	<tr>
+		<td nowrap="nowrap"><span class="gensmall">Jump to:</span>&nbsp;<select name="f" onchange="if(this.options[this.selectedIndex].value != -1){ document.forms['jumpbox'].submit() }">
+
+		
+			<option value="-1">Select a forum</option>
+		<option value="-1">------------------</option>
+			<option value="45">LOTB Community</option>
+		
+			<option value="44" selected="selected">&nbsp; &nbsp;News and Announcements</option>
+		
+			<option value="39">&nbsp; &nbsp;LOTB Site Information Center</option>
+		
+			<option value="34">&nbsp; &nbsp;Community</option>
+		
+			<option value="40">&nbsp; &nbsp;LOTB Projects and Campaigns</option>
+		
+			<option value="46">Miniatures</option>
+		
+			<option value="4">&nbsp; &nbsp;Miniatures Showcase</option>
+		
+			<option value="42">&nbsp; &nbsp;Miniatures Showcase (Non-BattleTech)</option>
+		
+			<option value="32">&nbsp; &nbsp;Miniatures</option>
+		
+			<option value="15">&nbsp; &nbsp;Trade and Sell</option>
+		
+			<option value="35">&nbsp; &nbsp;Trader's Feedback</option>
+		
+			<option value="37">&nbsp; &nbsp;Miniature Assembly Ratings</option>
+		
+			<option value="41">&nbsp; &nbsp;Tutorials</option>
+		
+			<option value="47">BattleTech</option>
+		
+			<option value="5">&nbsp; &nbsp;General BattleTech</option>
+		
+			<option value="6">&nbsp; &nbsp;Mechwarrior's Corner</option>
+		
+			<option value="8">&nbsp; &nbsp;Designs</option>
+		
+			<option value="33">&nbsp; &nbsp;Fan Fiction</option>
+		
+			<option value="23">&nbsp; &nbsp;OffTopic</option>
+		
+			<option value="48">MegaMek</option>
+		
+			<option value="21">&nbsp; &nbsp;MegaMek</option>
+		
+			<option value="22">&nbsp; &nbsp;MegaMek Tournament</option>
+		
+			<option value="36">&nbsp; &nbsp;Solaris VII</option>
+		
+			<option value="49">Memory Core</option>
+		
+			<option value="12">&nbsp; &nbsp;BattleTech: Dark Age</option>
+		
+			<option value="30">&nbsp; &nbsp;Miniatures Archives</option>
+		
+			<option value="27">&nbsp; &nbsp;Battletech Archives</option>
+		
+			<option value="29">&nbsp; &nbsp;Design Archives</option>
+		
+
+		</select>&nbsp;<input class="btnlite" type="submit" value="Go" /></td>
+	</tr>
+	</table>
+
+	</form>
+</td>
+</tr>
+</table>
+
+<img src="./cron.php?cron_type=queue&amp;sid=b19cbf2c2dc1980d11ded2eb62490cf1" width="1" height="1" alt="cron" />
+</div>
+
+<div id="wrapfooter">
+	
+	<span class="copyright">Powered by <a href="http://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Group
+	</span>
+</div>
+
+</body>
+</html>

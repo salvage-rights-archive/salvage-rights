@@ -1,0 +1,22 @@
+site,slug,url,status,archive_status,notes
+BattleTech Universe forum,battletechuniverse,https://www.battletechuniverse.org/,locked (HTTP 401),archived 2025-10-26 and 2025-11-05,"20+ year forum with almost 29,000 posts in its round table; site locked; Wayback copy saved."
+Lords of the Battlefield,lordsofthebattlefield,http://lordsofthebattlefield.com/,parked / expired domain,archived 2001-2021,"Forum for miniatures, Mech design and tactics; news 2008-2020; domain expired; 2021 forum index and 2016 news board saved."
+Classic BattleTech official site and forum,classicbattletech,http://www.classicbattletech.com/,old domain dead; now a different live site (curl HTTP 403),archived 2001-2010,"Fan site adopted as official in 2001; forum hacked in 2011; old 2001 site, 2008 forum index and 2010 forum archive saved."
+Solaris7 resource site,solaris7,http://www.solaris7.com/,old resource site gone; forum still live,archived 2005-2015,Resource site active 1998-2016; old site gone; 2007 snapshot is the fullest; forum still live.
+BattleCorps official fiction site,battlecorps,http://www.battlecorps.com/,offline since 2017,archived 2003-2016,"Official BattleTech fiction site; offline since 2017; 2003, 2004 and 2016 snapshots saved."
+BattleTech: The Board Game official site,bg_battletech,http://bg.battletech.com/,dead / no response,archived 2011,Old official board game site; replaced by battletech.com; 2011 snapshot saved.
+MechWarrior 4 official site,mechwarrior4,http://www.mechwarrior4.com/,dead / no response,archived 2002,Old official MechWarrior 4 site; only a Flash intro page was captured.
+Austin Newberry BattleTech article,austinnewberry,http://austinnewberry.com/gaming-articles/battletech/,dead (HTTP 404),archived 2017-01-19,Old BattleTech article/blog post; dead; Wayback copy saved.
+NerdGoblin BattleTech article,nerdgoblin,http://nerdgoblin.com/battletech-game-armoured-combat/,dead (HTTP 404),no Wayback capture found,Old BattleTech article; dead; no Wayback copy found.
+The BattleTech State blog,thebattletechstate,http://www.thebattletechstate.com/,dead (no response),no Wayback capture found,Old BattleTech blog; dead; no Wayback copy found.
+Mechwarrior Klinktastic blog,klinktastic,http://klinktastic.blogspot.com/,"live, inactive (last post 2011)",archived 2026-02-13,Old BattleTech blog; still online but quiet since 2011.
+Plus Ten to AWESOME! blog,plustentoawesome,http://plustentoawesome.blogspot.com/,"live, inactive (last post 2017)",archived 2026-01-14,Old wargaming blog with BattleTech posts; still online but quiet since 2017.
+Irregulares de Cranston Snord,snordirregulars,http://snordirregulars.blogspot.com/,"live, inactive (last post 2011)",archived 2024-12-10,"Spanish BattleTech blog with scenarios, battle reports and downloads; still online but quiet since 2011."
+Rasalhague Libre!,rasalhague_libre,http://meditacionesdeuncaballoloco.blogspot.com/,"live, inactive (last post 2010)",archived 2016-09-09,Spanish BattleTech campaign blog; still online but quiet since 2010.
+Brick Commander (LEGO BattleTech),brickage,http://brickage.com/,"live, inactive (last updated 2011)",not archived in this pass,Old LEGO BattleTech site; still online; checked but not downloaded.
+CBT Italia,cbt_italia,http://cbt-italia.50webs.com/,"live, old static site",not archived in this pass,Old Italian BattleTech site; still online; checked but not downloaded.
+Successor States fan club,successorstates,http://successorstates.com/,live,not archived in this pass,Old fan club site; still online; checked but not downloaded.
+BattleTech Mercenaries archive,battletechmercenaries,http://battletechmercenaries.jcink.net/,"live, read-only archive",not archived in this pass,Old forum archive; still online; checked but not downloaded.
+The Inner Sphere,theinnersphere,http://theinnersphere.net/,parked / lander,no old content capture found,Domain parked; no old content found in this pass.
+Pryde Rock Industries,pryderockindustries,http://pryderockindustries.com/,dead (HTTP 404),already covered in docs/archive-org-archaeology-dig.md,Not repeated in this pass.
+ci-n.com BattleTech mirror,ci_n,http://ci-n.com/~jcampbel/rpgs/battletech/,live mirror,already covered in docs/archive-org-archaeology-dig.md,Not repeated in this pass.
