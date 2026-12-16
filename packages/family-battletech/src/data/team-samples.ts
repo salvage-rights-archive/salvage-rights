@@ -126,20 +126,21 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Redoubt RDT-1: Small Craft to superheavy 'Mech, 150 tons --------------------------------------------
   {
     family: "aero", id: "team-redoubt-rdt-1-shuttle", unitId: "redoubt-rdt-1", mode: "Shuttle mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
-    tons: 150, year: 3152, recordSheet: true, sheetNote: "Shuttle mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. The Sniper fires only into the nose arc in shuttle mode; in 'Mech mode it may traverse as a turret as the class rule and fire full artillery when standing still. Crew 4: three to run the craft and one gunner.", unitType: "small-craft", shape: "aerodyne", use: "military", safeThrust: 3, fuelTons: 5, si: 15, armorTons: 18,
-    armor: { NO: 95, LW: 85, RW: 85, AF: 83 }, crew: 4, heatSinks: 10,
-    bays: [{ kind: "infantry-foot", capacity: 1, doors: 0 }, { kind: "cargo", capacity: 2.5, doors: 1 }],
+    tons: 150, year: 3152, recordSheet: true, modeSheetOf: "team-redoubt-rdt-1-mech", sheetNote: "Shuttle mode of the Redoubt 'Mech build: the 10% conversion gear is the wings, landing frame, avionics and fuel pumps, with 1 ton of fuel; SI 40 is the build's 30-ton frame at the Small Craft rate. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. The Sniper fires only into the nose arc in shuttle mode; in 'Mech mode it may traverse as a turret as the class rule and fire full artillery when standing still. Crew 4: three to run the craft and one gunner.", unitType: "small-craft", shape: "aerodyne", use: "military", safeThrust: 3, fuelTons: 5, si: 40, armorTons: 18,
+    // 288 points bought (the build's 18 tons) and the Small Craft's free SI 40 on each facing.
+    armor: { NO: 120, LW: 110, RW: 110, AF: 108 }, crew: 4, heatSinks: 10,
+    bays: [{ kind: "infantry-foot", capacity: 1, doors: 0 }, { kind: "cargo", capacity: 5, doors: 1 }],
     quarters: { steerage: 4 },
-    mounts: [["NO", "sniper-artillery-is"], ["NO", "medium-laser-is"], ["NO", "medium-laser-is"], ["NO", "ammo-sniper-artillery-is", 2], ["NO", GEAR, 15]],
+    mounts: [["NO", "sniper-artillery-is"], ["NO", "medium-laser-is"], ["NO", "medium-laser-is"], ["NO", "ammo-sniper-artillery-is", 2], ["NO", GEAR, 10]],
   },
   {
     family: "mech", id: "team-redoubt-rdt-1-mech", unitId: "redoubt-rdt-1", mode: "'Mech mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
-    tons: 150, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. In 'Mech mode the Sniper may traverse as a turret as the class rule and fire full artillery when standing still. The 26.5-ton cargo hold carries cargo or troops; the 4 crew include the gunner.", engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
+    tons: 150, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. In 'Mech mode the Sniper may traverse as a turret as the class rule and fire full artillery when standing still. The 34-ton hold is the shuttle's bays, quarters and 4 tons of fuel; the 4 crew include the gunner. 10% conversion gear (two modes) carries the wings, landing frame, avionics and 1 ton of fuel.", engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
     armor: { HD: 12, CT: { front: 48, rear: 15 }, LT: { front: 40, rear: 12 }, RT: { front: 40, rear: 12 }, LA: 26, RA: 26, LL: 29, RL: 28 },
     mounts: [
       ["sniper-artillery-is", "RT", 1, undefined, undefined, 0], ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
-      ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 0], ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 1], [GEAR, "CT", 1, undefined, 15, 5],
-      ["cargo-standard-is", "CT", 1, undefined, 12, 6], ["cargo-standard-is", "LT", 1, undefined, 14.5, 2],
+      ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 0], ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 1], [GEAR, "CT", 1, undefined, 10, 5],
+      ["cargo-standard-is", "CT", 1, undefined, 12, 6], ["cargo-standard-is", "LT", 1, undefined, 20, 2], ["cargo-standard-is", "RT", 1, undefined, 2, 10],
     ],
     jump: 0,
   },

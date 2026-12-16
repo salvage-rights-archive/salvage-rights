@@ -138,25 +138,35 @@ or Buttress.
 
 - **Type:** Small Craft assault shuttle to superheavy 'Mech.
 - **Mass:** 150 tons in both modes.
-- **Shuttle mode:** thrust 3/5; crew 4 (3 to run the craft, 1 gunner); 5-ton infantry bay
-  (one foot platoon), 2.5-ton cargo bay and steerage quarters for 4 (20 tons); 18 tons
-  armour (288 points bought, plus 60 free: a Small Craft adds its SI of 15 to each of its four
-  facings, TechManual pp. 190-191; 348 points).
-- **'Mech mode:** walk 2, run 3, superheavy chassis; 10 single heat sinks; 18 tons armour
-  (288 points); 26.5-ton cargo hold.
-- **Conversion gear:** 22.5 tons (15%), center torso in 'Mech mode and landing frame in
-  shuttle mode.
+- **Build:** one build, as a 150-ton superheavy biped 'Mech; the shuttle sheet is its mode
+  sheet (section 1.2). The shuttle stays a true Small Craft, with Structural Integrity.
+- **Shuttle mode:** thrust 3/5; SI 40; 5 tons of fuel; crew 4 (3 to run the craft,
+  1 gunner); 5-ton infantry bay (one foot platoon), 5-ton cargo bay and steerage quarters
+  for 4 (20 tons); 18 tons armour (288 points bought, plus 160 free: a Small Craft adds its
+  SI of 40 to each of its four facings, TechManual pp. 190-191; 448 points).
+- **'Mech mode:** walk 2, run 3, superheavy chassis with 30 tons of structure; 10 single
+  heat sinks; 18 tons armour (288 points); a 34-ton hold that carries the shuttle's bays
+  (10 tons), quarters (20 tons) and 4 tons of fuel.
+- **Conversion gear:** 15 tons (10%: two modes), center torso in 'Mech mode and landing
+  frame in shuttle mode. It carries the wings, landing frame, avionics, fuel pumps and the
+  first ton of fuel, as a LAM's gear does.
+- **Structural Integrity:** the build's 30 tons of structure read at the Small Craft rate:
+  30 x 200 / 150 = SI 40. The SI weighs exactly what the frame weighs. (For comparison, the
+  LAM rule, SI = center torso structure points, would give 45; AeroTech 1986's
+  max(tons / 10 - 1, thrust) would give 14.)
+- **Battle Value and cost:** BV 1,782 in 'Mech mode and 1,384 in shuttle mode; 37,342,500
+  C-bills.
 - **Armament:** 1 Sniper artillery piece in a turret, 2 medium lasers; 2 tons Sniper
   (two 1-ton bins).
-- **Armour:** 18 tons standard: 288 points in 'Mech mode and 348 in shuttle mode (the Small Craft's
-  free SI bonus of 15 points on each facing takes no tonnage).
+- **Armour:** 18 tons standard: 288 points in 'Mech mode and 448 in shuttle mode (the Small Craft's
+  free SI bonus of 40 points on each facing takes no tonnage).
 - **Idea:** an assault shuttle that lands, folds its wings and stands up as a superheavy
   'Mech. The Sniper gives the slow 'Mech full artillery support when it stands still.
 - **Rules settled:** Shuttle LAM rules are in section 5.6: 100 to 200 tons at Advanced
-  rules, 15% conversion gear, shared hull and gear, one power plant for walk MP and thrust,
-  four crew (three to run the craft and one gunner), and a turret that traverses in 'Mech
-  mode but fires only into the nose arc in shuttle mode. The shuttle and the 'Mech mode
-  each weigh exactly 150 tons.
+  rules, 10% conversion gear, one build, SI from the build's frame, one power plant for walk
+  MP and thrust, four crew (three to run the craft and one gunner), and a turret that
+  traverses in 'Mech mode but fires only into the nose arc in shuttle mode. The 'Mech build
+  weighs exactly 150 tons; the shuttle sheet is not weighed on its own.
 - **Record sheet:** built for both modes (Small Craft and superheavy 'Mech), using the
   Classic aero and superheavy 'Mech sheets. Each sheet prints the shuttle LAM rules in
   its notes box, and the Fan TROs entry links to both sheets.
@@ -553,9 +563,19 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
 - **Mass and rules level:** A shuttle LAM weighs 100 to 200 tons in 5-ton steps and needs
   Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a
   superheavy biped BattleMech. Both modes use the same mass.
-- **Shared frame:** Both modes use the same armour tonnage, weapons, ammunition, heat sinks,
-  crew and gear. Conversion gear costs 15% of mass, rounded up to the half ton, and takes
-  the center torso slot in 'Mech mode and the landing frame in shuttle mode. A critical hit
+- **One build:** The unit is built once, as the superheavy 'Mech, and must weigh exactly
+  its mass (section 1.2). The shuttle record is a mode sheet: the same armour tonnage,
+  weapons, ammunition, heat sinks, crew and gear, not weighed on its own. The shuttle's
+  bays, quarters and any fuel beyond the gear's free ton are weighed in the build as hold
+  space.
+- **Structural Integrity:** The shuttle stays a Small Craft, not a fighter. Its SI is the
+  build's internal structure read at the Small Craft rate: SI = structure tons x 200 / tons
+  for an aerodyne (x 500 for a spheroid), rounded down, within the Small Craft's SI range.
+  So the SI weighs what the frame weighs. Like any Small Craft, it adds its SI to the armour
+  of each facing free (TechManual pp. 190-191).
+- **Conversion gear:** 10% of mass (5% for each of the two modes), rounded up to the half
+  ton, in the center torso slot in 'Mech mode and the landing frame in shuttle mode. It
+  carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. A critical hit
   jams the current mode; a hit during a change fails the change.
 - **Movement:** One power plant serves both modes. It gives 1 to 3 Walking MP in 'Mech mode
   and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5) in shuttle mode; both figures are fixed when
@@ -762,7 +782,7 @@ and the Aces sample roster.
 | Emplacement vehicle: Gabion GBN-2S | One `CV` card, `CONV`, `ARTS-1`, PV 38 | Mobile: normal 8"t Move; the Sniper fires as a short charge. Locked: treat as `IMMOBILE`; direct-fire attacks against it take TN +4 and may be aimed shots, and the Sniper fires as full artillery. Locking or unlocking takes a full turn with no Move or attack on the ground. A gear critical hit locks the current mode. |
 | VTOLAM: Ravelin RVL-1 | `CV` VTOL 16"v PV 25; `BM` 'Mech 8"/6"j PV 18 | Change only on the ground, full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage, heat and criticals. Rotor hits and the rotor apply only in VTOL mode; jump jets only in 'Mech mode. Destroyed rotor crashes it; a survivor may change to 'Mech mode on the ground but cannot return until the rotor is repaired. |
 | VTOLAM: Glacis GLC-1 | `CV` VTOL 14"v PV 38; `BM` 'Mech 8"j PV 29, `SHLD` | Same VTOLAM rule as the Ravelin. Built once as the 'Mech; the VTOL card moves as a 60-ton super-heavy VTOL. |
-| Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 30; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
+| Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 50; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
 | Motive-shift vehicle: Palisade PLS-1 | `CV` Hover 16"h PV 39; `CV` WiGE 12"g PV 33 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage and critical/motive results. Destroyed lift assembly or motive system locks the mode. |
 | Rotor-wing vehicle: Bartizan BTZ-1 | `CV` VTOL 16"v PV 32; `CV` WiGE 12"g PV 27 | Change only on the ground; full turn, no Move or attack, old mode's card, same spot and facing. Rotor hits apply only in VTOL mode; destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift locks the mode. |
 | Tripod vehicle: Buttress BTS-1 | `BM` 'Mech 8" PV 27; `CV` Vehicle 8"t PV 24 | Change only on the ground; full turn, no Move or attack, old mode's card. Carry over damage, heat and critical/motive results. A missing leg or destroyed hip or leg actuator prevents a change; a destroyed leg immobilises it and prevents a change. 360-degree torso twist only in 'Mech mode; no turret in vehicle mode. |
