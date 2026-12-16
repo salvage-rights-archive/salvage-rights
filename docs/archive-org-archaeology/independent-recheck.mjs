@@ -66,15 +66,15 @@ for (const x of retainedBases) {
 report('retained HS bases with independent same-type exact/model/chassis hit:', baseHits);
 
 // 2. Every retained build row shown in 7.3 and 7.4.
-const hsKeys = new Set(st.map((s) => s.category + '||' + s.name));
-const hsRetainedKeys = new Set(st.filter((s) => s.status === 'none').map((s) => s.category + '||' + s.name));
-const hsBuilds = builds.filter((b) => b.hs && hsKeys.has(b.hs.category + '||' + b.hs.baseName));
-const retainedHsBuilds = hsBuilds.filter((b) => b.buildStatus !== 'excluded' && hsRetainedKeys.has(b.hs.category + '||' + b.hs.baseName));
+const docHsKeys = new Set(st.map((s) => s.category + '||' + s.name));
+const docHsRetainedKeys = new Set(st.filter((s) => s.status === 'none').map((s) => s.category + '||' + s.name));
+const docHsBuilds = builds.filter((b) => b.hs && docHsKeys.has(b.hs.category + '||' + b.hs.baseName));
+const docRetainedHsBuilds = docHsBuilds.filter((b) => b.buildStatus !== 'excluded' && docHsRetainedKeys.has(b.hs.category + '||' + b.hs.baseName));
 const isSupportGeneric = (b) => b.hs && (b.hs.source === 'Human Sphere Support Units' || b.hs.source === 'Human Sphere Generic Military');
-const extraBuilds = builds.filter((b) => !b.hs || !hsKeys.has(b.hs.category + '||' + b.hs.baseName));
+const extraBuilds = builds.filter((b) => !b.hs || !docHsKeys.has(b.hs.category + '||' + b.hs.baseName));
 const additionalBuilds = extraBuilds.filter((b) => !isSupportGeneric(b));
 const retainedAdditional = additionalBuilds.filter((b) => b.buildStatus === 'retained');
-const retainedBuilds = [...retainedHsBuilds, ...retainedAdditional];
+const retainedBuilds = [...docRetainedHsBuilds, ...retainedAdditional];
 const buildHits = [];
 for (const b of retainedBuilds) {
   const cat = b.hs?.category || (b.kind === 'hmp' ? 'BattleMech' : b.kind === 'hmv' ? 'Combat Vehicle' : b.kind === 'hml' ? 'ProtoMech' : null);
@@ -492,6 +492,258 @@ for (const id of ['david-low', 'tech-factory', 'company-store']) { const s = sit
 report('additional dead-site counts/site-check failures:', moreCountFail);
 console.log('additional dead-site statuses', moreCounts, 'equipment', more.equipment.length, 'site statuses', siteStatusCounts);
 console.log('ci-n statuses', cinCounts, 'ci-n equipment', cinEqCounts, 'ci-n total', cinUnits.length);
+
+// 6. Generated doc count reproduction, strict URL/placeholder checks, fresh overlap/exclusion recomputation.
+const hs = JSON.parse(fs.readFileSync(path.join(ROOT, 'hs-clean.json'), 'utf8'));
+const partials = JSON.parse(fs.readFileSync(path.join(ROOT, 'partials.json'), 'utf8'));
+const own = ownAll.filter((x) => x.mordel?.status !== 'excluded');
+const ownExcluded = ownAll.filter((x) => x.mordel?.status === 'excluded');
+const da = daAll.filter((x) => x.mordel?.status !== 'excluded');
+const daExcluded = daAll.filter((x) => x.mordel?.status === 'excluded');
+const jumpKept = jumpAll.find((x) => x.mordel?.status === 'retained');
+const jumpExcluded = jumpAll.filter((x) => x.mordel?.status === 'excluded');
+const hsRetained = st.filter((x) => x.status === 'none');
+const hsExact = st.filter((x) => x.status === 'exact').length;
+const hsModel = st.filter((x) => x.status === 'model').length;
+const hsChassis = st.filter((x) => x.status === 'chassis').length;
+const hsExcludedBases = hsExact + hsModel + hsChassis;
+const hsRetainedLinks = hs.filter((x) => docHsRetainedKeys.has(x.category + '||' + x.baseName)).length;
+const hsExcludedLinks = hs.length - hsRetainedLinks;
+const hsBase = hs.filter((x) => x.isBase);
+const coreNew = own.length + creative.length + da.length + (jumpKept ? 1 : 0) + hsRetained.length;
+const coreExcluded = ownExcluded.length + daExcluded.length + jumpExcluded.length + hsExcludedBases;
+const coreNonHs = [...own, ...creative, ...da, ...(jumpKept ? [jumpKept] : [])];
+const hsNotCoveredRetained = hsRetained.filter((x) => !['BattleMech', 'Combat Vehicle', 'ProtoMech'].includes(x.category)).length;
+const coreNotCovered = coreNonHs.filter((x) => x.mordel?.status === 'type-not-covered').length + hsNotCoveredRetained;
+const coreRetainedCovered = coreNew - coreNotCovered;
+const hsRetainedNameSet = new Set(hsRetained.map((s) => s.name));
+const hsOverlapByCat = Object.fromEntries(Object.entries(partials.hsByCat).map(([c, arr]) => [c, arr.filter((n) => hsRetainedNameSet.has(n))]).filter(([, arr]) => arr.length));
+const hsOverlapCount = Object.values(hsOverlapByCat).flat().length;
+const partialOwn = own.filter((x) => x.mordel?.base?.length).length;
+const partialCreative = creative.filter((x) => x.mordel?.base?.length).length;
+const partialDa = da.filter((x) => x.mordel?.base?.length).length;
+const partialJump = (jumpKept && jumpKept.mordel?.base?.length) ? 1 : 0;
+const partialCount = partialOwn + partialCreative + partialDa + partialJump + hsOverlapCount;
+const docExcludedHsBuilds = docHsBuilds.filter((b) => b.buildStatus === 'excluded' || !docHsRetainedKeys.has(b.hs.category + '||' + b.hs.baseName));
+const docExcludedHsBuildsOwnMatch = docExcludedHsBuilds.filter((b) => b.buildStatus === 'excluded').length;
+const docExcludedHsBuildsInherited = docExcludedHsBuilds.length - docExcludedHsBuildsOwnMatch;
+const hsWithLoadout = docRetainedHsBuilds.filter((b) => b.status !== 'unreadable' && b.loadout && b.loadout.trim()).length;
+const hsUnreadable = docRetainedHsBuilds.filter((b) => b.status === 'unreadable').length;
+const hsEmpty = docRetainedHsBuilds.filter((b) => b.status !== 'unreadable' && (!b.loadout || !b.loadout.trim())).length;
+const hsPartialHmba = docRetainedHsBuilds.filter((b) => b.kind === 'hmba' && b.status !== 'unreadable').length;
+const hsBasesWithFiles = new Set(docRetainedHsBuilds.map((b) => b.hs.category + '||' + b.hs.baseName)).size;
+const hsBasesWithoutFiles = hsRetained.length - hsBasesWithFiles;
+const refAll = refGroups.flatMap(([, rows]) => rows);
+const refRetained = refAll.filter((x) => x.status === 'retained').length;
+const refExcluded = refAll.filter((x) => x.status === 'excluded').length;
+const refNotCovered = refAll.filter((x) => x.status === 'type-not-covered').length;
+const refGroupCount = (group) => refGroups.find(([g]) => g === group)?.[1].length || 0;
+const additionalExcluded = additionalBuilds.filter((b) => b.buildStatus === 'excluded').length;
+const additionalNotCovered = additionalBuilds.filter((b) => b.buildStatus === 'type-not-covered').length;
+const moreRetained = more.units.filter((u) => u.mordel?.status === 'retained');
+const moreExcluded = more.units.filter((u) => u.mordel?.status === 'excluded');
+const moreNotCovered = more.units.filter((u) => u.mordel?.status === 'type-not-covered');
+const moreEqRetained = more.equipment.filter((e) => e.mordel?.status === 'retained').length;
+const moreEqExcluded = more.equipment.filter((e) => e.mordel?.status === 'excluded').length;
+const totalRows = coreNew + coreExcluded + refAll.length + additionalBuilds.length + cinUnits.length + more.units.length;
+const totalRetained = coreRetainedCovered + refRetained + retainedAdditional.length + cinCounts.retained + moreRetained.length;
+const totalExcluded = coreExcluded + refExcluded + additionalExcluded + cinCounts.excluded + moreExcluded.length;
+const totalNotCovered = coreNotCovered + refNotCovered + additionalNotCovered + cinCounts['type-not-covered'] + moreNotCovered.length;
+const equipmentStatusCounts = equipment.reduce((a, e) => { a[e.mordel?.status] = (a[e.mordel?.status] || 0) + 1; return a; }, {});
+const buildKindCounts = builds.reduce((a, b) => { a[b.kind] = (a[b.kind] || 0) + 1; return a; }, {});
+const mordelTypeCounts = mordel.reduce((a, u) => { a[u.unit_type_short] = (a[u.unit_type_short] || 0) + 1; return a; }, {});
+const catCount = (arr, cat) => arr.filter((x) => {
+  let c = String(x.category || '').replace(/ \(contest\)$/, '');
+  if (cat === 'Combat Vehicle' && (c === 'Unknown' || c === 'Vehicle')) c = 'Combat Vehicle';
+  return c === cat;
+}).length;
+const doc = fs.readFileSync(path.join(HERE, '..', 'archive-org-archaeology-dig.md'), 'utf8');
+const docFail = [];
+const expectDoc = (label, text) => { if (!doc.includes(text)) docFail.push({ label, expected: text.slice(0, 180) }); };
+const docSection = (start, end) => {
+  const a = doc.indexOf(start);
+  if (a < 0) return '';
+  const b = end ? doc.indexOf(end, a + start.length) : doc.length;
+  return doc.slice(a, b > a ? b : doc.length);
+};
+const countTableRows = (text, tables = 1) => Math.max(0, text.split('\n').filter((l) => l.startsWith('|')).length - 2 * tables);
+const rowChecks = [
+  ['section 2 dead-site rows', docSection('## 2. Link trail and site checks', '## 3.'), siteChecks.filter((s) => s.status === 'dead').length],
+  ['section 3 own rows', docSection('## 3. Pryde Rock Industries own designs', '## 4.'), own.length],
+  ['section 4 creative rows', docSection('## 4. Dropship Irregulars creative designs', '## 5.'), creative.length],
+  ['section 5 RetroTech rows', docSection('## 5. RetroTech MWDA-to-Classic conversions', '## 6.'), da.length],
+  ['section 6 Pirate Jump Point rows', docSection('## 6. The Pirate Jump Point', '## 7.'), jumpKept ? 1 : 0],
+  ['section 7.1 spotlight rows', docSection('### 7.1 Human Sphere spotlight', '### 7.2'), 9],
+  ['section 7.2 HS base rows', docSection('### 7.2 Human Sphere full inventory', '### 7.3'), hsBase.length, 12],
+  ['section 7.3 HS build rows', docSection('### 7.3 Recovered HeavyMetal loadouts', '### 7.4'), docRetainedHsBuilds.length, 11],
+  ['section 7.4 additional build rows', docSection('### 7.4 Additional recovered build files', '## 8.'), additionalBuilds.length],
+  ['section 8.5 regression rows', docSection('### 8.5 Mordel matcher regression checks', '## 9.'), 5],
+  ['section 9.4 support rows', docSection('### 9.4 Human Sphere Support Units inventory', '### 9.5'), refGroupCount('supportRows')],
+  ['section 9.5 generic rows', docSection('### 9.5 Human Sphere Generic Military inventory', '### 9.6'), refGroupCount('genericRows')],
+  ['section 9.6 retro aero/vehicle rows', docSection('### 9.6 RetroTech aero and vehicle tables', '### 9.7'), refGroupCount('retroAero') + refGroupCount('retroVehicle'), 2],
+  ['section 9.7 TRO Legends rows', docSection('### 9.7 TRO Legends index rows', '## 10.'), refGroupCount('trlAssault') + refGroupCount('trlNonmech'), 2],
+  ['section 12.1 TRO 3031 rows', docSection('### 12.1 TRO 3031 recovered units', '### 12.2'), cinTro.length],
+  ['section 12.2 FASA rows', docSection('### 12.2 FASA TRO 3025 and TRO 3060 stat pages', '### 12.3'), cinFasa.length],
+  ['section 12.3 ci-n equipment rows', docSection('### 12.3 Weapon and equipment terms', '### 12.4'), cinEq.length],
+  ['section 13.1 Moerdyk rows', docSection('### 13.1 Moerdyk', '### 13.2'), more.units.filter((u) => u.sourceSite === 'moerdyk').length],
+  ['section 13.2 Sampson unit rows', docSection('### 13.2 Sampson Mechanized Industries: units', '### 13.3'), more.units.filter((u) => u.sourceSite === 'sampson').length],
+  ['section 13.3 Sampson equipment rows', docSection('### 13.3 Sampson Mechanized Industries: equipment', '### 13.4'), more.equipment.length],
+  ['section 13.4 DBX rows', docSection('### 13.4 DBX Industries', '### 13.5'), more.units.filter((u) => u.sourceSite === 'dbx').length],
+];
+for (const [label, text, expected, tables] of rowChecks) {
+  const got = countTableRows(text, tables);
+  if (got !== expected) docFail.push({ label, expected, got });
+}
+expectDoc('summary dead sites', `**Dead sites / dead link targets checked:** 14 (11 had recoverable content or indexes; 3 were splash/expired pages only). Site status for every checked site is recorded in \`data/site-checks.json\` (7 live/access-restricted and 0 dead but not excavated).`);
+expectDoc('summary Mordel index', `**Mordel index snapshot used:** ${mordel.length.toLocaleString('en-US')} records: ${mordelTypeCounts.bm.toLocaleString('en-US')} BattleMech, ${mordelTypeCounts.cv.toLocaleString('en-US')} Combat Vehicle, ${mordelTypeCounts.im.toLocaleString('en-US')} IndustrialMech, ${mordelTypeCounts.pm.toLocaleString('en-US')} ProtoMech.`);
+expectDoc('summary core', `**Core drafted units (base designs, after Mordel exclusions):** **${coreNew}** (${coreRetainedCovered} on Mordel-covered types, ${coreNotCovered} type-not-covered).`);
+expectDoc('summary own', `Pryde Rock Industries own designs: **${own.length}** (${catCount(own, 'BattleMech')} BattleMech, ${catCount(own, 'Combat Vehicle')} Combat Vehicle, ${catCount(own, 'Aerospace Fighter')} Aerospace Fighter; ${ownExcluded.length} contest BattleMech Deputy DPT-Y2 excluded as a Mordel duplicate).`);
+expectDoc('summary creative', `Dropship Irregulars creative designs: **${creative.length}** (${catCount(creative, 'BattleMech')} BattleMech, ${catCount(creative, 'Land AirMech')} Land AirMech, ${catCount(creative, 'Aerospace Fighter')} Aerospace Fighter).`);
+expectDoc('summary RetroTech', `RetroTech MWDA-to-Classic conversions: **${da.length}** (${catCount(da, 'BattleMech')} BattleMech, ${catCount(da, 'IndustrialMech')} IndustrialMech, ${catCount(da, 'Combat Vehicle')} Combat Vehicle, ${catCount(da, 'Battle Armor')} Battle Armor; ${daExcluded.length} archived conversions excluded as Mordel duplicates: Demon Medium Tank, SM1 Tank Destroyer and Hatchetman HCT-6D; Tundra Wolf TDWF-1A retained as a partial chassis overlap).`);
+expectDoc('summary jump', `Pirate Jump Point TRO 3025 Revised/Reloaded: **${jumpKept ? 1 : 0}** (Locust LCT-1H; ${jumpExcluded.length} models matched Mordel and were excluded).`);
+expectDoc('summary HS', `Human Sphere (Pryde Rock): **${hsRetained.length}** retained base designs / **${hsRetainedLinks}** links including configuration variants (${hsExcludedBases} base designs / ${hsExcludedLinks} links excluded: ${hsExact} exact name matches, ${hsModel} model-code matches and ${hsChassis} conservative chassis-only matches).`);
+expectDoc('summary ci-n', `**ci-n.com recovered units:** **${cinUnits.length} unit stat pages**: **${cinCounts.retained} retained as new to Mordel** (${cinTro.filter((u) => u.mordel.status === 'retained').length} TRO 3031 custom units and ${cinFasa.filter((u) => u.mordel.status === 'retained').length} FASA TRO 3025 unit), **${cinCounts.excluded} excluded as Mordel duplicates, ${cinCounts['type-not-covered']} type-not-covered.** TRO 3031 (${cinTro.length} pages): ${cinTro.filter((u) => u.mordel.status === 'retained').length} retained, ${cinTro.filter((u) => u.mordel.status === 'excluded').length} excluded, ${cinTro.filter((u) => u.mordel.status === 'type-not-covered').length} type-not-covered. FASA TRO 3025/3060 (${cinFasa.length} pages): ${cinFasa.filter((u) => u.mordel.status === 'retained').length} retained, ${cinFasa.filter((u) => u.mordel.status === 'excluded').length} excluded. Wayback captures cover ${cinCaptured.length} of ${cinUnits.length} stat pages; ${cinMirrorOnly.length} are mirror-only (section 12.4).`);
+expectDoc('summary builds', `**Recovered HeavyMetal build files parsed:** **${builds.length}** design files (${buildKindCounts.hmp} HeavyMetal Pro, ${buildKindCounts.hmv} HeavyMetal Vee, ${buildKindCounts.hma} HeavyMetal Aero, ${buildKindCounts.hmba} HeavyMetal BattleArmor, ${buildKindCounts.hml} HeavyMetal Lite). The five zips also contain 42 .hm- files that are GIF/JPEG images, not designs; they are not counted as build files.`);
+expectDoc('summary HS build coverage', `**Human Sphere build coverage:** **${hsBasesWithFiles} of ${hsRetained.length}** retained base designs have at least one recovered build file. **${docRetainedHsBuilds.length}** retained build rows are shown in section 7.3: ${hsWithLoadout} with recovered loadouts (${hsPartialHmba} HMBA partial), ${hsEmpty} parsed base chassis with empty pod space, and ${hsUnreadable} flagged unreadable per entry. **${hsBasesWithoutFiles}** retained bases have no recovered build file and remain name/tonnage/source rows in section 7.2.`);
+expectDoc('summary refs', `**Reference-list inventories:** **${refAll.length}** rows across Support Units (${refGroupCount('supportRows')}), Generic Military (${refGroupCount('genericRows')}), RetroTech aero (${refGroupCount('retroAero')}), RetroTech vehicles (${refGroupCount('retroVehicle')}) and TRO Legends (${refGroupCount('trlAssault')} assault + ${refGroupCount('trlNonmech')} non-Mech). **${refRetained} retained, ${refExcluded} excluded as Mordel duplicates, ${refNotCovered} type-not-covered.**`);
+expectDoc('summary equipment', `**Equipment and weapon terms:** **${equipment.length}** named terms from the Human Sphere technology page are inventoried in data/equipment-inventory.json and checked against the full ${equipmentSnapshot.length}-record mordel.net Weapons & Equipment database (snapshot: data/mordel-equipment.json, checked 2026-12-15): **${equipmentStatusCounts.excluded} excluded as already on Mordel, ${equipmentStatusCounts.retained} retained as new to Mordel (Blazer Armor, Glazed Armor), ${equipmentStatusCounts['not-a-single-item']} sourcebook category labels (not single equipment records).**`);
+expectDoc('summary ci-n equipment', `**ci-n.com weapon and equipment terms:** **${cinEq.length}** normalized terms from the TRO 3031 loadout tables are inventoried in data/cin-inventory.json and checked against the same ${equipmentSnapshot.length}-record mordel.net Weapons & Equipment database on 2026-12-15: **${cinEqCounts.excluded} excluded as already on Mordel, ${cinEqCounts.retained || 0} retained as new to Mordel, ${cinEqCounts['not-a-single-item']} cargo capacity annotations (not single equipment records).**`);
+expectDoc('summary additional builds', `**Additional recovered build files not in the Human Sphere master list:** **${additionalBuilds.length}** files (${retainedAdditional.length} retained, ${additionalExcluded} excluded as Mordel duplicates, ${additionalNotCovered} type-not-covered), listed in section 7.4.`);
+expectDoc('summary more units', `**New dead-site units (Moerdyk, Sampson, DBX Industries):** **${more.units.length}** rows: **${moreRetained.length} retained as new to Mordel, ${moreExcluded.length} excluded as Mordel duplicates, ${moreNotCovered.length} type-not-covered.** Moerdyk: ${more.units.filter((u) => u.sourceSite === 'moerdyk').length} rows (${more.units.filter((u) => u.sourceSite === 'moerdyk' && u.mordel.status === 'retained').length} retained, ${more.units.filter((u) => u.sourceSite === 'moerdyk' && u.mordel.status === 'excluded').length} excluded, ${more.units.filter((u) => u.sourceSite === 'moerdyk' && u.mordel.status === 'type-not-covered').length} type-not-covered). Sampson: ${more.units.filter((u) => u.sourceSite === 'sampson').length} rows (${more.units.filter((u) => u.sourceSite === 'sampson' && u.mordel.status === 'retained').length} retained, ${more.units.filter((u) => u.sourceSite === 'sampson' && u.mordel.status === 'excluded').length} excluded, ${more.units.filter((u) => u.sourceSite === 'sampson' && u.mordel.status === 'type-not-covered').length} type-not-covered). DBX Industries: ${more.units.filter((u) => u.sourceSite === 'dbx').length} rows (${more.units.filter((u) => u.sourceSite === 'dbx' && u.mordel.status === 'retained').length} retained, ${more.units.filter((u) => u.sourceSite === 'dbx' && u.mordel.status === 'excluded').length} excluded, ${more.units.filter((u) => u.sourceSite === 'dbx' && u.mordel.status === 'type-not-covered').length} type-not-covered). Listed in section 13.`);
+expectDoc('summary more equipment', `**New dead-site equipment and weapons (Sampson):** **${more.equipment.length}** rows from the Sampson New Equipment page: **${moreEqRetained} retained as new to Mordel, ${moreEqExcluded} excluded (Heavy Flamer exact match).** Listed in section 13.3.`);
+expectDoc('summary catalog rows', `**Catalog inventory rows (core + reference + additional builds + ci-n units + new dead-site units):** ${totalRows}; **${totalRetained} retained, ${totalExcluded} excluded as Mordel duplicates, ${totalNotCovered} type-not-covered.** Core exclusions: ${ownExcluded.length} own contest unit, ${daExcluded.length} RetroTech conversions, ${jumpExcluded.length} TRO 3025 models, ${hsExcludedBases} Human Sphere bases = ${coreExcluded}. Reference-list exclusions: ${refExcluded}. Additional-build exclusions: ${additionalExcluded}. ci-n exclusions: ${cinCounts.excluded}. New dead-site exclusions: ${moreExcluded.length}. Excluded Human Sphere build configurations on retained or excluded bases: ${docExcludedHsBuilds.length} (${docExcludedHsBuildsOwnMatch} matched the configuration itself, ${docExcludedHsBuildsInherited} inherit an excluded base; listed in section 8.4).`);
+expectDoc('summary partial overlaps', `**Partial overlaps disclosed:** ${partialCount} retained core designs share a base chassis/name with a Mordel record but carry a distinct code absent from Mordel; listed in section 8.3. Human Sphere partial bases: ${hsOverlapCount}. ci-n.com: ${cinRetainedOverlap.length} retained units share a chassis name or leading chassis word with Mordel records; listed in section 12.5. New dead-site units: ${moreOverlapRetained.length} retained units share a chassis name with Mordel records; listed in section 13.5.`);
+expectDoc('summary matcher regression', `**Mordel matcher regression cases:** all pass (section 8.5): Hatchetman HCT-6D excluded, Jenner JR7-R excluded, JagerMech IV JM7-D excluded, JagerMech IV JM7-N retained, Tundra Wolf TDWF-1A retained.`);
+expectDoc('section 3 heading', `## 3. Pryde Rock Industries own designs (${own.length} retained)`);
+expectDoc('section 4 heading', `## 4. Dropship Irregulars creative designs (${creative.length} retained)`);
+expectDoc('section 5 heading', `## 5. RetroTech MWDA-to-Classic conversions (${da.length} retained)`);
+expectDoc('section 6 heading', `## 6. The Pirate Jump Point / TRO 3025 Revised (${jumpKept ? 1 : 0} retained)`);
+expectDoc('section 7.1 heading', `### 7.1 Human Sphere spotlight stat pages (9 examples within the retained ${hsRetained.length})`);
+expectDoc('section 7.2 heading', `### 7.2 Human Sphere full inventory (${hsBase.length} base designs)`);
+expectDoc('section 7.3 heading', `### 7.3 Recovered HeavyMetal loadouts for retained Human Sphere designs`);
+expectDoc('section 7.4 heading', `### 7.4 Additional recovered build files not in the master list`);
+expectDoc('section 8.2 heading', `### 8.2 Human Sphere exclusions (${hsExcludedBases} base designs)`);
+expectDoc('section 8.3 total', `These ${partialCount} retained entries share a chassis or base name with a Mordel record but have a distinct model or configuration code absent from Mordel.`);
+expectDoc('section 8.3 own', `**Pryde Rock own designs (${partialOwn}):**`);
+expectDoc('section 8.3 creative', `**Dropship Irregulars creative (${partialCreative}):**`);
+expectDoc('section 8.3 DA', `**RetroTech DA2CBT (${partialDa} retained):**`);
+expectDoc('section 8.3 jump', `**Pirate Jump Point (${partialJump}):**`);
+expectDoc('section 8.3 HS', `**Human Sphere (${hsOverlapCount}):**`);
+expectDoc('section 8.4 exclusions', `They add **${refExcluded} excluded reference rows**, **${additionalExcluded} excluded additional build files**, and **${docExcludedHsBuilds.length} excluded Human Sphere configuration build rows** (${docExcludedHsBuildsOwnMatch} matched the configuration itself and ${docExcludedHsBuildsInherited} inherit an excluded base already counted in section 8.2).`);
+expectDoc('section 12.5 total', `These ${cinRetainedOverlap.length} retained units share a chassis name or leading chassis word with one or more Mordel records`);
+expectDoc('section 12.5 TRO', `**TRO 3031 (${cinRetainedOverlap.filter((u) => u.sourceSet === 'TRO 3031').length}):**`);
+expectDoc('section 12.5 FASA', `**FASA TRO 3025 (${cinRetainedOverlap.filter((u) => u.sourceSet !== 'TRO 3031').length}):**`);
+expectDoc('section 13.1 heading', `### 13.1 Moerdyk: Marauder's BattleTech Web Site (${more.units.filter((u) => u.sourceSite === 'moerdyk').length} unit rows)`);
+expectDoc('section 13.2 heading', `### 13.2 Sampson Mechanized Industries: units (${more.units.filter((u) => u.sourceSite === 'sampson').length} unit rows)`);
+expectDoc('section 13.3 heading', `### 13.3 Sampson Mechanized Industries: equipment and weapons (${more.equipment.length} rows)`);
+expectDoc('section 13.4 heading', `### 13.4 DBX Industries: Spring 3061 catalog (${more.units.filter((u) => u.sourceSite === 'dbx').length} unit rows)`);
+expectDoc('section 13.4 recovered', `${more.units.filter((u) => u.sourceSite === 'dbx' && u.statPageRecovered).length} of ${more.units.filter((u) => u.sourceSite === 'dbx').length} catalog entries have recovered stat content`);
+expectDoc('section 13.4 catalog-only', `${more.units.filter((u) => u.sourceSite === 'dbx' && !u.statPageRecovered).length} catalog-index-only rows remain.`);
+expectDoc('section 13.5 DBX recovered', `All ${more.units.filter((u) => u.sourceSite === 'dbx').length} DBX catalog entries have recovered stat content`);
+expectDoc('section 13.5 no catalog-only', `no catalog-index-only rows remain`);
+expectDoc('section 13.5 Vandal gap', `Moerdyk Vandal (JumpShip) has no specifications on its archived page.`);
+expectDoc('section 13.5 missing Sampson links', `Sampson catalog links not recovered: \`blwd-03.html\` (Black Widow) and \`conquer.htm\` (Conqueror DropShip).`);
+expectDoc('section 13.5 no-code exclusions', `Four no-code variants with shared base chassis (Akuma Y, Pillager-2, Stone Rhino I2 and LRM Carrier II) are excluded conservatively as base-chassis matches under the match rule.`);
+expectDoc('section 13.5 overlap total', `${moreOverlapRetained.length} retained units share a chassis name with Mordel records but carry distinct model codes absent from Mordel; they are retained with disclosure.`);
+expectDoc('section 10 site counts', `site-by-site dead/live status is recorded in data/site-checks.json (14 dead excavated, 7 live/restricted not excavated, 0 dead but not excavated).`);
+expectDoc('section 10 build counts', `**Build-file coverage:** ${builds.length} actual HeavyMetal design files were parsed. The 42 \`.hm-\` files in the zips are GIF/JPEG images, not designs. ${hsBasesWithFiles} of ${hsRetained.length} retained Human Sphere bases have at least one build file; ${hsBasesWithoutFiles} retained bases have none and remain name/tonnage/source rows. ${hsUnreadable} HMBA files are flagged unreadable and ${hsPartialHmba} more are marked partial because their suit systems are numeric-coded and the recovered format notes do not map those codes;`);
+expectDoc('section 10 additional builds', `**Additional build files:** ${additionalBuilds.length} files do not map to the current master list (historical WarShips, DropShips, support vehicles and a few unlisted chassis). They are listed in section 7.4 with their recovered loadouts and Mordel status: ${retainedAdditional.length} retained, ${additionalExcluded} excluded as Mordel duplicates, ${additionalNotCovered} type-not-covered.`);
+expectDoc('section 10 ci-n coverage', `**ci-n.com coverage:** 528 recovered HTML pages: 172 TRO 3031 stat pages, 164 construction pages, 25 TRO informational/fluff pages, 57 FASA TRO 3025 stat pages, 95 FASA TRO 3060 stat pages and 12 site/sourcebook/intelligence/production/House Rules pages. All ${cinUnits.length} stat pages are inventoried in section 12; ${cinCounts.retained} are retained as new to Mordel, ${cinCounts.excluded} excluded and ${cinCounts['type-not-covered']} type-not-covered. Wayback captures exist for ${cinCaptured.length} of ${cinUnits.length} unit stat pages (TRO 3031 ${cinTroCaptured}/${cinTro.length}, FASA TRO 3025 ${cin3025Captured}/${cinFasa.filter((u) => u.sourceSet === 'FASA TRO 3025').length}, FASA TRO 3060 ${cin3060Captured}/${cinFasa.filter((u) => u.sourceSet === 'FASA TRO 3060').length}); ${cinMirrorOnly.length} stat pages are mirror-only.`);
+expectDoc('section 12.4 recovered pages', `**Recovered pages:** 528 HTML pages in total: 172 TRO 3031 stats + 164 TRO 3031 construction notes + 25 TRO 3031 fluff/index/reference pages + 57 FASA TRO 3025 stats + 1 FASA TRO 3025 index + 95 FASA TRO 3060 stats + 2 FASA TRO 3060 index/tech pages + 12 root, House Rules, intelligence, personnel, production, R&D and sourcebook pages.`);
+expectDoc('section 12.4 wayback', `**Wayback coverage:** ${cinCaptured.length} of ${cinUnits.length} unit stat pages have Wayback captures (TRO 3031 ${cinTroCaptured}/${cinTro.length}; FASA TRO 3025 ${cin3025Captured}/${cinFasa.filter((u) => u.sourceSet === 'FASA TRO 3025').length}; FASA TRO 3060 ${cin3060Captured}/${cinFasa.filter((u) => u.sourceSet === 'FASA TRO 3060').length}). ${cinMirrorOnly.length} stat pages are mirror-only:`);
+expectDoc('appendix total', `| **Total** | **${builds.length}** | Plus 42 \`.hm-\` image files (GIF/JPEG), not designs. |`);
+expectDoc('appendix retained bases', `| Retained Human Sphere base designs | ${hsRetained.length} |`);
+expectDoc('appendix bases with files', `| Retained bases with at least one recovered build file | ${hsBasesWithFiles} |`);
+expectDoc('appendix bases without files', `| Retained bases without a recovered build file | ${hsBasesWithoutFiles} |`);
+expectDoc('appendix build rows', `| Retained build rows shown in section 7.3 | ${docRetainedHsBuilds.length} |`);
+expectDoc('appendix loadout rows', `| Retained build rows with recovered loadout | ${hsWithLoadout} |`);
+expectDoc('appendix HMBA partial', `| Retained HMBA rows marked partial | ${hsPartialHmba} |`);
+expectDoc('appendix excluded configs', `| Excluded Human Sphere configuration build rows | ${docExcludedHsBuilds.length} |`);
+expectDoc('appendix unreadable', `| Retained build rows flagged unreadable | ${hsUnreadable} |`);
+expectDoc('appendix empty pod', `| Retained build rows with empty pod space | ${hsEmpty} |`);
+expectDoc('appendix additional', `| Additional build files not in the master list | ${additionalBuilds.length} |`);
+expectDoc('appendix additional excluded', `| Additional build files excluded as Mordel duplicates | ${additionalExcluded} |`);
+
+const freshMoreStatus = (u) => {
+  const t = typeMap[u.category];
+  if (!t) return 'type-not-covered';
+  const r = checkNames(t, [u.name]);
+  if (r.exact.length || r.model.length) return 'excluded';
+  if (!u.model) {
+    const base = norm(u.name);
+    const variants = [base];
+    const stripped = base.replace(/\s+(?:[a-z]|[ivx]+|\d+|[a-z]\d+)$/i, '');
+    if (stripped && stripped !== base) variants.push(stripped);
+    const hits = (byType[t] || []).filter((x) => variants.some((b) => x.full === b || x.bases.includes(b) || x.bases.some((c) => c.split(' ').length >= 2 && (` ${b} `).includes(` ${c} `))));
+    if (hits.length) return 'excluded';
+  }
+  return 'retained';
+};
+const freshMoreCounts = {};
+for (const u of more.units) { const s = freshMoreStatus(u); freshMoreCounts[s] = (freshMoreCounts[s] || 0) + 1; }
+const freshSite = (site, status) => more.units.filter((u) => u.sourceSite === site && freshMoreStatus(u) === status).length;
+if (freshMoreCounts.retained !== moreRetained.length || freshMoreCounts.excluded !== moreExcluded.length || freshMoreCounts['type-not-covered'] !== moreNotCovered.length) docFail.push({ label: 'fresh more status counts', freshMoreCounts, recorded: { retained: moreRetained.length, excluded: moreExcluded.length, 'type-not-covered': moreNotCovered.length } });
+for (const site of ['moerdyk', 'sampson', 'dbx']) {
+  for (const status of ['retained', 'excluded', 'type-not-covered']) {
+    const fresh = freshSite(site, status);
+    const recorded = more.units.filter((u) => u.sourceSite === site && u.mordel.status === status).length;
+    if (fresh !== recorded) docFail.push({ label: `fresh ${site} ${status}`, fresh, recorded });
+  }
+}
+const freshOverlapHits = (u) => {
+  const t = typeMap[u.category];
+  const ch = norm(u.chassis || '');
+  if (!t || !ch) return [];
+  return (byType[t] || []).filter((r) => r.full === ch || r.bases.includes(ch) || r.bases.some((b) => b.split(' ').length >= 2 && (` ${ch} `).includes(` ${b} `)));
+};
+const freshOverlapFail = [];
+let freshOverlapSum = 0;
+for (const u of moreOverlapRetained) {
+  const fresh = freshOverlapHits(u);
+  freshOverlapSum += fresh.length;
+  if (u.mordel.overlapTotal !== fresh.length) freshOverlapFail.push({ name: u.name, recorded: u.mordel.overlapTotal, fresh: fresh.length });
+  const ids = new Set(fresh.map((r) => r.id));
+  for (const s of u.mordel.overlap || []) {
+    const mm = String(s).match(/^(?:BattleMech|Combat Vehicle|IndustrialMech|ProtoMech) id (\d+) "/);
+    if (!mm || !ids.has(Number(mm[1]))) freshOverlapFail.push({ name: u.name, overlap: s });
+  }
+  if (!doc.includes(`${u.name} (${fresh.length})`)) docFail.push({ label: '13.5 overlap count', name: u.name, fresh: fresh.length });
+}
+if (freshOverlapSum !== 2336) freshOverlapFail.push({ sum: freshOverlapSum });
+if (freshOverlapFail.length) docFail.push({ label: 'fresh overlap recomputation', failures: freshOverlapFail.slice(0, 8) });
+const freshMoer = moreOverlapRetained.filter((u) => u.sourceSite === 'moerdyk').length;
+const freshSampson = moreOverlapRetained.filter((u) => u.sourceSite === 'sampson').length;
+const freshDbx = moreOverlapRetained.filter((u) => u.sourceSite === 'dbx').length;
+expectDoc('13.5 Moerdyk overlap count', `**Moerdyk (${freshMoer}):**`);
+expectDoc('13.5 Sampson overlap count', `**Sampson (${freshSampson}):**`);
+expectDoc('13.5 DBX overlap count', `**DBX Industries (${freshDbx}):**`);
+
+const wbUrls = [...new Set([...doc.matchAll(/https?:\/\/web\.archive\.org\/web\/[^\s)\]<>"'`]+/g)].map((m) => m[0].replace(/[.,;]+$/, '')))];
+const badWbUrls = wbUrls.filter((u) => !wbStrict.test(u));
+if (!wbUrls.length || badWbUrls.length) docFail.push({ label: 'strict Wayback URLs', count: wbUrls.length, bad: badWbUrls.slice(0, 5) });
+if (doc.includes('Catalog index only; stat page not recovered') || doc.includes('Only 1 of 61 catalog rows remain catalog-index-only')) docFail.push({ label: 'placeholder text remains in doc' });
+const morePlaceholderRe = /Catalog index only|stat page not recovered|not available|placeholder|\bTBD\b|\bTODO\b|lorem ipsum/i;
+const moreDoc = docSection('## 13. Additional dead-site dig', '## Appendix A');
+for (const u of more.units) {
+  const line = moreDoc.split('\n').find((l) => l.startsWith(`| **${u.name}** |`));
+  if (!line) { docFail.push({ label: 'missing more-unit doc row', name: u.name }); continue; }
+  if (!u.statPageRecovered || !u.loadout || !u.loadout.trim()) docFail.push({ label: 'more unit not stat-backed', name: u.name });
+  if (u.mordel.status === 'retained' || u.mordel.status === 'excluded') {
+    if (morePlaceholderRe.test(line)) docFail.push({ label: 'placeholder in retained/excluded row', name: u.name });
+  } else if (/Catalog index only|stat page not recovered|placeholder|\bTBD\b|\bTODO\b|lorem ipsum/i.test(line)) {
+    docFail.push({ label: 'placeholder in type-not-covered row', name: u.name });
+  }
+  const urls = Array.isArray(u.statPageUrls) && u.statPageUrls.length ? u.statPageUrls : [u.statPageRecovered ? (u.statPageArchiveUrl || u.archiveUrl) : u.archiveUrl];
+  for (const url of urls) if (!wbStrict.test(url) || !line.includes(url)) docFail.push({ label: 'more unit archive URL missing', name: u.name, url });
+}
+const marauder = more.units.find((u) => u.name === 'MAD-O-1X Marauder OmniMech');
+if (!marauder || marauder.statPageRecovered !== true || !Array.isArray(marauder.statPageUrls) || marauder.statPageUrls.length !== 5 || !marauder.statPageUrls.every((u) => wbStrict.test(u)) || !/Primary Configuration/.test(marauder.loadout) || !/BV 1615/.test(marauder.loadout) || !/Delta Configuration/.test(marauder.loadout) || !/BV 1407/.test(marauder.loadout)) docFail.push({ label: 'Marauder five-page recovery' });
+if (marauder) {
+  const line = moreDoc.split('\n').find((l) => l.startsWith(`| **${marauder.name}** |`)) || '';
+  for (const url of marauder.statPageUrls) if (!line.includes(url)) docFail.push({ label: 'Marauder URL missing from row', url });
+}
+report('generated doc count/URL/placeholder/fresh-overlap failures:', docFail);
+console.log('doc counts', { totalRows, totalRetained, totalExcluded, totalNotCovered, coreNew, coreRetainedCovered, coreNotCovered, refs: refAll.length, refRetained, refExcluded, refNotCovered, more: more.units.length, moreRetained: moreRetained.length, moreExcluded: moreExcluded.length, moreNotCovered: moreNotCovered.length, freshMoreCounts, freshOverlapSum, wbUrls: wbUrls.length });
 
 console.log(`independent recheck: retained bases=${retainedBases.length}, retained build rows=${retainedBuilds.length}, retained refs=${refs.length}, core items=${coreChecked}, equipment terms=${equipment.length}, ci-n units=${cinUnits.length}, ci-n equipment terms=${cinEq.length}, additional dead-site units=${more.units.length}, additional dead-site equipment=${more.equipment.length}, site checks=${siteChecks.length}, failures=${fail}`);
 process.exitCode = fail ? 1 : 0;

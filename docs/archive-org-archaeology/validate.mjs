@@ -469,12 +469,14 @@ const wbStrict = /^https:\/\/web\.archive\.org\/web\/\d{14}\//;
 const dbxRowsV = moreUnits.filter((u) => u.sourceSite === 'dbx');
 const dbxRecoveredV = dbxRowsV.filter((u) => u.statPageRecovered).length;
 const dbxCatalogOnlyV = dbxRowsV.length - dbxRecoveredV;
+const morePlaceholderRe = /Catalog index only|stat page not recovered|not available|placeholder|\bTBD\b|\bTODO\b|lorem ipsum/i;
 for (const u of moreUnits) {
   const m = u.mordel || {};
   const t = m.type;
   const matches = [...(m.exact || []), ...(m.model || []), ...(m.base || [])];
   const overlapArr = Array.isArray(m.overlap) ? m.overlap : [];
-  const shapeOk = u.key && u.name && u.pageName && u.chassis != null && moreKeys.has(u.sourceSite) && moreSiteSets.has(u.sourceSet) && moreCats.has(u.category) && (u.tons === null || (Number.isFinite(u.tons) && u.tons > 0)) && typeof u.tech === 'string' && typeof u.loadout === 'string' && u.loadout && typeof u.originalUrl === 'string' && /^https?:\/\//.test(u.originalUrl) && typeof u.archiveUrl === 'string' && wbStrict.test(u.archiveUrl) && (!u.statPageArchiveUrl || wbStrict.test(u.statPageArchiveUrl)) && (!u.statPageRecovered || !u.statPage || (typeof u.statPageArchiveUrl === 'string' && wbStrict.test(u.statPageArchiveUrl))) && typeof u.waybackCaptured === 'boolean' && typeof u.statPageRecovered === 'boolean' && validStatuses.has(m.status) && m.checked === CHECK_DATE && typeof m.reason === 'string' && Array.isArray(m.exact) && Array.isArray(m.model) && Array.isArray(m.base) && Array.isArray(m.overlap) && Number.isInteger(m.overlapTotal) && m.overlapTotal >= 0;
+  const extraUrlsOk = !Array.isArray(u.statPageUrls) || (u.statPageUrls.length > 0 && u.statPageUrls.every((x) => typeof x === 'string' && wbStrict.test(x)));
+  const shapeOk = u.key && u.name && u.pageName && u.chassis != null && moreKeys.has(u.sourceSite) && moreSiteSets.has(u.sourceSet) && moreCats.has(u.category) && (u.tons === null || (Number.isFinite(u.tons) && u.tons > 0)) && typeof u.tech === 'string' && typeof u.loadout === 'string' && u.loadout && typeof u.originalUrl === 'string' && /^https?:\/\//.test(u.originalUrl) && typeof u.archiveUrl === 'string' && wbStrict.test(u.archiveUrl) && (!u.statPageArchiveUrl || wbStrict.test(u.statPageArchiveUrl)) && (!u.statPageRecovered || !u.statPage || (typeof u.statPageArchiveUrl === 'string' && wbStrict.test(u.statPageArchiveUrl))) && extraUrlsOk && typeof u.waybackCaptured === 'boolean' && u.statPageRecovered === true && typeof u.statPageRecovered === 'boolean' && validStatuses.has(m.status) && m.checked === CHECK_DATE && typeof m.reason === 'string' && Array.isArray(m.exact) && Array.isArray(m.model) && Array.isArray(m.base) && Array.isArray(m.overlap) && Number.isInteger(m.overlapTotal) && m.overlapTotal >= 0;
   if (!shapeOk) { moreShapeFail.push(u.name + ': shape/url'); continue; }
   const overlapOk = m.status === 'retained' ? (m.overlapTotal > 0 ? overlapArr.length === Math.min(3, m.overlapTotal) : overlapArr.length === 0) : (overlapArr.length === 0 && m.overlapTotal === 0);
   if (!overlapOk) moreShapeFail.push(u.name + ': overlap');
@@ -498,6 +500,16 @@ for (const u of moreUnits) {
   }
 }
 check('additional dead-site unit rows 113 with valid shape and recorded matches', moreUnits.length === 113 && new Set(moreUnits.map((u) => u.key)).size === 113 && moreShapeFail.length === 0 && moreMatchFail.length === 0, `${moreUnits.length}; shape=${moreShapeFail.slice(0, 3).join('; ')}; match=${moreMatchFail.slice(0, 3).join('; ')}`);
+const morePlaceholderFail = moreUnits.filter((u) => {
+  if (!u.statPageRecovered || !u.loadout || !u.loadout.trim()) return true;
+  const status = u.mordel?.status;
+  if (status === 'retained' || status === 'excluded') return morePlaceholderRe.test(`${u.loadout} ${u.notes || ''}`);
+  if (/Catalog index only|stat page not recovered|placeholder|\bTBD\b|\bTODO\b|lorem ipsum/i.test(`${u.loadout} ${u.notes || ''}`)) return true;
+  return false;
+}).map((u) => u.name);
+check('additional dead-site units all stat-backed and no placeholders/catalog-only rows', moreUnits.every((u) => u.statPageRecovered === true) && morePlaceholderFail.length === 0, morePlaceholderFail.slice(0, 5).join(', '));
+const marauderV = moreUnits.find((u) => u.name === 'MAD-O-1X Marauder OmniMech');
+check('DBX Marauder recovered from five archived configuration pages', !!marauderV && marauderV.statPageRecovered === true && Array.isArray(marauderV.statPageUrls) && marauderV.statPageUrls.length === 5 && marauderV.statPageUrls.every((x) => wbStrict.test(x)) && marauderV.configs?.length === 5 && /Primary Configuration/.test(marauderV.loadout) && /BV 1615/.test(marauderV.loadout) && /Delta Configuration/.test(marauderV.loadout) && /BV 1407/.test(marauderV.loadout) && /Recovered stat pages/.test(marauderV.notes || ''));
 const moreSiteCount = (site, status) => moreUnits.filter((u) => u.sourceSite === site && u.mordel.status === status).length;
 check('additional dead-site split 113 = 79/26/8 and site splits', moreRetained.length === 79 && moreExcluded.length === 26 && moreNotCovered.length === 8 && moreSiteCount('moerdyk', 'retained') === 4 && moreSiteCount('moerdyk', 'excluded') === 15 && moreSiteCount('moerdyk', 'type-not-covered') === 4 && moreSiteCount('sampson', 'retained') === 19 && moreSiteCount('sampson', 'excluded') === 6 && moreSiteCount('sampson', 'type-not-covered') === 4 && moreSiteCount('dbx', 'retained') === 56 && moreSiteCount('dbx', 'excluded') === 5 && moreSiteCount('dbx', 'type-not-covered') === 0, `${moreUnits.length} = ${moreRetained.length}/${moreExcluded.length}/${moreNotCovered.length}`);
 const moreName = (n) => moreUnits.find((u) => u.name === n);
@@ -541,14 +553,16 @@ for (const [site, text, expected] of [['moerdyk', s131, 23], ['sampson', s132, 2
   for (const u of rows) {
     const row = text.split('\n').find((l) => l.startsWith(`| **${u.name}** |`));
     if (!row) { moreDocFail.push(`${site} missing ${u.name}`); continue; }
-    const url = u.statPageRecovered ? (u.statPageArchiveUrl || u.archiveUrl) : u.archiveUrl;
-    if (!row.includes(url)) moreDocFail.push(`${site} url ${u.name}`);
+    const urls = Array.isArray(u.statPageUrls) && u.statPageUrls.length ? u.statPageUrls : [u.statPageRecovered ? (u.statPageArchiveUrl || u.archiveUrl) : u.archiveUrl];
+    for (const url of urls) if (!row.includes(url)) moreDocFail.push(`${site} url ${u.name}`);
     const statusOk = u.mordel.status === 'type-not-covered' ? /Type not on Mordel - retained/.test(row) : u.mordel.status === 'excluded' ? /Excluded - /.test(row) : /Retained - /.test(row);
     if (!statusOk) moreDocFail.push(`${site} status ${u.name}`);
   }
 }
 check('section 13 unit rows and source links match JSON', !!s13 && s13.includes(`**Inventory (new dead-site units):** ${moreUnits.length} unit rows: **${moreRetained.length} retained as new to Mordel, ${moreExcluded.length} excluded as Mordel duplicates, ${moreNotCovered.length} type-not-covered.**`) && moreDocFail.length === 0, moreDocFail.slice(0, 5).join('; '));
-check('section 13 subsections and counts present', s13.includes('### 13.1 Moerdyk') && s13.includes('### 13.2 Sampson') && s13.includes('### 13.3 Sampson') && s13.includes('### 13.4 DBX Industries') && s13.includes('### 13.5 Reference-only sites') && s13.includes('26 of 28 design links') && s13.includes('22 single-design stat pages and 4 NetMechs compilation pages') && s13.includes('56 BattleMechs and 5 vehicle entries') && s13.includes(`${dbxRecoveredV} of 61 individual stat/description pages were recovered`) && s13.includes(`Only ${dbxCatalogOnlyV} of 61 catalog rows remain catalog-index only; their stat pages were not recovered in this pass.`) && s135.includes(`DBX has catalog index data only for ${dbxCatalogOnlyV} of 61 entries`) && s135.includes('Four no-code variants with shared base chassis (Akuma Y, Pillager-2, Stone Rhino I2 and LRM Carrier II) are excluded conservatively as base-chassis matches') && s13.includes('blwd-03.html') && s13.includes('conquer.htm') && s13.includes('STR-FR3 Star Fire') && s13.includes('AV-RO3 Arrow II') && s13.includes('no specifications on its archived page'));
+check('section 13 subsections and counts present', s13.includes('### 13.1 Moerdyk') && s13.includes('### 13.2 Sampson') && s13.includes('### 13.3 Sampson') && s13.includes('### 13.4 DBX Industries') && s13.includes('### 13.5 Reference-only sites') && s13.includes('26 of 28 design links') && s13.includes('22 single-design stat pages and 4 NetMechs compilation pages') && s13.includes('56 BattleMechs and 5 vehicle entries') && s13.includes(`${dbxRecoveredV} of 61 catalog entries have recovered stat content`) && s13.includes(`${dbxCatalogOnlyV} catalog-index-only rows remain.`) && s135.includes('All 61 DBX catalog entries have recovered stat content') && s135.includes('no catalog-index-only rows remain') && s135.includes('Four no-code variants with shared base chassis (Akuma Y, Pillager-2, Stone Rhino I2 and LRM Carrier II) are excluded conservatively as base-chassis matches') && s13.includes('blwd-03.html') && s13.includes('conquer.htm') && s13.includes('STR-FR3 Star Fire') && s13.includes('AV-RO3 Arrow II') && s13.includes('no specifications on its archived page'));
+const s13PlaceholderFail = s13.split('\n').filter((l) => l.startsWith('| **') && !/Type not on Mordel - retained/.test(l)).filter((l) => /Catalog index only|stat page not recovered|not available|placeholder|\bTBD\b|\bTODO\b/i.test(l)).map((l) => l.slice(0, 80));
+check('section 13 rows have no placeholder or catalog-only text', s13PlaceholderFail.length === 0 && !s13.includes('Catalog index only; stat page not recovered'), s13PlaceholderFail.slice(0, 3).join('; '));
 check('section 13.3 equipment rows 19 match JSON and Heavy Flamer excluded', moreRows(s133).length === moreEq.length && moreEq.every((e) => { const row = s133.split('\n').find((l) => l.startsWith(`| **${e.name}** |`)); return row && row.includes(e.archiveUrl) && (e.mordel.status === 'excluded' ? /Excluded - exact match/.test(row) : /Retained - no exact title match/.test(row)); }) && moreEqExcluded.every((e) => s133.includes(`**${e.name}**`) && /Excluded - exact match/.test(s133.split('\n').find((l) => l.startsWith(`| **${e.name}** |`)) || '')), `${moreRows(s133).length}/${moreEq.length}`);
 check('section 13.5 reference-only sites, archived links and gaps present', ['david-low', 'tech-factory', 'company-store'].every((id) => { const d = siteChecks.find((x) => x.id === id); return d && Array.isArray(d.archivedLinks) && d.archivedLinks.length > 0 && s135.includes(d.site) && s135.includes(d.originalUrl) && s135.includes(d.check) && d.archivedLinks.every((l) => s135.includes(l.url) && /^https:\/\/web\.archive\.org\/web\/\d{14}\//.test(l.url)); }) && s135.includes('**Gaps and qualifications.**'));
 check('section 13.5 shared-chassis overlaps 34 listed with counts', s135.includes(`**Shared-chassis overlaps.** ${moreOverlapRetained.length} retained units share a chassis name with Mordel records`) && s135.includes('Overlap counts use full normalized base-chassis name equality against Mordel records.') && moreOverlapRetained.every((u) => s135.includes(`${u.name} (${u.mordel.overlapTotal})`)) && s135.includes(`**Moerdyk (${moreOverlapRetained.filter((u) => u.sourceSite === 'moerdyk').length}):**`) && s135.includes(`**Sampson (${moreOverlapRetained.filter((u) => u.sourceSite === 'sampson').length}):**`) && s135.includes(`**DBX Industries (${moreOverlapRetained.filter((u) => u.sourceSite === 'dbx').length}):**`), String(moreOverlapRetained.length));
@@ -625,12 +639,16 @@ for (let i = 0; i < lines.length; i++) {
 flush();
 check('all markdown table blocks consistent', badTables === 0, 'bad=' + badTables);
 
-// Links must be valid absolute URLs.
+// Links must be valid absolute URLs and every Wayback URL must use the strict 14-digit form.
 let badLinks = 0;
 for (const m of md.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)) {
   try { const u = new URL(m[2]); if (!/^https?:$/.test(u.protocol)) throw new Error('protocol'); } catch { badLinks++; if (badLinks < 5) console.log('BAD LINK', m[2]); }
 }
 check('all links valid absolute URLs', badLinks === 0, 'bad=' + badLinks);
+const wbUrls = [...new Set([...md.matchAll(/https?:\/\/web\.archive\.org\/web\/[^\s)\]<>"'`]+/g)].map((m) => m[0].replace(/[.,;]+$/, '')))];
+const badWbUrls = wbUrls.filter((u) => !/^https:\/\/web\.archive\.org\/web\/\d{14}\//.test(u));
+check('all Wayback links use /web/<14-digit>/ form', wbUrls.length > 0 && badWbUrls.length === 0 && !md.includes('web.archive.org/web/2016id_'), `${wbUrls.length} unique; bad=${badWbUrls.slice(0, 3).join(',')}`);
+check('no retained/excluded dead-site placeholder rows remain in doc', !md.includes('Catalog index only; stat page not recovered.') && !md.includes('Only 1 of 61 catalog rows remain catalog-index only'));
 
 console.log(fails === 0 ? 'ALL CHECKS PASS' : `${fails} CHECKS FAILED`);
 process.exitCode = fails ? 1 : 0;
