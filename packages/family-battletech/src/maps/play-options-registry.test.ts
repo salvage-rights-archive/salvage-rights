@@ -35,10 +35,10 @@ describe("the registry", () => {
   it("holds well-formed options: unique ids, off by default, never OFFICIAL by level, tables that are rectangular", () => {
     const ids = PLAY_OPTIONS.map((option) => option.id);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(ids).toEqual(["extended-range-0103-a", "low-gravity-0103-b", "vacuum-heat-0103-b"]);
+    expect(ids).toEqual(["extended-range-0103-a", "low-gravity-0103-b", "vacuum-heat-0103-b", "atmosphere-thin-air"]);
     for (const option of PLAY_OPTIONS) {
       expect(option.defaultOn).toBe(false);
-      expect(option.level).toBe("licensed-noncanon");
+      expect(option.level).toBe(option.houseRule === true ? "fan-made" : "licensed-noncanon");
       expect(option.year).toBeGreaterThan(1983);
       expect(option.page).toBeGreaterThan(0);
       for (const table of option.tables) for (const row of table.rows) expect(row).toHaveLength(table.columns.length);
@@ -66,7 +66,13 @@ describe("the registry", () => {
       expect(playOptionStanding(extended, edition)).toBeUndefined();
       expect(playOptionsFor(edition)).toEqual([]);
     }
-    expect(playOptionsFor("total-warfare").map((offer) => offer.standing)).toEqual(["licensed-noncanon", "licensed-noncanon", "licensed-noncanon"]);
+    expect(playOptionsFor("total-warfare").map((offer) => offer.standing)).toEqual(["licensed-noncanon", "licensed-noncanon", "licensed-noncanon", "fan-made"]);
+    // The team's house rule is offered only in the current editions, and never as canon.
+    const air = playOption("atmosphere-thin-air");
+    if (air === undefined) throw new Error("the atmosphere option is missing");
+    expect(playOptionStanding(air, "bcr-tm")).toBe("fan-made");
+    expect(playOptionStanding(air, "compendium-1990")).toBeUndefined();
+    expect(playOptionOfficial(air, "total-warfare")).toBe(false);
     expect(standingInEdition(1985, "second-edition")).toBe("canon");
   });
 

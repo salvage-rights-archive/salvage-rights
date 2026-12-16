@@ -33,6 +33,7 @@ import {
   MELEE_CITE,
   MELEE_IDS,
   MHQ_CITE,
+  CARGO_TRANSPORT,
   MHQ_ITEMS,
   OMNI_CITE,
   STEALTH_IDS,
@@ -46,6 +47,10 @@ import type { VehicleMount, VehicleRecord } from "./vehicle/vehicle";
 import { armorLocations, structurePoints } from "./vehicle/vehicle";
 import { formatDamage, formatSpecial } from "./as-unit";
 import { CONVERSION_WORKING, hasConversionGear } from "./as-convert-transformable";
+import { TANDEM_ROTOR_CODE } from "./atmosphere";
+
+const TANDEM_ROTOR_ID = "tandem-rotor-is";
+const TANDEM_ROTOR_CITE = { book: "Salvage Rights Archive Team: house rule, thin atmosphere", page: 1, checked: "text" as const };
 import type { AsDamage, AsSpecial } from "./as-unit";
 import { own, roundHalfUp, stemOf, tidy } from "./walk";
 
@@ -522,6 +527,8 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
   }
   if (hasAny(MELEE_IDS)) add(make("MEL"), "a melee item (having more than one adds nothing)", MELEE_CITE);
   if (hasAny(STEALTH_IDS)) add(make("STL"), "a stealth system", ARMOR_SPECIALS.stealth!.cite);
+  // The fan-made tandem rotor (docs/house-rule-thin-atmosphere.md): our own ability, which thin-air play reads.
+  if (record.motive === "vtol" && hasAny([TANDEM_ROTOR_ID])) add(make(TANDEM_ROTOR_CODE), "a fan-made tandem rotor: it loses 2 inches of Move in thin air instead of 4", TANDEM_ROTOR_CITE);
   if (hasConversionGear(record)) {
     add(make("CONV"), "fan-made Conversion Gear: the card uses the unofficial transformable rules", CONVERSION_WORKING.cite);
   }
@@ -549,6 +556,10 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
     .filter((i) => stemOf(i.row.id) === "compartment-infantry" || stemOf(i.row.id).startsWith("bay-infantry") || stemOf(i.row.id).startsWith("bay-battle-armor"))
     .reduce((sum, i) => sum + (i.mount.amount ?? 0), 0);
   if (infantryTons >= 1) add(make("IT", [fmt(infantryTons)]), `${fmt(infantryTons)} tons devoted to infantry transport`, VEHICLE_CITES.infantryTransport);
+
+  // Cargo Transport (p. 122): the tons of cargo space.
+  const cargo = items.reduce((sum, i) => sum + ((CARGO_TRANSPORT.byAmount as readonly string[]).includes(i.row.id) ? (i.mount.amount ?? 0) : (CARGO_TRANSPORT.containers as readonly string[]).includes(i.row.id) ? CARGO_TRANSPORT.containerTons : 0), 0);
+  if (tidy(cargo) > 0) add(make("CT", [fmt(cargo)]), `${fmt(cargo)} tons of cargo space`, CARGO_TRANSPORT.cite);
 
   // Mobile headquarters (p. 127): the points of the listed items, rounded down.
   const mhq = MHQ_ITEMS.reduce((sum, entry) => sum + items.filter((i) => entry.ids.includes(i.row.id)).reduce((s, i) => s + entry.points * (entry.perTon ? (i.mount.amount ?? 0) : 1), 0), 0);

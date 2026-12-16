@@ -186,6 +186,7 @@ function vehicleFromRecord(record: VehicleRecord, catalog: Catalog | null): NonN
       cruise: record.cruise,
       ...(ammo > 0 ? { ammo } : {}),
       ...(hasCase ? { case: true } : {}),
+      ...(record.mounts.some((mount) => mount.equipmentId === "tandem-rotor-is") ? { tandemRotor: true } : {}),
     },
   };
 }

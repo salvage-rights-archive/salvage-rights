@@ -8,8 +8,9 @@ import type { BoardUnit } from "../../maps/units";
 const fieldId = (option: PlayOption, part = ""): string => `play-option-${option.id}${part === "" ? "" : `-${part}`}`;
 
 /** The standing line for an option in the edition: "Canon" with the book, or "Licensed non-canon". */
-export function standingLine(option: PlayOption, standing: "canon" | "licensed-noncanon"): string {
+export function standingLine(option: PlayOption, standing: "canon" | "licensed-noncanon" | "fan-made"): string {
   const source = `${option.book}${option.variant === undefined ? "" : `, variant ${option.variant}`}, p. ${String(option.page)}, ${String(option.year)}`;
+  if (standing === "fan-made") return `Fan-made house rule of the Salvage Rights Archive Team, never OFFICIAL. Built on ${source}.`;
   return standing === "canon" ? `Canon in this edition. ${source}.` : `Licensed non-canon: this edition's book came after the rule. ${source}.`;
 }
 
@@ -22,6 +23,25 @@ function SettingField({ option, setting, value, onChange }: { option: PlayOption
           <input id={id} type="checkbox" checked={value >= 0.5} onChange={(event) => onChange(event.target.checked ? 1 : 0)} aria-describedby={setting.hint === undefined ? undefined : `${id}-hint`} />
           {setting.label}
         </label>
+        {setting.hint !== undefined && (
+          <span className="bt-hint" id={`${id}-hint`}>
+            {` ${setting.hint}`}
+          </span>
+        )}
+      </p>
+    );
+  }
+  if (setting.choices !== undefined) {
+    return (
+      <p>
+        <label htmlFor={id}>{setting.label}</label>{" "}
+        <select id={id} value={Math.round(value)} aria-describedby={setting.hint === undefined ? undefined : `${id}-hint`} onChange={(event) => onChange(Number(event.target.value))}>
+          {setting.choices.map((choice, index) => (
+            <option key={choice} value={index}>
+              {choice}
+            </option>
+          ))}
+        </select>
         {setting.hint !== undefined && (
           <span className="bt-hint" id={`${id}-hint`}>
             {` ${setting.hint}`}

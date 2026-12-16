@@ -7,6 +7,7 @@ import type { CommandLetter } from "../data/aces-vocab";
 import { clampSkill, skillAdjustedPv } from "./as-force";
 import type { AsForce } from "./as-force";
 import { newPlayState } from "./as-play";
+import type { Atmosphere } from "./atmosphere";
 import type { PlayState } from "./as-play";
 import type { AsCard, AsUnit } from "./as-unit";
 import { unitTitle } from "./as-unit";
@@ -38,6 +39,8 @@ export interface AcesRules {
   bigTable48: boolean;
   /** An Aces game uses the Aces vehicle critical and motive tables (p. 4). */
   acesVehicleTables: true;
+  /** The air the game is played in (rules/atmosphere.ts); absent is standard. Copied onto every unit's play state at setup. */
+  atmosphere?: Atmosphere;
 }
 
 export const DEFAULT_RULES: AcesRules = { frontLoaded: true, multipleAttackRolls: false, forcedWithdrawal: "none", lastWinnerPenalty: true, bigTable48: false, acesVehicleTables: true };
@@ -331,6 +334,8 @@ export function newAcesGame(setup: GameSetup): AcesGame {
     player: sideOf("player", setup.player),
     automated: sideOf("automated", setup.automated),
   };
+  const air = setup.rules?.atmosphere;
+  if (air !== undefined && air !== "standard") for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.atmosphere = air;
   const decked: GameUnit[] = [];
   for (const [which, side] of [["player", setup.player], ["automated", setup.automated]] as const) {
     side.units.forEach((s, i) => {

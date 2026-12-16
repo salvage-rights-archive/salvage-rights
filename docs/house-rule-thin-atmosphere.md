@@ -111,7 +111,22 @@ in thin air, nothing more.
 
 ## 5. In the app
 
-The play modes have no atmosphere setting, so the rule is not enforced by the app. Apply it
-at the table. The record sheet notes of the team's VTOLs and VTOLAMs carry it, and so do
-their Alpha Strike card notes. The Tandem Rotor is offered in the Classic vehicle builder
-at the Fan-made level, in the current editions.
+Both games enforce the rule. The numbers live in one place,
+`packages/family-battletech/src/rules/atmosphere.ts`, so both games rule alike.
+
+- **Classic map board:** the optional rule "Atmosphere" (`maps/options/atmosphere.ts`) is
+  offered in the current editions as a Fan-made house rule, never OFFICIAL. Choose thin,
+  trace, vacuum or high pressure; leave it off for standard air. The board then sets the
+  Cruising and Flanking MP of every VTOL, WiGE and hovercraft. A unit the air grounds cannot
+  move, and the board says why. A WiGE's 7 MP to take off in thin air, and the destruction of
+  a unit caught in vacuum, are not played: the board does not track flight elevation.
+- **Alpha Strike table and Aces games:** an Atmosphere choice on the table page and on the
+  new-game page. It is copied onto every unit's play state, so Move, Immobile and the target's
+  TMM follow it. A grounded unit is tagged with the reason. Being grounded by the air does
+  not count as crippling.
+- **Tandem rotor:** the Alpha Strike conversion writes our own ability TNDM on the card of a
+  VTOL that mounts one, so Alpha Strike play can find it. The Classic board reads the item
+  from the record.
+- **Notes:** the record sheet notes of the team's VTOLs and VTOLAMs carry the rule, and so do
+  their Alpha Strike card notes. The Tandem Rotor is offered in the Classic vehicle builder at
+  the Fan-made level, in the current editions.

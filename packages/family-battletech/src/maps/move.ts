@@ -17,7 +17,7 @@
  * The rules in force (maps/play-options.ts) may change the points of each mode, the cost of a step and the ground itself.
  */
 import { centreOf, hexAt, neighbours, type HexCoord, type MapFile } from "./format";
-import { NO_RULES, allowanceWith, groundAt, stepCostWith, type MoveMode, type PlayRules } from "./play-options";
+import { NO_RULES, allowanceWith, groundAt, groundedBy, stepCostWith, type MoveMode, type PlayRules } from "./play-options";
 import { normaliseFacing, unitAt, type BoardUnit, type Facing } from "./units";
 import { engineHits, jumpLeft, legState, legsOf, sinksLost } from "./critical";
 import { engineHeat, heatMovementLoss } from "../data/tw-damage-tables";
@@ -120,7 +120,7 @@ export const jumpAllowance = (unit: BoardUnit, rules: PlayRules = NO_RULES): num
  * that adds to running gives it nothing.
  */
 export function allowance(unit: BoardUnit, rules: PlayRules = NO_RULES): number {
-  if (stuckProblem(unit) !== null) return 0;
+  if (stuckProblem(unit) !== null || groundedBy(unit, rules) !== null) return 0;
   if (unit.jumped === true) return jumpAllowance(unit, rules);
   const runs = unit.role !== "infantry" && mayRun(unit);
   const mode: MoveMode = runs ? "run" : "walk";

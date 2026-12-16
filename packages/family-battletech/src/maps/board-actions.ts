@@ -14,6 +14,7 @@ import { shoot, shotProblem } from "./fire";
 import { terrainAt, type HexCoord, type MapFile } from "./format";
 import { movePending, fall, groundEvent, pilotingRoll } from "./pilot";
 import { moveUnit, payTurn, remaining, stepCost, stuckProblem, turnProblem } from "./move";
+import { groundedBy } from "./play-options";
 import { rulesFor } from "./play-options-registry";
 import { readSelection, type PlayOptionSelection, type PlayRules } from "./play-options";
 import { endTurn, initiativeLine, rollInitiative, startTurn, type BoardTurn } from "./turn";
@@ -93,6 +94,7 @@ function stand({ map, units, turn, rules }: Play, held: BoardUnit): Played {
   const left = remaining(held, rules);
   const problem =
     stuckProblem(held) ??
+    groundedBy(held, rules) ??
     (held.prone !== true ? `${held.name} is not prone.` : null) ??
     (gyroState(held).destroyed ? `${held.name} has lost its gyro and cannot stand (p. 126).` : null) ??
     (held.jumped === true ? `${held.name} jumped this turn, and a unit may not combine movement modes (p. 53).` : null) ??

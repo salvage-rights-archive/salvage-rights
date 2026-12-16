@@ -643,7 +643,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
       ],
       notes: [
-        "House rule: the tandem rotor and the thin-air rule are in docs/house-rule-thin-atmosphere.md. The play modes have no atmosphere setting, so the rule is applied at the table; the sheet and the Alpha Strike card carry it in their notes.",
+        "House rule: the tandem rotor and the thin-air rule are in docs/house-rule-thin-atmosphere.md. The Classic map board (the Atmosphere optional rule) and Alpha Strike and Aces play (the Atmosphere choice) enforce it; the sheet and the Alpha Strike card also carry it in their notes. The card's TNDM ability marks the tandem rotor for Alpha Strike play.",
         "The Barbican is not a transformable: it has no conversion gear and one record sheet.",
         "The name is checked on 16 December 2026: no canon unit called Barbican was found on Sarna or in the MegaMek and Mordel.Net unit data.",
       ],

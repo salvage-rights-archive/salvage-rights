@@ -16,6 +16,7 @@
  *   stepCost     maps/move.ts     the cost of one step
  *   terrain      maps/format.ts   the ground a hex counts as (read by move.ts and fire.ts)
  *   turnHeat     maps/turn.ts     the heat a unit gains as the turn closes
+ *   grounded     maps/move.ts     a reason the unit cannot move at all (read with its allowance)
  *
  * A later batch of rules adds a file that exports a `PlayOption` and one line in `play-options-registry.ts`. Nothing in
  * fire.ts, move.ts, weapons.ts or turn.ts changes for a rule that uses a hook which already exists; a rule that needs a
@@ -92,6 +93,8 @@ export interface PlayEffects {
   stepCost?(step: StepFacts, settings: Settings): number;
   terrain?(ground: TerrainRule, kind: TerrainKind | null, settings: Settings): TerrainRule;
   turnHeat?(unit: BoardUnit, ground: { rule: TerrainRule; kind: TerrainKind | null } | null, settings: Settings): Part[];
+  /** Why the rule keeps the unit from moving at all (thin air grounds a VTOL), or null. */
+  grounded?(unit: BoardUnit, settings: Settings): string | null;
 }
 
 /** A figure the player may set for an option: a number between two limits, or a switch (0 or 1). */
@@ -106,6 +109,8 @@ export interface PlayOptionSetting {
   default: number;
   /** A switch shows as a checkbox; its figure is 0 or 1. */
   toggle?: true;
+  /** A choice shows as a list; its figure is the index of the choice, from 0. */
+  choices?: readonly string[];
   hint?: string;
 }
 
@@ -137,6 +142,8 @@ export interface PlayOption {
   defaultOn: false;
   /** A figure completed from outside the books we hold (owner ruling 2026-12-11): the option is Licensed non-canon in every edition. */
   reconstructed?: true;
+  /** The Salvage Rights Archive Team's own house rule: Fan-made, offered only in the current editions, never canon. */
+  houseRule?: true;
   /** The unit roles the rule touches, so the panel can say so. Absent: every role. */
   roles?: readonly string[];
   settings?: readonly PlayOptionSetting[];
@@ -259,6 +266,15 @@ export function groundWith(ground: TerrainRule, kind: TerrainKind | null, rules:
 /** The heat the rules add to a unit as the turn closes, with the reason for each part. */
 export const turnHeatParts = (unit: BoardUnit, ground: { rule: TerrainRule; kind: TerrainKind | null } | null, rules: PlayRules = NO_RULES): Part[] =>
   rulesForUnit(rules, unit).flatMap(({ option, settings }) => option.effects.turnHeat?.(unit, ground, settings) ?? []);
+
+/** Why a rule in force keeps this unit from moving at all, or null. */
+export function groundedBy(unit: BoardUnit, rules: PlayRules = NO_RULES): string | null {
+  for (const { option, settings } of rulesForUnit(rules, unit)) {
+    const why = option.effects.grounded?.(unit, settings) ?? null;
+    if (why !== null) return why;
+  }
+  return null;
+}
 
 /** Whether any rule in force changes how far a unit may move, so the board offers the choice of running. */
 export const rulesChangeRunning = (rules: PlayRules): boolean => rules.some(({ option }) => option.effects.allowance !== undefined);

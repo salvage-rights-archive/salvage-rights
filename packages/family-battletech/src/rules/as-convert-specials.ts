@@ -25,6 +25,7 @@ import {
   MELEE_CITE,
   MELEE_IDS,
   MHQ_CITE,
+  CARGO_TRANSPORT,
   MHQ_ITEMS,
   NOT_CONVERTED,
   OMNI_CITE,
@@ -137,6 +138,10 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   // Mobile headquarters: the points of the listed items, rounded down.
   const mhq = MHQ_ITEMS.reduce((sum, entry) => sum + items.filter((i) => entry.ids.includes(i.row.id)).reduce((s, i) => s + entry.points * (entry.perTon ? (i.tons ?? 0) : 1), 0), 0);
   if (Math.floor(tidy(mhq)) >= 1) add(make("MHQ", [String(Math.floor(tidy(mhq)))]), `${fmt(mhq)} points of mobile headquarters equipment, rounded down`, MHQ_CITE);
+
+  // Cargo Transport: the tons of cargo space (p. 122).
+  const cargo = items.reduce((sum, i) => sum + ((CARGO_TRANSPORT.byAmount as readonly string[]).includes(i.row.id) ? (i.tons ?? 0) : (CARGO_TRANSPORT.containers as readonly string[]).includes(i.row.id) ? CARGO_TRANSPORT.containerTons : 0), 0);
+  if (tidy(cargo) > 0) add(make("CT", [fmt(cargo)]), `${fmt(cargo)} tons of cargo space`, CARGO_TRANSPORT.cite);
 
   // ---- Explosive components: CASE and ENE ----
   const explosive = explosiveComponents(items);

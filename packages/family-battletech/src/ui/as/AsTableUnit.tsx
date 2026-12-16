@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLES, AS_CRIT_TABLE_OF } from "../../data/alpha-strike";
 import type { CritKind } from "../../data/alpha-strike";
-import { applyCrit, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
+import { applyCrit, atmosphereProblem, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
@@ -86,6 +86,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
   const dmg = currentDamage(play, card);
   const tmm = currentTmm(play, card, "asce", false, spas);
   const checks = crippleChecks(play, card);
+  const grounded = atmosphereProblem(play, card);
   const isCrippled = crippled(play, card, "asce");
   const out = play.destroyed || play.escaped;
   const staged = play.staged.map((h) => h.damage);
@@ -114,6 +115,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
     ...(play.moved ? [["Target TMM this turn", String(play.moved.tmm)] as [string, string]] : []),
     ...(motiveHits.length > 0 ? [["Motive damage", motiveHits.join(", ")] as [string, string]] : []),
     ...(play.stunned ? [["Crew", "stunned until the End Phase"] as [string, string]] : []),
+    ...(grounded === null ? [] : [["Atmosphere", grounded] as [string, string]]),
   ];
 
   return (
