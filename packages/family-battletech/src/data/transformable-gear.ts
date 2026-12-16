@@ -6,12 +6,13 @@ export const TRANSFORMABLE_BOOK = { book: "Salvage Rights Archive Team: Transfor
 export const TRANSFORMABLE_CREDIT = "Salvage Rights Archive Team. GPL-3.0-or-later for the code; the text and figures are the team's own.";
 
 /** C-bills: 5 times the gear's mass share of the unit's base cost, added before the final multiplier.
- * 5% = 0.25x, 10% = 0.5x, 15% = 0.75x. The team's house rule sizes the gear at 5% of mass per mode the unit has:
- * 10% for two modes, 15% for three. (Canon, for comparison: the QuadVee's gear and the three-mode LAM's are 10%,
- * the two-mode bimodal LAM's 15%; Interstellar Operations: Alternate Eras.) */
+ * 5% = 0.25x, 10% = 0.5x, 15% = 0.75x, 20% = 1x. The team's rule (docs/fan-tro-transformables.md section 1.1): the
+ * item is the new mode's drive where it needs one (a rotor or flight drive, 10%; 'Mech tracks are their own item) plus the conversion gear
+ * proper: 5% for a modern two-mode unit, 10% for a modern three-mode one (the canon standard LAM), 15% for an early
+ * two-mode prototype (the canon bimodal LAM, Interstellar Operations: Alternate Eras). */
 export const CONVERSION_GEAR_COST = { cite: TRANSFORMABLE_BOOK, checked: "text" as const, costFactorPerShare: 5 } as const;
 /** Battle Value: twice the gear's mass share is added to the unit's base BV.
- * 5% = +10% (the emplacement gear's modifier), 10% = +20%, 15% = +30%. */
+ * 5% = +10% (the emplacement gear's modifier), 10% = +20%, 15% = +30%, 20% = +40%. */
 export const CONVERSION_GEAR_BV = { cite: TRANSFORMABLE_BOOK, checked: "text" as const, factorPerShare: 2 } as const;
 
 export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
@@ -27,12 +28,27 @@ export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
         aliases: ["Conversion Equipment"],
         tons: "conversion-gear-tons",
         slots: 1,
-        amount: { unit: "% of mass", min: 5, max: 15, step: 5 },
+        amount: { unit: "% of mass", min: 5, max: 20, step: 5 },
         availability: [{ from: 3150 }],
         yearsInferred: true,
         bvInferred: true,
         printedNote:
-          "Fan-made transformable gear. Choose 5%, 10% or 15% of the unit's mass, rounded up to the half ton (house rule: 5% per mode the unit has, so 10% for two modes and 15% for three); one critical slot (body on a vehicle, one in each leg on a tripod 'Mech). A critical hit locks the current mode. Price: 5 x mass share x base cost, before the final multiplier. Battle Value: add twice the mass share to the unit's base BV (5% = +10%, 10% = +20%, 15% = +30%).",
+          "Fan-made transformable gear. Choose 5%, 10%, 15% or 20% of the unit's mass, rounded up to the half ton: the new mode's drive where it needs one (a rotor or flight drive, 10%; 'Mech tracks are their own item) plus the gear itself (5% for a modern two-mode unit, 10% for a modern three-mode one, 15% for an early two-mode prototype); one critical slot (body on a vehicle, one in each leg on a tripod 'Mech). A critical hit locks the current mode. Price: 5 x mass share x base cost, before the final multiplier. Battle Value: add twice the mass share to the unit's base BV (5% = +10%, 10% = +20%, 15% = +30%, 20% = +40%).",
+      },
+      {
+        // The 'Mech-side weight of a VTOLAM's VTOL Jet Booster (TO:AUE p. 162): the one build carries it, and the VTOL mode sheet mounts the canon booster.
+        id: "vtolam-jet-booster-is",
+        name: "VTOLAM Jet Booster",
+        aliases: [],
+        tons: "vtol-booster-tons",
+        slots: 1,
+        locations: ["CT", "LT", "RT"],
+        units: ["mech"],
+        availability: [{ from: 3150 }],
+        yearsInferred: true,
+        bvInferred: true,
+        printedNote:
+          "Fan-made: a VTOLAM's VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162) as its 'Mech build carries it. A tenth of the engine's weight, rounded up to the half ton; one slot in a torso. It works only in VTOL mode, as the canon booster; in 'Mech mode it does nothing. A VTOLAM mounts no jump jets: the rotor gives its lift.",
       },
     ],
   },
