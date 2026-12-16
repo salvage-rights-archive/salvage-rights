@@ -4092,19 +4092,19 @@
       "chassis": "Marauder OmniMech",
       "sourceSite": "dbx",
       "sourceSet": "DBX Spring 3061 catalog",
-      "sourceFile": "mechs.html",
+      "sourceFile": "DBX/Marauder-Prime~MAD-1X.htm",
       "category": "BattleMech",
       "categoryRaw": "OmniMech",
       "tons": 75,
-      "tech": "Not stated in catalog",
-      "loadout": "Catalog index only; stat page not recovered in this pass.",
-      "notes": "Listed in the DBX Industries Spring 3061 catalog under Heavy Mechs.",
-      "statPage": "marauder.html",
-      "originalUrl": "http://www.winternet.com/~davion/marauder.html",
+      "tech": "Inner Sphere (Level 2)",
+      "loadout": "Primary Configuration: ER PPC RA 3 7; Medium Pulse Laser RA 1 2; ER PPC LA 3 7; Medium Pulse Laser LA 1 2; Gauss Rifle LT 7 15; Gauss Rifle Ammo (16) LT 2 2; 2 Double Heat Sinks LA 6 2; 2 Double Heat Sinks RA 6 2 [BV 1615] [Cost 19,552,969] | Alpha Configuration: LB 10-X AC RA 6 11; LB 10-X AC Ammo (60) LT 6 6; ER Medium Laser RA 1 1; LB 10-X AC LA 6 11; ER Medium Laser LA 1 1; ER Large Laser RT 2 5; C Slave Unit LT 1 1; TAG LT 1 1; Double Heat Sink LA 3 1; Double Heat Sink RA 3 1 [BV 1384 (+204 for C)] [Cost 20,559,219] | Bravo Configuration: Light Gauss Rifle RA 5 12; Light Gauss Rifle Ammo (16) LA 1 1; Light Gauss Rifle Ammo (16) RA 1 1; Light Gauss Rifle Ammo (16) LT 1 1; ER Medium Laser RA 1 1; Light Gauss Rifle LA 5 12; ER Medium Laser LA 1 1; ER PPC LT 3 7; C Slave Unit LT 1 1; Double Heat Sink LA 3 1; Double Heat Sink RA 3 1 [BV 1498 (+235 for C)] [Cost 20,095,469] | Charlie Configuration: ER Large Laser RA 2 5; 2 Medium Pulse Lasers RA 2 4; Gauss Rifle LA 7 15; Gauss Rifle Ammo (24) LA 3 3; LRM 10 LT 2 5; LRM 10 Ammo (12) LT 1 1; Artemis IV FCS LT 1 1; 2 Jump Jets LT 2 2; 2 Jump Jets RT 2 2; Double Heat Sink LT 3 1 [BV 1933] [Cost 19,776,094] | Delta Configuration: ER PPC RA 3 7; Medium Pulse Laser RA 1 2; ER PPC LA 3 7; Medium Pulse Laser LA 1 2; Large Pulse Laser RT 2 7; Medium Pulse Laser LT(R) 1 2; C Slave Unit LT 1 1; Targeting Computer LT 7 7; 2 Double Heat Sinks LA 6 2; 2 Double Heat Sinks RA 6 2 [BV 1407 (+293 for C)] [Cost 20,023,281]",
+      "notes": "Recovered stat pages (5 configuration pages: Marauder-Prime, Marauder-Alpha, Marauder-Bravo, Marauder-Charlie and Marauder-Delta ~MAD-1X.htm; 2002 captures): 75 tons; Tech Inner Sphere / 3060; Config Biped OmniMech; Rules Level 2, Custom design; Chassis GM Marauder Endo Steel; Engine 300 Vlar XL Fusion; walking 43.2 km/h; max 64.8 km/h; jump 0 m (Prime, Alpha, Bravo, Delta) and 120 m (Charlie); Armor Durallex Heavy Standard; Manufacturer DBX Industries; Comms TharHes Kr-A P/Comm; Targeting Dalban HiRez II; Technical: internal=114 pts Endo Steel 4 t; heat_sinks=16 Double [32] (Prime, Delta), 14 Double [28] (Alpha, Bravo), 13 Double [26] (Charlie); gyro=3; cockpit=3; armor=231 pts Standard 14.5 t; BV 1615/1384 (+204 for C)/1498 (+235 for C)/1933/1407 (+293 for C). Overview: When Luthien Armor Works exported its OmniMech technology to DBX Industries in exchange for technological advancements from the NAIS, DBX selected the Marauder to be the first mech it outfitted with OmniMech technology. The MAD-O-1X is the fruit of two years of research, and is a formidable machine in all configurations. Capabilities: Prime is the MAD-5S improvement with Endo Steel and extra Gauss ammunition; Alpha carries twin LB 10-X ACs, ER Medium Lasers, ER Large Laser, TAG and C Slave Unit; Bravo pairs twin Light Gauss Rifles with an ER PPC; Charlie adds four jump jets, Gauss Rifle, LRM 10 with Artemis IV and ER Large Laser; Delta uses twin ER PPCs, pulse lasers and a Targeting Computer.",
+      "statPage": "DBX/Marauder-Prime~MAD-1X.htm",
+      "originalUrl": "http://www.winternet.com/~davion/DBX/Marauder-Prime~MAD-1X.htm",
       "archiveUrl": "https://web.archive.org/web/19991127212154/http://www.winternet.com/~davion/mechs.html",
       "waybackTimestamp": "19991127212154",
       "waybackCaptured": true,
-      "statPageRecovered": false,
+      "statPageRecovered": true,
       "mordel": {
         "status": "retained",
         "checked": "2026-12-15",
@@ -4115,7 +4115,25 @@
         "overlap": [],
         "overlapTotal": 0,
         "reason": "No exact name or model-code match in the Mordel index; new to Mordel."
-      }
+      },
+      "statPageOriginalUrl": "http://www.winternet.com/~davion/DBX/Marauder-Prime~MAD-1X.htm",
+      "statPageArchiveUrl": "https://web.archive.org/web/20020330232311/http://www.winternet.com/~davion/DBX/Marauder-Prime~MAD-1X.htm",
+      "statPageTimestamp": "20020330232311",
+      "statPageOriginalUrlSource": "marauder.html (Spring 3061 catalog link); recovered as five 2002 DBX configuration pages under DBX/Marauder-*.htm",
+      "configs": [
+        "Primary Configuration",
+        "Alpha Configuration",
+        "Bravo Configuration",
+        "Charlie Configuration",
+        "Delta Configuration"
+      ],
+      "statPageUrls": [
+        "https://web.archive.org/web/20020330232311/http://www.winternet.com/~davion/DBX/Marauder-Prime~MAD-1X.htm",
+        "https://web.archive.org/web/20020327041550/http://www.winternet.com/~davion/DBX/Marauder-Alpha~MAD-1X.htm",
+        "https://web.archive.org/web/20020327042045/http://www.winternet.com/~davion/DBX/Marauder-Bravo~MAD-1X.htm",
+        "https://web.archive.org/web/20020327164229/http://www.winternet.com/~davion/DBX/Marauder-Charlie~MAD-1X.htm",
+        "https://web.archive.org/web/20020327164234/http://www.winternet.com/~davion/DBX/Marauder-Delta~MAD-1X.htm"
+      ]
     },
     {
       "key": "dbx-gol-4x-goliath",

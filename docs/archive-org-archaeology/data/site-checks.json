@@ -187,7 +187,7 @@
     "checked": "2026-12-15",
     "check": "DNS lookup fails for infoweb.magi.com (checked 2026-12-15).",
     "capture": "Main page 2000-02-29; catalog 1999-11-04; equipment page 2000-02-08; recovered design pages captured 1999-2000 (Star Fire 2000-12-14, Arrow II 2000-04-10).",
-    "recovered": "Recovered site home, 28-link design catalog, 9 New Equipment sections and 26 of 28 design links (22 single-design stat pages plus 4 NetMechs compilation pages containing 7 designs). 29 unit rows: 22 retained, 3 excluded, 4 type-not-covered; 19 equipment rows: 18 retained, 1 excluded. Two catalog links were not recovered: blwd-03.html (Black Widow) and conquer.htm (Conqueror DropShip).",
+    "recovered": "Recovered site home, 28-link design catalog, 9 New Equipment sections and 26 of 28 design links (22 single-design stat pages plus 4 NetMechs compilation pages containing 7 designs). 29 unit rows: 19 retained, 6 excluded, 4 type-not-covered; 19 equipment rows: 18 retained, 1 excluded. Two catalog links were not recovered: blwd-03.html (Black Widow) and conquer.htm (Conqueror DropShip).",
     "permission": "No reuse permission found on the recovered pages; not granted.",
     "recoverable": true,
     "excavated": true
@@ -199,8 +199,8 @@
     "status": "dead",
     "checked": "2026-12-15",
     "check": "Original preview page returns HTTP 404 on www.winternet.com (checked 2026-12-15).",
-    "capture": "Spring 3061 catalog (mechs.html) capture 1999-11-27; stat pages captured 1999-2000 (60 of 61 recovered; marauder.html has no usable capture).",
-    "recovered": "Recovered Spring 3061 catalog with 61 entries (56 BattleMechs and 5 vehicle entries) and 60 individual stat/description pages linked in section 13.4 (including Blue Streak, The Brick, The Wings of Doom VTOLs, Petrel, Elf, Urchin, Phoenix Hawk, Hunchback, Electron, Rogue and others). 61 catalog unit rows checked: 56 retained, 5 excluded as Mordel duplicates (HBK-1X Hunchback, BCT-1X Bobcat, RFL-6X Rifleman, BLR-1X BattleMaster and LRM Carrier II conservatively as a no-code base-chassis overlap), 0 type-not-covered. One catalog row (Marauder) remains catalog-index only; marauder.html has no usable capture.",
+    "capture": "Spring 3061 catalog (mechs.html) capture 1999-11-27; stat pages captured 1999-2000; Marauder configuration pages captured 2002 (5 pages).",
+    "recovered": "Recovered Spring 3061 catalog with 61 entries (56 BattleMechs and 5 vehicle entries) and recovered stat content for all 61 entries linked in section 13.4 (60 original stat/description pages including Blue Streak, The Brick, The Wings of Doom VTOLs, Petrel, Elf, Urchin, Phoenix Hawk, Hunchback, Electron, Rogue and others; plus five 2002 DBX configuration pages for MAD-O-1X Marauder OmniMech). 61 catalog unit rows checked: 56 retained, 5 excluded as Mordel duplicates (HBK-1X Hunchback, BCT-1X Bobcat, RFL-6X Rifleman, BLR-1X BattleMaster and LRM Carrier II conservatively as a no-code base-chassis overlap), 0 type-not-covered. No catalog-index-only rows remain.",
     "permission": "Catalog disclaimer says BattleTech/FASA terms are FASA property and DBX Industries is the owner's creation; no reuse permission found; not granted.",
     "recoverable": true,
     "excavated": true
