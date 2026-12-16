@@ -64,7 +64,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
   name: "Salvage Rights Archive Team",
   intro:
-    "Our own fan units: each new unit class has its own rules and fluff write-up, followed by the chassis built under it. The Gabion is our production emplacement vehicle; the transformable samples show our seven transformable classes and their record sheets. These are fan works, not official units.",
+    "Our own fan units: each new unit class has its own rules and fluff write-up, followed by the chassis built under it. The Gabion is our production emplacement vehicle; the transformable samples show our seven transformable classes and their record sheets; the Barbican shows our tandem-rotor VTOL and the thin-air house rule. These are fan works, not official units.",
   licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
   classes: [
     {
@@ -107,6 +107,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         "Engine and movement: one engine serves both modes. 'Mech walk MP sets the engine rating (tons x walk MP, rounded up to the next 5, cap 400). VTOL cruise is floor((rating + suspension factor) / tons); flank is 1.5 x cruise, rounded up. VTOL suspension is 95 at 20 tons, 140 at 25 to 30 tons, 185 at 35 to 50 tons and 230 at 55 to 60 tons.",
         "Rotor and jet booster: a VTOLAM mounts no jump jets; the rotor gives its lift. For speed it may mount a VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162, Experimental), a tenth of the 'Mech build's engine weight rounded up to the half ton, in one torso slot; it works only in VTOL mode. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if its gear works, but cannot return to VTOL mode until repaired.",
         "Mode change: a scenario starts the unit in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A forced landing leaves it in VTOL mode on the ground.",
+        "Thin air (house rule, docs/house-rule-thin-atmosphere.md): no VTOL flies in vacuum or trace atmosphere, and for rotors ground above about 8,000 metres counts as trace. In thin atmosphere (about 3,000 to 8,000 metres) a VTOL loses 2 Cruising MP (-4\" Move in Alpha Strike), as the canon rules give; flank is the new cruise x 1.5, rounded down. If fewer than 3 Cruising MP (6\") are left, it cannot take off, and one in the air must land at once. A VTOLAM that could not fly cannot change to VTOL mode, and one forced to land changes back only on the ground as usual.",
         "Crew, heat and fire arcs: one crewman pilots and fights in both modes. The unit uses the BattleMech heat scale in both modes. Weapons, ammunition and armour are shared, and firing arcs and locations follow the record sheet of the current mode.",
       ],
     },
@@ -173,6 +174,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         "Engine and movement: one engine serves both modes. Cruising MP is floor((rating + suspension factor) / tons) for the current mode; flank MP is 1.5 x cruising, rounded up. A WiGE needs at least 5 cruising MP. At 35 to 60 tons the VTOL suspension factors are 185 at 35 to 50 tons and 230 at 55 to 60 tons; the WiGE factor comes from the WiGE table.",
         "Mode change: a scenario starts the unit in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A forced landing leaves it on the ground in VTOL mode.",
         "Rotor, wing and mode damage: rotor hits apply only in VTOL mode; a destroyed rotor forces a standard VTOL crash. A survivor may change to WiGE mode on the ground if its gear works, but cannot return to VTOL mode until repaired. The rotor and wing are one assembly: keep its damage marked on both sheets, and a destroyed rotor or lift assembly locks the current mode until repaired.",
+        "Thin air (house rule, docs/house-rule-thin-atmosphere.md): no VTOL flies in vacuum or trace atmosphere, and for rotors ground above about 8,000 metres counts as trace. In thin atmosphere (about 3,000 to 8,000 metres) a VTOL loses 2 Cruising MP (-4\" Move in Alpha Strike), as the canon rules give; flank is the new cruise x 1.5, rounded down. If fewer than 3 Cruising MP (6\") are left, it cannot take off, and one in the air must land at once. WiGE mode keeps the canon thin-air rules (-2 Cruising MP; a WiGE needs 7 MP to take off in thin atmosphere).",
         "Crew, heat and fire arcs: one crewman drives and fights in both modes. The unit uses vehicle heat rules in both modes; weapons, ammunition and armour are shared, and firing arcs follow the record sheet of the current mode.",
       ],
     },
@@ -196,6 +198,24 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         "Mode change: a scenario starts in either mode. The change happens on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode.",
         "Torso, arms and equipment: in 'Mech mode the torso twists 360 degrees; in vehicle mode there is no turret and weapons fire in the arcs printed on the sheet. A lift hoist, cargo bay and other support gear work in both modes with the same capacity. Arms fold forward as the recovery boom in vehicle mode.",
         "Damage, crew and heat: two crew serve in both modes. The unit uses the BattleMech heat scale in both modes. Armour and critical damage carry over; a leg hit in 'Mech mode counts as a motive hit in vehicle mode. A destroyed leg in 'Mech mode immobilizes the unit until repaired and prevents a mode change.",
+      ],
+    },
+    {
+      id: "tandem-rotor-vtol",
+      name: "Tandem-rotor VTOL",
+      short: "Fore-and-aft twin-rotor VTOL",
+      status: "House rule; rules settled.",
+      summary: "A VTOL with two rotors in line, fore and aft, turning opposite ways, so it needs no tail rotor and keeps more of its lift in thin air.",
+      fluff: [
+        "A tandem-rotor VTOL hangs from two rotors set one ahead of the other and turning opposite ways. Each rotor cancels the other's torque, so the craft needs no tail rotor, and all of the engine's power goes into lift. A long hull sits between the two rotor heads, and cargo and troops load through a ramp at the back.",
+        "The layout is an old one. On Terra, tandem-rotor heavy lifters flew for more than a century and lifted a larger share of their own weight than most single-rotor machines; the very largest lifters, though, kept one big rotor. The gain is real but small: the tail rotor of a single-rotor craft takes roughly a tenth of the engine's power, and two rotors working together give much of that back. The research and its sources are in docs/house-rule-thin-atmosphere.md.",
+        "Where the layout pays is high ground. A rotor's lift falls with the density of the air, and a craft with no tail rotor to feed keeps a little more of its margin when the air thins. Crews on high plateaus and thin-aired worlds prize tandem lifters for that: they still fly where a single-rotor craft of the same speed is grounded.",
+      ],
+      rules: [
+        "Tandem rotor (fan-made, VTOL only): a second rotor head and its sync shaft, 2.5% of the vehicle's mass rounded up to the half ton, on top of the 10% rotor, in one critical slot in the body. The rotor is still one location with one armour value, and rotor hits apply as usual. Fan-made level; Battle Value 0 as an item.",
+        "Thin air: a tandem-rotor VTOL loses 1 Cruising MP in thin atmosphere instead of 2 (-2\" Move instead of -4\" in Alpha Strike). Flank is the new cruise x 1.5, rounded down. All the other thin-air rules apply.",
+        "Thin air (house rule, docs/house-rule-thin-atmosphere.md): no VTOL flies in vacuum or trace atmosphere, and for rotors ground above about 8,000 metres counts as trace. In thin atmosphere (about 3,000 to 8,000 metres) a VTOL loses 2 Cruising MP (-4\" Move in Alpha Strike), as the canon rules give; flank is the new cruise x 1.5, rounded down. If fewer than 3 Cruising MP (6\") are left, it cannot take off, and one in the air must land at once.",
+        "Elevation, for a scenario on a world with standard air at sea level: up to about 3,000 metres the air is standard; about 3,000 to 8,000 metres is thin; above about 8,000 metres counts as trace for rotors. A scenario may set its own atmosphere instead.",
       ],
     },
     {
@@ -313,7 +333,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Mode change and damage",
-          text: "Conversion gear is 3 tons (10% of mass, 5% for each mode) and takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode for the rest of the game, and a hit during a change fails the change and leaves the old mode. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if the gear still works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground.",
+          text: "Conversion gear is 1.5 tons (5% of mass, a modern two-mode unit; with the 3-ton rotor it makes the 15% conversion equipment) and takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode for the rest of the game, and a hit during a change fails the change and leaves the old mode. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if the gear still works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground.",
         },
         {
           heading: "Deployment",
@@ -367,7 +387,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Mode change and damage",
-          text: "Conversion gear is 6 tons (10% of mass, 5% for each mode) and takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode for the rest of the game, and a hit during a change fails the change. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if the gear works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground.",
+          text: "Conversion gear is 3 tons (5% of mass, a modern two-mode unit; with the 6-ton rotor it makes the 15% conversion equipment) and takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode for the rest of the game, and a hit during a change fails the change. Rotor damage applies only in VTOL mode; a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if the gear works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground.",
         },
         {
           heading: "Deployment",
@@ -579,6 +599,53 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         "Approved class with settled tripod vehicle rules (docs/fan-tro-transformables.md section 5.5). Record sheets are built for both modes; use the Record sheet buttons above.",
         "Uses the core rules for tripod 'Mechs (Interstellar Operations: Alternate Eras) and the QuadVee conversion-gear model.",
         "The name is checked: no canon unit called Buttress was found on Sarna, mech.guide or Mordel.Net.",
+      ],
+    },
+    {
+      id: "barbican-brb-1",
+      classId: "tandem-rotor-vtol",
+      name: "Barbican BRB-1",
+      line: "Tandem-rotor VTOL transport, 60 tons, Inner Sphere, ilClan (3152)",
+      status: "House rule; rules settled. Record sheet built.",
+      summary:
+        "A 60-ton super-heavy VTOL transport on two tandem rotors. It carries an infantry platoon and 15 tons of cargo, with a medium laser and two machine guns for its own defence.",
+      fields: [
+        { label: "Type", value: "Super-heavy VTOL, tandem rotor" },
+        { label: "Mass", value: "60 tons; super-heavy VTOL frame (Advanced rules)" },
+        { label: "Movement", value: "Cruise 6, flank 9; in thin atmosphere cruise 5, flank 7" },
+        { label: "Engine", value: "130 standard fusion (7 tons)" },
+        { label: "Structure", value: "12 tons (a fifth of mass)" },
+        { label: "Rotor", value: "6 tons (10% of mass) and a 1.5-ton tandem rotor (2.5%), body" },
+        { label: "Armament", value: "1 medium laser (front), 2 machine guns (front and rear)" },
+        { label: "Ammunition", value: "Half a ton of machine gun ammunition (100 rounds)" },
+        { label: "Armour", value: "9 tons standard (144 points: front 44, sides 36, rear 26, rotor 2)" },
+        { label: "Transport", value: "4-ton infantry compartment; 15 tons of cargo" },
+        { label: "Crew", value: "3" },
+        { label: "Battle Value", value: "523" },
+        { label: "Cost", value: "3,150,000 C-bills" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Barbican BRB-1 is a heavy transport VTOL built on the super-heavy VTOL frame, with a rotor at each end of a long hull and a loading ramp at the back. It carries an infantry platoon and 15 tons of cargo. A barbican is the fortified gate in front of a castle; the Barbican is the gate a line unit's supplies and troops pass through.",
+        },
+        {
+          heading: "Capabilities",
+          text: "A 130-rated standard fusion engine gives cruise 6 and flank 9. The two rotors take 7.5 tons in all: the 6-ton rotor every VTOL carries and the 1.5-ton tandem head and sync shaft. Nine tons of standard armour give 144 points, heaviest at the front. A medium laser in the nose and a machine gun at each end keep infantry and light vehicles off the landing zone; the Barbican is not meant to fight.",
+        },
+        {
+          heading: "Thin air",
+          text: "The tandem rotor is why the Barbican exists. In thin atmosphere a single-rotor VTOL loses 2 Cruising MP; the Barbican loses only 1 and keeps cruise 5, flank 7. Under the team's thin-air rule a VTOL left with fewer than 3 Cruising MP cannot take off, so the Barbican still flies on high ground where slower single-rotor transports are grounded. In trace atmosphere or vacuum it cannot fly at all.",
+        },
+        {
+          heading: "Deployment",
+          text: "Garrison and line commands on high plateaus and thin-aired worlds use the Barbican to move infantry and supplies between positions. It lands, drops its platoon or cargo over the ramp, and leaves; its armour is there to survive the approach.",
+        },
+      ],
+      notes: [
+        "House rule: the tandem rotor and the thin-air rule are in docs/house-rule-thin-atmosphere.md. The play modes have no atmosphere setting, so the rule is applied at the table; the sheet and the Alpha Strike card carry it in their notes.",
+        "The Barbican is not a transformable: it has no conversion gear and one record sheet.",
+        "The name is checked on 16 December 2026: no canon unit called Barbican was found on Sarna or in the MegaMek and Mordel.Net unit data.",
       ],
     },
     {

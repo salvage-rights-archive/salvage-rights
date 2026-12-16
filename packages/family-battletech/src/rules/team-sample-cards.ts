@@ -658,6 +658,65 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
     }
   },
   {
+    "id": "team-barbican-brb-1",
+    "unitId": "barbican-brb-1",
+    "mode": "",
+    "name": "Barbican BRB-1",
+    "chassis": "Barbican",
+    "model": "BRB-1",
+    "year": 3152,
+    "card": {
+      "type": "CV",
+      "size": 3,
+      "tmm": 2,
+      "move": [
+        {
+          "inches": 12,
+          "mode": "v"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 24,
+      "damage": {
+        "s": {
+          "value": 1
+        },
+        "m": {
+          "value": 1
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 5,
+      "structure": 3,
+      "specials": [
+        {
+          "code": "IT",
+          "values": [
+            "4"
+          ],
+          "raw": "IT4"
+        },
+        {
+          "code": "PNT",
+          "values": [
+            "1"
+          ],
+          "raw": "PNT1"
+        },
+        {
+          "code": "REAR",
+          "values": [
+            "0*",
+            "-",
+            "-"
+          ],
+          "raw": "REAR0*/-/-"
+        }
+      ]
+    }
+  },
+  {
     "id": "team-buttress-bts-1-mech",
     "unitId": "buttress-bts-1",
     "mode": "'Mech mode",

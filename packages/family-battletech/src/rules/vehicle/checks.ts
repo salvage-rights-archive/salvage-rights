@@ -96,6 +96,8 @@ const typeCheck: VehicleCheck = {
     if (!edition && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("reusable-vdc-")) && (!["tracked", "wheeled", "hover", "wige"].includes(record.motive) || record.tons > 100)) out.push(finding("type", "error", "A drop chute is for wheeled, tracked, hover and WiGE vehicles of 100 tons or less.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 160 } }));
     // The VTOL jet booster is for VTOLs only (TO:AUE p. 162: it doubles a VTOL's cruising speed for flanking).
     if (!edition && record.motive !== "vtol" && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("vtol-jet-booster-"))) out.push(finding("type", "error", "A VTOL jet booster is for VTOLs only.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 162 } }));
+    // The fan-made tandem rotor (docs/house-rule-thin-atmosphere.md) is a VTOL rotor layout: a VTOL only.
+    if (record.motive !== "vtol" && record.mounts.some((m) => m.equipmentId === "tandem-rotor-is")) out.push(finding("type", "error", "A tandem rotor is for VTOLs only.", { where: { field: "mounts" } }));
     // Chassis modifications (TO:AUE p. 114): the flotation hull for hover, WiGE and VTOL vehicles, the amphibious options for tracked and wheeled ones. A trailer
     // hitch is for a tracked or wheeled vehicle, in its front or rear (TechManual p. 98). The escape pod: at most one, in the rear (TO:AUE p. 120).
     const toa = (page: number) => ({ book: "Tactical Operations: Advanced Units and Equipment", page });

@@ -180,6 +180,11 @@ function builderCanOffer(name: string, editionId: string): boolean {
         canBuildVehicle(editionId, "submarine", 30) &&
         hasAll(["medium-laser-is", "srm-4-is", "lrm-5-is", "ammo-srm-4-is", "ammo-lrm-5-is", "conversion-gear-is"], vehicleEquipment(editionId, "hydrofoil", 30, 8))
       );
+    case "Barbican":
+      return (
+        canBuildVehicle(editionId, "vtol", 60) &&
+        hasAll(["medium-laser-is", "machine-gun-is", "ammo-machine-gun-half-is", "tandem-rotor-is", "compartment-infantry-is", "cargo-standard-is"], vehicleEquipment(editionId, "vtol", 60, 6))
+      );
     case "Redoubt":
       return (
         canBuildMech(editionId, "biped", 150) &&

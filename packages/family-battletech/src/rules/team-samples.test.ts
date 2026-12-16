@@ -12,7 +12,7 @@ import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
 import { isUnofficialUnit, printCard, printRoster } from "./as-print";
 import { newAsForce } from "./as-force";
 import { unitFindings, unitTitle } from "./as-unit";
-import { isConversionCard, TRANSFORMABLE_CLASS_OF } from "../data/as-conversion";
+import { isConversionCard, TANDEM_ROTOR_RULE, THIN_AIR_RULE, TRANSFORMABLE_CLASS_OF } from "../data/as-conversion";
 import { teamSampleCardOf, teamSampleRecordOf, type TeamSampleRecord } from "./team-samples";
 import type { MechRecord } from "./mech";
 import type { VehicleRecord } from "./vehicle/vehicle";
@@ -21,8 +21,8 @@ import type { AeroRecord } from "./aero";
 const catalog = await loadCatalog();
 
 describe("the Salvage Rights Archive Team's samples", () => {
-  it("builds a Classic record for every mode in both current editions, at Fan-made level, with its Conversion Gear", () => {
-    expect(TEAM_SAMPLES).toHaveLength(15);
+  it("builds a Classic record for every mode in both current editions, at Fan-made level, with Conversion Gear on every transformable", () => {
+    expect(TEAM_SAMPLES).toHaveLength(16);
     for (const editionId of CURRENT_EDITIONS) {
       for (const spec of TEAM_SAMPLES) {
         const record = teamSampleRecordOf(spec.id, editionId, catalog);
@@ -38,6 +38,10 @@ describe("the Salvage Rights Archive Team's samples", () => {
         if (spec.family === "mech") expect((record as MechRecord).tons).toBe(spec.tons);
         if (spec.family === "vehicle") expect((record as VehicleRecord).tons).toBe(spec.tons);
         const gear = record.mounts.find((mount) => mount.equipmentId === "conversion-gear-is");
+        if (TRANSFORMABLE_CLASS_OF[spec.unitId] === undefined) {
+          expect(gear, spec.id).toBeUndefined();
+          continue;
+        }
         expect(gear, spec.id).toBeTruthy();
         expect(gear?.amount).toBeGreaterThanOrEqual(5);
       }
@@ -49,7 +53,7 @@ describe("the Salvage Rights Archive Team's samples", () => {
     expect(offersTeamSamples("bcr-tm")).toBe(true);
     expect(offersTeamSamples("master-rules-revised")).toBe(false);
     expect(offersTeamSamples("fourth-edition")).toBe(false);
-    expect(teamSampleListFor("total-warfare")).toHaveLength(14);
+    expect(teamSampleListFor("total-warfare")).toHaveLength(15);
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-gabion-gbn-2s");
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-buttress-bts-1-mech");
     expect(teamSampleListFor("total-warfare").map((row) => row.id)).not.toContain("team-redoubt-rdt-1-shuttle");
@@ -150,14 +154,15 @@ describe("the Salvage Rights Archive Team's samples", () => {
     }
   });
 
-  it("converts every mode with the unofficial CONV ability, a mode label, no findings and an UNOFFICIAL printed card", () => {
+  it("converts every transformable mode with the unofficial CONV ability, a mode label, no findings and an UNOFFICIAL printed card", () => {
     const units = sampleUnits();
     for (const spec of TEAM_SAMPLES) {
       const card = teamSampleCardOf(spec.id, catalog);
       const unit = units.find((one) => one.id === `sample-${spec.id}`);
       expect(card.rulesLevel, spec.id).toBe("fan-made");
-      expect(isConversionCard(card.card), spec.id).toBe(true);
-      expect(card.card.specials.some((s) => s.code === "CONV"), spec.id).toBe(true);
+      const transformable = TRANSFORMABLE_CLASS_OF[spec.unitId] !== undefined;
+      expect(isConversionCard(card.card), spec.id).toBe(transformable);
+      expect(card.card.specials.some((s) => s.code === "CONV"), spec.id).toBe(transformable);
       expect(unitFindings(card), spec.id).toEqual([]);
       expect(unitFindings(unit!), spec.id).toEqual([]);
       expect(card.mode, spec.id).toBe(spec.mode === "" ? undefined : spec.mode);
@@ -169,22 +174,24 @@ describe("the Salvage Rights Archive Team's samples", () => {
       expect(printed.specialsFit.more, spec.id).toBe(false);
       expect(card.notes, spec.id).toContain("UNOFFICIAL");
       expect(card.notes, spec.id).toContain(TRANSFORMABLE_CLASS_OF[spec.unitId] === "vtolam" ? "VTOLAM" : "rule");
+      const flies = (spec.family === "vehicle" && spec.motive === "vtol") || TRANSFORMABLE_CLASS_OF[spec.unitId] === "vtolam";
+      expect(card.notes?.includes(THIN_AIR_RULE.name), spec.id).toBe(flies);
     }
   });
 
-  it("puts all fifteen team cards in a readable Alpha Strike force and its printed roster", () => {
+  it("puts all sixteen team cards in a readable Alpha Strike force and its printed roster", () => {
     const units = sampleUnits().filter((u) => u.id.startsWith("sample-team-"));
-    expect(units).toHaveLength(15);
+    expect(units).toHaveLength(16);
     const force = { ...newAsForce("team-force", "Team force"), members: units.map((u) => ({ unitId: u.id, skill: 4 })) };
     const roster = printRoster(force, new Map(units.map((u) => [u.id, u])));
-    expect(roster.rows).toHaveLength(15);
+    expect(roster.rows).toHaveLength(16);
     expect(roster.missing).toBe(0);
     expect(roster.total).toBeGreaterThan(0);
     expect(roster.rows.every((r) => r.unofficial)).toBe(true);
-    expect(new Set(roster.rows.map((r) => r.title)).size).toBeGreaterThanOrEqual(14);
+    expect(new Set(roster.rows.map((r) => r.title)).size).toBeGreaterThanOrEqual(15);
   });
 
-  it("sets up an Aces game with all fifteen team mode cards on a side", () => {
+  it("sets up an Aces game with all sixteen team cards on a side", () => {
     const units = sampleUnits();
     const team = units.filter((u) => u.id.startsWith("sample-team-"));
     const records = acesSamples("2026-01-01T00:00:00Z");
@@ -201,9 +208,25 @@ describe("the Salvage Rights Archive Team's samples", () => {
       commandCards: commands,
     });
     expect(isAcesGame(game)).toBe(true);
-    expect(game.sides.player.units).toHaveLength(15);
-    expect(game.sides.player.units.every((u) => u.card.specials.some((s) => s.code === "CONV"))).toBe(true);
+    expect(game.sides.player.units).toHaveLength(16);
+    expect(game.sides.player.units.filter((u) => u.card.specials.some((s) => s.code === "CONV"))).toHaveLength(15);
     expect(game.sides.player.units.map((u) => u.name).filter((name) => name.includes("mode")).length).toBe(14);
+  });
+
+  it("builds the Barbican as a 60-ton tandem-rotor VTOL transport with the thin-air house rule on its sheet and card", () => {
+    const record = teamSampleRecordOf("team-barbican-brb-1", "total-warfare", catalog) as VehicleRecord;
+    expect(record.motive).toBe("vtol");
+    expect(record.tons).toBe(60);
+    expect(record.mounts.filter((mount) => mount.equipmentId === "tandem-rotor-is")).toHaveLength(1);
+    expect(checkVehicle(record, catalog).filter((finding) => finding.check === "weight")).toEqual([]);
+    expect(record.notes.notes).toContain("Thin atmosphere: -1 Cruising MP instead of -2");
+    const card = teamSampleCardOf("team-barbican-brb-1", catalog);
+    expect(card.notes).toContain(THIN_AIR_RULE.name);
+    expect(card.notes).toContain(TANDEM_ROTOR_RULE.name);
+    expect(card.card.specials.map((special) => special.code)).toContain("IT");
+    // The tandem rotor is a VTOL rotor layout: another motive type may not mount it.
+    const hover = { ...record, motive: "hover" as const };
+    expect(checkVehicle(hover, catalog).some((finding) => finding.message === "A tandem rotor is for VTOLs only.")).toBe(true);
   });
 
   it("keeps Conversion Gear on offer as fan-made custom content for Mechs, vehicles and Small Craft", () => {

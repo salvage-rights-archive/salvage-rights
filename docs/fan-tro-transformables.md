@@ -712,8 +712,8 @@ reads this section and checks it against the real builder choices.
 
 | Edition | Builders opened in the edition | Transformable types and samples it offers | Limit |
 | --- | --- | --- | --- |
-| Core Rulebook / TechManual (current) | 'Mech (biped, quad, tripod, superheavy); Vehicle (tracked, wheeled, hover, WiGE, VTOL, naval, hydrofoil, submarine; superheavy at Advanced); Aero (Small Craft and other aero types) | All seven types: emplacement vehicle (Gabion), VTOLAM (Ravelin, Glacis), motive-shift vehicle (Palisade), rotor-wing vehicle (Bartizan), tripod vehicle (Buttress), dive boat (Moat), shuttle LAM (Redoubt) | Fan-made level for the conversion gear; Advanced or higher for the tripod, superheavy 'Mech and superheavy VTOL frames |
-| Total Warfare / TechManual (current) | Same as the Core Rulebook edition | All seven types and all eight samples | Same as above |
+| Core Rulebook / TechManual (current) | 'Mech (biped, quad, tripod, superheavy); Vehicle (tracked, wheeled, hover, WiGE, VTOL, naval, hydrofoil, submarine; superheavy at Advanced); Aero (Small Craft and other aero types) | All seven types: emplacement vehicle (Gabion), VTOLAM (Ravelin, Glacis), motive-shift vehicle (Palisade), rotor-wing vehicle (Bartizan), tripod vehicle (Buttress), dive boat (Moat), shuttle LAM (Redoubt); and the Barbican, a tandem-rotor VTOL that does not transform | Fan-made level for the conversion gear and the tandem rotor; Advanced or higher for the tripod, superheavy 'Mech and superheavy VTOL frames |
+| Total Warfare / TechManual (current) | Same as the Core Rulebook edition | All seven types and all eight samples, and the Barbican | Same as above |
 | Master Rules, Revised | 'Mech (biped, quad); Vehicle (tracked, wheeled, hover, VTOL, naval, hydrofoil, submarine; no WiGE); no Small Craft builder | Emplacement vehicle (Gabion), VTOLAM at 20 to 30 tons (Ravelin), dive boat (Moat) | No WiGE; no tripod, superheavy 'Mech, super-heavy VTOL or Small Craft; the 60-ton Glacis is not offered |
 | Master Rules (1998) | Same as Master Rules, Revised | Emplacement vehicle (Gabion), VTOLAM at 20 to 30 tons (Ravelin), dive boat (Moat) | Same as Master Rules, Revised |
 | BattleTech Fourth Edition | 'Mech (biped); no vehicles, no aero | None | All seven types need a vehicle, aero or superheavy mode that this edition does not build |
@@ -746,6 +746,7 @@ builder, so the Redoubt is offered only there.
 | Tripod vehicle | Buttress BTS-1 | 'Mech (tripod) + Vehicle (tracked) | Current only (tripods are not printed in the older books) |
 | Dive boat | Moat DVB-1 | Vehicle (hydrofoil and submarine) | Current; Master Rules, Revised; Master Rules (1998); Rules of Warfare; Compendium; Manual |
 | Shuttle LAM | Redoubt RDT-1 | Aero (Small Craft) + 'Mech (superheavy) | Current only |
+| Tandem-rotor VTOL (not a transformable; see `docs/house-rule-thin-atmosphere.md`) | Barbican BRB-1 | Vehicle (super-heavy VTOL) | Current only (super-heavy vehicles and the fan-made tandem rotor are current-edition only) |
 
 In every case the Classic builders above are used: the 'Mech and vehicle builders for the
 'Mech and vehicle modes, and the AeroTech editor with the current rules for the Redoubt's
