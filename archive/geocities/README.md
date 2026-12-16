@@ -1,6 +1,6 @@
 # Geocities BattleTech archive
 
-Archive of old fan-made BattleTech pages saved through the Wayback Machine, built from Chris's "Old Geocities content" list (9 named sites + the Geocities collection search for BattleTech). Everything new lives under `archive/geocities/`; no existing repo files were changed.
+Archive of old fan-made BattleTech pages saved through the Wayback Machine, built from the owner's "Old Geocities content" list (9 named sites + the Geocities collection search for BattleTech). Everything new lives under `archive/geocities/`; no existing repo files were changed.
 
 **Date of work:** 2026-12-15. **Method:** raw Wayback copies fetched as `https://web.archive.org/web/{capture}id_/{original}`; capture timestamps are kept in the manifests and in the extracted-text headers. Followed links inside pages and checked the Wayback CDX index for unlinked pages and missing assets. Unit types and canon status checked against the Mordel's Bar & Grill catalogue (mordel.net API, 57,501 records).
 
