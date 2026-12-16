@@ -375,7 +375,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       notes: [
         "Approved class with settled VTOLAM rules (docs/fan-tro-transformables.md section 5.1). Record sheets are built for both modes; use the Record sheet buttons above.",
         "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Glacis is the 60-ton Advanced-rules sample.",
-        "The 'Mech sheet lists 52 tons of standard parts; the shared 60-ton frame's 12 tons of structure is a class rule and is not a separate line on the standard 'Mech sheet.",
+        "The 'Mech sheet lists 52 tons of standard parts. The shared 60-ton super-heavy frame adds 6 tons of structure (12 in all) as a class rule, for 58 tons; the last 2 tons are unused in 'Mech mode, because the VTOL-only parts (rotor 6, controls 3, vehicle engine shielding 3) weigh 2 tons more than the 'Mech-only parts (gyro 3, cockpit 3, jump jets 4).",
         "The name is checked on 15 December 2026: no canon unit called Glacis was found on Sarna.",
       ],
     },
@@ -395,7 +395,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Conversion gear", value: "22.5 tons (15% of mass), landing frame in shuttle mode, center torso in 'Mech mode" },
         { label: "Armament", value: "1 Sniper artillery piece in a turret, 2 medium lasers" },
         { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
-        { label: "Armour", value: "18 tons standard (288 points)" },
+        { label: "Armour", value: "18 tons standard: 288 points in 'Mech mode; 348 in shuttle mode, where a Small Craft adds its SI (15) to each of its four facings free" },
         { label: "Battle Value", value: "Not set yet" },
       ],
       sections: [
