@@ -187,10 +187,10 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "mech", id: "team-glacis-glc-1-mech", unitId: "glacis-glc-1", mode: "'Mech mode", name: "Glacis GLC-1", chassis: "Glacis", model: "GLC-1",
-    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode. Shared 60-ton super-heavy frame: 12 tons of structure in both modes; the standard 'Mech sheet lists 6 tons of structure.",
+    tons: 60, year: 3152, recordSheet: true, sheetNote: "'Mech mode. VTOLAM: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Jump jets work only in 'Mech mode; the rotor works only in VTOL mode. Shared 60-ton super-heavy frame: 12 tons of structure in both modes; the standard 'Mech sheet lists 6 tons of structure. Small shield in the left arm ('Mech mode only; Experimental equipment on this custom design).",
     engine: 240, engineType: "xl", heatSinks: 10, paperDoll: "vtolam",
     armor: { HD: 9, CT: { front: 26, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: 16, RA: 16, LL: 25, RL: 24 },
-    mounts: [["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2], ["tag-is", "CT"], [GEAR, "CT", 1, undefined, 15]],
+    mounts: [["shield-small-is", "LA"], ["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2], ["tag-is", "CT"], [GEAR, "CT", 1, undefined, 15]],
     jump: 4,
   },
   // ---- Buttress BTS-1: tripod to tracked recovery vehicle, 80 tons ------------------------------------------
@@ -267,7 +267,7 @@ export const offersTeamSample = (id: string, editionId: string): boolean => {
 
 const TEAM_SAMPLE_SLIPS: Readonly<Record<string, readonly string[]>> = {
   "team-buttress-bts-1-mech": ["The 'Mech sheet lists 79 tons of parts; the tracked vehicle frame weighs 1 ton more than the 'Mech frame (engine shielding), so 1 ton is unused in 'Mech mode."],
-  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 52 tons of standard parts. The shared 60-ton super-heavy frame adds 6 tons of structure (12 in all) as a class rule, for 58 tons; the last 2 tons are unused in 'Mech mode, because the VTOL-only parts (rotor 6, controls 3, vehicle engine shielding 3) weigh 2 tons more than the 'Mech-only parts (gyro 3, cockpit 3, jump jets 4)."],
+  "team-glacis-glc-1-mech": ["The 'Mech sheet lists 54 tons, with the 2-ton small shield. The shared 60-ton super-heavy frame adds 6 tons of structure (12 in all) as a class rule, for 60 tons. The shield is a 'Mech-mode item: the VTOL-only parts (rotor 6, controls 3, vehicle engine shielding 3) weigh 2 tons more than the other 'Mech-only parts (gyro 3, cockpit 3, jump jets 4), and the shield takes those 2 tons."],
 };
 
 /** The ready-made list rows an edition shows: each sample it offers that has a Classic 'Mech or vehicle record. */

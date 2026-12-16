@@ -344,11 +344,11 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Structure", value: "12 tons (20%) in both modes; standard 'Mech sheet lists 6 tons" },
         { label: "Conversion gear", value: "9 tons (15% of mass), body in VTOL mode, center torso in 'Mech mode" },
         { label: "Heat sinks", value: "10 single" },
-        { label: "Armament", value: "2 medium lasers, 1 LRM-10, 1 TAG" },
+        { label: "Armament", value: "2 medium lasers, 1 LRM-10, 1 TAG; small shield in the left arm in 'Mech mode" },
         { label: "Ammunition", value: "2 tons LRM-10 (24 shots)" },
         { label: "Armour", value: "11 tons standard (176 points)" },
-        { label: "Battle Value", value: "VTOL 1,197; 'Mech 1,272" },
-        { label: "Cost", value: "VTOL 23,992,500; 'Mech 16,395,680 C-bills" },
+        { label: "Battle Value", value: "VTOL 1,197; 'Mech 1,350" },
+        { label: "Cost", value: "VTOL 23,992,500; 'Mech 16,535,680 C-bills" },
       ],
       sections: [
         {
@@ -357,7 +357,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Capabilities",
-          text: "The 240-rated XL fusion engine weighs 9 tons in VTOL mode with vehicle shielding and 6 tons in 'Mech mode. It gives VTOL cruise 7 and flank 11, and 'Mech walk 4 and run 6. Four jump jets give jump 4 in 'Mech mode; no jump MP comes from the rotor. The Glacis carries two medium lasers, an LRM-10 with 2 tons of ammunition (24 shots) and a TAG, with 11 tons of standard armour (176 points) and 10 single heat sinks. The 60-ton super-heavy frame uses 12 tons of structure in both modes, a fifth of the hull. The standard 'Mech sheet lists 6 tons of structure for a 60-ton 'Mech; the class rule uses the shared 12-ton frame instead. Both record sheets carry the same weapons and the same 176 armour points. Battle Value is 1,197 in VTOL mode and 1,272 in 'Mech mode.",
+          text: "The 240-rated XL fusion engine weighs 9 tons in VTOL mode with vehicle shielding and 6 tons in 'Mech mode. It gives VTOL cruise 7 and flank 11, and 'Mech walk 4 and run 6. Four jump jets give jump 4 in 'Mech mode; no jump MP comes from the rotor. The Glacis carries two medium lasers, an LRM-10 with 2 tons of ammunition (24 shots) and a TAG, with 11 tons of standard armour (176 points) and 10 single heat sinks. The 60-ton super-heavy frame uses 12 tons of structure in both modes, a fifth of the hull. The standard 'Mech sheet lists 6 tons of structure for a 60-ton 'Mech; the class rule uses the shared 12-ton frame instead. Both record sheets carry the same weapons and the same 176 armour points. In 'Mech mode a 2-ton small shield on the left arm (Damage Absorption 3, Damage Capacity 11) takes the tonnage the VTOL spends on its heavier rotor and controls; it is a sloped plate, the glacis the machine is named for. Battle Value is 1,197 in VTOL mode and 1,350 in 'Mech mode.",
         },
         {
           heading: "Mode change and damage",
@@ -375,7 +375,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       notes: [
         "Approved class with settled VTOLAM rules (docs/fan-tro-transformables.md section 5.1). Record sheets are built for both modes; use the Record sheet buttons above.",
         "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Glacis is the 60-ton Advanced-rules sample.",
-        "The 'Mech sheet lists 52 tons of standard parts. The shared 60-ton super-heavy frame adds 6 tons of structure (12 in all) as a class rule, for 58 tons; the last 2 tons are unused in 'Mech mode, because the VTOL-only parts (rotor 6, controls 3, vehicle engine shielding 3) weigh 2 tons more than the 'Mech-only parts (gyro 3, cockpit 3, jump jets 4).",
+        "The 'Mech sheet lists 54 tons, with the 2-ton small shield. The shared 60-ton super-heavy frame adds 6 tons of structure (12 in all) as a class rule, for 60 tons. The shield is a 'Mech-mode item: the VTOL-only parts (rotor 6, controls 3, vehicle engine shielding 3) weigh 2 tons more than the other 'Mech-only parts (gyro 3, cockpit 3, jump jets 4), and the shield takes those 2 tons.",
         "The name is checked on 15 December 2026: no canon unit called Glacis was found on Sarna.",
       ],
     },
