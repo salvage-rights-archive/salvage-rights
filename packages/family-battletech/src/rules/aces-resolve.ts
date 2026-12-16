@@ -36,7 +36,7 @@ import { renderFilter, renderUse } from "./aces-card";
 import type { AcesCard, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TargetRule, TokenUse } from "./aces-card";
 import { physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackerMove, AttackResult, TargetMove } from "./as-attack";
-import { attackDamage, canUseIf, crippled, currentIf, currentMove, currentOv, isImmobile, newPlayState, tracksHeat } from "./as-play";
+import { attackDamage, canUseIf, crippled, currentIf, currentMove, currentOv, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
 import type { PlayState } from "./as-play";
 import type { AsCard, AsDamage } from "./as-unit";
 
@@ -888,13 +888,19 @@ export function physicalOptions(c: AsCard): AsPhysicalType[] {
 function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "indirect", spotter?: TableUnit): AttackResult {
   const u = run.unit;
   const t = targetMoveOf(target);
-  const flags: AsAttackFlag[] = [...(target.attackFlags ?? []), ...(kind === "indirect" ? (["indirect"] as const) : [])];
+  const distance = kind === "physical" ? 0 : inches(run, target);
+  const tag = kind === "indirect" && spotter && spotter.id !== u.id ? tagRange(spotter.card) : 0;
+  const flags: AsAttackFlag[] = [
+    ...(target.attackFlags ?? []),
+    ...(kind === "indirect" ? (["indirect"] as const) : []),
+    ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
+  ];
   const jets = specialValue(target.card, "JMPS") - specialValue(target.card, "JMPW");
   return targetNumber({
     skill: u.skill ?? DEFAULT_SKILL,
     attackerType: u.card.type,
     attackerMove: attackerMoveOf(u),
-    distance: kind === "physical" ? 0 : inches(run, target),
+    distance,
     targetType: target.card.type,
     targetTmm: t.tmm,
     targetMove: t.move,
@@ -905,6 +911,8 @@ function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "in
     flags,
     ...(kind === "indirect" && spotter ? { spotterMove: attackerMoveOf(spotter), spotterType: spotter.card.type } : {}),
     ...(kind === "physical" ? { physical: physicalKind(u.card) } : {}),
+    targetLarge: isLarge(target.card),
+    attackerLarge: isLarge(u.card),
   });
 }
 

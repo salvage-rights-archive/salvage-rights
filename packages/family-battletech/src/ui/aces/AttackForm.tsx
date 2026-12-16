@@ -14,17 +14,20 @@ import {
   edgeLeft,
   enemiesOf,
   hasPilotEdge,
+  combatOf,
   heatAfterAttack,
   indirectDamage,
+  isMissileAttacker,
   minimalDelivers,
   physicalHit,
+  pointDefensePoints,
   recordAttack,
   rollHits,
   weaponDamage,
 } from "../../rules/aces-combat";
 import type { AttackRecord } from "../../rules/aces-combat";
 import { physicalOptions } from "../../rules/aces-resolve";
-import { canUseIf, currentOv, isSubmergedCard, isWaterOnly, tracksHeat } from "../../rules/as-play";
+import { canUseIf, currentOv, currentRear, isSubmergedCard, isWaterOnly, tagRange, tracksHeat } from "../../rules/as-play";
 import { resolveMultipleRolls } from "../../rules/as-attack";
 import { forceOf, turnStateOf, unitById } from "../../rules/aces-turn";
 import type { Apply } from "./ActivationCard";
@@ -246,21 +249,31 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
   const [ov, setOv] = useState(0);
   const [spotterId, setSpotterId] = useState("");
   const [alsoSpotting, setAlsoSpotting] = useState(false);
+  const [rearAttack, setRearAttack] = useState(false);
   const target = enemies.find((e) => e.id === targetId);
   const distance = Number.parseFloat(distanceText);
   const indirect = kind === "indirect";
   const physical = kind !== "weapon" && !indirect;
+  const rearAvailable = currentRear(attacker.play, attacker.card) !== null;
+  const usingRear = kind === "weapon" && rearAvailable && rearAttack;
   const heats = tracksHeat(attacker.card);
   const maxOv = currentOv(attacker.play, attacker.card);
   const usable = target !== undefined && (physical || (Number.isFinite(distance) && distance >= 0));
-  const flags: AsAttackFlag[] = indirect && alsoSpotting ? [...terrain, "also-spotting"] : terrain;
+  const flags: AsAttackFlag[] = [
+    ...terrain,
+    ...(usingRear ? (["rear"] as const) : []),
+    ...(indirect && alsoSpotting ? (["also-spotting"] as const) : []),
+  ];
   const spotter = spotters.find((u) => u.id === spotterId);
   const tn = usable ? attackTn(attacker, target, indirect ? "indirect" : physical ? "physical" : "weapon", physical ? 0 : distance, flags, physical ? kind : undefined, spotter) : undefined;
-  const wd = usable && !physical && !indirect ? weaponDamage(attacker, distance, ov) : undefined;
+  const wd = usable && !physical && !indirect ? weaponDamage(attacker, distance, usingRear ? 0 : ov, usingRear) : undefined;
   const ind = indirect ? indirectDamage(attacker) : undefined;
   const damage = !usable ? 0 : physical ? physicalHit(attacker, target, kind).toTarget : indirect ? (ind?.total ?? 0) : (wd?.total ?? 0);
   const costs = usable && physical ? physicalHit(attacker, target, kind) : undefined;
-  const used = indirect || physical ? 0 : ov;
+  const used = indirect || physical || usingRear ? 0 : ov;
+  const pnt = target ? pointDefensePoints(target.card) : 0;
+  const pntLeft = target ? Math.max(0, pnt - (combatOf(game).pntUsed?.[target.id] ?? 0)) : 0;
+  const pntApplies = target !== undefined && pnt > 0 && pntLeft > 0 && !target.play.shutdown && !physical && isMissileAttacker(attacker.card);
 
   return (
     <section className="aces-card" aria-label={`${attacker.name} attacks`}>
@@ -300,6 +313,17 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
               <input id="atk-distance" type="number" inputMode="decimal" min={0} step="any" value={distanceText} onChange={(e) => { setDistanceText(e.target.value); }} />
             </div>
           )}
+          {rearAvailable && kind === "weapon" && (
+            <label className="bt-check" htmlFor="atk-using-rear">
+              <input id="atk-using-rear" type="checkbox" checked={rearAttack} onChange={(e) => { setRearAttack(e.target.checked); }} />
+              Use the REAR special: REAR damage, TN +1 for ground units, no Overheat, no forward attack this turn
+            </label>
+          )}
+          {pntApplies && (
+            <p className="bt-hint" role="note">
+              {`${target?.name ?? "The target"} has PNT${String(pnt)}: ${String(pntLeft)} defensive point${pntLeft === 1 ? "" : "s"} left this turn. PNT reduces this missile attack when the attack is recorded.`}
+            </p>
+          )}
           {indirect && (
             <>
               <div className="bt-field">
@@ -307,7 +331,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
                 <select id="atk-spotter" value={spotterId} onChange={(e) => { setSpotterId(e.target.value); }}>
                   <option value="">Choose a spotter</option>
                   {spotters.map((u) => (
-                    <option key={u.id} value={u.id}>{u.name}</option>
+                    <option key={u.id} value={u.id}>{`${u.name}${tagRange(u.card) > 0 ? " (TAG)" : ""}`}</option>
                   ))}
                 </select>
               </div>
@@ -317,7 +341,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
               </label>
             </>
           )}
-          {heats && !physical && !indirect && maxOv > 0 && (
+          {heats && !physical && !indirect && !usingRear && maxOv > 0 && (
             <div className="bt-field">
               <label htmlFor="atk-ov">Overheat to use</label>
               <select id="atk-ov" value={String(ov)} onChange={(e) => { setOv(Number.parseInt(e.target.value, 10)); }}>

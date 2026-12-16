@@ -52,6 +52,10 @@ export interface AttackInput {
   /** The attacker's heat level and Fire Control hits, for weapon attacks. */
   heat?: number;
   fireControlHits?: number;
+  /** The attacker is Large (LG, VLG, SLG): its physical attacks take +1 (ASCE p. 64). */
+  attackerLarge?: boolean;
+  /** The target is Large (LG, VLG, SLG): attacks against it take -1 (ASCE p. 64). */
+  targetLarge?: boolean;
   /** Terrain and situation terms the player or the game has settled. */
   flags?: AsAttackFlag[];
   /** Indirect fire: how the spotting unit moved, its own movement term counts (Aces p. 3). */
@@ -178,6 +182,8 @@ export function targetNumber(input: AttackInput): AttackResult {
     }
   }
 
+  if (input.targetLarge) parts.push({ id: "target-large", label: AS_ATTACK_FLAGS["target-large"].label, value: AS_ATTACK_FLAGS["target-large"].value, cite: asceCite(64) });
+  if (physical !== undefined && input.attackerLarge) parts.push({ id: "attacker-large", label: "Attacker is large (physical attack)", value: 1, cite: asceCite(64) });
   const targetRow = AS_TARGET_TYPE_ROWS[input.targetType];
   if (targetRow) parts.push(part("target-type", targetRow, targetRow.value));
 

@@ -14,7 +14,7 @@
 //   is still settled by its card, which says why it does not fire, and its card is cycled (p. 19).
 // - Emplacements, artillery and Battlefield Support cards attack after the units (pp. 20-21); they are not run here.
 // - Heat is worked out with the damage: crippled never depends on heat, so the order of steps 2 and 3 changes nothing.
-import { AS_PHYSICAL_TYPES, AS_HIT_LIMITS, AS_HEAT } from "../data/alpha-strike";
+import { AS_PHYSICAL_TYPES, AS_HIT_LIMITS, AS_HEAT, asceCite } from "../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { cycle, mulberry32, nextCombat, reveal } from "./aces-deck";
 import type { Activatable, Pick as NextUnit } from "./aces-deck";
@@ -25,10 +25,11 @@ import { attackerMoveOf, damageAt, emptySheet, specialValue, targetMoveOf } from
 import type { CombatContext, StrategyContext, StrategyDecision, TableUnit } from "./aces-resolve";
 import { addLog, deckCards, forceOf, isAlly, logLine, otherForce, toTable, topCard, turnStateOf, withTurnState, currentCommand } from "./aces-turn";
 import type { TurnRecords } from "./aces-turn";
-import { applyEndPhase, crippled, currentIf, escape, stage, tracksHeat, withdraws } from "./as-play";
+import { applyEndPhase, crippled, currentIf, currentRear, escape, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
 import type { PlayEvent, RollKind } from "./as-play";
 import { physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
+import type { AsCard } from "./as-unit";
 
 export const COMBAT_CITE = {
   order: { cite: "Aces p. 18; Alpha Strike Quick-Start Rules, p. 13", checked: "page" },
@@ -44,7 +45,7 @@ export const COMBAT_CITE = {
 } as const;
 
 const inPlay = (u: GameUnit): boolean => !u.play.destroyed && !u.play.escaped;
-const freshCombat = (): CombatState => ({ done: {}, pips: [] });
+const freshCombat = (): CombatState => ({ done: {}, pips: [], pntUsed: {}, scanned: {} });
 const freshEnd = (): EndState => ({ step: 1, rolls: {}, rerolled: {}, drawn: 0 });
 
 export const combatOf = (game: AcesGame): CombatState => turnStateOf(game).combat ?? freshCombat();
@@ -58,6 +59,35 @@ export const withEnd = (game: AcesGame, change: (e: EndState) => EndState): Aces
 export function combatSides(game: AcesGame): { first: ForceName; second: ForceName } {
   const winner = game.initiative?.turn === game.turn ? game.initiative.winner : "player";
   return { first: otherForce(winner), second: winner };
+}
+
+// ---- Scanning waypoints --------------------------------------------------------------------------------------------------------
+
+const PROBE_SCAN_RANGES: Record<string, number> = { LPRB: 8, PRB: 12, BH: 16, WAT: 8 };
+export const SCAN_BASE_RANGE = 4;
+export const SCAN_RANGE_CITE = "Aces p. 24";
+
+/** How far a unit can scan a Waypoint this turn (Aces p. 24): 4 inches, 8 with LPRB or WAT, 12 with PRB, 16 with BH. */
+export function scanRange(card: Pick<AsCard, "specials">): number {
+  let best = SCAN_BASE_RANGE;
+  for (const s of card.specials) {
+    const range = PROBE_SCAN_RANGES[s.code];
+    if (range !== undefined && range > best) best = range;
+  }
+  return best;
+}
+
+/** Can this unit scan a Waypoint at that distance: not sprinting, and within its scan range (Aces p. 24). */
+export const canScanWaypoint = (unit: Pick<GameUnit, "card" | "play">, distance: number): boolean =>
+  unit.play.moved?.mode !== "sprint" && Number.isFinite(distance) && distance >= 0 && distance <= scanRange(unit.card);
+
+/** Records a unit scanning a Waypoint within its scan range: one Waypoint a unit a turn, and none while it sprints (Aces p. 24). */
+export function scanWaypoint(game: AcesGame, unitId: string, letter: string, distance: number): AcesGame {
+  const u = [...game.sides.player.units, ...game.sides.automated.units].find((x) => x.id === unitId);
+  const label = letter.trim();
+  if (!u || !inPlay(u) || u.flags.mountedIn || label === "" || !canScanWaypoint(u, distance) || combatOf(game).scanned?.[u.id] !== undefined) return game;
+  const next = withCombat(game, (c) => ({ ...c, scanned: { ...(c.scanned ?? {}), [u.id]: label } }));
+  return addLog(next, logLine(game, `${u.name} scans Waypoint ${label} at ${String(distance)}" (scan range ${String(scanRange(u.card))}").`, SCAN_RANGE_CITE));
 }
 
 /** Why a unit cannot attack this turn, in our words; null when it can. */
@@ -180,13 +210,22 @@ export interface WeaponDamage {
   rollsMinimal: boolean;
 }
 
-/** The damage a weapon attack deals at a distance with an Overheat, from the unit's current values. */
-export function weaponDamage(u: GameUnit, distance: number, ov: number): WeaponDamage {
+/** One damage figure as a number: 0*, minimal, is 0.5; a missing figure is 0. */
+const figure = (d: AsCard["damage"]["s"]): number => (d === null ? 0 : d.minimal ? 0.5 : d.value);
+
+/** A damage bracket from a REAR special's figures, at the range bracket of a distance. */
+function rearAt(d: AsCard["damage"] | null, bracket: RangeId | null): number {
+  if (!d || !bracket || bracket === "E") return 0;
+  return figure(bracket === "S" ? d.s : bracket === "M" ? d.m : d.l);
+}
+
+/** The damage a weapon attack deals at a distance with an Overheat, from the unit's current values; a REAR attack uses REAR figures and no OV. */
+export function weaponDamage(u: GameUnit, distance: number, ov: number, rear = false): WeaponDamage {
   const bracket = rangeBracket(distance);
-  const raw = damageAt(toTable(u), distance);
+  const raw = rear ? rearAt(currentRear(u.play, u.card), bracket) : damageAt(toTable(u), distance);
   const minimal = raw > 0 && raw < 1;
   const base = minimal ? 0 : raw;
-  const ovAdds = bracket === "S" || bracket === "M" || (bracket === "L" && u.card.specials.some((s) => s.code === "OVL")) ? Math.max(0, ov) : 0;
+  const ovAdds = !rear && (bracket === "S" || bracket === "M" || (bracket === "L" && u.card.specials.some((s) => s.code === "OVL"))) ? Math.max(0, ov) : 0;
   // ASCE p. 48 has the 0* 1D6 rolled every time a successful attack is made at a 0* bracket, and p. 53 has OV add its points on top of the
   // printed value, so a 0* bracket with OV still rolls. Where the books leave it open (p. 174 only names the roll), we do not let a failed
   // 0* roll wipe out the OV: the OV points are delivered either way and the roll decides only the one point of the 0*.
@@ -202,6 +241,36 @@ export function indirectDamage(u: GameUnit): { total: number; rollsMinimal: bool
 /** The 1D6 of a minimal (0*) hit: 4 or higher delivers a single point, otherwise the hit delivers nothing (ASCE p. 48; Quick-Start p. 21). */
 export const minimalDelivers = (roll: number): boolean => roll >= 4;
 
+/** A unit with IF, LRM or SRM makes missile attacks that PNT can engage (ASCE pp. 87-88, errata v7.02). */
+export const isMissileAttacker = (card: Pick<AsCard, "specials">): boolean =>
+  ["IF", "LRM", "SRM"].some((code) => card.specials.some((s) => s.code === code));
+
+/** The PNT rating: the defensive points it generates each turn. */
+export function pointDefensePoints(card: Pick<AsCard, "specials">): number {
+  const pnt = card.specials.find((s) => s.code === "PNT");
+  return pnt ? Math.max(0, Number.parseInt(pnt.values[0] ?? "0", 10) || 0) : 0;
+}
+
+export interface PointDefenseOutcome {
+  damage: number;
+  spent: number;
+  eliminated: boolean;
+  /** Target Number modifier the missile attack takes (only for other incoming missiles with 1 point). */
+  tn: number;
+}
+
+/** Spends PNT defensive damage points against one incoming missile (ASCE pp. 87-88, errata v7.02). */
+export function spendPointDefense(rating: number, mode: "weapon" | "other", damage: number, remaining = rating): PointDefenseOutcome {
+  const left = Math.max(0, Math.min(rating, remaining));
+  if (rating <= 0 || left <= 0 || damage <= 0) return { damage, spent: 0, eliminated: false, tn: 0 };
+  if (mode === "weapon") {
+    if (damage <= 1) return { damage, spent: 0, eliminated: false, tn: 0 };
+    return { damage: Math.max(1, damage - 1), spent: 1, eliminated: false, tn: 0 };
+  }
+  if (left >= 2) return { damage: 0, spent: 2, eliminated: true, tn: 0 };
+  return { damage: Math.floor(damage / 2), spent: 1, eliminated: false, tn: 1 };
+}
+
 /** Heat a unit would carry after this attack, for the shutdown hint: current heat, the Overheat, an engine hit and the outside heat staged on it (ASCE p. 53; Aces p. 19). */
 export const heatAfterAttack = (u: GameUnit, ov: number): number =>
   u.play.heat + ov + (u.play.crits.engine >= 1 ? 1 : 0) + Math.min(AS_HEAT.externalCap, u.play.staged.reduce((sum, h) => sum + (h.heat ?? 0), 0));
@@ -213,6 +282,12 @@ export const heatAfterAttack = (u: GameUnit, ov: number): number =>
 export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | "physical" | "indirect", distance: number, flags: readonly AsAttackFlag[], physical?: AsPhysicalType, spotter?: GameUnit): AttackResult {
   const t = targetMoveOf(toTable(target));
   const jets = specialValue(target.card, "JMPS") - specialValue(target.card, "JMPW");
+  const tag = kind === "indirect" && spotter && spotter.id !== attacker.id ? tagRange(spotter.card) : 0;
+  const allFlags: AsAttackFlag[] = [
+    ...flags,
+    ...(kind === "indirect" ? (["indirect"] as const) : []),
+    ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
+  ];
   return targetNumber({
     skill: attacker.skill,
     attackerType: attacker.card.type,
@@ -225,9 +300,11 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
     stealth: target.card.specials.some((s) => s.code === "STL"),
     heat: tracksHeat(attacker.card) ? attacker.play.heat : 0,
     fireControlHits: attacker.play.crits.fireControl,
-    flags: [...flags, ...(kind === "indirect" ? (["indirect"] as const) : [])],
+    flags: allFlags,
     ...(kind === "indirect" && spotter ? { spotterMove: attackerMoveOf(toTable(spotter)), spotterType: spotter.card.type } : {}),
     ...(kind === "physical" ? { physical: physical ?? "standard" } : {}),
+    targetLarge: isLarge(target.card),
+    attackerLarge: isLarge(attacker.card),
   });
 }
 
@@ -303,9 +380,28 @@ export function attackLine(game: AcesGame, r: AttackRecord): string {
 export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   // The Edge pip is spent now, with the attack, not before the roll (Aces p. 24).
   const game = r.pip === true ? addPip(start, r.attackerId) : start;
-  const delivered = r.rolls !== undefined ? (r.successes ?? 0) > 0 : r.hit === true;
-  const damage = delivered ? Math.max(0, r.damage ?? 0) : 0;
-  const critCheck = delivered && (r.natural12 === true || r.physical === "anti-mech");
+  const rawDelivered = r.rolls !== undefined ? (r.successes ?? 0) > 0 : r.hit === true;
+  let damage = rawDelivered ? Math.max(0, r.damage ?? 0) : 0;
+  const attacker = [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === r.attackerId);
+  const targetUnit = [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === r.targetId);
+  const combat = combatOf(game);
+  let pntSpent = 0;
+  let pntEliminated = false;
+  const lines: GameLogLine[] = [];
+  if (rawDelivered && damage > 0 && attacker && targetUnit && (r.kind === "weapon" || r.kind === "indirect") && isMissileAttacker(attacker.card) && !targetUnit.play.shutdown) {
+    const rating = pointDefensePoints(targetUnit.card);
+    const used = combat.pntUsed?.[targetUnit.id] ?? 0;
+    const result = spendPointDefense(rating, "weapon", damage, Math.max(0, rating - used));
+    if (result.spent > 0) {
+      const before = damage;
+      damage = result.damage;
+      pntSpent = result.spent;
+      pntEliminated = result.eliminated;
+      lines.push(logLine(game, `${targetUnit.name}: PNT${String(rating)} spends ${String(result.spent)} defensive point${result.spent === 1 ? "" : "s"} against the missile attack; damage ${String(before)} to ${String(result.damage)}${result.eliminated ? " (attack eliminated)" : ""}.`, asceCite("87-88")));
+    }
+  }
+  const delivered = rawDelivered && !pntEliminated;
+  const critCheck = delivered && damage > 0 && (r.natural12 === true || r.physical === "anti-mech");
   const attackerDamage = r.attackerDamage ?? 0;
   const stageOn = (u: GameUnit): GameUnit => {
     if (u.id === r.targetId && delivered && damage > 0) return { ...u, play: { ...u.play, staged: [...u.play.staged, { damage, ...(critCheck ? { critCheck: true } : {}) }] } };
@@ -313,8 +409,7 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
     return u;
   };
   const sides = { player: { ...game.sides.player, units: game.sides.player.units.map(stageOn) }, automated: { ...game.sides.automated, units: game.sides.automated.units.map(stageOn) } };
-  const attacker = [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === r.attackerId);
-  const lines: GameLogLine[] = [logLine(game, attackLine(game, r), COMBAT_CITE.steps.cite)];
+  lines.unshift(logLine(game, attackLine(game, { ...r, damage }), COMBAT_CITE.steps.cite));
   let decks = game.decks;
   if (attacker && game.decks.decks.some((d) => d.unitId === attacker.id)) {
     const cycled = cycle(game.decks, attacker.id, (id) => [...game.sides.player.units, ...game.sides.automated.units].some((u) => u.id === id && inPlay(u)));
@@ -326,6 +421,7 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
   return addLog(
     withCombat({ ...next, sight: emptySheet() }, (c) => {
       const rest = { ...c, done: { ...c.done, [r.attackerId]: { weapon, ov: r.ov ?? 0, ...(r.targetId && r.kind !== "none" ? { target: r.targetId } : {}) } } };
+      if (pntSpent > 0 && targetUnit) rest.pntUsed = { ...(c.pntUsed ?? {}), [targetUnit.id]: (c.pntUsed?.[targetUnit.id] ?? 0) + pntSpent };
       delete rest.active;
       return rest;
     }),
