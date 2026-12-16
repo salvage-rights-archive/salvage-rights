@@ -82,6 +82,12 @@ export const isSubmergedCard = (card: Pick<AsCard, "move">): boolean => card.mov
 
 /** True when the unit may use its IF special: a submerged submarine cannot fire SRM, LRM or their IF attack underwater. */
 export const canUseIf = (card: Pick<AsCard, "move" | "specials">): boolean => !isSubmergedCard(card) && card.specials.some((s) => s.code === "IF");
+
+/** Large (LG, VLG, SLG): attacks against it take -1, its physical attacks take +1 (ASCE p. 64). */
+export const isLarge = (card: Pick<AsCard, "specials">): boolean => card.specials.some((s) => s.code === "LG" || s.code === "VLG" || s.code === "SLG");
+
+/** TAG reaches Medium (24 inches); Light TAG reaches Short (6 inches). 0 without either. */
+export const tagRange = (card: Pick<AsCard, "specials">): number => (card.specials.some((s) => s.code === "TAG") ? 24 : card.specials.some((s) => s.code === "LTAG") ? 6 : 0);
 const typeOf = (card: AsCard) => AS_UNIT_TYPES.find((t) => t.code === card.type);
 export const tracksHeat = (card: AsCard): boolean => typeOf(card)?.heat === true;
 const isVehicle = (card: AsCard): boolean => card.type === "CV" || card.type === "SV";
@@ -121,9 +127,9 @@ export function currentIf(state: PlayState, card: AsCard): AsDamage {
   return d;
 }
 
-/** The specials whose figures are damage values and so lose 1 to a Weapon Hit (ASCE errata v7.02, p. 50: AC, FLK, HT, IF, LRM, SRM, TOR, TUR).
+/** The specials whose figures are damage values and so lose 1 to a Weapon Hit (ASCE errata v7.02, p. 50: AC, FLK, HT, IF, LRM, REAR, SRM, TOR, TUR).
  * ARTX is on the book's list but its number on a card is a count of weapons, not a damage value, so it is left alone. */
-const WEAPON_HIT_SPECIALS = ["AC", "FLK", "HT", "IF", "LRM", "SRM", "TOR", "TUR"];
+const WEAPON_HIT_SPECIALS = ["AC", "FLK", "HT", "IF", "LRM", "REAR", "SRM", "TOR", "TUR"];
 
 const parseSpecialDamage = (raw: string | undefined): AsDamage => {
   if (raw === undefined) return null;
@@ -137,6 +143,15 @@ export function currentTurret(state: PlayState, card: AsCard): AsCard["damage"] 
   const turret = currentSpecials(state, card).find((s) => s.code === "TUR");
   if (!turret) return null;
   let d = { s: parseSpecialDamage(turret.values[0]), m: parseSpecialDamage(turret.values[1]), l: parseSpecialDamage(turret.values[2]) };
+  if (isVehicle(card) && state.crits.engine >= 1) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l) };
+  return d;
+}
+
+/** The REAR damage values now, with Weapon Hits and a vehicle's engine hit applied (ASCE p. 50; errata v7.02, p. 51). Null with no REAR. */
+export function currentRear(state: PlayState, card: AsCard): AsCard["damage"] | null {
+  const rear = currentSpecials(state, card).find((s) => s.code === "REAR");
+  if (!rear) return null;
+  let d = { s: parseSpecialDamage(rear.values[0]), m: parseSpecialDamage(rear.values[1]), l: parseSpecialDamage(rear.values[2]) };
   if (isVehicle(card) && state.crits.engine >= 1) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l) };
   return d;
 }

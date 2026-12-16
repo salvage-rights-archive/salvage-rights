@@ -131,6 +131,10 @@ export interface CombatState {
   active?: { unitId: string; terrain: Record<string, string[]> };
   /** Pilots who have added a pip to an attack roll this phase: once a Combat Phase (p. 24). */
   pips: string[];
+  /** PNT defensive points spent this turn, by target unit id (ASCE pp. 87-88, errata v7.02). */
+  pntUsed?: Record<string, number>;
+  /** Waypoint each unit has scanned this turn, by unit id (Aces p. 24: one Waypoint a turn). */
+  scanned?: Record<string, string>;
   /** The support step after the units attack: the Battlefield Support cards played this turn, and whether the players have closed it (pp. 20-21). */
   support?: { resolved: { card: string; target: string; hit: boolean }[]; closed?: boolean };
 }

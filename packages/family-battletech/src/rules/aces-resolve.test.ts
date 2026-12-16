@@ -515,6 +515,25 @@ describe("Aces combat and command resolver", () => {
     for (const [name, c, expected] of rows) expect(play(c, { inches: { far: 30 } }).decision, name).toMatchObject(expected);
   });
 
+  it("adds a TAG spotter's -1 to an indirect attack in range, and marks attacks on a Large target -1", () => {
+    const blank = { s: { value: 0 }, m: { value: 0 }, l: { value: 0 } };
+    const card = combatCard({ zone: null, flags: ["indirect-if-none"] });
+    const lobber = unit("lobber", { damage: blank, specials: iff });
+    const tag = (code: "TAG" | "LTAG"): AsCard["specials"] => [{ code, values: [], raw: code }];
+    const indirect = (code: "TAG" | "LTAG", far: number) => {
+      const eye = unit("eye", { moved: 0, specials: tag(code) });
+      const ctx = fight(card, [unit("far", { moved: 1 })], { unit: lobber, allies: [eye], indirect: { target: "far", spotter: "eye" } });
+      return play(ctx, { inches: { far } }).decision.tn?.parts ?? [];
+    };
+    expect(indirect("TAG", 20)).toContainEqual(expect.objectContaining({ id: "tag-spotter", value: -1 }));
+    expect(indirect("TAG", 25).some((p) => p.id === "tag-spotter")).toBe(false);
+    expect(indirect("LTAG", 6).some((p) => p.id === "tag-spotter")).toBe(true);
+    expect(indirect("LTAG", 7).some((p) => p.id === "tag-spotter")).toBe(false);
+    const large = unit("large", { specials: [{ code: "LG", values: [], raw: "LG" }] });
+    const { decision } = play(fight(combatCard(anyZone), [large]), { inches: { large: 10 } });
+    expect(decision.tn?.parts ?? []).toContainEqual(expect.objectContaining({ id: "target-large", value: -1 }));
+  });
+
   it("makes an emplacement use the command card zone and keys, with its -1 to hit counted once (pp. 6, 20)", () => {
     const gun = unit("gun", { type: "BD", specials: [{ code: "IMMOBILE", values: [], raw: "IMMOBILE" }] });
     const cmd = { ...command({}), support: { ...command({}).support, emplacements: { rings: [8], keys: [stat("fewest", "armor")] } } };
