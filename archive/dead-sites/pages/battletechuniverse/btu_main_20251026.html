@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-gb">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Chrome, Firefox OS and Opera -->
+<meta name="theme-color" content="#171717">
+<!-- Windows Phone -->
+<meta name="msapplication-navbutton-color" content="#171717">
+<!-- iOS Safari -->
+<meta name="apple-mobile-web-app-status-bar-style" content="#171717">
+
+<title>Battletech Universe - HPG uplink</title>
+
+
+	<link rel="canonical" href="https://www.battletechuniverse.org/">
+
+<!--
+	phpBB style name: HexagonReborn
+	Based on style:   prosilver (this is the default phpBB3 style)
+	Original author:  Tom Beddard ( http://www.subBlue.com/ )
+	Modified by:	  MannixMD @MannixMD
+-->
+
+<link href="./assets/css/font-awesome.min.css?assets_version=26" rel="stylesheet">
+<link href="./styles/HexagonReborn/theme/stylesheet.css?assets_version=26" rel="stylesheet">
+<link href="./styles/HexagonReborn/theme/css/hexagon.css" rel="stylesheet">
+<link rel="stylesheet" href="//fonts.googleapis.com/css?family=Roboto:normal,bold" />
+
+
+
+
+
+<!--[if lte IE 9]>
+	<link href="./styles/HexagonReborn/theme/tweaks.css?assets_version=26" rel="stylesheet">
+<![endif]-->
+
+
+
+
+
+</head>
+<!--
+ Options: YES | NO
+ Options: YES | NO
+ Options: YES | NO
+ Options: TOP | BOTTOM
+ Options: LEFT | RIGHT
+ Options: NAVIGATION | HEADBAR
+
+-->
+
+<body id="phpbb" class="nojs notouch section-index ltr ">
+	
+<div id="wrap" class="wrap">
+
+<div id="myNav" class="overlay">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div class="overlay-content">
+  <ul role="menu">
+			<li class="rightside responsive-hide"  data-skip-responsive="true">
+			<a href="./ucp.php?mode=login&amp;redirect=index.php&amp;sid=a1143a0d65c11c50108fd971e5ced790" title="Login" accesskey="x" role="menuitem">
+				<i class="icon fa-power-off fa-fw" aria-hidden="true"></i><span>Login</span>
+			</a>
+		</li>
+					<li class="rightside responsive-hide" data-skip-responsive="true">
+				<a href="./ucp.php?mode=register&amp;sid=a1143a0d65c11c50108fd971e5ced790" role="menuitem">
+					<i class="icon fa-pencil-square-o  fa-fw" aria-hidden="true"></i><span>Register</span>
+				</a>
+			</li>
+															<li data-skip-responsive="true">
+			<a href="/app.php/help/faq?sid=a1143a0d65c11c50108fd971e5ced790" rel="help" title="Frequently Asked Questions" role="menuitem">
+				<i class="icon fa-question-circle fa-fw" aria-hidden="true"></i><span>FAQ</span>
+			</a>
+		</li>
+				
+										  </ul>
+  </div>
+</div>
+
+	<ul id="nav-main" class="nav-main linklist" role="menubar">
+<li class="responsive-show" style="display:none; position:absolute;" onclick="openNav()"><i class="icon fa-ellipsis-v fa-fw" aria-hidden="true"></i></li>
+		<li id="quick-links" class="quick-links dropdown-container responsive-menu responsive-hide hidden" data-skip-responsive="true">
+			<a href="#" class="dropdown-trigger">
+				<i class="icon fa-ellipsis-v" aria-hidden="true"></i><span>Quick links</span>
+			</a>
+			<div class="dropdown">
+				<div class="pointer"><div class="pointer-inner"></div></div>
+				<ul class="dropdown-contents" role="menu">
+					
+					
+										<li class="separator"></li>
+
+									</ul>
+			</div>
+		</li>
+
+				<li class="responsive-hide" data-skip-responsive="true">
+			<a href="/app.php/help/faq?sid=a1143a0d65c11c50108fd971e5ced790" rel="help" title="Frequently Asked Questions" role="menuitem">
+				<i class="icon fa-question-circle fa-fw" aria-hidden="true"></i><span>FAQ</span>
+			</a>
+		</li>
+						
+			<li class="rightside"  data-skip-responsive="true" style="display:block;">
+			<a href="./ucp.php?mode=login&amp;redirect=index.php&amp;sid=a1143a0d65c11c50108fd971e5ced790" title="Login" accesskey="x" role="menuitem">
+				<i class="icon fa-power-off fa-fw" aria-hidden="true"></i><span class="responsive-hide">Login</span>
+			</a>
+		</li>
+					<li class="rightside" data-skip-responsive="true" style="display:block;">
+				<a href="./ucp.php?mode=register&amp;sid=a1143a0d65c11c50108fd971e5ced790" role="menuitem">
+					<i class="icon fa-pencil-square-o  fa-fw" aria-hidden="true"></i><span class="responsive-hide">Register</span>
+				</a>
+			</li>
+						</ul>	<a id="top" class="top-anchor" accesskey="t"></a>
+	
+	<div id="page-header">
+		<div class="headerbar" role="banner">
+	
+							<div class="inner">
+
+			<div id="site-description" class="site-description">
+				<a id="logo" class="logo" href="https://www.battletechuniverse.org" title="BTU">
+					<span class="site_logo"></span>
+				</a>				<h1>Battletech Universe</h1>
+				<p class="site-des"></p>
+				<p class="skiplink"><a href="#start_here">Skip to content</a></p>
+			</div>
+			
+			</div>
+						
+		</div>
+		
+				
+	<ul id="nav-breadcrumbs" class="nav-breadcrumbs linklist navlinks" role="menubar">
+								<li class="breadcrumbs" itemscope itemtype="http://schema.org/BreadcrumbList">
+							<span class="crumb"  itemtype="http://schema.org/ListItem" itemprop="itemListElement" itemscope><a href="https://www.battletechuniverse.org" itemtype="https://schema.org/Thing" itemscope itemprop="item" data-navbar-reference="home"><i class="icon fa-home fa-fw" aria-hidden="true"></i><span itemprop="name">BTU</span></a><meta itemprop="position" content="1" /></span>
+										<span class="crumb"  itemtype="http://schema.org/ListItem" itemprop="itemListElement" itemscope><a href="./index.php?sid=a1143a0d65c11c50108fd971e5ced790" itemtype="https://schema.org/Thing" itemscope itemprop="item" accesskey="h" data-navbar-reference="index"><span itemprop="name">HPG uplink</span></a><meta itemprop="position" content="2" /></span>
+
+								</li>
+		
+		
+					
+											</ul>			   	</div>
+
+	
+	<a id="start_here" class="anchor"></a>
+
+	<div id="page-body" class="page-body" role="main">
+	
+		
+		
+<p class="right responsive-center time">It is currently Sun Oct 26, 2025 12:28 am</p>
+
+
+
+
+	
+				<div class="forabg">
+			<div class="inner">
+			<ul class="topiclist">
+				<li class="header">
+										<dl class="row-item">
+						<dt><div class="list-inner"><a href="./viewforum.php?f=104&amp;sid=a1143a0d65c11c50108fd971e5ced790">COMSTAR HPG UPLINK</a></div></dt>
+						<dd class="topics">Topics<i class="icon fa-file-text-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="posts">Posts<i class="icon fa-commenting-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="lastpost"><span>Last post<i class="icon fa-clock-o fa-fw cat" aria-hidden="true"></i></span></dd>
+					</dl>
+									</li>
+			</ul>
+			<ul class="topiclist forums">
+		
+	
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=72&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">ComStar NewsDesk Discussions</a>
+						<br />Discuss the latest and hottest Battletech &amp; Mecha news releases!													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=310&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Typhoon</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=631&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">shalom itay</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>64</strong>
+								| Posts: <strong>346</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a><br />&laquo; Tue Sep 24, 2024 8:23 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">64 <dfn>Topics</dfn></dd>
+					<dd class="posts">346 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178184&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178184" title="ZOMBIE BATTLETECH COMMUNITY WEBSITE ARISES FROM THE GRAVE!" class="lastsubject">ZOMBIE BATTLETECH COMMUNITY W…</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>																	<a href="./viewtopic.php?p=178184&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178184" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2024-09-25T00:23:30+00:00">Tue Sep 24, 2024 8:23 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=63&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Site Announcements</a>
+						<br />The latest news &amp; announcements at Battletech Universe.													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=631&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">shalom itay</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>8</strong>
+								| Posts: <strong>80</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a><br />&laquo; Tue Apr 09, 2024 1:55 am
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">8 <dfn>Topics</dfn></dd>
+					<dd class="posts">80 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178164&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178164" title="Re: Site Health Announcement" class="lastsubject">Re: Site Health Announcement</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>																	<a href="./viewtopic.php?p=178164&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178164" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2024-04-09T05:55:23+00:00">Tue Apr 09, 2024 1:55 am</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+				</ul>
+			</div>
+		</div>
+	
+				<div class="forabg">
+			<div class="inner">
+			<ul class="topiclist">
+				<li class="header">
+										<dl class="row-item">
+						<dt><div class="list-inner"><a href="./viewforum.php?f=106&amp;sid=a1143a0d65c11c50108fd971e5ced790">BTU INFORMATION CENTER</a></div></dt>
+						<dd class="topics">Topics<i class="icon fa-file-text-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="posts">Posts<i class="icon fa-commenting-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="lastpost"><span>Last post<i class="icon fa-clock-o fa-fw cat" aria-hidden="true"></i></span></dd>
+					</dl>
+									</li>
+			</ul>
+			<ul class="topiclist forums">
+		
+	
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=62&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Battletech Universe Welcome Center</a>
+						<br />New to the site? Start your experience here!													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=310&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Typhoon</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>2</strong>
+								| Posts: <strong>1204</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=3236&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">eLMsm</a><br />&laquo; Thu Sep 08, 2022 10:15 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">2 <dfn>Topics</dfn></dd>
+					<dd class="posts">1204 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=177995&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177995" title="Re: HOW DID YOU FIND OUT ABOUT BTU?" class="lastsubject">Re: HOW DID YOU FIND OUT ABOU…</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=3236&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">eLMsm</a>																	<a href="./viewtopic.php?p=177995&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177995" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2022-09-09T02:15:42+00:00">Thu Sep 08, 2022 10:15 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+				</ul>
+			</div>
+		</div>
+	
+				<div class="forabg">
+			<div class="inner">
+			<ul class="topiclist">
+				<li class="header">
+										<dl class="row-item">
+						<dt><div class="list-inner"><a href="./viewforum.php?f=107&amp;sid=a1143a0d65c11c50108fd971e5ced790">GENERAL COMMUNICATIONS</a></div></dt>
+						<dd class="topics">Topics<i class="icon fa-file-text-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="posts">Posts<i class="icon fa-commenting-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="lastpost"><span>Last post<i class="icon fa-clock-o fa-fw cat" aria-hidden="true"></i></span></dd>
+					</dl>
+									</li>
+			</ul>
+			<ul class="topiclist forums">
+		
+	
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=1&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">The Battletech Roundtable</a>
+						<br />Enjoy conversations with Battletech fans. Exchange ideas, ask questions, post new content. 													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>2050</strong>
+								| Posts: <strong>28984</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a><br />&laquo; Tue Oct 21, 2025 12:01 am
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">2050 <dfn>Topics</dfn></dd>
+					<dd class="posts">28984 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178287&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178287" title="Re: COMMENTS to &quot;RONIN'S RAMBLINGS&quot;" class="lastsubject">Re: COMMENTS to &quot;RONIN'S RAMB…</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>																	<a href="./viewtopic.php?p=178287&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178287" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2025-10-21T04:01:03+00:00">Tue Oct 21, 2025 12:01 am</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=25&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Off-Topic Discussion</a>
+						<br />Get your non-Battletech related angst out in the open here, and talk freely.													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>1800</strong>
+								| Posts: <strong>33316</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a><br />&laquo; Mon Jul 10, 2023 10:31 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">1800 <dfn>Topics</dfn></dd>
+					<dd class="posts">33316 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178136&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178136" title="Re: Widow Maker Has Fallen" class="lastsubject">Re: Widow Maker Has Fallen</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>																	<a href="./viewtopic.php?p=178136&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178136" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2023-07-11T02:31:22+00:00">Mon Jul 10, 2023 10:31 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+				</ul>
+			</div>
+		</div>
+	
+				<div class="forabg">
+			<div class="inner">
+			<ul class="topiclist">
+				<li class="header">
+										<dl class="row-item">
+						<dt><div class="list-inner"><a href="./viewforum.php?f=108&amp;sid=a1143a0d65c11c50108fd971e5ced790">MINIATURES &amp; CUSTOM DESIGNS</a></div></dt>
+						<dd class="topics">Topics<i class="icon fa-file-text-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="posts">Posts<i class="icon fa-commenting-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="lastpost"><span>Last post<i class="icon fa-clock-o fa-fw cat" aria-hidden="true"></i></span></dd>
+					</dl>
+									</li>
+			</ul>
+			<ul class="topiclist forums">
+		
+	
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=20&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Hall of Miniatures</a>
+						<br />The Miniatures Showcase. Display your works of art and conversions.													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>1474</strong>
+								| Posts: <strong>12878</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a><br />&laquo; Wed Mar 03, 2021 11:25 am
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">1474 <dfn>Topics</dfn></dd>
+					<dd class="posts">12878 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=177385&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177385" title="Re: Rookery Company Pics" class="lastsubject">Re: Rookery Company Pics</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>																	<a href="./viewtopic.php?p=177385&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177385" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2021-03-03T16:25:12+00:00">Wed Mar 03, 2021 11:25 am</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=19&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Miniatures Research &amp; Development</a>
+						<br />Discuss tips &amp; ideas, seek out or give help on conversions, painting and the minis themselves.													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>1016</strong>
+								| Posts: <strong>9486</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=3250&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">EddieSMarkus</a><br />&laquo; Tue Jul 27, 2021 2:13 am
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">1016 <dfn>Topics</dfn></dd>
+					<dd class="posts">9486 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=177616&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177616" title="Re: Stripping plastic miniature" class="lastsubject">Re: Stripping plastic miniatu…</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=3250&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">EddieSMarkus</a>																	<a href="./viewtopic.php?p=177616&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177616" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2021-07-27T06:13:29+00:00">Tue Jul 27, 2021 2:13 am</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=18&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Battletech Design Bureau</a>
+						<br />Submit and discuss your custom designed 'Mechs, aerospace,vehicles, protos, battlearmor, weapons, etc.													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>615</strong>
+								| Posts: <strong>3127</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a><br />&laquo; Fri May 23, 2025 9:49 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">615 <dfn>Topics</dfn></dd>
+					<dd class="posts">3127 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178256&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178256" title="[MECH]  Marshal  MHL-3E" class="lastsubject">[MECH]  Marshal  MHL-3E</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>																	<a href="./viewtopic.php?p=178256&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178256" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2025-05-24T01:49:12+00:00">Fri May 23, 2025 9:49 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=83&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Terrains, Scenes, &amp; Large Models</a>
+						<br />Show off your creative building skills, read how-to's and provide/receive construction help.													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>139</strong>
+								| Posts: <strong>1295</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a><br />&laquo; Sun Oct 16, 2022 7:21 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">139 <dfn>Topics</dfn></dd>
+					<dd class="posts">1295 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178082&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178082" title="Re: Cleaned plastic jars like peanut butter jars make good DropShips?" class="lastsubject">Re: Cleaned plastic jars like…</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>																	<a href="./viewtopic.php?p=178082&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178082" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2022-10-16T23:21:23+00:00">Sun Oct 16, 2022 7:21 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+				</ul>
+			</div>
+		</div>
+	
+				<div class="forabg">
+			<div class="inner">
+			<ul class="topiclist">
+				<li class="header">
+										<dl class="row-item">
+						<dt><div class="list-inner"><a href="./viewforum.php?f=109&amp;sid=a1143a0d65c11c50108fd971e5ced790">FAN FICTION &amp; FAN ART</a></div></dt>
+						<dd class="topics">Topics<i class="icon fa-file-text-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="posts">Posts<i class="icon fa-commenting-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="lastpost"><span>Last post<i class="icon fa-clock-o fa-fw cat" aria-hidden="true"></i></span></dd>
+					</dl>
+									</li>
+			</ul>
+			<ul class="topiclist forums">
+		
+	
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=11&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Fan Fiction</a>
+						<br />Post your Battletech stories and read &amp; rate the tales of others!													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=310&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Typhoon</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=1420&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">trboturtle</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>350</strong>
+								| Posts: <strong>5076</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=1222&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Captain_Martius</a><br />&laquo; Thu Oct 02, 2025 7:43 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">350 <dfn>Topics</dfn></dd>
+					<dd class="posts">5076 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178284&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178284" title="Re: Barrett's Privateers - Shadows of War (reset)" class="lastsubject">Re: Barrett's Privateers - Sh…</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=1222&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Captain_Martius</a>																	<a href="./viewtopic.php?p=178284&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178284" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2025-10-02T23:43:21+00:00">Thu Oct 02, 2025 7:43 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=43&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Fan Art Submissions</a>
+						<br />Post your fan art here. Ask questions and get advice from the pros.													<br /><strong>Moderators:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=983&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">AVA MANGO TWO</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=1797&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">thecircus</a>, <a href="./memberlist.php?mode=viewprofile&amp;u=631&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">shalom itay</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>320</strong>
+								| Posts: <strong>3109</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a><br />&laquo; Thu Feb 16, 2017 11:10 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">320 <dfn>Topics</dfn></dd>
+					<dd class="posts">3109 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=176939&amp;sid=a1143a0d65c11c50108fd971e5ced790#p176939" title="Re: Fanart: Mechforce UK" class="lastsubject">Re: Fanart: Mechforce UK</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=652&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Steve Ronin</a>																	<a href="./viewtopic.php?p=176939&amp;sid=a1143a0d65c11c50108fd971e5ced790#p176939" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2017-02-17T04:10:27+00:00">Thu Feb 16, 2017 11:10 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+				</ul>
+			</div>
+		</div>
+	
+				<div class="forabg">
+			<div class="inner">
+			<ul class="topiclist">
+				<li class="header">
+										<dl class="row-item">
+						<dt><div class="list-inner"><a href="./viewforum.php?f=110&amp;sid=a1143a0d65c11c50108fd971e5ced790">BATTLETECH GAMING HQ</a></div></dt>
+						<dd class="topics">Topics<i class="icon fa-file-text-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="posts">Posts<i class="icon fa-commenting-o fa-fw cat" aria-hidden="true"></i></dd>
+						<dd class="lastpost"><span>Last post<i class="icon fa-clock-o fa-fw cat" aria-hidden="true"></i></span></dd>
+					</dl>
+									</li>
+			</ul>
+			<ul class="topiclist forums">
+		
+	
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=36&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">General Gaming</a>
+						<br />Discuss general gaming issues NOT specifically related to MechWarrior, MechCommander, MechAssault or BT PnP games													<br /><strong>Moderator:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>207</strong>
+								| Posts: <strong>1733</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=3236&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">eLMsm</a><br />&laquo; Mon Mar 22, 2021 7:41 am
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">207 <dfn>Topics</dfn></dd>
+					<dd class="posts">1733 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=177419&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177419" title="Re: My idea for a new MechCommander game: Steals On Wheels" class="lastsubject">Re: My idea for a new MechCom…</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=3236&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">eLMsm</a>																	<a href="./viewtopic.php?p=177419&amp;sid=a1143a0d65c11c50108fd971e5ced790#p177419" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2021-03-22T11:41:55+00:00">Mon Mar 22, 2021 7:41 am</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+	
+
+	
+			
+					<li class="row">
+						<dl class="row-item forum_read">
+				<dt title="No unread posts">
+										<div class="list-inner">
+																		<a href="./viewforum.php?f=14&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="forumtitle">Battletech Gaming</a>
+						<br />Discussions relating to the CBT, MechWarrior, or Dark Age series of PnP board, Console, or PC games. Trade tips and strategies.													<br /><strong>Moderator:</strong> <a href="./memberlist.php?mode=viewprofile&amp;u=1000&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Ravion Hawk</a>
+												
+												<div class="responsive-show" style="display: none;">
+															Topics: <strong>491</strong>
+								| Posts: <strong>4037</strong><br />Last post by <a href="./memberlist.php?mode=viewprofile&amp;u=3236&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">eLMsm</a><br />&laquo; Tue Sep 13, 2022 10:19 pm
+													</div>
+											</div>
+				</dt>
+									<dd class="topics">491 <dfn>Topics</dfn></dd>
+					<dd class="posts">4037 <dfn>Posts</dfn></dd>
+					<dd class="lastpost">
+						<span>
+																						<dfn>Last post</dfn>
+																										<a href="./viewtopic.php?p=178013&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178013" title="Re: Use submarines appearing like meglathons? Their periscopes, with tiny cameras, shaped like fins?" class="lastsubject">Re: Use submarines appearing …</a> <br />
+																	by <a href="./memberlist.php?mode=viewprofile&amp;u=3236&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">eLMsm</a>																	<a href="./viewtopic.php?p=178013&amp;sid=a1143a0d65c11c50108fd971e5ced790#p178013" title="View the latest post">
+										<i class="icon fa-external-link-square fa-fw icon-lightgray icon-md" aria-hidden="true"></i><span class="sr-only">View the latest post</span>
+									</a>
+																<br /><time datetime="2022-09-14T02:19:33+00:00">Tue Sep 13, 2022 10:19 pm</time>
+													</span>
+					</dd>
+							</dl>
+					</li>
+			
+				</ul>
+			</div>
+		</div>
+		
+
+
+<div class="responsive-hide">
+	<form method="post" action="./ucp.php?mode=login&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="headerspace">
+	<h3><a href="./ucp.php?mode=login&amp;redirect=index.php&amp;sid=a1143a0d65c11c50108fd971e5ced790">Login</a>&nbsp; &bull; &nbsp;<a href="./ucp.php?mode=register&amp;sid=a1143a0d65c11c50108fd971e5ced790">Register</a></h3>
+		<fieldset class="quick-login">
+			<label for="username"><span>Username:</span> <input type="text" tabindex="1" name="username" id="username" size="10" class="inputbox" title="Username" /></label>
+			<label for="password"><span>Password:</span> <input type="password" tabindex="2" name="password" id="password" size="10" class="inputbox" title="Password" autocomplete="off" /></label>
+							<a href="/app.php/user/forgot_password?sid=a1143a0d65c11c50108fd971e5ced790">I forgot my password</a>
+										<span class="responsive-hide">|</span> <label for="autologin">Remember me <input type="checkbox" tabindex="4" name="autologin" id="autologin" /></label>
+						<input type="submit" tabindex="5" name="login" value="Login" class="button2" />
+			<input type="hidden" name="redirect" value="./index.php?sid=a1143a0d65c11c50108fd971e5ced790" />
+<input type="hidden" name="creation_time" value="1761452891" />
+<input type="hidden" name="form_token" value="7ba090c5dcbc2ef0d43c7259c5f65f11b9167de5" />
+
+			
+		</fieldset>
+	</form>
+	</div>
+
+
+	<div class="stat-block online-list">
+		<h3><i class="icon fa-user fa-fw cat" aria-hidden="true"></i>Who is online</h3>		<p>
+						In total there are <strong>7</strong> users online :: 0 registered, 0 hidden and 7 guests (based on users active over the past 5 minutes)<br />Most users ever online was <strong>2899</strong> on Sun Oct 19, 2025 12:24 pm<br /> 
+								</p>
+	</div>
+
+
+
+	<div class="stat-block statistics">
+		<h3><i class="icon fa-pie-chart fa-fw cat" aria-hidden="true"></i>Statistics</h3>
+		<p>
+						Total posts <strong>149644</strong> &bull; Total topics <strong>14031</strong> &bull; Total members <strong>869</strong> &bull; Our newest member <strong><a href="./memberlist.php?mode=viewprofile&amp;u=3260&amp;sid=a1143a0d65c11c50108fd971e5ced790" class="username">Wuyazhong</a></strong>
+					</p>
+	</div>
+
+
+			
+	</div>	
+	
+<div id="page-footer" class="page-footer" role="contentinfo">
+	<div class="navbar" role="navigation">
+	<div class="inner">
+
+	<ul id="nav-footer" class="nav-footer linklist" role="menubar">
+		<li class="breadcrumbs">
+							<span class="crumb"><a href="https://www.battletechuniverse.org" data-navbar-reference="home"><i class="icon fa-home fa-fw" aria-hidden="true"></i><span>BTU</span></a></span>									<span class="crumb"><a href="./index.php?sid=a1143a0d65c11c50108fd971e5ced790" data-navbar-reference="index"><span>HPG uplink</span></a></span>					</li>
+		
+				<li class="rightside"><span class="icon fa-globe"></span>All times are <span title="America/New York">UTC-04:00</span></li>
+							<li class="rightside">
+				<a href="./ucp.php?mode=delete_cookies&amp;sid=a1143a0d65c11c50108fd971e5ced790" data-ajax="true" data-refresh="true" role="menuitem">
+					<i class="icon fa-trash fa-fw" aria-hidden="true"></i><span>Delete cookies</span>
+				</a>
+			</li>
+														</ul>
+
+	</div>
+</div>
+
+	<div class="copyright">
+				<br><strong><span>*</span>Hexagon Reborn style by <a href="https://twitter.com/MannixMD">MannixMD</a></strong>	
+		<br><strong><span>*</span>Style Version: 3.2.0</strong>	
+		<p class="footer-row">
+			<span class="footer-copyright">Powered by <a href="https://www.phpbb.com/">phpBB</a>&reg; Forum Software &copy; phpBB Limited</span>
+		</p>
+						<p class="footer-row" role="menu">
+			<a class="footer-link" href="./ucp.php?mode=privacy&amp;sid=a1143a0d65c11c50108fd971e5ced790" title="Privacy" role="menuitem">
+				<span class="footer-link-text">Privacy</span>
+			</a>
+			|
+			<a class="footer-link" href="./ucp.php?mode=terms&amp;sid=a1143a0d65c11c50108fd971e5ced790" title="Terms" role="menuitem">
+				<span class="footer-link-text">Terms</span>
+			</a>
+		</p>
+					</div>
+
+	<div id="darkenwrapper" class="darkenwrapper" data-ajax-error-title="AJAX error" data-ajax-error-text="Something went wrong when processing your request." data-ajax-error-text-abort="User aborted request." data-ajax-error-text-timeout="Your request timed out; please try again." data-ajax-error-text-parsererror="Something went wrong with the request and the server returned an invalid reply.">
+		<div id="darken" class="darken">&nbsp;</div>
+	</div>
+
+	<div id="phpbb_alert" class="phpbb_alert" data-l-err="Error" data-l-timeout-processing-req="Request timed out.">
+		<a href="#" class="alert_close">
+			<i class="icon fa-times-circle fa-fw" aria-hidden="true"></i>
+		</a>
+		<h3 class="alert_title">&nbsp;</h3><p class="alert_text"></p>
+	</div>
+	<div id="phpbb_confirm" class="phpbb_alert">
+		<a href="#" class="alert_close">
+			<i class="icon fa-times-circle fa-fw" aria-hidden="true"></i>
+		</a>
+		<div class="alert_text"></div>
+	</div>
+</div>
+
+</div>	  
+
+
+<div>
+	<a id="bottom" class="anchor" accesskey="z"></a>
+	</div>
+
+<script src="./assets/javascript/jquery-3.6.0.min.js?assets_version=26"></script>
+<script src="./assets/javascript/core.js?assets_version=26"></script>
+
+<script>
+function openNav() {
+    document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+    document.getElementById("myNav").style.width = "0%";
+}
+</script>
+<script>
+function openJumpbox() {
+    document.getElementById("jumpbox-responsive").style.width = "100%";
+}
+
+function closeJumpbox() {
+    document.getElementById("jumpbox-responsive").style.width = "0%";
+}
+</script>
+
+
+
+
+
+
+<script src="./styles/HexagonReborn/template/forum_fn.js?assets_version=26"></script>
+<script src="./styles/prosilver/template/ajax.js?assets_version=26"></script>
+<script src="./styles/HexagonReborn/template/jquery.cookie.js?assets_version=26"></script>
+<script src="./styles/HexagonReborn/template/colorpicker.js?assets_version=26"></script>
+
+
+<script>
+	lightbox.option({
+		'albumLabel': 'Image\u0020\u00251\u0020of\u0020\u00252'
+	});
+</script>
+
+</body>
+</html>
