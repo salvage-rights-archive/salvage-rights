@@ -168,7 +168,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
     family: "vehicle", id: "team-bartizan-btz-1-wige", unitId: "bartizan-btz-1", mode: "WiGE mode", name: "Bartizan BTZ-1", chassis: "Bartizan", model: "BTZ-1",
     tons: 30, year: 3152, recordSheet: true, sheetNote: "WiGE mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. The rotor and wing are one shared assembly; rotor hits apply only in VTOL mode. Destroyed rotor or lift assembly locks the mode until repaired.",
     motive: "wige", cruise: 6, engine: "standard", crew: 1, turret: false, armorTons: 8,
-    armor: { f: 38, l: 30, r: 30, b: 28 },
+    armor: { f: 40, l: 30, r: 30, b: 28 },
     mounts: [
       ["medium-laser-is", "f"], ["medium-laser-is", "f"], ["srm-6-is", "f"], ["tag-is", "f"],
       ["beagle-active-probe-is", "body", undefined], ["ammo-srm-6-is", "body", 1], [GEAR, "body", 5],
