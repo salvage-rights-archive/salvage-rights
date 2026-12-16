@@ -1,0 +1,56 @@
+SOURCE: http://geocities.com/saratin.rm/chat.htm
+WAYBACK CAPTURE: 20090902090617
+FILE: pages/other_geocities/og57_geocities.com_saratin_rm_chat_htm.html
+
+Chat
+Hier kann man seinen nick (Chatternamen) registrieren
+lassen.
+Click here to Chat
+Hier ist eine Liste der möglichen Kommandos sobald man im Chat
+ist. Alle Kommandos müssen entweder mit einem Schrägstrich (/)
+oder einem Dezimalpunkt (.) eingeleitet werden.
+Kommando
+Bedeutung
+/quit
+Wird benutzt, um das Chat zu verlassen.
+/me macht irgendwas
+Führt eine Aktion aus/sendet ein Emote im aktuellen Channel.
+/msg name text
+Sendet den angegebenen text privat an den angegebenen Benutzer.
+/join channel
+Wird benutzt, um in einen anderen Raum zu wechseln.
+/whois name
+Fordert weitere Informationen (z.B. wie lange er schon nichts gesagt
+hat, wo er herkommt etc.) über einen Benutzer an.
+/who
+Zeigt eine Liste der Benutzer im aktuellen Channel an.
+/who channelname
+Zeigt eine Liste der Benutzer im angegebenen Channel an.
+/list
+Zeigt eine Liste aller Channels an.
+/users
+Zeigt eine Liste aller Benutzer im Chat an.
+/ignore name
+Ignoriert einen Benutzer, d.h. zeigt keinerlei Nachrichten, die von
+diesem Benutzer kommen, mehr an.
+/unignore name
+Beendet das Ignorieren des angegebenen Benutzers.
+/ignorelist
+Zeigt eine Liste aller ingorierten Benutzer an.
+/oplist
+Zeigt eine Liste der Operators in dem aktuellen Channel an. Permanente
+Ops stehen normal in der Liste, Temp Ops werden mit eckigen Klammern gekennzeichnet.
+/oplist channel
+Zeigt eine Liste der Operators in dem angegebenen Channel an.
+Wenn man Operator in einem Channel ist, hat man noch folgende Kommandos:
+Kommando
+Bedeutung
+/op name
+Gibt dem angegebenen Benutzer ebenfalls Operator-Rechte.
+/deop name
+Nimmt dem angegebenen Benutzer die Operator-Rechte weg.
+/kick name
+Wirft den angegebenen Benutzer aus dem Channel.
+/mute name
+Verhindert, daß der Benutzer in dem Channel reden kann, ohne
+daß dieser es merkt.

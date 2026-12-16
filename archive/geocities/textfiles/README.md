@@ -1,6 +1,6 @@
 # textfiles.com BattleTech text files
 
-Old ASCII/text files found by crawling the textfiles.com index pages (directory listing, 1,566 index pages checked; categories include rpg, stories, adventure, games, sf, fun, uploads and subdirectories) and matching BattleTech / BattleMech / MechWarrior / AeroTech / BattleForce / CityTech / FASA / Mech terms. 7 matching files were found and all are saved here in their original form. The same data is in `data/textfiles.csv`.
+Old ASCII/text files found by crawling the textfiles.com index pages (directory listing, 1,566 index pages checked; categories include rpg, stories, adventure, games, sf, fun, uploads and subdirectories) and matching BattleTech / BattleMech / MechWarrior / AeroTech / BattleForce / CityTech / FASA / Mech terms. The continued crawl also checked the cd.textfiles.com archive indexes and found four BattleTech documents in the THC BBS Archive CD-ROM (`hackersencyc/PC/SOFTDOX`). All matching files are saved here in their original form. The same data is in `data/textfiles.csv`, and the combined report with the Geocities material is `../README.md`.
 
 Original date = date stated in the file where present; textfiles.com file timestamp (`lm`) is the server Last-Modified date of the file on textfiles.com, not the date of writing.
 
@@ -13,6 +13,10 @@ Original date = date stated in the file where present; textfiles.com file timest
 | `textfiles/hellfire.mch` | Clan Jade Falcon BattleMech - Hellfire | Units / chassis | Nightblade [71670,3446] (BBS handle; textfiles.com rpg archive) | No date stated in the file. Textfiles.com file timestamp 2001-01-05. | 2311 | 52 | http://www.textfiles.com/rpg/hellfire.mch |
 | `textfiles/cheetah.mch` | Clan Ghost Bear "Racemech" - Cheetah Experimental Racemech | Units / chassis | Nightblade [71670,3446] (BBS handle; textfiles.com rpg archive) | No date stated in the file. Textfiles.com file timestamp 2001-01-07. | 1800 | 41 | http://www.textfiles.com/rpg/cheetah.mch |
 | `textfiles/battech.sol` | Solution: BattleTech: The Crescent Hawk's Revenge | Game walkthrough (related) | Author not stated in the file. Ends with "Downloaded from P080 Systems (xxx) xxx-xxxx". Game published by Infocom / Mediagenic (as stated in the file). | No date stated in the file. Textfiles.com file timestamp 2001-05-18. | 12774 | 246 | http://www.textfiles.com/adventure/battech.sol |
+| `textfiles/BTECHII.DOC` | BattleTech II: The Crescent Hawk's Revenge - Game Controls and Command Reference | Game reference / controls (related) | Cuthbar Cruelhearted (docs by); contact credits Einsteins Emporium and Digital Underground. Archived on the THC BBS Archive CD-ROM (cd.textfiles.com SOFTDOX). | No date stated in the file. cd.textfiles.com file timestamp 2003-06-11. Reference for the 1990 Infocom/Mediagenic game. | 10809 | 275 | http://cd.textfiles.com/hackersencyc/PC/SOFTDOX/BTECHII.DOC |
+| `textfiles/BTECHWEP.DOC` | BattleTech Weapons (fan weapon and equipment rules) | Custom rules / weapons / equipment | Author not stated in the file. Archived on the THC BBS Archive CD-ROM (cd.textfiles.com SOFTDOX); text ends with "Another file downloaded from" banner. | No date stated in the file. cd.textfiles.com file timestamp 2003-06-11. The rules describe the Anti-Missile System, Arrow IV, Gauss Rifle and other 1990s BattleTech equipment. | 27986 | 531 | http://cd.textfiles.com/hackersencyc/PC/SOFTDOX/BTECHWEP.DOC |
+| `textfiles/LOCUST.TXT` | BattleTech Technical Readout 3025: LCT-1V Locust | Units / chassis (canon TRO text) | Author not stated in the file. Transcribed FASA BattleTech Technical Readout 3025 entry, archived on the THC BBS Archive CD-ROM (cd.textfiles.com SOFTDOX). | No date stated in the file. cd.textfiles.com file timestamp 2003-06-11. The text is the classic Technical Readout 3025 Locust entry. | 7379 | 157 | http://cd.textfiles.com/hackersencyc/PC/SOFTDOX/LOCUST.TXT |
+| `textfiles/WASP.TXT` | BattleTech Technical Readout 3025: WSP-1A Wasp | Units / chassis (canon TRO text) | Author not stated in the file. Transcribed FASA BattleTech Technical Readout 3025 entry, archived on the THC BBS Archive CD-ROM (cd.textfiles.com SOFTDOX). | No date stated in the file. cd.textfiles.com file timestamp 2003-06-11. The text is the classic Technical Readout 3025 Wasp entry. | 7621 | 150 | http://cd.textfiles.com/hackersencyc/PC/SOFTDOX/WASP.TXT |
 
 ## What each file contains
 
@@ -29,6 +33,14 @@ Original date = date stated in the file where present; textfiles.com file timest
 - **`textfiles/cheetah.mch`** — Fan quadruped "Racemech" design sheet for the 10-ton Clan Ghost Bear Cheetah scout: 200 XL engine, walking 20 / running 30 / MASC 40, 10 heat sinks, Recon Equipment; zero armour in the sheet; fluff describes it as a 409.6 kph scout design.
 
 - **`textfiles/battech.sol`** — Strategy/walkthrough for the BattleTech computer game The Crescent Hawk's Revenge: scenarios on Lyons, Luthien, etc. Not a unit, chassis or rules file; included because it is BattleTech material found on textfiles.com.
+
+- **`textfiles/BTECHII.DOC`** — Controls and command reference for BattleTech II: The Crescent Hawk's Revenge: function keys and lance control, movement and selection commands, Mech selection definitions (LNG/MED/CLS), heat and damage displays, targeting, buildings/terrain, artillery (shelling, rolling barrage), strafing, and satellite map.
+
+- **`textfiles/BTECHWEP.DOC`** — Fan rules for BattleTech weapons and equipment: Anti-Missile System, Arrow IV missile system, ER Large Laser/PPC, Gauss Rifle, KWI Ultra Autocannon 5, LB 10-X Autocannon, one-shot missile packs, pulse laser, Streak SRM-2, Swarm and Thunder LRMs, Artemis IV, Beagle Active Probe, Guardian ECM, MASC, NARC beacon, CASE, double heat sinks, Endo Steel, ferro-fibrous armour and XL engines, plus weapons/equipment tables.
+
+- **`textfiles/LOCUST.TXT`** — Classic TRO 3025 entry for the 20-ton LCT-1V Locust: Overview and Capabilities text, Battle History, Variants, Notable MechWarriors, and full stats (120 engine, walk 8/run 12, 10 heat sinks, 48 armour, medium laser, two machine guns, MG ammo).
+
+- **`textfiles/WASP.TXT`** — Classic TRO 3025 entry for the 20-ton WSP-1A Wasp: Overview, Capabilities, Battle History, Variants and full stats (120 GM engine, walk 6/run 9/jump 6, 10 heat sinks, 48 armour, medium laser, SRM 2, SRM ammo, jump jets).
 
 
 ## Omega Technical Readout designs

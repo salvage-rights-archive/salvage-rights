@@ -26,6 +26,45 @@ rc = collections.Counter(r['mordel_result'] for r in units)
 def md(s):
     return str(s).replace('|', '/').replace('\n', ' ').strip()
 
+# ---------------- combined index (Geocities + textfiles.com) ----------------
+other_title_by_url = {r['original_url']: r.get('title', '') for r in other_pages}
+linked_preview_by_url = {r['source_url']: r.get('preview', '')[:120] for r in other_linked}
+combined_rows = []
+for r in pages:
+    title = other_title_by_url.get(r['source_url']) or linked_preview_by_url.get(r['source_url']) or r['local_path'].replace('\\', '/').rsplit('/', 1)[-1]
+    combined_rows.append({
+        'source': 'Geocities', 'collection': r['site'], 'item_type': r['kind'],
+        'local_path': r['local_path'].replace('\\', '/'), 'title': title,
+        'author_or_source': '', 'original_date': '',
+        'source_date_or_capture': r['capture_timestamp'], 'bytes': r['bytes'],
+        'source_url': r['source_url'],
+    })
+for r in images:
+    combined_rows.append({
+        'source': 'Geocities', 'collection': r['site'], 'item_type': 'image/media',
+        'local_path': r['local_path'].replace('\\', '/'),
+        'title': r['local_path'].replace('\\', '/').rsplit('/', 1)[-1],
+        'author_or_source': '', 'original_date': '',
+        'source_date_or_capture': r['capture_timestamp'], 'bytes': r['bytes'],
+        'source_url': r['source_url'],
+    })
+for tf in textfiles:
+    combined_rows.append({
+        'source': 'textfiles.com', 'collection': 'textfiles', 'item_type': 'text document',
+        'local_path': tf['local_path'], 'title': tf['title'],
+        'author_or_source': tf['author'], 'original_date': tf['date'],
+        'source_date_or_capture': tf['lm'], 'bytes': tf['bytes'],
+        'source_url': tf['source_url'],
+    })
+combined_rows.sort(key=lambda r: (r['source'], r['collection'], r['local_path']))
+combined_master = [r for r in combined_rows if r['item_type'] != 'image/media']
+ci_fields = ['source', 'collection', 'item_type', 'local_path', 'title', 'author_or_source',
+             'original_date', 'source_date_or_capture', 'bytes', 'source_url']
+with open(os.path.join(ROOT, 'data', 'combined-index.csv'), 'w', encoding='utf-8', newline='') as f:
+    w = csv.DictWriter(f, fieldnames=ci_fields)
+    w.writeheader()
+    w.writerows({k: r.get(k, '') for k in ci_fields} for r in combined_rows)
+
 # ---------------- images/IMAGE_SOURCES.md ----------------
 im = ['# Image and media sources\n',
       'Every downloaded image, animation and audio clip is listed here with the Wayback capture timestamp and the original URL it came from. The files themselves are in `images/<site>/`. The same data is in `data/manifest_images.csv`.\n',
@@ -90,10 +129,11 @@ def plink(site, fn):
 readme = []
 A = readme.append
 
-A('# Geocities BattleTech archive\n')
+A('# Geocities and textfiles.com BattleTech archive\n')
 A('Archive of old fan-made BattleTech pages saved through the Wayback Machine, built from the owner\'s "Old Geocities content" list (9 named sites + the Geocities collection search for BattleTech). Everything new lives under `archive/geocities/`; no existing repo files were changed.\n')
 A('**Date of work:** 2026-12-15. **Method:** raw Wayback copies fetched as `https://web.archive.org/web/{capture}id_/{original}`; capture timestamps are kept in the manifests and in the extracted-text headers. Followed links inside pages and checked the Wayback CDX index for unlinked pages and missing assets. Unit types and canon status checked against the Mordel\'s Bar & Grill catalogue (mordel.net API, 57,501 records).\n')
 A('This report was extended in a second pass on the same day: the **47 other Geocities BattleTech pages** listed in `collection-search/other-pages.md` were fetched (with key linked subpages), and old BattleTech text files were sought on **textfiles.com**. A follow-up pass downloaded the archived gallery, miniature, model and CCG images plus the remaining page graphics, unit pictures, maps and covers from those pages, and translated the Spanish Compendium FAQ and German BattleTech-AG club pages. Only BattleTech / MechWarrior / related material was kept; Star Trek, Star Wars, D&D and other unrelated pages were skipped.\n')
+A(f'**Combined continuation pass (2026-12-16):** the two searches were continued together from the saved state. This pass added **{len(other_pages) - 47} more Geocities main pages** and **{len(other_linked) - 115} linked pages** from the remaining collection-search hits (German Mech database, glossary, card galleries, miniatures, history pages and more), plus **{len(textfiles) - 7} textfiles.com documents** found in the cd.textfiles.com archive indexes. The report now uses one combined master list, one combined source summary and one machine-readable index (`data/combined-index.csv`) with a Source column showing Geocities or textfiles.com.\n')
 
 A('## How this folder is organised\n')
 A('| Path | Contents |')
@@ -113,14 +153,34 @@ A('| `data/BTM_Weapon_Chart.csv` | Extracted Evermore/BTM Weapon Chart spreadshe
 A('| `data/BTM_Logistic_Manual_V2.3.txt` | Extracted Evermore/BTM Logistic Manual text |')
 A('| `data/build_archive.py`, `data/build_units.py`, `data/build_report.py` | Scripts used to build extracts/manifests, Mordel checks and this report |')
 A('| `collection-search/raw_search_hits.json` | 309 unique hits harvested from the collection search |')
-A('| `collection-search/other-pages.md` | 47 other Geocities BattleTech pages worth keeping, with archive links |')
-A('| `pages/other_geocities/` | Raw copies of the 47 other Geocities pages (files `og01`-`og47`) and their fetched linked subpages (`linked/`) |')
-A('| `extracted/pages/other_geocities/`, `extracted/other_geocities.md` | Extracted text for the 47 pages and linked subpages |')
-A('| `data/other-pages.csv`, `data/other-pages-linked.csv` | Index of the 47 other pages (what was on each) and the linked subpages saved |')
-A('| `data/other-images.csv` | Every checked image link (galleries, miniatures, models, CCG, page graphics, unit pictures and maps) with status, local path, source URL and capture timestamp |')
-A('| `textfiles/` | BattleTech text files from textfiles.com, original filenames, plus `textfiles/README.md` |')
-A('| `data/textfiles.csv`, `data/textfiles-omega-units.csv` | textfiles.com index (author/source, date, source URL) and 145 Omega Technical Readout design blocks |')
-A('| `data/fetch_other_geocities.py`, `fetch_subpages.py`, `build_other.py`, `fetch_other_images.py`, `search_textfiles.py`, `build_textfiles.py` | Scripts for the 47-page, image and textfiles.com additions |')
+A('| `collection-search/other-pages.md` | 47 hand-picked other Geocities BattleTech pages with archive links (continued in `data/other-pages.csv`) |')
+A(f'| `pages/other_geocities/` | Raw copies of {len(other_pages)} main Geocities pages (`og01`-`og{max(int(r["number"]) for r in other_pages):02d}`) and {len(other_linked)} fetched linked subpages (`linked/`) |')
+A(f'| `extracted/pages/other_geocities/`, `extracted/other_geocities.md` | Extracted text for the {len(other_pages)} main pages and {len(other_linked)} linked subpages |')
+A('| `data/other-pages.csv`, `data/other-pages-linked.csv` | Index of the other Geocities pages (what was on each) and linked subpages saved |')
+A('| `data/other-images.csv` | Every saved image link (galleries, miniatures, models, CCG, page graphics, unit pictures and maps) with status, local path, source URL and capture timestamp |')
+A('| `data/combined-index.csv` | Combined machine-readable index of every saved page/file, image/media file and text document; `source` column shows Geocities or textfiles.com |')
+A('| `textfiles/` | BattleTech text files from textfiles.com and cd.textfiles.com, original filenames, plus `textfiles/README.md` |')
+A('| `data/textfiles.csv`, `data/textfiles-omega-units.csv` | textfiles.com index (author/source, original date, server date, source URL) and 145 Omega Technical Readout design blocks |')
+A('| `data/fetch_other_geocities.py`, `fetch_subpages.py`, `build_other.py`, `fetch_other_images.py`, `search_textfiles.py`, `build_textfiles.py` | Scripts for the Geocities-page, image and textfiles.com additions |')
+
+A('\n## Combined summary by source\n')
+A('| Source | Saved pages / files or documents | Images / media | Notes |')
+A('|---|---|---|---|')
+A(f'| Geocities | {len(pages)} | {len(images)} | Wayback Machine pages/files and media from the named sites, the 47 listed pages and the collection-search continuation pass |')
+A(f'| textfiles.com | {len(textfiles)} | 0 | Old ASCII/DOC files from the textfiles.com crawl and the cd.textfiles.com archive indexes |')
+A(f'| **Total** | **{len(pages) + len(textfiles)}** | **{len(images)}** | One combined master list below; images are listed in `images/IMAGE_SOURCES.md` and `data/combined-index.csv` |')
+A('\n## Combined master list: saved pages, files and text documents from both sources\n')
+A('| Source | Collection / site | Local path | Title / item | Author / source | Original date | Capture / date | Bytes | Source URL |')
+A('|---|---|---|---|---|---|---|---|---|')
+for r in combined_master:
+    od = md(r['original_date'])
+    if len(od) > 120:
+        od = od[:117] + '...'
+    au = md(r['author_or_source'])
+    if len(au) > 120:
+        au = au[:117] + '...'
+    A(f"| {r['source']} | {md(r['collection'])} | `{md(r['local_path'])}` | {md(r['title'])} | {au or '—'} | {od or '—'} | {r['source_date_or_capture'] or '—'} | {r['bytes']} | {r['source_url']} |")
+A(f"\nTotal: **{len(combined_master)}** saved items in this master list (Geocities {sum(1 for r in combined_master if r['source'] == 'Geocities')} + textfiles.com {sum(1 for r in combined_master if r['source'] == 'textfiles.com')}). The machine-readable index `data/combined-index.csv` also includes {sum(1 for r in combined_rows if r['item_type'] == 'image/media')} image/media rows.\n")
 
 A('\n## The source pages: capture dates and what was on them\n')
 A('| # | Source | Requested capture used | Saved pages/files | Images/media saved | What was on it |')
@@ -136,7 +196,7 @@ site_rows = [
  ('8','MERC-NET / Battletech-Mercenaries 3069 (`geocities.com/evermore_campaign/mechwarrior_database.html`)','20091027102124','evermore_campaign','Play-by-email mercenary RPG database: unit structure, MRBC listing (4 mercenary units), Crimson Legion roster + 7 NPC biographies, open contract board (10 contracts, 8 OPEN) + `Contracts.txt` (4 full contract briefs), Weapon Chart `.xls` (recovered), Logistic Manual v2.3 `.doc` (recovered), campaign/galaxy pages. Mech Database and Bounty Contracts `.xls` are not archived. Same Geocities account also holds unrelated AD&D 2e "Evermore Campaign Worlds" pages and some Star Trek files, saved separately and noted below.'),
  ('9','Greg Hansen TimesSquare/Hangar/7105 (`geocities.com/TimesSquare/Hangar/7105/battletech.html`)','20090805053047','timesquare_7105','1999 3055 campaign page: custom Mech `.zip` downloads (Hunchback Hbk-6tnk, Shadow Hawk Shd-gh, Centurion Cn9-zp, original Dwarf Dwr-kk2, Komodo Kim-2gh, plus MechWorks.zip — all Wayback 410, no stats recovered), Crossfire Commando\'s story + 2 scenarios + 5 NPCs (`tinatech.html`), 8 pictures and an `Excerpt.wav` audio clip. `embr_*` pages on the same account are unrelated Star Trek RPG pages and were skipped.'),
  ('10','Geocities collection search for BattleTech (`web.archive.org/collection-search/geocities/battletech`)','live search (no single capture)','collection-search','Search UI reports ~2,645 matches; 4 result pages were harvestable (309 unique hit records). 47 promising other Geocities BattleTech pages were listed in `collection-search/other-pages.md` and all 47 were fetched in the second pass (row 11). 6 foreign-language entries are translated in `translations.md` (Spanish novel review, German legal/webring page, German Atlas and Behemoth pages, Spanish Compendium FAQ, and German BattleTech-AG club pages).'),
- ('11','47 other Geocities pages from the collection search (see `collection-search/other-pages.md`)','first capture reported by the search (per page, recorded in CSV)','other_geocities','All 47 listed pages fetched (BattleTech/MechWarrior only). Contents include custom BattleMech TRO pages (Designs of Old, Starbase 102), campaign/battle records (Linfield\'s Company, NorCal Chaos March 2002, 29th Garrison Cluster), scenarios (Jeff\'s BattleTech, Telatheon), house/campaign rules (Sasjhwa, FM: Homebrew Levels, Lone Wolf aerospace rules, Battletech Diplomacy, Toadsky TCG campaign, CGO FAQ, Dark Knights), fan art/miniature/CCG galleries (Titan O\'Connell, Battletech Miniatures, tiny gallery, 3D uniforms, CCG card scans, Lego Mechs), reference/FAQ pages (Spanish Compendium FAQ, German Atlas/Behemoth stats, league roster) and link/redirect pages. Key linked subpages were also fetched where available; see the dedicated section below.'),
+ ('11','Other Geocities pages from the collection search (47 listed pages + continuation pass)','first capture reported by the search (per page, recorded in CSV)','other_geocities','All 47 listed pages were fetched in the second pass, and the 2026-12-16 continuation pass added 95 more main pages and 39 linked pages from the remaining collection-search hits (German Mech database and glossary, CCG card galleries, miniatures galleries, BattleTech history pages, CGO league pages, unit/image pages and more). Contents include custom BattleMech TRO pages (Designs of Old, Starbase 102), campaign/battle records (Linfield\'s Company, NorCal Chaos March 2002, 29th Garrison Cluster), scenarios (Jeff\'s BattleTech, Telatheon), house/campaign rules (Sasjhwa, FM: Homebrew Levels, Lone Wolf aerospace rules, Battletech Diplomacy, Toadsky TCG campaign, CGO FAQ, Dark Knights), fan art/miniature/CCG galleries (Titan O\'Connell, Battletech Miniatures, tiny gallery, 3D uniforms, CCG card scans, Lego Mechs), reference/FAQ pages (Spanish Compendium FAQ, German Atlas/Behemoth stats, league roster) and link/redirect pages. Key linked subpages were also fetched where available; see the dedicated section below.'),
 ]
 for num, src, cap, site, desc in site_rows:
     A(f"| {num} | {src} | {cap} | {pc.get(site,0)} | {ic.get(site,0)} | {desc} |")
@@ -157,7 +217,7 @@ A('- **crossmanfsc2003:** ' + pagelist('crossmanfsc2003'))
 A('- **evermore_campaign:** ' + pagelist('evermore_campaign'))
 A('- **timesquare_7105:** ' + pagelist('timesquare_7105'))
 A('- **collection-search:** ' + pagelist('collection-search'))
-A(f"- **other_geocities ({len(other_pages)} main pages + {len(other_linked)} linked subpages):** main files `og01`-`og47` in `pages/other_geocities/` (indexed in `data/other-pages.csv`); linked subpages `subNNN_*` in `pages/other_geocities/linked/` (indexed in `data/other-pages-linked.csv`).")
+A(f"- **other_geocities ({len(other_pages)} main pages + {len(other_linked)} linked subpages):** main files `og01`-`og{max(int(r['number']) for r in other_pages):02d}` in `pages/other_geocities/` (indexed in `data/other-pages.csv`); linked subpages `subNNN_*` in `pages/other_geocities/linked/` (indexed in `data/other-pages-linked.csv`).")
 
 # ============ RECOVERED ITEMS BY KIND ============
 A('\n## Recovered items, sorted by kind\n')
@@ -181,7 +241,9 @@ A('**tgsofgc detail units (13 with stats/fluff):** anti-infantry lights COM-2Z C
 A('**kioshii units (79):** detail/fluff Mechs: Doka DOKA-1 (100t), Denzaemon ETA-1 (100t), Mizu-Gumo 2 GUMO-M (100t), Shinobi Han-Kyu HAN-Q (55t), Heracles HERC-2 (100t), Kowai (90t, + sheet), Monolith (100t, + sheet), Mizu-Gumo MZG-1 (100t), No-Dachi II / Shi-Tenshi NDA-2K (75t, + sheet), Ninja-to NIN-KX1 (85t, + sheet), Sentry I (100t, + sheet), Striker II/III/IV (75t each, + sheets), Urban Defender UDM-1A (100t), Hellstorm UDM-2A (100t), Six-Shooter / Jigai UDM-6A (100t), Six-Slasher / Kanshi UDM-6H (100t), Six-Slicer UDM-6S (100t), Rainmaker UDM-9A/9G/9M (95t each), Water Spider (100t, Clan), COM-AC Bulldog Holdout/Funshi (100t), Catapult CPLT-C1 (65t, canon preferred Mech). Record-sheet-only: Derailer (75t), Kazan Prime/A/B/C/Fixed (Clan OmniMech). Listed only: Karai Prime/A/B/C (Clan OmniMech), and 44 MechWyrks catalogue names: Aiguchi, CHI-1 Chikujo, Doku DOKU-1, Hana Dryad DOKU-JA, Dokuyaku DOKU-Y, Hinin ETA-2, GEN-0 Genkotsu, GEN-1 Genbaku, GEN-2 Genbatsu, GEN-3 Genju, GEN-4 Genki, GEN-5 Genko, GEN-6 Genkoohan, GEN-7 Genmitsu, GEN-8 Genshi, GEN-9 Genshuku-na, HAN-Q1/HAN-Q3X/HAN-QS Shinobi Han-Kyu, HAYA-1 Hayagake, Colossus, Daiichi-ni, Jeremiad, Jericoh, Megalith, Menhir, Monument, Obelisk, Tatsumaki, Geragera warau, Kakomi, Kamisori, KANI-1 Kani, KIGO-1 Kirisute-Gomen, NITO-1 Ni-To, OKU-1 Okuden, ONI-1 Oni, ONO-1 Ono, Rikishi, SEGA-1 Segaki, TATSU Tatsujin, TOGA-1 Togari-ya, TORA-1 Tora, YUKI-6 Fubuki. The full 160-row Mordel table below is the authoritative per-unit list.\n')
 
 A('**lordjim13 units (9):** Mk 1 OmniMechs (Nova, Stormcrow, Mad Dog, Hellbringer, Summoner, Timber Wolf, Gargoyle, Warhawk, Executioner) — variant notes only, described as restoration/house variants of canon Clan OmniMechs. **timesquare_7105 units (5):** Hunchback Hbk-6tnk, Shadow Hawk Shd-gh, Centurion Cn9-zp, Dwarf Dwr-kk2, Komodo Kim-2gh — campaign custom design files not archived.\n')
-A('**Additional units on the 47 other Geocities pages (not included in the 160-row Mordel table):** the second-pass pages add full TRO/stat pages for fan units too: **Designs of Old** has 26 custom BattleMech TRO pages (Harbringer HAR-1, HAR-1R, HAR-2A, HAR-1C, HAR-4A; Devillin DEV-1N, DEV-1V, DEV-1C; Shadow Hawk SHD-7G, SHD-7S, SHD-8S; Warlock WRL-1A, WRL-1C; Chameleon TRC-2B; Fencer FNC-1R; Gnome GNM-1; Sprite SPR-1T; BlasterMaster II BLM-2R; CityMaster CMS-1C; Maud\'Dib MDD-1B; Pheonix PHN-1X; Protonite PRO-1N; Spitting Spider SPT-1S, SPT-2S; WarMaster WMS-3R; Harbringer XX HAR-XX). **Starbase 102** has 13 custom Mech pages (Claymore, Buffalo, Excelsior, Churla, Czar, Rifleman II, Springheel, Skywalker, Comet, Sorceress, Elf, Leprechaun, Rat) plus a BTlist index (Inner Sphere weapons and equipment table). **Linfield\'s Company** has a linked Technical Readout page, **Lone Wolf\'s Den** has Mech/factory pages, and the German pages give canon stat sheets for the **Behemoth** (100t) and **Atlas AS7-K** (translated). **Ninyu Kerai** lists Mech collections on his other Geocities account. All claimed types are BattleMech unless the page says otherwise. These late additions were not run through a second Mordel match.\n')
+A('**Additional units on the other Geocities pages (not included in the 160-row Mordel table):** the second-pass and continuation pages add full TRO/stat pages for fan units too: **Designs of Old** has 26 custom BattleMech TRO pages (Harbringer HAR-1, HAR-1R, HAR-2A, HAR-1C, HAR-4A; Devillin DEV-1N, DEV-1V, DEV-1C; Shadow Hawk SHD-7G, SHD-7S, SHD-8S; Warlock WRL-1A, WRL-1C; Chameleon TRC-2B; Fencer FNC-1R; Gnome GNM-1; Sprite SPR-1T; BlasterMaster II BLM-2R; CityMaster CMS-1C; Maud\'Dib MDD-1B; Pheonix PHN-1X; Protonite PRO-1N; Spitting Spider SPT-1S, SPT-2S; WarMaster WMS-3R; Harbringer XX HAR-XX). **Starbase 102** has 13 custom Mech pages (Claymore, Buffalo, Excelsior, Churla, Czar, Rifleman II, Springheel, Skywalker, Comet, Sorceress, Elf, Leprechaun, Rat) plus a BTlist index (Inner Sphere weapons and equipment table). **Linfield\'s Company** has a linked Technical Readout page, **Lone Wolf\'s Den** has Mech/factory pages, and the German pages give canon stat sheets for the **Behemoth** (100t) and **Atlas AS7-K** (translated). **Ninyu Kerai** lists Mech collections on his other Geocities account. All claimed types are BattleMech unless the page says otherwise. These late additions were not run through a second Mordel match.\n')
+
+A(f'\n**textfiles.com units and chassis (Source: textfiles.com):** the {len(textfiles)} text documents include classic Technical Readout 3025 entries for the **Wasp WSP-1A** (`textfiles/WASP.TXT`) and **Locust LCT-1V** (`textfiles/LOCUST.TXT`) with full stats, fluff and variants (author not stated; cd.textfiles.com server date 2003-06-11); the **Omega Technical Readout** (`textfiles/omegatch.txt`, {len(omega_units)} design blocks, about 130 designs per the text, Hall L. Moore III and Patrick Melody, 1992-1993); and two fan BattleMech design sheets by Nightblade (`textfiles/hellfire.mch`, `textfiles/cheetah.mch`, server dates 2001-01-05 and 2001-01-07).\n')
 
 # ---- 2 Weapons ----
 A('### 2. Weapons\n')
@@ -192,6 +254,8 @@ A('- **Hatchets and melee weapons** (`pages/kioshii/q2_hatchet.htm`, capture 200
 A('- **ProtoMech sample, Shioki** (`pages/kioshii/q2_protomek.htm`): Streak SRM-2 x2 with ammo and SRM-2 with ammo, plus tonnage/armour breakdown.\n')
 A('- **Unit-specific weapon loadouts** for all 66 stat\'d units (Bofh TRO armament lines, Koichi Mech weapons, Kazan/Derailer sheets, TG change lists, Foster ATM-3, Vapor Raven ER Small Laser) are in the `Recovered content` column of the unit table and in each raw page.\n')
 A('\n- **Second-pass pages (47 other Geocities pages):** unit pages from Designs of Old and Starbase 102 give full armament lines for 39 custom Mechs (e.g. Ultra AC/20, ATM-6/12, Heavy Lasers, Light Gauss Rifle, Sniper Cannon, MRM launchers, XXL/XL engines, C3/TAG/Beagle/NARC electronics), and the Starbase 102 `BTlist.html` page is an Inner Sphere weapons/equipment table (energy, ballistic, missile, equipment; sourced from BattleTech Compendium, Tactical Handbook, Maximum Tech and Unbound); the German Behemoth page lists twin Gauss rifles, large/small pulse lasers and Gauss ammo; the Atlas AS7-K page lists Gauss rifle, LRM-20, ER large/medium lasers and AMS. See the 47-pages section and unit pages.\n')
+
+A('\n**textfiles.com weapons and equipment rules (Source: textfiles.com):** `textfiles/BTECHWEP.DOC` (new in this pass; author not stated; cd.textfiles.com server date 2003-06-11) gives fan rules and tables for the Anti-Missile System, Arrow IV, ER Large Laser/PPC, Gauss Rifle, KWI Ultra Autocannon 5, LB 10-X Autocannon, one-shot missile packs, pulse laser, Streak SRM-2, Swarm and Thunder LRMs, Artemis IV, Beagle Active Probe, Guardian ECM, MASC, NARC beacon, CASE, double heat sinks, Endo Steel, ferro-fibrous armour and XL engines. The Omega Rules (`textfiles/omegarul.txt`) and Matt Murphy\'s Additional Rules (`textfiles/batlslau.txt`) add many more weapons and alternate ammunition types.\n')
 
 # ---- 3 Equipment ----
 A('### 3. Equipment\n')
@@ -213,6 +277,9 @@ A('| BattleTech Game Mechanics v1.10 | hyperaviator | `pages/hyperaviator/hy_btg
 A('| Custom mercenary rules | tgsofgc | `tg_mercenaryrules.html`, `tg_hiringpersonel.html`, `tg_supportpoints.html` | Hiring personnel/availability/costs, variable tech support points, Mechs for sale, Table Compendium |')
 A('| BattleTech CCG rework | tgsofgc | `tg_battletechccg.html`, `tg_bccgmyproject.html`, `tg_bccgboxpowers.html`, `tg_Ce_changes` (html) | Reworked CCG formulas, new unit types, affiliations, box powers, new abilities (TAG, Artillery, Active Probe), and Commander\'s Edition card functional changes |')
 A('| Silhouette BattleMechs house rules | crossmanfsc2003 | `pages/crossmanfsc2003/x_rules.html` | Jump Jets, Limited Power Booster (links to ISW.doc/ISWmod.doc not archived) |')
+A('| BattleTech Omega Rules, Rev. 1.2.2 | textfiles.com | `textfiles/omegarul.txt` | Hall L. Moore III with Patrick Melody (1992): replacement/expansion rules for autocannon rates of fire, missiles, infantry, vehicles and BattleMech design |')
+A('| Collection of Additional Rules for BattleTech | textfiles.com | `textfiles/batlslau.txt` | Matt Murphy (1990s): 2x engines, Observer rules, structure/armour, new weapons and alternate ammunition, infantry rules |')
+A('| BattleTech Weapons (fan weapon/equipment rules) | textfiles.com | `textfiles/BTECHWEP.DOC` | New in this pass: fan rules for Anti-Missile System, Arrow IV, Gauss Rifle, Ultra/LB autocannons, Streak/Swarm/Thunder missiles, Artemis IV, Beagle, ECM, MASC, NARC, CASE, double heat sinks, Endo Steel, ferro-fibrous armour and XL engines |')
 A('| Custom Mech campaign rules | timesquare_7105 | `pages/timesquare_7105/ts_battletech.html` | Greg Hansen 1999 3055 campaign: players may customise Mechs with MechWarrior characters and Engineering tech; MechWorks `.zip` missing |')
 A('| Mk 1 OmniMech project notes | lordjim13 | `pages/lordjim13/lj_mk1omni2.html`, `lj_mk1omnis.html`, `lj_mk1tro.html` | Notes on original Mk 1 OmniMechs vs released 3050 versions; links to stat chart/other sites not archived |')
 A('| MERC-NET campaign rules/logistics | evermore_campaign | `pages/evermore_campaign/ev_unit_structure.html`, `BTM_Logistic_Manual_V2.3.doc`, `ev_contracts.html` | Standard mech company structure (50 personnel, Dropship, 12 Mechs, Aerospace wing), logistics manual, contract system |')
@@ -253,7 +320,7 @@ img_desc = {
 }
 for site in ['bofh_tk','tgsofgc','kioshii','lordjim13','aw0l','hyperaviator','crossmanfsc2003','evermore_campaign','timesquare_7105','collection-search']:
     A(f"| {site} | {ic.get(site,0)} | {img_desc[site]} |")
-A(f"| other_geocities | {ic.get('other_geocities',0)} | Galleries, miniatures, models, CCG cards, page graphics, unit pictures and maps from the 47 other pages; {sum(1 for r in other_images if r.get('status') in ('ok','cached'))} of {len(other_images)} checked links saved (details below). |")
+A(f"| other_geocities | {ic.get('other_geocities',0)} | Galleries, miniatures, models, CCG cards, page graphics, unit pictures and maps from the other Geocities pages; {sum(1 for r in other_images if r.get('status') in ('ok','cached'))} of {len(other_images)} saved image links (details below). |")
 # ---- 7 Images (continued) ----
 image_cat_labels = [
  ('art_galleries', 'Titan O\'Connell art galleries'),
@@ -286,16 +353,17 @@ for key_url, key_label in [
     if krow:
         key_examples.append(f"{key_label} (`{krow['local_path']}`)")
 key_text = (' Key examples saved: ' + '; '.join(key_examples) + '.') if key_examples else ''
-A(f'\n**Images from the 47 other Geocities pages:** **{len(oi_ok)} image files were saved** under `images/other_geocities/` from the deferred galleries and from the remaining page graphics, unit pictures, maps and cover art. All **{len(other_images)} image links** in the manifest are saved. A CDX recheck recovered 2 earlier captures (the Timber Wolf art and the Wolverine roster portrait); 186 links with no capture were removed from the manifest. Saved by group: ' + '; '.join(cat_bits) + '.' + key_text + ' Original URLs, capture timestamps and bytes are in `images/IMAGE_SOURCES.md`, `data/manifest_images.csv` and `data/other-images.csv`.\n')
+A(f'\n**Images from the other Geocities pages:** **{len(oi_ok)} image files were saved** under `images/other_geocities/` from the deferred galleries and from the remaining page graphics, unit pictures, maps and cover art (`{max(0, len(oi_ok) - 428)}` added by the 2026-12-16 continuation pass on top of 428 from the second pass). All **{len(other_images)} image links** in the manifest are saved. A CDX recheck recovered 2 earlier captures (the Timber Wolf art and the Wolverine roster portrait); 186 links with no capture were removed from the manifest. Saved by group: ' + '; '.join(cat_bits) + '.' + key_text + ' Original URLs, capture timestamps and bytes are in `images/IMAGE_SOURCES.md`, `data/manifest_images.csv` and `data/other-images.csv`.\n')
 
 # ---- 8 Other ----
 A('### 8. Other recovered material\n')
+A('- **textfiles.com documents (Source: textfiles.com):** `textfiles/BTECHII.DOC` (new; docs by Cuthbar Cruelhearted; cd.textfiles.com server date 2003-06-11) is a controls/command reference for BattleTech II: The Crescent Hawk\'s Revenge; `textfiles/rainda.txt` is a MechWarrior fan-fiction story by Douglas M. Warren; `textfiles/battech.sol` is a walkthrough for The Crescent Hawk\'s Revenge. Authors, source URLs, original dates and server dates are in the combined master list and `data/textfiles.csv`.\n')
 A('- **tgsofgc fan fiction:** "The Alpha Corps" mission text (`pages/tgsofgc/tg_bs_lore1.txt`) + intro page (`tg_btfanfic.html`).\n- **tgsofgc CCG data:** official WotC card lists hosted as text — Arsenal, Commander\'s Edition, Counterstrike, Crusade, MechWarrior, Mercenaries, Unlimited (7 `.txt` files); 7 fan decklists with deck concepts — BoT_Comstar, fwlmdef_marik, invforc_wolf, lhurrah_jag, miscom_jag, rom_liao, secwind_kur.\n- **tgsofgc FASA press release:** `tg_fasapressrelease.html` — FASA Corp. closure announcement dated 25 January 2001.\n- **tgsofgc non-BT pages saved:** index, 30mivgames (and p2), dogs, guerillawar, battleofolympus — noted as personal/other-game pages, not BattleTech.\n- **kioshii catalogues/reference:** Ishitandai MechWyrks catalogue (`k_mechwyrks.htm`, `q2_mechwyrks.htm`), BattleTech product master list compiled by Jason Caesar (`q2_level_iii.htm`, `k_leveliii.htm`), supply/shopping pages (`k_supplies.htm`, `k_supply2.htm`, `q2_supply2.htm`), 4th NSDA pages (archives with Inner Sphere + 4th Nightstalkers history and TO&E links "BattleMech Regiment"/"Armoured Strike Cavalry", main hall, warroom, mechbay, comcentre, warriors, Kioshi joke biography), MechMaker and novel-review forms, NSDA enhanced pages (all "Enhanced Imaging" error stubs).\n- **lordjim13:** links page (`btlinks.html` — official CBT, Mechwarrior3D, Lego Mech, Sarna pictures, Hyperaviator, Kerensky Cluster, AWOL, Lords of the Battlefield, Archer\'s Miniatures, MegaMek, Chaos March, battletech-movie.com and more), reviews (`reviews.html` — Timber Wolf, Linebacker, Pouncer, Gargoyle, Warhammer, Marauder, Archer, Rifleman etc.), Mech affiliation list by House/Clan (`islist.html`).\n- **hyperaviator:** hub (`hy_Battletech.htm`), picture list (`hy_btpics.htm`), GIF list (`hy_gifs.htm`), links (`hy_links.htm`), webrings (`hy_webrings.htm`), Warhammer/Odd Terrain page (`hy_WKOddTerrain.htm`, PDF link not archived), MechWarrior page, frames; program/data ZIPs and MWDA HeavyMetal roster listed under Equipment.\n- **aw0l:** contact/links (`p5.html`), gallery index; painted-miniature photos under Images.\n- **timesquare_7105:** audio `images/timesquare_7105/Excerpt.wav`; `ts_tinatech.html` story/NPCs/scenarios.\n- **evermore_campaign:** Weapon Chart and Logistic Manual; `ev_database.html`, `ev_unit_structure.html`, `ev_links.html`, `ev_mechwarrior_mrbc_listing.html`, `ev_mrbc_listing.html`, `ev_mechwarrior_history.html`, `ev_mechwarrior_join.html`, `ev_crimson_legion_main.html` + roster; `ev_mechwarriorgalaxystats.html` (Bahamut Galaxy "Clan Wars" cluster stats, a hybrid fan setting), `ev_campaign_worlds.html`, `ev_karelpeople.html`, `ev_karelorganisations.html` (AD&D 2e Evermore fantasy worlds — unrelated to BattleTech), `ev_pos.txt` (Star Trek positions — unrelated).\n- **crossmanfsc2003:** 18 pages (index/light/medium/heavy/20–75 ton pages and rules) that describe the "Esskay Industries \'Mech Warehouse"; the downloadable custom design ZIPs and Word docs are not archived.\n- **Collection search:** 309 unique hits saved in `collection-search/raw_search_hits.json`; 47 selected pages with archive links in `collection-search/other-pages.md`; foreign pages and translations are in `translations.md`.\n')
 
 # ---- Mordel section ----
 # ---- 47 other pages + textfiles.com ----
-A('\n## The 47 other Geocities pages (fetched in the second pass)\n')
-A('All 47 pages listed in `collection-search/other-pages.md` were fetched from the Wayback Machine (47 of 47 returned content). Only BattleTech / MechWarrior material was kept. BattleTech-related linked subpages were also fetched where Wayback had them, and unrelated pages (for example the Rifts/Robotech `notes.html` linked from the Alternate Future page) were excluded. Raw files are in `pages/other_geocities/` (`og01`-`og47` for the listed pages, `linked/subNNN_*` for linked subpages); extracted text is in `extracted/pages/other_geocities/` and combined in `extracted/other_geocities.md`. The index is `data/other-pages.csv`; linked subpages are listed in `data/other-pages-linked.csv` and Appendix E.\n')
+A(f'\n## Geocities pages from the collection search ({len(other_pages)} main pages + {len(other_linked)} linked subpages)\n')
+A(f'All 47 pages listed in `collection-search/other-pages.md` were fetched in the second pass, and the 2026-12-16 continuation pass added {len(other_pages) - 47} more main pages and {len(other_linked) - 115} linked pages from the remaining collection-search hits. Only BattleTech / MechWarrior material was kept. BattleTech-related linked subpages were also fetched where Wayback had them, and unrelated pages (for example the Rifts/Robotech `notes.html` linked from the Alternate Future page) were excluded. Raw files are in `pages/other_geocities/` (`og01`-`og{max(int(r["number"]) for r in other_pages):02d}` for main pages, `linked/subNNN_*` for linked subpages); extracted text is in `extracted/pages/other_geocities/` and combined in `extracted/other_geocities.md`. The index is `data/other-pages.csv`; linked subpages are listed in `data/other-pages-linked.csv` and Appendix E.\n')
 A('| # | Title | Original URL (archive link) | Capture | Bytes | Linked subpages saved | What was on it | Key material recovered |')
 A('|---|---|---|---|---|---|---|---|')
 _lc = collections.Counter(str(r['source_page']) for r in other_linked)
@@ -304,18 +372,8 @@ for r in other_pages:
     url = r['original_url']
     link = f'[{url}](https://web.archive.org/web/{cap}/{url})'
     A(f"| {r['number']} | {md(r['title'])} | {link} | {cap} | {r['bytes']} | {_lc.get(str(r['number']), 0)} | {md(r['summary'])} | {md(r['key_material'])} |")
-A(f'\nTotal: **{len(other_pages)} listed pages + {len(other_linked)} linked subpages** saved from this group.\n')
-A('\n## textfiles.com old BattleTech text files\n')
-A('The textfiles.com directory indexes were crawled (1,566 index pages, starting from `directory.html`, covering rpg, stories, adventure, games, sf, fun, uploads and subdirectories) and searched for BattleTech / BattleMech / MechWarrior / AeroTech / BattleForce / CityTech / FASA / mech terms in filenames and descriptions. **7 matching files** were found and are saved in `textfiles/` under their original filenames. The full index with long summaries is `data/textfiles.csv`; see also `textfiles/README.md`.\n')
-A('| Local file | Title | Category | Author / source | Original date | textfiles.com file date (Last-Modified) | Bytes | Lines | Source URL |')
-A('|---|---|---|---|---|---|---|---|---|')
-for tf in textfiles:
-    A(f"| `{tf['local_path']}` | {md(tf['title'])} | {md(tf['category'])} | {md(tf['author'])} | {md(tf['date'])} | {tf['lm']} | {tf['bytes']} | {tf['lines']} | {tf['source_url']} |")
-A('\n**What each file contains:**\n')
-for tf in textfiles:
-    A(f"- **`{tf['local_path']}`** — {md(tf['content'])}")
-A(f"\nThe Omega Technical Readout was parsed into **{len(omega_units)} design blocks** (design name, tonnage, source line) in `data/textfiles-omega-units.csv`. The text itself says there are about 130 designs counting OmniMech chassis as separate designs; the parser finds {len(omega_units)} `Tonnage` blocks. Examples: " + ', '.join(f"{u['design']} ({u['tonnage']}t)" for u in omega_units[:12]) + '.\n')
-A('**Date note:** textfiles.com files often have no author or date inside them. The table gives the date stated in the file where there is one, and separately the textfiles.com server Last-Modified date; where the file gives no date this is marked "No date stated in the file".\n')
+A(f'\nTotal: **{len(other_pages)} main pages + {len(other_linked)} linked subpages** saved from this group.\n')
+A(f'\n**textfiles.com documents:** {len(textfiles)} old text files are saved in `textfiles/` under their original filenames. The original crawl checked 1,566 textfiles.com index pages; the continuation pass checked the cd.textfiles.com archive indexes and added four documents from the THC BBS Archive CD-ROM (`hackersencyc/PC/SOFTDOX`). Author/source, original date, server date and source URL are in the combined master list above and in `data/textfiles.csv`; long descriptions are in `textfiles/README.md`. The Omega Technical Readout was parsed into **{len(omega_units)} design blocks** in `data/textfiles-omega-units.csv` (the text says about 130 designs counting OmniMech chassis separately).\n')
 
 # ---- Mordel section ----
 A('\n## Units checked against Mordel\'s Bar & Grill\n')
@@ -345,9 +403,10 @@ A("""- **Wayback rate limiting (HTTP 429/503)** slowed downloads heavily. Some q
   - kioshii: Karai OmniMech record sheets, `.MEP`/`NSDAmech.ZIP` files mentioned on pages, full stats chart for Mk 1 OmniMechs linked by LordJim13; NSDA "Enhanced" pages are error stubs only.
   - hyperaviator: 23 of the 150 gallery images have no Wayback capture; `WK Odd Terrain.pdf` link not fetched/archived check not done.
   - other_geocities image links: a CDX recheck recovered 2 earlier captures; the other 186 links with no Wayback capture were removed from `data/other-images.csv`.
-- **Collection search coverage is still only a sample:** the search UI reports ~2,645 matches; 4 result pages yielded 309 unique records. All 47 pages that were hand-listed in `collection-search/other-pages.md` were fetched (47/47) plus their key linked subpages. Many other hits from the ~2,645 were not reviewed. Foreign-language material has 6 translated entries: the 3 earlier translated pages, the German Behemoth page, the Spanish Compendium FAQ and the German BattleTech-AG club pages; all are translated in `translations.md`, and 3 other foreign hits remain listed with links.
-- **Second-pass gaps (47 other pages):** the listed entry pages were all fetched, and 115 linked BattleTech subpages were saved. 18 selected linked subpages had no Wayback capture and are missing: Linfield's TRO `battletechNA-001.html`; NorCal's `Davion.htm` and `GhostBear.htm`; Ninyu Kerai's `clanmec1.html`, `clanmec2.html`, `PersMechs.html`; 10 `jade_rogue` reference pages (history 1-3, cheats, clan/is crests, editors, maps, patches, sitemap); `fedcom_regular/battlemech.html`; and German `phil1.htm`. The LAM Factory frameset content (`header.html`, `menu.html`, `lam.html`) was not captured; the Alternate Future `notes.html` was a Rifts/Robotech page and was excluded; Snowridr's reference files (PDF/XLS/DOC), Battletech Diplomacy's `BattletechDiplomacyRules.txt`, Ninyu Kerai's design ZIPs and Ral Partha product pages were left as links. The images from these pages (galleries, miniatures, models, CCG cards, page graphics, unit pictures, maps and covers) were fetched where Wayback had them; see the Images section and `data/other-images.csv` for saved files.
-- **textfiles.com limits:** only files whose index descriptions or names match BattleTech/MechWarrior terms were found (7 files); this is not a full-text search of every textfiles.com file, and two of the 7 are a fan-fiction story and a game walkthrough rather than rules/units.
+- **Collection search coverage is still only a sample:** the search UI reports ~2,645 matches; 4 result pages yielded 309 unique records. All 47 pages hand-listed in `collection-search/other-pages.md` were fetched (47/47), and the 2026-12-16 continuation pass fetched 95 more main pages and 39 linked pages from the remaining 229 unique unmatched hits. Many other hits from the ~2,645 were not reviewed; the remaining unmatched records include fan-fiction, book reviews, link lists, game cheat pages and spam pages that were left aside. Foreign-language material has 6 translated entries: the 3 earlier translated pages, the German Behemoth page, the Spanish Compendium FAQ and the German BattleTech-AG club pages; all are translated in `translations.md`, and 3 other foreign hits remain listed with links.
+- **Second-pass and continuation gaps:** the 47 listed entry pages were all fetched, and 154 linked BattleTech subpages were saved (115 first pass + 39 continuation). Three discovered glossary subpages (`Area51/Chamber/8255/10.html`, `19.html`, `20.html`) returned HTTP 404 and were not saved. 18 selected linked subpages from the first pass had no Wayback capture and are missing: Linfield's TRO `battletechNA-001.html`; NorCal's `Davion.htm` and `GhostBear.htm`; Ninyu Kerai's `clanmec1.html`, `clanmec2.html`, `PersMechs.html`; 10 `jade_rogue` reference pages (history 1-3, cheats, clan/is crests, editors, maps, patches, sitemap); `fedcom_regular/battlemech.html`; and German `phil1.htm`. The LAM Factory frameset content (`header.html`, `menu.html`, `lam.html`) was not captured; the Alternate Future `notes.html` was a Rifts/Robotech page and was excluded; Snowridr's reference files (PDF/XLS/DOC), Battletech Diplomacy's `BattletechDiplomacyRules.txt`, Ninyu Kerai's design ZIPs and Ral Partha product pages were left as links. The images from these pages (galleries, miniatures, models, CCG cards, page graphics, unit pictures, maps and covers) were fetched where Wayback had them; see the Images section and `data/other-images.csv` for saved files.
+- **Continuation image pass is incomplete:** of 669 new image links queued from the continuation pages, 85 were saved (`other_geocities` now has 513 saved image files); the remaining 584 links were not saved because Wayback was slow, rate-limited or had no image capture during this pass. These queued links cover miniatures (`SoHo/Coffeehouse/3552/battletech/`), book covers/gallery art (`reidemei`), unit pictures and page graphics. Retry later with a lower request rate.
+- **textfiles.com limits:** the original crawl checked 1,566 textfiles.com index pages and found 7 files; the continuation pass checked the cd.textfiles.com archive indexes and found 4 more documents in the THC BBS Archive CD-ROM (`hackersencyc/PC/SOFTDOX`). This is not a full-text search of every textfiles.com or cd.textfiles.com file, and 3 of the 11 saved files are a fan-fiction story or game reference/walkthrough rather than rules/units.
 - **Unrelated material on the same accounts:** AD&D 2e Evermore Campaign Worlds pages, Star Trek/USS Cerberus/embr pages, e-zines, personal game pages and the Rifts/Robotech notes page were left aside or excluded; they are not BattleTech fan material.
 - **Notes on interpretation:** "Not on Mordel" means no exact name+model record was found in the Mordel catalogue on 2026-12-15, not that the design is undocumented elsewhere. The TG 3025CustomLights listing only gives name/model, so stats (and therefore design validity) could not be checked. Three Koichi catalogue-only names are marked name-match-only.
 """)
@@ -363,22 +422,19 @@ A('- **Equipment:** ~15 armour/equipment rule entries, Endo/Ferro/heat-sink/actu
 A('- **Rules documents/pages:** 18 Koichi Optional Rules files (16 compendium pages + 2 unknown/misc), 2 Hyperaviator rule documents, 4 TG mercenary/CCG pages, 1 Crossman house-rules page, 1 TimesSquare campaign rules page, Evermore unit structure/logistics, LordJim Mk 1 notes.\n')
 A('- **Scenarios/campaigns:** 1 full PBEM campaign setting (Evermore MERC-NET 3069) with a 10-contract board (8 OPEN) + 4 detailed contract briefs + 4 blank forms, 2 TimesSquare scenarios + unit history, 1 TG fan-fiction mission story; plus ~9 campaign/scenario links in other-pages.md.\n')
 A('- **NPCs:** ~37 named characters with bios/descriptions (7 Evermore full bios, 13 other Evermore/MRBC named staff and pilots, 5 Crossfire Commando\'s, 11 NSDA Hall of Warriors featured, 1 LordJim "Beowulf") plus dozens of NSDA roster names and the 4th NSDA command staff; AJ Quest, Topgun505, Blake Cetnar, Daniel Leth, Jason Caesar, Koichi Ishitandai as creators.\n')
-A(f'- **Other Geocities BattleTech pages:** 47 listed in `collection-search/other-pages.md`, **all 47 fetched** in the second pass, plus **{len(other_linked)} linked BattleTech subpages** saved (total {len(other_pages) + len(other_linked)} files under `pages/other_geocities/`).\n')
-A(f'- **Additional custom units on the 47 other pages:** 26 TRO pages in Designs of Old, 13 custom Mech pages in Starbase 102 (plus BTlist), Lone Wolf\'s Den Lionel Mech index (names/components only), plus canon stat pages for the Behemoth and Atlas AS7-K; Linfield\'s Company TRO page was not archived. These are separate from the 160-row Mordel table.\n')
-A(f'- **textfiles.com files:** {len(textfiles)} old text files saved in `textfiles/` — 2 custom rules documents (Omega Rules 1.2.2 by Hall Moore, Additional Rules by Matt Murphy), 1 custom Technical Readout (Omega TRO, {len(omega_units)} design blocks, about 130 designs per the text), 2 fan BattleMech design sheets by Nightblade (Hellfire, Cheetah), 1 MechWarrior fan-fiction story by Douglas M. Warren (Rain Dance), and 1 game walkthrough (Crescent Hawk\'s Revenge). Author/source and original date are listed for each in the textfiles table.\n')
+A(f'- **Other Geocities BattleTech pages:** {len(other_pages)} main pages from the collection search (47 listed + {len(other_pages) - 47} continuation) plus **{len(other_linked)} linked BattleTech subpages** saved (total {len(other_pages) + len(other_linked)} files under `pages/other_geocities/`).\n')
+A(f'- **Additional custom units on the other pages:** 26 TRO pages in Designs of Old, 13 custom Mech pages in Starbase 102 (plus BTlist), Lone Wolf\'s Den Lionel Mech index (names/components only), plus canon stat pages for the Behemoth and Atlas AS7-K; the continuation pass added German Mech database entries (reidemei) and brother_bs unit pages. Linfield\'s Company TRO page was not archived. These are separate from the 160-row Mordel table.\n')
+A(f'- **textfiles.com files:** {len(textfiles)} old text files saved in `textfiles/` — 3 custom rules documents (Omega Rules 1.2.2 by Hall Moore, Additional Rules by Matt Murphy, BattleTech Weapons fan rules), 1 custom Technical Readout (Omega TRO, {len(omega_units)} design blocks, about 130 designs per the text), 2 canon TRO 3025 entries (Wasp WSP-1A, Locust LCT-1V), 2 fan BattleMech design sheets by Nightblade (Hellfire, Cheetah), 1 MechWarrior fan-fiction story by Douglas M. Warren (Rain Dance), and 2 game reference/walkthrough files (BattleTech II controls by Cuthbar Cruelhearted, Crescent Hawk\'s Revenge walkthrough). Author/source and original date are listed for each in the combined master list and `data/textfiles.csv`.\n')
 A('- **Translations:** 6 entries (11 source pages) with original + English text in translations.md: Spanish novel review, German legal/webring page, German Atlas entry, German Behemoth page, the full Spanish BattleTech Compendium FAQ, and the German BattleTech-AG Nice Dice e.V. club pages (6 pages); 3 other foreign hits are listed with links.\n')
-A('- **Failures/blocked:** list above — 2 Hyper and 5 Koichi image failures observed, known Wayback-410/missing downloads for bofh/crossman/tg/timesquare/Koichi, 2 Evermore XLS files not archived, 23 Hyper gallery images not in CDX, 18 linked subpages among the 47 other pages with no Wayback capture, and only a sample of the ~2,645 collection-search hits reviewed.\n')
-A(f'- **Other Geocities image links:** all {len(other_images)} entries in `data/other-images.csv` are saved. A CDX recheck recovered 2 earlier captures; 186 links with no capture were removed from the manifest.\n')
+A('- **Failures/blocked:** list above — 2 Hyper and 5 Koichi image failures observed, known Wayback-410/missing downloads for bofh/crossman/tg/timesquare/Koichi, 2 Evermore XLS files not archived, 23 Hyper gallery images not in CDX, 18 linked subpages among the 47 other pages with no Wayback capture, 3 glossary subpages returning HTTP 404 (`Area51/Chamber/8255/10.html`, `19.html`, `20.html`), and only a sample of the ~2,645 collection-search hits reviewed.\n')
+A(f'- **Other Geocities image links:** all {len(other_images)} entries in `data/other-images.csv` are saved. A CDX recheck recovered 2 earlier captures; 186 links with no capture were removed from the manifest; the continuation pass added {max(0, len(other_images) - 428)} images from the new pages.\n')
 
 # ---- Appendices ----
-A('\n## Appendix A: every saved page/file (manifest)\n')
-A('| Site | Local path | Source URL | Capture | Bytes |')
-A('|---|---|---|---|---|')
-for r in pages:
-    A(f"| {r['site']} | `{md(r['local_path'])}` | {r['source_url']} | {r['capture_timestamp']} | {r['bytes']} |")
+A('\n## Appendix A: combined master list and machine-readable index\n')
+A('Every saved page/file and text document from both sources is listed in the combined master list above. The same data plus every image/media file is in `data/combined-index.csv` (columns: source, collection, item_type, local_path, title, author_or_source, original_date, source_date_or_capture, bytes, source_url).\n')
 
 A('\n## Appendix B: how to trace the data\n')
-A('- Translation sources keep original text beside English in `translations.md`.\n- Image sources: `images/IMAGE_SOURCES.md` (one row per saved file, with original URL and capture).\n- Page sources: Appendix A above and `data/manifest_pages.csv`.\n- Raw pages and extracted text keep capture headers so every fact can be traced back to a Wayback URL.\n')
+A('- Translation sources keep original text beside English in `translations.md`.\n- Image sources: `images/IMAGE_SOURCES.md` (one row per saved file, with original URL and capture).\n- Page and text sources: the combined master list above, `data/combined-index.csv`, `data/manifest_pages.csv` and `data/textfiles.csv`.\n- Raw pages and extracted text keep capture headers so every fact can be traced back to a Wayback URL.\n')
 
 A('\n## Appendix C: complete Mordel check table (all 160 unit records)\n')
 A('Matching notes: "On Mordel (name match only)" rows have no model/stats on the source page, so identity with the Mordel record is unconfirmed. Rows marked **TYPE MISMATCH** are the type conflicts. Full notes, Mordel IDs and URLs are in `data/mordel-check.csv`.\n')
@@ -390,8 +446,8 @@ A('|---|---|---|---|---|---|')
 for r in refs:
     A(f"| {r['site']} | {md(r['where'])} | {md(r['unit'])} | {r['page_tons'] or '—'} | {r['mordel_result']} | {md(r['mordel_examples'])} |")
 
-A('\n## Appendix E: linked BattleTech subpages saved for the 47 other Geocities pages\n')
-A('These are the linked content pages fetched from the 47 listed pages (source page number = # in the 47-pages table). Full text is in `extracted/pages/other_geocities/linked/`; metadata is `data/other-pages-linked.csv`.\n')
+A(f'\n## Appendix E: linked BattleTech subpages saved for the other Geocities pages ({len(other_linked)})\n')
+A('These are the linked content pages fetched from the collection-search pages (source page number = # in the other-pages table). Full text is in `extracted/pages/other_geocities/linked/`; metadata is `data/other-pages-linked.csv`.\n')
 A('| From page | Local file | Source URL | Capture | Bytes | Preview (start of extracted text) |')
 A('|---|---|---|---|---|---|')
 for r in other_linked:

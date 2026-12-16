@@ -1,4 +1,4 @@
-# Other Geocities BattleTech pages (47 from collection search) and linked subpages
+# Other Geocities BattleTech pages (142 from collection search) and linked subpages
 
 
 # PAGE 1: Field Manual: Homebrew (entry)
@@ -2542,6 +2542,8361 @@ R: S�.
 Traducci�n: El Gran Icebot.
 Si deseas ver la p�gina original en ingles:
 www.fasa.com/Battletech/Information/FAQ.html
+
+
+# PAGE 48: Battletech
+# FILE: pages/other_geocities/og48_geocities.com_saratin_rm_menu_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/menu.htm
+WAYBACK CAPTURE: 20090902023300
+FILE: pages/other_geocities/og48_geocities.com_saratin_rm_menu_htm.html
+
+Battletech
+Ghost Bear
+Blood Spirit
+Steiner
+Neuigkeiten
+Downloads
+Galerie
+Awards
+Battletechforum
+Gästebuch
+Chat
+Links
+E-Mail
+
+
+# PAGE 49: Battletech
+# FILE: pages/other_geocities/og49_geocities.com_saratin_rm_ghostbear_ghostmenu_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/ghostbear/ghostmenu.htm
+WAYBACK CAPTURE: 20090903053920
+FILE: pages/other_geocities/og49_geocities.com_saratin_rm_ghostbear_ghostmenu_htm.html
+
+Battletech
+Ghost Bear
+Blood Spirit
+Steiner
+Geschichte
+Chapterf�hrer
+Mitglieder
+Statistiken
+Chapterfights
+Berichte
+Aufstellung
+
+
+# PAGE 50: Battletech
+# FILE: pages/other_geocities/og50_geocities.com_saratin_rm_links_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/links.htm
+WAYBACK CAPTURE: 20090903053920
+FILE: pages/other_geocities/og50_geocities.com_saratin_rm_links_htm.html
+
+Wichtige
+Battletechseiten
+Nice
+Dice e.V.
+AG
+Battletech des Nice Dice e.V.
+Clan
+Cloud Cobra des Nice Dice e.V.
+Duke's
+Battletech Homepage
+Stonegound
+Dragons
+Fighting
+Hellfish
+Dark Dragons
+Merkur
+e.V.
+Clanhall
+NASA
+
+
+# PAGE 51: Battletech
+# FILE: pages/other_geocities/og51_geocities.com_saratin_rm.html
+
+SOURCE: http://geocities.com/saratin.rm/
+WAYBACK CAPTURE: 20090724020218
+FILE: pages/other_geocities/og51_geocities.com_saratin_rm.html
+
+Sorry, Dein Browser unterst�tzt leider keine Frames.
+Unter den folgenden Links findenst Du die aktuellen Versionen von
+Netscape Navigator 4.xx und
+Microsoft Explorer 5.xx .
+Diese Browser k�nnen Frames darstellen.
+Besuche nach der Installation erneut diese Seite und Du wirst eine Menge Informationen �ber Battletech, dem Clan Ghostbear und den 3. Bear Regulars erfahren.
+Die 3. Bear Regulars sind ein Battletech-Chapter des NiceDice e.V.!
+
+
+# PAGE 52: Battletech
+# FILE: pages/other_geocities/og52_geocities.com_saratin_rm_ghostbear_ghostbear_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/ghostbear/ghostbear.htm
+WAYBACK CAPTURE: 20090903053920
+FILE: pages/other_geocities/og52_geocities.com_saratin_rm_ghostbear_ghostbear_htm.html
+
+Ghost
+Bear Theta Galaxy
+3.
+Bear Regulars
+Mandrake's
+Fluch
+
+
+# PAGE 53: Battletech
+# FILE: pages/other_geocities/og53_geocities.com_bagleforce_battletech_html.html
+
+SOURCE: http://geocities.com/bagleforce/Battletech.html
+WAYBACK CAPTURE: 20090831032555
+FILE: pages/other_geocities/og53_geocities.com_bagleforce_battletech_html.html
+
+This is the Page of mine to dedicate to my biggest addiction in minatures. Battletech.. Pilot giant robots in an attempt to conquer the Innersphere. Remember, Life is cheap, Battlemechs are expensive.
+Before I delve into the stores of Btech links and pics, and ideas and all that.. Im just gonna give a little credit to the makers of Battletech, Fasa. They have built an incredible game system with a colorful, to say the least, history... Click on the link below to go to their homepage.
+Classic Battletech Games
+Battletech Programs
+Optional Campaign Rules
+Battletech Game Aids
+
+
+# PAGE 54: Battletech
+# FILE: pages/other_geocities/og54_geocities.com_saratin_rm_steiner_tamarjager_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/steiner/tamarjager.htm
+WAYBACK CAPTURE: 20090903053920
+FILE: pages/other_geocities/og54_geocities.com_saratin_rm_steiner_tamarjager_htm.html
+
+Geschichte der Tamar Lions
+(rpg
+on) Nach dem Ende des dritten Nachfolgekrieges begann Herzog Selvin
+Keswa III. eine Privatarmee nach dem Vorbild der Tamar Tigers und den Stealths
+aufzubauen. Somit entstanden im Jahre 3024 vier Regimenter der Tamar Jäger,
+einer Adelseinheit, die nur dem Herzog unterstellt war und somit unabhängig
+vom Commonwealth agieren konnte. Die 3. Tamar Jäger, auch unter den
+Namen Tamar Lions bekannt, hatten vor allem im vierten Nachfolgekrieg zahllose
+Einsätze und waren u.a. bei der Verteidigung (bzw. Rückeroberung)
+von Tamar, Sevren und Laurent ausschlaggebend. Dafür wurden die Tamar
+Lions zweifach mit dem Drachentöterwimpel ausgezeichnet.
+Der 8. November 3051 ist ein denkwürdiges Datum in der Geschichte
+der Tamar Lions. Bei der Verteidigung von Tamar standen die nun als Kelswa
+Guards bekannten Lions dem Wolfclan gegenüber. Nach einigen Teilerfolgen
+mußten sich die Kelswa Guards in der entscheidenden Schlacht geschlagen
+geben. Dabei kam Herzog Selvin Keswa III. ums Leben, als er mit seinen
+Atlas Amok lief. Die restliche Einheit steckte schwere Verluste ein und
+konnte sich mit einem Sprungschiff retten.
+Der neue Befehlshaber war nun Duke Ryan Steiner, der Mann von Selvin
+Kelswas Tochter Morasha. Die Tamar Lions sind seitdem auf Skye stationiert.
+Doch die Regentschaft von Duke Ryan Steiner hatte ein jähes Ende,
+als er bei einem Attentat im Jahre 3053 erschossen wurde. Seine Witwe Morasha
+Kelswa-Steiner ist seitdem die Oberbefehlshaberin der Tamar Lions. Haupteinsatzgebiet
+der Einheit ist bis auf weiteres der nahe Unruheherd Chaosmarch. (rpg
+off)
+Wie alles begann...
+Im August 1994 fanden sich 9 Leute in den Kellergewölben von Ralf
+Baumeister ein. Ihr Ziel war es, ein Battletech-Chapter zu gründen
+und so geschah es. Die 3. Tamar Jäger / Tamar Lions waren geboren.
+Die Zahl der Mitglieder stieg enorm und so waren es irgendwann knapp 60
+Leute, die gleichzeitig dem Chapter angehörten. Von den etwa 100 Mitgliedern
+insgesamt sind heute noch ein gutes Dutzend der Einheit treu geblieben,
+einer recht handlichen, jedoch ausreichenden Größe. Die abgewanderten
+Mitglieder haben sich entweder anderen Hobbies gewidmet oder ein eigenes
+Chapter gegründet. Und so kam es, dass sich aus den Tamar Lions inzwischen
+8 Tochtereinheiten gebildet haben.
+Tochtereinheiten der Tamar Lions
+Paladins
+388. Division, 11. Army
+ComStar
+1995
+Negative Communications
+323. Division
+ComStar
+1995
+Odins Speer
+1. Drakôns
+Rasalhague
+1996
+Black Omen
+Black Omen
+Rasalhague-Söldner
+1996
+Sommerach Strikers
+87. Division
+ComStar
+1996
+Heavenly Stallionz
+Brion's Legion - Beta
+ComStar
+1998
+Ratisbona Lancers
+149. Division
+ComStar
+1999
+Bombs Surprise
+Bombs Surprise
+Söldner
+2000
+Die ersten Jahre
+Bevor sich jedoch die ganzen Tochtereinheiten gegründet hatten,
+gab es in Bayern neben den Tamar Lions nur noch die 17. Benjamin Regulars
+(Kurita). Obwohl wir uns damals ab und zu mal gezankt hatten, verstehen
+wir uns heute bestens. Nicht zuletzt wegen dem Angagement unserer beiden
+Einheiten ist es zu verdanken, dass sich in Bayern die "Battletech-Kultur"
+erheblich verbessert hat. Aus dem ersten Chapterfight zwischen unseren
+Einheiten hat sich das jährlich stattfindende Cursed-Con entwickelt,
+zu dem etwa 200 Battletech-Spieler aus ganz Deutschland anreisen.
+Die ersten Jahre waren auch die Lehrjahre der Tamar Lions. Die zahlreichen
+Mitglieder des Chapters, oft noch grün hinter den Ohren, wollten beschäftigt
+werden. Deshalb wurden nicht selten drei bis vier Chapterfights gleichzeitig
+abgehalten. Wegen der Aufsplittung haben wir viele Kämpfe verloren,
+jedoch auch an Erfahrung gewonnen. Wir waren das Schlußlicht der
+Tabelle, hatten aber auch die meisten Chapterfights absolviert.
+Doch obwohl wir viele Niederlagen einstecken mussten, so konnten wir
+auch viele Siege feiern. Da wir in den Jahren 1994 bis 1996 die meisten
+Punkte gegen Haus Kurita und gegen die Clans erzielen konnten, wurde uns
+dreimal der Drachentöterwimpel und einmal der Invasorenbanner verliehen.
+Drachentöterwimpel und Invasorenbanner
+Die Tamar Lions wurde als einzige Steinereinheit (des NiceDice e.V.)
+mit dem Drachentöterwimpel (in den Jahren 3027, 3028 und 3050) und
+dem Invasorenbanner (3050) ausgezeichnet.
+Quo Vadis
+Zu dieser Zeit waren wir noch unter dem Dachverband der Mechforce Germany
+GdbR organisiert. Nach einem kurzen Zwischenaufenthalt bei der Techworld
+GdbR sind wir 1996 nahtlos in den neu gegründeten NiceDice e.V. gewechselt.
+Der Grund für unseren Wechsel war einfach. Wie die zahllosen anderen
+Einheiten, die uns gefolgt sind, wollten wir Chapterfights abhalten, ohne
+dass uns unnötige Steine in den Weg gelegt werden. Beim NiceDice e.V.
+hatten und haben wir dazu die besten Vorraussetzungen.
+Chapterführer
+Nicht nur mit der Organisation hat ein Wechsel stattgefunden sondern
+auch bei den Chapterführern der Tamar Lions. Tobias Santl war der
+erste Einheitskommandeur und bildete mit dem Verbindungsoffizier Ralf Baumeister
+ein Führungsduo. Nach knapp einem Jahr wurde Ralf zum Steiner-Hausoffizier
+berufen und mußte deshalb die Tamar Lions verlassen. Aus diesem Grunde
+fanden Neuwahlen mit dem Ergebnis statt, dass nun Anton Reichl das Sagen
+hatte. Die folgenden Jahre zählten zu den aktivsten der Tamar Lions,
+zehrten aber auch mit der Zeit an der Organisationslust des Chapterführers.
+Deshalb übergab Anton Reichl sein Amt nach knapp vier Jahren an den
+heutigen Chapterführer Sven Michel.
+xx.08.94 - 22.07.95
+Tobias Santl
+22.07.95 - xx.xx.99
+Anton Reichl
+seit xx.xx.99
+Sven Michel
+"Rauchende Mechs" und Spaß dabei,
+dass sind kurz zusammengefasst die Ziele der Tamar Lions. Wir wollen
+so wie möglich spielen, alte und neue Leute treffen und dabei vor
+allem Spaß haben. Im diesen Sinne hoffen wir noch auf viele, spannende
+und für alle spaßige Chapterfights.
+
+
+# PAGE 55: BattleTech
+# FILE: pages/other_geocities/og55_geocities.com_southbeach_marina_1681_battletech_html.html
+
+SOURCE: http://geocities.com/SouthBeach/Marina/1681/battletech.html
+WAYBACK CAPTURE: 20090804042447
+FILE: pages/other_geocities/og55_geocities.com_southbeach_marina_1681_battletech_html.html
+
+Tim's Battletech Page
+Of all things BattleTech
+Welcome! This new BattleTech site will hopefully contain all of
+the stuff that I love about the game BattleTech . Right now, I've
+only got a bit of fiction I wrote myself. The story is untitled, but
+you can read it here .
+The BattleTech CCG
+Wow. What can I say? I'm a sucker for games. Just when I thought I'd
+gotten past all that stuff about being obsessed with games, I discovered
+I wasn't.
+The BattleTech CCG (Collectable Card Game), is manufactured by the
+good people at Wizards of the Coast .
+A firend of mine introduced me to the game, and I was hooked on it.
+It's similar in some respects to other CCGs, but it has it's differences
+as well.
+The game relies more on strategic attacks and missions, rather than
+on simple chance. Like Magic: The Gathering ( Magic ), you
+basically shove your forces at your opponent, and he decides to block
+them or not. Unlike Magic , you can direct your forces toward
+certain areas of your opponent, and you can make multiple attacks at an
+area, to try and weaken his defenses.
+The game has a lot of opportunity for trying to outthink your
+opponent, and work against him on many levels. Some of the other games
+that I have played aren't able to let you operate on more than a few
+strategies at a time.
+My biggest problem right now is that I don't have enough people to
+play against. If you live in the Halifax area, and would like to play,
+send me an email .
+I'll add more stuff later, as I get time. Thanks for checking it
+out!
+<- Back
+This page was created, and is maintained and updated by
+Tim Rafuse .
+
+
+# PAGE 56: Battletech
+# FILE: pages/other_geocities/og56_geocities.com_saratin_rm_downloads_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/downloads.htm
+WAYBACK CAPTURE: 20090831085300
+FILE: pages/other_geocities/og56_geocities.com_saratin_rm_downloads_htm.html
+
+Downloads
+Bei dem TruebornPageConnectar (TPC) handelt es sich um ein brandneues
+Tool zum downloaden (gezippt auf 256 KB). Wird das exe-file gestartet,
+können schnell und bequem bestimmte Battletechseiten angewählt
+werden.
+
+
+# PAGE 57: Battletech
+# FILE: pages/other_geocities/og57_geocities.com_saratin_rm_chat_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/chat.htm
+WAYBACK CAPTURE: 20090902090617
+FILE: pages/other_geocities/og57_geocities.com_saratin_rm_chat_htm.html
+
+Chat
+Hier kann man seinen nick (Chatternamen) registrieren
+lassen.
+Click here to Chat
+Hier ist eine Liste der möglichen Kommandos sobald man im Chat
+ist. Alle Kommandos müssen entweder mit einem Schrägstrich (/)
+oder einem Dezimalpunkt (.) eingeleitet werden.
+Kommando
+Bedeutung
+/quit
+Wird benutzt, um das Chat zu verlassen.
+/me macht irgendwas
+Führt eine Aktion aus/sendet ein Emote im aktuellen Channel.
+/msg name text
+Sendet den angegebenen text privat an den angegebenen Benutzer.
+/join channel
+Wird benutzt, um in einen anderen Raum zu wechseln.
+/whois name
+Fordert weitere Informationen (z.B. wie lange er schon nichts gesagt
+hat, wo er herkommt etc.) über einen Benutzer an.
+/who
+Zeigt eine Liste der Benutzer im aktuellen Channel an.
+/who channelname
+Zeigt eine Liste der Benutzer im angegebenen Channel an.
+/list
+Zeigt eine Liste aller Channels an.
+/users
+Zeigt eine Liste aller Benutzer im Chat an.
+/ignore name
+Ignoriert einen Benutzer, d.h. zeigt keinerlei Nachrichten, die von
+diesem Benutzer kommen, mehr an.
+/unignore name
+Beendet das Ignorieren des angegebenen Benutzers.
+/ignorelist
+Zeigt eine Liste aller ingorierten Benutzer an.
+/oplist
+Zeigt eine Liste der Operators in dem aktuellen Channel an. Permanente
+Ops stehen normal in der Liste, Temp Ops werden mit eckigen Klammern gekennzeichnet.
+/oplist channel
+Zeigt eine Liste der Operators in dem angegebenen Channel an.
+Wenn man Operator in einem Channel ist, hat man noch folgende Kommandos:
+Kommando
+Bedeutung
+/op name
+Gibt dem angegebenen Benutzer ebenfalls Operator-Rechte.
+/deop name
+Nimmt dem angegebenen Benutzer die Operator-Rechte weg.
+/kick name
+Wirft den angegebenen Benutzer aus dem Channel.
+/mute name
+Verhindert, daß der Benutzer in dem Channel reden kann, ohne
+daß dieser es merkt.
+
+
+# PAGE 58: Battletech
+# FILE: pages/other_geocities/og58_geocities.com_saratin_rm_bloodspirit_bloodspirit_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/bloodspirit/bloodspirit.htm
+WAYBACK CAPTURE: 20090902023308
+FILE: pages/other_geocities/og58_geocities.com_saratin_rm_bloodspirit_bloodspirit_htm.html
+
+
+
+
+# PAGE 59: Battletech
+# FILE: pages/other_geocities/og59_geocities.com_ufounlimited_battletech_html.html
+
+SOURCE: http://geocities.com/ufounlimited/Battletech.html
+WAYBACK CAPTURE: 20090902174536
+FILE: pages/other_geocities/og59_geocities.com_ufounlimited_battletech_html.html
+
+The year is 3062. BattleMechs are 30-foot war machines, capable of litteraly leveling a city block in seconds.
+Several star empires are vying for power, after thier heroes returned from vanquishing one of their greatest enemies.
+They are the Clans.
+These gigantic war machines are piloted by the most well trained elite soldiers. They risk life and limb by climning into the saddle of a miniature nuclear reactor bristling with weapons and armor. These machines are deadly even if they step on you. (they weigh anywhere from 25-100 tonnes) Who is brave enough to pilot these tanks with feet?
+They are called MechWarriors.
+Energy Weapons
+A brief history for those of you who want to know
+Fun Fun Fun........
+
+
+# PAGE 60: BATTLETECH
+# FILE: pages/other_geocities/og60_geocities.com_area51_rampart_1826_battle_htm.html
+
+SOURCE: http://geocities.com/Area51/Rampart/1826/battle.htm
+WAYBACK CAPTURE: 20090829180435
+FILE: pages/other_geocities/og60_geocities.com_area51_rampart_1826_battle_htm.html
+
+This page hosted by
+Get your own Free Home Page
+BATTLETECH
+IN THE 31st CENTURY, VAST EMPIRES BATTLE FOR
+CONTROL OF HUMANKIND...
+For almost a thousand years, humans journeyed into the far reaches of space, colonizing
+thousands of worlds and forming star-spanning alliances. From these grew five vast empires that
+made up the INNER SPHERE.
+But the INNER SPHERE was divided. Its ruling dynasties warred constantly over colony worlds
+and resources. These titanic struggles led to the creation of BATTLEMECHS, giant humanoid
+machines with the firepower of whole tank platoons. From the 25th century onwards these
+walking behemoths ruled the battlefields. Warfare was changed forever.
+As the price of warfare grew the INNER SPHERE tired of war. In 2571 the five ruling HOUSES
+joined together to form the STAR LEAGUE, a federation led by a FIRST LORD and served by
+its own army. For nearly 200 years there was peace in the known universe.
+But peace too came with a price. Struggles over who should be FIRST LORD was a reoccurring
+problem and finally the STAR LEAGUE fell apart. War again plagued the INNER SPHERE.
+While the five great HOUSES again fought against each other, the once STAR LEAGUE
+DEFENSE FORCE left the INNER SPHERE under the guidance of the brilliant general
+Alexander KERENSKY. In 2784 KERENSKY and his followers left the INNER SPHERE to
+create their own STAR LEAGUE outside of the known universe.
+For almost 300 years the INNER SPHERE was plagued by the conflict of the great HOUSES.
+Each of the five Lords assumed that their greatest enemy would be each other. They were proved
+wrong...
+While the INNER SPHERE sank into barbarism, Kerensky and his followers built a disciplined
+and skilled society in the outer reaches of space. For three hundred years Kerensky's followers
+worked and lived to a warrior's code derived from that of the old STAR LEAGUE DEFENSE
+FORCE's codes. They developed into a society of highly trained warriors, loyal to the spirit and
+ideals of Kerensky and the goal of returning again to the INNER SPHERE and conquering it.
+In 3048 the CLANS(Kerensky's descendants) started their assault of the INNER SPHERE.
+The five great Houses united against a common cause to fight an invader who showed no mercy
+and to preserve the little peace that they had.
+[GREYCROW]
+
+
+# PAGE 61: Battletech
+# FILE: pages/other_geocities/og61_geocities.com_saratin_rm_galerie_htm.html
+
+SOURCE: http://geocities.com/saratin.rm/galerie.htm
+WAYBACK CAPTURE: 20090902100654
+FILE: pages/other_geocities/og61_geocities.com_saratin_rm_galerie_htm.html
+
+Galerie
+Inner Sphere 3025
+1280 x 1024
+234 KB
+Inner Sphere 3058
+1280 x 1024
+234 KB
+Behemoth standing
+864 x 650
+258 KB
+Out of order
+800 x 600
+362 KB
+Warhawk on fire
+800 x 600
+172 KB
+Timberwolves in duell
+800 x 600
+35 KB
+Timberwolf
+1024 x 768
+80 KB
+Nobori awaits you
+800 x 600
+57 KB
+Union at launch
+640 x 480
+46 KB
+Jumpship loading
+800 x 600
+84 KB
+Spacefight
+800 x 600
+78 KB
+Corsairs in space
+1024 x 798
+391 KB
+Maddog at sundown
+800 x 600
+244 KB
+Victory
+800 x 600
+49 KB
+Baywatch
+800 x 600
+44 KB
+Outpost
+800 x 600
+338 KB
+
+
+# PAGE 62: Battletech MUSEs
+# FILE: pages/other_geocities/og62_geocities.com_area51_1955_muse_htm.html
+
+SOURCE: http://geocities.com/Area51/1955/muse.htm
+WAYBACK CAPTURE: 20090830100529
+FILE: pages/other_geocities/og62_geocities.com_area51_1955_muse_htm.html
+
+Battletech MUSEs
+Multiple User Simulated Environments (Battletech)
+"Strike... this is Ghostrider One-one-seven. This bogey's all over me, he has missile lock on me, do I have permission to fire?" -- Cougar from Top Gun
+What in the world does one do on a MUSE? Well, play Battletech, of course :)
+I don't know if I can explain it, so I'd just better give you the list of sites I use....
+Battletech 3029 MUX: btech.8-d.com:3029
+Battletech 3059 MUX: btech.8-d.com:3059
+Battletech 3065 MUX: btech.betterbox.net:3065
+Battletech 3065 MUX (alternate): btech.betterbox.net:3065
+Battletech 3030 MUX: kurita.ecst.chuchico.edu:3030
+Link here that describes my usual character on these MUSEs......
+Return to my homepage
+If there's anything I missed, email me: e-mail-removed
+
+
+# PAGE 63: BattleTech Masters
+# FILE: pages/other_geocities/og63_geocities.com_athens_styx_9688_masters_of_btech_html.html
+
+SOURCE: http://geocities.com/Athens/Styx/9688/masters_of_btech.html
+WAYBACK CAPTURE: 20090730103811
+FILE: pages/other_geocities/og63_geocities.com_athens_styx_9688_masters_of_btech_html.html
+
+BattleTech Masters:
+Emergence of the First U.S. Virtual Reality
+SubCulture
+Carrie Heeter, Ph.D.
+January, 1993
+This article appeared in,
+Multimedia Review, Winter, 1993.
+Table of Contents
+Introduction
+BATTLETECH
+AND OPTIMAL EXPERIENCES
+BATTLETECH
+DEMOGRAPHICS: WHO IS ATTRACTED TO VR GAMES?
+GENDER
+AND BATTLETECH
+POPULATING
+VIRTUAL WORLDS: VETERANS AND MASTERS
+Emergence
+of a Subculture: "IF YOU BUILD IT, THEY WILL COME"
+SOCIALIZING
+IN VIRTUAL WORLDS
+CHANGING
+THE (VIRTUAL) WORLD
+References
+�
+Introduction
+The BattleTech Center in Chicago transports visitors to the year 3025,
+placing them in control of BattleMech robots at war in a computer-generated
+terrain amidst computer-generated weather conditions. BattleTech mixes physical
+and virtual reality. The Center itself is consistent with the theme of the
+virtual BattleTech experience. For $7.00 per person, uniformed crewmembers guide
+six players through a training and strategy session and then escort them to
+individual cockpits with multiple viewscreens and feedback mechanisms and more
+than 100 controls to navigate the terrain and fight each other's 'Mechs for 10
+minutes. Somebody wins, others lose, and detailed statistics on the battle are
+provided after (and during) the game.
+The first commercially successful Virtual Reality system in the United
+States, BattleTech has been operating since August, 1990. Near the Center's
+first anniversary, Michigan State University worked with BattleTech management
+to conduct a study of the "inhabitants" of this one year old virtual world,
+their reactions to it and their reasons for playing.
+For four weekdays and one Saturday in September, 1991, players were given
+questionnaires when they purchased playing times, to be turned in after the
+game. A total of 312 completed questionnaires were collected, for a completion
+rate of 34%. (One questionnaire was collected per person; at least 45% of the
+1644 games sold during the sample days represented repeat plays within the
+sample period.) Different questionnaires were administered for each of 3 classes
+of players: novices, who had played 1 to 10 BattleTech games (n=223); veterans,
+who had played 11 to 50 games (n=42); and masters, who had played more than 50
+games (n=47).
+�
+BATTLETECH AND OPTIMAL
+EXPERIENCES
+Czikszentmihalyi (1990) has studied "flow," happiness and optimal experiences
+for 2 decades, and derived a set of six criteria which most often characterize
+experiences individuals consider optimal.
+Optimal experiences:
+require learning of skills
+have concrete goals
+provide feedback
+let person feel in control
+facilitate concentration and involvement
+are distinct from the everyday world ("paramount reality")
+BattleTech fits those criteria very well. Playing BattleTech is hard. It's
+confusing and intimidating at first. (And that's good, according to
+Czikszentmihalyi and to the BattleTech players.) There are about 100 controls on
+the console. Basic play uses 4 of them (left and right foot pedals, joystick and
+firing buttons). Six buttons along the top enable different advanced controls.
+Novices (who had played an average of 2.3 games) rated their understanding of
+how to drive the 'Mech (go left, right, forward and backward, the most basic
+skill) at 3.2, where 1 is VERY WELL and 7 is NOT AT ALL. Skill improves with
+play. "Masters" who have played 50 or more times estimate that it took them
+about 56 games to master cooperating with others. Just driving the 'Mech and
+firing basic weapons takes 3-9 games to get used to. Novices rated BattleTech as
+significantly less relaxing and more confusing than did veterans or masters.
+Both novices and veterans found BattleTech more overwhelming and more
+intimidating than did masters. Of note, players at all levels (novice, veteran
+and master) all strongly agree that they will eventually be able to
+significantly improve their skill at the game. There is room for improvement
+even after the basics are mastered. BattleTech is a game of skill.
+The goals are concrete-- blow up other 'Mechs, and keep from being blown up
+yourself. Accomplishing the goal is very enjoyable to the players. On a scale
+from 1 to 7, where 1 is very much and 7 is not much at all, respondents enjoyed
+blowing people up an average of 1.5. Despite the confusion and anxiety, novices
+enjoyed playing BattleTech and want to play again: 64% of novices would like to
+play again right away, 19% would play again this week; 8% would play next week,
+8% would play this month, and less than 1% would never like to play again.
+Feedback is extensive and varied. There are sensors, 6 selectable viewscreens
+with different information-- showing the location of other players (nearby and
+broader viewpoint), condition of your 'Mech, heat sensors, feedback on which
+'Mechs are in weapon range (if any), and more. After the game, there is
+additional feedback in the form of individual scores on a video display (damage
+inflicted, number of other 'Mechs killed and number of times you were killed)
+and also a complete printout summarizing every shot fired by any of the 6
+concurrent players and what happened as a result of the shot. In fact, there is
+far more feedback than new players can attend to. Novices were asked about the
+three most basic forms of feedback: where they were in relation to other
+players, when they hit another player, and when another player hit them. The
+primary screen shows only what the player's 'Mech can see, based on the
+direction they are facing and visibility conditions. The default secondary
+(smaller) monitor (which displays unless the player selects an alternative)
+shows the nearby locations of other 'Mechs, with the player's 'Mech shown as the
+center of the display. 60% of novices said they could tell where other players
+were; 35% said they sometimes could tell, and 5% could not tell at all. When you
+hit another player, there is textual message indicating what happened to whom.
+63% of novices could tell when they hit someone; 30% sometimes could; 7% could
+not. When hit by another player, your screen blacks out momentarily, with the
+duration linked to the severity of the damage. When a player is killed, a pair
+of doors close slowly, and then reopen, signifying that the player escaped in a
+safety pod just in time to avoid destruction, and was relocated in a new 'Mech.
+57% of novices said they could tell when they had been hit; 33% sometimes could
+tell; and 10% could not tell.
+Based on 8 hours of personal observation and informal interviews with
+novices, I believe the novices' responses about how well they understand what
+was happening are exaggerated-- either through natural tendencies to exaggerate
+or by virtue of the fact that the novices do not know what they don't know. In 8
+hours, I did not talk to a single novice who was not confused about what
+happened. (I killed you! No you didn't-- you killed Tanya. Oh.) The score comes
+as a surprize to players -- they eagerly await the display which tells them how
+they did. And the printouts are the most revealing of all. They actually provide
+an external validation of the experience, making it more real. When asked
+whether the printout matched what a player thought happened, he answered "I have
+no idea what happened, but this will tell me."
+In addition to being challenging, BattleTech was enjoyable. BattleTech was
+rated nearly offscale challenging, fun, exciting, unique (9 or higher on a scale
+of 0 to 10, where 10 is very much), creative, competitive, intense and absorbing
+(between 8 and 9 out of 10).
+BattleTech may be a little too challenging for novices, scaring away
+potential players. There is a tension between designing for novices and
+designing for long term play. One third of novices feel there are too many
+buttons and controls. If novices who pay to play BattleTech feel intimidated by
+the complexity of BattleTech controls, that complexity likely is scaring other
+potential novices away. But among veterans and masters, 14% feel there are too
+many buttons and controls, while almost 40% say there are too few. (The
+remainder say it's just right.)
+�
+BATTLETECH DEMOGRAPHICS: WHO
+IS ATTRACTED TO VR GAMES?
+The BattleTech players surveyed all chose to travel to a mall and to pay to
+play BattleTech. Respondent demographics offer insight into who this type of
+Virtual Reality appeals to.
+BattleTech players are mostly male. Masters are 98% male, veterans are 95%
+male and novices are 91% male. BattleTech is not a child's game.
+less than 5% of players surveyed were under 12.
+one fourth were between the ages of 13 and 17
+one fifth were between 18 and 20.
+half of the players were over 20.
+16% were over 30.
+3% were over 40.
+Average age for novices and masters was 23, compared to 20 for veterans.
+BattleTech players are mostly childless, not very married and often not
+romantically involved at all. Novices are more likely to have kids (13%) than
+veterans or masters: only one respondent in each of those groups had kids. 27%
+of adult novices are married, compared to only 7% of veterans and masters.
+Roughly half the adults in all three groups are single and not involved in a
+relationship.
+BattleTech attracts players from well beyond the Chicago area. Even among
+masters who have played more than 50 games, 11% of those who played during the
+sample week live outside of the Chicago area. Fifteen percent of veterans live
+outside the Chicago area. 65% of adult novices and one third of child novices
+were from out of town.
+Chicago was host to an international science fiction convention during the
+end of the sample week. About 14% of respondents, mostly novices, were SF
+convention attendees as well as BattleTech players. Even before the convention,
+on weekdays, players from out of town comprised about 15% of the sample.
+Among adult players, all had completed high school. All but 13-17% had
+attended some college. A greater proportion of novices (46%) had completed a
+college degree than had masters (37%). Veterans were least likely to have
+completed college (26%)-- they were more likely to be younger and to still be
+students.
+The collection of occupations held by BattleTech players is eclectic, with a
+tendency toward technical positions. The most common occupation, accounting for
+16% of players who identified an occupation, was computer programmer. But they
+ranged from sound engineer to neon bender to warehouse grunt to chemical
+engineer , DJ, kennel worker, astronomer, cartoon writer, receptionist, art
+librarian, armed services enlistee, respiratory therapist, mortgage broker,
+state bureaucrat and house husband.
+The income question asked for annual personal rather than household income.
+Students had the lowest income: 12% of players 20 and older made less than
+$5,000 per year. Eighteen percent made between $5,000 and $14,999; 33% made
+between $15,000 and $29,999; 29% made between 30,000 and 59,999. The remaining
+7% earned more than $60,000 per year.
+�
+GENDER AND BATTLETECH
+Significant gender differences were found in reactions to BattleTech. Because
+such a small percentage of veterans and masters were female, gender comparisons
+for BattleTech were conducted only among novices. (Significant differences using
+Oneway ANOVA for continuous data and Crosstabs for categorical data are
+identified in the text by a single asterick for cases of p POPULATING VIRTUAL WORLDS:
+VETERANS AND MASTERS
+BattleTech classifies frequent players as veterans (11 to 49 games) and
+masters (50 or more games). Here we look at similarities between the two groups.
+All masters were once veterans. A key question is predicting which veterans will
+go on to join the ranks of master. Veterans who completed surveys had played an
+average of 23 games; masters had played an average of 228 games. Forty-two
+veterans and 47 masters completed surveys.
+The average person who has gone past novice status as a BattleTech Player
+(combining veterans and masters) is a 22 year old unmarried male who lives an
+active media life. He reads newspapers about 4 days a week, reads 4-5 books and
+7-8 magazines a month. He watches about 3 hours of television per day, including
+30 minutes of MTV and listens to 4 or 5 hours of radio per day. He goes out to
+theater movies 2.5 times and rents 6 or 7 home videos per month. BattleTech
+related behavior includes spending about 5 hours a month with online services,
+playing arcade video games 5 to 11 times a month, playing video games at home
+15-21 days per month, and playing fantasy games 26 times in 1991 (as of
+September).
+Veterans were younger*, less educated* and had lower incomes* than masters.
+Income may be an inhibiting factor on the road to master status. Media behavior
+differences are consistent with the age differences. Veterans (who tend to be
+younger) read significantly fewer newspapers* and significantly fewer books**
+than masters, although both read about the same number of magazines. Veterans
+played more arcade games* and played BattleTech fewer times per month (7 versus
+20**, on average). Their use of MTV, radio, movies, VCRs, online computer
+services, home video games and fantasy games was comparable to that of
+masters.
+Masters were somewhat more likely (43% versus 35%) to say that BattleTech
+controls did not have enough buttons. Veterans found BattleTech somewhat more
+confusing, overwhelming and intimidating than did masters, and felt they had
+more room for improvement in their skill level (1.4 versus 2.5**, where 1 is
+VERY MUCH and 7 is NOT AT ALL). Veterans and masters were very different in
+their estimates of how long it takes to become proficient at various BattleTech
+"skills." Veterans, having played an average of 23 games, estimated on average
+that mastering each of 9 skills took between 3 and 6 games. Conversely, masters
+believed BattleTech took much longer to achieve proficiency. Among these
+fanatics who had played an average of 228 games, average estimates of time to
+master a skill ranged from 6 to 56 games, depending on the skill. In about 9
+games, masters felt they had mastered driving the 'Mech, using secondary
+screens, being aware of others, firing weapons and using advanced controls. It
+took about 15 games to learn to track their own damage; about 25 games to
+control heat, 42 games to become proficient at using terrain strategically and
+56 games to master cooperating with others.
+At least three quarters of both groups own personal computers. One fourth own
+cellular phones. Masters play BattleTech about 20 times per month, compared to
+7** times per month for veterans. Seventy percent of masters purchase BattleTech
+souvenirs, compared to 45%** of veterans.
+�
+Emergence of a Subculture: "IF YOU
+BUILD IT, THEY WILL COME"
+From the movie "Field of Dreams" echoes the ethereal phrase: "if you build
+it, they will come." In the movie, ghosts of players past materialized at the
+baseball field built by a dreamer on a corn field following advice from a
+mysterious voice. With BattleTech, the players are alive and the world is
+virtual. But the moral seems the same. If you build a virtual world, people will
+live in it. There are individuals (the masters) for whom the BattleTech Center
+has become "home." Some who have played more than 900 games. When asked whether
+they thought special communities of BattleTech masters would emerge wherever new
+BattleTech games were installed, 96% (all but 1) of the 47 masters surveyed said
+YES.
+Masters were asked additional questions about themselves and their
+perceptions of BattleTech. They were given a list of 13 activities and asked to
+rank each on a scale from 0 to 10, where 10 meant they liked doing the activity
+very much. Playing BattleTech was the top-rated activity (8.4), which was deemed
+better than reading science fiction, going to parties, going to the beach,
+playing fantasy games, going to the museum of science and industry, rafting,
+working, going to the art institute, going to Great America amusement park,
+snorkeling and going to cubs games. The choices are listed in order of
+decreasing preference. Great America, snorkeling and cubs games were very low on
+the list. Presumably, given the 4.3 rating of Great America, BattleTech must be
+very different from it in one or more ways.
+Given a list of 25 personality characteristics and asked to pick those they
+liked best about themselves found intelligent to be the most strongly valued
+self characteristic. Second tier traits of BattleTech masters include creative,
+coordinated, logical, reliable, loyal and romantic. Lowest on the list were
+athletic, strong, organized, practical, and gentle.
+BattleTech masters are a close-knit social group who get together for social
+functions outside of the BattleTech center in addition to playing BattleTech
+together. On average, masters say they have made an average of 15 new friends
+through playing BattleTech. They have played so many times and have become so
+good at it that it is difficult for them to enjoy a match against anyone but
+another master. The center, by necessity, groups players together by skill for
+games.
+Is there a limit to how many people a virtual world can hold? Masters were
+asked whether they felt the special community of BattleTech regulars was almost
+as full as it could get, or had room for lots more people to join. One person
+said it was nearly full; one third thought there was room for lots more people,
+and nearly two thirds thought there was room for more, but not a lot more. As
+masters continue to increase their skill and close group friendship continues to
+grow closer, it seems like it gets harder for a newcomer to join the group. In
+each of the first four months of BattleTech operation, between 10 and 16 future
+veterans or masters who filled out questionnaires played their first game. In
+the fifth month, 5 of the future regulars started. In each of the 6 subsequent
+months, an average of only 2 new future veterans or masters surveyed played
+their first BattleTech game. The number of new steady players began high and
+leveled off to a steady quota of 2 new recruits per month (2-4% of the total
+surveyed) by the 6th month of operation.
+�
+SOCIALIZING IN VIRTUAL
+WORLDS
+If participants have their way, VR will be a very social technology. The
+BattleTech data identify consistently strong desires for interacting with real
+humans in addition to virtual beings and environments in VR. In BattleTech,
+playing against and with other people was very important. Just 2% of respondents
+would prefer to play against computers only. 58% wanted to play against humans
+only, and 40% wanted to play against a combination of computers and humans. In
+general, respondents preferred playing on teams (71%) rather than everyone
+against everyone (29%). Learning to cooperate with others in team play was
+considered the most challenging BattleTech skill by masters, who estimated on
+average that it takes 56 games to learn how to cooperate effectively. Six
+players at a time was not considered enough. Veterans rated "more players at
+once" 7.1 on a 10 point scale of importance of factors to improve the game; more
+players was even more important to masters (8.1).
+Veterans have made an average of 2.3 new friends while playing BattleTech;
+masters have made an average of 14.6** new friends. Masters find that the people
+at BattleTech feel more like family than veterans do (3.5 versus 5.3**, where 7
+is NOT AT ALL). Slightly less than half of the BattleTech players surveyed came
+to BattleTech Center alone (48% for novices, 42% for veterans, 45% for masters).
+Of those who came with someone, 65% of novices 79% of veterans and 73% of
+masters came with friends as opposed to family. BattleTech masters are not
+antisocial people-- their top three average enjoyed activities from a list of 13
+possible activities were Playing BattleTech (#1: 8.4 out of 10), Reading Science
+Fiction (#2: 7.7) and Going to Parties (#3: 7.5).
+For a write-in question of what you like about BattleTech asked of masters
+only, more than half of the 27 masters who wrote answers identified people as
+what they liked best. For 30%, it was people to compete with ("real foes;
+competition, fame and glory; winning"), and for 22% it was meeting people
+("socializing w/people similar to me; the staff"). Twenty-two percent liked the
+idea of virtual reality. Fifteen percent identified fairly macabre pleasures
+("explosions; blowing both arms and one leg off a stripped mech and then leaving
+it alone; the ability to kill people without hurting them; the entire
+atmosphere, death & destruction").
+Curiously, it is not particularly important to play against people you know,
+as long as you play against people. The average ranking of how important it is
+to play against people you know (on a scale where 1 is very much and 7 is not at
+all) comes to 4.9 for veterans and 5.4 for masters.
+
+
+# PAGE 64: BATTLETECH: COUNTERSTRIKE
+# FILE: pages/other_geocities/og64_geocities.com_area51_dungeon_8581_battle3_html.html
+
+SOURCE: http://geocities.com/Area51/Dungeon/8581/battle3.html
+WAYBACK CAPTURE: 20090729230106
+FILE: pages/other_geocities/og64_geocities.com_area51_dungeon_8581_battle3_html.html
+
+BATTLETECH Cards
+Images From the COUNTERSTRIKE Expansion set
+From The Expansion set
+BATTLETECH: COUNTERSTRIKE The Collectible Card Game:
+All artwork and illustrations on this page
+are by Thomas L. Milliorn
+except, of course, the Geocities stuff.
+Images that you can veiw from this page are from
+FASA and Wizards of the Coast's game of
+BATTLETECH: COUNTERSTRIKE Expansion Set
+BattleTech� is a trademark of the FASA Corporation.
+The BattleTech universe is owned by FASA Corporation
+and used by Wizards of the Coast, Inc. under license.
+All copyrights in the BattleTech trading card game
+are owned by Wizards of the Coast, Inc.
+LANCE FORMATION
+DEFENSIVE FORMATION
+LANCE DIVERSION
+This page hosted by
+Get your own Free Home Page
+
+
+# PAGE 65: CGO BattleTech
+# FILE: pages/other_geocities/og65_geocities.com_timessquare_ring_9928_btech_jarred1_htm.html
+
+SOURCE: http://geocities.com/TimesSquare/Ring/9928/btech/jarred1.htm
+WAYBACK CAPTURE: 20090805062608
+FILE: pages/other_geocities/og65_geocities.com_timessquare_ring_9928_btech_jarred1_htm.html
+
+Home
+Schedule
+Events
+FAQ
+Groups
+Archives
+Tools
+" width=40 height=10>
+[History]
+Introduction to BattleTech
+Thousands of planets colonised by human kind. Once it was united by the star league...but
+once the star league pulled out, the Inner
+Sphere was consumed by savage wars between the factions. Fought with
+huge machines averageing seven stories in height and carrying enough
+fire power to level an entire city. These machines were called Battle
+mechs. These wars continued until a new enemy appeared...mysterious
+invaders known as the Clans. Powerfull and ruthless, they struck like
+lightning attacking every sector at once. With superior weapons,
+technology, and genetically enhanced warriors the Clans proved to be
+formitable enemies.
+What you have just finished reading is a very brief summary of the
+BattleTech universe created by the Fasa Corporation. There are B'Tech
+board games, computer games:MechWarrior, MechWarrior2: 31st Century
+Combat, MechWarrior II: Mercenaries (the game our host plays), MechCommander and
+a third installment to the MechWarrior series. not to mention the
+Sega and Nintendo games. In short the battletech galaxy is a vast one.
+
+
+# PAGE 66: BATTLETECH: ARSENAL
+# FILE: pages/other_geocities/og66_geocities.com_area51_dungeon_8581_battle6_html.html
+
+SOURCE: http://geocities.com/Area51/Dungeon/8581/battle6.html
+WAYBACK CAPTURE: 20090729230106
+FILE: pages/other_geocities/og66_geocities.com_area51_dungeon_8581_battle6_html.html
+
+BATTLETECH Cards
+Images From the ARSENAL Expansion set
+From The Expansion set
+BATTLETECH: ARSENAL The Collectible Card Game:
+All illustrations and artwork by Thomas L. Milliorn
+except for the Geocities stuff, of course!
+Images that you can veiw from this page are from
+FASA and Wizards of the Coast's game of
+BATTLETECH: ARSENAL Expansion Set.
+BattleTech�, is a trademark of the FASA Corporation.
+The BattleTech universe is owned by FASA Corporation
+and used by Wizards of the Coast, Inc. under license.
+All copyrights in the BattleTech trading card game
+are owned by Wizards of the Coast, Inc.
+SHRECK
+SALADIN
+This page hosted by
+Get your own Free Home Page
+
+
+# PAGE 67: Battletech Novels
+# FILE: pages/other_geocities/og67_geocities.com_area51_comet_9487_novelst_html.html
+
+SOURCE: http://geocities.com/Area51/Comet/9487/Novelst.html
+WAYBACK CAPTURE: 20090829182041
+FILE: pages/other_geocities/og67_geocities.com_area51_comet_9487_novelst_html.html
+
+CLICK ON A DISCOUNT NOVEL TO LOOK AT!
+Look for other novels throughout these pages.
+
+
+# PAGE 68: CGO BattleTech
+# FILE: pages/other_geocities/og68_geocities.com_timessquare_ring_9928_btech_stdrules_htm.html
+
+SOURCE: http://geocities.com/TimesSquare/Ring/9928/btech/stdrules.htm
+WAYBACK CAPTURE: 20090805062613
+FILE: pages/other_geocities/og68_geocities.com_timessquare_ring_9928_btech_stdrules_htm.html
+
+Home
+Schedule
+Events
+FAQ
+Groups
+Archives
+Tools
+" width=40 height=10>
+[Rules]
+Standard CGO BattleTech Rules
+Table of Contents
+Introduction
+The Game Master
+Inquisitions
+Map Notation
+Numbered Hexes
+Notational Hexes
+Two or More Maps
+Part Hexes
+Custom Rules
+The Golden Rule
+Introduction [Table of Contents]
+BattleTech on Chat Gaming Online is played over a chat room, where none of the participants can see eachother, or eachother's record sheets. In the first beta testing of Chat BattleTech, players were able to quietly rub out a little damage here and there, or fire weapons that didn't exist. This set of rules rectifies this problem.
+CGO BattleTech is played abiding to all of the rules and regulations stated in The Battle Tech Compendium or The BattleTech Master Rules. All of the rules stated in Maximum Tech, and any other level 3 rules are completely optional. These are only to be used at the agreement of every player, including the Game Master.
+The Game Master [Table of Contents]
+The Game Master (GM) is a neutral player that will monitor and regulate the other player actually participating in the game. The Game Master may not play on any on or many sides of the game and must remain completely impartial to game events. This is to keep all rolls unbiased. The GM makes all dice rolls and other randomized events.
+Before play, the GM must recieve an accurate copy of all of the record sheets to be used in the game. The GM has the right and th duty to dispute or cancel any action that the GM finds to be illegal. Like a referee in hockey, the GM has absolute credibility and cannot be disputed. Any action canceled in this way may be re-made.
+Inquisions [Table of Contents]
+At any time, any player may ask any question about damage, weapon status, movement or any other information on any player's record sheets. Players may also ask a mech's position and facing (see: Map Notation). This question is answered only by the GM. If any player finds a mistake in his/her record sheets they must rectify the error immediately. Inquisitions may be made at any time whatsoever.
+Map Notation [Table of Contents]
+In order to play, all players must have a copy of the map being used to keep track of mech position and facing. Because no pointing can be done over chat lines, map notation is key in relaying information about a mech's position and facing.
+Numbered Hexes [Table of Contents]
+Some maps, such as the BattleTech Standard Map have all hexes numbered. In which case a mech's position and facing is said as follows:
+Hex0514 facing Hex0515, level 0, light woods.
+A mech is sitting in a light woods at the hex labeled "0514" and is facing the hex labeled "0515". The terrain is completely optional, but helps. However, the elevation level is NOT optional.
+Notational Hexes [Table of Contents]
+Some maps, including custom maps, do not have numbered hexes. In this case, the "north" of the map must be labeled. Along the northern edge of the map, all of the columns of hexes are labeled from left to right with ascending letters of the alphabet. Along the west edge of the map, all the rows of hexes are labeled from top to bottom with ascending numbers. These letter and numbers are used in determining a single hex's location. When ever there are two hexes on the same row, the northern hex gets precedense. See fig.4a below.
+fig.4a
+In notational hexes, a complete position, facing, and level are said as follows:
+HexB3 facing HexC3, level 1, rough.
+If a map has mroe than 26 columns, letters are repeated like on a spread sheet. IE: ...X,Y,Z,AA,AB,AC,...,AX,AY,AZ,BA,BB,BC,... You'd have to have a HUGE map to need more that two letters, but it is possible
+Two or More Maps [Table of Contents]
+Some games may require more than one map. For simplicity's sake, if the maps have different co-ordinate systems, map notation is used.
+With numbered hexes, define each map with a letter. A hex is then defined as HexA0515, the letter being the map and the number being the hex.
+With map notaition, define each map with a letter. A hex is then defined like this, HexB,AD27. Hex + Map Letter + , + Column + Row.
+Part Hexes [Table of Contents]
+In fig.4a, HexD1 is not a whole hex. This happens especially often with maps on paper. Mechs entering an unwhole hex are considered off the board and out of the game immediately upon leaving. However, notation is still used for these hexes for facing.
+Custom Rules [Table of Contents]
+As with level 3 rules, if all players agree the game may be played with any customized rules. This may include the editing, revising, or removing of standard rules as stated in "The BattleTech Compendium" or "The BattleTech Master Rules" and this document, "CGO BattleTech Standard Rules". This may also include the addition of any more custom rules.
+The Golden Rule [Table of Contents]
+The "Golden Rule" cannot be edited, removed, or changed in any way, shape, or form. This rule stands even over the GM. The golden rule is as follows:
+HAVE FUN!!
+This rule is to be made clearly known by each player.
+
+
+# PAGE 69: BATTLETECH: MERCENARIES
+# FILE: pages/other_geocities/og69_geocities.com_area51_dungeon_8581_battle4_html.html
+
+SOURCE: http://geocities.com/Area51/Dungeon/8581/battle4.html
+WAYBACK CAPTURE: 20090729230106
+FILE: pages/other_geocities/og69_geocities.com_area51_dungeon_8581_battle4_html.html
+
+BATTLETECH Cards
+Images From the MERCENARIES Expansion set
+From The Expansion set
+BATTLETECH: MERCENARIES The Collectible Card Game:
+Images that you can veiw from this page are from
+FASA and Wizards of the Coast's game of
+BATTLETECH: MERCENARIES Expansion Set.
+BattleTech�, is a trademark of the FASA Corporation.
+The BattleTech universe is owned by FASA Corporation
+and used by Wizards of the Coast, Inc. under license.
+All copyrights in the BattleTech trading card game
+are owned by Wizards of the Coast, Inc.
+COM GAURD RESPONSE TEAM
+COM GAURD RESPONSE TEAM details
+ACCESS TO EXTRA MUNITIONS
+This page hosted by
+Get your own Free Home Page
+
+
+# PAGE 70: Battletech CCG
+# FILE: pages/other_geocities/og70_geocities.com_area51_comet_9487_battletech_html.html
+
+SOURCE: http://geocities.com/Area51/Comet/9487/battletech.html
+WAYBACK CAPTURE: 20090829172807
+FILE: pages/other_geocities/og70_geocities.com_area51_comet_9487_battletech_html.html
+
+Battletech CCG
+A lot has changed about this game. Since Pokemon, Wizards has not produced any more sets, or cards. Then Wizards was sold to Hasbro, and FASA, who owned the Battletech Universe, which consisted of the extensive miniatures game, novels, and other stuff, sold it to Wiz Kids, who has yet to use it.
+Since the game has a hard core following, the players have formed a group that will still have World Championships in 2001 and probably beyond. They are also introducing new versions of play. To link up with this community Click Here
+It does seem to be a one-stop info place for the card game. They have even have a download section where you can play Battletech CCG online via Apprentice. You could take up playing the game (all for free) and get the cards later, or not.
+Most of my old Battletech website pertains to the old info during the DCI/Wizards/FASA era. But if you want to wipe the dust and cobwebs and Click Here. Note that my Trading Page IS UPDATED regularly.
+[MAIN PAGE]
+
+
+# PAGE 71: Battletech Miniatures
+# FILE: pages/other_geocities/og71_geocities.com_the_devillin_models_miscmin_html.html
+
+SOURCE: http://geocities.com/the_devillin/models/miscmin.html
+WAYBACK CAPTURE: 20091026171844
+FILE: pages/other_geocities/og71_geocities.com_the_devillin_models_miscmin_html.html
+
+Miscellaneous Battletech Miniatures
+As you can guess, I've been playing Battletech for a while now. It would only figure that I would have my own collection of miniatures. Most of my Battletech figures are of the Original Unseen, with almost all of them being from the original Plasmech set. While most of them look nice right out of the box, the original Plasmechs were notoriously hard to paint and assemble. My solution was to paint them with enamel paints. This had the side effect of giving them colorful, and interesting paint schemes, as you see below.
+Assorted Model and Miniature Pictures are (c) 2004 by Linwood Foster
+
+
+# PAGE 72: Battletech-Bilder
+# FILE: pages/other_geocities/og72_geocities.com_area51_chamber_8255_gallery_html.html
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/gallery.html
+WAYBACK CAPTURE: 20090829210123
+FILE: pages/other_geocities/og72_geocities.com_area51_chamber_8255_gallery_html.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# PAGE 73: CGO BattleTech
+# FILE: pages/other_geocities/og73_geocities.com_timessquare_ring_9928_btech.html
+
+SOURCE: http://geocities.com/TimesSquare/Ring/9928/btech/
+WAYBACK CAPTURE: 20090822010011
+FILE: pages/other_geocities/og73_geocities.com_timessquare_ring_9928_btech.html
+
+Home
+Schedule
+Events
+FAQ
+Groups
+Archives
+Tools
+" width=40 height=10>
+[News]
+[Timeline]
+[Message Board]
+On the snowy plains of New Ivaarsen, a steady thumping is heard. Moments later an alarm is sounded, the fighters are scrambled. The figure of a man rolls up on the horizon. Then another, and another. As they draw nearer and nearer, it can be seen that they are not mere men. They are seven stories of reinforced armor. They are carrying enough weaponry to level the entire base twelve fold.
+They are BattleMechs.
+News
+I've found it! A BTech map editor worth using!! My net access is limited at the moment, but I'll post it and and a review as soon as possible.
+Timeline
+9/2/98: Updated Map CAD review. Removed scrolling new board because of reports of it locking up NetScape browsers. Looking for new one now.
+9/2/98: Posted review and first map for Map CAD.
+9/1/98: Updated CGO BattleTech Standard Rules from notes made during a BETA test match.
+8/30/98: Finished the site on my hard drive, should be up today or tomorow.
+
+
+# PAGE 74: BattleTech Page
+# FILE: pages/other_geocities/og74_geocities.com_timessquare_arcade_9057_btech_html.html
+
+SOURCE: http://geocities.com/TimesSquare/Arcade/9057/btech.html
+WAYBACK CAPTURE: 20090805024126
+FILE: pages/other_geocities/og74_geocities.com_timessquare_arcade_9057_btech_html.html
+
+�
+Updated last: 4/26/97
+This page was created to give people a little history of the BatleTech and MechWarrior Universe. This is only the bare bones of it and more information can be gotten in the books written based in the BattleTech mythos and in the BattleTech game source books. Have fun with this. (This page is constantly under constructed so check back every once in a while. I'll be able to finish it after exams. :)
+�
+A little history of the BattleTech Universe.
+The beginning of a new age for humanity....(2001 A.D. - 2100 A.D.)
+In the begining of the 21st century, the countries of the West ban together and form the Western Alliance. The Alliance funds massive scientific research and space exploration projects. The first fusion engine is built in 2020 and in 2027 the first manned mission to Mars is undertaken. It takes only 14 days to travel from Earth to Mars. Man begins to colonize the solar system. Corporations capitalize on space travel by starting mining projects in the asteroid belt. Deep space probes are sent to nearby star systems. Medical research leads to development of fibers called "myomers," but as the fibers are too long to use in prosthetics, this technology is put aside for almost three hundred years. Humanity enters a new age.
+Faster-than-light (FTL).....
+In the beginning of the 22nd century, a FTL engine is developed and the first FTL ship is built and sent to Tau Ceti. The first permanent space colony is set up here and the planet is christened "New Earth." Within 70 years, 100 planets are explored an colonized. In another 60 years, 600 are recorded and colonized. As the human race spread across the stars, the travel time for information lengthens, and it becomes harder and harder for the Alliance to maintain control. Planets rebell, and the Terran Alliance can not stop them. A new isolationist party comes into power on Terra and most planets are set free of Alliance control, whether they want it or not. There is widespread political and economic upheaval. The best and brightest of the Alliance begin to migrate out to the independent systems. This time is called "the Exodus." More than 1500 new worlds are colonized and human space reaches 150 light years from Terra. In 2271, the Treaty of Marik is signed by several independent states, creating the Free Worlds League, the first of what are to be come the Great Houses of the Inner Sphere of Man.
+A new galactic order....
+In 2314, the Terran Alliance completely collapses. A war breaks out but it is stopped by Fleet Admiral James McKenna, a proud and charasmatic leader who has a long record of Allaince service. McKenna wants to see Terra return to its glory, and so, after dissolving the Allaince, he names himself ruler, and calls the new state the Terran Hegemony. McKenna works to gain control over the fromer Allaince colonies. By his death in 2339, 100 worlds were under the control of the Hegemony. Michael Cameron, McKenna's nephew, is elected to Director-General in 2340. Cameron has the Hegemony sponsor a large amount of research projects. The first major product of these efforts is the WorkMech; a large humanoid-looking machine driven by a fusion reactor and having the ability to mimic human movements using artificial muscles called myomers (a development of the 21st century). Terra becomes a major economic and political power during this time. It is a time of peace throughout the human states. By the Grand Survey of 2389, 10 separate states had emerged, all with a capital world and a strong central government. The six largest states, like the Free Worlds League are now called the Inner Sphere of Man. The smaller, border states are called the Periphery.
+To be continued in a later installment.
+�
+Back to my home page
+BattleTech and MechWarrior are the property of the FASA corporation. This page is in no way affiliated with FASA. All material on this page is the responsibility of Chris Bender.
+
+
+# PAGE 75: CGO BattleTech
+# FILE: pages/other_geocities/og75_geocities.com_timessquare_ring_9928_btech_ferris1_htm.html
+
+SOURCE: http://geocities.com/TimesSquare/Ring/9928/btech/ferris1.htm
+WAYBACK CAPTURE: 20090805062605
+FILE: pages/other_geocities/og75_geocities.com_timessquare_ring_9928_btech_ferris1_htm.html
+
+Home
+Schedule
+Events
+FAQ
+Groups
+Archives
+Tools
+" width=40 height=10>
+[History]
+Historical Timeline and Analisys of the BattleTech Universe
+Analysis : A brief overview of events in our recent history and a portion of the events which have shaped the universe of the 31st Century. A great deal of information on this page is pending release and creation, our apologies for any delays to research this may cause [April 2, '59].
+Warning : Be advised that this time line is incomplete. To assume that this is all we consider relevant of our recent history would be an error. This is not the right time to release all of our information.
+The following index is provided for your assistance:
+2050 /
+2100 /
+2150 /
+2200 /
+2250 /
+2300 /
+2350 /
+2400 /
+2450 /
+2500 /
+2550 /
+2600 /
+2650 /
+2700 /
+2750 /
+2800 /
+2850 /
+2900 /
+2950 /
+3000 /
+3050 /
+PRESENT
+"You have to question the sanity of anyone who claims that history is filled with honor and moral deeds. Either the man is a lunatic or is to stupid to understand what historians throughout the ages have been trying to say" - From Shards of the Mirror: History as Futures Reflection , By Thelos Auburn , Commonwealth Historical Press, 3023.
+2005 - Crippen Station put into orbit.
+2007 - The Crippen Station fitted with construction platforms.
+2011 - Tikonov Accords signed, Oleg Tikonov assassinated,
+Second Soviet Civil War begins.
+2014 - Second Soviet Civil War ends, Western Alliance formed.
+2015 - Alliance World Parliament formed.
+2016 - Western Alliance Space Command formed.
+2017 - AS Altair launched.
+2018 - Professors Thomas Kearny and Takayoshi Fuchida of Stanford University discover anomalies inconsistent with the laws of physics and publish "What happened to the universe when Einstein wasn't looking" , in the September Issue of The Western Alliance of Theoretical Physics .
+2019 - Professors Thomas Kearny and Takayoshi Fuchida publish "Einstein's Theories: The Cooked and the Raw" .
+2020 - First self-sustaining fusion reaction completed by General Motors Corp. and a team of Harvard and MIT engineers, Kearny and Fuchida publish "Now What?" .
+2021 - First commercially available fusion power plant developed, Kearny and Fuchida publish "Pan-Dimensionality" and are laughed out of their profession, Takayoshi marries Katherine Kurita.
+2022 - Asian Co-Prosperity Sphere formed by China, the Hong Kong Collective and the recently combined Korean states.
+2023 - The Chinese Cruiser Iron Flower sinks the submarine USS Bremerton and Japanese Defense Force (JDF) Destroyer Akagi before being sunk by the JDF Destroyer Kongo .
+2024 - Osaka agreement announced which provides for the entry of Japan, China and the Korean states into the Western Alliance, Takayoshi Fuchida and Katherine Kurita return to Japan and open an origami shop in the poorer section of Tokyo.
+2026 - First working fusion drive developed.
+2027 - The Fusion-powered AS Columbia voyages to Mars in 14 days, Myomer Fiber research begins.
+2028 - Magellan project initiated.
+2030 - Magellan One launched.
+Back To Index
+2038 - Takayoshi Fuchida dies.
+2047 - Thomas Kearny dies.
+2086 - The Terran Alliance was formed.
+2087 - Several Shadows determined the need to step into the light, so they took the form of the Terran Alliance Representatives Association (TARA). The public announcement of the groups creation described it as a purely fraternal organization. In reality it was composed primarily of members from the Shadow s' "1st Discipline," who sought to provide an example for the people of their respective Alliance Member States. The other disciplines chose to remain as shadows.
+Back To Index
+2101 - The decision was made to covertly rather than openly support interstellar colonization. The intervention of the "2nd and 3rd Disciplines" dramatically increased the time phase for completion of several projects. It also provided us access to the resources which we would require in the future.
+2102 - Kearny-Fuchida Drive proven feasible..
+2103 - Deimos Project responsible for the production of ships capable of Faster-than-Light (FTL) travel.
+2105 - Deimos Project Tax Rebellion by poorer Member-Nations of the Terran Alliance.
+2107 - The first Hyperspatial jump was made, opening a doorway to man's expansion
+2108 - Raymond Bache becomes the first human to experience hyperspatial jump, Capt Norm McKenna Commander/Astrogator of TAS Pathfinder makes jump to Tau Ceti.
+2110 - The first scientific outpost outside the Sol system was established with financing and developers from the shadows.
+2112 - The research outpost on New Earth was established.
+2116 - TAS Ark was launched and the first interstellar colony was established on New Earth (Tau Ceti IV).
+2117 - The covert involvement of the Shadows in all of the colonization projects allowed them to tailor the research to assist Shadows in the future. As the "4th Discipline" subtly influenced the debate for the creation of a Spaceborne Navy, the "2nd Discipline" began developing the " Frontier Fort Program ".
+2120 - The Terran Space Navy (TSN) was officially created.
+2122 - TAS Charger launched.
+2123 - New technology reduces the production cost of FTL capable ships.
+2128 - The Bolivar Foundation purchases the colony ship Liberator which misjumps and is never heard from again, Colonization Procedure Referendum passed.
+Back To Index
+2168 - The Terran Alliance Grand Survey was initiated.
+2172 - The Terran Alliance Grand Survey was completed revealing over 100 settled worlds in an 80 Lightyear (LY) sphere. The unofficial results were to have been released after the data had been evaluated by the Alliance. We still do not believe the time is right to release those results. Although the "1st Discipline" considered the TARA a success in supporting many of our operations it was officially dissolved. The increasing expansion of mankind and the presence of outsiders in the association required the formation of another group, the Terran Ambassador
+and Governor's (TAG) association. This new public organization was composed solely of Shadows to allow for the increase in our activity and to provide better communication between all of the disciplines. Publicly the group did not announce it's formation, but did receive public attention as some outsiders from the TARA felt slighted by the lack of an offer to join the TAG. Members of the "1st Discipline" began to question the TAG's existence but were determined to "ride out the storm" after the addition of members from the "2nd Discipline". Soon the public slander campaign of a "Good Ol' Boy Network" was overshadowed by the colonies continuing lack of support for the Alliance and the Expansionist versus Liberal party warfare.
+2177 - Tikonov settled, Rudolph Ryan invents the Iceship to solve water shortage problems, Ryan Cartel formed.
+2182 - Liao cleansing/terrorist actions begin on Terra.
+"You should never seek to hold any one thing, any one person, any one system, any one ideal above all others. For when you hold that single thing, that single person, that single Government, that single value, above all else, that thing, that individual, that order, that principle will come to control you and you will have forfeited your basic humanity...Seek therefore to free your self from unnecessary entanglements, and therefore seek to free your neighbor, whether he would be free or no." - Elias Jung Liao, quoted in The lessons of Liao , Book 2, Joao dos Santos Chung, ed., Capellan Institue Press, 2779.
+2188 - Elias Liao leaves Terra, Cleansing actions end.
+2189 - Cynthiana settled by Elias Liao and named for his wife.
+2193 - Chesterton Trade League founded by Tristam Chesterton.
+2195 - The Grand survey of 2195 revealed 200 Colonies established in a 90 LY sphere.
+2197 - Republican China occupies Hong Kong Free State.
+Back To Index
+2219 - Expansion grows to 300 Colonies in a 100 LY sphere.
+2202 - Elias Liao dies, Cynthiana's name changed to Liao, Elias Liao's grandson Victor Liao named Governor of Liao.
+2213 - New Avalon settled.
+2225 - Korvin Doctrine founded by Alana Korvin DeVall establishing the neccesaary subordination of the individual to the service of a Greater Humanity.
+2230 - K-F Drive ships become capable of jumping 30 LY's, the jump sail is invented to increase recharge times.
+2235 - Tamar Pact formed, Alliance Grand Survey of Inhabited Planets conducted and reveals more than 600 worlds settled in a 120 LY sphere, groups of colonies declare independence.
+2236 - Denebola and Freedom declare themselves independent, The Outer Reaches Rebellion begins, Captain Robert Davion of the 6th Colonial Marines deserts his post and provides rebels with Marine equipment and military advice.
+2237 - Alliance Liberal Party comes to power, Terra's 2nd Interstellar Strategic Combined Assault Force dispatched to supress the rebellions on Freedon, Ryde and Sevren.
+2238 - Charles Marik declares independence and forms The Republic of Marik, Outer Reaches Rebellion ends.
+2239 - Covenant of New Avalon ratified, Jason Hasek voted first Prime Minister of New Avalon. The decision to begin the "Censure Program" was made. Armed with the right knowledge obtained from the Grand Survey, the Shadows determined this was the right time to begin the process of freeing selected Alliance colonies. The TAG was critical in developing a balance between stifling mans freedom within and safeguarding it outside of the Alliance.
+2240 - Victor Liao executes his Terran Ambassador
+"We made it a point to have the Ambassador pickled and sent home by First-Class carrier. After all, father always said one should remember to act properly in such matters." - From Irenna Liao My Father , Capellan Institue Press, 2255.
+2241 - Marik Constitution passed at Constitutional Convention of Republic of Marik, Oriente declares independence, Thomas Allison founds Federation of Oriente.
+2242 - People flee the unrest on Terra in mass Exodus, Victor Liao dies, his daughter Irenna Liao elected
+President of Liao at age 22, Terran Alliance announces Demarcation Declaration to 30 Light Year radius.
+2243 - Tikonov Grand Union founded.
+"The question why someone would want to be the ruler of a given world, let alone say 20 or 30, does not always allow for a sensible answer. I mean just think of the constant perils involved: crimes against the state, fanatical extremists, the unruly populaces, betrayal at court, revolts in the army, invasions by foreign governments, tax riots, pirates, rebellions...God I love it so." - Anton Carinus, 1st Tetrarch of the Tikinov Grand Union, quoted in Antecedents , by Luigi Piozzi, Windows Press, 2295.
+2245 - St Ives Mercantile Association founded.
+Back To Index
+2250 - Sarna Supremacy founded, Rim Worlds Republic formed, Calderon Flotilla leaves Aix-La-Chappelle.
+2253 - Taurus colonized, Taurian Concordat formed.
+2255 - Second Covenant of New Avalon ratified, Sandra Lockhart voted first prime minister of New Avalon for life.
+2268 - Samantha Calderon dies, Timothy Calderon named Protector of the Taurian Homeworlds.
+2270 - Capellan Hegemony founded, Capellan renaissance begins, Shiro Kurita born.
+2271 - Republic of Marik, Federation of Oriente and Principality of Regulus sign Document of Incorporation, forming Free Worlds League, Free Worlds League Rule of 75 passed stipulating that all personal documents be released to the public after 75 years, Free Worlds League Treaty of Marik passed founding the Free Worlds League.
+2273 - Urizen Kurita born.
+2293 - Juliano Marik named first Captain-General of the Free Worlds League, Free Worlds League Stewart War takes place, first New Avalon-built freighter dedicated.
+2295 - Stewart Commonality annexed by Free Worlds League, James McKenna takes command of the Terran Alliance Navy.
+2296 - Shiro Kurita named First Citizen of New Samarkand.
+2299 - Federation of Skye formed.
+Back To Index
+2300 - TAS Dreadnought, the first true combat warship was launched.
+2302 - Alliance of Galedon formed between New Samarkand and Galedon with Shiro Kurita named Director of the Alliance of Galedon.
+2303 - Shiro Kurita orders all Ozawa Mercantile Association facilities bombed and the planet Sverdlovsk invaded.
+"The sinews of war are money, money, money." - From a press conference with Casin Chandler , 4th Premier, Sarna Supremacy, Sarn Broadcasting Co., April 12, 2304.
+2305 - Christopher Marik marries Medelyne Sian and their descendants are denied the Free Worlds League Captain-Genralcy by Parliment, Capellan-Supremacy War begins, Tenno Kurita born, Hector Rowe commits suicide, Maxwell Rowe named Rim Worlds Republic First Consul.
+2306 - Free Worlds League Ryerson accords signed making the Captain-General position hereditary, first non-Marik named Captain-General of Free Worlds League , Free Worlds League allies with Capellan Hegemony.
+2308 - Arboris secedes from Capellan Hegemony, Free Worlds League withdraws alliance.
+2309 - Capellan-Supremacy War ends, Paula Aris commits suicide.
+2310 - Capellan Commonality formed, Megaris system settled, People's Independence party formed.
+2311 - Council of One summit meeting held with Shiro Kurita and all planetary leaders, less than half survive.
+2312 - Samantha system settled.
+2314 - Civil War between the Liberal and Expansionist parties cause Terran Alliance to collapse, Adm James McKenna uses Spaceborne Navy to end hostilities then forms Terran Hegemony, Grant Zoli murdered.
+2315 - Terran Hegemony formed, Duchy of Liao formed, Orbital bombardment of Strand Rock, Terran Hegemony Charter issued.
+2316 - Juliano Marik signs the Treaty of Terra stating that the Hegemony would not invade the Free Worlds League, Renfield system settled, James McKenna elected the Terran Hegemony Director-General and invades Quentin, Errai and Helen.
+2317 - Free Worlds League National Intelligence Agency formed, Crucis Pact Mutual Defense Treaty signed forming the Federated Suns, Lucien Davion named first President, Cryton system settled.
+2319 - Draconis Combine founded, Federated Suns Department of Military Intelligence formed, Christopher Marik dies.
+2320 - Ishtar system settled, Terran Hegemony invades, Terra Firma, Capella and Nanking.
+2330 - Timothy Calderon dies, Sandra Calderon named Protector of the Taurian Homeworlds, Draconis Combine invades the Principality of Rasalhague.
+2332 - Lucien Davion retires, Charles Davion named Federated Suns President and alters the military provisions of the Crucis Pact to require that members donate Elite units to the Federation Peacekeeping Force (FPF), Lucien Davion dies.
+2334 - Urizen Kurita's sons Victor and Issac are killed on New Bergen in the Rasalhague District.
+2335 - Richard Calderon named Protector of the Taurian Homeworlds, Taurian Concordat formed.
+2336 - Urizen Kurita dies of congestive heart failure, Shiro Kurita's son Tenno Kurita takes command in Rasalhague, Nihongi Kurita born.
+2338 - Terran Hegemony invasion of Syrma, James McKenna dies.
+2340 - Charles Davion dies, Reynard Davion named Federated Suns President, James McKenna's nephew Michael Cameron elected Terran Hegemony Director-General, Terran
+Hegemony Research Alliance Department created with assistance from members of the 2nd Discipline .
+2341 - Lyran Commonwealth founded as an alliance between the Federation of Skye, the Tamar Pact and the Protectorate of Donegal, Arabella Rowe named Rim Worlds Republic
+First Consul, Terrance Marik steps down in favor of Peter Marik becoming Captain-General of the Free Worlds League.
+2342 - Adam Kurita named Draconis Combine Warlord of Rasalhague.
+2343 - The Terran Hegemony Business Information Exchange created with covert assistance from members of the 3rd Discipline .
+2345 - House Davion forces succeed in recapturing Mira, Conway (Mesartim) and Michelet (Almach) and sign the Acala Pact mutual non-agression treaty with Capellan Commonality.
+2346 - Federated Suns and Capellan Commonality sign the Almach Accords which officially recognize Davion control over the Chesterton Worlds..
+2348 - Shiro Kurita dies of natural causes, his son Tenno Kurita named Draconis Combine Coordinator.
+Back To Index
+2350 - Terran Hegemony Operation Musclebound tests a collection of myomer strings interwoven with a new electrically soluable nerve cicuitry.
+Professor Atlas: "My God. Am I hallucinating?" , Professor Trethers: "Professor, the contraction was off the scale of my instruments!" , Professor Atlas: "Which means what?" , Professor Trethers: "A pull of over one metric ton!" , Professor Atlas: "I think it's time to get rip snorting drunk, don't you?" - Portion of, Official Transcript of Operation Musclebound, Experiment 45-B, December 21, 2350.
+2351 - Terran Hegemony Peer's list created.
+2352 - Peter Marik retires and appoints his grandson Geralk Marik as Captain-General of the Free Worlds League.
+2363 - Cappelan Commonality forces were routed by eight crack Regiments of Federated Suns forces on the planet Lee, of the Capellan Regiments (Morcock's Rangers, Seneca's Fusiliers, the 1st and 3rd Tikonov Lancers, the Capellan Reserve Cavalry, the Seluk's Principia, and the Pime Ministers personal household guards) fewer than two adhoc companies were able to escape the two day battle, Kyle Sian-Marik arranges the assassination of Geraldine Marik with her food taster.
+2364 - Kyle, Dorian, Conal and Brion Sian-Marik executed for the assassination of Geraldine Marik, her son Allan Marik is appointed Captain-General of the Free Worlds League, Roger Sian-Marik escapes and becomes a terrorist.
+2365 - Prime Minister Selec Tucas of the Capellan Commonality is assassinated in his home by a bomb explosion leaving no clear leader and begining the "Aris Crisis".
+2366 -Capellan Confederation composed of Tikonov (including the Chisholm Protectorate), Sarna, Sian, and St. Ives governments and territories was founded, Free Worlds League begins occupation of Capellan Confederation Border worlds, Franco Liao named first Chancellor of Capellan Confederation.
+2367 - "Aris Crisis" ends, Federated Suns occupies Capella Prime, Franco Liao orders orbital bombardment of the capital world of Capella Prime and annihilates the Davion Forces (3rd Aragon Lancers, Findas Motorized Infantry and the Illisen Comandos all of which have never been reformed) along with 2,000 Capellan citizens who are remembered by the black border around the Capellan triangle, Capellan Confederation Capital is moved to Sian, Michael Cameron retires, Margaret Cameron elected Terran Hegemony Director-General, Terran Hegemony military Recruitment and Preparedness Bill passed.
+2368 - Capellan Confederation Prefectorate established.
+"I am not as other men. I alone, because of my position, know what true government is. I am persuaded that no one save me could govern the Capellan people at this time. Were I to die, it would be a great misfortune. Does that sound ridiculous? Remember, power is never ridiculous. I shall never permit anyone to insult me by treating me as if I were nothing but a mere President." - Franco Liao, letter to General Hurn, 2369, reprinted in Extracts and Recollections , Ernest Carey, ed., Capellan Institue Press, 2780.
+2371 - Reynard Davion dies, Etien Davion named Federated Suns President.
+2373 - Federated Suns Board of Magistrates formed.
+2375 - Robert Marsden named Lyran Commonwealth Archon Basileus, terrorist raid on Rasalhague kills Vladimir Kurita (Military District Govenor) and most of his family along with Tenno Kurita's sister Omi, Vladimir's daughter Oma was not found and Jason Kurita was attending Military school on New Samarkand.
+2376 - Tenno Kurita commits seppuku for failing to protect the Kurita family, his son Nihongi Kurita named Draconis Combine Coordinator, Lyran Commonwealth Articles of acceptance signed, Arabella Rowe dies, Michael Durant named Rim Worlds Republic First Consul.
+2377 - Oma Kurita discovered alive.
+2378 - Jason Kurita named Draconis Combine Warlord of Rasalhague, Etien Davion commits suicide after failed asassination attempt by close friend, Paul Davion named Federated Suns President.
+2380 - Parker Kurita born, Terran Hegemony Mother Doctrine established.
+2382 - Margaret Cameron retires, Raymond Cameron elected Terran Hegemony Director-General.
+2387 - Richard Calderon dies, Daniel Calderon named Taurian Concordat Protector of the Taurian Homeworlds, Raymond Cameron assassinated.
+2388 - Brian Cameron elected Terran Hegemony Director-General.
+2389 - Terran Hegemony Grand Survey taken.
+2390 - Daniel Calderon dies, Sigor Fonn named Taurian Concordat Regent-Protector of the Taurian Homeworlds.
+2391 - Terran Hegemony construction of Castle Brians begun.
+2392 - Terran Hegemony Succession bill passed.
+2394 - Paul Davion dies, Marie Davion named Federated Suns President, Nihongi Von Rohrs born.
+2395 - Franco Liao resigns in favor of his younger brother, Kurnath Liao named Chancellor of Capellan Confederation, Robert Marsden assassinated, Alistair Marsden named Lyran Commonwealth Archon.
+2396 - Peter Marik named Captain-General of Free Worlds League, Capellan Confederation Maskirovka created, Nihongi Kurita dies in a horse riding accident, his son Robert Kurita named Draconis Combine Coordinator.
+2398 - First Andurian War begins, Age of War begins.
+2399 - Kurnath Liao killed, Aleisha Liao named Chancellor of Capellan Confederation, Federated Suns Novaya Zemlya Incident.
+Back To Index
+"I'd make a pact with the devil herself if only I could straighten this mess out to my advantage. Of course, the devil would have to promise me 30 seats in the Senate and two battalions
+of jump troops before I'd let her make an appointment." - Franco Liao, quoted in The Greats , by Patrick Peng, Hazard House, 2401
+2402 - Marie Davion dies, Edmund Davion named Federated Suns President.
+2403 - Brian Cameron killed, Judith Cameron elected Terran Hegemony Director-General.
+2404 - First Andurian War ends, Duchy of Grahm-Marik formed in Free Worlds League .
+2405 - Alistair Marsden marries Katherine Steiner, The Kings of the Shadows "Frontier Fort" Program is completed as a combination of a museum, research center, monastery, and martial proving grounds.
+2407 - Draconis Combine invasion of Tamar Pact, Lyran Commonwealth capital moved from Arcturus to Tharkad.
+2408 - Lyran Commonwealth makes Vega strike, Alistair Marsden killed, Katherine Steiner takes Lyran Commonwealth Archonship.
+"In times of great danger, the best person for any job that gives life and death power over the people is usually the one trying his damnedest not to be chosen" - From Fighting for the Commonwealth: A Biography of General Edward Regis , by Eckrick Zola, Strunk Publishers, 3025.
+2412 - Tintival Massacre results in thousands of civilian casualties, Ares Conventions signed on New Olympia to reduce the damage of war, Robert Kurita assassinated, Parker Kurita named Draconis Combine Coordinator.
+2413 - A Committee is established in the Free Worlds League to oversee Peter Marik's military campaigns, Lyran Commonwealth Brandenberg Edicts issued formalizing the "Social General" concept, Lyran Commonwealth Scout Corps formed, Julius Avellar withdraws to Alpheratz.
+"Section 57, Subparagraph D. On the limits placed on attendance of social functions: All senior officers are limited to the attendance of just two social functions without invitation per month. Violations will be reported directly to their commanding officer, who will decide if punishment, which includes the forfieture of two months' pay is required." - From The Brandenburg Edicts of 2413 (Lyran Commonwealth Armed Forces), Commonwealth Military Press, 2414.
+2415 - Aleisha Liao dies, Arden Baxter named Chancellor of Capellan Confederation, Reduction of Capellan Confederation Military ordered, Edmund Davion dies, Edward Davion named Federated Suns President, Outworlds Alliance formed.
+2416 - War between Lyran Commonwealth and Free Worlds League begins.
+2417 - Federated Suns "November Conspiracy" begins with the assassination of Edward Davion by Simon Davion in front of the High Council, Simon Davion named Federated Suns President, Federated Suns Principalities formed, Outworlds Alliance Charter ratified.
+2418 - Armistice between Lyran Commonwealth and Free Worlds League concluded, Free Worlds League War Powers Act passed limiting the Captain-Generals authority to make policy, Rim War begins, Simon Davion named First Prince of Federated Suns.
+2419 - Judith Cameron steps down, Richard Cameron named Terran Hegemony Director-General.
+2420 - War between Lyran Commonwealth and Free Worlds League renewed, Peter Marik refuses Captain-Generalcy with War Powers Act in effect, Joseph Stewart named Captain-General of Free Worlds League, Free Worlds League forces routed.
+2421 - Parker Kurita executed by Nihongi Von Rohrs and is then named Draconis Combine Coordinator, Jason Kurita killed, Daniel Sorenson becomes Lord of Rasalhague, Draconis Combine line of succession becomes blurred.
+2422 - Minister of Parliament Peter Marik is shot while leaving the House of Parliament and dies, Rim War ends.
+2425 - Arden Baxter assassinated, Stephen Liao named Capellan Confederation Chancellor
+2427 - Lyran Commonwealth renews war with Free Worlds League,
+Peter Mariks second son (Note: Peter's first son had died in 2405 during a raid on the
+Steiner planet Rahne) Terrance
+Marik refuses Captain-Generalcy of Free Worlds League, Free Worlds League
+War Powers Act and Parliamentary Committee disbanded, Terrance Marik named Captain-General of Free Worlds League .
+2431 - Terran Hegemony seizes Kentares system.
+2432 - Terran Hegemony Nomination laws revised.
+2433 - Richard Cameron dies, Jacob Cameron elected Terran Hegemony Director-General.
+2439 - Terran Hegemony invents the BattleMech, Col Kincaid tests the Mackie's capabilities against four remotely piloted Merkava Heavy tanks near Yakima, North America.
+2441 - Peter Marik II kills Micaela Marik in an "Honor Duel", then named Captain-General of Free Worlds League .
+2445 - Katherine Steiner steps down, Alistair Steiner named Lyran Commonwealth Archon.
+2446 - Peter Marik II elected Speaker of the House of Free Worlds League .
+2449 - The first BattleMechs were deployed by cargo carrier.
+Back To Index
+2450 - Stephen Liao dies, Duncan Liao named Chancellor of Capellan Confederation .
+2451 - Capellan Confederation Time of Tribulation begins.
+2452 - Peter Marik retires, his grandson Geralk Marik named Captain-General of Free Worlds League , Duncan Liao commits suicide, Jasmine Liao named Chancellor of Capellan Confederation .
+2453 - The first BattleMechs were deployed by "combat" drop
+2455 - Capellan Confederation limit on military rank instituted, Lyran Intelligence Corps commandos receive training at Frontier Fort Atlanta, Lyran Commonwealth commandos gain 90% of BattleMech technology by raiding Terran Hegemony 'Mech production facilities on Hesperus II.
+2457 - Federated Suns purchases BattleMech technology. The "3rd Discipline" was responsible for coordinating and arbitrating the negotiations. Simon Davion dies, James Davion named Federated Suns First Prince.
+2459 - On the planet Loric the Lyran Commonwealth was the first to use BattleMechs in combat destroying all of the Free Worlds League forces including Geralk "The Bloodthirsty Giant" Marik, Simone Marik named Captain-General of the Free Worlds league.
+2461 - Draconis Combine steals BattleMech technology from the Lyran Commonwealth 'Mech factory on Coventry, Jacob Cameron dies, Theodore Cameron elected Terran Hegemony Director-General.
+2462 - Free Worlds League gains BattleMech technology when technicians from the Steiner planet Alarion defected, Capellan Confederation "Xanthe operation" is conducted by the Maskirovka who successfully obtain BattleMech technology from a Free Worlds League technician.
+2463 - Lyran Commonwealth Long march Campaign launched, The LCS Stringfire and LCS Everett each carrying three battalions become wrapped together during their jump and are lost, Heather Durant dies, Terens Amaris named Rim Worlds Republic First Consul.
+2467 - James Davion assassinated, Ellen Davion named Federated Suns First Princess, Alistair Steiner assassinated by Fatima fanatics, Michael Steiner named Lyran Commonwealth Archon.
+2470 - First use of BattleMechs by the Free Worlds League, First general strike in Terran Hegemony history.
+2471 - Michael Steiner dies on the planet Nox fighting a Kurita Sword of Light Regiment in the Battle for Beckvern Hill, Steven Steiner named Lyran Commonwealth Archon.
+2473 - Federated Suns Act of succession passed by Ellen Davion.
+2474 - Martin McAllister born.
+2475 - Free Worlds League Invasion of Terran Hegemony stalled by coup, Brion Marik named Captain-General of Free Worlds League, First full scale BattleMech versus BattleMech battle fought on the planet Nox between the Steiner defenders and a Kurita Sword of Light Regiment.
+2477 - Jasmine Liao dies, Raxal Liao named Chancellor of Capellan Confederation , Edmun Salindar named Capellan Confederation Regent.
+2478 - Free Worlds League Treaty with Terran Hegemony signed by Brion Marik and Theodore Cameron.
+2479 - Theodore Cameron dies, Elizabeth Cameron elected Terran Hegemony Director-General.
+2480 - Capellan Confederation Decree of Prime Extension issued.
+2482 - Raxal Liao comes of age and abdicates, Hendrik Liao named Chancellor of Capellan Confederation .
+2487 - Daniel Sorenson dies.
+2488 - Lyran Commonwealth "LOKI Incident" resulted from the failed attak on Fuson Air Base on the planet Vega in the Draconis Combine and Archon Steven Steiner's refusal to ransom the captured agents for fear of exposing LOKI to the public, Rim Worlds Republic becomes hereditary Amaris holding.
+2494 - Martin McAllister marries Illyana Sorenson.
+2496 - First Dropship used, Siriwan McAllister-Kurita born.
+2499 - Illyana Sorenson dies.
+Back To Index
+2501 - Steven Steiner dies, Margaret Olsen named Lyran Commonwealth Archon, Elizabeth Cameron dies, Deborah Cameron elected Terran Hegemony Director-General.
+2502 - Ellen Davion retires, William Davion named Federated Suns First Prince.
+2503 - Margaret Olsen removed as Lyran Commonwealth Archon by Robert Steiner.
+2505 - Robert Steiner battles the forces loyal to Margret Olsen and the Dukes of Tamar and Skye until a Terran Hegemony mediator arrives and declares a temporary cease-fire which allows forces loyal to the Duke of Fatima to turn the tide of battle in Roberts favor and repay the family debt (Reference 2467).
+2506 - Robert Steiner named Lyran Commonwealth Archon.
+2510 - Von Rohrs line eliminated during Draconis Combine McAllister Rebellion, Martin McAllister found to be a direct blood descendant of Shiro Kurita and named Draconis Combine Coordinator then appoints his father-in-law Lord Blaine Sorenson Duke of Rasalhague which united it with the Draconis Combine, Ellen Davion dies.
+2511 - Brion Marik dies, his son Albert Marik named Captain-General of Free Worlds League , Taurian Concordat and Federated Suns sign Omsol Accords.
+2512 - Capellan Confederation Decree of Retention issued, William Davion dies from plague, Alexander Davion named Federated Suns First Prince, Cassandra Varnay, David Varnay, General Nikolai Rostov, Laura Davion and Carmen Davion named Federated Suns Regents.
+2515 - Martin McAllister assassinated, his wife Siriwan McAllister-Kurita named Brevet Coordinator, Siriwan McAllister-Kurita and Warren Kurita marry, Warren Kurita named Draconis Combine Coordinator.
+2516 - Hehiro Kurita born and named Heir-Designate.
+2517 - Warren Kurita dies of uncertain causes, his wife Siriwan McAllister-Kurita named Draconis Combine Regent.
+2518 - Federated Suns treason trial begins.
+2520 - Hendrik Liao resigns, Kalvin Liao named Chancellor of Capellan Confederation , Federated Suns treason trial ends.
+2521 - Capellan Confederation Court of philosophical inquiry established, Hendrik Liao executed.
+2523 - Kalvin Liao orders selected mercenaries to kill one out of every ten members of the Capellan Confederation House of Scions due to suspected involvement in assassination attempt on him.
+2524 - Capellan Confederation House of Scions closed, Alexander Davion marries Cynthia Varnay. Federated Suns Davion Civil War begins by Laura Davion taking New Avalon and declaring the Varnays enimies of the state, Varnays on New Syrtis declare the occupation of New Avalon treasonous.
+2525 - Vincent Davion born to Alexander Davion and Cynthia Varnay, Alexander secures the loyalty of the 1st New Avalon Dragoons and begins mustering loyal forces.
+2527 - Free Worlds League Ambassador expelled from Capellan Confederation .
+2528 - Second Andurian War begins, Robert Steiner abdicates, Craig Steiner named Lyran Commonwealth Archon, Taurian Concordat and Capellan Confederation fight Ariana's War.
+2530 - Kalvin Liao assassinated, Mica Liao named Chancellor of Capellan Confederation, Kotsandra Centrella founds the Magistracy of Canopus.
+"Tyrants seldom come to us openly, hands dripping with the blood of ionnocent victims. More often than not they appear as tireless friends of the people, individual recepticles of virtue, ready to save us from ourselves. Let it be recalled, however, that the King's justice is just as often the proud foot of the oppresor. In the end, we ourselves are to blame for receiving him with open arms; in the end, we have deceived ourselves." - Chancellor Mica Liao, excerpt from inaguration speech, 2530.
+2531 - Deborah Cameron of the Terran Hegemony facilitates a settlement between Albert Marik of the Free Worlds League and Mica Liao of the Capellan Confederation on New Delosending the Second Andurien War, Magistracy of Canopus Constitution of Magistracy Free States established.
+"Why not?...All we have to lose is national honor." - Remark of Capellan Ambassador Robert Ritcher, on hearing of the signing of the peace treaty, 2531
+2533 - Shandra Noruff betrothed to Ian Cameron.
+2535 - Shandra Noruff marries Ian Cameron.
+2537 - Federated Suns Davion Civil War ends, Alexander Davion reforms and centralizes military power back to the First Prince, Federated Suns Principalities disbanded.
+2542 - Mica Liao dies, Salicia Liao named Chancellor of Capellan Confederation , Deborah Cameron retires, Joseph Cameron elected Terran Hegemony Director-General.
+2543 - The Supreme Court of the Commonwealth created with Tracial Steiner appointed to the position of Chief Justice.
+2546 - Federated Suns and Capellan Confederation sign Bell Accords which stated neither State will use atomic weapons on the battlefield.
+2549 - Joseph Cameron assassinated, Ian Cameron declares himself Terran Hegemony Director-General, Terran Hegemony September Revolt.
+Back To Index
+2550 - Capellan Confederation Sarna Mandate established as official state doctrine directing that only the military, scientific and political elite of a given society are capable of governing.
+2551 - Third Andurian War begins, Salicia Liao dies, Terrance Liao named Chancellor of Capellan Confederation, Tracial Steiner is appointed the Archon-Designate.
+2555 - Craig Steiner dies of heart failure, Tracial Steiner named Lyran Commonwealth Archon.
+"Craig Steiner is one of those unfortunate men whose image pales beside the flashier, more charismatic personalities of his time. Though he was responsible for many innovations in the Commonwealth government, history is fickle enough that we remember him best for altering the Throne Room" - From The Quiet Years , by Yvonne Decarls, Commonwealth Historical Press, 2569.
+2556 - Ian Cameron facilitates settlement between Free Worlds League and Capellan Confederation , Third Andurien War ends, Capellan Confederation joins Terran League, Hehiro Kurita named Draconis Combine Coordinator, Age of War ends, Nicholas Cameron born, Terran Hegemony, Capellan Confederation , and Free Worlds League sign Treaty of Geneva, Federated Suns "Economic Crisis" begins.
+2558 - Tharkan Accords signed, Lyran Commonwealth agrees to join the Star League.
+"The Star WHAT? You mean we're going to join with those slimy serpents and the plague pigeons across the borders in some half baked idea that a Cameron came up with? In the name of what - Peace? What's next, will I have to sell my daughter to a Capellan slaver in the name of Freedom? Gods above, it's like I've always said, politics is the last refuge of the incompetent and the insane." - From Official Transcripts of High Command Meetings, Year 2558 , by Gen. Miter Patner, Commonwealth Military Press, 2568.
+2566 - Free Worlds League escalates the economic crisis in the Federated Suns to pressure them into joining the Star League.
+2567 - Federated Suns New Avalon Accords signed, Federated Suns agrees to join the Star League, Economic Crisis ends.
+2569 - Draconis Combine Treaty of Vega signed, Draconis Combine agrees to join the Star League.
+2570 - Tracial Steiner dies, Viola Steiner-Dinesen named Lyran Commonwealth Archon, Coranna Centrella named Magistracy of Canopus Magestrix.
+2571 - Star League Accords signed, Star league formed, Cameron Star created by Tomasina Cameron-Havley and adopted as official symbol of the Star League, Terrance Liao dies, Ursula Liao named Chancellor of Capellan Confederation, Shandra Noruff-Cameron appointed Commander-in-Chief (CINC) of Star League Defense Force (SLDF), Ian Cameron named First Lord of the Star League.
+2572 - Star League Directive 21 instituted, Santiago Massacre, Ian Cameron delegates all duties as Terran Hegemony Director-General to his heir and the President of the Terran Hegemony Congress, United Triumph Military Exercises take place, Border Guards Agreement passed, Executive Order 4 Issued.
+2573 - Malgrotta Affair, Rim Worlds Republic Universal Act of Loyalty passed, Bureau of Star League Affairs created.
+2574 - Harsh periphery trade restrictions and taxes passed.
+2575 - Lyran Commonwealth Tax Reform debate of 2575, Pollux Proclamation ordered Periphery States to join the Star League voluntarily or by force, Rim Worlds Republic Manchester Directive issued, Reunification War begins, Taurian Campaign begins, Shandra Noruff-Cameron steps down, Gen Carlos Dangmar Lee named Commander-in-Chief Star League Defense Force.
+2576 - Case Amber adopted.
+2577 - Canopian Campaign begins, Defiance Industries founded on Hesperus II.
+2578 - Star League officially declares War.
+2579 - Ian Cameron renounces tenets of Ares Conventions.
+2581 - Lyran Commonwealth Operation mailed Fist launched, Star League forces orbitally bombard Rosart, Outworlds Alliance Consadine Mission launched, Outworlds Campaign begins, Pitcairn legion formed, Rim Worlds Campaign begins.
+2582 - Shippers License Act passed.
+2583 - Taurian Concordat Case Black enacted, Amalthea Kincaid assassinated.
+2584 - Free Worlds League captures Canopus IV, Freebooters War begins.
+2585 - Outworlds Alliance Peace of Cerberus negotiated, Outworlds campaign ends.
+2587 - Grigori Avellar dies, Barton Avellar named Outworlds Alliance Parliamentary President.
+2588 - Free Worlds League gains control of Magistracy of Canopus, Freebooters War ends, Mitchell Calderon dies, Maranthe Claderon named Taurian Concordat Protector of the Taurian Homeworlds, Melissa Humphreys appointed military governor of Magistracy of Canopus, Canopian campaign ends.
+2591 - Hehiro Kurita dies by accidentally tripping down the palace stairs, Leonard Kurita named Draconis Combine Coordinator, Archon Viola Steiner-Dinesson's son Archon Designate Kevin Steiner-Dinesen kidnapped.
+" God Almighty, When I saw that Warhammer bearing down on me, I thought Satan himself was a piloting it, so fast and furious was its moving. I figured the Rim Worlders must have snuck up on us, catching us with are pants down. Poor Timothy didn't even see it coming. The Warhammer just collided with his Stinger, toppling him to the ground. Then that Warhammer raised it's PPC and fired point-blank into poor Timothy's cockpit. The kid had just turned 20. I said to myself, 'McCorkell, 'tis time to leave'. I trained my Wasp's laser on the Warhammer's left leg, ready to hit my jump jets the instant the shot went off. But just as I fingered the trigger, that Warhammer wheeled about and hit me with the other PPC, tossing me back 30 meters. You know, I can understand why she did what she did, but so many of my friends died that I could never really forgive her. " - Interview with Silas McCorkell, in The Commonwealth: Do We Stay? Skye Broadcasting Network, May 4, 2593.
+2592 - Kevin Steiner-Dinesen rescued, Lyran Commonwealth Estates General disbanded.
+2596 - Viola Steiner-Dinesen killed, Kevin Steiner-Dinesen named Lyran Commonwealth Archon, Taurian Concordat surrenders, Marantha Calderon commits suicide, Henry Calderon named Taurian Concordat Protector of the Taurian Homeworlds, Rim Provisional Government surrenders, Taurian campaign ends, Rim worlds campaign ends.
+2597 - Reunification War ends, Taurian Concordat, Magistracy of Canopus, Rim Worlds Republic, and Outworlds Alliance become territorial states of the Star League.
+2598 - Capellan Confederation Decree of Succession issued, Nicholas Cameron marries Lydia Peterson, Gen Nicholas Kinnol named Commander-in-Chief Star League Defense Force.
+2599 - Ursula Liao dies, Normann Aris named Chancellor of Capellan Confederation , Gregory Amaris assassinated, Richard Amaris named Rim Worlds Republic President.
+Back To Index
+2600 - Alexander Davion dies, Zane Davion named Federated Suns First Prince, Barton Avellar assassinated, Rodrigo Avellar named Outworlds Alliance Parliamentary President, Shandra Noruff-Cameron dies, Good years begin.
+2602 - Ian Cameron dies, Nicholas Cameron named First Lord of the Star League.
+2604 - Civil government on Canopus restored, Rinalla Centrella named Magistracy of Canopus Magistrix, Kerensky family named "Defenders of the First Lord".
+2605 - Leonard Kurita dies from familiar uncertain causes, his son Blaine Kurita is named Draconis Combine Coordinator, Blaine Kurita dies from lifelong disease, Siriwan McAllister-Kurita named Draconis Combine Coordinator, Last Star League forces leave Taurian Concordat.
+"It may be unfair to point out that while the Marik family has a history that goes back to Eastern
+Europe's Middle Ages, so does the family of Vlad Dracul." - From Revolution, Mariks, and You , a dissident pamphlet, circa 2605.
+2606 - Executive Order 34 issued.
+2607 - Siriwan McAllister-Kurita retires, her grandaughter Sanethia Kurita named Draconis Combine Coordinator, Last Star League forces leave Outworlds Alliance, Territorial States given Associate Member status.
+2611 - Normann Aris dies, Sundermann Liao named Chancellor of Capellan Confederation , Lyran Commonwealth Estates General reconvened.
+2612 - Rinalla Centrella abdicates, Carla Centrella named Magistracy of Canopus Magestrix.
+2614 - Joshua Hoshiko appointed Star League Minister of Communications.
+2615 - Cassie DeBurke begins work on Hyper Pulse Generator theory.
+2617 - Draconis Combine capital moved from New Samarkand to Luthien.
+2619 - Richard Amaris dies, Amanda Amaris named Rim Worlds Republic President.
+2620 - Sanethia Kurita retires, Urizen Kurita named Draconis Combine Coordinator, Amanda Aris assassinated, Jeffrey Amaris named Rim Worlds Republic President.
+2622 - Democratic elections restored in Rim Worlds Republic, Jeffrey Amaris abdicates, Selanta Amaris named Rim Worlds Republic President.
+2623 - Star League system of currency adopted, Lyran Commonwealth Businessman's strike of 2623.
+2628 - Rodrigo Avellar dies, Caryn Avellar named Outworlds Alliance Parliamentary President.
+2629 - Henry Calderon Abdicates, Consuelo Calderon named Taurian Concordat Regent-Protector of the Taurian Homeworlds, First HPG built.
+2630 - The first HPG message transmitted, Joseph Cameron named Terran Hegemony Director-General.
+2631 - Free Worlds League NIA disbanded, Free Worlds League SAFE formed, Executive Order 35 issued.
+2632 - Siriwan McAllister-Kurita dies at age 136.
+2634 - Caryn Avellar removed, Peter Avellar named Outworlds Alliance Parliamentary President.
+2640 - Peter Avellar killed, The first Martial Olympiad was held.
+2641 - Joseph Cameron implicated in fraud, Joseph Cameron dies.
+2642 - Adolph Avellar named Outworlds Alliance Parliamentary President.
+2646 - Gen Killian Squarn-Turk named Commander-in-Chief Star League Defense Force
+2647 - Kevin Steiner-Dinesen dies, Sarah Steiner-Dinesen named Lyran Commonwealth Archon.
+2649 - Selanta Amaris undergoes cancer treatment, Tadeo Amaris named Rim Worlds Republic Regent, Nicholas Cameron dies, Michael Cameron named First Lord of the Star League.
+Back To Index
+2650 - Council Edict 2650 issued limiting the size of private forces of the League Member-States, Consuelo Calderon claims right of succession in Taurian Concordat, Good years end.
+2651 - Star League levies new taxes against Territorial States.
+2652 - Draconis Combine industrial development program initiated.
+2654 - Carla Centrella abdicates, Celine Centrella named Magistracy of Canopus Magistrix.
+2656 - Celine Centrella dies, Gorraine Centrella named Magistracy of Canopus Magistrix.
+2659 - Zane Davion dies, Sarah Davion named Federated Suns First Princess, Michael Cameron marries Katarina Mann.
+2660 - Lyran Commonwealth rescinds foreign tariffs.
+2663 - Sundermann Liao dies, Androsar Liao named Chancellor of Capellan Confederation , Consuelo Calderon named Star League Second Lord.
+2667 - Scourge of Death makes first appearance in Free Worlds League .
+2671 - Consuelo Calderon dies, Reginald Calderon named Taurian Concordat Protector of the Taurian Homeworlds.
+2672 - Sarah Steiner-Dinesen abdicates, William Steiner named Lyran Commonwealth Archon, Capellan Confederation Order of Lorix formed by Kalvar Lorix as a quasi-religious and quasi-military order dedicated to the precepts of the Sarna Mandate (Reference Sarna Mandate in 2550).
+2676 - House units allowed to compete in martial Olympics.
+2678 - Marik estates bombed by Scourge of Death, Gerald Marik named Captain-General of Free Worlds League , Taurian Concordat passes Education Reform Act.
+2679 - Puraj, D'mir and Rajneesh Selaj implicated in Free Worlds League bombing and sentenced to death, D'mir Selaj commits suicide.
+2680 - Puraj and Rajneesh Selaj escape to Magistracy of Canopus, Draconis Combine Internal Security Force budget quadrupled, Gorraine Centrella dies, Kim Centrella named Magistracy of Canopus Magestrix, Admiral David Peterson named Commander-in-Chief Star League Defense Force.
+2681 - Rim Commonality separates from Principality of Regulus, Sarah Davion dies, Samuel Davion named Federated Suns First Prince, Hidden War begins between Member-States, First duel involving Star League Defense Force Mechwarrior fought.
+2687 - Reginald Calderon retires, Jentarra Calderon named Taurian Concordat Protector of the Taurian Homeworlds, Adolfo Avellar dies, Davis Avellar named Outworlds Alliance Parliamentary President, Selanta Amaris dies, Carl Siever named Rim Worlds Republic President.
+2688 - The first Land-Air 'Mech (LAM) built on the frame of a Stinger was produced by Lexa' Tech Industries in the Draconis Combine.
+2690 - Michael Cameron retires, Jonathan Cameron named First Lord of the Star League.
+2691 - Urizen Kurita retires, Takiro Kurita named Draconis Combine Coordinator.
+2694 - Jentarra Calderon removed, Brandon Calderon named Taurian Concordat Protector of the Taurian Homeworlds
+2696 - Samuel Davion dies, Roger Davion named Federated Suns First Prince.
+2699 - Principality of Gibson formed.
+Back To Index
+2700 - Aleksandr Kerensky born.
+2702 - Kim Centrella retires, Jehan Centrella named Magistracy of Canopus Magestrix, SLDF establishes six Regimental Combat Teams (RCT) one for Terra and each Member-State the 2nd RCT Paget's War Ponies in the Lyran Commonwealth and the 3rd RCT Eridani Light Horse in the Draconis combine.
+2703 - Gerald Marik dies, Elise Marik named Free Worlds League Captain-General and Council Lord, Purge of Free Worlds League begins, Roger Davion dies, Joseph Davion named Federated Suns First Prince.
+"There is a cancer in the Free Worlds League, a sickness that runs through our marrow, and threatens to make us weak. We must excise this disease from our flesh before
+it is to late, and cleanse ourselves in the pure fire of truth. I am the vessel of my father's will, the hot knife of his loyalty that will cauterize our wounds and make us whole. I will not rest until the work he began
+is finished." - From Elise Marik's Inagural Address, printed in Seeds of Crisis, Times of Trouble , by Archibald Nelson, Termak Press, 2738.
+2704 - William Steiner dies, Jonathan Steiner named Lyran Commonwealth Archon, Jocasta Cameron becomes Mother Jocasta.
+2706 - Davis Avellar dies, Heather Avellar named Outworlds Alliance Regent.
+2707 - Gen Ikolor Fredasa named Commander-in-Chief Star League Defense Force.
+2709 - Beatrice Avellar named Outworlds Alliance Parliamentary President.
+2710 - Urizen Kurita dies in a vehicle accident.
+2711 - Capellan Confederation Decree of Expulsion issued.
+2717 - Stephan Amaris born.
+2719 - Androsar Liao dies, Warex Liao named Chancellor of Capellan Confederation .
+2722 - Council Directive 41 passed.
+2725 - Brandon Calderon retires, Hampton Calderon named the Taurian Concordat Protector of the Taurian Homeworlds.
+2726 - Hampton Calderon assassinated, Nicoletta Calderon named Taurian Concordat Protector of the Taurian Homeworlds.
+2728 - Elise Marik removed as Captain-General of Free Worlds League , Federated Suns War of Davion Succession begins.
+2729 - Free Worlds League Parliament dissolved and arrested, Free Worlds League Proxy Parliament declares Oliver Marik Free Worlds League Council Lord and Boris Marik Captain-General of Free Worlds League , Federated Suns War of Davion Succession ends, Joseph Davion dies, Richard Davion named Federated Suns First Prince, Jonathan Steiner dies in a freak 'Mech accident, Michael Steiner II named Lyran Commonwealth Archon, Gen Rebecca Fetladral named Commander-in-Chief Star League Defense Force.
+2730 - Elise Marik captured.
+2734 - Elise Marik liberated, Free Worlds League Treaty of Verona signed, Free Worlds League Parliament reconvened, Bertram Marik named Free Worlds League Captain-General and Council Lord.
+2735 - Free Worlds League Intelligence Act passed, Federated Suns Preparedness Act passed, Mother Jocasta becomes de facto First Lord.
+2736 - Last Martial Olympiad.
+2738 - Jehan Centrella retires, Vanura Centrella named Magistracy of Canopus Magistrix, Jonathan Cameron dies of a stroke, Simon Cameron named First Lord of the Star League, Gen Aleksandr Kerensky named Commander-in-Chief Star League Defense Force.
+2739 - Jerome Blake Born on Terra.
+2742 - Mother Jocasta dies, 12th Lyran Regulars attack bandits on Butte Hold and discover that the Draconis Combine outfitted and supplied them with their 'Mechs.
+2745 - Richard Davion dies, John Davion named Federated Suns First Prince.
+2749 - Phecda Crisis arose when Lyran ships attacked and damaged the Timothy Leary a FWL
+registered trading ship suspected of drug smuggling, Star League Fleet dispatched to quiet matters down.
+Back To Index
+2750 - Simon Cameron begins tour of the Star League.
+2751 - Simon Cameron killed while inspecting a mining facility on the planet Selisia, Richard Cameron named First Lord of the Star League at age 8, Aleksandr Kerensky named Star League Regent, Hidden War ends, Last 'Mech duel fought by SLDF warriors who had 152 victories and House Kurita with 157.
+2752 - Amendment to Council Edict of 2650 illegally passed doubling the size of household armies and imposing heavy taxes on Periphery is passed.
+2753 - Stefan Amaris meets Richard Cameron.
+2755 - Jerome Blake graduates from the University of Lambrecht, Birthday proclamations passed.
+2760 - Federated Suns invades Capellan Confederation in border War, Michael Steiner II dies, Robert Steiner II named Lyran Commonwealth Archon, Vanura Centrella dies, Janina Centrella named Magistracy of Canopus Magestrix.
+2762 - Border War ends, Richard Cameron comes of age, Executive Order 156 issued banning all personal armies and then retracted.
+2763 - Kenyon Marik named Captain-General of Free Worlds League, Taxation Edict passed.
+2764 - Richard Cameron signs secret treaty with Rim Worlds Republic
+2765 - New Vandenburg an 17 other Periphery worlds secede from Star League, Beatrice Avellar dies, Allyce Avellar named Outworlds Alliance Parliamentary President.
+2766 - 75% of all Star League forces comitted to fighting in the Periphery, Stefan Amaris kills all known Camerons and seizes 95 Terran Hegemony worlds, gains control of 70% of Terran Hegemony HPGs, Takiro Kurita dies at age 121 from heart failure, his son Minoru Kurita named Draconis Combine Coordinator, Takiro Kuritas grand nephew Drago Kurita and his family are taken hostage by Stephen Amaris on Terra.
+2767 - Amaris-Kerensky Civil War begins, Rim Worlds Republic Invaded, Stefan Amaris declares himself First Lord of the Star League.
+2769 - Rim Worlds Republic destroyed.
+2772 - Star League Defense Force Terran Hegemony campaign begins, Allyce Avellar removed, David Avellar named Outworlds Alliance Parliamentary President.
+2777 - Operation Liberation takes place, General Kerensky assaults Moscow to liberate his wife Katyusha, and two sons Nicholas and Andery.
+2779 - Stefan Amaris executed, Terra liberated with the SLDF dropping from 486 Divisions to 113 Divisions and 100 million dead, Jerome Blake returns to Terra.
+2780 - Jerome Blake appointed Star League Minister of Communications, Alexandr Kerensky stripped of the Title of Protector on October 10th.
+2781 - Star League disbanded on August 12th, Robert Steiner II dies, Jennifer Steiner named Lyran Commonwealth Archon.
+2782 - Jerome Blake given the responsibility for the reconstruction of Terra by each Lord of the High council individually.
+2783 - Court of the Star League sealed.
+2784 - Free Worlds League Resolution 288 passed, Free Worlds League Rule of 75 repealed (Reference: Year 2271), 80% of Star League Defense Force undertakes operation Exodus, the remainder pledging assistance to the Terran reconstruction effort, Department of Communications First Circuit reestablished, Prinz Eugen Incident, General Order 137 issued, Federated-Boeing Interstellar Founded on Galax, Draconis Combine hires the 52nd Heavy Assault Regiment, 104th Striker Regiment, 28th Heavy Horse Regiment and the 13 Republican Light Lancer Regiment.
+2785 - Conrad Toyama appointed Chief Administrator of Dieron HPG, Comstar letter of Credit instituted, Federated Suns Towne debacle, Draconis Combine Azami 'Mech Battalion invades the Lyran Commonwealth planet of Bone-Norman.
+2786 - First Succession War begins, Department of Communications changes it's name to
+COMSTAR, Comstar Operation Silver Shield approved and begun, Draconis Combine Minoru Kurita proclaims himself First Lord of the Star League, Magistracy of Canopus issues Declaration of independence, Pentagon Worlds of Arcadia, Babylon, Circe, Dagda and Eden settled, Draconis Combine invades the Lyran Commonwealth planet of Skondia.
+2787 - Kenyon Marik declares himself First Lord of the Star League, Neutrality of COMSTAR outlined by Communications Protocol of 2787, Federated Suns War Zone Actions become law.
+2788 - Comstar Operation Silver Shield amended to include only planets in the Terran system, All HPG's shut down, military portion of Comstar Operation Silver Shield takes place, Comstar takes Terra.
+2789 - New Delos massacre, Comstar Mercenary Review Board formed on Galetea.
+2791 - Jennifer Steiner is killed while leading the 4th Royal Guards on the planet Styx in Viola Steiner-Dinessen's Warhammer, Richard Steiner named Lyran Commonwealth Archon, Comstar archives branch formed.
+2792 - Lyran Commonwealth reorganizes garrisons.
+2794 - Lyran Commonwealth Elite Tamar Tigers are ambushed and destroyed bythe Draconis Combine on the planet Benjamin.
+2795 - Barbara Liao dies, Sandol Quinn named Chancellor of Capellan Confederation .
+2796 - Minoru Kurita assassinated by 7th Crucis Lancers sharpshooter, Jinjiro Kurita named Draconis Combine Coordinator, then orders Kentares IV massacre which results in 52 million dead.
+2797 - John Davion assassinated, Paul Davion named Federated Suns First Prince.
+2798 - First Federated Suns offensive against Draconis Combine , Federated Suns Reformation begins, Federated Suns Ministry of Information, Intelligence and Operations (MIIO) formed.
+Back To Index
+2801 - Sandol Quinn resigns, Ilsa Liao named Chancellor of Capellan Confederation , Federated Suns Reformation ends, General DeChevilier's death in defense of a Brian Cache from Liao rebels resulted in Aleksandr Kerensky ordering what is known as the "DeChevilier Massacre", Aleksandr Kerensky dies from a massive heart attack, General Aleksandr Kerensky designates his son Nicholas as successor, Nicholas does not use his command of the 146th Royal BattleMech Division to enforce the claim, Nicholas Kerensky chooses to lead a second Exodus to the planet Strana Mechty (Russian for "Land of Dreams"), Exodus Civil Wars begin on the Pentagon planets.
+2802 - Comstar makes it's first true profit.
+2804 - Kenyon Marik dies, Thaddeus Marik named Captain-General of Free Worlds League .
+2808 - Ilsa Liao renounces claim to First Lordship, Second Federated Suns offensive against Draconis Combine .
+2811 - Comstar ROM formed, Third Federated Suns offensive against Draconis Combine .
+2812 -Lyran Commonwealth Estates General disbanded.
+2813 - Taurian-Canopian War begins.
+2814 - Taurian-Canopian War ends.
+2815 - Nicholas Kerensky proclaims himself first IlKhan of the Clans, Kerensky wanted to remove past loyalties, not the philosophy of loyalty.
+2818 - Capellan Confederation Capellan Science Foundation founded.
+2819 - Jerome Blake appoints successor then dies, Conrad Toyama named Prime Administrator of Comstar, Comstar ROM purge initiated, Comstar Order formed.
+2820 - Conrad Toyama visits House leaders and raises HPG rates, In the final battle for the Planet Eden Andery Kerensky is ambushed and killed by five rebel BattleMechs.
+2821 - First Succession War ends, Thaddeus Marik dies, Charles Marik named Captain-General of Free Worlds League , Jeanette Marik joins Comstar and begins leaking information, Lyran Commonwealth and Free Worlds League sign peace accords of Bella I, Exodus Civil Wars end.
+2822 - Draconis Combine institutes new mercenary payment plan, Lyran Commonwealth Estates General reconvened.
+2823 - Lyran Commonwealth taxes Comstar and is interdicted, Comstar logo created, Richard Steiner dies, Marcus Steiner named Lyran Commonwealth Archon.
+2824 - Lyran Commonwealth taxes lifted and Comstar interdiction ends, Conrad Toyama begins recruitment trip in Periphery, Grand Council votes to annihilate Clan Wolverine.
+2825 - Comstar News Bureau formed, Clan Wolverine Trial of Annihilation begins, The Minnesota Tribe first appears in the Inner Sphere by raiding the Draconis Combine perimeter world of Svelvik, Lyran Commonwealth freighter Chahar Profit misjumps into the Combine and is rescued, Minnesota Tribe frees thousands of prisoners on the Combine world of Richmond.
+2826 - Ilsa Liao killed, Laurelli Liao named Chancellor of Capellan Confederation .
+2829 - Colonel Damien Hasek named Federated Suns Duke of New Syrtis.
+2830 - Second Succession War begins, in the "Dahar Incident" House Kurita forces surrender to the Avalon Hussars then attack when they leave their defensive positions.
+2834 - Nicholas Kerensky killed while interving in a Circle of equals between Khan XXXX and Khan XXXX after Clan Widowmaker warriors violate the circle, Clan Wolf absorbs Clan Widowmaker.
+2837 - Oriente HPG destroyed by order of Charles Marik for suspected spying, Free Worlds League interdicted, Comstar War begins, Conrad Toyama dies and is named a Saint, Raymond Karpov named Primus of Comstar, Jinjiro Kurita retires, Zabu Kurita is named Draconis Combine Coordinator.
+2838 - Free Worlds League interdiction lifted, Comstar War ends, Comstar Organizational Edict 3056 expands ROM, Michelle Dupreas resigns and is assassinated, Janice Laidlaw appointed head of Comstar ROM, Comstar Operation Holy Shroud Begins, Zabu Kurita commits requests and is allowed to commit seppuku during an assassination attempt, his son Yoguchi Kurita named Draconis Combine Coordinator, Draconis Combine ISF attached to Draconis Combine Mustered Soldiery (DCMS).
+2840 - Capellan Confederation Chesterton Decree issued, Draconis Combine launches first offensive against Lyran Commonwealth .
+2841 - Oriente HPG rebuilt, Jinjiro Kurita commits suicide, Federated Suns launches major offensive against Draconis Combine, Yogichi Kuritas sister Roweena Kurita named Draconis Combine Coordinator of People's Reconstruction Effort.
+2842 - Free Worlds League Parliament votes to resume all military funding, Paul Davion dies, Ignatius Calderon named Taurian Concordat Protector of the Taurian Homeworlds.
+2843 - Comstar Operation Holy Shroud ends, Michael Davion named Federated Suns First Prince.
+2844 - Marcus Steiner goes into a coma, Melissa Nin named Lyran Commonwealth Archon.
+2845 - Marcus Steiner dies, Melissa Nin executed for treason, Claudius Steiner named Lyran Commonwealth Archon, Lyran Commonwealth Estates General disbanded.
+2846 - Federated Suns Prime Marshall Peter Davion refuses to lead rebellion.
+2848 - Lyran Commonwealth Operation Praying Mantis begins in retaliation for the destruction of the 4th Royal Gurds on the planet XXXX.
+2849 - Claudius Steiner dies, Elizabeth Steiner named Lyran Commonwealth Archon-Designate, Lyran Commonwealth Estates General reconvened, Lyran Commonwealth Triumvirate formed.
+Back To Index
+2850 - Yoguchi Kurita assassinated by Snow Fire, his brother Miyogi Kurita named Draconis Combine Coordinator.
+2853 - LCS Invincible misjumps
+2854 - Charles Marik dies, Gerald Marik named Captain-General of the Free Worlds League , Draconis Combine launches second offensive against Lyran Commonwealth , Federated Suns Marathon offensive begins, Clan Coyote invents the Omni 'Mech.
+2859 - Elizabeth Steiner named Lyran Commonwealth Archon.
+2860 - Laurelli Liao dies, Dainmar Liao named Chancellor of Capellan Confederation , Taurian Concordat undergoes Constitutional crisis of 2860.
+2861 - Gerald Marik dies, Phillipa Marik named Captain-General of the Free Worlds League , Comstar Doctrinal Edict of 2861 formalizes the process of naming Primus, Federated Suns St. Ives raid takes place.
+2864 - Successor States meet in failed peace talks, Second Succession War ends, Draconis Combine Shadow War begins as ISF members loyal to Miyogi Kurita battle those loyal to Roweena Kurita.
+2866 - Third Succession War begins, Dainmar Liao resigns, Otto Liao named Chancellor of Capellan Confederation , Draconis Combine Shadow War ends.
+2867 - Free Worlds League assassination attempt on Elizabeth Steiner fails, Dainmar Liao commits suicide.
+2868 - Clans first use of Armored Infantry Elementals developed by Clan Wolf.
+2870 - Federated Suns Cutthroat fiasco.
+2873 - Phillipa Marik dies, Marie Marik named Captain-General of the Free Worlds League , Michael Davion dies, Carl Davion named Federated Suns First Prince.
+2875 - Raymond Karpov steps down, Andrea Marteen named Primus of Comstar .
+2876 - Carl Davion killed, Melissa Davion named Federated Suns First Princess, Reformation of Federated Suns military takes place.
+2877 - Comstar ROM stages Black December incident.
+2880 - James Marik named Captain-General of Free Worlds League , Raymond Karpov dies.
+2882 - James Marik dies, Comstar raises HPG transmission rates.
+2883 - Lloyd Marik-Stanley named Captain-General of Free Worlds League , Elizabeth Marik takes control of Free Worlds League non-military functions.
+"The Free Worlds League is a collection of peoples separated by common interest" - Grant Arbuthnot, Speaker of the Free Worlds League Parliament, 2883.
+2884 - Lloyd Marik-Stanley dies.
+2888 - Capellan Confederation Sian University founded
+2892 - Miyogi Kurita assassinated by an officer in the 3rd Sword of Light Regiment, his son Jon Kurita killed by Taragi Kurita then named Draconis Combine Coordinator, Melissa Davion dies, Joseph Davion II named Federated Suns First Prince.
+2895 - Elizabeth Steiner dies, Eric Steiner named Lyran Commonwealth Archon.
+Back To Index
+2901 - Andrea Marteen dies, Dwight Kursten named Primus of Comstar , Comstar First Circuit revolts and leaves Terra, Comstar "Witch Hunt" transmission sent, Terra interdicted,
+Court of the Star League unsealed, Comstar operation Winged Crusader begins.
+2902 - Dwight Kursten assassinated, Gregori Hartford named Primus of Comstar , Comstar Civil War covered up by ROM, Court of the Star League resealed.
+2905 - Federated Suns and Capellan Confederation sign Armistice of Van Diemen IV
+2906 -Free Worlds League Home Defense Act passed.
+2907 -Taragi Kurita dies from a heart attack, Shinjiro Kurita named Draconis Combine Coordinator.
+2908 - Lyran Commonwealth Military Services Acts modified.
+2910 - Gregori Hartford dies, Kari Marshall named Primus of Comstar .
+2911 - Draconis Combine forms Gray Dragoons bounty hunters to handle bandit activity.
+2912 - Clan Smoke Jaguar deals with the Londerholm revolt
+2913 - Lyran Commonwealth Operation Freedom begins, Eric Steiner killed.
+2914 - Tatyana Steiner named Lyran Commonwealth Archon.
+2917 - Samuel Marik named Captain-General of Free Worlds League , Otto Liao resigns, Merlin Liao named Chancellor of Capellan Confederation .
+2920 - Kari Marshall tours Periphery, Comstar Periphery Communications Link begun, Johann O'Reilly forms Marian Hegemony.
+2921 - Draconis Combine Davarapala Accords signed giving the Director of the ISF a seat on the High Council in a compromise to being placed under the DCMS.
+2925 - Shinjiro Kurita dies of natural causes, his son Hugai Kurita named Draconis Combine Coordinator.
+2930 - Kari Marshall dies, Hollings York named Primus of Comstar , Necess Kurita joins Comstar and is kidnapped by Hugai Kurita, Comstar hires the Bandersnatches mercenary unit and threatens Draconis Combine palace, Necess Kurita released.
+2931 - Joseph Davion II abdicates, Peter Davion II named Federated Suns First Prince.
+2933 - Comstar Guards and Militia formed.
+2935 - Joseph Davion II dies.
+2937 - Tatyana Steiner abdicates, Marco Steiner named Lyran Commonwealth Archon.
+2942 - Merlin Liao dies, Tarlak Liao named Chancellor of Capellan Confederation .
+2944 - Samuel Marik dies, Paul Marik named captain-General of Free Worlds League .
+2947 - Paul Marik dies, Isis Marik named Captain-General of Free Worlds League , Brock Marik named Captain-General of the Free Worlds League, Hollings York proposes the abolishment of Comstar ROM and is assassinated, Adrienne Sims named Primus of Comstar, Hollings York named a Saint.
+2948 - Brock Marik dies, Thaddeus Marik II named Captain-General of Free Worlds League.
+Back To Index
+2950 - Tarlak Liao assassinated, Ingrid Liao named Chancellor of Capellan Confederation .
+2952 - The Great Lee Turkey Shoot, Federated Suns Warrior's Cabal formed, Marco Steiner retires, Giovanni Steiner named Lyran Commonwealth Archon.
+2955 - Some Magistracy of Canopus elector's positions become hereditary.
+2959 - Primus Adrienne Sims begins having nightmares about an invasion from beyond the periphery, Comstar Explorer Corps formed.
+2961 - First Comstar Explorer Corps ships enter the Periphery, Peter Davion II assassinated, Andrew Davion named Federated Suns First Prince.
+2963 - Thaddeus Marik II dies, Stephan Marik named Captain-General of Free Worlds League, Hugai Kurita dies, Hohiro Kurita named Draconis Combine Coordinator.
+2964 - Capellan Confederation Decree of Martial Unity issued, Eugenio Rosario killed.
+2966 - Free Worlds League Concord of Danais signed.
+2979 - Adrienne Sims dies, Yin Takami named Primus of Comstar, Comstar Tripitz affair takes place, Comstar Operation Holy Shroud II begins.
+2980 - Ingrid Liao dies, Tormax Liao named Chancellor of Capellan Confederation, Giovanni Steiner dies, Allessandro Steiner named Lyran Commonwealth Archon.
+2985 - Clan Sea Fox becomes Clan Diamond Shark.
+2987 - Lyran Commonwealth Deep raid of 2987begun against the Draconis Combine.
+2988 - Capellan Confederation Death Commandos formed, Comstar First Circuit reorganized to include Tharkad, Atreus, Sian, Luthien and New Avalon.
+2989 - Free Worlds League Special Resolution 512 passed, Draconis Combine strike of 2989 shutdown all major industries in protest over harsh policies
+2990 - Tormax Liao deposed, Maximillian Liao named Chancellor of Capellan Confederation.
+2991 - Stephan Marik dies, Janos Marik named Captain-General of Free Worlds League.
+2994 - Yin Takami dies, Allen Rusenstein named Primus of Comstar.
+2996 - Free Worlds League Accountability Edict issued, Free Worlds League Logistics Act passed.
+2999 - Andrew Davion dies, Ian Davion named Federated Suns First Prince.
+Back To Index
+3000 - Comstar begins extensive recruitment in the Periphery, Takashi Kurita named Commander of the Draconis Combine Otomo (the Coordinators Bodyguards), Capellan Warrior House Regiments LuSann and Imarra drive off the superior forces of the Davion 7th Crucis Lancer in the defense of Lincoln.
+3001 - Comstar begins supplying the Bandit Kings.
+3002 - Lyran Commonwealth Operation Concentrated Weakness begins.
+3003 - Michael Hasek marries Marie Davion-St. Claire.
+3004 - Comstar Jolly Roger affair takes place, Hohiro Kurita assassinated by a member of the Otomo, Takashi Kurita named Draconis Combine Coordinator, Wolf's Dragoons leave form the Inner Sphere.
+3005 - Capellan Confederation Ministry of Development reorganized, Wolf's Dragoon's appear in the Federated Suns.
+3006 - Thomas Marik joins Comstar, Allen Rusenstein resigns, Julian Tiepolo named Primus of Comstar.
+3007 - Allessandro Steiner is forced to retire, Katrina Steiner named Lyran Commonwealth Archon.
+3009 - Wolf's Dragoons return to Clan Wolf for refitting, Marius O'Reilly named Marian Hegemony Imperator.
+3010 - Comstar instigates Marik Civil War between Janos and Anton Marik, Capellan Confederation passes Wolf's Dragoons contract to Anton Marik.
+3012 - Tamara Centrella dies, Kyalla Centrella named Magistracy of Canopus Magestrix.
+3013 - Ian Davion killed on Mallory's World, Hanse Davion named Federated Suns First Prince, Michael Hasek-Davion named Federated Suns Duke of New Syrtis.
+3014 - Anton Marik begins Marik Civil War, "Halstead Station" affair.
+3015 - Anton Marik kills Joshua Wolf and 26 noncombatants and is then killed by Wolf's Dragoons, Comstar Precentor ROM Vesar Kristofur excommunicated, Federated Suns New Avalon Institute of Science created, Neil Avellar II named Outworlds Alliance Parliamentary President, Thomas Calderon named Taurian Concordat Protector of the Taurian Homeworlds.
+3017 - Wolf's Dragoons return to Clan Wolf again for refitting, Theodore Kurita and Tomoe Sakade marry.
+3019 - Marcus Kurita removed as Warlord of the Rasalhague Military District.
+3020 - Capellan Confederation makes contact with Michael Hasek-Davion, Katrina Steiner sends peace proposal to all house leaders, Outworlds Alliance Educational Exchange Program begins.
+3022 - Concord of Kapteyn signed, McCarron's War begins, Federated-Commonwealth Alliance document signed
+3025 - Third Succession War ends, McCarron's War ends, Capellan Confederation Operation Doppleganger takes place.
+3026 - Federated Suns Military Exercise "Operation Galahad 3026" takes place.
+3027 - Federated Suns Military Exercise "Operation Galahad 3027" takes place.
+3028 - Fourth Succession War begins, Maximillian Liao's son Tormana Liao captured by Federated Suns, Federated Suns Northwind Agreement takes affect, Capellan Confederation Operation Riposte takes place, The Gray Death Legion discovers the Helm Star League memory core, Wolf's Dragoons take An Ting HPG, Hanse Davion and Melissa Steiner marry, Wolf's Dragoons leave Draconis Combine, Federated Commonwealth unofficially formed, Maria Morgraine and Redjack Ryan marry and create Greater Valkyrate.
+3029 - St. Ives Compact formed, Tikonov Free Republic formed, Capellan Confederation Operation Intruders Communion takes place, Federated Suns framed for destruction of Sarna HPG by Comstar and interdicted, Comstar covertly attacks (impersonating the Capellan Confederation Death Commandos) NAIS, Julian Tiepolo dies, Myndo Waterly named Primus of Comstar, Comstar 'Mechs stationed at Federated Suns HPGs, Federated Suns Interdiction lifted, Draconis Combine and Wolf's Dragoons battle on Crossing, Michael Hasek-Davion killed by Justin Xiang-Allard at Maximillian Liao's request, Tyr recognized by the Lyran Commonwealth as the Rasalhauge Government-in-Exile.
+3030 - Fourth Succession War ends, Duchy of Andurien secedes from Free Worlds League, Free Worlds League Internal Emergency Act passed, Comstar Operation Rosebud initiated, Theodore Kurita named Gunji no Kanrei, Federated Suns Sarna March created, Andurien/Magistracy of Canopus invasion of Capellan Confederation begins, Star League BattleMechs given to Draconis Combine by Comstar, Victor Ian Steiner-Davion born on April 12th.
+3031 - Thomas Marik leaves Comstar, Capellan Confederation attacked by Andurien/Canopus Alliance, Federated Suns absorbs Tikonov Free Republic.
+3032 - Circinus Federation President C.J. McIntyre dies, H.R. McIntyre named Circinus Federation President, Black Warriors commander Adam Cirion dies, H.R. McIntyre named commander of the Black Warriors, Katherine Morgan Steiner-Davion born on November 16th.
+3034 - Free Rasalhague Republic formed, Comstar Operation Rosebud ends, Anastasius Focht joins Comstar, Comstar Operation Flush begins, Draconis Combine Ronin War takes place, Federated Suns and Lyran Commonwealth undergo Skye crisis, Neil Avellar II marries Rebecca DeSanders, Edward Calderon dies, Janice Calderon tours Taurian Concordat, Circinus Federation begins invasion of Illyrian Palatinate.
+3035 - Bomb kills Janos and Duggan Marik and wounds Thomas Marik, Duncan Marik named Captain-General of Free Worlds League, Comstar Readjustment Act of 3035 passed, Mitchell Avellar born, Marian Hegemony invades Astrokaszy, Peter Ardan Steiner-Davion born on February 2nd.
+3036 - Thomas Marik named Captain-General of the Free Worlds League, Maximillian Liao dies, Romano Liao named Chancellor of Capellan Confederation.
+3037 - Free Worlds League Addendum to the incorporation passed, Andurien regained by Free Worlds League, Taurian Concordat Ministry of Trade and Colonization created, Camillo Avellar born, Galahad Frews named Grand Knight of the Brotherhood of Randis, Arthur Andrew Steiner-Davion born on July 14th.
+3038 - Comstar 'Mechs stationed at Capellan Confederation HPGs, Janice Calderon contract Brisbane virus, Patrice Avellar born.
+3039 - War of 3039 begins, Katrina Steiner abdicates, Melissa Steiner-Davion named Lyran Commonwealth Archon, Yvonne Steiner-Davion born on March 15th.
+3040 - War of 3039 ends, Katrina Steiner dies, Kyalla Centrella removed, Emma Centrella named Magistracy of Canopus Magestrix.
+3041 - Comstar 'Mechs stationed at Lyran Commonwealth HPGs, The Armed Forces of the Federated Commonwealth created.
+3042 - Ian Calderon joins Green Mountain Boys, Circinus Civil War begins, Paula Trevaline killed.
+3043 - Free Worlds League General Accounting Office created.
+3044 - Comstar Operation Flush ends.
+3046 - Felix Calderons jumpship disappears.
+3047 - Joshua Marik born, Taurian Concordat forces destroy misjumped Federated Commonwealth Jumpship, Taurian Concordat begins military buildup.
+3048 - Comstar Explorer vessel Outbound Light encounters Clan Smoke Jaguar, Bidding for the right to invade takes place, Marius O'Reilly dies, Sean O'Reilly named Marian Hegemony Imperator, Sean O'Reilly's title changed to Caesar, Marian Hegemony military buildup begins, James Monroney forms Rim Collection.
+3049 - Operation Revival takes place as Clans Wolf, Ghost Bear, Smoke Jaguar, Jade Falcon and Nova Cat begin invasion of the Inner Sphere, Comstar makes contact with the Clans.
+Back To Index
+3050 - Anastasius Focht appointed Comstar ambassador to the Clans, Clans invade the Inner Sphere, Clan Smoke Jaguar Galaxy Commander Cordera Perez orders the Warship Sabre Cat to raze the city of Turtle Bay and massacre the civilians as a result of the escape of Hohiro Kurita and members of the 14th Legion of Vega from the Kurushiiyama prison, Battle for Wolcott, Federated Commonwealth retakes Twycross, IlKhan Leo Showers of Clan Smoke Jaguar is killed when Kapten Tyra Miraborg of the First DrakØns and daughter of General Tor Miraborg crashed into the bridge of the Clan Flagship Dire Wolf , Comstar begins aiding the Clans, Invasion halted until a new IlKhan is named.
+"What is it like fighting the Wolf? Imagine lightning on legs, or an earthquake with arms, or catastrophe with genius, or just Hell on wheels" - A soldier of the Lovinac Militia to a reporter, 2 June 3050.
+3051 - Ulric Kerensky voted Clan IlKhan, Star Colonel Natasha Kerensky named Khan of Clan Wolf, Reserve Clans Diamond Shark and Steel Viper brought in, Invasion resumes, Camelot Command in the Dark Nebula taken by Clan Snord formerly Rhonda Snord's Irregulars, Magistracy of Canopus makes overtures to Periphery states about Periphery-wide Alliance.
+3052 - Battle for Luthien, Clan Ghost Bear suspends individual engagement rules, The 20 day Battle of Tukayyid on May 2nd between 50 Comstar Regiments and 25 Clan Galaxies results in a 15 year truce, Comstar Operation Scorpion fails to gain control of Clan Occupied worlds or Interdict entire Inner Sphere, Primus Myndo Waterly assassinated by Precentor Martial Anastaius Focht, Sharilar Mori named Primus of Comstar, Demona Aziz rebels and forms Word of Blake, Thomas Marik named Primus-in-Exile of Word of Blake, Sun Tzu Liao named Chancellor of Capellan Confederation, Sun Tzu betrothed to Isis Marik, All Houses but Marik sign new service contracts with Comstar, Hanse Davion dies of heart failure, Phelan Ward named saKhan of Clan Wolf, New Belt Pirates formed.
+3053 - Terran Peace summit takes place, Comstar begins announcing troop movements, Mercenary Review and Bonding Commission replaces Comstar Mercenary Review Board on Wolf's Dragoons home planet of Outreach, Comstar University of Blake begins construction, Jeffrey Calderon and Emma Centrella begin secret negotiations.
+3054 - Takashi Kurita commits seppuku after assassination attempt by ISF Director Subhash Indrahar, Theodore Kurita named Draconis Combine Coordinator, Marian Hegemony invades the Lothian League, the former Federated Commonwealth mercenary unit Fuchida's Fusiliers take control of Tortuga Dominions.
+3055 - Melissa Steiner-Davion is assassinated with funding provided by Ryan Steiner, Victor Ian Steiner-Davion named Archon-Prince, Thomas Calderon removed, Jeffrey Calderon named Taurian Concordat Protector of the Taurian Homeworlds, Taurian Concordat military buildup ends, Marian Hegemony conquers the Lothian League.
+3056 - The Federated Commonwealth is officially formed, Ryan Steiner's assassination authorized by Victor Ian Steiner-Davion, Archon Prince Victor Steiner-Davion takes command of the Federated Commonwealth, Thomas Calderon dies, Taurian Concordat and Magistracy of Canopus sign Treaty of Tarus, Diplomatic channels between Capellan Confederation and Magistracy of Canopus reopen, Neil Avellar resigns, Mitchell Avellar named Outworlds Alliance Parliamentary President, Outworlds Alliance Long Road Program begins.
+3057 - Joshua Marik dies and is replaced with a double by the Federated Commonwealth as part of "Project Gemini", Joshua Marik's double is discovered, Free Worlds League and Capellan Confederation invade Federated Commonwealth, The Lyran Alliance is formed, Isis Marik moves to Sian, Katrina (Katherine) Steiner named Archon of Lyran Alliance, Ulric Kerensky stripped of the title of IlKhan, Refusal War, Comstar opens vaults of history to everyone.
+3058 - Thomas Marik discovered to be a double, Draconis Combine forces installed as peacekeepers in Chaos March, Clan Wolf becomes both Clan Jade Wolf and Clan Wolf-in-Exile, Word of Blake forces seize control of Terra, Elias Critchell named IlKhan and slain, Marthe Pryde named saKhan and later Khan of Clan Jade Falcon, Vlad Ward named Khan of Clan Jade Wolf and later Clan Wolf, Invasion of Coventry.
+3059 - ISF Director Subhash Indrahar commits suicide after naming his adopted son Ninyu Kerai as his successor, Word of Blake Precentor Demona Aziz is mudered by Sun-Tzu Liao.
+Back To Index
+PRESENT - The clock is running! Will the Treaty of Tukayyid (May 2, 3052 to May 2, 3067) Hold?
+
+
+# PAGE 76: BattleTech Downloads
+# FILE: pages/other_geocities/og76_geocities.com_timessquare_castle_5440_battletech_html.html
+
+SOURCE: http://geocities.com/TimesSquare/Castle/5440/battletech.html
+WAYBACK CAPTURE: 20090805033743
+FILE: pages/other_geocities/og76_geocities.com_timessquare_castle_5440_battletech_html.html
+
+Battletech, 'Mech and Mechwarrior are trademarks of the FASA Corp. This site sould not be seen as an infringment upon those rights. The software and other materials such as images, etc. are copyrighted � by their respective owners. All stories are also copyrighted � and should not be used in any form without express written permision of the author.
+This page hosted by
+Get your own Free Home Page
+battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech battletech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech 'mech mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior mechwarrior
+
+
+# PAGE 77: CGO BattleTech
+# FILE: pages/other_geocities/og77_geocities.com_timessquare_ring_9928_btech_jarred2_htm.html
+
+SOURCE: http://geocities.com/TimesSquare/Ring/9928/btech/jarred2.htm
+WAYBACK CAPTURE: 20090805062608
+FILE: pages/other_geocities/og77_geocities.com_timessquare_ring_9928_btech_jarred2_htm.html
+
+Home
+Schedule
+Events
+FAQ
+Groups
+Archives
+Tools
+" width=40 height=10>
+[History]
+Written History of the BattleTech Uniiverse
+By the 31st century, humanity has colonized thousands of worlds, while
+a handful of powerful empires wage ongoing war for the right to rule the
+galaxy. of all the weapons used in that struggle, the most lethal and efficient
+are BattleMechs. Loaded with enough fire power to level a city, these fusion-powered
+war machines of articulated armor stand ten meters high. Piloting them
+are MechWarriors, the best, most intensively trained men and women available.
+Mech Warriors are like the mid-evil knights, feared by their enemies, and
+what every child endeavers to become.
+Breakthrough (2001-2100):
+At the beginning of the 21st century, life on Terra(earth) had
+not changed much from what it had been at the close of the 20th century.
+Despite attempts at reconciliation in the 1990s, the planet's two giant
+superpowers still opposed one another, but now their conflict stretched
+outward into space. Over the next century, however, the situation changed
+dramatically. By the end of the 21st century, the people of Terra stood
+poised in apparent unity on the brink of their first expansion into the
+stars.
+Politically, humanity's new age began in 2011 when the bloody Second
+Soviet Civil War tore that nation permanantly apart. As the Soviet strife
+threatened to bring the rest of the planet to the brink of nuclear war,
+a joint force of North American and Western European troops intervened
+to end hostilities in 2014. This outcome greatly strengthened political
+ties between nations of the Western Alliance, resulting in a formal unification
+of Western military forces. By 2024, the Western Alliance included Japan,
+the newly liberated Eastern European nations, and the now-separate seven
+Russian states. Replacing the defunct United Nations as a world forum was
+the Alliance Parliament. As a vigorous sponsor of scientific research and
+space- exploration activities, the Alliance handsomely rewarded similar
+efforts by its member states.
+As the economic benefits of Alliance membership became obvious, nation
+after nation petitioned the Alliance for membership status. By 2086, the
+Western Alliance had become the Terran Alliance, embracing more than 120
+member- states. A complex formula based on date of entry, wealth, population,
+and military power determined each member's voting strength in Parliament.
+The 21st century was an age of unsurpassed scientific innovation, most
+notably the development of fusion power as a major source of power. Alliance
+scientists built the first full-scale fusion reactor in 2020, and sent
+the first fusion-powered spacecraft from Terra to Mars in 2027. The voyage
+took only 14 days, a fraction of the five months the trip had previously
+required. Because of the fusion-power plant's efficiency, space vessels
+could now maintain higher-acceleration burns for much longer periods.
+The development of efficient fusion drives made possible the first widespread
+exploration of Terra's star system. By 2050, the Alliance had scientific
+outposts throughout the Sol system, had dispatched unmanned interstellar
+probes to Tau Ceti, Epsilon Eridani, and Epsilon Indi. By this time, private
+multinational corporations also began to participate in spacefaring activity,
+establishing mining colonies in the asteroid belt, and ven transporting
+entire asteroids from the belt to the Terra-Moon system. These corporations
+also engaged in technological research that resulted in breakthroughs such
+as the development of dense-but-lightweight materials for spacecraft and
+space-station construction and a variety of small, portable fusion reactors
+for equipment use.
+Not all the breakthrough research of the 21st century took immediate
+effect, however. Working together at Stanford University, America's Thomas
+Kearny and Japan's Takayoshi Fuchida published a series of papers from
+2018-2021 that attacked the theoretical undepinnings of modern physics.
+The scientific community ridiculed their work, and both men died in obscurity
+before the century was half over. As had been the case with so many innovators,
+only future generations would respect and honor the value of these two
+men's daring research. It would be another 80 years before their theories
+would come to fruition.
+Meanwhile, medical prosthetics research had led to the development of
+polyacetene fibers called "myomers." Under the influence of electricity,
+bundles of these fibers would contract strongly, like muscles. Unfortunately,
+the minimum bundle length required for the process was far longer than
+any human limb. This line of research would lie fallow for the next three
+centuries.
+Exodus (2102-2313):
+In 2102, scientists announced the greatest scientific breakthrough of
+the last two centuries, the theoretical prototype for a faster-than-light
+starship. Ironically, their work was based on the once-scorned theories
+of Kearny and Fuchida. The Terran Parliament authorized the Deimos Project,
+a crash program to develop an FTL drive. Although the Deimos project culminated
+in the maiden voyage of the first FTL ship to Tau Ceti in 2108, the billions
+spent on it created resentment and even rioting in some of the poorer Alliance
+member-states. This rift in the apparent unity of Terra was never completely
+repaired and the struggle between the "haves" and "have-
+nots" would continue to plague the Alliance.
+Shortly afterward, Alliance shipyards began producing FTL-drive ships.
+By 2116, the first permanant space colony was established on Tau Ceti IV
+(New Earth). As engineering improvements reduced the cost of building FTL
+ships, corporations and even dissident private groups began to acquire
+their own vessels to exploit the seemingly limitless potential of the stars.
+The Terran Parliament soon acted to place colonization under its sole authority,
+passing laws requiring that all ships have a Terran naval escort, and placing
+all colonies under Terran jurisdiction in the form of an Alliance-appointed
+governor. In 2172, the first Alliance Grand Survey reported the existence
+of more than 100 settled human colonies spread across a sphere 80 light
+years in diameter. The fourth survey, conducted in 2235, recorded the settlement
+of more than 600 worlds.
+As more and more planets were settled, the colonists began to encounter
+the problem of impure water supplies suitable neither for human consumption
+nor for irrigation. As the costs of water purification equipment were prohibitive
+for most colony worlds, the lack of potable water tended to discourage
+new exploration. In 2177, however, entrepreneur Rudolph Ryan patented a
+process for transforming interplanetary tankers into FTL-driven "iceships"
+able to quickly transport huge icebergs across interstellar space. Within
+a few short years, the Ryan Cartel became the single most profitable enterprise
+within the Alliance, and its iceships stimulated the colonization of many
+worlds previously believed only marginally habitable.
+With each expansion of human-occupied space, the time needed to transmit
+messages to and from Terra also increased, making it difficult for Parliament
+to administer colony worlds directly. This forced the Alliance to delegate
+more authority to its appointed governors, who, in turn, had to grant extensive
+home-rule authority to colonists. When a coalition of colonies along the
+outer reaches of known space declared its independence in 2355, there began
+a bitter, 18-month battle with Terra, which became known as the Outer Reaches
+Rebellion. Much to its surprise, the Terran government lacked both the
+military resources and the political support needed to crush the rebellion.
+The loss of these rebel worlds set off a political crisis within the
+Alliance that ultimately resulted in a vote of no-confidence against the
+ruling Expansionist Party. Upon taking power, the new Liberal government
+withdrew Terran troops and administrators from all frontier worlds, granting
+the colonies independence, whether they wanted it or not. This isolationist
+policy soon proved just as unpopular as expansionism because of the resulting
+political turmoil and economic upheaval. By 2242, the boundary of Alliance
+holdings was no more than 30 light years from Sol, a single jump by an
+FTL- ship. For the next 70 years, neither major political party was able
+to establish parliamentary control on Terra, and their respective regimes
+alternated, falling as quickly as they rose.
+To escape the constant political unrest and economic hard times, many
+of Terra's best and brightest becan to migrate to the now-independent colonies
+during the latter half of the 23rd century. Later historians dubbed this
+period "the Exodus." Terrans colonized more than 1500 new planets
+during the Exodus, extending the borders of human-occupied space to more
+than 150 light years from Sol. With more and more of Terra's resources
+devoted to colonization, scientific research lagged. On the struggling
+colony worlds, too, the colonists were too pressed with the problems of
+survival to think much about developing new technology. Meanwhile, some
+of the ex-colonies were attempting to consolidate their independence by
+banding together for mutual support. In 2271, the Treaty of Marik was signed
+by three minor heads of state. Thus was born the Free Worlds League, the
+first of the great federations that would one day vie for power and dominion
+over all the rest.
+Consolidation (2314-2398):
+The Terran Alliance ultimately collapsed beneath the weight of its own
+discontent in September 2314. When a short, vicious war vroke out between
+rival Expansionist and Liberal factions, Fleet Admiral James McKenna intervened
+with Alliance military forces to halt the conflict.
+McKenna was a proud, charismatic career officer with a spotless military
+record and a long family heritage of service to the Terran Alliance (and
+the Western Alliance before it). He was the archetypal hero, appearing
+at a critical juncture and turning the tide of history in a new direction.
+McKenna was determined to restore his native Terra to its former proud
+position as leader and progenitor of "Homo stellaris." After
+dissolving the Alliance, he declared himself ruler of a new state, the
+Terran Hegemony. Under his leadership, the Hegemony embarked on an active
+and campaign to restore Terra's political control over its former colonies.
+By the time of McKenna's death in 2339, the Hegemony had used military,
+political, and economic means to reassert its authority over more than
+100 worlds.
+In 2340, Michael Cameron, McKenna's nephew, was elected to succeed his
+uncle as Director-General. During Cameron's term of office, the Hegemony
+engaged in an ambitious government-sponsored research effort. The first
+significant product of these efforts was the development of a prototype
+WorkMech, a fusion-powered mining vehicle that reproduced body movements
+through artificial muscle structure based on the myomer technology developed
+back in the 21st century.
+The reemergence of Terra as both a political and scientific force created
+a new era of detente and relatively peaceful development for the whole
+human sphere. Starting with the Crucis Pact of 2317, a number of mutual-defense
+leagues and trade agreements similar to the Treaty of Marik were signed
+among worlds. Although most of these agreements granted member-worlds total
+sovereignty over internal matters, they also allowed more developed colonies
+to control poorer, younger neighbors. By the time the Hegemony and other
+states of the Inner Sphere undertook the Grand Survey of 2389, ten separate
+states with strong central governments had emerged, each controlling worlds
+within communications range of their capitals. Six strong states had emerged
+in the "Inner Sphere," and other, smaller governments had sprung
+up at the fringes of colonized space, now known as "the Periphery."
+There were, however, frequent disputes over border worlds, especially those
+with ample water or mineral resources. This tended to make the boundaries
+of the various states a matter of tension or even war. As confrontations
+over these planets grew more frequent, an arms race followed, further exacerbating
+tensions throughout human space.
+Though the other federations and states tried to follow the lead of
+the Hegemony in supporting new research facilities, most lagged behind.
+In one respect, however, the other governments mirrored the Hegemony absolutely:
+the creation of a hereditary leadership, embodied in a single ruling family.
+Commenting on this, social historians have argued that the dynastic form
+of rule probably offered a comforting reassurance after the chaos of the
+Exodus years.
+Age of War (2398-2550):
+In 2398, a territorial dispute between the Capellan Confederation and
+the Free Worlds League erupted into a shooting war, as both ground and
+naval forces clashed in the Andurien system. This conflict was only the
+first of a dozen bloody but limited wars fought between 2398 and 2412 over
+ownership of key frontier wars, the first such wars in more than a century.
+A new era of bloody conflict had begun.
+In 2412, after a fierce battle in the Tintavel system resulted in thousands
+of civilian casualties, reppresentatives of the ten states of the Inner
+Sphere and the Periphery met in the city of New Olympia on the planet Ares
+to discuss a remarkable set of chivalric interstellar laws governing the
+conduct of war. Instead of attempting to prevent war, the Ares Conventions
+sought to legitimize its conduct, banning it in heavily populated areas
+and prohibiting military disruption of civlian economies. All six states
+of the Inner Sphere signed the agreement, but only two of the Periphery
+States did so.
+As a result of the Ares Conventions, war became almost a continuous
+fact of life in the 25th century. It was transformed, however. From being
+an awesomely destructive event, war was now a curious, stylized feint and
+counterfeint in which outmaneuvered forces often surrendered rather than
+fight unfavorable odds. Compliance with the Conventions was almost universal,
+drastically reducing the human and economic costs of war. Unfortunately,
+it also promoted war as a means of resolving even the most minor dispute.
+Throughout the next century and a half, the various interstellar states
+fought hundreds of little wars among themselves, all of them inconclusive.
+None of the governments was able to form either permanant, lasting alliances
+with one anotheror to establish long-term supremacy over its neighbors.
+Nevertheless, the hereditary governments of these states survived the years
+of violence surprisingly intact.
+The one exception came in 2459, when the childless, unmarried Lady Durant,
+leader of the Rim Worlds Republic, named Terens Amaris as her heir-apparent.
+In 2463, Lady Amaris succeeded Durant, and members of her line would rule
+in unbroken succession for almost three hundred years.
+The Terran Hegemony had its fair share of battles during the Age of
+War. In 2431, Director-General Richard Cameron ordered his army to seize
+the Kentares system from the Federated Suns, and in 2475, it crushed a
+Free Worlds League invasion force at Oriente. In gerneral, however, the
+leaders of the Hegemony hoped to avoid conflict, attempting to consolidate
+their power economically and technologically. Whatever the Hegemony's intentions,
+the state also became militarily superior with the invention of the BattleMech
+in 2439. Derived from the mining 'Mechs of the previous century and using
+the same myomer technoloy to power their movement, Terra's BattleMechs
+soon demonstrated greater mobility and adaptability to environments than
+conventional armored vehicles. They were also more heavily armed, with
+a full inventory of conventional and energy weaponry. The other states
+of the Inner Sphere also coveted 'Mech technology, but it only began to
+spread after a Lyran Commonwealth commando raid on the Hegemony 'Mech-production
+facility on Hesperus II in 2455. The Hegemony maintained superiority in
+the field, evolving new and better designs with more mobility and weaponry
+at lower cost and higher efficiency. Perhaps because of its military might,
+the Hegemony began to assume the role of mediator as the 25th century drew
+to a close.
+Imperium
+and Reunification (2551-2600):
+A century and a half after the Age of War began, the Hegemony's role
+as mediator eventually brought an end to the wars through arbitration of
+a dispute between Houses Liao and Marik over the planet Andurien. In an
+irony of history, these same two combatants had fought over this world
+150 years earlier, initiating the Age of War. Not only did Ian Cameron,
+13th Director- General of the Hegemony. persuade the Capellan Confederation
+and Free Worlds League to sign peace agreements, but he earned the friendship
+of their leaders, Terrence Liao and Albert Marik. In 2556, the three states
+signed the Clasped Hands Agreement, a secret subtreaty to the Andurien
+peace accords. The secret pact established special trade relations and
+promises of non-agression. This led almost immediately to the Treaty of
+Geneva, which established these three as the founders of the Star League.
+Between 2556 and 2569, Cameron used his mediator's skill to hammer out
+similar agreements with the Federated Suns, Lyran Commonwealth, and the
+Draconis Combine, the other three states within the borders of the Inner
+Sphere. In 2571, Cameron and the rulers of the other five states had established
+a new, unified hegemony called the Star League. In exchange for their recognition
+of Ian Cameron as First Lord of the Star League and arbiter of League foreign
+policy, the League Articles granted each of the other five leaders a seat
+on the High Council, autonomy over all domestic policy matters, and official
+sanction of the existing line of succession. Most important, all now had
+free access to the Terran military research apparatus.
+The Periphery governments, on the other hand, wished to maintain their
+independence and resisted all diplomatic efforts to persuade them to join
+the League. These were the Outworlds Alliance, the Taurian Concordat, the
+Magistracy of Canopus, and the Rim Worlds Republic. Their traditions of
+autonomy were now centuries old, and they would fight to remain beyond
+the jurisdiction of the powerful Star League. The Periphery leaders began
+strengthening their militaries, knowing that confrontation was inevitable.
+In 2575, the Star League issued the Pollux Proclamation, ordering the Periphery
+states to join the League either voluntarily or or by dint of force. Two
+months later, the Periphery states rejected the demand outright. In the
+next several years, the two sides fought a number of skirmishes and battles,
+but all-out war against the Periphery was not declared until 2578.
+The Reunification War was a series of desperate campaigns that lasted
+20 long years and claimed more soldier and civilian lives than the entire
+Age of War. It finally ended in 2596, following the final bloody campaign
+that led to the surrender of the Taurian Concordat. In 2597, the four conquered
+Periphery states became Territorial States of the Star League. The League
+immediately launched a vast public-relations campaign aimed at building
+popular support for membership among the people of the conquered territories.
+The effort was ultimately successful, with the League able to withdraw
+most of its garrison troops within ten years.
+The Good Years
+(2601-2750):
+During the 150 years following the Reunification War, the far-flung
+territories of the Star League experienced a new wave of scientific innovation
+and colonial expansion. To reduce the administrative problems caused by
+lengthy interstellar-communicatin lags, the Star League developed a vast
+and intricate network of communications relay stations employing FTL transmitters.
+Known as hyperpulse generators (HPGs), these transmitters were developed
+from technology based on Kearny-Fuchida hyperdrive principles. Research
+begun in 2615 came to fruition 15 years later when the first HPG message
+was successfully transmitted from Terra to the Lyran Commonwealth. The
+HPG was essentially a large "gun" that fired a high-frequency
+compressed pulse through K-F space at a target world. The pulse traveled
+the immense distance instantaneously, just like a faster-than-light spacecraft.
+Though the energy cost fo a single transmission was of the same magnitude
+as for a jump by an FTL ship, an HPG pulse could travel up to 50 light
+years, while a ship could jump a maximum of 30 light years. When completed,
+the system effectively cut the average communication time between Terra
+and the Periphery from more than a year to about six months. Communications
+time could be cut to days, but only at great cost.
+At the same time, League engineers developed a new, low-cost water-
+purification system. It was significantly cheaper to operate this system
+than to import water, making it economically feasible to settle Inner Sphere
+worlds previously ignored during the Exodus. The system also provided many
+settled worlds with an unexpected economic boom. The Ryan Cartel, the great
+iceship manufacturer and operator, was nearly driven bankrupt as fewer
+and worlds relied on its service. By 2700, more than a thousand new worlds
+had been settled, and the Star League had expanded to control a sphere
+roughly 540 light years in diameter.
+In a final important development, engineers working to improe BattleMech
+mobility were able to develop an improved, more efficient myomer. This
+improvement finally made it possible to construct artifical "bionic"
+limbs of human size, as well as full-scale, super-string human exoskeletons
+for use in industry.
+Spurred by the adoption of a universal currency and the removal of the
+artifical trade barriers imposed by the Age of War, trade and commerce
+also boomed. As prosperity grew, Star League worlds became increasingly
+independent. With development and transportation costs low, many planets
+developed highly specialized economies that made them dependent on other
+worlds for basic commodities such as food, water-purification equipment,
+and replacement parts.
+Only on major political crisis occured during this golden age, and it
+was resolved fairly easily. In 2650, reports reached Terra that Tadeo Amaris,
+leader of the Rim Worlds Territorial-State, was expanding his personal
+army at an alarming rate. Michael Cameron, having recently succeeded to
+the title of First Lord of the Star League, convened a special meeting
+of the Star League High Council, whom he persuaded to issue an edict restricting
+te size of personal military forces that any League member could raise.
+To back up this administrative action, Cameron gave Amaris a warning by
+sending several Star League Defense Force BattleMech regiments to conduct
+extended maneuvers just beyond the boundary of the Rim Worlds. Shortly
+after, League intelligence confirmed that Amaris had apparently disbanded
+his extra regiments. In truth, Amaris and other state leaders continued
+in secret to strengthen their militia and reserves. Though the Star League
+represented apparent unity among the stars, member-states continued to
+fight "Hidden Wars" during this "golden age" of peace
+and prosperity.
+Crisis and
+Civil War (2751-2784):
+In February 2751, Simon Cameron, the fifth First Lord of the Star League,
+was accidentally killed during a mining-colony inspection on New Silesia,
+leaving his eight-year-old son Richard as sole heir. After deliberating
+for more than a month, the Star League High Council named young Richard
+as First Lord, but appointed Aleksandr Kerensky, commander of the Star
+League Defense Forces, as Regent and Protector. It soon became apparent,
+however, that the Council Lords perceived themselves as the Star League's
+true authority.
+During the ten years of the Regency, the Council passed two edicts that
+would have far-reaching consequences for the League's future. The first
+was a reversal of Michael Cameron's Edict of 2650. This new edict allowed
+each League member-state to double the strength of its private forces,
+thus initiating a period of general military buildup. The second granted
+each of the six member-States ruled by the Council Lords a greater share
+of League revenues, while boosting the tax assessments on the four Territorial
+States. Not surprisingly, this second action provoked immediate unrest
+and rebellion in the Periphery, forcing Kerensky to strongly reinforce
+the Regular Army BattleMechs garrisoned there.
+On February 9, 2762, First Lord Cameron reached his majority at age
+18 and took his place on the Star League throne. A few days later, he issued
+Executive Order 156, ordering the complete disbandment of all private House
+armies. Enraged, the Council Lords wasted no time striking down the Order
+156 as unconstitutional, eventually forcing young Cameron to rescind it.
+Only Stefan Amaris, ruler of the Rim Worlds State, supported Richard's
+initiative.
+Relations between the High Council and the First Lord further deteriorated
+when Richard dissolved the High Council in 2762, vowing to rule by decree.
+The next year Richard's Taxation Edict of 2763 further burdened the Periphery's
+finances, escalating civil unrest. When the people of the Periphery rejected
+the Edict, Richard ordered General Kerensky to the frontier to cow the
+Territories into submission. In 2764, Stefan Amaris signed a secret agreement
+with Richard, pledging to defend Terra in the event of trouble. When even
+more troops, including Cameron household units, were sent to the frontier
+following the secession of New Vandenberg and 17 other Periphery worlds
+in April 2765, the secret agreement seemed almost prophetic.
+By 2766, three-quarters of the Regular Army was engaged along the Periphery.
+On Terra, troops borrowed from Stefan's household guard replaced the Regular
+units sent to New Vandenberg, eventually outnumbering Regular forces remaining
+on Terra. In late December of that year, Amaris seized his chance, assassinating
+Lord Richard Cameron as well as every other man, woman, and child with
+a drop of Cameron blood, simultaneously moving his troops against Terra
+and the other worlds of the Terran Hegemony. On the first day, 95 of the
+103 planets fell to the surprise attack. In January 2767, Amaris declared
+himself First Lord of the Star League. News of this coup did not reach
+Kerensky until May of 2767 when Stefan's forces completed their takeover
+of the Terran Member-State, and Amaris reopened communications contact.
+Kerensky immediately imposed a cease-fire with all Periphery realms except
+the Rim Worlds Republic, while declaring war against the usurper. Both
+Amaris and Kerensky called on the Council Lords to aid their cause, but
+none would commit to either side.
+In August 2767, Kerensky took the Rim Worlds Republic, then advanced
+on the Terran Hegemony worlds Amaris had captured. The ensuing struggle
+lasted twelve grueling years, but Kerensky's forces inexorably advanced
+from world to world, finally liberating Terra itself on September 3, 2779.
+On the last day of that month, Kerensky captured Amaris, who ordered all
+his troops to surrender. In retaliation for Stefan Amaris' murder of the
+Camerons, Kerensky executed the usurper and his entire family in November
+2779. The civil war was over, but the Star League Army had taken horrifying
+losses, dropping from 486 divisions to 113. 0ne hundred million had died,
+four times that number were wounded, and ten times more left homeless.
+Equally disastrous was the severe damage to the interstellar communications
+network, the life blood of the Star League.
+Kerensky proclaimed himself Protector of the Realm once more, and invited
+the High Council to reconvene on Terra. Fearing Kerensky's popularity,
+the High Council immediately removed the general from his post as Protector,
+ordering him to disperse his Regular Army troops to create garrisons for
+the Terran Member-State worlds. The Council also appointed Jerome Blake
+as Minister of Communications, charging him with the restoration of the
+League's communications network, an effort that would succeed beyond the
+Lords' wildest intentions. Kerensky, meanwhile, returned to New Earth,
+temporary headquarters of the Star League army. Though his troops were
+ready to help him overthrow the High Council, Kerensky refused to betray
+the Star League, the only government that ever united humanity under one
+banner.
+The High Council, however, could make no boasts about unity. Each Council
+Lord asserted his own claim to the Star League throne, until all were exhausted
+by the futility of the struggle. On August 12, 2781, they officially dissolved
+the High Council, each Lord returning home determined to build his own
+army in order to seize power for himself. As the former Council Lords of
+the Star League built up their militaries, many remnants of Stefan Amaris'
+former regiments found new employment as mercenaries. Soon the Lords were
+attempting to buy the services of Regular Army regiments as well.
+When Kerensky attempted to prevent the leaders of the Great Houses from
+their recruitment efforts among the SLDF, they called for his resignation.
+Instead, he summoned more than 100 division commanders and an equal number
+of lesser officers to a secret meeting on New Earth, on February 14, 2784.
+After this meeting, quartermasters spent the next six months quietly acquiring
+more than 200 transports as well as supplies and parts. The precoccupied
+Council Lords took no heed until mid-summer when they began to notice troop
+movements in the Periphery. On July 8, Kerensky flashed a one- word order
+to the ships assembled at the New Earth jump point and to those assembled
+above 50 other stars throughout the Inner Sphere. The one word was, "Exodus."
+More than a thousand ships made jumps that day. On November 5, this massive
+fleet had made its way to the New Samarkand system in the Draconis Combine.
+Eighty percent of the Star League army had chosen to join their fates to
+that of Kerensky. It took a whole day for the enormous armada to make its
+combined jumps out of the system. From that day on, Kerensky and his fleet
+disappeared into the dark embrace of the Periphery, apparently abandoning
+the Inner Sphere forever.
+The Succession
+Wars (2785-3030):
+Kerensky's dramatic exodus removed the last real obstacle to civil war.
+In December 2786, Minoru Kurita declared himself First Lord of the Star
+League, and the other four Council Lords quickly followed suit. Within
+months, war had engulfed the entire Inner Sphere.
+The First Succession War lasted from 2787 to 2821, a conflagration of
+unparalleled brutality. The warring Lords of the five Great Houses cast
+aside the Ares Conventions, smashing cities, destroying vital industrial
+facilities, and butchering hundreds of millions of civilians. Few worlds
+escaped unscathed, and all were affected by the complete disruption of
+trade, commerce, and communications. By 2815, the warring states had lost
+most of their FTL shipbuilding capacity. The intense concentration of economic
+resources into military production had also forced a major drop in consumer
+goods production, creating a severe decline in trade. This loss of trade
+proved particularly disastrous for those worlds relying on high-tech water
+purification equipment. Without proper maintenance or spare parts, many
+of these facilities began to fail, forcing abandonment of the worlds or
+a return to iceship technologies. By the war's end in 2821, water-rich
+planets had become as strategically valuable as they had been 400 years
+before.
+The peace of 2821 was uneasy, resulting more from exhaustion than any
+true reconciliation. Though no House Lord could claim to have made much
+progress toward his goal of dominion, too many atrocities had occurred
+to allow any sort of lasting settlement. From 2821 through 2827, the five
+surviving ruling Houses rebuilt as much of their military might as possible,
+concentrating their surviving scientists and engineers on those few worlds
+whose industrial capacity remained intact. Between 2828 and 2830, tensions
+along the borders of each rival state erupted, leading once more to all-out
+war.
+The Second Succession War lasted from approximately 2830 to 2864, and
+was just as deadly, destructive, and indecisive as its predecessor. Hundreds
+of millions more died in countless battles across the Inner Sphere, though
+only a few dozen worlds ultimately changed hands. As the war destroyed
+more industrial facilities and killed off more scientists and engineers,
+some types of specialized knowledge and technology began to disappear entirely.
+By the end of the Second Succession War, what had become known as the Successor
+States' overall level of technological knowledge sunk to a level barely
+above that of Terra in the early 21st century. It was no longer easy to
+build advanced computers, large fusion power plants, or starships. Instead,
+the leaders of the Succesor Houses began to cannibalize existing equipment
+for the spare parts necessary to keep their current war machines in working
+order.
+After a second brief respite, the Third Succession War erupted in 2866.
+It began when advance forces of the Draconis Combine invaded the coreward
+portion of the Lyran Commonwealth; war soon spread across the Inner Sphere.
+In the years that followed, combat became such a fact of everyday life
+that the period become known simply as "the Succession Wars."
+Nonetheless, campaigns during this period never matched the violence of
+previous two wars.
+At first, the decrease in destruction and bloodshed appeared to be more
+a function of each army's reduced resources than philosophical change in
+tactics. As time passed, however, and the exigencies of a scavenger economy
+took hold, each of the Houses realized it could ill afford further losses
+of vital resources. Gradually, an informal set of rules of war evolved,
+similar to the Ares Conventions. 'Mech units and armies still fought over
+possession of operational factories, but neither side attempted to harm
+the facility itself. (The losers simply consoled themselves with the idea
+that they would win the planet in the next war). Major 'Mech battles, especially
+between mercenary units, were often fought in stages, with both sides allowing
+enemy Techs to enter the battlefield during periods of truce to attend
+to damaged 'Mechs. Other 'Mech units, again especially mercenaries, revived
+the old tradition of surrendering to a superior force and paying a ransom
+to obtain their off-world release. Most important, everyone recognized
+the sanctity of any side's JumpShips, and strictly obeyed the prohibition
+against attacking such craft. After all, without JumpShips, the war for
+supremacy could not be waged at all.
+A second outgrowth of the destructiveness of the Succession Wars was
+the rise of feudalism throughout the Inner Sphere. The central governments
+of the ruling Houses no longer possessed either the administrative machinery
+or absolute military resources to maintain centralized control over their
+territories. Instead, each House Lord ruled a hierarchy of planetary nobles.
+These nobles were often drawn from the leadership of his most elite 'Mech
+units, having won full authority over worlds in exchange for the pledged
+service of their BattleMechs.
+Indeed, the years of conflict wreaked havoc beyond the borders of the
+Successor States, creating the phenomenon known as the Bandit Kings of
+the Periphery. As the wars raged back and forth along the frontier, dozens
+of 'Mech units - most often composed either the fragments of defeated units
+or mutinous mercenaries - fled into the vastness of the Periphery. Several
+of the units emerged again, often after a number of years, as "kings"
+of one or more small worlds seized by force of arms. By the end of the
+30th century, more than 60 known small kingdoms and principalities ringed
+the Inner Sphere, creating the ever-present threat of raids and piracy
+to the frontier worlds of each Successor State.
+This era of tentative stability lasted for roughly a century. Interestingly,
+it was a call for lasting peace that marked the end of a relative balance
+of power among the Great Houses and began the ferocity of the Fourth Succession
+War.
+Recognizing humanity's slow but steady slide away from the glories of
+the Star League era and toward barbarism, Archon Katrina Steiner of the
+Lyran Commonwealth issued a Peace Proposal to the other House leaders in
+3020. Only Hanse Davion, Prince of the Federated Suns, welcomed the initiative.
+Announcing that he would "take history by the throat," Davion
+began negotiations with the Archon. The result of these talks was the Federated-
+Commonwealth Alliance Document, which Prince Hanse Davion and Archon Katrina
+Steiner signed on Terra in 3022. In addition to trade and military agreements,
+the F-C Document contained a secret provision betrothing the Archon's daughter
+in marriage to Hanse Davion. Though the marriage would not occur until
+the twelve-year-old Melissa came of age, this was the first step on the
+road to eventual unification of the Lyran Commonwealth and the Federated
+Suns.
+The other three Successor Lords were aghast at this sudden shift of
+power, which would lead to the eventual creation of a single state nearly
+as large as their three Houses combined. In October 3022, the Draconis
+Combine, the Free Worlds League, and the Capellan Confederation hastily
+signed the Concord of Kapteyn. The scope of the Concord was not as far-reaching
+as the F-C Document, however. It called mainly for an end to active hostilities
+between the three states, who now pledged mutual defense instead. This
+new relationship would also permit the three parties to coordinate their
+overt and covert efforts at derailing the Davion-Steiner alliance.
+Perhaps most active in the covert attempts was the Capellan Confederation
+under the leadership of Chancellor Maximilian Liao. Liao agents had already
+subverted Hanse Davion's brother-in-law Michael Hasek-Davion, who was now
+providing them with valuable military intelligence. When the Chancellor
+next initiated a scheme to kidnap and kill Hanse Davion in order to replace
+him with a clone his scientists had created, he went too far. Davion eventually
+escaped capture and imprisonment and returned to his place on the throne.
+But he vowed revenge.
+On 20 August 3028, Prince Hanse Davion and Archon-Designate Melissa
+Steiner were married at the ComStar headquarters on Terra. In attendance
+were all the important Steiner, Davion, Kurita, Marik, and Liao personages,
+as well as the great military commanders and other important persons of
+the Inner Sphere. Hanse and Melissa exchanged vows, and the Federated Commonwealth
+became a reality. At the wedding reception, the bride toasted the groom
+and bestowed him with gifts. When it was the groom's turn, he rose with
+a smile. In honor of their marriage, he said that he had for Melissa a
+vast prize. "Here, my love," the Prince of the Federated Suns
+said triumphantly, "I give you the Capellan Confederation."
+And so began Operation Rat, a surprise attack on nine Capellan worlds
+that was occurring that very day. But this was only the beginning of a
+much larger offensive against the Capellans and against the Draconis Combine
+- the start of the Fourth Succession War.
+The main weight of the attack fell on the Capellan Confederation. Having
+discovered Michael Hasek-Davion's treachery, Hanse Davion had been using
+him as a conduit to feed faulty intelligence to Maximillian Liao. Justin
+Allard, a Davion agent, in a position of power and authority in House Liao's
+military intelligence. The Capellan Confederation did not have a chance,
+and lost half its worlds.
+The Draconis Combine fared a bit better, losing 53 star systems to the
+invading Lyran Commonwealth forces, but gaining 15 from attacks against
+the Federated Suns. Indeed, Theodore Kurita, heir to the Combine throne,
+was preparing to launch his own strong counteroffensive just as the war
+suddenly ground to a halt. Having achieved most of their objectives in
+the Capellan Theaterof Operations, Hanse Davion and Katrina Steiner declared
+victory and a cease-fire in 3030. Each had his or her reason for wanting
+an end to the hostilities. The economy of the Federated Suns was reeling
+under an interdiction on interstellar communications that ComStar had imposed.
+As for Katrina, her realm was threatened by the growing power of separatists
+who opposed the Federated Commonwealth alliance.
+Though the two-year-long Fourth Succession War was relatively short,
+it was a bloody conflict. Despite the constant border fighting that characterized
+the Third Succession War, the great states of the Inner Sphere had by then
+recovered somewhat from the ravages of the first two Succession Wars, and
+the political and social landscape had not much changed. In contrast, it
+would be 20 years before all the social, political, and military effects
+of the Fourth Succession War could sort themselves out.
+In 3029, ComStar came under the leadership of Primus Myndo Waterly.
+The communications inderdiction, which had been imposed on the Federated
+Suns after an alleged Davion attack on the ComStar station at Sarna, was
+lifted after Hanse Davion granted ComStar the right to garrison all its
+Federated Suns stations with ts own troops. Similar arrangements with the
+other governments of the Inner Sphere soon followed. By the year 3050,
+ComStar had more than 50 BattleMech regiments under its control.
+The boundaries of the Inner Sphere began to shift as a result of the
+war. In the Free Worlds League, the Duchy of Andurien seceded and allied
+itself with the Magistracy of Canopus. Ten years would pass and both Captain-
+General Janos Marik and his son Duggan Marik would die before Thomas Marik,
+the new leader of the Free Worlds League, would recover the Duchy.
+Maximilian Liao went mad during the closing days of the war, eventually
+committing suicide in 3036. With over half of Liao's planets under the
+control of the newly formed Federated Commonwealth, the mantle of the Capellan
+Chancellorship fell on the shoulders of Maximilian's youngest daughter,
+Romano Liao. Despite losing more worlds when the St. Ives Compact seceded
+from the Confederation, Romano used sheer ruthlessness and brutality to
+fight off an invasion by the Duchy of Andurien and to rebuild the Liao
+military. Though the Capellan military did not approach its pre-Fourth
+War numbers, it became feared for the utter fanaticism of its troops.
+Secession fever also reached into the Federated Commonwealth and the
+Draconis Combine. As Deputy for Military Affairs, Theodore Kurita skillfully
+maneuvered to turn the Combine's rebellious Rasalhague District into a
+bargaining chip with ComStar. In exchange for Rasalhague's independence
+and the right to garrison its hyperpulse stations with its own troops,
+ComStar agreed to supply the Kuritans with enough BattleMechs to rebuild
+their army. The Lyran Commonwealth, which had used Rasalhague rebels extensively
+during the four Succession Wars, had by now occupied more than half the
+district. Faced with the Combine's support for Rasalhague independence,
+the Lyrans were forced to give up these worlds. With the stroke of a pen,
+Theodore Kurita created a neutral buffer state that reduced his borders
+with the armed might of the Federated Suns by more than 30 percent. Not
+all Kurita troops supported the move, however. A rebellion known as the
+Ronin Wars erupted inside the Free Rasalhague Republic, but it was quickly
+put down by loyal elements of the Draconis Combine Mustered Soldiery and
+the Republic's newly formed KungsArme.
+Theodore Kurita's wisdom in granting Rasalhague its freedom became clear
+in 3039. In that year, the Federated Commonwealth launched another major
+war, this one aimed at eliminating the Combine once and for all. Having
+rebuilt his army with ComStar-supplied BattleMechs, Kurita was able to
+concentrate his troops against the invaders, stopping the F-C forces' attack
+dead in their tracks.
+By 3040, the Inner Sphere had settled down to its normal state of continual,
+low-intensity skirmishing, with no side making any major gains or taking
+any major losses. Nevertheless, the sheer size of the Federated Commonwealth
+made it seem only a matter of time before it would dominate the Inner Sphere,
+uniting the many worlds once more under one rule.
+Return of Kerensky:
+If Davion and Steiner thought their day had come, they were not destined
+to have all the time they needed. In 3050, an entirely new force entered
+the scene, and from a most unexpected direction.
+When General Aleksandr Kerensky fled the Inner Sphere with most of the
+Star League Regular Army in 2784, he led his followers to a group of five
+previously unsettled worlds far from the Inner Sphere. The inhospitality
+of those worlds did much to forge Kerensky's followers into the almost
+preternaturally determined people now known as the Clans. So did the privations
+they suffered because the ratio of their laborers, scientists, and administrators
+was disproportionately low compared to the number of soldiers among them.
+To trim the number of warriors, Kerensky established a series of tests
+so grueling that only the most fit could succeed. Those who failed were
+retired out to civilian life. This was only fitting, for the general taught
+that it was his people's duty to remain strong, so that one day, after
+the Inner Sphere had exhausted itself with war, his followers might return
+as the saviors of humanity to reestablish the Star League on Terra.
+But not everyone was ready for the privations that Kerensky demanded
+of his people if they were to survive. Initially, only a few officers rebelled,
+and Kerensky quelled their rebellion forcefully, not hesitating to execute
+the instigators. Just before Kerensky's death, however, tensions finally
+erupted into a civil war as destructive as any war among the Successor
+States. In the face of this conflict, Kerensky's son Nicholas gathered
+together those still loyal to his father's dream, including as many scientists
+and technicians as possible. In yet another Exodus, yet another Kerensky
+retreated to another cluster of worlds to let the rebels fight things out.
+While the Succession Wars of the Inner Sphere resulted in the loss of
+much precious technology, this civil war was even more disastrous for the
+exiles, for whom technology meant the difference between life and death
+in the hostile environments of their new home. Nicholas used the war as
+an object lesson for his followers. He and his followers had only to remain
+true to their duty, for one day the Successor States would also collapse
+from within. During the 20 years it took for the rebels to exhaust themselves,
+Nicholas built the caste system, transforming his followers into a full-fledged
+warrior culture. By the time they returned to reclaim the five planets
+of their now-exhausted rebel brethren, the followers of Nicholas had become
+fanatically devoted to both their leader and his vision of one day returning
+to save the Inner Sphere.
+In 3005, the Clans took the first steps toward realizing the dream of
+restoring the golden age of the Star League. Realizing they needed intelligence
+about events during their long absence from the Inner Sphere, they sent
+Wolf's Dragoons to the Successor States, where the unit was to operate
+covertly as an information-gathering unit while working overtly as mercenaries.
+Based on Dragoon reports, the Clans took the Successor States to be little
+more than children squabbling among the ruins of their ancestors, using
+out-dated technology to do so. In 3050, the Clans decided it was time to
+launch a full-fledged invasion.
+The invasion forces from Clan Wolf, Ghost Bear, Smoke Jaguar, Jade Falcon,
+Nova Cat, and Steel Viper tore a wedge through Rasalhague, the Lyran Commonwealth,
+and the Draconis Combine, a wedge aimed directly at Terra. While the forces
+of the Inner Sphere were able to claim a small victory on Twycross and
+also defeated the Clan invasion of Luthien, the Combine capital world,
+nothing seemed able to stop the Clans' advance toward humanity's birthworld
+and the home of ComStar, the planet Terra.
+Though the Clans were in the midst of an invasion, their own ranks were
+divided over the question. The two sides were represented by what are called
+the Wardens and the Crusaders. The Crusaders pushed to take the Inner Sphere
+by force, while the Wardens interpreted Aleksandr Kerensky's vision as
+one of protecting Star League knowledge until the Successor States had
+matured enough to accept it once again. The Crusaders won the vote to launch
+the invasion, but the Wardens were not without resources. Through the medium
+of Wolf's Dragoons, they began preparing the states of the Inner Sphere
+to resist the coming invasion. Ironically, they also worked hard to lead
+the invasion, so that they might ameliorate the damage done to captured
+worlds.
+Humanity had another self-proclaimed savior beside the Clans, this one
+within the Inner Sphere. Persuaded of its destiny to rule a united humanity,
+ComStar cooperated with the invading Clans, administering the conquered
+worlds and providing intelligence. The Primus of ComStar hoped in this
+way to play the Clans against the Successor States, letting them exhaust
+one another in war, leaving the way open for ComStar to step in and take
+power. It was only after learning of the Clans' intention to conquer Terra
+that ComStar reacted aggressively.
+Anastasius Focht, Precentor Martial of ComStar's military, challenged
+ilKhan Ulric Kerensky to a Trial of Possession. The planet Tukayyid would
+be the site of the battle, but it would be a proxy for the battle's real
+prize: possession of Terra. On 1 May 3052, 50 ComStar BattleMech regiments
+and a host of lesser units met 25 Galaxies of the dreaded Clan invaders
+on Tukayyid. For some 20 days, these forces threw themselves at one another
+in a conflagration unsurpassed in the annals of war. In the end, ComStar
+emerged victorious over the Clans. Terra was safe for the time being, for
+Focht had won a promise from the ilKhan that the Clans would halt their
+invasion for the next 15 years.
+Upon his return to Terra, the Precentor Martial found that Primus Waterly
+had betrayed him. Not trusting in the military capabilities of her Precentor
+Martial, she had violated the agreement with the Clans by trying to seize
+the worlds that her people administered for them. She had also attempted
+to interdict interstellar communications throughout the Inner Sphere, hoping
+to cause a complete collapse of all authority but her own. Unfortunately
+for the Primus, some of the leaders of the Inner Sphere had obtained intelligence
+on the planned interdiction and they had seized ComStar hyperpulse stations
+on their worlds before the plan could go into effect. The rebellions on
+most Clan-occupied worlds were stillborn, and the few that succeeded were
+quickly brought back under Clan control after the battle of Tukayyid.
+When confronted with Waterly's treachery, Focht did what his honor demanded.
+He executed Primus Myndo Waterlv and seized control of ComStar. He then
+made Sharilar Mori, Precentor Dieron the new Primus while he worked to
+restore ComStar to its role of guardian, repository, and disseminator of
+human knowledge. Though control of the HPG stations will again return to
+ComStar, it will be under the supervision of the Successor Houses. Some
+members of ComStar oppose this secularization, but Focht currently holds
+the upper hand.
+In the Federated Commonwealth, joy over the Clan defeat was tempered
+with grief. On 17 June 3052, Hanse Davion, Duke of New Avalon, Prince of
+the Federated Suns, died quietly of heart failure. His son Victor Steiner-
+Davion succeeds him.
+The Capellan Confederation also lost its leader, Romano Liao, but her
+death came at the hands of anassassin. Unlike their Davion counterparts,
+the vassals of House Liao breathed a sigh of relief as Sun-Tzu Liao took
+over the Chancellorship and repealed some of his mother's more repressive
+laws.
+This, then, is the situation at present. The Clans have captured a large
+wedge of worlds from the Draconis Combine, the Free Rasalhague Republic,
+and the Steiner side of the Federated Commonwealth. Under the terms of
+the Trial of Possession for Terra, the Clans have vowed not to advance
+any further into the Inner Sphere for 15 years. That vow does not, however,
+prevent them from raiding into the Combine or the old Lyran Commonwealth.
+With the death of Hanse Davion, Victor Davion became ruler of the Federated
+Suns, and will soon be invested as Archon Prince of the united Federated
+Commonwealth. The Combine has been bloodied but not bowed. Under the leadership
+of Coordinator Takashi Kurita and his Warlord Theodore Kurita, the Combine
+is girding itself for more wars with the Clans. Meanwhile, ComStar faces
+what can only be described as a schism, with many of its Adepts and Acolytes
+streaming into the Free Worlds League of Thomas Marik, himself once a member
+of ComStar. Thomas, fearing that the Federated Commonwealth will now turn
+its might against his state, has agreed to a marriage between his daughter
+and designated heir Isis to Sun-Tzu Liao. He hopes thus to meld the fanaticism
+of the Confederation with the growing industrial might of the League. Because
+Thomas does not entirely trust his future son-in-law, he welcomes the presence
+of the disenchanted members of ComStar, whose fanatic loyalty to him could
+counterbalance the greed and ambition of Sun-Tzu.
+The Federated
+Commonwealth
+When Prince Hanse Davion and Archon Katrina Steiner signed the May 3022
+Federated Commonwealth Alliance Document that would one day make their
+two states into one powerful nation, they must have forseen the inevitability
+of war. The other Great House leaders could not help but tremble at the
+thought of the united military and economic might of the future Federated
+Commonwealth. A preemptive strike on their part would be out of the question;
+such an operation was beyond the scope of the capabilities of the signers
+of the Kapteyn Concord. Covert action, however, was well within their means.
+It was one such action that the Davions have cited as justification
+for the war. In 3025, agents of the Capellan Confederation kidnapped Hanse
+Davion and placed a cloned imposter on the throne. To accpmplish this,
+the Capellans had wiped out the man's own personality and replaced it with
+their own version of "Davion." The Prince eventually escaped
+his captors, secretly made his way back to his court, and managed to prove
+his identity. The plot was never revealed to the public, but Davion vowed
+revenge. According to Romano Liao, her father, Maximilian Liao, received
+a message from Hanse Davion at the close of the Fourth Succession War.
+The message declared that the reason Davion had set his army against the
+Confederation, killing thousands of soldiers and visiting horror on untold
+millions, was revenge for what Liao had tried to do in order to create
+the Davion clone. Whatever Davion's desire for revenge, he and Katrina
+Steiner must also have envisioned their banner unifying the whole Inner
+Sphere, by one means or another. At the start of the Fourth Succession
+War, the Federated Commonwealth was only a pledge between Houses Steiner
+and Davion. By the time the war ended, it was a political fact.
+Some opposition to the alliance still exists, however, much of it from
+factions within the two allied Houses. The death of Hanse Davion and the
+eventual accession of Victor to the Federated Commonwealth throne will
+not dampen that opposition. The Federated Suns and the Lyran Commonwealth
+have each been in existence for roughly seven centuries. If their alliance
+is to succeed, it will have to develop a similar string identity to which
+its people can feel allegiance.
+3050 Update:
+Unification:
+War, of course, has its destructive side, but gains in territory usually
+offset that fact. When the leaders of the Federated Suns and the Lyran
+Commonwealth decided not to pursue the Fourth Succession War further, they
+must have been well-satisfied with their enormous gains in territory. The
+Federated Suns could now claim, formally or informally, half the worlds
+of the Capellan Confederation, including many of Liao's key military and
+industrial centers. Davion lost only 15 planets to the DCMS, mainly because
+Coordinator Takashi was too obsessed with trying to destroy Wolf's Dragoons
+to exploit weaknesses on the whole Davion front. As for the the Lyrans,
+they seized 53 planets from the Combine, mainly because Coordinator Takashi
+was not aggressive enough on the Commonwealth front.
+These gains helped to strengthen the alliance between the Federated
+Suns and the Lyran Commonwealth, as had their mutual support during the
+Fourth War. Moreover, the war had opened up the "Terran Corridor,"
+a region of space that connected the Steiner and Davion realms.
+When the Fourth Succession War came officially to an end in 3030, the
+Federated Suns and the Lyran Commonwealth moved to assert political control
+over newly won worlds and to set in motion the unification of their states
+according to the terms of the F-C Alliance Document signed on Terra in
+3022.
+One of their first acts was to create the Sarna March in late February
+3030, with Melissa Steiner Davion as its ruler. Though designated a "free
+and sovereign" member of both the Lyran Commonwealth and the Federated
+Suns, the Sarna March was, in reality, a conquered territory whose inhabitants
+were resentful of their new rulers.
+The Federated Commonwealth might also have annexed the St. Ives Compact
+in 3030. In mid-March, Duchess Candace Liao asked Hanse Davion to send
+in AFFS troops, ostensibly to defend her against Confederation forces said
+to be massing on the Compact's borders. If the people of the St. Ives region
+had not been so outspoken in their desire for independence and their support
+of Candace, Prince Davion most certainly could have used this pretext to
+absorb the worlds of the Compact.
+On April 12, 3030, another event occurred that would have a major impact
+on the Federated Commonwealth. This was the day that Melissa Steiner Davion
+gave birth to Victor, her first child and the rightful heir to the thrones
+of both the Federated Suns and the Lyran Commonwealth. By the terms of
+the F-C Alliance Document, the Federated Commonwealth would officially
+come into being when Melissa and Hanse had both stepped down as heads of
+their respective states, allowing Victor to assume power over both realms.
+No one knew when that day would come, but preparations were in full swing
+to create a governmental and military structure capable of effectively
+administering and protecting such an immense and complicated realm.
+The Archon Prince, as Victor will be known, will have a single military
+to defend his huge realm. Immediately after the Fourth War, the first steps
+were taken to combine the AFFS and the LCAF. A common ranking system and
+the integration of all 'Mech units were primary among these. Since then,
+twelve Federated Commonwealth Regimental Combat Teams of the best soldiers
+and the best equipment both states can produce have come into being. The
+formation of the Armed Forces of the Federated Commonwealth has been so
+swift that the AFFC represents the greatest challenge the Arm of the Dragon
+has ever faced.
+In September 3031, more than a year later, the Federated Commonwealth
+did succeed in bringing the Tikonov Free Republic worlds into the Sarna
+March. With the assassination of Pavel Ridzik, former ruler of the TFR,
+Hanse Davion had appointed Ardan Sortek as temporary administrator of the
+Republic. It was not difficult for Davion to manipulate the people of Tikonov
+to vote themselves into the Federated Commonwealth, for there was no strong
+leader to mobilize possible resistance. Besides, Melissa Steiner Davion
+was more palatable to them than Ardan Sortek. Now Tikonov had the dubious
+privilege of being a minor administrative district in the Sarna March,
+but it was also part of a state with a strong economy and powerful military.
+Opposition to Alliance:
+The people of the Lyran Commonwealth and the Federated Suns are not
+unanimous in their support of unification, however. Factions within both
+states have attempted to agitate the citizenry enough to prevent the merger.
+In the Federated Suns, the dissidents are confined to small groups of extreme
+nationalists. In the Commonwealth, the resistance is larger and more organized,
+led by Duke Ryan Steiner, a second cousin to Melissa Steiner. After the
+death of Duke Aldo Lestrade, Ryan took over control of the late Duke's
+separatist movement. Though the separatists' only real base is among rich
+nobles and intellectuals, they have stirred at frouble for the Steiner
+government.
+When the Free Rasalhague Republic claimed Combine and Commonwealth worlds
+for its new state in 3034, the Steiner government had little choice but
+to recognize the Rasalhague Republic. In 3029, Archon Katrina Steiner had
+signed the Intention of the Free Rasalhague Peoples, which recognized the
+Tyr movement as the legitimate government of Rasalhague. The Combine's
+willingness to give up worlds to the FRR forced the Lyrans to do the same,
+or else appear to be hypocrites. This concession did not occur without
+bitter protest from the Duke of Tamar, who believed all those worlds belonged
+to the Tamar Pact. The Duke and his son-in-law, Ryan Steiner, continue
+to agitate for the return of those planets to this day.
+When the Free Rasalhague Republic came into being, the separatists in
+the Federation of Skye saw it as a rallying cry to launch their own bid
+for independence. Carried out against Ryan Steiner's orders, the Skye separatist
+demonstrations provoked harsh actions from the garrisoning troops in the
+region, many of which were former AFFS units. This gave Duke Ryan the opportunity
+to shame the Federated Suns. By successfully negotiating a peaceful end
+to a confrontation between Davion soldiers and separatists holding a steel
+factory on the planet Skye, he was able to show that Prince Hanse had overreacted
+to the situation.
+The Skye Crisis was a setback for Prince Hanse militarily, too. If he
+had not been diverted by this internal crisis, the Fox would surely have
+launched his inevitable attack on the Draconis Combine several years sooner
+than he did.
+War of 3039:
+As it was, the invasion did not come until 3039, and then without cause
+or provocation. Four major thrusts into the Combine, three from the Federated
+Suns and one from the Commonwealth, were intended to bypass frontline defenses
+and strike at rear worlds. The massive assault was alleged to be for the
+purpose of winning back the worlds the Combine had taken from Davion in
+the Fourth War, yet that seems a feeble excuse for such a massive offensive.
+The strength and honor of the new DCMS created by the honorable Kanrei
+soon put a halt to the Prince's grand schemes. The Combine's 'Mech regiments,
+many unknown to the Federated Suns before their appearance on the battlefield,
+easily contained the initial thrusts. Then, when the Kanrei's counterattack
+threatened Robinson, the capital of the Draconis March, Prince Hanse saw
+the folly of his plan and was forced to scale down his expectations and
+ultimately call off the invasion. The Kanrei's organizational and recruiting
+skills were responsible for most of the surprises the Combine gave the
+invaders, but House Davion also was hampered by its intelligence wars with
+Our Blessed Order's ROM.
+It was in the earliest days of the war, on March 15,3039, that Katrina
+Steiner retired as Archon of the Lyran Commonwealth after 32 years of rule.
+Melissa Steiner Davion took her mother's place. Katrina Steiner died in
+her sleep January 4, 3040.
+The Marriage:
+Those who believed that Hanse Davion's greater age and experience would
+overshadow Archon Melissa have been proved wrong. Even before the Fourth
+War's end, the young Melissa showed that her mother had trained her well.
+Gradually assuming control over the Sarna March from the AFFS military,
+the Duchess made frequent journeys to the region, whose population remained
+hostile to the occupiers for years. Nor was she shy of taking a stand.
+When several key worlds in the Sarna March threatened to rebel because
+of alleged abuses by Davion occupation troops, the Duchess ordered those
+AFFS units pulled out of the Sarna March, to be replaced by Lyran troops.
+Melissa's husband may have been the person most surprised by her forcefulness.
+The Steiner-Davion marriage has produced a family of five. Besides Victor
+Steiner-Davion, there are Katherine Morgan Steiner-Davion, born on November
+16, 3032; Peter Ardan Steiner-Davion, born February 2, 3035; Arthur Andrew
+Steiner-Davion, born July 14, 3037; and Yvonne Steiner-Davion, born on
+the planet Liao in the Sarna March on March 15,3039. Unlike Victor, who
+was raised by the Steiners, these four were raised in both capitals. When
+Victor becomes Archon Prince, Katherine will become regent in the Federated
+Suns when the court is in Tharkad, while Peter will be regent of the Lyran
+Commonwealth when the court is in New Avalon.
+Opposition to the Archon and Prince:
+Most of the opposition to Archon Melissa's rule has gathered around
+Duke Ryan Steiner, protege of the late Alessandro Steiner, the man whom
+Katrina Steiner deposed as Archon and thus her long-time enemy. Under Alessandro's
+tutelage, Ryan became a skilled leader, able to bind together the separatists
+in the Federation of Skye and the influential Hanse-Off movement, which
+sprang at in 3029 and quickly started chapters throughout the Commonwealth.
+Ryan's marriage to Moresha Kelswa, the daughter of the Duke of Tamar, further
+increased his influence.
+The first real test of Duke Ryan's powers was during the Skye Crisis
+of 3034, when separatists staged riots, strikes, and other rebellious acts
+without Ryan's knowledge. Realizing that he had lost control over many
+of his agents, Ryan was clever enough to use the fact to his advantage.
+When the agitators and students from a local university seized the Royal
+Edinburgh Steelworks and were surrounded by troops from a Davion regiment,
+the Duke seized his chance. After clashes resulted in death and injury
+on both sides, Ryan arrived on Skye and offered to mediate the situation.
+Before long, he persuaded the students to leave the factory.
+The prestige Ryan Steiner gained by his ability to resolve the situation
+peacefully gave him the opportunity to make a case against the merger of
+the Lyran Commonwealth and the Federated Suns. His rhetoric struck a nerve
+among the many proud nobles of the region, particularly his warning that
+the Lyrans and Skye would be culturally overwhelmed if they allowed the
+Federated Commonwealth to swallow them up. In addition to boosting his
+popularity, the aborted atrising gave Ryan a chance to purge those "supporters"
+who had either acted against his orders or were suspected LIC agents. Duke
+Ryan emerged from the Skye Crisis as an important separatist leader with
+a much stronger, if smaller, army of staunch followers.
+Among the people of the Federated Suns, there is very little organized
+opposition to the unification of the two great states. Only Aaron Sandoval,
+Duke of Robinson and former Minister of the Draconis March, has been consistently
+critical. He believes that the Davion government should pay more attention
+to retrieving worlds lost from the Draconis March during the Fourth Succession
+War. After stepping down from active government, the Duke went to New Avalon,
+where he lobbied, pleaded, demanded, and cajoled everyone he could buttonhole,
+trying to win support for an attack on the Combine. The War of 3039, in
+which Hanse Davion mounted a major offensive against the Draconis Combine,
+was at least partially instigated by the indefatigable Old Duke, as he
+came to be called after his son James took over as commander of the Draconis
+March.
+Government:
+The structure of the Federated Commonwealth government has evolved over
+the past two decades. When possible, it has been patterned on existing
+departments in both the Commonwealth and the Federated Suns. When the differences
+between the two are too great, representatives from both departments meet
+with the Political Formation Committee, which is overseeing the development
+of the Federated Commonwealth government.
+The Archon Prince is the pinnacle of the Federated Commonwealth government.
+His immediate seconds will be the Archon and the Prince of the Lyran Commonwealth
+and the Federated Suns, respectively, in his absence.
+Political Goals:
+The immediate political goal of the Federated Commonwealth is to continue
+to develop its governmental system so that it will be fully in place by
+the time Duke Victor Steiner-Davion assumes his role as the Archon Prince.
+As for Hanse Davion's long-term goal of unifying the Inner Sphere with
+himself as the new First Lord of Human space, we have no reason to believe
+he has abandoned that goal.
+The biggest stumbling block for the Davion-Steiner alliance is Our Blessed
+Order and its growing strength. Forced to bear the disruptiveness of a
+Communications Interdiction and then to accept ComStar 'Mechs and soldiers
+to guard his realm's HPG stations, Prince Hanse realizes that ComStar is
+no longer a neutral party in Inner Sphere politics. but a powerful adversary.
+To counter the threat, the Prince ordered Operation Flush, unleashing agents
+from the MIIO against ROM agents from Our Blessed Order. Archon Melissa
+has issued similar orders to her LIC. Many have died in this hidden war.
+Armed Forces of the Federated Commonwealth:
+The plan to unify the Lyran Commonwealth Armed Forces and the Armed
+Forces of the Federated Suns into a single Armed Forces of the Federated
+Commonwealth began the day after the two realms signed their alliance treaty.
+The exchange of officers and cadets was a first step. Joint exercises soon
+followed. The two realms coordinated their attacks during the Fourth Succession
+War. After the war, a new ranking system was instituted for both militaries,
+Federated Commonwealth BattleMech and armor regiments were created, a unified
+curriculum was established in the military academies, and units began to
+exchange soldiers and equipment.
+In early 3041, the AFFC High Command accepted control over the two militaries.
+Having learned painful lessons during the War of 3039, the AFFC moved away
+from centralization of power and intelligence. Instead, they established
+two State Commands, directed by the Field Marshals.
+In late 3042, the last vestiges of the LCAF and AFFS were discarded.
+Soldiers of the newly created F-C units were given special uniforms. The
+troops of previously existing units kept their traditional uniforms, but
+they do display the Federated Commonwealth emblem on their uniforms and
+vehicles.
+Uniforms for the AFFC infantry and armor remain the same, though new
+field and dress uniform designs for both states are expected to appear
+within several years. Infantry units in the Federated Suns have also adopted
+the Steiner Clam, the standard infantry helmet of the LCAF.
+All medals and decorations of both militaries have been retained. The
+Federated Commonwealth has added the Federated Commonwealth Medal of Honor,
+the Federated Commonwealth Star, the Pride of Sarna Medal, the Tikonov
+Sword, and the St. Ives Diamond. The Order of Davion has been renamed the
+Order of Steiner-Davion, with its banner altered to give the Davion fox
+the blue eyes of House Steiner as well as a blue border.
+High Command:
+The FCHC consists of the Prince, the Archon, the Federated Commonwealth
+Champion, the commanders of the two State Commands, and the chiefs of Military
+Intelligence and Strategies and Tactics. The High Command decides on strategy
+for the AFFC and coordinates actions between the two State Commands. Marshal
+of the Armies is Morgan Hasek-Davion, who commands the AFFC whenever the
+Prince and the Archon are unavailable. Following are the other members
+of the High Command:
+Field Marshal Ivar Bergstrom, commander, Department of Military Intelligence
+Field Marshal Nondi Steiner, commander, Lyran Commonwealth State Command
+Field Marshal Jackson Davion, commander, Federated Suns State Command Field
+Marshal Michele Bjuti, commander, Department of Strategy and Tactics Field
+Marshal Toni Reynolds, commander, Department of Military Education Field
+Marshal Lisa Steiner, commander, Department of the Quartermaster Field
+Marshal Jessup Winston, commander, Department of the Army and Navy Field
+Marshal Thomas Steiner-Green, commander, Department of Military Administration
+Marshal Grissom Miller, commander, Department of Mercenary Relations Field
+Marshal Tony Banzai, commander, Department of Military Communication and
+Research
+Department of Military Communication and Research:
+The Department of Military Communication and Research is an important
+secret section of the AFFC. We know there are more than 30 secret research
+centers assigned to this department, but have not yet penetrated the nature
+of their research.
+Organization:
+The creation of the AFFC involved the merger of two divergent military
+philosophies and separate structures. The Davion concept of Regimental
+Combat Teams and an appreciation of the value of combined arms had already
+made an impression on the LCAF before the Fourth Succession War. This influence
+grew stronger after the war, with the creation of many RCTs attached to
+Lyran regiments.
+Training units of military academies became a growing trend in Davion
+space and spawned units in the Lyran Commonwealth, Sarna March, and St.
+Ives Compact as well.
+Between the Fourth Succession War and the War of 3039, the High Command
+instituted a single organization to reconcile the Davion system of Marches
+and Polymorphous Defense Zones with the Steiner system of Theaters and
+Military Districts. Many soldiers in the Federated Commonwealth and elsewhere
+still use the old terms, but a new system has been superimposed on the
+old. Replacing the PDZ and covering roughly one-third of a Lyran Theater
+is a military district called a Command. The term Operations Area replaces
+the Lyran term Theater and the Davion term Combat Theater. Two or three
+Operations Areas make up a March. The Marches of the Federated Suns remain
+intact, and the captured Capellan territories and former Lyran Commonwealth
+have been divided into the following Marches: Sarna March (former Liao
+worlds plus four Marik planets captured by the Tikonov Free Republic),
+Tamar March (roughly Bone, Trellshire, and Tamar Theaters), Skye March
+(roughly the Federation of Skye plus captured Marik worlds near Terra),
+Tamarind March (Ford and Cavanaugh Theaters), Periphery March (Timbuktu
+and Main Street Theaters), and Donegal March (the central area of the Lyran
+Commonwealth).
+With this reorganization came some changes in the way of doing things.
+Many units received new homeworlds, with Davion and Steiner units often
+changing places, sometimes for military reasons and other times for political
+considerations. In addition, the Davion system of March Militias came into
+common use throughout the Federated Commonwealth.
+Ranks:
+The ranking system of the AFFC is a merger of the Davion and Steiner
+systems. The ranks, including the position for which each rank is a prerequisite,
+are as follows:
+Marshal of the Armies Field Marshal (Head of State Command) Marshal
+(Head of Operations Area) Hauptmann General (Head of Regimental Combat
+Team) Leftenant General (Head of Regiment Without RCT) Kommandant (Battalion
+Commander) Hauptmann (Company Commander) Leftenant (Lance Commander)
+Enlisted Ranks: Sergeant Major Sergeant Corporal Private
+Defense Industry:
+The Steiner-Davion merger has created a defense industry boom. Though
+both states suffered a postwar depression in 3031, they were soon pooling
+their resources to produce more weapons, more efficiently. The focus of
+the vigorous new industry was 'Mech designs unique to the Federated Commonwealth.
+It soon became common to see Zeus, Commando, Enforcer, Valkyrie, Hatchetman,
+and Wolfhound 'Mechs, particularly in the new F-C regiments. Other designs,
+such as the Victor, Atlas, JagerMech, and the Capellan Cataphract were
+also encouraged.
+Economy:
+Lyran worlds did not suffer much damage during the Fourth War, allowing
+the Commonwealth economy to emerge virtually unscathed. In the transition
+period from a war to a peacetime economy, the Lyran stock exchange did
+plunge as unemployment rose, but things calmed down once the huge Commonwealth
+industrial base turned to more consumer products.
+The Federated Suns economy, on the other hand, suffered twice as much.
+Many Federated Suns worlds bordering the Combine did suffer heavy war damage
+and lost resources or markets on worlds captured by the Combine, but the
+economic hard times (which did not end until late 3032) were caused mainly
+by the Interdiction that ComStar imposed on the Federated Suns during the
+war. Indeed, the Interdiction created a virtual chaos among the realm's
+businesses.
+The lowering of all trade restrictions between the Steiner and Davion
+realms helped both states to climb out of their slumps and has promoted
+continued economic growth. Investors from both realms saw the worlds of
+the Sarna March as both challenge and opportunity, pouring money and technical
+help into the region to rebuild war damage as well as to obtain cheap resources
+and labor for the new factories they were building in the March. The appetites
+of some industrialists became so voracious that Melissa Steiner Davion
+had to intervene in 3036 to prevent whole planets from being exploited.
+Since then, the focus of most economic activity has been to revive local
+firms, including efforts by a consortium of Federated Commonwealth industries
+to resurrect the once-mighty Asuncion Industries.
+In contrast to the stimulation in Lyran-Davion trade relations, their
+trade with the other states of the Inner Sphere has dipped. Trade with
+the Free Rasalhague Republic has been constrained by Rasalhagians' fear
+of offending the Dragon by appearing too eager to buy Lyran. The St. Ives
+Compact is an active trader with the Federated Commonwealth, of course,
+but trade with the Free Worlds League and the Capellan Confederation has
+dropped dramatically.
+Goals and Problems:
+Why the Steiner and Davion families should go to such lengths and take
+such risks to unite their realms is clear: they want a state that is politically,
+militarily, and economically strong enough to intimidate rival Houses with
+the mere flexing of their realm's military muscle.
+Because of its immense size, however, the Federated Commonwealth requires
+a huge central government that is also dependent on the services of ComStar,
+an avowed adversary, to provide the communications needed to run it. Though
+a few anti-merger bastions still exist, most notably Duke Ryan Steiner's
+separatist movement, there is no denying the military strength and economic
+vigor of the Federated Commonwealth.
+A special thanks to THE 30th
+Lyran Guards for the use of this informaion.
+BattleTech is a registered trademark of FASA Corporation.
+Original BattleTech material copyrighted by FASA Corporation. Used without
+permission.
+
+
+# PAGE 78: CGO BattleTech
+# FILE: pages/other_geocities/og78_geocities.com_timessquare_ring_9928_btech_registry_htm.html
+
+SOURCE: http://geocities.com/TimesSquare/Ring/9928/btech/registry.htm
+WAYBACK CAPTURE: 20090805062612
+FILE: pages/other_geocities/og78_geocities.com_timessquare_ring_9928_btech_registry_htm.html
+
+Home
+Schedule
+Events
+FAQ
+Groups
+Archives
+Tools
+" width=40 height=10>
+[Inner Sphere]
+[Clan]
+[Mixed]
+[Directory]
+Inner Sphere [Register Unit]
+Swords for Gold
+Commanding Officer: Bob "D-Tales" Talbot
+Tech Base: Inner Sphere
+Type: Mercenaries
+Home Planet: New Ivaarsen
+Recruiting: Yes
+Address: http://members.xoom.com/dtales/sfg/index.htm
+Swords for Gold is an elite mercenary company employing some of the best in the inner sphere. With a relatively low profile, Swords for Gold is dependant of repeat business from the Federated Commonwealth.
+Clan [Register Unit]
+Mixed [Register Unit]
+Metallic Maniacs
+Commanding Officer: Matt 'Berserker' Tierney
+Tech Base: Custom
+Type: Mercenaries
+Home Planet: None
+Recruiting: Yes
+Address: None
+Started on Solaris 7 (see http://www.solaris7.com) the unit has been built up to around two reinforced companies. All mechs are customized, and contain as much clantech as could be aquired. The current weight distrabution is 8 assault, 4 heavy, 14 medium, and 4 light mechs. All pilots are low end of veteran or higher status (I am an elite pilot 0-0). (I am the only player in the unit so far).
+
+
+# PAGE 79: CGO BattleTech
+# FILE: pages/other_geocities/og79_geocities.com_timessquare_ring_9928_btech_regunit_htm.html
+
+SOURCE: http://geocities.com/TimesSquare/Ring/9928/btech/regunit.htm
+WAYBACK CAPTURE: 20090805062612
+FILE: pages/other_geocities/og79_geocities.com_timessquare_ring_9928_btech_regunit_htm.html
+
+Home
+Schedule
+Events
+FAQ
+Groups
+Archives
+Tools
+" width=40 height=10>
+[Directory]
+Unit Registration
+Unit Name
+Commanding Officer
+E-Mail
+Inner Sphere
+Clan
+Custom
+Tech Base
+Other
+Federated Commonwealth
+Draconis Combine
+Free Rasalhague Republic
+Free Worlds League
+Capellan Confederation
+Clan Wolf
+Clan Jade Falcon
+Clan Smoke Jaguar
+Clan Ghost Bear
+Northwind Highlanders
+Gray Death Legion
+Hanson's Roughriders
+Wolf's Dragoons
+Mercenaries
+Unit Type/Afiliation (Other -->)
+Home Planet
+Yes
+No
+Recruiting?
+Web Site Address (optional)
+Briefly describe your unit.
+
+
+# PAGE 80: Battletech-3062
+# FILE: pages/other_geocities/og80_geocities.com_first_lord_kerensky.html
+
+SOURCE: http://geocities.com/first_lord_kerensky/
+WAYBACK CAPTURE: 20091026173650
+FILE: pages/other_geocities/og80_geocities.com_first_lord_kerensky.html
+
+Click on the titanic battle between the 10th Lyran Guard and the Clan Jade Falcon to enter a world where Invading Clans and warring Successor States battle for survival, resources, and power in the Inner Sphere of the year 3062.
+
+
+# PAGE 81: BattleTech Page
+# FILE: pages/other_geocities/og81_geocities.com_area51_starship_3107_battletechpa_html.html
+
+SOURCE: http://geocities.com/Area51/Starship/3107/BattleTechPa.html
+WAYBACK CAPTURE: 20091020090640
+FILE: pages/other_geocities/og81_geocities.com_area51_starship_3107_battletechpa_html.html
+
+Click here to go to Amazon.com and get great savings!
+THIS IS THE BATTLETECH PAGE
+In 3060, BattleMechs are the ultimate weapons of mass destruction. This section of my page displays some of these awesome machines of destruction, and supplies a few of my own creations. There is also a number of vehicles. Although not as deadly as 'Mechs, they are more common and far cheaper.
+These are Awesomes, which are essentially deadly Schrecks converted into BattleMechs.
+The Schreck mounts 3 PPC, the deadliest of weapons. The Schreck is an ideal vehicle for long range fighting. Although slow, it mounts heavy weapons and has decent armor.
+Of all vehicles, the Striker Light Tank has to be one of my favorites. It mounts short and long range weaponry and features excellent speed and modest armor.
+The Goblin is a medium tank. It has some speed, good armor, and a single large weapon, a large laser, and a machine gun. It is very unusual in that the Goblin also carries a single squad of infrantry as support.
+The Baboon is a light Clan missle boat.
+The Condor is a deadly and popular 50 ton hovertank. It has excellent armor, and has good weaponry and decent armor.
+This is an Avatar, one of the Inner Sphere's first OmniMechs and a deadly fire support BattleMech.
+The Bandit is an OmniVehicle designed and produced by Wolf's Dragoons.
+This is a Blackjack, an Inner Spher medium fire support 'Mech.
+The Blackhawk is one of the Clan's primary medium OmniMechs. In the primary configuration, it is a deadly close combate fighter, carring 12 ER Medium Lasers. The Blackhawk also features jump jets. Its other configurations feature more longer ranged weapons, including ER PPCs.
+
+
+# PAGE 82: Bishop's Battletech Page
+# FILE: pages/other_geocities/og82_geocities.com_carybbishop_index_html.html
+
+SOURCE: http://geocities.com/carybbishop/index.html
+WAYBACK CAPTURE: 20090831071744
+FILE: pages/other_geocities/og82_geocities.com_carybbishop_index_html.html
+
+Welcome to My Battletech Miniatures Archive.
+Recently I have begun to paint my battletech figures in
+"official" FASA unit schemes instead of my own custom paint jobs.
+Below are featured some of my attempts at various Clan and
+Inner Sphere unit paint schemes:
+The Clans
+The Ghost Bears
+The
+Jade Falcons
+The Inner Sphere
+Capellan
+Confederation
+Comstar
+Federated
+Commonwealth
+Lyran Alliance
+Mercenaries
+Gray
+Death Legion
+Wolf's
+Dragoons
+email
+me with feedback
+
+
+# PAGE 83: A Battletech Site
+# FILE: pages/other_geocities/og83_geocities.com_mercanis_battletech.html
+
+SOURCE: http://geocities.com/mercanis/battletech/
+WAYBACK CAPTURE: 20091027115240
+FILE: pages/other_geocities/og83_geocities.com_mercanis_battletech.html
+
+Battletech
+<-------------------------------------------------------------------------------------------------------------->
+First known as Battledroids with the release of the Battledroid Boardgame, the
+game name was soon changed to Battletech (thank goodness). The year was 1984. Quickly growing in
+popularity, the flourishing universe brought about all kinds of new poosibilities...
+Battletech today is now much more than just a boardgame, it being still quite popular today.
+Battletech is a whole universe to immerse yourself in via the role-playing game, books, boardgame,
+miniatures game, computer games; the list will continue to grow longer. Classic Battletech is a
+science fiction universe set across hundreds of worlds existing together in a union known as the
+Inner Sphere, a union which is quite fragile and has been broken and mended throughout history.
+Peace is hard to come by and wars break out continuously. These wars are fought on battlefields
+with battlemechs - the "Kings of the Battlefield", gigantic war machines of mass destruction
+weighing up to one hundred tons and up to fifteen meters tall. Most carry enough firepower to level
+an entire city block. Though these 'mechs are the main attraction in Battletech, there is so much
+more than war machines blowing each others' brains out (there's still plenty of that). The universe
+itself has a long, in-depth history of feuds, alliances, and betrayals. From the Succession Wars,
+Clan Invasion, and the Dark Age, one can only guess what's in store...
+Battletech has something for everyone. Newcomers are in luck with the newly released miniatures
+game introducing changes to the Battletech Universe. Think of this site as a small tribute and
+resource to anyone interested.
+Enter Here
+*Best viewed in a resolution of 1024 by 768 or greater.
+BLR-1D Battlemaster
+Other Battletech Sites
+Official Classic Battletech
+Neveron
+Mech Depot
+Sarna.net
+Armorcast
+Contact Information
+Alias: mercanis
+Email: e-mail-removed
+<-------------------------------------------------------------------------------------------------------------->
+
+
+# PAGE 84: BATTLETECH GALLERY 5
+# FILE: pages/other_geocities/og84_geocities.com_soho_coffeehouse_3552_battletech_gal5_html.html
+
+SOURCE: http://geocities.com/SoHo/Coffeehouse/3552/battletech/gal5.html
+WAYBACK CAPTURE: 20090831070804
+FILE: pages/other_geocities/og84_geocities.com_soho_coffeehouse_3552_battletech_gal5_html.html
+
+BATTLETECH GALLERY 5
+
+
+# PAGE 85: JR's Homepage - BattleTech - B�cher
+# FILE: pages/other_geocities/og85_de.geocities.com_reidemei_bt_books.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/books/
+WAYBACK CAPTURE: 20091026235519
+FILE: pages/other_geocities/og85_de.geocities.com_reidemei_bt_books.html
+
+Main
+About Myself
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Top
+© 1998-2001
+Jan Reidemeister
+BattleTech B�cher
+Die BattleTech B�cher beschreiben die Storyline, die den Hintergrund für das
+ganze BattleTech Universum bildet. Die deutschen B�cher erscheinen im
+HEYNE-Verlag und m�ssten eigentlich in
+jedem Buchladen zu kriegen sein.
+Nummer
+Titel
+Autor
+1
+Entscheidung am Thunder Rift
+(Decision at Thunder Rift)
+William H. Keith jr.
+2
+Der S�ldnerstern
+(Mercenary's star)
+William H. Keith jr.
+3
+Der Preis des Ruhms
+(The price of glory)
+William H. Keith jr.
+4
+Das Schwert und der Dolch
+(The sword and the dagger)
+Ardath Mayhar
+5
+En Garde
+(En Garde)
+Michael A. Stackpole
+6
+Riposte
+(Riposte)
+Michael A. Stackpole
+7
+Coup�
+(Coup�)
+Michael A. Stackpole
+8
+W�lfe an der Grenze
+(Wolfes on the border)
+Robert N. Charette
+9
+Ein Erbe f�r den Drachen
+(Heir to the dragon)
+Robert N. Charette
+10
+T�dliches Erbe
+(Lethal heritage)
+Michael A. Stackpole
+11
+Blutiges Verm�chtnis
+(Blood legacy)
+Michael A. Stackpole
+12
+Dunkles Schicksal
+(Lost destiny)
+Michael A. Stackpole
+13
+Clankrieger
+(Way of the Clans)
+Robert Thurston
+14
+Blutrecht
+(Bloodname)
+Robert Thurston
+15
+Falkenwacht
+(Falcon guard)
+Robert Thurston
+16
+Wolfsrudel
+(Wolf pack)
+Robert N. Carette
+17
+Nat�rliche Auslese
+(Natural selection)
+Michael A. Stackpole
+18
+Das Antlitz des Krieges
+(Ideal war)
+Chris Kubasik
+19
+Stahlgladiatoren
+(Main event)
+James D. Long
+20
+Die Stunde der Helden
+(Blood of heroes)
+J. Andrew Keith
+21
+Kalkuliertes Risiko
+(Assumption of risk)
+Michael A. Stackpole
+22
+Fernes Land
+(Far country)
+Peter Rice
+23
+Black Thorn Blues
+(D.R.T.)
+James D. Long
+24
+Auge um Auge
+(Close quarters)
+Victor Mil�n
+25
+Die Kriegerkaste
+(Bred for war)
+Michael A. Stackpole
+26
+Ich bin Jadefalke
+(I am Jade Falcon)
+Robert Thurston
+27
+Highlander Gambit
+(Highlander Gambit)
+Blaine Pardoe
+28
+Ritter ohne Furcht und Tadel
+(Star Lord)
+Don Philips
+29
+Pflicht�bung
+(Tactics of duty)
+William H. Keith jr.
+30
+Abgefeimte Pl�ne
+(Malicious intent)
+Michael A. Stackpole
+31
+Im Herzen des Chaos
+(Hearts of chaos)
+Victor Mil�n
+32
+Operation Excalibur
+(Operation Excalibur)
+William H. Keith jr.
+33
+Der schwarze Drache
+(Black Dragon)
+Victor Mil�n
+34
+Der Vater der Dinge
+(Impertus of war)
+Blaine Pardoe
+35
+H�henflug
+(No limits)
+Peter Rice
+36
+Blindpartie
+(Double blind)
+Loren Coleman
+37
+Loyal zu Liao
+(Binding force)
+Loren Coleman
+38
+Exodus
+(Exodus road)
+Blaine Pardoe
+39
+Heimatwelten
+(Grave covenant)
+Michael A. Stackpole
+40
+Die J�ger
+(The hunters)
+Thomas Gressman
+41
+Freigeburt
+(Freebirth)
+Robert Thurston
+42
+Feuer und Schwert
+(Sword and fire)
+Thomas Gressman
+42a
+Schatten der Vernichtung
+(Schadows of war)
+Thomas Gressman
+43
+Der Kriegerprinz
+(Prince of havoc)
+Michael A. Stackpole
+44
+Falke im Aufwind
+(Falcon rising)
+Robert Thurston
+45
+Gefährlicher Ehrgeiz
+(Threads of ambition)
+Loren Coleman
+46
+Die Natur des Krieges
+(The killing fields)
+Loren Coleman
+47
+Die Spitze des Dolches
+(Dagger point)
+Thomas Gressman
+48
+Tr�gerische
+Siege
+(Illusions of victory)
+Loren Coleman
+49
+Gezeiten
+der Macht
+(Patriots and tyrants)
+Loren Coleman
+50
+Mechwarrior
+(Ghost Of Winter
+Road Of Honor
+By Blood Betrayed)
+3 Romane
+Stephen Kenson
+Blaine Lee Pardoe
+Lee Pardoe &
+Mel Odom
+51
+Die
+erste B�rgerpflicht
+(Measure of a hero)
+Blaine Pardoe
+??
+Phoenix
+Peter Heid
+??
+Der
+Weg des Ruhms
+(Path of glory)
+Randall Bills
+??
+Flammen
+der Revolte
+Loren Coleman
+BattleTech, BattleMech sind eingetragene Warenzeichen von WizKids
+LLC .
+Last Modified: 2001-09-16 10:22:19
+
+
+# PAGE 86: Birch Bookstore - The Battletech Center
+# FILE: pages/other_geocities/og86_geocities.com_squatter_geo_battletech_html.html
+
+SOURCE: http://geocities.com/squatter.geo/battletech.html
+WAYBACK CAPTURE: 20090902052333
+FILE: pages/other_geocities/og86_geocities.com_squatter_geo_battletech_html.html
+
+Home
+About BB
+E-Mail BB
+E-Mail Login
+E-Mail Signup
+---------------
+Hogshead:
+Warhammer
+Living Room Games:
+Earthdawn
+White Wolf:
+Aberrant
+Adventure
+Changeling
+Exalted
+Hunter
+Mage
+M.E.T (LARP)
+Mummy
+Trinity
+Vampire
+Werewolf
+Wraith
+Wizards of the Coast:
+Dungeons and Dragons
+Star Trek
+Star Wars
+Alternity
+Marvel Super Heroes
+Wizkids Games:
+Battletech
+Shadowrun
+Misc:
+Other RPG's
+Computer -
+Strategy Guides
+Sci-fi & fantasy
+Free Downloads
+RPG Webrings
+Misc. Webrings
+The RPG Directory
+Send a book
+Send a review
+Search Amazon
+Birch Bookstore
+The Battletech Center
+Battletech Catalog
+Click here to see previous recommended Battletech books
+Battletech
+Pick of the day
+Battletech Field Manual: Capellan Confederation
+Reviewer: Deakan from Atlanta, GA
+Xin Sheng... for the Capellan Confederation AND FASA!
+The Capellan Confederation is going through a "Xin Sheng" movement, which means "Rebirth" in Chinese. Led by the wise and, surprisingly, sane Sun-Tzu Liao, the future is bright for the Capellan Confederation.
+The Field Manual includes information on Capellan Confederation Units (including Warrior Houses and the Death Commandos), the St. Ives Compact and the Free Capella movement. Along with this are a load of new MW 3rd Edition things, like the St. Ives Compact affiliation, loads of new life paths (like Warrior House aspirant or Death Commando covert tour).
+Plus, the new Stealth Armor, new missile munitions, new 'Mechs and 'Mech variants, and the Feng Huang Cruiser.
+Buy this, even if you aren't a Cappie! Its so cool!
+Search This Site
+(Copyright) - Birch Bookstore
+-->
+
+
+# PAGE 87: BATTLETECH GALLERY 5
+# FILE: pages/other_geocities/og87_geocities.com_soho_coffeehouse_3552_battletech_gal6_html.html
+
+SOURCE: http://geocities.com/SoHo/Coffeehouse/3552/battletech/gal6.html
+WAYBACK CAPTURE: 20090830220922
+FILE: pages/other_geocities/og87_geocities.com_soho_coffeehouse_3552_battletech_gal6_html.html
+
+BATTLETECH GALLERY 6
+A colorful Archer
+Another Archer
+A Stinger in 24th Lyran Guard Color Scheme
+A Star League Era Mercury
+A pair from the Ost Corporation
+A Whitworth in Kurita Colors
+A pair of Lams
+
+
+# PAGE 88: Das Battletech Glossar
+# FILE: pages/other_geocities/og88_geocities.com_area51_chamber_8255_types_html.html
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/types.html
+WAYBACK CAPTURE: 20090830102554
+FILE: pages/other_geocities/og88_geocities.com_area51_chamber_8255_types_html.html
+
+Bitte den Anfangsbuchstaben des Suchwortes
+anklicken!
+A-C ; D-K ;
+L-R ; S-Z
+Politik der Inneren
+Sphäre
+Clanmilitär
+Omnimech-
+Typenspezifakationen
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# PAGE 89: Czech Rep. Battletech
+# FILE: pages/other_geocities/og89_geocities.com_area51_comet_9487_toadczech_html.html
+
+SOURCE: http://geocities.com/Area51/Comet/9487/toadCZECH.html
+WAYBACK CAPTURE: 20090830102816
+FILE: pages/other_geocities/og89_geocities.com_area51_comet_9487_toadczech_html.html
+
+Last Updated: 3/28/99
+Toadsky's Intelligence Review
+www.geocities.com/Area51/Comet/9487
+There is a group of only 4 people in the Czech Republic.
+One of them is a US teacher.
+
+
+# PAGE 90: JR's Homepage - BattleTech - Landungsschiffe
+# FILE: pages/other_geocities/og90_de.geocities.com_reidemei_bt_mechs_flea_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/flea.html
+WAYBACK CAPTURE: 20091027030733
+FILE: pages/other_geocities/og90_de.geocities.com_reidemei_bt_mechs_flea_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Landungsschiffe
+Union-Landungsschiff
+Invader-Sprungschiff
+Die interstellare Reise erfolgt in Spr�ngen von Stern zu Stern, wobei aber nur
+maximal 30 Lichtjahre �berwunden werden k�nnen.
+Die Sprungschiffe m�ssen nach jeden Sprung ihre Energievorr�te mit Hilfe eines
+Sonnensegels, welches analog zu einer Solarzelle arbeitet, wieder auff�llen. Da
+dies am schnellsten in der N�he der Sonne geschieht und die Sprungschiffe
+au�erhalb der Ekliptik bleiben m�ssen, damit ihre Sonnensegel vor Asteroiden
+sicher sind, erfolgt der Transport zu den Planeten mit Hilfe von Landungsschiffen.
+Die Landungsschiffe werden zum Sprung einfach an die Sprungschiffe angekoppelt,
+wodurch jegliches Umladen entf�llt, was auch in den seltensten F�llen m�glich
+w�re, da die Sprungschiffe meist nur aus einem Gerippe mit den K-F-Sprungantrieb
+bestehen.
+Die Landungsschiffe sind schwer bewaffnete und gepanzerte Festungen, die teilweise
+bis zu einem Battalion BattleMechs transportieren k�nnen.
+Zur�ck
+Zur�ck
+Zur�ck
+Last Modified: 2001-02-26 17:23:36
+
+
+# PAGE 91: Northern California BattleTech
+# FILE: pages/other_geocities/og91_geocities.com_edgerunner_sf_battletech_terrain_htm.html
+
+SOURCE: http://geocities.com/edgerunner_sf/BattleTech/Terrain.htm
+WAYBACK CAPTURE: 20091027113716
+FILE: pages/other_geocities/og91_geocities.com_edgerunner_sf_battletech_terrain_htm.html
+
+Welcome to my gallery of custom terrain for Classic BattleTech.
+Feel free to E-Mail Robert Owens .
+Last updated 7/27//02
+Number of people that have visited this website
+Jump to the Home Page for Northern CA BattleTech Game Group
+BattleTech is a Trademark of Wizkids, LLC.
+This site is a member of WebRing.
+To browse visit
+Here .
+
+
+# PAGE 92: JR's Homepage - BattleTech - Bodenfahrzeuge
+# FILE: pages/other_geocities/og92_de.geocities.com_reidemei_bt_mechs_bodenfahrzeuge_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/bodenfahrzeuge.html
+WAYBACK CAPTURE: 20091027030759
+FILE: pages/other_geocities/og92_de.geocities.com_reidemei_bt_mechs_bodenfahrzeuge_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Bodenfahrzeuge
+Savannah Master
+J-27 Munitionstransporter
+Obwohl die BattleMechs die ungeschlagenen K�nige des Schlachtfeldes sind, haben
+sie die konventionellen Milit�rfahrzeuge nicht verdr�ngt.
+Panzer, ob nun als Rad-, Ketten- oder Luftkissenausf�hrung, sind zu gro�en Teilen
+in die Einheiten der Inneren Sph�re integriert, sei es nun als Truppentransporter,
+Unterst�tzungseinheiten oder Artillerie oder auch einfach nur, weil Panzer
+billiger und allgemein besser erh�ltlich als Mechs sind.
+Zur�ck
+Last Modified: 2001-02-25 17:22:58
+
+
+# PAGE 93: OTHER BATTLETECH ART
+# FILE: pages/other_geocities/og93_geocities.com_area51_dungeon_8581_battle7_html.html
+
+SOURCE: http://geocities.com/Area51/Dungeon/8581/battle7.html
+WAYBACK CAPTURE: 20090729230106
+FILE: pages/other_geocities/og93_geocities.com_area51_dungeon_8581_battle7_html.html
+
+BATTLETECH ART
+Images of the Battletech Universe
+Here is where I shall display images that I drew for
+BATTLETECH: The Collectible Card Game
+that never quite made it onto the published card sets...
+If I can get permission to display them from WotC and FASA,
+of course!
+All illustrations and artwork by Thomas L. Milliorn
+except for the Geocities stuff, of course!
+BattleTech�, is a trademark of the FASA Corporation.
+The BattleTech universe is owned by FASA Corporation
+and used by Wizards of the Coast, Inc. under license.
+All copyrights in the BattleTech trading card game
+are owned by Wizards of the Coast, Inc.
+Detail From Original version of Lance Diversion
+Come back soon,
+there will be more never before seen Battletech art.
+This page hosted by
+Get your own Free Home Page
+
+
+# PAGE 94: Das Battletech Glossar
+# FILE: pages/other_geocities/og94_geocities.com_area51_chamber_8255_l_r_html.html
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/L-R.html
+WAYBACK CAPTURE: 20090829172618
+FILE: pages/other_geocities/og94_geocities.com_area51_chamber_8255_l_r_html.html
+
+Landungsschiffe :
+Da Sprungschiffe die inneren Bereiche eines Sonnensystems generell meiden
+müssen und sich dadurch in erheblicher Entfernung von den bewohnten
+Planeten einer Sonne befinden, werden für interplanetare Flüge
+Landungsschiffe eingesetzt. Diese werden während des Sprungs an das
+Sprungschiff angekoppelt. Landungschiffe besitzen selbst keinen
+Überlichtantrieb, sind jedoch sehr beweglich, gut bewaffnet und
+aerodynamisch genug, um auf Planeten mit einer Atmosphäre aufzusetzen
+bzw. von dort zu starten. Die Reise vom Sprungpunkt zu den bewohnten Planeten
+erfordert je nach Spektralklasse der Sonne eine Reise von mehreren Tagen
+oder Wochen.
+Lanze : Eine
+taktische BattleMechGefechtsgruppe, üblicherweise bestehend aus vier
+Mechs.
+Laser : Ein Akronym für "Light Amplification through Stimulated
+Emission of Radiation" (Lichtverstärkung durch stimulierte
+Strahlungsemission). Als Waffe funktioniert ein Laser, indem er eine extreme
+Hitze auf einen minimalen Bereich konzentriert. BattleMechLaser gibt es in
+drei Größenklassen: leicht, mittelschwer und schwer. Laser sind
+als tragbare Infanteriewaffe verfügbar, die über einen als Tornister
+getragenen Energiespeicher betrieben werden. Manche
+Entfernungsmeßgeräte und Zielerfassungssensoren bedienen sich
+ebenfalls schwacher Laserstrahlen.
+Leibeigener :
+Ein gefangener Krieger wird als Leibeigener bezeichnet und als Mitglied der
+Arbeiterkaste angesehen, bis der Clan, von dem er gefangen wurde, ihn
+entläßt oder wieder in die Kriegerkaste erhebt.
+Lehrmeister :
+Der Lehrmeister ist der Wahrer der Clangesetze und -geschichte. Seine Position
+ist mit großer Macht Ehre und politischer Macht verbunden. Der Lehrmeister
+spielt eine wichtige Rolle bei Untersuchungen und Prozessen, bei denen er
+häufig die Rolle des Verteidigers oder Fragestellers
+übernimmt.
+LKT :
+Luftkissentransporter sind militärische Luftkissenfahrzeuge, die zum
+Transport von Truppen oder Lasten eingesetzt werden.
+LSR :
+Abkürzung für "Langstreckenrakete". LSRs sind zum indirekten
+Beschuß entwickelte Raketen mit hochexplosiven Gefechtsköpfen.
+Sie haben eine Reichweite von mehrerem Kilometern.
+Lösegeld :
+Die Clan-Sitten verlangen, daß ein Krieger nach dem Erfolg bei seinem
+Positionstest vom Clan ein Geschenk erhält. Je nach dem Erfolg des Kriegers
+bei diesem Test kann dieses Lösegeld vom Recht der Wahl, mit welcher
+Waffe er als Krieger kämpfen will, bis zum Recht, eine besondere Einheit
+zu befehligen, reichen.
+Luftkissenfahrzeuge :
+Luftkissenfahrzeuge können als Scouts, Transporter oder Schützenpanzer
+eingesetzt werden. Sie sind schnell, extrem manövrierfähig und
+können sich über Land und Wasser bewegen, werden jedoch von
+zerklüftetem oder unzugänglichem Gelände stark behindert.
+Malos : Malos
+bezeichnet das verwundbare Gefühl eines Kriegers, wenn er gezwungen
+ist ohne seine gewohnten Waffen zu kämpfen.
+MASC :
+Abkürzung für "Myomer-Anregungssignalchips". MASC befähigt
+die Myomermuskulatur eines Mechs zu erhöhter Leistung.
+Minimalgebot :
+Die Mindestkampfstärke, die zum Sieg in einem Test notwendig ist, um
+den geboten wurde. Es gilt als Beweis für besondere Schlauheit, den
+Gegner zu einem Gebot unter dem Minimalgebot zu bewegen. Kommandeure, denen
+es gelingt, mit einer Kampfstärke unter dem Minimalgebot einen Sieg
+zu erringen, werden hoch geehrt.
+Nachfolgerfürsten :
+Die fünf Nachfolgerstaaten (Vereinigte Sonnen, Lyranisches Commonwealth,
+Draconis-Kombinat, Liga Freier Welten, Konföderation Capella) werden
+von Familien regiert, die ihre Herkunft von einem der ursprünglichen
+Lordräte des Sternenbundes ableiten. Alle fünf Hausfürsten
+erheben seit Ausbruch der Nachfolgekriege im Jahre 2786 Anspruch auf den
+Titel des Ersten Lords. Das Schlachtfeld der Nachfolgekriege ist die riesige
+Innere Sphäre, bestehend aus sämtlichen, einstmals von den
+Mitgliedstaaten des Sternenbundes besetzten Sonnensystemen.
+New Avalon Institut der Wissenschaften
+(NAIW) : Im Jahre 3015 erließ Hanse
+Davion die Gründung einer neuen Universität auf New Avalon, der
+Zentralwelt der Vereinigten Sonnen. Das Ziel dieser Einrichtung ist die
+Wiederentdeckung verlorengegangener Technologien und wissenschaftlicher
+Erkenntnisse der Vergangenheit. Sowohl Haus Kurita wie auch Haus Marik haben
+mit der Gründung eigener Universitäten nachgezogen.
+Obkhan : Eine
+respektvolle Anrede für eine Person höheren Rangs bei den
+Clans.
+OmniMech :
+Die militärischen Erfolge der Clans gegen die Innere Sphäre beruhen
+vor allem auf dem OmniMech. Die auf von General Kerenskys Truppen beim Exodus
+mitgenommener modernster Sternenbundtechnologie beruhenden OmniMechs sind
+BattleMechs, deren Bestückung durch modulare Bauweise entsprechend der
+jeweiligen Mission leicht verändert werden kann. Diese Neuerung verschaffte
+den Clans eine ungeheure Flexibilität auf dem Schlachtfeld. In Verbindung
+mit ihren weit leistungsstärkeren Kühl- und Ortungssystemen und
+ihrer größeren Feuerkraft haben die OmniMechs die Clans praktisch
+unbesiegbar gemacht. Seit der Begegnung mit den Clans versuchen auch
+Wissenschaftler der Inneren Sphäre, Clantechnologie in Mechkonstruktionen
+der Nachfolgerstaaten zu integrieren.
+Positionstest :
+Mit Hilfe des Positionstests wird festgestellt,
+ob ein Kandidat die Qualifikation zum Clankrieger hat. Um sich zu qualifizieren,
+muß er mindestens einen von drei Gegnern besiegen. Besiegt er zwei
+oder sogar drei, wird er automatisch als Offizier bei den Clans eingesetzt.
+Gelingt es ihm nicht, zumindest einen Gegner zu besiegen, wird er in eine
+niedrigere Kaste zurückgestuft.
+PPK :
+Abkürzung für "Partikelprojektorkanone", ein magnetischer
+Teilchenbeschleuniger in Waffenform, der hochenergetische Protonen- oder
+Ionenblitze verschießt, die durch Aufschlagskraft und hohe Temperatur
+Schaden anrichten. PPKs gehören zu den effektivsten Waffen eines
+BattleMech.
+Regiment :
+Eine Militäreinheit, bestehend aus zwei bis vier Bataillonen zu jeweils
+drei oder vier Kompanien. Ein Regiment steht unter dem Befehl eines
+Oberst.
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# PAGE 95: Das Battletech Glossar
+# FILE: pages/other_geocities/og95_geocities.com_area51_chamber_8255_d_k_html.html
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/D-K.html
+WAYBACK CAPTURE: 20090829210105
+FILE: pages/other_geocities/og95_geocities.com_area51_chamber_8255_d_k_html.html
+
+Dezgra :
+Eine Kampfeinheit, die Schande auf sich lädt, gilt als
+Dezgra-Einheit.
+ECM :
+Abkürzung für "Electronic Counter Measures". Es handelt sich um
+Störsender gegen feindl. Radar- und Funkimpulse oder andere elektronische
+Anlagen.
+Elementare : Die mit Kampfanzügen ausgestattete Eliteinfanterie
+der Clans. Diese Männer und Frauen sind wahre Riesen, die speziell für
+den Einsatz der von den Clans entwickelten Rüstungen gezüchtet
+wurden.
+Die
+Erinnerung : Die Erinnerung ist ein noch
+nicht abgeschlossenes Heldenepos, das die Geschichte der Clans vom Exodus
+bis zur Gegenwart beschreibt.
+Eidmeister :
+Der Eidmeister ist der Ehrenwächter bei allen offiziellen
+Clanzeremonien.
+Freigeboren :
+Ein Mensch, der auf natürlichem Wege gezeugt und geboren wurde, ist
+freigeboren. Da die Clans so großen Wert auf ihr Zuchtprogramm legen,
+gelten Freigeborene von vornherein als minderwertig.
+Gaußgeschütz : Ein magnetischer Beschleuniger, der Stahlkugeln Kaliber
+250 bis 300 mm verschießt. Eine Gaußkanone erzeugt fast keine
+Abwärme, hat aber einen hohen Stromverbrauch.
+Geschko :
+Eine Gruppe von Kindern (Geschwisterkompanie) des Zuchtprogramms der
+Kriegerkaste, die von denselben Eltern abstammen und gemeinsam aufgezogen
+werden. Während sie älter werden, werden sie ständig getestet.
+Bei jedem Test scheiden Mitglieder aus der Geschko aus und werden in niedrigere
+Kasten abgeschoben. Eine Geschko besteht zunächst aus etwa zwanzig Kindern,
+von denen beim abschließenden Test noch etwa vier oder fünf
+übrig sind. Diese Tests und andere Erlebnisse binden die überlebenden
+Geschkinder so eng aneinander, daß sie häufig lebenslanges Vertrauen
+und Verständnis füreinander zeigen. Untereinander bezeichnen sich
+Geschkomitglieder als Kogeschwister.
+Giftake :
+Das DNS-Muster eines glorreich im Kampf gefallenen Kriegers. Das Giftake
+wird dem Leichnam entnommen und gilt als das beste DNS-Muster des betreffenden
+Kriegers.
+Hegira :
+Gelegentlich gestatten Clankrieger dem besiegten Gegner Hegira. Dies gestattet
+ihm, sich ehrenhaft vom Schlachtfeld zurückzuziehen, ohne sich weiterem
+Beschuß auszusetzen oder andere Kosten zu tragen.
+IFF :
+Abkürzung für "Identifikation Freund oder Feind". Es handelt sich
+um ein von einem an Bord eines Fahrzeugs montierten Transponder ausgesandtes
+Funksignal, mit dessen Hilfe das Fahrzeug besonders in Gefechtssituationen
+identifiziert werden kann.
+Infernorakete :
+Eine speziell zur MechAbwehr entwickelte, aus einem tragbaren Werfer abzufeuernde
+Rakete. Sie explodiert nach mehereren Metern Flug und besprüht das Ziel
+mit geliertem Phosphor oder einer ähnlich haftfähigen brennbaren
+chemischen Verbindung. Infernoraketen werden aufgrund ihrer
+Feuergefährlichkeit von BattleMechs nicht benutzt.
+Innere
+Sphäre : „Innere Sphäre"
+bezeichnet das Gebiet des ursprünglich von Menschen besiedelten Weltraums,
+das sich im Sternenbund zusammenfand. Die Staaten und Piratenreiche knapp
+außerhalb der Inneren Sphäre werden "Die Peripherie" genannt.
+Als Aleksandr Kerensky mit der Sternenbundarmee die Innere Späre
+verließ, führte er sie in noch unerforschte Bereiche jenseits
+der Peripherie.
+Isorla :
+Die Beute eines Kampfes, die Krieger für sich beanspruchen können,
+einschließlich Leibeigener, wird Isorla genannt.
+Kanister :
+Clanbezeichnung für das Eugenikprogramm der Kriegerkaste.
+Kaste : Die
+Clangesellschaft ist streng in fünf Kasten unterteilt: Krieger,
+Wissenschaftler, Händler, Techniker und Arbeiter. Jede Kaste umfaßt
+noch zahlreiche Subkasten, die auf Spezialisierungen innerhalb eines Berufsfeldes
+basieren.
+Khan : Jeder
+Clan wählt zwei Khane. Einer der beiden fungiert als höchster
+militärischer Kommandeur und Verwaltungschef des Clans. Die Position
+des zweiten Khans ist weniger klar umrissen. Er ist der Stellvertreter des
+ersten Khans und führt dessen Aufträge aus. In Zeiten großer
+Bedrohung oder wenn eine gemeinsame Anstrengung aller Clans notwendig ist,
+wird ein ilKhan als oberster Herrscher aller Clans gewählt.
+Kodax : Der
+Kodax des Kriegers ist seine persönliche Identifikation. Er enthält
+den Blutnamensträger, von dem der Krieger abstammt, sowie seine
+Generationsnummenr, seine Blutlinie und seinen ID-Kodax, eine alphanumerische
+Codesequenz, die einzigartige Aspekte seiner DNS festhält.
+Komet : Der
+Begriff bezeichnet einen besonders begabten Krieger auf dem Weg zu hohen
+Ehren.
+Kompanie :
+Eine taktische Militäreinheit bestehend aus drei BattleMechLanzen oder
+bei Infanterie aus drei Zügen mit einer Gesamtstärke von 50 bis
+100 Mann. Infanteriekompanien werden meist von einem Hauptmann
+befehligt.
+Kontrakt :
+Ein Kontrakt ist eine Übereinkunft zwischen zwei Kommandeuren zweier
+Einheiten, die es dem Kommandeur der zweiten Einheit gestattet, beim Bieten
+um das Recht auf eine Schlacht oder einen auch die Einheiten des anderen
+einzusetzen.
+KSR :
+Abkürzung für „Kurzstreckenrakete. Es handelt sich um ungelenkte
+Raketen mit hochexplosiven panzerbrechenden Explosionssprengköpfen.
+Die Sprengwirkung dieser Raketen liegt über der von LSR.
+Kurultai :
+Ein Kurultai ist ein Clan-Kriegsrat. Ein
+Großes Kurultai ist ein Kriegsrat der Khans aller Clans. Nur der ilKhan
+kann ein Großes Kurultai einberufen. Ein Großes Konklave hingegen
+kann nur auf Antrag von mindestens drei Clans einberufen werden und muß
+in der Halle der Clans auf Strana Metschty stattfinden.
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# PAGE 96: Battletech Miniatures # 3
+# FILE: pages/other_geocities/og96_geocities.com_soho_coffeehouse_3552_battletech_othmini3_html.html
+
+SOURCE: http://geocities.com/SoHo/Coffeehouse/3552/battletech/othmini3.html
+WAYBACK CAPTURE: 20090830141336
+FILE: pages/other_geocities/og96_geocities.com_soho_coffeehouse_3552_battletech_othmini3_html.html
+
+Yet even more Battletech Miniatures.......
+�
+�
+Here's a Stinger from the Lyran Guards, St. George Regiment
+Here is a Singer in Urban Camoflage from the Omega Legion (A Mercenary Regiment), Streetfighter company.
+This is an experiement in using snow for weathering. This Vulture does not belong to any unit.
+Here's what you get when you have different minis missing piece. In this case there is a pair of OmniMech legs with a Lam top. Thus is born the Omni Lam. On this one I have experiemented in ground cover. I mixed some Brown Paint, Baking Soda and Elmer's glue together and Volia sticky dirt that when it dries, looks pretty good.
+
+
+# PAGE 97: BATTLETECH GALLERY 5
+# FILE: pages/other_geocities/og97_geocities.com_soho_coffeehouse_3552_battletech_gal8_html.html
+
+SOURCE: http://geocities.com/SoHo/Coffeehouse/3552/battletech/gal8.html
+WAYBACK CAPTURE: 20090831070804
+FILE: pages/other_geocities/og97_geocities.com_soho_coffeehouse_3552_battletech_gal8_html.html
+
+BATTLETECH GALLERY 8
+A CPLT-C1 Catapult painted in a red to black fade patern. This has always been one of my favorite mechs of the 3025 Technical Readout. It may not be one of the best of the heavy designs but it is one of the coolest looking.
+This Battlemaster is another of the classic 3025 series of mechs. This 85 tom monster is painted with a mottled white color scheme with the extremities painted blue that fades into the white. All of insignias are painted by hand.
+Yet another of the 3025 battlemechs the WVR-6R Wolverine. This one sports the same type of paint scheme that the battlemaster to the left has.
+A Stalker that sports a foerst camoflage scheme with a hand painted checker patern accent
+A Catapult paint blue with yellow trim with a checker accent on the top pod.
+The Warhammer's Replacement: The Thug. This mech features an interesting patern that goes from blue on the top to white to sand at the bottom with all the different colors blended to get a nice fadeing effect.
+
+
+# PAGE 98: JR's Homepage - BattleTech - Luft/Raumj�ger
+# FILE: pages/other_geocities/og98_de.geocities.com_reidemei_bt_mechs_luftraumjaeger_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/luftraumjaeger.html
+WAYBACK CAPTURE: 20091027030826
+FILE: pages/other_geocities/og98_de.geocities.com_reidemei_bt_mechs_luftraumjaeger_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Luft/Raumj�ger
+Visigoth
+Hammer
+Nat�rlich gibt es bei BattleTech auch Luftstreitkr�fte. Neben den Sprung- und
+Landungsschiffen gibt es konventionelle Flugzeuge, wie sie auch heute schon
+existieren, und die Luft/Raumj�ger.
+Luft/Raumj�ger sind das Gegenst�ck der BattleMech in der Luft. Sie sind sowohl f�r
+den interplanetaren als auch f�r den Atmosph�reflug geeignet.
+Durch ihre hohe Geschwindigkeit und die im direkten Vergleich zum Mech
+�berdimensionale Bewaffnung kann ein einzelner Luft/Raumj�ger mit etwas Gl�ck eine
+ganze BattleMech-Lanze zerlegen. Deshalb verachtet kein MechKrieger Unterst�tzung
+durch die eigenen Luft/Raumj�ger.
+Zur�ck
+Last Modified: 2001-02-25 17:22:30
+
+
+# PAGE 99: Das Battletech Glossar
+# FILE: pages/other_geocities/og99_geocities.com_area51_chamber_8255_s_z_html.html
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/S-Z.html
+WAYBACK CAPTURE: 20090829181852
+FILE: pages/other_geocities/og99_geocities.com_area51_chamber_8255_s_z_html.html
+
+Satarra : Ein
+Clan-Konklave kann ein Veto oder Satarra aussprechen, um Kastenstreitigkeiten
+innerhalb seiner Jurisdiktion zu entscheiden. Ein Satarra wird nur ausgesprochen,
+wenn Verhandlungen ergebnislos bleiben und/oder die Arbeitsordnung der Clans
+bedroht ist.
+Savashri :
+Ein Clan-Fluch.
+Schlammhüpfer :
+Slang für Bodentruppen.
+Schützenpanzer :
+Der Schützenpanzer ist ein leichtes
+Militärfahrzeug, das mit einer Raketenlafette, einer PPK oder einem
+anderen Geschütz bestückt ist. Schützenpanzer werden meist
+durch Luftkissen angetrieben, aber es sind auch Modelle mit Rad oder
+Gleiskettenantrieb im Einsatz.
+Schwur : Der
+Bruch eines Schwurs gilt bei den Clans als todeswürdiges
+Verbrechen.
+Seyla : Dieses
+Wort ist ungefähr gleichbedeutend mit "Einheit". Es handelt sich um
+eine rituelle Antwort, die bei bestimmten Zeremonien gefordert wird.
+Stravag :
+Ein Clan-Fluch, wahrscheinlich eine Kombination der Clan-Begriffe "Stran",
+unabhängig, frei und "Vagon", Geburt.
+Sprungschiffe :
+Interstellare Reisen erfolgen mittels der sogenannten Sprungschiffe, deren
+Antrieb im 22. Jahrhundert erfunden wurde. Es handelt sich um ziemlich
+unbewegliche Raumfahrzeuge, bestehend aus einer langen Antriebsspindel und
+einem enormen Solarsegel. Das gewaltige Segel besteht aus einem Spezialmaterial,
+das gewaltige Mengen elektromagnetischer Energie aus dem Sonnenwind des
+jeweiligen Zentralgestirns zieht und langsam an den Antriebskern abgibt,
+der daraus ein Kraftfeld aufbaut, durch das ein Riß im
+Raum-Zeit-Gefüge entsteht. Nach einem Sprung kann das Schiff erst
+weiterreisen, wenn es durch Aufnahme von Sonnenernergie seinen Antrieb wieder
+aufgeladen hat. Sprungschiffe reisen mit Hife ihres Kearny-Fuchida-Antriebs
+in Nullzeit über riesige interstellare Entfernungen. Das KF-Triebwerk
+baut ein Raum-Zeit-Feld um das Sprungschiff auf und öffnet ein Loch
+in den Hyperraum. Einen Sekundenbruchteil später materialisiert das
+Schiff am Zielsprungpunkt, der bis zu 30 Lichtjahre weit entfernt sein
+kann.
+Sternenbund : Im Jahre 2571 wurde der Sternenbund gegründet, um die
+wichtigsten von Menschen besiedelten Systeme zu vereinen. Der Sternenbund
+existierte fast 200 Jahre, bis im Jahre 2751 ein Bürgerkrieg ausbrach.
+Als das Regierungsgremium des Sternenbunds, der Hohe Rat, sich in einem
+Machtkampf auflöste, bedeutete dies das Ende des Bundes. Jeder der
+Hausfürsten rief sich zum neuen Ersten Lord des Sternenbundes aus, und
+innerhalb weniger Monate war die gesamte Innere Sphäre im Kriegszustand.
+Dieser Konflikt hält bis zum heutigen Tage, knapp drei Jahrhunderte
+später, an. Die Jahrhunderte nahtlos ineinander übergehender Kriege
+werden in toto als "Die Nachfolgekriege" bezeichnet.
+Surkai :
+Das Surkai ist das Clanritual der Vergebung. Die Clans legen vor allen anderen
+Grund- sätzen ihrer Gesellschaft Wert auf Uniformität in Gedanken
+und Überzeugungen. Bei Meinungs- verschiedenheiten zwischen Kriegern,
+zwischen einem Clan und dem Konklave des Clans oder der Beleidigung eines
+Clanners durch ein Mitglied einer anderen Kaste wird Surkai erwartet. Es
+ist eine Frage der Ehre, daß die schuldige Partei ihre Verfehlung offen
+zugibt und um Bestrafung bittet.
+Surkaischwur :
+Der Schwur der Verzeihung oder Surkaischwur ist ein ehrgebundener
+Friedensschluß zwischen der Mehrheit und etwaigen Andersdenkenden.
+Der Surkaischwur bestimmt, daß ein Andersdenkender, der seine Bestrafung
+für den Widerspruch zur Ansicht der Mehrheit annimmt, seine Funktion
+in der Gesellschaft wieder einnehmen kann, ohne das er für seinenWiderspruch
+weitere Schande erleidet.
+Touman :
+Die Gesamtheit der Kampfeinheiten eines Clans.
+Wahrgeboren/Wahrgeburt :
+Ein wahrgeborener Krieger ist aus dem Zuchtprogramm der Clan-Kriegerkaste
+hervorgegangen.
+Widerspruchstest :
+Die Konklaven der einzelnen Clans und der versammelten Clans stimmen über
+Fragen und Gesetze ab, die die Gemeinschaft betreffen. Im Gegensatz zur
+Gesetzgebung in der Inneren Sphäre kann jedoch jede dieser Entscheidungen
+angefochten und durch einen Widerspruchstest in ihr Gegenteil verkehrt werden.
+Dieser Test gestattet der Verliererseite den Versuch ihre Position auf dem
+Schlachtfeld durchzusetzen. Die bei einem Widerspruchstest eingesetzten
+Kräfte stehen im Verhältnis zur angefochtenen Entscheidung. Wurde
+diese also beispielsweise mit einem Stimmverhältnis von Drei zu Eins
+angenommen, kann die diese Entscheidung verteidigende Seite eine dreimal
+stärkere Einheit in den Kampf schicken als der Herausforderer.
+Wortbruder :
+Formell bezeichnet dieser Begriff die Mitglieder einer erweiterten Geschko.
+Weniger förmlich wird er auch benutzt, um jemanden zu bezeichnen, den
+ein Clankrieger als seinesgleichen betrachtet.
+Zellbrigen :
+Dieses Clan-Wort beschreibt die claneigenen Duellregeln und -rituale. Zellbrigen
+bedeutet, daß die Krieger sich in Einzelduellen gegenübertreten,
+selbst wenn beide Seiten mehrere Krieger ins Feld führen. Die nicht
+direkt herausgeforderten Teilnehmer sind verpflichtet, auf ein Eingreifen
+zu verzichten, bis ein Gegner frei ist. Der Angriff auf einen Gegner, der
+sich bereits in einem Duell befindet, ist ein schwerer Bruch der Clangesetze
+und wird in der Regel mindestens mit der Degradierung um eine Rangstufe
+bestraft.
+Zug : Eine
+taktische Militäreinheit bestehend aus 50 bis 60 Mann, kommandiert von
+einem Leutnant oder Zugführer. Ein Zug kann in zwei Halbzüge aufgeteilt
+werden.
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# PAGE 100: Das Battletech Glossar
+# FILE: pages/other_geocities/og100_geocities.com_area51_chamber_8255_a_c_html.html
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/A-C.html
+WAYBACK CAPTURE: 20090829172618
+FILE: pages/other_geocities/og100_geocities.com_area51_chamber_8255_a_c_html.html
+
+A.A.T. :
+Abkürzung für "Aufstellungs- und Ausrüstungstabelle". Auf
+dieser Tabelle werden die Mitglieder einer Einheit, die Schlachtordnung und
+die Ausrüstung inklusive Fahrzeuge und Waffen aufgeführt.
+Abtacha :
+Ein Abtacha ist ein gefangener , der von seinem neuen Clan als Krieger adoptiert
+wird.
+Autokanone : Eine auf einigen BattleMechs und Schützenpanzern montierte
+automatische Schnellfeuerkanone. Leichte Fahrzeugkanonen haben Kaliber zwischen
+30 und 90 mm, während schwere MechAutokanonen Kaliber von 80 bis 120
+mm oder mehr besitzen können. Die Waffe feuert panzerbrechende hochexplosive
+Granaten ab.
+Batchall :
+Batchall ist der Name für das Clanritual der Herausforderung zum Kampf.
+Der Verteidiger kann verlangen, daß der Angreifer etwas aufs Spiel
+setzt, dessen Wert vergleichbar mit dem ist, was der Verteidiger zu verlieren
+riskiert.
+BattleMech : BattleMechs sind die gewaltigsten Kriegsmaschinen, die je
+von Menschen erbaut wurden. Diese riesigen humanoiden Panzerfahrzeuge wurden
+ursprünglich vor über 500 Jahren von terranischen Wissenschaftlern
+und Technikern entwickelt. Sie sind schneller und manövrierfähiger
+in jedem Gelände, besser gepanzert und schwerer bewaffnet als jeder
+Panzer des 20. Jahrhunderts. Sie ragen zehn bis zwölf Meter hoch auf
+und sind bestückt mit PPK´s ,
+Lasergeschützen ,
+Autokanonen und Raketenlafetten. Ihre Feuerkraft
+reicht aus, jeden Gegner mit Ausnahme eines anderen BattleMech niederzumachen.
+Ein kleiner Fusionsreaktor liefert ihnen nahezu unbegrenzt Energie. BattleMechs
+können auf Umweltbedingungen so verschieden wie glühende Wüstenei
+und Arktische Eiswüsten eingestellt werden.
+Besitztest :
+Dieser Test dient dazu, Konflikte zwischen zwei oder mehr Clans aufzulösen,
+die Anspruch auf dasselbe Objekt erheben, sei es ein Gebiet, das Genmaterial
+eines Kriegers oder der Sieg in einer Meinungsverschiedenheit. Der Test
+beinhaltet die formelle Herausforderung durch den Angreifer und die Reaktion
+des Verteidigers und favorisiert Kommandeure des angreifenden Clans, die
+geschickt genug sind, einen minimalen Kraftaufwand zu bieten.
+Bluterbe :
+Die Geschichte der Blutnamensträger eines bestimmten Blutrechts wird
+Bluterbe genannt.
+Blutname :
+Als Blutname wird einer der ursprünglich achthundert Familiennamen jener
+Krieger bezeichnet, die während des Exodus-Bürgerkrieges auf der
+Seite von Nicholas Kerensky standen (Derzeit existieren nur noch 760 dieser
+Namen. Vierzig Namen wurden nach dem Hochverrateines der ursprünglich
+zwanzig Clans getilgt.) Diese achthundert waren die Basis des ausgedehnten
+Zuchtprogramms der Clans. Das Recht, einen dieser Nachnamen zu tragen, ist
+seit Einführung dieses Systems der Wunschtraum jedes Kriegers. Nur jeweils
+fünfundzwanzig Krieger dürfen gleichzeitig einen bestimmten Blutnamen
+tragen. Stirbt einer von ihnen, wird wird ein Wettbewerb abgehalten, um einen
+neuen Träger zu bestimmen. Ein Anwärter muß zunächst
+anhand seiner Abstammung sein Anrecht auf den Blutnamen nachweisen und
+anschließend eine Abfolge von Duellen gegen seine Mitbewerber gewinnen.
+Nur Blutnamensträger haben das Recht, an einem Clankonklave teilzunehmen
+und zum Khan oder ilKhan gewählt zu werden. Die meisten Blutnamen waren
+im Laufe der Zeit einer oder zwei Kriegerklassen vor- behalten. Es gibt jedoch
+einzelne, besonders angesehene Blutnamen, z. B. Kerensky, die durch ihren
+genetischen Wert bewiesen haben, daß sie von herausragenden Kriegern
+aller drei Klassen (MechKrieger, Jägerpiloten und Elementare) getragen
+wurden.
+Blutrecht :
+Ein spezieller Blutname und die Reihe seiner Träger werden als Blutrecht
+bezeichnet. Jeder Blutname besitzt fünfundzwanzig Blutrechte. Ein Blutrecht
+ist kein Stammbaum nach unseren Begriffen, da die Krieger, die ein Blutrecht
+tragen, möglicherweise nur durch die gemeinsame Abstammung von einem
+einzelnen Vorfahren verwandt sind. Wie bei Blutnamen, sind auch manche Blutrechte
+angesehener als andere.
+Chalcas :
+Jede Person oder Sache, die das Kastensystem der Clans anzweifelt oder bedroht,
+wird als Chalcas bezeichnet.
+Clans : Beim Zerfall des Sternenbundes führte General Aleksandr
+Kerensky, der Oberkommandierende der Regulären Armee des Sternenbundes,
+seine Truppen beim sogenannten Exodus aus der Inneren Sphäre in die
+Tiefen des Alls. Weit jenseits der Peripherie, mehr als 1300 Lichtjahre von
+Terra entfernt, ließen Kerensky und seine Leute sich auf einer Reihe
+wenig lebensfreundlicher Welten nahe eines Kugelsternhaufens nieder, der
+sie vor der Entdeckung durch die Innere Sphäre schützte. Innerhalb
+von fünfzehn Jahren brach unter ihnen ein Bürgerkrieg aus, der
+drohte, alles zu vernichten, für dessen Aufbau sie so hart gearbeitet
+hatten. In einem zweiten Exodus führte Nicholas Kerensky, der Sohn
+Aleksandrs, seine Gefolgsleute auf eine der Welten innerhalb des
+Kugelsternhaufens, um dem Krieg zu entfliehen. Dort auf Strana Metschty (russ.:
+"Traumland"), entwarf und organisierte Nicholas Kerensky die
+Gesellschaftsstruktur, aus der sich die Clans entwickeln sollten.
+ComStar : Das interstellare Kommunikationsnetz ComStar wurde von Jerome
+Blake entwickelt, der in den letzten Jahren des Sternenbundes das Amt des
+Kommunikationsministers innehatte. Nach dem Zusammenbruch des Bundes eroberte
+Blake Terra und formte die Überreste des Sternenbund-Kommunikationsnetzes
+zu einer Privatorganisation um, die ihre Dienste mit Profit an die fünf
+Häuser weiterverkaufte. Seitdem hat sich ComStar zu einem mächtigen
+Geheimbund entwickelt, der sich in Mystizismus und Rituale hüllt. Initiaten
+des ComStar-Ordens müssen sich zu lebenslangem Dienst verpflichten.
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# PAGE 101: BattleTech Players Roll Call
+# FILE: pages/other_geocities/og101_geocities.com_edgerunner_sf_battletech_rollcall_htm.html
+
+SOURCE: http://geocities.com/edgerunner_sf/BattleTech/RollCall.htm
+WAYBACK CAPTURE: 20090830151622
+FILE: pages/other_geocities/og101_geocities.com_edgerunner_sf_battletech_rollcall_htm.html
+
+BATTLETECH PLAYERS ROLL CALL
+NAME
+NICKNAME / UNIT AFFILIATION
+LOCATION
+E-MAIL ADDRESS
+BATTLETECH GAMES PLAYED
+Carl Boothe
+Ghost Wolf / CO of the Old Guard
+VA, USA
+e-mail-removed
+BattleTech Board Game, Mechwarrior RPG, and Mechwarrior 3 and 4 PC Games
+Robert Owens
+NovaCatRistar / CO of the Hell's Gatekeepers, 29th Garrison Cluster, Clan Nova Cat
+San Francisco, CA
+e-mail-removed
+BattleTech Board Game, and MechCommander Gold / 2 PC Games
+Stefan Olson
+NA
+CT, USA
+e-mail-removed
+BattleTech Board Game
+R5C1
+R5C2
+R5C3
+R5C4
+R5C5
+R6C1
+R6C2
+R6C3
+R6C4
+R6C5
+Last updated 09/25/01
+
+
+# PAGE 102: JR's Homepage - BattleTech - Mechs - Hatchetman
+# FILE: pages/other_geocities/og102_de.geocities.com_reidemei_bt_mechs_hatchetman_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/hatchetman.html
+WAYBACK CAPTURE: 20091027030724
+FILE: pages/other_geocities/og102_de.geocities.com_reidemei_bt_mechs_hatchetman_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Hatchetman
+45 Tonnen
+Hatchetman HCT-5S
+Ein t�dlicher Nahk�mpfer.
+Kampfwert: 2401
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+4
+Panzerwert: 152
+Bewaffnung
+eine Defiance Disintegrator LB-X Autokanone/10
+drei mittelschwere Defiance P5M-Impulslaser
+ein Beil
+Zur�ck
+Last Modified: 2001-02-25 17:21:58
+
+
+# PAGE 103: Battletech Database Snap Shots
+# FILE: pages/other_geocities/og103_geocities.com_siliconvalley_peaks_8241_battletechss_html.html
+
+SOURCE: http://geocities.com/SiliconValley/Peaks/8241/battletechss.html
+WAYBACK CAPTURE: 20090830102918
+FILE: pages/other_geocities/og103_geocities.com_siliconvalley_peaks_8241_battletechss_html.html
+
+
+
+
+# PAGE 104: BattleCalc3055: A BattleTech Utility
+# FILE: pages/other_geocities/og104_geocities.com_area51_shadowlands_8686_battlecalc_bcalc3055_htm.html
+
+SOURCE: http://geocities.com/Area51/Shadowlands/8686/battlecalc/bcalc3055.htm
+WAYBACK CAPTURE: 20090829215611
+FILE: pages/other_geocities/og104_geocities.com_area51_shadowlands_8686_battlecalc_bcalc3055_htm.html
+
+Release Notes
+[Intro]
+[Key Feature]
+[Installation]
+[Usage]
+[Known Issues]
+[Future Enhancements]
+[Disclaimer]
+Other
+[Feedback
+Form]
+[Bug Report Form]
+Other Projects:
+Betty: On-Line BattleTech
+Check out
+the Betty
+Project
+BattleCalc3055
+It's Here:
+BattleCalc3055
+- Full Version (1996k)
+AVAILABLE NOW:
+BattleCalc3055 - Upgrade (831K)
+A utility for BattleTech Players
+Click here
+for a screenshot
+BattleCalc3055
+v1.1.10
+23Jan1999
+1. Introduction
+2. Key Features
+3. Installation
+4. Usage
+5. Known Issues
+6. Future Enhancements
+7. Disclaimer
+Intro:
+======
+This application was developed to help
+speed up play of the BattleTech game. It helps calculate to-hit
+numbers for several weapons simultaneously with a simple checklist
+interface to include all applicable modifiers. The inclusion
+of a variable target range gauge allows the player to conduct
+"what-if?" scenarios quickly enough prior to their
+move so as not to cause excessive delays to gameplay. To help
+support gameplay over IRC, a function to automatically generate
+weapons fire declarations and make them available to paste into
+an IRC chat window was included.
+Key Features:
+=====================
+Quick point-and-click interface for to-hit
+calculations.
+Includes all standard to-hit modifiers.
+Supports all Level 1 and most Level 2
+weaponry.
+Supports both Inner Sphere and Clan weapons.
+Allows configurations of up to twelve
+weapons per mech.
+Each mech can be given a unique designation
+to allow it to be easily identified when managing multiple mechs
+simultaneously
+Tracks heat generated by weapons fire
+For IRC play, declares weapons fire.
+Installation:
+=============
+This application was written in VB6.
+To run it on your PC, you must be running Win9x (NT may work
+but I have not tested it - if you try it, let me know). One limitation
+to VB6 is that the VB common control libraries must be installed
+on the PC in order to run a VB executable. I had to assume that
+users did not have the VB common control libraries and needed
+them as well. As a result, the full download is over 1.9mb. A
+slimmed-down version is available for those who have the runtimes
+or are upgrading from a previous version.
+Extract the downloaded zip file into a
+temporary directory. Run "setup.exe" to begin the installation
+program. Installation and the Uninstall routines are provided.
+In some cases, installation of the VB runtime .dll files will
+require that the PC be rebooted...don't blame me - blame Microsoft.
+Please let me know if you have any difficulties with the installation.
+The uninstall routine can be accessed from
+the Control Panel: Add/Remove Programs
+This software is offered 'as is' and without
+warranty of any kind. The author takes no responsibility for
+damages resulting from use or performance of this software.
+Reasonable efforts were made to ensure
+that all calculations were correct and the rules of play accurately
+reflected. Constructive comments and bug reports can be sent
+via e-mail to "e-mail-removed" It is suggested
+that users verify settings and calculations if they have concerns
+and prior to submitting a bug report.
+Installation and use were tested on multiple
+Win9x PCs. The author accepts no responsibility for unforeseen
+impact on systems, applications, or data.
+Usage:
+======
+StartUp
+Run BattleCalc3055 by either
+selecting the menu option provided or by running bcalc3055.exe.
+Setup/Editing the Mech
+Upon program launch, the setup
+panel for the mech will be displayed. The mech's type (IS or
+Clan) must be selected. IS is selected by default. Some weapon
+statistics vary according to mech type. Mixed-tech mech configurations
+are not supported. The pilot's Gunnery Skill must also be entered.
+All other fields are optional.
+Input of the Mech Model and MechWarrior
+name will cause these values to be displayed in both the program
+Title Bar and on the program's desktop button. This feature is
+useful when managing multiple mechs.
+Selection of LB/X Cluster Munitions will
+cause the modifier for this ammunition type to be applied whenever
+the mech is firing Autocannons of the LB/X variant.
+When complete, the user should press [Done]
+to display the main BattleCalc window.
+Defining Weapons Configurations
+BattleCalc3055 supports up
+to twelve weapons per mech. A weapon can be selecting by clicking
+on the Weapon drop-down window and chossing the appropriate weapon
+from the list. Weapon statistics according to the mech type are
+displayed. Weapons can be changed at any time.
+The location for each weapon can be optionally
+defined. BattleCalc3055 tracks to-hit modifiers for damaged arm
+actuators and will apply these modifiers to weapons shown to
+be located in the damaged location.
+Note to IRC users: Weapons fire declarations
+are created in the same order as weapons are listed in the BattleCalc
+window. Users utilizing this functionality may wish to consider
+how they list their weapons in BattleCalc3055.
+Adding Additional Mechs
+Additional mechs can be created
+by selecting the [New Mech] Menu Option. Mech setup data should
+be entered and the user can optionally enter a Mech Model to
+help distinguish multiple mechs.
+Calculating To-Hit Targets
+Each round, the user should
+enter range to target and select all applicable to-hit modifiers.
+Once this has been completed user can select [Calculate] to generate
+the required to-hit number for each weapon.
+Determining Heat Generated
+I f the Declare checkbox has been selected
+for a given weapon, that weapon will be included in the heat
+calculation for the mech. The total heat generated for all declared
+weapons will be displayed in the Total Heat box.
+Declaring Weapons Fire
+For IRC users, to have BattleCalculator3055
+declare fire, click on the Declare checkbox next to each weapon
+you wish to fire then select [Declare]. This will cause weapons
+declarations for each selected weapon to be displayed in the
+Declarations box. Selecting [Copy] will copy the contents of
+the text box to the Windows clipboard where it is available to
+paste directly into the IRC chat window during your fire declaration
+phase.
+Resetting To-Hit Results
+All modifiers, to-hit calculations,
+and declarations can be reset by pressing the [Clear] button.
+Known Issues:
+=====================
+Some users experience out of memory errors
+when managing more than three mechs simultaneously.
+Heavy Lasers, Micro Lasers and Heavy Machine
+Guns are not supported.
+Future Enhancements:
+=====================
+Include Load/Save functionality to maintain
+existing mech weapon configs.
+Additional weapons support.
+Add support for special level 3 terrain
+types.
+Add support to declare torso twists in
+IRC.
+Disclaimer:
+===========
+Some concepts and terms used in this application may be associated
+with the BattleTech board game, published by FASA Corporation.
+BattleTech is a Registered Trademark of FASA Corporation. Original
+BattleTech material Copyright FASA Corporation. Any use of FASA
+Corporation's copyrighted material or trademarks in this application
+should not be viewed as a challenge to those copyrights or trademarks.
+Constructive comments, enhancement
+requests, and bug reports can be submitted on-line at http://www.geocities.com/Area51/Shadowlands/8686/
+or via e-mail to <e-mail-removed>
+The author can be found on #battleforceIRC,
+/nick peteMoss
+This page accessed times
+revised 23Jan99
+
+
+# PAGE 105: Hellhunter's Uprising (Battletech & Mechcommander)
+# FILE: pages/other_geocities/og105_geocities.com_area51_orion_1630_battletech_html.html
+
+SOURCE: http://geocities.com/Area51/Orion/1630/Battletech.html
+WAYBACK CAPTURE: 20090829185753
+FILE: pages/other_geocities/og105_geocities.com_area51_orion_1630_battletech_html.html
+
+Here is my Battletech and Mechcommander part of my page.
+Inner Sphere Mechs
+New Inner Sphere Warmachines
+Very nice variety of BattleMechs
+A nice looking Kodiak
+A Nobori-Nin
+______________________________________________________________________________________________________
+Clan Mechs
+New Clan Mechs
+Here are a couple of tanks
+View Guestbook
+Warp outta here.
+This page hosted by �
+Get your own Free Home Page
+
+
+# PAGE 106: Index of /brother_bs/battletech
+# FILE: pages/other_geocities/og106_de.geocities.com_brother_bs_battletech_m_a.html
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/?M=A
+WAYBACK CAPTURE: 20091027001516
+FILE: pages/other_geocities/og106_de.geocities.com_brother_bs_battletech_m_a.html
+
+Index of /brother_bs/battletech
+Name Last modified Size Description
+Parent Directory 04-May-2009 05:20 -
+albatross.html 25-Sep-2002 08:44 2k
+albatross.jpg 25-Sep-2002 08:44 6k
+ball11.gif 25-Sep-2002 08:45 3k
+batu.html 25-Sep-2002 08:45 2k
+batu.jpg 25-Sep-2002 08:45 3k
+behemoth.html 25-Sep-2002 08:45 2k
+behemoth.jpg 25-Sep-2002 08:45 4k
+daishi.html 25-Sep-2002 08:45 2k
+daishi.jpg 25-Sep-2002 08:45 6k
+demolisher2.html 25-Sep-2002 08:45 2k
+demolisher2.jpg 25-Sep-2002 08:45 5k
+fenris.html 25-Sep-2002 08:45 2k
+fenris.jpg 25-Sep-2002 08:46 7k
+hintergrund.jpg 25-Sep-2002 08:46 19k
+jagatai.html 25-Sep-2002 08:46 2k
+jagatai.jpg 25-Sep-2002 08:46 3k
+katamaran.html 25-Sep-2002 08:46 2k
+katamaran.jpg 25-Sep-2002 08:46 6k
+koshi.html 25-Sep-2002 08:46 2k
+koshi.jpg 25-Sep-2002 08:46 5k
+kriegshammer.html 25-Sep-2002 08:46 2k
+kriegshammer.jpg 25-Sep-2002 08:46 6k
+kurita.html 25-Sep-2002 08:46 2k
+kurita.jpg 25-Sep-2002 08:46 3k
+masakari.html 25-Sep-2002 08:46 2k
+masakari.jpg 25-Sep-2002 08:46 5k
+mobileshq.html 25-Sep-2002 08:46 3k
+mobileshq.jpg 25-Sep-2002 08:46 7k
+nightgyr.html 25-Sep-2002 08:47 2k
+nightgyr.jpg 25-Sep-2002 08:47 7k
+ontos.html 25-Sep-2002 08:47 2k
+ontos.jpg 25-Sep-2002 08:47 5k
+ostscout.html 25-Sep-2002 08:47 2k
+ostscout.jpg 25-Sep-2002 08:47 5k
+wespe.html 25-Sep-2002 08:47 2k
+wespe.jpg 25-Sep-2002 08:47 5k
+battletech.html 27-Sep-2002 07:22 4k
+
+
+# PAGE 107: Index of /brother_bs/battletech
+# FILE: pages/other_geocities/og107_de.geocities.com_brother_bs_battletech_n_d.html
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/?N=D
+WAYBACK CAPTURE: 20091027001537
+FILE: pages/other_geocities/og107_de.geocities.com_brother_bs_battletech_n_d.html
+
+Index of /brother_bs/battletech
+Name Last modified Size Description
+Parent Directory 04-May-2009 05:20 -
+wespe.jpg 25-Sep-2002 08:47 5k
+wespe.html 25-Sep-2002 08:47 2k
+ostscout.jpg 25-Sep-2002 08:47 5k
+ostscout.html 25-Sep-2002 08:47 2k
+ontos.jpg 25-Sep-2002 08:47 5k
+ontos.html 25-Sep-2002 08:47 2k
+nightgyr.jpg 25-Sep-2002 08:47 7k
+nightgyr.html 25-Sep-2002 08:47 2k
+mobileshq.jpg 25-Sep-2002 08:46 7k
+mobileshq.html 25-Sep-2002 08:46 3k
+masakari.jpg 25-Sep-2002 08:46 5k
+masakari.html 25-Sep-2002 08:46 2k
+kurita.jpg 25-Sep-2002 08:46 3k
+kurita.html 25-Sep-2002 08:46 2k
+kriegshammer.jpg 25-Sep-2002 08:46 6k
+kriegshammer.html 25-Sep-2002 08:46 2k
+koshi.jpg 25-Sep-2002 08:46 5k
+koshi.html 25-Sep-2002 08:46 2k
+katamaran.jpg 25-Sep-2002 08:46 6k
+katamaran.html 25-Sep-2002 08:46 2k
+jagatai.jpg 25-Sep-2002 08:46 3k
+jagatai.html 25-Sep-2002 08:46 2k
+hintergrund.jpg 25-Sep-2002 08:46 19k
+fenris.jpg 25-Sep-2002 08:46 7k
+fenris.html 25-Sep-2002 08:45 2k
+demolisher2.jpg 25-Sep-2002 08:45 5k
+demolisher2.html 25-Sep-2002 08:45 2k
+daishi.jpg 25-Sep-2002 08:45 6k
+daishi.html 25-Sep-2002 08:45 2k
+behemoth.jpg 25-Sep-2002 08:45 4k
+behemoth.html 25-Sep-2002 08:45 2k
+batu.jpg 25-Sep-2002 08:45 3k
+batu.html 25-Sep-2002 08:45 2k
+battletech.html 27-Sep-2002 07:22 4k
+ball11.gif 25-Sep-2002 08:45 3k
+albatross.jpg 25-Sep-2002 08:44 6k
+albatross.html 25-Sep-2002 08:44 2k
+
+
+# PAGE 108: JR's Homepage - BattleTech - Mechs - Stinger
+# FILE: pages/other_geocities/og108_de.geocities.com_reidemei_bt_mechs_stinger_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/stinger.html
+WAYBACK CAPTURE: 20091027030827
+FILE: pages/other_geocities/og108_de.geocities.com_reidemei_bt_mechs_stinger_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Stinger
+20 Tonnen
+Stinger STG-5M
+Ein billiger und leicht erh�ltlicher Scout-Mech.
+Kampfwert: 1017
+Bewegungspunkte
+Gehen:
+6
+Laufen:
+9
+Springen:
+6
+Panzerwert: 56
+Bewaffnung
+ein mittelschwerer Omikron 3000-Laser
+ein FlameTech-Flammer
+ein Lindblad Shotgun-Raketenabwehrsystem
+Zur�ck
+Last Modified: 2001-02-25 17:24:34
+
+
+# PAGE 109: Viking6's Battletech Page
+# FILE: pages/other_geocities/og109_geocities.com_timessquare_alley_9359_battletech_html.html
+
+SOURCE: http://geocities.com/TimesSquare/Alley/9359/battletech.html
+WAYBACK CAPTURE: 20090805023131
+FILE: pages/other_geocities/og109_geocities.com_timessquare_alley_9359_battletech_html.html
+
+Featured BATTLETECH site right now is: Steve�s Battletech Page
+It�s the 31st century. Humans have settled in space, but life has not become peaceful. Thousands of planets of the Inner Sphere populated by humans were some centuries ago part of the powerful STAR LEAGUE. But with it�s decline in 2781 a new, dark age began, during which the five surviving Star Empires fought against each other in order to gain the leadership.
+About 300 years the five succeeding emperors fought against each other in a neverending conflict, which became famous as the Succession Wars. Millions of people died, whole star systems were exchanged, but though there were fights and many killed MechWarriors nothing changed until the Inner Sphere met the "War Machinery" of the Clans in 3049.
+With their gigantic war machines and their superior Infantry the bloodthirsty Clans came to succeed the legendary STAR LEGION - Army of Aleksandr Kerensky, by invading the Inner Sphere.
+For three long years the Clans seemed invincible, until the ComGuards brought the Clan invasion to a stand at Tukayyid. The high paid success brought a period of peace for 15 years.
+The agreement of peace signed after Tukayyid now has lasted for two years, but rage for revenge on both sides seems to bring peace to an end. Rivaling Clans fight against each other and the danger of a new Civil War is present. Again the Inner Sphere is near it�s own ruin.
+And it could be the end.
+Translated introduction of a German "Battletech" book
+For more information about the situation today jump to The History of the Inner Sphere
+Links:
+More detailed information about the Succession Empires is here:
+Federated Commonwealth (Davion)
+Lyran Alliance
+Draconis Combine
+Free Worlds League
+Capellan Confederation
+Great Battletech Software
+More Battletech Programs
+Lots of Battletech Links
+Patrick�s Battletech Archive
+from SLAYER�s Battletech Page in GEOCITIES
+GHOSTBEAR�s MechLab
+from Internet BATTLETECH Shack
+ADVANCED MECHWORKS
+(We are not in any kind affiliated with the makers of the best Mech-Construction Software for PC�s, Keyser Software, and their successors.)
+You want a Mech ? Need one specially designed for you ? With extras ? You�ve come to the right place !
+Offering the highest standard in Mech Design and Production and many, many satisfied customers know it already!
+Right now we are working up everything for presentation here, which will start with light scouting Mechs, as this will be the main business for a while.
+Ever heard of the Jaguar , Shimizu or Jamboree ? Soon you will ....
+Shimizu
+Diablo
+Comstar, BattleTech, MechWarrior, `Mech, BattleMech and select information provided in these web pages are Registered Trademarks of FASA Corporation . BattleTech is Copyright (c) 1996 FASA Corporation . All Rights Reserved. Usage here is not with permission and should not be viewed as a challenge to those copyrights and trademarks.
+BACK TO THE MAIN PAGE
+This page has been visited by
+
+
+# PAGE 110: BattleTech History: Page 3
+# FILE: pages/other_geocities/og110_geocities.com_area51_dreamworld_5615_bthistory3_html.html
+
+SOURCE: http://geocities.com/area51/dreamworld/5615/bthistory3.html
+WAYBACK CAPTURE: 20090831134148
+FILE: pages/other_geocities/og110_geocities.com_area51_dreamworld_5615_bthistory3_html.html
+
+The Succession Wars (2785-3030):
+Kerensky's dramatic exodus removed the last real obstacle to civil war. In December 2786, Minoru Kurita declared himself First Lord of the Star League, and the other four Council Lords quickly followed suit. Within months, war had engulfed the entire
+Inner Sphere.
+The First Succession War lasted from 2787 to 2821, a conflagration of unparalleled brutality. The warring Lords of the five Great Houses cast aside the Ares Conventions, smashing cities, destroying vital industrial facilities, and butchering hundreds of
+millions of civilians. Few worlds escaped unscathed, and all were
+affected by the complete disruption of trade, commerce, and communications. By 2815, the warring states had lost most of their FTL shipbuilding capacity. The intense concentration of economic resources into military production had also forced a major
+drop in consumer goods production, creating a severe decline in trade.
+This loss of trade proved particularly disastrous for those worlds relying on high-tech water purification equipment. Without proper maintenance or spare parts, many of these facilities began to fail, forcing abandonment of the worlds or a return to
+iceship technologies. By the war's end in 2821, water-rich planets had
+become as strategically valuable as they had been 400 years before.
+The peace of 2821 was uneasy, resulting more from exhaustion than any true reconciliation. Though no House Lord could claim to have made much progress toward his goal of dominion, too many atrocities had occurred to allow any sort of lasting settlement.
+From 2821 through 2827, the five surviving ruling Houses rebuilt as much of their military might as possible, concentrating their surviving scientists and engineers on those few worlds whose industrial capacity remained intact. Between 2828 and 2830,
+tensions along the borders of each rival state erupted, leading once more to all-out war.
+The Second Succession War lasted from approximately 2830 to 2864, and was just as deadly, destructive, and indecisive as its predecessor. Hundreds of millions more died in countless battles across the Inner Sphere, though only a few dozen worlds
+ultimately changed hands. As the war destroyed more industrial facilities and
+killed off more scientists and engineers, some types of specialized knowledge and technology began to disappear entirely. By the end of the Second Succession War, what had become known as the Successor States' overall level of technological knowledge
+sunk to a level barely above that of Terra in the early 21st century.
+It was no longer easy to build advanced computers, large fusion power plants, or starships. Instead, the leaders of the Succesor Houses began to cannibalize existing equipment for the spare parts necessary to keep their current war machines in working
+order.
+After a second brief respite, the Third Succession War erupted in 2866. It began when advance forces of the Draconis Combine invaded the coreward portion of the Lyran Commonwealth; war soon spread across the Inner Sphere. In the years that followed,
+combat became such a fact of everyday life that the period become
+known simply as "the Succession Wars." Nonetheless, campaigns during this period never matched the violence of previous two wars. At first, the decrease in destruction and bloodshed appeared to be more a function of each army's reduced resources than
+philosophical change in tactics. As time passed, however, and the exigencies of a scavenger economy took hold, each of the Houses realized it could ill afford further losses of vital resources. Gradually, an informal set of rules of war evolved, similar
+to the Ares Conventions. 'Mech units and armies still fought over possession of operational factories, but neither side
+attempted to harm the facility itself. (The losers simply consoled themselves with the idea that they would win the planet in the next war). Major 'Mech battles, especially between mercenary units, were often fought in stages, with both sides allowing
+enemy Techs to enter the battlefield during periods of truce to attend to
+damaged 'Mechs. Other 'Mech units, again especially mercenaries, revived the old tradition of surrendering to a superior force and paying a ransom to obtain their off-world release. Most important, everyone recognized the sanctity of any side's
+JumpShips, and strictly obeyed the prohibition against attacking such craft. After
+all, without JumpShips, the war for supremacy could not be waged at all.
+A second outgrowth of the destructiveness of the Succession Wars was the rise of feudalism throughout the Inner Sphere. The central governments of the ruling Houses no longer possessed either the administrative machinery or absolute military resources to
+maintain centralized control over their territories. Instead, each
+House Lord ruled a hierarchy of planetary nobles. These nobles were often drawn from the leadership of his most elite 'Mech units, having won full authority over worlds in exchange for the pledged service of their BattleMechs.
+Indeed, the years of conflict wreaked havoc beyond the borders of the Successor States, creating the phenomenon known as the Bandit Kings of the Periphery. As the wars raged back and forth along the frontier, dozens of 'Mech units - most often composed
+either the fragments of defeated units or mutinous mercenaries - fled into the vastness of the Periphery. Several of the units emerged again, often after a number of years, as "kings" of one or more small worlds seized by force of arms.
+By the end of the 30th century, more than 60 known small kingdoms and principalities ringed the Inner Sphere, creating the ever-present threat of raids and piracy to the frontier worlds of each Successor State. This era of tentative stability lasted for
+roughly a century. Interestingly, it was a call for lasting peace that marked the end of a relative balance of power among the Great Houses and began the ferocity of the Fourth Succession War.
+Recognizing humanity's slow but steady slide away from the glories of the Star League era and toward barbarism, Archon Katrina Steiner of the Lyran Commonwealth issued a Peace Proposal to the other House leaders in 3020. Only Hanse Davion, Prince of the
+Federated Suns, welcomed the initiative. Announcing that he would "take history by the throat," Davion began negotiations with the Archon. The result of these talks was the Federated-Commonwealth Alliance Document, which Prince Hanse Davion and Archon
+Katrina Steiner signed on Terra in 3022. In addition to trade and military agreements, the F-C Document contained a secret provision betrothing the Archon's daughter in marriage to Hanse Davion. Though the marriage would not occur until the
+twelve-year-old Melissa came of age, this was the first step on the road to eventual unification of the Lyran- Commonwealth and the Federated Suns.
+The other three Successor Lords were aghast at this sudden shift of power, which would lead to the eventual creation of a single state nearly as large as their three Houses combined. In October 3022, the Draconis Combine, the Free Worlds League, and the
+Capellan Confederation hastily signed the Concord of Kapteyn. The scope of the Concord was not as far-reaching as the F-C Document, however. It called mainly for an end to active hostilities between the three states, who now pledged mutual defense
+instead. This new relationship would also permit the three parties to coordinate their overt and covert efforts at derailing the Davion-Steiner alliance.
+Perhaps most active in the covert attempts was the Capellan Confederation under the leadership of Chancellor Maximilian Liao. Liao agents had already subverted Hanse Davion's brother-in-law Michael Hasek-Davion, who was now providing them with valuable
+military intelligence. When the Chancellor next initiated a scheme to kidnap and kill Hanse Davion in order to replace him with a clone his scientists had created, he went too far. Davion eventually escaped capture and imprisonment and returned to his
+place on the throne. But he vowed revenge.
+On 20 August 3028, Prince Hanse Davion and Archon-Designate Melissa Steiner were married at the ComStar headquarters on Terra. In attendance were all the important Steiner, Davion, Kurita, Marik, and Liao personages, as well as the great military
+commanders and other important persons of the Inner Sphere. Hanse and Melissa exchanged vows, and the Federated- Commonwealth became a reality. At the wedding reception, the bride toasted the groom and bestowed him with gifts. When it was the groom's
+turn, he rose with a smile. In honor of their marriage, he said that he had for Melissa a vast prize. "Here, my love," the Prince of the Federated Suns said triumphantly, "I give you the Capellan Confederation."
+And so began Operation Rat, a surprise attack on nine Capellan worlds that was occurring that very day. But this was only the beginning of a much larger offensive against the Capellans and against the Draconis Combine - the start of the Fourth Succession
+War. The main weight of the attack fell on the Capellan Confederation. Having discovered Michael Hasek-Davion's treachery, Hanse Davion had been using him as a conduit to feed faulty intelligence to Maximillian Liao. Justin Allard, a Davion agent, was in
+a position of power and authority in House Liao's military intelligence. The Capellan Confederation did not have a chance, and lost half its worlds.
+The Draconis Combine fared a bit better, losing 53 star systems to the invading Lyran Commonwealth forces, but gaining 15 from attacks against the Federated Suns. Indeed, Theodore Kurita, heir to the Combine throne, was preparing to launch his own strong
+counter-offensive just as the war suddenly ground to a halt.
+Having achieved most of their objectives in the Capellan Theater of Operations, Hanse Davion and Katrina Steiner declared victory and a cease-fire in 3030. Each had his or her reason for wanting an end to the hostilities. The economy of the Federated
+Suns was reeling under an interdiction on interstellar communications that
+ComStar had imposed. As for Katrina, her realm was threatened by the growing power of separatists who opposed the Federated- Commonwealth alliance.
+Though the two-year-long Fourth Succession War was relatively short, it was a bloody conflict. Despite the constant border fighting that characterized the Third Succession War, the great states of the Inner Sphere had by then recovered somewhat from the
+ravages of the first two Succession Wars, and the political and social landscape had not much changed. In contrast, it would be 20 years before all the social, political, and military effects of the Fourth Succession War could sort themselves out.
+In 3029, ComStar came under the leadership of Primus Myndo Waterly. The communications inderdiction, which had been imposed on the Federated Suns after an alleged Davion attack on the ComStar station at Sarna, was lifted after Hanse Davion granted
+ComStar the right to garrison all its Federated Suns stations with its own troops. Similar arrangements with the other governments of the Inner Sphere soon followed. By the year 3050, ComStar had more than 50 BattleMech regiments under its control.
+The boundaries of the Inner Sphere began to shift as a result of the war. In the Free Worlds League, the Duchy of Andurien seceded and allied itself with the Magistracy of Canopus. Ten years would pass and both Captain-General Janos Marik and his son
+Duggan Marik would die before Thomas Marik, the new leader of the Free Worlds League, would recover the Duchy.
+Maximilian Liao went mad during the closing days of the war, eventually committing suicide in 3036. With over half of Liao's planets under the control of the newly formed Federated Commonwealth, the mantle of the Capellan Chancellorship fell on the
+shoulders of Maximilian's youngest daughter, Romano Liao. Despite losing more worlds when the St. Ives Compact seceded from the Confederation, Romano used sheer ruthlessness and brutality to fight off an invasion by the Duchy of Andurien and to rebuild
+the Liao military. Though the Capellan military did not approach its pre-Fourth Succession War numbers, it became feared for the utter fanaticism of its troops.
+Secession fever also reached into the Federated Commonwealth and the Draconis Combine. As Deputy for Military Affairs, Theodore Kurita skillfully maneuvered to turn the Combine's rebellious Rasalhague District into a bargaining chip with ComStar. In
+exchange for Rasalhague's independence and the right to garrison its hyperpulse stations with its own troops, ComStar agreed to supply the Kuritans with enough BattleMechs to rebuild their army. The Lyran Commonwealth, which had used Rasalhague rebels
+extensively during the four Succession Wars, had by now occupied more than half the district. Faced with the Combine's support for
+Rasalhague independence, the Lyrans were forced to give up these worlds. With the stroke of a pen, Theodore Kurita created a neutral buffer state that reduced his borders with the armed might of the Federated Suns by more than 30 percent. Not all Kurita
+troops supported the move, however. A rebellion known as the Ronin Wars erupted inside the Free Rasalhague Republic, but it was quickly put down by loyal elements of the Draconis Combine Mustered Soldiery and the Republic's newly formed KungsArme.
+Theodore Kurita's wisdom in granting Rasalhague its freedom became clear in 3039. In that year, the Federated Commonwealth launched another major war, this one aimed at eliminating the Combine once and for all. Having rebuilt his army with
+ComStar-supplied BattleMechs, Kurita was able to concentrate his troops against the invaders, stopping the F-C forces' attack dead in their tracks.
+By 3040, the Inner Sphere had settled down to its normal state of continual, low-intensity skirmishing, with no side making any major gains or taking any major losses. Nevertheless, the sheer size of the Federated Commonwealth made it seem only a matter
+of time before it would dominate the Inner Sphere, uniting the many worlds once more under one rule.
+Return of Kerensky:
+If Davion and Steiner thought their day had come, they were not destined to have all the time they needed. In 3050, an entirely new force entered the scene, and from a most unexpected direction.
+When General Aleksandr Kerensky fled the Inner Sphere with most of the Star League Regular Army in 2784, he led his followers to a group of five previously unsettled worlds far from the Inner Sphere. The inhospitality of those worlds did much to forge
+Kerensky's followers into the almost preternaturally determined people now known as the Clans. So did the privations they suffered because the ratio of their laborers, scientists, and administrators was disproportionately low compared to the number of
+soldiers among them. To trim the number of warriors, Kerensky established a series of tests so grueling that only the most fit could succeed. Those who failed were retired out to civilian life. This was only fitting, for the general taught that it was
+his people's duty to remain strong, so that one day, after the Inner Sphere had exhausted itself with war, his followers might return as the saviors of humanity to reestablish the Star League on Terra.
+But not everyone was ready for the privations that Kerensky demanded of his people if they were to survive. Initially, only a few officers rebelled, and Kerensky quelled their rebellion forcefully, not hesitating to execute the instigators. Just before
+Kerensky's death, however, tensions finally erupted into a civil war as destructive as any war among the Successor States. In the face of this conflict, Kerensky's son Nicholas gathered together those still loyal to his father's dream, including as many
+scientists and technicians as possible. In yet another Exodus, yet another Kerensky retreated to another cluster of worlds to let the rebels fight things out.
+While the Succession Wars of the Inner Sphere resulted in the loss of much precious technology, this civil war was even more disastrous for the exiles, for whom technology meant the difference between life and death in the hostile environments of their
+new home. Nicholas used the war as an object lesson for his followers.
+He and his followers had only to remain true to their duty, for one day the Successor States would also collapse from within. During the 20 years it took for the rebels to exhaust themselves, Nicholas built the caste system, transforming his followers
+into a full-fledged warrior culture. By the time they returned to reclaim the five planets of their now-exhausted rebel brethren, the followers of Nicholas had become fanatically devoted to both their leader and his vision of one day returning to save
+the Inner Sphere.
+In 3005, the Clans took the first steps toward realizing the dream of restoring the golden age of the Star League. Realizing they needed intelligence about events during their long absence from the Inner Sphere, they sent Wolf's Dragoons to the Successor
+States, where the unit was to operate covertly as an information-gathering unit while working overtly as mercenaries. Based on Dragoon reports, the Clans took the Successor States to be little more than children
+squabbling among the ruins of their ancestors, using out-dated technology to do so. In 3050, the Clans decided it was time to launch a full-fledged invasion.
+The invasion forces from Clan Wolf, Ghost Bear, Smoke Jaguar, Jade Falcon, Nova Cat, and Steel Viper tore a wedge through Rasalhague, the Lyran Commonwealth, and the Draconis Combine, a wedge aimed directly at Terra. While the forces of the Inner Sphere
+were able to claim a small victory on Twycross and also defeated the Clan invasion of Luthien, the Combine capital world, nothing seemed able to stop the Clans' advance toward humanity's birthworld and the home of ComStar, the planet Terra.
+Though the Clans were in the midst of an invasion, their own ranks were divided over the question. The two sides were represented by what are called the Wardens and the Crusaders. The Crusaders pushed to take the Inner Sphere by force, while the Wardens
+interpreted Aleksandr Kerensky's vision as one of protecting Star League knowledge until the Successor States had matured enough to accept it once again. The Crusaders won the vote to launch the invasion, but the Wardens were not without resources.
+Through the medium of Wolf's Dragoons, they began preparing the states of the Inner Sphere to resist the coming invasion. Ironically,
+they also worked hard to lead the invasion, so that they might ameliorate the damage done to captured worlds.
+Humanity had another self-proclaimed savior beside the Clans, this one within the Inner Sphere. Persuaded of its destiny to rule a united humanity, ComStar cooperated with the invading Clans, administering the conquered worlds and providing intelligence.
+The Primus of ComStar hoped in this way to play the Clans
+against the Successor States, letting them exhaust one another in war, leaving the way open for ComStar to step in and take power. It was only after learning of the Clans' intention to conquer Terra that ComStar reacted aggressively.
+Anastasius Focht, Precentor Martial of ComStar's military, challenged ilKhan Ulric Kerensky to a Trial of Possession. The planet Tukayyid would be the site of the battle, but it would be a proxy battle for the real prize: possession of Terra. On 1 May
+3052, 50 ComStar BattleMech regiments and a host of lesser units met 25 Galaxies of the dreaded Clan invaders on Tukayyid. For some 20 days, these forces threw themselves at one another in a conflagration unsurpassed in the annals of war. In the end,
+ComStar emerged victorious over the Clans. Terra was safe for the time being, for Focht had won a promise from the ilKhan that the Clans would halt their invasion for the next 15 years.
+Upon his return to Terra, the Precentor Martial found that Primus Waterly had betrayed him. Not trusting in the military capabilities of her Precentor Martial, she had violated the agreement with the Clans by trying to seize the worlds that her people
+administered for them. She had also attempted to interdict interstellar communications throughout the Inner Sphere, hoping to cause a complete collapse of all authority but her own. Unfortunately for the Primus, some of the leaders of the Inner Sphere
+had obtained intelligence on the planned interdiction and they had seized ComStar hyperpulse stations on their worlds before the plan could go into effect. The rebellions on most Clan-occupied worlds were stillborn, and the few that succeeded were
+quickly brought back under Clan control after the battle of Tukayyid.
+When confronted with Waterly's treachery, Focht did what his honor demanded. He executed Primus Myndo Waterlv and seized control of ComStar. He then made Sharilar Mori, Precentor Dieron the new Primus while he worked to restore ComStar to its role of
+guardian, repository, and disseminator of human knowledge. Though control of the HPG stations will again return to ComStar, it will be under the supervision of the Successor Houses. Some members of ComStar oppose this secularization, but Focht currently
+holds the upper hand.
+In the Federated Commonwealth, joy over the Clan defeat was tempered with grief. On 17 June 3052, Hanse Davion, Duke of New Avalon, Prince of the Federated Suns, died quietly of heart failure. His son Victor Steiner-Davion succeeds him.
+The Capellan Confederation also lost its leader, Romano Liao, but her death came at the hands of an assassin. Unlike their Davion counterparts, the vassals of House Liao breathed a sigh of relief as Sun-Tzu Liao took over the Chancellorship and repealed
+some of his mother's more repressive laws.
+This, then, is the situation at present. The Clans have captured a large wedge of worlds from the Draconis Combine, the Free Rasalhague Republic, and the Steiner side of the Federated Commonwealth. Under the terms of the Trial of Possession for Terra,
+the Clans have vowed not to advance any further into the Inner Sphere for 15 years. That vow does not, however, prevent them from raiding into the Combine or the old Lyran Commonwealth. With the death of Hanse Davion, Victor Davion became ruler of the
+Federated Suns, and will soon be invested as Archon Prince of the united Federated Commonwealth. The Combine has been bloodied but not bowed. Under the leadership of Coordinator Takashi Kurita and his Warlord Theodore Kurita, the Combine is girding
+itself for more wars with the Clans.
+Meanwhile, ComStar faces what can only be described as a schism, with many of its Adepts and Acolytes streaming into the Free Worlds League of Thoma Marik, himself once a member of ComStar. Thomas, fearing that the Federated Commonwealth will now turn
+its might against his state, has agreed to a marriage
+between his daughter and designated heir Isis to Sun-Tzu Liao. He hopes thus to meld the fanaticism of the Confederation with the growing industrial might of the League. Because Thomas does not entirely trust his future son-in-law, he welcomes the
+presence of the disenchanted members of ComStar, whose fanatic loyalty to
+him could counterbalance the greed and ambition of Sun-Tzu.
+After 300 years, the Inner Sphere is still at war.
+Pages
+[ 1 ]
+[ 2 ]
+[ Home ]
+[ Audio Tracks ]
+[ BattleTech History ]
+[ Cheats ]
+[ Crests ]
+[ Editors ]
+[ Maps ]
+[ Patches ]
+[ Regions and Planets ]
+
+
+# PAGE 111: Index of /jrients/battletech
+# FILE: pages/other_geocities/og111_geocities.com_jrients_battletech.html
+
+SOURCE: http://geocities.com/jrients/battletech/
+WAYBACK CAPTURE: 20091027135639
+FILE: pages/other_geocities/og111_geocities.com_jrients_battletech.html
+
+Index of /jrients/battletech
+Name Last modified Size Description
+Parent Directory 16-Oct-2009 18:54 -
+droidvariants.html 14-Mar-2004 15:03 42k
+droidvariants_files/ 14-Mar-2004 15:02 -
+scenario1.html 28-Feb-2004 18:58 50k
+scenario1_files/ 28-Feb-2004 16:48 -
+
+
+# PAGE 112: JR's Homepage - BattleTech - Mechs - Cataphract
+# FILE: pages/other_geocities/og112_de.geocities.com_reidemei_bt_mechs_cataphract_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/cataphract.html
+WAYBACK CAPTURE: 20091027030732
+FILE: pages/other_geocities/og112_de.geocities.com_reidemei_bt_mechs_cataphract_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Cataphract
+70 Tonnen
+Cataphract CTF-3D
+Sieht etwas zusammengest�ckelt aus, ist aber durchaus zu gebrauchen.
+Kampfwert: 4004
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+4
+Panzerwert: 176
+Bewaffnung
+eine Mydron Excel LB-X Autokanone/10
+eine General Motors Nova-5 Autokanone/5-Ultra
+vier mittelschwere Intek-Laser
+Zur�ck
+Last Modified: 2001-02-25 17:22:02
+
+
+# PAGE 113: BattleTech History: Page 2
+# FILE: pages/other_geocities/og113_geocities.com_area51_dreamworld_5615_bthistory2_html.html
+
+SOURCE: http://geocities.com/area51/dreamworld/5615/bthistory2.html
+WAYBACK CAPTURE: 20090830220032
+FILE: pages/other_geocities/og113_geocities.com_area51_dreamworld_5615_bthistory2_html.html
+
+Age of War (2398-2550):
+In 2398, a territorial dispute between the Capellan Confederation and the Free Worlds League erupted into a shooting war, as both ground and naval forces clashed in the Andurien system. This conflict was only the first of a dozen bloody but limited wars
+fought between 2398 and 2412 over ownership of key frontier wars, the first such wars in more than a century. A new era of bloody conflict had begun.
+In 2412, after a fierce battle in the Tintavel system resulted in thousands of civilian casualties, reppresentatives of the ten states of the Inner Sphere and the Periphery met in the city of New Olympia on the planet Ares to discuss a remarkable set of
+chivalric interstellar laws governing the conduct of war. Instead of attempting to prevent war, the Ares Conventions sought to legitimize its conduct, banning it in heavily populated areas and prohibiting military disruption of civlian economies. All six
+states of the Inner Sphere signed the agreement, but only two of the Periphery States did so.
+As a result of the Ares Conventions, war became almost a continuous fact of life in the 25th century. It was transformed, however. From being an awesomely destructive event, war was now a curious, stylized feint and counterfeint in which outmaneuvered
+forces often surrendered rather than fight unfavorable odds.
+Compliance with the Conventions was almost universal, drastically reducing the human and economic costs of war. Unfortunately, it also promoted war as a means of resolving even the most minor dispute. Throughout the next century and a half, the various
+interstellar states fought hundreds of little wars among themselves, all of them inconclusive. None of the governments were able to form either permanant, lasting alliances with one another or to establish long-term supremacy over its neighbors.
+Nevertheless, the hereditary governments of these states survived the years of violence surprisingly intact. The one exception came in 2459, when the childless, unmarried Lady Durant, leader of the Rim Worlds Republic, named Terens Amaris as her
+heir-apparent. In 2463, Lady Amaris succeeded Durant, and members of her line would rule in unbroken succession for almost three hundred years.
+The Terran Hegemony had its fair share of battles during the Age of War. In 2431, Director-General Richard Cameron ordered his army to seize the Kentares system from the Federated Suns, and in 2475, it crushed a Free Worlds League invasion force at
+Oriente. In general, however, the leaders of the Hegemony hoped to avoid conflict, attempting to consolidate their power economically and technologically. Whatever the Hegemony's intentions, the state also became militarily superior with the invention of
+the BattleMech in 2439. Derived from the mining 'Mechs of the previous century and using the same myomer technoloy to power their movement, Terra's BattleMechs soon demonstrated greater mobility and adaptability to environments than conventional armored
+vehicles. They were also more heavily armed, with a full inventory of conventional and energy weaponry. The other states of the Inner Sphere also coveted 'Mech technology, but it only began to spread after a Lyran Commonwealth commando raid on the
+Hegemony 'Mech-production facility on Hesperus II in 2455. The Hegemony maintained superiority in the field, evolving new and better designs with more mobility and weaponry at lower cost and higher efficiency. Perhaps because of its military might, the
+Hegemony began to assume the role of mediator as the 25th century drew to a close.
+Imperium and Reunification (2551-2600):
+A century and a half after the Age of War began, the Hegemony's role as mediator eventually brought an end to the wars through arbitration of a dispute between Houses Liao and Marik over the planet Andurien. In an irony of history, these same two
+combatants had fought over this world 150 years earlier, initiating the Age
+of War. Not only did Ian Cameron, 13th Director-General of the Hegemony, persuade the Capellan Confederation and Free Worlds League to sign peace agreements, but he earned the friendship of their leaders, Terrence Liao and Albert Marik. In 2556, the
+three states signed the Clasped Hands Agreement, a secret
+subtreaty to the Andurien peace accords. The secret pact established special trade relations and promises of non-agression. This led almost immediately to the Treaty of Geneva, which established these three as the founders of the Star League.
+Between 2556 and 2569, Cameron used his mediator's skill to hammer out similar agreements with the Federated Suns, Lyran Commonwealth, and the Draconis Combine, the other three states within the borders of the Inner Sphere. In 2571, Cameron and the
+rulers of the other five states had established a new, unified
+hegemony called the Star League. In exchange for their recognition of Ian Cameron as First Lord of the Star League and arbiter of League foreign policy, the League Articles granted each of the other five leaders a seat on the High Council, autonomy over
+all domestic policy matters, and official sanction of the existing line
+of succession. Most important, all now had free access to the Terran military research apparatus.
+The Periphery governments, on the other hand, wished to maintain their independence and resisted all diplomatic efforts to persuade them to join the League. These were the Outworlds Alliance, the Taurian Concordat, the Magistracy of Canopus, and the Rim
+Worlds Republic. Their traditions of autonomy were now centuries
+old, and they would fight to remain beyond the jurisdiction of the powerful Star League. The Periphery leaders began strengthening their militaries, knowing that confrontation was inevitable. In 2575, the Star League issued the Pollux Proclamation,
+ordering the Periphery states to join the League either voluntarily or or by
+dint of force. Two months later, the Periphery states rejected the demand outright. In the next several years, the two sides fought a number of skirmishes and battles, but all-out war against the Periphery was not declared until 2578.
+The Reunification War was a series of desperate campaigns that lasted 20 long years and claimed more soldier and civilian lives than the entire Age of War. It finally ended in 2596, following the final bloody campaign that led to the surrender of the
+Taurian Concordat. In 2597, the four conquered Periphery states became
+Territorial States of the Star League. The League immediately launched a vast public-relations campaign aimed at building popular support for membership among the people of the conquered territories. The effort was ultimately successful, with the League
+able to withdraw most of its garrison troops within ten years.
+The Good Years (2601-2750):
+During the 150 years following the Reunification War, the far-flung territories of the Star League experienced a new wave of scientific innovation and colonial expansion. To reduce the administrative problems caused by lengthy interstellar-communicatin
+lags, the Star League developed a vast and intricate network of communications relay stations employing FTL transmitters. Known as hyperpulse generators (HPGs), these transmitters were developed from technology based on Kearny-Fuchida hyperdrive
+principles. Research begun in 2615 came to fruition 15 years later when the first HPG message was successfully transmitted from Terra to the Lyran Commonwealth. The HPG was essentially a large "gun" that fired a high-frequency compressed pulse through
+K-F space at a target world. The pulse traveled the immense distance instantaneously, just like a faster-than-light spacecraft. Though the energy cost fo a single transmission was of the same magnitude as for a jump by an FTL ship, an HPG pulse could
+travel up to 50 light years, while a ship could jump a maximum of 30 light years. When completed, the system effectively cut the average communication time between Terra and the Periphery from more than a year to about six months. Communications time
+could be cut to days, but only at great cost.
+At the same time, League engineers developed a new, low-cost water-purification system. It was significantly cheaper to operate this system than to import water, making it economically feasible to settle Inner Sphere worlds previously ignored during the
+Exodus. The system also provided many settled worlds with an
+unexpected economic boom. The Ryan Cartel, the great iceship manufacturer and operator, was nearly driven bankrupt as fewer and fewer worlds relied on its service.
+By 2700, more than a thousand new worlds had been settled, and the Star League had expanded to control a sphere roughly 540 light years in diameter.
+In a final important development, engineers working to improe BattleMech mobility were able to develop an improved, more efficient myomer. This improvement finally made it possible to construct artifical "bionic" limbs of human size, as well as
+full-scale, super-string human exoskeletons for use in industry.
+Spurred by the adoption of a universal currency and the removal of the artifical trade barriers imposed by the Age of War, trade and commerce also boomed. As prosperity grew, Star League worlds became increasingly independent. With development and
+transportation costs low, many planets developed highly specialized economies that made them dependent on other worlds for basic commodities such as food, water-purification equipment, and replacement parts.
+Only on major political crisis occured during this golden age, and it was resolved fairly easily. In 2650, reports reached Terra that Tadeo Amaris, leader of the Rim Worlds Territorial-State, was expanding his personal army at an alarming rate. Michael
+Cameron, having recently succeeded to the title of First Lord of the Star League, convened a special meeting of the Star League High Council, whom he persuaded to issue an edict restricting te size of personal military forces that any League member could
+raise. To back up this administrative action, Cameron gave Amaris a warning by sending several Star League Defense Force BattleMech regiments to conduct extended maneuvers just beyond the boundary of the Rim Worlds. Shortly after, League intelligence
+confirmed that Amaris had apparently disbanded his extra regiments. In truth, Amaris and other state leaders continued in secret to strengthen their militia and reserves. Though the Star League represented apparent unity among the stars, member-states
+continued to fight "Hidden Wars" during this "golden age" of peace and prosperity.
+Crisis and Civil War (2751-2784):
+In February 2751, Simon Cameron, the fifth First Lord of the Star League, was accidentally killed during a mining-colony inspection on New Silesia, leaving his eight-year-old son Richard as sole heir. After deliberating for more than a month, the Star
+League High Council named young Richard as First Lord, but appointed
+Aleksandr Kerensky, commander of the Star League Defense Forces, as Regent and Protector. It soon became apparent, however, that the Council Lords perceived themselves as the Star League's true authority.
+During the ten years of the Regency, the Council passed two edicts that would have far-reaching consequences for the League's future. The first was a reversal of Michael Cameron's Edict of 2650. This new edict allowed each League member-state to double
+the strength of its private forces, thus initiating a period of general
+military buildup. The second granted each of the six member-States ruled by the Council Lords a greater share of League revenues, while boosting the tax assessments on the four Territorial States. Not surprisingly, this second action provoked immediate
+unrest and rebellion in the Periphery, forcing Kerensky to strongly reinforce the Regular Army BattleMechs garrisoned there.
+On February 9, 2762, First Lord Cameron reached his majority at age 18 and took his place on the Star League throne. A few days later, he issued Executive Order 156, ordering the complete disbandment of all private House armies. Enraged, the Council
+Lords wasted no time striking down the Order 156 as unconstitutional, eventually forcing young Cameron to rescind it. Only Stefan Amaris, ruler of the Rim Worlds State, supported Richard's initiative.
+Relations between the High Council and the First Lord further deteriorated when Richard dissolved the High Council in 2762, vowing to rule by decree. The next year Richard's Taxation Edict of 2763 further burdened the Periphery's finances, escalating
+civil unrest. When the people of the Periphery rejected the Edict,
+Richard ordered General Kerensky to the frontier to cow the Territories into submission. In 2764, Stefan Amaris signed a secret agreement with Richard, pledging to defend Terra in the event of trouble. When even more troops, including Cameron household
+units, were sent to the frontier following the secession of New Vandenberg and 17 other Periphery worlds in April 2765, the secret agreement seemed almost prophetic.
+By 2766, three-quarters of the Regular Army was engaged along the Periphery. On Terra, troops borrowed from Stefan's household guard replaced the Regular units sent to New Vandenberg, eventually outnumbering Regular forces remaining on Terra. In late
+December of that year, Amaris seized his chance, assassinating
+Lord Richard Cameron as well as every other man, woman, and child with a drop of Cameron blood, simultaneously moving his troops against Terra and the other worlds of the Terran Hegemony. On the first day, 95 of the 103 planets fell to the surprise
+attack. In January 2767, Amaris declared himself First Lord of the Star
+League. News of this coup did not reach Kerensky until May of 2767 when Stefan's forces completed their takeover of the Terran Member-State, and Amaris reopened communications contact. Kerensky immediately imposed a cease-fire with all Periphery realms
+except the Rim Worlds Republic, while declaring war
+against the usurper. Both Amaris and Kerensky called on the Council Lords to aid their cause, but none would commit to either side.
+In August 2767, Kerensky took the Rim Worlds Republic, then advanced on the Terran Hegemony worlds Amaris had captured. The ensuing struggle lasted twelve grueling years, but Kerensky's forces inexorably advanced from world to world, finally liberating
+Terra itself on September 3, 2779. On the last day of that month,
+Kerensky captured Amaris, who ordered all his troops to surrender. In retaliation for Stefan Amaris' murder of the Camerons, Kerensky executed the usurper and his entire family in November 2779. The civil war was over, but the Star League Army had taken
+horrifying losses, dropping from 486 divisions to 113. 0ne hundred million had died, four times that number were wounded, and ten times more left homeless. Equally disastrous was the severe damage to the interstellar communications network, the life
+blood of the Star League.
+Kerensky proclaimed himself Protector of the Realm once more, and invited the High Council to reconvene on Terra. Fearing Kerensky's popularity, the High Council immediately removed the general from his post as Protector, ordering him to disperse his
+Regular Army troops to create garrisons for the Terran Member-State worlds. The Council also appointed Jerome Blake as Minister of Communications, charging him with the restoration of the League's communications network, an effort that would succeed
+beyond the Lords' wildest intentions. Kerensky, meanwhile, returned to New Earth, temporary headquarters of the Star League army. Though his troops were ready to help him overthrow the High Council, Kerensky refused to betray the Star League, the only
+government that ever united humanity under one banner.
+The High Council, however, could make no boasts about unity. Each Council Lord asserted his own claim to the Star League throne, until all were exhausted by the futility of the struggle. On August 12, 2781, they officially dissolved the High Council,
+each Lord returning home determined to build his own army in order to seize power for himself. As the former Council Lords of the Star League built up their militaries, many remnants of Stefan Amaris' former regiments found new employment as mercenaries.
+Soon the Lords were attempting to buy the services of Regular Army regiments as well.
+When Kerensky attempted to prevent the leaders of the Great Houses from their recruitment efforts among the SLDF, they called for his resignation. Instead, he summoned more than 100 division commanders and an equal number of lesser officers to a secret
+meeting on New Earth, on February 14, 2784. After this meeting,
+quartermasters spent the next six months quietly acquiring more than 200 transports as well as supplies and parts. The precoccupied Council Lords took no heed until mid-summer when they began to notice troop movements in the Periphery. On July 8,
+Kerensky flashed a one-word order to the ships assembled at the New Earth jump point and to those assembled above 50 other stars throughout the Inner Sphere. The one word was "Exodus." More than a thousand ships made jumps that day. On November 5, this
+massive fleet had made its way to the New Samarkand system in the Draconis Combine. Eighty percent of the Star League army had chosen to join their fates to that of Kerensky. It took a whole day for the enormous armada to make its combined jumps out of
+the system. From that day on, Kerensky and his fleet disappeared into the dark embrace of the Periphery, apparently abandoning the Inner Sphere forever.
+Pages
+[ 1 ]
+[ 3 ]
+[ Home ]
+[ Audio Tracks ]
+[ BattleTech History ]
+[ Cheats ]
+[ Crests ]
+[ Editors ]
+[ Maps ]
+[ Patches ]
+[ Regions and Planets ]
+
+
+# PAGE 114: BattleTech History: Page 1
+# FILE: pages/other_geocities/og114_geocities.com_area51_dreamworld_5615_bthistory1_html.html
+
+SOURCE: http://geocities.com/area51/dreamworld/5615/bthistory1.html
+WAYBACK CAPTURE: 20090901185758
+FILE: pages/other_geocities/og114_geocities.com_area51_dreamworld_5615_bthistory1_html.html
+
+By the 31st century, humanity has spread to thousands of worlds, while a handful of powerful empires wage continual war for the right to rule the stars. Foremost among the weapons used in that struggle are BattleMechs. Loaded with autocannons,
+missile launchers, lasers, and charged-particle beam weapons, these
+fusion-powered war machines of articulated armor stand upward of ten meters high. Piloting them are MechWarriors, the best, most intensively trained men and women available. Like the armored knights of an earlier age, MechWarriors are popular heroes, and
+their exploits are the stuff of legends.
+Breakthrough (2001-2100):
+At the beginning of the 21st century, life on Terra had not changed much from what it had been at the close of the 20th century. Despite attempts at reconciliation in the 1990s, the planet's two giant superpowers still opposed one another, but now their
+tangled web of weaponry stretched outward into space. Over the next 100 years, however, the situation changed dramatically. By the end of the 21st century, the people of Terra stood poised in apparent unity on the brink of their first expansion into the
+stars.
+Politically, humanity's new age began in 2011 when the bloody Second Soviet Civil War tore that nation permanantly asunder. As the Soviet strife threatened to bring the rest of the planet to the brink of nuclear war, a joint force of North American and
+Western European troops intervened to end hostilities in 2014. This
+outcome greatly strengthened political ties between nations of the Western Alliance, resulting in a formal unification of Western military forces. By 2024, the Western Alliance included Japan, the newly liberated Eastern European nations, and the
+now-separate seven Russian states. Replacing the defunct United Nations as a world forum was the Alliance Parliament. As a vigorous sponsor of scientific research and space-exploration activities, the Alliance handsomely rewarded similar efforts by its
+member states.
+As the economic benefits of Alliance membership became obvious, nation after nation petitioned the Alliance for membership status. By 2086, the Western Alliance had become the Terran Alliance, embracing more than 120 member-states. A complex formula
+based on date of entry, wealth, population, and military power determined each member's voting strength in Parliament.
+The 21st century was an age of unsurpassed scientific innovation, most notably the development of fusion power as a major source of power. Alliance scientists built the first full-scale fusion reactor in 2020, and sent the first fusion-powered spacecraft
+from Terra to Mars in 2027. The voyage took only 14 days, a fraction of the
+five months the trip had previously required. Because of the fusion-power plant's efficiency, space vessels could now maintain higher-acceleration burns for much longer periods.
+The development of efficient fusion drives made possible the first widespread exploration of Terra's star system. By 2050, the Alliance had scientific outposts throughout the Sol system, had dispatched unmanned interstellar probes to Tau Ceti, Epsilon
+Eridani, and Epsilon Indi. By this time, private multinational
+corporations also began to participate in spacefaring activity, establishing mining colonies in the asteroid belt, and then transporting entire asteroids from the belt to the Terra-Moon system. These corporations also engaged in technological research
+that resulted in breakthroughs such as the development of dense-but-lightweight materials for spacecraft and space-station construction and a variety of small, portable fusion reactors for equipment use.
+Not all the breakthrough research of the 21st century took immediate effect, however. Working together at Stanford University, America's Thomas Kearny and Japan's Takayoshi Fuchida published a series of papers from 2018-2021 that attacked the theoretical
+underpinnings of modern physics. The scientific community ridiculed their work, and both men died in obscurity before the century was half over. As had been the case with so many innovators, only future generations would respect and honor the value of
+these two men's daring research. It would be another 80 years before their theories would come to fruition.
+Meanwhile, medical prosthetics research had led to the development of polyacetene fibers called "myomers." Under the influence of electricity, bundles of these fibers would contract strongly, like muscles. Unfortunately, the minimum bundle length
+required for the process was far longer than any human limb. This line of research would lie fallow for the next three centuries.
+Exodus (2102-2313):
+In 2102, scientists announced the greatest scientific breakthrough of the last two centuries, the theoretical prototype for a faster-than-light starship. Ironically, their work was based on the once-scorned theories of Kearny and Fuchida. The Terran
+Parliament authorized the Deimos Project, a crash program to develop an FTL drive. Although the Deimos project culminated in the maiden voyage of the first FTL ship to Tau Ceti in 2108, the billions spent on it created resentment and even rioting in some
+of the poorer Alliance member-states. This rift in the apparent unity of Terra was never completely repaired and the struggle between the "haves" and "have-nots" would continue to plague the Alliance.
+Shortly afterward, Alliance shipyards began producing FTL-drive ships. By 2116, the first permanant space colony was established on Tau Ceti IV (New Earth).
+As engineering improvements reduced the cost of building FTL ships, corporations and even dissident private groups began to acquire their own vessels to exploit the seemingly limitless potential of the stars. The Terran Parliament soon acted to place
+colonization under its sole authority, passing laws requiring that all ships have a Terran naval escort, and placing all colonies under Terran jurisdiction in the form of an Alliance-appointed governor. In 2172, the first Alliance Grand Survey reported
+the existence of more than 100 settled human colonies spread across a sphere 80 light years in diameter. The fourth survey, conducted in 2235, recorded
+the settlement of more than 600 worlds.
+As more and more planets were settled, the colonists began to encounter the problem of impure water supplies suitable neither for human consumption nor for irrigation. As the costs of water purification equipment were prohibitive for most colony worlds,
+the lack of potable water tended to discourage new exploration. In
+2177, however, entrepreneur Rudolph Ryan patented a process for transforming interplanetary tankers into FTL-driven "iceships" able to quickly transport huge icebergs across interstellar space. Within a few short years, the Ryan Cartel became the single
+most profitable enterprise within the Alliance, and its iceships stimulated the colonization of many worlds previously believed only marginally habitable.
+With each expansion of human-occupied space, the time needed to transmit messages to and from Terra also increased, making it difficult for Parliament to administer colony worlds directly. This forced the Alliance to delegate more authority to its
+appointed governors, who, in turn, had to grant extensive home-rule
+authority to colonists. When a coalition of colonies along the outer reaches of known space declared its independence in 2355, there began a bitter, 18-month battle with Terra, which became known as the Outer Reaches Rebellion. Much to its surprise, the
+Terran government lacked both the military resources and the political
+support needed to crush the rebellion.
+The loss of these rebel worlds set off a political crisis within the Alliance that ultimately resulted in a vote of no-confidence against the ruling Expansionist Party. Upon taking power, the new Liberal government withdrew Terran troops and
+administrators from all frontier worlds, granting the colonies independence, whether they wanted it or not. This isolationist policy soon proved just as unpopular as expansionism because of the resulting political turmoil and economic upheaval. By 2242,
+the boundary of Alliance holdings was no more than 30 light years from Sol, a single jump by an FTL- ship. For the next 70 years, neither major political party was able to establish parliamentary control on Terra, and their respective regimes alternated,
+falling as quickly as they rose.
+To escape the constant political unrest and economic hard times, many of Terra's best and brightest began to migrate to the now-independent colonies during the latter half of the 23rd century. Later historians dubbed this period "the Exodus." Terrans
+colonized more than 1500 new planets during the Exodus, extending the borders of human-occupied space to more than 150 light years from Sol. With more and more of Terra's resources devoted to colonization, scientific research lagged. On the struggling
+colony worlds, too, the colonists were too pressed with the problems of survival to think much about developing new technology.
+Meanwhile, some of the ex-colonies were attempting to consolidate their independence by banding together for mutual support. In 2271, the Treaty of Marik was signed by three minor heads of state. Thus was born the Free Worlds League, the first of the
+great federations that would one day vie for power and dominion over all the rest.
+Consolidation (2314-2398):
+The Terran Alliance ultimately collapsed beneath the weight of its own discontent in September 2314. When a short, vicious war broke out between rival Expansionist and Liberal factions, Fleet Admiral James McKenna intervened with Alliance military forces
+to halt the conflict.
+McKenna was a proud, charismatic career officer with a spotless military record and a long family heritage of service to the Terran Alliance (and the Western Alliance before it). He was the archtypical hero, appearing at a critical juncture and turning
+the tide of history in a new direction. McKenna was determined to restore his native Terra to its former proud position as leader and progenitor of "Homo stellaris." After dissolving the Alliance, he declared himself ruler of a new state, the Terran
+Hegemony. Under his leadership, the Hegemony embarked on an active and campaign to restore Terra's political control over its former colonies.
+By the time of McKenna's death in 2339, the Hegemony had used military, political, and economic means to reassert its authority over more than 100 worlds.
+In 2340, Michael Cameron, McKenna's nephew, was elected to succeed his uncle as Director-General. During Cameron's term of office, the Hegemony engaged in an ambitious government-sponsored research effort. The first significant product of these efforts
+was the development of a prototype WorkMech, a fusion-powered mining vehicle that reproduced body movements through artificial muscle structure based on the myomer technology developed back in the 21st century. The reemergence of Terra as both a
+political and scientific force created a new era of detente and relatively peaceful development for the whole human sphere.
+Starting with the Crucis Pact of 2317, a number of mutual-defense leagues and trade agreements similar to the Treaty of Marik were signed among worlds. Although most of these agreements granted member-worlds total sovereignty over internal matters, they
+also allowed more developed colonies to control poorer, younger neighbors. By the time the Hegemony and other states of the Inner Sphere undertook the Grand Survey of 2389, ten separate states with strong central governments had emerged, each controlling
+worlds within communications range of their capitals. Six strong states had emerged in the "Inner Sphere," and other, smaller governments had sprung up at the fringes of colonized space, now known as "the Periphery." There were, however, frequent
+disputes over border worlds, especially those with ample water or mineral resources. This tended to make the boundaries of the various states a matter of tension or even war. As confrontations over these planets grew more frequent, an arms race followed,
+further exacerbating tensions throughout human space.
+Though the other federations and states tried to follow the lead of the Hegemony in supporting new research facilities, most lagged behind. In one respect, however, the other governments mirrored the Hegemony absolutely: the creation of a hereditary
+leadership, embodied in a single ruling family. Commenting on this, social
+historians have argued that the dynastic form of rule probably offered a comforting reassurance after the chaos of the Exodus years.
+Pages
+[ 2 ]
+[ 3 ]
+[ Home ]
+[ Audio Tracks ]
+[ BattleTech History ]
+[ Cheats ]
+[ Crests ]
+[ Editors ]
+[ Maps ]
+[ Patches ]
+[ Regions and Planets ]
+
+
+# PAGE 115: JR's Homepage - BattleTech - Mechs - Locust
+# FILE: pages/other_geocities/og115_de.geocities.com_reidemei_bt_mechs_locust_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/locust.html
+WAYBACK CAPTURE: 20091027030812
+FILE: pages/other_geocities/og115_de.geocities.com_reidemei_bt_mechs_locust_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Locust
+20 Tonnen
+Locust LCT-3M
+Der Standard-Scout-Mech der Inneren Sph�re.
+Kampfwert: 855
+Bewegungspunkte
+Gehen:
+8
+Laufen:
+12
+Springen:
+0
+Panzerwert: 53
+Bewaffnung
+ein mittelschwerer Martell-Laser
+ein V�lkers Parasol-Raketenabwehrsystem
+vier leichte Magna-Laser
+Zur�ck
+Last Modified: 2001-02-25 17:21:54
+
+
+# PAGE 116: Index of /brother_bs/battletech
+# FILE: pages/other_geocities/og116_de.geocities.com_brother_bs_battletech_s_a.html
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/?S=A
+WAYBACK CAPTURE: 20091027001551
+FILE: pages/other_geocities/og116_de.geocities.com_brother_bs_battletech_s_a.html
+
+Index of /brother_bs/battletech
+Name Last modified Size Description
+Parent Directory 04-May-2009 05:20 -
+batu.html 25-Sep-2002 08:45 2k
+jagatai.html 25-Sep-2002 08:46 2k
+ontos.html 25-Sep-2002 08:47 2k
+demolisher2.html 25-Sep-2002 08:45 2k
+behemoth.html 25-Sep-2002 08:45 2k
+albatross.html 25-Sep-2002 08:44 2k
+kurita.html 25-Sep-2002 08:46 2k
+nightgyr.html 25-Sep-2002 08:47 2k
+wespe.html 25-Sep-2002 08:47 2k
+kriegshammer.html 25-Sep-2002 08:46 2k
+ostscout.html 25-Sep-2002 08:47 2k
+fenris.html 25-Sep-2002 08:45 2k
+katamaran.html 25-Sep-2002 08:46 2k
+koshi.html 25-Sep-2002 08:46 2k
+masakari.html 25-Sep-2002 08:46 2k
+daishi.html 25-Sep-2002 08:45 2k
+ball11.gif 25-Sep-2002 08:45 3k
+mobileshq.html 25-Sep-2002 08:46 3k
+kurita.jpg 25-Sep-2002 08:46 3k
+batu.jpg 25-Sep-2002 08:45 3k
+jagatai.jpg 25-Sep-2002 08:46 3k
+behemoth.jpg 25-Sep-2002 08:45 4k
+battletech.html 27-Sep-2002 07:22 4k
+ostscout.jpg 25-Sep-2002 08:47 5k
+wespe.jpg 25-Sep-2002 08:47 5k
+koshi.jpg 25-Sep-2002 08:46 5k
+ontos.jpg 25-Sep-2002 08:47 5k
+demolisher2.jpg 25-Sep-2002 08:45 5k
+masakari.jpg 25-Sep-2002 08:46 5k
+katamaran.jpg 25-Sep-2002 08:46 6k
+daishi.jpg 25-Sep-2002 08:45 6k
+kriegshammer.jpg 25-Sep-2002 08:46 6k
+albatross.jpg 25-Sep-2002 08:44 6k
+mobileshq.jpg 25-Sep-2002 08:46 7k
+nightgyr.jpg 25-Sep-2002 08:47 7k
+fenris.jpg 25-Sep-2002 08:46 7k
+hintergrund.jpg 25-Sep-2002 08:46 19k
+
+
+# PAGE 117: JR's Homepage - BattleTech - Mechs - Zeus
+# FILE: pages/other_geocities/og117_de.geocities.com_reidemei_bt_mechs_zeus_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/zeus.html
+WAYBACK CAPTURE: 20091027030742
+FILE: pages/other_geocities/og117_de.geocities.com_reidemei_bt_mechs_zeus_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Zeus
+90 Tonnen
+Zeus ZEU-9S
+Der Stolz des Lyranischen Commonwealth.
+Kampfwert: 5294
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+0
+Panzerwert: 197
+Bewaffnung
+eine Defiance 1001-Extremreichweiten-Partikelprojektorkanonen
+eine schwerer Zyklop XII-Extremreichweitenlaser
+eine Coventry Star Fire-LSR 15er-Lafette
+zwei mittelschwere Defiance P5M-Impulslaser
+Zur�ck
+Last Modified: 2001-02-25 17:25:50
+
+
+# PAGE 118: JR's Homepage - BattleTech - Mechs - Piranha
+# FILE: pages/other_geocities/og118_de.geocities.com_reidemei_bt_mechs_piranha_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/piranha.html
+WAYBACK CAPTURE: 20091027030826
+FILE: pages/other_geocities/og118_de.geocities.com_reidemei_bt_mechs_piranha_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Piranha
+20 Tonnen
+Piranha
+Eine interessante Konstruktion, die im Nahkampf mit ihren zw�lf MGs ein t�dlicher Gegner
+selbst f�r doppelt so schwere Mechs ist.
+Kampfwert: 1037
+Bewegungspunkte
+Gehen:
+9
+Laufen:
+14
+Springen:
+0
+Panzerwert: 64
+Bewaffnung
+zwei mittelschwere Extremreichweitenlaser
+ein leichter Extremreichweitenlaser
+zw�lf Maschinengewehre
+Zur�ck
+Last Modified: 2001-02-25 17:24:02
+
+
+# PAGE 119: JR's Homepage - BattleTech - Mechs - Nobori-nin
+# FILE: pages/other_geocities/og119_de.geocities.com_reidemei_bt_mechs_nobori_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/nobori.html
+WAYBACK CAPTURE: 20091027030742
+FILE: pages/other_geocities/og119_de.geocities.com_reidemei_bt_mechs_nobori_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Nobori-nin
+50 Tonnen
+Nobori-nin Prime
+Die Prim�rkonfiguration gibt einen ausgezeichneten AllroundMech f�r ausgedehnte
+K�mpfe.
+Kampfwert: 3522
+Bewegungspunkte
+Gehen:
+5
+Laufen:
+8
+Springen:
+5
+Panzerwert: 169
+Bewaffnung
+eine 10er Langstreckenraketenlafette mit Artemis IV
+vier mittelschwere Extremreichweitenlaser
+eine 6er Blitz-Kurzstreckenraketenlafette
+eine Autokanone/2-Ultra
+ein Flammer
+ein Raketenabwehrsystem
+ein Zielerfassungssystem
+ein W�chter ECM-St�rsystem
+Splitterkapseln
+Zur�ck
+Last Modified: 2001-02-25 17:23:42
+
+
+# PAGE 120: JR's Homepage - BattleTech - Mechs - Catapult
+# FILE: pages/other_geocities/og120_de.geocities.com_reidemei_bt_mechs_catapult_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/catapult.html
+WAYBACK CAPTURE: 20091027030755
+FILE: pages/other_geocities/og120_de.geocities.com_reidemei_bt_mechs_catapult_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Catapult
+65 Tonnen
+Catapult CPLT-C3
+Ein ArtillerieMech, leider etwas wenig Munition.
+Kampfwert: 3238
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+4
+Panzerwert: 160
+Bewaffnung
+ein Luxor Artillerie 1-Arrow IV-Raketenabschu�system
+vier mittelschwere MartelI-Laser
+Zur�ck
+Last Modified: 2001-02-25 17:22:02
+
+
+# PAGE 121: JR's Homepage - BattleTech - Mechs - Archer
+# FILE: pages/other_geocities/og121_de.geocities.com_reidemei_bt_mechs_archer_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/archer.html
+WAYBACK CAPTURE: 20091027030816
+FILE: pages/other_geocities/og121_de.geocities.com_reidemei_bt_mechs_archer_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Archer
+70 Tonnen
+Archer ARC-4M
+Ein in der ganzen Inneren Sph�re vertretener
+ArtillerieMech.
+Kampfwert: 4098
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+0
+Panzerwert: 216
+Bewaffnung
+zwei Doombud-LSR 20er-Lafetten mit Artemis IV
+vier mittelschwere Deverse Optics Type 18-Laser
+Zur�ck
+Last Modified: 2001-02-25 17:19:24
+
+
+# PAGE 122: JR's Homepage - BattleTech - Mechs - Thunderbolt
+# FILE: pages/other_geocities/og122_de.geocities.com_reidemei_bt_mechs_thunderbolt_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/thunderbolt.html
+WAYBACK CAPTURE: 20091027030732
+FILE: pages/other_geocities/og122_de.geocities.com_reidemei_bt_mechs_thunderbolt_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Thunderbolt
+65 Tonnen
+Thunderbolt TDR-7M
+Ein erprobter Angriffsmech.
+Kampfwert: 4242
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+0
+Panzerwert: 206
+Bewaffnung
+ein schwerer Diverse Optics Sunbeam-Extremreichweitenlaser
+eine Delta Dart-LSR 15er-Lafette
+drei mittelschwere Diverse Optics Type 18-Laser
+eine Hovertec Blitz-KSR 2er-Lafette
+zwei V�lkers 200-Maschinengewehre
+Zur�ck
+Last Modified: 2001-02-25 17:24:50
+
+
+# PAGE 123: JR's Homepage - BattleTech - Mechs - Masakari
+# FILE: pages/other_geocities/og123_de.geocities.com_reidemei_bt_mechs_masakari_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/masakari.html
+WAYBACK CAPTURE: 20091027030738
+FILE: pages/other_geocities/og123_de.geocities.com_reidemei_bt_mechs_masakari_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Masakari
+85 Tonnen
+Masakari Prime
+Mit vier an einen Feuerleitcomputer gekoppelten ER-PPKs wohl kaum zu �bertreffen.
+Kampfwert: 7107
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+0
+Panzerwert: 259
+Bewaffnung
+vier Extremreichweiten-Partikelprojektorkanonen
+eine 10er Langstreckenraketenlafette
+ein Feuerleitcomputer
+Zur�ck
+Last Modified: 2001-02-25 17:23:42
+
+
+# PAGE 124: JR's Homepage - BattleTech - Mechs - Warhammer
+# FILE: pages/other_geocities/og124_de.geocities.com_reidemei_bt_mechs_warhammer_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/warhammer.html
+WAYBACK CAPTURE: 20091027030739
+FILE: pages/other_geocities/og124_de.geocities.com_reidemei_bt_mechs_warhammer_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Warhammer
+70 Tonnen
+Warhammer WHM-7M
+Eine gelungene Konstruktion, wenn man auch etwas auf die W�rme achten mu� und die
+Panzerung etwas knapp gehalten ist.
+Kampfwert: 4824
+Bewegungspunkte
+Gehen:
+4
+Laufen:
+6
+Springen:
+0
+Panzerwert: 160
+Bewaffnung
+zwei Fusion Langzahn-Extremreichweiten-Partikelprojektorkanonen
+eine Shannon SH-60 60 mm-KSR 6er-Lafette
+zwei mittelschwere Martell-Laser
+ein Lindblad Shotgun-Raketenabwehrsystem
+ein Lindblad LFN-Maschinengewehr
+Zur�ck
+Zur�ck
+Last Modified: 2001-02-26 17:27:14
+
+
+# PAGE 125: JR's Homepage - BattleTech - Mechs - Crossbow
+# FILE: pages/other_geocities/og125_de.geocities.com_reidemei_bt_mechs_crossbow_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/crossbow.html
+WAYBACK CAPTURE: 20091027030812
+FILE: pages/other_geocities/og125_de.geocities.com_reidemei_bt_mechs_crossbow_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Crossbow
+65 Tonnen
+Crossbow Prime
+Als reiner ArtillerieMech ist diese Variante ziemlich hilflos, sollte der Feind
+durchbrechen oder die Munition ersch�pft sein.
+Kampfwert: 3577
+Bewegungspunkte
+Gehen:
+5
+Laufen:
+8
+Springen:
+0
+Panzerwert: 192
+Bewaffnung
+zwei 20er Langstreckenraketenlafetten mit Artemis IV
+Zur�ck
+Last Modified: 2001-02-25 17:22:00
+
+
+# PAGE 126: JR's Homepage - BattleTech - Mechs - Scorpion
+# FILE: pages/other_geocities/og126_de.geocities.com_reidemei_bt_mechs_scorpion_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/scorpion.html
+WAYBACK CAPTURE: 20091027030738
+FILE: pages/other_geocities/og126_de.geocities.com_reidemei_bt_mechs_scorpion_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Scorpion
+55 Tonnen
+Scorpion SCP-10
+Ein vierbeiniger Mech, eine �u�erst seltene Konstruktion.
+Kampfwert: 2865
+Bewegungspunkte
+Gehen:
+6
+Laufen:
+9
+Springen:
+0
+Panzerwert: 112
+Bewaffnung
+eine Magna Feuerstern-Extremreichweiten-Prtikelprojektorkanone
+eine Marvel Six-Load-KSR 6er-Lafette
+Zur�ck
+Zur�ck
+Last Modified: 2001-02-26 17:26:50
+
+
+# PAGE 127: JR's Homepage - BattleTech - Mechs - Vulture
+# FILE: pages/other_geocities/og127_de.geocities.com_reidemei_bt_mechs_vulture_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/vulture.html
+WAYBACK CAPTURE: 20091027030743
+FILE: pages/other_geocities/og127_de.geocities.com_reidemei_bt_mechs_vulture_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Vulture
+60 Tonnen
+Vulture A
+Auf Nahkampfdistanz ist diese Konfiguration mit ihren sechs 6er KSR t�dlich.
+Kampfwert: 3938
+Bewegungspunkte
+Gehen:
+5
+Laufen:
+8
+Springen:
+0
+Panzerwert: 163
+Bewaffnung
+eine Extremreichweiten-Partikelprojektorkanone
+eine LB-X Autokanone/5
+sechs 6er Kurzstreckenraketenlafette
+Zur�ck
+Last Modified: 2001-02-25 17:25:18
+
+
+# PAGE 128: JR's Homepage - BattleTech - Mechs - Black Hawk
+# FILE: pages/other_geocities/og128_de.geocities.com_reidemei_bt_mechs_blackhawk_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/blackhawk.html
+WAYBACK CAPTURE: 20091027030723
+FILE: pages/other_geocities/og128_de.geocities.com_reidemei_bt_mechs_blackhawk_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Black Hawk
+50 Tonnen
+Black Hawk Prime
+Mit zw�lf mittelschweren ER-Lasern bewaffnet hat der Black Hawk Prime gro�e
+W�rmeprobleme, kann aber auch verdammt viel austeilen.
+Kampfwert: 4305
+Bewegungspunkte
+Gehen:
+5
+Laufen:
+8
+Springen:
+5
+Panzerwert: 160
+Bewaffnung
+zw�lf mittelschwere Extremreichweitenlaser
+Zur�ck
+Last Modified: 2001-02-25 17:19:20
+
+
+# PAGE 129: JR's Homepage - BattleTech - Mechs - Urbanmech
+# FILE: pages/other_geocities/og129_de.geocities.com_reidemei_bt_mechs_urbanmech_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/urbanmech.html
+WAYBACK CAPTURE: 20091027030755
+FILE: pages/other_geocities/og129_de.geocities.com_reidemei_bt_mechs_urbanmech_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Urbanmech
+30 Tonnen
+Urbanmech UM-R63
+Zu nichts weiter zu gebrauchen als zum
+Stadtkampf, und selbst daf�r nur bedingt.
+Kampfwert: 1304
+Bewegungspunkte
+Gehen:
+2
+Laufen:
+3
+Springen:
+2
+Panzerwert: 96
+Bewaffnung
+eine Mydron Excel LB-X Autokanone/10
+ein leichter Magna 200P-Impulslaser
+ein leichter Harmon-Laser
+Zur�ck
+Last Modified: 2001-02-25 17:25:04
+
+
+# PAGE 130: JR's Homepage - BattleTech - Mechs - Mad Cat
+# FILE: pages/other_geocities/og130_de.geocities.com_reidemei_bt_mechs_madcat_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/mechs/madcat.html
+WAYBACK CAPTURE: 20091027030805
+FILE: pages/other_geocities/og130_de.geocities.com_reidemei_bt_mechs_madcat_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Mad Cat
+75 Tonnen
+Mad Cat Prime
+Kein anderer Mech steht so f�r die �berlegenheit der Clans.
+Kampfwert: 5897
+Bewegungspunkte
+Gehen:
+5
+Laufen:
+8
+Springen:
+0
+Panzerwert: 230
+Bewaffnung
+zwei schwere Extremreichweitenlaser
+zwei 20er Langstreckenraketenlafetten
+zwei mittelschwere Extremreichweitenlaser
+ein mittelschwerer Impulslaser
+ein leicher Extremreichweitenlaser
+zwei Maschinengewehre
+Zur�ck
+Zur�ck
+Last Modified: 2001-02-26 17:26:28
+
+
+# PAGE 131: Index of /jrients/battletech/scenario1_files
+# FILE: pages/other_geocities/og131_geocities.com_jrients_battletech_scenario1_files.html
+
+SOURCE: http://geocities.com/jrients/battletech/scenario1_files/
+WAYBACK CAPTURE: 20091027135639
+FILE: pages/other_geocities/og131_geocities.com_jrients_battletech_scenario1_files.html
+
+Index of /jrients/battletech/scenario1_files
+Name Last modified Size Description
+Parent Directory 14-Mar-2004 15:03 -
+image001.jpg 28-Feb-2004 16:39 4k
+image002.jpg 28-Feb-2004 16:39 4k
+image003.jpg 28-Feb-2004 16:39 4k
+image004.jpg 28-Feb-2004 16:39 5k
+image005.jpg 28-Feb-2004 16:39 3k
+image006.jpg 28-Feb-2004 16:39 3k
+image008.gif 28-Feb-2004 16:39 3k
+image009.jpg 28-Feb-2004 16:39 34k
+image010.jpg 28-Feb-2004 16:39 8k
+image011.jpg 28-Feb-2004 16:40 49k
+image012.jpg 28-Feb-2004 16:40 10k
+image013.jpg 28-Feb-2004 16:40 39k
+image014.jpg 28-Feb-2004 16:40 10k
+image015.jpg 28-Feb-2004 16:40 35k
+image016.jpg 28-Feb-2004 16:45 9k
+image017.jpg 28-Feb-2004 16:45 38k
+image018.jpg 28-Feb-2004 16:45 7k
+image019.jpg 28-Feb-2004 16:45 50k
+image020.jpg 28-Feb-2004 16:45 4k
+image021.jpg 28-Feb-2004 16:45 5k
+image022.jpg 28-Feb-2004 16:45 26k
+image023.jpg 28-Feb-2004 16:45 4k
+image024.jpg 28-Feb-2004 16:45 35k
+image025.jpg 28-Feb-2004 16:45 4k
+image026.jpg 28-Feb-2004 16:45 41k
+image027.jpg 28-Feb-2004 16:45 8k
+image028.jpg 28-Feb-2004 16:45 42k
+image029.jpg 28-Feb-2004 16:45 12k
+image030.jpg 28-Feb-2004 16:45 36k
+image031.jpg 28-Feb-2004 16:45 8k
+image032.jpg 28-Feb-2004 16:45 32k
+image033.jpg 28-Feb-2004 16:45 5k
+image034.jpg 28-Feb-2004 16:45 34k
+image035.jpg 28-Feb-2004 16:45 6k
+image036.jpg 28-Feb-2004 16:48 4k
+image037.jpg 28-Feb-2004 16:48 6k
+image038.jpg 28-Feb-2004 16:48 55k
+image039.jpg 28-Feb-2004 16:48 5k
+image040.png 28-Feb-2004 16:48 25k
+image041.jpg 28-Feb-2004 16:48 81k
+image042.jpg 28-Feb-2004 16:48 8k
+image043.jpg 28-Feb-2004 16:48 78k
+
+
+# PAGE 132: JR's Homepage - BattleTech - B�cher 11 - 20
+# FILE: pages/other_geocities/og132_de.geocities.com_reidemei_bt_books_book_2_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/books/book_2.html
+WAYBACK CAPTURE: 20090727162609
+FILE: pages/other_geocities/og132_de.geocities.com_reidemei_bt_books_book_2_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Top
+© 1998-2001
+Jan Reidemeister
+BattleTech B�cher 11-20
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Nummer
+Titel
+Autor
+11
+Blutiges Verm�chtnis
+Michael A.
+Stackpole
+12
+Dunkles Schicksal
+Michael A. Stackpole
+13
+Clankrieger
+Robert Thurston
+14
+Blutrecht
+Robert Thurston
+15
+Falkenwacht
+Robert Thurston
+16
+Wolfsrudel
+Robert N. Carette
+17
+Nat�rliche Auslese
+Michael A. Stackpole
+18
+Das Antlitz des Krieges
+Chris Kubasik
+19
+Stahlgladiatoren
+James D. Long
+20
+Die Stunde der Helden
+J. Andrew Keith
+Band 11
+Blutiges Verm�chtnis
+Michael A. Stackpole
+Zweiter Teil der 'Das Blut der Kerensky'-Trilogie
+Originaltitel: Blood legacy
+ISBN 3-453-05397-4
+"Die Clan-Invasoren haben ihr n�chstes Ziel ausgemacht - Luthien, die
+Zentralwelt des Draconis-Kombinats. Haus Kurita mu� auf seiner Heimatwelt
+ums nackte �berleben k�mpfen.
+Hanse Davion sieht sich einer Situation gegen�ber, die er nicht zu
+erhoffen wagte ... die endg�ltige Niederlage des Drachen - Haus Kuritas.
+Soll er seinen andersweitig besch�ftigten Gegner �berfallen und den Feind
+ausl�schen, gegen den seine Familie seit �ber 300 Jahren Krieg f�hrt?
+Oder soll er ein Mit-Haus der Inneren Sph�re gegen
+einen Feind unterst�tzen, den Davion und das Vereinigte Commonwealth
+vielleicht sonst nicht besiegen k�nnten?
+Seit sie in der Inneren Sph�re aufgetaucht sind,
+sind die Clans von einer Welt zur n�chsten
+vorger�ckt, ohne die Kr�fte, die sich ihnen entgegenstellten, auch nur zu
+beachten, ihre Technik ist allem �berlegen, was die
+Innere Sph�re aufzubieten hat. Sie sind durch bewu�te
+Selektion f�r den Kampf gez�chtet. Sie scheinen unaufhaltsam.
+ComStar, die halbmystische Sekte, die das interstellare Kommunikationsnetz
+kontrolliert, versucht eine Situation herbeizuf�hren, die Davion, Kurita
+und die Clans in einen Krieg schleudert, an dessen
+Ende ComStar �ber den bewohnten Weltraum des alten Sternenbundes herrschen
+kann."
+Wolfs Dragoner haben alle Nachfolgef�rsten nach Outreach eingeladen. Dort
+er�ffnet Jaime Wolf der Inneren Sph�re , wer sie und
+die Clans sind. Sie sind die Nachfahren der
+Sternenbundarmee, die unter General Aleksandr Kerensky das von Menschen
+besiedelte All verlie�, um dem Streit und den Machtk�mpfen der
+Nachfolgef�rsten auszuweichen, die jetzt zur�ckkehren um den Sternenbund zu
+erneuern.
+Danach schl�gt Jaime Wolf eine Zusammenarbeit zwischen den verfeindeten
+F�rsten vor, da dies die einzige Chance f�r das �berleben der
+Inneren Sph�re ist. Dazu stellen die Dragoner
+Omni-Technologie zur Verf�gung.
+Victor Steiner-Davion, Hohiro Kurita, Kai Allard-Liao, Sun-Tzu Liao und
+Ragnar Magnusson, die Erben der Nachfolgef�rsten, werden von den Dragonern
+ausgebildet. Nach anf�nglichen Spannungen hat der Plan sogar Erfolg und die
+Nachfolgef�rsten schlie�en mit Ausnahme Liaos B�ndnisse, um den
+Clans entgegenzutreten.
+Phelan Wolf, der von den Clans gefangengenomme Kell,
+bereitet sich auf sein Kriegerpr�fung vor. Von den Wahrgebohrenen Kriegern
+der Clans verachtet, hat er es schwer, und ohne die Hilfe und Unterst�tzung
+von Freunden w�rde er es nicht schaffen. Schlie�lig besiegt er in seinem
+Positionskampf zwei Gegner, wodurch er zum Mech Krieger des
+Wolfclans wird.
+W�hrendessen w�hlen die Clans einen neuen IlKahn, den
+alleinigen F�hrer der Invasion. Durch die Erfolge der Wolfclans wird Kahn
+Ulric Kerensky zum IlKahn gew�hlt und Natasha Kerensky, die Schwarze Witwe
+von den Wolfs Dragonern, seine Nachfolgerin als Kahnin der W�lfe.
+Durch neue Kr�fte von den Heimatwelten gest�rkt, setzte die
+Clans ihre Eroberung fort. Und ihr n�chstes Ziel ist
+Luthien, die Regierungswelt des Draconis-Kombinats. Sollte Luthien fallen,
+ist das Kombinat besiegt und das Vereinigte Commonwealth steht allein gegen
+die Clans . So bleibt Hanse Davion nur eine
+M�glichkeit, er setzt die Kell Hounds und die Wolfs Dragoner in Bewegung,
+um Theodore Kurita bei der Verteidigung Luthiens zu helfen. Doch selbst mit
+den S�ldnern sind die Chancen nicht ausgewogen.
+Die Erben Kerenskys kehren zur�ck. Absoluter Kult.
+Top
+Band 12
+Dunkles Schicksal
+Dritter Teil der 'Das Blut der Kerensky'-Trilogie
+Originaltitel: Lost destiny
+ISBN 3-453-05836-4
+"Die Clan -Invasoren sind nicht zu stoppen. Sie
+wollen nicht ruhen, bis sie ihr Endziel erreicht haben: Terra, die Wiege
+der Menschheit und Nabe des ComStar-Kommunikationsnetzes , zu erobern.
+Der Tronerbe des Draconis-Kombinats ist verschollen. Ganze Regimenter von
+BattleMechs liegen wie zerbrochene Spielzeugsoldaten auf
+den Schlachtfeldern der Inneren Sph�re . Rasalhaag
+ist �berrannt. Die Clans n�hern sich wie eine
+unaufhaltsame Sturmflut dem Zentrum der Inneren Sph�re .
+ComStar hat die Innere Sph�re verraten und die
+Clans bei ihrem Eroberungsfeldzug unterst�tzt. Jetzt
+steht die mystische Sekte, die das interstellare Kommunikationsnetz
+kontrolliert, den Clan -Horden allein gegen�ber. Die
+noch nie im Kampf erprobten Krieger ComStars sind das letzte Bollwerk
+gegen die entg�ltige Niederlage."
+Terra, die Wiege der Menschheit und Hauptsitz von Comstar, ist bedroht. Die
+Clans haben ihr Ziel enth�llt, auf Terra wollen sie
+den Sternenbund wiedergr�nden. Comstar, bislang die
+Clans unterst�tzend, sieht seiner schwersten Stunde
+entgegen. Die unerfahrenen ComGuards, die noch nie Krieg gef�hrt haben, sind
+die einzigen, die Terra retten k�nnen.
+Bei den Clans k�mpft Phelan Wolf um das Bluterbe
+Cyrilla Wards gegen die Besten des Hauses Ward.
+An anderer Stelle k�mpft Kai Allard-Liao ums �berleben. Um Victor
+Steiner-Davion zu retten, st�rtze er sich zusammen mit dem gegnerischen
+Mech die Klippen hinunter. F�r tot gehalten, wird er auf
+Alyina zur�ckgelassen. Zusammen mit Doktor Deirdre Lear flieht er vor
+Comstar, Kopfgeldj�gern und den Elementaren des
+Jadefalken-Clans.
+Hohiro Kutita ist auf Teniente von den Clans
+eingeschlossen und im ganzen Kombinat sind keine Truppen verf�gbar, die ihn
+retten k�nnten. Doch seine Schwester Omi fasst einen verwegenen Plan. Sie
+bittet Victor Davion-Steiner um Hilfe. Zusammen mit seiner neuen Einheit,
+den Untoten, reist er ins Herz des ehemaligen Feindes um Hohiro zu retten.
+Pr�zentor Martalium Anastasius Focht, Oberbefehlshaber der ComGuards,
+handelt mit Ulric Kenensky, dem IlKahn der Clans , den
+Kampf um Terra aus. Sollte Comstar gewinnen, so werden die
+Clans einen 15 j�hrigen Waffenstillstand akzeptieren.
+Auf Tukayyid treffen dann die Clans und die ComGuards
+aufeinander. Anastasius Focht, der die Schw�che der
+Clans bei l�ngeren Gefechten erkannt hat, zieht die
+K�mpfe in die L�nge und schafft es, einzelne Clans zu
+besiegen. Doch noch hat sich der Wolfsclan nicht eingemischt. IlKahn Ulric
+und Kahnin Natascha Kerensky vernichten alle Gomstar-Truppen, die sich ihnen
+in den Weg stellen. Aber die anderen Clans , mit
+Ausnahme der Jadefalken, werden von den ComGuards besiegt und so m�ssen sich
+die Clans an den Waffenstillstand halten.
+Die Erben Kerenskys kehren zur�ck. Absoluter Kult.
+Top
+Band 13
+Clankrieger
+Robert Thurston
+Erster Teil der Jade Ph�nix-Trilogie
+Originaltitel: Way of the Clans
+ISBN 3-453-07444-0
+"Im 31. Jahrhundert sind die Clans die
+ultimativen Krieger. Als Ergebnis von Generationen kontrollierter Zucht
+beherrschen die Clankrieger ihre BattleMechs wie niemand
+sonst.
+Im 31. Jahrhundert versucht Aidan, Krieger im Jadefalkenclan zu werden.
+F�r das Recht, mit seinem Clan in die Schlacht zu
+ziehen, mu� er Pr�fungen gestehen, die einen der h�rtesten K�mpfer der
+Galaxis aus ihm machen werden - wenn er nicht vorher zerbricht.
+Im 31. Jahrhundert entdeckt Aidan, da� er den schwersten Kampf nicht auf
+dem Schlachtfeld schlagen mu�, sondern in seinem Herzen - und eine
+Niederlage kostet den h�chsten Preis: seine Menschlichkeit."
+Das Leben in einer Jadefalken-Geschko ist nicht leicht. Das muss auch Aidan
+nach der Ankunft auf Ironhold, dem Ausbildungsplaneten der Jadefalken,
+feststellen. Seine Falknerin Joanna, so werden die Ausbilder genannt,
+versucht alles in ihrer Macht stehende, um die jungen Kadetten zu brechen.
+Auch wenn viele aus seiner Geschko versagen, kann sich Aidan bis zum
+Positionskampf durchsetzten. Doch bei diesem letzten Test verliert er wegen
+seiner Kamaradin Marthe, f�r die ihre eigene Kariere wichtiger ist.
+Da Aidan als Krieger versagt hat, wird er in die Technikerkaste
+zur�ckgestuft. Da er sich aber weiterhin als Krieger f�hlt, flieht er und
+vagabundiert durch's All, bis er zu Peri, eine ehemaligen Kamaradin, die wie
+er zur�ckgestuft wurde, landet. Doch sein Vorgesetzter Ter Roshak hat andere
+Pl�ne mit ihm. Er sieht in Aidan die Reinkarnation seines ehemaligen
+Vorgesetzten Ramon Mattlov und will unbedingt, da� er ein Krieger wird.
+Um sein Ziel zu erreichen schickt er Joanna hinter Aidan her. Nachdem sie
+ihn gefunden hat, arangiert er einen t�dlichen Unfall f�r eine ganze
+Freigeburts-Geschko, damit Aidan eine neue Identit�t bekommt. Diesmal
+gelingt es Aidan den Positionstest zu bestehen, und er wird ein Krieger. Da
+er aber unter einem Freigeburtsnamen lebt, wird er f�r immer auf
+zweitrangigen Posten sitzten und nie einen Blutnamen erringen k�nnen.
+Das Leben in einer Clan-Geschko. Sehr gut.
+Top
+Band 14
+Blutrecht
+Robert Thurston
+Zweiter Teil der Jade Ph�nix-Trilogie
+Originaltitel: Bloodname
+ISBN 3-453-06198-5
+" WAHRGEBURT - Im Labor gezeugte Krieger, genetisch manipuliert. Ihr
+Lebensziel: der ultimative Krieger zu werden. Dies sind die Elitepiloten
+der furchtbaren Clans - BattleMechs ,
+der gef�rchtetsten aller Kampfmaschinen.
+FREIGEBURT - Das Ergebnis der nat�rlichen Vereinigung zweier Menschen.
+Auch sie sind Soldaten, aber nur ein bleicher Schatten ihrer wahrgeborenen
+Vettern. Wegen ihrer Unzul�nglichkeiten verachtet, k�mpfen sie, wann und
+wo der Clan es befiehlt.
+Aidan hat bei seinem Positionstest versagt, ist bei der Rangpr�fung
+durchgefallen, der sich alle wahrgeborenen Krieger des
+Clans Jadefalke unterziehen m�ssen. Er ist
+ausgesto�en. Entehrt. Sein rechtm��er Blutname ist ihm verwehrt.
+Aber mit einem Blutnamen sind alle Fehler vergeben. Ein Blutname bringt
+Respekt. Ein Blutname bringt Ehre.
+Aidan ist bereit, alles f�r diesen Blutnamen zu tun. Er ist selbst bereit,
+sich als das auszugeben, was er zu verachten gelernt hat: als Freigeburt."
+Aidan, der nur durch T�uschung ein Krieger geworden ist und seitdem als
+Freigeburt lebt, ist bislang immer nur auf zweitklassigen Posten stationiert
+worden. So ist es auch auf Glory Station, einer unbedeutenden Welt der
+Jadefalken. So kommt auch der �berfall des Wolfsclans v�llig �berraschend.
+Sie fordern das genetische Erbe von Kael Pershaw, Aidans Vorgesetzten.
+Als dann das Nachschubschiff der Jadefalken abgeschossen wird, sind die
+Chancen ungleich verteilt. Zu allem �berflu� wird Aidan auch noch zu der
+Bergungsaktion des Landungsschiffes
+eingeteilt, was jede Hoffnung auf eine Teilname am Kampf zunichte macht.
+Doch durch eine F�gung des Schicksals kann Aidan mit seinem Stern in den
+R�cken des Feindes kommen und so das Kampfgeschick wenden.
+Im Glanze dieses Erfolges offenbar Aidan seine wahre Herkunft, um an einem
+Blutnamenskampf teilnehmen zu k�nnen. Aber durch seine T�uschung wird er von
+allen Kriegern bis auf seinen Freund Henst und seine alte Ausbilderin Joanna
+gemieden. So bleibt ihm nur die Teilnahme am Gestampfe, als dessen Sieger er
+dann einen Platz im Blutrecht bekommt. Aidan kann alle Gegner besiegen, und
+erh�lt so den Blutnamen Pryde. Da er aber den letzten Kampf nur duch einen
+Zufall gewinnt und sein Kodax so beschmutzt ist, sehen seine weiteren
+Karierechancen schlecht aus.
+N�here Einblicke in die Clans. Nicht so gut wie die anderen beiden Teile,
+aber empfehlenswert.
+Top
+Band 15
+Falkenwacht
+Robert Thurston
+Dritter Teil der Jade Ph�nix-Trilogie
+Originaltitel: Falcon guard
+ISBN 3-453-06593-X
+"Im Jahre 2786 verlie� die Sternenbundarmee die Innere Sph�re und
+�berlie� die von Menschen besiedelte Milchstra�e den Nachfolgef�rsten und
+dem sinnlosen Blutvergie�en ihrer Machtk�mpfe. Heute, fast dreihundert
+Jahre sp�ter, richten die Clans als Erben der Sternenbundarmee ihren Blick
+wieder auf ihre fr�here Heimat. Nichts soll sie daran hindern, �ber Terra
+wieder das Banner des Sternenbundes zu errichten.
+Zwei Jahre lang haben die BattleMechs der Clans die Heere der korrupten
+Nachfolgef�rsten gejagt. Jetzt stehen die Clans vor einer letzten
+Schlacht, einer Schlacht, die f�r alle Zeiten das Schicksal der Menschheit
+entscheiden wird.
+F�r Sternencolonel Aidan Pryde vom Clan Jadefalke ist diese Schlacht mehr
+als nur eine Frage milit�rischer Eroberung. Sie ist die Best�tigung f�r
+die �berlegenheit der Clankultur, einer Kultur, die zu erhalten er
+geschworen hat. Doch er mu� f�rchten, da� sein Kreuzzug dem Ergeiz und der
+Gier seiner Vorgesetzten zum Opfer f�llt..."
+Tukayyid aus Sicht der Clans. Sehr gut.
+Top
+Band 16
+Wolfsrudel
+Robert N. Charette
+Originaltitel: Wolf pack
+ISBN 3-453-06631-6
+"F�nfzig Jahre lang waren Wolfs Dragoner die gef�rchtetsten
+MechKrieger der Inneren Sph�re. Sie hatten sich von ihrem Clan getrennt
+und ihre Dienste den Nachfolgersstaaten angeboten. Unter der F�hrung von
+Jaime Wolf haben sie sich als S�dner den Ruf der Unbesiegbarkeit erk�mpft.
+Doch als MacKenzie Wolf, Sohn und designierter Nachfolger von Colonel
+Wolf, im Kampf gegen Pl�nderer f�llt, scheint sein Vater die Kraft zur
+F�hrung der Dragoner verloren zu haben. Intrigen und Machtk�mpfe innerhalb
+der Kommandohierarchie sind die Folgen.
+Der Elementar Elson will die Clan-Tradition wieder aufleben lassen. Es
+gelingt ihm, Alpin, den naiven und unreifen Enkel Jaime Wolfs, f�r diese
+Pl�ne zu begeistern und gegen seinen Gro�vater auszuspielen."
+Wolfs Dragoner bei der Identit�tsfindung. Sehr gut.
+Top
+Band 17
+Nat�rliche Auslese
+Michael A. Stackpole
+Originaltitel: Natural selection
+ISBN 3-453-07242-1
+" Der Clankrieg endete mit einem unsicheren Frieden.
+Sporadische �berf�lle in das Gebiet der Inneren Sph�re b�rden S�ldnern wie
+den Kell Hounds mehr Arbeit auf, als sie bew�ltigen k�nnen. Die
+Grenz�berf�lle versch�rfen die Differenzen zwischen den politischen
+Fraktionen des Vereinigten Commonwealth und schaffen eine weitere
+Instabilit�t in dem einzigen Reich, das zwischen den Zielen der Clans und
+der Anarchie steht.Und w�hrend geheime Machenschaften Pl�ne f�rdern, um
+das Commonwealth auseinanderzurei�en, m�ssen Kahn Phelan Ward und Prinz
+Hanse Davion - Vettern, Herrscher und Feinde zugleich - sich entscheiden,
+ob das Ziel das Friedens wirklich alle Mittel heiligt."
+Eine neue Generation �bernimmt. Unbedingt lesen.
+Top
+Band 18
+Das Antlitz des Krieges
+Chris Kubasik
+Originaltitel: Ideal war
+ISBN 3-453-07261-8
+" Die Grenze zwischen Krieg und Barbarei ist d�nn wie eine Rasierklinge.
+Kapitan Paul Masters, ein Ritter Haus Mariks, ist in den K�nsten des
+BattleMech gefechts versiert. Als Veteran unz�hliger
+Schlachten verk�rpert er die Tugenden eines Mech Kriegers
+der Inneren Sph�re . Doch als er ausgesandt wird, eine
+Befriedungsaktion auf einem Hinterw�ldlerplaneten zu untersuchen, findet
+er dort einen Krieg vor, der mit seinen Idealen nichts zu gemein hat.
+Statt tapferer Patrioten im Streit gegen verbrecherische Rebellen erwartet
+ihn ein Guerillakrieg - beide Seiten haben Moral gegen Zweckm��igkeit
+eingetauscht, Ideale gegen Abschu�zahlen und Ehre gegen Sieg. Paul Masters
+erlebt die schmutzige Seite des Krieges..."
+Abgesehen von der Gr�ndung der Ritter �berhaupt nicht zu empfehlen.
+Top
+Band 19
+Stahlgladiatoren
+James D. Long
+Originaltitel: Main event
+ISBN 3-453-07281-2
+" Willkommen auf Solaris VII, wo Krieg ein Gesch�ft ist und das Leben ein Arenakampf!
+Nach der Schlacht um Tukayyid geh�rt der ehemalige ComGuardist Jeremiah
+Rose zu den Entrechteten. Sein einziger Wunsch: Rache an den
+Clans zu nehmen, die seinen Mech
+und seine Karriere zerst�rt haben. Aber sein Traum von schneller Rache
+wird zu einem Alptraum, als man ihm die M�glichkeit verweigert, den Kampf
+f�r die Innere Sph�re wiederaufzunehmen.
+Er ist gezwungen, sich in den Arenen der Spielwelt Solaris VII einen neuen
+BattleMech zu erk�mpfen. Dort rekrutiert er unter den
+Arenak�mpfern Mitglieder f�r eine neue S�ldnereinheit, mit der er es den
+Invasoren heimzahlen will.
+Leider kennt sich Rose auf dem glatten Parkett der Gesch�ftswelt
+wesentlich schlechter aus als auf dem Schlachtfeld. Einen Haufen
+zusammengew�rfelter Mech Krieger zu einer
+Elitekampfeinheit zu formen, ist weit schwieriger als erwartet, und um
+wieder gegen die Clans antreten zu k�nnen, mu� er
+erst einmal seine eingenen Kameraden besiegen."
+Gr�ndung einer S�dnereinheit wie im richtigen Leben. Empfehlenswert.
+Top
+Band 20
+Die Stunde der Helden
+J. Andrew Keith
+Originaltitel: Blood of heroes
+ISBN 3-453-07748-2
+"Archon Melissa Steiner ist tot, und dem Vereinigten Commonwealth
+droht der offene B�rgerkrieg. Sezessionistische Fraktionen rufen zur
+offenen Rebellion auf. Um ihr Pl�ne durchzusetzen, m�ssen die Rebellen die
+Kontrolle �ber die Mark Skye und den wichtigen terranischen Korridor
+gewinnen. In der gesamten Mark bereiten zivile und milit�rische F�hrer den
+Aufstand gegen Prinz Victor Steiner-Davion vor.
+Die Sezessionisten m�ssen den Planeten Glengarry �berw�ltigen, und mit ihm
+die S�ldnereinheit, die ihn zur Heimatbasis erkoren hat: die Gray Death
+Legion. Als Prinz Davion Grayson Death Carlyle und seine Frau Lori auf die
+Zentralwelt des Commonwealth ruft, ergreifen die Rebellen ihre Chance, auf
+Glengarry eine Garnison zu etablieren.
+Aber sie haben nicht damit gerechnet, da� die j�ngsten Mitglieder der
+Legion die Sache selbst in die Handd nehmen..."
+Die n�chste Generation der Gray Death Legion. Nicht so gut wie die Originale.
+Die Bücher 21 bis 30
+BattleTech, BattleMech sind eingetragene Warenzeichen von WizKids
+LLC .
+Last Modified: 2001-08-17 14:54:42
+
+
+# PAGE 133: JR's Homepage - BattleTech - B�cher 1 - 10
+# FILE: pages/other_geocities/og133_de.geocities.com_reidemei_bt_books_book_1_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/books/book_1.html
+WAYBACK CAPTURE: 20091027030636
+FILE: pages/other_geocities/og133_de.geocities.com_reidemei_bt_books_book_1_html.html
+
+Main
+About Myself
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Top
+© 1998-2001
+Jan Reidemeister
+BattleTech B�cher 1-10
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Nummer
+Titel
+Autor
+1
+Entscheidung am Thunder Rift
+William H. Keith jr.
+2
+Der S�ldnerstern
+William H. Keith jr.
+3
+Der Preis des Ruhms
+William H. Keith jr.
+4
+Das Schwert und der Dolch
+Ardath Mayhar
+5
+En Garde
+Michael A. Stackpole
+6
+Riposte
+Michael A. Stackpole
+7
+Coup�
+Michael A. Stackpole
+8
+W�lfe an der Grenze
+Robert N. Charette
+9
+Ein Erbe f�r den Drachen
+Robert N. Charette
+10
+T�dliches Erbe
+Michael A. Stackpole
+Band 1
+Entscheidung am Thunder Rift
+William H. Keith jr.
+Erster Teil der Gray Death-Trilogie
+Originaltitel: Decision at Thunder Rift
+ISBN 3-453-03889-4
+"Grayson Death Carlyle ist seit seinem zehnten Lebensjahr zum
+Mechkrieger ausgebildet worden, und als sein Vater f�llt, hat er die
+F�hrung �ber das BattleMech Regiment zu
+�bernehmen, die Gray Death Legion, das Vertrauen seiner Mitk�mpfer zu
+gewinnen und in die Fu�stapfen seines Vaters zu treten, der einen
+legend�ren Ruf als BattleMech -Pilot hatte."
+Die S�ldner-Kompanie "Carlyle's Comandos" schiebt ein Jahr
+Garnisionsdienst auf Trellwan. W�hrend der junge Grayson seine Ausbildung
+fortsetzt, fasst Herzog Ricol aus dem Draconis-Kombinat den Entschlu�
+Trellwan zu erobern, um damit eine Ausgangsbasis f�r einen �berfall auf
+Tharkad, den Regierungssitz des verfeindeten Lyranische Commonwealth , zu
+haben. Durch einen Verr�ter gelingt der �berfall und Carlyles Commandos
+wird ausgel�scht. Nur Grayson Death Carlyle �berlebt und zieht sich in den
+Untergrund zur�ck. Obwohl hoffnungslos unterlegen nimmt er mit Hilfe der
+rechtm��igen Regierung und Freiwilligen den Kampf gegen die Eroberer auf.
+Einf�hrung in das BattleTech-Universum in einer guten Story. Auf jeden Fall
+zum Einstieg in die Serie lesen.
+Top
+Band 2
+Der S�ldnerstern
+William H. Keith jr.
+Zweiter Teil der Gray Death-Trilogie
+Originaltitel: Mercenary's star
+ISBN 3-453-03890-8
+"Der junge Carlyle nimmt mit seiner Gray Death Legion den ersten
+Auftrag an: als Trainingskader der Bauernrebellen des Planeten Verthandi.
+Obwohl er Begabung f�r Strategie und Taktik hat, ist es ein m�hsames
+Unterfangen, die Banden der Freiheitsk�mpfer zu vereinen und gegen einen
+�berlegenen Gegner ins Feld zu f�hren."
+Die neugegr�ndete Gray Death Legion, bestehend aus den Veteranen von
+Trellwan und einigen neuangeworbenen Rekruten, sucht auf den
+S�ldnerplaneten Galatea ihren ersten Auftrag. Jedoch nur von den Rebellen
+Verthandis kommt ein Angebot, die Rebellion gegen die Kuritaeroberer unter
+der F�hrung von Herzog Ricol zu organisieren und die Bauern auszubilden.
+Doch schon bei der Landung tauchen die ersten Probleme auf. Das
+Landungsschiff muss notlanden und die
+Legion um den Landeplatz k�mpfen. Auch die folgende Kontaktaufname mit der
+Rebellenf�hrung gestaltet sich nicht so, wie Carlyle es sich vorgestellt
+hat. Nachdem dann der Feind auch noch das Hauptquartier der Rebellion
+zerschl�gt, bleibt nur der R�ckzug in den Dschungel �brig. Monatelange
+Partisanenk�mpfe zerm�rben beide Seite. Und als dann Lori Kalmar, stellv.
+Kommandeur des Grauen Todes, gefangengenommen wird, kommt es zum Showdown
+in der Hauptstadt Regis.
+Meiner Meinug nach das beste Buch von W. H. Keith. Unbeding lesen.
+Top
+Band 3
+Der Preis des Ruhms
+William H. Keith jr.
+Dritter Teil der Gray Death-Trilogie
+Originaltitel: The price of glory
+ISBN 3-453-03891-6
+"Die Gray Death Legion hat nach jahrelangen Feldz�gen im Dienst des
+Hauses Marik eine Ruhepause auf ihrem Heimatplaneten verdient, doch bei
+ihrer R�ckkehr finden sie ihre Basis zerst�rt vor und ihre Verwandten
+sind, soweit sie �berlebt haben, in alle Winde zerstreut. Die Legion ist
+verraten worden, und Carlyle bricht auf, um sich an seinem ehemaligen
+Herrn zu r�chen."
+F�r ihre Dienste dem Haus Marik gegen�ber erh�lt die Gray Death Legion den
+Planeten Helm als Lehen. Aber als der Graue Tod nach der Eroberung von
+Sirius IV nach Hause kommt, ist ihr St�tzpunkt zerst�rt und sie selbst sind
+aufgrund eines Verbrechens, das sie nicht begangen haben, f�r vogelfrei
+erkl�rt worden. Wieder bleibt nur die Flucht �brig, zumindest solange bis
+Carlyle wei�, was los ist. Schlie�lich stellt sich das Ganze als ein
+riesiges Komplott von ComStar, dem religi�sen Orden, der die interstellare
+Kommunikation kontrolliert, heraus. ComStar will die Kontrolle �ber ein
+bisher unbekanntes Sternenbundlager erringen, damit niemand in der
+Inneren Sph�re die dort lagernde Technologie in die
+H�nde bekommt. Allein hat der Graue Tod keine Chance und so muss Carlyle
+alte Rivalit�ten vergessen und ein B�ndnis mit Herzog Ricol eingehen Aber
+trotzdem sind die Kr�fte noch nicht ausgewogen.
+Nicht ganz so gut wie die beiden vorherigen, aber trotzdem empfehlenswert.
+Top
+Band 4
+Das Schwert und der Dolch
+Ardath Mayhar
+Originaltitel: The sword and the dagger
+ISBN 3-453-04271-9
+"Hanse Davion ist Prinz der Vereinigten Sonnen , des gr��ten der f�nf
+konkurierenden Nachfolgestaaten - ein
+idealistischer Herrscher, der am eigenen Leib erfahren mu�te, was Politik
+f�r ein schmutziges Gesch�ft ist.
+Ardan Sortek ist Kommandant der Leibgarde Hanse Davions. Ein alter Freund
+Hanses, der jedoch nicht gelernt hat, da� jeder, der Macht aus�bt, auch
+Kompromisse schlie�en mu�. Zuf�llig erf�hrt er von einer Verschw�hrung,
+die das Machtgleichgewicht der gesammten
+Inneren Sph�re bedroht. Ungl�cklicherweise
+glaubt ihm niemand. Ja, man h�lt ihn f�r verr�ckt.
+Ist Ardan wirklich verr�ckt, oder soll Hanse Davion tats�chlich ermordet
+werden?"
+Ardan Sortek, der sieht, wie sein Freund Hanse Davion , einst voller Ideen
+und Tr�umereien, sich auf dem Tron wie jeder andere Herrscher verh�lt, kann
+das falsche Gehabe des Hofes nicht mehr ertragen und bittet Hanse um einen
+Fronteinsatz. Doch die R�ckeroberung von Stein' Folly stellt sich als Falle
+heraus und Ardan wird verwundet und gefangengenommen. W�hrend seiner
+Gefangenschaft erblickt er einen Doppelg�ger Hanses. Nachdem er befreit
+wurde halten die �rzte diese Beobachtung f�r eine Einbildung und Hanse
+schickt Ardan nach Tharkad, wo es ihm dann endlich gelingt, Melissa
+Steiner, die designierte Archon und Hanses zuk�nftige Frau, zu �berzeugen.
+Ardan kehrt mit einigen Kamaraden nach Stein's Folly zur�ck, um Beweise zu
+sammeln, findet jedoch nichts �berzeugendes. Zur�ck auf der Sommerresidenz
+Hanses' muss er feststellen, da� er recht hatte. Hanse wird durch einen
+Doppelg�nger ausgetauscht und die beiden landen im Verlie� der Burg. Mit
+Hilfe seiner ehemaligen Lanze gelingt dann die Flucht und sie reisen nach
+Avalon, dem Regierungssitz der Vereinigten Sonnen . Durch die Intervention
+des Steiner-Botschafters kommt es schlie�lig zur Gegen�berstellung der
+beiden Hanses. Doch die Verr�ter scheinen alle Vorteile in der Hand zu haben.
+Eine solide Story, die thematische schon zur folgenden Warrior-Trilogie
+dazugeh�rt. Empfehlenswert.
+Top
+Band 5
+En Garde
+Michael A. Stackpole
+Erster Teil der Warrior-Tilogie
+Originaltitel: En Garde
+ISBN 3-453-07441-6
+"Melissa Steiner, Thronfolgerin des Lyranischen Commonwealth , wird
+entf�hrt - gerade als ihre geheime Verlobung mit Prinz Hanse Davion der
+Vereinigten Sonnen die m�chtigste Allianz der
+Inneren Sph�re zementieren soll ...
+Zur gleichen Zeit stehen zwei Halbbr�der, Justin und Daniel Allard, auf
+entgegengesetzten Seiten in den endlosen Auseinandersetzungen der
+Inneren Sph�hre . Seines Rangs, seiner Ehre,
+selbst seines Namens beraubt, wird Justin Xiang Allard nach Solaris IV
+verbannt, wo er als Gladiator in den Arenen gegen Hanse Davions
+Stellvertreter ml;mpft. ein Bruder Daniel, Lanzenkommandeur im
+gef�rchteten S�dnerbataillon Kell Hounds, deckt die Verschw�hrung gegen
+Melissa Steiner auf, und versucht, f�r ihre Sicherheit zu sorgen - und
+damit die Sicherheit der ganzen Inneren Sph�hre .
+Beiden M�nnern stehen harte K�mpfe bevor, aber in der
+Inneren Sph�hre , wo seit Jahrhunderten die
+Nachfolgef�rsten ihre Intriegen spinnen, um Macht �ber die anderen zu
+gewinnen, werden Menschen, die es wagen, sich ihnen in den Weg zu
+stellen, selten zu Helden, sondern meistens zu Opfern.
+Wird die h�bsche Melissa gerettet? Wird Justin Xiang seine Ehre retten?
+Dieses Buch enth�lt die Antwort: EN GARDE!"
+Major Justin Alard der AVS, ein capellanischer Mischling, leitet ein
+Trainings-Karder auf Kittery. W�hrend eines Man�vers wird das
+Ausbildungsbatallion von capellanischen Mechs �berfallen
+und Justin Allard ist gezwungen, sich von seiner Truppe zu trennen und in
+seinem leichten Mech gegen einen
+Kampfsch�tzen anzutreten. Er verliert den
+Kampf und wird so schwer verwundet, da� ihm der Unterarm amputiert werden
+muss, was ihm jede Chance nimmt, je wieder einen Mech zu
+steuen. Nach dem �berfall gelangt ein Mitit�rgericht zu dem Schlu�, da�
+Major Justin Allard des Verrats schuldig ist. Da er mit Hanse Davion
+befreundet ist, ist der Prinz bereit, die Strafe aufzuheben, wenn Justin
+sein Kommando aufgibt. Justin, der sein ganzes Leben lang MechKrieger sein
+wollte, weist diese M�glichkeit im Zorn zur�ck, woraufhin ihm Prinz Davion
+seinen Ranges und seinen Namens nimmt und ihn aus den Vereinten Sonnen
+verbannt.
+Durch eine neue Technologie ist es Justin Xiang, wie er jetzt nach seiner
+Mutter heist, m�glich, trotz seines k�nstlichen Armes einen
+Mech zu steuern. Auf Solaris IV, der Spielwelt, nimmt er
+den Kampf gegen alle MechKrieger aus den Vereinten Sonnen auf.
+W�hrenddessen bereitet Melissa Steiner, designierte Archon des Lyranischen
+Commonwealth, eine geheime Reise zu Hanse Davion, ihrem k�nftigen Ehemann,
+vor. Doch die Flugroute wird verraten und Melissas
+Landungsschiff mu� auf Styx, einem
+Asteroiden im Draconis-Kombinat notlanden. Und das Draconis-Kombinat hat
+schon seine Elite-ISA-Truppen losgeschickt, um Melissa gefangenzunehmen.
+Zur gleichen Zeit wird das S�ldnerbatallion Kell Hounds vom
+Draconis-Kombinat auf Pacifica �berfallen, so da� nur noch die Flucht
+�brigbleibt. Um den Feind zu �berraschen, fliegen die Kell Hounds zuerst
+ins Kombinat und landen zuf�llig auf Styx, wo sie in die K�mpfe eingreifen.
+Doch das Draconis-Kombinat setzt auch mit Mech truppen
+nach und so kommt es zur Schlacht um Melissas Schicksal.
+Ein Mu� f�r jeden BattleTech-Fan, aber auch f�r andere.
+Top
+Band 6
+Riposte
+Michael A. Stackpole.
+Zweiter Teil der Warrior-Tilogie
+Originaltitel: Riposte
+ISBN 3-453-04310-3
+"Vor mehr als 250 Jahren zerfiel das von Menschen besiedelte
+Sternenreich. Seither ringen die sogenannten Nachfolgef�rsten um Macht
+und Einflu�, spinnen ihre Intrigen und schicken ihre S�ldner in die
+Schlacht um den einen oder anderen Planeten. Doch das Gleichgewicht der
+Kr�fte - wiewohl stets sehr labil - pendelte sich bisher immer wieder
+aus.
+Nun aber soll Melissa Steiner, Thronfolgerin des Lyranischen
+Commonwealth , mit Prinz Hanse Davion, dem Erben der Vereinigten Sonnen,
+verm�hlt werden. Das w�rde eine Machtkonzentration bedeuten, der die
+anderen Nachfolgef�rsten nur durch schnelles Handeln zuvorkommen oder -
+widerwillig - durch Paktieren und gemeinsame Unternehmungen begegnen
+k�nnten.
+Nachdem die rasche Aktion gescheitert ist, zerbricht man sich im Haus
+Liao und im Haus Kurita den Kopf, ob man nicht doch zum Vorteil sein
+eigenes S�ppchen kochen k�nnte, und beide haben sie ihre geheimen
+Tr�mpfe im �rmel. Doch sie haben auch einen gef�rchteten Gegner: die
+Kell Hounds, die besten BattleMech -Krieger der
+Inneren Sph�hre ."
+Es ist soweit! Melissa Steiner und Hanse Davion heiraten, um das B�ndnis
+zwischen ihren Staaten zu besiegeln. Zur Eheschlie�ung, die auf Terra von
+Comstar ausgerichtet wird, kommen alle Nachfolgef�rsten mit ihrem Gefolge,
+auch Justin Xiang, mittlerweile zum Geheimdiensminister der Maskirovka
+aufgestiegen. Nach seiner Verbannung aus den Vereinten Sonnen trifft er
+erstmals seine Familie wieder, doch das Zusammentreffen ist f�r alle eine
+�berraschung.
+Hanse Davion macht seiner Frau die Konf�deration Capella zum Geschenk, und
+seine Truppen, urspr�nglich zum Man�ver Galahed '28 zusammengezogen,
+fallen in die Konf�deration ein und r�cken unaufhaltsam vor.
+Justin Xiang steht jetzt vor der scheinbar unm�glichen Aufgabe, mit den
+beschr�nkten Mitteln und der unf�higen F�hrung der Konf�deration Capella
+die Invasoren aufzuhalten. Aber alle Geheimdienstaktionen schlagen fehl
+und selbst die Informationen des Verr�ters Michael Hansek-Davion helfen
+nicht.
+Ein Mu� f�r jeden BattleTech-Fan, aber auch f�r andere.
+Top
+Band 7
+Coup�
+Michael A. Stackpole
+Dritter Teil der Warrior-Tilogie
+Originaltitel: Coup�
+ISBN 3-453-04320-0
+"Nachdem sich das Haus Steiner, Herrscher des Lyranischen
+Commonwealth, mit dem Haus Davion, Herrscher der Vereinigten Sonnen,
+durch Ehe verbunden hat, ist Bewegung in die politische Landschaft der
+sog. Nachfolgestaten des einstiegen menschlichen
+Imperiums gekommen. Truppen werden zusammengezogen, Planeten �berfallen,
+Grenzen willk�hrlich neu gezogen. Jeder versucht in der allgemeinen
+Irritation einen Vorteil zu erringen.
+W�hrend das Haus Liao mit Intriegen und schlau eingef�delten
+Einzelaktionen sich St�cke des Kuchens einverleiben will, setzt Haus
+Kurita auf generalstabsm��ig durchgef�hrte Aktionen, um mit ihren
+BattleMech -Eliteeinheiten eine Welt des Cmmonwealth um
+die andere zu erobern.
+Comstar hingegen, das sein Nachrichtenmonopol eifers�chtig h�tet und die
+�berkommende Technik mit einem Brimborium aus Mystik und Ritualen umgibt,
+h�lt sich wie �blich bedeckt und scheint um Neutralit�t bem�ht. In
+Wirklichkeit nutzt es die Lage, um mit einer verdeckten Aktion das New
+Avalon Institut der Wissenschaften auszuschalten, das durch seine
+Studien vergessener Technologie die Monopolstellung von ComStar
+ersch�ttern k�nnte."
+W�hrend die Truppen der Vereinten Sonnen trotz des Comstar-Interdikts
+immer tiefer in die Konf�rderation Capella vorsto�en, versucht Justin
+Xiang den Standort einer geheimen Forschungsstation f�r
+BattleMech -Myomere zu finden, um die drohende Niederlage
+abzuwenden. Als er schlie�lich die Position erfahren hat, f�hrt er
+pers�nlich das Kommandounternehmen an. Doch er wei� noch nicht, da� er
+seiner ehemaligen Einheit gegen�berstehen wird.
+Zur gleichen Zeit bereiten das Draconis-Kombinat eine Gegenoffensive vor,
+die tief in das Lyranische Commonwealth schneiden wird, wenn es Frederick
+Steiner nicht gelingt, in einer �berfallaktion die Vorr�te des Kombinats
+zu vernichten.
+Auch die Kell Hounds haben ihren Gegner, die Genyosha, angef�hrt von
+Yorinaga Kurita. Um endg�ltig den Steit zwischen Morgan Kell und Yorinaga
+Kurita zu kl�ren, treffen sich die
+Elite BattleMech -Einheiten auf Nusakan, doch das F�nfte
+Schwert des Lichts mischt sich in den Kampf ein und die Lage wird
+bedrohlich f�r die Kell Hounds.
+Morgan Hansek-Davion, Tronerbe der Vereinigten Sonnen , steht vor einer
+unl�sbaren Aufgabe. Mit einer Ausbildungskompanie und den �berresten der
+F�nften Syrtis-F�siliere soll er die Raumwerft auf Kathil gegen die
+gef�rchteten Todeskommandos Liaos verteidigen, sollte er versagen, w�ren
+die Nachschubm�glichkeiten der Vereinten Sonnen so geschw�cht, da� Hanse
+Davion die Eroberung Capellas abbrechen m�ste. Doch damit nicht genug, mu�
+Morgan auch noch nach Sian ins Herz der Konf�deration um einen enttarnten
+Spion Davions zu befreien.
+Ein Mu� f�r jeden BattleTech-Fan, aber auch f�r andere.
+Top
+Band 8
+W�lfe an der Grenze
+Robert N. Charette
+Originaltitel: Wolfes on the border
+ISBN 3-453-04990-X
+"Bushido hei�t der Codex, der das Handeln und das Leben eines
+Kriegers im Draconis-Kombinat beherrscht, und f�r einen
+Mech Krieger gelten seine rigorosen Forderungen
+absolut. Und dazu geh�hrt, einem hilflosen Gegner ehrenhaften R�ckzug zu
+gew�hren und ihn nicht zu t�ten.
+Doch dieses Verhalten kann einem S�ldner wie Minobu Tetsuhara auch als
+Illoyalit�t seinem Dienstherrn gegen�ber, ja gar als Feigheit vor dem
+Feind ausgelegt werden, und das bedeutet die unehrenhafte Entlassung und
+den Verlust des BattleMech .
+Ein Mech Krieger, dem es verwehrt ist, eine eigene
+Kampfmaschine zu f�hren, ist ein ehrloser Geselle, und er wird mit
+Verachtung und Spott �berh�uft. Selten erh�lt er die Chance, seine Ehre
+zur�ckzugewinnen.
+Minobu Tetsuhara erh�lt sie - bei der besten Elite-S�dnereinheit, die es
+in den Nachfolgestaaten gibt: den Wolfs Dragonern.
+Und er teilt ihr Schicksal in ihrer schwersten Stunde: als sie von ihrem
+uhrspr�nglichen Auftraggeber verraten, verkauft und vernichtet werden
+sollen."
+Minobu Tetsuhara, Mech krieger des Draconis-Kombinats,
+verschont bei den K�mpfen auf Dromini VI einen feindlichen
+Sch�tzen , der zu �berhitzt ist, um sich zu
+wehren. Dieses ehrenvolle Verhalten wird ihm aber als Feigheit ausgelegt,
+und er wird vom Dienst suspendiert, w�hrend sein Mech
+an seinen j�ngeren Bruder f�llt.
+Aber als treuer Samurai bleibt Minobu nur gehorsam und wird schlie�lig
+belohnt, als er als Verbindungsoffizier zu den Wolfs Dragonern eingesetzt
+wird. Bei ihrem ersten Einsatz auf Quentin IV, ger�t Colonel Wolf, der
+Anf�hrer der Dragoner in eine Falle und wird von Mibobu gerettet. Dann
+stellt sich heraus, da� Jaime Wolf der Pilot des
+Sch�tzen von Dromini IV war. Nach dem
+Bushido-Kodex ist Minobu jetzt f�r die Taten Colonel Wolfs verantwortlich.
+Im Laufe der Zeit entwickelt sich eine tiefe Freundschaft zwischen ihnen.
+Um den Erfolgen der Dragoner nachzueifern, befiehlt Takashi Kurita die
+Gr�ndung der Ryuken, die nach den gleichen Methoden wie die Dragoner
+ausgebildet werden sollen. Minobu erh�lt das Kommando �ber die Ryuken.
+Um die Dragoner �ber ihren Vertrag hinaus an das Kombinat zu binden,
+startet Chu-Sa Akuma, der neue Verbindungsoffizier der Dragoner und ein
+alter Feind Minobus, einen Plan, der sie in die finanzielle Abh�ngigkeit
+treiben soll. Die Wolfs Dragoner sind damit nat�rlich nicht einverstanden
+und so eskalliert die Lage immer mehr. Schlie�lig kommt es zum offenen
+Streit und die Dragoner wollen das Kombinat verlassen. Takashi Kurita, der
+dies nicht zulassen kann, gibt Minobu Tetsuhara den Auftrag, die Dragoner
+aufzuhalten. Gefangen im Konflikt der Ehre, entwerder seinen Dienstherrn
+oder seine Freunde zu verraten, mu� sich Minobu auf Misery mit den Ryuken
+den Dragonern gegen�bertreten.
+Interessante Einblicke in die Kultur des Draconis-Kombinats und die
+Wolfs-Dragoner. Empfehlenswert.
+Top
+Band 9
+Ein Erbe f�r den Drachen
+Robert N. Charette
+Originaltitel: Heir to the dragon
+ISBN 3-453-05016-9
+"Es ist schwer, Erbe und Nachfolger eines bedeutenden Herrschers zu
+sein. Theodore Kurita, Sohn von Takashi Kurita, dem m�chtigen Herrn des
+Draconis-Kombinats, erf�hrt es am eigenen Leib, was es hei�t, in die
+Fu�stapfen eines gro�en Vaters zu treten. Zwanzig lange und
+entbehrungsreiche Jahre der Ausbildung, beginnend mit der
+Milit�rakademie von Sun Zhang bis hin zu seinen Lehrjahren der
+Diplomatie bei den Verhandlungen mit der mystischen Sekte der ComStar,
+die das Monopol �ber die galaktischen Informationskan�le hat, und mit
+den zwielichtigen Machthabern der Yakuza, der interstellaren
+Verbrecherorganisation.
+Trickreich und raffiniert sind die Pr�fungen seines Vaters, der jeden
+seiner Schritte �berwacht und ihn f�r jeden Fehler gnadenlos bestraft
+und dem�tigt. Theodore mu� erfahren, da� es leichter ist, Macht zu
+gewinnen, als sie zu erhalten und weise einzusetzten. Und genau dies ist
+f�r das Draconis-Kombinat von essentieller Wichtigkeit, um zwischen den
+Machtbl�cken der Nachfolgestaten zu �berleben."
+Theodore Kurita, Erbe des Draconis-Kombinats, wird von allen immer und
+st�ndig gepr�ft. Von seinem Vater, der ihn nicht f�r f�hig h�lt, das
+Kombinat zu f�hren, von Subhash Indrahar, dem Direktor der ISA, Kuritas
+gef�rchtetem Geheimdienst, der sicherstellen m�cht, da� der Erbe stark
+genug ist und von Orden der F�nf S�ulen, dem Wahrer des kulturellen Erbes,
+der seine eigenen Interessen hat.
+Nach der Akademie wird Theodore von einem Distrikt zum n�chten versetzt,
+bis er schlie�lig bei der Legion Wega landet, dem Abschaum des Kombinats.
+Dort ist er auch, als im 3. Nachfolgekrieg Steinertruppen ins Kombinat
+einfallen. Vom Nachschub abgeschnitten, mu� Theodore gegen eine �bermacht
+k�mpfen, bis ihm nur noch die Flucht bleibt. Mit den restlichen
+verf�gbaren Truppen startet er dann einer Gegenoffensive, die dann zum
+Waffenstillstand f�hrt.
+Nach den K�mpfen ist das Kombinat so geschw�cht, da� Theodore sich mit
+Comstar verb�nden mu�, f�r die Freigabe der Freien Republik Rasalhaag
+erh�lt er dringend ben�tigte BattleMechs . Doch allein
+die Mechs reichen nicht, und so nimmt er Verbindung mit
+der Yakuza, einer interstellaren Verbrecherorganisation, auf, um Krieger
+zu rekrutieren.
+Durch diese Ma�namen ist das Kombinat stark genug, um 3039 die Truppen
+Hanse Davions aufzuhalten. Theorore, mittlerweile zum Gunji-no-Kanrei, dem
+milit�rischen F�hrer des Kombinats, aufgestiegen, kann sogar durch eine
+Gegenoffensive das Vereinigte Commonwealth bluffen, so da� der Kireg
+beendet wird.
+Doch der Machtkampf mit seinem Vaters geht weiter.
+Die Jugend Theorore Kuritas. Empfehlenswert.
+Top
+Band 10
+T�dliches Erbe
+Michael A. Stackpole
+Erster Teil der 'Das Blut der Kerensky'-Trilogie
+Originaltitel: Lethal heritage
+ISBN 3-453-07442-4
+"Von jenseits der Peripherie kommt eine Bedrohung auf die
+Innere Sph�re zu. Eine �berlegene milit�rische
+Streitmacht, die nicht zu stoppen ist. Sind es Aliens?
+Es sind die Clans . Fr�he Menschenabk�mmlinge, die
+drau�en, jenseits der kartographierten Welt, ihre Heimat haben. Ihre
+Kampfmaschinen scheinen nicht von LosTech, dem Verlust
+des technischen Know-hows, wie es das einstige Menschenimperium hatte,
+heimgesucht zu sein. Sie sind schneller, wendiger und st�rker belastbar.
+Selbst die Elitetruppen der Nachfolgestaaten
+k�nnen mit ihren BattleMechs trotz aller Anstrengungen
+nichts Entscheidendes gegen sie ausrichten. Die
+Clans erst�rmen und unterwerfen Planet f�r Planet.
+Die einzige Chance besteht darin, da� einstmalige Todfeinde
+zusammenstehen und als Verb�ndete k�mpfen - und versuchen, hinter das
+eigenartige Denken und den seltsamen Ehrencodex ihrer Gegner zu kommen."
+Phelan Kell, Sohn und Erbe Morgan Kells, ist mit einer Kompanie der Kell
+Hounds in der Peripherie auf Banditenjagt, als sich �berm�chtige Gegner in
+den Kampf einmischen. Mit ihren �berw�ltigen BattleMechs
+vernichten sie jeden Wiederstand und Phelan wird gefangengenommen.
+Victor Steiner-Davion, Erbe des Lyranischen Commanwealth, ist auf Trellwan
+stationiert, als der Planet von den Clans �berfallen
+wird. Nach aussichtslosen K�mpfen wird er mit dem letzten
+Schiff evakuiert.
+Hohiro Kurita, Erbe des Draconis-Kombinats , hat nicht so viel Gl�ck. Auf
+Turtle Bay wird seine Einheit von den Clans
+zerschlagen und er selbst gefangengenommen.
+W�hrendessen erf�hrt Phelan Kell mehr �ber die Clans .
+Als Leibeigener mu� er sich gegen seine Mitgefangenen und Vlad, der ihm
+gefangen nahm, durchsetzten. Bald erregt er die Aufmerksamkeit des Kahns
+Ulrik Kerensky, dem Anf�hrer des Wolfsclans . Gemeinsam mit ihm bereitet
+er die Eroberung Rasalhaags vor.
+Shin Yodama, Hohiro Kuritas Stellvertreter und Mitglied der Yakuza,
+gelingt es, Hohiro zu befreien und von Turtle Bay zu fliehen. Kurz darauf
+k�nnen sie erfolgreich den Planeten Wolcott gegen die Invasoren
+verteidigen und dabei einige Beispiele der �berlegenen Technik der
+Clans erobern.
+An anderer Stelle f�hrt Victor Steiner-Davion gemeinsam mit den Kell
+Hounds eine Gegenoffensive gegen Twycross. Doch die Geheimdienstberichte
+stimmen nicht und der Feind ist truppenm��ig �berlegen. Allein Kai
+Allard-Liao ist in der Lage, die Feinde durch die Spengung des
+Gebirgspasses aufzuhalten.
+Als das Sprungschiff des Wolfsclan
+angegriffen und die Br�cke besch�digt wird, kann Phelan Kell in letzter
+Minute Kahn Ulrik Kerensky und auch Vlad retten. F�r diese Tat wird er
+dann aus der Leibeigenschaft entlassen und erh�lt die M�glichkeit Krieger
+des Wolfclans zu werden.
+Die Erben Kerenskys kehren zur�ck. Absoluter Kult.
+Die Bücher 11 bis 20
+BattleTech, BattleMech sind eingetragene Warenzeichen von WizKids
+LLC .
+Last Modified: 2001-09-11 18:52:32
+
+
+# PAGE 134: Index of /jrients/battletech/droidvariants_files
+# FILE: pages/other_geocities/og134_geocities.com_jrients_battletech_droidvariants_files.html
+
+SOURCE: http://geocities.com/jrients/battletech/droidvariants_files/
+WAYBACK CAPTURE: 20091027135639
+FILE: pages/other_geocities/og134_geocities.com_jrients_battletech_droidvariants_files.html
+
+Index of /jrients/battletech/droidvariants_files
+Name Last modified Size Description
+Parent Directory 14-Mar-2004 15:03 -
+image001.jpg 14-Mar-2004 15:02 2k
+image002.jpg 14-Mar-2004 15:02 2k
+image003.jpg 14-Mar-2004 15:02 4k
+image004.jpg 14-Mar-2004 15:02 5k
+image005.jpg 14-Mar-2004 15:02 9k
+image006.jpg 14-Mar-2004 15:02 9k
+
+
+# PAGE 135: JR's Homepage - BattleTech - B�cher 41 - 50
+# FILE: pages/other_geocities/og135_de.geocities.com_reidemei_bt_books_book_5_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/books/book_5.html
+WAYBACK CAPTURE: 20090727162609
+FILE: pages/other_geocities/og135_de.geocities.com_reidemei_bt_books_book_5_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Top
+© 1998-2001
+Jan Reidemeister
+BattleTech B�cher 41-50
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Nummer
+Titel
+Autor
+41
+Freigeburt
+Robert Thurston
+42
+Feuer und Schwert
+Thomas Gressman
+42a
+Schatten der Vernichtung
+Thomas Gressman
+43
+Der Kriegerprinz
+Michael A. Stackpole
+44
+Falke im Aufwind
+Robert Thurston
+45
+Gef�hrlicher Ehrgeiz
+Loren Coleman
+46
+Die Natur des Krieges
+Loren Coleman
+47
+Die Spitze des Dolches
+Thomas Gressman
+48
+Tr�gerische
+Siege
+Loren Coleman
+49
+Gezeiten
+der Macht
+Loren Coleman
+50
+Mechwarrior
+3 Romane
+Band 41
+Freigeburt
+Robert Thurston
+Originaltitel: Freebirth
+ISBN 3-453-14004-4
+397 Seiten
+Karte der IS 3058
+Karte von Diana
+Glossar
+9 Mech/Fliegerzeichnungen
+"Bei einem Geheimauftrag f�r seine Kahnin ger�t
+Jadefalken-Krieger Hengst auf der Heimatwelt der Nebelparder in die
+Gefangenschaft. Der sadistische Parder-Kommandeur Russou Howell versucht,
+seinen Willen zu brechen und ihn zu einem Nebelparder zu machen, aber
+Hengst widersetzt sich mit ganzer Kraft, unterst�tzt von den Versuchen
+der mysteri�sen Solahma Sentania Buhallin, ihn zu befreien."
+Hmm.., ob das immer mit der Clanehre �bereinstimmt?
+Top
+Band 42
+Feuer und Schwert
+Thomas Gressman
+Originaltitel: Sword And Fire
+ISBN 3-453-14888-6
+381 Seiten
+Karte der IS 3058
+Glossar
+9 Mech/Fliegerzeichnungen
+"Bewaffnet mit geheimen Daten aus der Hand eines
+Nebelparder-�berl�ufers planen die Oberh�upter der Gro�en H�user
+einen aus zwei Phasen bestehenden Angriff. Die erste Phase mit dem
+Codenamen Operation Bulldog unter der F�hrung Prinz Victor Davions soll
+die Nebelparder aus deren Besatzungszone vertreiben. Die zweite Phase tr�gt
+den Namen Einsatztruppe Schlange. Unter dem Befehl Marshal Morgen
+Hasek-Davion haben sich zu diesem Unternehmen Eliteeinheiten aller Nachfolgerstaaten armeen
+versammelt, zus�tzlich verst�rkt durch zwei Elite-S�ldnereinheiten.
+W�hrend Operation Bulldog die Parder in der Inneren
+Sph�re ablenkt, macht Einsatztruppe Schlange sich auf den langen Weg
+durch die Peripherie und den weiten, unerforschten Raum dahinter, um das
+Herz der Nebelparder anzugreifen, den Planeten Diana.
+Nach nahezu einem Jahr Flugzeit trifft Einsatzgruppe Schlange ein
+Desaster. Morgen Hasek-Davion wird tot in seiner Koje aufgefunden, allem
+Anschein nach Opfer eines Attentats. Jetzt mu� seine Stellvertreterin,
+General Ariana Winston, in seine Fu�stapfen treten..."
+Die Schwierigkeiten, die ein langer Marsch hinter feindlichen Linien mit
+sich bringt. Durchaus lesenswert, besonders die Raumschlacht.
+Top
+Band 42a
+Schatten der Vernichtung
+Thomas Gressman
+Originaltitel: Schadows Of War
+ISBN 3-453-16870-4
+364 Seiten
+Karte von Diana
+Glossar
+12 Mech/Fliegerzeichnungen
+"Diana ist sicher! - Mit diesen Worten hat General Ariana
+Winston das Erreichen eines Zieles zum ausdruck gebracht, das einst weit
+jenseits der wildesten Tr�ume der Nachfolgestaaten
+zu liegen schien. Die Heimatwelt Clan Nebelparders ist in den H�nden der
+Sternenbund-Einsatztruppe Schlange.
+Aber unbeantwortete und unbeantwortbare Fragen lasten auf der
+Einsatzgruppenkommandeurin. Ist der Planet wirklich sicher? Diana ist
+erobert, doch wie lange wird der Sternenbund den Planaten halten k�nnen?
+Sind die Nebelparder bereits mit einer Entsatzflotte zu ihrer Heimatwelt
+unterwegs? F�llt der Schatten der Vernichtung �ber Einsatzgruppe
+Schlange?"
+Nur eine Aneinanderreihung von Mechk�mpfen und eine Raumschlacht. Nicht
+so toll.
+Top
+Band 43
+Der Kriegerprinz
+Michael A. Stackpole
+Originaltitel: Prince Of Havoc
+ISBN 3-453-14902-5
+349 Seiten
+Karte der IS 3060
+Glossar
+9 Mech/Fliegerzeichnungen
+"Die Sternenbund-Einsatztruppe Schlange hat ihren Auftrag
+erf�llt: Clan Nebelparder ist unwiderruflich zerschlagen. Aber die letzte
+Schlacht steht noch bevor, f�r die Prinz Victor Steiner-Davion ins
+Zentrum der Clanmacht fliegen mu�: nach Strana Metschty. Dort verb�ndet
+er sich mit Eliteeinheiten aus allen Teilen der Freien
+Inneren Sph�re , um die Kreuzritter zu bezwingen und die Gefahr einer
+neuen Clan-Invasion f�r immer auszumerzen. Die Clans nehmen die
+Herausforderung an - und der Kampf beginnt ..."
+Der Wiederspruchstest �ber die Invasion. Genug Stoff f�r drei B�cher.
+Mit einer �beraschenden Wendung zum Ende.
+Top
+Band 44
+Falke im Aufwind
+Robert Thurston
+Originaltitel: Falcon Rising
+ISBN 3-453-15653-6
+382 Seiten
+Karte der IS 3060
+Glossar
+8 Mech/Fliegerzeichnungen
+"Kann eine Freigeburt einen Blutnamen beanspruchen? Aidan
+Prydes Tochter Diana tut es, und Jadefalken-Kahnin Martha Pryde hat ihre
+Einwilligung dazu erteilt. Und so kommt es am Vorabend des Einfalls der
+Sternenbund-Streitkr�fte im Clan-Raum auf der Jadefalken-Heimatwelt
+Ironhood zu einem schicksalshaften Blutrechtskampf, der weite Kreise zieht
+- denn die Entscheidung Marthe Prydes, diese Bewerbung zuzulassen, bleibt
+alles andere als unangefochten und sorgt f�r hitzige Debatten im Gro�en
+Konklave, die schie�lich zum offenen Krieg zwischen Jadefalken und
+Stahlvi pern um den von beiden Clans gemeinsam gehaltenen
+Invasionskorridor f�hren. Auf Waldorff kommt es zur Entscheidungsschlacht
+zwischen der frischen Blutnahmenstr�gerin Diana Pryde und Pergard Zalman,
+demKahn der Stahlvipern ..."
+Der Falke schl�gt um sich. Auff�llig ist nur, das mal wieder niemand
+stirbt.
+Top
+Band 45
+Gef�hrlicher Ehrgeiz
+Loren Coleman
+Erster Teil der 'Capellanischen L�sung'
+Originaltitel: Threads Of Ambition
+ISBN 3-453-15670-6
+363 Seiten
+Glossar
+8 Mech/Fliegerzeichnungen
+"Xin Sheng - die Wiedergeburt, nennt Kanzler und erster
+Lord Sun-Tzu Liao seinen Plan zur Wiederherstellung der im vierten
+Nachfolgekrieg verloenen Gr��e der Konf�deration
+Capella . Zu diesem Plan geh�rt auch die R�ckeroberung des St.-Ives-Paktes ,
+der sich unter der Herrschaft seiner Tante Candace vor drei�ig Jahren f�r
+unabh�ngig erkl�rt hat. Doch der Pakt ist von allen anderen
+Nachfolgestaaten anerkannt und gleichberechtigter Mitgliedsstaat des neuen
+Sternenbundes, und so nutzt Sun-Tzu die erstbeste Gelegenheit, um sich als
+Opfer des Paktes auszugeben und Ma�nahmen zur "Verteidigung"
+einzuleiten. Eine erbitterte Auseinandersetzung beginnt..."
+Vom Handlungsverlauf her schwer zu verfolgen (Nur bei konzentriertem
+Lesen).
+Top
+Band 46
+Die Natur des Krieges
+Loren Coleman
+Zweiter Teil der 'Capellanischen L�sung'
+Originaltitel: The Killing Fields
+ISBN 3-453-16185-8
+398 Seiten
+Glossar
+8 Mech/Fliegerzeichnungen
+"Ein gnadenloser Krieg tobt im Herzen des St.-Ives-Paktes .
+Unter dem Deckmantel von Friedenstruppen des Sternenbundes hat Kanzler und
+Erster Lord Sun-Tzu Liao ganze Systeme des nach dem vierten Nachfolgekrieg
+unabh�ngig gewordenen Kleinstaats seiner Tante Candace besetzt - und
+niemand hegt den geringsten Zweifel daran, dass er keinen Fu�breit Boden
+wieder preisgeben wird.
+Es ist ein Bruderkrieg im wahrsten Sinne des Wortes. Krieger stehen sich
+gegen�ber, die sich seit Jahrhunderten eine gemeinsame Geschichte und
+Kultur teilen. Doch jetzt w�chst auf beiden Seiten ein gef�hrlicher
+Fanatismus, und Bruderliebe droht zu t�dlichem Hass zu werden..."
+Wie der erste Teil vom Handlungsverlauf her schwer zu verfolgen.
+Top
+Band 47
+Die Spitze des Dolches
+Thomas Gressman
+Originaltitel: Dagger Point
+ISBN 3-453-16197-1
+299 Seiten
+Glossar
+10 Mech/Fliegerzeichnungen
+Deutsch-Englische Namensliste
+"Lieutnant General Edwin Amis, der neue Kommandeur der
+Leichten Eridiani-Reiterei, steht vor einer schweren Entscheidung. Kann er
+sich offen gegen den Ersten Lord des Sternenbundes
+stellen? Sun-Tzu Liao, der erste Lord, hat Sternenbund-Einheiten als
+'Friedenstruppen' in den St.-Ives-Pakt entsandt, um eine offene Rebellion
+w�tender Einwohner zu verhindern - doch Amis wei�, dass die Mission
+nicht mehr als ein Deckmantel f�r die R�ckeroberung der Paktsysteme
+durch die Konf�rderation Capella ist, und er sit bereit, eine
+Gegenstreitmacht auf Milos zu stationieren, dicht im Herzen der Konf�rderation.
+Aber auf Milos eskaliert die Entwicklung bereits. Todeskommando-Offizier
+Cheng Shao und seine skrupellose Partnerin Nessa Ament haben kaltbl�tig
+die Familie eines Dissidenten ermordet. Jetzt stehen beide Seiten einander
+in einem Konflikt gegen�ber, der jederzeit in einen offenen Krieg
+ausarten kann."
+Ich weiss nicht so recht, was dieses Buch soll. Hinterher ist alles wieder
+wie vorher, nur ein Haufen Leute sind tot.
+Top
+Band 48
+Tr�gerische Siege
+Loren Coleman
+Originaltitel: Illusions Of Victory
+ISBN 3-453-17100-4
+380 Seiten
+Glossar
+Deutsch-Englische Namensliste
+"Michael Searcy ist als entehrter Machkrieger nach Solaris VII gekommen,
+der Spielwelt, auf der sich Mechkrieger aus allen Ecken und Enden der
+Inneren Sphäre versammeln, um im ultimativen Sportereignis des
+bekannten Universums gegeneinander anzutreten. Er hat sich von ganz unten zu einem
+angesehenen Mitbewerber um höchste Ehren hochgearbeitet, kennt alle Regeln, beherrscht
+alle Züge und liefert eine Show, die seinen Kämpfen nichts nachsteht. Doch plötzlich
+f�hren alte Feindschaften in deren Namen die Krieger gegeneinander antreten, zu einem
+offenen Bürgerkrieg auf den Straßen von Solaris City. Und Michael ist in einem Duell um
+den Titel des Champions gefangen, in dem derjenige gewinnt, der als letzter überlebt..."
+Top
+Band 49
+Gezeiten der Macht
+Loren Coleman
+Originaltitel: Patriots And Tyrants
+ISBN 3-453-17116-0
+378 Seiten
+Glossar
+Deutsch-Englische Namensliste
+"Die Situation im Vereinigten Commonwealth ist zum Zerreissen gespannt. Anhänger
+der Archon-Prinzessin Katrina Steiner-Davion und ihres Bruders, Präzentor Martialum Vicor,
+stehen sich auf zahlreichen Welten mehr oder weniger feindselig gegenüber. Als dann ein
+polititsches Attentat die Lage zur offenen Krise verschärft, sieht Victor keine
+Möglichkeit mehr, länger zu warten. Als Prinz der wiederbelebten Vereinten Sonnen
+erklärt er seiner Schwester öffentlich den Krieg. Lyranische Allianz und
+Vereinigtes Commonwealth versinken in einem blutigen Konflikt - und Victor Steiner-Davion macht
+sich auf den langen Weg nach New Avalon..."
+L. Coleman �bernimmt die Storyline von M. Stackpole.
+Top
+Band 50
+Mechwarrior
+3 Romane in einem Band
+ISBN 3-453-17941-2
+829 Seiten
+"Ein BattleMech ist nur soviel wert wie der
+MechKrieger, der ihn steuert. Es braucht M�nner und Frauen von
+au�erordentlichem Geschick und Wagemut, die Kampfkolosse des 31.
+Jahrhunderts zu beherrschen."
+V�terchen Frost
+Stephen Kenson
+Originaltitel: Ghost Of Winter
+Triumphgebr�ll
+Blaine Lee Pardoe
+Originaltitel: Road Of Honor
+V�terchen Frost
+Blaine Lee Pardoe & Mel Odom
+Originaltitel: By Blood Betrayed
+Top
+BattleTech, BattleMech sind eingetragene Warenzeichen von WizKids
+LLC .
+Last Modified: 2001-08-17 15:25:11
+
+
+# PAGE 136: JR's Homepage - BattleTech - B�cher 21 - 30
+# FILE: pages/other_geocities/og136_de.geocities.com_reidemei_bt_books_book_3_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/books/book_3.html
+WAYBACK CAPTURE: 20090727162609
+FILE: pages/other_geocities/og136_de.geocities.com_reidemei_bt_books_book_3_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Top
+© 1998-2001
+Jan Reidemeister
+BattleTech B�cher 21-30
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Nummer
+Titel
+Autor
+21
+Kalkuliertes Risiko
+Michael A. Stackpole
+22
+Fernes Land
+Peter Rice
+23
+Black Thorn Blues
+James D. Long
+24
+Auge um Auge
+Victor Mil�n
+25
+Die Kriegerkaste
+Michael A. Stackpole
+26
+Ich bin Jadefalke
+Robert Thurston
+27
+Highlander Gambit
+Blaine Pardoe
+28
+Ritter ohne Furcht und
+Tadel
+Don Philips
+29
+Pflicht�bung
+William H. Keith jr.
+30
+Abgefeimte Pl�ne
+Michael A. Stackpole
+Band 21
+Kalkuliertes Risiko
+Michael A. Stackpole
+Originaltitel: Assumption of risk
+ISBN 3-453-07769-5
+"Solaris IV, die Spielwelt, ist ein Microkosmos der Inneren
+Sph�hre , und Kai Allard-Liao ihr Champion, Veteran zahlloser Gefechte
+gegen Herausforderer, die ihm seinen Titel rauben wollen. Nirgendwo sonst
+k�nnte er sich wohler f�hlen.
+Doch dann bricht die politische Wirklichkeit des Vereinigten Commonwealth
+�ber Solaris herein. Ryan Steiner, ein Mann, der geschworen hat, Victor
+Steiner-Davion vom Thron zu sto�en, kommt nach Solaris, um von dort die
+Rebellen zu dirigieren. Kais Onkel Tormano Liao verdoppelt seine
+Anstrengungen, die Konf�rderation Capella zu zerschlagen, und Victor
+Davion versucht, das Attentat auf seine Mutter zu r�chen.
+Innerhalb vier kurzer Wochen fallen Kais Vergangenheit, Gegenwart und
+Zukunft in sich zusammen und zwingen ihn zu Entscheidungen, vor denen er
+sich auf Solaris sicher hoffte. Hat er Erfolg, wird es niemand je
+erfahren. Doch wenn er versagt, klebt das Blut von Milliarden Menschen an
+seinen H�nden."
+Meiner Meinung nach das beste aller BattleTech B�cher.
+Top
+Band 22
+Fernes Land
+Peter Rice
+Originaltitel: Far country
+ISBN 3-453-07783-0
+"Sho-sa Yubari Takuda kommandiert einen
+Draconis-Sturmtrupp, eine der Elite-Kommandoeinheiten des Kombinats.
+Selbst MechKrieger achten und f�rchten die Leistungen dieser t�dlichen
+Krieger, die auch in den au�ergew�nlichsten Formen der Kriegsf�hrung
+ausgebildet sind.
+Als ein J�nger des uralten Verhaltenskodex der Samurai glaubt Sho-sa
+Takuda fest an die �berlegenheit der draconischen Kriegerkultur. Von fr�hester
+Jugend an hat er die Absicht vertreten, da� sie eine harmonische und
+wohlhabende Gesellschaft hervorbringen k�nnte - wenn das Reich endlich
+befreit vom Druck �u�erer Agressoren w�re.
+Aber als ein Fehlsprung Takudas DEST und eine S�ldnerkompanie Mech Krieger
+in die Gefilde weitab des bekannten Weltraums schleudert, geraten seine �berzeugungen
+ins Wanken. Denn die Krieger finden sich auf einer Welt wieder, die von
+einer primitiven Fremdrasse besiedelt ist, einer Rasse, die von den
+Nachfahren anderer menschlicher Exilanten versklavt wird - Exilanten aus
+dem Draconis-Kombinat."
+V�lliger Au�enseiter unter den BattleTech B�chern und damit
+Geschmackssache.
+Top
+Band 23
+Black Thorn Blues
+James D. Long
+Originaltitel: D.R.T.
+ISBN 3-453-07992-2
+"Der Vertrag der Black Thorns auf Borghese l�uft aus.
+Jeremiah Rose mu� sich nach einem neuen Auftraggeber umsehen. Das Haus
+Kurita macht ihm ein verlockendes Angebot. Doch der Kontrakt hat einen
+gewaltigen Haken.
+Der Garnisionsdienst auf dem Planeten Wolcott ist weitgehend ungef�hrlich,
+auch wenn diese Welt an der Waffenstillstandslinie zu den Clans
+liegt. Der Sold f�r diesen Job reicht jedoch nicht aus, um die enormen
+Instandhaltungskosten der Black Thorns zu decken.
+Deshalb akzeptiert Rose einen Zusatzkontrakt. Der Auftrag f�hrt ihn weit
+in den Clan -Raum, auf einen von den Novakatzen
+besetzten Planeten - ein Himmelfahrtskommando erster Klasse."
+Die Black Thorns schlagen wieder zu. Empfehlenswert.
+Top
+Band 24
+Auge um Auge
+Victor Mil�n
+Originaltitel: Close quarters
+ISBN 3-453-07978-7
+"Als Cassie Suthorn noch ein Kind war, wurde ihr Vater
+von einem BattleMech get�tet, ihr Haus von einem
+solchen Kampfkolo� zerst�rt. Seitdem gibt es f�r Cassie nur eine
+Leidenschaft: BattleMechs zu zerst�ren. Und dazu
+hat sie als Scout von Camachos Caballeros auch reichlich Gelegenheit.
+Hachiman, die reichste und freiz�giste Welt des Draconis-Kombinats, wird
+von einem Mitglied der Herrscherfamilie regiert. Chandrasekhar Kurita
+verpflichtet die Caballeros - angeblich als Sicherheitstruppe f�r einen
+Elektronik-Konzern. Doch auf Hachiman braut sich eine Verschw�rung
+zusammen.
+Geheimdienst und Yakuza planen einen gemeinsamen Schlag gegen den - wie
+sie glauben - allzu liberalen und naiven Chandrasekhar. Dabei haben sie
+ihre Rechnung jedoch ohne Lieutenant Suthorn gemacht. Denn diesmal hat
+Cassie einen Auftrag �benommen, der weitaus schwieriger zu erf�llen ist
+als die Zerst�rund eines BattleMechs ."
+Mensch gegen Maschine. Lesen und die Mechs mit
+anderen Augen betrachten.
+Top
+Band 25
+Die Kriegerkaste
+Michael A. Stackpole
+Originaltitel: Bred For War
+ISBN 3-453-07964-7
+"Intrigen und Geheimdienstman�ver s�en Zwietracht in
+der Inneren Sph�re . Halten die Clans
+sich jetzt an den Waffenstillstand?
+Mit dem Thron des Vereinigten Commonwealth mu�te Prinz Victor
+Steiner-Davion auch einen Wulst politischer Probleme von seinem Vater �bernehmen.
+Ein heikles Gespinst von Vertr�gen, Absprachen und Intrigen h�lt die Innere
+Sph�re gegen die Clan bedrohung notd�rftig
+zusammen.
+Der Waffenstillstand mit den Clans bleibt br�chig:
+Noch blockieren sich zwar die Clans
+gegenseitig durch ihren internen Zwist zwischen den Anh�ngern des
+Waffenstillstandes und den Kreuzrittern, die nur ein Ziel kennen - Krieg
+und Eroberung der Inneren Sph�re . Doch
+scheinen sich die Kreuzritter unaufhaltsam durchzusetzen.
+Da gef�hrdet der Tod des unheilbar kranken Joshua Marik, des Erben der
+Liga Freier Welten, in der Obhut Victor Steiner-Davions die Einigkeit der Inneren
+Sph�re . Victor setzt deshalb Projekt Gemini in Gang: Er l��t Joshua
+durch einen Doppelg�nger ersetzen. Da� er damit einen Hexenkessel der
+Intriegen, Rebellionen und des Krieges entfesseln wird, ahnt er
+nicht..."
+Exodus des Wolfclans. Unbedingt lesen.
+Top
+Band 26
+Ich bin Jadefalke
+Robert Thurston
+Originaltitel: I Am Jade Falcon
+ISBN 3-453-08568-X
+"Nach dem Niedergang der Clans
+auf Tukayyid sind diese durch einen Waffenstillstand mit ComStar auf f�nfzehn
+Jahre an ihre bisherigen Gebietsgewinne gebunden. Keiner der Clans
+str�ubt sich st�rker gegen diese Beschr�nkung als die Jadefalken.
+Auf Sudeten sieht sich Sternkapit�n Johanna dem Ergebnis dieser
+Entwickling gegen�ber: einer neuen, ihr ganz und gar fremden Art von Clan Kriegern
+und einer idolhaften Verehrung des auf Tukayyid gefallenen Aidan Pryde.
+Als noch dazu ein in keinem echten Kampfeinsatz erprobter neuer
+Sterncolonel den Befehl �ber die Falkengarde �bernimmt, der �berdies
+Prydes Blutnamen tr�gt und sie als �beraltert auf die Heimatwelten
+abschieben will, scheint ihre Laufbahn endg�ltig zu Ende.
+Doch Johanna gibt nicht auf. Sie k�mpft um ihre Zukunft als
+Jadefalken-Kriegerin und entdeckt dabei Beweise f�r eine Verschw�rung,
+deren Auswirkungen die Clans in den
+Grundfesten zu ersch�ttern drohen..."
+Neues Blut bei den Jadefalken. Empfehlenswert.
+Top
+Band 27
+Highlander Gambit
+Blaine Pardoe
+Originaltitel: Highlander Gambit
+ISBN 3-453-08582-5
+""Sie werden nicht z�gern, Ihre pers�nliche Ehre
+zu opfern..."
+Mit diesen Worten schickt Kanzler Sun-Tzu Liao Major Loren Jaffray von den
+Todeskommandos auf den Planeten Northwind. Seine Mission: die Vernichtung
+der Northwind Highlanders, der Elite-S�ldnertruppe, die drei�ig Jahre
+zuvor die Konf�deration Capella in der Stunde der Not im Stich gelassen
+hat. Als Nachkomme ber�hmter Highlander-Krieger ist Jaffray das pefekte
+Instrument f�r Sun-Tzus Vergeltung. Er kann das Vertrauen der S�ldner
+gewinnen und die Highlanders anschlie�end von innen spalten, so da� sie
+sich im Krieg um die Kontrolle �ber ihre Heimatwelt selbst zerfleischen.
+Aber Prinz Victor Davion denkt nicht daran, die strategisch entscheidende
+Welt kampflos aufzugeben. Und w�hrend Northwind und die ganze Mark Sarna
+im Kriegschaos versinken, mu� Loren Jaffey einen ganz pers�nlichen Kampf
+austragen - einen Kampf zwischen Ehre und Pflicht. Einen Kampf, bei dem
+ihm niemand helfen kann."
+Die Highlanders im Konflikt der Ehre. Sehr gut.
+Top
+Band 28
+Ritter ohne Furcht und Tadel
+Donald G. Phillips
+Originaltitel: Star Lord
+ISBN 3-453-08597-3
+"Kann ein bunter Haufen Unruhestifter die Innere
+Sph�re vor dem uralten �bel rettten? Jahrhundertelang hatte das B�se
+geschlafen, von einer Generation an die n�chste weitergegeben, bis eines
+Tages ein Mann die Wahrheit �ber seine Herkunft erf�hrt - und sich zum
+Sternenf�rsten der Inneren Sph�re ausruft.
+Mit seinen S�ldnerrenegaten, die ar als Ritter der Inneren
+Sph�re ausgibt, beginnt der selbsternannte Sternenf�rst mit seinen
+feigen �berf�llen, die den ganzen von Menschen besiedelten Weltraum
+bedrohen und terrorisieren. Aber Thomas Marik, Herrscher der Liga Freier
+Welten, kann es sich nicht leisten, den Ruf seiner Ritter zu riskieren -
+und auch er beherrscht T�schungsman�ver dieser Art: Mit Hilfe eines
+Vertrauten und Ratgebers entwickelt Thomas einen Plan, die Hinterw�ldlerlegion
+der Sternenf�rsten zu unterwandern."
+Wirre Eroberungspl�ne eines Nachfahren Amaris'. Teilweise vom
+BT-Universum her sehr unglaubw�rdig, aber die Story ist nicht schlecht.
+Top
+Band 29
+Pflicht�bung
+William H. Keith jr.
+Originaltitel: Tactics of duty
+ISBN 3-453-09439-5
+" Aufruhr brandet durch das zerbrechende Vereinigte
+Commonwealth.
+Steiner k�mpft gegen Davion, B�rger bek�mpfen ihre Unterdr�cker. So
+auch auf Caledonia - und die S�ldner der Gray Death Legion werden von den
+Wogen der Rebellion mitgerissen.
+Alex Carlyle, von den Schrecken des Krieges verfolgt, und Davis McCall,
+Veteran der Legion und geb�rtiger Caledonier, geraten in einen
+Volksaufstand technologiefeindlicher Fanatiker gegen einen grausamen und
+verha�ten Davion-Gouverneur. Als die Gray Death Legion den Befehl erh�lt,
+die Rebellion niederzuschlagen, wird sie zur Schachfigur in einem t�dlichen
+Spiel aus Manipulation und Verrat. Doch Grayson Carlyle, genialer Taktiker
+und Gr�nder der Legion, ist einem h�heren Ziel verpflichtet: dem Schutz
+der Zivilation vor der Selbstvernichtung, selbst wenn dies das Ende der
+Gray Death Legion bedeutet - oder seinen Tod."
+Operation Excalibur beginnt. Leider nicht so gelungen.
+Top
+Band 30
+Abgefeimte Pl�ne
+Michael A. Stackpole
+Originaltitel: Malicious intent
+ISBN 3-453-09455-7
+"Innere Zwistigkeiten und �u�ere Feinde gleicherma�en
+setzen die Nachfolgerstaaten unter Druck. Im clan besetzten
+Raum hat ein B�rgerkrieg die Jadefalken geschw�cht und den Wolfsclan
+ausgel�scht. Doch Vlad aus dem Hause Ward steigt mit dem Wissen um ein
+furchtbares Geheimnis aus seinem scheinbaren Grab, um die Vernichtung
+seines Clans zu r�chen - und die W�lfe neu
+erstehen zu lassen.
+In dieser Situation kommt Katrina Steiner zu dem Entschlu�, ihrem Bruder
+Victor auch seine H�lfte des Vereinigten Commonwealth streitig zu machen.
+Doch die Jadefalken machen ihr einen Strich durch die Rechnung. Als die Clan er
+in einer neuen Offensive geradewegs gegen Tharkad vorsto�en und nicht
+einmal Wolfs Dragoner sie aufhalten k�nnen, sieht sich Katrina gezwungen,
+Victor zu Hilfe zu rufen. Aber seine Intervention kann ihre Pl�ne nicht
+durchkreuzen. Er mag wohl glauben, seinem gr��ten Sieg entgegenzugehen;
+doch wenn es nach seiner Schwester geht, erwartet ihn nur der Tod..."
+Auferstehung des Wolfclans. Unbedingt lesen.
+Die B�cher 31 bis 40
+BattleTech, BattleMech sind eingetragene Warenzeichen von WizKids
+LLC .
+Last Modified: 2001-08-17 14:55:09
+
+
+# PAGE 137: JR's Homepage - BattleTech - B�cher 41 - 50
+# FILE: pages/other_geocities/og137_de.geocities.com_reidemei_bt_books_book_6_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/books/book_6.html
+WAYBACK CAPTURE: 20090727162609
+FILE: pages/other_geocities/og137_de.geocities.com_reidemei_bt_books_book_6_html.html
+
+Main
+About Myself
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Top
+© 1998-2001
+Jan Reidemeister
+BattleTech B�cher 51-60
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Nummer
+Titel
+Autor
+51
+Die
+erste B�rgerpflicht
+Blaine Pardoe
+??
+Phoenix
+Peter Heid
+??
+Der Weg
+des Ruhms
+Randall Bills
+??
+Flammen
+der Revolte
+Loren Coleman
+Band 51
+Die erste B�rgerpflicht
+Blaine Pardoe
+Originaltitel: Measure Of A Hero
+ISBN 3-453-18778-4
+"Archer Christifori ist ein hochdekorierten Kriegsheld, der sich,
+aus dem Feldzug gegen die Nebelparder heimgekehrt, nun ganz dem Zivilleben
+widmen will. Doch dann holt ihn die Politik der Inneren Sph�re ein: Der
+Konflikt zwischen Victor Steiner-Davion und seiner Schwester Katrina
+eskaliert, und Archers eigene Schwester stirbt durch die Hand eines
+lyranischen Offiziers. Schlie�lich kommt es zum offenen Wiederstand gegen
+die Garnisionstruppen Katrinas. Aber hat eine planetare Milizeinheit
+wirklich eine Chance gegen ein Bataillon lyranischer Elitetruppen?"
+Top
+Band ??
+Phoenix
+Peter Heid
+Originaltitel:
+ISBN 3-453-18790-3
+"Die Eliteeinheit Phoenix wird nach erfolgreicher Verteidigung des Planeten Thoman
+auf eine geheime Mission in eine unbekannte Sternenregion geschickt. Jason und seine
+Mitstreiter stoßen dort auf eine Macht, die sie sich in ihren kühnsten Träumen
+nicht hätten vorstellen können."
+noch nicht erschienen
+Top
+Band ??
+Der Weg des Ruhms
+Randall Bills
+Originaltitel: Path Of Glory
+ISBN 3-453-19666-X (7)
+"Nach der Flucht aus den Clan-Heimatwelten in die Innere Sph�re macht sich
+MechKrieger Zane auf die Suche nach einer M�glichkeit, die Politik seines Clans
+zu �ndern und ihn zur�ck zu alter Gr��e zu f�hren. Doch pl�tzlich bedrohen
+dunkle M�chte die Stabilit�t der ganzen Inneren Sph�re �"
+noch nicht erschienen
+Top
+Band ??
+Flammen der Revolte
+Loren Coleman
+Originaltitel:
+ISBN 3-453-19681-3 (0)
+"Als das Vereinigte Commonwealth in einem B�rgerkrieg versinkt, tritt David
+McCarthy, gefeierter Held der Clan-Kriege, in die Miliz seiner Heimatwelt ein.
+Er schw�rt, sie zu verteidigen, selbst wenn er daf�r unerfahrene MechKrieger
+gegen einen �berm�chtigen Gegner einsetzen muss. "
+noch nicht erschienen
+Top
+BattleTech, BattleMech sind eingetragene Warenzeichen von WizKids
+LLC .
+Last Modified: 2001-09-16 10:35:00
+
+
+# PAGE 138: JR's Homepage - BattleTech - B�cher 31 - 40
+# FILE: pages/other_geocities/og138_de.geocities.com_reidemei_bt_books_book_4_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/books/book_4.html
+WAYBACK CAPTURE: 20091027030605
+FILE: pages/other_geocities/og138_de.geocities.com_reidemei_bt_books_book_4_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Top
+© 1998-2001
+Jan Reidemeister
+BattleTech B�cher 31-40
+1-10
+11-20
+21-30
+31-40
+41-50
+51-60
+Nummer
+Titel
+Autor
+31
+Im Herzen des Chaos
+Victor Mil�n
+32
+Operation Excalibur
+William H. Keith jr.
+33
+Der schwarze Drache
+Victor Mil�n
+34
+Der Vater der Dinge
+Blaine Pardoe
+35
+H�henflug
+Peter Rice
+36
+Blindpartie
+Loren Coleman
+37
+Loyal zu Liao
+Loren Coleman
+38
+Exodus
+Blaine Pardoe
+39
+Heimatwelten
+Michael A. Stackpole
+40
+Die J�ger
+Thomas Gressman
+Band 31
+Im Herzen des Chaos
+Victor Mil�n
+Originaltitel: Hearts Of Chaos
+ISBN 3-453-09470-0
+"Die Drachen kommen nach Towne!
+Die Gesellschaft des Schwarzen Drachen und ihr fanatischer F�hrer Kusunoki
+wollen das Draconis-Kombinat zu alten Samuraitraditionen zur�ckf�hren, um
+unter dieser Fahne das bekannte Universum zu erobern. Und sie beginnen mit
+Towne in der sogenannten Chaosmark. Es spielt f�r sie keine Rolle, da�
+dieser �berfall die Innere Sph�re entscheidend
+schw�chen k�nnte - vom Kombinat ganz zu schweigen -, da ja in wenigen
+Jahren der Waffenstillstand mit den Clans ausl�uft.
+Aber als ein m�chtiger Inustieller des Kombinats beschlie�t, die Dinge in
+die Hand zu nehmen, indem er Cassie Suthorn und Camacos Caballeros auf
+eine streng geheime Mission nach Towne schickt, sieht es so aus, als h�tte
+das Kombinat noch schlimmere Feinde.
+Statt eine Bev�lkerung vorzufinden, die nur darauf wartet, vor den
+gef�rchteten Drachen gerettet zu werden, treffen die Caballeros in Towne
+auf ein w�stes Durcheinander, in dem rassistische Milizen und wilde
+B�rgerwehren Amok laufen. Und keine dieser Gruppen scheut vor dem Einsatz
+brutaler Gewalt zur�ck, wenn es um die Macht geht..."
+Das zweite Abenteuer der Caballeros. Nicht so gut wie des erste, aber
+empfehlenswert.
+Top
+Band 32
+Operation Excalibur
+William H. Keith jr.
+Originaltitel: Operation Excalibur
+ISBN 3-453-10927-9
+"W�hrend ihres Kampfes auf Caledonia hat die Gray Death Legion gegen
+alle Grunds�tze des S�ldner-Ehrenkodex versto�en. Das Kriegsgericht setzt
+als Strafe zu einem Tiefschlag an: Grayson Carlyle verliert Titel und
+G�ter; die Legion mu� Glangarry verlassen.
+Kommandeur Carlyle und seine Mannschaft wissen, da� sie einem Komplott zum
+Opfer fielen. Um ihre Ehre zur�ckzugewinnen, fassen sie einen tollk�hnen
+Entschlu�. Schl�gt ihr Plan fehl, verspielt die Legion mehr als ihren
+guten Ruf."
+Zweiter Teil um die Operation Excalibur. Streckenweise sehr gut, aber
+ansonsten langatmig.
+Top
+Band 33
+Der schwarze Drache
+Victor Mil�n
+Originaltitel: Black Dragon
+ISBN 3-453-10951-1
+"Theodore Kurita, Samurai und Herrscher �ber das m�chtige
+Draconis-Kombinat, begeht seinen Geburtstag mit gro�en �ffentlichen
+Feierlichkeiten. Auf der G�steliste findet sich auch ein wilder Haufen
+professioneller, hochtechnisierter Hitzk�pfe: Camachos Caballeros, die
+h�rtesten Hunde des Krieges, die man je in der
+Inneren Sph�re zu sehen bekam. Aber die Einladung
+dieser Truppe scheint nicht nur f�r soziale Ereignisse wie die
+Geburtstagsparade zu gelten. Denn "Onkel Chandy", der m�chtige
+Vetter des Kurita-Herrschers, hat das unkonventionelle As der Caballeros,
+die kaum zu b�ndigende Cassie Suthorn, mit einem gef�hrlichen Auftrag
+betraut...
+Auf Luthien, dieser allem Fremden gegen�ber mi�trauischen Welt, wo Ehre
+und Pflicht fast den Rang religi�ser Grunds�tze einnehmen, gelten die
+Caballeros als Barbaren. Cassie Suthorns verdeckte Ermittlungen Enth�llen
+jedoch bald eine gef�hrliche innenpolitische Verschw�hrung: Pl�tzlich
+scheinen die fremden Hitzk�pfe die einzigen zu sein, die au�er Feuer im
+Herzen auch genug Feuerkraft haben, um das Draconis-Kombinat vor den
+Schlangen an seiner eigenen Brust sch�tzen zu k�nnen. Nicht nur das
+Kombinat, der zerbrechliche Friede der ganzen
+Inneren Sph�re steht auf dem Spiel..."
+Zum dritten Mal Cassie. Leider nicht gerade glaubw�rdig.
+Top
+Band 34
+Der Vater der Dinge
+Blaine Pardoe
+Originaltitel: Impertus of war
+ISBN 3-453-11887-1
+"Im Auftrag des Draconis-Kombinats schlagen 'Cat' Stirlings Fusiliers
+gegen einen Depotplaneten der Clans in der
+Peripherie zu, um hinter seinem R�cken dem Gegner die Nachschubwege
+abzuschneiden.
+Die Fusiliers ahnen nicht, da� sie geradewegs in einen Krieg zwischen
+Nebelpardern und Novakatzen fliegen und statt gegen altersschwache
+Garnisions mechs gegen eine
+Frontklasse- Mech galaxis der Clans
+behaupten m�ssen. Mit schwerbesch�digten
+Landungsschiffen und ohne
+Fluchm�glichkeit mu� Major Jaffrey eiinen Ausweg finden, um seine Einheit
+vor dem Untergang zu retten.
+Seine einzige Chance besteht darin, Novakatzen und Nebelparder
+aufeinanderzuhetzen - in der Hoffnung, der lachende Dritte zu sein."
+Katz- und Mausspiel mit den Clans. Nichts �berw�ltigendes, aber doch
+lesenswert.
+Top
+Band 35
+H�henflug
+Peter Rice
+Originaltitel: No Limits
+ISBN 3-453-11923-1
+"Samantha Dooley ist eine erstklassige Pilotin mit Hang zum
+Adrinalinrausch, und kein Risiko kann ihren Durst nach Abenteuer stillen.
+Als aber ihr geliebter Gro�vater das Zeitliche segnet, hinterl��t er ein
+Geheimnis, zu dessen L�sung mehr n�tig ist, als Geschick am Steuerkn�ppel.
+Denn James R. Dooley Sr. war mehr als ein Jagtflieger-As. Er war
+Vollmitglied der Virtual Geographic League. Gekaufte Cops, hinterh�ltige
+Anw�lte und Top-Attent�ter versuchen vergeblich, Sam am Eindringen in eine
+geheime VGL-Anlage zu hindern. Doch das ist nichts im Vergleich zu dem,
+was Samantha entdeckt.
+Ohne R�ckfahrschein begibt sie sich auf eine Reise ins
+"Anderwann", wo die Krieger noch das Sagen haben und riesige
+BattleMechs einander in einer Parallelwelt namens
+Solaris bek�mpfen.
+Ihr Gro�vater h�tte ihr nie verraten, da� Arbeit soviel Spa� machen kann..."
+Sch�ne Story, spielt aber nur auf den letzten 100 Seiten im BT-Universum.
+Top
+Band 36
+Blindpartie
+Loren Coleman
+Originaltitel: Double Blind
+ISBN 3-453-12654-8
+"Die ComStar-Splittersekte "Blakes Wort" hat den reformierten
+ComStar besiegt und Terra erobert, doch in seinem Triumph sieht der Orden
+seine Ordnung von innen heraus bedroht.
+Pr�zentorin Demona Aziz arbeitet mit ihren Anh�ngern daran, auf den Thron
+der Prima zu gelangen. In einem komplexen Intriegenspiel versucht sie,
+�ber den Einsatz von Mech angriffen aus der Marianischen
+Hegemonie die Peripheriestaaten Magistrat Canopus
+und Tauruskonkordat zu vereinen, um einen neuen Machtfaktor zu schaffen
+und zugleich Thomas Marik vor der gesamten
+Inneren Sph�re als Intrigant blo�zustellen.
+Doch Sun-Tzu Liao und die S�ldnertruppe "Gli Angeli di Avanti"
+machen Demona Aziz eine Strich durch die Rechnung."
+Noch eine S�ldnerkompanie. Wird langsam wieder Zeit f�r regul�re Truppen.
+Top
+Band 37
+Loial zu Liao
+Loren Coleman
+Originaltitel: Binding Force
+ISBN 3-453-12676-9
+"�ris Sung ist der neue Stern am Himmel des Hauses Hiritsu, des
+nobelsten Kriegerhauses, das unverbr�derliche Treue zur Konf�deration
+Capella geschworen hat. Die Souver�nit�t Sarna, eine neue, wenn auch
+kleine Macht, bereitet der Konf�deration einigen �rger, und �ris Sung und
+seinen Kameraden wird befohlen, den Sarniern eine deftige Lektion zu
+erteilen. Allerdings birgt diese Mission mehr, als es den Anschein hat.
+Wenn es �sis nicht gelingt, im Wettlauf mit der Zeit einige mysteri�se
+Vorf�lle aufzukl�ren, k�nnte aller Ferrofibridstahl der Galaxis das Haus
+Hiritsu nicht vor dem Kreuzfeuer aus Verrat und wechselnden Loyalit�ten
+sch�tzen."
+Liao gegen Liao. Sch�n zu lesen, aber nicht �berw�ltigent.
+Top
+Band 38
+Exodus
+Blaine Pardoe
+Originaltitel: Exodus Road
+ISBN 3-453-13316-1
+"Sterncaptain Trend ist ein vorbildlicher Krieger seines
+Clans , der Prototyp eines Nebelparders. Aber an
+einem schicksalshaften Tag auf Tukayyid kehrt sich pl�tzlich alles, was er
+kennt und wof�r er lebt, das Wesen seiner
+Clan gesellschaft, gegen ihn. Halbverbrannt und
+entstellt, mit einem mechanischen Arm und einer Augenprotese wieder
+kampff�hig gemacht, stellt er fest, da� er den Blutnamen, den er sicher
+w�hnte, an seine schlimmste Rivalin verloren hat, und da� sein neuer
+Kommandeur ihn f�r einen abgehalfterten Versager h�lt. Nur Judith, seine
+als Isorla auf Tukayyid gefangene Leibeigene aus der
+Inneren Sph�re , h�lt zu ihm. Aber auch sie verfolgt
+ihre eigenen Ziele..."
+Sterncaptain Trend, wahrgeborener Krieger des Clans
+Nebelparder, mu� auf Tukayyid mit ansehen, wie der Traum von der Eroberung
+Terras von ComStar aufgehalten wird. Nach dem Befehl zum R�ckzug kommt er
+gerade rechtzeitig, um seine Geschko-Kamaradin Jez vor dem sicheren
+Untergang durch eine ComStar- Crab zu retten. Von der
+�berragenden Leistung des Crab -Piloten �berrascht, nimmt
+er ihn als Leibeigenen. Doch dann zerst�rt ein Artillerieschlag seinen
+Mech und kostet ihn ein Auge und den halben Arm.
+Nachdem er aus dem Koma erwacht, mu� Trend feststellen, da� Jez die Wahrheit
+verdreht hat und behauptet, ihn gerettet zu haben. Au�erdem kosten
+poltitische Man�ver ihn seine sicher geglaubten Platz f�r einen Blutnahmen.
+Obwohl sein neues Auge und die k�nstlichen Armmuskeln noch nicht ausgeheilt
+sind, st�rzt sich Trend mit Feuereifer ins Training, um am Gestampfe
+teilzunehmen, der einzigen Chance, doch noch einen Blutnahmen zu erringen.
+Beim Gestampfe schafft es Trend, bis zum letzten Zweikampf zu �berleben,
+doch dann f�llt ohne Grund der H�ftaktivator aus und er wird besiegt. Sp�ter
+stellt Judith, die Crab -Pilotin, die jetzt seine
+pers�nliche Tech ist, fest, da� Jez' pers�nlicher Tech die
+K�lmittelzuleitung sabotiert hat.
+Trends neuer Kommandeur Paul Moon h�lt ihn f�r einen Versagen und glaubt die
+Anschuldigungen nicht. Zu allem �berflu� hat Jez auch noch seinen Blutnamen
+gewonnen und ist seine Vorgesetzte. Auf Hyner kommt es zu K�mpfen mit den
+Rebellen. Da die Nebelparder es nicht schaffen, die Mechs
+zu finden, ordnet Stercolonel Moon die Vernichtun eines Dorfes an. Da es f�r
+Trend unm�glich ist, das mit einer Ehre zu vereinbaren, versucht er Jez
+davon abzubringen, hat aber keinen Erfolg. Doch die Rebellion geht weiter.
+Kurz darauf k�nnen die Rebellen- Mechs durch Trends Plan
+vernichtet werden, doch wieder stellt Jez es als ihre Leistung dar. Immer
+unzufriedener mit seinem Clan , erkl�rt ihm Judith,
+da� sie eine ComStar-Agentin ist und ihn mit in die
+Innere Shp�re nehmen k�nnte. Als Gegenleistung f�r ein
+Kommando verlangt sie die Position der
+Clan -Heimatwelten. Nach einem Angriff von draconischen
+S�ldnern, den die Parder aufgrund Jez' falschem Bietens fast verlieren, will
+sie die Schuld wieder Trend in die Schuhe schieben. Derart beleidigt, t�tet
+er Jez und verschleiert mit Judith' Hilfe seine Tat.
+Bereit, mit Judith in die Innere Sph�re zu gehen,
+steht Trend vor einem Problem, niemand kennt den Weg zu den
+Clan -Heimatwelten. Die einzige M�glichkeit ist,
+zur�ckzufliegen und den Weg aufzuzeichnen. Trend wird zu Jez' Ehrenwache
+erkl�rt und bringt ihr Giftake nach Diana, der Heimatwelt der Parder.
+Unterwegs treffen sie auf ein Explorerschiff ComStars und Trend kann durch
+einen geschickten Plan die Eroberung einer HPG-Station verhindern.
+Auf Diana angekommen, sammeln Trend und Judith alle n�tigen Informationen.
+Obwohl Sterncolonel Monn Trends Versetzung in die Solama-Einheit auf Diana
+beantragt hat, kann er den Kommandeur, einen alten Freund, �berzeugen, ihn
+zur�ckzuschicken.
+Auf Hymer angekommen, setzt sich Judith sofort mit ComStar in Verbindung,
+doch es ist nicht m�glich, die beiden da herauszuholen. Die Gelegenheit
+ergibt sich erst, als Trend an einem �berfall auf Maldonado teilnimmt.
+ComStar-Truppen werden in Marsch gestzt, um ihn zu holen. Doch kurz nach
+Trends Abflug kommt sein Verrat heraus, und Sterncolonel Moon jagt mit allen
+Truppern, die er hat, hinter ihm her. Auf Maldonado treffen dann die
+gesamten Steitkr�fte aufeinander, und alle k�mpfen nur um Trend. Durch eine
+Reaktorexplosion gelingt es Trend, seine Tod vorzut�uschen.
+Bald darauf steht Trend Pr�zentor Martialum Focht, Kommandeur der
+ComGuards, gegen�ber und erh�lt f�r seine Informationen das Kommando �ber
+einen Trin�rstern.
+Abgesehen davon, da� wohl kein Clan -Krieger
+�berlaufen w�rde, ganz passabel.
+Top
+Band 39
+Heimatwelten
+Michael A. Stackpole
+Originaltitel: Grave Covenant
+ISBN 3-453-13342-1
+"Dank kostbarer Geheiminformationen, die ihnen den Weg zu den
+Heimatwelten weisen, k�nnen die Nachfolgerstaaten der
+Freien Inneren Sph�re die
+Clans endlich in einem fairen Zweikampf stellen -
+hinter ihren Frontlinien. Um die gewaltige Kraftanstrengung zu
+erm�glichen, die dazu n�tig ist, mu� der legend�re Sternenbund neu
+entstehen. eine Union der Nachfolgerstaaten und
+ihrer BattleMechs unter F�hrung Victor Steiner Davions.
+Aber das t�dliche R�nkespiel der Politik l��t die
+Nachfolgestaaten einer derartigen Allianz
+mi�trauen, und Victors machtbesessene Schwester Katrina Steiner br�tet
+immer neue teuflische Pl�ne aus, um ihre eigenen Ziele zu verwirklichen.
+Vor diesem Hintergrund k�nnten sich die Clans
+als blo�es Mittel zur Ablenkung von der wahren Gefahr herausstellen ..."
+Genug Stoff f�r mehrere B�cher, empfehlenswert.
+Top
+Band 40
+Die J�ger
+Thomas Gressmann
+Originaltitel: The Hunters
+ISBN 3-453-13988-7
+"Die Kr�fte der Freien Inneren Sph�re ziehen
+unter dem Banner eines neuen Sternenbundes nicht mehr nur auf den
+besetzten Welten gegen die Nebelparder ins Gefecht, sie setzen eine zweite
+Streitmacht nach Diana in Marsch, zur Heimatwelt der Nebelparder, um alles
+Leben auf diesem Planeten auszul�schen.
+Victor Steiner-Davion f�hrt Operation Bulldog an, den Angriff auf die
+besetzten Systeme der Inneren Sph�re . Das Kommando
+�ber die zweite Operation, die heimlich nach Diana in Gang gesetzte
+Einsatztruppe Schlange, f�llt an Marshal of the Armies Morgan Hasek-Davion.
+Morgan und die Schiffe seiner Einsatztruppe folgen dem Weg zu den
+Heimatwelten, demselben Weg in die Teifen des Alls, auf dem schon General
+Aleksandr Kerensky seine Armee dreihundert Jahre zuvor ins Exil f�hrte.
+Kerensky hatte alles hinter sich gelassen, um die Menschheit vor sich
+selbst zu retten. Jetzt folgt Morgan den Spuren des legend�ren Generals,
+um die Menschheit vor Kerenskys Hinterlassenschaft zu retten."
+Empfehlenswert.
+Die Bücher 41 bis 50
+BattleTech, BattleMech sind eingetragene Warenzeichen von WizKids
+LLC .
+Last Modified: 2001-08-17 15:15:26
+
+
+# PAGE 139: Index of /SoHo/Coffeehouse/3552/battletech
+# FILE: pages/other_geocities/og139_geocities.com_soho_coffeehouse_3552_battletech.html
+
+SOURCE: http://geocities.com/SoHo/Coffeehouse/3552/battletech/
+WAYBACK CAPTURE: 20091027022614
+FILE: pages/other_geocities/og139_geocities.com_soho_coffeehouse_3552_battletech.html
+
+Index of /SoHo/Coffeehouse/3552/battletech
+Name Last modified Size Description
+Parent Directory 25-Oct-2009 06:43 -
+2400zx.html 11-Aug-1998 14:30 2k
+2400zx1.jpg 11-Aug-1998 14:30 29k
+2400zxside.jpg 11-Aug-1998 14:30 34k
+2400zxside2.jpg 11-Aug-1998 14:30 35k
+2400zxtop.jpg 11-Aug-1998 14:30 26k
+archer.jpg 11-Aug-1998 14:14 25k
+archer3.jpg 11-Aug-1998 14:14 43k
+assas1.jpg 23-May-1999 18:21 32k
+battlemaster.jpg 28-Sep-1998 21:48 58k
+battleph1.jpg 08-Oct-1998 18:37 56k
+battleph2.jpg 08-Oct-1998 18:37 31k
+battleph3.jpg 08-Oct-1998 18:37 64k
+battleph4.jpg 08-Oct-1998 18:38 46k
+battleph5.jpg 08-Oct-1998 18:38 50k
+battlephoto.html 09-Oct-1998 02:05 2k
+bbowcmd.jpg 10-Dec-1998 08:52 33k
+bbowreg.jpg 10-Dec-1998 08:53 38k
+bcback.jpg 20-Jan-1999 19:36 28k
+bcfront.jpg 20-Jan-1999 19:36 28k
+behemoth.jpg 11-Aug-1998 14:14 31k
+bestigor.html 20-Jan-1999 19:36 1k
+blr-citi.jpg 30-Nov-1998 13:31 34k
+blr2.jpg 10-Oct-1998 00:59 63k
+blr3.jpg 10-Oct-1998 01:00 84k
+blr4.jpg 10-Oct-1998 01:00 63k
+bluecat.jpg 20-Nov-1998 17:22 37k
+bmchar.jpg 18-Jan-1999 18:12 55k
+bmchardet.jpg 18-Jan-1999 18:14 44k
+bmhal.jpg 06-Dec-1998 14:46 21k
+bmlord.jpg 06-Dec-1998 14:47 35k
+bmreg.jpg 06-Dec-1998 14:48 64k
+both1.jpg 24-Aug-1998 19:16 67k
+both1thum.jpg 24-Aug-1998 19:16 13k
+bretbow.jpg 25-Nov-1998 19:42 11k
+bretbow2.jpg 27-Nov-1998 20:07 38k
+brute1.jpg 20-Jun-1999 14:47 51k
+brute2.jpg 20-Jun-1999 14:47 46k
+brute3.jpg 20-Jun-1999 14:47 46k
+btbg.jpg 12-Oct-1998 06:27 6k
+btmini1.jpg 25-Aug-1998 17:16 30k
+btmini2.jpg 25-Aug-1998 17:16 31k
+btmini3.jpg 25-Aug-1998 17:16 34k
+btmini4.jpg 25-Aug-1998 17:16 46k
+btmini5.jpg 25-Aug-1998 17:17 49k
+btmini6.jpg 25-Aug-1998 17:17 22k
+btmini7.jpg 25-Aug-1998 17:17 56k
+bulldog1.jpg 01-Oct-1998 12:03 74k
+bulldog2.jpg 01-Oct-1998 12:04 100k
+bulldog3.jpg 01-Oct-1998 12:04 71k
+bulldog4.jpg 01-Oct-1998 12:05 41k
+camoscorp.jpg 20-Nov-1998 17:23 57k
+camoscout.jpg 20-Nov-1998 17:23 36k
+catapult.html 08-Oct-1998 12:08 2k
+catmod1.jpg 10-Aug-1998 12:40 31k
+catmod2.jpg 10-Aug-1998 12:40 28k
+centurian.jpg 11-Aug-1998 14:15 33k
+chaosleft.jpg 11-Dec-1998 12:29 40k
+chaosreg.jpg 11-Dec-1998 12:30 38k
+chaosreg2.jpg 11-Dec-1998 12:31 34k
+chaosright.jpg 11-Dec-1998 12:32 42k
+cicada.jpg 17-Sep-1998 11:27 84k
+citysting.jpg 11-Aug-1998 14:37 39k
+cmauler.jpg 11-Oct-1998 01:29 57k
+cmauler1.jpg 11-Oct-1998 01:29 53k
+cmauler2.jpg 11-Oct-1998 01:29 32k
+dervish.jpg 18-Aug-1998 12:43 41k
+dph1.jpg 03-Oct-1998 22:40 57k
+dph2.jpg 03-Oct-1998 22:41 31k
+dph3.jpg 03-Oct-1998 22:41 32k
+dph4.jpg 07-Oct-1998 18:10 54k
+dr1.jpg 01-Oct-1998 12:05 36k
+dr2.jpg 01-Oct-1998 12:05 62k
+dr3.jpg 01-Oct-1998 12:05 42k
+dr4.jpg 01-Oct-1998 12:06 51k
+dr5.jpg 01-Oct-1998 12:06 65k
+dr6.jpg 01-Oct-1998 12:07 81k
+escher1.jpg 23-May-1999 18:22 23k
+escher2.jpg 24-May-1999 00:27 21k
+fantgal.html 21-Feb-1999 17:07 3k
+firefly.jpg 22-Sep-1998 14:59 55k
+firenice.jpg 11-Aug-1998 14:38 40k
+g10-bg.jpg 30-Nov-1998 13:31 15k
+gal10.html 30-Nov-1998 13:31 3k
+gal5.html 18-Aug-1998 12:43 1k
+gal6.html 25-Aug-1998 17:17 1k
+gal7.html 22-Sep-1998 14:59 2k
+gal8.html 28-Sep-1998 21:48 2k
+gal9.htm 01-Oct-1998 12:07 1k
+gallery.html 23-May-1999 18:30 3k
+genwint.jpg 15-Oct-1998 13:57 90k
+grass.jpg 11-Aug-1998 14:15 16k
+grnrvn.jpg 17-Sep-1998 11:28 34k
+guil1.jpg 01-Oct-1998 19:14 88k
+guil2.jpg 01-Oct-1998 19:14 39k
+guil3.jpg 01-Oct-1998 19:15 27k
+hermes.jpg 02-Nov-1998 11:08 67k
+hermes2.jpg 02-Nov-1998 11:09 87k
+hermes3.jpg 02-Nov-1998 11:10 74k
+hoplite.jpg 10-Aug-1998 12:41 30k
+jade.jpg 10-Aug-1998 12:41 35k
+kakita.jpg 21-Feb-1999 17:05 34k
+kingcrab.jpg 11-Aug-1998 14:15 36k
+kroxigor.jpg 29-Dec-1998 12:25 38k
+krybots.jpg 10-Aug-1998 16:55 32k
+krywalk.html 24-Aug-1998 19:16 2k
+krywalk.jpg 10-Aug-1998 12:45 28k
+l5r_yosai.jpg 20-Nov-1998 16:28 49k
+lance.jpg 11-Aug-1998 14:15 38k
+lizard.html 23-May-1999 18:36 2k
+lizard.jpg 25-Nov-1998 19:42 24k
+lizardg.jpg 25-Nov-1998 19:42 13k
+lizardr.jpg 25-Nov-1998 19:42 23k
+lizreg.jpg 23-Nov-1998 11:13 100k
+lizregdet.jpg 23-Nov-1998 11:13 99k
+locauc.jpg 25-Nov-1998 19:58 75k
+mad.jpg 10-Aug-1998 12:40 41k
+mad1.jpg 11-Aug-1998 14:15 26k
+mad2.jpg 11-Aug-1998 14:16 35k
+mad3.jpg 11-Aug-1998 14:16 26k
+mad4.jpg 11-Aug-1998 14:16 29k
+mad5.jpg 11-Aug-1998 14:16 30k
+madcat.jpg 11-Aug-1998 14:18 40k
+madii1.jpg 11-Aug-1998 14:18 36k
+mantis.jpg 11-Aug-1998 14:31 34k
+mauler.jpg 11-Aug-1998 14:14 16k
+mikesamp.jpg 20-Nov-1998 17:23 74k
+ml1.jpg 18-Jun-1999 22:35 53k
+mongoose.jpg 22-Sep-1998 15:00 42k
+necro.html 23-May-1999 18:34 2k
+omni.jpg 11-Aug-1998 14:18 24k
+omnilam.jpg 11-Aug-1998 14:37 36k
+onsl1.jpg 20-Jun-1999 14:32 50k
+onsl2.jpg 20-Jun-1999 14:32 58k
+onsl3.jpg 20-Jun-1999 14:32 44k
+onsl4.jpg 20-Jun-1999 14:44 23k
+orion.html 12-Oct-1998 06:28 3k
+orion.jpg 22-Sep-1998 15:00 66k
+orionf1.gif 12-Oct-1998 06:17 65k
+orionf2.jpg 12-Oct-1998 06:18 58k
+orionf3.jpg 12-Oct-1998 06:18 44k
+orionfbg.jpg 12-Oct-1998 06:18 9k
+ostscout.jpg 22-Sep-1998 15:01 57k
+othmini.html 11-Oct-1998 01:38 5k
+othmini2.html 11-Aug-1998 14:18 2k
+othmini3.html 11-Aug-1998 14:39 2k
+pbjhw.gif 09-Oct-1998 02:12 21k
+pbjhw.jpg 09-Oct-1998 16:41 13k
+ph5sw.jpg 18-Aug-1998 12:44 71k
+prints.jpg 22-Sep-1998 18:23 82k
+quickdraw.jpg 18-Aug-1998 12:45 51k
+rav-gree.jpg 30-Nov-1998 13:31 20k
+raven.jpg 10-Aug-1998 12:46 28k
+redcat.jpg 08-Oct-1998 12:09 87k
+rifleman.jpg 10-Aug-1998 12:42 29k
+rjenner.jpg 15-Oct-1998 13:59 58k
+rolthun.jpg 17-Sep-1998 11:28 69k
+rtmaul.jpg 18-Aug-1998 12:47 94k
+samurai.jpg 22-Sep-1998 15:01 52k
+scorp1.jpg 11-Aug-1998 14:18 32k
+scorp2.jpg 11-Aug-1998 14:19 35k
+sd1.jpg 31-Oct-1998 10:40 72k
+skink.jpg 25-Nov-1998 19:42 17k
+slann.jpg 29-Dec-1998 12:26 31k
+slayer.jpg 17-Sep-1998 11:29 41k
+smcg.jpg 18-Nov-1998 13:36 88k
+smreg.jpg 18-Nov-1998 13:36 95k
+sp1.jpg 31-Oct-1998 10:40 99k
+spider.jpg 10-Aug-1998 12:43 45k
+sr1.jpg 18-Jun-1999 22:24 79k
+sr2.jpg 18-Jun-1999 22:24 21k
+sr3.jpg 18-Jun-1999 22:24 66k
+sr4.jpg 18-Jun-1999 22:24 20k
+sr5.jpg 18-Jun-1999 22:24 21k
+srmA.jpg 31-Oct-1998 10:41 44k
+stalker.jpg 28-Sep-1998 21:49 44k
+starlance.jpg 22-Nov-1998 14:22 32k
+sting.jpg 11-Aug-1998 14:32 22k
+stinger.jpg 11-Aug-1998 14:20 47k
+stingerch.jpg 22-Nov-1998 14:21 35k
+stinglyr.jpg 11-Aug-1998 14:37 47k
+su1.jpg 31-Oct-1998 10:41 48k
+su2.jpg 31-Oct-1998 10:41 36k
+su3.jpg 31-Oct-1998 10:44 72k
+tanraven.jpg 20-Nov-1998 17:23 31k
+tanrvn.jpg 17-Sep-1998 11:52 30k
+tempguard.jpg 13-Jan-1999 22:49 68k
+terradon.jpg 29-Dec-1998 12:26 37k
+thug.jpg 28-Sep-1998 21:49 62k
+trifle1.jpg 03-Oct-1998 22:42 79k
+trifle2.jpg 03-Oct-1998 22:42 46k
+trifle3.jpg 03-Oct-1998 22:43 32k
+trifle4.jpg 03-Oct-1998 22:43 50k
+trifle5.jpg 07-Oct-1998 18:10 50k
+twasp1.jpg 08-Oct-1998 11:29 26k
+twasp2.jpg 08-Oct-1998 11:29 38k
+twasp3.jpg 08-Oct-1998 11:30 25k
+twasp4.jpg 08-Oct-1998 11:30 23k
+uwh1.jpg 09-Oct-1998 16:40 44k
+uwh2.jpg 09-Oct-1998 16:41 60k
+uwh3.jpg 09-Oct-1998 16:41 45k
+uwh4.jpg 09-Oct-1998 16:41 57k
+v1.jpg 28-Nov-1998 18:11 12k
+v1a.jpg 28-Nov-1998 18:11 10k
+v2.jpg 28-Nov-1998 18:12 11k
+v3.jpg 28-Nov-1998 18:12 11k
+v4.jpg 28-Nov-1998 18:12 13k
+v5.jpg 28-Nov-1998 18:16 14k
+v6.jpg 28-Nov-1998 18:16 14k
+v7.jpg 28-Nov-1998 18:16 13k
+v8.jpg 28-Nov-1998 18:16 11k
+v9.jpg 28-Nov-1998 18:16 14k
+verph.jpg 18-Aug-1998 12:44 53k
+vic-chee.jpg 30-Nov-1998 13:31 22k
+vict001.jpg 04-Nov-1998 10:00 62k
+victoria.jpg 10-Aug-1998 16:55 33k
+vulture.jpg 10-Aug-1998 12:43 49k
+warhamm.jpg 10-Aug-1998 12:43 46k
+warhound.jpg 10-Aug-1998 12:46 27k
+wasp-tig.jpg 30-Nov-1998 13:31 25k
+wasp.html 08-Oct-1998 11:35 4k
+wasp0001.jpg 04-Nov-1998 10:00 29k
+wasp1.jpg 02-Oct-1998 09:21 58k
+wasp2.jpg 02-Oct-1998 09:21 50k
+wasp3.jpg 02-Oct-1998 09:22 25k
+wasp4.jpg 02-Oct-1998 09:22 22k
+wasp5.jpg 08-Oct-1998 11:30 50k
+wfb_HEA.jpg 20-Oct-1998 21:42 63k
+whfhegp1.jpg 31-Oct-1998 10:44 137k
+wol-for.jpg 02-Dec-1998 20:15 63k
+wolv0001.jpg 04-Nov-1998 10:00 50k
+wolverine.jpg 28-Sep-1998 21:49 44k
+yojimbo.jpg 21-Feb-1999 14:07 32k
+yojimbox3.jpg 21-Feb-1999 14:08 69k
+yosai.jpg 22-Feb-1999 18:43 36k
+
+
+# PAGE 140: Battletech Cards for trade or sale
+# FILE: pages/other_geocities/og140_geocities.com_area51_comet_9487_toadbtrade_html.html
+
+SOURCE: http://geocities.com/Area51/Comet/9487/toadbtrade.html
+WAYBACK CAPTURE: 20090830011259
+FILE: pages/other_geocities/og140_geocities.com_area51_comet_9487_toadbtrade_html.html
+
+BATTLETECH CARDS AVAILABLE FOR TRADE or sale
+Last update: 5/18/2008
+NOTE: I Can now Buy and Sell with Paypal.
+I am not planning on giving up my entire collection, because it is kind of cool to have a game still liked by many and they aren't producing any more new cards. It makes the cards all the more valuable. Would definitely like to get into playing it again at some point in time.
+Note: Recently aquired my brother's collection so we can get rid of his stuff I don't want, which is most of it, and my extra stuff together. Will take me ages to sort through it all, since am not planning to make it a part-time job, so check back here monthly for periodic updates! Also, if you would like to be added to my Battletech mailing list please let me know.
+Below is a list of all of the Rares and Uncommons that I have for trade.
+Also, several thousand commons. One of these days I may list them too, but it would be a huge undertaking. If you want bulk commons, let me know.
+Note that I have extra copies of many of these rare cards. I have every card in my personal collection and really have no needs at the moment. So, make me a good offer in value to make a trade. Again, I do accept Paypal.
+May consider buying some cheap collections on speculation for resale.
+Rares for trade/sale:Adam Steiner,
+Aletha Kabrinski,
+Alex Mallory,
+Anastasius Focht,
+Baboon (Howler),
+Berserker Warrior,
+Blow the Pass!,
+Candace Liao,
+Chandrasekhar Kurita,
+Contract with 21st Centauri Lancers,
+Contract with Black Thorns,
+Contract with Eridani Light Horse,
+Contract with Gray Death Legion,
+Contract with Kell Hounds,
+Contract with Snord's Irregulars,
+Contract with Wolf's Dragoons,
+Culling,
+Dasher A (Firemoth),
+Dasher B (Firemoth),
+Death Commando Strike,
+Dr. Ariel Reed,
+Elias Crichell,
+Elite Infantry,
+Elizabeth O'Bannon,
+Evantha Fetladral,
+Financial Collapse,
+Galen Cox,
+Grayson Death Carlyle,
+Guerrilla Support,
+Haakon Magnussen,
+Hip Shattered,
+Hohiro Kurita,
+Janos Marik's Legacy,
+Justin Xiang Allard,
+Kai Allard-Liao,
+Kai, Champion of Solaris,
+Khan Vlad Ward,
+Leo Showers,
+Manipulation of Romano,
+Maskirovka Operatives,
+Melissa Steiner Davion,
+Morgan Hasek Davion,
+Myndo Waterly,
+Oda Hideyoshi,
+Omi Kurita,
+Phelan,
+Pryde's Pride,
+Redjack Ryan,
+Rhonda's Highlander (HGN-732),
+Romano Liao,
+Ryan Steiner,
+Satchel Charges,
+Sharilar Mori,
+Sibko Allegiance,
+Simone Devon,
+Steal 'Mech,
+Subhash Indrahar,
+Sun-Tzu Liao,
+Teachings of the Unfinished Book,
+Theodore Kurita,
+Thomas Marik,
+Thor B (Summoner),
+Tor Miraborg,
+Tormano Liao,
+Trial of Bloodright,
+Tsen Shang,
+Vandervahn Chistu,
+Victor Steiner Davion,
+Vlad of the Wards,
+Wolfgang Hansen,
+Yen-Lo-Wang (CN9-YLW)
+Have all of the tournament banned cards to drive your opponents nuts:
+Dasher D
+Disguised Coordinates (c)
+Nightsky (u)
+Effective Groundwork (u)
+Elite Mechwarrior (u)
+Uncommons for Trade/Sale: Accelerated Turnaround,
+Airstrikes Close to Home,
+Ammo Explosion,
+Anvil (ANV-3M),
+Arrow IV Battery,
+Assassin (ASN-21),
+Assassination,
+Assault 'Mech Specialists,
+Avatar (AV1-OB),
+Bait and Switch,
+Battalion Support,
+Behemoth (Flamer Variant),
+Black Hawk C (Nova),
+Black Hawk S (Nova),
+Black Hawk-KU (BHKU-OC),
+Black Knight (BL6-KNT),
+Bribed Pilot,
+Catapult (CPLT-C1),
+Champion (CHP-1N),
+Chaparral Missile Tank,
+Charger (CGR-1A1),
+Clint (CLNT-2-3T),
+Clint (CLNT-2-3U),
+Combat Engineers,
+Communications Blackout,
+Comstar Deep Agent,
+ComStar Investment,
+ComStar Technicians,
+Contract with Northwind Highlanders,
+Coventry Metal Works,
+Cover of Night,
+Crockett (CRK-5003-1),
+Crusader Faction,
+Cyclops (CP 10-Z),
+Daikyu (DAI-01),
+Dart (DRT-3S),
+Death From Above,
+Defection,
+Disrupted Supply Lines,
+Double-Time Offense,
+Dragonfly Prime (Viper),
+Dragonfly B (Viper),
+Dragonfly C (Viper),
+Dragonfly D (Viper),
+DropShip Intercept,
+Dropship Site,
+Elemental Point,
+Expert Negotiating Team,
+Falcon (FLC-4P),
+Fanatical Leader,
+Ferro-Fibrous Armor,
+Fire Falcon C,
+Firefly (FFL-4B),
+Firestarter (FS9-OF),
+First Circuit Summons,
+Flea (FLE-17),
+For the Chancellor!,
+Gearhead,
+Gladiator A (Executioner),
+Gladiator C (Executioner),
+Gladiator D (Executioner),
+Gray Death Pilot,
+Hankyu C,
+Hatamoto-Chi (HTM-27T),
+Hatchetman (HCT-5S),
+Hazardous Battle Zone,
+Head Shot,
+Heavy Fog,
+Heavy Industry,
+Hellhound (Conjurer),
+Hercules (HRC-LS-9000),
+High-Profile Target,
+Hussar (HSR 200-D),
+Imp (IMP-3E),
+Improvised Weapon,
+Intimidating Paint Job,
+It's a Trap!,
+Jump into Cover,
+Kamikaze MechWarrior,
+Kell Hound Pilot,
+Kintaro (KTO-19),
+Kraken (Bane),
+Lance Commander,
+Last Stand at Hanover,
+Leap Before You Look,
+Loki Prime (Hellbringer),
+Loki A (Hellbringer),
+Loki B (Hellbringer),
+Long Tom Battery,
+Mad Cat B (Timber Wolf),
+Mad Cat D (Timber Wolf),
+Maneuvering Ace,
+Marik Arms Trade,
+MASC,
+Maskirovka Headquarters,
+Maverick Mechjock,
+MechWarrior Peter,
+Mercenary Commission Contacts,
+Mislabeled Drop Boxes,
+Missile Spotter,
+Mobile Long Tom,
+Move to Dubious Cover,
+Naga Prime,
+Naga A,
+Naga D,
+NAIS,
+Natural Talent,
+Nekekami Sabotage,
+Nobori-nin A (Huntsman),
+OmniMech-Pod Cache,
+Operation Advisory Council,
+Overwhelm,
+Partisan-3058,
+Penetrator (PTR-4D),
+Perseus (P1A),
+Phantom C,
+Phantom D,
+Phantom Signal,
+Pinpoint Air Strike,
+Pouncer D,
+Puma D (Adder),
+Pushing the Envelope,
+Quick Salvage Operation,
+Rakshasa (MDG-1A),
+Rapid Cool-Down,
+Raven (RVN-3L),
+Recon Pilot,
+Relentless Assault,
+Retrieve Lost 'Mech,
+Rhino,
+Running Battle,
+Ryoken D (Storm Crow),
+Ryoken D (Stormcrow),
+Sandhurst Royal Military Academy,
+Scientist Caste,
+Scrounger Crew,
+Secret Buildup,
+Sentinel (STN-3M),
+Shady Business,
+Sharpshooter,
+Special Forces Op,
+SRM Carrier-3058,
+St. Ives Operations Officer,
+Staging Ground,
+Stalker (STK-3F),
+Stalker (STK-5M),
+Strafing Run,
+Studied Move,
+Sun Zhang MechWarrior Academy,
+Surprise Maneuvers,
+Temporary Cease-Fire,
+Thor Mobile Artillery,
+Thug (THG-11E),
+Trojan Horse,
+Turkina A,
+Unnamed Sources,
+Venom (SDR-9K),
+Veteran Officer,
+Vindicator (VND-3L),
+Vulcan (VT-5S),
+War Dog (WR-DG-02FC),
+Wolf Dragoons Pilot,
+Work Stoppage,
+Zhanzheng de Guang Terrorism
+Will want to recieve your cards in good shape before I send anything. Sorry about that, but prefer to deal on my own terms. Have done numerous deals from this page so far. Have experienced no problems.
+[MAIN PAGE]
+[email me]
+
+
+# PAGE 141: JR's Homepage - BattleTech - Karte der Inneren Sph�re
+# FILE: pages/other_geocities/og141_de.geocities.com_reidemei_bt_map_html.html
+
+SOURCE: http://de.geocities.com/reidemei/bt/map.html
+WAYBACK CAPTURE: 20090727162609
+FILE: pages/other_geocities/og141_de.geocities.com_reidemei_bt_map_html.html
+
+Main
+About Myself
+Links
+BattleTech
+HexMap
+B�cher
+Java
+B�cher
+1-10
+11-20
+21-30
+31-40
+41-50
+Top
+© 1998-2001
+Jan Reidemeister
+Karte der Inneren Sph�re
+Last Modified: 2001-06-23 10:09:28
+
+
+# PAGE 142: BattleTech: 29th Garrison Cluster: Clan Nova Cat
+# FILE: pages/other_geocities/og142_geocities.com_edgerunner_sf_battletech_gatekeepersold_htm.html
+
+SOURCE: http://geocities.com/edgerunner_sf/BattleTech/gatekeepersold.htm
+WAYBACK CAPTURE: 20091027113707
+FILE: pages/other_geocities/og142_geocities.com_edgerunner_sf_battletech_gatekeepersold_htm.html
+
+Welcome to the 29th Garrison Cluster of Clan Nova Cat, Hell's Gatekeepers.
+This is the home of the MechForce Group: Hell's Gatekeepers
+Here you will find information regarding our campaign as it unfolds in the BattleTech Universe. Please read and enjoy.
+Best
+Wishes,
+Robert
+Rules Modifications, BattleTech Links and Downloads
+CODEX: 29th Garrison Lore
+29th Garrison Cluster Recruitment Flyer
+Here is the listing of the unit composition of the 29th Garrison Cluster.
+Command Force
+Attack Alpha Trinary
+Attack Beta Trinary
+Attack Gamma Trinary
+SuperNova Alpha
+Recon Support Force
+Feel free to E-Mail Robert Owens .
+Last updated 09/09/01
+Number of people that have visited this website
 
 
 # LINKED PAGE: sub001_main.html (from page 1, http://www.geocities.com/fmhomebrew/main.html)
@@ -12184,3 +20539,996 @@ WAYBACK CAPTURE: 20091019185102
 FILE: pages/other_geocities/linked/sub133_index.html
 
 
+
+
+# LINKED PAGE: sub134_1.html (from page 72, http://geocities.com/Area51/Chamber/8255/1.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/1.html
+WAYBACK CAPTURE: 20091022170132
+FILE: pages/other_geocities/linked/sub134_1.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub135_2.html (from page 72, http://geocities.com/Area51/Chamber/8255/2.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/2.html
+WAYBACK CAPTURE: 20091022123942
+FILE: pages/other_geocities/linked/sub135_2.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub136_3.html (from page 72, http://geocities.com/Area51/Chamber/8255/3.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/3.html
+WAYBACK CAPTURE: 20091022163537
+FILE: pages/other_geocities/linked/sub136_3.html
+
+This Page hosted
+by Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub137_4.html (from page 72, http://geocities.com/Area51/Chamber/8255/4.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/4.html
+WAYBACK CAPTURE: 20091022115742
+FILE: pages/other_geocities/linked/sub137_4.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub138_5.html (from page 72, http://geocities.com/Area51/Chamber/8255/5.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/5.html
+WAYBACK CAPTURE: 20091022194125
+FILE: pages/other_geocities/linked/sub138_5.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub139_6.html (from page 72, http://geocities.com/Area51/Chamber/8255/6.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/6.html
+WAYBACK CAPTURE: 20091022144817
+FILE: pages/other_geocities/linked/sub139_6.html
+
+This Page hosted
+by Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub140_7.html (from page 72, http://geocities.com/Area51/Chamber/8255/7.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/7.html
+WAYBACK CAPTURE: 20091022144818
+FILE: pages/other_geocities/linked/sub140_7.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub141_8.html (from page 72, http://geocities.com/Area51/Chamber/8255/8.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/8.html
+WAYBACK CAPTURE: 20091022194134
+FILE: pages/other_geocities/linked/sub141_8.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub142_9.html (from page 72, http://geocities.com/Area51/Chamber/8255/9.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/9.html
+WAYBACK CAPTURE: 20091022170134
+FILE: pages/other_geocities/linked/sub142_9.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub143_11.html (from page 72, http://geocities.com/Area51/Chamber/8255/11.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/11.html
+WAYBACK CAPTURE: 20091022234948
+FILE: pages/other_geocities/linked/sub143_11.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub144_12.html (from page 72, http://geocities.com/Area51/Chamber/8255/12.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/12.html
+WAYBACK CAPTURE: 20091022194125
+FILE: pages/other_geocities/linked/sub144_12.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub145_13.html (from page 72, http://geocities.com/Area51/Chamber/8255/13.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/13.html
+WAYBACK CAPTURE: 20091022132518
+FILE: pages/other_geocities/linked/sub145_13.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub146_14.html (from page 72, http://geocities.com/Area51/Chamber/8255/14.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/14.html
+WAYBACK CAPTURE: 20091022222832
+FILE: pages/other_geocities/linked/sub146_14.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub147_15.html (from page 72, http://geocities.com/Area51/Chamber/8255/15.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/15.html
+WAYBACK CAPTURE: 20091022093810
+FILE: pages/other_geocities/linked/sub147_15.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub148_16.html (from page 72, http://geocities.com/Area51/Chamber/8255/16.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/16.html
+WAYBACK CAPTURE: 20091022093806
+FILE: pages/other_geocities/linked/sub148_16.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub149_17.html (from page 72, http://geocities.com/Area51/Chamber/8255/17.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/17.html
+WAYBACK CAPTURE: 20091022194124
+FILE: pages/other_geocities/linked/sub149_17.html
+
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub150_18.html (from page 72, http://geocities.com/Area51/Chamber/8255/18.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/18.html
+WAYBACK CAPTURE: 20091022115746
+FILE: pages/other_geocities/linked/sub150_18.html
+
+18.jpg
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub151_Base.html (from page 72, http://geocities.com/Area51/Chamber/8255/Base.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/Base.html
+WAYBACK CAPTURE: 20091022191931
+FILE: pages/other_geocities/linked/sub151_Base.html
+
+[ Was ist
+Battletech? | Karte der Inneren Sph�re
+Tythis Ranger
+Internet-Clan | Glossar
+Bildergalerie
+ComStar
+Informationsdienst
+GMB
+Mailings ]
+Member of the Solaris7 Battletech Link
+Exchange
+Deutscher Ring
+[ Vorige 5 Seiten ]
+[ Vorige ]
+[ Zuf�llige ]
+[ Seiten
+Listen ]
+[ N�chste ]
+[ N�chste 5 Seiten ]
+
+
+# LINKED PAGE: sub152_polit.html (from page 72, http://geocities.com/Area51/Chamber/8255/polit.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/polit.html
+WAYBACK CAPTURE: 20091023051711
+FILE: pages/other_geocities/linked/sub152_polit.html
+
+Politik der
+Inneren Sphäre
+Nation
+Herrscherhaus/
+Gründer
+Hauptwelt
+Flagge
+Vereinigtes
+Commonwealth
+Vereinigte Sonnen
+Lyranisches Commonwealth
+Steiner-Davion
+Davion
+Steiner
+New
+Avalon
+Tharkad
+Draconis-Kombinat
+Kurita
+Luthien
+Freie Republik
+Rasalhaag
+Magnusson
+Rasalhaag
+Liga Freier
+Welten
+Marik
+Atreus
+Konföderation
+Capella
+Liao
+Sian
+St.-Ives-Pakt
+Allard-Liao
+St. Ives
+Magistrat
+Canopus
+Centrella
+Canopus IV
+Tauruskonkordat
+Calderon
+Taurus
+Größeres Walküriat
+<unbekannt>
+Götterdämmerung
+Oberon-Konföderation
+<unbekannt>
+Oberon VI
+Eleusische Felder
+<unbekannt>
+Elissa
+Außenweltallianz
+Avellar
+Alpheratz
+Das Größere Walküriat,
+die Oberon-Konföderation und die Eleusischen Felder wurden von den Clans
+bei der Invasion der Inneren Sphäre überrannt und befinden sich
+jetzt in den Besatzungszonen der Jadefalken, Stahlvipern und Wölfe.
+Rasalhaag, die Hauptwelt der Freien Republik Rasalhaag, befindet sich ebenfalls
+im Gebiet der Wölfe.
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub153_military.html (from page 72, http://geocities.com/Area51/Chamber/8255/military.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/military.html
+WAYBACK CAPTURE: 20091023043501
+FILE: pages/other_geocities/linked/sub153_military.html
+
+Das
+Clanmilitär
+Einheit
+Zusammensetzung
+Strahl
+1 Mech oder 5 Elementare
+Stern
+5 Mechs oder 25 Elementare
+Binärstern
+10 Mechs oder 50
+Elementare
+Trinärstern
+15 Mechs oder 75
+Elementare
+Sternhaufen
+40 Mechs oder 200
+Elementare
+Galaxis
+120 bis 200 Mechs oder 600
+bis 1000 Elementare
+Nova
+5 Mechs und 25 Elementare
+Supernova
+10 Mechs und 10
+Elementare
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub154_omni.html (from page 72, http://geocities.com/Area51/Chamber/8255/omni.html)
+
+SOURCE: http://geocities.com/Area51/Chamber/8255/omni.html
+WAYBACK CAPTURE: 20091022201115
+FILE: pages/other_geocities/linked/sub154_omni.html
+
+Omnimech- Typenspezifikationen (Teil 1)
+Omnimech
+Gewicht
+Prim�rkonfiguration
+Reaktor
+Ausr�stung
+Bilder
+Feuervogel (Sprinter)
+20t
+2 ER�M-Laser
+KSR 6er (90 Raketen)
+KSR 4er (100 Raketen)
+200 XL
+MASC
+� Vorhanden
+Rotfuchs (Uller)
+30t
+ER�S-Laser
+L-Impulslaser
+Blitz-KSR 4er (100 Raketen)
+LB-X AK/5 (100 Granaten)
+180 XL
+�� �Keine
+� Vorhanden �
+� �
+Jenner II-C
+35t
+Blitz-KSR 4er (100 Raketen)
+2 KSR 6er (2 x 90 Raketen)
+315 XL
+Sprungd�sen
+� Vorhanden
+Nova (Schwarzfalke)
+50t
+12 ER M-Laser
+250 XL
+Sprungd�sen
+�
+Vorhanden
+Sturmkr�he (Ryoken)
+55t
+2 ER S-Laser
+3 ER M-Laser
+330 XL
+� � �Keine
+� Vorhanden �
+�
+Bluthund (Geier)
+60t
+2 S-Impulslaser
+2 M-Impulslaser
+2 LSR 20er (2 x 120 Raketen)
+300 XL
+� � �Keine
+�
+Vorhanden
+� � � � �
+� � � � � � � � � � �
+�
+This Page hosted by
+Get your own
+Free Homepage
+
+
+# LINKED PAGE: sub155_albatross.html (from page 106, http://de.geocities.com/brother_bs/battletech/albatross.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/albatross.html
+WAYBACK CAPTURE: 20091027001628
+FILE: pages/other_geocities/linked/sub155_albatross.html
+
+Battletech
+Albatross
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+95 Tonnen
+Reisegeschw.:
+40 km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+60 km/h
+Bewaffnung:
+1 LSR-15
+1KSR-6
+1 ER-S-Laser
+Reaktor
+380 XL
+Sprungweite
+120
+
+
+# LINKED PAGE: sub156_batu.html (from page 106, http://de.geocities.com/brother_bs/battletech/batu.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/batu.html
+WAYBACK CAPTURE: 20091027001558
+FILE: pages/other_geocities/linked/sub156_batu.html
+
+Battletech
+Batu
+Mittelschwerer Jäger der Clans
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+40 Tonnen
+Reisegeschw.:
+? km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+? km/h
+Bewaffnung:
+?
+Reaktor
+Fusion
+
+
+# LINKED PAGE: sub157_behemoth.html (from page 106, http://de.geocities.com/brother_bs/battletech/behemoth.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/behemoth.html
+WAYBACK CAPTURE: 20091027001623
+FILE: pages/other_geocities/linked/sub157_behemoth.html
+
+Battletech
+Behemoth
+Überscherer Kampfpanzer der Fis
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+100 Tonnen
+Reisegeschw.:
+20 km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+31 km/h
+Bewaffnung:
+2 AK-10
+8 KSR-2
+Reaktor
+Verbrennung
+
+
+# LINKED PAGE: sub158_daishi.html (from page 106, http://de.geocities.com/brother_bs/battletech/daishi.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/daishi.html
+WAYBACK CAPTURE: 20091027001526
+FILE: pages/other_geocities/linked/sub158_daishi.html
+
+Battletech
+Daishi
+Überschwerer Omnimech der Clans (Clan Höhlenwolf)
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+100 Tonnen
+Reisegeschw.:
+54 km/h
+Panzerung:
+Fiberstahl
+Rumpf:
+Endostahl
+Höchstgeschw.:
+86,4 km/h
+Bewaffnung:
+28 Tonnen Modulkpapazität
+Reaktor
+375 XL
+Sprungweite
+0
+
+
+# LINKED PAGE: sub159_demolisher2.html (from page 106, http://de.geocities.com/brother_bs/battletech/demolisher2.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/demolisher2.html
+WAYBACK CAPTURE: 20091027001451
+FILE: pages/other_geocities/linked/sub159_demolisher2.html
+
+Battletech
+Demolisher II
+Schwerer Angriffspanzer der Fis
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+100 Tonnen
+Reisegeschw.:
+32 km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+50,4 km/h
+Bewaffnung:
+2 AK-20 Ultra
+Reaktor
+Fusion
+
+
+# LINKED PAGE: sub160_fenris.html (from page 106, http://de.geocities.com/brother_bs/battletech/fenris.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/fenris.html
+WAYBACK CAPTURE: 20091027001504
+FILE: pages/other_geocities/linked/sub160_fenris.html
+
+Battletech
+Fenris
+Mittelscherer Kampfmech der Clans (Clan Eismarder)
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+45 Tonnen
+Reisegeschw.:
+86,4 km/h
+Panzerung:
+Fiberstahl
+Rumpf:
+Endostahl
+Höchstgeschw.:
+129,6 km/h
+Bewaffnung:
+9,75 Tonnen Modulraum
+Reaktor
+360 XL
+Sprungweite
+0
+
+
+# LINKED PAGE: sub161_jagatai.html (from page 106, http://de.geocities.com/brother_bs/battletech/jagatai.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/jagatai.html
+WAYBACK CAPTURE: 20091027001511
+FILE: pages/other_geocities/linked/sub161_jagatai.html
+
+Battletech
+Jagatai
+Schwerer Jäger der Clans
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+75 Tonnen
+Reisegeschw.:
+? km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+? km/h
+Bewaffnung:
+?
+Reaktor
+Fusion
+
+
+# LINKED PAGE: sub162_katamaran.html (from page 106, http://de.geocities.com/brother_bs/battletech/katamaran.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/katamaran.html
+WAYBACK CAPTURE: 20091027001441
+FILE: pages/other_geocities/linked/sub162_katamaran.html
+
+Battletech
+Katamaran
+Schwerer Omnimech der Clans (Clan Waldwolf)
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+75 Tonnen
+Reisegeschw.:
+54 km/h
+Panzerung:
+Fiberstahl
+Rumpf:
+Endostahl
+Höchstgeschw.:
+86,4 km/h
+Bewaffnung:
+28 Tonnen Modulkapazität
+Reaktor
+375 XL
+Sprungweite
+0
+
+
+# LINKED PAGE: sub163_koshi.html (from page 106, http://de.geocities.com/brother_bs/battletech/koshi.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/koshi.html
+WAYBACK CAPTURE: 20091027001609
+FILE: pages/other_geocities/linked/sub163_koshi.html
+
+Battletech
+Koshi
+Leichter Omnimech der Clans (Clan Grauluchs)
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+25 Tonnen
+Reisegeschw.:
+75,6 km/h
+Panzerung:
+Ferrofibrit
+Rumpf:
+Endostahl
+Höchstgeschw.:
+118,8 km/h
+Bewaffnung:
+8,75 Tonnen Modulkapazität
+Reaktor
+175 XL
+Sprungweite
+180
+
+
+# LINKED PAGE: sub164_kriegshammer.html (from page 106, http://de.geocities.com/brother_bs/battletech/kriegshammer.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/kriegshammer.html
+WAYBACK CAPTURE: 20091027001540
+FILE: pages/other_geocities/linked/sub164_kriegshammer.html
+
+Battletech
+Kriegshammer
+Schwerer Kampfmech der Fis
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+70 Tonnen
+Reisegeschw.:
+46 km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+60 km/h
+Bewaffnung:
+2 PPK
+1 KSR 6
+6 M-Laser
+Reaktor
+280
+Sprungweite
+0
+
+
+# LINKED PAGE: sub165_kurita.html (from page 106, http://de.geocities.com/brother_bs/battletech/kurita.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/kurita.html
+WAYBACK CAPTURE: 20091027001556
+FILE: pages/other_geocities/linked/sub165_kurita.html
+
+Battletech
+Kurita Gefechtsausrüstung
+Schwere Gefechtsrüstung der Fis
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+4 Tonnen
+Reisegeschw.:
+? km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+? km/h
+Bewaffnung:
+?
+Reaktor
+---
+Sprungweite
+?
+
+
+# LINKED PAGE: sub166_masakari.html (from page 106, http://de.geocities.com/brother_bs/battletech/masakari.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/masakari.html
+WAYBACK CAPTURE: 20091027001621
+FILE: pages/other_geocities/linked/sub166_masakari.html
+
+Battletech
+Masakari
+Überschwerer Omnimech der Clans (Clan Kriegsfalke)
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+85 Tonnen
+Reisegeschw.:
+43,2 km/h
+Panzerung:
+Fiberstahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+64,8 km/h
+Bewaffnung:
+32,5 Tonnen Modulkapazität
+Reaktor
+340 XL
+Sprungweite
+0
+
+
+# LINKED PAGE: sub167_mobileshq.html (from page 106, http://de.geocities.com/brother_bs/battletech/mobileshq.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/mobileshq.html
+WAYBACK CAPTURE: 20091027001534
+FILE: pages/other_geocities/linked/sub167_mobileshq.html
+
+Battletech
+Mobiles Hauptquartier
+Elementare
+links: Mobiles Hauptquartier (Fis und Clans); rechts: Elementare (Clan Geisterbären)
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.4-5 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Mobiles HQ
+Elementare
+Masse:
+? Tonnen
+Masse:
+1,5 Tonnen
+Reisegeschw.:
+? km/h
+Reisegeschw.:
+30 km/h
+Panzerung:
+Stahl
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Rumpf:
+---
+Höchstgeschw.:
+? km/h
+Höchstgeschw.:
+30 km/h
+Bewaffnung:
+?
+Bewaffnung:
+1 L-Laser/MG/Flammer
+1 KSR-2
+Reaktor
+?
+Reaktor
+---
+Sprungweite
+---
+Sprungweite
+90 Meter
+
+
+# LINKED PAGE: sub168_nightgyr.html (from page 106, http://de.geocities.com/brother_bs/battletech/nightgyr.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/nightgyr.html
+WAYBACK CAPTURE: 20091027001625
+FILE: pages/other_geocities/linked/sub168_nightgyr.html
+
+Battletech
+Night Gyr
+Überschwerer Sturmmech der Clans
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+80 Tonnen
+Reisegeschw.:
+40 km/h
+Panzerung:
+Fiberstahl
+Rumpf:
+Endostahl
+Höchstgeschw.:
+60 km/h
+Bewaffnung:
+Reaktor
+320 XL
+Sprungweite
+120 Meter
+
+
+# LINKED PAGE: sub169_ontos.html (from page 106, http://de.geocities.com/brother_bs/battletech/ontos.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/ontos.html
+WAYBACK CAPTURE: 20091027001521
+FILE: pages/other_geocities/linked/sub169_ontos.html
+
+Battletech
+Ontos
+Überschwerer Kampfpanzer der Fis
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+95 Tonnen
+Reisegeschw.:
+42 km/h
+Panzerung:
+Stahl
+Rumpf:
+Stahl
+Höchstgeschw.:
+60,4 km/h
+Bewaffnung:
+6 M-Laser
+1 KSR-6
+Reaktor
+Fusion
+
+
+# LINKED PAGE: sub170_ostscout.html (from page 106, http://de.geocities.com/brother_bs/battletech/ostscout.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/ostscout.html
+WAYBACK CAPTURE: 20091027001616
+FILE: pages/other_geocities/linked/sub170_ostscout.html
+
+Battletech
+Ostscout
+Leichter Scoutmech der Fis
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+25 Tonnen
+Reisegeschw.:
+60 km/h
+Panzerung:
+Ferrofibrit
+Rumpf:
+Endostahl
+Höchstgeschw.:
+90 km/h
+Bewaffnung:
+1 Ziel-Erfassungssystem
+Reaktor
+350
+Sprungweite
+180 Meter
+
+
+# LINKED PAGE: sub171_wespe.html (from page 106, http://de.geocities.com/brother_bs/battletech/wespe.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/wespe.html
+WAYBACK CAPTURE: 20091027001553
+FILE: pages/other_geocities/linked/sub171_wespe.html
+
+Battletech
+Wespe
+Leichter Angriffsmech der Fis
+Zinnminiatur von Ral Partha.
+Bemalt von J.Oppermann (Masterbrother "J").
+Aufwand ca.3 Stunden (ohne Trocknungszeiten)
+Bearbeitung in 5 Schritten:
+Zusammengeklebt, Weiß grundiert, bemalt,beschriftet, mit Klarlack konserviert
+Masse:
+20 Tonnen
+Reisegeschw.:
+60 km/h
+Panzerung:
+Stahl
+Rumpf:
+Endostahl
+Höchstgeschw.:
+90 km/h
+Bewaffnung:
+1 M-Laser
+1 KSR-2
+Reaktor
+300 XL
+Sprungweite
+180 Meter
+
+
+# LINKED PAGE: sub172_battletech.html (from page 106, http://de.geocities.com/brother_bs/battletech/battletech.html)
+
+SOURCE: http://de.geocities.com/brother_bs/battletech/battletech.html
+WAYBACK CAPTURE: 20091027001546
+FILE: pages/other_geocities/linked/sub172_battletech.html
+
+Battletech
+Hallo Battletechfreunde !
+Diese Seite ist ganz der Welt der Stahlkolosse gewidmet.
+Hier präsentieren wir einige Modelle von bis 15 Meter hohen Kampfrobotern mit denen die Menschheit in der Zukunft sich bekriegen wird.
+Battlemechs
+Fis
+Clan
+Kriegshammer
+Ostscout
+Wespe
+Albatross
+Fenris (Eismarder )
+Koshi (Grauluchs)
+Katamaran (Waldwolf)
+Daishi (Höhlenwolf)
+Masakari (Kriegsfalke)
+Night Gyr
+Panzer
+Fis
+Clan
+Demolisher II
+Ontos
+Behemoth
+Flieger
+Fis
+Clan
+Batu
+Jagatai
+Ausrüstung
+Fis
+Clan
+Kurita Gefechtsrüstung
+Elementare
+Mobiles HQ
