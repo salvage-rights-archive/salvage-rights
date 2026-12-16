@@ -431,7 +431,8 @@ const equipmentCheck: VehicleCheck = {
       if (!edition && catalog.byId(ammoIdOf(id)) !== undefined && !hasBin(id)) out.push(finding("equipment", "warning", `${catalog.byId(id)?.name ?? id} has no ammunition on the unit.`, { where: { field: "mounts" }, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
     }
     for (const id of ammo) {
-      const weapon = id.replace(/^ammo-/, "");
+      // A half-ton bin (ammo-machine-gun-half-is) feeds the same weapon as the full ton.
+      const weapon = id.replace(/^ammo-/, "").replace(/-half-(is|clan)$/, "-$1");
       const fits = [...weapons].some((w) => w === weapon || catalog.byId(id)?.feeds !== undefined);
       if (!fits) out.push(finding("equipment", "note", `${catalog.byId(id)?.name ?? id} has no weapon on the unit that fires it.`, { where: { field: "mounts" } }));
     }
