@@ -1,0 +1,668 @@
+
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml"> 
+<head> 
+<title>Battletech-Mercenaries</title> 
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /> 
+ 
+<style type='text/css'>
+
+html { overflow-x: hidden; overflow-y: auto; }
+.ads {  
+ad_color_bg:161616;  
+ad_color_link:D0D0D0;
+ad_color_font:A6A6A6;
+}
+form { display:inline; }
+img  { vertical-align:middle; border:0px }
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; color: #A6A6A6; margin:0px 10px 0px 10px;background-color:#161616; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_background.gif); scrollbar-face-color: #292929; scrollbar-shadow-color: #202020; scrollbar-highlight-color: #333333; scrollbar-3dlight-color: #202020; scrollbar-darkshadow-color: #171717; scrollbar-track-color: #171717; scrollbar-arrow-color: #999999}
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; color: #A6A6A6; }
+a:link, a:visited, a:active { font-weight: bold; text-decoration: none; color: #D0D0D0}
+a:hover { color: #FF0000; text-decoration:none; font-weight: bold;}
+
+fieldset.search { padding:6px; line-height:150% }
+label { cursor:pointer; }
+
+img.attach { border:2px outset #000000;padding:2px }
+
+.googleroot  { padding:6px; line-height:130% }
+.googlechild { padding:6px; margin-left:30px; line-height:130% }
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size:11px; color: #8B8B8B; }
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size:14px; font-weight:bold; color:#8B8B8B; }
+.googlepagelinks { font-size:1.1em; letter-spacing:1px }
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size:10px; color:#8B8B8B}
+
+li.helprow { padding:0px; margin:0px 0px 10px 0px }
+ul#help    { padding:0px 0px 0px 15px }
+
+option.cat { font-weight:bold; }
+option.sub { font-weight:bold;color:#8B8B8B}
+.caldate  { text-align:right;font-weight:bold;font-size:11px;color:#656565;
+background-color:#222222;padding:4px;margin:0px }
+
+.warngood { color:#00FF00}
+.warnbad  { color:#FF0000}
+
+#padandcenter { margin-left:auto;margin-right:auto;text-align:center;padding:14px 0px 14px 0px }
+
+#profilename { font-size:28px; font-weight:bold; }
+#calendarname { font-size:22px; font-weight:bold; }
+
+#photowrap { padding:6px; }
+#phototitle { font-size:24px; border-bottom:1px solid #000000}
+#photoimg  { text-align:center; margin-top:15px }
+
+#ucpmenu    { line-height:150%;width:22%; border:1px solid #000000;background-color: #222222;}
+#ucpmenu p  { padding:2px 5px 6px 9px;margin:0px; }
+#ucpcontent { background-color: #222222; border:1px solid #000000;line-height:150%; width:auto }
+#ucpcontent p  { padding:10px;margin:0px; }
+
+#ipsbanner { position:absolute;top:1px;right:5%; }
+#logostrip { border:1px solid #000000;background-color: #292929;
+background-image:url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/logostrip.gif);
+padding:0px;margin:0px; }
+#submenu  {padding: 1px; border:1px solid #000000;background-color: #222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_submenu.gif); font-size:10px;margin:0px 0px 0px 0px;color:#8B8B8B;font-weight:bold; font-family: venus rising; background-size: 100% 100%;}
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #8B8B8B;  }
+#submenu a:hover { font-weight:bold;font-size:10px;text-decoration: none; color: #BABABA;}
+
+#userlinks { border-left:1px solid #484848; border-right:1px solid #000000;border-bottom:1px solid #000000;border-top:1px solid #666666;  background-color: #222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_userlinks.gif); }
+
+#navstrip  { font-weight:bold;padding:6px 0px 6px 0px;}
+
+.activeuserstrip { background-color:#222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif);padding:6px }
+
+.pformstrip { background-color: #222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); color:#8B8B8B;font-weight:bold;padding:7px;margin-top:1px; border-left: 1px solid #545454 }
+.pformleft  { background-color: #222222; padding:6px; margin-top:1px;width:25%; border-top:1px solid #000000; border-left: 1px solid #353535; border-top: 1px solid #353535; border-bottom: 1px solid #000000; border-right: 1px solid #000000}
+.pformleftw { background-color: #222222; padding:6px; margin-top:1px;width:40%; border-top:1px solid #000000; border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.pformright { background-color: #222222; padding:6px; margin-top:1px;border-left: 1px solid #353535; border-top: 1px solid #353535; border-bottom: 1px solid #000000}
+
+.post1 { background-color: #1E1E1E;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.post1 a:link, .post1 a:visited, .post1 a:active { font-weight: normal; text-decoration: underline; color: #D0D0D0}
+.post1 a:hover { color: #FF0000; font-weight: normal; text-decoration:none;}
+
+.post2 { background-color: #212121;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.post2 a:link, .post2 a:visited, .post2 a:active { font-weight: normal;text-decoration: underline; color: #D0D0D0}
+.post2 a:hover { color: #FF0000; text-decoration:none;font-weight: normal;}
+
+.postlinksbar { background-color:#292929;padding:7px;margin-top:1px;font-size:10px; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); border-left: 1px solid #000000; border-right: 1px solid #000000; }
+
+.row1 { background-color: #232323; border-left: 1px solid #353535; border-top: 1px solid #353535; }
+.row2 { background-color: #232323;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.row3 { background-color: #262626;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.row4 { background-color: #262626;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+
+.darkrow1 { background-color: #161616; color:#8B8B8B; }
+.darkrow2 { background-color: #161616; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/hybrix_darkrow2.png); color:#8B8B8B; vertical-align:middle; background-repeat:no-repeat; background-position: center;}
+.darkrow3 { background-color: #222222; color:#8B8B8B;border-left: 1px solid #353535; border-top: 1px solid #353535;  }
+
+.hlight { background-color: #1E1E1E; background-image: url(http://);}
+.dlight { background-color: #222222; background-image: url(http://);}
+
+.titlemedium { font-weight:bold; color:#8B8B8B; padding:7px; margin:0px; background-color: #292929; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_titlemedium.gif); border-left: 1px solid #3D3D3D}
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active  { text-decoration: none; color: #8B8B8B}
+.titlemedium  a:hover{ text-decoration: none; color: #575757}
+
+.maintitle { background-position: center; text-align: center; vertical-align:middle;font-weight:bold; color:#ffffff; letter-spacing:1px; padding:9px 0px 15px 0px; background-color: #161616; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Sangrean/maintitle.png); background-repeat:no-repeat; }
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none; color: #ffffff}
+.maintitle a:hover { text-decoration: underline; color: #ffffff}
+
+.plainborder { border:1px solid #000000;background-color:#000000}
+.tableborder { border:1px solid #161616;background-color:#161616; padding:0px; margin:0px; width:100% }
+.tablefill  { border:1px solid #000000;background-color:#1E1E1E;padding:6px; border-right: 1px solid #000000; border-bottom: 1px solid #000000;border-top: 1px solid #2D2D2D; border-left: 1px solid #2D2D2D;  }
+.tablepad    { background-color:#222222;background-image: url(http://);padding:6px }
+.tablebasic  { width:100%; padding:0px 0px 0px 0px; margin:0px; border:0px }
+
+.wrapmini    { float:left;line-height:1.5em;width:25% }
+.pagelinks  { float:left;line-height:1.2em;width:35% }
+
+.desc { font-size:10px; color:#8B8B8B}
+.edit { font-size: 9px; color: #656565}
+
+.signature  { font-size: 10px; color: #656565}
+.postdetails { font-size: 9px;}
+.postcolor  { font-size: 11px; line-height: 160%; }
+
+.normalname { font-size: 12px; font-weight: bold; color: #656565}
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+.unreg { font-size: 11px; font-weight: bold; color: #8B8B8B}
+
+.searchlite { font-weight:bold; color:#8B8B8B; background-color:#222222;}
+
+#QUOTE { font-family: Verdana, Arial; font-size: 11px; color: #8B8B8B; background-color: #1E1E1E; border-right: 1px solid #2D2D2D; border-bottom: 1px solid #2D2D2D;border-top: 1px solid #000000; border-left: 1px solid #000000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+#CODE  { font-family: Courier, Courier New, Verdana, Arial;  font-size: 11px; color: #8B8B8B; background-color: #1E1E1E; border-right: 1px solid #2D2D2D; border-bottom: 1px solid #2D2D2D;border-top: 1px solid #000000; border-left: 1px solid #000000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 9px; line-height: 12px }
+
+.codebuttons  { font-size: 10px; font-family: verdana, helvetica, sans-serif; vertical-align: middle; color: #8B8B8B;border: 1px solid #2D2D2D; background-color: #1E1E1E; }
+
+.forminput, .textinput, .radiobutton, .checkbox  { font-size: 11px; font-family: verdana, helvetica, sans-serif; vertical-align: middle; color: #EDEDED; border: 1px solid #2D2D2D; background-color: #1E1E1E;}
+
+.thin { padding:6px 0px 6px 0px;line-height:140%;margin:2px 0px 2px 0px;  background-color: #1E1E1E; border-right: 1px solid #2D2D2D; border-bottom: 1px solid #2D2D2D;border-top: 1px solid #000000; border-left: 1px solid #000000;}
+
+.purple { color:purple;font-weight:bold }
+.red    { color:red;font-weight:bold }
+.green  { color:green;font-weight:bold }
+.blue  { color:blue;font-weight:bold }
+.orange { color:#F90;font-weight:bold }
+
+.copyright {
+background-position: center; text-align: center; vertical-align:middle;font-weight:bold; color:#ffffff; letter-spacing:1px; padding:9px 0px 15px 0px; background-color: #262626; background-repeat: no-repeat; color: #C3C3C3; border: 1px solid #262626;}
+.copyright a:link, .copyright a:visited, .copyright a:active {color: #C3C3C3}
+.copyright a:hover{color: #ffffff}
+
+div.row4 { border-color: #262626!important;background-color:#262626}
+
+
+
+
+if ( location.search.indexOf(&amp;#039;act=site&amp;#039;)!=-1 ){document.write(&amp;quot;.tableborder { background-color:#131313; border:1px solid #000000; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;showuser&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); padding:8px 0px 8px 5px; color:#8B8B8B; border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat;}}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=site&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); padding:8px 0px 8px 5px; color:#8B8B8B;border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=UserCP&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_userlinks.gif); padding:8px 0px 8px 5px; color:#8B8B8B;border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=Msg&amp;amp;CODE=&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_userlinks.gif); padding:8px 0px 8px 5px; color:#8B8B8B;border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;showforum&amp;#039;)!=-1 ){document.write(&amp;quot;.darkrow1 { background-color: #262626; color:#8B8B8B; border-left: 1px solid #353535; border-top: 1px solid #353535;}}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=calendar&amp;#039;)!=-1 ){document.write(&amp;quot;.darkrow1 { background-color: #212121; color:#8B8B8B; border-left: 1px solid #353535; border-top: 1px solid #353535;}}&amp;quot;)}
+
+
+</style> 
+<script type='text/javascript' src='//files.jcink.net/html/jquery-1.7.2.min.js'></script>
+		<script type='text/javascript' src='//files.jcink.net/html/jquery.cookie-1.3.1.js'></script> 		
+		
+<script type='text/javascript' src='//files.jcink.net/html/catcollapse.js'></script> 
+</head> 
+<body>
+<div id="ipbwrapper">
+</style>
+<script language="Javascript" type="text/javascript">
+<!--
+if (window != window.top)
+top.location.href = location.href;
+//-->
+</script>
+<center><TABLE cellSpacing=0 cellPadding=0 width=800><TBODY><TR><TD><center>
+<table width="800" height="100%" border="0" align="center"
+cellpadding="0" cellspacing="0" bgcolor="#161616"
+bordercolor="#161616" bordercolordark="#161616"
+bordercolorlight="#161616">
+<tr>
+<td height="100%" width="100%" bgcolor="#161616">
+<center>
+<table border="0" cellpadding="0" width="100%" height="100%"
+cellspacing="0" align="center">
+<tr width="100%">
+ <td width="11" bgcolor="#161616"
+background="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderleft.gif"
+rowspan="2"><img border="0"
+src="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderleft.gif" />
+   <br>
+   <br>
+   <br>
+ </td>
+ <td width="Width" valign="top">
+
+<script language="JavaScript" type="text/javascript">
+<!--
+function buddy_pop() {
+window.open("index.php?act=buddy&s=","BrowserBuddy","width=250,height=500,resizable=yes,scrollbars=yes");
+}
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+ if ( userPage < 1 )    {    userPage = 1;  }
+ if ( userPage > pages ) { userPage = pages; }
+ if ( userPage == 1 )    {    start = 0;    }
+ else { start = (userPage - 1) * per_page; }
+ window.location = url_bit + "&st=" + start;
+}
+}
+//-->
+</script>
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('index.php?act=buddy&s=f38d49d898171854e64491ce77082e62','BrowserBuddy','width=250,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop(cw,ch)  { window.open('index.php?s=f38d49d898171854e64491ce77082e62&act=chat&pop=1','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+
+Collapse="-"
+Expand="+"
+
+
+
+//-->
+</script>
+
+<!--IBF.BANNER-->
+<div id='logostrip'>
+  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;' title='Board Home'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/logo4.gif' alt=''></a>
+</div>
+<!-- IE6/Win TABLE FIX -->
+<table  width="100%" cellspacing="6" id="submenu">
+<tr>
+ <td><a href='index.php'>Home</a><!--IBF.RULES--></td>
+
+ <td align="right">
+
+ <img src="https://files.jcink.net/style_images/1/atb_help.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Help'>Help</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_search.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Search&amp;f='>Search</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_members.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members'>Members</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_calendar.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=calendar'>Calendar</a>
+
+   <!--IBF.CHATLINK-->
+   <!--IBF.TSLLINK--> 
+ </td>
+
+
+</tr>
+</table>
+
+<div align='center'>
+
+<!-- Ad Removal / Premium Board -->
+
+</div>
+
+
+  <table width="100%" id="userlinks" cellspacing="6">
+   <tr>
+    <td>Welcome Guest ( <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Login&amp;CODE=00' id='log-in'>Log In</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Reg&amp;CODE=00' id='reg-link'>Register</a> )</td>
+    <td align='right'><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Reg&amp;CODE=reval'>Resend Validation Email</a></td>
+   </tr>
+  </table>
+<br />
+ 
+<div id='navstrip' align='left'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/nav.gif' alt='%253E'>&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=idx'>Battletech-Mercenaries</a></div>
+<br />
+<br />
+<% DSHOUTBOX %> 
+<div class='newstext'>
+	<div align='left' style='text-align:left;padding-bottom:4px'>
+		<b>Battletech-Mercenaries latest news:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=216'>Current Project: Updating Of Mhb Listing</a></b><br /><span>Welcome back; your last visit was on Today</span>
+	</div>
+</div>	<div class="tableborder category" id="cat-3">
+	  <div class='maintitle' align='left'>
+	<span style='float:right;'><a href='#' onclick='catcollapse("3");return false;' id='main_3'>-</a>&nbsp;&nbsp;</span>
+	<img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /><a href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;c=3">Site &amp; Game Discussion</a></div>
+	<div id='cat_3' style="">
+      <table width="100%" border="0" cellspacing="1" cellpadding="4">
+        <tr class='forum-subheader'>
+          <th align="center" width="2%" class='titlemedium'></th>
+          <th align="left" width="59%" class='titlemedium'>Forum</th>
+          <th align="center" width="7%" class='titlemedium'>Topics</th>
+          <th align="center" width="7%" class='titlemedium'>Replies</th>
+          <th align="left" width="25%" class='titlemedium'>Last Post Info</th>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=3" alt="Announcements &amp; Events">Announcements &amp; Events</a></b> <br /><span class='desc'><span class='forum-desc'></span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">4</td>
+          <td class="row2" align="center">19</td>
+          <td class="row2" nowrap="nowrap">Nov 3 2022, 11:52 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=216&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=216&amp;view=getnewpost' title='Current Project: Updating Of Mhb Listing'>Current Project: Updating O...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=9'>Vampire</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="All things about purchasing, selling, and designing equipment for BTM" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=6" alt="Military Hardware Brokerage">Military Hardware Brokerage</a></b> <br /><span class='desc'><span class='forum-desc'>All things about purchasing, selling, and designing equipment for BTM</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=526&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=7' title='Proposals for new, custom equipment to be added to the MHB' tooltip='Proposals for new, custom equipment to be added to the MHB'>Design Submissions</a>, 
+<a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=476&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=8' title='Designs which have gone through the submission process and are now available through the MHB' tooltip='Designs which have gone through the submission process and are now available through the MHB'>Accepted Designs</a>, 
+<a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=538&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=9' title='Trades and Sales Between Different Units' tooltip='Trades and Sales Between Different Units'>Unit Trades</a>, 
+<a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=530&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=47' title='Post your submission to the Small Craft Design Contest within this forum.' tooltip='Post your submission to the Small Craft Design Contest within this forum.'>Design Contest: Small Craft</a></span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">26</td>
+          <td class="row2" align="center">27</td>
+          <td class="row2" nowrap="nowrap">Mar 6 2023, 10:55 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=526&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=526&amp;view=getnewpost' title='Marauder MAD-6GM'>Marauder MAD-6GM</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=131'>CalHere</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="How-Tos and guides for getting started and playing Battletech Mercenaries" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=4" alt="Introduction &amp; Guides">Introduction &amp; Guides</a></b> <br /><span class='desc'><span class='forum-desc'>How-Tos and guides for getting started and playing Battletech Mercenaries</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">16</td>
+          <td class="row2" align="center">36</td>
+          <td class="row2" nowrap="nowrap">Dec 12 2022, 04:54 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=5&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=5&amp;view=getnewpost' title='Introductions'>Introductions</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=9'>Vampire</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="Wiki page Submissions, Rules, and Discussion" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=10" alt="Wiki">Wiki</a></b> <br /><span class='desc'><span class='forum-desc'>Wiki page Submissions, Rules, and Discussion</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">92</td>
+          <td class="row2" align="center">7</td>
+          <td class="row2" nowrap="nowrap">Mar 9 2023, 02:57 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=591&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=591&amp;view=getnewpost' title='Wiki Page - Benfled'>Wiki Page - Benfled</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=142'>Porshadoxus</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="Looking for a unit that suits your needs? Need fresh meat for your metal? Speak up here" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=14" alt="Recruitment">Recruitment</a></b> <br /><span class='desc'><span class='forum-desc'>Looking for a unit that suits your needs? Need fresh meat for your metal? Speak up here</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=565&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=30' title='Where the players submit their character applications for review.' tooltip='Where the players submit their character applications for review.'>Player Application Submissions</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">21</td>
+          <td class="row2" align="center">33</td>
+          <td class="row2" nowrap="nowrap">Mar 10 2023, 12:13 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=42&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=42&amp;view=getnewpost' title='Face Claims'>Face Claims</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=182'>Nobrimovir Spendlove</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="Kick back, relax, and don't put too many holes in our bar." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=13" alt="Mechwarrior Lounge &amp; Bar">Mechwarrior Lounge &amp; Bar</a></b> <br /><span class='desc'><span class='forum-desc'>Kick back, relax, and don't put too many holes in our bar.</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">9</td>
+          <td class="row2" align="center">137</td>
+          <td class="row2" nowrap="nowrap">Mar 10 2023, 06:35 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=597&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=597&amp;view=getnewpost' title='Origins Of Regimental Names'>Origins Of Regimental Names</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=5'>Kingston</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="Engage with Staff, ask questions, and make suggestions for playing BattleTech Mercenaries" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=5" alt="MRBC: Game Discussion">MRBC: Game Discussion</a></b> <br /><span class='desc'><span class='forum-desc'>Engage with Staff, ask questions, and make suggestions for playing BattleTech Mercenaries</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">14</td>
+          <td class="row2" align="center">37</td>
+          <td class="row2" nowrap="nowrap">Mar 3 2023, 12:08 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=567&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=567&amp;view=getnewpost' title='Operation Proposal: Morrison&#39;s Tyranny'>Operation Proposal: Morriso...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=5'>Kingston</a></td>
+        </tr>         <tr> 
+          <td class='darkrow2' colspan="5">&nbsp;</td>
+        </tr>
+      </table>
+	</div>
+    </div>
+    <br class='cat-lb' />	<div class="tableborder category" id="cat-4">
+	  <div class='maintitle' align='left'>
+	<span style='float:right;'><a href='#' onclick='catcollapse("4");return false;' id='main_4'>-</a>&nbsp;&nbsp;</span>
+	<img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /><a href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;c=4">In-Character</a></div>
+	<div id='cat_4' style="">
+      <table width="100%" border="0" cellspacing="1" cellpadding="4">
+        <tr class='forum-subheader'>
+          <th align="center" width="2%" class='titlemedium'></th>
+          <th align="left" width="59%" class='titlemedium'>Forum</th>
+          <th align="center" width="7%" class='titlemedium'>Topics</th>
+          <th align="center" width="7%" class='titlemedium'>Replies</th>
+          <th align="left" width="25%" class='titlemedium'>Last Post Info</th>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="All in-universe news and PC submitted fiction." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=11" alt="In-Character News &amp; Fiction">In-Character News &amp; Fiction</a></b> <br /><span class='desc'><span class='forum-desc'>All in-universe news and PC submitted fiction.</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">10</td>
+          <td class="row2" align="center">20</td>
+          <td class="row2" nowrap="nowrap">Feb 21 2023, 10:44 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=546&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=546&amp;view=getnewpost' title='Operation: The Sixty Light-year&#39;s War'>Operation: The Sixty Light-...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=5'>Kingston</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="All Units will have their specific contracts placed here for understanding." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=12" alt="Contracts">Contracts</a></b> <br /><span class='desc'><span class='forum-desc'>All Units will have their specific contracts placed here for understanding.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=409&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=32' title='' tooltip=''>Contract Listings</a>, 
+<a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=592&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=40' title='Place drafts of contracts here for review by staff before being moved to the &#039;Contract Listings&#039; forum for bidding on by Mercenary Units.' tooltip='Place drafts of contracts here for review by staff before being moved to the &#039;Contract Listings&#039; forum for bidding on by Mercenary Units.'>Contract Draft Submissions</a>, 
+<a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=454&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=45' title='These contracts have been completed by a unit, and may be read and reviewed here.' tooltip='These contracts have been completed by a unit, and may be read and reviewed here.'>Completed Contracts</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">97</td>
+          <td class="row2" align="center">710</td>
+          <td class="row2" nowrap="nowrap">Today at 07:53 am<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=505&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=505&amp;view=getnewpost' title='Lc-cz-02-iv-pa Federated Commonwealth  Invasion-planetary Assault'>Lc-cz-02-iv-pa Federated Co...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=143'>Akiko Ryumi</a></td>
+        </tr>         <tr> 
+          <td class='darkrow2' colspan="5">&nbsp;</td>
+        </tr>
+      </table>
+	</div>
+    </div>
+    <br class='cat-lb' />	<div class="tableborder category" id="cat-7">
+	  <div class='maintitle' align='left'>
+	<span style='float:right;'><a href='#' onclick='catcollapse("7");return false;' id='main_7'>-</a>&nbsp;&nbsp;</span>
+	<img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /><a href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;c=7">Unit Depots</a></div>
+	<div id='cat_7' style="">
+      <table width="100%" border="0" cellspacing="1" cellpadding="4">
+        <tr class='forum-subheader'>
+          <th align="center" width="2%" class='titlemedium'></th>
+          <th align="left" width="59%" class='titlemedium'>Forum</th>
+          <th align="center" width="7%" class='titlemedium'>Topics</th>
+          <th align="center" width="7%" class='titlemedium'>Replies</th>
+          <th align="left" width="25%" class='titlemedium'>Last Post Info</th>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of The 521 and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=26" alt="The 521">The 521</a></b> <br /><span class='desc'><span class='forum-desc'>The home of The 521 and its members.</span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">3</td>
+          <td class="row2" align="center">1</td>
+          <td class="row2" nowrap="nowrap">Aug 15 2022, 02:04 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=270&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=270&amp;view=getnewpost' title='The 521 Pc/npc List'>The 521 Pc/npc List</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=14'>DNA</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Aura Wings and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=18" alt="Aura Wings">Aura Wings</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Aura Wings and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=396&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=36' title='All Aura Wings main player-characters' tooltip='All Aura Wings main player-characters'>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">33</td>
+          <td class="row2" align="center">34</td>
+          <td class="row2" nowrap="nowrap">Feb 10 2023, 05:19 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=174&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=174&amp;view=getnewpost' title='Aura Wings Npcs And Other Characters'>Aura Wings Npcs And Other C...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=21'>Arikas</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Aurigan Irregulars and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=37" alt="Aurigan Irregulars">Aurigan Irregulars</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Aurigan Irregulars and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=328&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=38' title='Where all member dossiers are stored.' tooltip='Where all member dossiers are stored.'>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">9</td>
+          <td class="row2" align="center">5</td>
+          <td class="row2" nowrap="nowrap">Nov 28 2022, 11:43 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=405&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=405&amp;view=getnewpost' title='Ic Thread - Ac-cc-01-tcsc: Panzyr Siege Capaign'>Ic Thread - Ac-cc-01-tcsc: ...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=109'>ShatteredSkies</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Black Talon Phoenixes and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=17" alt="Black Talon Phoenixes">Black Talon Phoenixes</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Black Talon Phoenixes and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=541&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=34' title='All BTP main player-characters' tooltip='All BTP main player-characters'>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">16</td>
+          <td class="row2" align="center">50</td>
+          <td class="row2" nowrap="nowrap">Mar 7 2023, 08:30 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=138&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=138&amp;view=getnewpost' title='Black Talon Phoenix Npc Library'>Black Talon Phoenix Npc Lib...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=182'>Nobrimovir Spendlove</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Black Wolf Rangers and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=19" alt="Black Wolf Rangers">Black Wolf Rangers</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Black Wolf Rangers and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=286&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=35' title='All BWR Main Player-Characters' tooltip='All BWR Main Player-Characters'>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">8</td>
+          <td class="row2" align="center">20</td>
+          <td class="row2" nowrap="nowrap">Jan 16 2023, 08:18 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=171&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=171&amp;view=getnewpost' title='Fs-cc-01-trcd - Character Posts'>Fs-cc-01-trcd - Character P...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=49'>Calypso Connors</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Dirty Half Dozens and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=24" alt="Dirty Half Dozens">Dirty Half Dozens</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Dirty Half Dozens and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=414&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=39' title='Character profiles of the D6s.' tooltip='Character profiles of the D6s.'>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">12</td>
+          <td class="row2" align="center">42</td>
+          <td class="row2" nowrap="nowrap">Feb 28 2023, 06:48 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=394&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=394&amp;view=getnewpost' title='Ooc Discussions For Fefferfer Planetary Assault Contract'>Ooc Discussions For Fefferf...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=15'>Huo Qubing</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Draugr League and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=23" alt="Draugr League">Draugr League</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Draugr League and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=502&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=31' title='Character Profiles of MU Members.' tooltip='Character Profiles of MU Members.'>Roster</a>, 
+<a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=598&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=46' title='For internal votes for the Draugr League' tooltip='For internal votes for the Draugr League'>Draugr League Voting Proposals</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=16'>Cinead Trumbull</a>, <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">44</td>
+          <td class="row2" align="center">92</td>
+          <td class="row2" nowrap="nowrap">Mar 12 2023, 04:57 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=579&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=579&amp;view=getnewpost' title='Fr-cz-03-mror Resources And Discussion'>Fr-cz-03-mror Resources And...</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=16'>Cinead Trumbull</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Winter Hunters and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=21" alt="Winter Hunters">Winter Hunters</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Winter Hunters and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=580&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=33' title='' tooltip=''>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=18'>Anton Kabrinsky</a>, <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">15</td>
+          <td class="row2" align="center">18</td>
+          <td class="row2" nowrap="nowrap">Mar 10 2023, 03:14 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=580&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=580&amp;view=getnewpost' title='Gabriel'>Gabriel</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=18'>Anton Kabrinsky</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Thundersnow Naval Reserve and its members" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=41" alt="Thundersnow Naval Reserve">Thundersnow Naval Reserve</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Thundersnow Naval Reserve and its members</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=543&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=42' title='All Thundersnow Naval Reserve main player characters' tooltip='All Thundersnow Naval Reserve main player characters'>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">16</td>
+          <td class="row2" align="center">1</td>
+          <td class="row2" nowrap="nowrap">Feb 27 2023, 10:26 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=549&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=549&amp;view=getnewpost' title='Nyserta Posts'>Nyserta Posts</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=146'>Jon Allen</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the 7th Armored Legion and its members" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=43" alt="7th Armored Legion">7th Armored Legion</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the 7th Armored Legion and its members</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=439&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=44' title='All 7th Armored Legion main player characters' tooltip='All 7th Armored Legion main player characters'>Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">3</td>
+          <td class="row2" align="center">1</td>
+          <td class="row2" nowrap="nowrap">Jan 8 2023, 07:32 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=466&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=466&amp;view=getnewpost' title='Oureach Training'>Oureach Training</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=145'>Drakno</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Paper Tigers and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=48" alt="Paper Tigers">Paper Tigers</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Paper Tigers and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=581&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=49' title='' tooltip=''>Paper Tigers Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">2</td>
+          <td class="row2" align="center">0</td>
+          <td class="row2" nowrap="nowrap">Mar 6 2023, 10:01 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=582&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=582&amp;view=getnewpost' title='Paper Tigers N P C Library'>Paper Tigers N P C Library</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=185'>Jack Jones</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Lothan Lancers and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=50" alt="Lothan Lancers">Lothan Lancers</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Lothan Lancers and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=583&view=getlastpost'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=51' title='' tooltip=''>Lothan Lancers Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">9</td>
+          <td class="row2" align="center">25</td>
+          <td class="row2" nowrap="nowrap">Mar 7 2023, 09:47 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=572&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=572&amp;view=getnewpost' title='Lothan Lancers - Npcs'>Lothan Lancers - Npcs</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=180'>samthetrue</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="The home of the Shadow Lancers and its members." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=52" alt="Shadow Lancers">Shadow Lancers</a></b> <br /><span class='desc'><span class='forum-desc'>The home of the Shadow Lancers and its members.</span><span class='subforums'><br /><strong>Subforums: </strong><a class='subforums-macro' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=53'></a> <a class='tooltip' href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=53' title='' tooltip=''>Shadow Lancers Roster</a></span><br /><span class='forum-led-by'>Forum Led by:  <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=30&amp;filter=6&amp;sort_order=asc&amp;sort_key=name&amp;st=0&amp;b=1'>Unit Commander</a></span></span></td>
+          <td class="row2" align="center">0</td>
+          <td class="row2" align="center">0</td>
+          <td class="row2" nowrap="nowrap">--<br />In:&nbsp;----<br />By: </td>
+        </tr>         <tr> 
+          <td class='darkrow2' colspan="5">&nbsp;</td>
+        </tr>
+      </table>
+	</div>
+    </div>
+    <br class='cat-lb' />	<div class="tableborder category" id="cat-6">
+	  <div class='maintitle' align='left'>
+	<span style='float:right;'><a href='#' onclick='catcollapse("6");return false;' id='main_6'>-</a>&nbsp;&nbsp;</span>
+	<img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /><a href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;c=6">Around the Sphere</a></div>
+	<div id='cat_6' style="">
+      <table width="100%" border="0" cellspacing="1" cellpadding="4">
+        <tr class='forum-subheader'>
+          <th align="center" width="2%" class='titlemedium'></th>
+          <th align="left" width="59%" class='titlemedium'>Forum</th>
+          <th align="center" width="7%" class='titlemedium'>Topics</th>
+          <th align="center" width="7%" class='titlemedium'>Replies</th>
+          <th align="left" width="25%" class='titlemedium'>Last Post Info</th>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="Discussing the deep and rich history of the various Canon and Non-Canon Factions within Battletech." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=15" alt="Faction Discussion">Faction Discussion</a></b> <br /><span class='desc'><span class='forum-desc'>Discussing the deep and rich history of the various Canon and Non-Canon Factions within Battletech.</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">1</td>
+          <td class="row2" align="center">0</td>
+          <td class="row2" nowrap="nowrap">Dec 28 2022, 11:50 AM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=447&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=447&amp;view=getnewpost' title='What Drives The Great Houses?'>What Drives The Great Houses?</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=142'>Porshadoxus</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="All about the technology, weapons, armor, mechs, vehicles and stuff of Battletech!" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=16" alt="The War Machine">The War Machine</a></b> <br /><span class='desc'><span class='forum-desc'>All about the technology, weapons, armor, mechs, vehicles and stuff of Battletech!</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">2</td>
+          <td class="row2" align="center">10</td>
+          <td class="row2" nowrap="nowrap">Feb 26 2023, 06:22 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=149&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=149&amp;view=getnewpost' title='Favourite Battlemech - 3052'>Favourite Battlemech - 3052</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=183'>Sgtmjrcain</a></td>
+        </tr>         <tr> 
+          <td class='darkrow2' colspan="5">&nbsp;</td>
+        </tr>
+      </table>
+	</div>
+    </div>
+    <br class='cat-lb' />	<div class="tableborder category" id="cat-5">
+	  <div class='maintitle' align='left'>
+	<span style='float:right;'><a href='#' onclick='catcollapse("5");return false;' id='main_5'>-</a>&nbsp;&nbsp;</span>
+	<img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' /><a href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;c=5">Beyond BTM</a></div>
+	<div id='cat_5' style="">
+      <table width="100%" border="0" cellspacing="1" cellpadding="4">
+        <tr class='forum-subheader'>
+          <th align="center" width="2%" class='titlemedium'></th>
+          <th align="left" width="59%" class='titlemedium'>Forum</th>
+          <th align="center" width="7%" class='titlemedium'>Topics</th>
+          <th align="center" width="7%" class='titlemedium'>Replies</th>
+          <th align="left" width="25%" class='titlemedium'>Last Post Info</th>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="Sites with a close relationship with BTM, its members, and its staff" href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=20" alt="Site Affiliates">Site Affiliates</a></b> <br /><span class='desc'><span class='forum-desc'>Sites with a close relationship with BTM, its members, and its staff</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">1</td>
+          <td class="row2" align="center">0</td>
+          <td class="row2" nowrap="nowrap">May 11 2022, 11:15 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=101&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=101&amp;view=getnewpost' title='Affiliates Summary'>Affiliates Summary</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=2'>Eirfinna</a></td>
+        </tr>        <tr class='forum-row'> 
+          <td class="row4" align="center"><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/bf_nonew.gif' alt='No New Posts'></td>
+          <td class="row4"><b><a class="tooltip" tooltip="If we've dropped our link on your site, or think we'd be a good fit to share alike, post your site's link here." href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showforum=25" alt="Link Share">Link Share</a></b> <br /><span class='desc'><span class='forum-desc'>If we've dropped our link on your site, or think we'd be a good fit to share alike, post your site's link here.</span><br /><span class='forum-led-by'></span></span></td>
+          <td class="row2" align="center">9</td>
+          <td class="row2" align="center">0</td>
+          <td class="row2" nowrap="nowrap">May 17 2022, 12:05 PM<br />In:&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=135&amp;view=getlastpost' title='Go to the last post'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/lastpost.gif' alt='Last Post'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showtopic=135&amp;view=getnewpost' title='Our Ad'>Our Ad</a><br />By: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=5'>Kingston</a></td>
+        </tr>         <tr> 
+          <td class='darkrow2' colspan="5">&nbsp;</td>
+        </tr>
+      </table>
+	</div>
+    </div>
+    <br class='cat-lb' />	<!-- RECENT.TOPICS --><!-- Board Stats -->	
+	<div id='quick-login'>
+		
+
+
+<form style='display:inline' action="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Login&amp;CODE=01&amp;CookieDate=1" method="post">
+<div align='right'><strong>Quick Log In</strong>
+<input type="text" class="forminput" size="10" name="UserName" onfocus="this.value=''" value="User Name" />
+<input type='password' class='forminput' size='10' name='PassWord' onfocus="this.value=''" value='ibfrules' />
+<input type='submit' class='forminput' value='Go' />
+</div>
+</form>
+	</div>
+    <br />
+			<div align='center' class='toplinks'>
+		<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Stats&amp;CODE=leaders'>The moderating team</a> |
+		<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Search&amp;CODE=getactive'>Today's active topics</a> |	
+		<a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Stats'>Today's top 10 posters</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Members&amp;max_results=10&amp;sort_key=posts&amp;sort_order=desc'>Overall top 10 posters</a>
+	</div>
+    <br />
+	<div class="tableborder" id="boardstats">
+		<div class="maintitle"><span class='bstats-text'>Board Statistics</span></div>
+		<table cellpadding='4' cellspacing='1' border='0' width='100%'>        <tr>
+<td class='pformstrip' colspan='2'>2 user(s) active in the past 15 minutes</td>
+    	</tr>
+    	<tr>
+          <td width="5%" class='row2'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/user.gif' alt='Active Users'></td>
+          <td class='row4' width='95%'>
+			<span id='activeusers-stats'><b>2</b> guests, <b>0</b> members, <b>0</b> anonymous members</span>
+	    <div class='thin'>Bing<br /><br />   <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;&act=Members&max_results=30&filter=6&sort_order=asc&sort_key=name&st=0' >Unit Commander</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;&act=Members&max_results=30&filter=4&sort_order=asc&sort_key=name&st=0' >Council</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;&act=Members&max_results=30&filter=5&sort_order=asc&sort_key=name&st=0' >Banned</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;&act=Members&max_results=30&filter=3&sort_order=asc&sort_key=name&st=0' >MechWarriors</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;&act=Members&max_results=30&filter=1&sort_order=asc&sort_key=name&st=0' >Validating</a></div>
+            <span id='activeusers-links'>Show detailed by: <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Online&amp;CODE=listall&amp;sort_key=click'>Last Click</a>, <a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Online&amp;CODE=listall&amp;sort_key=name&amp;sort_order=asc&amp;show_mem=reg'>Member Name</a></span>
+          </td>
+        </tr>
+        <!--IBF.WHOSCHATTING-->        <tr>
+           <td class='pformstrip' colspan='2'>Today's Birthdays</td>
+    	</tr>
+    	<tr>
+          <td class='row2' width='5%' valign='middle'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/user.gif' alt='Active Users'></td>
+          <td class='row4' width='95%'><b>1</b> member is celebrating their birthday today<br /><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=54'>Minh Noh Wynn</a>(<b>2</b>)</td>
+        </tr>		   <tr>
+		     <td class='pformstrip' colspan='2'>Board Statistics</td>
+		   </tr>
+		   <tr>
+			 <td class='row2' width='5%' valign='middle'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/stats.gif' alt='Board Stats'></td>
+			 <td class='row4' width="95%" align='left'>Our members have made a total of <b>2059</b> posts<br />We have <b>188</b> registered members<br />The newest member is <b><a href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=188'>Aphanius</a></b><br />Most users ever online was <b>40</b> on <b>May 9 2022, 12:03 AM</b></td>
+		   </tr>	<tr>
+		<td class='pformstrip' colspan='2'>Members Online Today: 10 <span id='mot_explink' style='display:none'>[<a href='javascript:expand_mot()'>Expand</a>]</span><span id='mot_collink' style='display:inline'>[<a href='javascript:collapse_mot()'>Collapse</a>]</span></td>
+	</tr>
+	<tr id='mot' >
+		<td class='row2' width='5%' valign='middle'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/user.gif' alt='Active Users'></td>
+		<td class='row4' width='95%'><span id='activeusers-mostevertxt'>Most members ever online in one day was <b>30</b>, last accomplished on <b>October 19th, 2022</b></span><br /><br /><span id='activeusers-followingtxt'>The following members have visited today:</span><br /><a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=143'>Akiko Ryumi</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=18'>Anton Kabrinsky</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=131'>CalHere</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=77'>clay_pidgin</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=185'>Jack Jones</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=146'>Jon Allen</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=5'>Kingston</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=187'>MirageNinja</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=174'>Mithias</a>, 
+<a  href='https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;showuser=142'>Porshadoxus</a></td>
+	</tr>         </table>
+	 </div>
+    <!-- Board Stats -->   <br />
+   <div align='right' id='delcookiesrow'><a href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Login&amp;CODE=06">Delete cookies set by this board</a> &middot; <a href="https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;act=Login&amp;CODE=05">Mark all posts as read</a></div> 
+<form name='skin'><select name='selector' class='forminput' onchange='window.location.href = "https://battletechmercenaries.jcink.net/index.php?s=f38d49d898171854e64491ce77082e62&amp;&auth_key=880ea6a14ea49e853634fbdc5015a024&setskin="+document.skin.selector.options[document.skin.selector.selectedIndex].value'>
+<optgroup label='Skin Selector'><option value='4' selected>Hybrix Sangrean</option>
+<option value='0'>Invision Power Board Default</option>
+<option value='1'>Jcink Forum Hosting Default</option>
+<option value='3'>Land of a Billion Lights V2</option>
+</select></form><br />
+
+ <!-- DO NOT REMOVE THE COPYRIGHT! -->
+<center>Skin made by <b>Kman</b> of <a href="http://www.kskins.nbsdesignz.com/invisionfree.html">Kskins</a></center>
+<!-- Copyright Information -->
+
+<div align='center' class='tableborder'><div class='row4' style='font-size: 7.5pt; padding-top: 1px; padding-bottom: 1px; line-height: 8pt;'><div align='center' class='copyright'>Powered by <a href="https://www.invisionboard.com" target='_blank'>Invision Power Board</a> (<a href="http://jcink.com" target="_blank">Jcink.com </a> <a href="https://jcink.com" target="_blank">Forum Hosting</a>) &copy; 2022 &nbsp;<a href='https://www.invisionpower.com' target='_blank'>IPS, Inc.</a> <br />Page creation time: 0.0925 <!-- http://battletechmercenaries.b1.jcink.com -->  &middot; <a href='index.php?act=Mobile'>Mobile Version</a> &middot; <a href='index.php?act=privacy'>Privacy Policy</a></div></div></div> <script src='//files.jcink.net/html/quickedit/qe.js?v=1.01'></script> 
+		<script>
+		var maxHeight = 500;
+		var maxWidth = 500;
+		</script>
+		<script src='//files.jcink.net/html/resize.js'></script>
+		
+</td>
+   <td width="11"
+background="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderright.gif"
+bg="transparent" rowspan="2"><img border="0"
+src="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderright.gif" />
+ </tr>
+ <tr>
+   <td width="800">
+<center><br>
+<table border="0" bordercolor="#161616" cellpadding="0"
+cellspacing="0" width="800">
+<tr><td bgcolor="#161616">
+
+
+</div>
+</body> 
+</html>

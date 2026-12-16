@@ -57,17 +57,23 @@ SITES = [
      'live, inactive (last post 2010)', 'archived 2016-09-09',
      'Spanish BattleTech campaign blog; still online but quiet since 2010.'),
     ('brickage', 'Brick Commander (LEGO BattleTech)', 'http://brickage.com/',
-     'live, inactive (last updated 2011)', 'not archived in this pass',
-     'Old LEGO BattleTech site; still online; checked but not downloaded.'),
+     'live, inactive (last updated 2011)', 'archived 2026-12-16 (live copy)',
+     'Old LEGO BattleTech site; static pages copied live; Star Trek and Star Wars sections skipped.'),
     ('cbt_italia', 'CBT Italia', 'http://cbt-italia.50webs.com/',
-     'live, old static site', 'not archived in this pass',
-     'Old Italian BattleTech site; still online; checked but not downloaded.'),
+     'live, old static site (last updated 2008)', 'archived 2026-12-16 (live copy)',
+     'Old Italian BattleTech site; static pages copied live.'),
     ('successorstates', 'Successor States fan club', 'http://successorstates.com/',
-     'live', 'not archived in this pass',
-     'Old fan club site; still online; checked but not downloaded.'),
-    ('battletechmercenaries', 'BattleTech Mercenaries archive', 'http://battletechmercenaries.jcink.net/',
-     'live, read-only archive', 'not archived in this pass',
-     'Old forum archive; still online; checked but not downloaded.'),
+     'live, static (last modified 2018)', 'archived 2026-12-16 (live copy)',
+     'Old fan club one-page site; copied live.'),
+    ('battletechmercenaries', 'BattleTech Mercenaries archive', 'https://battletechmercenaries.jcink.net/',
+     'live, read-only archive (last posts 2023)', 'archived 2023-03-14 and 2022-09-12 (Wayback copy)',
+     'Old forum archive behind a human-verification check; selected Wayback copies saved.'),
+    ('ajfroggie', "Froggie's BattleTech Page", 'http://www.ajfroggie.com/battletech/',
+     'live, static (last updated 2007/2010)', 'archived 2026-12-16 (live copy)',
+     'Old personal BattleTech and AeroTech page; static, no activity for over a year; live copies saved.'),
+    ('heavygauss', "Dave Fanjoy's Mech Miniature Gallery", 'https://www.heavygauss.com/',
+     'live, static (last update 2024-08-23)', 'archived 2026-12-16 (live copy)',
+     'Static BattleTech miniature gallery; last site update 2024-08-23; live copies saved.'),
     ('theinnersphere', 'The Inner Sphere', 'http://theinnersphere.net/',
      'parked / lander', 'no old content capture found',
      'Domain parked; no old content found in this pass.'),
@@ -145,6 +151,104 @@ PAGES = [
      '20241210082047', 'IRREGULARES DE CRANSTON SNORD', 'Spanish blog; still online, quiet since 2011.'),
     ('rasalhague_libre', 'rasal_main_20160909.html', 'http://meditacionesdeuncaballoloco.blogspot.com/',
      '20160909080014', 'Rasalhague Libre!', 'Spanish campaign blog; still online, quiet since 2010.'),
+
+    ('brickage', 'brickage_main_20261216.html', 'http://brickage.com/',
+     '20261216211519', 'Brick Commander', 'Frameset front page; live static LEGO BattleTech site, last updated 2011.', 'live'),
+    ('brickage', 'brickage_selection_20261216.html', 'http://brickage.com/indexselection.htm',
+     '20261216211520', 'index-selection', 'Home selection page with site news and links to BattleTech and Dark Age sections.', 'live'),
+    ('brickage', 'brickage_cbt_20261216.html', 'http://brickage.com/BC-CBT.htm',
+     '20261216211520', 'Brick Commander', 'Classic BattleTech frameset (menu and main frame).', 'live'),
+    ('brickage', 'brickage_menuframe_20261216.html', 'http://brickage.com/menuframe.htm',
+     '20261216211521', 'nav_menu', 'Site navigation menu.', 'live'),
+    ('brickage', 'brickage_mechmenu_20261216.html', 'http://brickage.com/mechmenu.htm',
+     '20261216211522', 'mechmenu', 'BattleMech model menu linking to Inner Sphere and Clan weight-class pages.', 'live'),
+    ('brickage', 'brickage_vehicles_20261216.html', 'http://brickage.com/vehicles.htm',
+     '20261216211522', 'vehicles', 'Combat vehicle and battle armor LEGO model index.', 'live'),
+    ('brickage', 'brickage_aerospace_20261216.html', 'http://brickage.com/aerospace.htm',
+     '20261216211523', 'aerospace', 'Aerospace fighter LEGO model index.', 'live'),
+    ('brickage', 'brickage_structures_20261216.html', 'http://brickage.com/structures.htm',
+     '20261216211524', 'Structures', 'BattleTech-style LEGO buildings and turrets gallery.', 'live'),
+    ('brickage', 'brickage_download_20261216.html', 'http://brickage.com/download.htm',
+     '20261216211525', 'download', 'LEGO model LDraw DAT download list with terms of use.', 'live'),
+    ('brickage', 'brickage_links_20261216.html', 'http://brickage.com/links.htm',
+     '20261216211527', 'links', 'BattleTech and LEGO model link directory.', 'live'),
+
+    ('cbt_italia', 'cbt_italia_main_20261216.html', 'http://cbt-italia.50webs.com/',
+     '20261216211528', 'Classic Battletech Italia', 'Italian Classic BattleTech site front page; static since 2008.', 'live'),
+    ('cbt_italia', 'cbt_italia_oldnews_20261216.html', 'http://cbt-italia.50webs.com/Oldnews.html',
+     '20261216211529', 'Vecchie news', 'Old news archive, 2005-2007.', 'live'),
+    ('cbt_italia', 'cbt_italia_downloads_20261216.html', 'http://cbt-italia.50webs.com/Downloads.html',
+     '20261216211529', 'Downloads', 'Italian record sheets, stories, scenarios and faction logos download page.', 'live'),
+    ('cbt_italia', 'cbt_italia_jihad2_20261216.html', 'http://cbt-italia.50webs.com/Jihad2.html',
+     '20261216211529', 'La Sfera in fiamme', 'Italian Jihad story article.', 'live'),
+    ('cbt_italia', 'cbt_italia_jihad3_20261216.html', 'http://cbt-italia.50webs.com/Jihad3.html',
+     '20261216211530', 'Bersaglio: Mercenari', 'Italian Jihad story article on mercenaries.', 'live'),
+    ('cbt_italia', 'cbt_italia_battlechat_20261216.html', 'http://cbt-italia.50webs.com/BattleChat.html',
+     '20261216211530', 'BattleChat', 'Italian BattleChat page, March 2006.', 'live'),
+    ('cbt_italia', 'cbt_italia_newsletter_20261216.html', 'http://cbt-italia.50webs.com/Newsletter.html',
+     '20261216211530', 'Newsletter Classic Battletech Italia', 'Newsletter information page.', 'live'),
+    ('cbt_italia', 'cbt_italia_report_20261216.html', 'http://cbt-italia.50webs.com/Report.html',
+     '20261216211531', 'Report MiniMod', 'Event report for MiniMod, 22-23 April 2006.', 'live'),
+
+    ('successorstates', 'successorstates_main_20261216.html', 'http://successorstates.com/',
+     '20261216211531', 'Successor States BattleTech/MechWarrior Fan Club', 'One-page static fan club introduction; last modified 2018.', 'live'),
+
+    ('ajfroggie', 'ajfroggie_main_20261216.html', 'http://www.ajfroggie.com/battletech/',
+     '20261216211531', 'Dropshuttle to Tancredi IV (Battletech page)', 'BattleTech section front page; site last updated 2007/2010.', 'live'),
+    ('ajfroggie', 'ajfroggie_at2_20261216.html', 'http://www.ajfroggie.com/battletech/at2/',
+     '20261216211532', "Froggie's Aerotech 2 Depot", 'AeroTech 2 house rules and unit index.', 'live'),
+    ('ajfroggie', 'ajfroggie_at2_optional_20261216.html', 'http://www.ajfroggie.com/battletech/at2/at2-optional.htm',
+     '20261216211532', 'Optional Aerotech 2 Rules and Equipment', 'Optional AeroTech 2 rules article.', 'live'),
+    ('ajfroggie', 'ajfroggie_at2_escape_20261216.html', 'http://www.ajfroggie.com/battletech/at2/escape-lifeboat.htm',
+     '20261216211532', "Froggie's Escape Pods and Lifeboats", 'Escape pod and lifeboat designs.', 'live'),
+    ('ajfroggie', 'ajfroggie_btlinks_20261216.html', 'http://www.ajfroggie.com/battletech/btlinks.htm',
+     '20261216211533', 'Superhighway On-ramp (Interesting Links)', 'BattleTech link list.', 'live'),
+    ('ajfroggie', 'ajfroggie_rgm_20261216.html', 'http://www.ajfroggie.com/battletech/rgm/',
+     '20261216211533', 'rec.games.mecha page', 'rec.games.mecha archive index.', 'live'),
+    ('ajfroggie', 'ajfroggie_rgm_omnirefit_20261216.html', 'http://www.ajfroggie.com/battletech/rgm/omni-refit-kit.htm',
+     '20261216211534', 'Omnimech Refit Kit', 'OmniMech refit kit rules article.', 'live'),
+    ('ajfroggie', 'ajfroggie_mechs_20261216.html', 'http://www.ajfroggie.com/battletech/mechs/',
+     '20261216211534', "Froggie's Mech Designs", 'Custom BattleMech design index.', 'live'),
+    ('ajfroggie', 'ajfroggie_mechs_hbk6x_20261216.html', 'http://www.ajfroggie.com/battletech/mechs/hbk-6x.htm',
+     '20261216211534', 'HBK-6X Hunchback', 'Example custom BattleMech design page.', 'live'),
+
+    ('heavygauss', 'heavygauss_main_20261216.html', 'https://www.heavygauss.com/',
+     '20261216211535', "Dave Fanjoy's Mech Miniature Gallery", 'Frameset front page; static miniature gallery, last update 2024-08-23.', 'live'),
+    ('heavygauss', 'heavygauss_contents_20261216.html', 'https://www.heavygauss.com/Contents.html',
+     '20261216211535', 'Contents page', 'Gallery navigation map.', 'live'),
+    ('heavygauss', 'heavygauss_home_20261216.html', 'https://www.heavygauss.com/Main.html',
+     '20261216211535', 'Dave Fanjoy: Mech Miniature Gallery', 'Gallery home page with news and last update 2024-08-23.', 'live'),
+    ('heavygauss', 'heavygauss_light_20261216.html', 'https://www.heavygauss.com/Light.html',
+     '20261216211536', 'Dave Fanjoy: Mech Miniature Gallery', "Light 'Mech gallery index.", 'live'),
+    ('heavygauss', 'heavygauss_medium_20261216.html', 'https://www.heavygauss.com/Medium.html',
+     '20261216211536', 'Dave Fanjoy: Mech Miniature Gallery', "Medium 'Mech gallery index.", 'live'),
+    ('heavygauss', 'heavygauss_heavy_20261216.html', 'https://www.heavygauss.com/Heavy.html',
+     '20261216211537', 'Dave Fanjoy: Mech Miniature Gallery', "Heavy 'Mech gallery index.", 'live'),
+    ('heavygauss', 'heavygauss_assault_20261216.html', 'https://www.heavygauss.com/Assault.html',
+     '20261216211537', 'Dave Fanjoy: Mech Miniature Gallery', "Assault 'Mech gallery index.", 'live'),
+    ('heavygauss', 'heavygauss_droids_20261216.html', 'https://www.heavygauss.com/Droids.html',
+     '20261216211538', 'Dave Fanjoy: Mech Miniature Gallery', 'BattleDroids and early miniature gallery index.', 'live'),
+    ('heavygauss', 'heavygauss_other_20261216.html', 'https://www.heavygauss.com/Other.html',
+     '20261216211538', 'Dave Fanjoy: Mech Miniature Gallery', 'Vehicles, aerospace, infantry and ProtoMech gallery index.', 'live'),
+    ('heavygauss', 'heavygauss_museum_20261216.html', 'https://www.heavygauss.com/Museum.html',
+     '20261216211539', 'Dave Fanjoy: Mech Miniature Gallery', 'Museum gallery index.', 'live'),
+    ('heavygauss', 'heavygauss_custom_20261216.html', 'https://www.heavygauss.com/Custom.html',
+     '20261216211539', 'Dave Fanjoy: Mech Miniature Gallery', 'Custom work page.', 'live'),
+    ('heavygauss', 'heavygauss_auction_20261216.html', 'https://www.heavygauss.com/Auction.html',
+     '20261216211539', 'Mech Gallery Page', 'For sale or auction page.', 'live'),
+    ('heavygauss', 'heavygauss_links_20261216.html', 'https://www.heavygauss.com/Links.html',
+     '20261216211540', 'Mech Miniature Gallery Links', 'BattleTech miniature links.', 'live'),
+    ('heavygauss', 'heavygauss_howto_20261216.html', 'https://www.heavygauss.com/Howto.html',
+     '20261216211540', 'Dave Fanjoy: Mech Miniature Gallery', 'Painting and modelling how-to index.', 'live'),
+
+    ('battletechmercenaries', 'btm_main_20230314.html', 'https://battletechmercenaries.jcink.net/',
+     '20230314190145', 'Battletech-Mercenaries', 'Read-only forum archive front page; last posts March 2023; Wayback copy.'),
+    ('battletechmercenaries', 'btm_index_20220509.html', 'https://battletechmercenaries.jcink.net/index.php?act=idx',
+     '20220509035551', 'Battletech-Mercenaries', 'Forum index; Wayback copy.'),
+    ('battletechmercenaries', 'btm_forum47_20230311.html', 'https://battletechmercenaries.jcink.net/index.php?showforum=47',
+     '20230311115747', 'Battletech-Mercenaries -> Design Contest: Small Craft', 'Site and game discussion: design contest forum; Wayback copy.'),
+    ('battletechmercenaries', 'btm_topic251_20220912.html', 'https://battletechmercenaries.jcink.net/index.php?showtopic=251',
+     '20220912213126', 'Battletech-Mercenaries -> Supplemental Contract - Cs-coz-02-ex Comstar Clan Occupied Zone Minor Raid', 'Example contract roleplay topic; Wayback copy.'),
 ]
 
 CHECKS = [
@@ -166,14 +270,18 @@ CHECKS = [
     ('btengineer.blogspot.com', 'http://btengineer.blogspot.com/', '200', 'live, active', 'Rare posts; not archived in this pass.'),
     ('panther6actual.blogspot.com', 'http://panther6actual.blogspot.com/', '200', 'live, active', 'Active wargaming blog; not archived in this pass.'),
     ('battletechreader.blogspot.com', 'http://battletechreader.blogspot.com/', '200', 'live, active', 'Active BattleTech blog; not archived in this pass.'),
-    ('brickage.com', 'http://brickage.com/', '200', 'live, inactive', 'Last updated 2011; not archived in this pass.'),
-    ('cbt-italia.50webs.com', 'http://cbt-italia.50webs.com/', '200', 'live, old static site', 'Not archived in this pass.'),
-    ('successorstates.com', 'http://successorstates.com/', '200', 'live', 'Old fan club; not archived in this pass.'),
-    ('battletechmercenaries.jcink.net', 'http://battletechmercenaries.jcink.net/', '200', 'live, read-only archive', 'Not archived in this pass.'),
-    ('battletech-mercenaries.com', 'http://battletech-mercenaries.com/', '200', 'live login page', 'Not archived in this pass.'),
+    ('brickage.com', 'http://brickage.com/', '200', 'live, inactive', 'Static; last updated 2011; archived 2026-12-16.'),
+    ('cbt-italia.50webs.com', 'http://cbt-italia.50webs.com/', '200', 'live, static', 'Static since 2008; archived 2026-12-16.'),
+    ('successorstates.com', 'http://successorstates.com/', '200', 'live, static', 'Static page last modified 2018; archived 2026-12-16.'),
+    ('battletechmercenaries.jcink.net', 'https://battletechmercenaries.jcink.net/', '429', 'live, read-only archive', 'Read-only old forum behind human verification; last posts 2023; archived via Wayback.'),
+    ('battletech-mercenaries.com', 'http://battletech-mercenaries.com/', '200', 'live portal', 'Dynamic login/portal; no dated inactivity found; not archived in static-inactive pass.'),
     ('pryderockindustries.com', 'http://pryderockindustries.com/', '404', 'dead', 'Already covered in docs/archive-org-archaeology-dig.md.'),
     ('ci-n.com/~jcampbel/rpgs/battletech/', 'http://ci-n.com/~jcampbel/rpgs/battletech/', '200', 'live mirror', 'Already covered in docs/archive-org-archaeology-dig.md.'),
-    ('mechwarrior3.org', 'http://mechwarrior3.org/', '200', 'live WordPress', 'Not archived in this pass.'),
+    ('mechwarrior3.org', 'http://mechwarrior3.org/', '000', 'no response / unrelated spam', 'No response on 2026-12-16; 2024 Wayback root is unrelated WordPress spam; not archived as BattleTech.'),
+    ('ajfroggie.com/battletech/', 'http://www.ajfroggie.com/battletech/', '200', 'live, static', 'Last updated 2007/2010; archived 2026-12-16.'),
+    ('www.heavygauss.com', 'https://www.heavygauss.com/', '200', 'live, static', 'Last site update 2024-08-23; archived 2026-12-16.'),
+    ('oldbattletech.de', 'https://www.oldbattletech.de/', '200', 'live, active', 'Article comments from June 2026; not static-inactive; not archived.'),
+    ('battletech.rpg.hu', 'https://battletech.rpg.hu/', '200', 'live, dynamic', 'Live Mech Factory site with RSS; not static-inactive; not archived.'),
 ]
 
 
@@ -208,7 +316,9 @@ def main():
 
     manifest = []
     by_site = {}
-    for site, filename, source_url, ts, title, note in PAGES:
+    for entry in PAGES:
+        site, filename, source_url, ts, title, note = entry[:6]
+        capture_source = entry[6] if len(entry) > 6 else 'wayback'
         raw_path = os.path.join(ROOT, 'pages', site, filename)
         if not os.path.exists(raw_path):
             raise SystemExit('Missing raw page: ' + raw_path)
@@ -217,21 +327,23 @@ def main():
         ext_rel = f'extracted/pages/{site}/{filename}.txt'
         ext_path = os.path.join(ROOT, ext_rel)
         os.makedirs(os.path.dirname(ext_path), exist_ok=True)
+        source_line = f'LIVE FETCH: {ts} UTC\n' if capture_source == 'live' else f'WAYBACK CAPTURE: {ts}\n'
         header = (
             f'SOURCE: {source_url}\n'
-            f'WAYBACK CAPTURE: {ts}\n'
+            + source_line +
             f'FILE: pages/{site}/{filename}\n'
             f'TITLE: {title}\n\n'
         )
         with open(ext_path, 'w', encoding='utf-8', newline='\n') as f:
             f.write(header + text + '\n')
-        by_site.setdefault(site, []).append((filename, title, source_url, ts, text))
+        by_site.setdefault(site, []).append((filename, title, source_url, ts, text, capture_source))
         manifest.append({
             'site': site,
             'kind': 'html',
             'local_path': f'pages/{site}/{filename}',
             'source_url': source_url,
             'capture_timestamp': ts,
+            'capture_source': capture_source,
             'bytes': os.path.getsize(raw_path),
             'extracted_text': ext_rel,
             'title': title,
@@ -243,16 +355,19 @@ def main():
         md_path = os.path.join(ROOT, 'extracted', site + '.md')
         with open(md_path, 'w', encoding='utf-8', newline='\n') as f:
             f.write(f'# {site_title} ({site})\n\n')
-            for filename, title, source_url, ts, text in pages:
+            for filename, title, source_url, ts, text, capture_source in pages:
                 f.write(f'## {title}\n\n')
                 f.write(f'- Local file: `pages/{site}/{filename}`\n')
                 f.write(f'- Source: {source_url}\n')
-                f.write(f'- Wayback capture: {ts}\n\n')
+                if capture_source == 'live':
+                    f.write(f'- Live fetch: {ts} UTC\n\n')
+                else:
+                    f.write(f'- Wayback capture: {ts}\n\n')
                 f.write(text + '\n\n')
 
     with open(os.path.join(ROOT, 'data', 'manifest_pages.csv'), 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=['site', 'kind', 'local_path', 'source_url', 'capture_timestamp',
-                                          'bytes', 'extracted_text', 'title', 'note'])
+                                          'capture_source', 'bytes', 'extracted_text', 'title', 'note'])
         w.writeheader()
         w.writerows(manifest)
 

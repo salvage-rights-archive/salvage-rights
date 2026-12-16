@@ -1,0 +1,252 @@
+<html>
+<!--
+WHO:    Katherine Fanjoy
+-->
+
+<head>
+<title>Dave Fanjoy: Mech Miniature Gallery </title>
+</head>
+<body bgcolor="#000000" text="#FFFFFF" link="#00FFFF" vlink="#FFFF00" alink="#FF0000">
+<br>
+<p align="center"><img src="title.gif"></p>
+
+<script language="JavaScript">
+
+<!--
+/*
+Random Image Link Script- By Website Abstraction(http://www.wsabstract.com) 
+Over 200+ free JavaScripts here!
+Updated: 00/04/25
+*/
+
+
+
+function random_imglink(){
+var myimages=new Array()
+//specify random images below. You can have as many as you wish
+
+myimages[1]="MUSEUM/kriegSturm.jpg"
+myimages[2]="MUSEUM/newWarhammers.jpg"
+myimages[3]="MUSEUM/atlas-ryan.jpg"
+myimages[4]="MUSEUM/big_atlas.jpg"
+myimages[5]="MUSEUM/fanjoyGenconHunchback.jpg"
+myimages[6]="MUSEUM/skyeRangersZeus.jpg"
+myimages[7]="MUSEUM/fanjoyCGBelemental.jpg"
+myimages[8]="MUSEUM/scb_spr.jpg"
+myimages[9]="MUSEUM/robinsonRangersHellspawn.jpg"
+myimages[10]="MUSEUM/backyard.jpg"
+myimages[11]="MUSEUM/catapultLit.jpg"
+myimages[12]="MUSEUM/axeman3S.jpg"
+myimages[13]="MUSEUM/kisDetail.jpg"
+myimages[14]="MUSEUM/grandTitanWithArm.jpg"
+myimages[15]="MUSEUM/fanjoy3ghost_hitman.jpg"
+myimages[16]="MUSEUM/aceInTheHole.jpg"
+myimages[17]="MUSEUM/clanWolfDaishi.jpg"
+myimages[18]="MUSEUM/fanjoy_fireball.jpg"
+myimages[19]="MUSEUM/ghostCerberus.jpg"
+myimages[20]="MUSEUM/treetop_level.jpg"
+myimages[21]="MUSEUM/hagalaz.jpg"
+myimages[22]="MUSEUM/burtonsBrigade1.jpg"
+myimages[23]="MUSEUM/junkyardMatador.jpg"
+myimages[24]="MUSEUM/noseartEmperor.jpg"
+myimages[25]="MUSEUM/frr2freemenCaesar.jpg"
+myimages[26]="MUSEUM/scaleArcher_darkHorse.jpg"
+myimages[27]="MUSEUM/scaleArcher_palladium.jpg"
+myimages[28]="MUSEUM/enforcerBunker.jpg"
+myimages[29]="MUSEUM/gencon2018_8sol.jpg"
+myimages[30]="MUSEUM/gencon2018_wdZeta.jpg"
+myimages[31]="MUSEUM/new_mackies.jpg"
+myimages[32]="MUSEUM/waspEvolution.jpg"
+myimages[33]="MUSEUM/waspVariants.jpg"
+myimages[34]="MUSEUM/mastersMinions2019.jpg"
+myimages[35]="MUSEUM/CMlanceSteiner.jpg"
+
+//myimages[2]="MUSEUM/killerBees.jpg"
+//myimages[11]="MUSEUM/cjfElemental.jpg"
+//myimages[12]="MUSEUM/kanazuchi.jpg"
+//myimages[13]="MUSEUM/troys_shd.jpg"
+//myimages[14]="MUSEUM/sting.jpg"
+//myimages[18]="MUSEUM/crimsonLangurB.jpg"
+//myimages[28]="MUSEUM/puma.jpg"
+//myimages[23]="MUSEUM/dave_griffin.jpg"
+//myimages[24]="MUSEUM/big_hollander.jpg"
+//myimages[25]="MUSEUM/conq.jpg"
+//myimages[26]="MUSEUM/olaf.jpg"
+//myimages[31]="MUSEUM/adamSteinerThawk.jpg"
+//myimages[32]="MUSEUM/macheteman.jpg"
+//myimages[33]="MUSEUM/reseenarcher.jpg"
+//myimages[34]="MUSEUM/fanjoyCrimsonHawk.jpg"
+
+//specify corresponding links below
+
+var imagelinks=new Array()
+
+imagelinks[1]="Armorcast Atlas close-up"
+imagelinks[2]="Prototype Warhammer minis at Gencon 2015 (credits: Phlop and Fanjoy)"
+imagelinks[3]="Saving Ryan Steiner"
+imagelinks[4]="Museum-scale Steiner Atlas"
+imagelinks[5]="Hunchback (donated to GenCon 2005)"
+imagelinks[6]="Skye Rangers Zeus"
+imagelinks[7]="Clan Ghost Bear Elemental"
+imagelinks[8]="Scarabus vs. Spector"
+imagelinks[9]="Hellspawn Over Lava"
+imagelinks[10]="Backyard Toy"
+imagelinks[11]="Stealths' Catapult with Cockpit Lighting"
+imagelinks[12]="Lyran Guards AXM-3S Axeman"
+imagelinks[13]="Knights of the Inner Sphere (detail)"
+imagelinks[14]="Blakist Grand Titan with Arm of a Fallen Foe"
+imagelinks[15]="3rd Ghost Regiment Hitman (reposed; by Z)"
+imagelinks[16]="'Ace In the Hole' Mechbuster fighter"
+imagelinks[17]="Clan Wolf Beta Galaxy Dire Wolf"
+imagelinks[18]="Fireball"
+imagelinks[19]="Ghost Regiment Cerberus"
+imagelinks[20]="Marik Riever at Treetop Level"
+imagelinks[21]="Hagalaz, Bringer of Destruction"
+imagelinks[22]="Burton's Brigade unit"
+imagelinks[23]="Junkyard Matador (Round 1 entry for Last Painter Standing 2)"
+imagelinks[24]="Emperor With Nose Art (Round 2 entry for Last Painter Standing 2)"
+imagelinks[25]="FRR 2nd Freemen Caesar"
+imagelinks[26]="Scale comparison: Archer with Gladiator by Dark Horse minis"
+imagelinks[27]="Scale comparison: Archer with 2014 Spartan by Palladium"
+imagelinks[28]="Enforcer and Guarded Bunker"
+imagelinks[29]="8th Sword of Light unit (GenCon 2018)"
+imagelinks[30]="Wolf's Dragoons Zeta unit (GenCon 2018)"
+imagelinks[31]="Mackies: Standard and MFUK"
+imagelinks[32]="Evolution of the Wasp: Primitive, Unseen, Reseen (not pictured), Classic"
+imagelinks[33]="Classic Wasp Variants: WSP-1K, WSP-1D, WSP-1A"
+imagelinks[34]="Mechs for Masters and Minions, GenCon 2019 (Scroggins / Fanjoy)"
+imagelinks[35]="Lyran Royal Guard Lance"
+
+//imagelinks[2]="The Killer Bees Attack"
+//imagelinks[11]="Clan Jade Falcon Elemental"
+//imagelinks[12]="Victor in Draconis Colors"
+//imagelinks[13]="Original Casting Shadow Hawk"
+//imagelinks[14]="Steel Viper Scylla: 'Sting'"
+//imagelinks[18]="Blood Spirit Crimson Langur"
+//imagelinks[23]="Dave's Lyran Griffin"
+//imagelinks[24]="BZK-G1 Hollander"
+//imagelinks[25]="Conquistador (custom)"
+//imagelinks[26]="Berzerker: 'Cousin Olaf'"
+//imagelinks[28]="Smoke Jaguar Puma (by Katherine)"
+//imagelinks[31]="Adam Steiner's Thunder Hawk"
+//imagelinks[32]="4th DG 'Machete Man' Hatchetman"
+//imagelinks[33]="ELH Reseen Archer"
+//imagelinks[34]="MW:DA Crimson Hawk"
+
+var ry=Math.floor(Math.random()*myimages.length)
+
+if (ry==0)
+ry=1
+document.write('<center><img src="'+myimages[ry]+'" alt='+imagelinks[ry]+' border=0><br><font face="Verdana" size="-2">'+imagelinks[ry]+'</font></center>')
+}
+
+random_imglink()
+
+//-->
+
+</script>
+
+
+<blockquote>
+    The above scene is an example of the <em>Battletech</em> © minatures I have
+    painted. Many of them have been or will be auctioned off. I also do custom paint
+    schemes, and sometimes just mechs for fun. Often, I like to auction mechs on <a
+    HREF="http://www.ebay.com" target="_top">www.ebay.com</a> under the user name <a
+    HREF="http://www.ebay.com/sch/heavygauss/m.html?_ipg=50&_sop=12&_rdc=1" target="_top">heavygauss</a>. 
+
+<br><br>
+
+  </blockquote>
+
+<hr width="95%" align="center">
+
+News and changes: <br>
+<ul>
+  <li> (Aug 23, 2024) Added ~60 minis, including my GenCon 2023 and 2024 diorama pieces, IWM catalog models, and a variety of other works. This site has all of my minis and is great for research; for more frequent updates see my FB page:
+   <a href="https://www.facebook.com/Heavygauss-Models-and-Minis-1762090644039139/">Heavygauss Models and Minis</a> 
+  <li> (Apr 25, 2023) Added ~100 minis, including my GenCon 2022 diorama pieces, IWM catalog models, and early-release CGL minis from the 2023 Kickstarter 
+  <li> (Mar 02, 2022) Added many minis, including my GenCon 2021 diorama pieces, some Celestials, and various CGL plastic minis
+  <li> (Feb 28, 2022) Updated info on many pages detailing the different sculpts now available for some minis. Listed out all of the Alpha Strike variants, as well as the Kickstarter ones.
+  <li> (Jul 27, 2021) I've started adding all the minis I've recently completed, including many of the Kickstarter sculpts.
+  <li> (Dec 05, 2020) The Battletech Kickstarter minis arrived a few weeks ago, and that is keeping me busy.  Also, we have a new  site over at www.camospecs.com (check it out!)
+  <li> (Jun 13, 2020) Announcement: I plan to set up and run my Summer Sale of painted minis starting Monday, 15 June at about 5 pm EST 
+  <li> (Jun 06, 2020) Finally got around to fixing the Search function on the upper left of the menu... give it a try!
+  <li> (May 31, 2020) Added Zeus, Whitworth, Catapult and Trebuchet I painted in 2016 that were originally for a CGL product that was never produced.
+  <li> (May 15, 2020) I'm going to sell some unpainted minis over on the FB Battletech International Trade and Sell page, in preparation for hopefully selling some painted items in a few weeks.
+  <li> (Aug 05, 2019) Painting class taught at GenCon went pretty well!
+  <li> (Mar 08, 2019) Sale was a success, but is closed for now. I'll probably do another in a few months.
+  <li> (Feb 23, 2019) List of Mech, aerofighters, and vehicles for sale on the "For Sale" page.
+  <li> (Feb 18, 2019) Ok, I'm getting spooled up to do a big sale soon.  Stand by for more info!
+  <li> (Dec 11, 2018) Got set up to sell off some minis, and realized that the list is long but I'm short on time... it'll probably be in January before I get to it.
+  <li> (Nov 29, 2018) I visited the factory at IWM this month, and wrote it up in the How-To section.
+  <li> (Nov 13, 2018) I recently picked up a lot more minis to work on, which means I need to clear off my shelf. I'll be posting a lot of things up for sale at some point before Christmas!
+  <li> (Aug 25, 2018) I added the minis I did for GenCon (Battlemaster, Thunderbolt, Wolverine, etc), as well as tons of other stuff I've done in the past year (Fennec, Black Angel, some Solaris mechs, Aerofighters, etc).
+  <li> (Aug 14, 2018) The site is now https compliant, in case you want to ensure no one can tell what minis you're looking at.
+</ul>
+
+<!--
+   =========== Here are some older ones   ===========
+  <li> (Aug 13, 2018) I was not able to attend GenCon 2018, but it sounds like it went well! I painted up some porototypes for the boxed set debut, and hopefully I can get them posted up on here soon. 
+  <li> (Dec 10, 2017) Holiday armament sale... There are several painted minis up on the For Sale page, and I'll keep them there for a few days.
+  <li> (Oct 15, 2017) Added about 20 new minis to the site. Many of them I've been previewing on FB in the 
+   <a href="https://www.facebook.com/Heavygauss-Models-and-Minis-1762090644039139/">Heavygauss Models and Minis</a> page, like the "classic" revised Battlemaster and Griffin.
+  <li> (Aug 30, 2017) GenCon went great!  I've put a copy of the handout from the paint-and-take in the "How to" section on this site.
+  <li> (May 29, 2017) If you are planning to go to GenCon 2017, please stop by... I'll be teaching a few sessions of miniature painting for CGL!
+  <li> (May 02, 2017) Posted some new minis, including a reseen Phoenix Hawk LAM and some jumping Riflemen.
+  <li> (Apr 25, 2017) I'd like to announce that I'm definately going to GenCon this year.  More details on that in coming weeks...
+  <li> (Nov 11, 2016) Posted about 20 new minis, including a "newseen" Marauder that I did for a tutorial in <i>Combat Manual Kurita</i>
+  <li> (Sep 30, 2016) Check out my Facebook page <a href="https://www.facebook.com/Heavygauss-Models-and-Minis-1762090644039139/">Heavygauss Models and Minis</a>
+  <li> (Aug 03, 2016) Can't make it to GenCon this year, but soon I'll start up some social media activity to show what I've been up to this year.
+  <li> (Sep 11, 2015) Added some mechs, including Madcat S, MFUK minis like Rifleman 2 IS and Dreadnaught, and many things from GenCon 2015
+  <li> (Aug 15, 2015) I had a great time at GenCon this year.  Highlight was that I got to paint a new sculpt
+of the Warhammer in Black Widow colors.
+  <li> (Dec 15, 2014) Added some mechs, including reseen Stinger LAM, and many things from GenCon 2014 (Firestarter, Prefect, Madcat IV, Hunchback, Mangonel, Ghost)
+  <li> (Dec 14, 2014) Added a ton of classic vehicles and aero fighters, thanks to a commission from GRUD.
+  <li> (Dec 04, 2014) Started a huge update that'l take me a few weeks. Added a Dark Horse Gladiator / Spartan to the museum.
+  <li> (Nov 23, 2013) Added battle armor: Gnome, Rottweiler, Salamander, Fa Shih, Gray Death
+  <li> (Nov 20, 2013) Added Phoenix, Quasit, Hammerhands, Paladin, Mercury II, Mongoose II, Helepolis
+  <li> (Nov 19, 2013) Added Sasquatch, Pulverizer, Wight
+  <li> (Nov 18, 2013) Added Madcat, Vulture, Gladiator, Victor, Loki, Black Hawk, Cauldron-Born, Crab, Black Lanner, Atlas
+  <li> (Nov 17, 2013) This have been slow, but I will finish a big update here shortly.  With luck, I'll get some more auctions together on eBay and then do a big one on here.  
+  <li> (Sep 03, 2013) New: Javelin, Hankyu, Uller, Huron Warrior
+  <li> (Sep 01, 2013) New: Fireball, Firestarter, Enforcer, Enforcer III, Crab, Wolverine, Argus, Hachiwara, Crossbow
+  <li> (Aug 30, 2013) AUCTION NEWS:  I'm running a few more auctions right now...
+  <li> (Jul 05, 2013) AUCTION NEWS:  I'm going to run a few auctions over the next couple weeks, to clear out some space for the new minis that I'll be posting soon.  Then, in late August I should be ready for a big Silent Auction on here!
+  <li> (Jun 11, 2013) Loki, Shiro, Gladiator; from 2011 Gencon diorama: CBS Cecerops
+  <li> (Jun 10, 2013) From 2011 Gencon diorama: CBS Marauder IIC, Blood Asp, Crimson Langur, Stooping Hawk
+  <li> (Jun 08, 2013) New: Griffin, Warhammer, Komodo, Firestarter Omni
+  <li> (Jun 06, 2013) I've started the process of collecting photos of minis I completed a couple years ago... updates to follow shortly.
+  <li> (Apr 29, 2013) I'M RETURNING. There will be updates soon, and a silent auction by late summer or early fall.
+  <li> (Jul 18, 2011) Added this year's work: Cataphract, Lynx, Guillotine, Hatchetman, Komodo, Valkyrie, Piranha, Blood Asp, and Dragon.
+  <li> (Dec 10, 2010) Added Turkina, Sabutai, Hatchetman, and Osprey.
+  <li> (Oct 11, 2010) Found some stuff I did last year: Unseen Marauder and Phoenix Hawk, resculpt Bandersnatch and Bombardier.
+  <li> (Aug 18, 2010) Added stuff from the 2010 CSO diorama: Salamander, Hatamoto, Sabre, Rapier, Fenrir
+  <li> (Aug 17, 2010) Added stuff from the 2009 CSO diorama: Locust, Grasshopper, Yen Lo Wang
+  <li> (Sep 05, 2009) The 2009 silent auction turned out great, thanks all!
+  <li> (Jan 07, 2009) Added some of the stuff from the 2008 CSO diorama: Warhammer, Battlehawk, Catapult, and Caesar.
+  <li> (Dec 18, 2007) A lot of my work appears on the new Classic Battletech boxed set. I've been putting notes on the minis that appear there, although I still have a ways to go.  Also, I added a Thug and Stalker.
+</ul>
+
+-->
+
+<hr width="95%" align="center">
+
+<blockquote>
+
+
+
+<p align="center"><img align="middle" src="dave_logo.gif"> Please
+send any suggestions or comments to: 
+<a HREF="mailto:dfanjoy[at]heavygauss.com">dfanjoy[at]heavygauss.com</a>
+</p>
+
+<p align="center"><b>Copyright ©</b> Katherine Fanjoy. <em>No portion of this document may be
+reproduced in any medium without expresso permission of the author's coffee.</em> </p>
+
+<p align="center">
+ Last updated 20240823
+</p>
+
+
+</blockquote></body>
+</html>

@@ -1,0 +1,101 @@
+SOURCE: http://www.ajfroggie.com/battletech/at2/escape-lifeboat.htm
+LIVE FETCH: 20261216211532 UTC
+FILE: pages/ajfroggie/ajfroggie_at2_escape_20261216.html
+TITLE: Froggie's Escape Pods and Lifeboats
+
+Froggie's Escape Pods and Lifeboats
+This is my listing of Escape Pods and Lifeboats, part of the Optional
+Naval Unit Components .
+Escape Pod Mk II
+Mass:
+3 tons
+Type:
+Spheroid Small Craft
+Tech Level:     Inner Sphere Level 3
+Structure............................................0.01
+Structural Integrity.........2
+"Bridge".............................................0.02
+Armor.......................16.......................1
+Cargo................................................1.37
+Passengers...................4.......................0.6
+Passengers calculated at 0.15 ton per person.  Cargo includes food and other
+survival supplies.  Carries enough food for 18 days and life support for 30 days.
+Large Escape Pod
+Mass:
+6 tons
+Type:
+Spheroid Small Craft
+Tech Level:     Inner Sphere Level 3
+Structure............................................0.02
+Structural Integrity.........1
+"Bridge".............................................0.05
+Armor.......................16.......................1
+Cargo................................................3.43
+Passengers..................10.......................1.5
+Passengers calculated at 0.15 ton per person.  Cargo includes food and other
+survival supplies.  Carries enough food for 18 days and life support for 30 days.
+Small Lifeboat
+Mass:
+5 tons
+Type:
+Aerodyne Small Craft
+Tech Level:     Inner Sphere Level 3
+Engine...............................................1.3
+Safe Thrust.............4
+Max Thrust..............6
+Fuel.................................................0.88
+Fuel Points............70
+Fuel Pumps...........................................0.02
+Structure............................................0.15
+Structural Integrity.........6
+"Bridge".............................................0.04
+Armor.......................24.......................1.5
+Cargo................................................0.51
+Passengers...................6.......................0.6
+Passengers calculated at 0.1 ton per person.  Cargo includes food and other
+survival supplies.  Carries enough food for 13 days and life support for 21 days.
+Large Lifeboat
+Mass:
+8 tons
+Type:
+Aerodyne Small Craft
+Tech Level:     Inner Sphere Level 3
+Engine...............................................2.08
+Safe Thrust.............4
+Max Thrust..............6
+Fuel.................................................1
+Fuel Points............80
+Fuel Pumps...........................................0.02
+Structure............................................0.24
+Structural Integrity.........6
+"Bridge".............................................0.06
+Armor.......................24.......................1.5
+Cargo................................................1.5
+Passengers..................16.......................1.6
+Passengers calculated at 0.1 ton per person.  Cargo includes food and other
+survival supplies.  Carries enough food for 14 days and life support for 23 days.
+Back to Optional Naval
+Components .
+Back to Froggie's
+Aerotech 2 Depot .
+Back to rec.games.mecha
+Archive .
+Back to the Dropshuttle .
+Or back to the Main Page .
+Froggie's Home
+|
+Highway
+Heaven
+|
+Magnolia Meanderings
+|
+Highway Photography
+|
+County Collection
+|
+Battletech Pages
+|
+Froggie's Pics
+|
+Page last modified
+31 December, 2003

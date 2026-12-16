@@ -1,0 +1,632 @@
+
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml"> 
+<head> 
+<title>Battletech-Mercenaries -> Design Contest: Small Craft</title> 
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /> 
+ 
+<style type='text/css'>
+
+html { overflow-x: hidden; overflow-y: auto; }
+.ads {  
+ad_color_bg:161616;  
+ad_color_link:D0D0D0;
+ad_color_font:A6A6A6;
+}
+form { display:inline; }
+img  { vertical-align:middle; border:0px }
+BODY { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; color: #A6A6A6; margin:0px 10px 0px 10px;background-color:#161616; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_background.gif); scrollbar-face-color: #292929; scrollbar-shadow-color: #202020; scrollbar-highlight-color: #333333; scrollbar-3dlight-color: #202020; scrollbar-darkshadow-color: #171717; scrollbar-track-color: #171717; scrollbar-arrow-color: #999999}
+TABLE, TR, TD { font-family: Verdana, Tahoma, Arial, sans-serif; font-size: 10px; color: #A6A6A6; }
+a:link, a:visited, a:active { font-weight: bold; text-decoration: none; color: #D0D0D0}
+a:hover { color: #FF0000; text-decoration:none; font-weight: bold;}
+
+fieldset.search { padding:6px; line-height:150% }
+label { cursor:pointer; }
+
+img.attach { border:2px outset #000000;padding:2px }
+
+.googleroot  { padding:6px; line-height:130% }
+.googlechild { padding:6px; margin-left:30px; line-height:130% }
+.googlebottom, .googlebottom a:link, .googlebottom a:visited, .googlebottom a:active { font-size:11px; color: #8B8B8B; }
+.googlish, .googlish a:link, .googlish a:visited, .googlish a:active { font-size:14px; font-weight:bold; color:#8B8B8B; }
+.googlepagelinks { font-size:1.1em; letter-spacing:1px }
+.googlesmall, .googlesmall a:link, .googlesmall a:active, .googlesmall a:visited { font-size:10px; color:#8B8B8B}
+
+li.helprow { padding:0px; margin:0px 0px 10px 0px }
+ul#help    { padding:0px 0px 0px 15px }
+
+option.cat { font-weight:bold; }
+option.sub { font-weight:bold;color:#8B8B8B}
+.caldate  { text-align:right;font-weight:bold;font-size:11px;color:#656565;
+background-color:#222222;padding:4px;margin:0px }
+
+.warngood { color:#00FF00}
+.warnbad  { color:#FF0000}
+
+#padandcenter { margin-left:auto;margin-right:auto;text-align:center;padding:14px 0px 14px 0px }
+
+#profilename { font-size:28px; font-weight:bold; }
+#calendarname { font-size:22px; font-weight:bold; }
+
+#photowrap { padding:6px; }
+#phototitle { font-size:24px; border-bottom:1px solid #000000}
+#photoimg  { text-align:center; margin-top:15px }
+
+#ucpmenu    { line-height:150%;width:22%; border:1px solid #000000;background-color: #222222;}
+#ucpmenu p  { padding:2px 5px 6px 9px;margin:0px; }
+#ucpcontent { background-color: #222222; border:1px solid #000000;line-height:150%; width:auto }
+#ucpcontent p  { padding:10px;margin:0px; }
+
+#ipsbanner { position:absolute;top:1px;right:5%; }
+#logostrip { border:1px solid #000000;background-color: #292929;
+background-image:url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/logostrip.gif);
+padding:0px;margin:0px; }
+#submenu  {padding: 1px; border:1px solid #000000;background-color: #222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_submenu.gif); font-size:10px;margin:0px 0px 0px 0px;color:#8B8B8B;font-weight:bold; font-family: venus rising; background-size: 100% 100%;}
+#submenu a:link, #submenu  a:visited, #submenu a:active { font-weight:bold;font-size:10px;text-decoration: none; color: #8B8B8B;  }
+#submenu a:hover { font-weight:bold;font-size:10px;text-decoration: none; color: #BABABA;}
+
+#userlinks { border-left:1px solid #484848; border-right:1px solid #000000;border-bottom:1px solid #000000;border-top:1px solid #666666;  background-color: #222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_userlinks.gif); }
+
+#navstrip  { font-weight:bold;padding:6px 0px 6px 0px;}
+
+.activeuserstrip { background-color:#222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif);padding:6px }
+
+.pformstrip { background-color: #222222; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); color:#8B8B8B;font-weight:bold;padding:7px;margin-top:1px; border-left: 1px solid #545454 }
+.pformleft  { background-color: #222222; padding:6px; margin-top:1px;width:25%; border-top:1px solid #000000; border-left: 1px solid #353535; border-top: 1px solid #353535; border-bottom: 1px solid #000000; border-right: 1px solid #000000}
+.pformleftw { background-color: #222222; padding:6px; margin-top:1px;width:40%; border-top:1px solid #000000; border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.pformright { background-color: #222222; padding:6px; margin-top:1px;border-left: 1px solid #353535; border-top: 1px solid #353535; border-bottom: 1px solid #000000}
+
+.post1 { background-color: #1E1E1E;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.post1 a:link, .post1 a:visited, .post1 a:active { font-weight: normal; text-decoration: underline; color: #D0D0D0}
+.post1 a:hover { color: #FF0000; font-weight: normal; text-decoration:none;}
+
+.post2 { background-color: #212121;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.post2 a:link, .post2 a:visited, .post2 a:active { font-weight: normal;text-decoration: underline; color: #D0D0D0}
+.post2 a:hover { color: #FF0000; text-decoration:none;font-weight: normal;}
+
+.postlinksbar { background-color:#292929;padding:7px;margin-top:1px;font-size:10px; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); border-left: 1px solid #000000; border-right: 1px solid #000000; }
+
+.row1 { background-color: #232323; border-left: 1px solid #353535; border-top: 1px solid #353535; }
+.row2 { background-color: #232323;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.row3 { background-color: #262626;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+.row4 { background-color: #262626;border-left: 1px solid #353535; border-top: 1px solid #353535;}
+
+.darkrow1 { background-color: #161616; color:#8B8B8B; }
+.darkrow2 { background-color: #161616; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/hybrix_darkrow2.png); color:#8B8B8B; vertical-align:middle; background-repeat:no-repeat; background-position: center;}
+.darkrow3 { background-color: #222222; color:#8B8B8B;border-left: 1px solid #353535; border-top: 1px solid #353535;  }
+
+.hlight { background-color: #1E1E1E; background-image: url(http://);}
+.dlight { background-color: #222222; background-image: url(http://);}
+
+.titlemedium { font-weight:bold; color:#8B8B8B; padding:7px; margin:0px; background-color: #292929; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_titlemedium.gif); border-left: 1px solid #3D3D3D}
+.titlemedium  a:link, .titlemedium  a:visited, .titlemedium  a:active  { text-decoration: none; color: #8B8B8B}
+.titlemedium  a:hover{ text-decoration: none; color: #575757}
+
+.maintitle { background-position: center; text-align: center; vertical-align:middle;font-weight:bold; color:#ffffff; letter-spacing:1px; padding:9px 0px 15px 0px; background-color: #161616; background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Sangrean/maintitle.png); background-repeat:no-repeat; }
+.maintitle a:link, .maintitle  a:visited, .maintitle  a:active { text-decoration: none; color: #ffffff}
+.maintitle a:hover { text-decoration: underline; color: #ffffff}
+
+.plainborder { border:1px solid #000000;background-color:#000000}
+.tableborder { border:1px solid #161616;background-color:#161616; padding:0px; margin:0px; width:100% }
+.tablefill  { border:1px solid #000000;background-color:#1E1E1E;padding:6px; border-right: 1px solid #000000; border-bottom: 1px solid #000000;border-top: 1px solid #2D2D2D; border-left: 1px solid #2D2D2D;  }
+.tablepad    { background-color:#222222;background-image: url(http://);padding:6px }
+.tablebasic  { width:100%; padding:0px 0px 0px 0px; margin:0px; border:0px }
+
+.wrapmini    { float:left;line-height:1.5em;width:25% }
+.pagelinks  { float:left;line-height:1.2em;width:35% }
+
+.desc { font-size:10px; color:#8B8B8B}
+.edit { font-size: 9px; color: #656565}
+
+.signature  { font-size: 10px; color: #656565}
+.postdetails { font-size: 9px;}
+.postcolor  { font-size: 11px; line-height: 160%; }
+
+.normalname { font-size: 12px; font-weight: bold; color: #656565}
+.normalname a:link, .normalname a:visited, .normalname a:active { font-size: 12px }
+.unreg { font-size: 11px; font-weight: bold; color: #8B8B8B}
+
+.searchlite { font-weight:bold; color:#8B8B8B; background-color:#222222;}
+
+#QUOTE { font-family: Verdana, Arial; font-size: 11px; color: #8B8B8B; background-color: #1E1E1E; border-right: 1px solid #2D2D2D; border-bottom: 1px solid #2D2D2D;border-top: 1px solid #000000; border-left: 1px solid #000000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+#CODE  { font-family: Courier, Courier New, Verdana, Arial;  font-size: 11px; color: #8B8B8B; background-color: #1E1E1E; border-right: 1px solid #2D2D2D; border-bottom: 1px solid #2D2D2D;border-top: 1px solid #000000; border-left: 1px solid #000000; padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px }
+
+.copyright { font-family: Verdana, Tahoma, Arial, Sans-Serif; font-size: 9px; line-height: 12px }
+
+.codebuttons  { font-size: 10px; font-family: verdana, helvetica, sans-serif; vertical-align: middle; color: #8B8B8B;border: 1px solid #2D2D2D; background-color: #1E1E1E; }
+
+.forminput, .textinput, .radiobutton, .checkbox  { font-size: 11px; font-family: verdana, helvetica, sans-serif; vertical-align: middle; color: #EDEDED; border: 1px solid #2D2D2D; background-color: #1E1E1E;}
+
+.thin { padding:6px 0px 6px 0px;line-height:140%;margin:2px 0px 2px 0px;  background-color: #1E1E1E; border-right: 1px solid #2D2D2D; border-bottom: 1px solid #2D2D2D;border-top: 1px solid #000000; border-left: 1px solid #000000;}
+
+.purple { color:purple;font-weight:bold }
+.red    { color:red;font-weight:bold }
+.green  { color:green;font-weight:bold }
+.blue  { color:blue;font-weight:bold }
+.orange { color:#F90;font-weight:bold }
+
+.copyright {
+background-position: center; text-align: center; vertical-align:middle;font-weight:bold; color:#ffffff; letter-spacing:1px; padding:9px 0px 15px 0px; background-color: #262626; background-repeat: no-repeat; color: #C3C3C3; border: 1px solid #262626;}
+.copyright a:link, .copyright a:visited, .copyright a:active {color: #C3C3C3}
+.copyright a:hover{color: #ffffff}
+
+div.row4 { border-color: #262626!important;background-color:#262626}
+
+
+
+
+if ( location.search.indexOf(&amp;#039;act=site&amp;#039;)!=-1 ){document.write(&amp;quot;.tableborder { background-color:#131313; border:1px solid #000000; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;showuser&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); padding:8px 0px 8px 5px; color:#8B8B8B; border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat;}}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=site&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_activeuser.gif); padding:8px 0px 8px 5px; color:#8B8B8B;border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=UserCP&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_userlinks.gif); padding:8px 0px 8px 5px; color:#8B8B8B;border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=Msg&amp;amp;CODE=&amp;#039;)!=-1 ){document.write(&amp;quot;.maintitle { background-image: url(http://kskins.b1.jcink.com/uploads/kskins/Hybrix_Common/Hybrix_userlinks.gif); padding:8px 0px 8px 5px; color:#8B8B8B;border-left: 1px solid #545454; border-top: 1px solid #545454; background-repeat:repeat; }}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;showforum&amp;#039;)!=-1 ){document.write(&amp;quot;.darkrow1 { background-color: #262626; color:#8B8B8B; border-left: 1px solid #353535; border-top: 1px solid #353535;}}&amp;quot;)}
+
+
+if ( location.search.indexOf(&amp;#039;act=calendar&amp;#039;)!=-1 ){document.write(&amp;quot;.darkrow1 { background-color: #212121; color:#8B8B8B; border-left: 1px solid #353535; border-top: 1px solid #353535;}}&amp;quot;)}
+
+
+</style> 
+<script type='text/javascript' src='//files.jcink.net/html/jquery-1.7.2.min.js'></script>
+		<script type='text/javascript' src='//files.jcink.net/html/jquery.cookie-1.3.1.js'></script> 		
+		
+<script type='text/javascript' src='//files.jcink.net/html/catcollapse.js'></script> 
+</head> 
+<body>
+<div id="ipbwrapper">
+</style>
+<script language="Javascript" type="text/javascript">
+<!--
+if (window != window.top)
+top.location.href = location.href;
+//-->
+</script>
+<center><TABLE cellSpacing=0 cellPadding=0 width=800><TBODY><TR><TD><center>
+<table width="800" height="100%" border="0" align="center"
+cellpadding="0" cellspacing="0" bgcolor="#161616"
+bordercolor="#161616" bordercolordark="#161616"
+bordercolorlight="#161616">
+<tr>
+<td height="100%" width="100%" bgcolor="#161616">
+<center>
+<table border="0" cellpadding="0" width="100%" height="100%"
+cellspacing="0" align="center">
+<tr width="100%">
+ <td width="11" bgcolor="#161616"
+background="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderleft.gif"
+rowspan="2"><img border="0"
+src="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderleft.gif" />
+   <br>
+   <br>
+   <br>
+ </td>
+ <td width="Width" valign="top">
+
+<script language="JavaScript" type="text/javascript">
+<!--
+function buddy_pop() {
+window.open("index.php?act=buddy&s=","BrowserBuddy","width=250,height=500,resizable=yes,scrollbars=yes");
+}
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+ if ( userPage < 1 )    {    userPage = 1;  }
+ if ( userPage > pages ) { userPage = pages; }
+ if ( userPage == 1 )    {    start = 0;    }
+ else { start = (userPage - 1) * per_page; }
+ window.location = url_bit + "&st=" + start;
+}
+}
+//-->
+</script>
+<script language='JavaScript' type="text/javascript">
+<!--
+function buddy_pop() { window.open('index.php?act=buddy&s=d2e1d85e7db93432de9ff53653f67e5b','BrowserBuddy','width=250,height=500,resizable=yes,scrollbars=yes'); }
+function chat_pop(cw,ch)  { window.open('index.php?s=d2e1d85e7db93432de9ff53653f67e5b&act=chat&pop=1','Chat','width='+cw+',height='+ch+',resizable=yes,scrollbars=yes'); }
+function multi_page_jump( url_bit, total_posts, per_page )
+{
+pages = 1; cur_st = parseInt(""); cur_page  = 1;
+if ( total_posts % per_page == 0 ) { pages = total_posts / per_page; }
+ else { pages = Math.ceil( total_posts / per_page ); }
+msg = "Please enter a page number to jump to between 1 and" + " " + pages;
+if ( cur_st > 0 ) { cur_page = cur_st / per_page; cur_page = cur_page -1; }
+show_page = 1;
+if ( cur_page < pages )  { show_page = cur_page + 1; }
+if ( cur_page >= pages ) { show_page = cur_page - 1; }
+ else { show_page = cur_page + 1; }
+userPage = prompt( msg, show_page );
+if ( userPage > 0  ) {
+	if ( userPage < 1 )     {    userPage = 1;  }
+	if ( userPage > pages ) { userPage = pages; }
+	if ( userPage == 1 )    {     start = 0;    }
+	else { start = (userPage - 1) * per_page; }
+	window.location = url_bit + "&st=" + start;
+}
+}
+
+Collapse="-"
+Expand="+"
+
+
+
+//-->
+</script>
+
+<!--IBF.BANNER-->
+<div id='logostrip'>
+  <a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;' title='Board Home'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/logo4.gif' alt=''></a>
+</div>
+<!-- IE6/Win TABLE FIX -->
+<table  width="100%" cellspacing="6" id="submenu">
+<tr>
+ <td><a href='index.php'>Home</a><!--IBF.RULES--></td>
+
+ <td align="right">
+
+ <img src="https://files.jcink.net/style_images/1/atb_help.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Help'>Help</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_search.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Search&amp;f=47'>Search</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_members.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Members'>Members</a>&nbsp; &nbsp;&nbsp;<img src="https://files.jcink.net/style_images/1/atb_calendar.gif" border="0" alt="" />&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=calendar'>Calendar</a>
+
+   <!--IBF.CHATLINK-->
+   <!--IBF.TSLLINK--> 
+ </td>
+
+
+</tr>
+</table>
+
+<div align='center'>
+
+<!-- Ad Removal / Premium Board -->
+
+</div>
+
+
+  <table width="100%" id="userlinks" cellspacing="6">
+   <tr>
+    <td>Welcome Guest ( <a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Login&amp;CODE=00' id='log-in'>Log In</a> | <a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Reg&amp;CODE=00' id='reg-link'>Register</a> )</td>
+    <td align='right'><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Reg&amp;CODE=reval'>Resend Validation Email</a></td>
+   </tr>
+  </table>
+<br />
+ 
+<div id='navstrip' align='left'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/nav.gif' alt='%253E'>&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=idx'>Battletech-Mercenaries</a>&nbsp;-&gt;&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=SC&amp;c=3'>Site &amp; Game Discussion</a>&nbsp;-&gt;&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showforum=6'>Military Hardware Brokerage</a>&nbsp;-&gt;&nbsp;<a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showforum=47'>Design Contest: Small Craft</a></div>
+<br />
+<br />
+<% DSHOUTBOX %> 
+<script language='javascript' type="text/javascript">
+<!--
+	function who_posted(tid)
+	{
+		window.open("https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&act=Stats&CODE=who&t="+tid, "WhoPosted", "toolbar=no,scrollbars=yes,resizable=yes,width=230,height=300");
+	}
+
+	var shit = 0;
+
+	function check(id, all) {
+
+		var id_value = document.getElementById("TID_"+id).value;
+
+		if(id_value == 0) {
+			document.getElementById("TID_"+id).value='1';
+			document.getElementById("TID_"+id).checked='1';
+			shit++;
+		} else {
+		
+		if(all != 1) {
+			document.getElementById("TID_"+id).value='';
+			document.getElementById("TID_"+id).checked=null;
+			shit--;
+		}
+		
+		}
+
+		document.getElementById("mod_topics_submit").value='With Selected ('+shit+')';
+
+	}
+
+	function select_all() { 
+	var t_str = "524,530,522,442,";
+	
+	topics = t_str.split(",");
+
+	for(x=0;x<topics.length;x++)
+
+		if(topics[x] != "") {
+			check(topics[x], 1);
+		}
+
+	}
+
+//-->
+</script>
+
+<!--IBF.SUBFORUMS-->
+<!--IBF.MODLINK-->
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap"><span class='pagination'>&nbsp;</span></td>
+ <td align='right' width="80%"><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Post&amp;CODE=00&amp;f=47'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/t_new.gif' alt='Start new topic'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Post&amp;CODE=10&amp;f=47'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/t_poll.gif' alt='Start Poll'></a></td>
+</tr>
+</table>
+<br />
+
+	
+<div class="tableborder" id="topic-list">
+	<div class='maintitle'><img src='style_images/1/nav_m.gif' border='0'  alt='&gt;' width='8' height='8' />&nbsp;Design Contest: Small Craft</div>
+	
+		<form action='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=modcp&amp;f=47&amp;CODE=topicchoice' name='mod_topics' method='POST'> <!-- / start of the mod topic form -->
+	<input type='hidden' id='tact' name='tact' value='close'>
+	
+	<table width='100%' border='0' cellspacing='1' cellpadding='4'>
+	  <tr class='topic-subheader'> 
+		<td align='center' class='titlemedium'><img src='style_images/1/spacer.gif' alt='' width='20' height='1' /></td>
+		<td align='center' class='titlemedium'><img src='style_images/1/spacer.gif' alt='' width='20' height='1' /></td>
+		<th width='45%' align='left' nowrap="nowrap" class='titlemedium'>Topic Title</th>
+		<th width='14%' align='center' nowrap="nowrap" class='titlemedium'>Topic Starter</th>
+		<th width='7%' align='center' nowrap="nowrap" class='titlemedium'>Replies</th>
+		<th width='7%' align='center' nowrap="nowrap" class='titlemedium'>Views</th>
+		<th width='27%' align='left' nowrap="nowrap" class='titlemedium'>Last Action</th>
+		<th width='1%' align='left' nowrap="nowrap" class='titlemedium'></th>
+	  </tr>
+	  
+		
+		    <!-- START PINNED -->
+		<tr>
+		<td align='center' class='darkrow1'>&nbsp;</td><td align='center' class='darkrow1'>&nbsp;</td><td align='left' class='darkrow1' colspan='6' style='padding:6px'><b>Important Topics</b></td>
+	</tr>    <!-- Begin Pinned Topic Entry 524 -->
+    <tr class='pinned-topic-row'> 
+	  <td align='center' class='row4'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_norm_no.gif' alt='No New Posts'></td>
+      <td align='center' class='row2'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/f_pinned.gif' alt='Pinned'></td>
+      <td class='row4 pinned-topic'>
+       <b>Pinned:  <a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=524' class='linkthru' title='This topic was started: Feb 1 2023, 10:15 PM'>Small Craft Design Contest</a></b>  
+        <br /><span class='desc'>Details and Instructions</span></td>
+      <td align='center' class='row4'><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=6'>Stormblade</a></td>
+      <td align='center' class='row4'>    <a href='javascript:who_posted(524);'>0</a></td>
+      <td align='center' class='row4'>18</td>
+      <td class='row4'><span class='desc'>1st February 2023 - 10:15 PM<br /><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=524&amp;view=getlastpost'>Last Post by:</a> <b><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=6'>Stormblade</a></b></span></td>
+	  <td align='center' class='row4'></td>
+    </tr>
+    <!-- End Pinned Topic Entry 524 -->    <!-- END PINNED -->
+		<tr>
+		<td align='center' class='darkrow1'>&nbsp;</td><td align='center' class='darkrow1'>&nbsp;</td><td align='left' class='darkrow1' colspan='6' style='padding:6px'><b>Forum Topics</b></td>
+	</tr>    <!-- Begin Topic Entry 530 -->
+    <tr class='topic-row'> 
+	  <td align='center' class='row4'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_norm_no.gif' alt='No New Posts'></td>
+      <td align='center' class='row2'></td>
+      <td class='row4'>
+         <a href="https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=530" title="This topic was started: Feb 3 2023, 06:47 AM">Noracaff Er-sg3 Spheroid Sc</a>  
+        <br /><span class='desc'>Low cost cargo shuttle</span></td>
+      <td align='center' class='row2'><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=6'>Stormblade</a></td>
+      <td align='center' class='row4'>    <a href='javascript:who_posted(530);'>0</a></td>
+      <td align='center' class='row2'>28</td>
+      <td class='row2'><span class='desc'>3rd February 2023 - 06:47 AM<br /><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=530&amp;view=getlastpost'>Last Post by:</a> <b><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=6'>Stormblade</a></b></span></td>
+	 <td align='center' class='row4'></td>
+    </tr>
+    <!-- End Topic Entry 530 -->    <!-- Begin Topic Entry 522 -->
+    <tr class='topic-row'> 
+	  <td align='center' class='row4'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_norm_no.gif' alt='No New Posts'></td>
+      <td align='center' class='row2'></td>
+      <td class='row4'>
+         <a href="https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=522" title="This topic was started: Jan 31 2023, 11:20 AM">Longhorn Strike Craft</a>  
+        <br /><span class='desc'>Submission</span></td>
+      <td align='center' class='row2'><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=131'>CalHere</a></td>
+      <td align='center' class='row4'>    <a href='javascript:who_posted(522);'>0</a></td>
+      <td align='center' class='row2'>18</td>
+      <td class='row2'><span class='desc'>31st January 2023 - 11:20 AM<br /><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=522&amp;view=getlastpost'>Last Post by:</a> <b><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=131'>CalHere</a></b></span></td>
+	 <td align='center' class='row4'></td>
+    </tr>
+    <!-- End Topic Entry 522 -->    <!-- Begin Topic Entry 442 -->
+    <tr class='topic-row'> 
+	  <td align='center' class='row4'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_norm_no.gif' alt='No New Posts'></td>
+      <td align='center' class='row2'></td>
+      <td class='row4'>
+         <a href="https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=442" title="This topic was started: Dec 17 2022, 11:30 AM">Telson Strike Craft</a>  
+        <br /><span class='desc'></span></td>
+      <td align='center' class='row2'><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=131'>CalHere</a></td>
+      <td align='center' class='row4'>    <a href='javascript:who_posted(442);'>0</a></td>
+      <td align='center' class='row2'>32</td>
+      <td class='row2'><span class='desc'>17th December 2022 - 11:30 AM<br /><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showtopic=442&amp;view=getlastpost'>Last Post by:</a> <b><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;showuser=131'>CalHere</a></b></span></td>
+	 <td align='center' class='row4'></td>
+    </tr>
+    <!-- End Topic Entry 442 -->
+		
+	</table>
+		</form> <!-- / the end of the mod topic form -->
+	
+		  <div class='darkrow2' style='padding:6px'>0 User(s) are browsing this forum (0 Guests and 0 Anonymous Users)</div>
+	  <div class='row2' style='padding:6px'>0 Members: </div>
+	<form action='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=SF&amp;f=47&amp;st=' method='post'>      
+	  <div align='center' class='darkrow2' style='padding:4px'>Showing 4 of 4 topics sorted by <select name='sort_key'  class='forminput'>
+<option value='last_post' selected='selected'>last post date</option>
+<option value='title'>topic title</option>
+<option value='starter_name'>topic starter</option>
+<option value='posts'>number of replies</option>
+<option value='views'>number of views</option>
+<option value='start_date'>topic start date</option>
+<option value='last_poster_name'>last poster</option>
+</select> in <select name='sort_by'   class='forminput'>
+<option value='Z-A' selected='selected'>descending order</option>
+<option value='A-Z'>ascending order</option>
+</select> from <select name='prune_day' class='forminput'>
+<option value='1'>today</option>
+<option value='5'>the last 5 days</option>
+<option value='7'>the last week</option>
+<option value='10'>the last 10 days</option>
+<option value='15'>the last 15 days</option>
+<option value='20'>the last 20 days</option>
+<option value='25'>the last 25 days</option>
+<option value='30'>the last 30 days</option>
+<option value='60'>the last 60 days</option>
+<option value='90'>the last 90 days</option>
+<option value='100' selected='selected'>the beginning</option>
+</select>&nbsp;<input type='submit' value='Go!' class='forminput' /></div>
+</form>
+</div>
+
+<br />
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+ <td align='left' width="20%" nowrap="nowrap"><span class='pagination'>&nbsp;</span></td>
+ <td align='right' width="80%"><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Post&amp;CODE=00&amp;f=47'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/t_new.gif' alt='Start new topic'></a><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Post&amp;CODE=10&amp;f=47'><img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/t_poll.gif' alt='Start Poll'></a></td>
+</tr>
+</table>
+
+<br />
+
+<div align='left' class="wrapmini">
+	<img src='https://files.jcink.net/uploads/kskins/Hybrix_Sangrean/f_norm.gif' alt='New Posts'>&nbsp;&nbsp;Open Topic (new replies)
+	<br /><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_norm_no.gif' alt='No New Posts'>&nbsp;&nbsp;Open Topic (no new replies)
+	<br /><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_hot.gif' alt='Hot topic'>&nbsp;&nbsp;Hot Topic (new replies)
+	<br /><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_hot_no.gif' alt='No new'>&nbsp;&nbsp;Hot Topic (no new replies)
+</div>
+
+<div align='left' class="wrapmini">
+	<img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_poll.gif' alt='Poll'>&nbsp;&nbsp;Poll (new votes)
+	<br /><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_poll_no.gif' alt='No new votes'>&nbsp;&nbsp;Poll (no new votes)
+	<br /><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_closed.gif' alt='Closed'>&nbsp;&nbsp;Locked Topic
+	<br /><img src='https://files.jcink.net/uploads/kskins/Hybrix_Common/f_moved.gif' alt='Moved'>&nbsp;&nbsp;Moved Topic
+</div>
+
+<div align='right'>
+    <form action='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;' method='post' name='search'>
+	<input type='hidden' name='forums[]' value='47' />
+	<input type='hidden' name='cat_forum' value='forum' />
+	<input type='hidden' name='act' value='Search' />
+	<input type='hidden' name='joinname' value='1' />
+	<input type='hidden' name='CODE' value='01' />
+	Search this forum:&nbsp;
+	<input type='text' size='30' name='keywords' class='forminput' value='Enter Keywords' onfocus='this.value = "";' /><input type='submit' value='Go' class='forminput' />
+   </form>
+
+<!--JFB.MOD_DROPDOWN-->
+
+
+<br /><br />
+
+<form onsubmit="if(document.jumpmenu.f.value == -1){return false;}" action='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=SF' method='get' name='jumpmenu'>
+			             <input type='hidden' name='act' value='SF' />
+<input type='hidden' name='s' value='d2e1d85e7db93432de9ff53653f67e5b' />
+			             <select name='f' onchange="if(this.options[this.selectedIndex].value != -1){ document.jumpmenu.submit() }" class='forminput'>
+			             <optgroup label="Site Jump">
+			              <option value='sj_home'>Forum Home</option>
+			              <option value='sj_search'>Search</option>
+			              <option value='sj_help'>Help</option>
+			             </optgroup>
+			             <optgroup label="Forum Jump"><option value='-1'>Site &amp; Game Discussion</option>
+<option value="6">&nbsp;&nbsp;- Military Hardware Brokerage </option><!--fx:6-->
+<option value="7">  ---- Design Submissions</option>
+<option value="8">  ---- Accepted Designs</option>
+<option value="9">  ---- Unit Trades</option>
+<option value="47" selected="selected">  ---- Design Contest: Small Craft</option>
+<option value="3">&nbsp;&nbsp;- Announcements &amp; Events </option><!--fx:3-->
+<option value="4">&nbsp;&nbsp;- Introduction &amp; Guides </option><!--fx:4-->
+<option value="10">&nbsp;&nbsp;- Wiki </option><!--fx:10-->
+<option value="14">&nbsp;&nbsp;- Recruitment </option><!--fx:14-->
+<option value="30">  ---- Player Application Submissions</option>
+<option value="13">&nbsp;&nbsp;- Mechwarrior Lounge &amp; Bar </option><!--fx:13-->
+<option value="5">&nbsp;&nbsp;- MRBC: Game Discussion </option><!--fx:5-->
+<option value='-1'>In-Character</option>
+<option value="11">&nbsp;&nbsp;- In-Character News &amp; Fiction </option><!--fx:11-->
+<option value="12">&nbsp;&nbsp;- Contracts </option><!--fx:12-->
+<option value="32">  ---- Contract Listings</option>
+<option value="40">  ---- Contract Draft Submissions</option>
+<option value="45">  ---- Completed Contracts</option>
+<option value='-1'>Unit Depots</option>
+<option value="26">&nbsp;&nbsp;- The 521 </option><!--fx:26-->
+<option value="18">&nbsp;&nbsp;- Aura Wings </option><!--fx:18-->
+<option value="36">  ---- Roster</option>
+<option value="37">&nbsp;&nbsp;- Aurigan Irregulars </option><!--fx:37-->
+<option value="38">  ---- Roster</option>
+<option value="17">&nbsp;&nbsp;- Black Talon Phoenixes </option><!--fx:17-->
+<option value="34">  ---- Roster</option>
+<option value="19">&nbsp;&nbsp;- Black Wolf Rangers </option><!--fx:19-->
+<option value="35">  ---- Roster</option>
+<option value="24">&nbsp;&nbsp;- Dirty Half Dozens </option><!--fx:24-->
+<option value="39">  ---- Roster</option>
+<option value="23">&nbsp;&nbsp;- Draugr League </option><!--fx:23-->
+<option value="31">  ---- Roster</option>
+<option value="46">  ---- Draugr League Voting Proposals</option>
+<option value="21">&nbsp;&nbsp;- Winter Hunters </option><!--fx:21-->
+<option value="33">  ---- Roster</option>
+<option value="41">&nbsp;&nbsp;- Thundersnow Naval Reserve </option><!--fx:41-->
+<option value="42">  ---- Roster</option>
+<option value="43">&nbsp;&nbsp;- 7th Armored Legion </option><!--fx:43-->
+<option value="44">  ---- Roster</option>
+<option value="48">&nbsp;&nbsp;- Paper Tigers </option><!--fx:48-->
+<option value="49">  ---- Paper Tigers Roster</option>
+<option value="50">&nbsp;&nbsp;- Lothan Lancers </option><!--fx:50-->
+<option value="51">  ---- Lothan Lancers Roster</option>
+<option value="52">&nbsp;&nbsp;- Shadow Lancers </option><!--fx:52-->
+<option value="53">  ---- Shadow Lancers Roster</option>
+<option value='-1'>Around the Sphere</option>
+<option value="15">&nbsp;&nbsp;- Faction Discussion </option><!--fx:15-->
+<option value="16">&nbsp;&nbsp;- The War Machine </option><!--fx:16-->
+<option value='-1'>Beyond BTM</option>
+<option value="20">&nbsp;&nbsp;- Site Affiliates </option><!--fx:20-->
+<option value="25">&nbsp;&nbsp;- Link Share </option><!--fx:25-->
+</optgroup>
+</select>&nbsp;<input type='submit' value='Go' class='forminput' /></form>
+
+</div>
+<br />
+<br />
+<div align='center'>
+<div id='mark-as-read-subto'><a href='https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;act=Login&amp;CODE=04&amp;f=47'>Mark this forum as read</a> <!--IBF.SUB_FORUM_LINK--></div>
+</div>
+<br clear="all" />
+
+ 
+<form name='skin'><select name='selector' class='forminput' onchange='window.location.href = "https://battletechmercenaries.jcink.net/index.php?s=d2e1d85e7db93432de9ff53653f67e5b&amp;&auth_key=880ea6a14ea49e853634fbdc5015a024&setskin="+document.skin.selector.options[document.skin.selector.selectedIndex].value'>
+<optgroup label='Skin Selector'><option value='4' selected>Hybrix Sangrean</option>
+<option value='0'>Invision Power Board Default</option>
+<option value='1'>Jcink Forum Hosting Default</option>
+<option value='3'>Land of a Billion Lights V2</option>
+</select></form><br />
+
+ <!-- DO NOT REMOVE THE COPYRIGHT! -->
+<center>Skin made by <b>Kman</b> of <a href="http://www.kskins.nbsdesignz.com/invisionfree.html">Kskins</a></center>
+<!-- Copyright Information -->
+
+<div align='center' class='tableborder'><div class='row4' style='font-size: 7.5pt; padding-top: 1px; padding-bottom: 1px; line-height: 8pt;'><div align='center' class='copyright'>Powered by <a href="https://www.invisionboard.com" target='_blank'>Invision Power Board</a> (<a href="http://jcink.com" target="_blank">Jcink.com </a> <a href="https://jcink.com" target="_blank">Forum Hosting</a>) &copy; 2022 &nbsp;<a href='https://www.invisionpower.com' target='_blank'>IPS, Inc.</a> <br />Page creation time: 0.0091 <!-- http://battletechmercenaries.b1.jcink.com -->  &middot; <a href='index.php?act=Mobile'>Mobile Version</a> &middot; <a href='index.php?act=privacy'>Privacy Policy</a></div></div></div> <script src='//files.jcink.net/html/quickedit/qe.js?v=1.01'></script> 
+		<script>
+		var maxHeight = 500;
+		var maxWidth = 500;
+		</script>
+		<script src='//files.jcink.net/html/resize.js'></script>
+		
+</td>
+   <td width="11"
+background="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderright.gif"
+bg="transparent" rowspan="2"><img border="0"
+src="https://files.jcink.net/uploads/kskins/Hybrix_Common/Hybrix_borderright.gif" />
+ </tr>
+ <tr>
+   <td width="800">
+<center><br>
+<table border="0" bordercolor="#161616" cellpadding="0"
+cellspacing="0" width="800">
+<tr><td bgcolor="#161616">
+
+
+</div>
+</body> 
+</html>
