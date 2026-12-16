@@ -87,6 +87,7 @@ const weightCheck: AeroCheck = {
   id: "weight",
   run({ record, catalog }) {
     if (!typeRow(record)) return [];
+    if (record.modeSheetOf !== undefined) return [{ check: "weight", level: "note", message: `This is a mode sheet of the convertible built as ${record.modeSheetOf}: its weight is that build's (the conversion equipment carries what this mode adds), so it is not weighed on its own.`, where: { field: "tons" } }];
     const ship = vessel(record, catalog);
     if (!fighterKind(record) && !ship) return [];
     const tally = ship ? ship.tally : fighterTally(record, catalog);

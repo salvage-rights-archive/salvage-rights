@@ -120,6 +120,10 @@ export interface AeroRecord {
   unitType: AeroType | (string & {});
   /** Small craft and DropShips only; absent reads as aerodyne. */
   shape?: AeroShape;
+  /** A fan-made convertible's second-mode sheet: the id of the record that is the unit's one build (its 'Mech). The
+   * sheet keeps that build's armour, weapons and heat sinks for play; its weight is the build's, so it is not weighed on its own. */
+  modeSheetOf?: string;
+
   use?: AeroUse;
   techBase: TechBase | "mixed";
   year: number | null;

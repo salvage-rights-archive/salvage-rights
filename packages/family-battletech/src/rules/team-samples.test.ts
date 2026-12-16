@@ -13,7 +13,7 @@ import { isUnofficialUnit, printCard, printRoster } from "./as-print";
 import { newAsForce } from "./as-force";
 import { unitFindings, unitTitle } from "./as-unit";
 import { isConversionCard, TRANSFORMABLE_CLASS_OF } from "../data/as-conversion";
-import { teamSampleCardOf, teamSampleRecordOf } from "./team-samples";
+import { teamSampleCardOf, teamSampleRecordOf, type TeamSampleRecord } from "./team-samples";
 import type { MechRecord } from "./mech";
 import type { VehicleRecord } from "./vehicle/vehicle";
 import type { AeroRecord } from "./aero";
@@ -89,6 +89,32 @@ describe("the Salvage Rights Archive Team's samples", () => {
       const record = teamSampleRecordOf(spec.id, "total-warfare", catalog);
       const errors = spec.family === "mech" ? runChecks(record as MechRecord, catalog) : spec.family === "vehicle" ? checkVehicle(record as VehicleRecord, catalog) : checkAero(record as AeroRecord, catalog);
       expect(errors.filter((finding) => finding.level === "error"), spec.id).toEqual([]);
+    }
+  });
+
+  it("gives every mode sheet the armour points, weapons, ammunition and heat sinks of the build it belongs to", () => {
+    const sheets = TEAM_SAMPLES.filter((spec) => spec.modeSheetOf !== undefined);
+    expect(sheets.map((spec) => spec.id)).toEqual(expect.arrayContaining(["team-ravelin-rvl-1-vtol", "team-glacis-glc-1-vtol"]));
+    const weaponsOf = (record: TeamSampleRecord) => record.mounts.flatMap((mount) => (catalog.byId(mount.equipmentId ?? "")?.kind === "weapon" && !(mount.equipmentId ?? "").startsWith("shield-") ? [mount.equipmentId] : [])).sort(); // shields are the 'Mech's, stowed in flight
+    const ammoTonsOf = (record: TeamSampleRecord) => record.mounts.reduce((sum, mount) => {
+      const row = catalog.byId(mount.equipmentId ?? "");
+      if (row?.kind !== "ammunition") return sum;
+      return sum + ("motive" in record ? (mount.amount ?? 1) : typeof row.tons === "number" ? row.tons : 1);
+    }, 0);
+    const armourOf = (record: TeamSampleRecord) => "motive" in record
+      ? Object.values(record.armor.points).reduce((sum, points) => sum + points, 0)
+      : Object.values((record as MechRecord).armor).reduce((sum, entry) => sum + (entry?.front ?? 0) + (entry?.rear ?? 0), 0);
+    const sinksOf = (record: TeamSampleRecord) => ("motive" in record ? record.heatSinks.count : (record as MechRecord).chassis.heatSinks.count);
+    for (const spec of sheets) {
+      const sheet = teamSampleRecordOf(spec.id, "total-warfare", catalog);
+      const build = teamSampleRecordOf(spec.modeSheetOf ?? "", "total-warfare", catalog);
+      expect(build.id, spec.id).toBe(spec.modeSheetOf);
+      expect(armourOf(sheet), spec.id).toBe(armourOf(build));
+      expect(weaponsOf(sheet), spec.id).toEqual(weaponsOf(build));
+      expect(ammoTonsOf(sheet), spec.id).toBe(ammoTonsOf(build));
+      expect(sinksOf(sheet), spec.id).toBe(sinksOf(build));
+      const weight = checkVehicle(sheet as VehicleRecord, catalog).filter((finding) => finding.check === "weight");
+      expect(weight.map((finding) => finding.level), spec.id).toEqual(["note"]);
     }
   });
 

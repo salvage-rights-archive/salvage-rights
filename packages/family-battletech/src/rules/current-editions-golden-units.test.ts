@@ -213,10 +213,10 @@ const GOLDEN: Golden = {
   // (same count, parts and sample units as they were); every figure of every other row, and the weight, slots, heat and damage of the Miser, is unchanged.
   // Parts retaken on 2026-12-14: the Pleiades Mechworks pilot suit cockpit (5 tons, full-head ejection, no gyro) is one more part row; the rows and the sample units are unchanged.
   // Rows retaken on 2026-12-15: the Fan-made Conversion Gear row (docs/fan-tro-transformables.md section 7) is the one new row, and its availability moved from 3152 to 3150 so the 3151 Gabion draws no warning; parts and sample units are unchanged.
-  "total-warfare": { parts: [83, "a85106f4f5c88b08"], rows: [1620, "c58e4fd0be60bdc6"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [83, "a85106f4f5c88b08"], rows: [1620, "867922942a20e68f"], units: [73, "c731d92fc77fa095"] },
   // Rows retaken (bcr-tm only, same count, units unchanged): the Artemis-capable ammunition row feeds the Extended LRM under the Core Rulebook (errata v0.2 p. 5).
   // Rows retaken on 2026-12-15: one more row, the Fan-made Conversion Gear, with availability 3150; parts and sample units are unchanged.
-  "bcr-tm": { parts: [83, "a85106f4f5c88b08"], rows: [1620, "4348bb7b0f48e343"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [83, "a85106f4f5c88b08"], rows: [1620, "6eff0c3083cd92e9"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
