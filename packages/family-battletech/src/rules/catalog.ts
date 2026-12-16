@@ -169,7 +169,11 @@ export interface EquipmentRow {
 }
 /** How many separate mounts the book requires of the row on a configuration, or undefined when it is not a fixed-count item. */
 export function mountsRequired(row: EquipmentRow, configuration: string): number | undefined {
-  return configuration === "quad" || configuration === "quadvee" ? (row.perMechQuad ?? row.perMech) : row.perMech;
+  if (configuration === "quad" || configuration === "quadvee") return row.perMechQuad ?? row.perMech;
+  // An item that goes once in each leg (tracks, talons) goes in all three legs of a tripod: the same reading of IO:AE printed p.159 as locationsFor below,
+  // where the center leg takes what both side legs take.
+  if (configuration === "tripod" && row.perMech === 2 && row.locations?.length === 2 && row.locations.includes("LL") && row.locations.includes("RL")) return 3;
+  return row.perMech;
 }
 /** True when a row may be mounted on the unit type; a row with no `units` is for a BattleMech or IndustrialMech. */
 export const mountableOn = (row: EquipmentRow, unit: UnitId): boolean => row.choiceFor === undefined && (row.units ?? DEFAULT_UNITS).includes(unit);
