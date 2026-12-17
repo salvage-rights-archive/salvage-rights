@@ -8,8 +8,6 @@ import { Link } from "react-router";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
-import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
-import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
@@ -22,8 +20,6 @@ import "./fan-tro.scss";
 
 /** The homebrew equipment rows, expanded the same way the catalog expands them. */
 const PLEIADES_ROWS = expand(PLEIADES_EQUIPMENT);
-const ARCHAEOLOGY_ROWS = expand(ARCHAEOLOGY_EQUIPMENT);
-const SOLARIS7_WORK_COUNT = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works.length, 0);
 
 const KINDS: Readonly<Record<EquipmentRow["kind"], string>> = {
   weapon: "Weapon",
@@ -283,7 +279,8 @@ export default function FanTroHomePage() {
       <GamePicture game="fan-tros" />
       <p className="ft-lead">
         Fan technical readouts: units and equipment made by the community, kept under the name of the maker. Everything
-        here is fan work, not an official BattleTech book or unit. Open a TRO subcard to see its contents. The Salvage
+        here is fan work, not an official BattleTech book or unit. Open a TRO subcard to see its contents; in the
+        Archaeology-TRO every recovered site has a page of its own. The Salvage
         Rights Archive Team section describes each new unit class with its own fluff and rules, then lists the chassis
         built under them with their figures and links. Every Pleiades design and every Salvage Rights Archive Team sample
         links to its built-out Classic unit and to its Alpha Strike card; every settled sample and the Gabion also links
@@ -349,13 +346,7 @@ export default function FanTroHomePage() {
           </div>
         </TroCard>
 
-        <TroCard
-          id="archaeology"
-          title="Archaeology-TRO"
-          meta={`${String(ARCHAEOLOGY_SITES.length + 1)} sites, ${String(SOLARIS7_WORK_COUNT)} Solaris7 works, ${String(ARCHAEOLOGY_ROWS.length)} catalog rows`}
-        >
-          <ArchaeologyTro />
-        </TroCard>
+        <ArchaeologyTro />
       </div>
     </div>
   );

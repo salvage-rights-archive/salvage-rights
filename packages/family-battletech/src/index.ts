@@ -68,9 +68,13 @@ const gothicRoutes: FamilyRoute[] = [
   { path: "aids", label: "Gothic rules reference", section: "workshop", load: () => import("./ui/gothic/AidsPage") },
 ];
 
-// Fan TROs: the fan-made units and equipment of the community, kept under the name of the maker. A single page to read.
+// Fan TROs: the fan-made units and equipment of the community, kept under the name of the maker. Each site of the
+// Archaeology-TRO has its own page, and each author of Solaris7 a bay of their own (?id=, ?author=).
 const fanTroRoutes: FamilyRoute[] = [
   { path: "home", label: "BattleTech: Fan TROs", section: "archive", load: () => import("./ui/fan-tro/FanTroHomePage") },
+  { path: "archaeology/site", label: "Archaeology-TRO: recovered site", section: "archive", load: () => import("./ui/fan-tro/ArchaeologySitePage") },
+  { path: "archaeology/solaris7", label: "Archaeology-TRO: Solaris7", section: "archive", load: () => import("./ui/fan-tro/Solaris7Page") },
+  { path: "archaeology/solaris7/bay", label: "Solaris7: author bay", section: "archive", load: () => import("./ui/fan-tro/Solaris7BayPage") },
 ];
 
 // The Gothic pages ran for a night under gothic-preview/*; a link kept from then goes to the same page under gothic/*, query kept.
