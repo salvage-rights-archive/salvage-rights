@@ -42,6 +42,31 @@ describe("validateManifest", () => {
     expect(validateManifest(fixture())).toEqual([]);
   });
 
+  it("checks Dig Dispatches: date, kind, title and text, newest first", () => {
+    expect(
+      mutate((m) => {
+        m.dispatches = [
+          { date: "2026-12-16", kind: "patched", title: "A fix", text: "Why it was fixed." },
+          { date: "2026-12-15", kind: "found", title: "A find", text: "Where it was found." },
+        ];
+      }),
+    ).toEqual([]);
+    expect(
+      mutate((m) => {
+        m.dispatches = [
+          { date: "2026-12-01", kind: "added", title: "Old", text: "x" },
+          { date: "2026-12-16", kind: "added", title: "New", text: "x" },
+          { date: "16 Dec", kind: "rumour" as "added", title: " ", text: "x" },
+        ];
+      }),
+    ).toEqual([
+      "dispatches[1].date is newer than the one before it: keep newest first",
+      "dispatches[2].date must be YYYY-MM-DD",
+      "dispatches[2].kind must be one of patched, found, added",
+      "dispatches[2].title must not be empty",
+    ]);
+  });
+
   it("rejects a non-object", () => {
     expect(validateManifest(null)).toEqual(["manifest is not an object"]);
     expect(validateManifest("x")).toEqual(["manifest is not an object"]);

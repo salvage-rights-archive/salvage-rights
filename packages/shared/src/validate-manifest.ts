@@ -124,6 +124,37 @@ function checkEras(eras: unknown, where: string, out: string[]): void {
   checkDuplicates(eras, where, "era id", out);
 }
 
+const DISPATCH_KINDS: readonly string[] = ["patched", "found", "added"];
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Dig Dispatches: each a dated, kinded line with a title and its why, newest first. */
+function checkDispatches(dispatches: unknown, where: string, out: string[]): void {
+  if (dispatches === undefined) return;
+  if (!Array.isArray(dispatches)) {
+    out.push(`${where} must be an array`);
+    return;
+  }
+  let previous: string | undefined;
+  dispatches.forEach((dispatch, i) => {
+    const at = `${where}[${i}]`;
+    if (!isRec(dispatch)) {
+      out.push(`${at} is not an object`);
+      return;
+    }
+    const date = dispatch["date"];
+    if (typeof date !== "string" || !ISO_DATE.test(date)) out.push(`${at}.date must be YYYY-MM-DD`);
+    else {
+      if (previous !== undefined && date > previous) out.push(`${at}.date is newer than the one before it: keep newest first`);
+      previous = date;
+    }
+    if (typeof dispatch["kind"] !== "string" || !DISPATCH_KINDS.includes(dispatch["kind"])) {
+      out.push(`${at}.kind must be one of ${DISPATCH_KINDS.join(", ")}`);
+    }
+    checkText(dispatch, "title", at, out);
+    checkText(dispatch, "text", at, out);
+  });
+}
+
 export function validateManifest(manifest: unknown): string[] {
   if (!isRec(manifest)) return ["manifest is not an object"];
   const out: string[] = [];
@@ -149,6 +180,7 @@ export function validateManifest(manifest: unknown): string[] {
 
   checkArtwork(manifest["artwork"], "artwork", out);
   checkImages(manifest["images"], "images", out);
+  checkDispatches(manifest["dispatches"], "dispatches", out);
 
   const credits = manifest["credits"];
   if (!isRec(credits)) {

@@ -1,5 +1,6 @@
 import { artworkOf } from "@salvage-rights/shared";
 import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
+import { TEN_THOUSAND_FLEETS_DISPATCHES } from "./dispatches";
 import { TEN_THOUSAND_FLEETS_IMAGES, tenThousandFleetsImage } from "./images";
 import "./ui/styles.scss";
 
@@ -176,6 +177,8 @@ const manifest: FamilyManifest = {
   // The key art, its alt text and every other picture are listed in ./images.ts. Terms: ../content/NOTICE.md.
   artwork: artworkOf(tenThousandFleetsImage("key-art")),
   images: TEN_THOUSAND_FLEETS_IMAGES,
+  // Dig Dispatches, the news list on the family tile (./dispatches.ts).
+  dispatches: TEN_THOUSAND_FLEETS_DISPATCHES,
   games: [
     {
       id: "tacticalis",

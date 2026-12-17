@@ -2,6 +2,7 @@ import { useId, useState } from "react";
 import type { ReactNode } from "react";
 import { Link } from "react-router";
 import type { FamilyManifest, GameManifest } from "@salvage-rights/shared";
+import { DigDispatches } from "./DigDispatches";
 
 function firstPath(family: FamilyManifest, game: GameManifest): string | null {
   const first = game.routes[0];
@@ -123,12 +124,17 @@ export function FamilyTile({
     className: "sr-tile",
   };
 
+  const dispatches = <DigDispatches familyName={family.name} dispatches={family.dispatches} />;
+  // A tile that is one link cannot hold the dispatches button (no control inside a link), so it goes under the tile.
+  const linked = onlyPath !== null;
+
   function body(footer: ReactNode) {
     return (
       <>
         <div className="sr-tile__panel">
           {text}
           {footer}
+          {!linked && dispatches}
         </div>
         {picture}
       </>
@@ -139,13 +145,16 @@ export function FamilyTile({
     return (
       // No aria-labelledby: the link's name is its own content (WCAG 2.5.3, Label in Name), so every word that is
       // visible on the tile is part of the name.
-      <Link {...common} to={onlyPath}>
-        {body(
-          <span className="sr-tile__open" aria-hidden="true">
-            Open &rarr;
-          </span>,
-        )}
-      </Link>
+      <div className="sr-tile-cell">
+        <Link {...common} to={onlyPath}>
+          {body(
+            <span className="sr-tile__open" aria-hidden="true">
+              Open &rarr;
+            </span>,
+          )}
+        </Link>
+        {dispatches}
+      </div>
     );
   }
 
