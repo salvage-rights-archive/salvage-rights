@@ -61,6 +61,7 @@ describe("attacks in space (Companion pp. 79-87)", () => {
     expect(highSpeedDamage(4, 3, 4)).toBe(2);
     expect(highSpeedDamage(4, 1, 6)).toBe(1);
     expect(run("space-long-shots", { how: "speed" })).toMatch(/Target Number 12 /);
+    expect(run("space-long-shots", { how: "speed", far: "1" })).toMatch(/Target Number 18 /);
     expect(run("space-long-shots", { next: "1" })).toMatch(/Target Number 12 \(Skill 4, Extreme range \+6, next sector \+2\)/);
   });
   it("shares orbital fire over one point for every 50 damage", () => {
