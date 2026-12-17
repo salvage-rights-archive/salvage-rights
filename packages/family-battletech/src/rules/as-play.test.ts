@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
-import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, hullDownCost, hullDownDamage, isImmobile, leaveHullDown, tryHullDown, isSubmergedCard, isWaterOnly, motiveResult, waterOnlyNote, newPlayState, recordMove, sprintMove, stage, withdraws } from "./as-play";
+import { applyCrit, canFly, isAirborne, land, takeOff, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, hullDownCost, hullDownDamage, isImmobile, leaveHullDown, tryHullDown, isSubmergedCard, isWaterOnly, motiveResult, waterOnlyNote, newPlayState, recordMove, sprintMove, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
 import { eachRow } from "./each-row";
 
@@ -282,5 +282,29 @@ describe("hull down (ASCE p. 38)", () => {
     expect(hullDownDamage(newPlayState(tank), tank)).toBeNull();
     const turreted = { ...tank, specials: parseSpecials("TUR(2/1/0)") };
     expect(hullDownDamage(newPlayState(turreted), turreted)?.s).toEqual({ value: 2 });
+  });
+});
+
+describe("VTOL and WiGE in the air (ASCE pp. 35-36, 51)", () => {
+  const wige = card({ type: "CV", move: [{ inches: 10, mode: "g" }], ov: 0 });
+  const vtol = card({ type: "CV", move: [{ inches: 10, mode: "v" }], ov: 0 });
+
+  it("a VTOL starts in the air and a WiGE on the ground; taking off and landing switch it", () => {
+    expect([isAirborne(newPlayState(vtol), vtol), isAirborne(newPlayState(wige), wige)]).toEqual([true, false]);
+    expect(isAirborne(takeOff(newPlayState(wige)), wige)).toBe(true);
+    expect(isAirborne(land(newPlayState(vtol), true), vtol)).toBe(false);
+    expect([canFly(wige), canFly(tank)]).toEqual([true, false]);
+  });
+
+  it("landing on forbidden ground is a crash: 1 point staged and immobilized", () => {
+    const down = land(takeOff(newPlayState(wige)), false);
+    expect([down.airborne, down.staged, isImmobile(down, wige)]).toEqual([false, [{ damage: 1 }], true]);
+  });
+
+  it("a WiGE in the air knocked to 0 inches of Move crashes; one on the ground does not", () => {
+    // 2 damage takes the armor and 1 structure: a crit roll (7, none), then a motive roll of 12, immobile.
+    const hit = (s: PlayState) => applyEndPhase(stage(s, { damage: 4 }), wige, { roll: rolls(7, 12, 7) });
+    expect(hit(takeOff(newPlayState(wige))).events.map((e) => e.id)).toContain("vtol-crash");
+    expect(hit(newPlayState(wige)).events.map((e) => e.id)).not.toContain("vtol-crash");
   });
 });

@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLES, AS_CRIT_TABLE_OF } from "../../data/alpha-strike";
 import type { CritKind } from "../../data/alpha-strike";
-import { applyCrit, atmosphereProblem, waterOnlyNote, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, currentTurret, escape, hullDownCost, hullDownDamage, hullDownTarget, leaveHullDown, recordMove, sprintMove, tracksHeat } from "../../rules/as-play";
+import { applyCrit, atmosphereProblem, canFly, isAirborne, land, takeOff, waterOnlyNote, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, currentTurret, escape, hullDownCost, hullDownDamage, hullDownTarget, leaveHullDown, recordMove, sprintMove, tracksHeat } from "../../rules/as-play";
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
@@ -220,6 +220,32 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
               <p className="bt-hint">{`Sprint: up to ${String(sprintMove(play, card, "asce", spas) ?? 0)}" of ground Move (x1.5, rounded up), TMM unchanged; it may not attack or do anything else this turn (ASCE p. 38).`}</p>
             )}
           </div>
+          {canFly(card) && !play.destroyed && (
+            <div className="bt-field">
+              <p>
+                <strong>{isAirborne(play, card) ? "In the air" : "Landed"}</strong>{" "}
+                {isAirborne(play, card) ? (
+                  <>
+                    <button type="button" className="bt-button bt-button--secondary" onClick={() => { change(setPlay(table, index, land(play, true))); }}>
+                      Land safely
+                    </button>{" "}
+                    <button type="button" className="bt-button bt-button--secondary" onClick={() => { change(setPlay(table, index, land(play, false))); }}>
+                      Land on forbidden ground (crash)
+                    </button>
+                  </>
+                ) : (
+                  <button type="button" className="bt-button bt-button--secondary" onClick={() => { change(setPlay(table, index, takeOff(play))); }}>
+                    Take off
+                  </button>
+                )}
+              </p>
+              <p className="bt-hint">
+                {card.move[0]?.mode === "g"
+                  ? "WiGE: 2\" of Move on the ground; taking off costs 4\" in one turn, then it flies 1\" up. It must move 4\"+ a turn to stay up. It may land only on clear or paved ground; anywhere else it crashes: 1 damage and immobilized (ASCE p. 36)."
+                  : "VTOL: taking off gains 1\" of elevation. Landing in woods, or in water without AMP, is a crash: 1 damage and immobilized (ASCE p. 35)."}
+              </p>
+            </div>
+          )}
           {card.tmm !== null && (
             <div className="bt-field">
               <label>

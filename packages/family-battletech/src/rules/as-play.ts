@@ -52,6 +52,8 @@ export interface PlayState {
   armSpent?: boolean;
   /** Hull down: TMM +0 and +1 to be hit except from the rear, attacks cut, no movement until it leaves (ASCE p. 38). */
   hullDown?: boolean;
+  /** A VTOL or WiGE in the air (true) or landed (false). Absent: a VTOL is in the air, a WiGE on the ground (see isAirborne). */
+  airborne?: boolean;
 }
 
 /** The Autorotation house rule in play: on, or on with crews trained in water egress (the dunker course). */
@@ -524,18 +526,39 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
   }
 }
 
-/** True for a VTOL card that can still move: on the table's reading, it is in the air (the table tracks no elevation). The air of the game is left out: a VTOL it grounds has landed, not crashed. */
-const flies = (s: PlayState, card: AsCard, variant: PlayVariant): boolean =>
-  card.move[0]?.mode === "v" && (currentMove({ ...s, atmosphere: undefined }, card, variant)[0]?.inches ?? 0) > 0;
+/** A VTOL (v) or WiGE (g) card: a unit that can be in the air or landed (ASCE pp. 35-36). */
+export const canFly = (card: Pick<AsCard, "move">): boolean => card.move[0]?.mode === "v" || card.move[0]?.mode === "g";
+
+/** In the air now: a VTOL unless the players have landed it, a WiGE only once it has taken off (it starts on the ground). */
+export const isAirborne = (s: PlayState, card: Pick<AsCard, "move">): boolean =>
+  card.move[0]?.mode === "v" ? s.airborne !== false : card.move[0]?.mode === "g" ? s.airborne === true : false;
+
+/** Takes off: a VTOL climbs 1"; a WiGE spends 4" of its Move in the turn and then flies 1" up (ASCE pp. 35-36). */
+export const takeOff = (s: PlayState): PlayState => ({ ...s, airborne: true });
 
 /**
- * An airborne VTOL reduced to 0" of Move by motive damage crashes into the terrain below: 1 point of damage, critical hits rolled
- * as usual, and it is immobilized (ASCE p. 51). Our reading: every VTOL on the table is airborne. With the Autorotation house rule
- * it comes down under control, but one that comes down in water ditches, which the players judge, as the table has no map.
+ * Lands. On ground it may land on (clear or paved for a WiGE; not woods, or water without AMP, for a VTOL) it is simply down.
+ * Anywhere else it crashes: 1 point of damage, staged, with critical hits rolled as usual, and it is immobilized (ASCE pp. 35-36).
+ */
+export function land(s: PlayState, safe: boolean): PlayState {
+  if (safe) return { ...s, airborne: false };
+  return { ...s, airborne: false, moveHits: [...s.moveHits, "immobile"], staged: [...s.staged, { damage: 1 }] };
+}
+
+/** True for a VTOL or WiGE in the air that can still move. The air of the game is left out: a VTOL it grounds has landed, not crashed. */
+const flies = (s: PlayState, card: AsCard, variant: PlayVariant): boolean =>
+  canFly(card) && isAirborne(s, card) && (currentMove({ ...s, atmosphere: undefined }, card, variant)[0]?.inches ?? 0) > 0;
+
+/**
+ * An airborne VTOL or WiGE reduced to 0" of Move by motive damage crashes into the terrain below: 1 point of damage, critical hits
+ * rolled as usual, and it is immobilized (ASCE p. 51). A VTOL counts as airborne unless the players landed it. With the Autorotation
+ * house rule a VTOL comes down under control, but one that comes down in water ditches, which the players judge, as the table has no map.
  */
 function crash(w: Work): void {
-  note(w, "vtol-crash", "Reduced to 0\" of Move in the air, the VTOL crashes: 1 point of damage, and it is immobilized.", "p. 51");
-  if (w.s.autorotation !== undefined) {
+  const vtol = w.card.move[0]?.mode === "v";
+  w.s.airborne = false;
+  note(w, "vtol-crash", `Reduced to 0" of Move in the air, the ${vtol ? "VTOL" : "WiGE"} crashes: 1 point of damage, and it is immobilized.`, "p. 51");
+  if (vtol && w.s.autorotation !== undefined) {
     const ditch = w.s.autorotation === "dunker" ? AS_CREW_ROLL.ditchTrained : AS_CREW_ROLL.ditch;
     w.events.push({ id: "autorotation-ditch", text: `Autorotation (house rule): it comes down under control. If it came down in water, it ditches: the unit is lost, and the crew rolls 2D6 to get out of the flooded cabin, needing ${String(ditch)} or more.`, cite: AUTOROTATION_CITE });
   }
@@ -546,7 +569,7 @@ const AUTOROTATION_CITE = "Salvage Rights Archive Team house rule: autorotation"
 
 /** With the Autorotation house rule, the crew of a VTOL just destroyed rolls to walk away (docs/house-rule-autorotation.md). */
 function crewRoll(w: Work): void {
-  if (w.s.autorotation === undefined) return;
+  if (w.s.autorotation === undefined || w.card.move[0]?.mode !== "v") return;
   const value = w.roll("crew");
   const ditch = w.s.autorotation === "dunker" ? AS_CREW_ROLL.ditchTrained : AS_CREW_ROLL.ditch;
   const land = value >= AS_CREW_ROLL.land ? "the crew walks away" : "the crew does not get out";
