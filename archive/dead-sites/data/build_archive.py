@@ -28,7 +28,7 @@ SITES = [
      'Fan site adopted as official in 2001; forum hacked in 2011; old 2001 site, 2008 forum index and 2010 forum archive saved.'),
     ('solaris7', 'Solaris7 resource site', 'http://www.solaris7.com/',
      'dead (HTTP 404; HTTP only; HTTPS certificate error; registration and mail dead)', 'archived 2005-2015 and 2026-11-24',
-     'Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory index and unit list pages 1-12 saved (360 custom units, 22 factions, 302 owners).'),
+     'Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory index and unit list pages 1-16 saved (473 custom-unit rows, 472 unique unit IDs, 35 factions, 391 owners).'),
     ('battlecorps', 'BattleCorps official fiction site', 'http://www.battlecorps.com/',
      'offline since 2017', 'archived 2003-2016',
      'Official BattleTech fiction site; offline since 2017; 2003, 2004 and 2016 snapshots saved.'),
