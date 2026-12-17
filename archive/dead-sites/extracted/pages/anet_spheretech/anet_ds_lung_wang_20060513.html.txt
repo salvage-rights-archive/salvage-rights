@@ -1,0 +1,228 @@
+SOURCE: http://users.anet.com/~cplkagan/equipment/spheretech/dropships/ds-lung_wang.html
+WAYBACK CAPTURE: 20060513064641
+FILE: pages/anet_spheretech/anet_ds_lung_wang_20060513.html
+TITLE: Inner Sphere TRO - Lung Wang DropShip
+
+[  Back  ] [  Up  ] [  Next  ]
+Battletech
+® is a Registered Trademark of FASA Corporation. Original Battletech material
+Copyright © 1994 by FASA Corporation. All Rights Reserved. Used without
+permission. Any use of FASA Corporation's copyrighted material or trademarks in
+this archive should not be viewed as a challenge to those copyrights or
+trademarks. Battletech ® is a registered trademark of FASA Corporation.
+Lung Wang
+Type: Military Spheroid
+Use: Assault Ship
+Tech: Star League
+Introduced: 3055
+Mass: 2,550 tons
+Dimensions:
+Length: 57 meters
+Width: 54 meters
+Height: 47 meters
+Fuel |
+Tons/
+Burn Day |
+Safe
+Thrust |
+Max.
+Thrust |
+Heat
+Sinks |
+Structural
+Integrity |
+100 tons
+(800) |
+1.84 |
+5 |
+8 |
+100 (200) |
+15 |
+Armor |
+Fore: |
+Sides: |
+Aft: |
+22 |
+19 |
+19 |
+Weapons &
+Range Values |
+Arc |
+Type |
+Heat |
+Short |
+Medium |
+Long |
+Extreme |
+Nose |
+AC |
+1 |
+2 |
+2 |
+2 |
+- |
+Nose |
+Laser |
+30 |
+3 |
+2 |
+2 |
+- |
+Nose |
+LRM |
+11 |
+3 |
+3 |
+3 |
+- |
+Nose |
+PPC |
+15 |
+1 |
+1 |
+1 |
+- |
+Nose |
+Pulse |
+24 |
+2 |
+2 |
+- |
+- |
+Nose |
+SRM |
+4 |
+1 |
+- |
+- |
+- |
+FL |
+AC |
+3 |
+1 |
+1 |
+- |
+- |
+FL |
+Laser |
+18 |
+2 |
+1 |
+1 |
+- |
+FL |
+LRM |
+4 |
+1 |
+1 |
+1 |
+- |
+FL |
+PPC |
+15 |
+1 |
+1 |
+1 |
+- |
+FL |
+Pulse |
+4 |
+1 |
+- |
+- |
+- |
+FR |
+AC |
+3 |
+1 |
+1 |
+- |
+- |
+FR |
+Laser |
+18 |
+2 |
+1 |
+1 |
+- |
+FR |
+LRM |
+4 |
+1 |
+1 |
+1 |
+- |
+FR |
+PPC |
+15 |
+1 |
+1 |
+1 |
+- |
+FR |
+Pulse |
+4 |
+1 |
+- |
+- |
+- |
+Aft |
+Laser |
+18 |
+2 |
+1 |
+1 |
+- |
+Aft |
+LRM |
+6 |
+2 |
+2 |
+2 |
+- |
+Aft |
+Pulse |
+10 |
+1 |
+1 |
+- |
+- |
+Aft |
+SRM |
+4 |
+1 |
+- |
+- |
+- |
+Cargo:
+196 tons |
+Bay 1: |
+Mechs (4) |
+2 doors |
+Bay 2: |
+Fighters (2) |
+2 doors |
+Bay 3: |
+Cargo/Infantry (1 platoon) |
+2 doors |
+Escape Pods: 4
+Life Boats: 2
+Crew: 18
+Armament:
+5 ER Large Laser
+3 ER PPC
+8 Medium Laser
+3 Large Pulse Laser
+3 Medium Pulse Laser
+2 AC/10
+1 Gauss Rifle
+2 LRM-10 w/Artemis IV FCS
+1 LRM-15 w/Artemis IV FCS
+2 LRM-20 w/Artemis IV FCS
+2 SRM-6 w/Artemis IV FCS
+2 tons AC ammo
+2 tons Gauss Rifle ammo
+2 tons LRM-10 ammo
+2 tons LRM-15 ammo
+4 tons LRM-20 ammo
+2 tons SRM ammo

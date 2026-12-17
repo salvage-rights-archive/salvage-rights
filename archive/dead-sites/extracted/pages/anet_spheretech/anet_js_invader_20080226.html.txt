@@ -1,0 +1,103 @@
+SOURCE: http://users.anet.com/~cplkagan/equipment/spheretech/jumpships/js-invdr.html
+WAYBACK CAPTURE: 20080226100656
+FILE: pages/anet_spheretech/anet_js_invader_20080226.html
+TITLE: Inner Sphere TRO - Invader JumpShip
+
+[  Back  ] [  Up  ] [  Next  ]
+Battletech
+® is a Registered Trademark of FASA Corporation. Original Battletech material
+Copyright © 1994 by FASA Corporation. All Rights Reserved. Used without
+permission. Any use of FASA Corporation's copyrighted material or trademarks in
+this archive should not be viewed as a challenge to those copyrights or
+trademarks. Battletech ® is a registered trademark of FASA Corporation.
+Invader
+Tech: Standard
+Introduced: 2631
+Mass: 152,000
+Length: 505 meters
+Fuel
+(Tons) |
+Tons/
+Burn Day |
+Sail
+Integrity |
+K-F
+Drive
+Integrity |
+Heat
+Sinks |
+Structural
+Integrity |
+50 |
+19.75 |
+4 |
+4 |
+116 |
+1 |
+Armor |
+Fore: |
+Fore
+Sides: |
+Aft
+Sides: |
+Aft: |
+7 |
+7 |
+6 |
+5 |
+Arc |
+Type |
+Heat |
+Short |
+Medium |
+Long |
+Extreme |
+LF |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+RF |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+OR |
+LF |
+Laser |
+8 |
+1 |
+1 |
+- |
+- |
+RF |
+Laser |
+8 |
+1 |
+1 |
+- |
+- |
+Cargo:
+522 or 526 tons |
+Bay 1: |
+Cargo |
+1 door |
+Bay 2: |
+Small Craft (2) |
+2 doors |
+Bay 3: |
+Cargo |
+1 door |
+Armament:
+2 PPC
+or 2 Large Laser
+DropShip Capacity: 3
+Grav Deck: 1 (65-meter diameter)
+Escape Pods: 6
+Life Boats: 0
+Crew: 24
+Notes:

@@ -1,0 +1,234 @@
+SOURCE: http://users.anet.com/~cplkagan/equipment/spheretech/aerospace/lam-phawk.html
+WAYBACK CAPTURE: 20140310123115
+FILE: pages/anet_spheretech/anet_lam_phawk_20140310.html
+TITLE: Inner Sphere TRO - Phoenix Hawk LAM
+
+[  Back  ] [  Up  ] [  Next  ]
+Battletech
+® is a Registered Trademark of FASA Corporation. Original Battletech material
+Copyright © 1994 by FASA Corporation. All Rights Reserved. Used without
+permission. Any use of FASA Corporation's copyrighted material or trademarks in
+this archive should not be viewed as a challenge to those copyrights or
+trademarks. Battletech ® is a registered trademark of FASA Corporation.
+PHX-HK2
+Phoenix Hawk LAM
+Type/Model: |
+Phoenix Hawk LAM PHX-HK2 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Dort 100 Standard |
+Power Plant: |
+250 AML Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 HildCo Model 12 Standard Jump Jets |
+Jump Capacity:    |
+150 meters [450 meters in AirMech mode] |
+Armor Type: |
+Durallex Light Standard |
+Armament:
+2 Maxell Medium Lasers
+2 Sperry Browning Machine Guns
+1 Sunglow Type 2 Large Laser
+Manufacturer:    LexaTech Industries
+Communications System:    Hartford J25 A
+Targeting & Tracking System: Hartford S2000A
+Overview:
+Prior to the fall of the Star League, many firms experimented with the LAM concept. Allied AeroSpace Inc. began two such research projects, one involving the Shadow Hawk and the other involving the Phoenix Hawk. The Shadow Hawk this proved to be a costly failure. The sheer size of the 'Mech made it too difficult to convert. In 2830, the firm abandoned these tests to concentrate on converting the aerodynamic Phoenix Hawk.
+Within two years, the LAM version of the Phoenix Hawk was completed and sold the Star League Regular Army. At nearly twice the size of the Wasp and Stinger LAMs, already being marketed through the Inner Sphere, it was the largest LAM to be manufactured.
+The 'Mech was not without faults. Its fighter landing gear did not respond well, due to the bulky conversion equipment. Even a minimal amount of damage could be fatal if it prevented the landing gear from lowering. Although some corrections were made, the problem was not resolved before the fall of the League. Most of the Phoenix Hawk LAMs still operative have this fault.
+Capabilities:
+The sheer size of this Land-Air 'Mech makes it stand out from those previous produced. Though manufactured in small numbers, it is still regarded as a
+major break through in conversion technology. Unfortunately, since the fall of the Star League and the bombing of the Allied facilities, this technology has become lost.
+Armed with a Sunglow Large Laser, this the model would to be well protected. The Phoenix Hawk LAM's support fire capabilities make a worthy opponent in all its configurations. The
+Hartford S2000A targeting system can coordinate the twin medium Lasers
+(Maxell) and the Sperry/Browning machine guns into a number of multi-systems fire combination The net result is more firepower to wherever the pilot wishes.
+Finally, the Phoenix Hawk LAM is the only Land-Air 'Mech with armor that protects the actuators during the delicate conversion process. Though this protection is minimal, it is better than none at all.
+Battle History:
+Of the five major Houses, House Marik has the most Phoenix Hawk LAMS. This because when Star League fell, Marik forces discovered that a major supply depot on Bordon contained the bulk of Allied AeroSpace's Land-Air 'Mech program. Although other houses strip down damaged LAMs to support
+functional ones, the Free Worlds League has its own storehouse of supplies.
+Until recently, LAMs were rarely concentrated into any significant force. However, the actions of a single Phoenix Hawk LAM may provide some idea of 'Mech's potential.
+In 2938, Lieutenant Leesa Dobbins of House Marik took her Phoenix Hawk LAM orbit over Fletcher, where House Liao was making some minor advances. While the fighter mode, she signaled that her fighter was out of fuel and near the approaching DropShips of House Liao. In reality, this was only a ruse to fool the Liao attackers. Several Liao AeroSpace Fighters took her in tow as she claimed the right of surrender. Then much to their surprise, her fighter converted to a BattleMech as it was about to enter the DropShip. Keeping under the fire elevations of the ship, she damaged the vessel's engine systems at point-blank range. Liao fighters dove on her, but they tore up more of the DropShip than the LAM. She was the first MechWarrior attributed with taking a DropShip
+single-handedly.
+Several Phoenix Hawk LAMs owned by House Davion took part in a raid on the world of Tybalt during the summer of 2977. Their maneuverability and firepower made them prime recon units. They raided the areas behind the enemy forces, and, when Liao forces engaged them, they flew away. In the battles for the Turland Highlands of Tybalt, this series of LAM showed its worth as both air support and battlefield fighter.
+In a bold move against the Steiner-held world of Suk, House Kurita sent several Phoenix Hawk LAMs to raid the planet. Unfortunately for the Draconis Combine the defenders were armed with weaponry that had long-distance capabilities. LAMs were wiped out almost to the last 'Mech. This greatly reduced the numb of Phoenix Hawk LAMs within the Draconis Combine, but House Steiner gained treasure chest new replacement parts for their few LAMS.
+Notable 'Mechs & MechWarriors:
+Lieutenant Albert Amdecker
+Amdecker was a Kurita AeroSpace Pilot prior to the battle for Suk in 3017. He was the sole survivor of his air lance and one of the few to survive the assault on the world. For his actions and observations on that world while under enemy rule, he was promoted to Commander of the 14th Air Lance, Seventh Regiment in the famous Sword of Light. Amdecker's Phoenix Hawk is badly damaged and cannot convert into fighter mode until he receives replacement parts for the damaged left arm actuator.
+Lieutenant Howard Doodlebury
+Lieutenant Doodlebury is currently assign to House Davion's Syrtis Fusiliers 8th Regiment, and commands its Tigershark AeroSpace Lance. His actions on such worlds as Hoff, Royal, Harrow's Sun and Breed have earned him a reputation as one of the most skilled LAM pilots alive. He is a master at converting while under fire and at making the most of each mode. He changes his LAM mode often to confuse inexperienced MechWarriors on the battlefields.
+Type/Model: |
+Phoenix Hawk LAM PHKX-HK2 |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Standard |
+0 |
+5.00 |
+Engine: |
+250 |
+6 |
+12.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 [15] |
+|
+|
+Heat Sinks: |
+12 Single |
+2 |
+2.00 |
+(Heat Sink Loc: 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+128 pts Standard |
+0 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+6 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+8 |
+10/10 |
+|
+L/R Leg: |
+12 |
+15/15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Machine Gun |
+RA |
+0 |
+200 |
+2 |
+1.50 |
+(Ammo Loc: 1 CT)
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 Machine Gun |
+LA |
+0 |
+|
+1 |
+.50 |
+1 Large Laser |
+RT |
+8 |
+|
+2 |
+5.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+LAM Conversion Equipment: |
+|
+|
+|
+0 |
+5.00 |
+TOTALS: |
+|
+14 |
+|
+45 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+33 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,319,374 C-Bills |
+Battle Value: |
+1,233 |
+Cost per BV: |
+5,936.23 |
+Weapon Value: |
+508 / 508 (Ratio = .41 / .41) |
+Damage Factors:    |
+SRDmg = 14; MRDmg = 5; LRDmg = 0 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 3/4 |
+|
+Damage PB/M/L: 3/1/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 12 |
