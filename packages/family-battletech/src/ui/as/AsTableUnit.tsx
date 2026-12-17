@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLES, AS_CRIT_TABLE_OF } from "../../data/alpha-strike";
 import type { CritKind } from "../../data/alpha-strike";
-import { applyCrit, atmosphereProblem, waterOnlyNote, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
+import { applyCrit, atmosphereProblem, waterOnlyNote, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, sprintMove, tracksHeat } from "../../rules/as-play";
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
@@ -18,6 +18,7 @@ const MOVES: [MoveMode, string][] = [
   ["standstill", "Stood still"],
   ["ground", "Moved"],
   ["jump", "Jumped"],
+  ["sprint", "Sprinted (no attack)"],
 ];
 const MOTIVE: [MotiveResult, string][] = [
   ["minus", "-2 Move and -1 TMM"],
@@ -204,7 +205,7 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
           )}
           <div className="bt-field">
             <label htmlFor={id("move")}>This turn it</label>
-            <select id={id("move")} value={play.moved?.mode ?? ""} onChange={(event) => { if (event.target.value) change(setPlay(table, index, recordMove(play, card, event.target.value as MoveMode, "asce", spas))); }}>
+            <select id={id("move")} value={play.moved?.mode ?? ""} onChange={(event) => { if (!event.target.value) return; const moved = setPlay(table, index, recordMove(play, card, event.target.value as MoveMode, "asce", spas)); change(event.target.value === "sprint" ? setUnit(moved, index, { attacked: false, overheat: 0 }) : moved); }}>
               <option value="">Has not moved yet</option>
               {MOVES.map(([v, text]) => (
                 <option key={v} value={v}>
@@ -212,10 +213,20 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
                 </option>
               ))}
             </select>
+            {play.moved?.mode === "sprint" && (
+              <p className="bt-hint">{`Sprint: up to ${String(sprintMove(play, card, "asce", spas) ?? 0)}" of ground Move (x1.5, rounded up), TMM unchanged; it may not attack or do anything else this turn (ASCE p. 38).`}</p>
+            )}
           </div>
           {heat && (
+            <div className="bt-field">
+              <label>
+                <input type="checkbox" checked={entry.inWater === true} onChange={(event) => { change(setUnit(table, index, { inWater: event.target.checked })); }} /> Ends the turn in water 1&quot; deep or more (sheds 1 heat)
+              </label>
+            </div>
+          )}
+          {heat && (
             <>
-              {!play.shutdown && (
+              {!play.shutdown && play.moved?.mode !== "sprint" && (
                 <div className="bt-field">
                   <label>
                     <input type="checkbox" checked={entry.attacked} onChange={(event) => { change(setUnit(table, index, { attacked: event.target.checked })); }} /> Made a weapon attack this turn

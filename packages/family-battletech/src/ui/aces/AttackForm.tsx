@@ -16,6 +16,7 @@ import {
   hasPilotEdge,
   combatOf,
   heatAfterAttack,
+  heatAt,
   indirectDamage,
   isMissileAttacker,
   minimalDelivers,
@@ -76,11 +77,13 @@ interface RollBlockProps {
   ovAdds?: number;
   attackerOnHit?: number;
   attackerOnMiss?: number;
+  /** Heat a hit applies with the HT special at this range (ASCE p. 79). */
+  heat?: number;
   apply: Apply;
 }
 
 /** The roll and its result, then Record: the damage is staged on the target and the attacker is done. */
-export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, apply }: RollBlockProps) {
+export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, apply }: RollBlockProps) {
   const multi = game.rules.multipleAttackRolls && kind !== "physical";
   const rolls = Math.max(1, Math.ceil(damage));
   const target = unitById(game, targetId);
@@ -152,6 +155,7 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
       ...(pipped ? { pip: true } : {}),
       ...(needsDie ? { minimalRoll: die } : {}),
       ...(hit && rear && rearPossible ? { rear: true } : {}),
+      ...(heat > 0 && kind === "weapon" ? { heat } : {}),
     };
     const rec: AttackRecord = multi ? { ...base, rolls, successes, natural12 } : { ...base, roll, natural12: natural12 && hit, ...(kind === "physical" ? { attackerDamage: hit ? attackerOnHit : attackerOnMiss } : {}) };
     apply((g) => recordAttack(g, rec));
@@ -375,6 +379,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
                 minimal={wd?.rollsMinimal === true || ind?.rollsMinimal === true}
                 ov={used}
                 ovAdds={wd?.ovAdds ?? 0}
+                heat={wd !== undefined ? heatAt(attacker, distance) : 0}
                 attackerOnHit={costs?.toAttackerOnHit ?? 0}
                 attackerOnMiss={costs?.toAttackerOnMiss ?? 0}
                 apply={apply}

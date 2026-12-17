@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
-import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, isImmobile, isSubmergedCard, isWaterOnly, motiveResult, waterOnlyNote, newPlayState, stage, withdraws } from "./as-play";
+import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, isImmobile, isSubmergedCard, isWaterOnly, motiveResult, waterOnlyNote, newPlayState, recordMove, sprintMove, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
 import { eachRow } from "./each-row";
 
@@ -216,5 +216,11 @@ describe("a VTOL coming down (ASCE p. 51) and the Autorotation house rule", () =
     expect(crew).toMatch(/crew survival roll 7\. On land it needs 7: the crew walks away\. If it came down in water it needs 6: the crew gets out\./);
     // The plain game gives no crew roll.
     expect(ids(applyEndPhase(stage(newPlayState(vtol), { damage: 9 }), vtol, { roll: rolls(7) }).events)).not.toContain("autorotation-crew");
+  });
+
+  it("sprints at ground Move x1.5 rounded up, never for jumping Move, and keeps the TMM (ASCE p. 38)", () => {
+    const c = card({ move: [{ inches: 9, mode: "" }, { inches: 6, mode: "j" }], tmm: 2 });
+    expect(sprintMove(newPlayState(c), c)).toBe(14);
+    expect(recordMove(newPlayState(c), c, "sprint").moved).toEqual({ mode: "sprint", tmm: 2 });
   });
 });

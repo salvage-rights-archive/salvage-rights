@@ -309,6 +309,17 @@ export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant 
   return Math.max(0, hit - heat);
 }
 
+/**
+ * Sprint Move: the current ground Move times 1.5, rounded up; never jumping Move, and only for a ground unit (ASCE p. 38). Null where
+ * the unit cannot sprint: an aerospace unit, or one with no ground Move left. Its TMM does not change, and it may not attack.
+ */
+export function sprintMove(state: PlayState, card: AsCard, variant: PlayVariant = "asce", spas: readonly string[] = []): number | null {
+  if (AS_UNIT_TYPES.some((t) => t.code === card.type && t.aerospace)) return null;
+  const ground = currentMove(state, card, variant, spas).find((m) => m.mode !== "j" && m.mode !== "a");
+  if (ground === undefined || ground.inches <= 0) return null;
+  return Math.ceil(ground.inches * 1.5);
+}
+
 /** Records how the unit moved: standing still is TMM 0 and a jump adds 1 (ASCE p. 42); the strong and weak jump jets are for the attack piece. */
 export function recordMove(state: PlayState, card: AsCard, mode: MoveMode, variant: PlayVariant = "asce", spas: readonly string[] = []): PlayState {
   const base = currentTmm(state, card, variant, mode === "jump", spas);

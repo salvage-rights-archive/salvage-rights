@@ -31,6 +31,7 @@ import {
   summarize,
   waypointsOn,
   weaponDamage,
+  heatAt,
   whoAttacksNext,
 } from "./aces-combat";
 import { newAsUnit, parseSpecials } from "./as-unit";
@@ -230,5 +231,16 @@ describe("Aces Combat and End Phases", () => {
     game = beginAttack(game, "a1");
     const withTerrain = { ...game, turnState: { ...game.turnState!, combat: { ...combatOf(game), active: { unitId: "a1", terrain: { p1: ["woods"] } } } } };
     expect(combatContext(withTerrain, withTerrain.sides.automated.units[0]!, records).enemies[0]?.attackFlags).toEqual(["woods"]);
+  });
+
+  it("stages the heat of an HT attacker with its hit, by the range bracket, and nothing on a miss (ASCE p. 79)", () => {
+    const game = newGame();
+    const p1 = game.sides.player.units.find((u) => u.id === "p1")!;
+    const flamer = { ...p1, card: { ...p1.card, specials: parseSpecials("HT1/1/-") } };
+    expect([heatAt(flamer, 2), heatAt(flamer, 10), heatAt(flamer, 30)]).toEqual([1, 1, 0]);
+    const hit = recordAttack(game, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 9, hit: true, damage: 2, heat: 1 });
+    expect(hit.sides.automated.units.find((u) => u.id === "a1")!.play.staged).toEqual([{ damage: 2, heat: 1 }]);
+    const miss = recordAttack(game, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 3, hit: false, damage: 2, heat: 1 });
+    expect(miss.sides.automated.units.find((u) => u.id === "a1")!.play.staged).toEqual([]);
   });
 });
