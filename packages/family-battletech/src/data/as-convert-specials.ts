@@ -177,6 +177,9 @@ export const CARGO_TRANSPORT = {
   cite: sp(122),
 } as const;
 
+/** Infantry Transport on a 'Mech: the tons of the team's transformable infantry bay, which carries its troops in either mode (p. 125). */
+export const MECH_INFANTRY_TRANSPORT = { ids: ["transformable-bay-infantry-foot-is"], cite: sp(125) } as const;
+
 /** Artillery: the special's code by weapon (p. 111) and the page of the table. */
 export const ARTILLERY_CODES: Record<string, string> = {
   "arrow-iv-is": "AIS",

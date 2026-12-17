@@ -64,6 +64,36 @@ export const TRANSFORMABLE_EQUIPMENT: EquipmentGroup[] = [
         printedNote:
           "Fan-made, VTOL only: a second rotor head and sync shaft turn the rotor into a fore-and-aft tandem pair with no tail rotor. 2.5% of the vehicle's mass, rounded up to the half ton, on top of the 10% rotor; one slot in the body. The rotor is still one location. In a thin atmosphere the VTOL loses 1 Cruising MP instead of 2 (2\" of Move instead of 4\" in Alpha Strike).",
       },
+      // The hold a transformable 'Mech's one build carries for its craft mode: the canon Small Craft and vehicle spaces (TechManual pp. 239-240), which a
+      // BattleMech may not mount, at their canon weight and price. Cargo and fuel use the canon cargo items (fuel as liquid cargo), which a 'Mech may mount.
+      {
+        id: "transformable-bay-infantry-foot-is",
+        name: "Infantry Bay (Transformable, Foot)",
+        aliases: [],
+        tons: 5,
+        slots: 1,
+        locations: ["CT", "LT", "RT"],
+        units: ["mech"],
+        availability: [{ from: 3150 }],
+        yearsInferred: true,
+        bvInferred: true,
+        printedNote:
+          "Fan-made, for a transformable 'Mech only: the foot infantry bay of its craft mode (Transport Bay, Infantry (Foot), TechManual p. 239) as its 'Mech build carries it. 5 tons and one slot in a torso for each platoon; the troops ride in either mode. Price as the canon bay, 15,000 a ton.",
+      },
+      {
+        id: "transformable-quarters-steerage-is",
+        name: "Steerage Quarters (Transformable)",
+        aliases: [],
+        tons: 5,
+        slots: 1,
+        locations: ["CT", "LT", "RT"],
+        units: ["mech"],
+        availability: [{ from: 3150 }],
+        yearsInferred: true,
+        bvInferred: true,
+        printedNote:
+          "Fan-made, for a transformable 'Mech only: steerage quarters of its craft mode (Quarters (Steerage), TechManual p. 239) as its 'Mech build carries them. 5 tons and one slot in a torso for each person; they house the craft's crew. Price as the canon quarters, 5,000 each.",
+      },
     ],
   },
 ];

@@ -26,6 +26,7 @@ import {
   MELEE_IDS,
   MHQ_CITE,
   CARGO_TRANSPORT,
+  MECH_INFANTRY_TRANSPORT,
   MHQ_ITEMS,
   NOT_CONVERTED,
   OMNI_CITE,
@@ -138,6 +139,10 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   // Mobile headquarters: the points of the listed items, rounded down.
   const mhq = MHQ_ITEMS.reduce((sum, entry) => sum + items.filter((i) => entry.ids.includes(i.row.id)).reduce((s, i) => s + entry.points * (entry.perTon ? (i.tons ?? 0) : 1), 0), 0);
   if (Math.floor(tidy(mhq)) >= 1) add(make("MHQ", [String(Math.floor(tidy(mhq)))]), `${fmt(mhq)} points of mobile headquarters equipment, rounded down`, MHQ_CITE);
+
+  // Infantry Transport: a transformable 'Mech's infantry bay (p. 125).
+  const infantry = items.reduce((sum, i) => sum + ((MECH_INFANTRY_TRANSPORT.ids as readonly string[]).includes(i.row.id) ? (i.tons ?? 0) : 0), 0);
+  if (tidy(infantry) >= 1) add(make("IT", [fmt(infantry)]), `${fmt(infantry)} tons devoted to infantry transport`, MECH_INFANTRY_TRANSPORT.cite);
 
   // Cargo Transport: the tons of cargo space (p. 122).
   const cargo = items.reduce((sum, i) => sum + ((CARGO_TRANSPORT.byAmount as readonly string[]).includes(i.row.id) ? (i.tons ?? 0) : (CARGO_TRANSPORT.containers as readonly string[]).includes(i.row.id) ? CARGO_TRANSPORT.containerTons : 0), 0);
