@@ -76,6 +76,8 @@ const vesselArmorCheck: AeroCheck = {
     const base = pageFor(record, CRAFT_FIGURES.freeArmor, CAPITAL_FIGURES.freeArmorDivisor);
     const unit = v.group === "capital" ? "capital-scale armor points" : "armor points";
     if (armor.over !== null && armor.over > 0) out.push({ check: "vessel-armor", level: "error", message: `${num(armor.allocated)} ${unit} are set but the armor and the free points give ${num(armor.available ?? 0)}: ${num(armor.over)} too many.`, where: { field: "armor.points" }, ...withCite(base) });
+    else if (armor.over !== null && armor.over < 0 && record.modeSheetOf !== undefined && -armor.over === armor.free)
+      out.push({ check: "vessel-armor", level: "note", message: `The ${num(armor.free)} free ${unit} of the SI are left off: this is a mode of the 'Mech built as ${record.modeSheetOf}, whose frame is internal structure in 'Mech mode, so the plating is the build's in both modes (Salvage Rights Archive Team: Transformable Units, section 1.2).`, where: { field: "armor.points" } });
     else if (armor.over !== null && armor.over < 0) out.push({ check: "vessel-armor", level: "note", message: `${num(-armor.over)} ${unit} are available and not set on any location.`, where: { field: "armor.points" } });
     if (armor.bought === null && record.armor.tons > 0) out.push({ check: "vessel-armor", level: "note", message: `We have no points-a-ton figure for "${record.armor.type}" armor on this unit in ${edition}, so its points were not checked.`, where: { field: "armor.type" } });
     if (armor.limitTons !== null && armor.tonsOver !== null && armor.tonsOver > 0) {

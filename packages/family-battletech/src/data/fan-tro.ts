@@ -402,8 +402,8 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Conversion equipment", value: "15 tons (15% of mass: flight drive 10%, conversion gear 5%), landing frame in shuttle mode, center torso in 'Mech mode" },
         { label: "Armament", value: "1 Sniper artillery piece in a turret, 2 medium lasers" },
         { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
-        { label: "Armour", value: "18 tons standard, 288 points, in both modes; the shuttle's free Small Craft armour (its SI on each facing) is the frame, which is internal structure in 'Mech mode" },
-        { label: "Battle Value", value: "Shuttle 1,444; 'Mech 1,782" },
+        { label: "Armour", value: "18 tons standard, 288 points, in both modes; the shuttle takes no free Small Craft armour, since its frame is the 'Mech's internal structure" },
+        { label: "Battle Value", value: "Shuttle 994; 'Mech 1,782" },
         { label: "Cost", value: "37,700,250 C-bills" },
       ],
       sections: [

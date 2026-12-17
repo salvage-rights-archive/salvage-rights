@@ -106,10 +106,10 @@ describe("the Salvage Rights Archive Team's samples", () => {
       if (row?.kind !== "ammunition") return sum;
       return sum + (!isMech(record) ? (mount.amount ?? 1) : typeof row.tons === "number" ? row.tons : 1);
     }, 0);
-    // A Small Craft's facings carry its SI in free armour on top of the points bought (TechManual pp. 190-191).
+    // A Small Craft built as a mode of a 'Mech takes no free armour for its SI: that frame is the build's internal structure.
     const armourOf = (record: TeamSampleRecord) => isMech(record)
       ? Object.values(record.armor).reduce((sum, entry) => sum + (entry?.front ?? 0) + (entry?.rear ?? 0), 0)
-      : Object.values(record.armor.points).reduce((sum, points) => sum + points, 0) - ("motive" in record ? 0 : (record.si ?? 0) * Object.keys(record.armor.points).length);
+      : Object.values(record.armor.points).reduce((sum, points) => sum + points, 0);
     const sinksOf = (record: TeamSampleRecord) => (isMech(record) ? record.chassis.heatSinks.count : record.heatSinks.count);
     for (const spec of sheets) {
       const sheet = teamSampleRecordOf(spec.id, "total-warfare", catalog);
