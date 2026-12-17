@@ -2,7 +2,7 @@
  * The units a player can put on the map board, read from the saved records: what each record gives the board. The page
  * offers these, and the board's checks (maps/board-check.ts) are tested against what this makes.
  */
-import { modeName } from "../../maps/modes";
+import { modeName, wearMode } from "../../maps/modes";
 import type { ModeSheet } from "../../maps/modes";
 import { binDamage, slotsFrom } from "../../maps/critical";
 import { locationsFrom } from "../../maps/damage";
@@ -41,8 +41,10 @@ export interface UnitChoice extends UnitKind {
   /** True for a record with Conversion Gear: one mode of a transformable unit, named by `modeName`. */
   conv?: true;
   modeName?: string;
-  /** Every mode's sheet of its transformable unit (withModes), when the library holds two or more of them. */
+  /** Every mode of its transformable unit (withModes), when the library holds two or more of them. */
   modes?: ModeSheet[];
+  /** The record whose sheet the transformable unit keeps in every mode (withModes). */
+  modeBase?: UnitChoice;
 }
 
 /** Whether a record mounts Conversion Gear (docs/fan-tro-transformables.md): one mode of a transformable unit. A thin record may carry no mounts. */
@@ -229,24 +231,28 @@ export function vehicleChoices(entries: readonly VehicleEntry[], catalog: Catalo
   return choices;
 }
 
-/** Joins the modes of each transformable unit (records with Conversion Gear and the same name), so a unit placed on the board carries every mode's sheet. */
+/**
+ * Joins the modes of each transformable unit (records with Conversion Gear and the same name). The unit has one sheet in
+ * every mode, as a Land-Air 'Mech and a QuadVee have: the 'Mech record's where it is built as a 'Mech, else the vehicle
+ * record with the most locations (a VTOL mode's, with its rotor). The other records give only how each mode moves.
+ */
 export function withModes(choices: readonly UnitChoice[]): UnitChoice[] {
   const groups = new Map<string, UnitChoice[]>();
   for (const choice of choices) if (choice.conv && choice.modeName) groups.set(choice.name, [...(groups.get(choice.name) ?? []), choice]);
   return choices.map((choice) => {
     const group = choice.conv ? (groups.get(choice.name) ?? []) : [];
     if (new Set(group.map((g) => g.modeName)).size < 2) return choice;
+    const count = (g: UnitChoice): number => Object.keys(g.mech?.locations ?? g.extra?.locations ?? {}).length;
+    const base = group.find((g) => g.role === "mech") ?? [...group].sort((x, y) => count(y) - count(x))[0] ?? choice;
     const sheets: ModeSheet[] = group.map((g) => ({
       name: g.modeName ?? "",
       role: g.role,
       move: g.move,
-      ...(g.weight === undefined ? {} : { weight: g.weight }),
-      ...(g.body === undefined ? {} : { body: g.body }),
-      ...(g.weapons === undefined ? {} : { weapons: g.weapons }),
-      ...(g.mech === undefined ? {} : { mech: g.mech }),
-      ...(g.extra === undefined ? {} : { extra: g.extra }),
+      ...(g.mech?.jump === undefined ? {} : { jump: g.mech.jump }),
+      ...(g.extra?.vehicle === undefined ? {} : { vehicle: g.extra.vehicle }),
+      ...(base.role === "mech" && g.extra?.locations?.rot !== undefined ? { rotor: g.extra.locations.rot } : {}),
     }));
-    return { ...choice, modes: sheets.filter((s, i) => sheets.findIndex((t) => t.name === s.name) === i) };
+    return { ...choice, modeBase: base, modes: sheets.filter((s, i) => sheets.findIndex((t) => t.name === s.name) === i) };
   });
 }
 
@@ -276,8 +282,21 @@ export function infantryChoices(entries: readonly InfantryEntry[], catalog: Cata
   return choices;
 }
 
-/** The unit a choice puts on a hex: fresh, with nothing spent and no damage. */
+/** The unit a choice puts on a hex: fresh, with nothing spent and no damage. A transformable unit takes its one sheet and the chosen mode. */
 export function unitFromChoice(unit: UnitChoice, side: 0 | 1, at: { column: number; row: number }, facing: Facing): BoardUnit {
+  const base = unit.modeBase;
+  const sheets = unit.modes;
+  if (base !== undefined && sheets !== undefined && unit.modeName !== undefined && base.modeName !== undefined) {
+    const plain: UnitChoice = { ...base, key: unit.key };
+    delete plain.modes;
+    delete plain.modeBase;
+    const fresh = unitFromChoice(plain, side, at, facing);
+    const rotor = sheets.find((s) => s.rotor !== undefined)?.rotor;
+    const own: BoardUnit = { ...fresh, name: `${base.name} (${base.modeName})`, modes: { sheets: structuredClone(sheets), now: base.modeName, ...(rotor ? { rotor: { ...rotor } } : {}) } };
+    const chosen = sheets.find((s) => s.name === unit.modeName);
+    if (chosen === undefined || chosen.name === base.modeName) return own;
+    return { ...wearMode(own, chosen), name: `${base.name} (${chosen.name})` };
+  }
   return {
     id: unit.key,
     name: unit.name,
@@ -296,6 +315,5 @@ export function unitFromChoice(unit: UnitChoice, side: 0 | 1, at: { column: numb
     ...(unit.body === undefined ? {} : { body: unit.body }),
     ...(unit.mech ?? {}),
     ...(unit.extra ?? {}),
-    ...(unit.modes && unit.modeName ? { name: `${unit.name} (${unit.modeName})`, modes: { sheets: structuredClone(unit.modes), now: unit.modeName } } : {}),
   };
 }

@@ -136,11 +136,8 @@ describe("Pleiades design links", () => {
     });
   });
 
-  it("prints the Moat's hydrofoil and submarine record sheets from their ids before they are saved", async () => {
-    for (const [id, mode, motive, cruise, flank, cost] of [
-      ["team-moat-dvb-1-hydrofoil", "Hydrofoil", "hydrofoil", "8", "12", "940,625 C-bills"],
-      ["team-moat-dvb-1-submarine", "Submarine", "submarine", "4", "6", "1,075,000 C-bills"],
-    ] as const) {
+  it("prints the Moat's one record sheet, with its submarine mode on the modes page, before it is saved", async () => {
+    for (const [id, mode, motive, cruise, flank, cost] of [["team-moat-dvb-1-hydrofoil", "Hydrofoil", "hydrofoil", "8", "12", "940,625 C-bills"]] as const) {
       const router = createMemoryRouter([{ path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> }], {
         initialEntries: [`/battletech/classic/vehicle-sheet?id=${id}`],
       });
@@ -161,6 +158,9 @@ describe("Pleiades design links", () => {
       expect(drawn).toContain(`${mode} mode. Dive boat: water-only, operating only in water Depth 1+`);
       expect(drawn).toContain("NOT OFFICIAL");
       expect(drawn).not.toContain("OFFICIAL:");
+      const other = screen.getByRole("region", { name: "Submarine mode" });
+      expect(other.textContent).toContain("Cruising MP4");
+      expect(other.textContent).toContain("Flanking MP6");
       expect(await (await openVehicleStorage()).get(id)).toBeUndefined();
       cleanup();
     }
@@ -169,10 +169,7 @@ describe("Pleiades design links", () => {
   it("prints the Gabion, Ravelin, Bartizan and Glacis record sheets from their ids before they are saved", async () => {
     const vehicles = [
       ["team-gabion-gbn-2s", "Gabion GBN-2S", 80, "Tracked, with a turret", 4, 6, 18, 8, 6, "Emplacement vehicle."],
-      ["team-ravelin-rvl-1-vtol", "Ravelin RVL-1", 30, "VTOL", 8, 12, 6.5, 3, 1, "VTOL mode of the Ravelin"],
       ["team-bartizan-btz-1-vtol", "Bartizan BTZ-1", 30, "VTOL", 8, 12, 8, 3, 1, "VTOL mode. Rotor-wing vehicle:"],
-      ["team-bartizan-btz-1-wige", "Bartizan BTZ-1", 30, "Wing-in-Ground Effect (WiGE)", 6, 9, 8, 3, 1, "WiGE mode. Rotor-wing vehicle:"],
-      ["team-glacis-glc-1-vtol", "Glacis GLC-1", 60, "VTOL", 7, 11, 11, 6, 1, "VTOL mode of the Glacis"],
     ] as const;
     for (const [id, title, tons, type, cruise, flank, armorTons, structure, crew, note] of vehicles) {
       const router = createMemoryRouter([{ path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> }], {
@@ -189,9 +186,8 @@ describe("Pleiades design links", () => {
       expect(row("Armor"), id).toBe(`Standard, ${String(armorTons)} tons`);
       expect(row("Structure"), id).toBe(`${String(structure)} points a location`);
       expect(row("Crew"), id).toBe(String(crew));
-      expect(row("Weight used"), id).toBe(id.endsWith("-vtol") && !id.includes("bartizan") ? `${String(tons)} tons, the build's` : `${String(tons)} of ${String(tons)} tons`);
-      if (id === "team-ravelin-rvl-1-vtol") expect(row("Engine")).toContain("rating 120");
-      if (id === "team-glacis-glc-1-vtol") expect(row("Engine")).toContain("rating 240");
+      expect(row("Weight used"), id).toBe(`${String(tons)} of ${String(tons)} tons`);
+      if (id === "team-bartizan-btz-1-vtol") expect(screen.getByRole("region", { name: "WiGE mode" }).textContent).toContain("Cruising MP6");
       const drawn = [...sheet.querySelectorAll("text")].map((t) => t.textContent ?? "").join(" ");
       expect(drawn, id).toContain(note);
       expect(drawn, id).toContain("NOT OFFICIAL");
@@ -210,6 +206,12 @@ describe("Pleiades design links", () => {
       expect(drawn, id).toContain("Medium Laser");
       expect(drawn, id).toContain("Conversion Gear");
       expect(drawn, id).toContain("NOT OFFICIAL");
+      // One sheet in every mode: the VTOL mode's movement, its rotor box and where its hits land are on the modes page.
+      const page = screen.getByRole("region", { name: `${title}: transformable modes` });
+      expect(page.textContent, id).toContain("played as a Land-Air 'Mech");
+      expect(screen.getByRole("region", { name: "VTOL mode" }).textContent, id).toContain("Rotor box");
+      expect(page.textContent, id).toContain("Hits in VTOL mode");
+      expect(page.textContent, id).toContain("Critical hits by mode");
       expect(screen.queryByText(/rules error/), id).toBeNull();
       expect(await (await openFamilyStorage()).get(id), id).toBeUndefined();
       cleanup();
@@ -222,7 +224,7 @@ describe("Pleiades design links", () => {
       { path: "/battletech/classic/vehicle-sheet", element: <VehicleSheetPage /> },
       { path: "/battletech/aerotech/sheet", element: <AeroSheetPage /> },
     ];
-    for (const spec of TEAM_SAMPLES) {
+    for (const spec of TEAM_SAMPLES.filter((one) => one.recordSheet === true)) {
       const route = spec.family === "mech" ? "/battletech/classic/sheet" : spec.family === "vehicle" ? "/battletech/classic/vehicle-sheet" : "/battletech/aerotech/sheet";
       const router = createMemoryRouter(routes, { initialEntries: [`${route}?id=${encodeURIComponent(spec.id)}`] });
       render(<RouterProvider router={router} />);

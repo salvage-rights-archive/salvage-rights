@@ -27,6 +27,7 @@ import { editionLine } from "../sheet/facts";
 import { vehicleBookOf } from "./book";
 import Frame from "../sheet/Frame";
 import QuirkPage, { QuirkLine } from "../sheet/QuirkPage";
+import { VehicleModesPage } from "../sheet/TransformPage";
 import { HEAT_KEY, sheetQuirks } from "../sheet/quirks";
 import type { SheetQuirks } from "../sheet/quirks";
 import type { Rect } from "../sheet/Frame";
@@ -365,6 +366,7 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
           ))}
         </ul>
       </section>
+      <VehicleModesPage record={record} title={name} />
       {quirksInPlay && quirks && <QuirkPage title={name} quirks={quirks} adjusted={adjusted} />}
     </>
   );

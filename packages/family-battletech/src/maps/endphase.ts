@@ -26,7 +26,7 @@ import { terrainAt, type MapFile } from "./format";
 import { endOfTurn } from "./move";
 import { fall, resolvePending } from "./pilot";
 import { NO_RULES, groundAt, turnHeatParts, type PlayRules } from "./play-options";
-import type { BoardUnit } from "./units";
+import { mechRules, type BoardUnit } from "./units";
 import { hurtWarrior, wakeRoll } from "./warrior";
 
 export interface EndPhase {
@@ -117,7 +117,7 @@ function heatEffects(unit: BoardUnit, seed: number, map: MapFile | undefined): {
 function rulesHeat(units: readonly BoardUnit[], ending: 0 | 1, map: MapFile | undefined, rules: PlayRules, lines: string[]): BoardUnit[] {
   if (rules.length === 0) return [...units];
   return units.map((unit) => {
-    if (unit.side !== ending || unit.role !== "mech" || isOut(unit)) return unit;
+    if (unit.side !== ending || !mechRules(unit) || isOut(unit)) return unit;
     const ground = map === undefined ? null : groundAt(map, unit.column, unit.row, rules);
     const parts = turnHeatParts(unit, ground, rules).filter((part) => part.value > 0);
     const heat = parts.reduce((sum, part) => sum + part.value, 0);
@@ -147,7 +147,7 @@ export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: numbe
   const sleepers = new Set(settled.filter((unit) => unit.side === ending && unit.unconscious === true).map((unit) => unit.id + String(unit.column) + "," + String(unit.row)));
   // 2. Heat (pp. 158-160).
   const heated = endOfTurn(rulesHeat(settled, ending, map, rules, lines), ending).map((unit) => {
-    if (unit.side !== ending || unit.role !== "mech" || isOut(unit)) return unit;
+    if (unit.side !== ending || !mechRules(unit) || isOut(unit)) return unit;
     const effects = heatEffects(unit, next, map);
     next = effects.seed;
     lines.push(...effects.lines);
