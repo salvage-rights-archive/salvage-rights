@@ -10,6 +10,7 @@ import { newAsUnit } from "../../rules/as-unit";
 import type { AsCard } from "../../rules/as-unit";
 import AsTablePage from "./AsTablePage";
 import { openAsStorage } from "./storage";
+import { TEAM_SAMPLE_CARDS } from "../../rules/team-sample-cards";
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
@@ -36,6 +37,27 @@ async function seed(card: Partial<AsCard>) {
 }
 
 describe("Alpha Strike table", () => {
+  it("changes a transformable unit's mode over a turn and plays the new card after the End Phase", async () => {
+    const vtol = TEAM_SAMPLE_CARDS.find((e) => e.id === "team-ravelin-rvl-1-vtol")!;
+    const user = userEvent.setup();
+    const storage = await openAsStorage();
+    const unit = newAsUnit("u1");
+    unit.name = { chassis: "Ravelin", model: "RVL-1" };
+    unit.mode = "VTOL mode";
+    unit.card = vtol.card;
+    await storage.save(unit);
+    await storage.saveForce({ ...newAsForce("f1", "Lance"), members: [{ unitId: "u1", skill: 4 }] });
+    render(<MemoryRouter initialEntries={["/table?force=f1"]}><AsTablePage /></MemoryRouter>);
+    await screen.findByRole("heading", { name: /Lance: turn/ });
+    const group = screen.getByRole("group", { name: /Mode change for/ });
+    expect(within(group).getByLabelText("Change mode to")).toBeTruthy();
+    await user.click(within(group).getByRole("button", { name: "Change mode this turn" }));
+    expect(screen.getByText(/Changing to 'Mech mode: it stands still/)).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "End the turn" }));
+    expect(screen.getByRole("heading", { level: 2, name: /Ravelin RVL-1 \('Mech mode\)/ })).toBeTruthy();
+    expect(screen.getByText(/Changed mode: it now plays with its 'Mech mode card/)).toBeTruthy();
+  });
+
   it("stages a hit until the turn ends, then applies it, keeps it across a reload and resets on request", async () => {
     vi.spyOn(Math, "random").mockReturnValue(0.75); // every critical roll is a 10, a fire control hit, which leaves structure alone
     const { user, open } = await seed({});

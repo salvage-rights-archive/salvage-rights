@@ -6,8 +6,8 @@ import { applyCrit, atmosphereProblem, waterOnlyNote, crippled, currentDamage, c
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
-import { applyMotive, attackModifier, crippleChecks, critRow, motiveRow, setPlay, setUnit, stageHit, unstageHit } from "../../rules/as-table";
-import type { TableState } from "../../rules/as-table";
+import { applyMotive, attackModifier, cancelModeChange, cardInPlay, crippleChecks, critRow, motiveRow, setPlay, setUnit, stageHit, startModeChange, unstageHit } from "../../rules/as-table";
+import type { TableMode, TableState } from "../../rules/as-table";
 import { formatDamage, formatMove, formatSpecials, unitTitle } from "../../rules/as-unit";
 import type { AsUnit } from "../../rules/as-unit";
 import { AS_SPA_INFO } from "../../data/as-spa-info";
@@ -41,6 +41,8 @@ interface Props {
   member: AsMember;
   table: TableState;
   change: (next: TableState) => void;
+  /** The modes a transformable (CONV) unit may change between, its own card first; empty for any other unit. */
+  modes?: TableMode[];
 }
 
 /** The unit's pilot abilities with what each does in our own words; the numbers the table applies are listed first (ASCE pp. 92-101). */
@@ -72,16 +74,20 @@ function PilotAbilityNotes({ member }: { member: AsMember }) {
   );
 }
 
-export default function AsTableUnit({ index, unit, member, table, change }: Props) {
+export default function AsTableUnit({ index, unit, member, table, change, modes = [] }: Props) {
   const entry = table.units[index];
   const [draft, setDraft] = useState(0);
   const [critCheck, setCritCheck] = useState(false);
   const [rolled, setRolled] = useState("");
   const [motive, setMotive] = useState<MotiveResult>("minus");
+  const [pick, setPick] = useState("");
   if (!entry) return null;
   const { play } = entry;
-  const card = unit.card;
-  const name = unitTitle(unit) || "Unnamed unit";
+  const card = cardInPlay(table, index, unit.card);
+  const modeNow = entry.mode?.name ?? unit.mode ?? "";
+  const others = modes.filter((m) => m.name !== modeNow);
+  const chosen = others.find((m) => m.name === pick) ?? others[0];
+  const name = (entry.mode ? `${`${unit.name.chassis} ${unit.name.model}`.trim()} (${entry.mode.name})` : unitTitle(unit)) || "Unnamed unit";
   const spas = (member.spas ?? []).map((p) => p.id);
   const dmg = currentDamage(play, card);
   const tmm = currentTmm(play, card, "asce", false, spas);
@@ -117,6 +123,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
     ...(play.stunned ? [["Crew", "stunned until the End Phase"] as [string, string]] : []),
     ...(grounded === null ? [] : [["Atmosphere", grounded] as [string, string]]),
     ...(waterOnlyNote(card) === null ? [] : [["Water", waterOnlyNote(card) ?? ""] as [string, string]]),
+    ...(modes.length > 0 ? [["Mode", entry.changing ? `${modeNow || "own card"}, changing to ${entry.changing.name || "its own card"} this turn` : modeNow || "own card"] as [string, string]] : []),
   ];
 
   return (
@@ -168,6 +175,33 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
             </button>
           </p>
           {staged.length > 0 && <p role="status">{`Waiting for the End Phase: ${staged.join(" + ")} = ${String(stagedTotal)}.`}</p>}
+          {others.length > 0 && chosen && (
+            <div className="bt-field" role="group" aria-label={`Mode change for ${name}`}>
+              {entry.changing ? (
+                <>
+                  <p role="status">{`Changing to ${entry.changing.name || "its own card"}: it stands still, makes no attack and keeps this card until the End Phase. A critical hit before then fails the change.`}</p>
+                  <button type="button" className="bt-button bt-button--secondary" onClick={() => { change(cancelModeChange(table, index)); }}>
+                    Call off the mode change
+                  </button>
+                </>
+              ) : (
+                <>
+                  <label htmlFor={id("mode")}>Change mode to</label>{" "}
+                  <select id={id("mode")} value={chosen.name} onChange={(event) => { setPick(event.target.value); }}>
+                    {others.map((m) => (
+                      <option key={m.name} value={m.name}>
+                        {m.name || "its own card"}
+                      </option>
+                    ))}
+                  </select>{" "}
+                  <button type="button" className="bt-button bt-button--secondary" onClick={() => { change(startModeChange(table, index, chosen, unit.card)); }}>
+                    Change mode this turn
+                  </button>
+                  <p className="bt-hint">Only on the ground (a dive boat in water Depth 1+), and not with a jammed Conversion Gear or a destroyed rotor, lift, limb, landing frame or wing. The change takes the whole turn; damage, heat and critical hits carry over.</p>
+                </>
+              )}
+            </div>
+          )}
           <div className="bt-field">
             <label htmlFor={id("move")}>This turn it</label>
             <select id={id("move")} value={play.moved?.mode ?? ""} onChange={(event) => { if (event.target.value) change(setPlay(table, index, recordMove(play, card, event.target.value as MoveMode, "asce", spas))); }}>
