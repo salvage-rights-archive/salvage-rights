@@ -34,12 +34,12 @@ const armorSum = (spec: PleiadesMechSpec): number =>
   Object.values(spec.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0);
 
 describe("where Pleiades Mechworks' designs are offered", () => {
-  it("offers all forty-three, the OmniMech's two configurations as one unit, to the two current Classic editions and none to any other", () => {
-    expect(PLEIADES_DESIGNS).toHaveLength(43);
-    expect([MECHS.length, VEHICLES.length]).toEqual([37, 6]);
-    expect(new Set([...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesDesignId)).size).toBe(45);
+  it("offers all forty-four, the OmniMech's two configurations as one unit, to the two current Classic editions and none to any other", () => {
+    expect(PLEIADES_DESIGNS).toHaveLength(44);
+    expect([MECHS.length, VEHICLES.length]).toEqual([38, 6]);
+    expect(new Set([...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesDesignId)).size).toBe(46);
     for (const edition of EDITIONS) {
-      expect(pleiadesListFor(edition), edition).toHaveLength(42);
+      expect(pleiadesListFor(edition), edition).toHaveLength(43);
       expect(pleiadesBuilder(edition), edition).toBeDefined();
     }
     for (const edition of ["master-rules-revised", "master-rules-1998", "fourth-edition", "battledroids", "gothic"]) {
@@ -132,9 +132,9 @@ describe("the designs as units", () => {
   });
 
   it("works out the Battle Value the sheets print, which shows that the figures were read right", () => {
-    // The Bishop's sheet counts more armor than it prints. The book prices no torpedo (Merman) or special Narc pod (Linnorn), and the Thagomizer 2's sheet counts its own way.
+    // The book prices no torpedo (Merman) or special Narc pod (Linnorn), and the Thagomizer 2's sheet counts its own way.
     const off = MECHS.filter((spec) => battleValue(pleiadesDesignOf(pleiadesDesignId(spec), "total-warfare", catalog) as MechRecord, catalog).baseBv !== spec.bv).map((spec) => spec.name);
-    expect(off.sort()).toEqual(["Bishop BSP-1", "Linnorn LNN-2", "Merman MMN-1", "Thagomizer 2"]);
+    expect(off.sort()).toEqual(["Linnorn LNN-2", "Merman MMN-1", "Thagomizer 2"]);
   });
 
   it("puts every part of a design in a slot, where its sheet prints them all", () => {
@@ -187,9 +187,8 @@ describe("the designs as units", () => {
     }
   });
 
-  it("adds each armor factor up as printed, except the Bishop, whose slip says the sheet's own sum is short", () => {
+  it("adds each armor factor up as printed", () => {
     const off = MECHS.filter((spec) => armorSum(spec) !== spec.armorFactor).map((spec) => spec.name);
-    expect(off).toEqual(["Bishop BSP-1"]);
-    for (const spec of MECHS.filter((one) => armorSum(one) !== one.armorFactor)) expect(spec.slips?.some((slip) => slip.includes("128")), spec.name).toBe(true);
+    expect(off).toEqual([]);
   });
 });
