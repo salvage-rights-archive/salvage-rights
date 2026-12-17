@@ -93,3 +93,11 @@ describe("physical attack damage", () => {
     expect(physicalDamage({ ...base2, type: "dfa", jumpJets: "weak" }).toTarget).toBe(2);
   });
 });
+
+describe("optional Critical Success and Failure in Multiple Attack Rolls (Alpha Strike Companion p. 18)", () => {
+  it("each natural 12 hits even at 13+, each natural 2 misses even at 2", () => {
+    expect(resolveMultipleRolls(3, 13, [12, 12, 11], 0, true).successes).toBe(2);
+    expect(resolveMultipleRolls(3, 2, [2, 3, 4], 0, true).successes).toBe(2);
+    expect(resolveMultipleRolls(3, 2, [2, 3, 4]).successes).toBe(3);
+  });
+});

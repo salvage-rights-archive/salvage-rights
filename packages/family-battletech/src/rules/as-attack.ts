@@ -298,9 +298,10 @@ export interface MultipleRollsResult {
  * One 2D6 roll per point of damage (the attacker's damage after its own modifiers); the successes are the damage, delivered as one
  * attack. `dice` are the 2D6 totals in order. A reduction on the target (armor ability, AMS) is taken off the total, not off each roll.
  */
-export function resolveMultipleRolls(damage: number, tn: number, dice: number[], targetReduction = 0): MultipleRollsResult {
+export function resolveMultipleRolls(damage: number, tn: number, dice: number[], targetReduction = 0, critical = false): MultipleRollsResult {
   const used = dice.slice(0, damage);
-  const hits = tn > AS_HIT_LIMITS.autoMiss ? [] : used.filter((roll) => roll >= tn);
+  // Optional Critical Success and Failure (Alpha Strike Companion p. 18): each natural 12 hits, each natural 2 misses.
+  const hits = used.filter((roll) => (critical && roll === 12) || (!(critical && roll === 2) && tn <= AS_HIT_LIMITS.autoMiss && roll >= tn));
   const successes = hits.length;
   const delivered = successes === 0 ? 0 : Math.max(1, successes - targetReduction);
   const naturalTwelves = hits.filter((roll) => roll === 12).length;
