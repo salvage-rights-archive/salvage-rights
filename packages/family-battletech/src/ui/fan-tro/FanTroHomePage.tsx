@@ -8,6 +8,7 @@ import { Link } from "react-router";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
+import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
@@ -15,10 +16,12 @@ import type { FanTroClass, FanTroField, FanTroUnit } from "../../data/fan-tro";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import GamePicture from "../GamePicture";
+import ArchaeologyTro from "./ArchaeologyTro";
 import "./fan-tro.scss";
 
 /** The homebrew equipment rows, expanded the same way the catalog expands them. */
 const PLEIADES_ROWS = expand(PLEIADES_EQUIPMENT);
+const ARCHAEOLOGY_ROWS = expand(ARCHAEOLOGY_EQUIPMENT);
 
 const KINDS: Readonly<Record<EquipmentRow["kind"], string>> = {
   weapon: "Weapon",
@@ -163,6 +166,7 @@ function ClassEntry({ type }: { type: FanTroClass }) {
     <section className="ft-class" aria-labelledby={`ft-class-${type.id}`}>
       <h3 id={`ft-class-${type.id}`}>{type.name}</h3>
       <p className="ft-class__line">{type.short}</p>
+      <p className="ft-class__status">{type.status}</p>
       <p>{type.summary}</p>
       <section className="ft-class__writeup" aria-label={`${type.name} fluff`}>
         <h4>Fluff</h4>
@@ -190,6 +194,7 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
     <article className="ft-unit" aria-labelledby={`ft-unit-${unit.id}`}>
       <h5 id={`ft-unit-${unit.id}`}>{unit.name}</h5>
       <p className="ft-unit__line">{unit.line}</p>
+      <p className="ft-unit__status">{unit.status}</p>
       <p>{unit.summary}</p>
       {variants.map((variant) => {
         const suffix = variants.length > 1 ? ` (${variant.mode})` : "";
@@ -342,6 +347,14 @@ export default function FanTroHomePage() {
               <ClassEntry key={type.id} type={type} />
             ))}
           </div>
+        </TroCard>
+
+        <TroCard
+          id="archaeology"
+          title="Archaeology-TRO"
+          meta={`${String(ARCHAEOLOGY_SITES.length)} sites, ${String(ARCHAEOLOGY_ROWS.length)} catalog rows`}
+        >
+          <ArchaeologyTro />
         </TroCard>
       </div>
     </div>
