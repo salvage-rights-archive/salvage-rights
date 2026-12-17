@@ -52,7 +52,7 @@ describe("a transformable unit's one record sheet", () => {
     expect(si?.value).toBe("45");
     // The shuttle record takes no free Small Craft armor, and its builder says why.
     const record = teamSampleRecordOf("team-redoubt-rdt-1-shuttle", "total-warfare", catalog) as AeroRecord;
-    expect(Object.values(record.armor.points).reduce((n, p) => n + p, 0)).toBe(288);
+    expect(Object.values(record.armor.points).reduce((n, p) => n + p, 0)).toBe(248);
     expect(checkAero(record, catalog).some((f) => f.message.includes("free") && f.message.includes("internal structure in 'Mech mode"))).toBe(true);
   });
 

@@ -257,6 +257,10 @@ export default function NewGamePage() {
           <input id="ng-critical" type="checkbox" checked={rules.criticalRolls === true} onChange={(e) => { setRule("criticalRolls", e.target.checked); }} />
           Critical success and failure: a natural 12 always hits, a natural 2 always misses (optional, Alpha Strike Companion p. 18)
         </label>
+        <label className="bt-check" htmlFor="ng-rear-trade">
+          <input id="ng-rear-trade" type="checkbox" checked={rules.rearTrade === true} onChange={(e) => { setRule("rearTrade", e.target.checked); }} />
+          REAR and forward in one turn: the forward attack loses the REAR damage (optional, Alpha Strike Companion p. 19; off is the Aces way, no forward attack after REAR)
+        </label>
         <label className="bt-check" htmlFor="ng-48">
           <input id="ng-48" type="checkbox" checked={rules.bigTable48} onChange={(e) => { setRule("bigTable48", e.target.checked); }} />
           A 48" table for the ideal colours

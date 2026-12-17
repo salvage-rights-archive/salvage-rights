@@ -30,6 +30,8 @@ import {
   physicalBlock,
   physicalHit,
   rollHits,
+  rearCut,
+  firedRear,
   previewEnd,
   recordAttack,
   setEndRoll,
@@ -385,5 +387,32 @@ describe("optional Critical Success and Failure (Alpha Strike Companion p. 18)",
     expect(rollHits(1, 2, false, true)).toBe(false);
     expect(rollHits(1, 2, true, true)).toBe(false);
     expect(rollHits(8, 7, false, true)).toBe(false);
+  });
+});
+
+describe("optional REAR trade (Alpha Strike Companion p. 19)", () => {
+  const withRear = (game: AcesGame): AcesGame => mapUnit(game, "p1", (u) => ({ ...u, card: { ...u.card, specials: parseSpecials("REAR1/1/0") } }));
+  const find = (game: AcesGame, id: string) => [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === id)!;
+  const rearShot = { attackerId: "p1", targetId: "a2", kind: "weapon" as const, tn: 7, roll: 9, hit: true, damage: 1, rearTrade: 1 };
+
+  it("off (the Aces way): a REAR attack ends the unit's attacks", () => {
+    const game = recordAttack(withRear(newGame()), rearShot);
+    expect(combatOf(game).done.p1).toBeTruthy();
+    expect(firedRear(game, "p1")).toBe(false);
+  });
+
+  it("on: the unit keeps its forward attack, which loses the REAR damage before Overheat, and is done after it", () => {
+    let game = withRear(newGame());
+    game = { ...game, rules: { ...game.rules, rearTrade: true } };
+    game = recordAttack(game, rearShot);
+    expect(combatOf(game).done.p1).toBeUndefined();
+    expect(firedRear(game, "p1")).toBe(true);
+    expect(rearCut(game, "p1")).toBe(1);
+    const full = weaponDamage(find(game, "p1"), 4, 1);
+    const cut = weaponDamage(find(game, "p1"), 4, 1, false, rearCut(game, "p1"));
+    expect(cut.ovAdds).toBe(full.ovAdds);
+    expect(cut.base).toBe(Math.max(0, full.base - 1));
+    game = recordAttack(game, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 9, hit: true, damage: cut.total });
+    expect(combatOf(game).done.p1?.weapon).toBe(true);
   });
 });

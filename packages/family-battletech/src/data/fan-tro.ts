@@ -376,19 +376,19 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Redoubt RDT-1",
       line: "Shuttle LAM (assault shuttle Small Craft to superheavy 'Mech), 150 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "A 150-ton assault shuttle that lands, folds its wings into its back and stands up as a superheavy 'Mech. The turreted Sniper, the two medium lasers, the 18 tons of armour and everything in the hold come along.",
+        "A 150-ton assault shuttle that lands, folds its wings into its back and stands up as a superheavy 'Mech. The turreted Sniper, the two medium lasers, the 15.5 tons of armour and everything in the hold come along.",
       fields: [
         { label: "Type", value: "Shuttle LAM: Small Craft (assault shuttle) to superheavy 'Mech" },
         { label: "Mass", value: "150 tons in both modes" },
         { label: "Build", value: "One build and one record sheet, as the superheavy 'Mech, in both modes" },
-        { label: "Shuttle mode", value: "Thrust 3/5; SI 45; 5 tons of fuel; crew 4 (3 to run, 1 gunner); 5-ton troop bay, 5-ton cargo hold, steerage quarters for 4" },
-        { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis (30 tons of structure); carries the shuttle's infantry bay, quarters, 4 tons of fuel and 5-ton cargo bay as separate items" },
-        { label: "Conversion equipment", value: "15 tons (15% of mass: flight drive 10%, conversion gear 5%), landing frame in shuttle mode, center torso in 'Mech mode" },
+        { label: "Shuttle mode", value: "Thrust 3/5; SI 45; 5 tons of fuel; crew 4 (3 to run, 1 gunner); 5-ton troop bay, steerage quarters for 4" },
+        { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis (30 tons of structure); carries the shuttle's infantry bay, quarters and 4 tons of fuel as separate items" },
+        { label: "Conversion equipment", value: "22.5 tons (15% of mass: flight drive 10%, conversion gear 5%), landing frame in shuttle mode, center torso in 'Mech mode" },
         { label: "Armament", value: "1 Sniper artillery piece in a turret, 2 medium lasers" },
         { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
-        { label: "Armour", value: "18 tons standard, 288 points, in both modes; the shuttle takes no free Small Craft armour, since its frame is the 'Mech's internal structure" },
-        { label: "Battle Value", value: "Shuttle 994; 'Mech 1,782" },
-        { label: "Cost", value: "37,700,250 C-bills" },
+        { label: "Armour", value: "15.5 tons standard, 248 points, in both modes; the shuttle takes no free Small Craft armour, since its frame is the 'Mech's internal structure" },
+        { label: "Battle Value", value: "Shuttle 894; 'Mech 1,787" },
+        { label: "Cost", value: "43,874,250 C-bills" },
         { label: "Manufacturer", value: "Corbett-Laine Shipyards, Robinson" },
       ],
       sections: [
@@ -398,7 +398,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Capabilities",
-          text: "In the air the Redoubt makes thrust 3/5, which is unhurried but adequate for a shuttle of its size. On the ground it walks at 2 and runs at 3, which is slow even for a superheavy. Neither number is impressive. The point is that it can do both. The superheavy frame doubles as the shuttle's structure, giving it SI 45, and the same 18 tons of plate cover it in either mode: the armour folds with the wings and nothing is added or removed. In shuttle mode the Sniper and both lasers fire through the nose. Standing, the Sniper traverses in its turret and can fire full artillery whenever the Redoubt stays put. The bays come along too. A foot platoon, five tons of cargo and quarters for four ride in a 34-ton hold that doesn't care which way up the machine is.",
+          text: "In the air the Redoubt makes thrust 3/5, which is unhurried but adequate for a shuttle of its size. On the ground it walks at 2 and runs at 3, which is slow even for a superheavy. Neither number is impressive. The point is that it can do both. The superheavy frame doubles as the shuttle's structure, giving it SI 45, and the same 15.5 tons of plate cover it in either mode: the armour folds with the wings and nothing is added or removed. In shuttle mode the Sniper and both lasers fire through the nose. Standing, the Sniper traverses in its turret and can fire full artillery whenever the Redoubt stays put. The bays come along too. A foot platoon and quarters for four ride in a 29-ton hold that doesn't care which way up the machine is.",
         },
         {
           heading: "Deployment",

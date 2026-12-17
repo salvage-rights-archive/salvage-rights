@@ -48,6 +48,11 @@ export interface AcesRules {
   autorotation?: Autorotation;
   /** Optional Critical Success and Failure (Alpha Strike Companion p. 18): a natural 12 always hits, a natural 2 always misses. Absent is off. */
   criticalRolls?: boolean;
+  /**
+   * Optional REAR trade (Alpha Strike Companion p. 19): a unit that fires REAR may still attack forward the same turn, its forward damage
+   * cut by what the REAR weapons would deal, before Overheat. Absent or off: the Aces way, no forward attack after a REAR attack.
+   */
+  rearTrade?: boolean;
 }
 
 export const DEFAULT_RULES: AcesRules = { frontLoaded: true, multipleAttackRolls: false, forcedWithdrawal: "none", lastWinnerPenalty: true, bigTable48: false, acesVehicleTables: true };
@@ -149,6 +154,8 @@ export interface CombatState {
   pips: string[];
   /** PNT defensive points spent this turn, by target unit id (ASCE pp. 87-88, errata v7.02). */
   pntUsed?: Record<string, number>;
+  /** With the REAR trade: units that fired REAR this turn and keep their forward attack, with the damage that attack loses (Companion p. 19). */
+  rearSpent?: Record<string, number>;
   /** Waypoint each unit has scanned this turn, by unit id (Aces p. 24: one Waypoint a turn). */
   scanned?: Record<string, string>;
   /** The support step after the units attack: the Battlefield Support cards played this turn, and whether the players have closed it (pp. 20-21). */

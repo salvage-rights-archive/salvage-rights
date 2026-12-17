@@ -190,7 +190,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Transport",
-      "pv": 44,
+      "pv": 41,
       "damage": {
         "s": {
           "value": 1
@@ -202,7 +202,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         "e": null
       },
       "ov": 0,
-      "armor": 10,
+      "armor": 8,
       "structure": 23,
       "specials": [
         {
@@ -231,13 +231,6 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
             "5"
           ],
           "raw": "IT5"
-        },
-        {
-          "code": "CT",
-          "values": [
-            "5-D1"
-          ],
-          "raw": "CT5-D1"
         },
         {
           "code": "ARTS",
@@ -299,7 +292,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Juggernaut",
-      "pv": 49,
+      "pv": 45,
       "damage": {
         "s": {
           "value": 1
@@ -310,7 +303,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         "l": null
       },
       "ov": 0,
-      "armor": 10,
+      "armor": 8,
       "structure": 11,
       "specials": [
         {
@@ -324,13 +317,6 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
           "code": "CONV",
           "values": [],
           "raw": "CONV"
-        },
-        {
-          "code": "CT",
-          "values": [
-            "5"
-          ],
-          "raw": "CT5"
         },
         {
           "code": "IT",
