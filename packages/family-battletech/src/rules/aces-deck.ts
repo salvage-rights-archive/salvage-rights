@@ -259,3 +259,24 @@ export function schedule(loser: number, winner: number): ScheduleStep[] {
   }
   return steps;
 }
+
+/**
+ * The Quick-Start way of moving unequal numbers (unlike the Aces front loaded way): before each pair a force with at least twice
+ * as many units left moves as many as the whole-number ratio, otherwise each moves one. A force with none left leaves the other to
+ * move all it has.
+ */
+export function proportionalSchedule(loser: number, winner: number): ScheduleStep[] {
+  const steps: ScheduleStep[] = [];
+  let l = Math.max(0, Math.floor(loser));
+  let w = Math.max(0, Math.floor(winner));
+  while (l > 0 || w > 0) {
+    const fewer = Math.min(l, w);
+    const lc = fewer === 0 ? l : l > w ? Math.floor(l / fewer) : 1;
+    const wc = fewer === 0 ? w : w > l ? Math.floor(w / fewer) : 1;
+    if (lc > 0) steps.push({ side: "loser", count: lc });
+    if (wc > 0) steps.push({ side: "winner", count: wc });
+    l -= lc;
+    w -= wc;
+  }
+  return steps;
+}

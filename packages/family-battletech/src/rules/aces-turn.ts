@@ -10,8 +10,8 @@ import { ACES_LOG, ACES_SPECIAL_ORDERS, ACES_VALUES } from "../data/aces-vocab";
 import type { MoveMode } from "../data/aces-vocab";
 import type { AcesCard, CommandCard, SpecialOrderCard, SupportCard } from "./aces-card";
 import { toDeckCard } from "./aces-card";
-import { canMove, flipTop, mulberry32, nextAutomated, reveal, schedule } from "./aces-deck";
-import type { Activatable, DeckCard, Pick as NextUnit, ScheduleStep } from "./aces-deck";
+import { canMove, flipTop, mulberry32, nextAutomated, proportionalSchedule, reveal, schedule } from "./aces-deck";
+import type { Activatable, DeckCard, Pick as NextUnit } from "./aces-deck";
 import { isEmplacement } from "./aces-game";
 import type { AcesGame, ForceName, GameLogLine, GameUnit, TurnState } from "./aces-game";
 import { objectiveStats } from "./aces-special";
@@ -224,26 +224,7 @@ export function applyInitiativeOrders(game: AcesGame, d: InitiativeDecision): Ac
 
 // ---- The Movement Phase's order ------------------------------------------------------------------------------------------------
 
-/**
- * The Quick-Start way of moving unequal numbers (unlike the Aces front loaded way): before each pair a force with at least twice
- * as many units left moves as many as the whole-number ratio, otherwise each moves one. A force with none left leaves the other to
- * move all it has.
- */
-export function proportionalSchedule(loser: number, winner: number): ScheduleStep[] {
-  const steps: ScheduleStep[] = [];
-  let l = Math.max(0, Math.floor(loser));
-  let w = Math.max(0, Math.floor(winner));
-  while (l > 0 || w > 0) {
-    const fewer = Math.min(l, w);
-    const lc = fewer === 0 ? l : l > w ? Math.floor(l / fewer) : 1;
-    const wc = fewer === 0 ? w : w > l ? Math.floor(w / fewer) : 1;
-    if (lc > 0) steps.push({ side: "loser", count: lc });
-    if (wc > 0) steps.push({ side: "winner", count: wc });
-    l -= lc;
-    w -= wc;
-  }
-  return steps;
-}
+export { proportionalSchedule } from "./aces-deck";
 
 /** How many units of a force can move this turn: the players' count includes any automated allies of theirs (p. 38). */
 export const moverCount = (game: AcesGame, side: ForceName): number => game.sides[side].units.filter(unitCanMove).length;

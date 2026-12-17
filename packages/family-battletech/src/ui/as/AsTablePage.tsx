@@ -13,6 +13,7 @@ import { newAsUnit, unitTitle } from "../../rules/as-unit";
 import type { AsCard, AsUnit } from "../../rules/as-unit";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { useWakeLock } from "../useWakeLock";
+import AsInitiative from "./AsInitiative";
 import AsTableUnit from "./AsTableUnit";
 import { openAsStorage } from "./storage";
 
@@ -144,6 +145,7 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
           {" A VTOL knocked to 0\" of Move in the air crashes for 1 point of damage and is immobilized (canon). With this rule, one that comes down in water ditches and is lost, and the crew of a VTOL shot down rolls 2D6 to walk away: 7 on land, 9 after a ditching, 6 with the dunker course. The team's house rule, off by default."}
         </span>
       </p>
+      <AsInitiative key={table.turn} table={table} change={change} roll2d6={roll2d6} />
       <p className="bt-row__actions">
         <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, roll2d6, force.members.map((m) => (m.spas ?? []).map((p) => p.id)))); }}>
           End the turn

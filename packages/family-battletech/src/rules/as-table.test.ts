@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { newAsUnit } from "./as-unit";
 import { crippled } from "./as-play";
 import type { PlayState } from "./as-play";
-import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, unstageHit } from "./as-table";
+import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, tableInitiative, unstageHit, withInitiative } from "./as-table";
 
 const card = (armor: number, structure: number) => ({ ...newAsUnit("x").card, armor, structure, ov: 1 });
 const dice = () => 7; // a roll of 7 is no critical hit on any table
@@ -86,5 +86,35 @@ describe("the table's numbers", () => {
     let table = setUnit(setUnit(newTable("f", cards), 0, { attacked: true, inWater: true }), 1, { attacked: true });
     table = { ...table, units: table.units.map((u) => ({ ...u, play: { ...u.play, heat: 2 } })) };
     expect(endTurn(table, cards, dice).units.map((u) => u.play.heat)).toEqual([1, 2]);
+  });
+});
+
+describe("Initiative at the table (ASCE pp. 31-32)", () => {
+  const three = newTable("f", [card(2, 2), card(2, 2), card(2, 2)]);
+
+  it("the loser moves first; equal numbers alternate one at a time", () => {
+    expect(tableInitiative(three, { ours: 9, theirs: 5, theirUnits: 3 })).toEqual({
+      winner: "us",
+      order: [
+        { side: "them", count: 1 }, { side: "us", count: 1 },
+        { side: "them", count: 1 }, { side: "us", count: 1 },
+        { side: "them", count: 1 }, { side: "us", count: 1 },
+      ],
+    });
+  });
+
+  it("a side with twice as many units moves them in proportion, and a tie rolls again", () => {
+    expect(tableInitiative(three, { ours: 4, theirs: 8, theirUnits: 6 }).order).toEqual([
+      { side: "us", count: 1 }, { side: "them", count: 2 },
+      { side: "us", count: 1 }, { side: "them", count: 2 },
+      { side: "us", count: 1 }, { side: "them", count: 2 },
+    ]);
+    expect(tableInitiative(three, { ours: 7, theirs: 7, theirUnits: 3 })).toEqual({ winner: "tie", order: [] });
+  });
+
+  it("is kept for the turn and cleared when the turn ends", () => {
+    const rolled = withInitiative(three, { ours: 9, theirs: 5, theirUnits: 3 });
+    expect(rolled.initiative).toEqual({ ours: 9, theirs: 5, theirUnits: 3 });
+    expect(endTurn(rolled, [card(2, 2), card(2, 2), card(2, 2)], dice).initiative).toBeUndefined();
   });
 });
