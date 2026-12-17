@@ -5,7 +5,7 @@
 import { Fragment, useState } from "react";
 import type { ReactNode } from "react";
 import { Link } from "react-router";
-import { CREDIT_NOTE, PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
+import { CREDIT_NOTE, PLEIADES_UNITS, pleiadesChassisId, pleiadesConfigurationId, pleiadesConfigurationsOf, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import { PLEIADES_EQUIPMENT, PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
@@ -59,7 +59,7 @@ function Fields({ fields }: { fields: readonly FanTroField[] }) {
 }
 
 function mechKind(spec: PleiadesMechSpec): string {
-  return spec.unitType === "industrialmech" ? "IndustrialMech" : "BattleMech";
+  return spec.omni === true ? "OmniMech" : spec.unitType === "industrialmech" ? "IndustrialMech" : "BattleMech";
 }
 
 /** What the part ids of the figures are called. */
@@ -159,11 +159,72 @@ function metaOf(spec: AnySpec): string {
   return `${kind}, ${String(spec.tons)} t${year}, BV ${spec.bv.toLocaleString("en-US")}`;
 }
 
-function DesignEntry({ spec }: { spec: AnySpec }) {
-  const fluff = PLEIADES_FLUFF[spec.book];
+/** The links of one design, or of one configuration of an OmniMech (on its chassis, which has its other configurations and its base). */
+function DesignLinks({ spec }: { spec: AnySpec }) {
   const id = encodeURIComponent(pleiadesDesignId(spec));
-  const classicHref = `${PAGES[spec.family].editor}?id=${id}`;
-  const alphaStrikeHref = `/battletech/alpha-strike/unit?id=${id}`;
+  const query = spec.family === "mech" && spec.omni === true ? `id=${encodeURIComponent(pleiadesChassisId(spec))}&c=${encodeURIComponent(pleiadesConfigurationId(spec))}` : `id=${id}`;
+  return (
+    <>
+      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={`${PAGES[spec.family].editor}?${query}`}>
+        Open in Classic
+      </Link>
+      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Record sheet`} to={`${PAGES[spec.family].sheet}?${query}`}>
+        Record sheet
+      </Link>
+      {spec.family !== "battlearmor" && (
+        <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={`/battletech/alpha-strike/unit?id=${id}`}>
+          Alpha Strike card
+        </Link>
+      )}
+    </>
+  );
+}
+
+/** An OmniMech: one entry with the post's fluff, the base's sheet, and the links and figures of each configuration. */
+function OmniEntry({ configurations }: { configurations: readonly PleiadesMechSpec[] }) {
+  const first = configurations[0];
+  if (first === undefined) return null;
+  const fluff = PLEIADES_FLUFF[first.book];
+  const name = first.chassis;
+  return (
+    <details className="ft-entry">
+      <summary>
+        <span className="ft-entry__name">{name}</span>
+        <span className="ft-entry__meta">{`OmniMech, ${String(first.tons)} t, ${String(first.year)}, configurations: ${configurations.map((one) => one.model).join(", ")}`}</span>
+      </summary>
+      <div className="ft-entry__body">
+        <p className="ft-links">
+          <Link className="bt-button bt-button--secondary" aria-label={`${name}: Base record sheet`} to={`${PAGES.mech.sheet}?id=${encodeURIComponent(pleiadesChassisId(first))}&c=base`}>
+            Base record sheet
+          </Link>
+          {fluff !== undefined && <PostLink name={name} post={fluff.post} />}
+        </p>
+        {fluff !== undefined && <PostFluff name={name} fluff={fluff} />}
+        {configurations.map((spec) => (
+          <section key={spec.name} aria-label={spec.name}>
+            <h5>{spec.name}</h5>
+            <p className="ft-links">
+              <DesignLinks spec={spec} />
+            </p>
+            <Fields fields={mechFields(spec)} />
+            {spec.slips?.map((slip) => (
+              <p key={slip} className="bt-hint">
+                {slip}
+              </p>
+            ))}
+          </section>
+        ))}
+        {/* The note is the whole OmniMech's; the slips above are each configuration's own. */}
+        <Notes spec={{ ...first, slips: [] }} />
+      </div>
+    </details>
+  );
+}
+
+function DesignEntry({ spec }: { spec: AnySpec }) {
+  const configurations = spec.family === "mech" ? pleiadesConfigurationsOf(spec) : undefined;
+  if (configurations !== undefined) return <OmniEntry configurations={configurations} />;
+  const fluff = PLEIADES_FLUFF[spec.book];
   return (
     <details className="ft-entry">
       <summary>
@@ -172,17 +233,7 @@ function DesignEntry({ spec }: { spec: AnySpec }) {
       </summary>
       <div className="ft-entry__body">
         <p className="ft-links">
-          <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={classicHref}>
-            Open in Classic
-          </Link>
-          <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Record sheet`} to={`${PAGES[spec.family].sheet}?id=${id}`}>
-            Record sheet
-          </Link>
-          {spec.family !== "battlearmor" && (
-            <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={alphaStrikeHref}>
-              Alpha Strike card
-            </Link>
-          )}
+          <DesignLinks spec={spec} />
           {fluff !== undefined && <PostLink name={spec.name} post={fluff.post} />}
         </p>
         {fluff !== undefined && <PostFluff name={spec.name} fluff={fluff} />}
@@ -342,8 +393,8 @@ function TroCard({ id, title, meta, children }: { id: string; title: string; met
 }
 
 export default function FanTroHomePage() {
-  const mechs = PLEIADES_DESIGNS.filter((spec): spec is PleiadesMechSpec => spec.family === "mech");
-  const vehicles = PLEIADES_DESIGNS.filter((spec): spec is PleiadesVehicleSpec => spec.family === "vehicle");
+  const mechs = PLEIADES_UNITS.filter((spec): spec is PleiadesMechSpec => spec.family === "mech");
+  const vehicles = PLEIADES_UNITS.filter((spec): spec is PleiadesVehicleSpec => spec.family === "vehicle");
   const designers = mechs.length + vehicles.length + PLEIADES_SUITS.length;
   return (
     <div className="sr-page ft-page">

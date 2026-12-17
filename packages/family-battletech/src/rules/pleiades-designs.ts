@@ -5,12 +5,14 @@
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
 import { layout } from "./mech";
+import { defaultFixedMounts, resolveConfiguration, splitRecord } from "./omni";
+import type { OmniChassis } from "./omni";
 import { setPartType } from "./part-mounts";
 import { unmarkOfficial } from "./official";
 import { mountIds, placedMounts, readyMadeMech } from "./ready-made-mech";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
-import { offersPleiadesDesigns, pleiadesDesignId, pleiadesSpecOf } from "../data/pleiades-designs";
+import { offersPleiadesDesigns, pleiadesChassisId, pleiadesConfigurationId, pleiadesConfigurationsOf, pleiadesDesignId, pleiadesSpecOf } from "../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
 
 const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog): MechRecord => {
@@ -115,10 +117,46 @@ const vehicleRecord = (spec: PleiadesVehicleSpec, editionId: string, catalog: Ca
   return record;
 };
 
-/** One of Pleiades Mechworks' designs as a unit of `editionId`, found by the id the list offers. */
+/** An OmniMech's chassis: the base is what its first sheet fixes, and each sheet's other items are the pods of one configuration. */
+const omniChassis = (specs: readonly PleiadesMechSpec[], editionId: string, catalog: Catalog): OmniChassis => {
+  const made = specs.map((spec) => {
+    const record = mechRecord(spec, editionId, catalog);
+    const chassis = splitRecord(record, defaultFixedMounts(record, catalog), () => pleiadesConfigurationId(spec));
+    for (const configuration of chassis.configurations) {
+      configuration.code = spec.model;
+      delete configuration.name;
+      configuration.year = spec.year;
+      configuration.notes = structuredClone(record.notes);
+      if (record.source !== undefined) configuration.source = structuredClone(record.source);
+    }
+    return { spec, chassis };
+  });
+  const first = made[0];
+  if (first === undefined) throw new Error("an OmniMech with no configuration");
+  return {
+    ...first.chassis,
+    id: pleiadesChassisId(first.spec),
+    // The base has the post as its source too, but no price: a sheet's price is one configuration's.
+    source: { kind: "book", cite: { book: first.spec.book, page: 1 }, values: {} },
+    configurations: made.flatMap(({ chassis }) => chassis.configurations),
+  };
+};
+
+/** The OmniMech a design id names (its chassis or one of its configurations), with the configuration to show; undefined for any other design. */
+export function pleiadesOmniOf(designId: string, editionId: string, catalog: Catalog): { chassis: OmniChassis; configurationId: string } | undefined {
+  const spec = pleiadesSpecOf(designId);
+  const specs = spec === undefined ? undefined : pleiadesConfigurationsOf(spec);
+  if (spec?.family !== "mech" || specs === undefined) return undefined;
+  return { chassis: omniChassis(specs, editionId, catalog), configurationId: pleiadesConfigurationId(spec) };
+}
+
+/** One of Pleiades Mechworks' designs as a unit of `editionId`, found by its design id; a configuration of an OmniMech is resolved on its chassis. */
 export function pleiadesDesignOf(designId: string, editionId: string, catalog: Catalog): MechRecord | VehicleRecord {
   const spec = pleiadesSpecOf(designId);
   if (spec === undefined) throw new Error(`${designId}: not one of Pleiades Mechworks' designs`);
   if (!offersPleiadesDesigns(editionId)) throw new Error(`${designId}: ${editionId} does not offer Pleiades Mechworks' designs`);
+  const omni = pleiadesOmniOf(designId, editionId, catalog);
+  const configuration = omni && resolveConfiguration(omni.chassis, omni.configurationId);
+  if (configuration !== undefined) return configuration;
   return spec.family === "vehicle" ? vehicleRecord(spec, editionId, catalog) : mechRecord(spec, editionId, catalog);
 }

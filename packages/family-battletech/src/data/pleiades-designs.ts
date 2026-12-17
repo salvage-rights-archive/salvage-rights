@@ -31,6 +31,8 @@ export interface PleiadesMechSpec {
   name: string;
   chassis: string;
   model: string;
+  /** A configuration of an OmniMech: `model` is its code, and the specs of one chassis share the base. The first of them is the Primary. */
+  omni?: true;
   tons: number;
   year: number;
   cost: number;
@@ -105,7 +107,7 @@ const YEAR_OURS = " The sheet prints no year; 3025 is our choice (the era of its
 const BISHOP_ARMOR_SLIP =
   "The sheet prints an armor factor of 128; its eight locations add to 125 (head 6, center torso 17 and 6, side torsos 15 and 5, arms 12, legs 16). The rules do not say which points are the slip, so it is undetermined and the print is kept; 125 points still buy the same 8 tons.";
 
-const PIRANHA_OMNI = "The post calls it an OmniMech with two configurations; the sheets print two plain 'Mechs, and so does the app. The printed price includes the quarter more an OmniMech costs.";
+const PIRANHA_OMNI = "An OmniMech with two configurations, the Prime and the L, as the post says. Its sheets print each as a plain 'Mech; the base here is what the two share: frame, armor, engine and heat sinks. Every weapon and other item is a pod.";
 const NO_HANDS = { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } } as const;
 const NO_ARM_ACTUATORS = { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } } as const;
 /** All four Quarterbacks wear the same 13.5 tons. */
@@ -218,7 +220,7 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
   },
   // ---- BattleMechs of the posts read on 2026-12-17 (the jump jets, sinks and slots sit where the sheets print them) ----------
   {
-    family: "mech", book: PLEIADES_PIRANHA_IIC, name: "Piranha IIC Prime", chassis: "Piranha IIC", model: "Prime", tons: 25, year: 3070, cost: 5_441_146, bv: 645, armorFactor: 67, techBase: "mixed", engine: 275, engineType: "xl-clan",
+    family: "mech", book: PLEIADES_PIRANHA_IIC, name: "Piranha IIC Prime", chassis: "Piranha IIC", model: "Prime", omni: true, tons: 25, year: 3070, cost: 5_441_146, bv: 645, armorFactor: 67, techBase: "mixed", engine: 275, engineType: "xl-clan",
     structure: "endo-steel", armorType: "ferro-fibrous-clan", heatSinkType: "double-clan", heatSinks: 10, sinksAt: [],
     structureAt: [["LA", 2], ["RA", 2], ["CT", 1], ["LT", 4], ["RT", 3], ["LL", 1], ["RL", 1]], armorAt: [["LA", 1], ["RA", 1], ["LT", 2], ["RT", 3]],
     armor: { HD: 7, CT: { front: 10, rear: 2 }, LT: { front: 8, rear: 2 }, RT: { front: 8, rear: 2 }, LA: 6, RA: 6, LL: 8, RL: 8 },
@@ -230,7 +232,7 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
     jump: 0, overview: `${CREDIT_NOTE} ${PIRANHA_OMNI}`,
   },
   {
-    family: "mech", book: PLEIADES_PIRANHA_IIC, name: "Piranha IIC L", chassis: "Piranha IIC", model: "L", tons: 25, year: 3070, cost: 5_503_646, bv: 800, armorFactor: 67, techBase: "mixed", engine: 275, engineType: "xl-clan",
+    family: "mech", book: PLEIADES_PIRANHA_IIC, name: "Piranha IIC L", chassis: "Piranha IIC", model: "L", omni: true, tons: 25, year: 3070, cost: 5_503_646, bv: 800, armorFactor: 67, techBase: "mixed", engine: 275, engineType: "xl-clan",
     structure: "endo-steel", armorType: "ferro-fibrous-clan", heatSinkType: "double-clan", heatSinks: 10, sinksAt: [],
     structureAt: [["LA", 2], ["RA", 2], ["CT", 1], ["LT", 4], ["RT", 3], ["LL", 1], ["RL", 1]], armorAt: [["LA", 1], ["RA", 1], ["LT", 2], ["RT", 3]],
     armor: { HD: 7, CT: { front: 10, rear: 2 }, LT: { front: 8, rear: 2 }, RT: { front: 8, rear: 2 }, LA: 6, RA: 6, LL: 8, RL: 8 },
@@ -461,8 +463,22 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
 /** A design's record id: "pleiades-" and the name in lower-case words. */
 export const pleiadesDesignId = (spec: Pick<PleiadesSpec, "name">): string => `pleiades-${spec.name.toLowerCase().replaceAll(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
 
-/** The Pleiades design with this record id, when there is one. */
-export const pleiadesSpecOf = (designId: string): PleiadesSpec | undefined => PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === designId);
+/** The record id of an OmniMech's chassis, and the id of one of its configurations on it. */
+export const pleiadesChassisId = (spec: Pick<PleiadesMechSpec, "chassis">): string => pleiadesDesignId({ name: spec.chassis });
+export const pleiadesConfigurationId = (spec: Pick<PleiadesMechSpec, "model">): string => spec.model.toLowerCase();
+
+const isOmni = (spec: PleiadesSpec): spec is PleiadesMechSpec => spec.family === "mech" && spec.omni === true;
+
+/** The configurations of the OmniMech this spec belongs to, the Primary first; undefined for any other design. */
+export const pleiadesConfigurationsOf = (spec: PleiadesSpec): readonly PleiadesMechSpec[] | undefined =>
+  isOmni(spec) ? PLEIADES_DESIGNS.filter(isOmni).filter((one) => one.chassis === spec.chassis) : undefined;
+
+/** The Pleiades design with this record id, when there is one: an OmniMech's chassis id gives its Primary configuration. */
+export const pleiadesSpecOf = (designId: string): PleiadesSpec | undefined =>
+  PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === designId) ?? PLEIADES_DESIGNS.find((one) => isOmni(one) && pleiadesChassisId(one) === designId);
+
+/** The designs as units: an OmniMech once, by its Primary configuration. */
+export const PLEIADES_UNITS: readonly PleiadesSpec[] = PLEIADES_DESIGNS.filter((spec) => (pleiadesConfigurationsOf(spec)?.[0] ?? spec) === spec);
 
 /** Whether an edition offers Pleiades Mechworks' designs. */
 export const offersPleiadesDesigns = (editionId: string): boolean => CURRENT_EDITIONS.includes(editionId);
@@ -470,12 +486,12 @@ export const offersPleiadesDesigns = (editionId: string): boolean => CURRENT_EDI
 /** The designs an edition offers, each as a ready-made row: never OFFICIAL, grouped under its post (the book). */
 export function pleiadesListFor(editionId: string): readonly ReadyMadeDesign[] {
   if (!offersPleiadesDesigns(editionId)) return [];
-  return PLEIADES_DESIGNS.map((spec) => ({
-    id: pleiadesDesignId(spec),
-    name: spec.name,
+  return PLEIADES_UNITS.map((spec) => ({
+    id: isOmni(spec) ? pleiadesChassisId(spec) : pleiadesDesignId(spec),
+    name: isOmni(spec) ? spec.chassis : spec.name,
     sheet: 1,
     book: spec.book,
-    family: spec.family,
+    family: isOmni(spec) ? "omni" : spec.family,
     year: spec.year,
     cost: spec.cost,
     official: false,

@@ -4,7 +4,7 @@ import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { GAME_ART } from "../../artwork/games";
 import { battletechImage } from "../../artwork/images";
-import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
+import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import { PLEIADES_BOOKS, PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
@@ -16,6 +16,8 @@ import FanTroHomePage from "./FanTroHomePage";
 afterEach(cleanup);
 
 const PLEIADES_UNITS = [...PLEIADES_DESIGNS, ...PLEIADES_SUITS];
+/** The entries' names: an OmniMech has one, named by its chassis. */
+const ENTRY_NAMES = [...new Set(PLEIADES_UNITS.map((spec) => (spec.family === "mech" && spec.omni === true ? spec.chassis : spec.name)))];
 
 describe("Fan TROs home", () => {
   it("is a ready game on the BattleTech tile, with its picture and icon", () => {
@@ -47,7 +49,7 @@ describe("Fan TROs home", () => {
     expect(screen.queryByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeNull();
     expect(pleiades.getAttribute("aria-controls")).toBe("ft-tro-pleiades-body");
     expect(document.querySelectorAll(".ft-entry")).toHaveLength(
-      PLEIADES_UNITS.length + PLEIADES_EQUIPMENT.flatMap((group) => group.items).length,
+      ENTRY_NAMES.length + PLEIADES_EQUIPMENT.flatMap((group) => group.items).length,
     );
 
     await user.click(team);
@@ -73,8 +75,8 @@ describe("Fan TROs home", () => {
 
     const listed = [...document.querySelectorAll(".ft-entry__name")].map((node) => node.textContent);
     const equipment = PLEIADES_EQUIPMENT.flatMap((group) => group.items);
-    expect(listed).toHaveLength(PLEIADES_UNITS.length + equipment.length);
-    for (const spec of PLEIADES_UNITS) expect(listed).toContain(spec.name);
+    expect(listed).toHaveLength(ENTRY_NAMES.length + equipment.length);
+    for (const name of ENTRY_NAMES) expect(listed).toContain(name);
     for (const item of equipment) expect(listed).toContain(item.name);
 
     for (const unit of SALVAGE_RIGHTS_PUBLISHER.units) {
@@ -129,9 +131,10 @@ describe("Fan TROs home", () => {
     for (const spec of PLEIADES_UNITS) {
       const id = encodeURIComponent(pleiadesDesignId(spec));
       const kind = spec.family === "mech" ? "" : spec.family === "vehicle" ? "vehicle-" : "battlearmor-";
+      const query = spec.family === "mech" && spec.omni === true ? `id=${pleiadesChassisId(spec)}&c=${pleiadesConfigurationId(spec)}` : `id=${id}`;
       const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });
-      expect(classic.getAttribute("href")).toBe(`/battletech/classic/${kind}editor?id=${id}`);
-      expect(screen.getByRole("link", { name: `${spec.name}: Record sheet` }).getAttribute("href")).toBe(`/battletech/classic/${kind}sheet?id=${id}`);
+      expect(classic.getAttribute("href")).toBe(`/battletech/classic/${kind}editor?${query}`);
+      expect(screen.getByRole("link", { name: `${spec.name}: Record sheet` }).getAttribute("href")).toBe(`/battletech/classic/${kind}sheet?${query}`);
       const card = screen.queryByRole("link", { name: `${spec.name}: Alpha Strike card` });
       if (spec.family === "battlearmor") expect(card).toBeNull();
       else expect(card?.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
@@ -152,9 +155,11 @@ describe("Fan TROs home", () => {
     for (const spec of PLEIADES_UNITS) {
       const fluff = PLEIADES_FLUFF[spec.book];
       if (fluff === undefined) throw new Error(`${spec.name} has no fluff`);
-      const block = screen.getByRole("region", { name: `${spec.name} fluff` });
+      // An OmniMech has one entry, named by its chassis.
+      const name = spec.family === "mech" && spec.omni === true ? spec.chassis : spec.name;
+      const block = screen.getByRole("region", { name: `${name} fluff` });
       expect(block.querySelectorAll("p").length, spec.name).toBeGreaterThanOrEqual(fluff.text.length);
-      expect(screen.getByRole("link", { name: `${spec.name}: Original post` }).getAttribute("href")).toBe(pleiadesPostUrl(fluff.post));
+      expect(screen.getByRole("link", { name: `${name}: Original post` }).getAttribute("href")).toBe(pleiadesPostUrl(fluff.post));
     }
     // No markdown is left on the page, and a post's own links and emphasis work.
     const body = document.querySelector("#ft-tro-pleiades-body");

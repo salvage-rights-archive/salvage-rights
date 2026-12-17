@@ -9,7 +9,7 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
     date: "2026-12-17",
     kind: "added",
     title: "Twenty more Pleiades Mechworks posts, with record sheets",
-    text: "The Pleiades Mechworks collection on the Fan TROs page is caught up: 23 more 'Mechs, from the 25-ton Piranha IIC to the 100-ton Atlas Killer 2, the BattleLoader vehicle, two Hardsuit battle armor squads, the Assault Smoke Launcher and the SR-1 heat sink, each with its fluff. Every Pleiades design, old and new, now has a Record sheet button.",
+    text: "The Pleiades Mechworks collection on the Fan TROs page is caught up: 22 more 'Mechs, from the 25-ton Piranha IIC, an OmniMech with a Prime and an L configuration, to the 100-ton Atlas Killer 2, the BattleLoader vehicle, two Hardsuit battle armor squads, the Assault Smoke Launcher and the SR-1 heat sink, each with its fluff. Every Pleiades design, old and new, now has a Record sheet button.",
   },
   {
     date: "2026-12-17",

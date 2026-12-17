@@ -1,7 +1,7 @@
 // Pleiades Mechworks' designs (r/NormalBattletech, CC BY-NC 4.0): the two current Classic editions offer them as Fan-made
 // ready-made units, at the printed figures, with a slip wherever a sheet does not add up.
 import { beforeAll, describe, expect, it } from "vitest";
-import { PLEIADES_DESIGNS, offersPleiadesDesigns, pleiadesDesignId, pleiadesListFor } from "../data/pleiades-designs";
+import { PLEIADES_DESIGNS, offersPleiadesDesigns, pleiadesChassisId, pleiadesDesignId, pleiadesListFor, pleiadesSpecOf } from "../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
 import { PLEIADES_SUITS } from "../data/pleiades-suits";
 import { battleValue as suitValue } from "./battlearmor/bv";
@@ -13,7 +13,9 @@ import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
 import { officialState } from "./official";
 import { totalHeatSinks } from "./mech";
-import { pleiadesDesignOf } from "./pleiades-designs";
+import { unitCost } from "./cost";
+import { podSpace, resolveAll, resolveBase } from "./omni";
+import { pleiadesDesignOf, pleiadesOmniOf } from "./pleiades-designs";
 import { pleiadesSuitOf } from "./pleiades-suits";
 import { pleiadesBuilder, readyMadeBuilder } from "./ready-made";
 import { checkVehicle, vehicleOfficialState } from "./vehicle/checks";
@@ -32,12 +34,12 @@ const armorSum = (spec: PleiadesMechSpec): number =>
   Object.values(spec.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0);
 
 describe("where Pleiades Mechworks' designs are offered", () => {
-  it("offers all forty-three to the two current Classic editions and none to any other", () => {
+  it("offers all forty-three, the OmniMech's two configurations as one unit, to the two current Classic editions and none to any other", () => {
     expect(PLEIADES_DESIGNS).toHaveLength(43);
     expect([MECHS.length, VEHICLES.length]).toEqual([37, 6]);
     expect(new Set([...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesDesignId)).size).toBe(45);
     for (const edition of EDITIONS) {
-      expect(pleiadesListFor(edition), edition).toHaveLength(43);
+      expect(pleiadesListFor(edition), edition).toHaveLength(42);
       expect(pleiadesBuilder(edition), edition).toBeDefined();
     }
     for (const edition of ["master-rules-revised", "master-rules-1998", "fourth-edition", "battledroids", "gothic"]) {
@@ -51,8 +53,9 @@ describe("where Pleiades Mechworks' designs are offered", () => {
   it("lists each design under its post at page 1, never OFFICIAL, with its year and price", () => {
     for (const design of pleiadesListFor("total-warfare")) {
       expect([design.official, design.sheet, (design.book ?? "").length > 0]).toEqual([false, 1, true]);
-      const spec = PLEIADES_DESIGNS.find((one) => pleiadesDesignId(one) === design.id);
-      expect([design.name, design.family, design.year, design.cost]).toEqual([spec?.name, spec?.family, spec?.year, spec?.cost]);
+      const spec = pleiadesSpecOf(design.id);
+      const omni = spec?.family === "mech" && spec.omni === true;
+      expect([design.name, design.family, design.year, design.cost]).toEqual([omni ? spec.chassis : spec?.name, omni ? "omni" : spec?.family, spec?.year, spec?.cost]);
     }
     expect(pleiadesListFor("bcr-tm").map((design) => design.name)).toEqual(pleiadesListFor("total-warfare").map((design) => design.name));
   });
@@ -108,8 +111,8 @@ describe("the designs as units", () => {
       }
     }
     expect([...flaggedDesigns].sort()).toEqual([
-      "bcr-tm Blackjack BJ-3XP \"Sandy\"", "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Piranha IIC Prime", "bcr-tm Thagomizer 2", "bcr-tm Thagomizer THA-G",
-      "total-warfare Blackjack BJ-3XP \"Sandy\"", "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Piranha IIC Prime", "total-warfare Thagomizer 2", "total-warfare Thagomizer THA-G",
+      "bcr-tm Blackjack BJ-3XP \"Sandy\"", "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Piranha IIC", "bcr-tm Thagomizer 2", "bcr-tm Thagomizer THA-G",
+      "total-warfare Blackjack BJ-3XP \"Sandy\"", "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Piranha IIC", "total-warfare Thagomizer 2", "total-warfare Thagomizer THA-G",
     ]);
     // The sheet's own slot layout is kept: no mount shares a cell.
     expect(flagged.filter((line) => line.includes("slots:"))).toEqual([]);
@@ -122,7 +125,7 @@ describe("the designs as units", () => {
     ]);
     for (const line of flagged.filter((one) => one.includes("Glassfish GFH"))) expect(line).toContain("unused");
     for (const line of flagged.filter((one) => one.includes("Lugger Repair VTOL"))) expect(line).toContain("armor");
-    for (const line of flagged.filter((one) => one.includes("Piranha IIC Prime"))) expect(line).toContain("Clan CASE");
+    for (const line of flagged.filter((one) => one.includes("Piranha IIC"))) expect(line).toContain("Clan CASE");
     for (const line of flagged.filter((one) => one.includes("Blackjack"))) expect(line).toContain("10 heat sinks are placed and the engine can hold 10");
     for (const line of flagged.filter((one) => one.includes("THA-G"))) expect(line).toContain("70.5 tons");
     expect(missing).toEqual([]);
@@ -144,6 +147,31 @@ describe("the designs as units", () => {
       if (spec.armorAt !== undefined) expect([spec.name, at("armor")]).toEqual([spec.name, printed(spec.armorAt)]);
       expect([spec.name, (spec.jetsAt ?? []).reduce((sum, [, count]) => sum + count, 0)]).toEqual([spec.name, spec.jump]);
     }
+  });
+
+  it("builds the Piranha IIC as an OmniMech: one base, and the Prime and the L as its pods", () => {
+    for (const edition of EDITIONS) {
+      const chassis = pleiadesOmniOf("pleiades-piranha-iic", edition, catalog)?.chassis;
+      if (chassis === undefined) throw new Error("no chassis");
+      expect([chassis.id, chassis.primaryId, chassis.configurations.map((one) => [one.id, one.code])]).toEqual(["pleiades-piranha-iic", "prime", [["prime", "Prime"], ["l", "L"]]]);
+      // The base holds the frame and armor slots alone, and leaves room for pods.
+      const base = resolveBase(chassis);
+      expect(base.mounts.every((mount) => mount.part !== undefined)).toBe(true);
+      expect(runChecks(base, catalog).filter((finding) => finding.level === "error")).toEqual([]);
+      expect(podSpace(chassis, catalog).tons).toBeGreaterThan(0);
+      for (const record of resolveAll(chassis)) {
+        const spec = MECHS.find((one) => one.chassis === record.name.chassis && one.model === record.name.model);
+        expect([record.unitType, spec?.omni, battleValue(record, catalog).baseBv, Math.round(unitCost(record, catalog).total ?? 0)]).toEqual(["omnimech", true, spec?.bv, spec?.cost]);
+        expect(new Set(record.mounts.map((mount) => mount.id)).size).toBe(record.mounts.length);
+        const errors = runChecks(record, catalog).filter((finding) => finding.level !== "note").map((finding) => finding.message);
+        if (record.name.model === "L") expect(errors).toEqual([]);
+        else for (const message of errors) expect(message).toContain("CASE");
+      }
+      // A configuration's own id opens the same chassis at that configuration.
+      expect(pleiadesOmniOf("pleiades-piranha-iic-l", edition, catalog)).toEqual({ chassis, configurationId: "l" });
+      expect(pleiadesOmniOf("pleiades-thagomizer-2", edition, catalog)).toBeUndefined();
+    }
+    expect(PLEIADES_DESIGNS.some((spec) => spec.family === "mech" && pleiadesDesignId(spec) === pleiadesChassisId({ chassis: "Piranha IIC" }))).toBe(false);
   });
 
   it("builds the two suits at the sheet's figures: exactly the 400 kg a PA(L) may weigh, and no finding but the first one's date", () => {

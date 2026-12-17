@@ -10,7 +10,7 @@ import type { OmniChassis } from "../rules/omni";
 import { baseOf, gameBase, gameOfPath, RULESETS, rulesetOf } from "../data/rulesets";
 import { DEFAULT_EDITION } from "../data/editions";
 import { pleiadesSpecOf } from "../data/pleiades-designs";
-import { pleiadesDesignOf } from "../rules/pleiades-designs";
+import { pleiadesDesignOf, pleiadesOmniOf } from "../rules/pleiades-designs";
 import { teamSampleSpecOf } from "../data/team-samples";
 import { teamSampleRecordOf } from "../rules/team-samples";
 import RecordBoundary from "./RecordBoundary";
@@ -55,19 +55,25 @@ function SheetLoader() {
         const [storage, catalog] = await Promise.all([openFamilyStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
+        // An OmniMech prints one configuration at a time: the one named in the address, else the one asked for by its own id, else the Primary; `c=base` is the unloaded base.
+        const showOmni = (chassis: OmniChassis, start?: string) => {
+          const primary = primaryOf(chassis);
+          const record =
+            asked === BASE
+              ? resolveBase(chassis)
+              : ((asked ? resolveConfiguration(chassis, asked) : undefined) ?? (start ? resolveConfiguration(chassis, start) : undefined) ?? (primary && resolveConfiguration(chassis, primary.id)) ?? resolveBase(chassis));
+          setLoaded({ state: "ready", catalog, record, chassis });
+        };
         if (!entry) {
+          const omni = pleiadesOmniOf(id, DEFAULT_EDITION, catalog);
           const spec = pleiadesSpecOf(id);
           const team = teamSampleSpecOf(id);
-          if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
+          if (omni !== undefined) showOmni(omni.chassis, omni.configurationId);
+          else if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else if (team?.family === "mech" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else setLoaded({ state: "missing" });
-        } else if (entry.chassis) {
-          // An OmniMech prints one configuration at a time: the one named in the address, else the Primary; `c=base` is the unloaded base.
-
-          const primary = primaryOf(entry.chassis);
-          const record = asked === BASE ? resolveBase(entry.chassis) : ((asked ? resolveConfiguration(entry.chassis, asked) : undefined) ?? (primary && resolveConfiguration(entry.chassis, primary.id)) ?? resolveBase(entry.chassis));
-          setLoaded({ state: "ready", catalog, record, chassis: entry.chassis });
-        } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
+        } else if (entry.chassis) showOmni(entry.chassis);
+        else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });
       } catch {
         if (live) setLoaded({ state: "failed" });

@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
@@ -30,6 +30,26 @@ beforeEach(() => {
 afterEach(cleanup);
 
 describe("Pleiades design links", () => {
+  it("opens the Piranha IIC as an OmniMech: each configuration and the base on one sheet page, and the editor's preview saved as one chassis", async () => {
+    const user = userEvent.setup();
+    const routes = [
+      { path: "/battletech/classic/editor", element: <EditorPage /> },
+      { path: "/battletech/classic/sheet", element: <SheetPage /> },
+    ];
+    const view = render(<RouterProvider router={createMemoryRouter(routes, { initialEntries: ["/battletech/classic/sheet?id=pleiades-piranha-iic&c=l"] })} />);
+    const nav = await screen.findByRole("navigation", { name: "Configurations" });
+    expect(within(nav).getAllByRole("link").map((link) => [link.textContent, link.getAttribute("aria-current")])).toEqual([["Prime", null], ["L", "page"], ["Base", null]]);
+    await user.click(within(nav).getByRole("link", { name: "Base" }));
+    await waitFor(() => { expect(screen.getByRole("link", { name: "Base" }).getAttribute("aria-current")).toBe("page"); });
+    view.unmount();
+    render(<RouterProvider router={createMemoryRouter(routes, { initialEntries: ["/battletech/classic/editor?id=pleiades-piranha-iic&c=l"] })} />);
+    await user.click(await screen.findByRole("button", { name: "Save" }));
+    await waitFor(async () => {
+      const saved = await (await openFamilyStorage()).get("pleiades-piranha-iic");
+      expect(saved?.chassis?.configurations.map((one) => one.code)).toEqual(["Prime", "L"]);
+    });
+  });
+
   it("opens a BattleMech in Classic as an unsaved preview, and saves it only on Save", async () => {
     const user = userEvent.setup();
     const id = pleiadesDesignId(MECH);
