@@ -2,18 +2,20 @@
 
 Archive of old BattleTech forums, official sites, resource sites and blogs that are dead, locked, parked or inactive. Everything new lives under `archive/dead-sites/`; no existing repo files were changed.
 
-**Date of work:** 2026-12-16, continued 2026-12-17. **Method:** raw HTML copies and selected PDFs. Wayback copies were fetched as `https://web.archive.org/web/{capture}id_/{original}` for dead, locked or read-only sites. Still-online static sites with no content activity for at least one year were copied directly from the live site on 2026-12-16 and 2026-12-17. Capture timestamps and live fetch times are kept in the manifests and extracted-text headers. Live status was checked with `curl` and HTTP requests. Only BattleTech, MechWarrior, Alpha Strike and related material was kept; Star Trek, Star Wars, D&D and other unrelated pages were skipped. For the 2026-12-17 fan-content pass, two fan PDFs from CBT Italia were saved and every fan work has creator attribution in `data/fan_content.csv`. For the 2026-12-17 alternate-universe, faction, mercenary and RPG pass, live static copies were taken from GeoCities.ws, The Battletech Memorial, Antian, The Zhukov AU and BattleBunker, and Wayback copies were taken for dead sites. On 2026-11-24 the Solaris7.com forum was scraped live before its root went dead; that scrape now supplies 145 pages and the Solaris7 author bays in the Archaeology-TRO tab.
+**Date of work:** 2026-12-16, continued 2026-12-17. **Method:** raw HTML copies and selected PDFs. Wayback copies were fetched as `https://web.archive.org/web/{capture}id_/{original}` for dead, locked or read-only sites. Still-online static sites with no content activity for at least one year were copied directly from the live site on 2026-12-16 and 2026-12-17. Capture timestamps and live fetch times are kept in the manifests and extracted-text headers. Live status was checked with `curl` and HTTP requests. Only BattleTech, MechWarrior, Alpha Strike and related material was kept; Star Trek, Star Wars, D&D and other unrelated pages were skipped. For the 2026-12-17 fan-content pass, two fan PDFs from CBT Italia were saved and every fan work has creator attribution in `data/fan_content.csv`. For the 2026-12-17 alternate-universe, faction, mercenary and RPG pass, live static copies were taken from GeoCities.ws, The Battletech Memorial, Antian, The Zhukov AU and BattleBunker, and Wayback copies were taken for dead sites. On 2026-11-24 the Solaris7.com forum was scraped live before its root went dead; that scrape and the 2011 unit-list captures now supply 156 Solaris7 pages and the Solaris7 author bays in the Archaeology-TRO tab.
 
 This pass continues the dead-site search beyond Geocities and textfiles.com. The existing dig in `docs/archive-org-archaeology-dig.md` already covers Pryde Rock Industries, ci-n.com, Moerdyk, Sampson and DBX Industries; those sites were not repeated here.
 
 ## Summary
 
-- **57 sites archived**, with **416 saved items** (414 HTML pages and 2 PDFs) and readable text extracts (284 live HTML copies, 2 live PDFs and 130 Wayback copies).
+- **57 sites archived**, with **427 saved items** (425 HTML pages and 2 PDFs) and readable text extracts (284 live HTML copies, 2 live PDFs and 141 Wayback copies).
 - **22 other sites checked** but not archived in this pass (active, dead with no capture, parked, repurposed, already covered, or no longer BattleTech).
 - **Old link directory and webring pass (2026-12-17):** followed old link lists (HPGnet Retrotech, LosTech Cache HPG Uplink, Old BattleTech links, btbooks.ru links, Irregulars Japan links, chapter and site link pages) and added **30 sites and 81 pages** (50 live static copies and 31 Wayback copies): 15 live static or inactive sites and 15 dead, parked or moved sites.
 - **Fan-made scenarios, factions and NPCs pass (2026-12-17):** added **53 HTML pages and 2 PDFs** from 7 already-archived sites, and catalogued **270** fan works and reference pages with creator attribution in `data/fan_content.csv`. Sites: CBT Italia, Battletech Online Sourcebook, Irregulares de Cranston Snord, Rasalhague Libre, Explorer's Column, BattleTech-Mercenaries and the Kerlin MechForce chapters.
 - **Alternate universes, new factions, mercenary units and MechWarrior RPG pass (2026-12-17):** added **9 sites and 63 pages** (live static copies from ReggNet Dark Phoenix, The Battletech Memorial, Antian, The Zhukov AU and BattleBunker; Wayback copies from the old Mercenary's Star Infoseek site, Clan Jade Falcon Nest, Mechispania and The Company Store), and catalogued **62** new fan works and reference pages (now **270** total) in `data/fan_content.csv`.
-- **Solaris7 dead-site and author-bay pass (2026-12-17):** counted Solaris7.com as dead (HTTP 404, HTTP only, HTTPS certificate error, registration 404 and mail mostly dead) and added **145 saved Solaris7 pages** (141 forum threads, 2 forum index pages and 2 old Wayback indexes). Catalogued **141 fan works by 29 authors** in `data/fan_content.csv` (now **270** total) and built **29 author bays** in the Archaeology-TRO tab. Old armory database pages are gone; the old armory index lists 478 armories by 407 owners.
+- **Solaris7 dead-site and author-bay pass (2026-12-17):** counted Solaris7.com as dead (HTTP 404, HTTP only, HTTPS certificate error, registration 404 and mail mostly dead) and added **156 new Solaris7 pages** (141 forum threads, 2 forum index pages, 1 armory index and 12 unit-list pages; 160 Solaris7 items total with the 4 older pages). Catalogued **141 fan works by 29 authors** in `data/fan_content.csv` (now **270** total) and built **29 author bays** in the Archaeology-TRO tab. Old armory database pages are gone; the old armory index lists 478 armories by 407 owners.
+- **Solaris7 custom unit list pass (2026-12-17):** fetched Wayback pages 2-12 of the old Solaris7 Unit Technical Readout (11 pages, 2011 captures) and catalogued **360 custom units** (330 new) across **22 factions** and **302 owners** in `data/solaris7_custom_units.csv`, `data/solaris7_unit_factions.csv` and `data/solaris7_unit_owners.csv`. Page 1 is the 2007 capture; the 2011 list shows 16 pages, so pages 13-16 were not fetched.
+- **Build fix (2026-12-17):** `build_archive.py` now decodes bcg3025 Shift_JIS pages with a CP932 fallback and regenerated the bcg3025 Japanese extracts that had been mojibake.
 - **Live static or inactive sites added (2026-12-17):** ISCS Map Archive (last updated 2003), LosTech Cache (last modified 2011), BattleTech Japanese Version review and Tim's BattleTech Page on OoCities, MekWars (last modified 2021, no longer maintained), TWoBT (copyright 1998-2010), MechForce Germany chapter pages (last modified 2012), BCG3025 (paused), Zabutontei Honpo (last update 2012), Mubo-mono no Chosen (content last changed 2014), Circle moreFUN (last modified 2008), the Russian sites Simonscenturia, Ural BattleTech League and RDL_NEMO, and Gag & Strait Jacket (main page 2008, wiki 2012).
 - **Dead, parked or moved sites added (2026-12-17):** Ron and Randy's LEGO MechWarrior Page, BattleTechnology Magazine, BattleMech Designer 9.7, Masterful Creations, Star League Defense Forces Mapping Agency, Imperial Dog, Ore Mekku @651, Explorer's Column, BattleTech Online Sourcebook, and old French, Swiss, Dutch, Spanish, German and Russian sites. Wayback copies were saved.
 - **Earlier in this archive:** BattleTech Universe (locked), Lords of the Battlefield (expired), Classic BattleTech old site/forum, Solaris7 (now counted dead and expanded in the 2026-12-17 pass), BattleCorps (offline since 2017), bg.battletech.com, MechWarrior 4, Austin Newberry BattleTech article, four inactive blogs, six earlier static inactive sites and the BattleTech-Mercenaries read-only forum archive.
@@ -296,6 +298,55 @@ This pass continues the dead-site search beyond Geocities and textfiles.com. The
 | solaris7 | BattleMech / Fan redesign | Wolf redesigns of Solaris 7 dueling 'mechs | Prince | `pages/solaris7/s7_thread_wolf-redesigns-of-solaris-7-dueling-mechs.html` | http://solaris7.com/thread/wolf-redesigns-of-solaris-7-dueling-mechs/ | Live 20261124175908 | The page features fan-designed BattleTech 'Mechs, specifically the Wolf Clan redesigns of the Juggernaut IIC and Koto IIC 'Mechs, including their stats, equipment, and rules. 3 posts; started 03 December 2016. |
 | solaris7 | BattleMech | Wolfhound IIC 3 | Snowjeepney | `pages/solaris7/s7_thread_wolfhound-iic-3.html` | http://solaris7.com/thread/wolfhound-iic-3/ | Live 20261124175908 | The page details the design specifications and capabilities of the Wolfhound IIC 3 battlemech, a Clan-tech variant of the Wolfhound. 2 posts; started 30 December 2018. |
 
+## Solaris7 old custom unit list (pages 1-12)
+
+360 custom units are catalogued in `data/solaris7_custom_units.csv` with unit name, faction, owner, owner profile link, members, views, reviews, posted date and original URL. Page 1 is the 2007-10-11 Wayback capture; pages 2-12 are the 2011-05-29 Wayback captures. The 2011 list shows 16 pages, so pages 13-16 are not fetched in this pass. Factions are summarised in `data/solaris7_unit_factions.csv` and owners in `data/solaris7_unit_owners.csv`.
+
+| Faction | Custom units |
+|---|---:|
+| Other Mercenary | 109 |
+| Unaffiliated | 106 |
+| Federated Suns | 35 |
+| Blood Spirit | 22 |
+| Lyran Alliance | 17 |
+| Draconis Combine | 13 |
+| Northwind Highlanders | 9 |
+| Comstar | 8 |
+| Ghost Bear | 8 |
+| Jade Falcon | 6 |
+| Free Worlds League | 4 |
+| Nova Cat | 4 |
+| Capellan Confederation | 3 |
+| Goliath Scorpion | 3 |
+| Magistracy of Canopus | 3 |
+| Coyote | 2 |
+| Eridani Light Horse | 2 |
+| Hell's Horses | 2 |
+| Cloud Cobra | 1 |
+| Diamond Shark | 1 |
+| Free Rasalhague Republic | 1 |
+| Ice Hellion | 1 |
+
+Top owners by custom-unit count (full list in `data/solaris7_unit_owners.csv`):
+
+| Owner | Custom units | Member IDs |
+|---|---:|---|
+| Sinister Dexter | 9 | 1676 |
+| Fingers Malone | 4 | 113 |
+| Warhawk | 4 | 251 |
+| Axeman89 | 3 | 144 |
+| Bri | 3 | 3507 |
+| Darkone2 | 3 | 698 |
+| greendog | 3 | 3117 |
+| Ice Hellion | 3 | 408 |
+| maxgags | 3 | 2031 |
+| Penned Dragon | 3 | 680 |
+| Renny | 3 | 1667 |
+| Thumper | 3 | 3181 |
+| truegrit | 3 | 255 |
+| Adino Ezin | 2 | 2630 |
+| Barnun | 2 | 741 |
+
 ## Archived sites
 
 | Site | URL | Live status | Archive status | Pages | Notes |
@@ -303,7 +354,7 @@ This pass continues the dead-site search beyond Geocities and textfiles.com. The
 | BattleTech Universe forum | https://www.battletechuniverse.org/ | locked (HTTP 401) | archived 2025-10-26 and 2025-11-05 | 5 | 20+ year forum with almost 29,000 posts in its round table; site locked; Wayback copy saved. |
 | Lords of the Battlefield | http://lordsofthebattlefield.com/ | parked / expired domain | archived 2001-2021 | 4 | Forum for miniatures, Mech design and tactics; news 2008-2020; domain expired; 2021 forum index and 2016 news board saved. |
 | Classic BattleTech official site and forum | http://www.classicbattletech.com/ | old domain dead; now a different live site (curl HTTP 403) | archived 2001-2010 | 3 | Fan site adopted as official in 2001; forum hacked in 2011; old 2001 site, 2008 forum index and 2010 forum archive saved. |
-| Solaris7 resource site | http://www.solaris7.com/ | dead (HTTP 404; HTTP only; HTTPS certificate error; registration and mail dead) | archived 2005-2015 and 2026-11-24 | 149 | Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory and unit indexes saved. |
+| Solaris7 resource site | http://www.solaris7.com/ | dead (HTTP 404; HTTP only; HTTPS certificate error; registration and mail dead) | archived 2005-2015 and 2026-11-24 | 160 | Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory index and unit list pages 1-12 saved (360 custom units, 22 factions, 302 owners). |
 | BattleCorps official fiction site | http://www.battlecorps.com/ | offline since 2017 | archived 2003-2016 | 3 | Official BattleTech fiction site; offline since 2017; 2003, 2004 and 2016 snapshots saved. |
 | BattleTech: The Board Game official site | http://bg.battletech.com/ | dead / no response | archived 2011 | 1 | Old official board game site; replaced by battletech.com; 2011 snapshot saved. |
 | MechWarrior 4 official site | http://www.mechwarrior4.com/ | dead / no response | archived 2002 | 1 | Old official MechWarrior 4 site; only a Flash intro page was captured. |
@@ -664,6 +715,17 @@ This pass continues the dead-site search beyond Geocities and textfiles.com. The
 | solaris7 | `pages/solaris7/s7_forum_categories_20261124.html` | Solaris7 forum categories | 20261124175908 | Live | 16226 | http://solaris7.com/category/ |
 | solaris7 | `pages/solaris7/s7_armory_list_20071011.html` | Solaris7 Armory List | 20071011163217 | Wayback | 329209 | http://www.solaris7.com/Armory/ArmoryList.asp |
 | solaris7 | `pages/solaris7/s7_unit_list_20071011.html` | Solaris7 Unit Technical Readout | 20071011163217 | Wayback | 65346 | http://www.solaris7.com/TRO/Unit/UnitList.asp |
+| solaris7 | `pages/solaris7/s7_unit_list_p2_20110529.html` | Solaris7 Unit Technical Readout - page 2 | 20110529161209 | Wayback | 28940 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=2 |
+| solaris7 | `pages/solaris7/s7_unit_list_p3_20110529.html` | Solaris7 Unit Technical Readout - page 3 | 20110529161215 | Wayback | 29015 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=3 |
+| solaris7 | `pages/solaris7/s7_unit_list_p4_20110529.html` | Solaris7 Unit Technical Readout - page 4 | 20110529161235 | Wayback | 28859 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=4 |
+| solaris7 | `pages/solaris7/s7_unit_list_p5_20110529.html` | Solaris7 Unit Technical Readout - page 5 | 20110529161241 | Wayback | 28846 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=5 |
+| solaris7 | `pages/solaris7/s7_unit_list_p6_20110529.html` | Solaris7 Unit Technical Readout - page 6 | 20110529161400 | Wayback | 29182 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=6 |
+| solaris7 | `pages/solaris7/s7_unit_list_p7_20110529.html` | Solaris7 Unit Technical Readout - page 7 | 20110529161714 | Wayback | 29073 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=7 |
+| solaris7 | `pages/solaris7/s7_unit_list_p8_20110529.html` | Solaris7 Unit Technical Readout - page 8 | 20110529161829 | Wayback | 29043 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=8 |
+| solaris7 | `pages/solaris7/s7_unit_list_p9_20110529.html` | Solaris7 Unit Technical Readout - page 9 | 20110529161846 | Wayback | 28996 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=9 |
+| solaris7 | `pages/solaris7/s7_unit_list_p10_20110529.html` | Solaris7 Unit Technical Readout - page 10 | 20110529162154 | Wayback | 28951 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=10 |
+| solaris7 | `pages/solaris7/s7_unit_list_p11_20110529.html` | Solaris7 Unit Technical Readout - page 11 | 20110529162350 | Wayback | 28884 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=11 |
+| solaris7 | `pages/solaris7/s7_unit_list_p12_20110529.html` | Solaris7 Unit Technical Readout - page 12 | 20110529162508 | Wayback | 28930 | http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=12 |
 | solaris7 | `pages/solaris7/s7_thread_101-things-i-m-no-longer-allowed-to-do-at-the-nais.html` | 101 things I'm no longer allowed to do at the NAIS | 20261124175908 | Live | 71145 | http://solaris7.com/thread/101-things-i-m-no-longer-allowed-to-do-at-the-nais/ |
 | solaris7 | `pages/solaris7/s7_thread_2-part-design-contest.html` | 2-part Design Contest | 20261124175908 | Live | 105098 | http://solaris7.com/thread/2-part-design-contest/ |
 | solaris7 | `pages/solaris7/s7_thread_3025-playing-about-in-the-mech-hanger.html` | 3025 playing about in the mech-hanger | 20261124175908 | Live | 35123 | http://solaris7.com/thread/3025-playing-about-in-the-mech-hanger/ |
@@ -931,7 +993,7 @@ This pass continues the dead-site search beyond Geocities and textfiles.com. The
 - **Scope:** selected pages only; no full forum thread crawl, no images/media and no attachments, except the two linked CBT Italia fan PDFs. All 15 fan scenario/campaign posts on Irregulares de Cranston Snord, all 10 campaign posts on Rasalhague Libre and all 12 Kerlin chapter subpages were saved.
 - **Fan-content gaps:** BattleTech-Mercenaries NPC and roster threads named on the archived front page (The 521 Pc/npc List by DNA, Aura Wings Npcs And Other C... by Arikas, Black Talon Phoenix Npc Lib... by Nobrimovir Spendlove, Paper Tigers N P C Library by Jack Jones, Lothan Lancers - Npcs by samthetrue, Gabriel by Anton Kabrinsky) have no Wayback captures; the live forum returns an empty Forum Index shell. The archived front/index pages preserve the names and links.
 - **Alternate-universe, faction, mercenary and RPG pass gaps:** The two PDF links on the archived Clan Jade Falcon pages (`snordsirregulars.pdf` and `btrhondasirregulars.pdf`) returned a GoDaddy parked HTML page in Wayback, not PDFs, so only the HTML pages were saved. The Zhukov AU sourcebook PDFs are hosted on Google Drive and were not downloaded; the site pages and links are saved. The old Mercenary's Star Infoseek site is dead; the active Mercenary's Star site at `mercs.web.fc2.com` was not archived. Antian's `old/games/mech3/mech3.html` returned HTTP 404 and was omitted. Mechispania has only one saved Wayback capture of the main page; linked posts were not captured. No dedicated BattleTech crossover site was found in this pass; crossover fan fiction lives on modern forums and fanfiction archives rather than dead standalone sites.
-- **Solaris7 gaps:** the old 478 armories by 407 owners are not recoverable; only the armory index, one example armory (Things And Stuff) and page 1 of the old unit list (30 of ~360 custom units) were saved. Forum images and attachments were not saved, and 43 chat, site-discussion, sales and test threads were left out. The 141 saved works are in the Solaris7 author bays and in `data/fan_content.csv`.
+- **Solaris7 gaps:** the old 478 armories by 407 owners are not recoverable; only the armory index and one example armory (Things And Stuff) were saved. Unit list pages 1-12 are saved (360 custom units), but the 2011 capture shows 16 pages, so pages 13-16 were not fetched. Forum images and attachments were not saved, and 43 chat, site-discussion, sales and test threads were left out. The 141 saved forum works are in the Solaris7 author bays and in `data/fan_content.csv`; the old custom units, factions and owners are in the three `solaris7_*` CSVs.
 - **Other fan-content gaps:** Fnoor's individual BOS/*.txt custom design stat files and Coast Guard ship stat file mule-q.txt were not saved; the index pages are saved. Explorer's Column chronicle posts (BT年代記 1-11) summarize canon BattleTech history rather than fan scenarios, and most have no Wayback capture; only the Event 02 scenario and report posts were saved. Zabutontei and Tarafuse keep a story index and one saved example story each, not every story.
 ## How this folder is organised
 
@@ -945,14 +1007,18 @@ This pass continues the dead-site search beyond Geocities and textfiles.com. The
 | `data/fan_content.csv` | Fan-made scenarios, factions, chapters, mercenary profiles, NPC/character pages, RPG rules and stories with creator attribution, source URL, capture timestamp and notes |
 | `data/sites.csv` | Site list with live status, archive status and notes |
 | `data/checks.csv` | Live HTTP status checks for candidate sites and blogs |
-| `data/solaris7_pages.json` | Solaris7 page and fan-content entries loaded by `build_archive.py` from the 2026-11-24 forum scrape |
+| `data/solaris7_pages.json` | Solaris7 page and fan-content entries loaded by `build_archive.py` from the forum scrape and old Wayback indexes |
+| `data/solaris7_custom_units.csv` | Old Solaris7 custom units from Unit Technical Readout pages 1-12 with faction, owner, owner link, stats and original URL |
+| `data/solaris7_unit_factions.csv` | Solaris7 custom unit counts by faction |
+| `data/solaris7_unit_owners.csv` | Solaris7 custom unit counts by owner with member IDs, profile links and list pages |
 | `data/build_archive.py` | Script that builds extracts and CSV manifests from the raw pages |
 | `data/build_report.py` | Script that builds this README from the CSV manifests |
 
 ## Validation
 
-- All 416 saved items exist under `pages/` and match the byte sizes in `data/manifest_pages.csv`.
-- All 416 extracted text files exist under `extracted/pages/` and match the paths in `data/manifest_pages.csv`.
+- All 427 saved items exist under `pages/` and match the byte sizes in `data/manifest_pages.csv`.
+- All 427 extracted text files exist under `extracted/pages/` and match the paths in `data/manifest_pages.csv`.
 - All 57 per-site combined extracts exist under `extracted/`.
 - All 79 site rows and 97 check rows are present in `data/sites.csv` and `data/checks.csv`.
 - All 270 fan-content rows reference saved items in `data/manifest_pages.csv` and are present in `data/fan_content.csv`.
+- All 360 Solaris7 custom units are in `data/solaris7_custom_units.csv`, with 22 factions and 302 owners in the summary CSVs.

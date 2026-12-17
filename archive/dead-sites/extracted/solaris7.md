@@ -6720,6 +6720,3116 @@ Solaris7.com to use such names, logos, artwork, marks and/or any written materia
 does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
 http://www.milonic.com
 
+## Solaris7 Unit Technical Readout - page 2
+
+- Local file: `pages/solaris7/s7_unit_list_p2_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=2
+- Wayback capture: 20110529161209
+
+|
+|
+FedSunsFan @ 09:12:05
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+Clan Hitori |
+Unaffiliated |
+Sanada Kyo |
+0 |
+135 |
+0 |
+10/20/2004 |
+Prometheus Fire |
+Unaffiliated |
+Prometheus Fire |
+0 |
+165 |
+0 |
+10/23/2004 |
+Blood Wolves |
+Unaffiliated |
+DragonSlayer |
+0 |
+117 |
+0 |
+11/8/2004 |
+Shadow Nytes |
+Unaffiliated |
+Wraeth Nytes |
+0 |
+125 |
+0 |
+1/10/2005 |
+Mahalley's Marauders. |
+Unaffiliated |
+ZeusMaster |
+0 |
+146 |
+0 |
+1/22/2005 |
+L.E.G.I.O.N. |
+Unaffiliated |
+Blitz |
+0 |
+142 |
+0 |
+2/20/2005 |
+Clan Hades Devils(Revised) |
+Unaffiliated |
+Bongfu |
+2 |
+152 |
+0 |
+2/22/2005 |
+Daconian Enterprises Unique Designs |
+Unaffiliated |
+Shwagpo |
+2 |
+134 |
+0 |
+3/12/2005 |
+The First Clansmen |
+Unaffiliated |
+Highland Lad |
+0 |
+121 |
+0 |
+4/2/2005 |
+The Fighting 42nd |
+Unaffiliated |
+Orcus |
+0 |
+130 |
+0 |
+4/12/2005 |
+The Divine Seven |
+Unaffiliated |
+Krauss The Vile |
+0 |
+97 |
+0 |
+5/5/2005 |
+Hammer's Slammers |
+Unaffiliated |
+Cerberus |
+0 |
+198 |
+0 |
+5/26/2005 |
+The Hauraki Regiment |
+Unaffiliated |
+hauriki playtime 6 |
+0 |
+123 |
+0 |
+8/11/2005 |
+Hell's Dogs |
+Unaffiliated |
+Seph |
+1 |
+405 |
+0 |
+8/21/2005 |
+Yinaglaasi |
+Unaffiliated |
+Skunk |
+0 |
+146 |
+0 |
+8/25/2005 |
+first armor division |
+Unaffiliated |
+bloody_demongo |
+0 |
+136 |
+0 |
+8/26/2005 |
+Aisu-Kuge |
+Unaffiliated |
+Lord Death |
+0 |
+121 |
+0 |
+9/4/2005 |
+Clan Grey Bounder |
+Unaffiliated |
+Adino Ezin |
+0 |
+125 |
+0 |
+10/4/2005 |
+Reposessed |
+Unaffiliated |
+Autumn to Ashes |
+0 |
+115 |
+0 |
+10/7/2005 |
+Dral'Undural Chaur |
+Unaffiliated |
+the Darksaber Project |
+0 |
+128 |
+0 |
+10/18/2005 |
+Storm Seekers |
+Unaffiliated |
+LoneDragoon |
+0 |
+142 |
+0 |
+10/22/2005 |
+Fallen Pride |
+Unaffiliated |
+Lions Fury |
+0 |
+121 |
+0 |
+10/30/2005 |
+Ghost Jaguars |
+Unaffiliated |
+Nejaa Halcyon |
+0 |
+140 |
+0 |
+11/9/2005 |
+test 01 |
+Unaffiliated |
+kaliban |
+0 |
+111 |
+0 |
+11/13/2005 |
+The Four Horse of Apoclypose |
+Unaffiliated |
+Lorado |
+0 |
+125 |
+0 |
+11/30/2005 |
+First Encounter Assault Reconnaissance |
+Unaffiliated |
+Spectre |
+0 |
+439 |
+0 |
+12/4/2005 |
+Killer Bees |
+Unaffiliated |
+Ogre |
+0 |
+120 |
+0 |
+12/26/2005 |
+Forgotten Rabble |
+Unaffiliated |
+Penned Dragon |
+0 |
+165 |
+0 |
+12/26/2005 |
+Karkata Militia |
+Unaffiliated |
+truegrit |
+0 |
+102 |
+0 |
+12/26/2005 |
+Mon Deed Thun |
+Unaffiliated |
+Penned Dragon |
+0 |
+109 |
+0 |
+1/1/2006 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 3
+
+- Local file: `pages/solaris7/s7_unit_list_p3_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=3
+- Wayback capture: 20110529161215
+
+|
+|
+FedSunsFan @ 09:12:05
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+The Call of the Cthulhu |
+Unaffiliated |
+Quicksilver {Cthulhu} |
+0 |
+101 |
+0 |
+2/12/2006 |
+The Fleet of Affiliates |
+Unaffiliated |
+Ravager-2-7 |
+0 |
+104 |
+0 |
+2/26/2006 |
+Nanking Defence Force |
+Unaffiliated |
+The Falcon |
+0 |
+82 |
+0 |
+3/28/2006 |
+Delenn Air Cavalry |
+Unaffiliated |
+.Dragon |
+0 |
+197 |
+0 |
+4/15/2006 |
+USPD |
+Unaffiliated |
+Major Kramer |
+0 |
+119 |
+1 |
+4/24/2006 |
+Local 201st United Mine Workers Defense Force |
+Unaffiliated |
+Warhawk |
+9 |
+185 |
+1 |
+5/1/2006 |
+Delenn's Angry Miners |
+Unaffiliated |
+Orochi Cavalcanti |
+46 |
+374 |
+0 |
+5/5/2006 |
+pattison armory militia |
+Unaffiliated |
+cavalier |
+0 |
+86 |
+0 |
+5/6/2006 |
+Greendogs Home Guard of Tharkad |
+Unaffiliated |
+greendog |
+5 |
+164 |
+2 |
+6/10/2006 |
+Avalanche |
+Unaffiliated |
+Vincent |
+0 |
+92 |
+0 |
+6/20/2006 |
+calipso |
+Unaffiliated |
+delimber |
+0 |
+76 |
+0 |
+8/17/2006 |
+Sarah's Slammers Mercenary Company |
+Unaffiliated |
+JavaEnabled |
+24 |
+696 |
+0 |
+8/22/2006 |
+Brook's Destroyers |
+Unaffiliated |
+Wolfpack 6 |
+0 |
+116 |
+0 |
+9/7/2006 |
+Drask's Den Freedom Fighters |
+Unaffiliated |
+Drax |
+0 |
+164 |
+0 |
+10/3/2006 |
+White Star Combined Arms Team |
+Unaffiliated |
+Vickers |
+0 |
+131 |
+0 |
+1/3/2007 |
+Clan Storm Tiger |
+Unaffiliated |
+SulliMike23 |
+0 |
+151 |
+0 |
+2/10/2007 |
+Knights of Steiner-Davion |
+Unaffiliated |
+Bri |
+0 |
+96 |
+0 |
+3/13/2007 |
+Shadow Wolf |
+Unaffiliated |
+demonjaymz |
+0 |
+116 |
+0 |
+6/6/2007 |
+Snow Fox Marauders |
+Unaffiliated |
+StarColonel |
+1 |
+70 |
+0 |
+9/20/2007 |
+Giddeon Self Defense Force |
+Unaffiliated |
+Firebat990 |
+1 |
+60 |
+0 |
+11/19/2007 |
+2nd Texas Guards |
+Unaffiliated |
+War God |
+0 |
+48 |
+0 |
+12/10/2007 |
+40th Chaos Forge Regulars |
+Unaffiliated |
+Prince of Darkness |
+0 |
+80 |
+0 |
+1/7/2008 |
+Skye Underground |
+Unaffiliated |
+wellssh |
+0 |
+66 |
+0 |
+3/23/2008 |
+Skylor's Strikers |
+Unaffiliated |
+R3V3NAN7 |
+1 |
+50 |
+0 |
+6/18/2008 |
+Mystic Knights Mercenary |
+Unaffiliated |
+Mowee |
+0 |
+71 |
+0 |
+9/4/2008 |
+Centurion |
+Unaffiliated |
+Valiant 1 |
+0 |
+204 |
+0 |
+10/30/2008 |
+The Golden Horde |
+Unaffiliated |
+Foxcoon |
+0 |
+80 |
+2 |
+12/14/2008 |
+Buck's Black Lightning |
+Unaffiliated |
+Aracnid |
+0 |
+61 |
+0 |
+12/23/2008 |
+BLack Tiger Stables |
+Unaffiliated |
+Black Tiger |
+0 |
+45 |
+0 |
+1/26/2009 |
+Dreadnought Battlecorps |
+Unaffiliated |
+Shuriken |
+0 |
+59 |
+0 |
+2/16/2009 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 4
+
+- Local file: `pages/solaris7/s7_unit_list_p4_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=4
+- Wayback capture: 20110529161235
+
+|
+|
+FedSunsFan @ 09:12:05
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+Firefalcons |
+Unaffiliated |
+Treppe |
+0 |
+45 |
+0 |
+5/20/2009 |
+Black Striders |
+Unaffiliated |
+The Falcon |
+0 |
+23 |
+0 |
+6/12/2009 |
+Phoenix Rising |
+Unaffiliated |
+Greywolf79 |
+0 |
+18 |
+0 |
+8/7/2009 |
+Jack Rabbit's Voulfhounds |
+Unaffiliated |
+Conamin |
+0 |
+21 |
+0 |
+9/12/2009 |
+The Forgotten Ones |
+Unaffiliated |
+serack |
+185 |
+381 |
+0 |
+9/17/2009 |
+Rote Dämmerung |
+Unaffiliated |
+Trap |
+0 |
+26 |
+0 |
+9/30/2009 |
+B=U=L=L |
+Unaffiliated |
+juicyman |
+0 |
+22 |
+0 |
+10/3/2009 |
+Sovereign |
+Unaffiliated |
+elitewolverine |
+0 |
+15 |
+0 |
+10/7/2009 |
+Karst Industries' Security Squadron |
+Unaffiliated |
+DeadFish |
+0 |
+39 |
+0 |
+12/26/2009 |
+Fire Bugs |
+Unaffiliated |
+Samak |
+0 |
+59 |
+4 |
+4/20/2010 |
+Lioness Combat Tean |
+Unaffiliated |
+JPArbiter |
+0 |
+19 |
+0 |
+6/29/2010 |
+Piotrowski's Predators |
+Unaffiliated |
+Klinktastic |
+0 |
+33 |
+0 |
+7/18/2010 |
+Daniel's Avengers |
+Unaffiliated |
+wolfcannon |
+0 |
+28 |
+0 |
+9/7/2010 |
+Regulators |
+Unaffiliated |
+Jdubb |
+0 |
+14 |
+0 |
+11/2/2010 |
+16th Battle Cluster "Litany Against Fear" |
+Unaffiliated |
+Nova Captain Daniel |
+0 |
+21 |
+0 |
+1/17/2011 |
+1st Royal Dreadnought Battle Fleet |
+Unaffiliated |
+Corsair_SG |
+0 |
+26 |
+0 |
+2/11/2011 |
+Blunt Demoliser |
+Blood Spirit |
+Bluntman8 |
+0 |
+111 |
+0 |
+4/28/2004 |
+EINHERJAR |
+Blood Spirit |
+Trent Ward |
+0 |
+137 |
+0 |
+6/22/2004 |
+azul fangs |
+Blood Spirit |
+Frenzy |
+0 |
+82 |
+0 |
+10/6/2004 |
+azul fangs |
+Blood Spirit |
+Frenzy |
+0 |
+85 |
+0 |
+10/6/2004 |
+blood sprit |
+Blood Spirit |
+maxgags |
+0 |
+94 |
+0 |
+11/11/2004 |
+baby ra |
+Blood Spirit |
+fbn |
+0 |
+99 |
+1 |
+2/3/2005 |
+brutus master |
+Blood Spirit |
+brutus |
+0 |
+79 |
+0 |
+3/11/2005 |
+brutus |
+Blood Spirit |
+brutus |
+0 |
+89 |
+0 |
+3/12/2005 |
+22nd Special Aerospace Service |
+Blood Spirit |
+TheQuestionMan |
+0 |
+112 |
+0 |
+7/10/2005 |
+Blood Lust |
+Blood Spirit |
+Anubis447 |
+0 |
+93 |
+0 |
+10/9/2005 |
+the F U |
+Blood Spirit |
+mohawk man |
+0 |
+90 |
+1 |
+3/19/2006 |
+dido |
+Blood Spirit |
+el caballero de las sombras |
+0 |
+89 |
+0 |
+5/13/2006 |
+dido |
+Blood Spirit |
+el caballero de las sombras |
+0 |
+76 |
+0 |
+6/2/2006 |
+Southland Cooperative |
+Blood Spirit |
+truegrit |
+0 |
+135 |
+1 |
+7/16/2006 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 5
+
+- Local file: `pages/solaris7/s7_unit_list_p5_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=5
+- Wayback capture: 20110529161241
+
+|
+|
+FedSunsFan @ 09:12:05
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+Dark Angels Mercenary RCT |
+Blood Spirit |
+Arch Angel |
+0 |
+167 |
+0 |
+11/12/2006 |
+Forsaken |
+Blood Spirit |
+Einherjar |
+16 |
+239 |
+2 |
+12/19/2006 |
+Doomsday |
+Blood Spirit |
+Deathdealer |
+0 |
+73 |
+0 |
+3/10/2007 |
+astaroth666 |
+Blood Spirit |
+astaroth666 |
+0 |
+111 |
+0 |
+4/15/2007 |
+Dead Moon D-M91 |
+Blood Spirit |
+Lazy |
+0 |
+137 |
+0 |
+5/2/2007 |
+21st Iron Legion |
+Blood Spirit |
+Klaive |
+0 |
+54 |
+0 |
+7/1/2008 |
+Small Dragon |
+Blood Spirit |
+Cichy_24 |
+0 |
+63 |
+0 |
+8/22/2008 |
+The Spirit Legion-138th. Striker Cluster |
+Blood Spirit |
+DarkWraithZ |
+0 |
+63 |
+2 |
+1/23/2009 |
+Westerhand Scimitars |
+Capellan Confederation |
+OdMagnus |
+55 |
+704 |
+2 |
+4/22/2004 |
+Vulcan's Vulpines |
+Capellan Confederation |
+vulpine |
+0 |
+135 |
+0 |
+2/9/2007 |
+1st Elite Guard |
+Capellan Confederation |
+JoeBlak |
+0 |
+88 |
+0 |
+8/19/2007 |
+blah |
+Cloud Cobra |
+clanzealot6 |
+0 |
+49 |
+0 |
+8/3/2007 |
+Aleck's Star Riders |
+Comstar |
+NightStalkerX |
+8 |
+257 |
+3 |
+4/4/2004 |
+metal rage |
+Comstar |
+wirefire |
+0 |
+108 |
+0 |
+6/7/2004 |
+Terran Navy |
+Comstar |
+Axeman89 |
+0 |
+99 |
+0 |
+8/26/2004 |
+Overlord |
+Comstar |
+Kiria |
+0 |
+95 |
+0 |
+11/3/2004 |
+1ST Storm guards |
+Comstar |
+wraith leader |
+9 |
+147 |
+0 |
+12/2/2004 |
+Renegade Militia |
+Comstar |
+Renegade |
+0 |
+78 |
+0 |
+12/12/2004 |
+8th Army V-pi: Stern Defiance |
+Comstar |
+M9 |
+7 |
+140 |
+1 |
+2/8/2005 |
+Gedion Ranger Corps |
+Comstar |
+Firebat990 |
+2 |
+91 |
+0 |
+2/24/2006 |
+32nd Battle Cluster |
+Coyote |
+LsN |
+0 |
+89 |
+0 |
+7/8/2005 |
+77th Star Crushers |
+Coyote |
+TransFAN92 |
+0 |
+80 |
+0 |
+10/22/2005 |
+diamond shark |
+Diamond Shark |
+maxgags |
+0 |
+75 |
+1 |
+11/11/2004 |
+Fort Box Lancers |
+Draconis Combine |
+Griffon1-1 |
+0 |
+82 |
+0 |
+6/20/2004 |
+Celtas |
+Draconis Combine |
+Auir |
+0 |
+85 |
+0 |
+9/22/2004 |
+Zion's Claw |
+Draconis Combine |
+hydra-429 |
+0 |
+124 |
+0 |
+1/19/2005 |
+Kester's Anubites |
+Draconis Combine |
+the Pharaoh |
+0 |
+108 |
+0 |
+5/27/2005 |
+38th Dieron Regulars |
+Draconis Combine |
+Darkone2 |
+191 |
+1148 |
+0 |
+6/22/2005 |
+Death Blossom Company |
+Draconis Combine |
+Zouave |
+0 |
+77 |
+0 |
+7/1/2005 |
+Mikuro Takashi |
+Draconis Combine |
+Tornado |
+0 |
+60 |
+0 |
+10/7/2005 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 6
+
+- Local file: `pages/solaris7/s7_unit_list_p6_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=6
+- Wayback capture: 20110529161400
+
+|
+|
+FedSunsFan @ 09:12:49
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+Ryugu-Yon Division (5th Dragon’s Court) - 3025 |
+Draconis Combine |
+Fingers Malone |
+0 |
+141 |
+0 |
+12/23/2005 |
+Shiro's Wyverns |
+Draconis Combine |
+Nova_Wolf |
+0 |
+104 |
+0 |
+12/23/2005 |
+Second Suns - 3025 |
+Draconis Combine |
+Fingers Malone |
+0 |
+105 |
+0 |
+3/9/2006 |
+The Mist Dragons |
+Draconis Combine |
+Konehead677 |
+0 |
+17 |
+0 |
+8/8/2009 |
+Crimson Lancers |
+Draconis Combine |
+Takaun |
+0 |
+24 |
+0 |
+8/13/2009 |
+Reimei Draconis Veteran/Elite private reserve army |
+Draconis Combine |
+Reimei |
+0 |
+44 |
+0 |
+1/21/2010 |
+Chaon |
+Eridani Light Horse |
+Kryorge |
+0 |
+69 |
+0 |
+12/14/2004 |
+CDNK |
+Eridani Light Horse |
+card1234 |
+0 |
+141 |
+0 |
+2/3/2007 |
+1st Federated Suns Armored Calvary Regiment |
+Federated Suns |
+The Ace |
+0 |
+108 |
+0 |
+3/30/2004 |
+Davion Heavy Guards: Strength of the Davions |
+Federated Suns |
+Anubis |
+0 |
+121 |
+1 |
+3/31/2004 |
+33rd Shadow Cats |
+Federated Suns |
+Mugsy |
+0 |
+96 |
+0 |
+4/9/2004 |
+The Iron Axe Brigade |
+Federated Suns |
+Mercer |
+0 |
+92 |
+0 |
+4/16/2004 |
+1st Battalion of the 1st Mobile Infantry Regiment |
+Federated Suns |
+Sinister Dexter |
+0 |
+167 |
+2 |
+9/6/2004 |
+The Dopplegangers |
+Federated Suns |
+Lord Cain |
+0 |
+112 |
+1 |
+9/13/2004 |
+Ticonderoga Boys |
+Federated Suns |
+Knave |
+0 |
+77 |
+0 |
+10/26/2004 |
+Federated Suns MC Unit |
+Federated Suns |
+LT.Col Beatty |
+0 |
+62 |
+0 |
+11/5/2004 |
+73rd Lost Bttn |
+Federated Suns |
+Lochnivar |
+0 |
+70 |
+0 |
+2/14/2005 |
+The War Wolves |
+Federated Suns |
+WarWolfOne |
+0 |
+128 |
+0 |
+2/18/2005 |
+1st Legionnaires |
+Federated Suns |
+Kornel Marcel Butkis |
+0 |
+74 |
+0 |
+4/12/2005 |
+1st Chesterton Fusiliers |
+Federated Suns |
+Simon1081 |
+0 |
+87 |
+0 |
+5/7/2005 |
+The Chosen Men (independent action lance, 95th Rifles) |
+Federated Suns |
+Sinister Dexter |
+0 |
+115 |
+1 |
+5/16/2005 |
+The Allentown Rangers |
+Federated Suns |
+Zenigata |
+12 |
+154 |
+0 |
+6/29/2005 |
+1st Davion Royal Guard |
+Federated Suns |
+Davion Guard |
+0 |
+88 |
+0 |
+7/5/2005 |
+Swords of Light |
+Federated Suns |
+phsykohawk |
+0 |
+72 |
+0 |
+7/13/2005 |
+First Princess' Own Crusis Rangers |
+Federated Suns |
+Challenger |
+5 |
+506 |
+0 |
+7/18/2005 |
+Dark Angels |
+Federated Suns |
+Fingers Malone |
+0 |
+202 |
+2 |
+9/7/2005 |
+1st Davion Guard: Smackers Lance |
+Federated Suns |
+Pingor |
+0 |
+104 |
+0 |
+11/6/2005 |
+Black Cats Mercenaries |
+Federated Suns |
+Shadowcat |
+0 |
+65 |
+0 |
+11/8/2005 |
+501st Blitzers |
+Federated Suns |
+Wolf 8 |
+0 |
+102 |
+0 |
+11/13/2005 |
+Black's Ace's |
+Federated Suns |
+Koolaide |
+0 |
+60 |
+0 |
+12/9/2005 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 7
+
+- Local file: `pages/solaris7/s7_unit_list_p7_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=7
+- Wayback capture: 20110529161714
+
+|
+|
+FedSunsFan @ 09:14:23
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+7th Armoured Brigade (Desert Rats) - 3025 |
+Federated Suns |
+Fingers Malone |
+0 |
+148 |
+0 |
+12/23/2005 |
+Chosen Men (3067) Independent action Lance, 95th Rifles, CMM |
+Federated Suns |
+Sinister Dexter |
+0 |
+282 |
+0 |
+12/26/2005 |
+Connolly's Raiders |
+Federated Suns |
+Chef |
+0 |
+64 |
+0 |
+1/18/2006 |
+OVER LORD UNION |
+Federated Suns |
+MECHTECH |
+0 |
+92 |
+2 |
+12/20/2006 |
+New Avalon Avengers |
+Federated Suns |
+Sinister Dexter |
+0 |
+107 |
+0 |
+12/26/2006 |
+Knights of Steiner-Davion (KOSD) |
+Federated Suns |
+Bri |
+0 |
+56 |
+0 |
+3/21/2007 |
+Nock Heavy Engineering Militia |
+Federated Suns |
+Sinister Dexter |
+0 |
+61 |
+0 |
+8/10/2007 |
+Knights of Avalon |
+Federated Suns |
+Solon |
+1 |
+84 |
+0 |
+1/3/2009 |
+Hoosiers light |
+Federated Suns |
+ghostrider11 |
+0 |
+41 |
+0 |
+3/1/2009 |
+Arachnid |
+Federated Suns |
+D-Back |
+0 |
+33 |
+0 |
+5/28/2009 |
+677 |
+Federated Suns |
+Konehead677 |
+0 |
+31 |
+0 |
+6/14/2009 |
+Iron Horse Compaines |
+Federated Suns |
+tikihunter |
+0 |
+47 |
+0 |
+1/7/2010 |
+The Walking Mountains |
+Federated Suns |
+Khyron |
+0 |
+36 |
+0 |
+5/16/2010 |
+trees unit |
+Free Rasalhague Republic |
+blah |
+0 |
+75 |
+0 |
+3/5/2006 |
+Huaman Chung |
+Free Worlds League |
+YeshuaAgapao |
+0 |
+63 |
+0 |
+9/16/2007 |
+19th Marik Militia |
+Free Worlds League |
+Shin Fenris |
+0 |
+33 |
+0 |
+1/16/2009 |
+1st Dixie Heavy Cavalry |
+Free Worlds League |
+Isamu |
+0 |
+28 |
+0 |
+11/6/2009 |
+Darks Nightmares |
+Free Worlds League |
+Saracen Moor |
+9 |
+36 |
+0 |
+11/12/2009 |
+Claws of the Kodiak Trinary |
+Ghost Bear |
+Sinister Dexter |
+0 |
+171 |
+2 |
+6/1/2004 |
+8th Bear Guards, Beta Galaxy |
+Ghost Bear |
+Renny |
+0 |
+57 |
+0 |
+6/7/2004 |
+28th Bear Guards-Delta Galaxy |
+Ghost Bear |
+André |
+5 |
+132 |
+0 |
+6/28/2004 |
+Shadowfang Galaxy |
+Ghost Bear |
+Shadowfang |
+0 |
+56 |
+0 |
+1/20/2006 |
+8th Bear Guard |
+Ghost Bear |
+Renny |
+0 |
+85 |
+0 |
+7/10/2007 |
+321st Alpha Galaxy; Dire Claws |
+Ghost Bear |
+Weapon X |
+0 |
+39 |
+0 |
+1/3/2008 |
+172nd Striker Trinary |
+Ghost Bear |
+Nova Captain Daniel |
+0 |
+51 |
+0 |
+11/12/2008 |
+Bearclaw Galaxy |
+Ghost Bear |
+Bulldog21 |
+0 |
+28 |
+0 |
+11/12/2009 |
+stingers tip |
+Goliath Scorpion |
+SIC~red sea |
+0 |
+67 |
+0 |
+7/31/2004 |
+The Ebon Hand |
+Goliath Scorpion |
+NPettinato |
+0 |
+50 |
+0 |
+6/3/2009 |
+samuraininjaz |
+Goliath Scorpion |
+Gilmacho27 |
+0 |
+19 |
+0 |
+10/12/2010 |
+"Dirty"Joe Dillon |
+Hell's Horses |
+git er done |
+0 |
+65 |
+0 |
+1/8/2005 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 8
+
+- Local file: `pages/solaris7/s7_unit_list_p8_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=8
+- Wayback capture: 20110529161829
+
+|
+|
+FedSunsFan @ 09:14:23
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+75th battlemech Trinary |
+Hell's Horses |
+Valen |
+5 |
+68 |
+0 |
+5/1/2005 |
+The Black Wolves |
+Ice Hellion |
+Black Wolf |
+1 |
+110 |
+1 |
+9/6/2006 |
+13th Talon Cluster |
+Jade Falcon |
+Quetzalcoatl |
+65 |
+556 |
+4 |
+3/25/2004 |
+Jade Star |
+Jade Falcon |
+Crazie General |
+0 |
+55 |
+0 |
+3/26/2004 |
+Zeraphims |
+Jade Falcon |
+VenoM |
+1 |
+86 |
+0 |
+6/23/2004 |
+sergernt falcon |
+Jade Falcon |
+maxgags |
+0 |
+58 |
+0 |
+11/11/2004 |
+17th Falcon Guards (Hazen's Talons) |
+Jade Falcon |
+Jade Falcon |
+0 |
+44 |
+0 |
+3/15/2005 |
+Clone Task Force |
+Jade Falcon |
+Clone Commander |
+0 |
+92 |
+1 |
+1/19/2006 |
+Semus' Slayers |
+Lyran Alliance |
+Khan Semus |
+1 |
+97 |
+1 |
+3/29/2004 |
+The Meat Wagon |
+Lyran Alliance |
+Raekwon |
+0 |
+66 |
+0 |
+5/7/2004 |
+Golioth L-24 |
+Lyran Alliance |
+Raekwon |
+0 |
+56 |
+0 |
+5/7/2004 |
+102nd (Royal) Battlemech Regiment (Iron Grays) |
+Lyran Alliance |
+Darkone2 |
+604 |
+3597 |
+3 |
+7/31/2004 |
+Wild Cats |
+Lyran Alliance |
+Squadron Leader |
+0 |
+88 |
+0 |
+10/9/2004 |
+2877 holdout rearguard div |
+Lyran Alliance |
+scrapman |
+0 |
+66 |
+0 |
+11/1/2004 |
+The Peasant's Irregulars |
+Lyran Alliance |
+Peasantruler |
+0 |
+60 |
+0 |
+12/21/2004 |
+meck series 4 |
+Lyran Alliance |
+alpha gunner |
+0 |
+94 |
+0 |
+1/27/2005 |
+19th Arcturan Guards |
+Lyran Alliance |
+Casper19th |
+0 |
+70 |
+0 |
+2/5/2005 |
+37th Lyran Guard |
+Lyran Alliance |
+lyran37 |
+0 |
+212 |
+0 |
+4/28/2005 |
+Lyran Intelligence Corps Regiment |
+Lyran Alliance |
+Darkone2 |
+24 |
+269 |
+0 |
+5/7/2006 |
+FrostHound protectorate |
+Lyran Alliance |
+StarColonel |
+9 |
+87 |
+0 |
+3/21/2007 |
+Bob's Bandits |
+Lyran Alliance |
+MajorTom |
+12 |
+185 |
+0 |
+3/27/2007 |
+207th NightStalkers |
+Lyran Alliance |
+Star Captain Frode |
+0 |
+67 |
+0 |
+3/29/2007 |
+739th Heavy Cavalry |
+Lyran Alliance |
+War God |
+16 |
+121 |
+0 |
+12/16/2007 |
+Doom Sayers |
+Lyran Alliance |
+Grimnahr |
+0 |
+48 |
+1 |
+5/2/2010 |
+Skye Irregulars |
+Lyran Alliance |
+wellssh |
+0 |
+29 |
+0 |
+5/11/2010 |
+Bileygr's Kampfgruppen |
+Magistracy of Canopus |
+Ice Hellion |
+12 |
+467 |
+5 |
+4/25/2004 |
+127th Cavalry Division |
+Magistracy of Canopus |
+Nudge |
+0 |
+80 |
+0 |
+5/22/2008 |
+Harlequin's Heretics |
+Magistracy of Canopus |
+Maverick |
+0 |
+42 |
+1 |
+11/6/2010 |
+1st Tara Irregulars |
+Northwind Highlanders |
+Sinister Dexter |
+0 |
+102 |
+2 |
+5/13/2004 |
+Mech Fire Drone |
+Northwind Highlanders |
+-=][F.S.V][=- |
+0 |
+59 |
+0 |
+11/3/2004 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 9
+
+- Local file: `pages/solaris7/s7_unit_list_p9_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=9
+- Wayback capture: 20110529161846
+
+|
+|
+FedSunsFan @ 09:14:23
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+Rogue @ 08:50:28
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+Northwind's Shield |
+Northwind Highlanders |
+TDS |
+0 |
+70 |
+0 |
+4/22/2005 |
+Dripping_Phlegms |
+Northwind Highlanders |
+Virgin @ 37 |
+0 |
+98 |
+0 |
+5/27/2005 |
+Merksirre |
+Northwind Highlanders |
+traderdave |
+0 |
+60 |
+0 |
+8/23/2005 |
+Organized Chaos |
+Northwind Highlanders |
+Bard |
+0 |
+66 |
+0 |
+10/27/2005 |
+HIC 42nd Highlander Brigade |
+Northwind Highlanders |
+Loc |
+0 |
+73 |
+0 |
+3/2/2006 |
+Republican Guards |
+Northwind Highlanders |
+Queek One-Eye |
+0 |
+48 |
+0 |
+9/30/2007 |
+Cumbrian Border Reivers |
+Northwind Highlanders |
+Cumbrian Reivers |
+0 |
+25 |
+0 |
+12/16/2009 |
+NCSO 1st Division |
+Nova Cat |
+Wolfenstein |
+0 |
+69 |
+0 |
+9/7/2004 |
+Ant |
+Nova Cat |
+Paladin86395 |
+0 |
+52 |
+0 |
+3/4/2005 |
+ghost assassins |
+Nova Cat |
+ghosts |
+0 |
+54 |
+0 |
+11/10/2005 |
+Claw of Eternity |
+Nova Cat |
+Torch |
+1 |
+84 |
+0 |
+5/5/2006 |
+Sunburst Lancers |
+Other Mercenary |
+Skyhigh |
+10 |
+240 |
+2 |
+2/11/2004 |
+New Earth Dragons |
+Other Mercenary |
+Gilbane |
+0 |
+72 |
+0 |
+3/22/2004 |
+Anger LTD |
+Other Mercenary |
+Taurian Bull |
+34 |
+199 |
+1 |
+3/25/2004 |
+Kell Hound's 11th century |
+Other Mercenary |
+Rize Allard |
+0 |
+82 |
+0 |
+3/25/2004 |
+Death's Own Hussars |
+Other Mercenary |
+Havoc |
+0 |
+67 |
+0 |
+3/26/2004 |
+Free Rasalhague Kavalrists |
+Other Mercenary |
+Isamu Gaarder |
+0 |
+76 |
+0 |
+3/26/2004 |
+Jason's Dragons |
+Other Mercenary |
+SSgt. jason Michaels |
+0 |
+57 |
+0 |
+3/27/2004 |
+Red Oktober Strike Corps |
+Other Mercenary |
+WildWeasel |
+0 |
+95 |
+0 |
+3/27/2004 |
+Navajo Rattlers |
+Other Mercenary |
+navajo brave |
+0 |
+78 |
+0 |
+3/27/2004 |
+Hawkes' Heavies |
+Other Mercenary |
+Sturm-Krahe |
+0 |
+121 |
+1 |
+4/2/2004 |
+Vinny's Vengeance |
+Other Mercenary |
+Vinny the Quick |
+0 |
+93 |
+0 |
+4/3/2004 |
+Darkkender's Legionaire's |
+Other Mercenary |
+Darkkender |
+1 |
+76 |
+0 |
+4/4/2004 |
+The Wild Dogs/Steel Dogs |
+Other Mercenary |
+Thom |
+0 |
+142 |
+1 |
+4/4/2004 |
+J.T.'s LRRPs |
+Other Mercenary |
+Chur |
+0 |
+66 |
+0 |
+4/5/2004 |
+22nd Armored Cavalry |
+Other Mercenary |
+Warhawk |
+84 |
+509 |
+1 |
+4/12/2004 |
+Stormriders of Fate |
+Other Mercenary |
+Warhawk |
+48 |
+484 |
+2 |
+4/26/2004 |
+Death's Head Legion |
+Other Mercenary |
+Dark Vampire |
+13 |
+472 |
+0 |
+4/27/2004 |
+Sun Downers |
+Other Mercenary |
+Rabid Foxes |
+0 |
+73 |
+0 |
+5/10/2004 |
+Kerenski's Buccaneers |
+Other Mercenary |
+MEchWarrior |
+0 |
+64 |
+0 |
+5/10/2004 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 10
+
+- Local file: `pages/solaris7/s7_unit_list_p10_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=10
+- Wayback capture: 20110529162154
+
+|
+|
+FedSunsFan @ 09:14:23
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+The Black Novas =Assault Lance= |
+Other Mercenary |
+Gambit |
+0 |
+59 |
+0 |
+5/17/2004 |
+Grimm Reapers |
+Other Mercenary |
+Black Adder |
+0 |
+174 |
+2 |
+5/18/2004 |
+Barrets Black Wolves |
+Other Mercenary |
+Barnun |
+0 |
+64 |
+0 |
+5/19/2004 |
+Jackson's Jackels |
+Other Mercenary |
+Barnun |
+0 |
+53 |
+0 |
+5/19/2004 |
+Mists of Deception |
+Other Mercenary |
+Goranagor |
+0 |
+45 |
+0 |
+5/20/2004 |
+The St Ives Daredevils |
+Other Mercenary |
+Ice Hellion |
+20 |
+426 |
+4 |
+8/1/2004 |
+Last Stand Legion |
+Other Mercenary |
+D-Day |
+0 |
+116 |
+2 |
+8/8/2004 |
+Executive Outcomes |
+Other Mercenary |
+Axeman89 |
+0 |
+72 |
+0 |
+8/26/2004 |
+SGC Defense Forces |
+Other Mercenary |
+Hardcover |
+4 |
+83 |
+0 |
+8/29/2004 |
+Horizon Watch |
+Other Mercenary |
+truegrit |
+0 |
+590 |
+0 |
+8/30/2004 |
+Tchernov's Legacy |
+Other Mercenary |
+Darkwolf |
+0 |
+78 |
+1 |
+9/3/2004 |
+Slackers of the Inner Sphere: fire-support lance |
+Other Mercenary |
+Sinister Dexter |
+0 |
+91 |
+0 |
+9/6/2004 |
+The Rocket Riders |
+Other Mercenary |
+Ice Hellion |
+13 |
+323 |
+5 |
+9/19/2004 |
+Heroes For Hire |
+Other Mercenary |
+The Ace |
+0 |
+52 |
+0 |
+9/21/2004 |
+Demon Hunters |
+Other Mercenary |
+Dragon's Knight |
+0 |
+62 |
+1 |
+9/22/2004 |
+Veronica's Daisey Cutters |
+Other Mercenary |
+Taurian Bull |
+14 |
+163 |
+2 |
+9/25/2004 |
+Star's Rangers |
+Other Mercenary |
+Lycaon |
+4 |
+77 |
+0 |
+10/4/2004 |
+Horvy's High Command |
+Other Mercenary |
+Slideways |
+0 |
+51 |
+0 |
+10/8/2004 |
+Stormwind's Ironsides |
+Other Mercenary |
+Stormwind |
+12 |
+157 |
+0 |
+10/27/2004 |
+Foxmoan Cannon Fodder |
+Other Mercenary |
+foxmoan elite |
+0 |
+87 |
+0 |
+11/12/2004 |
+2nd Daconian Hussars |
+Other Mercenary |
+Shwagpo |
+4 |
+120 |
+0 |
+11/20/2004 |
+Gray Knights |
+Other Mercenary |
+Merlin |
+0 |
+88 |
+1 |
+12/3/2004 |
+Black Death Legion |
+Other Mercenary |
+Hawk Reaper |
+12 |
+258 |
+2 |
+12/20/2004 |
+Covier's Watchmen |
+Other Mercenary |
+XJ90 |
+0 |
+98 |
+0 |
+12/21/2004 |
+Coyotero's Crew |
+Other Mercenary |
+Coyotero |
+0 |
+59 |
+0 |
+12/22/2004 |
+Stampede Mercenary Unit |
+Other Mercenary |
+Ramrod |
+0 |
+142 |
+3 |
+12/30/2004 |
+Black Death Legion |
+Other Mercenary |
+priest |
+0 |
+58 |
+1 |
+1/17/2005 |
+long strikers |
+Other Mercenary |
+ammoman |
+0 |
+87 |
+0 |
+1/18/2005 |
+The PanzerKeil Society |
+Other Mercenary |
+Clangador |
+0 |
+64 |
+0 |
+1/19/2005 |
+First (Command) Company |
+Other Mercenary |
+PX_homestar-feng |
+0 |
+45 |
+0 |
+1/20/2005 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 11
+
+- Local file: `pages/solaris7/s7_unit_list_p11_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=11
+- Wayback capture: 20110529162350
+
+|
+|
+FedSunsFan @ 09:14:23
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+Nova Strikers - Mercenary Cluster |
+Other Mercenary |
+Glasrid |
+0 |
+51 |
+0 |
+2/8/2005 |
+Foxmoan Regulars |
+Other Mercenary |
+foxmoan elite |
+0 |
+55 |
+0 |
+2/17/2005 |
+merco |
+Other Mercenary |
+villagereaver |
+0 |
+62 |
+0 |
+3/10/2005 |
+The Battle Corps Legion |
+Other Mercenary |
+Worktroll |
+134 |
+5542 |
+0 |
+3/16/2005 |
+Bohme's Pythons |
+Other Mercenary |
+Ek chuah |
+0 |
+148 |
+0 |
+3/31/2005 |
+Lone Wolves |
+Other Mercenary |
+Arminius |
+12 |
+112 |
+0 |
+4/12/2005 |
+Dark Angels |
+Other Mercenary |
+Drow Raider |
+0 |
+53 |
+0 |
+4/13/2005 |
+Red Spectors |
+Other Mercenary |
+Jordan |
+0 |
+44 |
+0 |
+4/19/2005 |
+Renagade Rangers |
+Other Mercenary |
+Rifleman101 |
+0 |
+55 |
+0 |
+4/30/2005 |
+Caph Irregulars |
+Other Mercenary |
+Redfern |
+0 |
+52 |
+0 |
+5/11/2005 |
+Hamann's Hellraisers |
+Other Mercenary |
+Show Time |
+0 |
+90 |
+1 |
+6/10/2005 |
+UniTech BattleGroup |
+Other Mercenary |
+Tyrargo |
+0 |
+75 |
+0 |
+6/13/2005 |
+Chimera's Commandos |
+Other Mercenary |
+Chimera |
+32 |
+382 |
+0 |
+7/8/2005 |
+BackDraft |
+Other Mercenary |
+hindsight |
+7 |
+59 |
+0 |
+7/12/2005 |
+Killian's Irish Red Lancers |
+Other Mercenary |
+Khan Mallan |
+0 |
+63 |
+0 |
+8/10/2005 |
+Panther's Star Mercenaries |
+Other Mercenary |
+bmp_Ryoken |
+0 |
+87 |
+2 |
+8/15/2005 |
+The Myrmidon Titans |
+Other Mercenary |
+Adino Ezin |
+0 |
+97 |
+0 |
+9/13/2005 |
+Kuroi Kaze (The Black Wind) |
+Other Mercenary |
+Shin Fenris |
+0 |
+71 |
+0 |
+9/21/2005 |
+EOTAF 2nd Tx Dragoons |
+Other Mercenary |
+EOTViper |
+0 |
+65 |
+0 |
+9/28/2005 |
+Mitchell's Madmen |
+Other Mercenary |
+Ek chuah |
+0 |
+92 |
+0 |
+10/13/2005 |
+Battle Anthem |
+Other Mercenary |
+Feroz |
+1 |
+72 |
+0 |
+10/27/2005 |
+Ghost Knight's |
+Other Mercenary |
+Specter |
+0 |
+67 |
+0 |
+11/9/2005 |
+Dragon King |
+Other Mercenary |
+Darkside |
+0 |
+57 |
+0 |
+12/10/2005 |
+Preying Mantis |
+Other Mercenary |
+Penned Dragon |
+0 |
+57 |
+0 |
+1/1/2006 |
+Steel Dragon Legion |
+Other Mercenary |
+Ryushiroi |
+4 |
+103 |
+0 |
+1/2/2006 |
+Night Stalkers |
+Other Mercenary |
+Galaxy Commander Nathan Pryde |
+0 |
+76 |
+0 |
+1/5/2006 |
+The Avengers |
+Other Mercenary |
+avenger |
+0 |
+85 |
+0 |
+1/12/2006 |
+HRGG |
+Other Mercenary |
+Indecisive |
+0 |
+87 |
+0 |
+1/20/2006 |
+Jade Eagles |
+Other Mercenary |
+Talon1 |
+0 |
+100 |
+0 |
+1/20/2006 |
+The Black Inferno |
+Other Mercenary |
+Trill |
+0 |
+66 |
+0 |
+1/26/2006 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
+## Solaris7 Unit Technical Readout - page 12
+
+- Local file: `pages/solaris7/s7_unit_list_p12_20110529.html`
+- Source: http://www.solaris7.com/TRO/Unit/UnitList.asp?blank=&page=12
+- Wayback capture: 20110529162508
+
+|
+|
+FedSunsFan @ 09:14:23
+Prince of Darkness @ 09:10:30
+Ice_Lion @ 09:02:37
+|
+Chat Now!
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+Unit Technical Readout |
+Unit Name |
+Faction |
+Owner |
+Members |
+Views |
+Rvw |
+Posted |
+The Knights Templar |
+Other Mercenary |
+Sinister Dexter |
+0 |
+1525 |
+1 |
+2/26/2006 |
+Kavanagh's Kommando |
+Other Mercenary |
+empath |
+0 |
+106 |
+0 |
+3/2/2006 |
+MN Local 331 Savage Scandi-who-vians |
+Other Mercenary |
+schmuckman |
+0 |
+72 |
+0 |
+3/2/2006 |
+Goering's Roughriders |
+Other Mercenary |
+Freeranger00 |
+0 |
+57 |
+0 |
+3/11/2006 |
+Dark Horse Heavy Assault Group |
+Other Mercenary |
+Freeloader |
+0 |
+92 |
+0 |
+3/22/2006 |
+hortons extractors |
+Other Mercenary |
+headhunter |
+0 |
+41 |
+0 |
+5/11/2006 |
+Graham's Guards |
+Other Mercenary |
+Col. Flash |
+0 |
+50 |
+0 |
+5/19/2006 |
+the Jolly Rogers |
+Other Mercenary |
+Minotaur |
+0 |
+51 |
+0 |
+5/26/2006 |
+1st Greendogs Renagades |
+Other Mercenary |
+greendog |
+0 |
+68 |
+1 |
+6/9/2006 |
+2nd greendogs renigades |
+Other Mercenary |
+greendog |
+14 |
+83 |
+1 |
+6/10/2006 |
+Phoenix |
+Other Mercenary |
+PX_homestar-feng |
+0 |
+44 |
+0 |
+6/26/2006 |
+Flaming Swords |
+Other Mercenary |
+flea |
+0 |
+61 |
+0 |
+7/11/2006 |
+Falcon's Lightning |
+Other Mercenary |
+Thumper |
+0 |
+58 |
+0 |
+7/23/2006 |
+Crescent Wolves |
+Other Mercenary |
+Thumper |
+0 |
+79 |
+0 |
+7/25/2006 |
+Confederate Suns Force Recon |
+Other Mercenary |
+CJ Keys |
+0 |
+73 |
+0 |
+8/8/2006 |
+Mythral |
+Other Mercenary |
+Thumper |
+0 |
+64 |
+0 |
+8/19/2006 |
+Killian's Irish Red Lancers |
+Other Mercenary |
+Khan Mallan |
+0 |
+95 |
+0 |
+8/24/2006 |
+Maul's Marauders |
+Other Mercenary |
+RMaul |
+4 |
+180 |
+0 |
+10/11/2006 |
+2ND Grave Walkers |
+Other Mercenary |
+Cpt.Nightchild |
+0 |
+153 |
+0 |
+10/14/2006 |
+Darksun Mechanized Corp |
+Other Mercenary |
+Darksun |
+0 |
+146 |
+0 |
+10/17/2006 |
+Gladden Raiders |
+Other Mercenary |
+Raider Prime |
+0 |
+121 |
+0 |
+2/11/2007 |
+Borzoi Company |
+Other Mercenary |
+ffhounddog |
+0 |
+46 |
+0 |
+3/20/2007 |
+Emperors Bones |
+Other Mercenary |
+Bri |
+0 |
+79 |
+0 |
+3/28/2007 |
+Easleys 5th regulaters |
+Other Mercenary |
+raiderx27 |
+6 |
+54 |
+0 |
+4/3/2007 |
+The Orochis |
+Other Mercenary |
+Cypher Himura |
+0 |
+67 |
+0 |
+4/8/2007 |
+11th Armored Cavalry Regiment |
+Other Mercenary |
+shadhawk |
+0 |
+119 |
+0 |
+4/15/2007 |
+mandinga |
+Other Mercenary |
+sorceres |
+0 |
+81 |
+0 |
+4/28/2007 |
+Renhaw's Raiders |
+Other Mercenary |
+Renny |
+0 |
+84 |
+0 |
+7/10/2007 |
+Black Talons |
+Other Mercenary |
+SonofEris |
+0 |
+98 |
+0 |
+8/7/2007 |
+Republic Foreign Legion |
+Other Mercenary |
+Reaper |
+0 |
+97 |
+0 |
+8/29/2007 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+of 16 |
+Next 30>>
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com
+
 ## 101 things I'm no longer allowed to do at the NAIS
 
 - Local file: `pages/solaris7/s7_thread_101-things-i-m-no-longer-allowed-to-do-at-the-nais.html`
