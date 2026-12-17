@@ -6,7 +6,7 @@ import { applyCrit, atmosphereProblem, canFly, isAirborne, land, takeOff, waterO
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
-import { applyMotive, attackModifier, cancelModeChange, cardInPlay, crippleChecks, critRow, motiveRow, setPlay, setUnit, stageHit, startModeChange, unstageHit } from "../../rules/as-table";
+import { applyMotive, attackModifier, cancelModeChange, cardInPlay, crippleChecks, critRow, motiveRow, setPlay, setShaken, setUnit, stageHit, startModeChange, unstageHit } from "../../rules/as-table";
 import type { TableMode, TableState } from "../../rules/as-table";
 import { formatDamage, formatMove, formatSpecials, unitTitle } from "../../rules/as-unit";
 import type { AsUnit } from "../../rules/as-unit";
@@ -160,6 +160,17 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
           </ul>
           {isCrippled && !play.escaped && <p>With Forced Withdrawal in play (ASCE p. 126) it moves its full Move toward its home edge and leaves the game there.</p>}
         </details>
+      )}
+      {table.morale === true && !play.destroyed && !play.escaped && (
+        <p className="bt-row__actions">
+          {entry.routed === true && <strong>{"Routed: it withdraws as under Forced Withdrawal until it recovers its nerve (ASCE p. 170). "}</strong>}
+          <label htmlFor={`as-shaken-${String(index)}`}>Hit this turn by</label>{" "}
+          <select id={`as-shaken-${String(index)}`} value={entry.shaken ?? ""} onChange={(e) => { change(setShaken(table, index, e.target.value === "inferno" || e.target.value === "cruise" ? e.target.value : undefined)); }}>
+            <option value="">Nothing that shakes morale</option>
+            <option value="inferno">Inferno ordnance (morale check, +1)</option>
+            <option value="cruise">A cruise missile (morale check, +2)</option>
+          </select>
+        </p>
       )}
       {!out && (
         <fieldset className="as-table__controls">

@@ -2,7 +2,7 @@
 // are given in (`Roll2d6`) so the page can roll for the player or take what was typed. The unit rules are in as-play.ts.
 import { AS_BASIC_KILL_VP, AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
 import type { CritKind } from "../data/alpha-strike";
-import { applyEndPhase, canFly, critKind, isAirborne, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
+import { applyEndPhase, canFly, critKind, crippled, isAirborne, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
 import type { Autorotation, MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
 import { proportionalSchedule } from "./aces-deck";
 import { formatDamage } from "./as-unit";
@@ -25,6 +25,10 @@ export interface TableUnit {
   mode?: TableMode;
   /** A mode change under way this turn: the unit stays put, makes no attack and uses its old card; the End Phase swaps the card. */
   changing?: TableMode;
+  /** Its morale has broken (optional Morale, ASCE pp. 169-170): it withdraws as under Forced Withdrawal until it recovers its nerve. */
+  routed?: boolean;
+  /** Set by the players this turn: it was hit by Inferno ordnance or a cruise missile, which calls for a morale check with +1 or +2. */
+  shaken?: "inferno" | "cruise";
 }
 
 /** One mode of a transformable unit as the table holds it. */
@@ -55,6 +59,8 @@ export interface TableState {
   score?: TableScore;
   /** Optional Engine Explosions (ASCE pp. 161-162): a unit destroyed with 3 or more points to spare rolls 2D6 and explodes on a 12. */
   engineExplosions?: boolean;
+  /** Optional Morale (ASCE pp. 169-170): morale checks in the End Phase, routed units withdraw until they recover. */
+  morale?: boolean;
 }
 
 const MODE_CITE = "Salvage Rights Archive Team: Transformable Units, section 10.1";
@@ -238,7 +244,8 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
     if (table.engineExplosions === true && !u.play.destroyed && result.state.destroyed && canExplode(card, u.play) && overkill(u.play) >= 3) {
       last.push({ index, event: explosionEvent(card, roll()) });
     }
-    const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}) };
+    const routed = table.morale === true ? moraleStep(u, card, result.state, spas[index] ?? [], skills[index] ?? 4, roll, (event) => { last.push({ index, event }); }) : u.routed === true;
+    const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}), ...(routed ? { routed: true } : {}) };
     const to = u.changing;
     if (!to || result.state.destroyed || result.state.escaped) return kept;
     // A critical hit taken during the change fails it: the unit stays in its old mode, and the turn is spent.
@@ -403,3 +410,78 @@ export const withEngineExplosions = (table: TableState, on: boolean): TableState
   else delete next.engineExplosions;
   return next;
 };
+
+// ---- Optional Morale (ASCE pp. 169-170) ----------------------------------------------------------------------------------------
+
+export const MORALE_CITE = "ASCE pp. 169-170";
+
+const INFANTRY = ["CI", "BA"];
+const AIRCRAFT = ["AF", "CF", "SC", "DS", "DA", "JS", "WS", "SS"];
+
+/** Units that never make a morale check: Large units and mobile structures, aircraft and large craft, VTOLs in the air, drones, and units with no Move. */
+export function moraleExempt(card: AsCard, play: PlayState): boolean {
+  const has = (code: string): boolean => card.specials.some((s) => s.code === code);
+  if (["LG", "VLG", "SLG", "DRO", "RBT", "SDCS"].some(has) || card.type === "MS" || card.type === "BD") return true;
+  if (AIRCRAFT.includes(card.type) || (canFly(card) && isAirborne(play, card))) return true;
+  return (card.move[0]?.inches ?? 0) <= 0;
+}
+
+/** A demoralizing condition now: crippled for a non-infantry unit, half its armor and structure gone for infantry (ASCE p. 169). */
+export function demoralized(card: AsCard, play: PlayState): boolean {
+  if (INFANTRY.includes(card.type)) return (play.armor + play.structure) * 2 <= card.armor + card.structure;
+  return crippled(play, card, "asce");
+}
+
+/** The morale check's Target Number: Skill plus the Morale Check Table terms the table knows (ASCE p. 170). */
+export function moraleTarget(card: AsCard, skill: number, opts: { routed?: boolean; shaken?: "inferno" | "cruise"; ironWill?: boolean }): number {
+  const byType: Record<string, number> = { BM: -2, PM: -2, IM: 0, CV: 0, SV: 3, BA: -1, CI: 2 };
+  return skill + (byType[card.type] ?? 0) + (opts.routed ? 3 : 0) + (opts.shaken === "inferno" ? 1 : opts.shaken === "cruise" ? 2 : 0) + (opts.ironWill ? -2 : 0);
+}
+
+/**
+ * One unit's morale in the End Phase: a unit already routed rolls to recover its nerve; one that took damage this turn while
+ * demoralized (or was hit by Inferno or a cruise missile) checks, and routs on a miss. Returns whether it is routed now.
+ */
+function moraleStep(u: TableUnit, card: AsCard, after: PlayState, spas: readonly string[], skill: number, roll: Roll2d6, note: (event: PlayEvent) => void): boolean {
+  if (after.destroyed || after.escaped || moraleExempt(card, after)) return false;
+  const ironWill = spas.includes("iron-will");
+  const shaken = u.shaken;
+  if (u.routed === true) {
+    const tn = moraleTarget(card, skill, { routed: true, ...(shaken ? { shaken } : {}), ironWill });
+    const value = roll();
+    const back = value >= tn;
+    note({ id: "morale-recover", text: `Recovering nerve: 2D6 ${String(value)} against ${String(tn)}${back ? ": it recovers and fights on." : ": still routed, it keeps withdrawing."} Friendly commanders, routed units, 'Mechs, vehicles or fire in sight change this number; adjust by hand.`, cite: MORALE_CITE });
+    return !back;
+  }
+  const tookDamage = u.play.staged.some((h) => h.damage > 0);
+  if (shaken === undefined && !(tookDamage && demoralized(card, after))) return false;
+  const tn = moraleTarget(card, skill, { ...(shaken ? { shaken } : {}), ironWill });
+  const value = roll();
+  const holds = value >= tn;
+  note({ id: "morale-check", text: `Morale check: 2D6 ${String(value)} against ${String(tn)}${holds ? ": it holds." : ": its morale breaks. Routed, it withdraws as under Forced Withdrawal (ASCE p. 126) from its next Movement Phase."}`, cite: MORALE_CITE });
+  return !holds;
+}
+
+/** Turns the optional Morale rules on or off; off clears every routed mark. */
+export const withMorale = (table: TableState, on: boolean): TableState => {
+  const next: TableState = { ...table };
+  if (on) next.morale = true;
+  else {
+    delete next.morale;
+    next.units = table.units.map((u) => {
+      const { routed: _r, shaken: _s, ...rest } = u;
+      void _r;
+      void _s;
+      return rest;
+    });
+  }
+  return next;
+};
+
+/** Marks a unit hit this turn by Inferno ordnance or a cruise missile (a morale check at the End Phase), or clears the mark. */
+export const setShaken = (table: TableState, index: number, shaken: "inferno" | "cruise" | undefined): TableState =>
+  withUnit(table, index, (u) => {
+    const { shaken: _old, ...rest } = u;
+    void _old;
+    return shaken ? { ...rest, shaken } : rest;
+  });
