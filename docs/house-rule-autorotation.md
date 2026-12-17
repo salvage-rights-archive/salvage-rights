@@ -89,8 +89,8 @@ criticals, so this rule does not touch it. A VTOLAM that loses its rotor already
 
 - Crash damage to a VTOL that lands successfully: the roll is the whole cost.
 - A ditched airframe floating for a turn or two: it is out of the fight at once, and the
-
   crew roll stands for the whole escape.
+
 ## 5. Alpha Strike and Aces
 
 Alpha Strike already treats a powerless VTOL kindly. One reduced to 0" of Move by motive
