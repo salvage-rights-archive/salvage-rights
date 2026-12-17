@@ -144,7 +144,7 @@ SITES = [
     ('antian', 'Antian / 図書館同盟 (Library Alliance)', 'http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm', 'live, static (last modified 2004)', 'archived 2026-12-17 (live copy)', 'Japanese BattleTech and MechWarrior RPG site with LAM rules, replay logs, fiction, glossary and Dark Age pages by 安田ひろし; 7 fan TRPG text files (replay logs, fiction and custom unit data) saved live.'),
     ('mercs_star_jp', "Mercenary's Star (old Infoseek site)", 'http://mercs.at.infoseek.co.jp/', 'dead (old Infoseek URL)', 'archived 2003-2005 (Wayback copy)', "Old Japanese Mercenary's Star site with BattleTech/MechWarrior mercenary unit profiles, history and Dark Age pages; now at mercs.web.fc2.com. Wayback copies saved."),
     ('jadefalconclan', 'Clan Jade Falcon Nest', 'http://www.jadefalconclan.com/', 'dead (no response)', 'archived 2000-2003 (Wayback copy)', 'Fan Clan Jade Falcon recruiting site with home, bloodnames, cadets, application and cadet pages; Wayback copies saved.'),
-    ('zhukov_au', 'The Zhukov AU', 'https://thezhukovau.wordpress.com/', 'live, WordPress fan project (last post July 2023)', 'archived 2026-12-17 (live copy)', 'Fan alternate-universe project with Clan Hells Horses, Snow Raven and other Clan sourcebooks, record sheets and XTRO posts; inactive since 2023.'),
+    ('zhukov_au', 'The Zhukov AU', 'https://thezhukovau.wordpress.com/', 'live, WordPress fan project (last post July 2023)', 'archived 2026-12-17 (live pages and Google Drive PDFs)', 'Fan alternate-universe project by Steven Cross (sharlin648) with Clan Hells Horses, Snow Raven and other Clan sourcebooks, record sheets and XTRO posts; inactive since 2023; main and blog pages plus 14 linked Google Drive fan PDFs (TROs, XTROs, record sheets and ROM WarShip dossiers) downloaded 2026-12-17; raw PDFs are kept in the ignored folder for now.'),
     ('mechispania', 'Mechispania', 'http://mechispania.wordpress.com/', 'dead (HTTP 410)', 'archived 2009-12-20 (Wayback copy)', 'Spanish blog for an old MechWarrior player group, with faction combat styles and fan community posts; dead; Wayback copy saved.'),
     ('battlebunker', 'BattleBunker (Mallorca)', 'http://battlebunkermallorca.blogspot.com/', 'live, inactive (last post April 2009)', 'archived 2026-12-17 (live copy)', 'Spanish BattleTech blog with the Kathil 3062-3065 campaign, in-character news and event posts; quiet since 2009.'),
     ('magpage_company_store', "The Company Store / Flynn's Home Page", 'http://www.magpage.com/~flynnmj/', 'dead (no response)', 'archived 1997 (Wayback copies)', "Michael J. Flynn's old BattleTech site with faction background for RPG play, history and intro pages; Wayback copies saved."),
@@ -181,6 +181,12 @@ SITES = [
     ('oldbattletech', 'Old BattleTech (oldbattletech.de)', 'https://oldbattletech.de/artikel.php?id=146', 'live, active', 'selected fan files archived 2026-12-17 (live copies)', 'Active German BattleTech site with a record sheets article listing fan-made Custom-Designs, MechForce and fan sheet archives; 36 fan-made zip archives and the article index page saved; official and MWDA sections skipped.'),
     ('battletech_force_builder', 'BattleTech Spreadsheet Force Builder (TaupeLeader)', 'https://docs.google.com/spreadsheets/d/11A5dAp2ClIOsHd6oIrqYBD64dUTNFeMSkEFRAYSHVnU/edit?usp=sharing', 'live, shared on BattleTech forums May 2025', 'archived 2026-12-17 (live export)', 'Fan-made Classic BattleTech force builder spreadsheet by TaupeLeader, posted on the official BattleTech forums; exported as XLSX and CSV.'),
     ('pdfcoffee', 'PDFCoffee TRO 2866 fan PDF (Sarna.net mirror)', 'https://pdfcoffee.com/technical-readout-tro-2866-rise-of-the-scavengers-fan-made-pdf-free.html', 'PDFCoffee page blocked by Cloudflare; Sarna mirror file live', 'archived 2026-12-17 (Sarna.net mirror; raw PDF kept locally in ignored folder for now)', 'Fan-made Technical Readout 2866: Rise of the Scavengers by Michael Todd; PDFCoffee blocks bots, so the same PDF was downloaded from the Sarna.net/files fan mirror.'),
+    ('battletechreader', 'The Battletech Reader (TRO: 3063 blog)', 'https://battletechreader.blogspot.com/', 'live, active (posts 2026)', 'selected blog pages and linked fan PDFs archived 2026-12-17 (live copies)', 'Fan-made TRO: 3063 project blog by Steven Satak; active in 2026; final release and welcome pages plus four linked od.lk PDFs (Art of the TRO, Alpha Strike rules cards, Record Sheets Mk33 and TRO 3063 Web Quality WQ9) saved; TRO 3063 Print Quality PQ8 (103 MB) and the Dropbox folder were skipped.'),
+    ('piratepoint', 'PIRATE POINT (BattleTech queer punk fanzine)', 'https://piratepoint.itch.io/', 'live, issues 1-3 (2025-2026)', 'archived 2026-12-17 (live copies)', 'Fan-made queer punk BattleTech fanzine presented by the Star League Discord; Issue 1 (March 2025), Issue 2 (September 2025) and Issue 3 (March 2026) Digital PDFs and issue pages archived; Print/Accessible editions and images skipped (Issue 2 Print PDF is 239 MB).'),
+    ('prideanthology', 'BattleTech Pride Anthology', 'https://prideanthology.itch.io/', 'live, 2023-2026 editions', 'archived 2026-12-17 (live copies)', 'Fan-made BattleTech Pride fanzine anthologies; PDFs for 2023, 2024, 2025 and 2026 plus the 2025 Crab CRB-57 Canopus Special record sheet and issue pages archived; EPUB and PNG files skipped.'),
+    ('outreach_fanzine', 'Outreach Anthology (Star League Discord)', 'https://outreach-fanzine.itch.io/', 'live, Issue 1 (June 2026)', 'archived 2026-12-17 (live copies)', 'Fan-fiction BattleTech anthology by the Star League Discord community; Outreach Issue 01 PDF, Issue 1 Record Sheets PDF and issue page saved; EPUB skipped.'),
+    ('mechstrategen', 'MechStrategen - Voices of the Inner Sphere', 'https://mechstrategen.de/en/new-pdf-release-voices-of-the-inner-sphere-70-stories-from-the-world-of-battletech-free-download', 'live, fan PDF released 2026-09-11', 'archived 2026-12-17 (live copy)', 'German BattleTech fan blog; article and the free 72-page fan anthology Stimmen der Inneren Sphäre by Sören Spieckermann saved.'),
+    ('battletechfuture', 'Battletech Into The Future - Resources', 'https://battletechfuture.com/battletech-resources/', 'live, active (posts December 2026)', 'selected fan document and resources page archived 2026-12-17 (live copy)', 'Active fan site; resources page saved and its linked fan Word document Aurigan Trade Alliance, circa 3151 by Etienne Falardeau exported as DOCX; rest of site not archived.'),
 ]
 
 PAGES = [
@@ -1357,11 +1363,17 @@ CHECKS = [
     ('antian.sakura.ne.jp/trpg/trpg_battle.htm', 'http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm', '200', 'live, static', 'Last modified 2004; archived 2026-12-17.'),
     ('mercs.at.infoseek.co.jp', 'http://mercs.at.infoseek.co.jp/', '000', 'dead (old URL)', 'Wayback copies saved; current site mercs.web.fc2.com is active.'),
     ('jadefalconclan.com', 'http://www.jadefalconclan.com/', '000', 'dead', 'Wayback copies saved.'),
-    ('thezhukovau.wordpress.com', 'https://thezhukovau.wordpress.com/', '200', 'live, inactive', 'Last post July 2023; archived 2026-12-17.'),
+    ('thezhukovau.wordpress.com', 'https://thezhukovau.wordpress.com/', '200', 'live, inactive', 'Last post July 2023; pages and 14 Google Drive fan PDFs archived 2026-12-17.'),
     ('mechispania.wordpress.com', 'http://mechispania.wordpress.com/', '410', 'dead', 'Wayback copy saved.'),
     ('battlebunkermallorca.blogspot.com', 'http://battlebunkermallorca.blogspot.com/', '200', 'live, inactive', 'Last post April 2009; archived 2026-12-17.'),
     ('magpage.com/~flynnmj/', 'http://www.magpage.com/~flynnmj/', '000', 'dead', 'Wayback copies saved.'),
-    ('battletechfuture.com', 'https://battletechfuture.com/', '200', 'live, active', 'Posts in December 2026; not archived.'),
+    ('battletechfuture.com', 'https://battletechfuture.com/', '200', 'live, active', 'Posts in December 2026; resources page and linked Aurigan Trade Alliance DOCX archived 2026-12-17.'),
+    ('battletechreader.blogspot.com', 'https://battletechreader.blogspot.com/', '200', 'live, active', 'Fan TRO 3063 blog; two posts and four linked od.lk PDFs archived 2026-12-17.'),
+    ('piratepoint.itch.io', 'https://piratepoint.itch.io/', '200', 'live, issues 1-3', 'Free fan fanzines; three Digital PDFs and issue pages archived 2026-12-17.'),
+    ('prideanthology.itch.io', 'https://prideanthology.itch.io/', '200', 'live, 2023-2026', 'Free fan anthologies; four PDFs, one record sheet PDF and four issue pages archived 2026-12-17.'),
+    ('outreach-fanzine.itch.io', 'https://outreach-fanzine.itch.io/', '200', 'live, Issue 1', 'Free fan anthology; Issue 01 PDF, record sheets PDF and issue page archived 2026-12-17.'),
+    ('mechstrategen.de', 'https://mechstrategen.de/en/new-pdf-release-voices-of-the-inner-sphere-70-stories-from-the-world-of-battletech-free-download', '200', 'live, PDF release 2026-09-11', 'Fan story anthology PDF and article page archived 2026-12-17.'),
+    ('od.lk TRO 3063 files', 'https://od.lk/d/158106770_NCyWM/RS%20TRO3063%20Mk33.pdf', '200', 'live, file host', 'Four TRO 3063 companion PDFs downloaded 2026-12-17; TRO3063 PQ8 (103 MB) skipped.'),
     ('ourbattletech.com', 'https://www.ourbattletech.com/', '200', 'live, active', 'Fan alternate-universe and article site; not archived.'),
     ('classicbattletech.freeforums.org', 'http://classicbattletech.freeforums.org/', '403', 'blocked', 'Not archived in this pass.'),
     ('battletech-newsletter.de', 'http://www.battletech-newsletter.de/', '403', 'blocked by ESET Security', 'Not archived in this pass.'),
@@ -1675,6 +1687,29 @@ def rtf_to_text(raw):
     return text.strip()
 
 
+def extract_docx_text(path):
+    try:
+        with zipfile.ZipFile(path) as zf:
+            xml = zf.read('word/document.xml').decode('utf-8', 'replace')
+    except Exception as exc:
+        return f'DOCX text extraction failed: {exc}'
+    xml = re.sub(r'</w:p>', '\n', xml)
+    xml = re.sub(r'<w:tab[^>]*/>', '\t', xml)
+    xml = re.sub(r'<w:br[^>]*/>', '\n', xml)
+    text = html.unescape(re.sub(r'<[^>]+>', '', xml))
+    lines = [re.sub(r'[ \t]+', ' ', line).strip() for line in text.splitlines()]
+    out = []
+    blank = False
+    for line in lines:
+        if line:
+            out.append(line)
+            blank = False
+        elif not blank:
+            out.append('')
+            blank = True
+    return '\n'.join(out).strip()
+
+
 def extract_doc_text(path):
     data = open(path, 'rb').read()
     if data.lstrip()[:5] == b'{\\rtf':
@@ -1810,6 +1845,9 @@ def main():
         elif low_name.endswith('.doc'):
             kind = 'doc'
             text = extract_doc_text(raw_path)
+        elif low_name.endswith('.docx'):
+            kind = 'docx'
+            text = extract_docx_text(raw_path)
         elif low_name.endswith('.xls'):
             kind = 'xls'
             text = extract_xls_text(raw_path)
