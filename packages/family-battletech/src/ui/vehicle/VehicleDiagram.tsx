@@ -15,6 +15,8 @@ export interface VehicleDiagramProps {
   use: "armor" | "structure";
   /** The motive type, which picks the hull. */
   motive?: string;
+  /** What the hull carries that the doll draws and that is no location (`dollFittings`, ui/vehicle/edit.ts). */
+  fittings?: string[];
   /** The doll's own code for each of the locations whose code differs (`dollCodes`, ui/vehicle/edit.ts); a selection is reported in the record's own. */
   codes?: Record<string, string>;
   onSelect?: (code: string) => void;
@@ -30,12 +32,12 @@ export interface VehicleDiagramProps {
 
 const KIND: IFigureKind = { Doll: VehicleDoll, layout: vehicleLayout, fit: fitVehicleDoll };
 
-export default function VehicleDiagram({ locations, use, motive = "tracked", codes = {}, onSelect, selected, inError, label, ink, rect }: VehicleDiagramProps) {
+export default function VehicleDiagram({ locations, use, motive = "tracked", fittings, codes = {}, onSelect, selected, inError, label, ink, rect }: VehicleDiagramProps) {
   const toDoll = (code: string): string => (Object.hasOwn(codes, code) ? (codes[code] ?? code) : code);
   const fromDoll = (code: string): string => Object.entries(codes).find(([, doll]) => doll === code)?.[0] ?? code;
   return (
     <FigureDiagram
-      kind={KIND} unit={{ layout: motive, locations: locations.map((l) => ({ ...l, code: toDoll(l.code) })) }} use={use} suffix={rect ? "vehicle-sheet" : "vehicle-editor"} {...(rect ? {} : { className: "bt-vehicle-diagram" })}
+      kind={KIND} unit={{ layout: motive, locations: locations.map((l) => ({ ...l, code: toDoll(l.code) })), ...(fittings && fittings.length > 0 ? { fittings } : {}) }} use={use} suffix={rect ? "vehicle-sheet" : "vehicle-editor"} {...(rect ? {} : { className: "bt-vehicle-diagram" })}
       labelSize={rect ? 26 : 30} room={{ width: 760, height: 900 }}
       {...(onSelect ? { onSelect: (code: string) => { onSelect(fromDoll(code)); } } : {})} {...(selected === undefined ? {} : { selected: toDoll(selected) })} {...(inError ? { inError: inError.map(toDoll) } : {})} {...(label ? { label } : {})} {...(ink ? { ink } : {})} {...(rect ? { rect } : {})}
     />

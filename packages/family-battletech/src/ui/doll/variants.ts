@@ -1,6 +1,6 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
 import { mapPath, outline, polygonPath, round, slab, type IDecor } from "./parts-kit";
-import { frontPod, frontPodWidth, FIGHTER_INSET, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
+import { BACK_WING, frontPod, frontPodWidth, FIGHTER_INSET, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
 import { HULL_TOP, STAR_AT, STAR_FACE, topPod } from "./parts-top";
 import { PART_PIVOTS, PARTS, type PartId } from "./parts";
 import { placePoint, type IPlacement } from "./geometry";
@@ -29,6 +29,8 @@ export const mirrored = (left: IDollLocation, loc: string, label: string[], tran
     labelAnchor: flipAnchor(left.labelAnchor),
     shortHangsFrom: left.shortHangsFrom && [-left.shortHangsFrom[0], left.shortHangsFrom[1]],
     shortStandsOn: left.shortStandsOn && [-left.shortStandsOn[0], left.shortStandsOn[1]],
+    shortCentersOn: left.shortCentersOn && [-left.shortCentersOn[0], left.shortCentersOn[1]],
+    shortReach: left.shortReach,
     leader: left.leader && [[-left.leader[0][0], left.leader[0][1]], [-left.leader[1][0], left.leader[1][1]]],
     transfersTo,
 });
@@ -40,6 +42,8 @@ export const scaleLocation = (location: IDollLocation, k: number): IDollLocation
     labelAt: [location.labelAt[0] * k, location.labelAt[1] * k],
     shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0] * k, location.shortHangsFrom[1] * k],
     shortStandsOn: location.shortStandsOn && [location.shortStandsOn[0] * k, location.shortStandsOn[1] * k],
+    shortCentersOn: location.shortCentersOn && [location.shortCentersOn[0] * k, location.shortCentersOn[1] * k],
+    shortReach: location.shortReach === undefined ? undefined : location.shortReach * k,
     leader: location.leader && [[location.leader[0][0] * k, location.leader[0][1] * k], [location.leader[1][0] * k, location.leader[1][1] * k]],
 });
 
@@ -105,6 +109,14 @@ const clearOfRotor = (location: IDollLocation): IDollLocation => {
 
 /** A VTOLAM: the biped with the folded rotor across its back, keeping the standard head. */
 const vtolam = (layout: IDollLayout): IDollLayout => ({ ...withParts(layout, clearOfRotor), extras: [...(layout.extras ?? []), rotorBehind()] });
+
+/** A shuttle LAM: the biped with its wings folded into its back, their tops showing over the shoulders, keeping its own head. The wings are drawn
+ * at the figure's own size (a superheavy's are as much larger as it is) and stand between the names over the shoulders, so no label moves. */
+const backWinged = (layout: IDollLayout): IDollLayout => {
+    const scale = layout.front.find((location) => location.loc === "lt")?.at.scale ?? 1;
+    const wing = (id: string, mirror: boolean): IDollExtra => ({ id, decor: BACK_WING, at: { x: 0, y: 0, scale, ...(mirror ? { mirror } : {}) }, behind: true, uses: [...ALL_USES] });
+    return { ...layout, extras: [...(layout.extras ?? []), wing("wing-back-left", false), wing("wing-back-right", true)] };
+};
 
 /** The Land-Air 'Mech family, on the biped: a canopy head, and wings, a rotor or a fighter-mode picture beside the figure.
  * The wings and the rotor stand out above the arms' labels, which move out to leave them room. */
@@ -176,6 +188,7 @@ const withPods = (layout: IDollLayout, kind: "tracks" | "wheels"): IDollLayout =
         labelAt: [location.labelAt[0], location.labelAt[1] + POD_CLEARANCE_FRONT],
         shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0], location.shortHangsFrom[1] + POD_CLEARANCE_FRONT],
         shortStandsOn: location.shortStandsOn && [location.shortStandsOn[0], location.shortStandsOn[1] + POD_CLEARANCE_FRONT],
+        shortCentersOn: location.shortCentersOn && [location.shortCentersOn[0], location.shortCentersOn[1] + POD_CLEARANCE_FRONT],
     });
     const rear = layout.view === "front" ? layout.rear.map(down) : layout.rear;
     return { ...layout, front: layout.front.map(clear), rear, extras: [...(layout.extras ?? []), ...extras] };
@@ -497,6 +510,7 @@ export const applyVariant = (layout: IDollLayout, variant: IDollVariant): IDollL
     if (armless) out = withParts(out, swapped({ arm: "arm-cap" }));
     if (variant.lam && layout.id === "biped") out = landAir(out, variant.lam);
     if (variant.vtolam && layout.id === "biped") out = vtolam(out);
+    if (variant.backWings && layout.id === "biped") out = backWinged(out);
     if (variant.pods) out = withPods(out, variant.pods);
     // Last, so that the backs are those of the torsos as every other swap left them, where every other move left the rear torsos.
     if (variant.fullRear) out = withFullRear(out);

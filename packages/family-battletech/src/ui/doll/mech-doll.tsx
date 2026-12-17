@@ -222,7 +222,7 @@ export default function MechDoll(props: IMechDollProps): JSX.Element {
         const lines = labelLines(location, props.shortLabels);
         // A short label that hangs from a point has its first line's top there, so its baseline is a cap height lower; one that stands on a point
         // has its last line's foot there.
-        const y = labelBaseline(location, props.shortLabels ?? false, top, fontSize, lines.length);
+        const y = labelBaseline(location, props.shortLabels ?? false, top, fontSize, lines.length, frame.scale);
         return lines.map((line, i) => (
             <text
                 key={`${location.loc}-label-${i}`}

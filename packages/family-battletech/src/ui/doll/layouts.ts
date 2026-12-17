@@ -1,8 +1,10 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
 import type { ShieldPoints } from "../../rules/shields";
+import { teamSampleSpecOf, teamSamplesForUnit } from "../../data/team-samples";
 import { locationName, maxArmor, rearArmorOwnMaximum, structurePoints, type LocationCode, type MechRecord } from "../../rules/mech";
 import { placePoint, type IPlacement } from "./geometry";
 import { PART_PIVOTS, PARTS, type PartId } from "./parts";
+import { TRUNK_BARE } from "./parts-front";
 import { mapPath, type IDecor } from "./parts-kit";
 import { applyVariant, FRONT_GUIDE, mirrored, scaleLocation } from "./variants";
 import { HEAD_CENTER, HIP_X, HULL_TOP, ROW, STAR_AT } from "./parts-top";
@@ -34,6 +36,13 @@ export interface IDollLocation {
     /** Where a short label stands: the foot of its last line, so it clears what is drawn under it (a rotor across the shoulders) however small
      * the figure is drawn. It wins over `shortHangsFrom`. */
     shortStandsOn?: BubblePoint;
+    /** The middle of a short label that has a line drawn over it and another under it (a trunk's, between its plate and its waist): it keeps the
+     * same room on both sides however small the figure is drawn. It wins over the other two. */
+    shortCentersOn?: BubblePoint;
+    /** How far under its point the foot of a short label may come, in the layout's units, where the label starts at its point (none of the three
+     * above): on a figure drawn small enough to bring its count lower, the label stands that far under its point instead, so it stays clear of
+     * the part drawn under it (a shoulder). */
+    shortReach?: number;
     /** A short line from the label to the location it names, where the label stands clear of it (armor and structure). */
     leader?: [BubblePoint, BubblePoint];
     /** Where damage goes once this location is destroyed (the damage transfer diagram's arrow). */
@@ -99,6 +108,8 @@ export interface IDollVariant {
     lam?: "lam" | "bimodal" | "vtol" | "partial-wing";
     /** A VTOLAM's folded rotor across the back, on the biped; the head stays the standard one. */
     vtolam?: boolean;
+    /** A shuttle LAM's wings folded into its back, on the biped; the head stays its own. */
+    backWings?: boolean;
     /** A shield carried on the left arm, the right arm or both, on any layout with arms: a shield location beside the arm
      * (of four arms, beside the outer one on that side). */
     shields?: { left?: boolean; right?: boolean };
@@ -140,19 +151,27 @@ export const labelLines = (location: IDollLocation, short = false): string[] =>
 
 /** Where a location label starts: the head's short label rises clear of the head, which a small figure would cover. */
 export const labelPoint = (location: IDollLocation, short = false): BubblePoint =>
-    short && location.shortStandsOn ? location.shortStandsOn
+    short && location.shortCentersOn ? location.shortCentersOn
+        : short && location.shortStandsOn ? location.shortStandsOn
         : short && location.shortHangsFrom ? location.shortHangsFrom
         : short && location.loc === "hd" ? [location.labelAt[0], location.labelAt[1] - 55] : location.labelAt;
 
 /** How far under its top edge a label's first baseline is, and how far over its foot its last one, as shares of the type size. */
 export const LABEL_RISE = 0.85;
 export const LABEL_DROP = 0.25;
+/** A label's ink, as shares of the type size: how far over a baseline its capitals and figures reach, and how far under it its brackets. A label
+ * that is centred is centred by these, so the line over it is as far from its letters as the line under it is from its count. */
+export const LABEL_INK = { over: 0.72, under: 0.2 } as const;
 
 /** The first baseline of a location's label on the sheet, given where its label point lands there: the point itself; under it for a short label
- * that hangs from it; over it for one that stands on it, with `lines` lines of type `size` (a line is 2 further apart than its size). */
-export const labelBaseline = (location: IDollLocation, short: boolean, at: number, size: number, lines: number): number =>
-    short && location.shortStandsOn ? at - size * LABEL_DROP - (lines - 1) * (size + 2)
-        : short && location.shortHangsFrom ? at + size * LABEL_RISE : at;
+ * that hangs from it; over it for one that stands on it, with `lines` lines of type `size` (a line is 2 further apart than its size); and for one
+ * centred on it, where that puts the top of its ink as far over the point as the foot of its ink is under it. A short label that starts at its
+ * point and may reach only so far under it (`shortReach`) is raised to stand there on a figure drawn at a `scale` too small for its lines. */
+export const labelBaseline = (location: IDollLocation, short: boolean, at: number, size: number, lines: number, scale = 1): number =>
+    short && location.shortCentersOn ? at + size * (LABEL_INK.over - LABEL_INK.under) / 2 - (lines - 1) * (size + 2) / 2
+        : short && location.shortStandsOn ? at - size * LABEL_DROP - (lines - 1) * (size + 2)
+        : short && location.shortHangsFrom ? at + size * LABEL_RISE
+        : short && location.shortReach !== undefined ? Math.min(at, at + location.shortReach * scale - size * LABEL_DROP - (lines - 1) * (size + 2)) : at;
 
 export const STRUCTURE_SCALE = 0.6;
 export const TRANSFER_SCALE = 0.2;
@@ -164,8 +183,11 @@ export const STRUCTURE_PITCH = 20;
 const home = (part: PartId): IPlacement => ({ x: PART_PIVOTS[part][0], y: PART_PIVOTS[part][1] });
 
 const LEFT_LEG: IDollLocation = { loc: "ll", part: "leg", at: home("leg"), label: ["LEFT", "LEG"], labelAt: [-368, 902], labelAnchor: "start", transfersTo: "lt" };
-const LEFT_TORSO: IDollLocation = { loc: "lt", part: "torso-side", at: home("torso-side"), label: ["LEFT", "TORSO"], labelAt: [-84, 104], labelAnchor: "end", transfersTo: "ct" };
-const LEFT_ARM: IDollLocation = { loc: "la", part: "arm", at: home("arm"), label: ["LEFT", "ARM"], labelAt: [-368, 104], labelAnchor: "start", transfersTo: "lt" };
+// The codes over the shoulders start at their points, as the names do, while the figure is large enough for a code and its count to end over the
+// shoulder; on a smaller figure (most internal structure diagrams) they stand on a line a little over the pauldron, whose top is at 166.
+const SHOULDER_REACH = 50;
+const LEFT_TORSO: IDollLocation = { loc: "lt", part: "torso-side", at: home("torso-side"), label: ["LEFT", "TORSO"], labelAt: [-84, 104], labelAnchor: "end", shortReach: SHOULDER_REACH, transfersTo: "ct" };
+const LEFT_ARM: IDollLocation = { loc: "la", part: "arm", at: home("arm"), label: ["LEFT", "ARM"], labelAt: [-368, 104], labelAnchor: "start", shortReach: SHOULDER_REACH, transfersTo: "lt" };
 const LEFT_TORSO_REAR: IDollLocation = { loc: "ltr", part: "torso-side-rear", at: home("torso-side-rear"), label: ["LEFT TORSO", "(REAR)"], labelAt: [-226, 1054], labelAnchor: "end" };
 
 // The center torso's code hangs under the pelvis and the rear center torso's under its vent, so a figure drawn small (the internal structure box,
@@ -205,9 +227,9 @@ const BIPED: IDollLayout = {
 // front leg on its side, Torso Destruction, p.121).
 /** The center torso of the bodies with no pelvis: its label is printed on the bare lower shell, between the chest plate and
  * the waist ring (the short label hangs from the top of that shell). */
-// A trunk has its name inside it, between its plate and its waist: a short one stands on the waist and grows up toward the plate, since a figure
-// drawn small (the internal structure diagram) leaves it no room to hang down from the plate.
-const TRUNK: IDollLocation = { ...CENTER_TORSO, part: "torso-center-trunk", at: home("torso-center-trunk"), labelAt: [0, 390], shortHangsFrom: [0, 368], shortStandsOn: [0, 453] };
+// A trunk has its name inside it, between the seam under its plate and its waist: a short one is centred there, since a figure drawn small (the
+// internal structure diagram) leaves it little room, and that room is then the same over it and under it.
+const TRUNK: IDollLocation = { ...CENTER_TORSO, part: "torso-center-trunk", at: home("torso-center-trunk"), labelAt: [0, 390], shortHangsFrom: [0, 368], shortCentersOn: [0, (TRUNK_BARE.from + TRUNK_BARE.to) / 2] };
 
 const FRONT_LEFT_LEG: IDollLocation = { loc: "fll", part: "quad-leg-front", at: home("quad-leg-front"), label: ["FRONT", "LEFT", "LEG"], labelAt: [-236, 912], labelAnchor: "middle", shortHangsFrom: [-236, 892], transfersTo: "lt" };
 const REAR_LEFT_LEG: IDollLocation = { loc: "rll", part: "quad-leg-rear", at: home("quad-leg-rear"), label: ["REAR", "LEFT", "LEG"], labelAt: [-76, 898], labelAnchor: "middle", shortHangsFrom: [-76, 872], transfersTo: "lt" };
@@ -235,6 +257,7 @@ const moved = (location: IDollLocation, dy: number): IDollLocation => ({
     labelAt: [location.labelAt[0], location.labelAt[1] + dy],
     shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0], location.shortHangsFrom[1] + dy],
     shortStandsOn: location.shortStandsOn && [location.shortStandsOn[0], location.shortStandsOn[1] + dy],
+    shortCentersOn: location.shortCentersOn && [location.shortCentersOn[0], location.shortCentersOn[1] + dy],
 });
 
 /** The rear torsos moved to clear what hangs below or above the front view. */
@@ -503,13 +526,26 @@ const LAM_VARIANT: Record<string, IDollVariant["lam"]> = { lam: "lam", "bimodal-
 
 const recordLocation = (loc: string) => (Object.hasOwn(RECORD_OF, loc) ? RECORD_OF[loc] : undefined);
 
-/** The 'Mech tracks of Tactical Operations, which any 'Mech may mount in its legs (and the team's tripod vehicle does). */
+/** The 'Mech tracks of Tactical Operations, which any 'Mech may mount in its legs, and the team's conversion gear (data/transformable-gear.ts). */
 const TRACK_IDS = new Set(["tracks-is", "tracks-clan"]);
+const CONVERSION_GEAR_IDS = new Set(["conversion-gear-is"]);
 
-/** The pods drawn under the feet: a QuadVee's tracks or wheels, and the tracks of any other 'Mech that has them placed in its legs. */
+/** The pods drawn under the feet: a QuadVee's tracks or wheels, and the tracks of a 'Mech that changes into a tracked vehicle as a QuadVee does (the
+ * team's tripod vehicle: tracks placed in its legs, with conversion gear). A 'Mech that only mounts Tracks is drawn as any other of its body, as the
+ * published sheets draw it: the Diomede D-M3D-M has Tracks in its legs and the stock biped armor diagram (Record Sheets: 3145 New Tech, New
+ * Upgrades; checked against the page image), and only the QuadVee has a sheet of its own. Its tracks are in its inventory. */
 const podsOf = (record: MechRecord): Pick<IDollVariant, "pods"> => {
     if (record.configuration === "quadvee") return { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? "wheels" : "tracks" };
-    return record.mounts.some((m) => m.equipmentId !== null && TRACK_IDS.has(m.equipmentId) && m.location !== null) ? { pods: "tracks" } : {};
+    const placed = (ids: Set<string>): boolean => record.mounts.some((m) => m.equipmentId !== null && ids.has(m.equipmentId) && m.location !== null);
+    return placed(TRACK_IDS) && placed(CONVERSION_GEAR_IDS) ? { pods: "tracks" } : {};
+};
+
+/** A 'Mech that is the one build of a unit with a shuttle mode too: the team's shuttle LAM (docs/fan-tro-transformables.md section 5.6), which
+ * lands, folds its wings into its back and stands up. The shuttle mode is known as the sheet's modes page knows it (rules/transform-modes.ts): the
+ * same unit has a Small Craft record among the team's samples. */
+const hasShuttleMode = (record: MechRecord): boolean => {
+    const own = teamSampleSpecOf(record.id);
+    return own !== undefined && teamSamplesForUnit(own.unitId).some((sample) => sample.family === "aero");
 };
 
 /** The record location (HD, LT, FLL) a doll location (lower case; the rear torsos end in "r") stands for. */
@@ -521,7 +557,7 @@ export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {
     const max = maxArmor(record), structure = structurePoints(record), ownRear = rearArmorOwnMaximum(record);
     return {
         layoutId,
-        variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...podsOf(record), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}), ...(record.paperDoll === "vtolam" ? { vtolam: true } : {}),
+        variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...podsOf(record), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}), ...(record.paperDoll === "vtolam" ? { vtolam: true } : {}), ...(hasShuttleMode(record) ? { backWings: true } : {}),
             ...(shields.left || shields.right ? { shields: { left: Boolean(shields.left), right: Boolean(shields.right) } } : {}),
             // A rear that may be as full as the front is drawn as large as the front; every other design keeps the small rear torsos.
             ...(ownRear ? { fullRear: true } : {}),

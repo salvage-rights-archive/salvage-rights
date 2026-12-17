@@ -34,7 +34,7 @@ import type { Rect } from "../sheet/Frame";
 import { INK, squeeze, wrap } from "../sheet/text";
 import VehicleDiagram from "./VehicleDiagram";
 import BookVehicleSvg, { weaponLines } from "./BookVehicleSheet";
-import { dollCodes, dollMotive } from "./edit";
+import { dollCodes, dollFittings, dollMotive } from "./edit";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
@@ -283,7 +283,7 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
         </Frame>
 
         <Frame rect={RECTS.armor} title="ARMOR AND STRUCTURE">
-          <VehicleDiagram locations={locations} use="armor" motive={dollMotive(record)} codes={dollCodes(record)} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
+          <VehicleDiagram locations={locations} use="armor" motive={dollMotive(record)} fittings={dollFittings(record)} codes={dollCodes(record)} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
         </Frame>
 
         <Frame rect={inventoryRect} title="WEAPONS AND EQUIPMENT INVENTORY">

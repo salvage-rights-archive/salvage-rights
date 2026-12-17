@@ -127,7 +127,7 @@ const labelBox = (unit: IDollUnit, location: IDollLocation, frame: { centerX: nu
   const [px, py] = labelPoint(location, short);
   const x = frame.centerX + px * frame.scale, top = frame.top + py * frame.scale;
   // The first baseline, as mech-doll.tsx sets it: a short label that hangs from a point has its top there, one that stands on a point its foot.
-  const baseline = labelBaseline(location, short, top, type, lines.length);
+  const baseline = labelBaseline(location, short, top, type, lines.length, frame.scale);
   const left = location.labelAnchor === "start" ? x : location.labelAnchor === "end" ? x - width : x - width / 2;
   const y0 = baseline - type * 0.8, y1 = baseline + (lines.length - 1) * (type + 2) + type * 0.15;
   return [[left, y0], [left + width, y0], [left + width, y1], [left, y1]];
@@ -380,6 +380,11 @@ describe("the rear torsos of a design whose rear armor has its own maximum", () 
 // superheavy's center torso label moved under its broader pelvis and the shoulder labels of a rotor 'Mech rose over the blades. Compared drawing by
 // drawing with the ones before: at the editor's sizes only those labels of the superheavy and the rotor 'Mechs moved; at the sheet's size only
 // labels moved and the figure is fitted a little larger (the center torso rear label needs less room under it). In one and the same frame no plate, part or circle changed.
+// Taken once more when a trunk's waist ring was made slimmer and its center torso code centred between the plate and the ring, and the codes over
+// the shoulders were kept from reaching down onto them on a small figure. Compared drawing by drawing again, the fourteen that changed: on every
+// figure with a trunk (the quads, tripods, the monoped, the QuadVees) the ring's one outline, in all four drawings, and the center torso code at
+// the sheet's size; on the Land-Air 'Mechs, the 'Mech with wings and shields and the four-armed quad, which the sheet draws small, the four codes
+// over the shoulders, a few units higher. No fit, plate, circle or other part changed, and the other thirteen are as they were.
 
 const hash = (text: string): string => createHash("sha256").update(text).digest("hex").slice(0, 16);
 
@@ -399,28 +404,28 @@ const shared = (record: MechRecord): IDollUnit => unitOf(fullArmor(underRule(rec
 
 /** Every layout at a 100-ton 'Mech's points, a sixth of each torso behind. */
 const LAYOUTS_AS_BEFORE: Record<DollLayoutId, string> = {
-  biped: "0890b1adf29b7cce", quad: "a193ee79603456bc", tripod: "e144a6ac312db090", monoped: "f60d5d508a2dc909", legless: "a6c60b1d4e416f8a", pentapod: "0144d80a82bf1dea",
-  hexapod: "af409a819b5181ea", octopod: "cf072a895514dbe0", "micro-biped": "c375fcdadf407421", "micro-quad": "695dfbccc311ec45",
+  biped: "0890b1adf29b7cce", quad: "09d41445761f80c1", tripod: "45497bad8d74c0b6", monoped: "9c24e8b9eb7514dd", legless: "a6c60b1d4e416f8a", pentapod: "0144d80a82bf1dea",
+  hexapod: "af409a819b5181ea", octopod: "cf072a895514dbe0", "micro-biped": "c375fcdadf407421", "micro-quad": "a5c1b3d8d5b67072",
 };
 
 const AS_BEFORE: [string, () => IDollUnit, string][] = [
   ["a 20-ton biped", () => shared(bipedRecord({ tons: 20 })), "232a08323fa9c2f0"],
   ["the 50-ton biped fixture", () => unitOf(bipedRecord()), "6bf2eac28ebfc7ec"],
   ["a 100-ton biped", () => shared(bipedRecord({ tons: 100 })), "262b9b3dd162dd1f"],
-  ["the 60-ton quad fixture", () => unitOf(quadRecord()), "db3277799ac85bf0"],
-  ["a 100-ton quad", () => shared(quadRecord({ tons: 100 })), "c0ee6b0cc757000c"],
-  ["a 100-ton tripod", () => shared(tripodRecord({ tons: 100 })), "2201968717e78223"],
-  ["a Land-Air 'Mech", () => shared(lamRecord()), "38abd161d52f7b80"],
-  ["a bimodal Land-Air 'Mech", () => shared(lamRecord({ configuration: "bimodal-lam" })), "38abd161d52f7b80"],
-  ["a QuadVee", () => shared(quadRecord({ configuration: "quadvee" })), "8d5a8f0f31534fcb"],
+  ["the 60-ton quad fixture", () => unitOf(quadRecord()), "761e180785c13fd6"],
+  ["a 100-ton quad", () => shared(quadRecord({ tons: 100 })), "c13dc2496a27f9a4"],
+  ["a 100-ton tripod", () => shared(tripodRecord({ tons: 100 })), "63ea9212940f2b48"],
+  ["a Land-Air 'Mech", () => shared(lamRecord()), "3368c753b7abc5ef"],
+  ["a bimodal Land-Air 'Mech", () => shared(lamRecord({ configuration: "bimodal-lam" })), "3368c753b7abc5ef"],
+  ["a QuadVee", () => shared(quadRecord({ configuration: "quadvee" })), "13eed6e08a6cd1f7"],
   ["an armless biped", () => unitOf(bipedRecord({ levelThree: { armless: true } })), "ef4f0b36c12a21fb"],
   ...(Object.keys(DOLL_LAYOUTS) as DollLayoutId[]).map((id): [string, () => IDollUnit, string] => [`the ${id} layout`, () => fullUnit(id), LAYOUTS_AS_BEFORE[id]]),
   ["a superheavy biped", () => fullUnit("biped", { superheavy: true }), "58fa0224e6c1b5dc"],
-  ["a superheavy tripod", () => fullUnit("tripod", { superheavy: true }), "63007aa5fb4d3b29"],
+  ["a superheavy tripod", () => fullUnit("tripod", { superheavy: true }), "7df0c18ab7ff9464"],
   ["a VTOL Land-Air 'Mech", () => fullUnit("biped", { lam: "vtol" }), "452514e9f31f812e"],
-  ["a partial-wing 'Mech with shields", () => fullUnit("biped", { lam: "partial-wing", shields: { left: true, right: true } }), "a84d217d3de505e5"],
-  ["a QuadVee on wheels", () => fullUnit("quad", { pods: "wheels" }), "a979a4184db4f4d2"],
-  ["a four-armed quad", () => fullUnit("quad", { arms: 4 }), "111359792bf6f8a2"],
+  ["a partial-wing 'Mech with shields", () => fullUnit("biped", { lam: "partial-wing", shields: { left: true, right: true } }), "4e877eebede4903e"],
+  ["a QuadVee on wheels", () => fullUnit("quad", { pods: "wheels" }), "5be342187a5e2f01"],
+  ["a four-armed quad", () => fullUnit("quad", { arms: 4 }), "b2e884471fa01aa0"],
   ["a four-armed octopod on tracks", () => fullUnit("octopod", { arms: 4, pods: "tracks" }), "c36c68d29450b70f"],
 ];
 

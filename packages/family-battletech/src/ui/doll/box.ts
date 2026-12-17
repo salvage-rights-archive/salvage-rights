@@ -36,9 +36,15 @@ export function dollBox(unit: Pick<IDollUnit, "layoutId" | "variant">, use: Doll
     const y = labelPoint(location, short)[1] * scale;
     const [from, to] = location.labelAnchor === "start" ? [x, x + width] : location.labelAnchor === "end" ? [x - width, x] : [x - width / 2, x + width / 2];
     xs.push(from, to);
-    // A short label that stands on its point reaches up from it; every other label is given room above and below its point.
-    if (short && location.shortStandsOn) ys.push(y - labelLines(location, short).length * (size + 2), y);
+    // A short label that stands on its point reaches up from it, and one centred on it as far up as down; every other label is given room above
+    // and below its point.
+    if (short && location.shortCentersOn) ys.push(y - labelLines(location, short).length * (size + 2) / 2, y + labelLines(location, short).length * (size + 2) / 2);
+    else if (short && location.shortStandsOn) ys.push(y - labelLines(location, short).length * (size + 2), y);
     else ys.push(y - size, y + labelLines(location, short).length * (size + 2));
+    // One that may reach only so far under its point stands there on a small figure, and so reaches up from there.
+    if (short && location.shortReach !== undefined && !location.shortCentersOn && !location.shortStandsOn && !location.shortHangsFrom) {
+      ys.push(y + location.shortReach * scale - labelLines(location, short).length * (size + 2));
+    }
   }
   for (const extra of layout?.extras ?? []) {
     if (!extra.uses.includes(use)) continue;

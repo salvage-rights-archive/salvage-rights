@@ -139,7 +139,7 @@ const HULLS: Record<VehicleMotive, IHullSpec> = {
                         {seams(ribs(side * 288, side * 334, y - 62, y + 62, 20), pen)}
                     </React.Fragment>
                 ))}
-                {outline(sided("M 150,132 L 150,118 L 196,118 L 214,140 Z", side), pen)}
+                {outline(sided("M 150,136 L 150,124 L 166,124 L 176,140 Z", side), pen)}
             </>
         )),
     },
@@ -380,6 +380,60 @@ export const VEHICLE_HULLS: Record<VehicleMotive, IVehicleHull> = {
 
 /** The hull of a VTOL with a tandem rotor. It is no motive type of its own, so it is not among the hulls above. */
 export const TANDEM_VTOL_HULL: IVehicleHull = { ...hullOf("vtol", TANDEM), tandem: true };
+
+// ---- Emplacement gear: what a vehicle that locks down to fire its gun as artillery carries around its hull (docs/house-rule-lockdown-artillery.md;
+// the team's Emplacement Vehicle "drops four outriggers and two recoil spades"). Each outrigger is a beam run out over the running gear to a jack
+// pad, two a side; each spade is a blade trailed from the stern on its leg. Drawn let down, as the vehicle stands when it is locked: stowed, neither
+// would be seen from above. A tracked or a wheeled hull only, since the rule gives the gear to no other. Our own drawing, nothing traced.
+
+/** Where the outriggers leave each kind of hull, down its length: over a tank's tracks near their ends, between an armored car's tires. */
+const OUTRIGGERS: Partial<Record<VehicleMotive, readonly [number, number]>> = { tracked: [262, 872], wheeled: [433, 699] };
+/** A jack pad, from the hull's reach outward, and half its length down the sheet; half a beam's width. */
+const JACK_PAD = { from: 18, to: 62, half: 24, beam: 10 } as const;
+/** A recoil spade: the middle of its leg from the center line, half the leg's width, and its blade from the stern down. The blades stand clear of
+ * the middle, where the rear is named. */
+const SPADE = { at: 200, leg: 12, blade: { from: 150, to: 250, flare: 8, top: 46, bottom: 78 } } as const;
+
+/** The deck's half-width at a point down its length. */
+const halfAt = (profile: Profile, y: number): number => {
+    const after = profile.findIndex(([at]) => at >= y);
+    const [y1, h1] = profile[Math.max(after, 0)] ?? [0, 0], [y0, h0] = profile[Math.max(after - 1, 0)] ?? [y1, h1];
+    return after <= 0 || y1 === y0 ? h1 : h0 + (h1 - h0) * (y - y0) / (y1 - y0);
+};
+
+/** The emplacement gear of a hull, with how far either side of the center line and how low it reaches; undefined for a hull that takes none. */
+export const emplacementGear = (hull: IVehicleHull): { decor: IDecor; reach: number; bottom: number } | undefined => {
+    const at = hull.tandem ? undefined : OUTRIGGERS[hull.motive];
+    if (!at) return undefined;
+    const profile = HULLS[hull.motive].profile, { reach, sternY } = hull;
+    const out = reach + JACK_PAD.to, bottom = sternY + SPADE.blade.bottom;
+    const { from, to, flare, top } = SPADE.blade;
+    return {
+        reach: out,
+        bottom,
+        decor: {
+            bounds: box(-out, Math.min(...at) - JACK_PAD.half, out, bottom),
+            draw: (pen, ids) => both((side) => (
+                <>
+                    {at.map((y) => {
+                        const inner = round(halfAt(profile, y) + 6), sleeve = round((inner + reach + JACK_PAD.from) / 2);
+                        return (
+                            <React.Fragment key={y}>
+                                {outline(sided(`M ${inner},${y - JACK_PAD.beam} L ${reach + JACK_PAD.from + 8},${y - JACK_PAD.beam} L ${reach + JACK_PAD.from + 8},${y + JACK_PAD.beam} L ${inner},${y + JACK_PAD.beam} Z`, side), pen)}
+                                {seams([sided(`M ${sleeve},${y - JACK_PAD.beam} L ${sleeve},${y + JACK_PAD.beam}`, side)], pen)}
+                                {outline(sided(pill(reach + JACK_PAD.from, y - JACK_PAD.half, out, y + JACK_PAD.half, 9), side), pen)}
+                                {ring(side * (reach + (JACK_PAD.from + JACK_PAD.to) / 2), y, 8, pen, Math.max(pen.panel, pen.contour * 0.5))}
+                            </React.Fragment>
+                        );
+                    })}
+                    {outline(sided(`M ${SPADE.at - SPADE.leg},${sternY + 2} L ${SPADE.at + SPADE.leg},${sternY + 2} L ${SPADE.at + SPADE.leg},${sternY + top + 6} L ${SPADE.at - SPADE.leg},${sternY + top + 6} Z`, side), pen)}
+                    {joint(sided(`M ${from},${sternY + top} L ${to},${sternY + top} L ${to + flare},${bottom} L ${from - flare},${bottom} Z`, side), [], pen, ids)}
+                    {seams([0.25, 0.5, 0.75].map((t) => sided(`M ${round(from + (to - from) * t)},${bottom - 12} L ${round(from + (to - from) * t)},${bottom}`, side)), pen)}
+                </>
+            )),
+        },
+    };
+};
 
 // ---- What stands in the middle column. Each is drawn with its top middle at the origin, pointing up the sheet.
 
