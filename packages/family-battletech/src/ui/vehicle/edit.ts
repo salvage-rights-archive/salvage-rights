@@ -12,7 +12,7 @@ import { equipmentOffered } from "../../rules/vehicle/availability";
 import { asEquipment, defaultMunitionId, offeredChoices } from "../../rules/munitions";
 import { motiveOf } from "../../data/vehicle";
 import { stemOf, tidy } from "../../rules/walk";
-import { TANDEM_VTOL_LAYOUT } from "../doll/vehicle-doll";
+import { EMPLACEMENT_FITTING, TANDEM_VTOL_LAYOUT } from "../doll/vehicle-doll";
 
 /** An edit to a record, and the callback the page hands each panel: edits with the same `field` in a row (one visit to a field) are one Undo step. */
 export type VehicleChange = (draft: VehicleRecord) => void;
@@ -95,6 +95,19 @@ const TANDEM_ROTOR_IDS = new Set(["tandem-rotor-is"]);
 /** The hull the paper doll draws the record with (doll/vehicle-doll.tsx): its motive type's, or for a VTOL with a tandem rotor the hull with two rotor heads. */
 export function dollMotive(record: Pick<VehicleRecord, "motive" | "mounts">): string {
   return record.motive === "vtol" && record.mounts.some((m) => m.equipmentId !== null && TANDEM_ROTOR_IDS.has(m.equipmentId)) ? TANDEM_VTOL_LAYOUT : record.motive;
+}
+
+/** The team's conversion gear (data/transformable-gear.ts), which on a ground vehicle is its emplacement gear, and the tube artillery pieces such a
+ * vehicle locks down to fire: a Thumper, a Sniper or a Long Tom, no cannon and no missile (docs/house-rule-lockdown-artillery.md, "What the unit needs"). */
+const CONVERSION_GEAR_IDS = new Set(["conversion-gear-is"]);
+const TUBE_ARTILLERY = /^(thumper|sniper|long-tom)-artillery(-|$)/;
+
+/** What the paper doll draws around the record's hull that is no location (doll/vehicle-doll.tsx): the outriggers and recoil spades of an emplacement
+ * vehicle, which is a tracked or wheeled vehicle with the gear and a tube artillery piece. */
+export function dollFittings(record: Pick<VehicleRecord, "motive" | "mounts">): string[] {
+  const mounts = (found: (id: string) => boolean): boolean => record.mounts.some((m) => m.equipmentId !== null && found(m.equipmentId));
+  const emplacement = (record.motive === "tracked" || record.motive === "wheeled") && mounts((id) => CONVERSION_GEAR_IDS.has(id)) && mounts((id) => TUBE_ARTILLERY.test(id));
+  return emplacement ? [EMPLACEMENT_FITTING] : [];
 }
 
 /** A mount id no mount of the record has. */

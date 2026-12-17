@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { TANDEM_VTOL_LAYOUT } from "../doll/vehicle-doll";
-import { dollMotive, readSize, sizeAllowed, turretShare } from "./edit";
+import { CURRENT_EDITIONS } from "../../data/editions";
+import { loadCatalog } from "../../rules/catalog";
+import { teamSampleRecordOf } from "../../rules/team-samples";
+import type { VehicleRecord } from "../../rules/vehicle/vehicle";
+import { EMPLACEMENT_FITTING, TANDEM_VTOL_LAYOUT } from "../doll/vehicle-doll";
+import { dollFittings, dollMotive, readSize, sizeAllowed, turretShare } from "./edit";
 
 describe("the hull the paper doll draws a vehicle with", () => {
   const mount = (equipmentId: string | null) => ({ id: "m", equipmentId, name: "item", location: "body" });
@@ -10,6 +14,27 @@ describe("the hull the paper doll draws a vehicle with", () => {
     expect(dollMotive({ motive: "vtol", mounts: [mount("tandem-rotor-is")] })).toBe(TANDEM_VTOL_LAYOUT);
     // The item is a VTOL's only: on any other hull it changes nothing.
     expect(dollMotive({ motive: "hover", mounts: [mount("tandem-rotor-is")] })).toBe("hover");
+  });
+
+  // The emplacement vehicle (docs/house-rule-lockdown-artillery.md): a tracked or a wheeled vehicle with Conversion Gear and one tube artillery piece.
+  it("has outriggers and recoil spades drawn around it where the vehicle is an emplacement vehicle, and nothing more otherwise", () => {
+    const gear = mount("conversion-gear-is"), sniper = mount("sniper-artillery-is");
+    expect(dollFittings({ motive: "tracked", mounts: [gear, sniper] })).toEqual([EMPLACEMENT_FITTING]);
+    expect(dollFittings({ motive: "wheeled", mounts: [mount("long-tom-artillery-is"), gear] })).toEqual([EMPLACEMENT_FITTING]);
+    expect(dollFittings({ motive: "tracked", mounts: [gear, mount("thumper-artillery-is")] })).toEqual([EMPLACEMENT_FITTING]);
+    // Without the gear, without a tube artillery piece (a missile artillery launcher is none), or on another kind of hull: an ordinary vehicle.
+    expect(dollFittings({ motive: "tracked", mounts: [sniper] })).toEqual([]);
+    expect(dollFittings({ motive: "tracked", mounts: [gear, mount("medium-laser-is"), mount(null)] })).toEqual([]);
+    expect(dollFittings({ motive: "tracked", mounts: [gear, mount("arrow-iv-is")] })).toEqual([]);
+    expect(dollFittings({ motive: "hover", mounts: [gear, sniper] })).toEqual([]);
+    expect(dollFittings({ motive: "vtol", mounts: [gear, sniper] })).toEqual([]);
+  });
+
+  it("draws the gear on the team's Gabion and on none of its other vehicles: those with Conversion Gear change shape with it and carry no tube artillery", async () => {
+    const catalog = await loadCatalog(), edition = CURRENT_EDITIONS[0] ?? "";
+    const fittingsOf = (id: string): string[] => dollFittings(teamSampleRecordOf(id, edition, catalog) as VehicleRecord);
+    expect(fittingsOf("team-gabion-gbn-2s")).toEqual([EMPLACEMENT_FITTING]);
+    for (const id of ["team-buttress-bts-1-vehicle", "team-palisade-pls-1-hover", "team-bartizan-btz-1-vtol", "team-barbican-brb-1", "team-moat-dvb-1-hydrofoil"]) expect(fittingsOf(id), id).toEqual([]);
   });
 });
 

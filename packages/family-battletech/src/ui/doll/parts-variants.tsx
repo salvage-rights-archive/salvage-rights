@@ -177,6 +177,21 @@ export const FOLDED_WING: IDecor = {
     ),
 };
 
+/** A shuttle's wing folded into the back: what shows of it over the shoulder from the front, between the head and the arm. The wing is folded in
+ * two, its outer half lying behind the inner one and standing out past it above and outboard; the torso and the pauldron cover the rest. The
+ * team's shuttle LAM (docs/fan-tro-transformables.md section 5.6), which "folds its wings into its back". It is slim enough to stand between the
+ * arm's code and the side torso's on the internal structure diagram, where the type is largest beside the figure. */
+export const BACK_WING: IDecor = {
+    bounds: [[-156, 215], [-278, 215], [-278, 80], [-156, 80]],
+    draw: (pen) => (
+        <>
+            {outline("M -212,215 L -232,84 L -252,80 L -270,128 L -278,215 Z", pen)}
+            {outline("M -156,215 L -196,112 L -218,92 L -240,92 L -254,150 L -262,215 Z", pen)}
+            {seams(["M -178,215 L -212,116 L -224,98", "M -247,158 L -236,100", "M -192,164 L -250,164"], pen)}
+        </>
+    ),
+};
+
 /** A fixed wing swept out from the shoulder, mostly behind the arm. */
 export const FIXED_WING: IDecor = {
     bounds: [[-230, 176], [-438, 176], [-438, 252], [-230, 252]],

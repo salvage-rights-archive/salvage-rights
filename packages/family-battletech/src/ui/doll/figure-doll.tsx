@@ -31,6 +31,8 @@ export interface IFigureUnitLocation {
 export interface IFigureUnit {
     layout: string;
     locations: IFigureUnitLocation[];
+    /** What the unit carries that its figure shows and that is no location, by name: a vehicle's emplacement gear (vehicle-doll.tsx). */
+    fittings?: string[];
 }
 
 export interface IFigureLocation {
@@ -45,6 +47,9 @@ export interface IFigureLocation {
     /** The label stands on `labelAt`: its last line's foot is there and its other lines are above, so that it clears what is drawn under it
      * however small the figure is drawn (the type keeps its size on the sheet). Without it `labelAt` is its first line's baseline. */
     labelStands?: boolean;
+    /** The label hangs from `labelAt`: the top of its first line is there and its other lines are below, so that it clears what is drawn over it
+     * however small the figure is drawn. */
+    labelHangs?: boolean;
     /** Where the short label (the code and the count, on a figure drawn small) stands, where that is not `labelAt`. */
     shortAt?: BubblePoint;
     /** A short line from the label to the location it names, where the label stands clear of it. */
@@ -130,12 +135,15 @@ export const figureLabelLines = (location: IFigureLocation, count: number, short
 
 const labelPoint = (location: IFigureLocation, short: boolean): BubblePoint => (short && location.shortAt ? location.shortAt : location.labelAt);
 
-/** How far over a standing label's foot its last baseline is, as a share of the type size. */
+/** How far over a standing label's foot its last baseline is, and how far under a hanging label's top its first one, as shares of the type size. */
 const LABEL_DROP = 0.25;
+const LABEL_RISE = 0.85;
 
 /** The first baseline of a location's label of `lines` lines of type `size`, given where its label point lands on the sheet. */
 const firstBaseline = (location: IFigureLocation, short: boolean, y: number, size: number, lines: number): number =>
-    location.labelStands && !(short && location.shortAt) ? y - size * LABEL_DROP - (lines - 1) * (size + 2) : y;
+    short && location.shortAt ? y
+        : location.labelStands ? y - size * LABEL_DROP - (lines - 1) * (size + 2)
+        : location.labelHangs ? y + size * LABEL_RISE : y;
 
 /** The points a use counts in a location: armor, or internal structure. */
 const countOf = (at: IFigureUnitLocation | undefined, use: FigureUse): number => whole(use === "armor" ? at?.armor : at?.structure);

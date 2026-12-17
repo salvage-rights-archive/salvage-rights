@@ -98,9 +98,11 @@ describe("the record sheet of a Level Three vehicle", () => {
     const sheet = screen.getByRole("img", { name: "Anvil A1 record sheet" });
     const texts = [...sheet.querySelectorAll("text")].map((t) => t.textContent ?? "");
     expect(texts).toEqual(expect.arrayContaining(["Rules level", "Level Three", "Bulldozer", "Tracked, with a turret and a second turret"]));
-    // The second turret is a location of its own on the drawing: the doll names its front and rear turrets.
-    expect(texts.some((t) => t.startsWith("FRONT TURRET"))).toBe(true);
-    expect(texts.some((t) => t.startsWith("REAR TURRET"))).toBe(true);
+    // The second turret is a location of its own on the drawing: the doll names its front and rear turrets, each in three lines beside the hull.
+    const named = (code: string): string[] => [...sheet.querySelectorAll(`text[data-label=${code}]`)].map((t) => t.textContent ?? "");
+    expect(named("ft").slice(0, 2)).toEqual(["FRONT", "TURRET"]);
+    expect(named("bt").slice(0, 2)).toEqual(["REAR", "TURRET"]);
+    expect(named("ft")).toHaveLength(3);
   });
 });
 

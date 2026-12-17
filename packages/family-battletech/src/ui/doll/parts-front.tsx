@@ -108,11 +108,15 @@ export const torsoCenter = aroundPivot(FRONT_PIVOTS["torso-center"], {
 });
 
 // ---- Center torso without a pelvis, for the bodies whose legs hang straight from it: the chest, a bare lower shell where the
-// label is printed, and the waist ring, ending where the legs begin. Its points are packed into the chest plate.
+// label is printed, and the waist ring, ending where the legs begin. Its points are packed into the chest plate. The ring is slim
+// (one rib, where the pelvis-borne waist has two), which leaves the bare shell tall enough for the label's two lines at the size
+// of the internal structure diagram of a tripod on tracks, the smallest a trunk is drawn with a label.
 
 const TRUNK_PLATE: Shape = [[-78, 228], [78, 228], [86, 242], [80, 300], [68, 350], [-68, 350], [-80, 300], [-86, 242]];
 const TRUNK_SHELL = "M -62,206 L 62,206 L 96,222 C 100,276 92,340 78,390 L 60,440 L 58,488 L -58,488 L -60,440 L -78,390 C -92,340 -100,276 -96,222 Z";
-const TRUNK_WAIST: [string, string[]] = ["M -58,456 L 58,456 L 58,488 L -58,488 Z", ["M -58,467 L 58,467", "M -58,478 L 58,478"]];
+/** Where the bare lower shell of a trunk begins, under the seam below its plate, and where it ends, at the top of the waist ring. */
+export const TRUNK_BARE = { from: 358, to: 474 } as const;
+const TRUNK_WAIST: [string, string[]] = [`M -58,${TRUNK_BARE.to} L 58,${TRUNK_BARE.to} L 58,488 L -58,488 Z`, ["M -58,481 L 58,481"]];
 
 export const torsoCenterTrunk = aroundPivot(FRONT_PIVOTS["torso-center-trunk"], {
     plates: [TRUNK_PLATE],
@@ -121,7 +125,7 @@ export const torsoCenterTrunk = aroundPivot(FRONT_PIVOTS["torso-center-trunk"], 
         <>
             {outline(TRUNK_SHELL, pen)}
             {seam("M -58,208 C -44,226 44,226 58,208", pen)}
-            {seam("M -72,358 L 72,358", pen)}
+            {seam(`M -72,${TRUNK_BARE.from} L 72,${TRUNK_BARE.from}`, pen)}
             {joint(...TRUNK_WAIST, pen, ids)}
             {plateFace(TRUNK_PLATE, pen)}
             {rivets(TRUNK_PLATE, pen)}
@@ -470,7 +474,7 @@ export const torsoCenterTrunkBack = aroundPivot(FRONT_PIVOTS["torso-center-trunk
         <>
             {outline(TRUNK_SHELL, pen)}
             {seams(YOKE_VENTS, pen)}
-            {seam("M -72,358 L 72,358", pen)}
+            {seam(`M -72,${TRUNK_BARE.from} L 72,${TRUNK_BARE.from}`, pen)}
             {inner("M -54,376 L 54,376 L 44,438 L -44,438 Z", pen)}
             {seams([-36, -24, -12, 0, 12, 24, 36].map((x) => `M ${x},382 L ${round(x * 0.82)},432`), pen)}
             {joint(...TRUNK_WAIST, pen, ids)}
