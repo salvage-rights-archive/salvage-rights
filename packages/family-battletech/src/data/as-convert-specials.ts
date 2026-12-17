@@ -168,13 +168,21 @@ export const MHQ_CITE = sp(127, true);
 /**
  * Cargo Transport (CT, p. 122): the tons of cargo space a ground unit carries, written as CT and the tons. The cargo items weigh what
  * they hold; a cargo container holds its 10 tons. Alpha Strike gives a ground unit's cargo no rule of its own: the number is a note
- * for a scenario that moves cargo.
+ * for a scenario that moves cargo. Liquid cargo is left out of CT and shown as the team's LCT (below).
  */
 export const CARGO_TRANSPORT = {
-  byAmount: ["cargo-standard-is", "cargo-standard-clan", "cargo-liquid-is", "cargo-liquid-clan", "cargo-insulated-is", "cargo-insulated-clan"],
+  byAmount: ["cargo-standard-is", "cargo-standard-clan", "cargo-insulated-is", "cargo-insulated-clan"],
   containers: ["cargo-container-is", "cargo-container-clan"],
   containerTons: 10,
   cite: sp(122),
+} as const;
+
+/** The team's Liquid Cargo Transport (LCT, unofficial): the tons of liquid cargo space, split out of CT so a card says what the space
+ * holds. Written like CT: LCT and the tons on a ground unit, with the doors on a large craft. A note for scenarios, as CT is. */
+export const LIQUID_CARGO_CODE = "LCT";
+export const LIQUID_CARGO_TRANSPORT = {
+  ids: ["cargo-liquid-is", "cargo-liquid-clan"],
+  cite: { book: "Salvage Rights Archive Team: house rule, cargo (docs/house-rule-cargo.md)", page: 1, checked: "text" as const },
 } as const;
 
 /** Infantry Transport on a 'Mech: the tons of the team's transformable infantry bay, which carries its troops in either mode (p. 125). */

@@ -155,6 +155,8 @@ export interface VehicleState {
   case?: boolean;
   /** True for a VTOL with the fan-made tandem rotor, which loses less speed in thin air (rules/atmosphere.ts). */
   tandemRotor?: boolean;
+  /** True for a vehicle with an amphibious chassis or a flotation hull (TO:AUE), which may enter water a ground vehicle may not. */
+  amphibious?: boolean;
 }
 
 /** A platoon's troopers: how many are left of how many, its damage divisor, and whether it is mechanized (p. 216). */
@@ -536,6 +538,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
       ...((count(v.ammo) ?? 0) > 0 ? { ammo: count(v.ammo) } : {}),
       ...(v.case === true ? { case: true } : {}),
       ...(v.tandemRotor === true ? { tandemRotor: true } : {}),
+      ...(v.amphibious === true ? { amphibious: true } : {}),
     };
   }
   if (isObject(value.troopers)) {

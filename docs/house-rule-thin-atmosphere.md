@@ -105,9 +105,13 @@ thin atmosphere, which is already a floor.
 - **Rules level and Battle Value:** Fan-made, available from 3150. As an item it adds 0
   Battle Value; its effect shows only in thin air.
 
-The cost is set from the research: the tail rotor's share of power (about a tenth) is about
+The weight is set from the research: the tail rotor's share of power (about a tenth) is about
 the 2.5% extra mass the second head and shaft weigh. What the tandem rotor buys is one MP
 in thin air, nothing more.
+
+- **Price:** 10,000 C-bills for each ton of the item, before the vehicle's multipliers: the
+  rate Tactical Operations: Advanced Units and Equipment (p. 223) charges for a 'Mech turret,
+  another heavy mechanical assembly. No book prints a tandem rotor; the rate is the team's.
 
 ## 5. In the app
 

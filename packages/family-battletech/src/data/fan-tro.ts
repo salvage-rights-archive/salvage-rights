@@ -261,6 +261,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Ammunition", value: "4 tons Sniper (40 rounds), 0.5 ton machine gun (100 rounds)" },
         { label: "Emplacement gear", value: "4 tons (5%), 1 critical slot in the body" },
         { label: "Battle Value", value: "1046 base; 1151 with the house rule's +10% gear modifier" },
+        { label: "Cost", value: "16,878,750 C-bills" },
         { label: "Manufacturer", value: "Arcturan Heavy Vehicles, Arcturus" },
       ],
       sections: [
@@ -374,7 +375,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Ammunition", value: "3 tons LRM-10 (36 shots), with CASE in both side torsos" },
         { label: "Armour", value: "11 tons standard (176 points)" },
         { label: "Battle Value", value: "VTOL 1,223; 'Mech 1,335" },
-        { label: "Cost", value: "16,446,080 C-bills" },
+        { label: "Cost", value: "23,166,080 C-bills" },
       ],
       sections: [
         {
@@ -424,7 +425,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
         { label: "Armour", value: "18 tons standard: 288 points in 'Mech mode; 448 in shuttle mode, where a Small Craft adds its SI (40) to each of its four facings free" },
         { label: "Battle Value", value: "Shuttle 1,384; 'Mech 1,782" },
-        { label: "Cost", value: "37,342,500 C-bills" },
+        { label: "Cost", value: "37,700,250 C-bills" },
       ],
       sections: [
         {
@@ -472,7 +473,8 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armament", value: "1 large laser, 2 medium lasers, 1 SRM-4" },
         { label: "Ammunition", value: "1 ton SRM-4 (25 shots)" },
         { label: "Armour", value: "10.5 tons standard (168 points)" },
-        { label: "Battle Value", value: "Not set yet" },
+        { label: "Battle Value", value: "Hover 1,076; WiGE 954" },
+        { label: "Cost", value: "Hover 2,778,333.34; WiGE 4,167,500 C-bills" },
       ],
       sections: [
         {
@@ -516,7 +518,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armament", value: "2 medium lasers, 1 SRM-6, 1 TAG, 1 Beagle active probe" },
         { label: "Ammunition", value: "1 ton SRM-6 (15 shots)" },
         { label: "Armour", value: "8 tons standard (128 points)" },
-        { label: "Battle Value", value: "VTOL 767; WiGE 655" },
+        { label: "Battle Value", value: "VTOL 767; WiGE 661" },
         { label: "Cost", value: "VTOL 2,137,500; WiGE 2,186,250 C-bills" },
       ],
       sections: [
@@ -571,7 +573,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armour", value: "14 tons standard (224 points)" },
         { label: "Heat sinks", value: "10 single" },
         { label: "Battle Value", value: "'Mech 1,135; vehicle 898" },
-        { label: "Cost", value: "21,164,700 C-bills" },
+        { label: "Cost", value: "21,164,700.01 C-bills" },
       ],
       sections: [
         {
@@ -622,7 +624,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Transport", value: "4-ton infantry compartment; 15 tons of cargo" },
         { label: "Crew", value: "3" },
         { label: "Battle Value", value: "523" },
-        { label: "Cost", value: "3,150,000 C-bills" },
+        { label: "Cost", value: "3,195,000 C-bills" },
       ],
       sections: [
         {
@@ -668,7 +670,8 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armament", value: "2 medium lasers in the turret, 1 SRM-4, 1 LRM-5" },
         { label: "Ammunition", value: "1 ton SRM-4 (25 shots), 1 ton LRM-5 (24 shots)" },
         { label: "Armour", value: "8 tons standard (128 points)" },
-        { label: "Battle Value", value: "669 base; 736 with the conversion gear's +10% modifier" },
+        { label: "Battle Value", value: "Hydrofoil 736; submarine 520 (each with the conversion gear's +10% modifier)" },
+        { label: "Cost", value: "Hydrofoil 940,625; submarine 1,075,000 C-bills" },
       ],
       sections: [
         {

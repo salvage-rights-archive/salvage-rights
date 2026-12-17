@@ -595,6 +595,19 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { "transformable-bay-infantry-foot": { perWeight: 15_000 }, "transformable-quarters-steerage": 5_000 },
   },
   {
+    // The VTOLAM Jet Booster is the canon VTOL jet booster as a 'Mech build carries it, so it takes that row's price: 10,000 an engine rating point (TO:AUE p. 223).
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    prices: { "vtolam-jet-booster": { perRating: 10_000 } },
+  },
+  {
+    // The team's tandem rotor (docs/house-rule-thin-atmosphere.md section 4): 10,000 for each ton of the item, the rate TO:AUE p. 223 charges a 'Mech turret,
+    // another heavy mechanical assembly. The book prints no tandem rotor; the rate is the team's ruling.
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    prices: { "tandem-rotor": { perWeight: 10_000 } },
+  },
+  {
     // TechManual pp.292-293 (Industrial Equipment): searchlight (mounted), ejection seat (IndustrialMech), extended fuel tanks, communications
     // equipment, and the cargo bays a 'Mech may carry, each per ton of the item's weight where the table says "per ton".
     cite: { book: TM, page: 292 },

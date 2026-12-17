@@ -168,7 +168,8 @@ or Buttress.
   heat sinks; 18 tons armour (288 points); the shuttle's hold as separate items (34 tons):
   a foot infantry bay (5 tons) and four steerage quarters (20 tons) in the left torso, and
   4 tons of flight fuel in a liquid cargo bay and a 5-ton cargo bay in the center torso. Only the 5 tons of cargo
-  space take cargo; the card shows CT5 and IT5 in both modes.
+  space take dry cargo; the shuttle card shows CT5 and IT5, the 'Mech card CT5, LCT4 (the fuel
+  bay, docs/house-rule-cargo.md) and IT5.
 - **Conversion equipment:** 15 tons (15%: flight drive 10%, gear 5%), center torso in 'Mech mode and landing
   frame in shuttle mode. It carries the wings, landing frame, avionics, fuel pumps and the
   first ton of fuel, as a LAM's gear does.

@@ -27,7 +27,7 @@ import {
 } from "../../rules/aces-combat";
 import type { AttackRecord } from "../../rules/aces-combat";
 import { physicalOptions } from "../../rules/aces-resolve";
-import { canUseIf, currentOv, currentRear, isSubmergedCard, isWaterOnly, tagRange, tracksHeat } from "../../rules/as-play";
+import { canUseIf, currentOv, currentRear, isWaterOnly, tagRange, tracksHeat, waterOnlyNote } from "../../rules/as-play";
 import { resolveMultipleRolls } from "../../rules/as-attack";
 import { forceOf, turnStateOf, unitById } from "../../rules/aces-turn";
 import type { Apply } from "./ActivationCard";
@@ -237,7 +237,6 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
 export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGame; attacker: GameUnit; apply: Apply; onCancel: () => void }) {
   const enemies = enemiesOf(game, attacker);
   const physicals = physicalOptions(attacker.card);
-  const submerged = isSubmergedCard(attacker.card);
   const waterOnly = isWaterOnly(attacker.card);
   const canIndirect = canUseIf(attacker.card);
   const side = forceOf(game, attacker.id);
@@ -280,9 +279,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
       <h3>{`${attacker.name} attacks`}</h3>
       {waterOnly && (
         <p className="bt-hint" role="note">
-          {submerged
-            ? "Water-only, submerged: only its turret medium lasers can fire (using TUR values, 1/1/0). SRM, LRM and indirect fire cannot be used underwater."
-            : "Water-only: this hydrofoil operates only on the surface of Depth 1+ water, never on land."}
+          {waterOnlyNote(attacker.card)}
         </p>
       )}
       {enemies.length === 0 ? (

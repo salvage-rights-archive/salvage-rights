@@ -15,6 +15,12 @@
  *
  * A unit's movement points are its Walking MP (`move`), its Jumping MP (`jump`) and the points it has spent (`spent`).
  * The rules in force (maps/play-options.ts) may change the points of each mode, the cost of a step and the ground itself.
+ *
+ * Water by motive type (Movement Cost Table, p. 52): a naval vessel, hydrofoil or submarine moves only in water of Depth 1
+ * or more (a submarine also over a sea floor), 1 MP a hex. A hovercraft, WiGE or VTOL crosses water of any depth on the
+ * surface or above it, 1 MP a hex. A tracked or wheeled vehicle may not enter water of Depth 1 or more unless it has an
+ * amphibious chassis or a flotation hull. Only a 'Mech is barred from running into water (p. 53); the board's other land
+ * limits by motive type are not modelled.
  */
 import { centreOf, hexAt, neighbours, type HexCoord, type MapFile } from "./format";
 import { NO_RULES, allowanceWith, groundAt, groundedBy, stepCostWith, type MoveMode, type PlayRules } from "./play-options";
@@ -150,6 +156,24 @@ export function jumpProblem(unit: BoardUnit): string | null {
 
 const isWater = (label: string | undefined): boolean => label !== undefined && /water/i.test(label);
 
+/** Water a vessel or a surface craft may be in: Depth 1 or more. */
+const WET: ReadonlySet<string> = new Set(["depth-1", "depth-2", "water"]);
+const NAVAL: ReadonlySet<string> = new Set(["naval", "hydrofoil", "submarine"]);
+const OVER_WATER: ReadonlySet<string> = new Set(["hover", "wige", "vtol"]);
+
+/** How a unit's motive type treats water (p. 52): "naval" moves only in it, "surface" crosses it at 1 MP, "barred" may not enter Depth 1+. */
+export function waterMotive(unit: Pick<BoardUnit, "role" | "vehicle">): "naval" | "surface" | "barred" | undefined {
+  const motive = unit.role === "vehicle" ? unit.vehicle?.motive : undefined;
+  if (motive === undefined) return undefined;
+  if (NAVAL.has(motive)) return "naval";
+  if (OVER_WATER.has(motive)) return "surface";
+  if ((motive === "tracked" || motive === "wheeled") && unit.vehicle?.amphibious !== true) return "barred";
+  return undefined;
+}
+
+/** The level a vessel or surface craft moves at: the hex's own ground for water and land alike, since it rides the surface. */
+const surfaceLevel = (map: MapFile, place: HexCoord): number => hexAt(map, place.column, place.row)?.elevation ?? 0;
+
 /** The depth of a water hex, which counts as levels below its ground (p. 48). The board's deep water is Depth 2. */
 const DEPTH: Partial<Record<string, number>> = { "depth-1": 1, "depth-2": 2 };
 
@@ -168,7 +192,14 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
   const held = groundAt(map, to.column, to.row, rules);
   if (held === null) return { ok: false, problem: "That hex is off the map." };
   const ground = held.rule;
-  if (ground.impassable) return { ok: false, problem: `A unit cannot enter ${ground.label.toLowerCase()}.` };
+  const water = jumping ? undefined : waterMotive(unit);
+  const wet = WET.has(held.kind);
+  if (water === "naval" && !wet && !(unit.vehicle?.motive === "submarine" && held.kind === "seafloor")) {
+    return { ok: false, problem: `${unit.name} is a ${unit.vehicle?.motive ?? "naval"} unit and moves only in water of Depth 1 or more (p. 52).` };
+  }
+  if (water === "barred" && wet) return { ok: false, problem: `A ${unit.vehicle?.motive ?? "ground"} vehicle may not enter water of Depth 1 or more without an amphibious chassis (p. 52).` };
+  const afloat = (water === "naval" || water === "surface") && (wet || held.kind === "seafloor");
+  if (ground.impassable && !afloat) return { ok: false, problem: `A unit cannot enter ${ground.label.toLowerCase()}.` };
   const holder = unitAt(units, to.column, to.row);
   if (holder !== undefined) return { ok: false, problem: `Column ${String(to.column)}, row ${String(to.row)} already holds ${holder.name}.` };
   const facing = facingBetween(from, to);
@@ -191,18 +222,21 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
   const stuck = stuckProblem(unit);
   if (stuck !== null) return { ok: false, problem: stuck };
 
-  const change = Math.abs(levelOf(map, to) - levelOf(map, from));
+  // A vessel or surface craft rides the water's surface, so the depth is no level change for it.
+  const levelAt = water === "naval" || water === "surface" ? surfaceLevel : levelOf;
+  const change = Math.abs(levelAt(map, to) - levelAt(map, from));
   const most = unit.role === "mech" ? 2 : 1;
   if (change > most) {
     return { ok: false, problem: `That hex is ${String(change)} levels away; ${unit.name} may change at most ${String(most)} level${most === 1 ? "" : "s"} a hex (p. 48).` };
   }
   const turned = turnSides(unit.facing, facing);
-  const cost = stepCostWith({ unit, ground, kind: held.kind, climb: change, turned, cost: Math.max(1, ground.cost) + change + turned }, rules);
+  const base = afloat ? 1 : Math.max(1, ground.cost);
+  const cost = stepCostWith({ unit, ground, kind: held.kind, climb: change, turned, cost: base + change + turned }, rules);
   const left = remaining(unit, rules);
   if (cost > left) {
     return { ok: false, problem: `That move costs ${String(cost)} movement points; ${unit.name} has ${String(left)} left.` };
   }
-  if (unit.role !== "infantry" && unit.spent + cost > walkingMP(unit) && isWater(ground.label)) {
+  if (unit.role !== "infantry" && water !== "naval" && water !== "surface" && unit.spent + cost > walkingMP(unit) && isWater(ground.label)) {
     return { ok: false, problem: `That step would make ${unit.name} run, and a running unit may not enter water of Depth 1 or deeper (p. 53).` };
   }
   return { ok: true, cost, facing };

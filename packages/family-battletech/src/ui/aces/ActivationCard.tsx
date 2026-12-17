@@ -9,7 +9,7 @@ import type { MoveMode } from "../../data/aces-vocab";
 import type { AcesGame, ForceName, GameUnit } from "../../rules/aces-game";
 import { answer, emptySheet, step } from "../../rules/aces-resolve";
 import type { Reply } from "../../rules/aces-resolve";
-import { currentMove, isSubmergedCard, isWaterOnly } from "../../rules/as-play";
+import { currentMove, isSubmergedCard, isWaterOnly, waterOnlyNote } from "../../rules/as-play";
 import {
   TURN_CITE,
   activatables,
@@ -246,9 +246,7 @@ function WaterOnlyNote({ unit }: { unit: GameUnit }) {
   if (!isWaterOnly(unit.card)) return null;
   return (
     <p className="bt-hint" role="note">
-      {isSubmergedCard(unit.card)
-        ? "Water-only: this submarine operates only underwater in Depth 1+ water. Its Move is submerged; SRM, LRM and indirect fire cannot fire underwater, and only its turret medium lasers can attack."
-        : "Water-only: this hydrofoil operates only on the surface of Depth 1+ water, never on land. Its Move is on the water."}
+      {waterOnlyNote(unit.card)}
     </p>
   );
 }
