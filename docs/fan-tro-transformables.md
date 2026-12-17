@@ -197,16 +197,15 @@ or Buttress.
 - **Structural Integrity:** 45, the center torso's internal structure points, as a LAM's
   (Interstellar Operations: Alternate Eras p. 102). The frame is one frame: in shuttle mode it
   is the SI, in 'Mech mode the internal structure.
-- **Battle Value and cost:** BV 1,782 in 'Mech mode and 1,444 in shuttle mode; 37,342,500
+- **Battle Value and cost:** BV 1,782 in 'Mech mode and 994 in shuttle mode; 37,342,500
   C-bills.
 - **Armament:** 1 Sniper artillery piece in a turret, 2 medium lasers; 2 tons Sniper
   (two 1-ton bins).
 - **Armour:** 18 tons standard, 288 points, in both modes: the wings and panels fold, they do not
-  grow. A Small Craft's record adds its SI to each facing as free armour (TechManual pp.
-  190-191), so the shuttle record shows 468 points (288 plus 45 on each of four facings), but
-  those 180 points are the frame, not plating: in 'Mech mode the same frame is the internal
-  structure, and on the one sheet the shuttle takes its hits there. The free armour counts
-  only in the shuttle record's Battle Value and Alpha Strike card.
+  grow. A Small Craft adds its SI to each facing as free armour (TechManual pp. 190-191), but
+  for a shuttle LAM those points are the frame, not plating: in 'Mech mode the same frame is
+  the internal structure. The team's rule leaves the free armour off the shuttle record, so
+  its Battle Value and Alpha Strike card count the frame once, as structure.
 - **Idea:** an assault shuttle that lands, folds its wings and stands up as a superheavy
   'Mech. The Sniper gives the slow 'Mech full artillery support when it stands still.
 - **Rules settled:** Shuttle LAM rules are in section 5.6: 100 to 200 tons at Advanced
@@ -612,7 +611,9 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a
   superheavy biped BattleMech. Both modes use the same mass.
 - **One build:** The unit is built once, as the superheavy 'Mech, and must weigh exactly
-  its mass (section 1.2), and played on that one sheet in both modes, as a LAM is. The
+  its mass (section 1.2). It is played on that one sheet in both modes, as a LAM is. The
+  shuttle's SI is the center torso's internal structure, as a LAM fighter's, and it takes no
+  free Small Craft armour: that frame is the 'Mech's internal structure. The
   shuttle record gives shuttle mode's thrust, SI and fuel, and is not weighed on its own. The shuttle's
   bays, quarters and any fuel beyond the gear's free ton are weighed in the build, each as
   its own item: cargo as the canon cargo item, fuel as canon liquid cargo, and bays and
@@ -859,7 +860,7 @@ and the Aces sample roster.
 | Emplacement vehicle: Gabion GBN-2S | One `CV` card, `CONV`, `ARTS-1`, PV 38 | Mobile: normal 8"t Move; the Sniper fires as a short charge. Locked: treat as `IMMOBILE`; direct-fire attacks against it take TN +4 and may be aimed shots, and the Sniper fires as full artillery. Locking or unlocking takes a full turn with no Move or attack on the ground. A gear critical hit locks the current mode. |
 | VTOLAM: Ravelin RVL-1 | `CV` VTOL 16"v PV 25; `BM` 'Mech 8"/6"j PV 18 | Change only on the ground, full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage, heat and criticals. Rotor hits, the rotor and the jet booster apply only in VTOL mode; no jump jets. Destroyed rotor crashes it; a survivor may change to 'Mech mode on the ground but cannot return until the rotor is repaired. |
 | VTOLAM: Glacis GLC-1 | `CV` VTOL 14"v PV 38; `BM` 'Mech 8"j PV 29, `SHLD` | Same VTOLAM rule as the Ravelin. Built once as the 'Mech; the VTOL card moves as a 60-ton super-heavy VTOL. |
-| Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 55; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
+| Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 44; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
 | Motive-shift vehicle: Palisade PLS-1 | `CV` Hover 16"h PV 39; `CV` WiGE 12"g PV 33 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage and critical/motive results. Destroyed lift assembly or motive system locks the mode. |
 | Rotor-wing vehicle: Bartizan BTZ-1 | `CV` VTOL 16"v PV 32; `CV` WiGE 12"g PV 27 | Change only on the ground; full turn, no Move or attack, old mode's card, same spot and facing. Rotor hits apply only in VTOL mode; destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift locks the mode. |
 | Tripod vehicle: Buttress BTS-1 | `BM` 'Mech 8" PV 27; `CV` Vehicle 8"t PV 24 | Change only on the ground; full turn, no Move or attack, old mode's card. Carry over damage, heat and critical/motive results. A missing leg or destroyed hip or leg actuator prevents a change; a destroyed leg immobilises it and prevents a change. 360-degree torso twist only in 'Mech mode; no turret in vehicle mode. |

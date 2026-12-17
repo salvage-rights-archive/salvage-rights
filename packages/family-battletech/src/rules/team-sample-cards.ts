@@ -190,7 +190,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "role": "Transport",
-      "pv": 55,
+      "pv": 44,
       "damage": {
         "s": {
           "value": 1
@@ -202,7 +202,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         "e": null
       },
       "ov": 0,
-      "armor": 16,
+      "armor": 10,
       "structure": 23,
       "specials": [
         {
@@ -248,7 +248,7 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ],
       "thrust": 3,
-      "threshold": 2,
+      "threshold": 1,
       "arcs": [
         {
           "name": "Nose",

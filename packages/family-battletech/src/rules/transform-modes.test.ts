@@ -1,4 +1,6 @@
 import { beforeAll, describe, expect, it } from "vitest";
+import type { AeroRecord } from "./aero";
+import { checkAero } from "./aero-checks";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
@@ -48,6 +50,10 @@ describe("a transformable unit's one record sheet", () => {
     expect(titles(shuttle!).some((t) => t.startsWith("LAM Fighter Hit Location Table"))).toBe(true);
     const si = shuttle?.modes[0]?.figures.find((f) => f.label === "Structural Integrity");
     expect(si?.value).toBe("45");
+    // The shuttle record takes no free Small Craft armor, and its builder says why.
+    const record = teamSampleRecordOf("team-redoubt-rdt-1-shuttle", "total-warfare", catalog) as AeroRecord;
+    expect(Object.values(record.armor.points).reduce((n, p) => n + p, 0)).toBe(288);
+    expect(checkAero(record, catalog).some((f) => f.message.includes("free") && f.message.includes("internal structure in 'Mech mode"))).toBe(true);
   });
 
   it("prints nothing extra for a 'Mech that does not transform, and the other modes of a two-mode vehicle", () => {
