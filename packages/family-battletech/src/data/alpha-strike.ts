@@ -106,10 +106,13 @@ export const AS_PLAY_CITES = {
 /** Which rules text a game plays by: Alpha Strike: Commander's Edition, or the Aces rulebook where the two differ (conflicts 24 and 26). */
 export type PlayVariant = "asce" | "aces";
 
-export type CritKind = "ammo" | "engine" | "fire-control" | "mp" | "weapon" | "none" | "crew-stunned" | "crew-killed" | "destroyed";
+export type CritKind =
+  | "ammo" | "engine" | "fire-control" | "mp" | "weapon" | "none" | "crew-stunned" | "crew-killed" | "destroyed"
+  // Aerospace and DropShip results (ASCE p. 187).
+  | "fuel" | "thruster" | "crew-hit" | "door" | "kf-boom" | "docking-collar";
 
 /** Each table lists the result for a 2D6 roll of 2 to 12, in order. */
-export const AS_CRIT_TABLES: Record<"mech" | "proto" | "vehicle" | "vehicle-aces", CritKind[]> = {
+export const AS_CRIT_TABLES: Record<"mech" | "proto" | "vehicle" | "vehicle-aces" | "aerospace" | "dropship", CritKind[]> = {
   /** ASCE p. 50. */
   mech: ["ammo", "engine", "fire-control", "none", "weapon", "mp", "weapon", "none", "fire-control", "engine", "destroyed"],
   /** ASCE p. 50. */
@@ -118,11 +121,17 @@ export const AS_CRIT_TABLES: Record<"mech" | "proto" | "vehicle" | "vehicle-aces
   vehicle: ["ammo", "crew-stunned", "fire-control", "fire-control", "none", "none", "none", "weapon", "weapon", "crew-killed", "engine"],
   /** Aces rulebook p. 4: its own table, printed as different from ASCE's. */
   "vehicle-aces": ["ammo", "crew-stunned", "fire-control", "fire-control", "weapon", "mp", "weapon", "weapon", "weapon", "crew-killed", "engine"],
+  /** ASCE p. 187: fighters, fixed-wing support vehicles and airships. */
+  aerospace: ["fuel", "fire-control", "engine", "weapon", "none", "none", "none", "weapon", "engine", "fire-control", "crew-killed"],
+  /** ASCE p. 187: DropShips and small craft. */
+  dropship: ["kf-boom", "docking-collar", "none", "fire-control", "weapon", "thruster", "weapon", "door", "none", "engine", "crew-hit"],
 };
 
 /** Which critical table a unit type rolls on. Infantry and buildings have no table: every critical hit is a Weapon Hit (Aces pp. 5-6). */
-export const AS_CRIT_TABLE_OF: Record<string, "mech" | "proto" | "vehicle" | "weapon-only"> = {
+export const AS_CRIT_TABLE_OF: Record<string, "mech" | "proto" | "vehicle" | "weapon-only" | "aerospace" | "dropship"> = {
   BM: "mech", IM: "mech", PM: "proto", CV: "vehicle", SV: "vehicle", BA: "weapon-only", CI: "weapon-only", BD: "weapon-only",
+  // ASCE p. 187. JumpShips, WarShips and stations use the capital rules, which the table does not run.
+  AF: "aerospace", CF: "aerospace", SC: "dropship", DS: "dropship", DA: "dropship",
 };
 
 /** Motive Systems Damage Table (ASCE p. 51; Aces p. 4 for hover and wheeled): 2D6 modifier by movement letter. */
@@ -387,7 +396,7 @@ export const AS_HEAT_NOTES = [
 /** What each critical result does, in our short words, with the page (ASCE pp. 49-50; errata v7.02 changed Engine, MP and Weapon hits). */
 export const AS_CRIT_EFFECTS: Record<CritKind, { label: string; effect: string; cite: string }> = {
   ammo: { label: "Ammo hit", effect: "Unit destroyed; CASE takes 1 damage instead, CASEII and ENE take none.", cite: asceCite(50) },
-  engine: { label: "Engine hit", effect: "'Mech: +1 heat in the End Phase if it fired that turn; a second hit destroys it. Vehicle: Move, TMM and damage halved; a second hit destroys it.", cite: asceCite(50) },
+  engine: { label: "Engine hit", effect: "'Mech: +1 heat in the End Phase if it fired that turn; a second hit destroys it. Vehicle: Move, TMM and damage halved; a second hit destroys it. Fighter: Thrust halved, a second hit crashes it. DropShip or small craft: Thrust -25%, then -50%, a third hit crashes it (p. 187).", cite: asceCite(50) },
   "fire-control": { label: "Fire control hit", effect: "+2 to the Target Number of weapon attacks, for each hit.", cite: asceCite(50) },
   mp: { label: "MP hit", effect: "Move and TMM halved, rounded down; at least 2 inches and 1 TMM lost per hit. At 0 Move the unit is immobile.", cite: asceCite(50) },
   weapon: { label: "Weapon hit", effect: "Every damage value drops by 1 (1 becomes 0*, 0* becomes 0). Physical attacks keep theirs.", cite: asceCite(50) },
@@ -395,6 +404,12 @@ export const AS_CRIT_EFFECTS: Record<CritKind, { label: string; effect: string; 
   "crew-stunned": { label: "Crew stunned", effect: "No movement or attacks next turn; counts as immobile.", cite: asceCite(50) },
   "crew-killed": { label: "Crew killed", effect: "Unit destroyed.", cite: asceCite(50) },
   destroyed: { label: "Unit destroyed", effect: "Unit destroyed.", cite: asceCite(50) },
+  fuel: { label: "Fuel hit", effect: "The fuel tank is hit: the unit crashes and is destroyed.", cite: asceCite(187) },
+  thruster: { label: "Thruster hit", effect: "1 Thrust lost, once only; at 0 Thrust it crashes and is destroyed.", cite: asceCite(187) },
+  "crew-hit": { label: "Crew hit", effect: "First: +2 to weapon attacks and Control Rolls. Second: the crew is killed, the unit destroyed.", cite: asceCite(187) },
+  door: { label: "Door hit", effect: "One cargo bay's doors no longer work: no unit may enter or leave by it.", cite: asceCite(187) },
+  "kf-boom": { label: "KF boom hit", effect: "It cannot be carried by a JumpShip; no effect in standard play.", cite: asceCite(187) },
+  "docking-collar": { label: "Docking collar hit", effect: "It cannot dock with a JumpShip; no effect in standard play.", cite: asceCite(187) },
 };
 /** What calls for a critical roll, as short names (pp. 49-50); an IndustrialMech rolls twice (p. 50). */
 export const AS_CRIT_TRIGGERS = [
@@ -405,10 +420,12 @@ export const AS_CRIT_TRIGGERS = [
   "An aerospace unit past its damage threshold",
 ] as const;
 
-export const AS_CRIT_COLUMNS: { id: "mech" | "proto" | "vehicle"; label: string }[] = [
+export const AS_CRIT_COLUMNS: { id: "mech" | "proto" | "vehicle" | "aerospace" | "dropship"; label: string }[] = [
   { id: "mech", label: "'Mech" },
   { id: "proto", label: "ProtoMech" },
   { id: "vehicle", label: "Vehicle" },
+  { id: "aerospace", label: "Aerospace (p. 187)" },
+  { id: "dropship", label: "DropShip (p. 187)" },
 ];
 /** Motive systems damage by 2D6 after the type's modifier (p. 51; modifiers in AS_MOTIVE_MODIFIER), our labels for each row. */
 export const AS_MOTIVE_RESULTS = [

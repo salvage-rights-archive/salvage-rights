@@ -107,7 +107,7 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
   const id = (what: string) => `${what}-${String(index)}`;
   const crit = (kind: CritKind) => { change(setPlay(table, index, applyCrit(play, card, kind).state)); };
   const count = (kind: CritKind): number | null =>
-    kind === "weapon" ? play.crits.weapon : kind === "fire-control" ? play.crits.fireControl : kind === "engine" ? play.crits.engine : kind === "mp" ? play.moveHits.filter((h) => h === "mp").length : null;
+    kind === "weapon" ? play.crits.weapon : kind === "fire-control" ? play.crits.fireControl : kind === "crew-hit" ? (play.crits.crew ?? 0) : kind === "thruster" ? (play.crits.thruster ?? 0) : kind === "engine" ? play.crits.engine : kind === "mp" ? play.moveHits.filter((h) => h === "mp").length : null;
   const motiveHits = play.moveHits.filter((h) => h !== "mp").map((h) => (h === "motive-2" ? "-2" : h === "motive-half" ? "half" : "immobile"));
   const stageDraft = () => {
     change(stageHit(table, index, { damage: draft, ...(critCheck ? { critCheck: true } : {}) }));
