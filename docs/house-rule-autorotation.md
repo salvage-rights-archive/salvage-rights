@@ -89,6 +89,24 @@ criticals, so this rule does not touch it. A VTOLAM that loses its rotor already
 
 - Crash damage to a VTOL that lands successfully: the roll is the whole cost.
 - A ditched airframe floating for a turn or two: it is out of the fight at once, and the
+
   crew roll stands for the whole escape.
-- Alpha Strike: not automated yet. A table can apply the same idea by hand to a VTOL that
-  is destroyed by a motive or engine critical.
+## 5. Alpha Strike and Aces
+
+Alpha Strike already treats a powerless VTOL kindly. One reduced to 0" of Move by motive
+damage while airborne crashes into the terrain below, takes 1 point of damage (critical
+hits rolled as usual) and is immobilized; it is not destroyed (Alpha Strike: Commander's
+Edition p. 51). The app now plays that canon crash on the Alpha Strike table and in Aces,
+reading every VTOL as airborne, as the table tracks no elevation.
+
+The house rule is a choice on the Alpha Strike table and on the Aces new-game page: Off,
+On, or On with crews trained in water egress. With it on:
+
+- **Ditching.** A VTOL that crashes in water ditches: the unit is lost and the crew rolls
+  2D6 to get out, needing 9 or more, or 6 or more with the dunker course. The table has no
+  map, so the players say whether it came down in water; the log tells them what follows.
+- **The crew walks away.** When a VTOL is destroyed in the air, the app rolls for its crew
+  and reports both readings: 7 or more on land, and the ditching number in water.
+
+Code: `packages/family-battletech/src/rules/as-play.ts` (the crash and the crew roll),
+`rules/as-table.ts` and `rules/aces-game.ts` (the choice copied onto every unit).

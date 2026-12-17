@@ -194,3 +194,27 @@ describe("table state", () => {
     expect(unitFindings(unit)).toEqual([]);
   });
 });
+
+describe("a VTOL coming down (ASCE p. 51) and the Autorotation house rule", () => {
+  const vtol = card({ type: "CV", move: [{ inches: 10, mode: "v" }], tmm: 2, ov: 0, armor: 3, structure: 2 });
+  const ids = (events: { id: string }[]) => events.map((e) => e.id);
+
+  it("crashes when motive damage leaves it 0 inches of Move: 1 more point of damage, and it is immobilized", () => {
+    // 1 point on the armor, then a motive roll of 10 (+2 for a VTOL): immobilized in the air.
+    const end = applyEndPhase(stage(newPlayState(vtol), { damage: 1 }), vtol, { roll: rolls(10) });
+    expect(ids(end.events)).toContain("vtol-crash");
+    expect(end.state.armor).toBe(1);
+    expect(ids(end.events)).not.toContain("autorotation-ditch");
+  });
+
+  it("with the rule on: tells the players a crash in water is a ditching, and gives the crew of a VTOL shot down a roll", () => {
+    const crashed = applyEndPhase(stage(withState(vtol, { autorotation: "on" }), { damage: 1 }), vtol, { roll: rolls(10) });
+    expect(crashed.events.find((e) => e.id === "autorotation-ditch")?.text).toMatch(/needing 9 or more/);
+    const shot = applyEndPhase(stage(withState(vtol, { autorotation: "dunker" }), { damage: 9 }), vtol, { roll: rolls(7) });
+    expect(shot.state.destroyed).toBe(true);
+    const crew = shot.events.find((e) => e.id === "autorotation-crew")?.text ?? "";
+    expect(crew).toMatch(/crew survival roll 7\. On land it needs 7: the crew walks away\. If it came down in water it needs 6: the crew gets out\./);
+    // The plain game gives no crew roll.
+    expect(ids(applyEndPhase(stage(newPlayState(vtol), { damage: 9 }), vtol, { roll: rolls(7) }).events)).not.toContain("autorotation-crew");
+  });
+});

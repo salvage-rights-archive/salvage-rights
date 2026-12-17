@@ -10,6 +10,7 @@ import { clampSkill, skillAdjustedPv } from "./as-force";
 import type { AsForce } from "./as-force";
 import { newPlayState } from "./as-play";
 import type { Atmosphere } from "./atmosphere";
+import type { Autorotation } from "./as-play";
 import type { PlayState } from "./as-play";
 import type { AsCard, AsUnit } from "./as-unit";
 import { unitTitle } from "./as-unit";
@@ -43,6 +44,8 @@ export interface AcesRules {
   acesVehicleTables: true;
   /** The air the game is played in (rules/atmosphere.ts); absent is standard. Copied onto every unit's play state at setup. */
   atmosphere?: Atmosphere;
+  /** The team's optional Autorotation house rule (docs/house-rule-autorotation.md); absent is off. Copied onto every unit at setup. */
+  autorotation?: Autorotation;
 }
 
 export const DEFAULT_RULES: AcesRules = { frontLoaded: true, multipleAttackRolls: false, forcedWithdrawal: "none", lastWinnerPenalty: true, bigTable48: false, acesVehicleTables: true };
@@ -351,6 +354,8 @@ export function newAcesGame(setup: GameSetup): AcesGame {
   };
   const air = setup.rules?.atmosphere;
   if (air !== undefined && air !== "standard") for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.atmosphere = air;
+  const rotor = setup.rules?.autorotation;
+  if (rotor !== undefined) for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.autorotation = rotor;
   const decked: GameUnit[] = [];
   for (const [which, side] of [["player", setup.player], ["automated", setup.automated]] as const) {
     side.units.forEach((s, i) => {

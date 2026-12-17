@@ -3,7 +3,7 @@
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
 import type { CritKind } from "../data/alpha-strike";
 import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
-import type { MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
+import type { Autorotation, MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
 import { formatDamage } from "./as-unit";
 import type { Atmosphere } from "./atmosphere";
 import type { AsCard } from "./as-unit";
@@ -44,6 +44,8 @@ export interface TableState {
   last: { index: number; event: PlayEvent }[];
   /** The air the game is played in (rules/atmosphere.ts). Absent: standard. */
   atmosphere?: Atmosphere;
+  /** The team's optional Autorotation house rule (docs/house-rule-autorotation.md). Absent: off. */
+  autorotation?: Autorotation;
 }
 
 const MODE_CITE = "Salvage Rights Archive Team: Transformable Units, section 10.1";
@@ -56,7 +58,22 @@ export function newTable(forceId: string, cards: readonly AsCard[]): TableState 
 
 /** A saved table kept to the force as it is now: a member added since gets a fresh state, a removed one drops off the end. */
 export function fitTable(table: TableState, cards: readonly AsCard[]): TableState {
-  return withAtmosphere({ ...table, units: cards.map((card, i) => ({ ...fresh(card), ...table.units[i] })) }, table.atmosphere);
+  return withAutorotation(withAtmosphere({ ...table, units: cards.map((card, i) => ({ ...fresh(card), ...table.units[i] })) }, table.atmosphere), table.autorotation);
+}
+
+/** The table played with the Autorotation house rule or without it: kept on the table and copied onto every unit's play state. */
+export function withAutorotation(table: TableState, rule: Autorotation | "off" | undefined): TableState {
+  const on = rule === "off" ? undefined : rule;
+  const units = table.units.map((u) => {
+    const play = { ...u.play };
+    if (on === undefined) delete play.autorotation;
+    else play.autorotation = on;
+    return { ...u, play };
+  });
+  const next: TableState = { ...table, units };
+  if (on === undefined) delete next.autorotation;
+  else next.autorotation = on;
+  return next;
 }
 
 /** The table played in this air: kept on the table and copied onto every unit's play state, where Move reads it. */
@@ -203,7 +220,7 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
     const noted: PlayEvent[] = [];
     const logged: Roll2d6 = (kind) => {
       const value = roll(kind);
-      noted.push({ id: `${kind ?? "roll"}-roll`, text: kind === "motive" ? motiveRow(card, value).text : critRow(card, value).text, cite: "" });
+      noted.push({ id: `${kind ?? "roll"}-roll`, text: kind === "motive" ? motiveRow(card, value).text : kind === "crew" ? `Crew survival roll: ${String(value)}.` : critRow(card, value).text, cite: "" });
       return value;
     };
     const staged = u.external > 0 ? [...u.play.staged, { damage: 0, heat: u.external }] : u.play.staged;
