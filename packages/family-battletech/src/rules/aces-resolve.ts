@@ -34,7 +34,7 @@ import { AS_HEAT, AS_STEALTH, AS_TARGET_TYPE_ROWS } from "../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { renderFilter, renderUse } from "./aces-card";
 import type { AcesCard, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TargetRule, TokenUse } from "./aces-card";
-import { cardAttackFlags, mimeticOf, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
+import { cardAttackFlags, mimeticOf, myomerDamage, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackerMove, AttackResult, TargetMove } from "./as-attack";
 import { attackDamage, canFly, canUseIf, crippled, currentIf, currentMove, currentOv, isAirborne, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
 import type { PlayState } from "./as-play";
@@ -975,7 +975,7 @@ function physicalCase(run: Run, target: TableUnit): string | null {
   const distance = inches(run, target);
   if (range === null || distance > range) return null;
   const weapon = damageAt(u, distance);
-  const hit = physicalDamage({ type: physicalKind(u.card), size: u.card.size, tmm: u.play.moved?.tmm ?? 0, targetSize: target.card.size, shortDamage: weapon }).toTarget;
+  const hit = physicalDamage({ type: physicalKind(u.card), size: u.card.size, tmm: u.play.moved?.tmm ?? 0, targetSize: target.card.size, shortDamage: weapon, bonus: myomerDamage(u.card, u.play.heat, physicalKind(u.card)) }).toTarget;
   if (distance <= 0 && !isInfantry(u.card)) return "weapons cannot fire at a unit in base contact (ASCE p. 43), so only a physical attack is left";
   if (hit > weapon) return `it deals more (${String(hit)}) than a weapon attack (${String(weapon)})`;
   if (u.play.crits.fireControl > 0) return "it has a Fire Control hit";

@@ -38,6 +38,8 @@ import {
   waypointsOn,
   weaponDamage,
   heatAt,
+  flakAt,
+  flakTarget,
   whoAttacksNext,
 } from "./aces-combat";
 import { newAsUnit, parseSpecials } from "./as-unit";
@@ -336,5 +338,40 @@ describe("limits on physical attacks (ASCE pp. 45-47)", () => {
     const game = mapUnit(newGame(), "p1", (u) => ({ ...u, card: { ...u.card, type: "CV", move: [{ inches: 10, mode: "v" }] } }));
     expect(physicalBlock(find(game, "p1"), find(game, "a1"), "standard")).toMatch(/VTOL, WiGE or aerospace/);
     expect(physicalBlock(find(game, "a1"), find(game, "p1"), "anti-mech")).toMatch(/landed/);
+  });
+});
+
+describe("myomers and flak in Aces attacks (ASCE pp. 78-79, 88)", () => {
+  const withSpecials = (game: AcesGame, id: string, codes: string): AcesGame => mapUnit(game, id, (u) => ({ ...u, card: { ...u.card, specials: parseSpecials(codes) } }));
+  const find = (game: AcesGame, id: string) => [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === id)!;
+  const hot = (game: AcesGame, id: string, heat: number): AcesGame => mapUnit(game, id, (u) => ({ ...u, play: { ...u.play, heat } }));
+
+  it("TSM adds 1 to a standard physical hit only with heat; I-TSM always, with +2 on the physical Target Number; TSMX on every physical", () => {
+    const base = physicalHit(find(newGame(), "p1"), find(newGame(), "a1"), "standard").toTarget;
+    const tsm = withSpecials(newGame(), "p1", "TSM");
+    expect(physicalHit(find(tsm, "p1"), find(tsm, "a1"), "standard").toTarget).toBe(base);
+    expect(physicalHit(find(hot(tsm, "p1", 1), "p1"), find(tsm, "a1"), "standard").toTarget).toBe(base + 1);
+    expect(physicalHit(find(hot(tsm, "p1", 1), "p1"), find(tsm, "a1"), "charge").toTarget).toBe(physicalHit(find(newGame(), "p1"), find(newGame(), "a1"), "charge").toTarget);
+    const itsm = withSpecials(newGame(), "p1", "I-TSM");
+    expect(physicalHit(find(itsm, "p1"), find(itsm, "a1"), "standard").toTarget).toBe(base + 1);
+    const plain = attackTn(find(newGame(), "p1"), find(newGame(), "a1"), "physical", 0, [], "standard").total;
+    expect(attackTn(find(itsm, "p1"), find(itsm, "a1"), "physical", 0, [], "standard").total).toBe(plain + 2);
+    expect(attackTn(find(itsm, "p1"), find(itsm, "a1"), "weapon", 12, []).total).toBe(attackTn(find(newGame(), "p1"), find(newGame(), "a1"), "weapon", 12, []).total);
+    const tsmx = withSpecials(newGame(), "p1", "TSMX");
+    expect(physicalHit(find(tsmx, "p1"), find(tsmx, "a1"), "charge").toTarget).toBe(physicalHit(find(newGame(), "p1"), find(newGame(), "a1"), "charge").toTarget + 1);
+  });
+
+  it("flak: a miss by 2 or less on a VTOL in the air still deals the FLK damage, without HT heat; not on a ground target", () => {
+    const vtol = (g: AcesGame) => mapUnit(g, "a1", (u) => ({ ...u, card: { ...u.card, type: "CV", move: [{ inches: 10, mode: "v" }] } }));
+    const game = vtol(withSpecials(newGame(), "p1", "FLK2/1/1/0"));
+    expect(flakTarget(find(game, "a1"))).toBe(true);
+    expect(flakAt(find(game, "p1"), 4)).toBe(2);
+    const shot = (g: AcesGame, roll: number, extra: Partial<Parameters<typeof recordAttack>[1]> = {}) =>
+      find(recordAttack(g, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 9, roll, hit: false, damage: 0, flak: 2, ...extra }), "a1").play.staged;
+    expect(shot(game, 7)).toEqual([{ damage: 2 }]);
+    expect(shot(game, 6)).toEqual([]);
+    expect(shot(game, 6, { pip: true })).toEqual([{ damage: 2 }]);
+    expect(shot(game, 8, { heat: 1 })).toEqual([{ damage: 2 }]);
+    expect(shot(withSpecials(newGame(), "p1", "FLK2/1/1/0"), 8)).toEqual([]);
   });
 });

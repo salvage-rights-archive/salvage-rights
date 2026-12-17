@@ -16,6 +16,8 @@ import {
   hasPilotEdge,
   combatOf,
   heatAfterAttack,
+  flakAt,
+  flakTarget,
   heatAt,
   physicalBlock,
   indirectDamage,
@@ -82,11 +84,13 @@ interface RollBlockProps {
   heat?: number;
   /** The players marked it an area-effect attack: a shield does not dampen it (ASCE p. 77). */
   areaEffect?: boolean;
+  /** FLK damage at this range against a flak target (ASCE p. 78). */
+  flak?: number;
   apply: Apply;
 }
 
 /** The roll and its result, then Record: the damage is staged on the target and the attacker is done. */
-export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, areaEffect = false, apply }: RollBlockProps) {
+export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, areaEffect = false, flak = 0, apply }: RollBlockProps) {
   const multi = game.rules.multipleAttackRolls && kind !== "physical";
   const rolls = Math.max(1, Math.ceil(damage));
   const target = unitById(game, targetId);
@@ -160,6 +164,7 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
       ...(hit && rear && rearPossible ? { rear: true } : {}),
       ...(heat > 0 && kind === "weapon" ? { heat } : {}),
       ...(areaEffect ? { areaEffect: true } : {}),
+      ...(flak > 0 && kind === "weapon" ? { flak } : {}),
     };
     const rec: AttackRecord = multi ? { ...base, rolls, successes, natural12 } : { ...base, roll, natural12: natural12 && hit, ...(kind === "physical" ? { attackerDamage: hit ? attackerOnHit : attackerOnMiss } : {}) };
     apply((g) => recordAttack(g, rec));
@@ -207,6 +212,9 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
       )}
       <div role="status">
         {!multi && rollOk && <p>{hit ? <strong>{`${String(roll)}${pipped ? " plus a pip" : ""}: a hit.`}</strong> : <strong>{`${String(roll)}${pipped ? " plus a pip" : ""}: a miss.`}</strong>}</p>}
+        {!multi && rollOk && !hit && flak > 0 && kind === "weapon" && tn <= 12 && tn - (roll + (pipped ? 1 : 0)) <= 2 && (
+          <p className="bt-hint">{`Flak: a miss by 2 or less still deals ${String(flak)} (ASCE p. 78).`}</p>
+        )}
         {multi && successOk && <p>{`${String(successes)} of ${String(rolls)} succeeded.`}</p>}
         {hit && natural12 && !damageEnded && <p>A natural 12 calls for a critical hit roll in the End Phase.</p>}
         {kind === "physical" && physical === "anti-mech" && hit && <p>An Anti-&apos;Mech hit calls for a critical hit roll in the End Phase.</p>}
@@ -387,6 +395,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
                 ovAdds={wd?.ovAdds ?? 0}
                 heat={wd !== undefined ? heatAt(attacker, distance) : 0}
                 areaEffect={flags.includes("area-effect")}
+                flak={wd !== undefined && target && flakTarget(target) ? flakAt(attacker, distance) : 0}
                 attackerOnHit={costs?.toAttackerOnHit ?? 0}
                 attackerOnMiss={costs?.toAttackerOnMiss ?? 0}
                 apply={apply}

@@ -42,6 +42,7 @@ export function cardAttackFlags(card: CardFacts): AsAttackFlag[] {
   const has = (code: string): boolean => card.specials.some((s) => s.code === code);
   const flags: AsAttackFlag[] = [];
   if (has("SHLD")) flags.push("shield");
+  if (has("I-TSM")) flags.push("i-tsm");
   if (card.type === "IM" && !has("AFC")) flags.push("im-no-afc");
   if (card.type === "SV" && !has("AFC")) flags.push(has("BFC") ? "sv-bfc" : "sv-no-fc");
   return flags;
@@ -219,6 +220,7 @@ export function targetNumber(input: AttackInput): AttackResult {
   for (const flag of flags) {
     if (!(flag in AS_ATTACK_FLAGS)) continue;
     if (physical !== undefined && AS_WEAPON_ONLY_FLAGS.includes(flag)) continue;
+    if (physical === undefined && flag === "i-tsm") continue;
     // From the target's rear there is no hull-down modifier; the flag itself adds nothing (p. 38, errata v7.02).
     if (flag === "from-rear" || (flag === "target-hull-down" && flags.has("from-rear"))) continue;
     // A Forward Observer that also attacks spots without the +1; an Oblique Attacker with no spotter replaces every spotter term (pp. 96, 98).
@@ -337,9 +339,28 @@ export interface PhysicalInput {
   jumpJets?: "strong" | "weak";
   /** The unit's Short damage, for the Anti-'Mech attack. */
   shortDamage?: number;
+  /** Extra damage to the target from myomers (myomerDamage). */
+  bonus?: number;
+}
+
+/**
+ * Extra physical damage from myomers: TSM adds 1 to a Standard or Melee attack while the unit has heat (ASCE p. 79), I-TSM adds 1
+ * to a Standard or Melee attack at any heat (p. 78), and prototype TSM adds 1 to every physical attack at any heat (p. 88).
+ */
+export function myomerDamage(card: CardFacts, heat: number, type: AsPhysicalType): number {
+  const has = (code: string): boolean => card.specials.some((s) => s.code === code);
+  if (type === "anti-mech") return 0;
+  if (has("TSMX")) return 1;
+  if (type !== "standard" && type !== "melee") return 0;
+  return has("I-TSM") || (has("TSM") && heat >= 1) ? 1 : 0;
 }
 
 export function physicalDamage(input: PhysicalInput): PhysicalDamage {
+  const p = physicalBase(input);
+  return input.bonus ? { ...p, toTarget: p.toTarget + input.bonus } : p;
+}
+
+function physicalBase(input: PhysicalInput): PhysicalDamage {
   const half = Math.floor(input.tmm / 2);
   const out = { toTarget: input.size, toAttackerOnHit: 0, toAttackerOnMiss: 0, cite: AS_PHYSICAL_DAMAGE_CITE };
   switch (input.type) {
