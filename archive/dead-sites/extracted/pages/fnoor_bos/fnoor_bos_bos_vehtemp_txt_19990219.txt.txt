@@ -1,0 +1,36 @@
+SOURCE: http://members.aol.com/fnoor/BOS/vehtemp.txt
+WAYBACK CAPTURE: 19990219235059
+FILE: pages/fnoor_bos/fnoor_bos_bos_vehtemp_txt_19990219.txt
+TITLE: Custom BattleTech design stat file: VEHTEMP_TXT
+
+Vehicle Name:
+Level
+
+Tons
+IS
+Cruise
+Flank
+Engine
+Control
+Lift
+Turret
+Armor
+
+Front
+Sides
+Rear
+Turret
+
+Weapons		Loc
+
+
+Overview
+
+
+Capabilities
+
+
+Deployment
+
+
+Variants

@@ -1,0 +1,94 @@
+SOURCE: http://members.aol.com/fnoor/BOS/lct-3m.txt
+WAYBACK CAPTURE: 19981207005038
+FILE: pages/fnoor_bos/fnoor_bos_bos_lct_3m_txt_19981207.txt
+TITLE: Custom BattleTech design stat file: LCT_3M_TXT
+
+LCT-3M Locust
+
+Mass: 20 Tons
+Chassis: Corean-II Delux Endo Steel
+Power Plant: Magna 160
+Cruising Speed: 86.4 kph
+Maximum Speed: 129.6 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Kallon FWL Special Ferro-Fibrous
+Armament:
+  1 Martell Medium Laser
+  1 Voelkers Parasol Anti-Missile System
+  4 Magna small lasers
+Manufacturer:  Corean Enterprises MacAdams-Suharno, Free Worlds Defense
+industries
+  Primary Factory: Stewart (Corean), Gibson (FWL Defense)
+Communications System:  Garret T10 B
+Targeting and Tracking System: Corean CalcMaster
+
+OVERVIEW
+  The Locust is one of the most common Mechs in the Inner Sphere, being
+produced in various versions in at least eight factories.  A model that has
+stirred the most excitement is the one nearing full production on the planets
+Stewart and Gibson in the Free Worlds League.  This model makes use of both
+Endo Steel and Ferro-Fibrous armor.  These offer virtually the same
+protection for less tonnage, allowing the LCT-3M model to discard the unloved
+pair of machine guns in favor of the Voelkers Parasol Anti-Missile System
+and four small lasers.
+  The LCT-3S model produced by Defiance Industries at Furillo exemplifies a
+different approach.  It carries Cellular Ammunition Storage Equipment to
+protect against an internal explosion, allowing not only a full load of
+missiles, but also incorporating an ammo-efficient Coventry T4H Short-Range
+Streak Missile Rack.  The cost is the anti-missile system, a small laser,
+and a ton of armor, making the LCT-3S more vulnerable, especially in the
+legs, head and front torso.
+  Achernar Battlemechs of New Avalon produces the unusual LCT-3D model, which
+has only two Magna Longbow-5 LRM Launchers as armament.  It carries half a
+ton less armor than the Free Worlds League model, but it is StarGuard
+Ferro-Fibrous.  Because a scout Mech is so vulnerable at close ranges, this
+variant emphasizing long-range missiles may prove useful, firing its weapons
+and fleeing before the enemy can respond.
+  Also of note is the factory refit in progress at the partially rebuilt
+Bergan Industries plant on Ares, in the Capellan Confederation.  The
+Capellans, obsessed with the triple-strength myomer that Hanse Davion used so
+successfully to trick them during the Fourth Succession War, have been
+experimenting to keep the myomers from bursting into flame upon contact with
+a catalyst.  Though testing has been unsuccessful so far, the Capellans are
+producing a limited number of LCT-1V Locusts with the still vulnerable myomer
+for engineering studies.
+  Still in wide use throughout the Inner Sphere and Periphery is the
+venerable LCT-1V Locust.  It is produced at several Inner Sphere factories
+and at Alliance Defenders Limited on Alpheratz in the Outworlds Alliance,
+Majesty Metals and Manufacturing on Canopus IV in the Magistracy of Canopus,
+and Taurus Territorial Industries (Taurus) and Pinard Protectorates Limited
+(MacLeod's Land) in the Taurian Concordat.
+
+
+
+
+Equipment                                      Mass
+Internal Structure:	Endo Steel		1
+Engine			160			6
+   Walking MP:		8
+   Running MP:		12
+   Jumping MP:		0
+Heat Sinks:		10
+Gyro:						2
+Cockpit:					3
+Armor Factor:		53
+			Internal	Armor
+			Structure	Value
+Head			3		7
+Center Torso		6		7
+Center Torso (rear)			2
+R/L Torso		5		6
+R/L Torso (rear)			2
+R/L Arm			3		4
+R/L Leg			4		7
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Medium Laser		CT		1		1
+Anti-Missile System	LA		1		.5
+Ammo (AMS)		LT		1		1
+CASE			LT		1		1
+Small Laser		LA		1		.5
+Small Laser		LA		1		.5
+Small Laser		RA		1		.5
+Small Laser		RA		1		.5

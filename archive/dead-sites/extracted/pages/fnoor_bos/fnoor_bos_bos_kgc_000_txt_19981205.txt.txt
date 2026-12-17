@@ -1,0 +1,110 @@
+SOURCE: http://members.aol.com/fnoor/BOS/kgc-000.txt
+WAYBACK CAPTURE: 19981205233528
+FILE: pages/fnoor_bos/fnoor_bos_bos_kgc_000_txt_19981205.txt
+TITLE: Custom BattleTech design stat file: KGC_000_TXT
+
+KGC-000 King Crab
+
+
+Mass: 100 tons
+Chassis: Hollis Mark II
+Power Plant: Vlar 300
+Cruising Speed: 32 kph
+Maximum Speed: 54 kph
+Jump Jets: None
+    Jump Capacity: None
+Armor: Aldis X Ferro-Fibrous with CASE
+Armament: 
+    2 Deathgiver Autocannon/20s
+    1 Simpson-15 LRM Launcher
+    1 ExoStar Large Laser
+Manufacturer: Cosara Weaponries
+Communications System: Dalban Commline
+Targeting and Tracking System: Dalban Hirez-B
+
+
+OVERVIEW:
+
+When General Kerensky called for the design of a powerful new 'Mech in
+2741, he received the blueprints for the King Crab, the largest 'Mech
+ever designed. The armor is nearly as heavy as an entire light 'Mech,
+with the firepower to destroy medium 'Mechs in one salvo. It is
+obviously not designed for speed but for sheer firepower. The Dalban
+electronics and communications gear are state-of-the-art, while the same
+Dalban Hirez-B targeting system is an engineer's showpiece, containing
+every piece of new technology.
+
+[EDITOR'S NOTE: The King Crab entered full production but proved to be
+less versatile than the later 100-ton Atlas. Though not nearly the
+command vehicle the Atlas was, the King Crab was ideally suited to close
+fighting and remained in service. Almost all left with the Exodus.]
+
+CAPABILITIES:
+
+The King Crab carries 16 tons of Ferro-Fibrous Armor, with no weak points
+in its protection. Its secondary weapons systems are the long-range
+missile launchers in the left torso and the large laser in the right,
+but its primary weapons are its huge, handless arms. These are the twin
+Deathgiver Autocannon/20s, among the most potent weapons ever created.
+
+Opponents of most slow but dangerous 'Mechs try to keep their distance
+while attempting to pick away at the armor. The King Crab's Simpson
+long-range missile system makes that possibility chancy at best, however.
+When the missiles finally run out, the King Crab can still blast away
+with its huge ExoStar laser. The only proven way to destroy this 'Mech
+is by outnumbering it, preferably with heavy or assault 'Mechs. The King
+Crab will still wreak plent of havoc before it goes down.
+
+If the King Crab has a weakness, it is that its autocannons take up so
+much space in the 'Mech's arms. Though well-armored by any standard, the
+arms are probably the most susceptible to damage. One internal hit to
+either arm will usually silence the cannon and greatly increase an
+enemy's chance of survival. If both cannon are lost or run out of ammo,
+the King Crab will usually retire from the field. Without constant
+resupply, it is little more than a large target. Though impressive, the
+large laser [barely] provides sufficient firepower alone to justify
+keeping the 'Mech in the field. Once the shelling stops, enemy 'Mechs
+pounce on the King Crab before it can make its withdrawal.
+
+
+
+DEPLOYMENT
+No information available.
+
+VARIANTS
+No information available.
+
+
+Type: KGC-000 King Crab
+
+Equipment                                      Mass
+Internal Structure:                            10
+Engine                      Vlar 300           19
+   Walking MP:                 3 
+   Running MP:                 5 
+   Jumping MP:                 0
+Heat Sinks:                   15                5
+Gyro:                                           3
+Cockpit:                                        3
+Armor Factor:                287               16
+
+                               Internal         Armor
+                               Structure        Value
+Head                               3              9 
+Center Torso                      31             40
+Center Torso (rear)                              16
+R/L Torso                         21             30
+R/L Torso (rear)                                 12
+R/L Arm                           17             34
+R/L Leg                           21             35
+
+Weapons & Ammo          Location        Critical        Tonnage
+AC/20                      LA              10             14
+AC/20                      RA              10             14
+AMMO AC/20                 LT               1              1
+AMMO AC/20                 RT               1              1
+CASE                       LT               1              0.5
+CASE                       RT               1              0.5
+LRM 15                     LT               2              7
+AMMO LRM 15 (8)            CT               1              1
+Large Laser                RT               2              5

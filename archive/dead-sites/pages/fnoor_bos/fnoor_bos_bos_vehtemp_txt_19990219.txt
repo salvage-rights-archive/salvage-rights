@@ -1,0 +1,31 @@
+Vehicle Name:
+Level
+
+Tons
+IS
+Cruise
+Flank
+Engine
+Control
+Lift
+Turret
+Armor
+
+Front
+Sides
+Rear
+Turret
+
+Weapons		Loc
+
+
+Overview
+
+
+Capabilities
+
+
+Deployment
+
+
+Variants

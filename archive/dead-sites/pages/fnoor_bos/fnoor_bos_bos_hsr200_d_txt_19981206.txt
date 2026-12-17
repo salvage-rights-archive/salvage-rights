@@ -1,0 +1,90 @@
+HSR 200-D Hussar
+
+Mass: 30 tons
+Chassis: Benztrov 40
+Power Plant: GM 270-A
+Cruising Speed: 97 kph
+Maximum Speed: 151 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Victory Anchor 2 Ferro-Fibrous
+Armament:
+   1 Newhart Extended-Range Large Laser
+Manufacturer: Newhart Industries
+Communications System: Field Ranger Sightseer
+Targeting and Tracking System: Ranger LAF Model 2
+
+Overview:
+   The HSR 200-D Hussar is one of the most widely used light recon 'Mechs
+within the Star League Defense Forces.  With a maximum speed of 151 kph, the
+Hussar is a difficult target in a one-on-one fight.
+   Originally intended to provide close support for infantry units, the 'Mech
+proved to be so fast that it is a greater asset for reconnaissance.  Many
+Hussars began to replace fast scout vehicles, providing superior firepower
+and greater terrain-handling ability than many scout vehicles.
+
+Capabilities:
+   The Hussar is equipped with an ER large laser, which gives it
+above-average targeting and range ability with far less maintenance than
+other similar weapons.  Seeing the success of the ER laser, the Star League
+Quartermaster Command placed an order with Newhart Industries for several
+hundred other BattleMechs of larger weight and firepower class equipped with
+the weapon. 
+   The Hussar is basically defenseless once it gets within range of other
+weapons, though it can still charge, kick, and punch.  The Hussar is
+occasionally drawn into one-on-one combat with other BattleMechs, but it
+would rarely be the 'Mech of choice for that role.
+   Another weakness is the overall shortage of armor on the 'Mech.  With only
+1.5 tons of armor, it lacks the protection if most lighter BattleMechs.  Even
+the early-model Locust deployed by the SLDF has twice the armor of an Hussar.
+  The Hussar is faster, however, and mounts a better weapon.  These are
+delicate tradeoffs in battle, but the net result is that the Hussar can
+disengage by running from a fight against even a lighter BattleMech.
+   The Ranger communications and targeting systems are also above average,
+with extended-range capabilities for surveillance missions as well as the
+ability to jam out most forms of communications.  Thus, several well-placed
+Hussars behind enemy lines can totally disrupt the distribution of orders and
+troops.  A Hussar can literally tap into transmissions between enemy
+BattleMechs 35 kilometers away.  The transmission capability of the Hussar is
+also somewhat better than most other SLDF BattleMechs because the Hussar
+is more often reporting enemy movements and communications, rather than
+disrupting them.
+   [Editor's Note:  The Hussar earned its fame for its success in skirting
+enemy lines and monitoring the enemy.  In 2630, during a series of rebellions
+on the Lyran world of Wotan, near the Dark Nebula, the 51st Hussar Regiment
+of the XXX Corps was called in at the request of Lyran officials.
+   Ten Hussars known as "The Fingers of Death" dropped far behind enemy lines
+with little support.  Their mission was to disrupt the enemy for as long as
+possible.  During the three-week operation, the 'Mechs destroyed several
+communications stations and ammunition dumps.  Finally, the rebellious locals
+tracked down several of these raiding Hussars and attempted to engage them in
+combat, only to find them turning tail and running away at staggering speeds.
+   When the fighting was over, only three of the Hussars had been destroyed.
+The Fingers of Death had proved the combat value of the Hussar, and its
+reputation grew.]
+
+
+Type: HSR 200-D Hussar
+
+Equipment                                       Mass
+Internal Structure:                               3
+Engine:                    GM 270               14.5
+  Walking MP:                 9
+  Running MP:                 14
+  Jumping MP:                 0
+Heat Sinks:                 10(20)                0
+Gyro                                              3
+Cockpit:                                          3
+Armor:                        27                 1.5
+                   Internal            Armor
+                   Structure           Value
+  Head                 3                 3
+  Center Torso         10                4
+  Center Torso (rear)                    2
+  R/L Torso            7                 3
+  R/L Torso (rear)                       2
+  R/L Arm              5                 2
+  R/L Leg              7                 2
+
+Weapons and Ammo                      Loc. Crit. Mass
+ER Large Laser                         CT    2     5

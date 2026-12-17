@@ -1,0 +1,95 @@
+SOURCE: http://members.aol.com/fnoor/BOS/mon-67.txt
+WAYBACK CAPTURE: 19981203024946
+FILE: pages/fnoor_bos/fnoor_bos_bos_mon_67_txt_19981203.txt
+TITLE: Custom BattleTech design stat file: MON_67_TXT
+
+MON-67 Mongoose
+
+Mass:	25 Tons
+Chassis:  Kell/D
+Power Plant:  Nissan 200
+Cruising Speed:  86 kph
+Maximum Speed:  130 kph
+Jump Jets:  None
+   Jump Capacity:  None
+Armor: Protec Tech 6
+Armament:
+  3 Starflash Medium Lasers
+  1 Starflash Small laser
+Manufacturer:  Diplan 'Mechyards of Ozawa
+Communications System:  ON-5
+Targeting and Tracking System:  TharHes Mars-1
+
+OVERVIEW
+  Introduced in the spring of 2660, the quick, agile Mongoose soon became
+popular with Star League light lance commanders.  Equipped with the Beagle
+active probe, which combined thermal and magnetic passive sensors with an
+active millimeter-wavelength phased-array radar, the Mongoose rendered all
+attempts at concealment useless.
+  Though the 'Mech was originally designed for deep reconnaissance,
+commanders began to adapt it for command and control duties as soon as they
+discovered that the Mongoose's advanced sensor array and associated central
+processing units would allow them to easily coordinate the activities of an
+entire light company.  Demand for this new vehicle was high, and by 2668,
+the design had become the standard command 'Mech for all light and recon
+lances.
+  The First and Second Succession Wars devastated the Inner Sphere's
+industrial might.  As was the case for the mechwarriors of many advanced
+Battlemech designs dependent on a constant flow of replacement parts,
+Mongoose pilots found themeselves patching and jury-rigging together their
+"state-of-the-art" electronics and weaponry.  The first item to suffer was
+the sensor array, and today, none of the few operational Mongooses have a
+functioning Beagle probe.
+
+
+CAPABILITIES
+  The Mongoose was designed to replace the venerable Locust, with ground
+speed, rather than jumping ability, as the key to the 'Mech's
+maneuverability.  An instant success with field commanders, the 'Mech is
+considered an outstanding design.  The 'Mech's armament is based entirely
+on energy weapons, freeing it from an undue reliance on resupply.  This
+makes the Mongoose an ideal deep-recon 'Mech or raider.
+  The Mongoose carries a heavy load of armor for its size, and it can
+withstand a direct PPC blast to the chest without suffering internal damage.
+If necessary, the Mongoose can engage medium 'Mechs with some chance of
+success.
+  The laser systems are tried and dependable, with excellent heat dissapation
+provided by the primary cooling collars located just above the 'Mech's
+elbows.  Secondary heat sinks, located in the back of the torso, funnel heat
+toward the waist.  The lasers mounted in the center torso and head are
+very accurate, employing internal compensatory systems that allow the
+Mongoose to aim precisely when at a full run.  The only drawback to the
+weapon system is the cooling jacket for the center torso laser, which rests
+on top of the engine compartment and tends to deteriorate rapidly.
+Replacement is not difficult, but studies show the jacket is virtually
+useless after only 100 firings.  The additional heat does not impair the
+Mongoose's performance, but it makes the cockpit uncomfortable for the
+pilot and sometimes interferes with the sensor array
+
+
+
+Equipment                                      Mass
+Internal Structure:				2.5
+Engine			200			8.5
+   Walking MP:		8
+   Running MP:		12
+   Jumping MP:		0
+Heat Sinks:					0
+Gyro:						2
+Cockpit:					3
+Armor Factor:		88			5.5
+                               Internal           Armor
+                               Structure        Value
+Head				3		9
+Center Torso			8		12
+Center Torso (rear)				3
+R/L Torso			6		10
+R/L Torso (rear)				2
+R/L Arm				4		8
+R/L Leg				6		12
+
+Weapons & Ammo 		Location	Critical	Tonnage
+Medium Laser		  RA		  1		  1
+Medium Laser		  LA		  1		  1
+Medium Laser		  CT		  1		  1
+Small Laser		  H		  1		  .5

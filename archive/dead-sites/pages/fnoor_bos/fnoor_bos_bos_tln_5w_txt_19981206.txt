@@ -1,0 +1,91 @@
+TLN-5W Talon
+
+Mass: 35 Tons
+Chassis: Blackstone QTS Light
+Power Plant: Edasich Motors 280 XL
+Cruising Speed: 86 kph
+Maximum Speed: 130 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Kallon Light Shield A
+Armament:
+  1 Lord's Light-2 ER PPC
+  2 ChisComp 39 Medium Lasers
+Manufacturer: Blackstone Battlemechs Ltd.
+  Primary Factory: Inarcs
+Communications System: Lockheed/CBM Comset 100
+Targeting and Tracking System: Sturmfeur Highlight with BlindFire Radar
+
+OVERVIEW
+
+  Fast, well-armed, and heavily armored, the Talon was designed to complement
+the SLDF's Mongoose light command mech.  Though the Talon weighs ten tons
+more than the Mongoose, it is just as fast as the smaller 'Mech.  After
+witnessing the impressive combat trials in the fall of 2669, the Star League
+High Command ordered the 'Mech into full-scale production.  In May of 2670,
+the talon reached the first frontline Mech companies.
+  During the First Succession War many of the Houses formed raiding companies
+of combined Mongoose/Talon lances consisting of one Mongoose and three
+Talons.  The Talons provided long-range fire support with their PPCs while
+the Mongoose advanced, sweeping the surrounding areas wtih its Beagle probe
+in search of camoflauged enemy positions.  The Mongoose had the firepower to
+deal with lightly equipped infantry and the spped to get away from the more
+heavily armed opponents-if the Mongoose ran into something it could not
+handle, it would speed away under the covering fire of the Talon.
+  Unfortunately, missions like this were extremley dangerous even when
+everything went according to plan.  Once things fell apart, the lance
+commander's 'Mech was invariably the first to fall, depriving the unit of its
+leader at the time it needed him most.  As the meat grinder of the Succession
+Wars progressed, more and more Talon/Mongoose raiding companies were lost.
+  In 2815 the last Talon production facility vanished in a thermo-nucleur
+fireball, and by 2830 the last known Talon was cannibalized for parts.
+  In 3056 Blackstone opened a new Talon production line, though the company
+has yet to begin full production.
+
+CAPABILITIES
+
+  With a top spped of more than 130 kph, the Talon is one of the fastest of
+the Star Leauge-era 'Mechs, surpassed only by the Hussar and the Hermes.  To
+achieve this speed, the design team used a Vox 280 XL engine, one of the most
+efficent fusion plants produced during the Star League era.  To help the
+Talon withstand combat, the design team gave it the maximum armor protection
+feasible for its weight class.  In addition, the Talon carries three
+impressive weapons.  The BattleMech's primary weapon is an extended-range
+PPC, which gives the Talon excellent striking power at all ranges.  Rounding
+out the Talon's weapons are two ChisComp 39 medium-lasers.  Because all its
+weapons are energy-based, the Talon can remain in the field for extended
+periods of time without needing ammunition reloads.  This capability makes the
+Talon a valuable asset of any light 'Mech company.
+
+DEPLOYMENT
+
+ Eighteen Talons currently help patrol the Jade Falcon-Lyran Alliance border.
+The 'Mechs have yet to see combat, but that could change soon.  Blackstone
+recently announced plans to produce at least two more runs of the Talon.
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			280 XL			8
+   Walking MP:		8
+   Running MP:		12
+   Jumping MP:		0
+Heat Sinks:		11 (22)			1
+Gyro:						3
+Cockpit:					3
+Armor Factor:		119			7.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		11		17
+Center Torso (rear)			5
+R/L Torso		8		12
+R/L Torso (rear)			4
+R/L Arm			6		12
+R/L Leg			8		16
+
+Weapons & Ammo		Location	Critical	Tonnage
+ER PPC			RA		3		7
+Medium Laser		LA		1		1
+Medium Laser		LA		1		1

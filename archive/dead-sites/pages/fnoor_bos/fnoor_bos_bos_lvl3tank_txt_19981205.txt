@@ -1,0 +1,107 @@
+
+		Tanto			Tachi			Akagi
+Tons		40			50			40
+IS		4			5			4
+Cruise		8			8			8
+Flank		12			12			12
+Engine 	145IC	10	165IC		12	145IC		10
+Control		2			2.5			2
+Lift		4			 5			4
+Turret		1			1.5			1
+Armor	72	4		125	 7		107	6
+
+Front	20			35			30
+Sides 14/14			20/20			20/20
+Rear	10			20			15
+Turret	14			30			22
+
+Weapons	Loc 	Tons	Weapons Loc	Tons	Weapons Loc	Tons
+UAC/2	T	 7	UAC/2	T	 7	LAC/5	T	 5
+Amo 90	R	 2	Amo 90	R	 2	Amo 40	R	 2
+2LRM5	T/F	 4	ELRM 5	T	 6	2DFLRM5 T 	 4
+Amo 24  R	 1	Amo 18	R	 1	Amo 24	R 	 1
+2SMGren T	 1	2SMGren T	 1	2SMGren T 	 1
+Cost=
+1,030,000 C-Bills	1,650,000 C-Bills	1,200,000 C-Bills
+
+
+
+
+
+Overview:
+	The recent development of alternative missile systems in the
+Draconis Combine and the introduction of ultra- class autocannons of all
+classifications led to speculation on the creation of new long-range
+support units for the Combine's continued fight against the Clans and all
+their adversaries. In particular, the relative speed with many
+conventional AC factories had been refitted to build their ultra
+counterparts was quite tempting, though the problem of high ammunition
+consumption still had to be adressed.  Several concept and design teams
+were formed to successfully mate the new weapons to new mechs.  
+	Originally an under-funded team charged with designing a new
+light support mech utilizing ELRMs and an Ultra autocannon, the Uchiban
+design team went to the task with relish. However, their first attempt
+created a slow fifty ton monstrosity estimated at over 11 million C-Bills,
+more than their entire research budget, and carrying weaponry befitting a
+mech half its weight. faced with the gravity of the task and
+the embarrassment it could cause his design team, Taka Uchiban scrapped
+the design to start again.  However, with so much time spent in the
+initial concept and realizing how unlikely it would be to actually get a
+mech design to fit all the specs and still be able to build it, Uchiban
+took a chance and ordered two of his designers to work on fitting the
+weapons onto a tank chassis.  Lacking the research funds to build from
+scratch, Uchibans underlings purchased some very old "battle worn" Condors
+from a now-defunct mercenary unit, Red's Skeltons.
+	Uchiban split the design team in half, and ordered them to fit
+specified weapons loads onto two of the chassis.  the regulator was pulled
+out of the Condor engines, and faster than anyone in the design team
+thought possible, the first two prototypes were finished.  Even if the
+designs were rejected, the team could use the relative thrift and
+reliability of the designs as a plausible excuse for their actions.  After
+the designs went through testing, the Uchiban team was astonished to find
+that the Procurement office, despite the light weapons loads, wished to
+further test the two tanks.  Renaming the first two tanks the Tanto and 
+Tachi, the team got to work on building further prototypes, even building
+a third tank, the Akagi, in the process.
+
+Capabilities:
+	The Tanto and Tachi were to emphasize speed and range above all
+else, so the design team equipped them with the most range-effective UACs
+available, the UAC/2.  The ultra mode on this class allows it nearly
+the damage potential of a standard AC/5 at nearly 50% more range.  Two
+tons of ammunition allow them to loiter on the field in support of heavier
+units much longer than many conventional units.  The designers were
+worried about the jaming problems associated with its larger cousin and 
+took a unique approach; they made one member of each crew a technician in 
+addition to his normal duties as navigator/gunner and tilted the firing
+mechanisms downward while adding a small crawlspace below the section.
+This allows the crewman to repair the jam even while the tank is in
+combat, if need be.  In simulated combats using blanks to approximate the
+cannon's ultra mode, the guns jammed a total of three times, and the
+crewman/tech was able to repair the jam twice while still in combat.  A 
+side effect of this means that the rest of the tank can be maintained by
+the crewman even while in the field, as long as no major systems need
+replacing.  The use of an already existing wehicle chassis keeps overall
+costs to buy and maintain down while assuring a large stockpile of spares
+will always be available.
+	The Tachi was equipped with a new ELRM5 for additional
+firepower in its role.  The Tanto did not
+have enough free space to mount the large system, so two conventional
+doombud 5 launchers were mounted in the hopes that their range would still
+be satisfactory for the light tank.  A pair of smoke grenade launchers
+were added to the turrets to give the tanks more flexibility if close
+combat should occur.  The armor is light due to the emphasis on other
+factors, but the team gave the tanks the now-ubiquitous standard
+ferro-fibrous armor plate, reasoning that enough total armor was being
+carried to make the extra cost worth it.
+	The Akagi was designed quickly by the team after one of the tank
+crews complained about the inability to acquire targets within close
+ranges.  Again based on a lightened Condor Chassis, they equipped the
+proto-tank with the latest in lighter ballistics, a new Light Autocannon,
+giving them more space to add two dead-fire LRM5 racks to the turret.  The
+the Dead-fires are somewhat inaccurate, the extra damage capacity made
+them a logical choice for the team.  Ferro-fibrous armor was again used in
+its construction and the smoke launchers were kept.
+	The tanks are still in the testing stage and may still be
+scrapped.  The designers hope that their tanks will prove themselves
+worthy of use by the Draconis Combine.

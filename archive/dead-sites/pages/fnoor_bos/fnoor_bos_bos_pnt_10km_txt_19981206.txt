@@ -1,0 +1,76 @@
+PNT-10KM Panther
+
+Mass: 35 tons
+Chassis: Ashlain 560-Carrier Endo Steel
+Power Plant: Hermes 140
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph
+Jump Jets: Lexington Ltd. Lifters
+   Jump Capacity: 120 Meters
+Armor: Maximilian 42
+Armament:
+  1 Shigunga Medium Range Missile 10-Rack
+  1 Lord's Light Particle Beam Weapon
+Manufacturer: Ashlain Weapons
+Primary Factory: Tok Do
+Communication System: Sipher CommCon SCU-4
+Targeting and Tracking System: Cat's Eyes 5
+
+Type  PNT-10KM Panther
+Equipment					Mass
+Internal Structure:  Endo Steel			1.75
+Engine               140 Standard		5
+  Walk MP: 4
+  Run MP:  6
+  Jump MP: 4
+Heat Sinks: 13					3
+Gyro:						2
+Cockpit:					3
+
+
+Armor Factor:		104			6.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		11		14
+Center Torso (rear)			7
+R/L Torso		8		10
+R/L Torso (rear)			5
+R/L Arm			6		10
+R/L Leg			8		12
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+MRM-10			CT		2		3
+Ammo(MRM) 24		LT		1		1
+CASE			LT		1		0.5
+PPC			RA		3		7
+JumpJets		LL		2		1
+JumpJets		RL		2		1
+
+In response to Coordinator Theodore Kurita's expansion of the DCMS, many new
+recruits have flooded it's ranks.  The need to outfit these new troopers with
+Battlemechs is now the focus of new development within the Combine.
+
+Providing cheap but reliable Battlemechs for these new recruits is our goal
+at Ashlain Weapons.  We are expanding our current production line at Tok Do,
+and refitting the PNT-10K with older, however reliable weaponry.  Gone is the
+Lord's Light 2 ERPPC, and is replaced with the 3025 era model PPC.  Replacing
+the Artemis equipped Telos SRM-4 is a Shigunga MRM-10.  Although a step
+backwards in technology, the MRM-10 gives the new warrior greater range and
+damage potential than with the old SRM-4.  The cost savings is minimal,
+however LosTech weaponry and systems are being better utilized in Battlemechs
+intended for seasoned warriors, instead of green recruits.  Old technology or
+not, the PPC and MRM-10 will give the new soldier a solid platform to gain
+battle  experience and skills.  The MRM-10 ammunition is contained in the
+same CASE bay in the left torso, thereby protecting our new recruit, in case
+of ammunition explosion.  With minimal changes, these weapon systems can fit
+effortlessly into the intended locations, as criticals and tonnage match
+perfectly between the -10K and -10KM.  Essentially, this is a refit of the
+-10K, changing only weaponry.  Although most refits upgrade weaponry, this
+refit downgrades it to accomplish the Kanrei's goals for the expansion of the
+DCMS.  
+
+Other classic DCMS designs are being re-tooled for the purpose of expansion
+and will be included in later submissions.  The Archer, Dragon, Jenner, and
+Wolverine retoolings are still in design phase and will be submitted as soon
+as field tests have been completed.

@@ -1,0 +1,102 @@
+SOURCE: http://members.aol.com/fnoor/BOS/fnhk-9k.txt
+WAYBACK CAPTURE: 19981205202256
+FILE: pages/fnoor_bos/fnoor_bos_bos_fnhk_9k_txt_19981205.txt
+TITLE: Custom BattleTech design stat file: FNHK_9K_TXT
+
+FNHK-9K Falcon Hawk
+
+Mass: 35 Tons
+Chassis: Kallon Light Type 2AXQ
+Power Plant: Omni 175 XL
+Cruising Speed: 54 kph
+Maximum Speed: 86.4 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Kallon Light Ferro-Fibrous
+Armament:
+  1 Fusigon Longtooth PPC
+  2 Blankenburg Technologies Medium Pulse Lasers
+  1 Diverse Optics Small Pulse Laser
+  1 Blankenburg Technologies Medium Laser
+Manufacturer: Kallon Industries
+  Primary Factory: Asuncion
+Communications System: Irian TelStar
+Targeting and Tracking System: GuideRite with Laser Coordination Link
+
+OVERVIEW
+
+  In 2678, the SLDF High Command release a report that set forth new
+design, weapon and armor guidelines for all future light 'Mechs.  Kallon
+Industries, in the Free Worlds League, was one of the many BattleMech
+manufactures to receive the report and one of the first to build a new light
+prototype 'Mech-the Falcon Hawk-under the new guidelines.
+  Intended as the SLDF's new light raider and recon 'Mech, the Falcon Hawk
+never went beyond the prototype stage.  The upheaval of the Amaris Civial
+war cut short the 'Mech's development, and Kallon's light BattleMech plant
+was destroyed by House Steiner forces in May of 2794 at the start of the
+First Succession War.  It was not until the decoding of the Gray Death
+memory core led to the rediscover of Star League-era technologies that
+Kallon was able to restart the development and producation of the Falcon
+Hawk.
+
+CAPABILITIES
+
+  Built to serve as a raider and a deep scout/recon 'Mech, the Falcon Hawk is
+one of a new series of light 'Mechs being produced by the Inner Sphere for
+defense against the Clans.  The Falcon Hawk utilizes the highly efficent Omni
+175 XL engine, which gives the Falcon Hawk respectable speed, while allowing
+for the installation of heavier weapons and three additional double heat
+sinks.
+  The Falcon Hawk's weapons are well suited for its missions.  The primary
+weapon is the Fusigon Longtooth extended-range PPC, which gives the Falcon
+Hawk approximately the same firing range as its Clan counterparts.  Secondary
+weapons include two medium pulse lasers, a small pulse laser, and a
+rear-firing Medium Laser mounted in the center torso.  Light ferro-fibrous
+armor, spread across the 'Mech's frame for maximum effect, gives the
+Falcon Hawk excellent protection for its weight class.
+
+DEPLOYMENT
+
+  Though the Falcon Hawk never had an opportunity to demonstrate its merits
+to the SLDF, the High Command of the Free Worlds League has great hopes for
+the 'Mech, and has stationed two lances of Falcon Hawks near its Lyran
+Alliance-Periphery border.  The Lyran Alliance has stationed three lances of
+Falcon Hawks on its border with the Clans, while the Federated Commonwealth
+has stationed its eight Falcon Hawks with the Davion Light Guards.  All three
+militaries anticipate that their new 'Mechs will obtain valuable combat
+experience in the near future.
+
+VARIANTS
+  Currently Kallon Industries is offering only one variant of the Falcon
+Hawk. Designated the 9K1A, this variant replaces the ER PPC and medium pulse
+lasers with an extended-range large laser, a standard large laser, and a
+medium laser.  This model is exported to the Federated Commonwealth, the
+Lyran Alliance and the Draconis Combine, as well as being sold to mercenary
+units throughout the Inner Sphere.
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			175 XL			3.5
+   Walking MP:		5
+   Running MP:		8
+   Jumping MP:		0
+Heat Sinks:		13 (26)			3
+Gyro:						2
+Cockpit:					3
+Armor Factor:		119			7
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		11		16
+Center Torso (rear)			6
+R/L Torso		8		12
+R/L Torso (rear)			4
+R/L Arm			6		12
+R/L Leg			8		16
+
+Weapons & Ammo		Location	Critical	Tonnage
+ER PPC			RA		3		7
+Medium Pulse Laser	LA		1		2
+Medium Pulse Laser	LA		1		2
+Medium Laser		CT (R)		1		1
+Small Pulse Laser	H		1		1

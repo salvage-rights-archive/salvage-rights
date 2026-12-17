@@ -12,6 +12,7 @@ import json
 import os
 import re
 import subprocess
+import zipfile
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -61,7 +62,7 @@ SITES = [
      'Spanish fan campaign blog; all 10 fan campaign fiction and character posts archived; still online but quiet since 2010.'),
     ('brickage', 'Brick Commander (LEGO BattleTech)', 'http://brickage.com/',
      'live, inactive (last updated 2011)', 'archived 2026-12-16 (live copy)',
-     'Old LEGO BattleTech site; static pages copied live; Star Trek and Star Wars sections skipped.'),
+     'Old LEGO BattleTech site; static pages copied live and 303 fan-made LEGO LDraw .dat zip archives saved; Star Trek and Star Wars sections skipped.'),
     ('cbt_italia', 'CBT Italia', 'http://cbt-italia.50webs.com/',
      'live, old static site (last updated 2008)', 'archived 2026-12-16 (live copy)',
      'Old Italian BattleTech site; static pages copied live, plus fan scenario/story PDFs and event report.'),
@@ -73,10 +74,10 @@ SITES = [
      'Old forum archive behind a human-verification check; selected Wayback copies saved, including custom contracts, factions and NPC/character index pages.'),
     ('ajfroggie', "Froggie's BattleTech Page", 'http://www.ajfroggie.com/battletech/',
      'live, static (last updated 2007/2010)', 'archived 2026-12-16 (live copy)',
-     'Old personal BattleTech and AeroTech page; static, no activity for over a year; live copies saved.'),
+     'Old personal BattleTech and AeroTech page; static, no activity for over a year; live copies saved, including the Froggie custom Mech HMP zip archive.'),
     ('heavygauss', "Dave Fanjoy's Mech Miniature Gallery", 'https://www.heavygauss.com/',
      'live, static (last update 2024-08-23)', 'archived 2026-12-16 (live copy)',
-     'Static BattleTech miniature gallery; last site update 2024-08-23; live copies saved.'),
+     'Static BattleTech miniature gallery; last site update 2024-08-23; live copies saved, including the Dave Fanjoy painting class sheet PDF.'),
     ('theinnersphere', 'The Inner Sphere', 'http://theinnersphere.net/',
      'parked / lander', 'no old content capture found',
      'Domain parked; no old content found in this pass.'),
@@ -86,7 +87,7 @@ SITES = [
     ('ci_n', 'ci-n.com BattleTech mirror', 'http://ci-n.com/~jcampbel/rpgs/battletech/',
      'live mirror', 'already covered in docs/archive-org-archaeology-dig.md',
      'Not repeated in this pass.'),
-    ('iscs', 'ISCS Map Archive', 'https://iscs.teamspam.net/', 'live, static (last updated 2003)', 'archived 2026-12-17 (live copy)', 'Old Inner Sphere Cartography Society map archive; map files dated 2002; static page; live copy saved.'),
+    ('iscs', 'ISCS Map Archive', 'https://iscs.teamspam.net/', 'live, static (last updated 2003)', 'archived 2026-12-17 (live copy)', 'Old Inner Sphere Cartography Society map archive; map files dated 2002; static page; live copy saved, plus 25 fan-made PDF maps and the faction key text file.'),
     ('lostech_cache', 'LosTech Cache', 'http://www.geocities.ws/jymset/', 'live, static (last modified 2011)', 'archived 2026-12-17 (live copy)', 'Old BattleTech fan page and link list on geocities.ws; static since 2011; main page and HPG Uplink link page skipped for Star Trek mention.'),
     ('telatheon', 'BattleTech (Japanese Version) review', 'https://www.oocities.org/telatheon/BTjapver.htm', 'live, static OoCities copy', 'archived 2026-12-17 (live copy)', 'Review of the 1992 Japanese BattleTech boxed set by David McCulloch; static old page.'),
     ('tarafuse', "Tim's BattleTech Page", 'https://www.oocities.org/tarafuse/battletech.html', 'live, static OoCities copy', 'archived 2026-12-17 (live copy)', 'Old GeoCities BattleTech fan page with a short story; static; live OoCities copies saved.'),
@@ -99,7 +100,7 @@ SITES = [
     ('morefun', 'Circle moreFUN (サークルmoreFUN)', 'http://www.eonet.ne.jp/~morefun/top.html', 'live, static (last modified 2008)', 'archived 2026-12-17 (live copy)', 'Japanese tabletop RPG site with BattleTech / MechWarrior RPG section; static since 2008.'),
     ('simonscenturia', 'Naemniki i piraty vselennoy BattleTech (Наемники и пираты вселенной BattleTech)', 'https://simonscenturia.narod.ru/', 'live, static legacy site', 'archived 2026-12-17 (live copy)', 'Russian BattleTech mercenaries and pirates site; content copyright 2002; static legacy pages.'),
     ('ur_battletech', 'Uralskaya liga Battletech (Уральская лига Battletech)', 'https://ur-battletech.narod.ru/', 'live, static legacy site (news ends 2004)', 'archived 2026-12-17 (live copy)', 'Ural BattleTech League site; news ends 2004; static legacy pages.'),
-    ('rdl_nemo', 'RDL_NEMO BattleTech card page', 'http://rdlrussia.chat.ru/Karty00.html', 'live, static legacy site', 'archived 2026-12-17 (live copy)', 'Russian BattleTech card game page; list exchange updates from 2000; static legacy pages.'),
+    ('rdl_nemo', 'RDL_NEMO BattleTech card page', 'http://rdlrussia.chat.ru/Karty00.html', 'live, static legacy site', 'archived 2026-12-17 (live copy)', 'Russian BattleTech card game page; list exchange updates from 2000; static legacy pages; two fan TCG RTF documents (rulebook and cards) saved live.'),
     ('gsj', 'Gag & Strait Jacket (GSJ)', 'http://tech.arrow.jp/', 'live, static legacy site', 'archived 2026-12-17 (live copy)', 'Japanese BattleTech circle site; main page last updated 2008; wiki last activity 2012; legacy pages copied live.'),
     ('cyberramp', "Ron and Randy's LEGO MechWarrior Page", 'http://www.cyberramp.net/~robertp/mech/', 'dead (HTTP 404)', 'archived 2001-04-14 and 2001-04-28 (Wayback copy)', '1990s LEGO MechWarrior page; dead; Wayback copies saved.'),
     ('justplain_battletech', 'BattleTechnology Magazine', 'http://www.justplain.com/BattleTechnology/bt.html', 'dead (HTTP 404)', 'archived 2007-12-21 and 2008-12-31 (Wayback copy)', 'Official BattleTechnology magazine site; dead; Wayback copies saved.'),
@@ -113,9 +114,9 @@ SITES = [
     ('borantec', 'BorAnTec Enterprises', 'http://www.borantec.ch/portal/', 'dead (no response)', 'archived 2005-07-27 (Wayback copy)', 'Old Swiss official Classic BattleTech site; dead; Wayback copy saved.'),
     ('battletech_nl', 'Nederlandse Classic Battletech website', 'http://www.battletech.nl/', 'parked domain', 'archived 2007-10-17 and 2007-12-21 (Wayback copy)', 'Old Dutch official Classic BattleTech site; domain parked; Wayback copies saved.'),
     ('classicbattletech_es', 'Classicbattletech.es', 'http://www.classicbattletech.es/', 'dead (HTTP 503)', 'archived 2009-12-18 and 2009-12-19 (Wayback copy)', 'Old Spanish BattleTech resource site; dead; Wayback copies saved.'),
-    ('battletech_info', 'BattleTech Deutschland', 'http://www.battletech.info/', 'dead (no response)', 'archived 2008-04-24 and 2008-08-28 (Wayback copy)', 'Old German BattleTech Deutschland site; dead; Wayback copies saved.'),
+    ('battletech_info', 'BattleTech Deutschland', 'http://www.battletech.info/', 'dead (no response)', 'archived 2008-04-24 and 2008-08-28 (Wayback copy)', 'Old German BattleTech Deutschland site; dead; Wayback copies saved, plus the fan-made DBTM 2005 German championship rules PDF.'),
     ('battletech_ru', 'Official Russian BattleTech Site', 'http://www.battletech.ru/main.php', 'dead (no response)', 'archived 2007-07-17 and 2007-12-23 (Wayback copy)', 'Old official Russian BattleTech site; dead; Wayback copies saved.'),
-    ('fnoor_bos', 'BattleTech Online Sourcebook', 'http://members.aol.com/fnoor/bos.html', 'dead (old AOL page gone; HTTP 200 generic page)', 'archived 2007-12-18 (Wayback copy)', 'Old BattleTech Online Sourcebook page; dead; Wayback copy saved.'),
+    ('fnoor_bos', 'BattleTech Online Sourcebook', 'http://members.aol.com/fnoor/bos.html', 'dead (old AOL page gone; HTTP 200 generic page)', 'archived 2007-12-18; 78 fan stat files from 1998-2000 (Wayback copies)', 'Old BattleTech Online Sourcebook; dead; archived pages plus 78 fan-made custom design/template text files and the Av1-O Mechstat zip saved from Wayback.'),
     ('mercenarys_star', "Mercenary's Star", 'http://mercs.web.fc2.com/', 'live, active (news 2026-12-13)', 'not archived in this pass', 'Old Japanese BattleTech site; news updated on 2026-12-13, so it is active.'),
     ('mechforce_germany', 'MechForce Germany', 'https://mechforce.de/', 'live, active (news 2026-12-16)', 'not archived in this pass', 'German BattleTech association; current news from 2026-12-16; active.'),
     ('solaris7_pl', 'Solaris VII Poland', 'https://solaris7.pl/', 'live, active (posts 2025)', 'not archived in this pass', 'Polish BattleTech portal; recent posts from 2025; active.'),
@@ -133,14 +134,14 @@ SITES = [
     ('irregulars_jp', 'Irregulars (Japanese BattleTech site)', 'http://www003.upp.so-net.ne.jp/Irregulars/', 'dead (DNS fail)', 'archived 2003-2021 (Wayback copy)', 'Japanese BattleTech site with BattleMech and equipment data, timelines, faction strength, rankings, fighter/DropShip/JumpShip/WarShip/station data, custom units and product list; Wayback copies saved.'),
     ('btkurgan', 'Курганский BattleTech (Kurgan BattleTech)', 'http://www.btkurgan.narod.ru/', 'dead (HTTP 404)', 'archived 2007-01-27 (Wayback copy)', 'Abandoned Russian BattleTech site by MechWarrior Vlad with 3067 faction force tables and downloads; Wayback copy saved.'),
     ('avatorss', 'MechWarrior: Mercenaries (avatorss.narod.ru)', 'https://avatorss.narod.ru/', 'dead (HTTP 404)', 'archived 2018-2024 (Wayback copy)', 'Abandoned Russian MechWarrior: Mercenaries site by Чак Е.А. with Clans, mercenary units and Inner Sphere faction pages; Wayback copies saved.'),
-    ('olenegorsk', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК', 'https://olenegorsk.murman.ru/bt/btech.html', 'live, static (copyright 2000-2003; news ends 2004)', 'archived 2026-12-17 (live copy)', 'Abandoned Russian BattleTech site with history, board-game rules translation, links, news archive and downloads; live static copies saved.'),
+    ('olenegorsk', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК', 'https://olenegorsk.murman.ru/bt/btech.html', 'live, static (copyright 2000-2003; news ends 2004)', 'archived 2026-12-17 (live copy)', 'Abandoned Russian BattleTech site with history, board-game rules translation, links, news archive and downloads; live static copies saved, plus 61 of 62 fan-made 3D model zip archives (fs9hdxf.zip is missing on the live server).'),
     ('mwuniverse', 'MechWarrior Universe (mwuniverse.de)', 'http://www.mwuniverse.de/', 'dead (no response)', 'not archived in this pass', 'Old German MechWarrior site; dead; checked Wayback capture was empty; not archived in this pass.'),
     ('mwrealms', 'MWRealms', 'http://www.mwrealms.com/', 'blocked (HTTP 403 Cloudflare)', 'not archived in this pass', 'MechWarrior community site; live status blocked by Cloudflare; not archived in this pass.'),
     ('mechground', 'Mechground', 'http://www.mechground.com/', 'server error (HTTP 508 resource limit)', 'not archived in this pass', 'Old BattleTech site; live server returns resource limit; not archived in this pass.'),
     ('dakgallery', 'DakGallery', 'http://www.luckshire.com/flealord/dakgallery/DakGalleryHome.htm', 'blocked (HTTP 403 Cloudflare)', 'not archived in this pass', 'Old BattleTech art gallery; live status blocked by Cloudflare; not archived in this pass.'),
     ('reggnet_darkphoenix', 'ReggNet Dark Phoenix Headquarters', 'https://www.geocities.ws/CollegePark/4288/battletech/battletech.htm', 'live, static GeoCities copy (last modified 2011; content last updated 1998)', 'archived 2026-12-17 (live copy)', 'Fan-made Dark Phoenix faction, unit roster, Arctic Foxes, Clan Night Hawk and Clan Wolfwere, custom weapons and rules variations by The Neon Samurai; GeoCities.ws copy.'),
     ('battletechmemorial', 'The Battletech Memorial', 'http://battletechmemorial.com/', 'live, static (last modified 2012)', 'archived 2026-12-17 (live copy)', 'Peter Shah fan site with MechWarrior/BattleTech RPG campaign rules, GURPS conversion, campaign seeds, mercenary campaign and house rules.'),
-    ('antian', 'Antian / 図書館同盟 (Library Alliance)', 'http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm', 'live, static (last modified 2004)', 'archived 2026-12-17 (live copy)', 'Japanese BattleTech and MechWarrior RPG site with LAM rules, replay logs, fiction, glossary and Dark Age pages by 安田ひろし.'),
+    ('antian', 'Antian / 図書館同盟 (Library Alliance)', 'http://www.antian.sakura.ne.jp/trpg/trpg_battle.htm', 'live, static (last modified 2004)', 'archived 2026-12-17 (live copy)', 'Japanese BattleTech and MechWarrior RPG site with LAM rules, replay logs, fiction, glossary and Dark Age pages by 安田ひろし; 7 fan TRPG text files (replay logs, fiction and custom unit data) saved live.'),
     ('mercs_star_jp', "Mercenary's Star (old Infoseek site)", 'http://mercs.at.infoseek.co.jp/', 'dead (old Infoseek URL)', 'archived 2003-2005 (Wayback copy)', "Old Japanese Mercenary's Star site with BattleTech/MechWarrior mercenary unit profiles, history and Dark Age pages; now at mercs.web.fc2.com. Wayback copies saved."),
     ('jadefalconclan', 'Clan Jade Falcon Nest', 'http://www.jadefalconclan.com/', 'dead (no response)', 'archived 2000-2003 (Wayback copy)', 'Fan Clan Jade Falcon recruiting site with home, bloodnames, cadets, application and cadet pages; Wayback copies saved.'),
     ('zhukov_au', 'The Zhukov AU', 'https://thezhukovau.wordpress.com/', 'live, WordPress fan project (last post July 2023)', 'archived 2026-12-17 (live copy)', 'Fan alternate-universe project with Clan Hells Horses, Snow Raven and other Clan sourcebooks, record sheets and XTRO posts; inactive since 2023.'),
@@ -160,10 +161,10 @@ SITES = [
     ('kerensky_btech', "Patrick's Battletech Archive", 'http://kerensky.tierranet.com/btech/', 'dead (DNS fail)', 'archived 1998-2006 (Wayback copy)', "Patrick's old BattleTech archive with Battle ROM video clip galleries and history reference pages for the Inner Sphere, Star League, Successor States, Periphery, ComStar, Clans, mercenaries and Chaos March; Wayback copies saved."),
     ('battletech_karelia', 'Russian BattleTech Resources & Furious Lynx Clan HQ', 'http://battletech.karelia.ru/', 'dead (server timeout; domain lapsed to ISP page)', 'archived 2001-2017 (Wayback copy)', 'Russian BattleTech Resources and Furious Lynx Clan HQ site with news, games, art gallery and Russian history translations; design by MEFISTOPHEL (L. D. MEFISTO); Wayback copies saved.'),
     ('jadefalcon_by', 'Moscow Clan Jade Falcon (Russian BattleTech League)', 'http://www.jadefalcon.by.ru/', 'parked domain', 'archived 2003-2011 (Wayback copy)', 'Russian fan Moscow Clan Jade Falcon site with news, clan history, Coventry campaign translation, old news and photo archive; by Krok and Duke; Wayback copies saved.'),
-    ('btbooks_nm_ru', 'BattleTech Library Portal (btbooks.nm.ru)', 'http://www.btbooks.nm.ru/', 'dead (DNS fail; site moved)', 'archived 2006-2011 (Wayback copy)', 'Russian fan BattleTech library portal by Михайлов Дмитрий (Click), Tiraspol (2001-2006): book storage index, fan fiction, fan-translated books/sourcebooks and Gray Death Legion pages; Wayback copies saved.'),
+    ('btbooks_nm_ru', 'BattleTech Library Portal (btbooks.nm.ru)', 'http://www.btbooks.nm.ru/', 'dead (DNS fail; site moved)', 'archived 2006-2011 (Wayback copy)', 'Russian fan BattleTech library portal by Михайлов Дмитрий (Click), Tiraspol (2001-2006): book storage index, fan fiction, fan-translated books/sourcebooks and Gray Death Legion pages; Wayback copies saved; three linked fan stories also saved from Wayback.'),
     ('nnet_btech', "Pirx's Battletech Page", 'http://www.nnet.org/~alf/BTech/btech.htm', 'dead (redirects to domain lander)', 'archived 2001-2024 (Wayback copy)', "Pirx's Russian BattleTech page with introduction to the universe, 'BattleTech for Beginners' article and links; Wayback copies saved."),
     ('whitehole_bme', 'BattleTech Map Editor (BME)', 'http://www.whitehole.demon.co.uk/bme/', 'dead (DNS fail)', 'archived 1999-2000 (Wayback copy)', 'Old BattleTech Map Editor freeware utility site for making custom hex maps; frame, intro, menu and footer pages saved; Wayback copies.'),
-    ('ourbattletech', 'Our BattleTech (OBT)', 'https://www.ourbattletech.com/', 'live, active (posts 2025-2026)', 'not archived in this pass', 'BattleTech fan community with podcast, articles and forum; posts in 2026, so active.'),
+    ('ourbattletech', 'Our BattleTech (OBT)', 'https://www.ourbattletech.com/', 'live, active (posts 2025-2026)', 'selected fan PDFs and index archived 2026-12-17 (live copies and one Wayback copy)', 'BattleTech fan community; active; fan downloads index page and selected fan-made PDFs (Renegade Tech rules, Shattered Dawn Fanbooks 1, 2, 3 and 5, Fanmap 2 and the Hexare Grenadiers scenario) archived.'),
     ('nogutsnogalaxy', 'No Guts No Galaxy', 'https://nogutsnogalaxy.net/', 'live, active (merch shop 2026)', 'not archived in this pass', 'BattleTech and MechWarrior merchandise shop and community site; active in 2026; old fan content not preserved.'),
     ('lachozadelorco', 'La Choza del Orco', 'https://lachozadelorco.foroactivo.com/', 'live, active forum', 'not archived in this pass', 'Spanish general gaming forum with BattleTech threads linked from BattleBunker; active in 2026.'),
     ('steelcommand', 'Steel Command', 'http://www.steelcommand.com/', 'live, different site (HTTP 200)', 'not archived in this pass', 'Old MechWarrior-related address now serves Cloudflare/other content; no old BattleTech pages found.'),
@@ -177,6 +178,8 @@ SITES = [
     ('starlance_mw3', 'StarLance MechWarrior 3 League', 'http://www.starlance.com/mw3/', 'dead (DNS fail)', 'not archived in this pass', 'MechWarrior 3 league site; Wayback has only a 2001 frameset with no captured content pages.'),
     ('mechwarrior_it', 'MechWarrior.it', 'http://www.mechwarrior.it/', 'dead (no response)', 'not archived in this pass', 'Italian MechWarrior community linked from CBT Italia; 2015 Wayback capture failed to load and live domain is dead.'),
     ('elarbolblanco', 'El Arbol Blanco', 'https://www.elarbolblanco.com/', 'different live site (bookstore)', 'not archived in this pass', 'Old Spanish BattleTech link now a comics/manga shop; old content not available.'),
+    ('oldbattletech', 'Old BattleTech (oldbattletech.de)', 'https://oldbattletech.de/artikel.php?id=146', 'live, active', 'selected fan files archived 2026-12-17 (live copies)', 'Active German BattleTech site with a record sheets article listing fan-made Custom-Designs, MechForce and fan sheet archives; 36 fan-made zip archives and the article index page saved; official and MWDA sections skipped.'),
+    ('battletech_force_builder', 'BattleTech Spreadsheet Force Builder (TaupeLeader)', 'https://docs.google.com/spreadsheets/d/11A5dAp2ClIOsHd6oIrqYBD64dUTNFeMSkEFRAYSHVnU/edit?usp=sharing', 'live, shared on BattleTech forums May 2025', 'archived 2026-12-17 (live export)', 'Fan-made Classic BattleTech force builder spreadsheet by TaupeLeader, posted on the official BattleTech forums; exported as XLSX and CSV.'),
 ]
 
 PAGES = [
@@ -1261,6 +1264,13 @@ if os.path.exists(_SOLARIS7_PAGES_PATH):
     PAGES.extend(_s7_data['pages'])
     FAN_CONTENT.extend(_s7_data['fan'])
 
+_FAN_FILES_PAGES_PATH = os.path.join(ROOT, 'data', 'fan_files_pages.json')
+if os.path.exists(_FAN_FILES_PAGES_PATH):
+    with open(_FAN_FILES_PAGES_PATH, encoding='utf-8') as _ff_file:
+        _ff_data = json.load(_ff_file)
+    PAGES.extend(tuple(row) for row in _ff_data['pages'])
+    FAN_CONTENT.extend(tuple(row) for row in _ff_data['fan'])
+
 CHECKS = [
     ('battletechuniverse.org', 'https://www.battletechuniverse.org/', '401', 'locked', 'Forum locked; Wayback copy saved.'),
     ('lordsofthebattlefield.com', 'http://lordsofthebattlefield.com/', '200', 'parked lander', 'Domain expired; old forum only in Wayback.'),
@@ -1393,6 +1403,9 @@ CHECKS = [
     ('starlance.com/mw3/', 'http://www.starlance.com/mw3/', '000', 'dead (DNS fail)', 'Wayback has only a 2001 frameset; not archived.'),
     ('mechwarrior.it', 'http://www.mechwarrior.it/', '000', 'dead (no response)', 'No usable capture; not archived.'),
     ('elarbolblanco.com', 'https://www.elarbolblanco.com/', '200', 'different live site', 'Now a comics/manga shop; old content not available.'),
+    ('oldbattletech.de/artikel.php?id=146', 'https://oldbattletech.de/artikel.php?id=146', '200', 'live, active', 'Fan-made Custom-Designs, MechForce and fan sheet zips archived 2026-12-17; official and MWDA sections skipped.'),
+    ('ourbattletech.com/battletech-fan-downloads/', 'https://www.ourbattletech.com/battletech-fan-downloads/', '200', 'live, active', 'Fan download index archived 2026-12-17; selected fan-made PDFs saved; large TRO PDFs, era map copies of official maps and campaign map series skipped.'),
+    ('docs.google.com TaupeLeader force builder', 'https://docs.google.com/spreadsheets/d/11A5dAp2ClIOsHd6oIrqYBD64dUTNFeMSkEFRAYSHVnU/edit?usp=sharing', '200', 'live, fan spreadsheet', 'Fan-made XLSX and CSV force builder exported 2026-12-17.'),
 ]
 
 
@@ -1563,6 +1576,204 @@ def extract_pdf_text(path):
     return proc.stdout.decode('utf-8', 'replace').replace('\f', '\n\n').strip()
 
 
+def extract_plain_text(path):
+    site = os.path.basename(os.path.dirname(path))
+    data = open(path, 'rb').read()
+    prefs = {
+        'antian': ('cp932', 'utf-8-sig', 'cp1252'),
+        'fnoor_bos': ('utf-8', 'cp1252'),
+        'btbooks_nm_ru': ('utf-8-sig', 'cp1251', 'cp1252'),
+        'battletech_force_builder': ('utf-8-sig', 'utf-8', 'cp1252'),
+    }.get(site, ('utf-8-sig', 'utf-8', 'cp1252', 'cp1251'))
+    for enc in prefs:
+        try:
+            return data.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return data.decode(prefs[0], errors='replace')
+
+
+def rtf_to_text(raw):
+    """Small RTF to text converter for the RDL_NEMO fan documents."""
+    m = re.search(r'\\ansicpg(\d+)', raw)
+    cp = 'cp' + m.group(1) if m else 'cp1252'
+    cur = []
+    stack = [False]
+    i = 0
+    n = len(raw)
+    skip_words = {'fonttbl', 'colortbl', 'stylesheet', 'info', 'pict', 'object',
+                  'header', 'footer', 'listtable', 'listoverridetable', 'rsidtbl',
+                  'generator', 'themedata', 'latentstyles'}
+    while i < n:
+        c = raw[i]
+        if c == '{':
+            stack.append(stack[-1]); i += 1; continue
+        if c == '}':
+            if len(stack) > 1:
+                stack.pop()
+            i += 1; continue
+        if c == '\\':
+            i += 1
+            if i >= n:
+                break
+            d = raw[i]
+            if d == '*':
+                stack[-1] = True; i += 1; continue
+            if d in '\\{}':
+                if not stack[-1]:
+                    cur.append(d)
+                i += 1; continue
+            if d == "'":
+                hx = raw[i + 1:i + 3]
+                if len(hx) == 2 and all(ch in '0123456789abcdefABCDEF' for ch in hx):
+                    if not stack[-1]:
+                        try:
+                            cur.append(bytes([int(hx, 16)]).decode(cp, 'replace'))
+                        except LookupError:
+                            cur.append(bytes([int(hx, 16)]).decode('cp1252', 'replace'))
+                i += 3; continue
+            if d in '~-_':
+                if not stack[-1] and d == '~':
+                    cur.append(' ')
+                i += 1; continue
+            m = re.match(r'([a-zA-Z]+)(-?\d+)? ?', raw[i:])
+            if not m:
+                i += 1; continue
+            word, arg = m.group(1), m.group(2)
+            i += m.end()
+            if word in skip_words:
+                stack[-1] = True; continue
+            if stack[-1]:
+                continue
+            if word in ('par', 'line', 'row'):
+                cur.append('\n')
+            elif word == 'tab':
+                cur.append('\t')
+            elif word == 'cell':
+                cur.append(' | ')
+            elif word == 'u' and arg:
+                code = int(arg)
+                if code < 0:
+                    code += 65536
+                cur.append(chr(code))
+            elif word in ('emdash', 'endash'):
+                cur.append('-')
+            elif word == 'bullet':
+                cur.append('* ')
+            continue
+        if c in '\r\n':
+            i += 1; continue
+        if not stack[-1]:
+            cur.append(c)
+        i += 1
+    text = ''.join(cur)
+    text = re.sub(r'[ \t]+\n', '\n', text)
+    text = re.sub(r'\n{3,}', '\n\n', text)
+    return text.strip()
+
+
+def extract_doc_text(path):
+    data = open(path, 'rb').read()
+    if data.lstrip()[:5] == b'{\\rtf':
+        m = re.search(rb'\\ansicpg(\d+)', data[:3000])
+        cp = 'cp' + m.group(1).decode('ascii') if m else 'cp1252'
+        if cp not in ('cp1251', 'cp1252'):
+            cp = 'cp1252'
+        return rtf_to_text(data.decode(cp, 'replace'))
+    site = os.path.basename(os.path.dirname(path))
+    anti_args = ['antiword', '-m', 'cp1251.txt', path] if site == 'btbooks_nm_ru' else ['antiword', path]
+    try:
+        proc = subprocess.run(anti_args, capture_output=True)
+        if proc.returncode == 0 and proc.stdout.strip():
+            for enc in (('cp1251',) if site == 'btbooks_nm_ru' else ('utf-8', 'cp1252')):
+                try:
+                    return proc.stdout.decode(enc)
+                except UnicodeDecodeError:
+                    continue
+            return proc.stdout.decode('cp1251', 'replace')
+    except FileNotFoundError:
+        pass
+    lines = re.findall(rb'[\x20-\x7e]{4,}', data)
+    return '\n'.join(line.decode('ascii', 'ignore') for line in lines)
+
+
+def extract_xls_text(path):
+    try:
+        import xlrd
+        wb = xlrd.open_workbook(path, on_demand=True)
+        lines = []
+        for name in wb.sheet_names():
+            ws = wb.sheet_by_name(name)
+            lines.append(f'[Sheet: {name}] rows={ws.nrows} cols={ws.ncols}')
+            for r in range(min(ws.nrows, 2000)):
+                vals = [str(ws.cell_value(r, c)).strip() for c in range(min(ws.ncols, 80))]
+                if any(vals):
+                    lines.append(' | '.join(vals))
+                if sum(len(x) for x in lines) > 60000:
+                    break
+        return '\n'.join(lines)
+    except Exception as exc:
+        data = open(path, 'rb').read()
+        lines = re.findall(rb'[\x20-\x7e]{4,}', data)
+        return f'XLS text extraction failed: {exc}\n' + '\n'.join(line.decode('ascii', 'ignore') for line in lines[:2000])
+
+
+def extract_xlsx_text(path):
+    try:
+        import openpyxl
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        lines = [f'[Workbook sheets: {", ".join(wb.sheetnames)}]']
+        total = 0
+        for name in wb.sheetnames:
+            ws = wb[name]
+            lines.append(f'\n[Sheet: {name}]')
+            for idx, row in enumerate(ws.iter_rows(values_only=True)):
+                vals = ['' if v is None else str(v).strip() for v in row]
+                if any(vals):
+                    line = ' | '.join(vals)
+                    lines.append(line)
+                    total += len(line)
+                if idx >= 500 or total > 80000:
+                    break
+            if total > 80000:
+                lines.append('[further sheets omitted to keep extract short]')
+                break
+        return '\n'.join(lines)
+    except Exception as exc:
+        return f'XLSX text extraction failed: {exc}'
+
+
+def extract_zip_text(path):
+    with zipfile.ZipFile(path) as zf:
+        infos = zf.infolist()
+        lines = [f'ZIP archive with {len(infos)} entries:']
+        for info in infos[:400]:
+            lines.append(f'  {info.filename} ({info.file_size} bytes)')
+        text_exts = ('.txt', '.dat', '.ldr', '.mpd', '.csv', '.mek', '.mech', '.html', '.htm', '.url')
+        budget = 8000
+        previews = 0
+        for info in infos:
+            if previews >= 3 or budget <= 0:
+                break
+            low = info.filename.lower()
+            if any(low.endswith(ext) for ext in text_exts) and 0 < info.file_size <= 40000:
+                data = zf.read(info)
+                text = None
+                for enc in ('utf-8-sig', 'cp1252', 'cp932', 'cp1251'):
+                    try:
+                        text = data.decode(enc)
+                        break
+                    except UnicodeDecodeError:
+                        continue
+                if text is None:
+                    text = data.decode('utf-8', errors='replace')
+                text = text[:budget]
+                lines.append(f'\n--- Preview: {info.filename} ---\n{text}')
+                budget -= len(text)
+                previews += 1
+        return '\n'.join(lines)
+
+
 def main():
     os.makedirs(os.path.join(ROOT, 'extracted', 'pages'), exist_ok=True)
     os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
@@ -1579,13 +1790,35 @@ def main():
         raw_path = os.path.join(ROOT, 'pages', site, filename)
         if not os.path.exists(raw_path):
             raise SystemExit('Missing raw page: ' + raw_path)
-        if filename.lower().endswith('.pdf'):
-            kind = 'pdf'
-            text = extract_pdf_text(raw_path)
-        else:
+        low_name = filename.lower()
+        if low_name.endswith(('.html', '.htm', '.shtml', '.php', '.asp')):
             kind = 'html'
             raw = read_html(raw_path)
             text = html_text(raw)
+        elif low_name.endswith('.pdf'):
+            kind = 'pdf'
+            text = extract_pdf_text(raw_path)
+        elif low_name.endswith('.txt'):
+            kind = 'txt'
+            text = extract_plain_text(raw_path)
+        elif low_name.endswith('.csv'):
+            kind = 'csv'
+            text = extract_plain_text(raw_path)
+        elif low_name.endswith('.doc'):
+            kind = 'doc'
+            text = extract_doc_text(raw_path)
+        elif low_name.endswith('.xls'):
+            kind = 'xls'
+            text = extract_xls_text(raw_path)
+        elif low_name.endswith('.xlsx'):
+            kind = 'xlsx'
+            text = extract_xlsx_text(raw_path)
+        elif low_name.endswith('.zip'):
+            kind = 'zip'
+            text = extract_zip_text(raw_path)
+        else:
+            kind = 'other'
+            text = ''
         ext_rel = f'extracted/pages/{site}/{filename}.txt'
         ext_path = os.path.join(ROOT, ext_rel)
         os.makedirs(os.path.dirname(ext_path), exist_ok=True)

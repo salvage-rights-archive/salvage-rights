@@ -1,0 +1,85 @@
+SOURCE: http://members.aol.com/fnoor/BOS/whm-7m.txt
+WAYBACK CAPTURE: 19990220020713
+FILE: pages/fnoor_bos/fnoor_bos_bos_whm_7m_txt_19990220.txt
+TITLE: Custom BattleTech design stat file: WHM_7M_TXT
+
+WHM-7M Warhammer
+
+Mass:  70 Tons
+Chassis:  Kell Reinforced 270
+Power Plant:  280
+Cruising Speed:  43.2
+Maximum Speed: 64.8
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Durallex Heavy
+Armament:
+  2 Fusigon Longtooth Extended-Range Particle Projection Cannon
+  1 Shannon SH-60 Short-Range 60mm Missile System
+  2 Martell Medium Lasers
+  1 Lindblad Shotgun Anti-Missile System
+  1 LFN Lindblad Machine Gun
+Manufacturer:  Ronin Inc.
+  Primary Factory:  Wallis
+Communications System:  Barret Party Line-200
+Targeting and Tracking System:  Wasat Watchdog W100
+
+OVERVIEW
+  Ronon Inc., producing a mere five Warhammers a year for the Free Worlds
+League, is the first producer to field a Warhammer variant that incorporates
+recovered technology.  Jumping at the chance to end the Warhammer's heat
+problems once and for all, designers started by fitting it with double heat
+sinks.  With these, the WHM-7M can dissipate tremendous amounts of heat
+rapidly.  The initial step allowed designers to use two high-heat Fusigon
+Longtooth Extended-Range Particle Projection Cannon instead of the older
+Donal Models.  This model also mounts a Lindblad Shotgun Anti-Missile System
+instead of the machine gun in the left torso, and drops both small lasers.
+  Close at Ronin's heels with a new design is Olivetti Weaponry, which has
+almost completed the retooling of its Sudeten assembly line.  This official
+Federated Commonwealth version differs little from the Free Worlds league
+model.  The designers started from the same premises and came to many of the
+same conclussions, diverging only on the smaller details.  The WHM-7S adds
+pulse technology by using the Defiance P5M Medium Pulse Laser instead of
+the common Martell.  It keeps the original small lasers, but replaces the
+machine gun, anti-missile system, and SRM-6 launcher with a pair of Coventry
+T4H Short-Range Streak Missile Racks.
+  The original WHM-6R model Warhammer is also certain to remain in service
+for years, perhaps with some field modification, because of extensive
+continuing production, primarily in the Taurian Concordat.  Mercenary
+purchasing agents and black marketeers still pay regular visits to the
+Vandenberg Mechanized Industries plant on Pinard and the Taurus Territorial
+Industries facility on Taurus.
+
+
+
+Equipment                                      Mass
+Internal Structure:                             7
+Engine                   280
+   Walking MP:            4
+   Running MP:            6
+   Jumping MP:            0
+Heat Sinks:             18[36]                  8
+Gyro:                                           3
+Cockpit:                                        3
+Armor Factor:            160                    10
+                       Internal         Armor
+                       Structure        Value
+Head                      3               9
+Center Torso              22              22
+Center Torso (rear)                       9
+R/L Torso                 15              17
+R/L Torso (rear)                          8
+R/L Arm                   11              20
+R/L Leg                   15              15
+
+Weapons & Ammo       Location     Critical    Tonnage
+ER PPC               RA              3           7
+ER PPC               LA              3           7
+SRM 6                RT              2           3
+Ammo (SRM) 15        RT              1           1
+Medium Laser         RT              1           1
+Medium Laser         LT              1           1
+Anti-Missile System  LT              1           .5
+Ammo (AMS) 12        RT              1           1
+Machine Gun          RT              1           .5
+Ammo (MG) 200        CT              1           1

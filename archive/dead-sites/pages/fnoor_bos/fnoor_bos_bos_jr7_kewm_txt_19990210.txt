@@ -1,0 +1,63 @@
+JR7-KEWM Jenner
+
+Mass:  35 Tons
+Chassis: Alshain Class 48
+Power Plant: Magna 245
+Cruising Speed: 75.6
+Maximum Speed: 118.8
+Jump Jets: Lexington Ltd. Lifters
+   Jump Capacity: 150 meters
+Armor: New Samarkand Royal Ferro-Fibrous with CASE
+Armament:
+  4 Victory 23R Medium Lasers
+Manufacturer: Luthien Armor Works
+  Primary Factory: Luthien
+Communications System: Sipher Security Plus with C3 Slave Controller
+Targeting and Tracking System: Matabushi Sentinel With Beagle Probe and 44x2
+  Target Aquisition Gear
+
+OVERVIEW
+  The JR7-KEWM is a speciality mech which refits the standard JR7-K Jenner
+with sophisticated electronics in place of the torso missile system.
+Hundreds upon thousands of Jenner serve in the Combine military and various
+planetary militias, so the bed for upgrading was easy.  Few opponents would
+attack a Kurita piloted Jenner, a well known combat mech, so the Electronic
+Warfare Mech can use that much like certain plants and animals seem to pass
+off as a deadly lookalike though they themselves lack the poisons of that
+organism.  The only variant of the EWM is the EWMG with a guardian ECM
+replacing the Beagle Probe used for scouting.  The system is easily swapped,
+being pulled out on a board and snapped back into place, another attempt
+at refiting older mechs with omni like technology.
+
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			245			12
+   Walking MP:		7
+   Running MP:		11
+   Jumping MP:		5
+Heat Sinks:		10			0
+Gyro:						3
+Cockpit:					3
+Armor Factor:					3.5
+			Internal	Armor
+			Structure	Value
+Head			3		7
+Center Torso		11		9
+Center Torso (rear)			3
+R/L Torso		8		8
+R/L Torso (rear)			4
+R/L Arm			6		4
+R/L Leg			8		6
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Medium Laser		RA		1		1
+Medium Laser		RA		1		1
+Medium Laser		LA		1		1
+Medium Laser		LA		1		1
+TAG			RT		1		1
+C3 Slave		RT		1		1
+Beagle Probe		LT		2		1.5
+Jump Jets		RT		2		1
+Jump Jets		LT		2		1
+Jump Jet		CT		1		.5

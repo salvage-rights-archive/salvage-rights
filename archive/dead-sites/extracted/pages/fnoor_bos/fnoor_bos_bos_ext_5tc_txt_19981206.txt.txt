@@ -1,0 +1,96 @@
+SOURCE: http://members.aol.com/fnoor/BOS/ext-5tc.txt
+WAYBACK CAPTURE: 19981206114258
+FILE: pages/fnoor_bos/fnoor_bos_bos_ext_5tc_txt_19981206.txt
+TITLE: Custom BattleTech design stat file: EXT_5TC_TXT
+
+EXT-5TC  Exterminator
+
+Mass:  65 Tons
+Chassis:  Kallon-X
+Power Plant:  Magna 390 XL
+Cruising Speed:  64.8
+Maximum Speed:  97.2
+Jump Jets:  Northup Nova Leap 30a
+   Jump Capacity:  180 meters
+Armor:  Valiant Lamellor
+Armament:
+  1 Defiance 1001 ER PPC
+  6 Magna Mark II Medium Lasers
+Manufacturer:
+  Primary Factory:
+Communications System:  Tek BattleCom
+Targeting and Tracking System:  Tek LOR T13d
+
+OVERVIEW
+  In the days of the Star League, the EXT-4D Exterminator was one of the most
+feared mechs - not because of its battlefield ability, but because of its
+ability to perform deep raids behind enemy lines, striking specific targets
+with lethal firepower and disappearing into the night, seemingly without a
+trace.  Partly because of its ruthless efficiency, it became rare, then
+unseen on the battlefields of the Inner Sphere, with the exception of some
+Com Guard (and now Word of Blake) units.
+  In 3019, a farmer on Celeano in the Taurian Concordat stumbled on a Star
+League storehouse that contained a wealth of technology and technical
+information for the Taurian military-industrial complex. Occasional rumors of
+this find escaped, but few believed them.  Even now, the only military
+equipment found is believed to be a few Maultier Hover APCs, now in use in
+the Taurian Defense Force.  This is incorrect.
+  Also found in this cache were a small number of EXT-4D Exterminator 
+battlemechs.  Realizing the importance of this discovery, these battlemechs
+have been kept in secret laboratories for several decades, where they were
+slowly modified, as the technology became available, into a form that was
+useful to the TDF.  That form is now operational, in the EXT-5TC
+Exterminator.
+
+
+CAPABILITIES
+  The original EXT-4D Exterminator was designed to quickly destroy specific
+command mechs deep behind enemy lines.  Unfortunately, its weaponry was not
+quite adequate to this task, and its meager armor coverage led to more than
+one disabled Exterminator.  Since the TDF did not possess the technology in
+3020 to remedy these design flaws, the handful of Exterminators were
+consigned to laboratory duty.
+  In the 3050s, the necessary technology became available to Taurian
+scientists.  Over the course of seven years, they painstakingly replaced the
+internal structure skeletons of their Exterminators with endo steel internal
+structure, freeing up the additional tonnage they needed to upgrade the LRM
+10 to an extended range PPC and add two tons of armor.  Finally, the small 
+laser and anti-missile system were removed to make room for two more medium
+lasers, placed in the center torso.
+
+DEPLOYMENT
+  The exact deployment of the TDF's EXT-5TC Exterminators is still highly
+classified; however, it is thought that they are assigned to a TDF special
+forces unit.  Beyond the obvious, nothing concrete is known.
+
+
+
+
+Equipment                                      Mass
+Internal Structure:	Endo-Steel		3.25
+Engine				390 XL		23
+   Walking MP:			6
+   Running MP:			9
+   Jumping MP:			6
+Heat Sinks:			10[20]		0
+Gyro:						4
+Cockpit:					3
+Armor Factor:			200		12.5
+                               Internal         Armor
+                               Structure        Value
+Head				3		9
+Center Torso			21		30
+Center Torso (rear)				11
+R/L Torso			15		20
+R/L Torso (rear)				10
+R/L Arm				10		20
+R/L Leg				15		25
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER PPC          	LT      	3		7
+2 Med. Lasers   	LT      	2		2
+2 Med. Lasers  		CT      	2		2
+2 Med. Lasers   	RT      	2		2
+3 JJ            	LT		3		3
+3 JJ            	RT		3		3
+

@@ -1,0 +1,99 @@
+SOURCE: http://members.aol.com/fnoor/BOS/blr-3m.txt
+WAYBACK CAPTURE: 19981205002255
+FILE: pages/fnoor_bos/fnoor_bos_bos_blr_3m_txt_19981205.txt
+TITLE: Custom BattleTech design stat file: BLR_3M_TXT
+
+BLR-3M Battlemaster
+
+Mass:  85 Tons
+Chassis:  Earthwerk BLR
+Power Plant:  Magna 340
+Cruising Speed: 43.2
+Maximum Speed: 64.8
+Jump Jets: None
+   Jump Capacity: None
+Armor: Durallex Heavy with CASE
+Armament:
+  1 Fusigon Longtooth Extended Range Particle Projector Cannon
+  6 Martell Medium Lasers
+  1 Voelkers 200 Machine Gun
+  1 Shannon SH-60 Shorte Range 60mm Missile System
+Manufacturer: Earthwerks Incorporated
+  Primary Factory:  Keystone
+Communications System:  Barret Party Line 200
+Targeting and Tracking System:  Wasat Watchdog W100
+
+OVERVIEW
+  Though produced in only moderate numbers at three factories, the
+Battlemaster is a relatively common sight because of its durability and
+versatility.  The design is tough enough to withstand great punishment and
+valuable enough to make it worthwhile for Techs to go to great lengths to
+patch together a crippled Battlemaster.  In addition to the standard design,
+Successor State armies deploy small numbers of Battlemasters in three other
+variations, one of which is a major embarrassment to Our Blessed Order.
+  Recently emerging from the Earthwerks factory on Keystone is the BLR=3M,
+the official design of the Free Worlds League.  It features Cellular
+Ammunition Storage Equipment to guard against an internal explosion, and
+double heat sinks, allowing it to dissipate great amounts of heat in a short
+time.  The only change in weaponry is mounting the Fusigon Longtooth Extended
+Range Particle Projection Cannon instead of the older Donal model and
+dropping on of the two machine guns.
+  The Federated Commonwealth version, just beginning production at the
+Pandora plant on Red Devil Industries, lacks the double heat sinks and drops
+half a ton of armor.  Instead it uses the Edasich Motors 340XL engine,
+carrying four extra heat sinks and a different weapons configuration.  It
+drops the ER PPC and second machine gun in favor of a FarFire LRM-20 Missile
+System, saving enough weight to upgrade all six medium lasers to the Defiance
+P5M Pulse Model.  Because of the Clan invasion and the precarious position of
+Trellshire Heavy Industries on Twycross, that plant continues to produce
+older model Battlemasters instead of retooling a line that may be recaptured
+anyway.
+  The embarrassment to Comstar is the Battlemaster in service with the
+Draconis Combine Mustered Soldiery.  In Comstar's generosity in providing
+advanced designs to House Kurita, the now-famous Precenter Who Lost His Name
+sent several umodified Mechs to House Kurita instead of the Com Guards
+protecting ComStar's HPG stations.  As all within Our Order know, this
+precentor is now an Acolyte undergoing identity and personality change and
+re-education on Terra.
+  The BLR-2C Battlemaster, used with great effect by House Kurita in the
+War of 3039, is a premier command vehicle.  Though it lacks the CASE and
+double heat sinks of the Free Worlds League version, it has a second cockpit
+for a unit commander to direct strategy while a Mechwarrior handles the
+Battlemaster in battle.  A SureFire Defender Anti Missile System in the left
+arm protects the CO, and the Beagle Probe wired into the Nirasaki Inciteful
+Vision targeting system allows him to locate hidden enemy mechs.
+
+
+Equipment                                      Mass
+Internal Structure:				8.5
+Engine			340			27
+   Walking MP:		4
+   Running MP:		6
+   Jumping MP:		0
+Heat Sinks:		18 [36]			8
+Gyro:						4
+Cockpit:					3
+Armor Factor:		23			14.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		27		40
+Center Torso (rear)			11
+R/L Torso		18		28
+R/L Torso (rear)			8
+R/L Arm			14		24
+R/L Leg			18		26
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER PPC			RA		3		7
+Medium Laser		RT		1		1
+Medium Laser		RT		1		1
+Medium Laser		RT(R)		1		1
+Medium Laser		LT		1		1
+Medium Laser		LT		1		1
+Medium Laser		LT(L)		1		1
+Machine Gun		LA		1		.5
+Ammo (MG) 200		LT		1		1
+SRM-6 			LT		2		3
+Ammo (SRM) 30		LT		2		2
+CASE			LT		1		.5

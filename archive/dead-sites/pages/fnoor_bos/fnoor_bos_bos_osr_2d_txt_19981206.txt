@@ -1,0 +1,61 @@
+OSR-2D Ostroc
+
+Mass: 60 Tons
+Chassis:  OST-II
+Power Plant:  Vlar 300
+Cruising Speed: 54 kph
+Maximum Speed: 86.4 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Riese-475
+Armament:
+  1 Totschlagen SRM Launcher 
+  2 Diverse Optics Sunbeam Extended Range Large Lasers
+  2 Fuersturm-b medium lasers
+Manufacturer:  Ostmann Industries
+  Primary Factory: Terra
+Communications System:  Ostmann-L
+Targeting and Tracking System:  Ferdinand-a
+
+OVERVIEW
+ A popular design, though one that does not exist in great numbers, the
+Ostroc continues to see service throughout the Inner Sphere, especially in
+some regions of the Draconis Combine.  The dsign is useful in many roles,
+but it is becoming ever less common since the destruction of the Ostmann
+factory on Terra at the end of the Star League.
+  The small numbers of Ostrocs and their wide dispersal make this a poor
+candidate for a standard field modification kit.  The general ability of
+the Diverse Optics Sunbeam Extended Range Large Laser provides an obvious
+variant in units with skilled technicians to perform the work.  These
+weapons substitute for the aging Fuersturm-c Heavy Lasers, giving the Ostroc
+a sting at a greater distance at the cost of greater heat.
+
+
+
+Equipment                                      Mass
+Internal Structure:				6
+Engine			300			19
+   Walking MP:		5
+   Running MP:		8
+   Jumping MP:		0
+Heat Sinks:		15 (30)			5
+Gyro:						3
+Cockpit:					3
+Armor Factor:		144			9
+			Internal	Armor
+			Structure	Value
+Head			3		8
+Center Torso		20		22
+Center Torso (rear)			6
+R/L Torso		14		22
+R/L Torso (rear)			4
+R/L Arm			10		8
+R/L Leg			14		20
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+SRM 4			RT		1		2
+Ammo (SRM) 25		CT		1		1
+ER Large Laser		RT		2		5
+ER Large Laser		LT		2		5
+Medium Laser		RT		1		1
+Medium Laser		LT		1		1

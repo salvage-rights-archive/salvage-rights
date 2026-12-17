@@ -1,0 +1,70 @@
+SOURCE: http://members.aol.com/fnoor/BOS/bj-2.txt
+WAYBACK CAPTURE: 19981206121452
+FILE: pages/fnoor_bos/fnoor_bos_bos_bj_2_txt_19981206.txt
+TITLE: Custom BattleTech design stat file: BJ_2_TXT
+
+BJ-2 Blackjack
+
+Mass: 45 Tons
+Chassis:  GM BJ-I
+Power Plant:  GM 180
+Cruising Speed:  43.2 kph
+Maximum Speed:  64.8 kph
+Jump Jets:  Whitworth Jetlift
+   Jump Capacity: 120 Meters
+Armor: Starguard II
+Armament:
+  2 Diverse Optics Sunbeam Extended Range Large Lasers
+  4 Hovertec Streak SRM-2 Pods
+Manufacturer:  General Motors
+  Primary Factory:  Kathil
+Communications System:  Dalban Micronics
+Targeting and Tracking System:  Dalban AQ
+
+OVERVIEW
+  Few Mourned the destruction of General Motors' Blackjack factory on Kathil
+during the First Succession War.  Common only in Davion and Laio space, the
+Blackjack was never highly regarded.  It was only techs in the Federated Suns
+who saw promise in the design and kept tinkering with its configuration.
+  The availability of Star League technology has given Davion engineers more
+to work with, and the result promises to be a field modification kit for
+Federated Commonwealth units that have Blackjacks.  The focus of these
+modifications is the weaponry, and the configuration that seems to be gaining
+favor is a radical one.
+  An experimental model, designated the BJ-2, mounts a Diverse Optics Sunbeam
+Extended Range Large Laser in each arm, particularly unusual on such a light
+mech.  These models replace all four medium lasers with Hovertec Streak SRM-2
+pods.  This model conserves ammunition so well that one ton of reloads is
+plenty for the four pods.
+
+
+Equipment                                      Mass
+Internal Structure:				4.5
+Engine			180			7
+   Walking MP:		4
+   Running MP:		6
+   Jumping MP:		4
+Heat Sinks:		11 (22)			1
+Gyro:						2
+Cockpit:					3
+Armor Factor:		136			8.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		14		18
+Center Torso (rear)			9
+R/L Torso		11		15
+R/L Torso (rear)			6
+R/L Arm			7		12
+R/L Leg			11		17
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER Large Laser		RA		2		5
+ER Large Laser		LA		2		5
+SRM-2 Streak		LT		1		1.5
+SRM-2 Streak		LT		1		1.5
+Ammo (SSRM-2)		LT		1		1
+SRM-2 Streak		RT		1		1.5
+SRM-2 Streak		RT		1		1.5
+Jump Jets		RL		2		1
+Jump Jets		RL		2		1

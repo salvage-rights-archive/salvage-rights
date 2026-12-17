@@ -1,0 +1,70 @@
+Mass:  25 tons
+Chassis: Newhart 900
+Power Plant:  Nissan 200
+Cruising Speed:  86.4 kph
+Maximum Speed:  130 kph
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Starshield
+Armament:
+  1 Magna II Medium Laser
+  1 Magna I Small Laser
+  1 Snapshot TAG system
+  1 Kennel Class Beagle Active Probe
+Manufacturer:  Freedom Weaponry
+  Primary Factory:  Coventry
+Communications System:  Yorkshire Cadet III
+Targeting and Tracking System:  Hound V.32 with TAG and Active Probe
+
+OVERVIEW
+  The Antennae was designed, developed and built within a span of 4 years.
+It is a low cost scouting mech based lightly on the Kuritan Spider mech,
+with a few exceptions, it mounts a full five tons of armor, almost equal
+weaponry, and advanced electronics.  LyrCom commanders desperatly needed a
+scout mech with advanced electronics for use in guerrilla operations which
+were seen in Coventry, as well as for use in pre planetary invasions to
+follow in the next few years.
+
+
+CAPABILITIES
+  While it is not an EW mech by itself, it can provide coordinates for
+artillery and indirect firesupport, as well as the ability to flush out
+hidden units with active probes.
+
+DEPLOYMENT
+  A full company of the Antennae have been built, deployed in groups of twos
+and threes in units off of Coventry.  Command units are attached one or two
+of these speedy recon mechs, with the full hope that they can lay in ambush
+and call artillery or other indirect firesupport down to destroy the target.
+Similar in many ways to other scout mechs, this cheap mech is not too great a
+lose if destroyed.
+
+
+VARIANTS
+  None to date
+
+Equipment                                      Mass
+Internal Structure:				2.5
+Engine			200			8.5
+   Walking MP:		8
+   Running MP:		12
+   Jumping MP:		0
+Heat Sinks:		10			0
+Gyro:						2
+Cockpit:					3
+Armor Factor:		80
+			Internal	Armor
+			Structure	Value
+Head			3		8
+Center Torso		8		10
+Center Torso (rear)			6
+R/L Torso		6		7
+R/L Torso (rear)			5
+R/L Arm			4		7
+R/L Leg			6		9
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Medium Laser		RA		1		1
+Small Laser		RA		1		.5
+Active Probe		CT		2		1.5
+TAG			H		1		1

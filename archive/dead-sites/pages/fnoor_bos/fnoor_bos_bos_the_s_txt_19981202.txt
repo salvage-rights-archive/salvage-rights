@@ -1,0 +1,105 @@
+THE-S Thorn
+
+Mass: 20 tons 
+Chassis: Chariot Type II 
+Power Plant: GM 120 
+Cruising Speed: 64.8 km/h 
+Maximum Speed: 97.2 km/h 
+Jump Jets: None 
+  Jump Capacity: 0 meters 
+Armor: Durallex 
+Armament: 
+  2 Hellion Medium Lasers 
+  1 Zeus LRM-5 
+Manufacturer(s): 
+Ford Military Limited 
+Communications System: Olmstead 30 
+Targeting & Tracking System: Omicron VII 
+    
+    
+Overview: 
+  The Thorn is an older BattleMech design, incorporated into the Hegemony
+Armed Forces during the late twenty-fourth century. It was the first 'Mech to
+incorporate the Endo Steel II skeleton. The basic skeleton used an alloy
+produced by mixing high strength steel with lower-density titaniom and
+aluminium in a zero-gee environment. The resulting alloy was twice as strong
+per unit of weight as alloys creared using conventional techniques, but also
+bulkier.
+     By the begining of the Second Successsion War the orbital manufacturing
+facilities supplying this alloy had been destroyed. As a result, Ford
+Military had to use a heavier chassis for the Thorn, which required
+trade-offs in order to keep the unit in production. Armor protection for the
+rear quadrant and head was reduced, and an innovative ammunition storage
+technique that protected the 'Mech from the catastrophic result of an ammo
+explosion was removed. These changes made the Thorn easier to manufacture,
+but significantly degraded its ability to survive a firefight.
+
+Capabilities: 
+  The Thorn has received mixed review throughout its service. Supporters
+point out that the design packs more puch per ton than any other 'Mech. In a
+long range toe-to-toe slugfest, the Thorn can usually reduce an opponent of
+equal weight to scrap in minutes. 
+  Like the Hussar, the Thorn was designed to serve in frontline combat units
+as a quick-reaction fire support platform, rather than a scout. Based on this
+goal, its inability to jump was not considered detrimental. Nonetheless, many
+commanders who tried to use all light 'Mechs as scouts found the Thorn to be
+all but useless.  The close-in ambush-style engagements that scouts typically
+face negated the firepower of the Zeus missile launcher, and the 'Mech did
+not have sufficient speed to quickly break off an engagement.
+     Opponents of the design also note that a 'Mech cannot hit what it cannot
+reach. Though the 120 Class engine allows the 'Mech to run at a respectable
+speed, its lack of jump jets leaves the Thorn at a disadvantage if its target
+jumps begind a stand of trees or a convenient hill.
+      This willingness to favor weapons over maneuverability has made the
+Thorn a favorite of 'Mech companies looking for rapid fire support.  The
+weapon placement and ease of mainrenance have given the design high marks in
+every technician's manual. The arms and legs are completely accessible,
+allowing a service crew to actually enter the limbs and work on repairs from
+the inside.
+     The Thorn's main armament consists of two medium lasers. The design is
+noted as a "cool running" 'Mech., but the placement of one laser directly
+under the pilot's feet commonly deceives the MechWarrior into beleiving the
+Thorn is running hotter than the systems indicate.  Extensive cooling is
+provided in the cockpit area, but the lack of an effective venting system for
+the medium laser makes repeated firing uncomfortable for the pilot.
+     The Zeus long-range missile system is extremely accurate, and the arm
+mount allows the pilot to switch targets quickly. If damaged, the entire
+system can be replaced in a few hours. This is a fortunate feature, because
+the laucher can easily be destroyed if the 'Mech engages in hand-to-hand
+combat. The missile-feed system, which routes reloads from the torso storage
+compartment, is average at best. If damaged, reloads can become lodged in the
+upper arm, where addional damage has been known to cause detonation,
+destroying the arm.
+
+
+
+
+Tonnage: 20 
+Equipment					Mass
+Internal Structure:				2.0
+Engine:			120 			4.0
+  Walking MP:		6
+  Running MP:		9 
+  Jumping MP:		0
+Heat Sinks:		10			0.0
+Gyro:						2.0
+Cockpit:					3.0
+Armor Factor:		64 			4.0
+			Internal	Armor
+			Structure	Value
+Head:			3		8
+Center Torso:		6		8
+Center Torso (Rear):			4
+R/L Torso:		5		6
+R/L Torso (Rear):			3
+R/L Arm:		3		6
+R/L Leg:		4		7
+    
+
+Weapons & Ammo		Location	Critical	Mass
+Medium Laser		H		1		1.0
+Medium Laser		LA		1		1.0
+LRM-5			RA		1		2.0
+Ammo (LRM-5) 24		RT		1		1.0
+    
+

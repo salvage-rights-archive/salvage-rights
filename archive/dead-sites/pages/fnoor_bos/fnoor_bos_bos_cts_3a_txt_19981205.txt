@@ -1,0 +1,89 @@
+CTS-3A Cutlass
+Mass: 30 tons
+Chassis: Majestic 30/3 Class
+Power Plant: GM 180
+Cruising Speed: 65 kph
+Maximum Speed: 97 kph
+Jump Jets: Pitban LFT-50
+     Jump Capacity: 180 meters
+Armor: Durallex Light Ferro-Fibrous
+Armament:
+     2 Holly-5 LRM Launchers
+     1 Martell Model 5 Medium Laser
+     1 Hotshot Flamer
+Manufacturer: Majesty Metals and Manufacturing
+Communications System: Duoteck 65
+Targeting & Tracking System: O/P 2000A
+
+Overview:
+     Early in 3056, Majestrix Emma Centrella noted a need for a light
+fire support unit to accompany the existing Stingers and Wasps in
+service.  This unit would have to be light and capable of keeping up
+with its lancemates, while having enough firepower to make it viable in
+the field.  Various configurations were looked over from the Valkyrie to
+various 20 and 25 ton designs to tracked and wheeled vehicles.  All this
+was brought to a screeching halt by the Magistrix, who politely
+suggested that, since the Magistracy had just built a new Mech
+manufacturing plant with some of the aid that the Taurian Concordat has
+given, the Magistracy put out a new Mech design.  Finally, after several
+months of tinkering and planning, the prototype for the new Cutlass was
+presented to the Magistrix on July 26th of 3059.
+
+Capabilities:
+     The GM 180 power plant is one of three items imported to make the
+Cutlass possible.  With a maximum speed of 97 kph it can easily keep up
+with the Stingers and Wasps it is assigned to.  To match their mobility
+and to have access to better firing positions the mech is equipped with
+six Pitban LFT-50 jump jets, two on each side of the torso and one on
+each leg.  The ferro fibrous armor is another one of the imported
+items.  Five tons of the armor were stretched onto the frame.
+     The primary weapons are the twin Holly-5 LRM launchers.  The
+arm-mounted LRM launcher is placed in a cylindrical pod, while the other
+launcher is recessed into the left shoulder.  Both launchers are fed
+ammo from a single bin placed within the left torso just under the
+shoulder.  This allows for the shortest possible distance when stringing
+the ammo feed system down to the arm-mounted launcher.  The medium laser
+provides a backup in case ammo runs low or an enemy gets too close.  The
+flamer, which is situated in front of the engine, provides a defense
+against infantry but little else.
+
+Variants:
+     So far there have been only a few reported variants.  The 3B and 3C
+are both field upgrades in which the 3B replaces the flamer with a
+medium laser, and the 3C removes the flamer in favor of two small
+lasers.  Several Inner Sphere companies are negotiating licensing
+agreements to produce the CTS-4A that removes an LRM-5 and the flamer,
+and puts in an SRM-2 and TAG.  The Taurian Concordat plans to produce a
+3D variant with two SRM-4s instead of the LRMs.
+
+
+Equipment                                      Mass
+Internal Structure:				3
+Engine			180
+   Walking MP:	6
+   Running MP:	9
+   Jumping MP:	6
+Heat Sinks:					0
+Gyro:						2
+Cockpit:					3
+Armor Factor:		90			5
+			Internal	Armor
+			Structure	Value
+Head			3		8
+Center Torso		10		15
+Center Torso (rear)			5
+R/L Torso		7		9
+R/L Torso (rear)			5
+R/L Arm			5		8
+R/L Leg			7		9
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+LRM-5			LA		1		2
+LRM-5			LT		1		2
+Ammo (LRM-5)		LT		1		1
+Medium Laser		RA		1		1
+Flamer			CT		1		1
+Jump Jets		RT		2		1
+Jump Jets		LT		2		1
+Jump Jet		LL		1		.5
+Jump Jet		RL		1		.5

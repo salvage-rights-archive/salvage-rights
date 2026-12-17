@@ -1,0 +1,116 @@
+MCY-99 Mercury
+(typed by e-mail-removed)
+
+
+Mass: 20 Tons
+Chassis: Bergan MXII
+Cruising Speed: 86 kph
+Maximum Speed: 130 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Mitchell-091 Ferro-Fibrous
+Armament:
+   2 Martell Medium Lasers
+   2 Hessen IX Small Lasers
+Manufacturer: Mitchell Vehicles
+Communications System: DataTech 401
+Targeting and Tracking System: Skyhunter IV
+
+Overview:
+    The unveiling of the Mercury was heralded as the
+dawn in a new age of BattleMech design. Billed as an
+obvious successor to the aging Stinger and Wasp, the
+Mercury answered many dreams of scout lance pilots.
+Initial specifications called for the light mech to
+be faster and better armed than any other in its class,
+all without a reduction in armor.
+    Displayed for the first time in 2742, the Mercury
+was an electronic marvel, the showpiece of the Star
+League Defense Forces.  At the unveiling, Mitchell
+Vehicles spokesmen described multiple breakthrough
+systems only in general terms, and none of the new 
+'Mechs was allowed outside the direct control of the
+Regular Army. [EDITOR'S NOTE: Just before the Exodus,
+the new Mercury 'Mechs remained with units stationed
+on Terra and at the factory on Graham IV.  These all
+left with General Kerensky.  The highest concentration
+to remain behind were with the Eighth Recon Battalion
+of the Third Regimental Combat Team, known as the 
+Eridani Light Horse, which became a renowned mercenary
+unit.  The Eighth lost all twelve of its Mercury 'Mechs
+during fighting on Sendai in 2798.]
+
+Capabilities:
+    The heart of the Mercury is the Myomer Accelerator
+Signal Circuitry (MASC) system.  Acting as a "turbo-
+charger" for the myomer bundles in the legs, The MASC
+system allows the Mercury to reach speeds of up to 172
+kph in short bursts.  The special circuitry sends 
+shorter but stronger signals to the myomer bundles,
+effectively doubling the Mercury's walking speed. Long-
+term use can damage the 'Mech's actuators, but timely
+use in critical situations can mean the difference
+between life and death.
+    With its high speed and energy weapons, the Mercury
+is an ideal scout and raider, capable of remaining in
+the field for as long as the pilot is able to take the
+stresses of battle.
+    The few critics of the design point out the Mercury's
+lack of jump jets.  Despite this drawback, the Mercury is
+well accepted by the Star League commanders.  Though
+comparable in weight to the Stinger or Wasp, the Mercury
+can survive longer in battle because of its heavier weapons
+and the stronger Ferro-Fibrous armor.
+    The energy-dissipation system is a marvel of Star
+League technology.  Automated heat sinks monitor them-
+selves and channel excess heat away from the reactor and
+cockpit.
+    The Hessen IX Small Lasers in the head and center
+torso are a matched pair.  The lasers are slipped into
+place, bolted down, and connected in three places to 
+the power circuits and cooling feeds.  If the lasers are
+damaged or destroyed, the bolts can be removed and the
+entire system replaced, usually in minutes. [EDITOR'S
+NOTE: This modular replacement system was expected to
+revolutionize the logistical support of field units,
+but the Exodus and First Succession War put an end to
+any radical departure from standard military procedure.]
+    Though both Martell Medium Lasers use the same type
+of barrel and targeting feeds, they do differ greatly in
+their power systems.  The right arm laser diffuses the
+power all along the upper and lower arm, housing redundant
+systems in both sections to provide backup capabilities
+should one part of the arm be damaged.  The torso mount,
+however, clusters the entire system into a compact area.
+Any damage to the torso, other than a direct hit on the
+power system, is likely to pass through, missing the laser
+entirely.
+
+Type: MCY-99 Mercury
+
+Equipment                                 Mass
+Internal Structure                          2
+Engine: LTV 160 (MASC)                      6
+   Walking MP:            8
+   Running MP:          12 (16)
+   Jumping MP:            0
+Heat Sinks:               10                0
+Gyro:                                       2
+Cockpit:                                    3
+Armor Factor:             54                3
+                Internal          Armor
+                Structure         Factor
+   Head            3                5
+   Center Torso    6                7
+   Center Torso (rear)              4
+   R/L Torso       5                6
+   R/L Torso (rear)                 2
+   R/L Arm         3                5
+   R/L Leg         4                6
+
+Weapons and Ammo:    Location  Critical
+Medium Laser            RA         1        1
+Medium Laser            LT         1        1
+Small Laser             CT         1       0.5
+Small Laser             H          1       0.5
+MASC                    CT         1        1

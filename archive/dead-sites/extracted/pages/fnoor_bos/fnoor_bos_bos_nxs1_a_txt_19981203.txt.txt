@@ -1,0 +1,103 @@
+SOURCE: http://members.aol.com/fnoor/BOS/nxs1-a.txt
+WAYBACK CAPTURE: 19981203112501
+FILE: pages/fnoor_bos/fnoor_bos_bos_nxs1_a_txt_19981203.txt
+TITLE: Custom BattleTech design stat file: NXS1_A_TXT
+
+NXS1-A Nexus
+(typed by e-mail-removed)
+
+Mass: 25 Tons
+Chassis: Skobel 100-ROB Endo Steel
+Power Plant: 175 Nissan
+Cruising Speed: 76 kph
+Maximum Speed: 119 kph
+Jump Jets: Rawlings 55
+   Jump Capacity: 120 meters
+Armor: Krupp 200 Ferro-Fibrous
+Armament:
+  1 McArthur Anti-Missile System
+  2 Blankenburg Technologies Medium Pulse Lasers
+  1 Blankenburg Technologies Medium Lasers
+  2 Intek Small Lasers
+Manufacturer: Skobel MechWorks
+  Primary Factory: Russia, Terra
+Communications System: Exeter Longscan 200
+Targeting and Tracking System: Garret T15AJ
+
+OVERVIEW
+
+  The Nexus has a checkered past.  It began as the Jackrabbit, a light 
+'Mech developed by the SLDF at Skobel MechWorks just two years 
+before the Amaris Civil War.  Mere weeks after Skobel finished the 
+Jackrabbit's preliminary testing, Stefan Amaris's armies seized the 
+factory.  Amaris the Usurper ordered the Jackrabbit mass-produced 
+for his Republican army-ultimately, the would-be dictator deployed 
+more than five hundred Jackrabbits against the Star League soldiers 
+for whose use they had originally been intended.
+  General Kerensky recaptured the Skobel MechWorks plant relatively 
+intact during the Liberation of Terra, but refused to use the 'Mech that 
+Amaris had sent against its developers.  He shut down the factory, and 
+ComStar kept it closed for several centuries.  Kerensky's army took no 
+Jackrabbits on the Exodus.  Outside ComStar, few records of the 'Mech's 
+existence remained.
+  In 3054, ComStar 's Precentor Martial Focht modified the Jackrabbit's 
+design, replacing the engine with the faster Nissan 175, removing the 
+ballistic and missile weapons, and installing jump jets and an array of 
+energy weapons.  The BattleMech, newly refitted and renamed Nexus, 
+soon began production.
+
+CAPABILITIES
+
+  The Nexus is a fast mover that can reach a target, deliver a solid punch 
+and get out quickly.  Its speed and its highly effective McArthur anti-missile 
+system makes it difficult to hit, and its Rawlings 55 Jump Jets make it 
+difficult to pursue.
+  An impressive combination of medium and shortrange energy weapons 
+allows for devastating volleys in most combat situations.  Blankenburg 
+Technologies' shoulder-mounted medium laser provides the punches at 
+a distance, and Intek's efficnet shoulder-mounted small lasers give the 
+Nexus excellent firpower in tight situations.  The 'Mech's main slugging 
+power, howerver, comes from Blankenburg Technologies' excellent 
+medium pulse lasers that have replace the Jackrabbit's hand actuators.
+
+DEPLOYMENT
+
+  Since mid-3055 the Nexus has been deployed in the ComStar Fourth 
+Army's 366th Division (Wolf Bait).  The 366th Division, decimated 
+by Clan Wolf hit-and-run raids on Tukayyid, used large numbers of 
+Nexuses to replace their losses.  The Nexus is expected to live up to 
+every word of the 366th Division's promising initial reports.
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:	Endo Steel		1.5
+Engine			175			7
+   Walking MP:		7
+   Running MP:		11
+   Jumping MP:		4
+Heat Sinks:		10 (20)			0
+Gyro:						3
+Cockpit:					3
+Armor Factor:					2
+			Internal	Armor
+			Structure	Value
+Head			3		4
+Center Torso		8		6
+Center Torso (rear)			2
+R/L Torso		6		3
+R/L Torso (rear)			2
+R/L Arm			4		3
+R/L Leg			6		4
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Anti Missile System	RA		1		.5
+Ammo (AMS) 24		LT		2		2
+Medium Laser		LA		1		1
+Medium Pulse Laser	RA		1		2
+Medium Pulse Laser	LA		1		2
+Small  Laser		LA		1		.5
+Small  Laser		RA		1		.5
+Jump Jets		RT		2		1
+Jump Jets		LT		2		1
+

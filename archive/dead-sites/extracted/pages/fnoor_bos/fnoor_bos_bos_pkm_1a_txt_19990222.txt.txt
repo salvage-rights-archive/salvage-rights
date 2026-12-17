@@ -1,0 +1,73 @@
+SOURCE: http://members.aol.com/fnoor/BOS/pkm-1a.txt
+WAYBACK CAPTURE: 19990222081517
+FILE: pages/fnoor_bos/fnoor_bos_bos_pkm_1a_txt_19990222.txt
+TITLE: Custom BattleTech design stat file: PKM_1A_TXT
+
+PKM-1A Pikeman
+
+Mass:  40 Tons
+Chassis:  PKM-Photogen
+Power Plant:  280XL
+Cruising Speed:	73
+Maximum Speed: 108
+Jump Jets:  Lexington Ltd. Lifters
+   Jump Capacity:  210 meters
+Armor:  Shatterstar
+Armament:
+  1 Lords Light 2 Extended Range Particle Beam Weapon
+  2 Victory 23R Medium Lasers
+Manufacturer:  Luthien Armor Works
+  Primary Factory:  Luthien
+Communications System:  Sipher Security Plus
+Targeting and Tracking System:  Matabushi Sentinal
+
+OVERVIEW
+  Designed in response to pirate attacks around the shrinking Draconis
+Combine, the Pikeman represents an expensive solution to a plaguing problem.
+Designed specifically for light mech engagements, the PKM-1A can last a long
+time in the field, a must for light mech hunters.  It has excellent speed
+provided by its 280XL engine, and with 7 Lexington Load Lifters, proven on
+the DCMS favored Jenner, the mech can reach light mechs, or keep range from
+them as needed.  Its main power comes from the excellent Lords Light PPC
+from the other favored light mech of the Draconis Combine, the Panther.
+  When the Panther pilots traded in their ER PPCs for the older PPCs, the
+combine was left with a large stockpile, some of which went to the Akuma.
+The others went to the Pikeman project, which uses their excellent range to
+stay out of harms way.
+
+VARIANTS
+  There is another version of the Pikeman, dubbed the 1B, which uses an
+AC/2 for its main armarment.  With superior range like the ER PPC version,
+it can hang back and fire.  However, this mech lacks jump jets, a serious
+problem in light mech hunters.  It does use a standard 280 engine, and costs
+half as much.  However the lower price tag is not that great of an incentive
+to buy a less reliable mech.
+
+
+Equipment                                      Mass
+Internal Structure:				4.0
+Engine				280XL		8.0
+   Walking MP:			7
+   Running MP:			11
+   Jumping MP:			7
+Heat Sinks:			12		2
+Gyro:						3
+Cockpit:					3
+Armor Factor:			120		7.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		12		17
+Center Torso (rear)			6
+R/L Torso		10		14
+R/L Torso (rear)			6
+R/L Arm					12
+R/L Leg					12
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER PPC			RA		3		7
+Medium Laser		RT		1		1
+Medium Laser		LT		1		1
+Jump Jets		RT		3		1.5
+Jump Jets		LT		3		1.5
+Jump Jet		CT		1		.5

@@ -1,0 +1,67 @@
+GRF-3TC Griffin
+Mass:  55 Tons
+Chassis:  Vandenberg GRF
+Power Plant:  VOX 330 XL
+Cruising Speed:  64.8
+Maximum Speed:  97
+Jump Jets:  Rawlings 55
+   Jump Capacity:  180 Meters
+Armor:  Ferro-Fibrous
+Armament:
+  1 Fusigon Longtooth ER PPC
+  1 Doombud LRM-20 With Artemis Firecontrol
+Manufacturer: Vandenberg Mechanized Industries
+  Primary Factory:  Taurus
+Communications System:  Neil 6000
+Targeting and Tracking System:  Octagon Tartrac System D
+
+OVERVIEW
+  The executive board of Vandenberg Mechanized Industries looked jealously at
+the PLG-3TC Pillager, manufactured for a stunning profit by their competitor,
+Taurus Territorial Industries.  Deciding to jump into the export market as
+well, they commissioned the design and manufacture of the GRF-3TC Griffin.
+
+CAPABILITIES
+  The GRF-3TC Griffin is similar to the Free Worlds League's upgraded GRF-3M
+Griffin in several ways.  First, both designs upgrade the PPC to an ER PPC.
+Second, both designs add an XL engine - the -3M adding a Hermes 275 XL,
+the -3TC adding a VME 330 XL.  In addition, both upgrade the heat sinks to
+the double-strength variety, although the Taurian version eliminates four
+heat sinks in the process, to compensate for the larger engine.  Finally,
+both upgrade the original LRM-10, although the VME version chooses to upgrade
+to an LRM-15 with Artemies IV rather than the -3M's LRM-20 with CASE.
+  Other than this, the only real differences between the designs are minor
+the -3TC removes the small laser to add a half ton to the armor, and all of
+the armor is converted to brand new ferro-fibrous, increasing the
+mech's protection by roughly fifteen percent.  VME designers feel that this
+feature enables the -3TC to engage in heavier combat than its Marik
+counterpart, and that this, coupled with its greater speed, make it a viable
+solution for the modern Inner Sphere battlefield.
+
+Equipment                                      Mass
+Internal Structure:				5.5
+Engine				330 XL		12.25
+   Walking MP:			6
+   Running MP:			9
+   Jumping MP:			6
+Heat Sinks:			10[20]		0
+Gyro:						4
+Cockpit:					3
+Armor Factor:			179		10
+                               Internal         Armor
+                               Structure        Value
+Head				3		9
+Center Torso			18		28
+Center Torso (rear)				8
+R/L Torso			13		20
+R/L Torso (rear)				6
+R/L Arm				9		18
+R/L Leg				13		23
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER PPC      		RA  		3		7
+LRM 15      		RT  		3		7
+Artemis IV  		RT  		1		1	
+LRM ammo (16)		RT  		2		2
+Jump Jets (3)		RT		3		1.5
+Jump Jets (3)		LT		3		1.5

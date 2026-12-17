@@ -1,0 +1,96 @@
+SOURCE: http://members.aol.com/fnoor/BOS/sty-3c.txt
+WAYBACK CAPTURE: 19981202122457
+FILE: pages/fnoor_bos/fnoor_bos_bos_sty_3c_txt_19981202.txt
+TITLE: Custom BattleTech design stat file: STY_3C_TXT
+
+STY-3C Starslayer
+
+Mass:  50 Tons
+Chassis:  Thor-4 Endo Steel
+Power Plant:  Magna 250 
+Cruising Speed:  54 kph
+Maximum Speed:  86 kph
+Jump Jets:  Odin's Own Model 34z
+   Jump Capacity:  150 meters
+Armor:  Norse-34 Ferro-Fibrous with CASE
+Armament:
+  2 BlazeFire Systems Large Lasers
+  2 Defiance B3M Medium Lasers
+  1 TharHes 4 pack Short-Range Missile
+  1 Defience B4M Small Laser
+Manufacturer:  Blue Shot Weapons
+  Primary Factory:  Loxley
+Communications System:  Tek Battlecom
+Targeting and Tracking System:  Firescan with Indirect Track
+
+OVERVIEW
+ In response to orders from General Aleksandr Kerensky for the production
+of a new medium 'Mech, Blue Shot Weaponry was awarded a contract in 2765 to
+build the Starslayer for the SLDF.  However, the numerous delays that plagued
+Blue Shot throughout the 'Mech's production run prevented it from being built
+in great numbers.  By the time the bugs had been worked out, the SLDF was
+embroiled in the Amaris Civil War, and more Starslayers ended up in storage
+than on front lines.  These hidden starslayers later became a boon to House
+and mercenary units that stumbled on them.  Recent versions of the starslayer
+replace the standard chassis with endo steel, making the mech both lighter
+and sturdier.
+
+CAPABILITIES
+  Built to be rugged and dependable, the starslayer was intended for
+garrison, mop-up, and recon duties.  The designers at Blue Shot used
+well-established technologies in an effort to make the Starslayer easy to 
+maintain and to allow the 'Mech to remain in the field for long periods.  A
+Magna 250 engine makes the Starslayer as fast as most of the SLDF's medium 
+'Mechs, and jump jets give the Starslayer greater mobility.  Ferro-fibrous 
+armor provides the Starslayer with maximum protection at a reduced weight 
+which, when coupled with an endo steel frame, allows the 'Mech to carry heavy
+weapons.  Two large lasers give the Starslayer its heavy firepower, backed up
+by two medium lasers and a small laser.  To discourage enemy 'Mechs from
+attacking the rear of the Starslayer, the small laser fires into the 'Mechs
+rear arc.  An SRM-4 missile pack enables the Starslayer to engage in close
+fighting, and CASE protects the pilot from ammo explosions.
+
+DEPLOYMENT
+  Blue Shot has already completed three production runs of the new Starslayer
+3C, and most of these mechs have been deployed wuth various militia units in 
+the Lyran Alliance.  Some have also been sold to the Magistracy of Canopus 
+and several mercenary units stationed in Lyran Space.
+
+VARIANTS
+Blue Shot Weapons offers a variant of the Starslayer known as the 3D model.  
+The 3D drops the torso mounted large laser, the SRM-4 with its ammo, and CASE
+in favor of an extended-range PPC.  The 3D also adds an extra double heat 
+sink and replaces the rear firing small laser with a medium laser.
+
+Equipment                                 Mass
+Internal Structure:    Endo Steel         2.5
+Engine                    250             12.5
+   Walking MP:             5
+   Running MP:             8
+   Jumping MP:             5
+Heat Sinks:             11[22]              1
+Gyro:                                       3                
+Cockpit:                                    3
+Armor Factor:                              9.5
+                       Internal           Armor
+                       Structure          Value
+Head                      3                 9
+Center Torso             16                 26
+Center Torso (rear)                         6
+R/L Torso                12                 19
+R/L Torso (rear)                            5
+R/L Arm                   8                 16
+R/L Leg                  12                 24
+
+Weapons & Ammo    Location     Critical     Tonnage
+Large Laser         RA            2        5
+Large Laser         RT            2        5
+SRM 4               LT            1        2
+Medium Laser        LT            1        1
+Medium Laser        LT            1        1
+Ammo (SRM) 25       LT            1        1
+CASE                LT            1        .5 
+Small Laser        H (R)          1        .5
+Jump Jet            CT            1        .5
+2 Jump Jets         RT            2        1
+2 Jump Jets         LT            2        1

@@ -1,0 +1,72 @@
+JR7-K Jenner
+
+Mass: 35 tons
+Chassis: Alshain Class 48
+Power Plant: Magna 245
+Cruising Speed: 75.6
+Maximum Speed: 118.8
+Jump Jets: Lexington Ltd. Lifters
+   Jump Capacity: 150 meters
+Armor: New Samarkand Royal Ferro-Fibrous with CASE
+Armament:
+  1 Telos-4 Short Range Missile Delivery System
+  4 Victory 23R Medium Lasers
+Manufacturer: Luthien Armor Works
+  Primary Factory: Luthien
+Communications System: Sipher Security Plus
+Targeting and Tracking System: Matabushi Sentinel
+
+OVERVIEW
+  Along with the Panter, the Jenner has long been a front line mech in the
+Dracoins Combine Mustered Soldiery.  The Jenner has proven useful in many
+roles.  It can defeat most other light mechs in a one on one battle, and
+is fast and maneuverable enough to perform the traditional scouting and
+screening duties of a light mech.  With production in high gear at the
+Luthien Armor Works, some among Our Blessed Order expected House Kurita to
+keep the design as it was.
+  During the War of 3039, however, several incidents provided a reason to
+change the design.  At least six times during the war, a lightly damaged
+Jenner blew itself to pieces when the missile reloads detonated from a freak
+enemy shot.  The availability of Star League technology has provided a
+solution to this problem.
+  Employing lighter New Samarkand Royal Ferro-Fibrous armor to achieve almost
+the same degree of protection with a half-ton less weight, Luthien Armor
+Works engineers fitted the right torso with Cellular Ammuniton Storage
+Equipment to mitigate the effects of an ammo explosion.  Though this model
+has only just begun to see service, it appears that Kurita planners have
+enhanced an excellent design with little loss of production.
+
+
+
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			245			12
+   Walking MP:		7
+   Running MP:		11
+   Jumping MP:		5
+Heat Sinks:		10			0
+Gyro:						3
+Cockpit:					3
+Armor Factor:					3.5
+			Internal	Armor
+			Structure	Value
+Head			3		7
+Center Torso		11		9
+Center Torso (rear)			3
+R/L Torso		8		8
+R/L Torso (rear)			4
+R/L Arm			6		4
+R/L Leg			8		6
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+SRM 4			CT		1		2
+Ammo (SRM)		RT		1		1
+CASE			RT		1		.5
+Medium Laser		RA		1		1
+Medium Laser		RA		1		1
+Medium Laser		LA		1		1
+Medium Laser		LA		1		1
+Jump Jets		RT		2		1
+Jump Jets		LT		2		1
+Jump Jet		CT		1		.5

@@ -1,0 +1,92 @@
+NTK-2Q Night Hawk
+
+Mass: 35 Tons
+Chassis: Telestar Model 6LQ
+Power Plant: GM 210 XL
+Cruising Speed: 65 kph
+Maximum Speed: 97 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: ProtecTech Light
+Armament:
+  1 Maxwell Extended Range Large Laser
+  1 Defiance B3L Large Laser
+  1 Defiance P5M Medium Pulse Laser
+Manufacturer: Mountain Wolf BattleMechs
+  Primary Factory: Vendrell
+Communications System: TharHes Kr-A P/comm
+Targeting and Tracking System: RCA Instatrac Mk X
+
+OVERVIEW
+
+  The SLDF High Command developed the Night Hawk during the Reunification War
+to hunt down Periphery 'Mech units raiding behind SLDF lines.  The High
+Command wanted the new 'Mech to have energy-based weapons for maximum field
+endurance. 
+  In May of 2565 Defiance Industries and Mountain Wolf BattleMechs, a
+newcomer in the field of BattleMech production, submitted designs to the SLDF
+High Command for the new 'Mech.  The High Command had both compaines build prototype=20
+'Mechs, which the High Command then put through six months of grueling=20
+combat trials.  In January of 2566, the High Command chose the Mountain=20
+Wolf design and placed an order for 700 units.
+  Mountain Wolf delivered the first of the new 'Mechs, christened the
+Night Hawk, in October 2566.  The Night Hawk received its baptism by fire in
+Decemeber of the same year and served witht he SLDF for more than two
+centuries.  After the fall of the Star League, the 'Mech saw action with
+various House militaries until August 2945, when Marik BattleMech forces
+developed Mountain Wolf's Night Hawk factory.  The Night Hawk vanished from
+Inner Sphere armies until Brandon O'Leary, great-grandson of Mountain Wolf's
+last president and CEO Eli O'Leary, reopened Mountain Wolf BattleMechs on the
+planet Vendrell in April of 3055.
+  In November of that year, Mountain Wolf delivered the first new Night Hawks
+to the Federated Commonwealth.
+
+CAPABILITIES
+
+  Built for fast-response and raiding duties, the Night Hawk accomplishes
+both these missions well.  It is as fast as the Stinger and the Wasp, but
+better armed and armored than its lighter cousins.  The Night Hawk uses
+tested and reliable components, making it easy to maintain.  To help the
+Night Hawk survive extended-combat, the design team at Mountain Wolf gave
+the 'Mech maximum armor protection with ProtecTech Light BattleMech armor, a
+proven and respected product.
+  The 'Mech's primary weapons are the Maxell extended-range large laser and
+the Defiance large laser.  These weapons give the Night Hawk great striking
+power, as well as the ability to deliver devastating damage that most light
+'Mechs cannot withstand.  Completing the Night Hawk's weapons is a Defiance
+medium pulse laser.
+
+DEPLOYMENT
+
+  The Night Hawk is developed along the Jade Falcon-Lyran Alliance front, as
+well as the Alliance's border with the Periphery.  However, the Night Hawk
+has yet to see combat.  Mountain Wolf recently announced plans to sell a
+limited number of Night Hawks to select merceneary units in the new few
+months.
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			210 XL			4.5
+   Walking MP:		6
+   Running MP:		9
+   Jumping MP:		0
+Heat Sinks:		12 (24)			2
+Gyro:						3
+Cockpit:					3
+Armor Factor:		112			7
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		11		17
+Center Torso (rear)			4
+R/L Torso		8		13
+R/L Torso (rear)			3
+R/L Arm			6		10
+R/L Leg			8		15
+
+Weapons & Ammo		Location	Critical	Tonnage
+Large Laser		CT		2		5
+ER Large Laser		RA		2		5
+Medium Pulse Laser	LA		1		2

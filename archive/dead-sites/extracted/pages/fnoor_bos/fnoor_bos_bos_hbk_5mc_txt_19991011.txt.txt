@@ -1,0 +1,94 @@
+SOURCE: http://members.aol.com/fnoor/BOS/hbk-5mc.txt
+WAYBACK CAPTURE: 19991011023744
+FILE: pages/fnoor_bos/fnoor_bos_bos_hbk_5mc_txt_19991011.txt
+TITLE: Custom BattleTech design stat file: HBK_5MC_TXT
+
+HBK-5MC Hunchback
+Mass: 50 tons
+Chassis: Crucis Type V
+Power Plant: Nissan 200
+Cruising Speed: 45 kph
+Maximum Speed: 68 kph
+Jump Jets: None
+  Jump Capacity: None
+Armor: Maximillian 43
+Armament:
+  1 Pontiac 100 Autocannon
+  2 Martell Model 5 Medium Lasers
+  3 Magna Mk 1 Small Lasers
+Manufacturer: Majestic Metals and Manufacturing, Inc.
+  Primary Factory: Dunianshire
+Communications System: O/P 300 COMSET
+Targeting and Tracking System: Magestrix Gamma
+
+Overview:
+  Military officials within the Magestracy of Canopus 
+contacted Earthwerks, Inc. in an effort to purchase their
+HBK-5M Hunchback.  After a few months of negotiations
+Earthwerks, Inc. agreed to sell 40 of the Hunchbacks to
+the Magestracy.  This sale never occured and it was later
+discovered that 40 new Hunchbacks had been sold to the
+Marian Hegemony.  Rather than ignore this, several unnamed
+operatives infiltrated Earthwerks' main database and 
+managed to steal the blueprints for the Hunchback. Sixteen
+months later after much tinkering and planning, the new 
+HBK-5MC Hunchback began production on Dunianshire.  The
+'Mech is still being extensively field tested, but Magestrix
+Centrella has promised to make the new Hunchback available
+to most of the Periphery with the exception of the Marian
+Hegemony.
+
+Capabilities:
+  There is very little difference between the 5M and 5MC
+variants in performance.  The big difference is the use of
+parts made within the Periphery, including the Pontiac 100
+autocannon.  The armament is typical for the Hunchback with
+a big bore autocannon and secondary lasers.  The autocannon
+is fed by two tons of ammunition for better endurance on
+campaigns.
+  Performance is also standard, having a top speed of 68
+kph.  Speed is sufficient for urban combat and can accompany
+the Marshalls already fielded.  Pilots of the Hunchback
+have noted how even at a full run the heat levels only rise
+slightly.
+
+Deployment:
+  Production of the HBK-5MC began in 3057 and since then the
+Hunchback has appeared in the militaries of several Periphery
+states and among some mercenary groups on contract in the
+Periphery.
+
+
+Type: HBK-5MC Hunchback
+Technology Base: Inner Sphere
+Tonnage: 50
+Battle Value: 923
+Cost: 3,600,626 C-Bills
+
+Equipment                                   Mass
+Internal Structure                            5
+Engine:              Nissan 200              8.5
+  Walking MP:            4
+  Running MP:            6
+  Jumping MP:            0
+Heat Sinks:            12(24)                 2
+Gyro:                                         2
+Cockpit:                                      3
+Armor Factor:            160                 10
+  H:              3                9
+  CT:            16               26
+  CT(r):                           5
+  R/L T:         12               20
+  R/L T(r):                        4
+  R/L A:          8               16
+  R/L L:         12               20
+Weapons and Ammo                 Loc. Crit. Mass
+AC/20                             RT   10    14
+Ammo AC/20 (10)                   LT    2     2
+Medium Laser                      RA    1     1
+Medium Laser                      LA    1     1
+Small Laser                       RA    1    0.5
+Small Laser                       LA    1    0.5
+Small Laser                        H    1    0.5
+
+DHS: 1 RA, 1 LA, 2 LT

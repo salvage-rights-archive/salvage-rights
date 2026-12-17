@@ -1,0 +1,99 @@
+SOURCE: http://members.aol.com/fnoor/BOS/bushwackeriic.txt
+WAYBACK CAPTURE: 19981203075340
+FILE: pages/fnoor_bos/fnoor_bos_bos_bushwackeriic_txt_19981203.txt
+TITLE: Custom BattleTech design stat file: BUSHWACKERIIC_TXT
+
+Bushwacker IIC
+
+Mass:  55 Tons
+Chassis:  Unknown
+Power Plant: 275 XL
+Cruising Speed: 52
+Maximum Speed: 83
+Jump Jets: None
+   Jump Capacity: None
+Armor: Standard
+Armament:
+  1 LB 10-X Autocannon
+  1 ER Large Laser
+  2 ER Medium Lasers
+  5 Machine Guns
+  2 LRM-5 Missile Systems
+Manufacturer:  Clan Steel Viper
+  Primary Factory:  Unknown
+Communications System:  Unknown
+Targeting and Tracking System:  Unknown
+
+OVERVIEW
+  Failed raids conducted by the Lyran Alliance over the past few years left
+some new FedCom designs destined for the clan scrap heap.  Clan Steel Viper,
+having beaten back a lance of the new frontline Bushwackers, decided to
+supplement their regular line forces with the new mech.  By refitting the
+captured mechs with lighter clan engines and armarments, as well as building
+some new mechs based on the captured designs, Clan Steel Viper has found
+itself with a new IIC mech.  Designed as a range fighter, the Bushwacker IIC
+can perform well at anti air, anti mech, and anything in between.  The FedCom
+bushwacker was already sqeezed onto a very narrow and small frame, but Clan
+Steel Viper squeezed even more of the smaller clan systems onto the chassis,
+as well as lowering the cost with the removal of the bulky ferro fibrous
+armor.
+
+CAPABILITIES
+  The Bushwacker IIC was designed to perform any number of roles, and with
+its large number of differing weapon systems, it can fight in any
+environment.  The autocannon, with its generous supply of ammunition, can
+down incoming aerofighters and crack vehicles and mechs with reckless
+abandon.  The LRMs, while small systems, allow for long range attacks.  The
+ER lasers match or exceed Inner Sphere ranges while being much lighter.  The
+five machine guns mounted on the narrow frame allow very concentrated fire
+if it is engaging a mech, able to use the small calibre bullets to do
+critical damage to other mechs, or when used as against the infantry of the
+Inner Sphere, able to clear out whole infantry units in moments.
+
+DEPLOYMENT
+  The Bushwacker IIC has just seen its first blooding, where a star of the
+mechs took on an invading Jade Falcon star looking to raid a supply base.
+One Bushwacker fell to the Jade Falcon assualt, but 4 Jade Falcon mechs lay
+destroyed or severely crippled at the end of the 20 minute engagement.  
+
+
+Equipment                                      Mass
+Internal Structure:				5.5
+Engine			275XL			7.75
+   Walking MP:		5
+   Running MP:		8
+   Jumping MP:		0
+Heat Sinks:		11[22]			1
+Gyro:						3
+Cockpit:					3
+Armor Factor:		185			12
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		18		27
+Center Torso (rear)			9
+R/L Torso		13		18
+R/L Torso (rear)			8
+R/L Arm			9		18
+R/L Leg			13		26
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER Large		CT		1		4
+LB 10-X			RA		5		10
+Ammo (LB 10-X) 20	RT		2		2
+ER Medium		LT		1		1
+ER Medium		RT		1		1
+LRM-5			LT		1		1
+LRM-5			LA		1		1
+Ammo (LRM) 24		LT		1		1
+Machine Gun		LT		1		.25
+Machine Gun		LT		1		.25
+Machine Gun		RT		1		.25
+Machine Gun		RT		1		.25
+Machine Gun		CT		1		.25
+Ammo (MG) 100		LT		1		.5
+
+
+
+
+

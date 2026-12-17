@@ -1,0 +1,121 @@
+Mass: 50 tons
+Chassis: Hollis Mark 1A
+Power Plant: Magna 250 
+Cruising Speed: 54 kph
+Maximum Speed: 86 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Paulina Ferro-Fibrous
+Armament: 
+  2 RAMTech 1200 Large Lasers
+  1 Ceres Arms Medium Laser
+  1 ExoStar Small Laser
+Manufacturer: Cosara Weaponries
+Communications System: Dalban Series K
+Targeting and Tracking System: 650 RND
+
+OVERVIEW
+
+The Crab was designed to be a medium raider and guerrilla fighter. First
+built in 2719, fewer than 1,000 have been delivered to their assignments
+so far. Initial reports on the design were good, but the 'Mech's lack of
+hands and inability to jump have reduced its usefulness as a raider. The
+Crab possesses good overall speed and can survive for weeks without
+resupply. All of its weapons are energy-based, which makes the Crab
+slightly hotter to operate than other 'Mechs of its class. [EDITOR'S
+NOTE: It is likely that the Crab would have become the standard medium
+'Mech of the SLDF had events not forced General Kerensky and his
+loyalists to leave the Inner Sphere.]
+
+CAPABILITIES
+
+The Crab contains little new technology. Except for the targeting system
+and the communications equipment, every major component on the Crab has
+been proven on another 'Mech design. Tech dream of assignment to a Crab,
+because the maintenance time is less than half that for other 'Mechs in
+its class. A CrabWalk is synonymous with easy duty. Only the
+communications equipment gives the Techs any problems.
+
+The Dalban Series K communications network was designed to be fully
+self-contained. The system houses seven microprocessors, each capable of
+performing its own special duty as well as duplicating the operations of
+the other six. More than a communications system, the Dalban network can
+identify the 'Mech's exact location on the world and locations of any
+known units on the planet. The system keeps the information current by
+monitoring all radio frequencies and short-wave bands. When operating
+behind enemy lines, the system can forecast enemy troop movements,
+differentiating between suspected positions and known positions, and
+project a path for arriving at any goal. Though not foolproof, the
+system does give the pilot an excellent recon report prior to his
+patrol. Unfortunately, the system is difficult to maintain. Damage to
+one of the processors normally requires its removal. The system
+redundancy was absolutely necessary to keep the system on line during
+combat.
+
+The Crab's armor protection is generally good. The arms and legs are
+especially well-protected, with Ferro-Fibrous Armor used throughout. Its
+weakest areas of protection are the left and right torsos, but even
+those areas can withstand a direct PPC blast without a breach.
+
+The 'Mech's weapons systems are functional, but uninspired. The large
+lasers are a matched set, housed in the claws and forearms of each arm.
+They provide an excellent arc of fire but are easily damaged during
+hand-to-hand combat. Pilots have a tendancy to use the huge weapons as
+clubs, knocking the focusing mirros out of alignment and rendering the
+laser inoperable. Though the adjustment is easy to perform, it requires
+several minutes outside the cockpit with the pilot's head buries in the
+elbow of the 'Mech.
+
+To provide a secondary line of defense, a medium Ceres Arms laser and
+ExoStar small laser were added in the center torso and head,
+respectively. The medium laser is well-protected from the engine, and
+heat sinks allow an unrestricted flow of heat through the center torso
+and out the back. The head-mounted small laser is normally only used as
+a last resort. Ineffective at long ranges, it is best used against soft
+targets, such as infantry and rioting civilians. The cockpit is
+well-insulated from the heat of the engine and small laser. Pilots
+appreciate the relative comfort of piloting a Crab.
+
+The 'Mech's ejection seat varies from the standard design. The pilot has
+two methods of escape. If an explosion is imminent, the top hatch is
+blown back and the seat is jettisoned through the roof of the 'Mech.
+Seat thrusters stabilize the descent to a controlled fall, and the pilot
+lands roughly 200 meters from his machine. If no explosion is likely,
+the seat is rotated 90 degrees and fired out the back. The pilot will
+land 20 to 50 meters from his 'Mech after a much shorter and gentler
+ride.
+
+DEPLOYMENT
+No information available.
+
+VARIANTS
+No information available.
+
+Type: CRB-27 Crab
+
+Equipment                                      Mass
+Internal Structure:                             5
+Engine                     Magna 250           12.5
+   Walking MP:                 5 
+   Running MP:                 8 
+   Jumping MP:                 0
+Heat Sinks:                   16                6
+Gyro:                                           3
+Cockpit:                                        3
+Armor Factor:                161                9
+
+                               Internal         Armor
+                               Structure        Value
+Head                               3              9 
+Center Torso                      16             20
+Center Torso (rear)                               8
+R/L Torso                         12             16
+R/L Torso (rear)                                  6
+R/L Arm                            8             16
+R/L Leg                           12             24
+
+Weapons & Ammo          Location        Critical        Tonnage
+Large Laser                LA               2              5
+Large Laser                RA               2              5
+Medium Laser               CT               1              1
+Small Laser                 H               1              0.5

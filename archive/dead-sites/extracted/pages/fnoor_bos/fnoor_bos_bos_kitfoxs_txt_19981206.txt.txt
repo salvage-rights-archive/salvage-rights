@@ -1,0 +1,81 @@
+SOURCE: http://members.aol.com/fnoor/BOS/kitfoxs.txt
+WAYBACK CAPTURE: 19981206175200
+FILE: pages/fnoor_bos/fnoor_bos_bos_kitfoxs_txt_19981206.txt
+TITLE: Custom BattleTech design stat file: KITFOXS_TXT
+
+Kitfox Alternate Configuration S
+
+Mass:  30 Tons
+Chassis: Endo Steel
+Power Plant:  180 XL
+Cruising Speed:  64.8 km/h
+Maximum Speed:  97.2 km/k
+Jump Jets:  6
+   Jump Capacity:  180 Meters
+Armor: Ferro-Fibrous
+Armament:
+  1 Medium Pulse Laser
+  1 Streak SRM 4
+  1 Large Pulse Laser
+  1 Small Pulse Laser
+  2 Machine Guns
+Manufacturer: Unknown
+  Primary Factory: unknown
+Communications System: unknown
+Targeting and Tracking System: unknown
+
+OVERVIEW
+  The OmniMech S configurations were designed to battle enemy Mech's
+and Infantry at close range, often in city streets and ruined buildings.
+These variants gain part of there advantage from pod-mounted jump jets, which
+enable them to leap over buildings and other urban obstacles. the use of
+Pulse Lasers rather than extended-range types also fit their role as city
+fighters; urban combat most often happens at short range, and the inherent
+accuracy of Pulse lasers helps offset the penalties associated with jumping
+and attacking in the same turn.
+
+CAPABILITIES
+  Intended as an alternative to the more common C configuration, the
+Kit Fox S boasts a stronger array of weapons but lacks the advanced
+electronics of the C variant. To compensate, commanders sometimes pair two
+or more Kit Fox S omnis in a Star with a single C to provide electronic
+warfare support.
+
+DEPLOYMENT
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:                            3.5 
+Engine 180 XL
+   Walking MP: 6
+   Running MP: 9
+   Jumping MP: 6
+Heat Sinks: 10 [20]                            0
+Gyro:                                          2
+Cockpit:                                       3
+Armor Factor: 77                               4
+                               Internal         Armor
+                               Structure        Value
+Head                            3                9
+Center Torso                    10               9
+Center Torso (rear)                              5
+R/L Torso                       7                8
+R/L Torso (rear)                                 4
+R/L Arm                         5                7      
+R/L Leg                         7                8
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Medium Pulse laser  	LA     		1		2
+Streak SRM-4	    	LA	   	1	        2
+Ammo(Streak) 25     	LA     		1	        1
+Large Pulse Laser   	RA      	2         	6
+Small Pulse Laser   	RA     		1         	1
+Machine Gun         	LT     		1        	.25
+Machine Gun         	RT     		1        	.25
+Ammo (MG) 100       	RT     		1        	.5
+Jump Jet	    	LT     		1        	.5
+Jump Jet            	RT     		1        	.5
+Jump Jets (2)       	LL     		1         	.5
+Jump Jets (2)       	RL     		1        	.5
+

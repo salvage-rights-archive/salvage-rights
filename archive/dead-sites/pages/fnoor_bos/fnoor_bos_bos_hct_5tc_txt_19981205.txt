@@ -1,0 +1,68 @@
+HCT-5TC Hatchetman
+Mass:  45 Tons
+Chassis:  Chariot Type II (T)
+Power Plant:  225 
+Cruising Speed:  54 kph
+Maximum Speed:  86 kph
+Jump Jets:  Luxor 2/Q
+   Jump Capacity:  150 Meters
+Armor:  Durallex Medium
+Armament:
+  1 Fusigon ER PPC
+  2 ChrisComp Medium Lasers
+Manufacturer:  Taurus Territorial Industries
+  Primary Factory:  Taurus
+Communications System:  Neil 6000
+Targeting and Tracking System:  Octagon Tartrac System D
+
+OVERVIEW
+  Contrary to the opinions of Davion Intelligence, Taurus Territorial
+Industries has been manufacturing HCT-3S Hatchetmen at its plant on Taurus
+since the mid-3030s.  Now, with the advent of recovered Star League
+technology, TTI has rolled out its new, improved HCT-5TC Hatchetman.  Leaving
+most systems essentially unchanged, TTI has succeeded in addressing many of
+the HCT-3S's flaws without sacrificing any of its capabilities.
+  By replacing the troublesome autocannon with a new TTI ER-PPC, the
+engineers at TTI were able to replace the underpowered GM 180 fusion engine
+with a new model, the GM 225, increasing the mech's top speed from 62 kph to
+over 83 kph.  This, coupled with an additional 3 tons of Durallex Medium
+armor and the range advantage of the ER PPC over the autocannon give the
+HCT-5TC the ability to survive in environments previously off-limits.  The
+additional heat buildup of the ER PPC is compensated for by the addition of
+double strength heat sinks, and the two medium lasers are moved from the arms
+to the torsos, allowing greater flexibility in close combat.  Also, without
+any ammunition-dependent weapons, the HCT-5TC is much easier to keep in the
+field for long periods of time.  The amount of advanced design materials was
+purposely kept to a minimum, in order to aid in the repair process and speed
+the design into the production phase more rapidly than would otherwise have
+been possible.  This has the side effect of keeping the cost increase low,
+allowing the TDF to purchase a much larger complement of the machines.
+
+Equipment                                      Mass
+Internal Structure:				4.5
+Engine			225			10
+   Walking MP:		5
+   Running MP:		8
+   Jumping MP:		5
+Heat Sinks:		11[22]			1
+Gyro:						3
+Cockpit:					3
+Armor Factor:		144			9
+                               Internal         Armor
+                               Structure        Value
+Head				3		9
+Center Torso			14		20
+Center Torso (rear)				7
+R/L Torso			11		15
+R/L Torso (rear)				7
+R/L Arm				7		14
+R/L Leg				11		18
+	
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER PPC			RT		3		7
+Medium Laser		CT		1		1
+Medium Laser		LT		1		1
+Hatchet			RA		3		3
+Jump Jets		RL		2		1
+Jump Jets		LL		2		1
+Jump Jet		CT		1		.5

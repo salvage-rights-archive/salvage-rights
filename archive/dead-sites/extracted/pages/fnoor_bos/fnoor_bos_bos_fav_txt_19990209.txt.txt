@@ -1,0 +1,56 @@
+SOURCE: http://members.aol.com/fnoor/BOS/fav.txt
+WAYBACK CAPTURE: 19990209170030
+FILE: pages/fnoor_bos/fnoor_bos_bos_fav_txt_19990209.txt
+TITLE: Custom BattleTech design stat file: FAV_TXT
+
+Vehicle Name: F.A.V. (Fast Attack Vehicle)	
+Level 2
+
+Tons 4
+IS .4
+Cruise 10
+Flank 15
+Engine 20 I.C.E.
+Control .2
+Lift
+Turret .1
+Armor Factor 8   .5 tons
+
+Front 2
+Sides 1/1
+Rear 2
+Turret 2
+
+Weapons		Loc
+2 Machine guns  Turret
+Ammo (MG) 100   Body
+
+OVERVIEW
+  A swift vehicle concept finally made into a reality, a troopers dream come
+true. The F.A.V. incorporates a blitzkrieg tactic of superior movement that
+aids infantry in ways the bigger vehicles and mechs can't. Easily affordable
+and dependent, it's an advantage just waiting to be exploited.
+
+CAPABILITIES
+  Its swift movement and quick bursts of fire power make the F.A.V. a potent
+ground fighter as well as an in city nightmare. Its twin machine guns can
+rip through infantry platoons in seconds. Although still no match for vehicle
+to mech combat, it has proven itself to be quite a deterrant when in large
+numbers.  A drawback is its lack of protection. The thinest armor seen on 
+most vehicles is considerable compared to that that of the F.A.V. provides
+to its crew. No windshields provide quite a hazard in stormy situations,
+often causing their crews to find shelter from the elements. 
+
+Deployment
+  Seen most in planetary militia or mercenary units, it's not employed by any
+house units at this time nor is it expected to. Reason being the house armies
+choose to spend their money on bigger play toys instead of hard earned
+effectiveness that the F.A.V. supplies.
+
+Variants
+  One version of the F.A.V. is the replacement of the MG's with a flamer and 
+a ton of ammo.
+
+Price
+24310 C-Bills
+20740 C-Bills Flamer Variant

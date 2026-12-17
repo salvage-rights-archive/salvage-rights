@@ -1,0 +1,78 @@
+SOURCE: http://members.aol.com/fnoor/BOS/beo-12.txt
+WAYBACK CAPTURE: 19991013061641
+FILE: pages/fnoor_bos/fnoor_bos_bos_beo_12_txt_19991013.txt
+TITLE: Custom BattleTech design stat file: BEO_12_TXT
+
+BEO-12 BEOWULF
+
+Mass:  45 Tons
+Chassis:  Beowulf 3
+Power Plant:  GM 270 XL
+Cruising Speed: 65 kph
+Maximum Speed:  97 kph, w/MASC 130 kph
+Jump Jets:  Odin Type II
+   Jump Capacity:  180 Meters
+Armor:  Wall Type 6 Ferro-Fibrous
+Armament:
+  1 Blankenburg Large Pulse Laser
+  2 Diverse Optics Extended Range Medium Laser
+Manufacturer:  Odin Manufacturing
+  Primary Factory:  Orestes
+Communications System:  Dash-2 Standard
+Targeting and Tracking System:  Blade 12 With Beagle Active Prob and TAG
+
+OVERVIEW
+  After the Clan defeat on Tukayyid, ComStar immediately began upgrading
+several small production facilities in the Free Rasalhaque Republic into
+Mech factories.  The largest, Odin Manufacturing's facility on Orestes, was
+the first to produce a new Mech design, the Beowulf.
+  In 3058, when ComStar was driven from Terra, all of its Mongoose scout
+mechs were destroyed.  Rather than order more, the Precentor Martial decided
+to build a new mech that would serve as a scout without the Mongoose's lack
+of firepower and mobility.  The new mech, the Beowulf, is nearly twice as
+heavy as the mongoose and has jump capability.
+
+CAPABILITIES
+  The Beowulf is extremely mobile, combining an XL engine with MASC for extra
+speed and with a 180-meter jump radius.  Combined with that mobility is the
+firepower provided by a large pulse laser and two of the newly developed
+ER medium lasers, purchased from the Free Worlds League.  As a scout mech,
+the Beowulf is also equipped with a Beagle active probe and a TAG system
+to direct incoming artillery.
+
+DEPLOYMENT
+  Half of the Beowulfs produced go to the Com Guards, the other half to the
+Rasalhague Kungsarme.  To date, only the 321st Division of the Com Guards
+and the Fourth Kavalleri of the Kungsarme have received Beowulfs.
+
+
+Equipment                                      Mass
+Internal Structure:				4.5
+Engine			270 XL			7.5
+   Walking MP:		6
+   Running MP:		9 (12)
+   Jumping MP:		6
+Heat Sinks:		12 [24]			2
+Gyro:						3
+Cockpit:					3
+Armor Factor:		152			8.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		14		20
+Center Torso (rear)			7
+R/L Torso		11		16
+R/L Torso (rear)			6
+R/L Arm			7		14
+R/L Leg			11		22
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Large Pulse Laser	RA		2		7
+2 ER Medium Lasers	LA		2		2
+Beagle Active Probe	CT		2		1.5
+TAG			H		1		1
+MASC			RT		2		2
+Jump Jets		LT		2		1
+Jump Jet		LL		1		.5
+Jump Jets		RT		2		1
+Jump Jet		RL		1		.5

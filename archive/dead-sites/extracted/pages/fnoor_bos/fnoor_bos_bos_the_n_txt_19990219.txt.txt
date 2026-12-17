@@ -1,0 +1,115 @@
+SOURCE: http://members.aol.com/fnoor/BOS/the-n.txt
+WAYBACK CAPTURE: 19990219171928
+FILE: pages/fnoor_bos/fnoor_bos_bos_the_n_txt_19990219.txt
+TITLE: Custom BattleTech design stat file: THE_N_TXT
+
+THE-N Thorn
+(typed by e-mail-removed)
+
+Mass: 20 tons
+Chassis: Chariot Type II
+Power Plant: GM 120
+Cruising Speed: 65 kph
+Maximum Speed: 97 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Armorscale, with CASE
+Armament:
+   1 Zeus-5 LRM Launcher
+   2 Hellion Sptifire Medium Lasers
+Manufacturer: Ford Military Limited
+Communications System: Opus I Ultrabeam
+Targeting and Tracking System: Orion 80
+
+Overview:
+   The Thorn is an older BattleMech design, incor-
+porated into the Hegemony Armed Forces during the
+late 24th Century.  It was the first 'Mech to in-
+corporate the Endo Steel II Skeleton. The Thorn
+was unveiled eith tremendous hype, but initial 
+reviews were mixed.  Commanders later agreed that
+Endo Steel II had obvious advantages but would not
+be suitable for all 'Mechs.
+   The Thorn was designed to serve in front-line
+combat units.  Its inability to jump was not con-
+sidered unusual for this type of duty, but commanders
+who tried to use all light 'Mechs as scouts found
+the Thorn to be useless.  Once separated from 
+company mates, the Thorn's heavier armor and 
+greater firepower were no match for a quicker
+opponent.
+
+Capabilities:
+   The Thorn has had mixed reviews for the entire
+length of its service.  Supporters point out that
+the design packs more punch per ton than any other
+'Mech and that its armor is also the best of its
+size.  In a toe-to-toe slugfest, the Thorn can
+usually reduce an equal weight opponent to scrap
+in minutes.
+   Opponents of the design note that a 'Mech cannot
+hit what it cannot reach.  Although the 120 class
+engine allows the 'Mech to run at a respectable
+speed, its lack of jump jets leaves the Thorn in
+the dust of other light 'Mechs.  The Zeus Long-
+Range Missile system only partially offsets this
+lack of pursuit ability.
+   This favoring of armor and weapons over maneu-
+verability has made the Thorn a favorite of front-
+line light companies.
+   The weapon placement and ease of maintenance have
+given the design high marks in every technician's
+manual.  The arms and legs are completely accessible,
+allowing a service crew to actually enter the limbs
+and work on repairs from the inside.
+   The Thorn's main armament consists of twin medium
+lasers.  These identical weapons further improve
+maintenance and are extremely efficient.  The
+design is noted as a "cool running" 'Mech, but the
+placement of one laser directly under the pilot's
+feet makes the Thorn seem to be running hotter than
+it really is.  Extensive cooling is provided in
+the cockpit area, but the lack of an effective
+venting system for the medium laser makes repeated
+firing uncomfortable for the pilot.
+   The Zeus Long-Range Missile system is extremely
+accurate, and the arm mount allows the pilot to 
+switch targets quickly.  If damaged, the entire 
+system can be replaced in a few hours, which is
+fortunate, as the launcher can easily be destroyed
+if the 'Mech engages in hand-to-hand combat.  The 
+missile-feed system, which passes reloads from the
+torso storage compartment, is average at best.  If
+damaged, reloads can become lodged in the upper arm,
+where additional damage has been known to cause
+detonation, destroying the arm.
+
+
+Type: THE-N Thorn
+
+Equipment                                   Mass
+Internal Structure      EndoSteel             1
+Engine:                  GM 120               4
+  Walking MP:               6
+  Running MP:               9
+  Jumping MP:               0
+Heat Sinks:                 10                0
+Gyro:                                         2
+Cockpit:                                      3
+Armor Factor:               72               4.5
+                    Internal        Armor
+                   Structure        Value
+  Head                3               9
+  Center Torso        6               8
+  Center Torso (rear)                 4
+  R/L Torso           5               6
+  R/L Torso (rear)                    4
+  R/L Arm             3               6
+  R/L Leg             4               8
+
+Weapons and Ammo:        Location  Critical Mass
+LRM 5                      RA         1       2
+Ammo LRM 5 (24)            RT         1       1
+CASE                       RT         1      0.5
+Medium Laser               H          1       1
+Medium Laser               LA         1       1

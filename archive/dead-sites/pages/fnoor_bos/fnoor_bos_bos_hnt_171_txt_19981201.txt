@@ -1,0 +1,70 @@
+HNT-171 Hornet
+
+Mass:  20 Tons
+Chassis:  Corean Model KL77 Endo Steel
+Power Plant:  Hermes 100
+Cruising Speed:  54 kph
+Maximum Speed:  86 kph
+Jump Jets:  Pitban LFT-50
+   Jump Capacity:  90 meters
+Armor:  Starguard CIV Ferro-Fibrous with CASE
+Armament:
+  1 Holly LRM 5
+  1 Martell Medium Laser
+  1 MainFire Point Defense Anti-Missile System
+Manufacturer:  Kallon Weapon Industries
+  Primary Factory:  Talon (Wernke system)
+Communications System:  Tri-Word Duplex 4880
+Targeting and Tracking System:  Dalban HiRez II
+
+OVERVIEW
+  A design that has long been out of favor, the Hornet was one of the first
+Mechs to use recovered technology in the hope of improving its performance.
+The work was done at the high-security Kallon factory on the planet Talon in
+the Wernke system.  The HNT-171 model shown has appeared in limited numbers
+in F-C units, mostly in the Sarna March.  This is apparently a field test.
+Wolf's Dragoons, which always deployed the Hornet in greater numbers than
+did House Davion, maybe be using a different model, but Our Blessed Order
+has been unable to confirm that.
+  The Federated Commonwealth version is fare more effective than the old
+HNT-151.  It incorporates the lighter Endo Steel construction, combined
+with Ferro-Fibrous armor and Cellular Ammunition Storage Equipment.  The
+171 model carries half a ton less armor than the 151 but has virtually the
+same amount of external protection and significantly more protection against
+an ammunition explosion.
+  The MainFire Point Defense Defense Anti-Missile System gives the Hornet
+better defense against enemy missiles at the cost of an effective small
+laser.  It remains to be seen, however, whether the improved Hornet will
+prove more valuable on the battlefield.
+
+
+
+Equipment                                      Mass
+Internal Structure:	Endo Steel		1
+Engine			100			3
+   Walking MP:		5
+   Running MP:		8
+   Jumping MP:		3
+Heat Sinks:		10			0
+Gyro:						1
+Cockpit:					3
+Armor Factor:		63			3.5
+                               Internal         Armor
+                               Structure        Value
+Head				3		7
+Center Torso			6		8
+Center Torso (rear)				4
+R/L Torso			5		8
+R/L Torso (rear)				2
+R/L Arm				3		6
+R/L Leg				4		6
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+LRM 5			RT		1		2
+Anti-Missile System	H		1		.5
+Ammo(LRM) 48		LT		2		2
+CASE			LT		1		.5
+Medium Laser		RA		1		1
+Jump Jets		CT		1		.5
+Jump Jets		LT		1		.5
+Jump Jets		RT		1		.5

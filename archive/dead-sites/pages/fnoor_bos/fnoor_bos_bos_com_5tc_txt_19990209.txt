@@ -1,0 +1,78 @@
+COM-5TC Commando
+
+Mass:  25 Tons
+Chassis:  
+Power Plant: 150
+Cruising Speed:  63 kph
+Maximum Speed: 94 kph
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Ferro-Fibrous
+Armament:
+  4 Dual Streak Short Range Missile Racks
+Manufacturer:
+  Primary Factory:  Illiushin
+Communications System:
+Targeting and Tracking System:
+
+The COM-5TC was the Taurian Concordant's test vehicle for Endo-Steel IS.
+Using a newly built facility in orbit around Illiushin (built with help from
+the St. Ives Compact), the TC decided to upgrade the venerable COM-2D to
+modern technological standards.  The design incorporates much in the way of
+recovered technology, and is considered vastly superior to it's older
+version.
+
+Streak missile systems replace the original SRM-6 and SRM-4, while 
+ferro-fibrous armor marginally increases armor protection in every location
+on the mech.  Though the COM-5TC has slightly less overall firepower than the
+COM-2D, it is expected to be much more efficient ammo-wise, for only a
+slightly higher cost.
+
+Deployment:
+The COM-5TC is currently undergoing field testing at the Ecole Militaire
+training academy.  It is expected to enter full production by March of 3060.
+
+Variants:
+Though there are no current variants of the COM-5TC, the Taurians have
+created a field upgrade for existing COM-2Ds.  Designated the COM-3D,
+the refits include replacing the standard armor with Ferro-fibrous, removing
+the medium laser, and replacing the SRM systems with 4 Streak SRM-2s.  This
+refit, while similar to the COM-5TC, has received mixed reviews from it's
+pilots.  Some mechwarriors do not like the idea of removing the Commando's
+only "backup" weapon (the medium laser).  Others, however, feel the streak
+systems efficient usage of ammo make the medium laser expendable.
+
+Equipment                                      Mass
+Internal Structure:				
+Engine		150
+   Walking MP:  6
+   Running MP:  9
+   Jumping MP:  0
+Heat Sinks:     10				0
+Gyro:						2
+Cockpit:					3
+Armor Factor:		
+			Internal	Armor
+			Structure	Value
+Head			3		8
+Center Torso		8		10
+Center Torso (rear)			4
+R/L Torso		6		7
+R/L Torso (rear)			3
+R/L Arm			4		7
+R/L Leg			6		8
+
+
+
+
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+SSRM-2			CT		1		1.5
+SSRM-2			CT		1		1.5
+Ammo (SSRM-2) 50	LT		1		1
+SSRM-2			RA		1		1.5
+SSRM-2			RA		1		1.5
+Ammo (SSRM-2) 50	RT		1		1
+M Laser			LA		1		1
+
+
