@@ -253,6 +253,10 @@ export default function NewGamePage() {
           <input id="ng-multi" type="checkbox" checked={rules.multipleAttackRolls} onChange={(e) => { setRule("multipleAttackRolls", e.target.checked); }} />
           Multiple attack rolls
         </label>
+        <label className="bt-check" htmlFor="ng-critical">
+          <input id="ng-critical" type="checkbox" checked={rules.criticalRolls === true} onChange={(e) => { setRule("criticalRolls", e.target.checked); }} />
+          Critical success and failure: a natural 12 always hits, a natural 2 always misses (optional, Alpha Strike Companion p. 18)
+        </label>
         <label className="bt-check" htmlFor="ng-48">
           <input id="ng-48" type="checkbox" checked={rules.bigTable48} onChange={(e) => { setRule("bigTable48", e.target.checked); }} />
           A 48" table for the ideal colours

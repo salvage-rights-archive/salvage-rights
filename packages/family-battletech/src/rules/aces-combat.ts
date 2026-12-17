@@ -364,8 +364,13 @@ export function physicalHit(attacker: GameUnit, target: GameUnit, kind: AsPhysic
   return { toTarget: p.toTarget, toAttackerOnHit: p.toAttackerOnHit, toAttackerOnMiss: p.toAttackerOnMiss };
 }
 
-/** A 2D6 roll against a Target Number: 2 or less always hits, above 12 never; a pip from Edge adds 1 (p. 24). */
-export function rollHits(tn: number, roll: number, pip = false): boolean {
+/**
+ * A 2D6 roll against a Target Number: 2 or less always hits, above 12 never; a pip from Edge adds 1 (p. 24). With the optional
+ * Critical Success and Failure (Alpha Strike Companion p. 18), a natural 12 hits whatever the Target Number and a natural 2 misses.
+ */
+export function rollHits(tn: number, roll: number, pip = false, critical = false): boolean {
+  if (critical && roll === 12) return true;
+  if (critical && roll === 2) return false;
   if (tn <= AS_HIT_LIMITS.autoHit) return true;
   if (tn > AS_HIT_LIMITS.autoMiss) return false;
   return roll + (pip ? 1 : 0) >= tn;

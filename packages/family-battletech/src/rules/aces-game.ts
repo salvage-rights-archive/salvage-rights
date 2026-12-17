@@ -46,6 +46,8 @@ export interface AcesRules {
   atmosphere?: Atmosphere;
   /** The team's optional Autorotation house rule (docs/house-rule-autorotation.md); absent is off. Copied onto every unit at setup. */
   autorotation?: Autorotation;
+  /** Optional Critical Success and Failure (Alpha Strike Companion p. 18): a natural 12 always hits, a natural 2 always misses. Absent is off. */
+  criticalRolls?: boolean;
 }
 
 export const DEFAULT_RULES: AcesRules = { frontLoaded: true, multipleAttackRolls: false, forcedWithdrawal: "none", lastWinnerPenalty: true, bigTable48: false, acesVehicleTables: true };

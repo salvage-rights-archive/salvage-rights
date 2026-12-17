@@ -92,6 +92,7 @@ interface RollBlockProps {
 /** The roll and its result, then Record: the damage is staged on the target and the attacker is done. */
 export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage, minimal = false, ov, ovAdds = 0, attackerOnHit = 0, attackerOnMiss = 0, heat = 0, areaEffect = false, flak = 0, apply }: RollBlockProps) {
   const multi = game.rules.multipleAttackRolls && kind !== "physical";
+  const critical = game.rules.criticalRolls === true;
   const rolls = Math.max(1, Math.ceil(damage));
   const target = unitById(game, targetId);
   // Infantry have no rear (Aces p. 5); every other target can be struck from behind (Quick-Start p. 21).
@@ -113,7 +114,7 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
   const die = Number.parseInt(dieText, 10);
   const rollOk = validRoll(roll);
   const successOk = Number.isInteger(typedHits) && typedHits >= 0 && typedHits <= (split ? ovAdds : rolls);
-  const hit = multi ? successOk && successes > 0 : rollOk && rollHits(tn, roll, pipped);
+  const hit = multi ? successOk && successes > 0 : rollOk && rollHits(tn, roll, pipped, critical);
   const natural12 = multi ? twelve : roll === 12;
   const needsDie = minimal && hit && (!split || zeroHit);
   const dieOk = validDie(die);
@@ -130,11 +131,11 @@ export function RollBlock({ game, attacker, targetId, kind, physical, tn, damage
     const count = turnStateOf(game).rollCount;
     if (multi) {
       const dice = Array.from({ length: rolls }, (_, i) => dice2d6(game, count + i));
-      const r = resolveMultipleRolls(rolls, tn, dice);
+      const r = resolveMultipleRolls(rolls, tn, dice, 0, critical);
       if (split) {
         // The first die is the 0* point's own roll; the rest are the OV points' rolls.
-        setZeroHit(resolveMultipleRolls(1, tn, dice.slice(0, 1)).successes > 0);
-        setSuccessText(String(resolveMultipleRolls(rolls - 1, tn, dice.slice(1)).successes));
+        setZeroHit(resolveMultipleRolls(1, tn, dice.slice(0, 1), 0, critical).successes > 0);
+        setSuccessText(String(resolveMultipleRolls(rolls - 1, tn, dice.slice(1), 0, critical).successes));
       } else setSuccessText(String(r.successes));
       setTwelve(r.naturalTwelves > 0);
       apply((g) => bumpRollCount(g, rolls), { undo: false });
@@ -380,7 +381,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
           {tn && !tn.blocked && (
             <>
               <TargetNumber tn={tn.total} parts={tn.parts} />
-              {tn.total >= 13 && <p className="bt-hint">A Target Number of 13 or more cannot hit.</p>}
+              {tn.total >= 13 && <p className="bt-hint">{game.rules.criticalRolls === true ? "A Target Number of 13 or more hits only on a natural 12 (Critical Success, Alpha Strike Companion p. 18)." : "A Target Number of 13 or more cannot hit."}</p>}
               <RollBlock
                 key={`${targetId}:${kind}:${String(distance)}:${flags.join(",")}:${String(ov)}:${spotterId}`}
                 game={game}

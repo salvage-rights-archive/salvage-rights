@@ -29,6 +29,7 @@ import {
   nextTurn,
   physicalBlock,
   physicalHit,
+  rollHits,
   previewEnd,
   recordAttack,
   setEndRoll,
@@ -373,5 +374,16 @@ describe("myomers and flak in Aces attacks (ASCE pp. 78-79, 88)", () => {
     expect(shot(game, 6, { pip: true })).toEqual([{ damage: 2 }]);
     expect(shot(game, 8, { heat: 1 })).toEqual([{ damage: 2 }]);
     expect(shot(withSpecials(newGame(), "p1", "FLK2/1/1/0"), 8)).toEqual([]);
+  });
+});
+
+describe("optional Critical Success and Failure (Alpha Strike Companion p. 18)", () => {
+  it("off: 13+ never hits and 2 or less always does; on: a natural 12 always hits and a natural 2 always misses", () => {
+    expect(rollHits(13, 12)).toBe(false);
+    expect(rollHits(2, 2)).toBe(true);
+    expect(rollHits(13, 12, false, true)).toBe(true);
+    expect(rollHits(1, 2, false, true)).toBe(false);
+    expect(rollHits(1, 2, true, true)).toBe(false);
+    expect(rollHits(8, 7, false, true)).toBe(false);
   });
 });
