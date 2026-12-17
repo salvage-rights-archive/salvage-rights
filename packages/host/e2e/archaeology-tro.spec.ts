@@ -68,10 +68,11 @@ test("the Pleiades Mechworks fluff reads in its entries, clean in both themes an
 
 test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and their editor preview", async ({ page }, info) => {
   test.setTimeout(120_000);
-  for (const name of ["Gotterdammerung GDM-1", "Piranha IIC Prime", "BattleLoader", "VTOL Hardsuit"]) {
+  // An OmniMech has one entry, named by its chassis, with the links of each configuration.
+  for (const [name, entryName = name] of [["Gotterdammerung GDM-1"], ["Piranha IIC L", "Piranha IIC"], ["BattleLoader"], ["VTOL Hardsuit"]] as [string, string?][]) {
     await page.goto(`${DEV}/battletech/fan-tros/home`);
     await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
-    const entry = entryOf(page, name);
+    const entry = entryOf(page, entryName);
     await entry.locator("summary").click();
     await entry.screenshot({ path: info.outputPath(`entry-${name}.png`) });
     await page.getByRole("link", { name: `${name}: Record sheet` }).click();
@@ -80,7 +81,7 @@ test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and th
     await page.screenshot({ path: info.outputPath(`sheet-${name}.png`), fullPage: true });
     await page.goBack();
     await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
-    await entryOf(page, name).locator("summary").click();
+    await entryOf(page, entryName).locator("summary").click();
     await page.getByRole("link", { name: `${name}: Open in Classic` }).click();
     await expect(page.getByText(/is not saved yet/)).toBeVisible();
   }

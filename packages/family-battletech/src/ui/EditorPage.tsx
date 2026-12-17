@@ -6,7 +6,7 @@ import { defineQuirk } from "../rules/quirks";
 import QuirksPanel from "./editor/QuirksPanel";
 import { DEFAULT_EDITION, editionName } from "../data/editions";
 import { pleiadesSpecOf } from "../data/pleiades-designs";
-import { pleiadesDesignOf } from "../rules/pleiades-designs";
+import { pleiadesDesignOf, pleiadesOmniOf } from "../rules/pleiades-designs";
 import { teamSampleRecordOf } from "../rules/team-samples";
 import { teamSampleSpecOf } from "../data/team-samples";
 import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
@@ -420,7 +420,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: FamilyStorage; catalog: Catalog; doc: Doc; unsaved?: boolean };
+  | { state: "ready"; storage: FamilyStorage; catalog: Catalog; doc: Doc; unsaved?: boolean; startAt?: string };
 
 /** What the editor holds: a plain 'Mech, or an OmniMech chassis whose selected configuration is shown as a record. */
 type Doc = MechRecord | OmniChassis;
@@ -462,7 +462,9 @@ function EditorLoader() {
         if (!entry) {
           // A Pleiades design opens as a preview in Classic when it is not saved on this device yet.
           const spec = pleiadesSpecOf(id);
-          if (spec?.family === "mech") {
+          const omni = pleiadesOmniOf(id, DEFAULT_EDITION, catalog);
+          if (omni !== undefined) setLoaded({ state: "ready", storage, catalog, doc: omni.chassis, unsaved: true, startAt: omni.configurationId });
+          else if (spec?.family === "mech") {
             const record = pleiadesDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord;
             setLoaded({ state: "ready", storage, catalog, doc: withLevel(record, catalog), unsaved: true });
           } else {
@@ -484,7 +486,7 @@ function EditorLoader() {
     };
   }, [id, draftState]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} unsaved={loaded.unsaved} startAt={params.get("c") ?? loaded.startAt} catalog={loaded.catalog} storage={loaded.storage} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the 'Mech's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (

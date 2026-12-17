@@ -43,7 +43,7 @@ Equipment:
 - Glassfish Trainer, 13 December 2026
 - Gonfalcon, 8 November 2026
 - Thagomizer 2, 11 October 2026
-- Piranha IIC, 28 December 2025 (the Prime and the L)
+- Piranha IIC, 28 December 2025 (an OmniMech: the Prime and the L)
 - Hammerhands HMH-3H, 18 January 2026
 - Linnorn, 25 January 2026
 - Huntsman, 8 February 2026

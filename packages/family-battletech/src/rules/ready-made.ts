@@ -5,7 +5,7 @@ import { battledroidDesignOf as battledroidsReadyMadeOf } from "./battledroids-e
 import { magazineDesignOf } from "./battletechnology-designs";
 import { magazineListFor } from "../data/battletechnology-designs";
 import { pleiadesListFor } from "../data/pleiades-designs";
-import { pleiadesDesignOf } from "./pleiades-designs";
+import { pleiadesDesignOf, pleiadesOmniOf } from "./pleiades-designs";
 import { teamSampleListFor } from "../data/team-samples";
 import { teamSampleRecordOf } from "./team-samples";
 import type { Catalog } from "./catalog";
@@ -38,7 +38,7 @@ export const magazineBuilder = (editionId: string | undefined): ((designId: stri
 
 /** The builder of Pleiades Mechworks' designs (data/pleiades-designs.ts), which the two current Classic editions offer, or undefined for any other edition. */
 export const pleiadesBuilder = (editionId: string | undefined): ((designId: string, catalog: Catalog) => ReadyMadeUnit) | undefined =>
-  editionId === undefined || pleiadesListFor(editionId).length === 0 ? undefined : (designId, catalog) => pleiadesDesignOf(designId, editionId, catalog);
+  editionId === undefined || pleiadesListFor(editionId).length === 0 ? undefined : (designId, catalog) => pleiadesOmniOf(designId, editionId, catalog)?.chassis ?? pleiadesDesignOf(designId, editionId, catalog);
 
 /** The builder of the Salvage Rights Archive Team's transformable samples (data/team-samples.ts), which the two current Classic editions offer. */
 export const teamSamplesBuilder = (editionId: string | undefined): ((designId: string, catalog: Catalog) => ReadyMadeUnit) | undefined =>
