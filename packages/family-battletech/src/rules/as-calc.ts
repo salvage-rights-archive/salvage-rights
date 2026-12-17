@@ -20,7 +20,7 @@ export interface CalcField {
   when?: (v: CalcValues) => boolean;
 }
 
-export type CalcGroup = "attacks" | "terrain" | "artillery" | "air" | "operations";
+export type CalcGroup = "attacks" | "terrain" | "artillery" | "air" | "space" | "operations";
 
 export interface Calculator {
   id: string;
@@ -39,6 +39,7 @@ export const CALC_GROUPS: readonly { id: CalcGroup; name: string; about: string 
   { id: "terrain", name: "Terrain and buildings", about: "Movement costs, bogging down, skidding, buildings, fire, smoke and minefields." },
   { id: "artillery", name: "Artillery and support", about: "Artillery on and off the board, counter-battery fire and Battlefield Support." },
   { id: "air", name: "Aerospace", about: "Air-to-air, air-to-ground and ground-to-air attacks, bombs, landings and capital weapons." },
+  { id: "space", name: "Space combat", about: "The Companion's Capital Radar Map: movement, engagements, missiles, orbital fire, docking and jumps." },
   { id: "operations", name: "Operations", about: "Sensors, electronic warfare, drops, cargo, drones, infantry, boarding and command abilities." },
 ];
 

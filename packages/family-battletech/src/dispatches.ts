@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
     kind: "added",
+    title: "Alpha Strike: design quirks and space combat",
+    text: "The Battlefield rules page now covers what only the Alpha Strike Companion prints. Design quirks have their costs, their effects and the rolls they ask for; augmented warriors and lance movement are there too. A new Space combat group handles the Capital Radar Map: sector movement and fuel, who controls an engagement, capital attacks, long-range missiles, orbital fire, docking and hyperspace jumps. They are optional rules, so they show from Advanced up.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
     title: "Alpha Strike: the rest of the battlefield rules",
     text: "A new Battlefield rules page works out what the to-hit calculator could not: alternate munitions, special armor, terrain costs, bogging down, skidding, buildings, fire and minefields, artillery on and off the table, Battlefield Support, bombs, dogfights, landings, drops, cargo, boarding, drones and more, with every command ability in short words. Answer its questions, roll or press Roll, and read the result with its page. The optional rules show from Advanced up.",
   },
