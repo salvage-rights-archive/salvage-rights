@@ -65,7 +65,7 @@ export const TRANSFORMABLE_CLASSES: Readonly<Record<TransformableClassId, Transf
     name: "Rotor-wing vehicle",
     modes: ["VTOL mode", "WiGE mode"],
     summary:
-      "Separate VTOL and WiGE cards. Change mode only on the ground: a full turn with no Move and no attack, using the old mode, ending in the new mode in the same spot and facing. Carry over damage and critical results; rotor hits apply only in VTOL mode, and a destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift locks the mode. A critical hit during a change fails it; a gear hit jams the current mode.",
+      "Separate VTOL and WiGE cards. Change mode only on the ground: a full turn with no Move and no attack, using the old mode, ending in the new mode in the same spot and facing. Carry over damage and critical results; rotor hits apply only in VTOL mode, and a destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift grounds it in either mode and locks the mode until repaired. A critical hit during a change fails it; a gear hit jams the current mode.",
   },
   "tripod-vehicle": {
     name: "Tripod vehicle",

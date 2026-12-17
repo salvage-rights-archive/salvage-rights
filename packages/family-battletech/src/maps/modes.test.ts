@@ -86,6 +86,20 @@ describe("starting a mode change", () => {
     const tripod = testMech({ modes: { sheets: [mechMode, trackMode], now: "'Mech mode" } });
     expect(modeChangeProblem(withHits(tripod, "CT", 3), "Tracked mode")).toBeNull();
   });
+
+  it("locks a rotor-wing vehicle in its mode once its rotor, which is also its wing, is destroyed", () => {
+    const wigeMode: ModeSheet = { name: "WiGE mode", role: "vehicle", move: 6, vehicle: { motive: "wige", fusion: true, cruise: 6 } };
+    const box = { armor: 5, structure: 3 };
+    const rotorWing = (rot: { armor: number; structure: number }): BoardUnit => ({
+      ...testMech({ id: "b", name: "Bartizan BTZ-1", modes: { sheets: [vtolMode, wigeMode], now: "VTOL mode" } }),
+      role: "vtol",
+      vehicle: { motive: "vtol", fusion: true, cruise: 8 },
+      locations: { f: box, l: box, r: box, b: box, rot },
+    });
+    expect(modeChangeProblem(rotorWing({ armor: 2, structure: 3 }), "WiGE mode")).toBeNull();
+    expect(modeChangeProblem(rotorWing({ armor: 0, structure: 0 }), "WiGE mode")).toMatch(/wing it folds into/);
+    expect(modeChangeProblem(rotorWing({ armor: 0, structure: 0 }))).toMatch(/locked in its mode/);
+  });
 });
 
 describe("the End Phase of a change", () => {
