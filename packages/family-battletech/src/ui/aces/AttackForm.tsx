@@ -17,6 +17,7 @@ import {
   combatOf,
   heatAfterAttack,
   heatAt,
+  physicalBlock,
   indirectDamage,
   isMissileAttacker,
   minimalDelivers,
@@ -264,7 +265,8 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
   const usingRear = kind === "weapon" && rearAvailable && rearAttack;
   const heats = tracksHeat(attacker.card);
   const maxOv = currentOv(attacker.play, attacker.card);
-  const usable = target !== undefined && (physical || (Number.isFinite(distance) && distance >= 0));
+  const blockedWhy = physical && target !== undefined ? physicalBlock(attacker, target, kind) : null;
+  const usable = target !== undefined && blockedWhy === null && (physical || (Number.isFinite(distance) && distance >= 0));
   const flags: AsAttackFlag[] = [
     ...terrain,
     ...(usingRear ? (["rear"] as const) : []),
@@ -311,6 +313,7 @@ export function ManualAttack({ game, attacker, apply, onCancel }: { game: AcesGa
               ))}
             </select>
           </div>
+          {blockedWhy !== null && <p className="bt-problem" role="alert">{blockedWhy}</p>}
           {!physical && (
             <div className="bt-field">
               <label htmlFor="atk-distance">Distance to the target, in inches (base to base)</label>

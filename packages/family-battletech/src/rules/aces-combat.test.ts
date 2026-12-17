@@ -27,6 +27,7 @@ import {
   minimalDelivers,
   finishGame,
   nextTurn,
+  physicalBlock,
   physicalHit,
   previewEnd,
   recordAttack,
@@ -316,5 +317,24 @@ describe("mechanized battle armor riding a target (ASCE p. 49)", () => {
   it("an area-effect hit is not split", () => {
     const game = shoot(riding(), { riderRoll: 6, areaEffect: true });
     expect([find(game, "a1").play.staged, find(game, "a2").play.staged]).toEqual([[{ damage: 3 }], []]);
+  });
+});
+
+describe("limits on physical attacks (ASCE pp. 45-47)", () => {
+  const find = (game: AcesGame, id: string) => [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === id)!;
+  const moved = (game: AcesGame, id: string): AcesGame => mapUnit(game, id, (u) => ({ ...u, play: { ...u.play, moved: { mode: "ground", tmm: 2 } } }));
+
+  it("a Charge or Death from Above needs a target that has moved, and Death from Above needs jump jets", () => {
+    const game = newGame();
+    expect(physicalBlock(find(game, "p1"), find(game, "a1"), "charge")).toMatch(/finished its move/);
+    expect(physicalBlock(find(game, "p1"), find(moved(game, "a1"), "a1"), "charge")).toBeNull();
+    expect(physicalBlock(find(game, "p1"), find(moved(game, "a1"), "a1"), "dfa")).toMatch(/jumping Move/);
+    expect(physicalBlock(find(game, "p1"), find(game, "a1"), "standard")).toBeNull();
+  });
+
+  it("no physical attack by a unit in the air, and no Anti-'Mech attack on one", () => {
+    const game = mapUnit(newGame(), "p1", (u) => ({ ...u, card: { ...u.card, type: "CV", move: [{ inches: 10, mode: "v" }] } }));
+    expect(physicalBlock(find(game, "p1"), find(game, "a1"), "standard")).toMatch(/VTOL, WiGE or aerospace/);
+    expect(physicalBlock(find(game, "a1"), find(game, "p1"), "anti-mech")).toMatch(/landed/);
   });
 });

@@ -15,7 +15,7 @@
 // - Emplacements, artillery and Battlefield Support cards attack after the units (pp. 20-21); they are not run here.
 // - Heat is worked out with the damage: crippled never depends on heat, so the order of steps 2 and 3 changes nothing.
 import { carryDamage } from "./as-table";
-import { AS_PHYSICAL_TYPES, AS_HIT_LIMITS, AS_HEAT, asceCite } from "../data/alpha-strike";
+import { AS_PHYSICAL_TYPES, AS_HIT_LIMITS, AS_HEAT, AS_UNIT_TYPES, asceCite } from "../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { cycle, mulberry32, nextCombat, reveal } from "./aces-deck";
 import type { Activatable, Pick as NextUnit } from "./aces-deck";
@@ -26,7 +26,7 @@ import { attackerMoveOf, damageAt, emptySheet, specialValue, targetMoveOf } from
 import type { CombatContext, StrategyContext, StrategyDecision, TableUnit } from "./aces-resolve";
 import { addLog, deckCards, forceOf, isAlly, logLine, otherForce, toTable, topCard, turnStateOf, withTurnState, currentCommand } from "./aces-turn";
 import type { TurnRecords } from "./aces-turn";
-import { applyEndPhase, canFly, crippled, currentIf, currentSpecials, currentRear, escape, isAirborne, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
+import { applyEndPhase, canFly, crippled, isImmobile, currentIf, currentSpecials, currentRear, escape, isAirborne, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
 import type { PlayEvent, RollKind } from "./as-play";
 import { cardAttackFlags, mimeticOf, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
@@ -329,6 +329,20 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
     targetLarge: isLarge(target.card),
     attackerLarge: isLarge(attacker.card),
   });
+}
+
+/**
+ * Why this physical attack cannot be made, or null (ASCE pp. 45-47): no physical attack after VTOL, WiGE or aerospace movement;
+ * a Charge or Death from Above only against a target that has finished its move, and a Death from Above only with jumping Move;
+ * an Anti-'Mech attack never against a VTOL or WiGE in the air. Base-to-base contact the players judge.
+ */
+export function physicalBlock(attacker: Pick<GameUnit, "card" | "play">, target: Pick<GameUnit, "card" | "play">, kind: AsPhysicalType): string | null {
+  const aero = AS_UNIT_TYPES.some((t) => t.code === attacker.card.type && t.aerospace);
+  if (aero || (canFly(attacker.card) && isAirborne(attacker.play, attacker.card))) return "A unit that used VTOL, WiGE or aerospace movement this turn makes no physical attack (ASCE p. 45).";
+  if ((kind === "charge" || kind === "dfa") && target.play.moved === null && !isImmobile(target.play, target.card, "aces")) return "A Charge or Death from Above is only against a target that has finished its move (ASCE p. 46).";
+  if (kind === "dfa" && !attacker.card.move.some((m) => m.mode === "j" && m.inches > 0)) return "Death from Above needs jumping Move (ASCE p. 46).";
+  if (kind === "anti-mech" && canFly(target.card) && isAirborne(target.play, target.card)) return "A VTOL or WiGE can only be attacked by infantry when it has landed (ASCE p. 47).";
+  return null;
 }
 
 /** What a hit by a physical attack deals, and what a Charge or Death from Above costs the attacker (ASCE p. 46). */
