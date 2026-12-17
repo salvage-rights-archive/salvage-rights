@@ -100,7 +100,7 @@ export interface WeaponPlace {
   rear?: boolean;
 }
 
-const LEGS = new Set(["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"]);
+const LEGS = new Set(["LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"]);
 const MECH_PLACES = new Set(["HD", "CT", "LT", "RT", "LA", "RA", ...LEGS]);
 
 /**
@@ -126,13 +126,18 @@ function vehicleModeArcs(role: BoardUnit["role"], weapon: WeaponPlace, where: st
  * allowed before; a vehicle's arcs use the same 60/120 degree lines as a 'Mech's.
  */
 export function weaponArcs(
-  shooter: Pick<BoardUnit, "role" | "armsFlipped">,
+  shooter: Pick<BoardUnit, "role" | "armsFlipped"> & { body?: BoardUnit["body"] },
   weapon: WeaponPlace,
 ): { arcs: readonly ShotArc[]; turns: "torso" | "feet" | "turret" | "none" } {
   if (shooter.role === "infantry") return { arcs: ["front", "left", "right", "rear"], turns: "none" };
   const where = weapon.location;
   if (shooter.role === "mech") {
     if (where === undefined) return { arcs: ["front", "left", "right"], turns: "torso" };
+    // A hexapod's leg weapons (data/hexapod.ts, rule O): the front legs fire forward, the rear legs rearward, the middle legs as marked.
+    if (shooter.body === "hexapod") {
+      if (where === "FLL" || where === "FRL") return { arcs: ["front"], turns: "feet" };
+      if (where === "RLL" || where === "RRL") return { arcs: ["rear"], turns: "feet" };
+    }
     const legs = LEGS.has(where);
     if (weapon.rear === true) return { arcs: ["rear"], turns: legs ? "feet" : "torso" };
     if (where === "LA" || where === "RA") {

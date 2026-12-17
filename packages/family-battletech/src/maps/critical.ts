@@ -85,7 +85,7 @@ export function fixedKind(label: string): SlotKind {
 }
 
 const TORSOS = new Set(["CT", "LT", "RT"]);
-export const LEG_CODES = ["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"] as const;
+export const LEG_CODES = ["LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"] as const;
 const LEG_SET = new Set<string>(LEG_CODES);
 
 /** True when a location's internal structure is gone. A unit without locations has none destroyed. */
@@ -187,11 +187,13 @@ const WORDS: Record<string, string> = {
   CL: "center leg",
   FLL: "front left leg",
   FRL: "front right leg",
+  MLL: "middle left leg",
+  MRL: "middle right leg",
   RLL: "rear left leg",
   RRL: "rear right leg",
 };
 
-const INWARD: Record<string, string> = { LA: "LT", LL: "LT", FLL: "LT", RLL: "LT", RA: "RT", RL: "RT", FRL: "RT", RRL: "RT", CL: "CT", LT: "CT", RT: "CT" };
+const INWARD: Record<string, string> = { LA: "LT", LL: "LT", FLL: "LT", MLL: "LT", RLL: "LT", RA: "RT", RL: "RT", FRL: "RT", MRL: "RT", RRL: "RT", CL: "CT", LT: "CT", RT: "CT" };
 
 /** True when the slot can take a critical hit now. */
 const hittable = (slot: CritSlot): boolean => slot.kind !== "none" && slot.hit !== true;

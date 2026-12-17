@@ -106,6 +106,8 @@ export const SHEET_COLUMNS: Record<string, LocationCode[][]> = {
   quad: [["FLL", "LT", "RLL"], ["HD", "CT"], ["FRL", "RT", "RRL"]],
   // A tripod has too much for three columns of a page, so its three legs stand together in a fourth.
   tripod: [["LA", "LT"], ["HD", "CT"], ["RA", "RT"], ["LL", "CL", "RL"]],
+  // The fan-made hexapod is laid out as a quad, with its middle legs in a fourth column.
+  hexapod: [["FLL", "LT", "RLL"], ["HD", "CT"], ["FRL", "RT", "RRL"], ["MLL", "MRL"]],
 };
 
 /** The manufacturer each engine rating is listed under on the Fourth Edition's Fusion Engine Table (r.p41), which prints a manufacturer column the

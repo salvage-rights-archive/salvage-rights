@@ -312,6 +312,52 @@
   margin: var(--sr-space-3) 0 0;
 }
 
+// A Solaris7 thread in full: each post as posted, its spacing kept.
+.ft-thread {
+  max-width: 70rem;
+  margin: var(--sr-space-3) 0;
+
+  &__post {
+    margin-top: var(--sr-space-3);
+    padding-top: var(--sr-space-2);
+    border-top: var(--sr-border) solid var(--sr-line);
+
+    p {
+      margin: 0 0 var(--sr-space-1);
+      white-space: pre-wrap;
+    }
+  }
+
+  &__by {
+    font-weight: 700;
+  }
+}
+
+// The team's write-up of a fan rule, after the thread it comes from.
+.ft-house-rule {
+  max-width: 70rem;
+  margin: var(--sr-space-4) 0 0;
+  padding-top: var(--sr-space-2);
+  border-top: var(--sr-border) solid var(--sr-line);
+}
+
+.ft-rules {
+  margin: var(--sr-space-2) 0 0;
+
+  dt {
+    font-weight: 700;
+    margin-top: var(--sr-space-2);
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  &__ours {
+    font-style: italic;
+  }
+}
+
 .ft-post {
   margin-top: var(--sr-space-4);
   padding-top: var(--sr-space-2);

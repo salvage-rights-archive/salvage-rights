@@ -42,6 +42,7 @@ import { convertMovementHeat, finalAbilityDamage, heatModifiedDamage } from "./a
 import type { Finding, HeatRange, HeatState, MechConversion, RangeSet, Step, Working, WeaponLine } from "./as-convert";
 import { formatDamage, formatSpecial, parseSpecials } from "./as-unit";
 import { CONVERSION_WORKING, hasConversionGear } from "./as-convert-transformable";
+import { AS_HEXAPOD } from "../data/hexapod";
 import type { AsDamage, AsSpecial } from "./as-unit";
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
@@ -114,6 +115,7 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
     findings.push({ code: "superheavy-lg", part: "superheavy 'Mech", message: "The Companion errata (v1.6) removes the asterisk that gave a superheavy 'Mech the LG special, but Alpha Strike: Commander's Edition still shows one as Size 4 with LG and the errata says the Commander's Edition wins a contradiction, so we keep LG.", cite: LARGE.cite });
   }
   if (record.omni !== undefined) add(make("OMNI"), "an OmniMech configuration", OMNI_CITE);
+  if (record.configuration === "hexapod") add({ code: AS_HEXAPOD.code, values: [], raw: AS_HEXAPOD.code }, AS_HEXAPOD.because, AS_HEXAPOD.cite);
   if (industrial && hasAny(INDUSTRIAL_ENV.seal)) {
     add(make("SEAL"), "environmental sealing", INDUSTRIAL_ENV.cite);
     if (INDUSTRIAL_ENV.soaEngines.includes(record.chassis.engine.type)) add(make("SOA"), "sealing and a fusion, fission or fuel cell engine", INDUSTRIAL_ENV.soa);

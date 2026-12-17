@@ -215,7 +215,7 @@ export function mordelQuad(): Json {
 export function mordelOdd(): Json {
   return mordelUnit({
     name_parts: { name: "Test Oddity", alternate_name: null, model: "TO-X" },
-    configuration: "Hexapod",
+    configuration: "Octopod",
     year: null,
     myomer: null,
     locations: armorFor([["H", 9, null], ["CT", 14, 4], ["LT", 10, 3], ["RT", 10, 3], ["LA", 8, null], ["RA", 8, null], ["LL", 6, null], ["RL", 5, null], ["CL", 6, null]]),

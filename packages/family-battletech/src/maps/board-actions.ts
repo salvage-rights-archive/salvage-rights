@@ -19,7 +19,7 @@ import { rulesFor } from "./play-options-registry";
 import { readSelection, type PlayOptionSelection, type PlayRules } from "./play-options";
 import { endTurn, initiativeLine, rollInitiative, startTurn, type BoardTurn } from "./turn";
 import { startModeChange } from "./modes";
-import { addUnit, flipArms, flipProblem, normaliseFacing, placementProblem, rotateTurret, turnUnit, twistUnit, unitAt, withoutUnit, type BoardUnit, type Facing } from "./units";
+import { addUnit, armlessBody, flipArms, flipProblem, normaliseFacing, placementProblem, rotateTurret, turnUnit, twistUnit, unitAt, withoutUnit, type BoardUnit, type Facing } from "./units";
 
 export type Hex = HexCoord;
 
@@ -94,19 +94,23 @@ function move({ map, units, turn, rules }: Play, walker: BoardUnit, to: Hex, jum
  */
 function stand({ map, units, turn, rules }: Play, held: BoardUnit): Played {
   const left = remaining(held, rules);
+  // A hexapod stands for no MP (data/hexapod.ts, rule B).
+  const hexapod = held.body === "hexapod";
+  const standCost = hexapod ? 0 : 2;
   const problem =
     stuckProblem(held) ??
     groundedBy(held, rules) ??
     (held.prone !== true ? `${held.name} is not prone.` : null) ??
     (gyroState(held).destroyed ? `${held.name} has lost its gyro and cannot stand (p. 126).` : null) ??
     (held.jumped === true ? `${held.name} jumped this turn, and a unit may not combine movement modes (p. 53).` : null) ??
-    (left < 2 ? `Standing up costs 2 MP (p. 50); ${held.name} has ${String(left)} left.` : null);
+    (left < standCost ? `Standing up costs 2 MP (p. 50); ${held.name} has ${String(left)} left.` : null);
   if (problem !== null) return { error: problem };
-  const paid: BoardUnit = { ...held, spent: held.spent + 2, ...(held.role === "mech" ? { heatBuilt: (held.heatBuilt ?? 0) + 1 } : {}) };
+  const paid: BoardUnit = { ...held, spent: held.spent + standCost, ...(held.role === "mech" ? { heatBuilt: (held.heatBuilt ?? 0) + 1 } : {}) };
   const up: BoardUnit = { ...paid, prone: false };
   // A four-legged 'Mech stands without a roll only while it has all four legs (p. 122).
-  const legLost = legsOf(held).some((code) => legState(held, code).destroyed);
-  if (held.body === "quad" && !legLost) return { units: replaced(units, held, up), lines: [`${held.name} stands up (2 MP, p. 50).`] };
+  const lostLegs = legsOf(held).filter((code) => legState(held, code).destroyed).length;
+  if (held.body === "quad" && lostLegs === 0) return { units: replaced(units, held, up), lines: [`${held.name} stands up (2 MP, p. 50).`] };
+  if (hexapod && lostLegs < 2) return { units: replaced(units, held, up), lines: [`${held.name} stands up at no MP cost (6 Legged mechs, rule B).`] };
   const check = pilotingRoll(paid, turn.seed, "stand");
   if (check.passed) return { units: replaced(units, held, up), turn: { ...turn, seed: check.seed }, lines: [check.line] };
   const dropped = fall({ ...paid, prone: true }, check.seed, 0, inWater(map, held));
@@ -135,7 +139,7 @@ function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | 
     }
     case "twist":
       if (held.role !== "mech") return { error: `${held.name} has no torso to twist.` };
-      if (held.body === "quad" || held.prone === true) return { error: `${held.name} cannot twist its torso (pp. 98-99).` };
+      if (armlessBody(held.body) || held.prone === true) return { error: `${held.name} cannot twist its torso (pp. 98-99).` };
       return { units: twistUnit(units, column, row, order.value) };
     case "turret":
       if (held.turret === undefined) return { error: `${held.name} has no turret.` };

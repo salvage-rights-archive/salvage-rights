@@ -243,7 +243,7 @@ describe("the paper doll", () => {
   });
 
   it("draws no doll for a configuration with no layout", () => {
-    expect(dollUnitFromRecord(quadRecord({ configuration: "hexapod" }))).toBeUndefined();
+    expect(dollUnitFromRecord(quadRecord({ configuration: "octopod" }))).toBeUndefined();
   });
 
   it("draws a tripod record with its center leg, which has the structure of the other legs", () => {

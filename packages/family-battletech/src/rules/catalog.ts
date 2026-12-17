@@ -171,6 +171,12 @@ export interface EquipmentRow {
 /** How many separate mounts the book requires of the row on a configuration, or undefined when it is not a fixed-count item. */
 export function mountsRequired(row: EquipmentRow, configuration: string): number | undefined {
   if (configuration === "quad" || configuration === "quadvee") return row.perMechQuad ?? row.perMech;
+  // A hexapod takes a quad's rule, and an item that goes once in each of a quad's four legs goes in all six (data/hexapod.ts).
+  if (configuration === "hexapod") {
+    const quad = row.perMechQuad ?? row.perMech;
+    const legs = row.locationsQuad ?? row.locations;
+    return quad === 4 && legs?.length === 4 && ["FLL", "FRL", "RLL", "RRL"].every((l) => legs.includes(l as LocationCode)) ? 6 : quad;
+  }
   // An item that goes once in each leg (tracks, talons) goes in all three legs of a tripod: the same reading of IO:AE printed p.159 as locationsFor below,
   // where the center leg takes what both side legs take.
   if (configuration === "tripod" && row.perMech === 2 && row.locations?.length === 2 && row.locations.includes("LL") && row.locations.includes("RL")) return 3;
@@ -185,6 +191,13 @@ export const podMountable = (row: Pick<EquipmentRow, "pod">): boolean => row.pod
  * mounts equipment as a 'Mech of equal weight does (IO:AE printed p.159), so its center leg is allowed wherever the side legs both are. */
 export function locationsFor(row: EquipmentRow, configuration: string): LocationCode[] | undefined {
   if (configuration === "quad" || configuration === "quadvee") return row.locationsQuad ?? row.locations;
+  // A hexapod mounts as a quad does, and its middle legs take whatever the quad's legs both take (data/hexapod.ts).
+  if (configuration === "hexapod") {
+    const quad = row.locationsQuad ?? row.locations;
+    if (quad === undefined) return undefined;
+    const extra: LocationCode[] = (quad.includes("FLL") && quad.includes("FRL")) || (quad.includes("RLL") && quad.includes("RRL")) ? ["MLL", "MRL"] : [];
+    return [...quad, ...extra.filter((l) => !quad.includes(l))];
+  }
   const listed = row.locations;
   return configuration === "tripod" && listed?.includes("LL") && listed.includes("RL") ? [...listed, "CL"] : listed;
 }
@@ -478,11 +491,11 @@ const DASH = "—";
 /** The longest range of artillery as the sheet prints it, in the place of the range bands. */
 export const mapsheetsText = (mapsheets: number): string => `Max ${String(mapsheets)} ${mapsheets === 1 ? "mapsheet" : "mapsheets"}`;
 const BIPED_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL", "CL"];
-const QUAD_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "FLL", "FRL", "RLL", "RRL"];
+const QUAD_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"];
 
 /** Position of a location in record-sheet order for the record's configuration; codes outside it sort after the rest. */
 function locationRank(record: MechRecord, location: LocationCode | null): number {
-  const order = bodyOf(record.configuration) === "quad" ? QUAD_ORDER : BIPED_ORDER;
+  const order = bodyOf(record.configuration) === "quad" || record.configuration === "hexapod" ? QUAD_ORDER : BIPED_ORDER;
   if (location === null) return order.length + 1;
   const at = order.indexOf(location);
   return at === -1 ? order.length : at;

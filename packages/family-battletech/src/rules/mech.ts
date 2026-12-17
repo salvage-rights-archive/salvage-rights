@@ -35,7 +35,8 @@ import { levelThreeFor, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { OmniLinkCore } from "./omni-core";
 
-export type LocationCode = "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL" | "CL" | "FLL" | "FRL" | "RLL" | "RRL";
+// MLL and MRL are the middle legs of the fan-made hexapod (Thunder's six-legged 'Mech, rules/hexapod.ts).
+export type LocationCode = "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL" | "CL" | "FLL" | "FRL" | "MLL" | "MRL" | "RLL" | "RRL";
 export const LOCATION_NAMES: Record<LocationCode, string> = {
   HD: "Head",
   CT: "Center Torso",
@@ -48,6 +49,8 @@ export const LOCATION_NAMES: Record<LocationCode, string> = {
   CL: "Center Leg",
   FLL: "Front Left Leg",
   FRL: "Front Right Leg",
+  MLL: "Middle Left Leg",
+  MRL: "Middle Right Leg",
   RLL: "Rear Left Leg",
   RRL: "Rear Right Leg",
 };
@@ -819,9 +822,11 @@ export function structurePoints(record: MechRecord): Partial<Record<LocationCode
   const points: Partial<Record<LocationCode, number>> = { HD: superheavyOf(record) ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points, CT: row.ct, LT: row.side, RT: row.side };
   // Every limb of a configuration we lay out: the arms take the arm column, every leg the leg column. A tripod's third leg has
   // the same points as its other two (IO:AE printed p.159).
-  for (const loc of Object.keys(configurationOf(record.configuration)?.size ?? {}) as LocationCode[]) {
+  // A hexapod's six legs each have an arm's points (data/hexapod.ts, Thunder's rule E).
+  const config = configurationOf(record.configuration);
+  for (const loc of Object.keys(config?.size ?? {}) as LocationCode[]) {
     if (armless && (loc === "LA" || loc === "RA")) continue;
-    if (!(loc in points)) points[loc] = loc === "LA" || loc === "RA" ? row.arm : row.leg;
+    if (!(loc in points)) points[loc] = loc === "LA" || loc === "RA" || config?.legStructure === "arm" ? row.arm : row.leg;
   }
   // A FrankenMech keeps the structure of each location's donor, so its armor limit follows the donor (Campaign Operations p.213).
   if (record.frankenmech?.donors) {

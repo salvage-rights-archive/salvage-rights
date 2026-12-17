@@ -1,7 +1,14 @@
 // The entries on the Archaeology-TRO pages: a fact list, a catalog row, an armor mapping and a saved Solaris7 work.
-import { Fragment } from "react";
+import { Fragment, type ComponentType } from "react";
 import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
 import type { Solaris7Work } from "../../data/solaris7-bays";
+import { threadOf } from "../../data/solaris7-threads";
+import HexapodRules from "./HexapodRules";
+
+/** The team's write-up that goes with a work, where we built its rules into the app: by `author/work id`. */
+const HOUSE_RULES: Readonly<Record<string, ComponentType>> = {
+  "Thunder/6-legged-mechs": HexapodRules,
+};
 import type { EquipmentRow } from "../../rules/catalog";
 
 const KINDS: Readonly<Record<EquipmentRow["kind"], string>> = {
@@ -86,7 +93,9 @@ export function ArmorEntry({ armor }: { armor: ArchaeologyArmorMapping }) {
   );
 }
 
-export function Solaris7WorkEntry({ work }: { work: Solaris7Work }) {
+export function Solaris7WorkEntry({ work, author }: { work: Solaris7Work; author?: string }) {
+  const thread = author === undefined ? undefined : threadOf(author, work.id);
+  const HouseRule = author === undefined ? undefined : HOUSE_RULES[`${author}/${work.id}`];
   return (
     <details className="ft-entry ft-bay-work">
       <summary>
@@ -112,6 +121,20 @@ export function Solaris7WorkEntry({ work }: { work: Solaris7Work }) {
             Original thread
           </a>
         </p>
+        {thread !== undefined && (
+          <section className="ft-thread" aria-label={`${work.title}, the thread in full`}>
+            <h4>The thread in full, as posted</h4>
+            {thread.map((post, i) => (
+              <article key={`${post.author}-${String(i)}`} className="ft-thread__post">
+                <p className="ft-thread__by">{`${post.author}, ${post.posted}${i === 0 ? "" : " (comment)"}`}</p>
+                {post.text.map((line, j) => (
+                  <p key={j}>{line}</p>
+                ))}
+              </article>
+            ))}
+          </section>
+        )}
+        {HouseRule !== undefined && <HouseRule />}
       </div>
     </details>
   );

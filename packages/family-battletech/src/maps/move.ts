@@ -225,13 +225,16 @@ export function stepCost(map: MapFile, units: readonly BoardUnit[], unit: BoardU
   // A vessel or surface craft rides the water's surface, so the depth is no level change for it.
   const levelAt = water === "naval" || water === "surface" ? surfaceLevel : levelOf;
   const change = Math.abs(levelAt(map, to) - levelAt(map, from));
-  const most = unit.role === "mech" ? 2 : 1;
+  // A hexapod changes up to 3 levels a hex, each change 1 MP cheaper (data/hexapod.ts, rule C).
+  const hexapod = unit.role === "mech" && unit.body === "hexapod";
+  const most = hexapod ? 3 : unit.role === "mech" ? 2 : 1;
   if (change > most) {
     return { ok: false, problem: `That hex is ${String(change)} levels away; ${unit.name} may change at most ${String(most)} level${most === 1 ? "" : "s"} a hex (p. 48).` };
   }
   const turned = turnSides(unit.facing, facing);
   const base = afloat ? 1 : Math.max(1, ground.cost);
-  const cost = stepCostWith({ unit, ground, kind: held.kind, climb: change, turned, cost: base + change + turned }, rules);
+  const climb = hexapod ? Math.max(0, change - 1) : change;
+  const cost = stepCostWith({ unit, ground, kind: held.kind, climb, turned, cost: base + climb + turned }, rules);
   const left = remaining(unit, rules);
   if (cost > left) {
     return { ok: false, problem: `That move costs ${String(cost)} movement points; ${unit.name} has ${String(left)} left.` };

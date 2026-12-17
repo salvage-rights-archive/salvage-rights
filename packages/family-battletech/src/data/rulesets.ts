@@ -4,7 +4,7 @@
 // caller that passes no edition gets Classic's answer. No equipment lives here: which catalog rows, chassis parts and body types
 // a game offers is the `games` field on those rows (absent means Classic only), and the few Gothic values that differ from a
 // catalog row are the sparse overlay in data/equipment/gothic.ts (gothic-design s.2, s.2.1). Plain data and small lookups.
-import { MECH_TYPES, PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } from "./chassis";
+import { MECH_TYPES, PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, SHEET, partFacts } from "./chassis";
 import type { RulesLevel } from "./chassis";
 import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
 import type { Apocryphal, WalkStep } from "./apocryphal";
@@ -401,7 +401,9 @@ export const partOffered = (kind: string, key: string, editionId: string | undef
   const only = partFacts(kind, key)?.onlyEditions;
   // The part twin of the apocryphal offer: an older book's option, body or engine, at Licensed non-canon.
   if (apocryphalAt(`${kind}:${key}`, editionId, level) !== undefined) return true;
-  return (partListed(kind, key, ruleset) || listsOpen(ruleset, level)) && onlyEditionsAllow(only, editionId);
+  // A Fan-made part or body (the hexapod) goes to every edition at the Fan-made level (owner ruling 13, 2026-12-03).
+  const rowLevel = kind === "configuration" ? (Object.hasOwn(SHEET.configurations, key) ? (SHEET.configurations as Record<string, { rulesLevel: RulesLevel }>)[key]?.rulesLevel : undefined) : partFacts(kind, key)?.rulesLevel;
+  return (partListed(kind, key, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(rowLevel, ruleset, level)) && onlyEditionsAllow(only, editionId);
 };
 
 /** Whether a row may be offered in the game to a unit at `level`: it is on the game's list, or the lists are open at that level. */

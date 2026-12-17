@@ -31,12 +31,15 @@ export type UnitRole = "mech" | "vehicle" | "vtol" | "artillery" | "infantry";
 /** A 'Mech's weight class, in the Classic ranges: light to 35 tons, medium to 55, heavy to 75, assault above that. */
 export type WeightClass = "light" | "medium" | "heavy" | "assault";
 
-/** The four bodies a 'Mech may have. A LAM is a 'Mech that changes into a fighter. */
-export type MechBody = "biped" | "quad" | "tripod" | "lam";
+/** The bodies a 'Mech may have. A LAM is a 'Mech that changes into a fighter; a hexapod is the fan-made six-legged 'Mech (data/hexapod.ts). */
+export type MechBody = "biped" | "quad" | "tripod" | "lam" | "hexapod";
 
 export const ROLES: readonly UnitRole[] = ["mech", "vehicle", "vtol", "artillery", "infantry"];
 export const WEIGHT_CLASSES: readonly WeightClass[] = ["light", "medium", "heavy", "assault"];
-export const BODIES: readonly MechBody[] = ["biped", "quad", "tripod", "lam"];
+export const BODIES: readonly MechBody[] = ["biped", "quad", "tripod", "lam", "hexapod"];
+
+/** True for a body with no arms and no torso twist: a quad, and the hexapod, which plays as one where its own rules say nothing. */
+export const armlessBody = (body: MechBody | undefined): boolean => body === "quad" || body === "hexapod";
 
 export interface BoardUnit {
   /** The saved unit's id, so the page can point back at the library. */
@@ -260,6 +263,7 @@ export const weightRank = (weight: WeightClass | undefined): number => (weight =
 /** The body a record names, read from its configuration words. Anything else is a two-legged 'Mech. */
 export function bodyOf(configuration: string | undefined): MechBody {
   const word = (configuration ?? "").toLowerCase();
+  if (word.includes("hexapod") || word.includes("six-legged")) return "hexapod";
   if (word.includes("quad")) return "quad";
   if (word.includes("tripod")) return "tripod";
   if (word.includes("lam") || word.includes("land-air")) return "lam";
@@ -346,7 +350,7 @@ export function turnUnit(units: readonly BoardUnit[], column: number, row: numbe
 export function twistUnit(units: readonly BoardUnit[], column: number, row: number, side: -1 | 0 | 1): BoardUnit[] {
   return units.map((unit) => {
     if (unit.column !== column || unit.row !== row) return unit;
-    if (unit.body === "quad" || unit.prone === true) return unit;
+    if (armlessBody(unit.body) || unit.prone === true) return unit;
     // A twist and a flipped arm cannot be held at once (p. 106): the twist puts the arms back.
     return { ...unit, twist: side, ...(side === 0 ? {} : { armsFlipped: false }) };
   });
@@ -354,7 +358,7 @@ export function twistUnit(units: readonly BoardUnit[], column: number, row: numb
 
 /** Why a unit may not flip its arms, in a sentence, or null when it may (p. 106). */
 export function flipProblem(unit: BoardUnit): string | null {
-  if (unit.role !== "mech" || unit.body === "quad") return `${unit.name} has no arms to flip.`;
+  if (unit.role !== "mech" || armlessBody(unit.body)) return `${unit.name} has no arms to flip.`;
   if (unit.prone === true) return `${unit.name} is prone, and a prone 'Mech cannot flip its arms (p. 106).`;
   if (unit.canFlip !== true) {
     return `${unit.name} cannot flip its arms: only a 'Mech built without hand and lower arm actuators in both arms, with no weapon split between torso and arm, may (p. 106).`;
@@ -484,7 +488,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   const heat = value.heat;
   if (typeof heat === "number" && Number.isFinite(heat) && heat >= 0) unit.heat = heat;
   const twist = value.twist;
-  if ((twist === -1 || twist === 1) && unit.body !== "quad") unit.twist = twist;
+  if ((twist === -1 || twist === 1) && !armlessBody(unit.body)) unit.twist = twist;
   if (value.prone === true) unit.prone = true;
   if (value.jumped === true) unit.jumped = true;
   if (value.armsFlipped === true && unit.role === "mech") unit.armsFlipped = true;

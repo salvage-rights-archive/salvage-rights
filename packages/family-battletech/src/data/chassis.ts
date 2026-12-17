@@ -11,6 +11,7 @@ import type { LocationCode } from "../rules/mech";
 import type { EditionLamMode, EditionLamTable, LamMovement } from "./master-rules";
 import { IO_AE_LAM_TABLES } from "./lam-tables";
 import { PLEIADES_PILOT_SUIT } from "./pleiades-books";
+import { HEXAPOD_CITE } from "./hexapod";
 import type { GameId } from "./rulesets";
 import type { UnitId } from "./units";
 
@@ -19,7 +20,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}`;
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao" | `BattleTechnology Issue ${string}` | `Pleiades Mechworks: ${string}` | `Solaris7: ${string}`;
   page: number;
 }
 export type Checked = "page" | "text";
@@ -747,7 +748,7 @@ export interface ArmorType extends PartFacts {
   slots: number;
   /** Changes to the 'Mech's movement points while it wears this armor (hardened armor: 1 less Running MP). */
   movement?: { run: number };
-  slotsIn?: { biped: Spread; quad: Spread; tripod: Spread }; // slots per location, where the type has to go in particular places
+  slotsIn?: { biped: Spread; quad: Spread; tripod: Spread; hexapod?: Spread }; // slots per location, where the type has to go in particular places
 }
 export const ARMOR: Sourced & { basePointsPerTon: number; types: Record<string, ArmorType> } = {
   cite: { book: "TechManual", page: 56 },
@@ -770,6 +771,8 @@ export const ARMOR: Sourced & { basePointsPerTon: number; types: Record<string, 
         quad: { FLL: 2, FRL: 2, RLL: 2, RRL: 2, LT: 2, RT: 2 },
         // A tripod's third leg takes its share of distributed equipment such as stealth armor (IO:AE printed p.159).
         tripod: { LA: 2, RA: 2, LL: 2, RL: 2, CL: 2, LT: 2, RT: 2 },
+        // Our reading for the fan-made hexapod: the quad's six places, so the armor keeps its 12 slots; the middle legs take none.
+        hexapod: { FLL: 2, FRL: 2, RLL: 2, RRL: 2, LT: 2, RT: 2 },
       },
     },
     "light-ferro-fibrous": { name: "Light Ferro-Fibrous", multiplier: 1.06, slots: 7, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(29) },
@@ -1320,6 +1323,8 @@ export interface ConfigurationRow {
   levelCite?: Cite; // the page that states a rules level other than standard
   construction?: Sourced; // the page that states this body type's construction changes
   structureExtra?: number;
+  /** "arm": every leg has the structure of an arm of the 'Mech's weight, not of a leg (the hexapod, data/hexapod.ts). */
+  legStructure?: "arm";
   cockpit?: string;
   size: Spread;
   fixed: Partial<Record<LocationCode, readonly string[]>>;
@@ -1391,6 +1396,20 @@ export const SHEET = {
       cockpit: "quadvee",
       size: { HD: 6, CT: 12, LT: 12, RT: 12, FLL: 6, FRL: 6, RLL: 6, RRL: 6 },
       fixed: { FLL: QUADVEE_LEG, FRL: QUADVEE_LEG, RLL: QUADVEE_LEG, RRL: QUADVEE_LEG },
+    },
+    // The hexapod: Thunder's six-legged 'Mech (Solaris7, "6 Legged mechs", 2 August 2020), formalized by the team in data/hexapod.ts. Fan-made, so every
+    // edition offers it at the Fan-made level (owner ruling 2026-12-03). A quad with a middle pair of legs: each leg 6 slots with the four leg actuators,
+    // and each leg the structure of an arm (Thunder's rule E). Standard structure weight (rule N). The post names no year; it takes the quad's.
+    hexapod: {
+      name: "Hexapod (six-legged)",
+      rulesLevel: "fan-made",
+      availability: [{ from: 2470 }],
+      prototypeYear: 2460,
+      levelCite: HEXAPOD_CITE,
+      construction: { cite: HEXAPOD_CITE, checked: "text" },
+      legStructure: "arm",
+      size: { HD: 6, CT: 12, LT: 12, RT: 12, FLL: 6, FRL: 6, MLL: 6, MRL: 6, RLL: 6, RRL: 6 },
+      fixed: { FLL: LEG, FRL: LEG, MLL: LEG, MRL: LEG, RLL: LEG, RRL: LEG },
     },
     lam: { ...LAM_ROW, name: "Land-Air 'Mech", availability: [{ from: 2688, to: 3085 }], clanAvailability: [{ from: 2688, to: 2825 }], prototypeYear: 2683 },
     "bimodal-lam": { ...LAM_ROW, name: "Bimodal Land-Air 'Mech", availability: [{ from: 2684, to: 2781 }], clanAvailability: [{ from: 2684, to: 2801 }], prototypeYear: 2680 },

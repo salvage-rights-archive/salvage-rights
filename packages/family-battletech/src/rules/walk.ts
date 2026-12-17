@@ -60,7 +60,7 @@ export interface MovementPenalty {
 export function movementPenalty(record: MechRecord, catalog: Catalog): MovementPenalty {
   const shield = shieldMovement(record, catalog);
   // Hardened armor takes a Running MP away; patchwork armor only when a leg wears it (TO:AUE p.189, note under the Patchwork Armor Table).
-  const legs = (Object.keys(configurationOf(record.configuration)?.size ?? {}) as LocationCode[]).filter((loc) => ["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"].includes(loc));
+  const legs = (Object.keys(configurationOf(record.configuration)?.size ?? {}) as LocationCode[]).filter((loc) => ["LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"].includes(loc));
   const worn = patchworkActive(record) && legs.length > 0 ? legs.map((loc) => armorTypeAt(record, loc)) : [record.chassis.armorType];
   const armor = worn.map((type) => own(ARMOR.types, type)).find((row) => row?.movement !== undefined) ?? own(ARMOR.types, worn[0] ?? record.chassis.armorType);
   const armorRun = Math.max(0, -(armor?.movement?.run ?? 0));

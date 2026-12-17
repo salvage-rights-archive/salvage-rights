@@ -85,7 +85,7 @@ const LASER_FAMILIES: Record<string, string> = {
 /** The sheet's name as read, tidied: the tails and marks that are not part of the name. */
 export function tidySheetName(name: string): string {
   return name
-    .replace(/\s+(?:HD|CT|LT|RT|LA|RA|LL|RL|FLL|FRL|RLL|RRL)(?:\s.*)?$/, "")
+    .replace(/\s+(?:HD|CT|LT|RT|LA|RA|LL|RL|FLL|FRL|MLL|MRL|RLL|RRL)(?:\s.*)?$/, "")
     .replace(/\s*\[(?:IS|Clan)\].*$/i, "")
     .replace(/\s*\((?:IS|Clan|C|R|T)\)\s*$/i, "")
     .replace(/\s{2,}.*$/, "")
