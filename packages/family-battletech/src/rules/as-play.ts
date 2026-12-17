@@ -50,6 +50,8 @@ export interface PlayState {
   autorotation?: Autorotation;
   /** Armored Components (ARM) used up: its one ignored critical hit chance has been spent (ASCE p. 76). */
   armSpent?: boolean;
+  /** Hull down: TMM +0 and +1 to be hit except from the rear, attacks cut, no movement until it leaves (ASCE p. 38). */
+  hullDown?: boolean;
 }
 
 /** The Autorotation house rule in play: on, or on with crews trained in water egress (the dunker course). */
@@ -199,6 +201,39 @@ export function attackDamage(state: PlayState, card: AsCard): AsCard["damage"] {
   return currentDamage(state, card);
 }
 
+// ---- Hull down (ASCE p. 38) ------------------------------------------------------------------------------------------------
+
+/** Move a hull down attempt costs: 2" for infantry, else 4" (a Quad or Tripod 'Mech also pays 2", which the card does not show). Leaving costs 4". */
+export const hullDownCost = (card: AsCard): number => (card.type === "BA" || card.type === "CI" ? 2 : 4);
+
+/** The 2D6 a hull down attempt needs: 7, or 5 in terrain with an extra movement cost or within 2" of an elevation change. */
+export const hullDownTarget = (assisted: boolean): number => (assisted ? 5 : 7);
+
+/** Records a hull down attempt: on the target or more the unit is hull down; it cannot move until it leaves. */
+export const tryHullDown = (state: PlayState, roll: number, assisted: boolean): PlayState => (roll >= hullDownTarget(assisted) ? { ...state, hullDown: true } : state);
+
+/** The unit leaves its hull down position (4" of Move, no roll). */
+export const leaveHullDown = (state: PlayState): PlayState => {
+  const next = { ...state };
+  delete next.hullDown;
+  return next;
+};
+
+/**
+ * What a hull down unit attacks with: a vehicle only its turret's values; a 'Mech every value 1 lower, never below 0* where it had
+ * damage; any other unit half, rounded down (ASCE p. 38). Null for a vehicle with no turret: it cannot attack while hull down.
+ * Any unit with a turret may fire the turret alone with no hull down penalty, which `currentTurret` gives.
+ */
+export function hullDownDamage(state: PlayState, card: AsCard): AsCard["damage"] | null {
+  if (isVehicle(card)) return currentTurret(state, card);
+  const d = attackDamage(state, card);
+  if (card.type === "BM" || card.type === "IM") {
+    const less = (x: AsDamage): AsDamage => (x === null || x.minimal === true || x.value === 0 ? x : oneLess(x));
+    return { s: less(d.s), m: less(d.m), l: less(d.l) };
+  }
+  return { s: halved(d.s), m: halved(d.m), l: halved(d.l) };
+}
+
 /** One damage figure of a special as typed ("2", "0*", "-"), after one Weapon Hit: 1 becomes 0*, 0* becomes 0, the rest lose 1. */
 function oneLessText(v: string): string {
   const t = v.trim();
@@ -309,6 +344,8 @@ export function isImmobile(state: PlayState, card: AsCard, variant: PlayVariant 
 export function currentTmm(state: PlayState, card: AsCard, variant: PlayVariant = "asce", jumping = false, spas: readonly string[] = []): number | null {
   if (isImmobile(state, card, variant)) return -4;
   if (card.tmm === null) return null;
+  // A hull down unit has a TMM of +0; the +1 for attacks not from its rear is the attack piece's (ASCE p. 38).
+  if (state.hullDown === true) return 0;
   const hit = afterCrits(card.tmm, withSpaHits(state, spas), card, variant, "tmm");
   const heat = tracksHeat(card) && !jumping && effectiveHeat(state, spas) >= AS_HEAT.tmmFromLevel ? 1 : 0;
   return Math.max(0, hit - heat);

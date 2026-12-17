@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
-import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, isImmobile, isSubmergedCard, isWaterOnly, motiveResult, waterOnlyNote, newPlayState, recordMove, sprintMove, stage, withdraws } from "./as-play";
+import { applyCrit, applyEndPhase, attackDamage, canUseIf, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, currentTurret, fireControlModifier, hullDownCost, hullDownDamage, isImmobile, leaveHullDown, tryHullDown, isSubmergedCard, isWaterOnly, motiveResult, waterOnlyNote, newPlayState, recordMove, sprintMove, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
 import { eachRow } from "./each-row";
 
@@ -260,5 +260,27 @@ describe("specials the table applies from the card (ASCE pp. 76-79)", () => {
     const end = applyEndPhase(stage(newPlayState(c), { damage: 1, heat: 2 }), c, { roll: rolls(), attacked: true });
     expect([end.state.armor, end.state.heat]).toEqual([2, 0]);
     expect(end.events.map((e) => e.id)).toContain("fire-resistant");
+  });
+});
+
+describe("hull down (ASCE p. 38)", () => {
+  it("takes 7+ on 2D6, or 5+ in rough ground or by an elevation change, and gives TMM +0 until it leaves", () => {
+    const c = card();
+    expect(tryHullDown(newPlayState(c), 6, false).hullDown).toBeUndefined();
+    expect(tryHullDown(newPlayState(c), 5, true).hullDown).toBe(true);
+    const down = tryHullDown(newPlayState(c), 7, false);
+    expect(currentTmm(down, c)).toBe(0);
+    expect(currentTmm(leaveHullDown(down), c)).toBe(2);
+    expect([hullDownCost(c), hullDownCost(card({ type: "BA" }))]).toEqual([4, 2]);
+  });
+
+  it("a 'Mech fires 1 lower (not below 0*), another unit half, and a vehicle only from its turret", () => {
+    const mech = card({ damage: { s: { value: 3 }, m: { value: 1 }, l: { value: 0, minimal: true } } });
+    expect(hullDownDamage(newPlayState(mech), mech)).toEqual({ s: { value: 2 }, m: { value: 0, minimal: true }, l: { value: 0, minimal: true } });
+    const ba = card({ type: "BA", damage: { s: { value: 3 }, m: { value: 2 }, l: { value: 0 } } });
+    expect(hullDownDamage(newPlayState(ba), ba)).toEqual({ s: { value: 1 }, m: { value: 1 }, l: { value: 0 } });
+    expect(hullDownDamage(newPlayState(tank), tank)).toBeNull();
+    const turreted = { ...tank, specials: parseSpecials("TUR(2/1/0)") };
+    expect(hullDownDamage(newPlayState(turreted), turreted)?.s).toEqual({ value: 2 });
   });
 });

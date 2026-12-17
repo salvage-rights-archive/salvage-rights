@@ -894,6 +894,7 @@ function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "in
     ...new Set<AsAttackFlag>([
       ...(target.attackFlags ?? []),
       ...cardAttackFlags(u.card),
+      ...(target.play.hullDown === true ? (["target-hull-down"] as const) : []),
       ...(kind === "indirect" ? (["indirect"] as const) : []),
       ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
     ]),
