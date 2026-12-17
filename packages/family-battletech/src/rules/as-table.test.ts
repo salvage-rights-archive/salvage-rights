@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit } from "./as-unit";
+import type { AsCard } from "./as-unit";
 import { crippled } from "./as-play";
 import type { PlayState } from "./as-play";
-import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, tableInitiative, unstageHit, withInitiative, killValue, scoreTable, withScore, overkill, explosionDamage, withEngineExplosions } from "./as-table";
+import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, tableInitiative, unstageHit, withInitiative, killValue, scoreTable, withScore, overkill, explosionDamage, withEngineExplosions, moraleExempt, moraleTarget, withMorale, setShaken } from "./as-table";
 
 const card = (armor: number, structure: number) => ({ ...newAsUnit("x").card, armor, structure, ov: 1 });
 const dice = () => 7; // a roll of 7 is no critical hit on any table
@@ -140,14 +141,14 @@ describe("kill scoring at the table (ASCE p. 127)", () => {
 });
 
 describe("optional Engine Explosions at the table (ASCE pp. 161-162)", () => {
-  const mech = { ...card(1, 2), type: "BM", size: 3, move: [{ inches: 10, mode: "" }] };
+  const mech = { ...card(1, 2), type: "BM", size: 3, move: [{ inches: 10, mode: "" }] } as unknown as AsCard;
 
   it("the blast falls off with distance and grows with LG, VLG and SLG", () => {
     expect(explosionDamage(mech, 1)).toBe(3);
     expect(explosionDamage(mech, 3)).toBe(1);
     expect(explosionDamage(mech, 5)).toBe(0);
     expect(explosionDamage(mech, 7)).toBe(0);
-    const big = { ...mech, size: 4, specials: [{ code: "VLG", values: [] }] } as unknown as typeof mech;
+    const big = ({ ...mech, size: 4, specials: [{ code: "VLG", values: [] }] } as unknown as AsCard);
     expect([explosionDamage(big, 2), explosionDamage(big, 4), explosionDamage(big, 6)]).toEqual([12, 6, 3]);
   });
 
@@ -160,5 +161,42 @@ describe("optional Engine Explosions at the table (ASCE pp. 161-162)", () => {
     expect(endTurn(table, [mech], () => 7).last.find((l) => l.event.id === "explosion-roll")?.event.text).toMatch(/without a fireball/);
     const close = withEngineExplosions(stageHit(newTable("f", [mech]), 0, { damage: 5 }), true);
     expect(endTurn(close, [mech], () => 12).last.some((l) => l.event.id.startsWith("explosion"))).toBe(false);
+  });
+});
+
+describe("optional Morale at the table (ASCE pp. 169-170)", () => {
+  const mech = { ...card(4, 4), type: "BM", size: 2, move: [{ inches: 10, mode: "" }], damage: { s: { value: 2, minimal: false }, m: { value: 2, minimal: false }, l: { value: 1, minimal: false } } } as unknown as AsCard;
+
+  it("the Target Number is Skill plus the table's terms; Large units, drones and units with no Move are exempt", () => {
+    expect(moraleTarget(mech, 4, {})).toBe(2);
+    expect(moraleTarget({ ...mech, type: "SV" }, 4, { routed: true, shaken: "cruise" })).toBe(12);
+    expect(moraleTarget({ ...mech, type: "CI" }, 4, { ironWill: true, shaken: "inferno" })).toBe(5);
+    const play = newTable("f", [mech]).units[0]!.play;
+    expect(moraleExempt(mech, play)).toBe(false);
+    expect(moraleExempt(({ ...mech, specials: [{ code: "LG", values: [] }] } as unknown as AsCard), play)).toBe(true);
+    expect(moraleExempt({ ...mech, move: [] }, play)).toBe(true);
+  });
+
+  it("damage that cripples calls for a check; a miss routs, and a routed unit rolls each End Phase to recover", () => {
+    // 7 damage leaves no armor and 1 of 4 structure: crippled.
+    let table = withMorale(stageHit(newTable("f", [mech]), 0, { damage: 7 }), true);
+    const seq = [7, 3];
+    let after = endTurn(table, [mech], () => seq.shift() ?? 3, [], [6]);
+    expect(after.last.find((l) => l.event.id === "morale-check")?.event.text).toMatch(/breaks/);
+    expect(after.units[0]!.routed).toBe(true);
+    after = endTurn(after, [mech], () => 12, [], [6]);
+    expect(after.last.find((l) => l.event.id === "morale-recover")?.event.text).toMatch(/recovers/);
+    expect(after.units[0]!.routed).toBeUndefined();
+    // Without the rule: no check.
+    table = stageHit(newTable("f", [mech]), 0, { damage: 7 });
+    expect(endTurn(table, [mech], () => 1).last.some((l) => l.event.id.startsWith("morale"))).toBe(false);
+  });
+
+  it("a unit hit by a cruise missile checks even unhurt; turning the rule off clears the marks", () => {
+    const table = setShaken(withMorale(newTable("f", [mech]), true), 0, "cruise");
+    const after = endTurn(table, [mech], () => 3);
+    expect(after.units[0]!.routed).toBe(true);
+    expect(after.units[0]!.shaken).toBeUndefined();
+    expect(withMorale(after, false).units[0]!.routed).toBeUndefined();
   });
 });

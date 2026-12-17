@@ -4,7 +4,7 @@ import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { AS_PLAY_CITES } from "../../data/alpha-strike";
 import type { AsForce } from "../../rules/as-force";
-import { endTurn, fitTable, isTable, newTable, withAtmosphere, withAutorotation, withEngineExplosions } from "../../rules/as-table";
+import { endTurn, fitTable, isTable, newTable, withAtmosphere, withAutorotation, withEngineExplosions, withMorale } from "../../rules/as-table";
 import { AUTOROTATION_CHOICES } from "../../rules/as-play";
 import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import type { TableState } from "../../rules/as-table";
@@ -151,6 +151,12 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
           <input id="as-table-explosions" type="checkbox" checked={table.engineExplosions === true} onChange={(event) => { change(withEngineExplosions(table, event.target.checked)); }} /> Engine explosions (optional, ASCE pp. 161-162)
         </label>
         <span className="bt-hint">{" A ground unit destroyed by a hit with 3 or more points to spare rolls 2D6; on a 12 its engine explodes and the End Phase notes say how much damage falls within 6\"."}</span>
+      </p>
+      <p>
+        <label className="bt-check" htmlFor="as-table-morale">
+          <input id="as-table-morale" type="checkbox" checked={table.morale === true} onChange={(event) => { change(withMorale(table, event.target.checked)); }} /> Morale (optional, ASCE pp. 169-170)
+        </label>
+        <span className="bt-hint">{" A unit that takes damage while crippled (infantry: at half strength or less), or is hit by Inferno ordnance or a cruise missile, makes a 2D6 morale check against its Skill in the End Phase. A routed unit withdraws and rolls each End Phase to recover its nerve."}</span>
       </p>
       <AsInitiative key={table.turn} table={table} change={change} roll2d6={roll2d6} />
       <p className="bt-row__actions">
