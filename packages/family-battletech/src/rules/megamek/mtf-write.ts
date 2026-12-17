@@ -254,8 +254,12 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced), ...rearArmorWarnings(record)] };
+  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced), ...rearArmorWarnings(record), ...powerPackWarnings(record)] };
 }
+
+/** A .mtf holds one engine: the packs on the shelf of a reverse OmniMech (rules/power-packs.ts) stay behind. */
+const powerPackWarnings = (record: MechRecord): string[] =>
+  (record.powerPacks ?? []).filter((pack) => pack.stored !== undefined).map((pack) => `Power pack not written: ${pack.name}. The file holds the 'Mech with the installed pack; install another to export it.`);
 
 /** What the file cannot carry of the rear torso armor rule (data/alternative-rules.ts): a .mtf has no key for an alternative rule, and MegaMek holds a torso's front and rear to one maximum between
  * them. A design that uses the alternative rule is told the file drops it; a design whose torso passes the shared maximum, by that rule or by its edition's book, is told which. */

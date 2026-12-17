@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "added",
+    title: "The reverse OmniMech: swap the engine, keep the guns",
+    text: "Pleiades Mechworks' Sparrow pulls its whole engine pack out through the back, jump jets and all, and fits another. Now any BattleMech can. Set the rules level to Fan-made in the editor, tick Swappable power packs, and build as many as you like: the app checks and prices each one, and the sheet, the map board and the Alpha Strike converter offer the 'Mech with every pack. It is our own house rule, never OFFICIAL, and off unless you choose it.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
+    title: "Four more Pleiades variants, with record sheets",
+    text: "The sheets linked inside the Pleiades Mechworks posts are in too: the Bishop BSP-00, the Cavalier CAV-1, the Thagomizer 2.5 patched together after the Thagomizer 2 lost in the arena, and the cheap Dart SCT-I.",
+  },
+  {
+    date: "2026-12-17",
     kind: "patched",
     title: "The Sparrow's other half, and two armor corrections",
     text: "The Pleiades Sparrow, a \"reverse omnimech\" that swaps its engine instead of its guns, now has its jumping SPA-1J beside the SPA-1G. We had also misread two sheets: the Sparrow and the Bishop both carry 9 points of armor on the head, not 6, and the Sparrow has 3 on its rear center torso.",

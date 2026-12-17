@@ -183,6 +183,31 @@ function isFrankenMech(v: unknown): boolean {
   return v === undefined || (isObject(v) && (v.donors === undefined || (isObject(v.donors) && Object.values(v.donors).every(isNumber))));
 }
 
+/** The packs of a reverse OmniMech (rules/power-packs.ts): each whole, and exactly one of them installed. */
+function isPowerPacks(v: unknown): boolean {
+  if (v === undefined) return true;
+  if (!Array.isArray(v)) return false;
+  const whole = v.every(
+    (pack) =>
+      isObject(pack) &&
+      isString(pack.id) &&
+      isString(pack.name) &&
+      (pack.stored === undefined ||
+        (isObject(pack.stored) &&
+          isString(pack.stored.model) &&
+          isObject(pack.stored.engine) &&
+          isString(pack.stored.engine.type) &&
+          isNumber(pack.stored.engine.rating) &&
+          isObject(pack.stored.heatSinks) &&
+          isString(pack.stored.heatSinks.type) &&
+          isNumber(pack.stored.heatSinks.count) &&
+          Array.isArray(pack.stored.mounts) &&
+          pack.stored.mounts.every(isMount) &&
+          (pack.stored.printed === undefined || isObject(pack.stored.printed)))),
+  );
+  return whole && v.filter((pack: { stored?: unknown }) => pack.stored === undefined).length === 1;
+}
+
 /** Checks the shape of a 'Mech record, not whether it is legal: an illegal 'Mech is still a record. Every part of the
  * record the editor reads is checked, the source's figures and baseline included. */
 export function isMechRecord(value: unknown): value is MechRecord {
@@ -195,6 +220,7 @@ export function isMechRecord(value: unknown): value is MechRecord {
     isOmniLink(value.omni) &&
     isOfficial(value.official) &&
     isFrankenMech(value.frankenmech) &&
+    isPowerPacks(value.powerPacks) &&
     (value.imageUrl === undefined || isString(value.imageUrl)) &&
     isPicture(value.picture) &&
     (value.source === undefined || isSource(value.source))

@@ -172,6 +172,22 @@ export function arcLocation(mount: Mount): LocationCode | null {
 export const mountCanFireRear = (mount: Mount, rules?: EditionRules): boolean =>
   canFireRear(mount.location, rules) && canFireRear(splitOf(mount)?.location ?? mount.location, rules);
 
+/** The parts a power pack on the shelf keeps (rules/power-packs.ts): its engine, its heat sinks as the chassis lists them, the mounts that go with it,
+ * the 'Mech's model while it is installed, and the figures a source prints for the 'Mech with it. */
+export interface PowerPackParts {
+  model: string;
+  engine: { type: string; rating: number };
+  heatSinks: { type: string; count: number; extra?: { type: string; count: number }[] };
+  mounts: Mount[];
+  printed?: { battleValue?: number; cost?: number; rulesLevel?: string; era?: string };
+}
+/** One pack of a reverse OmniMech. The installed one has no `stored`: its parts are the record's own. */
+export interface PowerPack {
+  id: string;
+  name: string;
+  stored?: PowerPackParts;
+}
+
 /** What a resolved OmniMech configuration remembers of its chassis, so cost, Battle Value, the checks and the sheet read it as any 'Mech. */
 export interface OmniLink extends OmniLinkCore {
   /** The base's sinks of each further kind on a mixed chassis (parallel to `chassis.heatSinks.extra`); pods may add more of those kinds. The engine's critical-free sinks are the lesser of `baseHeatSinks` and its rating divided by 25 (TechManual p.54). */
@@ -242,6 +258,8 @@ export interface MechRecord {
   /** The alternative rules the player switched on for this design (data/alternative-rules.ts), by id: a rule an earlier book printed and the edition's own does not, used at Licensed non-canon.
    * An id this version does not know is kept. Absent: none, and the design is built by the edition's rules alone. */
   alternativeRules?: string[];
+  /** The swappable power packs of a reverse OmniMech (docs/house-rule-reverse-omnimech.md, Fan-made): exactly one, the installed pack, has no stored parts. Absent: the engine is built in, as on any other 'Mech. */
+  powerPacks?: PowerPack[];
   /** The play tier the design is built at, under an edition whose book grades its game (Battledroids: basic, advanced, expert; data/battledroids-tiers.ts). Absent: Expert, the tier of the design rules. */
   tier?: string;
   mounts: Mount[];

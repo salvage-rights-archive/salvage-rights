@@ -17,6 +17,7 @@ import type { MechRecord } from "./mech";
 import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
 import { chassisImportLacks, copyChassisToEdition as copyChassisCore } from "./omni-core";
+import { POWER_PACK_BOOK, hasPowerPacks, powerPacksInEdition } from "./power-packs";
 import { own } from "./walk";
 
 // The three pieces every family's copy shares live in rules/edition-fit.ts; they are exported from here too, for the callers that always took them from this module.
@@ -215,6 +216,11 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
   const target = rulesetOf(targetEditionId);
   const dropped: Lack[] = [];
   dropped.push(...carryAlternativeRules(copy, record.editionId, targetEditionId, [record]));
+  // The reverse OmniMech is the team's own rule for the current editions: a copy to any other keeps the installed pack, built in.
+  if (hasPowerPacks(record) && !powerPacksInEdition(targetEditionId)) {
+    delete copy.powerPacks;
+    dropped.push({ what: "Swappable power packs", why: `The copy keeps the installed pack and leaves the others off; ${targetName(targetEditionId)} does not offer this rule (${POWER_PACK_BOOK}).` });
+  }
   // A tier is the book of Battledroids and no other: a copy to an edition that grades no game leaves it behind.
   if (target.rules?.tiers === undefined) delete copy.tier;
   if (asksLevels(target) && (levelReread(source, target) || copy.rulesLevel === undefined)) {

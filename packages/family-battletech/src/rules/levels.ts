@@ -304,6 +304,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   for (const rule of alternativeRulesUsed(ruleset, record)) items.push({ what: "option", name: `Alternative rule: ${rule.short}`, level: rule.level, cite: { book: rule.book, page: rule.page }, where: { field: "alternativeRules" } });
   // An optional rule of the BattleTechnology magazine (data/battletechnology-rules.ts): canon at Experimental in the FASA-era books printed in or after its issue, Licensed non-canon elsewhere.
   for (const rule of magazineRulesUsed(ruleset, record)) items.push({ what: "option", name: `Optional rule: ${rule.short}`, level: magazineRuleLevel(rule, ruleset), cite: { book: magazineRuleBook(rule), page: rule.page }, where: { field: "alternativeRules" } });
+  // The team's own house rule (docs/house-rule-reverse-omnimech.md): Fan-made wherever it is used.
+  if ((record.powerPacks?.length ?? 0) > 0) items.push({ what: "option", name: "Reverse OmniMech power packs", level: "fan-made", cite: { book: "Salvage Rights Archive Team house rule: Reverse OmniMech", page: 1 }, where: { field: "powerPacks" } });
   // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it. Its very light 'Mechs (p. 64) are the
   // 10 and 15 tons the Fourth Edition builds too, so the weight is read here before the walk's Licensed non-canon offer below.
   const options = levelThreeRules(ruleset)?.options;

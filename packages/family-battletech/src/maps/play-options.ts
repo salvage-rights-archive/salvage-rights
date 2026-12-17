@@ -19,6 +19,7 @@
  *   grounded     maps/move.ts     a reason the unit cannot move at all (read with its allowance)
  *   forcedLanding maps/vehicles.ts where and how a VTOL whose engine fails in flight may come down
  *   crewSurvival maps/vehicles.ts the roll a crew needs to walk away from a VTOL lost in a crash
+ *   piloting     maps/pilot.ts    extra parts of the piloting skill rolls a 'Mech makes at the end of a phase
  *
  * A later batch of rules adds a file that exports a `PlayOption` and one line in `play-options-registry.ts`. Nothing in
  * fire.ts, move.ts, weapons.ts or turn.ts changes for a rule that uses a hook which already exists; a rule that needs a
@@ -101,6 +102,8 @@ export interface PlayEffects {
   forcedLanding?(unit: BoardUnit, landing: ForcedLanding, kind: TerrainKind | null, settings: Settings): ForcedLanding;
   /** The 2D6 roll the crew of a VTOL lost in a crash needs to walk away, or null for no roll. */
   crewSurvival?(unit: BoardUnit, cause: CrashCause, settings: Settings): number | null;
+  /** What the rule adds to the piloting skill rolls waiting for this 'Mech at the end of a phase. */
+  piloting?(unit: BoardUnit, settings: Settings): Part[];
 }
 
 /** Why a VTOL came down: its engine failed and the landing failed, its rotor was destroyed, or it ditched in water. */
@@ -288,6 +291,10 @@ export function groundWith(ground: TerrainRule, kind: TerrainKind | null, rules:
 /** The heat the rules add to a unit as the turn closes, with the reason for each part. */
 export const turnHeatParts = (unit: BoardUnit, ground: { rule: TerrainRule; kind: TerrainKind | null } | null, rules: PlayRules = NO_RULES): Part[] =>
   rulesForUnit(rules, unit).flatMap(({ option, settings }) => option.effects.turnHeat?.(unit, ground, settings) ?? []);
+
+/** What the rules in force add to a 'Mech's piloting skill rolls at the end of a phase. */
+export const pilotingParts = (unit: BoardUnit, rules: PlayRules = NO_RULES): Part[] =>
+  rulesForUnit(rules, unit).flatMap(({ option, settings }) => option.effects.piloting?.(unit, settings) ?? []);
 
 /** Why a rule in force keeps this unit from moving at all, or null. */
 export function groundedBy(unit: BoardUnit, rules: PlayRules = NO_RULES): string | null {

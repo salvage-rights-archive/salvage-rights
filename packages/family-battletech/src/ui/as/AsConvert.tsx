@@ -7,6 +7,7 @@ import { formatSpecials } from "../../rules/as-unit";
 import { loadCatalog } from "../../rules/catalog";
 import type { MechRecord } from "../../rules/mech";
 import { configurationTitle, resolveAll } from "../../rules/omni";
+import { packRecords } from "../../rules/power-packs";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { STORAGE_READ_FAILED, openFamilyStorage } from "../storage";
 import { openVehicleStorage } from "../vehicle/storage";
@@ -37,7 +38,9 @@ export default function AsConvert() {
     void (async () => {
       try {
         const entries = await (await openFamilyStorage()).list();
-        const plain: Choice[] = entries.flatMap((e) => (e.game === "classic" && e.kind === "mech" && e.record ? [{ id: e.id, name: nameOf(e.record), record: e.record, family: "mech" as const }] : []));
+        const plain: Choice[] = entries.flatMap((e) => (e.game === "classic" && e.kind === "mech" && e.record
+          ? packRecords(e.record).map(({ pack, record }) => ({ id: pack?.stored === undefined ? e.id : `${e.id}@${pack.id}`, name: pack === undefined ? nameOf(record) : `${nameOf(record)} (${pack.name})`, record, family: "mech" as const }))
+          : []));
         // Each configuration of a saved OmniMech chassis converts directly, with no need to save it as a plain 'Mech first. The base chassis
         // (no pods) is not a unit, so it is not offered.
         const omni: Choice[] = entries.flatMap((e) => {

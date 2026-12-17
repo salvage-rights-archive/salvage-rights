@@ -34,12 +34,12 @@ const armorSum = (spec: PleiadesMechSpec): number =>
   Object.values(spec.armor).reduce<number>((sum, plate) => sum + (typeof plate === "number" ? plate : plate.front + (plate.rear ?? 0)), 0);
 
 describe("where Pleiades Mechworks' designs are offered", () => {
-  it("offers all forty-four, the OmniMech's two configurations as one unit, to the two current Classic editions and none to any other", () => {
-    expect(PLEIADES_DESIGNS).toHaveLength(44);
-    expect([MECHS.length, VEHICLES.length]).toEqual([38, 6]);
-    expect(new Set([...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesDesignId)).size).toBe(46);
+  it("offers all forty-eight, the OmniMech's two configurations as one unit, to the two current Classic editions and none to any other", () => {
+    expect(PLEIADES_DESIGNS).toHaveLength(48);
+    expect([MECHS.length, VEHICLES.length]).toEqual([41, 7]);
+    expect(new Set([...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesDesignId)).size).toBe(50);
     for (const edition of EDITIONS) {
-      expect(pleiadesListFor(edition), edition).toHaveLength(43);
+      expect(pleiadesListFor(edition), edition).toHaveLength(47);
       expect(pleiadesBuilder(edition), edition).toBeDefined();
     }
     for (const edition of ["master-rules-revised", "master-rules-1998", "fourth-edition", "battledroids", "gothic"]) {
@@ -132,9 +132,9 @@ describe("the designs as units", () => {
   });
 
   it("works out the Battle Value the sheets print, which shows that the figures were read right", () => {
-    // The book prices no torpedo (Merman) or special Narc pod (Linnorn), and the Thagomizer 2's sheet counts its own way.
+    // The book prices no torpedo (Merman) or special Narc pod (Linnorn), and the sheets of the Thagomizer 2 and the 2.5 count the hatchet without its doubled damage.
     const off = MECHS.filter((spec) => battleValue(pleiadesDesignOf(pleiadesDesignId(spec), "total-warfare", catalog) as MechRecord, catalog).baseBv !== spec.bv).map((spec) => spec.name);
-    expect(off.sort()).toEqual(["Linnorn LNN-2", "Merman MMN-1", "Thagomizer 2"]);
+    expect(off.sort()).toEqual(["Linnorn LNN-2", "Merman MMN-1", "Thagomizer 2", "Thagomizer 2.5"]);
   });
 
   it("puts every part of a design in a slot, where its sheet prints them all", () => {

@@ -7,6 +7,7 @@ import { runChecks } from "../rules/checks";
 import type { MechRecord } from "../rules/mech";
 import { BASE, configurationTitle, primaryOf, resolveBase, resolveConfiguration } from "../rules/omni";
 import type { OmniChassis } from "../rules/omni";
+import { hasPowerPacks, installPack } from "../rules/power-packs";
 import { baseOf, gameBase, gameOfPath, RULESETS, rulesetOf } from "../data/rulesets";
 import { DEFAULT_EDITION } from "../data/editions";
 import { pleiadesSpecOf } from "../data/pleiades-designs";
@@ -106,7 +107,11 @@ function SheetLoader() {
   );
 }
 
-function Sheet({ record, catalog, chassis }: { record: MechRecord; catalog: Catalog; chassis?: OmniChassis }) {
+function Sheet({ record: saved, catalog, chassis }: { record: MechRecord; catalog: Catalog; chassis?: OmniChassis }) {
+  // A reverse OmniMech prints with the power pack the address names, else with the installed one.
+  const [params] = useSearchParams();
+  const pack = params.get("pack");
+  const record = useMemo(() => (pack === null ? saved : installPack(saved, pack)), [saved, pack]);
   const base = gameBase(record);
   const gothic = rulesetOf(record.editionId).game === "gothic";
   useGothicTheme(gothic);
@@ -147,6 +152,20 @@ function Sheet({ record, catalog, chassis }: { record: MechRecord; catalog: Cata
                 to={`${base}/sheet?id=${encodeURIComponent(chassis.id)}&c=${encodeURIComponent(c.id)}`}
               >
                 {c.label}
+              </Link>
+            ))}
+          </nav>
+        )}
+        {hasPowerPacks(record) && (
+          <nav aria-label="Power packs" className="bt-actions">
+            {(record.powerPacks ?? []).map((one) => (
+              <Link
+                key={one.id}
+                className="bt-button bt-button--secondary"
+                aria-current={one.stored === undefined ? "page" : undefined}
+                to={`${base}/sheet?id=${encodeURIComponent(record.id)}&pack=${encodeURIComponent(one.id)}`}
+              >
+                {one.name}
               </Link>
             ))}
           </nav>
