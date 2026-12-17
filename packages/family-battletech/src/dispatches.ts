@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "added",
+    title: "Alpha Strike table: kill scoring",
+    text: "The table now keeps score at the bottom of the page. Pick basic kills (points by unit type) or Point Value kills, enter the enemy units you bring down, and your own losses count for the other side. Units that withdraw give nothing away, and one that destroys itself gives half.",
+  },
+  {
+    date: "2026-12-17",
     kind: "patched",
     title: "Aces: physical attacks, myomers and flak",
     text: "The attack form now stops physical attacks the book forbids: nothing from a unit in the air, Charge and Death from Above only on a target that has moved, and no infantry swarming a VTOL in flight. TSM, Industrial TSM and prototype TSM add their punch, and Industrial TSM pays its +2 to hit. Flak units now hurt aircraft on a near miss.",

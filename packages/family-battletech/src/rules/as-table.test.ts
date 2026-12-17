@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { newAsUnit } from "./as-unit";
 import { crippled } from "./as-play";
 import type { PlayState } from "./as-play";
-import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, tableInitiative, unstageHit, withInitiative } from "./as-table";
+import { applyMotive, attackModifier, crippleChecks, critRow, endTurn, fitTable, motiveRow, newTable, setUnit, stageHit, tableInitiative, unstageHit, withInitiative, killValue, scoreTable, withScore } from "./as-table";
 
 const card = (armor: number, structure: number) => ({ ...newAsUnit("x").card, armor, structure, ov: 1 });
 const dice = () => 7; // a roll of 7 is no critical hit on any table
@@ -116,5 +116,25 @@ describe("Initiative at the table (ASCE pp. 31-32)", () => {
     const rolled = withInitiative(three, { ours: 9, theirs: 5, theirUnits: 3 });
     expect(rolled.initiative).toEqual({ ours: 9, theirs: 5, theirUnits: 3 });
     expect(endTurn(rolled, [card(2, 2), card(2, 2), card(2, 2)], dice).initiative).toBeUndefined();
+  });
+});
+
+describe("kill scoring at the table (ASCE p. 127)", () => {
+  it("basic kills score by type, PV kills by base PV, half (rounded normally) for a unit that destroyed itself", () => {
+    expect(killValue("BM", 40, "basic")).toBe(5);
+    expect(killValue("DS", 40, "basic")).toBe(10);
+    expect(killValue("CI", 9, "basic", true)).toBe(1);
+    expect(killValue("BM", 33, "pv")).toBe(33);
+    expect(killValue("BM", 33, "pv", true)).toBe(17);
+    expect(killValue("MS", 20, "basic")).toBe(0);
+  });
+
+  it("our destroyed units score for them, withdrawn ones do not; the kills we enter score for us", () => {
+    const cards = [{ ...card(2, 2), type: "BM", pv: 30 }, { ...card(2, 2), type: "CV", pv: 20 }, { ...card(2, 2), type: "BA", pv: 18 }];
+    let table = newTable("f", cards);
+    table = { ...table, units: table.units.map((u, i) => ({ ...u, play: { ...u.play, destroyed: i < 2, escaped: i === 1 } })) };
+    expect(scoreTable(table, cards)).toEqual({ ours: 0, theirs: 5, losses: [{ index: 0, vp: 5 }] });
+    table = withScore(table, { method: "pv", kills: [{ type: "BM", pv: 41 }, { type: "CV", pv: 25, self: true }], selfDestroyed: [0] });
+    expect(scoreTable(table, cards)).toEqual({ ours: 54, theirs: 15, losses: [{ index: 0, vp: 15 }] });
   });
 });

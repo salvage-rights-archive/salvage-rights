@@ -1,6 +1,6 @@
 // An Alpha Strike game at the table: one play state per force member, the turn count and what the last End Phase did. Pure; the dice
 // are given in (`Roll2d6`) so the page can roll for the player or take what was typed. The unit rules are in as-play.ts.
-import { AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
+import { AS_BASIC_KILL_VP, AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
 import type { CritKind } from "../data/alpha-strike";
 import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
 import type { Autorotation, MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
@@ -51,6 +51,8 @@ export interface TableState {
   autorotation?: Autorotation;
   /** This turn's Initiative, once rolled; ending the turn clears it. */
   initiative?: TableInitiative;
+  /** Kill scoring for the game (ASCE p. 127). Absent: basic kills and nothing entered. */
+  score?: TableScore;
 }
 
 const MODE_CITE = "Salvage Rights Archive Team: Transformable Units, section 10.1";
@@ -290,3 +292,60 @@ export const withInitiative = (table: TableState, roll: TableInitiative | undefi
   else next.initiative = roll;
   return next;
 };
+
+// ---- Kill scoring (ASCE p. 127) ------------------------------------------------------------------------------------------------
+
+/** Basic kills score a set VP by unit type; Point Value kills score the unit's base PV, with no Skill adjustment. */
+export type KillMethod = "basic" | "pv";
+
+/** An enemy unit our side destroyed, as the players enter it: its type, its base PV and whether it destroyed itself (half VP). */
+export interface EnemyKill {
+  type: string;
+  pv: number;
+  self?: boolean;
+}
+
+export interface TableScore {
+  method: KillMethod;
+  kills: EnemyKill[];
+  /** Our units, by member index, that destroyed themselves: the enemy scores half for them. */
+  selfDestroyed?: number[];
+}
+
+export interface ScoreSummary {
+  /** VP our side scored for the enemy units it destroyed. */
+  ours: number;
+  /** VP the enemy scored for our destroyed units. */
+  theirs: number;
+  /** What each of our destroyed units gave the enemy, by member index. */
+  losses: { index: number; vp: number }[];
+}
+
+/**
+ * What one destroyed unit scores (ASCE p. 127): its basic kill VP or its base PV, halved and rounded normally when it destroyed
+ * itself. A unit that withdrew gives nothing; the caller leaves it out.
+ */
+export function killValue(type: string, pv: number, method: KillMethod, self = false): number {
+  const full = method === "pv" ? Math.max(0, Math.round(pv)) : (AS_BASIC_KILL_VP[type] ?? 0);
+  return self ? Math.round(full / 2) : full;
+}
+
+/** Both sides' kill scores: ours from the enemy units entered, theirs from our units destroyed (not withdrawn). */
+export function scoreTable(table: TableState, own: readonly AsCard[]): ScoreSummary {
+  const score = table.score ?? { method: "basic" as const, kills: [] };
+  const self = new Set(score.selfDestroyed ?? []);
+  const losses = table.units.flatMap((u, index) => {
+    const member = own[index];
+    if (!u.play.destroyed || u.play.escaped || member === undefined) return [];
+    const card = cardInPlay(table, index, member);
+    return [{ index, vp: killValue(card.type, card.pv, score.method, self.has(index)) }];
+  });
+  return {
+    ours: score.kills.reduce((sum, k) => sum + killValue(k.type, k.pv, score.method, k.self === true), 0),
+    theirs: losses.reduce((sum, l) => sum + l.vp, 0),
+    losses,
+  };
+}
+
+/** Keeps the kill scoring on the table. */
+export const withScore = (table: TableState, score: TableScore): TableState => ({ ...table, score });
