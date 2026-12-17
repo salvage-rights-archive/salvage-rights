@@ -203,7 +203,7 @@ export function vehicleModes(record: Pick<VehicleRecord, "id" | "name" | "motive
     notes: [
       "One record sheet in every mode: armor, structure, criticals and motive results are marked here and stay whatever the mode.",
       "The change takes one full turn: no movement and no fire, in the old mode; at the end of the turn the unit is in the new mode in the same place and facing.",
-      ...(rotor ? ["The rotor box is used only in VTOL mode; no other mode's hit table strikes it. A destroyed rotor locks the unit out of VTOL mode until repaired."] : []),
+      ...(rotor ? ["The rotor box is used only in VTOL mode; no other mode's hit table strikes it. The rotor is one assembly with the other mode's lift, so a destroyed rotor brings the craft down and locks it in its mode until repaired: it cannot change or fly in either mode."] : []),
       "A Conversion Gear hit jams the current mode until repaired, and a critical hit during a change fails it.",
     ],
   };

@@ -168,7 +168,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   // ---- Bartizan BTZ-1: VTOL to WiGE, 30 tons -----------------------------------------------------------------
   {
     family: "vehicle", id: "team-bartizan-btz-1-vtol", unitId: "bartizan-btz-1", mode: "VTOL mode", name: "Bartizan BTZ-1", chassis: "Bartizan", model: "BTZ-1",
-    tons: 30, year: 3152, recordSheet: true, sheetNote: "VTOL mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. The rotor and wing are one shared assembly. Thin air (house rule): no VTOL flight in trace atmosphere or vacuum; in thin atmosphere VTOL mode loses 2 Cruising MP, and if under 3 Cruising MP are left it cannot take off and must land at once. One record sheet in both modes; the other mode's movement is on the modes page.",
+    tons: 30, year: 3152, recordSheet: true, sheetNote: "VTOL mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Rotor hits apply only in VTOL mode; a destroyed rotor forces a crash. The rotor and wing are one shared assembly, so a destroyed rotor leaves no wing: no flight in either mode and no mode change until repaired. Thin air (house rule): no VTOL flight in trace atmosphere or vacuum; in thin atmosphere VTOL mode loses 2 Cruising MP, and if under 3 Cruising MP are left it cannot take off and must land at once. One record sheet in both modes; the other mode's movement is on the modes page.",
     motive: "vtol", cruise: 8, engine: "standard", crew: 1, turret: false, armorTons: 8,
     armor: { f: 38, l: 30, r: 30, b: 28, rot: 2 },
     mounts: [
@@ -178,7 +178,7 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "vehicle", id: "team-bartizan-btz-1-wige", unitId: "bartizan-btz-1", mode: "WiGE mode", name: "Bartizan BTZ-1", chassis: "Bartizan", model: "BTZ-1",
-    tons: 30, year: 3152, sheetNote: "WiGE mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. The rotor and wing are one shared assembly; rotor hits apply only in VTOL mode. Destroyed rotor or lift assembly locks the mode until repaired.",
+    tons: 30, year: 3152, sheetNote: "WiGE mode. Rotor-wing vehicle: change mode only on the ground; takes one full turn with no move or fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. The rotor and wing are one shared assembly; rotor hits apply only in VTOL mode. A destroyed rotor or lift assembly grounds the craft in either mode and locks the mode until repaired.",
     motive: "wige", cruise: 6, engine: "standard", crew: 1, turret: false, armorTons: 8,
     armor: { f: 40, l: 30, r: 30, b: 28 },
     mounts: [

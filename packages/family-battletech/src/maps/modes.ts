@@ -88,6 +88,10 @@ export function modeChangeProblem(unit: BoardUnit, to?: string): string | null {
     if (slotHit(unit, ["gyro"])) return `A gyro hit stops ${unit.name} changing mode, as it stops a Land-Air 'Mech (IO:AE p. 104).`;
     if (slotHit(unit, ["shoulder", "upperArm", "lowerArm", "hip", "upperLeg", "lowerLeg"])) return `An arm or leg actuator hit stops ${unit.name} changing to or from flight, as it stops a Land-Air 'Mech (IO:AE p. 104).`;
   }
+  // On a vehicle sheet the rotor box belongs to the one shared lift assembly (a rotor-wing vehicle's blades are its WiGE
+  // wing), so a destroyed rotor leaves nothing to fly on in either mode and locks the unit until repaired.
+  const sharedRotor = !onMechSheet(unit) ? rotorOf(unit) : undefined;
+  if (sharedRotor !== undefined && sharedRotor.structure <= 0) return `${unit.name}'s rotor is destroyed, and with it the wing it folds into: it is locked in its mode until repaired.`;
   if (target !== undefined && (target.role === "vtol" || target.vehicle?.motive === "vtol")) {
     const rotor = rotorOf(unit);
     if (rotor !== undefined && rotor.structure <= 0) return `${unit.name}'s rotor is destroyed: it cannot return to VTOL mode until the rotor is repaired.`;

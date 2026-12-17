@@ -266,7 +266,8 @@ or Buttress.
 - **Rules settled:** rotor-wing vehicle rules are in section 5.3. Rotor hits apply only in
   VTOL mode; the rotor and wing are one shared assembly. The change needs the unit on the
   ground and takes one turn with no move or fire. A critical hit on the gear locks the
-  current mode, and a destroyed rotor or lift assembly also locks the mode until repaired.
+  current mode. The rotor is also the wing, so a destroyed rotor or lift assembly grounds the
+  craft in either mode and locks it in its mode until repaired.
 - **Crew:** one crewman drives and fights in both modes.
 - **Record sheet:** one, the VTOL vehicle sheet, for both modes; its modes page prints
   WiGE mode's movement, and the rotor box serves VTOL mode only (section 1.2).
@@ -537,12 +538,14 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   during that turn it uses the rules of its old mode. At the end of the turn it is in the
   new mode in the same hex with the same facing. A forced landing leaves a VTOL-mode unit
   on the ground; it may change later if its gear works.
-- **Rotor, wing and mode damage:** Rotor hits apply only in VTOL mode. A destroyed rotor
-  forces a standard VTOL crash. A surviving unit may still change to WiGE mode on the
-  ground if its gear works, but it cannot return to VTOL mode until the rotor is repaired.
-  The rotor and wing are one shared assembly, marked once on the one sheet. A
-  critical hit that destroys the rotor or lift assembly also locks the current mode until
-  repaired.
+- **Rotor, wing and mode damage:** The rotor and wing are one shared assembly, marked once
+  on the one sheet. The rotor box is struck only in VTOL mode, and its damage stays marked
+  when the blades fold. A destroyed rotor forces a standard VTOL crash, and whatever survives
+  has lost its wing too: it cannot fly in either mode or change mode until the rotor is
+  repaired. In WiGE mode, a motive result that destroys the lift equipment brings the craft
+  down under the WiGE rules and likewise locks it in its mode until repaired. (Settled
+  2026-12-16: the earlier text let a survivor change to WiGE mode, which contradicted the
+  shared assembly.)
 - **Crew, heat and fire arcs:** One crewman drives and fights in both modes, as on the
   Bartizan. The unit uses the vehicle heat rules in both modes and one vehicle sheet. The
   rotor box is struck only in VTOL mode; WiGE mode reads the ground hit table, which has no
@@ -862,7 +865,7 @@ and the Aces sample roster.
 | VTOLAM: Glacis GLC-1 | `CV` VTOL 14"v PV 38; `BM` 'Mech 8"j PV 29, `SHLD` | Same VTOLAM rule as the Ravelin. Built once as the 'Mech; the VTOL card moves as a 60-ton super-heavy VTOL. |
 | Shuttle LAM: Redoubt RDT-1 | `SC` Shuttle 3"a PV 44; `BM` 'Mech 4" PV 49 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card. In shuttle mode the Sniper fires only into the nose arc; in 'Mech mode it may traverse as a turret and fire full artillery while standing still. Destroyed landing frame or wings locks the mode; a crashed shuttle or SI 0 is destroyed. |
 | Motive-shift vehicle: Palisade PLS-1 | `CV` Hover 16"h PV 39; `CV` WiGE 12"g PV 33 | Change only on the ground, never in flight; full turn, no Move or attack, old mode's card, same spot and facing. Carry over damage and critical/motive results. Destroyed lift assembly or motive system locks the mode. |
-| Rotor-wing vehicle: Bartizan BTZ-1 | `CV` VTOL 16"v PV 32; `CV` WiGE 12"g PV 27 | Change only on the ground; full turn, no Move or attack, old mode's card, same spot and facing. Rotor hits apply only in VTOL mode; destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift locks the mode. |
+| Rotor-wing vehicle: Bartizan BTZ-1 | `CV` VTOL 16"v PV 32; `CV` WiGE 12"g PV 27 | Change only on the ground; full turn, no Move or attack, old mode's card, same spot and facing. Rotor hits apply only in VTOL mode; destroyed rotor crashes it. The rotor and wing are one shared assembly, so a destroyed rotor or lift grounds it in either mode and locks the mode until repaired. |
 | Tripod vehicle: Buttress BTS-1 | `BM` 'Mech 8" PV 27; `CV` Vehicle 8"t PV 24 | Change only on the ground; full turn, no Move or attack, old mode's card. Carry over damage, heat and critical/motive results. A missing leg or destroyed hip or leg actuator prevents a change; a destroyed leg immobilises it and prevents a change. 360-degree torso twist only in 'Mech mode; no turret in vehicle mode. |
 | Dive boat: Moat DVB-1 | `CV` Hydrofoil 16"n PV 29; `CV` Submarine 8"s PV 18 | Water-only: operates only in water Depth 1+, on the surface or submerged, never on land. Change only in water Depth 1+; full turn, no Move or attack, counting as a surface vessel during the change. Carry over damage and criticals. Submerged, only the turret medium lasers may fire, using its `TUR(1/1/0)` values; SRM and LRM (and their IF attack) cannot fire underwater. Destroyed lift or dive equipment locks the mode. |
 
