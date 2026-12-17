@@ -6,12 +6,13 @@ import { Link } from "react-router";
 import type { AcesGame } from "../../rules/aces-game";
 import { answer, step } from "../../rules/aces-resolve";
 import type { Reply } from "../../rules/aces-resolve";
-import { crippled } from "../../rules/as-play";
+import { crippled, tracksHeat } from "../../rules/as-play";
 import {
   COMBAT_CITE,
   END_STEPS,
   applyEnd,
   applyStrategy,
+  canOverheatOnPurpose,
   edgeLeft,
   endCheck,
   endOf,
@@ -23,6 +24,7 @@ import {
   rerollWithEdge,
   setEndRoll,
   setEndStep,
+  setHeatChoice,
   setObjectivesComplete,
   setTurnLimit,
   strategyContext,
@@ -72,11 +74,49 @@ function RollRow({ game, report, roll, slot, apply }: Pick<PanelProps, "game" | 
   );
 }
 
+/** Before the damage step applies heat: which heat-tracking units stand in water, and which 'Mechs overheat on purpose (ASCE p. 53). */
+function HeatChoices({ game, apply }: Pick<PanelProps, "game" | "apply">) {
+  const hot = (["player", "automated"] as const).flatMap((f) => game.sides[f].units.filter((u) => !u.play.destroyed && !u.play.escaped && tracksHeat(u.card)));
+  if (hot.length === 0) return null;
+  const choices = endOf(game).heatChoices ?? {};
+  return (
+    <fieldset className="aces-end__heat-choices">
+      <legend>Heat choices (ASCE p. 53)</legend>
+      <ul className="bt-list">
+        {hot.map((u) => (
+          <li key={u.id}>
+            <strong>{u.name}</strong>{" "}
+            <label>
+              <input
+                type="checkbox"
+                checked={choices[u.id]?.inWater === true}
+                onChange={(e) => { apply((g) => setHeatChoice(g, u.id, { inWater: e.target.checked }), { undo: false }); }}
+              />{" "}
+              in water 1&quot; deep or more (sheds 1 heat)
+            </label>{" "}
+            {canOverheatOnPurpose(u) && (
+              <label>
+                <input
+                  type="checkbox"
+                  checked={choices[u.id]?.deliberate === true}
+                  onChange={(e) => { apply((g) => setHeatChoice(g, u.id, { deliberate: e.target.checked }), { undo: false }); }}
+                />{" "}
+                overheats on purpose (+1 heat)
+              </label>
+            )}
+          </li>
+        ))}
+      </ul>
+    </fieldset>
+  );
+}
+
 function DamageStep({ game, apply }: Pick<PanelProps, "game" | "apply">) {
   const reports = previewEnd(game);
   const shown = reports.filter((r) => r.staged > 0 || r.events.length > 0);
   return (
     <>
+      <HeatChoices game={game} apply={apply} />
       <p className="bt-hint">{`Apply the damage dealt in the Combat Phase, armor first, with any critical hits (${COMBAT_CITE.staged.cite}). We rolled the critical hit and motive checks from the game's seed; type your own dice over any of them.`}</p>
       {shown.length === 0 ? (
         <p>No damage was dealt this turn.</p>

@@ -165,6 +165,9 @@ export interface EndState {
   drawn: number;
   /** The heat step's report, kept once the damage has been applied. */
   heat?: { id: string; name: string; from: number; to: number; shutdown: boolean; restarted: boolean }[];
+  /** Heat choices the players set before the damage is applied, by unit: it stands in water 1" deep or more (sheds 1 heat), or a
+   * 'Mech overheats on purpose by 1 (ASCE p. 53). */
+  heatChoices?: Record<string, { inWater?: boolean; deliberate?: boolean }>;
   /** The players say the sortie's objectives are complete and it ends now. */
   objectivesComplete?: boolean;
   /** The strategy row that held and the card taken, kept when the step is done. */

@@ -34,7 +34,7 @@ import { AS_HEAT, AS_STEALTH, AS_TARGET_TYPE_ROWS } from "../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { renderFilter, renderUse } from "./aces-card";
 import type { AcesCard, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TargetRule, TokenUse } from "./aces-card";
-import { physicalDamage, rangeBracket, targetNumber } from "./as-attack";
+import { cardAttackFlags, mimeticOf, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackerMove, AttackResult, TargetMove } from "./as-attack";
 import { attackDamage, canUseIf, crippled, currentIf, currentMove, currentOv, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
 import type { PlayState } from "./as-play";
@@ -891,12 +891,17 @@ function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "in
   const distance = kind === "physical" ? 0 : inches(run, target);
   const tag = kind === "indirect" && spotter && spotter.id !== u.id ? tagRange(spotter.card) : 0;
   const flags: AsAttackFlag[] = [
-    ...(target.attackFlags ?? []),
-    ...(kind === "indirect" ? (["indirect"] as const) : []),
-    ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
+    ...new Set<AsAttackFlag>([
+      ...(target.attackFlags ?? []),
+      ...cardAttackFlags(u.card),
+      ...(kind === "indirect" ? (["indirect"] as const) : []),
+      ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
+    ]),
   ];
   const jets = specialValue(target.card, "JMPS") - specialValue(target.card, "JMPW");
+  const mimetic = mimeticOf(target.card);
   return targetNumber({
+    ...(mimetic > 0 ? { mimetic } : {}),
     skill: u.skill ?? DEFAULT_SKILL,
     attackerType: u.card.type,
     attackerMove: attackerMoveOf(u),

@@ -27,6 +27,30 @@ export type AttackerMove = "standstill" | "immobile" | "ground" | "jump" | "spri
 export type TargetMove = "standstill" | "ground" | "jump" | "immobile" | "dropped";
 export type RangeId = "S" | "M" | "L" | "E";
 
+/** The card parts these helpers read: its type code and specials. */
+interface CardFacts {
+  type: string;
+  specials: readonly { code: string }[];
+}
+
+/**
+ * The Target Number terms an attacker's own card settles, so the players need not set them (ASCE p. 44 notes 5-6): a shield (SHLD),
+ * an IndustrialMech without Advanced Fire Control, and a support vehicle with Basic Fire Control or none. The shield is a weapon
+ * term only; targetNumber drops it for a physical attack.
+ */
+export function cardAttackFlags(card: CardFacts): AsAttackFlag[] {
+  const has = (code: string): boolean => card.specials.some((s) => s.code === code);
+  const flags: AsAttackFlag[] = [];
+  if (has("SHLD")) flags.push("shield");
+  if (card.type === "IM" && !has("AFC")) flags.push("im-no-afc");
+  if (card.type === "SV" && !has("AFC")) flags.push(has("BFC") ? "sv-bfc" : "sv-no-fc");
+  return flags;
+}
+
+/** A target's mimetic armor for `AttackInput.mimetic`: 3 for MAS, 2 for LMAS, 0 for none (ASCE p. 78). */
+export const mimeticOf = (card: CardFacts): number =>
+  card.specials.some((s) => s.code === "MAS") ? 3 : card.specials.some((s) => s.code === "LMAS") ? 2 : 0;
+
 export interface AttackPart {
   id: string;
   label: string;
@@ -49,6 +73,8 @@ export interface AttackInput {
   /** Net JMPS# (plus) or JMPW# (minus) of a jumping target. */
   jumpSpecial?: number;
   stealth?: boolean;
+  /** The target's mimetic armor: 3 for MAS, 2 for LMAS, added to non-physical attacks when it is immobile or stood still (ASCE p. 78). */
+  mimetic?: number;
   /** The attacker's heat level and Fire Control hits, for weapon attacks. */
   heat?: number;
   fireControlHits?: number;
@@ -167,6 +193,9 @@ export function targetNumber(input: AttackInput): AttackResult {
       const table = input.targetType === "BA" ? AS_STEALTH.ba : AS_STEALTH.standard;
       const stealth = table[range === "E" ? "L" : range];
       if (stealth) parts.push({ id: "stealth", label: "Target stealth", value: stealth, cite: AS_STEALTH.cite });
+    }
+    if (input.mimetic && (targetMove === "standstill" || targetMove === "immobile")) {
+      parts.push({ id: "mimetic", label: input.mimetic >= 3 ? "Target mimetic armor (MAS), still" : "Target light mimetic armor (LMAS), still", value: input.mimetic, cite: asceCite(78) });
     }
     // Hot Dog counts as one heat level lower, and at heat 4 takes +3 instead of shutting down (ASCE p. 97).
     const hotDog = spaHas(mine, "hot-dog");

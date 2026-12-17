@@ -11,6 +11,11 @@ import {
   applyEnd,
   applyStrategy,
   attackTn,
+  canOverheatOnPurpose,
+  endOf,
+  mapUnit,
+  setHeatChoice,
+  startEnd,
   beginAttack,
   combatContext,
   combatForce,
@@ -242,5 +247,52 @@ describe("Aces Combat and End Phases", () => {
     expect(hit.sides.automated.units.find((u) => u.id === "a1")!.play.staged).toEqual([{ damage: 2, heat: 1 }]);
     const miss = recordAttack(game, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 3, hit: false, damage: 2, heat: 1 });
     expect(miss.sides.automated.units.find((u) => u.id === "a1")!.play.staged).toEqual([]);
+  });
+});
+
+describe("card specials in Aces attacks (ASCE pp. 44, 76-78)", () => {
+  const withSpecials = (game: AcesGame, id: string, codes: string): AcesGame => mapUnit(game, id, (u) => ({ ...u, card: { ...u.card, specials: parseSpecials(codes) } }));
+  const find = (game: AcesGame, id: string) => [...game.sides.player.units, ...game.sides.automated.units].find((u) => u.id === id)!;
+  const stagedOn = (game: AcesGame, id: string) => find(game, id).play.staged;
+
+  it("the attacker's shield adds 1 to its weapon attacks, not its physical ones; mimetic armor on a still target adds 3", () => {
+    let game = withSpecials(newGame(), "p1", "SHLD");
+    expect(attackTn(find(game, "p1"), find(game, "a1"), "weapon", 12, []).total).toBe(7);
+    expect(attackTn(find(game, "p1"), find(game, "a1"), "weapon", 12, ["shield"]).total).toBe(7);
+    const physical = attackTn(find(game, "p1"), find(game, "a1"), "physical", 0, []);
+    expect(physical.parts.some((p) => p.id === "shield")).toBe(false);
+    game = withSpecials(newGame(), "a1", "MAS");
+    expect(attackTn(find(game, "p1"), find(game, "a1"), "weapon", 12, []).total).toBe(9);
+    expect(attackTn(find(game, "p1"), find(game, "a1"), "physical", 0, []).parts.some((p) => p.id === "mimetic")).toBe(false);
+  });
+
+  it("AMS takes 1 off a missile hit from the front, never below 1, and not from the rear unless turret-mounted", () => {
+    const game = withSpecials(withSpecials(newGame(), "p1", "LRM1/1/1"), "a1", "AMS");
+    const shot = (g: AcesGame, damage: number, rear = false) => stagedOn(recordAttack(g, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 9, hit: true, damage, ...(rear ? { rear: true } : {}) }), "a1");
+    expect(shot(game, 3)).toEqual([{ damage: 2 }]);
+    expect(shot(game, 1)).toEqual([{ damage: 1 }]);
+    expect(shot(game, 3, true)).toEqual([{ damage: 3 }]);
+    expect(shot(withSpecials(withSpecials(newGame(), "p1", "LRM1/1/1"), "a1", "TUR(2/2/2, AMS)"), 3, true)).toEqual([{ damage: 2 }]);
+    // No missile special, no AMS effect.
+    expect(stagedOn(recordAttack(withSpecials(newGame(), "a1", "AMS"), { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 9, hit: true, damage: 3 }), "a1")).toEqual([{ damage: 3 }]);
+  });
+
+  it("a shield takes 1 off weapon and physical hits, to 0, but not an indirect or area-effect attack", () => {
+    const game = withSpecials(newGame(), "a1", "SHLD");
+    const hit = (r: Partial<Parameters<typeof recordAttack>[1]>) => stagedOn(recordAttack(game, { attackerId: "p1", targetId: "a1", kind: "weapon", tn: 6, roll: 9, hit: true, damage: 3, ...r }), "a1");
+    expect(hit({})).toEqual([{ damage: 2 }]);
+    expect(hit({ kind: "physical", physical: "standard" })).toEqual([{ damage: 2 }]);
+    expect(hit({ damage: 1 })).toEqual([]);
+    expect(hit({ kind: "indirect" })).toEqual([{ damage: 3 }]);
+    expect(hit({ areaEffect: true })).toEqual([{ damage: 3 }]);
+  });
+
+  it("End Phase heat choices: a 'Mech overheats on purpose by 1, and water sheds 1 heat (ASCE p. 53)", () => {
+    let game = startEnd(newGame());
+    expect(canOverheatOnPurpose(find(game, "p1"))).toBe(true);
+    game = setHeatChoice(game, "p1", { deliberate: true });
+    expect(previewEnd(game).find((r) => r.id === "p1")?.after.heat).toBe(1);
+    game = setHeatChoice(game, "p1", { deliberate: false });
+    expect(endOf(game).heatChoices).toEqual({});
   });
 });

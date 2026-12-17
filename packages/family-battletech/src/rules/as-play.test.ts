@@ -224,3 +224,41 @@ describe("a VTOL coming down (ASCE p. 51) and the Autorotation house rule", () =
     expect(recordMove(newPlayState(c), c, "sprint").moved).toEqual({ mode: "sprint", tmm: 2 });
   });
 });
+
+describe("specials the table applies from the card (ASCE pp. 76-79)", () => {
+  it("ARM strikes off the first critical hit chance of the scenario, then is spent", () => {
+    const c = card({ specials: parseSpecials("ARM") });
+    // 5 damage: 3 armor, 2 structure, so a critical roll is called for. The roll is never asked.
+    const first = applyEndPhase(stage(newPlayState(c), { damage: 5 }), c, { roll: rolls(12) });
+    expect(first.state.armSpent).toBe(true);
+    expect(first.state.crits).toEqual({ engine: 0, fireControl: 0, weapon: 0 });
+    expect(first.events.map((e) => e.id)).toContain("arm-spent");
+    // The next structure hit rolls as usual: a 6 or 7 is a weapon hit on the 'Mech table.
+    const second = applyEndPhase(stage(first.state, { damage: 1 }), c, { roll: rolls(6) });
+    expect(second.state.crits.weapon).toBe(1);
+  });
+
+  it("ARS takes 1 off the Motive Systems Damage roll", () => {
+    const plain = card({ type: "CV", move: [{ inches: 8, mode: "h" }], ov: 0 });
+    const armored = { ...plain, specials: parseSpecials("ARS") };
+    const motive = (c: AsCard) => applyEndPhase(stage(newPlayState(c), { damage: 1 }), c, { roll: rolls(9) }).state.moveHits;
+    const expected = (r: number) => ({ none: [], minus: ["motive-2"], half: ["motive-half"], immobile: ["immobile"] })[motiveResult("h", r)];
+    expect(motive(plain)).toEqual(expected(9));
+    expect(motive(armored)).toEqual(expected(8));
+  });
+
+  it("TSM adds 2 inches of ground Move from heat 1, where heat costs nothing; from heat 2 the heat loss is back", () => {
+    const c = card({ move: [{ inches: 8, mode: "" }, { inches: 6, mode: "j" }], specials: parseSpecials("TSM") });
+    const at = (heat: number) => currentMove(withState(c, { heat }), c).map((m) => m.inches);
+    expect(at(0)).toEqual([8, 6]);
+    expect(at(1)).toEqual([10, 6]);
+    expect(at(2)).toEqual([6, 6]);
+  });
+
+  it("FR ignores the heat of an HT attack but takes its damage", () => {
+    const c = card({ specials: parseSpecials("FR") });
+    const end = applyEndPhase(stage(newPlayState(c), { damage: 1, heat: 2 }), c, { roll: rolls(), attacked: true });
+    expect([end.state.armor, end.state.heat]).toEqual([2, 0]);
+    expect(end.events.map((e) => e.id)).toContain("fire-resistant");
+  });
+});

@@ -48,6 +48,8 @@ export interface PlayState {
    * Aces game: "on", or "dunker" when crews are trained to get out of a ditched, flooded cabin. Absent: the plain game.
    */
   autorotation?: Autorotation;
+  /** Armored Components (ARM) used up: its one ignored critical hit chance has been spent (ASCE p. 76). */
+  armSpent?: boolean;
 }
 
 /** The Autorotation house rule in play: on, or on with crews trained in water egress (the dunker course). */
@@ -282,7 +284,10 @@ export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant
     // The air acts on what the damage leaves (rules/atmosphere.ts): thin air slows a VTOL, WiGE or hover and may ground a VTOL.
     const hit = damaged > 0 ? asAtmosphereInches(m.mode, damaged, tandem, state.atmosphere).inches : damaged;
     if (state.shutdown) return { ...m, inches: 0 };
-    const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * effectiveHeat(state, spas) : 0;
+    const level = effectiveHeat(state, spas);
+    const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * level : 0;
+    // TSM wakes at heat 1+: 2 more inches of ground Move, and at heat 1 the heat costs no Move (ASCE p. 79).
+    if (has(card, "TSM") && m.mode !== "j" && level >= 1 && hit > 0) return { ...m, inches: Math.max(0, hit + 2 - (level === 1 ? 0 : heat)) };
     return { ...m, inches: Math.max(0, hit - heat) };
   });
 }
@@ -462,11 +467,18 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
     note(w, "destroyed", "All structure is gone: the unit is destroyed.", "p. 49");
     return;
   }
-  const rolls = critRolls(card, points > 0, structureHit, forced);
+  let rolls = critRolls(card, points > 0, structureHit, forced);
+  // Armored Components: the first critical hit chance of the scenario is struck off, and the ability is spent (ASCE p. 76).
+  if (rolls > 0 && has(card, "ARM") && s.armSpent !== true) {
+    s.armSpent = true;
+    rolls -= 1;
+    note(w, "arm-spent", "Armored components: this critical hit chance is ignored, and the ability is spent.", "p. 76");
+  }
   for (let i = 0; i < rolls && !s.destroyed; i += 1) critEffect(w, critKind(card.type, w.variant, w.roll("crit")));
   if (follow && isVehicle(card) && points > 0 && !s.destroyed) {
     const flying = flies(s, card, w.variant);
-    const result = motiveResult(card.move[0]?.mode ?? "", w.roll("motive"));
+    // Armored Motive Systems: -1 on the Motive Systems Damage roll (ASCE p. 76).
+    const result = motiveResult(card.move[0]?.mode ?? "", w.roll("motive") - (has(card, "ARS") ? 1 : 0));
     if (result === "minus") s.moveHits.push("motive-2");
     else if (result === "half") s.moveHits.push("motive-half");
     else if (result === "immobile") s.moveHits.push("immobile");
@@ -543,6 +555,11 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   for (const hit of state.staged) {
     applyDamage(w, hit.damage, true, hit.critCheck === true);
     external += hit.heat ?? 0;
+  }
+  // Fire Resistant: heat-causing weapons do nothing to it; their damage, already applied above, still counts (ASCE p. 78).
+  if (external > 0 && has(card, "FR")) {
+    external = 0;
+    note(w, "fire-resistant", "Fire resistant: the heat from the attack has no effect.", "p. 78");
   }
   if (!tracksHeat(card)) {
     if (external > 0 && !s.destroyed) applyDamage(w, external, true);

@@ -28,7 +28,7 @@ import { addLog, deckCards, forceOf, isAlly, logLine, otherForce, toTable, topCa
 import type { TurnRecords } from "./aces-turn";
 import { applyEndPhase, crippled, currentIf, currentSpecials, currentRear, escape, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
 import type { PlayEvent, RollKind } from "./as-play";
-import { physicalDamage, rangeBracket, targetNumber } from "./as-attack";
+import { cardAttackFlags, mimeticOf, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
 import type { AsCard } from "./as-unit";
 
@@ -292,18 +292,24 @@ export const heatAfterAttack = (u: GameUnit, ov: number): number =>
 
 /**
  * The Target Number for an attack the players make by hand, from the same parts the resolver uses for an automated unit: Skill, how
- * both units moved, the range from the inches measured, the target's TMM, heat, Fire Control hits, and the terrain the players set.
+ * both units moved, the range from the inches measured, the target's TMM, heat, Fire Control hits, the terms the attacker's card
+ * settles (cardAttackFlags), the target's mimetic armor, and the terrain the players set.
  */
 export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | "physical" | "indirect", distance: number, flags: readonly AsAttackFlag[], physical?: AsPhysicalType, spotter?: GameUnit): AttackResult {
   const t = targetMoveOf(toTable(target));
   const jets = specialValue(target.card, "JMPS") - specialValue(target.card, "JMPW");
   const tag = kind === "indirect" && spotter && spotter.id !== attacker.id ? tagRange(spotter.card) : 0;
   const allFlags: AsAttackFlag[] = [
-    ...flags,
-    ...(kind === "indirect" ? (["indirect"] as const) : []),
-    ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
+    ...new Set<AsAttackFlag>([
+      ...flags,
+      ...cardAttackFlags(attacker.card),
+      ...(kind === "indirect" ? (["indirect"] as const) : []),
+      ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
+    ]),
   ];
+  const mimetic = mimeticOf(target.card);
   return targetNumber({
+    ...(mimetic > 0 ? { mimetic } : {}),
     skill: attacker.skill,
     attackerType: attacker.card.type,
     attackerMove: attackerMoveOf(toTable(attacker)),
@@ -359,6 +365,8 @@ export interface AttackRecord {
   minimalRoll?: number;
   /** The hit struck the target's rear: one more point (Quick-Start p. 21). */
   rear?: boolean;
+  /** An area-effect attack (artillery, bombs): a shield does not dampen it (ASCE p. 77). */
+  areaEffect?: boolean;
   ov?: number;
   /** Multiple attack rolls: rolls made, those that succeeded, and whether a natural 12 was among them. */
   rolls?: number;
@@ -415,6 +423,20 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
       pntSpent = result.spent;
       pntEliminated = result.eliminated;
       lines.push(logLine(game, `${targetUnit.name}: PNT${String(rating)} spends ${String(result.spent)} defensive point${result.spent === 1 ? "" : "s"} against the missile attack; damage ${String(before)} to ${String(result.damage)}${result.eliminated ? " (attack eliminated)" : ""}.`, asceCite("87-88")));
+    }
+  }
+  if (rawDelivered && !pntEliminated && damage > 0 && attacker && targetUnit) {
+    const turretAms = targetUnit.card.specials.some((s) => s.code === "TUR" && (s.inner ?? []).some((i) => i.code === "AMS"));
+    const ams = turretAms || targetUnit.card.specials.some((s) => s.code === "AMS");
+    // AMS: 1 point off a missile attack (IF, SRM or LRM) from the front arc, or any arc from a turret; never below 1 (ASCE p. 76).
+    if (ams && damage > 1 && (r.kind === "weapon" || r.kind === "indirect") && isMissileAttacker(attacker.card) && (r.rear !== true || turretAms)) {
+      damage -= 1;
+      lines.push(logLine(game, `${targetUnit.name}: its AMS takes 1 point off the missile attack (${String(damage + 1)} to ${String(damage)}).`, asceCite(76)));
+    }
+    // A shield takes 1 point off weapon and physical attacks, to 0; not indirect, heat or area-effect attacks (ASCE p. 77).
+    if (targetUnit.card.specials.some((s) => s.code === "SHLD") && (r.kind === "weapon" || r.kind === "physical") && r.areaEffect !== true) {
+      damage -= 1;
+      lines.push(logLine(game, `${targetUnit.name}: its shield takes 1 point off the attack (${String(damage + 1)} to ${String(damage)}).`, asceCite(77)));
     }
   }
   const delivered = rawDelivered && !pntEliminated;
@@ -560,8 +582,33 @@ function endOne(game: AcesGame, u: GameUnit): { state: GameUnit["play"]; events:
     return value;
   };
   const done = combatOf(game).done[u.id];
-  const result = applyEndPhase(u.play, u.card, { roll, variant: "aces", attacked: done?.weapon === true, overheat: done?.ov ?? 0 });
+  const choice = end.heatChoices?.[u.id] ?? {};
+  const result = applyEndPhase(u.play, u.card, {
+    roll,
+    variant: "aces",
+    attacked: done?.weapon === true,
+    overheat: done?.ov ?? 0,
+    ...(choice.inWater === true ? { inWater: true } : {}),
+    ...(choice.deliberate === true && canOverheatOnPurpose(u) ? { deliberate: true } : {}),
+  });
   return { state: result.state, events: result.events, rolls };
+}
+
+/** A 'Mech that tracks heat may overheat on purpose by 1 in the End Phase, to wake its TSM for one (ASCE p. 53). */
+export const canOverheatOnPurpose = (u: Pick<GameUnit, "card" | "play">): boolean =>
+  (u.card.type === "BM" || u.card.type === "IM") && tracksHeat(u.card) && !u.play.shutdown && !u.play.destroyed;
+
+/** Sets a unit's End Phase heat choice (water, deliberate overheat) before the damage and heat are applied. */
+export function setHeatChoice(game: AcesGame, unitId: string, choice: { inWater?: boolean; deliberate?: boolean }): AcesGame {
+  return withEnd(game, (e) => {
+    const was = e.heatChoices?.[unitId] ?? {};
+    const next = { ...was, ...choice };
+    const clean = { ...(next.inWater === true ? { inWater: true } : {}), ...(next.deliberate === true ? { deliberate: true } : {}) };
+    const rest = { ...(e.heatChoices ?? {}) };
+    if (Object.keys(clean).length === 0) delete rest[unitId];
+    else rest[unitId] = clean;
+    return { ...e, heatChoices: rest };
+  });
 }
 
 /** Every unit in play as the End Phase would leave it, without changing the game. */
