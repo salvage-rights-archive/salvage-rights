@@ -12,6 +12,7 @@ import {
   END_STEPS,
   applyEnd,
   applyStrategy,
+  canFlush,
   canOverheatOnPurpose,
   edgeLeft,
   endCheck,
@@ -40,7 +41,8 @@ import QuestionView from "./QuestionView";
 import { afterHref, ACES_HOME } from "./routes";
 import { chipOf } from "./UnitsDrawer";
 
-const ROLL_WORDS = { crit: "critical hit roll", motive: "motive systems damage roll", crew: "crew survival roll", breach: "hull breach roll" } as const;
+const ROLL_WORDS = { crit: "critical hit roll", motive: "motive systems damage roll", crew: "crew survival roll", breach: "hull breach roll", control: "Control Roll", d6: "1D6 roll" } as const;
+const REROLL_WORDS = { crit: "critical hit", motive: "motive systems damage", crew: "crew survival", breach: "hull breach", control: "Control", d6: "1D6" } as const;
 
 function RollRow({ game, report, roll, slot, apply }: Pick<PanelProps, "game" | "apply"> & { report: EndUnitReport; roll: EndRoll; slot: number }) {
   const what = roll.kind ? ROLL_WORDS[roll.kind] : "roll";
@@ -49,14 +51,14 @@ function RollRow({ game, report, roll, slot, apply }: Pick<PanelProps, "game" | 
   const canReroll = roll.kind !== undefined && unit !== undefined && hasPilotEdge(unit) && edgeLeft(unit) >= 1 && !used;
   return (
     <div className="bt-field">
-      <label htmlFor={`end-roll-${report.id}-${String(slot)}`}>{`${report.name}: ${what}, 2D6 (we rolled ${String(roll.value)} unless you type one)`}</label>
+      <label htmlFor={`end-roll-${report.id}-${String(slot)}`}>{`${report.name}: ${what}, ${roll.kind === "d6" ? "1D6" : "2D6"} (we rolled ${String(roll.value)} unless you type one)`}</label>
       <input
         key={`${String(roll.value)}:${String(roll.set)}`}
         id={`end-roll-${report.id}-${String(slot)}`}
         type="number"
         inputMode="numeric"
-        min={2}
-        max={12}
+        min={roll.kind === "d6" ? 1 : 2}
+        max={roll.kind === "d6" ? 6 : 12}
         defaultValue={roll.set ? roll.value : undefined}
         placeholder={String(roll.value)}
         onChange={(e) => {
@@ -65,7 +67,7 @@ function RollRow({ game, report, roll, slot, apply }: Pick<PanelProps, "game" | 
         }}
       />
       {canReroll && (
-        <button type="button" className="bt-button bt-button--secondary" onClick={() => { apply((g) => rerollWithEdge(g, report.id, slot, roll.kind === "motive" ? "motive systems damage" : roll.kind === "crew" ? "crew survival" : roll.kind === "breach" ? "hull breach" : "critical hit")); }}>
+        <button type="button" className="bt-button bt-button--secondary" onClick={() => { apply((g) => rerollWithEdge(g, report.id, slot, REROLL_WORDS[roll.kind ?? "crit"])); }}>
           {`Spend 1 Edge to reroll (${String(edgeLeft(unit))} left)`}
         </button>
       )}
@@ -102,6 +104,16 @@ function HeatChoices({ game, apply }: Pick<PanelProps, "game" | "apply">) {
                   onChange={(e) => { apply((g) => setHeatChoice(g, u.id, { deliberate: e.target.checked }), { undo: false }); }}
                 />{" "}
                 overheats on purpose (+1 heat)
+              </label>
+            )}{" "}
+            {canFlush(u) && (
+              <label>
+                <input
+                  type="checkbox"
+                  checked={choices[u.id]?.flush === true}
+                  onChange={(e) => { apply((g) => setHeatChoice(g, u.id, { flush: e.target.checked }), { undo: false }); }}
+                />{" "}
+                flushes coolant (RHS from heat 1, ECS at heat 4; it fails for good on a 1, ASCE pp. 88-89)
               </label>
             )}
           </li>

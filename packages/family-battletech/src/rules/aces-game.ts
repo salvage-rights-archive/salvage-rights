@@ -12,6 +12,7 @@ import { newPlayState } from "./as-play";
 import type { Atmosphere } from "./atmosphere";
 import type { Autorotation } from "./as-play";
 import type { PlayState } from "./as-play";
+import type { Environment } from "./as-environment";
 import type { AsCard, AsUnit } from "./as-unit";
 import { unitTitle } from "./as-unit";
 import type { AcesCard, CommandCard } from "./aces-card";
@@ -29,6 +30,14 @@ export const ACES_GAME_CITE = {
   allies: { cite: "Aces p. 38", checked: "page" },
 } as const;
 
+/** What the players say about one unit before the End Phase heat step: it stands in water, overheats on purpose, or flushes coolant. */
+export interface HeatChoice {
+  inWater?: boolean;
+  deliberate?: boolean;
+  /** It flushes coolant with its RHS or ECS (ASCE pp. 88-89). */
+  flush?: boolean;
+}
+
 export interface AcesRules {
   /** The Aces way of moving unequal numbers of units (p. 6); on by default. */
   frontLoaded: boolean;
@@ -44,6 +53,8 @@ export interface AcesRules {
   acesVehicleTables: true;
   /** The air the game is played in (rules/atmosphere.ts); absent is standard. Copied onto every unit's play state at setup. */
   atmosphere?: Atmosphere;
+  /** The conditions the game is played in (ASCE pp. 58-64, rules/as-environment.ts); absent is fair weather. Copied onto every unit at setup. */
+  environment?: Environment;
   /** The team's optional Autorotation house rule (docs/house-rule-autorotation.md); absent is off. Copied onto every unit at setup. */
   autorotation?: Autorotation;
   /** Optional Critical Success and Failure (Alpha Strike Companion p. 18): a natural 12 always hits, a natural 2 always misses. Absent is off. */
@@ -176,7 +187,7 @@ export interface EndState {
   heat?: { id: string; name: string; from: number; to: number; shutdown: boolean; restarted: boolean }[];
   /** Heat choices the players set before the damage is applied, by unit: it stands in water 1" deep or more (sheds 1 heat), or a
    * 'Mech overheats on purpose by 1 (ASCE p. 53). */
-  heatChoices?: Record<string, { inWater?: boolean; deliberate?: boolean }>;
+  heatChoices?: Record<string, HeatChoice>;
   /** The players say the sortie's objectives are complete and it ends now. */
   objectivesComplete?: boolean;
   /** The strategy row that held and the card taken, kept when the step is done. */
@@ -366,6 +377,8 @@ export function newAcesGame(setup: GameSetup): AcesGame {
   };
   const air = setup.rules?.atmosphere;
   if (air !== undefined && air !== "standard") for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.atmosphere = air;
+  const conditions = setup.rules?.environment;
+  if (conditions !== undefined) for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.environment = conditions;
   const rotor = setup.rules?.autorotation;
   if (rotor !== undefined) for (const unit of [...sides.player.units, ...sides.automated.units]) unit.play.autorotation = rotor;
   const decked: GameUnit[] = [];

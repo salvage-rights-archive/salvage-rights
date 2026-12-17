@@ -4,7 +4,7 @@ import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { AS_PLAY_CITES } from "../../data/alpha-strike";
 import type { AsForce } from "../../rules/as-force";
-import { endTurn, fitTable, isTable, newTable, withAtmosphere, withAutorotation, withEngineExplosions, withMorale } from "../../rules/as-table";
+import { earthquake, endTurn, fitTable, isTable, newTable, resetTable, withAtmosphere, withAutorotation, withEjection, withEngineExplosions, withEnvironment, withMorale } from "../../rules/as-table";
 import { AUTOROTATION_CHOICES } from "../../rules/as-play";
 import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import type { TableState } from "../../rules/as-table";
@@ -15,6 +15,8 @@ import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { useWakeLock } from "../useWakeLock";
 import AsInitiative from "./AsInitiative";
 import AsScore from "./AsScore";
+import { EnvironmentFields, environmentWords } from "./AsEnvironment";
+import { rollFor } from "./AsTableExtras";
 import AsTableUnit from "./AsTableUnit";
 import { openAsStorage } from "./storage";
 
@@ -85,6 +87,7 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
   }, [confirming]);
 
   const cards: AsCard[] = units.map((u) => u?.card ?? newAsUnit("x").card);
+  const skills = force.members.map((m) => m.skill);
   const change = (next: TableState, remember = true) => {
     if (remember) setUndo((past) => [...past.slice(-(MAX_UNDO - 1)), table]);
     setTable(next);
@@ -158,9 +161,28 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
         </label>
         <span className="bt-hint">{" A unit that takes damage while crippled (infantry: at half strength or less), or is hit by Inferno ordnance or a cruise missile, makes a 2D6 morale check against its Skill in the End Phase. A routed unit withdraws and rolls each End Phase to recover its nerve."}</span>
       </p>
+      <p>
+        <label className="bt-check" htmlFor="as-table-ejection">
+          <input id="as-table-ejection" type="checkbox" checked={table.ejection === true} onChange={(event) => { change(withEjection(table, event.target.checked)); }} /> Ejection and self-destruct (optional, ASCE pp. 161-162)
+        </label>
+        <span className="bt-hint">{" A crew may leave its unit, which then stands immobile, or set its engine to blow at the end of the next turn. The crew of a 'Mech or fighter lost to an ammunition hit gets out by itself."}</span>
+      </p>
+      <details>
+        <summary>{`Battlefield conditions: ${environmentWords(table.environment)}`}</summary>
+        <EnvironmentFields id="as-table-env" value={table.environment} change={(env) => { change(withEnvironment(table, { ...env, ...(table.environment?.quake === undefined ? {} : { quake: table.environment.quake }) })); }} />
+        <p>
+          <button type="button" className="bt-button bt-button--secondary" disabled={table.environment?.quake !== undefined} onClick={() => { change(earthquake(table, cards, roll2d6(), rollFor, skills)); }}>
+            Roll an earthquake
+          </button>
+          <span className="bt-hint">{" Once a turn, before anyone moves: 2D6 is its strength. Half of it is added to every attack this turn, and at 8 or more each ground unit takes 1 damage (ASCE p. 62)."}</span>
+        </p>
+      </details>
+      <p>
+        <Link to="/battletech/alpha-strike/battlefield">Terrain, buildings, artillery, aircraft and other battlefield rules</Link>
+      </p>
       <AsInitiative key={table.turn} table={table} change={change} roll2d6={roll2d6} />
       <p className="bt-row__actions">
-        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, roll2d6, force.members.map((m) => (m.spas ?? []).map((p) => p.id)), force.members.map((m) => m.skill))); }}>
+        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, rollFor, force.members.map((m) => (m.spas ?? []).map((p) => p.id)), skills)); }}>
           End the turn
         </button>
         <button type="button" className="bt-button bt-button--secondary" disabled={undo.length === 0} onClick={undoLast}>
@@ -172,9 +194,9 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
       </p>
       {confirming && (
         <div className="bt-confirm" role="group" aria-label="Confirm reset" onKeyDown={(event) => { if (event.key === "Escape") setConfirming(false); }}>
-          <p>Start the game over from turn 1? Every unit goes back to full armor and structure.</p>
+          <p>Start the game over from turn 1? Every unit goes back to full armor and structure; the conditions and optional rules stay as they are.</p>
           <span className="bt-row__actions">
-            <button type="button" className="bt-button" onClick={() => { setConfirming(false); setUndo([]); change(withAtmosphere(newTable(force.id, cards), table.atmosphere), false); }}>
+            <button type="button" className="bt-button" onClick={() => { setConfirming(false); setUndo([]); change(resetTable(table, cards), false); }}>
               Reset
             </button>
             <button type="button" ref={keepRef} className="bt-button bt-button--secondary" onClick={() => { setConfirming(false); }}>
@@ -185,10 +207,10 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
       )}
       {table.last.length > 0 && (
         <section className="bt-section" aria-labelledby="as-table-last">
-          <h2 id="as-table-last">What the last End Phase did</h2>
+          <h2 id="as-table-last">What just happened</h2>
           <ul>
             {table.last.map((l, i) => (
-              <li key={i}>{`${units[l.index] ? unitTitle(units[l.index] as AsUnit) : "A unit"}: ${l.event.text}${l.event.cite ? ` (${l.event.cite})` : ""}`}</li>
+              <li key={i}>{`${l.index < 0 ? "The battlefield" : units[l.index] ? unitTitle(units[l.index] as AsUnit) : "A unit"}: ${l.event.text}${l.event.cite ? ` (${l.event.cite})` : ""}`}</li>
             ))}
           </ul>
         </section>

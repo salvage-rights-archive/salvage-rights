@@ -14,6 +14,7 @@ import { AUTOROTATION_CHOICES, type Autorotation } from "../../rules/as-play";
 import type { AsForce } from "../../rules/as-force";
 import type { AsUnit } from "../../rules/as-unit";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { EnvironmentFields, environmentWords } from "../as/AsEnvironment";
 import { openAsStorage } from "../as/storage";
 import GameSideEditor from "./GameSideEditor";
 import type { SideState } from "./GameSideEditor";
@@ -280,6 +281,19 @@ export default function NewGamePage() {
           </select>
           <p className="bt-hint" id="ng-air-hint">VTOL, WiGE and hover units cannot move in vacuum or trace air. Thin air takes 4&quot; of Move (2&quot; for a tandem rotor), and a VTOL left under 6&quot; cannot take off. High pressure adds 2&quot;.</p>
         </div>
+        <details>
+          <summary>{`Battlefield conditions: ${environmentWords(rules.environment)}`}</summary>
+          <EnvironmentFields
+            id="ng-env"
+            value={rules.environment}
+            change={(env) => {
+              const { environment: _old, ...rest } = rules;
+              void _old;
+              setRules(env === undefined ? rest : { ...rest, environment: env });
+            }}
+          />
+          <p className="bt-hint">We count these in every Target Number, in Move and in the End Phase, for both sides.</p>
+        </details>
         <div className="bt-field">
           <label htmlFor="ng-autorotation">Autorotation (house rule)</label>
           <select id="ng-autorotation" value={rules.autorotation ?? "off"} aria-describedby="ng-autorotation-hint" onChange={(e) => { const pick = AUTOROTATION_CHOICES.find((c) => c.id === e.target.value)?.id; setRules(withRule(rules, pick)); }}>

@@ -1,6 +1,6 @@
 // The arithmetic behind the Alpha Strike play aids: the odds and expected damage at each range, the heat scale, and which optional
 // parts a rules level offers. Pure; figures come from data/alpha-strike.ts (ASCE 2024 printing, errata v7.02).
-import { AS_HEAT, AS_OPTIONAL_LEVEL, AS_RANGE_ROWS } from "../data/alpha-strike";
+import { asceCite, AS_HEAT, AS_OPTIONAL_LEVEL, AS_RANGE_ROWS } from "../data/alpha-strike";
 import type { RulesLevel } from "../data/chassis";
 import { odds2d6, targetNumber } from "./as-attack";
 import type { AttackInput, RangeId } from "./as-attack";
@@ -15,6 +15,30 @@ export const offersOptional = (level: RulesLevel): boolean => levelAtLeast(level
 
 /** Damage at Extreme range: the Long value less 1, least 0 (ASCE p. 163). */
 export const extremeDamage = (long: number): number => Math.max(0, long - 1);
+
+/** Terrain and situations beyond the p. 44 table, for the to-hit calculator: the terrain of pp. 56-60 and, marked `optional`, the optional rules. */
+export interface SituationTerm {
+  id: string;
+  label: string;
+  value: number;
+  cite: string;
+  optional?: true;
+}
+export const AS_SITUATIONS: readonly SituationTerm[] = [
+  { id: "jungle", label: "Jungle", value: 1, cite: asceCite(58) },
+  { id: "industrial", label: "Heavy industrial zone", value: 1, cite: asceCite(58) },
+  { id: "fields", label: "Planted fields, 4\" or more between", value: 1, cite: asceCite("58, 60") },
+  { id: "fields-infantry", label: "Infantry in planted fields, on top", value: 1, cite: asceCite("58, 60") },
+  { id: "geyser", label: "Geyser in the way", value: 2, cite: asceCite(58) },
+  { id: "jammed", label: "Attacker jammed last turn", value: 1, cite: asceCite("90, 148-149") },
+  { id: "heavy-woods", label: "Heavy woods or jungle, in place of woods", value: 2, cite: asceCite(137), optional: true },
+  { id: "ultra-woods", label: "Ultra-heavy woods or jungle, in place of woods", value: 3, cite: asceCite(137), optional: true },
+  { id: "light-smoke", label: "Light smoke", value: 1, cite: asceCite("58, 167"), optional: true },
+  { id: "heavy-smoke", label: "Heavy smoke", value: 2, cite: asceCite("58, 167"), optional: true },
+  { id: "hit-the-deck", label: "Target infantry hit the deck (set its TMM to 0)", value: 1, cite: asceCite("139-140"), optional: true },
+  { id: "dug-in", label: "Target infantry dug in (set its TMM to 0)", value: 2, cite: asceCite("139-140"), optional: true },
+  { id: "behind-unit", label: "Target infantry behind a friendly unit", value: 3, cite: asceCite("139-140"), optional: true },
+];
 
 export interface RangeOdds {
   id: RangeId;

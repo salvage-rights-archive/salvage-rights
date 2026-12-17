@@ -271,6 +271,11 @@ export default function AsHomePage() {
             Play aids: to-hit, ranges, heat, criticals, turns, movement
           </Link>
         </p>
+        <p>
+          <Link className="bt-button bt-button--secondary" to="/battletech/alpha-strike/battlefield">
+            Battlefield rules: munitions, terrain, buildings, artillery, aircraft, operations
+          </Link>
+        </p>
       </section>
 
       <section className="bt-section" aria-labelledby="as-aces">

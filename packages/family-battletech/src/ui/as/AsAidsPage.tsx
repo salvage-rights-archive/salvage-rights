@@ -4,7 +4,9 @@ import { AS_SPAS } from "../../data/as-abilities";
 import { AS_SPA_INFO } from "../../data/as-spa-info";
 import { AS_ATTACK_FLAGS, AS_PHYSICAL_TYPES, AS_RANGE_BRACKETS, AS_UNIT_TYPES, AS_WEAPON_ONLY_FLAGS } from "../../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../../data/alpha-strike";
-import { oddsByRange, offersOptional } from "../../rules/as-aids";
+import { AS_SITUATIONS, oddsByRange, offersOptional } from "../../rules/as-aids";
+import { environmentParts } from "../../rules/as-environment";
+import type { Environment } from "../../rules/as-environment";
 import { odds2d6, targetNumber } from "../../rules/as-attack";
 import type { AttackerMove, AttackSpas, TargetMove } from "../../rules/as-attack";
 import { SPA_ATTACK_IDS, spaDamage } from "../../rules/as-spa";
@@ -13,6 +15,7 @@ import { formatDamage, parseDamage, unitTitle } from "../../rules/as-unit";
 import type { AsDamage, AsUnit } from "../../rules/as-unit";
 import { CriticalsAid, HeatAid, MovementAid, RangesAid, TurnAid } from "./AsAidsTables";
 import AsPlayFilter from "./AsPlayFilter";
+import { EnvironmentFields, environmentWords } from "./AsEnvironment";
 import { usePlaySettings } from "./playSettings";
 import { SpecialsAid } from "./AsSpecials";
 import { openAsStorage } from "./storage";
@@ -62,6 +65,10 @@ export default function AsAidsPage() {
   const [physical, setPhysical] = useState<AsPhysicalType | "">("");
   const [picked, setPicked] = useState<AsAttackFlag[]>([]);
   const [extremeOn, setExtremeOn] = useState(false);
+  const [horizonOn, setHorizonOn] = useState(false);
+  const [situations, setSituations] = useState<string[]>([]);
+  const [environment, setEnvironment] = useState<Environment>();
+  const [targetLit, setTargetLit] = useState(false);
   const [damage, setDamage] = useState({ S: "", M: "", L: "" });
   const [attackerSpas, setAttackerSpas] = useState<string[]>([]);
   const [targetSpas, setTargetSpas] = useState<string[]>([]);
@@ -92,6 +99,12 @@ export default function AsAidsPage() {
 
   const flags = optional ? picked : picked.filter((f) => !OPTIONAL_FLAGS.includes(f));
   const extreme = extremeOn && optional;
+  const horizon = extreme && horizonOn;
+  const offered = AS_SITUATIONS.filter((s) => optional || s.optional !== true);
+  const extra = [
+    ...offered.filter((s) => situations.includes(s.id)).map(({ id, label, value, cite }) => ({ id, label, value, cite })),
+    ...environmentParts(environment, { type: attackerType, specials: [] }, { targetLit, physical: physical !== "", spas: attackerSpas }),
+  ];
   const spas: AttackSpas = {
     attacker: attackerSpas,
     target: targetSpas,
@@ -112,9 +125,10 @@ export default function AsAidsPage() {
     heat: whole(heat, 0, 4),
     fireControlHits: whole(fireControl, 0, 4),
     flags,
+    extra,
     physical: physical === "" ? undefined : physical,
   };
-  const result = targetNumber({ ...base, distance: whole(distance, 0, 999), extreme });
+  const result = targetNumber({ ...base, distance: whole(distance, 0, 999), extreme, horizon });
   const chance = result.blocked ? 0 : odds2d6(result.total);
   const shown = (physical === "" ? FLAGS : FLAGS.filter((f) => !AS_WEAPON_ONLY_FLAGS.includes(f))).filter((f) => optional || !OPTIONAL_FLAGS.includes(f));
   // A box left empty or not readable gives no damage yet; "-" is a range with no attack, "0*" minimal damage.
@@ -205,7 +219,7 @@ export default function AsAidsPage() {
             <>
               <p>
                 <strong>{`Target Number ${String(result.total)}`}</strong>
-                {result.range ? `, ${AS_RANGE_BRACKETS.find((b) => b.id === result.range)?.label.toLowerCase() ?? ""}` : ""}
+                {result.range === "H" ? ", horizon range" : result.range ? `, ${AS_RANGE_BRACKETS.find((b) => b.id === result.range)?.label.toLowerCase() ?? ""}` : ""}
                 {`. Chance to hit ${percent(chance)}.`}
               </p>
               <ul>
@@ -273,7 +287,30 @@ export default function AsAidsPage() {
               Extreme range is in play
             </label>
           )}
+          {physical === "" && extreme && (
+            <label className="as-aids__flag">
+              <input type="checkbox" checked={horizonOn} onChange={(event) => { setHorizonOn(event.target.checked); }} />
+              Horizon range is in play (beyond 60&quot;, +8)
+            </label>
+          )}
+          {offered.map((s) => (
+            <label key={s.id} className="as-aids__flag">
+              <input type="checkbox" checked={situations.includes(s.id)} onChange={(event) => { setSituations(toggled(situations, s.id, event.target.checked)); }} />
+              {s.label}
+            </label>
+          ))}
         </fieldset>
+        <details>
+          <summary>{`Battlefield conditions: ${environmentWords(environment)}`}</summary>
+          <EnvironmentFields id="aid-env" value={environment} change={setEnvironment} attackOnly />
+          <label className="as-aids__flag">
+            <input type="checkbox" checked={targetLit} onChange={(event) => { setTargetLit(event.target.checked); }} />
+            A light shows the target up
+          </label>
+        </details>
+        <p>
+          <Link to="/battletech/alpha-strike/battlefield">Battlefield rules: munitions, terrain, buildings, artillery, aircraft, operations</Link>
+        </p>
 
         {physical === "" && (
           <>

@@ -6,12 +6,13 @@ import { applyCrit, atmosphereProblem, canFly, isAirborne, land, takeOff, waterO
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
-import { applyMotive, attackModifier, cancelModeChange, cardInPlay, crippleChecks, critRow, motiveRow, setPlay, setShaken, setUnit, stageHit, startModeChange, unstageHit } from "../../rules/as-table";
+import { applyMotive, attackModifier, cancelModeChange, cardInPlay, crippleChecks, critRow, hitNow, motiveRow, setPlay, setShaken, setUnit, stageHit, startModeChange, unstageHit } from "../../rules/as-table";
 import type { TableMode, TableState } from "../../rules/as-table";
 import { formatDamage, formatMove, formatSpecials, unitTitle } from "../../rules/as-unit";
 import type { AsUnit } from "../../rules/as-unit";
 import { AS_SPA_INFO } from "../../data/as-spa-info";
 import { findSpa } from "../../rules/as-force";
+import { extraRows, rollFor, TableExtras } from "./AsTableExtras";
 import { Bubbles, Stepper } from "./AsTableParts";
 
 /** The damage a hull down unit fires with, as words for the hint. */
@@ -82,6 +83,8 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
   const entry = table.units[index];
   const [draft, setDraft] = useState(0);
   const [critCheck, setCritCheck] = useState(false);
+  const [jams, setJams] = useState<"" | "attack" | "move">("");
+  const [stops, setStops] = useState(false);
   const [rolled, setRolled] = useState("");
   const [motive, setMotive] = useState<MotiveResult>("minus");
   const [pick, setPick] = useState("");
@@ -110,9 +113,11 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
     kind === "weapon" ? play.crits.weapon : kind === "fire-control" ? play.crits.fireControl : kind === "crew-hit" ? (play.crits.crew ?? 0) : kind === "thruster" ? (play.crits.thruster ?? 0) : kind === "engine" ? play.crits.engine : kind === "mp" ? play.moveHits.filter((h) => h === "mp").length : null;
   const motiveHits = play.moveHits.filter((h) => h !== "mp").map((h) => (h === "motive-2" ? "-2" : h === "motive-half" ? "half" : "immobile"));
   const stageDraft = () => {
-    change(stageHit(table, index, { damage: draft, ...(critCheck ? { critCheck: true } : {}) }));
+    change(stageHit(table, index, { damage: draft, ...(critCheck ? { critCheck: true } : {}), ...(jams === "" ? {} : { jams }), ...(stops ? { stops: true } : {}) }));
     setDraft(0);
     setCritCheck(false);
+    setJams("");
+    setStops(false);
   };
 
   const rows: [string, string][] = [
@@ -126,6 +131,7 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
     ...(motiveHits.length > 0 ? [["Motive damage", motiveHits.join(", ")] as [string, string]] : []),
     ...(play.stunned ? [["Crew", "stunned until the End Phase"] as [string, string]] : []),
     ...(grounded === null ? [] : [["Atmosphere", grounded] as [string, string]]),
+    ...extraRows(play, card, entry),
     ...(waterOnlyNote(card) === null ? [] : [["Water", waterOnlyNote(card) ?? ""] as [string, string]]),
     ...(modes.length > 0 ? [["Mode", entry.changing ? `${modeNow || "own card"}, changing to ${entry.changing.name || "its own card"} this turn` : modeNow || "own card"] as [string, string]] : []),
   ];
@@ -181,9 +187,28 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
               <input type="checkbox" checked={critCheck} onChange={(event) => { setCritCheck(event.target.checked); }} /> Natural 12, Death from Above or Anti-&apos;Mech hit
             </label>
           </div>
+          <details>
+            <summary>The hit also jams it or shuts it down</summary>
+            <div className="bt-field">
+              <label htmlFor={id("jams")}>Interference through next turn</label>{" "}
+              <select id={id("jams")} value={jams} onChange={(event) => { setJams(event.target.value as "" | "attack" | "move"); }}>
+                <option value="">None</option>
+                <option value="attack">+1 to its attacks (magnetic pulse, Haywire, Taser, TSEMP)</option>
+                <option value="move">+1 to its attacks and 2&quot; less Move (Improved ATM magnetic pulse at Short range)</option>
+              </select>
+            </div>
+            <div className="bt-field">
+              <label>
+                <input type="checkbox" checked={stops} onChange={(event) => { setStops(event.target.checked); }} /> Shuts it down for the next turn (Taser or TSEMP, ASCE p. 90)
+              </label>
+            </div>
+          </details>
           <p className="bt-row__actions">
-            <button type="button" className="bt-button bt-button--secondary" disabled={draft < 1} onClick={stageDraft}>
+            <button type="button" className="bt-button bt-button--secondary" disabled={draft < 1 && jams === "" && !stops} onClick={stageDraft}>
               Stage the hit
+            </button>
+            <button type="button" className="bt-button bt-button--secondary" disabled={draft < 1} title="For a fall, a skid, a mine or any damage outside the Combat Phase" onClick={() => { change(hitNow(table, index, card, draft, rollFor, member.skill)); setDraft(0); }}>
+              Apply it at once
             </button>
             <button type="button" className="bt-button bt-button--secondary" disabled={staged.length === 0} onClick={() => { change(unstageHit(table, index)); }}>
               Take back the last hit
@@ -296,6 +321,7 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
               </p>
             </div>
           )}
+          <TableExtras index={index} name={name} card={card} entry={entry} table={table} skill={member.skill} spas={spas} change={change} />
           {heat && (
             <div className="bt-field">
               <label>
@@ -344,7 +370,7 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
                 type="button"
                 className="bt-button"
                 onClick={() => {
-                  const row = critRow(card, roll2d6());
+                  const row = critRow(card, roll2d6(), play.armor > 0);
                   const result = applyCrit(play, card, row.kind);
                   change(setPlay(table, index, result.state));
                   setRolled(`${row.text}. ${result.events.map((e) => e.text).join(" ")}`.trim());
