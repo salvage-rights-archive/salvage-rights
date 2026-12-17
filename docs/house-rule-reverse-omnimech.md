@@ -1,13 +1,16 @@
 # House rule: the reverse OmniMech
 
+**The reverse OmniMech is Pleiades Mechworks' idea.** We only put it into rules and built it into the
+app, so that others can use it. If you use this rule, please credit Pleiades Mechworks.
+
 An OmniMech swaps its weapons and keeps its engine. A reverse OmniMech does the opposite. Its
 weapons are fixed, and the engine comes out through the back as one pack, jump jets and heat
 sinks included. Fit the big engine for a ground fight, or a smaller one with jump jets for a
 city.
 
-The idea is Pleiades Mechworks' (u/PleiadesMechworks), from the Sparrow post on
-r/NormalBattletech, CC BY-NC 4.0. The post tells the story and prints two record sheets and two
-prices. It gives no rules. These are ours, written to fit what the post says.
+It comes from the Sparrow post by Pleiades Mechworks (u/PleiadesMechworks) on r/NormalBattletech,
+CC BY-NC 4.0. The post tells the story and prints two record sheets and two prices. It gives no
+rules, so the Salvage Rights Archive Team wrote these to fit what the post says.
 
 This house rule is optional. It is Fan-made, never OFFICIAL, and offered in the current editions
 only. Any player can build a 'Mech with it: set the rules level to Fan-made in the editor and
@@ -18,7 +21,7 @@ Code: `packages/family-battletech/src/rules/power-packs.ts` (building) and
 
 ## 1. What comes from the post and what is ours
 
-| Point | From the post | Ours |
+| Point | From the post | What we filled in |
 | --- | --- | --- |
 | What swaps | An engine and its own jump jets, as one pack | Torso heat sinks, UMUs and a supercharger go with it |
 | Rear armor | "Had to be compromised" | The limit of a third of the internal structure |
