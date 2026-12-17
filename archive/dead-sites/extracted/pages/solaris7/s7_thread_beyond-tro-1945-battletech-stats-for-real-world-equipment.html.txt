@@ -1,0 +1,145 @@
+SOURCE: http://solaris7.com/thread/beyond-tro-1945-battletech-stats-for-real-world-equipment/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_beyond-tro-1945-battletech-stats-for-real-world-equipment.html
+TITLE: Beyond TRO:1945 - BattleTech Stats for Real-World Equipment
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Beyond TRO:1945 - BattleTech Stats for Real-World Equipment
+Beyond TRO:1945 - BattleTech Stats for Real-World Equipment
+2.4K Views
+Last Post 28 November 2019
+Captain
+posted this
+19 November 2019
+- Last edited 20 November 2019
+TRO:1945 provided quite a good amount of material to work with in regards to historical equipment. However, there was so much more materiel in WWII than was shown in the TRO, especially in regards to the naval conflicts that formed the core of the Pacific War. Therefore, I turn to any fans of both BTech and history to help me, essentially, complete the TRO:1945.
+For my first contribution, my grandfather served on the Iowa-class battleship New Jersey. Therefore, I put forward the following stats for her main armament, the 16"/50 Mk. 7 gun, extrapolated from my research into the weapon:
+_____
+Weight: 121.5t
+Slots: 120
+Ammunition: 2/3t
+Range: 76 maps
+Damage: 200 in target hex; 100 +1 hex; 50 +2 hexes*
+Targeting Modifier: -1 (Against WWII enemies, only; +2, otherwise)
+Note: Requires 2 turns to reload (Can only fire once every 3 turns)
+*A thread I had read on the NavWeaps forums mentioned that the HE shells could leave a crater 6 meters deep and possessed a lethal radius of ~75 meters.
+#Permalink
+0
+0
+0
+world-war-ii
+4 Comments
+Order By:
+Standard |
+Newest |
+Votes
+icehellion
+posted this
+20 November 2019
+Why not go for a standard artillery piece?
+#Permalink
+0
+0
+0
+Thunder
+posted this
+25 November 2019
+I don't think the target modifier matters.  A Hex is a Hex is a hex.  in 1945 or 3145.
+Damage is much higher then it should be. 500 tons of TNT is only 100 damage in the target hex, when delivered by nukes.
+#Permalink
+0
+0
+0
+Captain
+posted this
+25 November 2019
+I don't think the target modifier matters.  A Hex is a Hex is a hex.  in 1945 or 3145.
+Damage is much higher then it should be. 500 tons of TNT is only 100 damage in the target hex, when delivered by nukes.
+Here's the exact quote from NavWeaps:
+"The High Capacity (HC) shell can create a crater 50 feet wide and 20 feet deep (15 x 6 m)."
+16-50 mk7.php">http://www.navweaps.com/Weapons/WNUS 16-50 mk7.php
+... Looking at it, I can maybe halve the damage.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+28 November 2019
+Well you know,  The dirt is tougher in the future.  More resistant to antique weapons.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

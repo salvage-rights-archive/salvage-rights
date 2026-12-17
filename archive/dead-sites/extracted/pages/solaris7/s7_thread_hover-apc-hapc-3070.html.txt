@@ -1,0 +1,146 @@
+SOURCE: http://solaris7.com/thread/hover-apc-hapc-3070/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_hover-apc-hapc-3070.html
+TITLE: Hover APC HAPC 3070
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Hover APC HAPC 3070
+Hover APC HAPC 3070
+1.2K Views
+Last Post 18 October 2019
+magermh
+posted this
+18 October 2019
+- Last edited 18 October 2019
+Hover APC HAPC 3070
+Rules Level: Advanced Rules
+Technology Base: Inner Sphere
+Chassis Config: Hovercraft
+Production Year: 3069
+Extinct By: Never
+Chassis: Flotation Hull
+Power Plant: 60 Fuel Cell Engine
+Cruising Speed: 108.0 km/h
+Maximum Speed: 162.0 km/h
+Armor: Heavy Ferro-Fibrous
+Armament:
+1 Small Laser
+1 Infantry Compartment (3.0 tons)
+Manufacturer:  Innersphere
+Primary Factory:  General
+Communications System:  Any
+Targeting and Tracking System:  Any
+Technology Base: Inner Sphere
+10.00 tons
+Chassis Config: Hovercraft
+Cost: 185,625 C-Bills
+BV2: 122
+Tech Rating/Era Availability: E/X-X-E-D
+Equipment                      Mass
+Internal Structure: Flotation Hull              1.0
+Engine: 60 Fuel-Cell Engine                      2.0
+Cruise MP: 10
+Flank MP: 15
+Heat Sinks: 1 - Single (1 in engine)              0.0
+Control Equipment:                                   0.5
+Lift Equipment:                                      1.0
+Power Amplifier:                                     0.5
+Armor: 29 points - Heavy Ferro-Fibrous               1.50
+Armor Factor
+Front:         7
+Left/Right:   6/6
+Turret:        3
+Rear:          7
+Weapons and Ammo                  Location      Heat    Criticals    Tonnage
+Small Laser                       FR             1       1            0.50
+Infantry Compartment (3.0 tons)   BD             0       3            3.00
+BattleForce Statistics MV S (+0) M (+2) L (+4) E (+6) Wt. OV Armor: 1 Points: 1 10h 1 0 0 0 1 0 Structure: 1   Special Abilities: ENE, EE, TUR()
+#Permalink
+0
+0
+0
+apc
+upgrade
+hover
+1 Comments
+magermh
+posted this
+18 October 2019
+- Last edited 18 October 2019
+Editing a second time changes the format again. Working to a win win on this. Will try again latter. From what i may be able to tell the default settings for text upload is set at double space for txts. If this maybe changed we maybe able to post not exceeding 6000 limit.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

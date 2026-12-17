@@ -1,0 +1,217 @@
+SOURCE: http://solaris7.com/thread/scorpion-mobile-gun-system/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_scorpion-mobile-gun-system.html
+TITLE: Scorpion Mobile Gun System
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Scorpion Mobile Gun System
+Scorpion Mobile Gun System
+2.3K Views
+Last Post 02 October 2017
+Luxan
+posted this
+16 September 2017
+- Last edited 16 September 2017
+Inspiring Image
+Scorpion Mobile Gun System
+Technology Base: Inner Sphere
+Era: Age of War
+Rules Level: Era Specific
+Production Year: 2219
+Equipment Rating: C/C-X-X-X
+Mass: 40 tons
+Power Plant: GM 180 I.C.E.
+Movement Type: Wheeled (Medium)
+Cruise Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Armor: Hybrid Slat Armor
+Armament:
+1 120mm Cannon
+1 20mm Machine Gun
+Manufacturer: Mitchell Vehicles
+Primary Factory: Terra, New Earth, Graham IV
+Communications System: Domman Orator
+Targeting and Tracking System: J-Peep Marksman
+BV: 204
+Cost: 259,530 C-bills
+=======================================================
+Equipment Type Mass
+-------------------------------------------------------
+Chassis/Controls: 10.5
+Engine/Trans: ICE 17.5
+Cruise MP: 5
+Flank MP: 8
+Fuel: 571 km 1.0
+Heat Sinks: 0 0.0
+Power Amplifier: 0.0
+Turret: 0.5
+Armor Factor (BAR 6): 41 2.0
+Internal Armor
+Structure Factor
+Front 4 10
+R/L Side 4/4 8/8
+Rear 4 7
+Turret 4 8
+=======================================================
+Weapons & Equipment Location Mass
+-------------------------------------------------------
+1 Medium Rifle Turret 5.0
+1 Machine Gun Front 0.5
+Ammo (Medium Rifle) 18 Body 2.0
+Ammo (Machine Gun) 100 Body 0.5
+Basic Fire Control Body 0.5
+Crew: 1 officer, 2 enlisted, 2 gunners
+Cargo: None
+Notes: Features Off-road Chassis and Control Modification
+#Permalink
+0
+0
+0
+primitive
+hegemony-armed-forces
+2 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Luxan
+posted this
+16 September 2017
+Overview:
+When the Terran Hegemony was formed, the Scorpion Mobile Gun System (not to be
+confused with the Scorpion Light Tank used during the Succession Wars) was
+already an aging but ubiquitous combat vehicle. Developed in 2219 by Mitchell
+Vehicles, it was intended as a quick response direct fire support unit for the
+Terran Alliance Global Militia. Ultimately, the AGM was nonplussed by its
+performance, believing it would be completely ineffective against main battle
+tanks and heavier vehicles. As such, the AGM didn't initially field Scorpions
+in large numbers. However, it quickly became very popular with colonial
+militias because it was inexpensive and easy to maintain. This colonial demand
+prompted Mitchell Vehicles to also spin up production lines at its Graham IV
+factory, which had previously only produced civilian vehicles.
+By the time of the Outer Reaches Rebellion, in 2236, thousands of Scorpions
+were in service with the colonial militias. During the Rebellion, colonial
+militias were able to use the nimble Scorpions to defeat heavier AGM units.
+This performance made the AGM take note of it and cemented the Scorpions'
+presence in front line units for decades to come. Scorpions were still in
+service by the time of the Alliance Civil War and even in the Hegemony Armed
+Forces after the fall of the Terran Alliance.
+Capabilities:
+The primary strength of the Scorpion MGS was its mobility. Its wheeled chassis
+and powerful engine gave it a top speed of over 86 kph, faster than most light
+tanks of the day. Of course, not using tracks meant it was not as able to
+traverse rough terrain, forcing commanders to chose their engagements more
+carefully. Its 120 mm cannon gave it moderate firepower for its time, and was
+dangerous to many lighter vehicles. However, it could not provide a knockout
+punch against most tanks, requiring repeated hits to disable those units.
+Its only backup weapon was a single forward machine gun to ward of infantry. It
+was also lightly armored, able to shrug off a hit from all but the heaviest
+weapons of the day but not able to stand up to repeated hits. All of these
+factors were the reasons why the AGM was initially not impressed by the
+Scorpion. However, during the Outer Reaches Rebellion, colonists deployed their
+Scorpions in closely coordinated combat teams, coordinating fire to bring down
+opposing tanks. They also took maximum advantage of the Scorpion's mobility to
+outflank slower opponents. Using these tactics, the colonial militias were able
+to hand the AGM many embarrassing defeats.
+Variants:
+After the conclusion of the Outer Reaches Rebellion, the AGM had taken note of
+the Scorpion's performance in colonial hands and began building up similar
+combat teams to replace other combat losses. They also approached Mitchell
+Vehicles with a request for an upgraded Scorpion. This request would ultimately
+be answered with the Scorpion Mk. II in 2253. The Mk. II was one of the first
+vehicles to carry the newly developed Class 5 Autocannon. It offered a longer
+range and better ammunition efficiency than the 120 mm cannon of the original,
+while offering similar firepower. However, it was larger and heavier than the
+old cannon. To make room for the new weapon, without sacrificing the already
+modest armor protection, the reliable diesel engine was replaced with a fuel
+cell engine. The switch actually allowed for a moderate increase in the armor
+protection and the new engine offered an even higher top speed. However, the
+operational range of the new Scorpion was slightly lower and the new engine
+could be temperamental in adverse conditions. To make matters worse,
+maintenance on the fuel cell engine was difficult and replacement parts were
+often hard to procure. All this and the 30% higher price tag prevented the
+Scorpion Mk II from becoming as popular as the original.
+#Permalink
+0
+0
+0
+Captain
+posted this
+02 October 2017
+Considering that an 88mm is considered a Medium Rifle, I'd say the 120mm counts as a heavy.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

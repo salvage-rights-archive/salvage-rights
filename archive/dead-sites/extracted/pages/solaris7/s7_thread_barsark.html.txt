@@ -1,0 +1,382 @@
+SOURCE: http://solaris7.com/thread/barsark/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_barsark.html
+TITLE: Barsark
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Barsark
+Barsark
+5.6K Views
+Last Post 09 March 2018
+Snowjeepney
+posted this
+09 March 2018
+- Last edited 09 March 2018
+Barsark
+Mass: 95 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3063
+Cost: 29,150,469 C-Bills
+Battle Value: 1,187
+Chassis: GHD Assault-E Series Endo-Steel
+Power Plant: Heavy Force 380 Fusion XL Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Compound 12A2 Standard Armor
+Armament:
+40.0 tons of pod space.
+Manufacturer: Alshain Battleworx
+Primary Factory: Alshain
+Communications System: Dash-2 Optima
+Targeting and Tracking System: Hakkon-Morris LAP
+Overview:
+***********************************************************
+Inspiration for design:
+http://bg.battletech.com/forums/index.php?PHPSESSID=ruqumncmdadr08hlpn1k8cs6t6&topic=55547.0
+***********************************************************
+Following the wholesale immigration of Clan Ghost Bear to the Inner Sphere,
+which resulted in the establishment of the Ghost Bear Dominion in 3060, Khan
+Bjorn Jorgensson decided that symbols were needed to mark the beginning of a
+new era for his Clan.  One such symbol was the 65-ton Arcas, a second-line
+battlemech that stepped off the production line in 3061,  that was produced in
+the same factory as the Ursus.  However, the Ghost Bear Khan also felt that a
+similar symbol should also be created for front-line duty, and tasked a group
+consisting of hand-picked Rasalhague natives and members from the Scientist and
+Technician caste, known as the B-team, with its creation.
+After looking through their options, the B-team decided to pull a "Cougar", and
+modify a proven design into an even deadlier war machine; in this case, they
+would chose the Executioner Omnimech as the basis for their design.  One of the
+first changes that the B-team did was to drop the built-in MASC and jump jets
+of the original Executioner, freeing up tonnage for armor and pod space.
+Furthermore, the B-team also swapped the Ferro-Fibrous armor with standard
+plating, and swapped the Standard chassis for an Endo-Steel version. Finally,
+the B-team decided to add a "bear cowl" on top of the cockpit. as a nod to a
+unique Ghost Bear rite of passage known as the Clawing Ritual, while giving
+their 'mech a unique look.
+After creating a successful set of prototypes, the only thing left for the
+B-team was to give their creation a proper name.  The B-team played around with
+a few suggestions, with mundane names such as Warbear and Ursa, as well as
+silly ones such as "Smokey" and "Winnie the Pooh".  Eventually, one of the
+B-team's Rasalhague members suggested the name "Bärsärk", a word that was
+derived from the Old Norse words ber-serk, which means "Bear Shirt".  The rest
+of the B-team liked it and thus chose that name for the B-team's creation.
+After being presented, and impressed, with the "Barsark", Khan Jorgensson
+authorized the new Assault Omnimech's production.  Manufactured in Alshain
+Battleworx, the first batch of "Barsark" Omnimechs rolled off the assembly
+lines in early 3063, and has since become a integral part of the Ghost Bear
+Touman.
+#Permalink
+0
+0
+0
+omnimech
+3 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Snowjeepney
+posted this
+09 March 2018
+Capabilities: Best described as the complementary opposite of the Executioner, the Barsark could dish out a high degree of punishment, with 40 tons of pod space available for weapons and equipment, while still being able to keep up with its progenitor; the base chassis also has an impressive cooling capacity, with 15 double heat sinks built-in the Barsark's 380 XL Fusion Engine.  Also, the Barsark has 17.5 tons of Standard Armor for protection, allowing the 'mech to absorb a high amount of punishment as well. In its Prime Configuration, the Barsark is deadly at any range.  An ER Large Laser on each arm, and an LRM-20 launcher in the left torso provide a formidablel long-range attack, while an Ultra AC/20 in the right torso, complemented by a Medium Pulse Laser on each arm and one in the center torso, provide close-range fire power.  A Small Pulse Laser in the left torso is included as well to protect against infantry attacks.  Both the LRM and the Autocannon are well-supplied with 3 tons of ammunition each, the result of lessons learned from logistical issues during Operation Revival.  Finally, two more double heat sinks, for a total of 17, help vent waste heat. Designed to pummel enemies from afar, Configuration A of the Barsark features a pair of ER PPCs and a Gauss Rifle as its main guns, all tied to a targeting computer.  An Anti-Missile System on each side torso helps protect against enemy missiles, while a pair of SRM-4 launchers provide close-range defence.  A total of 18 double heat sinks help keep waste heat under wraps. Configuration B is a city brawler, with a trio of Large Pulse Lasers, one per arm and one in the center torso, as its main weapons.  This is supported by an SRM-6 launcher in each side torso, and two Small Pulse Lasers are meant to deal with soft targets.  Besides the weapons, this configuration also sports an ECM Suite to counter enemy electronics, while an Active Probe helps detect hidden units.  Furthermore, paired jump jets on each side torso helps the Barsark get around the tight urban confines.  With 20 double heat sinks, waste heat would be less of an issue, in all but the most dire situations. Configuration C is an alternate urban configuration that was inspired by the Kodiak 2, with its mobility enhanced courtesy of four jump jets.  An ER PPC in the center torso is its main long-range weapon, while close-combat weapons include an Ultra AC/20 in the right torso, a Streak SRM-6 launcher in the left side torso, and paired ER Medium Lasers on each arm.  Additional equipment include an ECM Suite to counter enemy electronics, and a Small Pulse Laser for anti-infantry/vehicle/battlearmor duty.  This configuration is kept cool by sixteen double heat sinks. Emphasizing flexibility, the Configuration D of the Barsark features an ATM- 9 launcher on the left torso, capable of firing effective missiles at any range.  This is complemented by an LB 10-X Autocannon in the right torso, which could fire either slug rounds or cluster rounds.  Rounding up the armaments are three Large Pulse Lasers, which are useful at any range.  This configuration's heat levels are kept under control by seventeen double heat sinks. Intended for missions that involved being far from supply lines, Configuration E has an ER PPC on each arm and one in the center torso as the main weapons, backed up by 3 ER Medium Lasers on each arm.  All the weapons are tied to a five-ton targeting computer, making each shot more accurate.  Even with a whopping 26 double heat sinks, good fire control must be exercised in order to maximize the effectiveness of the configuration while keeping heat under control. Configuration H features a Heavy Large Laser on each arm, for a powerful mid-range punch.  These are supported by a Gauss Rifle in the right torso, and an Artemis-guided LRM-20 in the left torso.  Direct-fire accuracy is improved with the inclusion of a four-ton targeting computer, and 19 double heat sinks help keep waste heat at decent levels. Battle History: The first known deployment of the Barsark was in late 3063 in Courchevel, when the Third Bear Regulars routed the 7th Pesht Regulars and won the Trial of Possession of the planet itself. The other noteworthy deployment of the Barsark was that during the Ghost Bear's reprisal against Clan Wolf, one of the Ghost Bear's key objectives was the capture of the planet of Rasalhague.  The First Rasalhague Bears, one of the units sent to capture the world, deployed several Barsark Omnimechs against the Second Wolf Lancers, who were the primary defenders of the world; in the end, the Lancers retreated in tatters, and Rasalhague became a Ghost Bear Dominion planet. Deployment: As a relatively new design, only the Ghost Bears have deployed the Barsark as part of their forces, often paired up with either the Executioner or the Kingfisher Omnimechs.  Ghost Bear Mechwarriors who have successfuly completed the Clawing Ritual are more likely to choose the Barsark as their 'mech of choice, and would often have the "bear cowl" painted pale white, while the rest of the 'mech is painted in other, darker colors. Within the Ghost Bear Touman, the First Rasalhague Bears, notable for having many former KungsArme soldier in their ranks, have become fond of the Barsark Omnimech.  Star Colonel Ragnar, the unit's leader and a former KungsArmer officer himself, would sometimes use the Barsark if his other 'mech of choice, the Kodiak, is unavailable.
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+09 March 2018
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   145 points                5.00
+Internal Locations: 1 HD, 1 LA, 1 RA, 2 LL, 2 RL
+Engine:             XL Fusion Engine             380                      20.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             15(30)                    5.00
+Gyro:               Standard                                               4.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Standard Armor               AV - 276                 17.50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     30           40
+Center Torso (rear)                  15
+L/R Torso     20           30
+L/R Torso (rear)                  10
+L/R Arm     16           32
+L/R Leg     20           34
+================================================================================
+Loadout Name: Prime                                          Cost: 32,715,800
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,673
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             17(34)                    2.00
+Heat Sink Locations: 1 LA, 1 RA
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Laser                               RA        12        1         4.00
+Medium Pulse Laser                           RA        4         1         2.00
+ER Large Laser                               LA        12        1         4.00
+Medium Pulse Laser                           LA        4         1         2.00
+LRM-20                                       LT        6         4         5.00
+Small Pulse Laser                            LT        2         1         1.00
+Medium Pulse Laser                           CT        4         1         2.00
+Ultra AC/20                                  CT/RT     7         1/7      12.00
+@Ultra AC/20 (15)                            RT        -         3         3.00
+@LRM-20 (18)                                 LT        -         3         3.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 27
+4          6       6       2       0      4     3   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1
+================================================================================
+Loadout Name: A                                              Cost: 32,533,719
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 3,119
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             18(36)                    3.00
+Heat Sink Locations: 2 LT, 1 RT
+CASE Locations: LT, LA                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+Gauss Rifle                                  LA        1         6        12.00
+SRM-4                                        RT        3         1         1.00
+Anti-Missile System                          RT        1         1         0.50
+Targeting Computer                           RT        -         5         5.00
+Anti-Missile System                          LT        1         1         0.50
+SRM-4                                        LT        3         1         1.00
+ER PPC                                       CT        15        2         6.00
+@Gauss Rifle (24)                            LA        -         3         3.00
+@Anti-Missile System (24)                    LT        -         1         1.00
+@SRM-4 (25)                                  LT        -         1         1.00
+Free Critical Slots: 10
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 31
+4          6       7       5       0      4     0   Structure:  5
+Special Abilities: OMNI, AMS, CASE, SRCH, ES, SEAL, SOA, SRM 1/1/0
+================================================================================
+Loadout Name: B                                              Cost: 32,991,238
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,634
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         8.00
+Heat Sinks:         Double Heat Sink             20(40)                    5.00
+Heat Sink Locations: 2 LT, 2 RT, 1 LA
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Large Pulse Laser                            RA        10        2         6.00
+Large Pulse Laser                            LA        10        2         6.00
+SRM-6                                        RT        4         1         1.50
+Small Pulse Laser                            RT        2         1         1.00
+Active Probe                                 RT        0         1         1.00
+SRM-6                                        LT        4         1         1.50
+Small Pulse Laser                            LT        2         1         1.00
+ECM Suite                                    LT        0         1         1.00
+Large Pulse Laser                            CT        10        2         6.00
+@SRM-6 (15)                                  RT        -         1         1.00
+@SRM-6 (15)                                  LT        -         1         1.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 26
+4j         6       6       4       0      4     0   Structure:  5
+Special Abilities: OMNI, PRB, RCN, ECM, CASE, SRCH, ES, SEAL, SOA, SRM 2/2/0
+================================================================================
+Loadout Name: C                                              Cost: 33,588,425
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 3,049
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         8.00
+Heat Sinks:         Double Heat Sink             16(32)                    1.00
+Heat Sink Locations: 1 RA
+CASE Locations: LT                                                     0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+2 ER Medium Lasers                           RA        10        2         2.00
+2 ER Medium Lasers                           LA        10        2         2.00
+Ultra AC/20                                  RT        7         8        12.00
+ECM Suite                                    LT        0         1         1.00
+Streak SRM-6                                 LT        4         2         3.00
+Small Pulse Laser                            LT        2         1         1.00
+ER PPC                                       CT        15        2         6.00
+@Ultra AC/20 (15)                            LT        -         3         3.00
+@Streak SRM-6 (15)                           LT        -         1         1.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 30
+4j         6       6       1       0      4     3   Structure:  5
+Special Abilities: OMNI, ECM, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: D                                              Cost: 32,286,800
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,571
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             17(34)                    2.00
+Heat Sink Locations: 1 LT, 1 RT
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Large Pulse Laser                            RA        10        2         6.00
+Large Pulse Laser                            LA        10        2         6.00
+LB 10-X AC                                   RT        2         5        10.00
+ATM-9                                        LT        6         4         5.00
+Large Pulse Laser                            CT        10        2         6.00
+@LB 10-X (Slug) (10)                         RT        -         1         1.00
+@LB 10-X (Cluster) (10)                      RT        -         1         1.00
+@ATM-9 (7)                                   LT        -         1         1.00
+@ATM-9 (ER) (7)                              LT        -         1         1.00
+@ATM-9 (HE) (7)                              LT        -         1         1.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 26
+4          6       6       5       0      4     0   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, FLK 1/1/1
+================================================================================
+Loadout Name: E                                              Cost: 32,796,969
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 3,598
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             26(52)                   11.00
+Heat Sink Locations: 5 LT, 2 RT, 2 LA, 2 RA
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+3 ER Medium Lasers                           RA        15        3         3.00
+ER PPC                                       LA        15        2         6.00
+3 ER Medium Lasers                           LA        15        3         3.00
+Targeting Computer                           RT        -         5         5.00
+ER PPC                                       CT        15        2         6.00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 36
+4          7       7       4       0      4     3   Structure:  5
+Special Abilities: OMNI, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: H                                              Cost: 32,413,550
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,839
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             19(38)                    4.00
+Heat Sink Locations: 2 LA, 2 RA
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Heavy Large Laser                            RA        18        3         4.00
+Heavy Large Laser                            LA        18        3         4.00
+Gauss Rifle                                  RT        1         6        12.00
+Targeting Computer                           RT        -         4         4.00
+LRM-20                                       LT        6         4         5.00
+Artemis IV FCS                           LT        -         1         1.00
+@LRM-20 (Artemis) (18)                       LT        -         3         3.00
+@Gauss Rifle (8)                             LT        -         1         1.00
+@Gauss Rifle (16)                            CT        -         2         2.00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 28
+4          6       7       4       0      4     0   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 2
+#Permalink
+0
+0
+0
+icehellion
+posted this
+09 March 2018
+Strange name.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

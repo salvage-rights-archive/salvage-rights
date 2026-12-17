@@ -1,0 +1,371 @@
+SOURCE: http://solaris7.com/thread/chihuahua/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_chihuahua.html
+TITLE: Chihuahua
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Chihuahua
+Chihuahua
+2.6K Views
+Last Post 12 November 2017
+Snowjeepney
+posted this
+12 November 2017
+- Last edited 18 January 2018
+Chihuahua
+Mass: 35 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3063
+Cost: 7,600,219 C-Bills
+Battle Value: 569
+Chassis: Type AR1-O Endo-Steel
+Power Plant: Light Force 280 Fusion XL Engine
+Walking Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h
+Jump Jets: None
+Jump Capacity: 210 meters
+Armor: Royal-7a Ferro-Fibrous
+Armament:
+10.0 tons of pod space.
+Manufacturer: WC Site 1
+Primary Factory: Arc-Royal
+Communications System: Trueborn Ultra 945B
+Targeting and Tracking System: Hunter 5 Dedicated TTS
+*****************************************************
+In the original website, I created a design that's virtually similar as this one,
+but I was not too happy with the end result; so I re-did it, this time under my
+"Project Chihuahua" armory.
+*****************************************************
+Overview:
+The namesake of Clan Wolf-in-Exile's "Project Chihuahua" rebuilding plan, the
+35-ton Omnimech known as the Chihuahua made its debut in 3063, and was meant to
+be the primary light Omnimech for the exiled Warden faction.  The fourth out of
+five designs under the plan, the Chihuahua was based heavily off the 30-ton
+Arctic Cheetah 'mechs that were salvaged during Operation Bulldog, ensuring
+that the 35-ton 'mech has some proven pedigree to compare to.  Like the Arctic
+Cheetah, the Chihuahua is fast, mobile, and capable of running circles around
+any opponent while still inflicting appreciable damage, albeit with a more
+canid cosmetic look.
+Capabilities:
+Just like the Arctic Cheetah, the 35-ton Chihuahua utilizes all weight-saving
+materials available, starting with an Endo-Steel skeleton as the Omnimech's
+foundation, while five and a half tons of Ferro-Fibrous armor gives the
+Chihuahua a respectable degree of protection.  A Light Force 280 XL Fusion
+Engine, the same engine used on the Arctic Wolf and the Warhound, not only
+helps further save weight, but gives the Chihuahua a top speed of 129 km/h,
+while accomodating 10 double heat sinks.  Mobility is further enhanced with
+seven fixed jump jets, with one per leg, two per side torso, and one on the
+center torso.  Overall, this leaves the Omnimech with 10 tons of space for
+modular equipment.
+The Primary Configuration pays homage to the Pack Hunter, by having a
+right-shoulder mounted ER PPC as its primary long-range weapon.  This is backed
+up by an ER Medium Laser on each arm for close-combat situations, while a Micro
+Pulse Laser on the head is meant to deal with soft targets.  An additional
+double heat sink helps deal with the waste heat, while a Light Active Probe
+helps protect against ambushes.
+A flanker by design, Configuration A has a pair of SRM-4 launchers on each arm,
+backed up by an ER Medium Laser on each side torso.  An ECM Suite helps the
+Chihuahua sneak into its target, while a TAG allows the 'mech to spot for
+friendly artillery and missiles.
+Configuration B excels in sniping and long-range harassment, as its weapons
+consists of an ER Large Laser on each side torso.  Two more double heat sinks
+were added to help deal with the high waste heat produced by the laser weapons.
+Configuration C is meant for pest control (i.e. infantry, battle armor,
+vehicles), with each arm sporting a trio of machine guns and a Micro Pulse
+Laser on each arm, backed up by another Micro Pulse Laser on the center torso,
+and a Medium Pulse Laser on each side torso.  This configuration also sports an
+Active Probe, allowing the 'mech to find hidden enemies.
+Inspired by the Hellion Prime, Configuration D features a set of weapons that
+would allow the Chihuahua to engage at any range.  A trio of LRM-5 launchers
+are the main long-range weapons, backed up by three ER Medium Lasers for
+mid-range combat, and an SRM-4 launcher for close-range combat.
+Configuration E is meant as a testbed for the Heavy Laser technology, as the
+weapons include a Heavy Large Laser on the right arm, and a Heavy Medium Laser
+on each side torso.  A Targeting Computer helps counter the Heavy Lasers'
+inaccuracy, while two additional double heat sinks help dissipate the waste
+heat produced, although pilots are urged not to Alpha Strike.  This is also the
+least deployed configuration.
+Configuration F features a flexible ATM-6 on the left torso, capable of firing
+missiles which have increasing warhead payloads as the range becomes shorter.
+This is supported by three ER Medium Lasers, and a Micro Pulse Laser.
+Battle History:
+Several Chihuahuas were deployed by Clan Wolf-in-Exile forces during Operation
+Audacity (i.e. the Archer's Avengers-led counterattack against the Jade Falcon
+in 3064).
+Deployment:
+As a totem 'mech, the Chihuahua would see widespread deployment amongst the
+Clan Wolf-in-Exile touman.  Besides the Exiled Wolves, the Kell Hounds are also
+sighted deploying a few Chihuahuas in their ranks as well.
+#Permalink
+0
+0
+0
+project-chihuahua
+1 Comments
+Snowjeepney
+posted this
+12 November 2017
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                    58 points                2.00
+Internal Locations: 1 LT, 2 RT, 1 LA, 1 RA, 1 LL, 1 RL
+Engine:             XL Fusion Engine             280                       8.00
+Walking MP: 8
+Running MP: 12
+Jumping MP: 7 Standard
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       3.50
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Ferro-Fibrous                AV - 105                  5.50
+Armor Locations: 2 LT, 1 RT, 2 LA, 2 RA
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     11           14
+Center Torso (rear)                  8
+L/R Torso     8            11
+L/R Torso (rear)                  5
+L/R Arm     6            10
+L/R Leg     8            11
+================================================================================
+Loadout Name: Prime                                          Cost: 8,507,419
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,126
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       0.00
+Heat Sinks:         Double Heat Sink             11(22)                    1.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Medium Laser                              RA        5         1         1.00
+ER Medium Laser                              LA        5         1         1.00
+ER PPC                                       RT        15        2         6.00
+Light Active Probe                           CT        0         1         0.50
+Micro Pulse Laser                            HD        1         1         0.50
+Free Critical Slots: 14
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 21
+8/5j       3       3       2       0      1     0   Structure:  2
+Special Abilities: OMNI, LPRB, RCN, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: A                                              Cost: 8,881,200
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,539
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       0.00
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+2 SRM-4s                                     RA        6         2         2.00
+2 SRM-4s                                     LA        6         2         2.00
+ER Medium Laser                              RT        5         1         1.00
+ER Medium Laser                              LT        5         1         1.00
+TAG                                          CT        0         1         1.00
+ECM Suite                                    HD        0         1         1.00
+@SRM-4 (25)                                  RA        -         1         1.00
+@SRM-4 (25)                                  LA        -         1         1.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 15
+8/5j       4       4       0       0      1     0   Structure:  2
+Special Abilities: OMNI, ECM, TAG, CASE, SRCH, ES, SEAL, SOA, SRM 2/2/0
+================================================================================
+Loadout Name: B                                              Cost: 8,310,825
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,779
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       0.00
+Heat Sinks:         Double Heat Sink             12(24)                    2.00
+Heat Sink Locations: 1 LT, 1 RT
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Laser                               RT        12        1         4.00
+ER Large Laser                               LT        12        1         4.00
+Free Critical Slots: 16
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 18
+8/5j       2       2       2       0      1     0   Structure:  2
+Special Abilities: OMNI, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: C                                              Cost: 8,438,231
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,293
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       0.00
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+3 Machine Guns                               RA        0         3         0.75
+Micro Pulse Laser                            RA        1         1         0.50
+3 Machine Guns                               LA        0         3         0.75
+Micro Pulse Laser                            LA        1         1         0.50
+Medium Pulse Laser                           RT        4         1         2.00
+Medium Pulse Laser                           LT        4         1         2.00
+Micro Pulse Laser                            CT        1         1         0.50
+Active Probe                                 HD        0         1         1.00
+@MG (200)                                    RA        -         1         1.00
+@MG (200)                                    LA        -         1         1.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 13
+8/5j       4       2       0       0      1     0   Structure:  2
+Special Abilities: OMNI, PRB, RCN, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: D                                              Cost: 8,442,450
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,789
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       0.00
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Medium Laser                              RA        5         1         1.00
+ER Medium Laser                              LA        5         1         1.00
+LRM-5                                        RT        2         1         1.00
+SRM-4                                        RT        3         1         1.00
+2 LRM-5s                                     LT        4         2         2.00
+ER Medium Laser                              HD        5         1         1.00
+@LRM-5 (24)                                  RT        -         1         1.00
+@SRM-4 (25)                                  RT        -         1         1.00
+@LRM-5 (24)                                  LT        -         1         1.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 18
+8/5j       3       3       1       0      1     1   Structure:  2
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1
+================================================================================
+Loadout Name: E                                              Cost: 8,424,225
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,661
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       0.00
+Heat Sinks:         Double Heat Sink             12(24)                    2.00
+Heat Sink Locations: 1 RT, 1 RA
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Heavy Large Laser                            RA        18        3         4.00
+Heavy Medium Laser                           RT        7         2         1.00
+Heavy Medium Laser                           LT        7         2         1.00
+Targeting Computer                           LT        -         2         2.00
+Free Critical Slots: 10
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 17
+8/5j       3       3       0       0      1     1   Structure:  2
+Special Abilities: OMNI, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: F                                              Cost: 8,421,356
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,820
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL                       0.00
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Medium Laser                              RA        5         1         1.00
+ER Medium Laser                              LA        5         1         1.00
+ATM-6                                        LT        4         3         3.50
+Micro Pulse Laser                            CT        1         1         0.50
+ER Medium Laser                              HD        5         1         1.00
+@ATM-6 (10)                                  RT        -         1         1.00
+@ATM-6 (HE) (10)                             LT        -         1         1.00
+@ATM-6 (ER) (10)                             LT        -         1         1.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 18
+8/5j       4       3       1       0      1     1   Structure:  2
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

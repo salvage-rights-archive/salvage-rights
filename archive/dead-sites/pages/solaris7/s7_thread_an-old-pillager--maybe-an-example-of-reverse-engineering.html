@@ -1,0 +1,740 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# website: http://ogp.me/ns/website#">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>An &quot;old&quot; Pillager... (maybe an example of reverse engineering)</title>
+	<meta name="description" content="Pillager PLG-1NLMass: 100 tonsTech Base: Inner SphereChassis Config: BipedRules Level: IntroductoryEra: Succession WarsTech Rating/Era Availability: D/X-E-D-AProduction Year: 3025Cost: 9.514.000 C-BillsBattle " />
+	<meta property="og:url" content="http://solaris7.com/thread/an-old-pillager--maybe-an-example-of-reverse-engineering/" />
+	<meta property="og:description" content="Pillager PLG-1NLMass: 100 tonsTech Base: Inner SphereChassis Config: BipedRules Level: IntroductoryEra: Succession WarsTech Rating/Era Availability: D/X-E-D-AProduction Year: 3025Cost: 9.514.000 C-BillsBattle " />
+	<meta property="og:title" content="An &quot;old&quot; Pillager... (maybe an example of reverse engineering)" />
+	<meta property="og:site_name" content="Solaris7.com" />
+	<meta property="og:type" content="website" />
+	
+    
+    <meta property="og:title" content="An &quot;old&quot; Pillager... (maybe an example of reverse engineering)" />
+    <meta property="og:url" content="http://solaris7.com/thread/an-old-pillager--maybe-an-example-of-reverse-engineering/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="An &quot;old&quot; Pillager... (maybe an example of reverse engineering)" />
+    <meta name="twitter:description" content="Pillager PLG-1NLMass: 100 tonsTech Base: Inner SphereChassis Config: BipedRules Level: IntroductoryEra: Succession WarsTech Rating/Era Availability: D/X-E-D-AProduction Year: 3025Cost: 9.514.000 C-BillsBattle " />
+
+
+	
+	<link rel="stylesheet" type="text/css" href="/content/cache/combined_Solaris7_74CD1C0399C0A9140F302328CD6058A6.css" />
+	<!--[if lt IE 9]>
+			<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+	<![endif]-->
+	<link rel="shortcut icon" href="/Themes/Solaris7/content/images/favicon.ico">
+	<link rel="apple-touch-icon-precomposed" href="/Themes/Solaris7/content/images/apple-touch-icon-57-precomposed.png">
+	<script type="text/javascript">
+    var app_base = '/';
+    var largeSpinnerBlockImage = '/content/Images/ajaxloader-large.gif';
+</script>
+<script type="text/javascript" src="/scripts/cache/combined_Solaris7_E32036D1399FE78A54C25FC986032DA9.js"></script>
+	
+    
+    <script>
+        var topicId = 'a56eb741-0429-4b87-8ed8-a6cc00de3eee';
+    </script>
+
+
+</head>
+
+<body class="desktop loggedin-false">
+
+	<nav class="pushy pushy-left">
+		<ul>
+					<li><a href="/members/register/">Register</a></li>
+				<li><a href="/members/logon/">Log On</a></li>
+			<li><a href="/category/">All Categories</a></li>
+			<li><a href="/" class="">Latest</a></li><!--
+--><!--
+    --><li><a href="/home/leaderboard/" class="">Leaderboard</a></li><!--
+--><!--
+--><li><a href="/home/activity/" class="">Activity</a></li><!--
+--><li><a href="/badge/allbadges/" class="">Badges</a></li>
+
+		</ul>
+	</nav>
+	<div class="site-overlay"></div>
+
+	<header>
+
+		<nav class="navbar navbar-default" role="navigation">
+			<div class="container">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle menu-btn">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<a class="navbar-brand" href="/">
+						Solaris7
+					</a>
+				</div>
+
+				<div class="collapse navbar-collapse" id="mvcforum-nav">
+
+					<ul class="nav navbar-nav navbar-right">
+								<li><a href="/members/register/">Register</a></li>
+							<li><a href="/members/logon/">Log On</a></li>
+											</ul>
+
+
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<section class="content-strip content-strip-false">
+		<div class="container sub-nav-container">
+			<div class="row">
+				<div class="col-sm-12">
+					<ul>
+						<li><a href="/" class="">Latest</a></li><!--
+--><!--
+    --><li><a href="/home/leaderboard/" class="">Leaderboard</a></li><!--
+--><!--
+--><li><a href="/home/activity/" class="">Activity</a></li><!--
+--><li><a href="/badge/allbadges/" class="">Badges</a></li>
+
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="container main-section">
+		
+
+<div id="jsquickmessage" style="display:none;"></div>
+
+		
+		<noscript>
+<div class="noscriptholder">
+    <div class="alert alert-block alert-error fade in out">
+        You must enable JavaScript to be able to use this site in full
+    </div>
+</div>
+</noscript>
+		<div id="main" class="mainbody">
+
+			
+
+
+<div class="row">
+    <div class="col-md-9">
+
+        
+
+
+
+
+    <ul class="breadcrumb" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb">
+                <li>
+                    <a itemprop="url" href="/cat/tt-battletech/">
+                        <span itemprop="title">TT Battletech</span>
+                    </a>
+                </li>
+                    <li itemprop="child">
+                        <a itemprop="url" href="/cat/unit-design-and-development/">
+                            <span itemprop="title">Unit Design and Development</span>
+                        </a>
+                    </li>
+                    <li itemprop="child" class="active">
+                        <span itemprop="title"> An &quot;old&quot; Pillager... (maybe an example of reverse engineering)</span>
+                    </li>
+
+    </ul>
+
+<div class="topicshow">
+
+    <div class="topicheading">
+
+        <div class="widgetright">
+        </div>
+
+        <h1>An &quot;old&quot; Pillager... (maybe an example of reverse engineering)</h1>
+
+
+        <ul class="topicinfo">
+
+            
+            <li>
+                <span class="glyphicon glyphicon-eye-open" aria-hidden="true"></span> 1.5K Views
+            </li>
+
+            <li><span class="glyphicon glyphicon-comment" aria-hidden="true"></span> Last Post 06 December 2016</li>
+
+
+        </ul>
+
+    </div>
+
+
+    <div class="topicstarterpost">
+
+<div class="post solution-false post-1cade01e-4ecb-4269-b6fe-a6cc00de3eee" data-id="1cade01e-4ecb-4269-b6fe-a6cc00de3eee">
+
+    <div class="rowcreater hidden-xs">
+        <a id="comment-1cade01e-4ecb-4269-b6fe-a6cc00de3eee"></a>
+        <a href="/profile/jadewolf/">
+            <img src="/content/uploads/3a089e0c-6464-4179-b886-a69600ccddd8/f62b6a20-1c35-46b8-995a-a69600ce1eed_luna.jpg?width=50&amp;crop=0,0,50,50" alt="JadeWolf">
+        </a>
+            </div>
+
+    <div class="rowdetails clearfix">
+
+
+
+
+        <div class="postdetails postdetails-guest">
+            <div class="postbodytop">
+                <a class="postmember-1cade01e-4ecb-4269-b6fe-a6cc00de3eee" href="/profile/jadewolf/">JadeWolf</a>
+                posted this
+                28 November 2016
+                <span class="hidden-xs">
+                </span>
+            </div>
+
+            <div id="postcontent-1cade01e-4ecb-4269-b6fe-a6cc00de3eee" class="postcontent">
+                <p><pre class='prettyprint'>Pillager PLG-1NL<br><br>Mass: 100 tons<br>Tech Base: Inner Sphere<br>Chassis Config: Biped<br>Rules Level: Introductory<br>Era: Succession Wars<br>Tech Rating/Era Availability: D/X-E-D-A<br>Production Year: 3025<br>Cost: 9.514.000 C-Bills<br>Battle Value: 1.977<br><br>Chassis: HildCo Heavy Type VIIOT Standard<br>Power Plant: Vlar 300 Fusion Engine<br>Walking Speed: 32,4 km/h<br>Maximum Speed: 54,0 km/h<br>Jump Jets: HildCo Model 13<br>    Jump Capacity: 90 meters<br>Armor: StarSlab/9.5 Mk II Standard Armor<br>Armament:<br>    1 Ceres Arms Smasher PPC<br>    2 Armstrong J11 Autocannon/5s<br>    5 Ceres Arms Medium Lasers<br>    3 SperryBrowning Machine Guns<br>Manufacturer: HildCo Interplanetary <br>    Primary Factory: St. Ives<br>Communications System: CeresCom Recon Model 12k<br>Targeting and Tracking System: C-Apple Churchill<br><br>Overview:<br>The PLG-1NL is a variant of the -1N and has therefore a slightly different <br>mission profile. While the -1N is something like a mobile (and brutal) <br>infighter, the -1NL can provide firesupport. Though sacrificing raw firepower <br>against range, two Class-5 autocannons and one ppc deliever notable damage - <br>also they match perfectly in concerning their bracket. In case of an enemy at <br>close range, the -1NL has five medium laser to get rid of any threat. Three <br>machine-guns have a devastating effect on any unarmored infantry. Beside these <br>guns are also able to find any weak spot in armor of mechs or vehicles.   <br><br>Armor and mobility are roughly the same of the Star-League Pillager. Three <br>jump-jets and nineteen tons are more than sufficient to cope with any enemy. <br>Though an alpha-strike is not recommended, heat-management is rather easy - the <br>minimum range of the mainguns makes an alpha useless. <br><br><br><br>================================================================================<br>Equipment           Type                         Rating                   Mass  <br>--------------------------------------------------------------------------------<br>Internal Structure: Standard                     152 points               10,00<br>Engine:             Fusion Engine                300                      19,00<br>    Walking MP: 3<br>    Running MP: 5<br>    Jumping MP: 3 Standard<br>    Jump Jet Locations: 1 CT, 1 LT, 1 RT                                   6,00<br>Heat Sinks:         Single Heat Sink             18                        8,00<br>    Heat Sink Locations: 1 LT, 1 RT, 2 LL, 2 RL<br>Gyro:               Standard                                               3,00<br>Cockpit:            Standard                                               3,00<br>    Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H<br>Armor:              Standard Armor               AV - 304                 19,00<br><br>                                                      Internal       Armor      <br>                                                      Structure      Factor     <br>                                                Head     3            9         <br>                                        Center Torso     31           48        <br>                                 Center Torso (rear)                  13        <br>                                           L/R Torso     21           31        <br>                                    L/R Torso (rear)                  11        <br>                                             L/R Arm     17           33        <br>                                             L/R Leg     21           42        <br><br>================================================================================<br>Equipment                                 Location    Heat    Critical    Mass  <br>--------------------------------------------------------------------------------<br>PPC                                          RA        10        3         7,00<br>Medium Laser                                 RA        3         1         1,00<br>2 Medium Lasers                              LA        6         2         2,00<br>3 Machine Guns                               LA        0         3         1,50<br>Autocannon/5                                 RT        1         4         8,00<br>Medium Laser                                 RT        3         1         1,00<br>Autocannon/5                                 LT        1         4         8,00<br>Medium Laser                                 LT        3         1         1,00<br>@MG (1/2) (100)                              LA        -         1         0,50<br>@AC/5 (20)                                   RT        -         1         1,00<br>@AC/5 (20)                                   LT        -         1         1,00<br>                                            Free Critical Slots: 16<br><br>BattleForce Statistics<br>MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 20<br>3j         4       4       2       0      4     1   Structure:  8<br>Special Abilities: SRCH, ES, SEAL, SOA<br><br></pre>
+</p>
+
+            </div>
+
+                <div class="postsocial">
+                    <ul>
+                        <li class="permalink">
+                            <a href="/thread/an-old-pillager--maybe-an-example-of-reverse-engineering/?order=all#comment-1cade01e-4ecb-4269-b6fe-a6cc00de3eee">
+                                #Permalink
+                            </a>
+                        </li>
+                        <li>
+                            <span class="glyphicon glyphicon-thumbs-up" aria-hidden="true"></span>
+                                <span class="count">0</span>
+                                                    </li>
+
+                            <li>
+                                <span class="glyphicon glyphicon-thumbs-down" aria-hidden="true"></span>
+                                    <span class="count">0</span>
+                                                            </li>
+                        <li>
+                            <span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span>
+                            <span class="count">0</span>
+                        </li>
+
+
+                    </ul>
+
+                </div>
+
+
+
+
+            
+
+        </div>
+
+
+
+
+    </div>
+</div>
+            <div class="row topicstarterpostbeginpostsheading">
+                <div class="col-md-8 hidden-xs topicstarterpostcomments">
+                    2 Comments
+                </div>
+                <div class="col-md-4 topicpostorderfilter">
+                         Order By:
+                        <a class="orderfilerlink orderfilerlinkactive" href="/thread/an-old-pillager--maybe-an-example-of-reverse-engineering/">Standard</a> |
+                        <a class="orderfilerlink " href="?order=Newest">Newest</a> |
+                        <a class="orderfilerlink " href="?order=Votes">Votes</a>
+                        
+                </div>
+            </div>
+    </div>
+
+
+<div class="post solution-false post-69f22ce4-fa5c-4c04-8393-a6d101342035" data-id="69f22ce4-fa5c-4c04-8393-a6d101342035">
+
+    <div class="rowcreater hidden-xs">
+        <a id="comment-69f22ce4-fa5c-4c04-8393-a6d101342035"></a>
+        <a href="/profile/prince/">
+            <img src="/content/uploads/22c31461-ba77-4bbf-9bed-a6c4000cf551/89722bb4-c995-4325-ac25-a6c4000e871d_hummungus-ice-cream.jpg?width=50&amp;crop=0,0,50,50" alt="Prince">
+        </a>
+            </div>
+
+    <div class="rowdetails clearfix">
+
+
+
+
+        <div class="postdetails postdetails-guest">
+            <div class="postbodytop">
+                <a class="postmember-69f22ce4-fa5c-4c04-8393-a6d101342035" href="/profile/prince/">Prince</a>
+                posted this
+                03 December 2016
+                <span class="hidden-xs">
+                </span>
+            </div>
+
+            <div id="postcontent-69f22ce4-fa5c-4c04-8393-a6d101342035" class="postcontent">
+                <p><p>I like the use of the dual AC/5s, but swapping one and it's ton of ammo out for a PPC would be a straight upgrade. Otherwise I can't see any way to improve on it, though I am a weirdo who likes seeing machine guns on my assaults.</p>
+</p>
+
+            </div>
+
+                <div class="postsocial">
+                    <ul>
+                        <li class="permalink">
+                            <a href="/thread/an-old-pillager--maybe-an-example-of-reverse-engineering/?order=all#comment-69f22ce4-fa5c-4c04-8393-a6d101342035">
+                                #Permalink
+                            </a>
+                        </li>
+                        <li>
+                            <span class="glyphicon glyphicon-thumbs-up" aria-hidden="true"></span>
+                                <span class="count">0</span>
+                                                    </li>
+
+                            <li>
+                                <span class="glyphicon glyphicon-thumbs-down" aria-hidden="true"></span>
+                                    <span class="count">0</span>
+                                                            </li>
+                        <li>
+                            <span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span>
+                            <span class="count">0</span>
+                        </li>
+
+
+                    </ul>
+
+                </div>
+
+
+
+
+            
+
+        </div>
+
+
+
+
+    </div>
+</div>
+<div class="post solution-false post-fccb5158-f4e1-463d-b346-a6d400e07bb3" data-id="fccb5158-f4e1-463d-b346-a6d400e07bb3">
+
+    <div class="rowcreater hidden-xs">
+        <a id="comment-fccb5158-f4e1-463d-b346-a6d400e07bb3"></a>
+        <a href="/profile/headhunter/">
+            <img src="/content/uploads/bd26c6a9-0b61-4e5a-b813-a684017babd0/15bb9162-e12e-44a0-a1a1-a684017c60cc_30403-124280047587119-6021346-n.jpg?width=50&amp;crop=0,0,50,50" alt="Headhunter">
+        </a>
+            </div>
+
+    <div class="rowdetails clearfix">
+
+
+
+
+        <div class="postdetails postdetails-guest">
+            <div class="postbodytop">
+                <a class="postmember-fccb5158-f4e1-463d-b346-a6d400e07bb3" href="/profile/headhunter/">Headhunter</a>
+                posted this
+                06 December 2016
+                <span class="hidden-xs">
+                </span>
+            </div>
+
+            <div id="postcontent-fccb5158-f4e1-463d-b346-a6d400e07bb3" class="postcontent">
+                <p><p>I would probably play around to get a second PPC in, but it's fine the way it is. &nbsp;While it may not have the most damage for such a huge assault at range, it can deal out damage consistently without heat build up, and then slam anything getting in close with even more firepower. &nbsp;Nice 3025 era retro-fit. &nbsp;</p>
+</p>
+
+            </div>
+
+                <div class="postsocial">
+                    <ul>
+                        <li class="permalink">
+                            <a href="/thread/an-old-pillager--maybe-an-example-of-reverse-engineering/?order=all#comment-fccb5158-f4e1-463d-b346-a6d400e07bb3">
+                                #Permalink
+                            </a>
+                        </li>
+                        <li>
+                            <span class="glyphicon glyphicon-thumbs-up" aria-hidden="true"></span>
+                                <span class="count">0</span>
+                                                    </li>
+
+                            <li>
+                                <span class="glyphicon glyphicon-thumbs-down" aria-hidden="true"></span>
+                                    <span class="count">0</span>
+                                                            </li>
+                        <li>
+                            <span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span>
+                            <span class="count">0</span>
+                        </li>
+
+
+                    </ul>
+
+                </div>
+
+
+
+
+            
+
+        </div>
+
+
+
+
+    </div>
+</div>
+
+        <span id="newpostmarker"></span>
+        <a id="createpost"></a>
+
+    
+
+    <input type="hidden" id="pageIndex" value="2" />
+    <input type="hidden" id="topicId" value="a56eb741-0429-4b87-8ed8-a6cc00de3eee" />
+    <input type="hidden" id="totalPages" value="1" />
+
+
+</div>
+
+    </div>
+    <div class="col-md-3 sidelayoutsection">
+        <div class="main-side-box clearfix">
+            
+    <div class="side-box categories-box">
+    <h5>Change Language</h5>
+    <div class="languageselector">
+        <select data-val="true" data-val-required="The CurrentLanguage field is required." id="CurrentLanguage" name="CurrentLanguage"><option value="ea5af78b-e9c8-4b65-9c67-a68201749a25">English (United Kingdom)</option>
+<option selected="selected" value="6e40b4f9-0238-47ca-9409-a683001e66d7">English (United States)</option>
+</select>
+    </div>
+</div>
+
+
+<div class="side-box categories-box">
+    <h5>Categories</h5>
+
+    <ul>
+        <li><a href="/category/">All Categories</a></li>
+                <li class="catitem">
+                    <a style="border-color: #ced1d1" href="/cat/tt-battletech/">TT Battletech</a>
+                        <ul>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/example-category/">General Battletech Discussions</a>
+                                    </li>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/unit-design-and-development/">Unit Design and Development</a>
+                                    </li>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/role-playing/">Role Playing</a>
+                                    </li>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/fan-fiction/">Fan Fiction</a>
+                                    </li>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/miniatures-painting-and-modeling/">Miniatures Painting and Modeling</a>
+                                    </li>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/artwork/">Artwork</a>
+                                    </li>
+                        </ul>
+
+                </li>
+                <li class="catitem">
+                    <a style="border-color: #ced1d1" href="/cat/website/">Website</a>
+                        <ul>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/bug-reports/">Bug Reports</a>
+                                    </li>
+                                    <li class="catitem">
+                                        <a style="border-color: #ced1d1" href="/cat/feature-requests/">Feature Requests</a>
+                                    </li>
+                        </ul>
+
+                </li>
+                <li class="catitem">
+                    <a style="border-color: #ced1d1" href="/cat/kitchen-sink/">Kitchen Sink</a>
+
+                </li>
+    </ul>
+
+
+
+</div>
+
+<div class="side-box sidesearchbox">
+    <h5>Search</h5>
+
+<form action="/search/" method="get">        <div class="input-group">
+            <input class="form-control" id="term" name="term" placeholder="Search for..." type="text" value="" />
+            <span class="input-group-btn">
+                <button class="btn btn-default" type="submit">Go</button>
+            </span>
+        </div>
+</form></div>
+    <div class="side-box popular-tags-box">
+        <h5>Popular Tags</h5>
+        <ul class="tagCloud">
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/custom-design/">custom-design <span class="badge">17</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/custom-mech/">custom-mech <span class="badge">8</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/omnimech/">omnimech <span class="badge">6</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/project-chihuahua/">project-chihuahua <span class="badge">6</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/mech/">mech <span class="badge">5</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/alpha-strike/">alpha-strike <span class="badge">5</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/armory/">armory <span class="badge">5</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/primitive/">primitive <span class="badge">4</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/hegemony-armed-forces/">hegemony-armed-forces <span class="badge">3</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/battlemech/">battlemech <span class="badge">3</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/test/">test <span class="badge">3</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/munchtek/">munchtek <span class="badge">3</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/solaris-7/">solaris-7 <span class="badge">2</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/clan/">clan <span class="badge">2</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/tripod/">tripod <span class="badge">2</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/naval/">naval <span class="badge">2</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/protomech/">protomech <span class="badge">2</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/apc/">apc <span class="badge">2</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/upgrade/">upgrade <span class="badge">2</span></a>
+                    </span>
+                </li>
+                <li>
+                    <span class="tag">
+                        <a href="/tagged/sub-capital/">sub-capital <span class="badge">2</span></a>
+                    </span>
+                </li>
+        </ul>
+    </div>
+
+
+
+    <div class="side-box hottopics-box">
+        <h5>Hot Topics</h5>
+
+        <ul>
+                <li>
+                    <span class="badge">1</span>
+                    <a href="/thread/princely-products-for-your-personal-potential-power-prince-s-designs-megathread/">Princely Products for your Personal, potential power- Prince's Designs megathread</a>
+                </li>
+                <li>
+                    <span class="badge">2</span>
+                    <a href="/thread/solaris7-discussion/">Solaris7 Discussion</a>
+                </li>
+                <li>
+                    <span class="badge">3</span>
+                    <a href="/thread/if-you-read-you-post/">If you read, you post!</a>
+                </li>
+                <li>
+                    <span class="badge">4</span>
+                    <a href="/thread/lost-all-files/">Lost all files</a>
+                </li>
+                <li>
+                    <span class="badge">5</span>
+                    <a href="/thread/test-design-post/">Test Design Post</a>
+                </li>
+        </ul>
+
+    </div>
+
+
+
+        </div>
+    </div>
+</div>
+
+    
+
+		</div>
+	</section>
+
+
+	<footer>
+		<div class="container">
+
+			
+    
+
+
+			<div class="row">
+				<div class="col-sm-6">
+					<div class="board-stats">
+    <p>Our 137 members have posted 1453 times in 184 discussions</p>    
+</div>
+<div class="latest-members">
+    <h6>Latest Members:</h6>
+    <ul class="latestmembersjoined">
+            <li>
+                <a title="NGCFells" href="/profile/ngcfells/">
+                    <img src="//www.gravatar.com/avatar/56554419bf7de2740839f467f6aa98be?s=20&amp;d=identicon&amp;r=PG" alt="NGCFells" />
+                </a>
+            </li>
+            <li>
+                <a title="13thCAV" href="/profile/13thcav/">
+                    <img src="//www.gravatar.com/avatar/cdc6db7defff1b093f37ba7e1eade407?s=20&amp;d=identicon&amp;r=PG" alt="13thCAV" />
+                </a>
+            </li>
+            <li>
+                <a title="WildWeasel" href="/profile/wildweasel/">
+                    <img src="//www.gravatar.com/avatar/1461acec96e6066869bd1720deda82cd?s=20&amp;d=identicon&amp;r=PG" alt="WildWeasel" />
+                </a>
+            </li>
+            <li>
+                <a title="Rufus Excalibur" href="/profile/rufus-excalibur/">
+                    <img src="//www.gravatar.com/avatar/b7a130e234c455c7db11fa100a6190f1?s=20&amp;d=identicon&amp;r=PG" alt="Rufus Excalibur" />
+                </a>
+            </li>
+            <li>
+                <a title="Nightstalker1369" href="/profile/nightstalker1369/">
+                    <img src="//www.gravatar.com/avatar/62609edfb1b7a58ca79e7c38c36cd149?s=20&amp;d=identicon&amp;r=PG" alt="Nightstalker1369" />
+                </a>
+            </li>
+            <li>
+                <a title="Ekchuah" href="/profile/ekchuah/">
+                    <img src="//www.gravatar.com/avatar/b2e65afb85cc8296da52945431982b6e?s=20&amp;d=identicon&amp;r=PG" alt="Ekchuah" />
+                </a>
+            </li>
+            <li>
+                <a title="Daftducklin1" href="/profile/daftducklin1/">
+                    <img src="//www.gravatar.com/avatar/7b933d68f2b00c18217276cbdcd6f1da?s=20&amp;d=identicon&amp;r=PG" alt="Daftducklin1" />
+                </a>
+            </li>
+            <li>
+                <a title="{DBD} Centurion" href="/profile/dbd-centurion/">
+                    <img src="//www.gravatar.com/avatar/ca71a4e0f758f0ee99b40efa03baad71?s=20&amp;d=identicon&amp;r=PG" alt="{DBD} Centurion" />
+                </a>
+            </li>
+            <li>
+                <a title="Revenant" href="/profile/revenant/">
+                    <img src="//www.gravatar.com/avatar/8de2c0647b4a41839bd900b78bca0fcf?s=20&amp;d=identicon&amp;r=PG" alt="Revenant" />
+                </a>
+            </li>
+            <li>
+                <a title="Lowrider" href="/profile/lowrider/">
+                    <img src="//www.gravatar.com/avatar/29807e433e2ef8597dbfce107b8fcd21?s=20&amp;d=identicon&amp;r=PG" alt="Lowrider" />
+                </a>
+            </li>
+    </ul>
+</div>
+
+
+				</div>
+				<div class="col-sm-6">
+					<div class="active-members">
+    <h6>Members Currently Online:</h6>
+        <p>No one online at the moment</p>
+</div>
+				</div>
+			</div>
+
+			<div class="row">
+				<div class="col-md-12">
+					<div class="licenceblock">
+						<!-- ########################## IMPORTANT - PLEASE DO NOT REMOVE WITHOUT LICENSE ###########################
+
+							If you would like to remove the powered by notice, then please vist http://www.mvcforum.com/license -->
+
+						<p>&copy; 2026 - Powered by <a rel="nofollow" href="http://www.mvcforum.com">MVCForum.com</a></p>
+
+						<!--########################## IMPORTANT - PLEASE DO NOT REMOVE WITHOUT LICENSE ########################### -->
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</footer>
+	<div class="cd-panel from-right" data-confirmationtext="Are you sure you want to close?">
+    <header class="cd-panel-header">
+        <h6></h6>
+        <a href="#" class="cd-panel-close">Close</a>
+    </header>
+    <div class="cd-panel-container">
+        <div class="cd-panel-content">
+            <div class="loaderholder">
+                <img src="/content/Images/ajaxloader-large.gif" alt="" />
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,242 @@
+SOURCE: http://solaris7.com/thread/shwp-20x-armageddon/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_shwp-20x-armageddon.html
+TITLE: SHWP-20X "Armageddon"
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+SHWP-20X "Armageddon"
+SHWP-20X "Armageddon"
+2.5K Views
+Last Post 15 January 2017
+Captain
+posted this
+14 January 2017
+- Last edited 14 January 2017
+Finally got this to work. With Solaris 7 back online, I figured I'd poke my head in and say "Hi." And what better way to do it than by doing what brought me to S7 in the first place: posting a custom design. This was a concept I immediately thought of when I first found the Super-Heavy BattleMech rules in Jihad: Final Reckoning.
+“Armageddon” SHWP-20X
+200 Tons
+Inner Sphere Biped
+Equipment | Mass
+Cockpit: Super-Heavy | 4T
+Engine: Fusion 200 | 8.5T
+Gyro: Heavy Duty | 4T
+Walk: 1 MP
+Run: 2 MP
+Jump: 0 MP
+Double Heat Sinks: 10 [20] | 0T
+8 in Engine
+Actuators: L: Sh+UA+LA+H, R: Sh+UA+LA+H
+Internal Structure      |       Armor
+Super-Heavy Standard      |     Standard
+Tons 40 | 37.5
+Head 4 | 12
+Center Torso 60 | 90/30
+L/R Torso 42 | 60/24
+L/R Arm 33 | 66
+L/R Leg 42 | 84
+Primary (Invictus)
+Qty Weapons and Equipment Location Critical Tonnage
+2 Thunderbolt 20 RT 6 30
+2 Thunderbolt 20 LT 6 30
+4 Ammo (Thunderbolt 20) 12 RT 2 4
+4 Ammo (Thunderbolt 20) 12 LT 2 4
+1 Heavy PPC RA 2 10
+1 Heavy PPC LT 2 10
+2 ER Medium Laser CT(R) 2 2
+1 Retractable Blade LA 6 10.5
+1 C3i H 1 2.5
+1 CASE RT 1 0.5
+1 CASE LT 1 0.5
+2 Double Heat Sink CT 4 2
+1 Double Heat Sink RT 2 1
+2 Double Heat Sink RA 4 2
+1 Double Heat Sink LA 2 1
+1 Double Heat Sink RL 2 1
+1 Double Heat Sink LL 2 1
+Alternate A (Dominus)
+Qty Weapons and Equipment Location Critical Tonnage
+1 Railgun RT 11 30
+1 Railgun LT 11 30
+6 Ammo (Railgun) 12 RA 3 6
+6 Ammo (Railgun) 12 LA 3 6
+1 ER PPC RA 2 7
+1 ER PPC LA 2 7
+1 ELRM 10 RA 2 8
+2 Ammo (ELRM 10) 19 RA 1 2
+1 Small Pulse Laser RT 1 1
+1 Small Pulse Laser LT 1 1
+1 Medium Pulse Laser H(R) 1 2
+1 Laser AMS CT 1 1.5
+1 C3i LA 1 2.5
+3 Double Heat Sink CT 6 3
+1 Double Heat Sink RA 2 1
+2 Double Heat Sink LA 4 2
+1 Double Heat Sink RL 2 1
+1 Double Heat Sink LL 2 1
+Eisenhammer
+Qty Weapons and Equipment Location Critical Tonnage
+2 Improved Heavy Gauss Rifle RT 12 40
+2 Improved Heavy Gauss Rifle LT 12 40
+5 Ammo (Improved Heavy Gauss Rifle) 20 RA 3 5
+5 Ammo (Improved Heavy Gauss Rifle) 20 LA 3 5
+1 LB-10X AC RA 3 11
+2 Ammo (LB-10X AC) 20 RA 2 2
+1 ER PPC LA 2 7
+“Arti-geddon”
+Qty Weapons and Equipment Location Critical Tonnage
+1 Long Tom RT/CT 12/3 30
+1 Long Tom LT/CT 12/3 30
+4 Ammo (Long Tom) 20 RA 2 4
+4 Ammo (Long Tom) 20 LA 2 4
+1 Large Laser RA 1 5
+1 Large Laser LA 1 5
+1 Light Gauss Rifle RA 3 12
+1 Light Gauss Rifle LA 3 12
+2 Ammo (Light Gauss Rifle) 32 RA 1 2
+2 Ammo (Light Gauss Rifle) 32 LA 1 2
+1 Medium Laser CT 1 1
+1 Beagle Active Probe RA 1 1.5
+1 Guardian ECM LA 1 1.5
+1 Double Heat Sink RL 2 1
+1 Double Heat Sink LL 2 1
+#Permalink
+0
+0
+0
+custom-design
+4 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Captain
+posted this
+14 January 2017
+And here's the fluff, as it would have made the original post too long.
+Overview:
+When Devlin Stone’s Coalition invaded Terra, they encountered a number of new technologies developed by the Word of Blake. Few were more intimidating than the Super-Heavy BattleMechs, platforms of armor and firepower massing well over one hundred tons. However, while the “Omega” became the most well-known, thanks to the dozens of prototypes that were fought at Devil’s Peak, Hilton Head, and Cairo, there was a larger design that was entering the prototype phase when the invasion began. Fought against in China by one of the mercenary units that took part in the Liberation, this design earned the designation “Armageddon.”
+Capabilities:
+Weighing two hundred tons, the “Armageddon” is the largest ‘Mech design ever constructed. Bearing thirty seven and a half tons of standard armor plating and more mass in pod space than an entire Atlas, the “Armageddon” is better-armed and –armored than some dropships. However, it pays for this mind-boggling armor and firepower with an abysmal top speed of just under twenty two kilometers per hour.
+The Word of Blake created two configurations for the “Armageddon,” and those who salvaged the prototypes crafted two more.
+The first configuration, and the only one to see combat so far, was the Invictus. Its armament is centered around a staggering battery of four class-20 Thunderbolt missile launchers. Supporting these are a pair of heavy PPCs for closer-ranged, energy-based firepower. If the “Armageddon” Invictus can close to melee combat range, it is able to bring an unprecedented ten-and-a-half-ton retractable blade to bear, striking with the power of a class-20 autocannon, enough force to knock an opposing ‘Mech off its feet. Finally, a pair of extended-range medium lasers are mounted on the back to deter light ‘Mechs from attempting to stab it in the back. Two CASE units protect the Thunderbolt ammunition, and, like all Blakist OmniMechs, an improved C3 computer allows it to share targeting data with the other ‘Mechs in its Level II.
+The other Blakist configuration, Dominus, was thankfully never completed. Its armament would have had a core of two massive railguns. Designed to be the last word in Gauss weapon technology, the few remaining schematics posited that the railgun design could launch a half-ton projectile at over 204.5 kilometers per second, dealing enough kinetic energy to pulverize more than three tons of standard armor plating in a single shot. Although practically unnecessary, the supporting weapons consisted of an extended-range LRM 10, a pair of extended-range PPCs, two small pulse lasers to clear away infantry, and a rear-mounted medium pulse laser to discourage back-stabbing. A laser anti-missile system would have protected the “Armageddon” from LRM counter-fire, and a C3i would have let it use targeting data from its companions to enhance the accuracy of its weapons. Fortunately, when the same mercenary unit forced their way into the production complex, all that was found was the armor and skeleton of the second prototype with no weapons installed in its hard-points. The railguns, powerful as they would be, never made it off the drawing board.
+The prototype that saw combat was gifted to House Steiner by the mercenaries. The Lyrans modified the design as a hybrid of the two Blakist configurations. Four Improved Heavy Gauss Rifles allow the so-called “Eisenhammer” (Iron Hammer) configuration to obliterate any light ‘Mech that comes in range. However, because of the sheer mass of the HGRs, the secondary weapons are limited to a single LB-X autocannon and an ER PPC.
+Finally, the mercenary unit claimed the unfinished prototype for themselves. Realizing that a ‘Mech with such a slow top speed would never be suitable for frontline combat, the unit’s commander ordered a unique refurbishing that took full advantage of the “Armageddon’s” roomy interior. In place of the planned railguns were installed a pair of Long Tom artillery pieces, able to rain down destruction from fifteen kilometers away. With the ‘Mech’s unique ability to displace through any terrain reasonably quickly, any counter-battery fire would merely hit empty ground. To defend it against light and medium units sent on hunter-killer missions, the jokingly, and temporarily, re-christened “Arti-geddon” mounts a pair each of large lasers and light gauss rifles and a medium laser. A Beagle probe helps it avoid ambushes while a Guardian ECM hides it from sensors.
+Deployment:
+Although developed by the Word of Blake, the only two “Armageddons” in existence are currently the properties of House Steiner and the mercenary unit that destroyed and salvaged the design.
+Battle History:
+Only a single “Armageddon” has seen battle, in China during the Battle of Terra. Its extremely heavy armor allowed it to withstand nearly an hour of sustained combat against two mercenary battalions, felling more than half a dozen mercenary ‘Mechs before it was eventually taken down. Most notably, gun-cam footage showed the “Armageddon” withstanding a direct hit to the cockpit by a standard Gauss slug and still fighting.
+#Permalink
+0
+0
+0
+Yeden
+posted this
+14 January 2017
+You didn't ask, but I plugged the first config into my rough-guess BV3 thing and it said approx~3150, so... good job!
+#Permalink
+0
+0
+0
+Thunder
+posted this
+15 January 2017
+Points of concern.
+Rail guns?  Custom weapon Quiaff?
+Can long tom's be mounted through multiple locations? (since they can't be mounted on mechs at all until the possibility of super heavy mechs showed up.)
+Ammo seems a bit light.
+Overall, the level of dakka is fun.
+Standard commentary on the need for supporting units to cover its blind spots.
+#Permalink
+0
+0
+0
+Captain
+posted this
+15 January 2017
+- Last edited 15 January 2017
+1) Aff, railguns are a custom weapon that I forgot to post the stats of:
+Heat: 5
+Damage: 50
+Range: 10/11/22/33
+Ammo: 2/ton
+Weight: 30 tons
+Space: 22/NA/1/22/1/1/1/1/1/1
+Special Rule: If the 'Mech mounting a Railgun is not in the Super-Heavy weight class, its controlling player must make an immediate Piloting skill roll to stay standing at a +1 penalty for an Assault-class 'Mech and a +2 penalty for a Heavy-class 'Mech (Medium 'Mechs automatically fail the roll.).
+2) Considering that the smaller artillery pieces (i.e. Sniper) can be split, I don't see why the Long Tom couldn't on a Super-Heavy.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

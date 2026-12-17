@@ -1,0 +1,232 @@
+SOURCE: http://solaris7.com/thread/hornet-hnt-199/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_hornet-hnt-199.html
+TITLE: Hornet HNT-199
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Hornet HNT-199
+Hornet HNT-199
+1.7K Views
+Last Post 26 August 2023
+Prince
+posted this
+26 August 2023
+- Last edited 26 August 2023
+This idea came about as a fun attempt to make something within restrictions after seeing this pic- namely, how could the RotS EVER make good use of the HNT-181 from XTRO: Republic II? Though it can't use it's stealth armor the entire time, it remains a D-class refit and an interesting era piece that can only be attacked as a primary target.
+Type: Hornet
+Technology Base: Inner Sphere (Experimental)
+Tonnage: 20
+Battle Value: 587
+Equipment Mass
+Internal Structure Endo Steel 1
+Engine 100 XL 1.5
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5
+Compact Heat Sink 10 [20] 0
+Gyro 1
+Cockpit 3
+Armor Factor (Stealth) 56 3.5
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 6 8
+Center Torso (rear) 2
+R/L Torso 5 7
+R/L Torso (rear) 2
+R/L Arm 3 5
+R/L Leg 4 5
+Right Arm Actuators: Shoulder, Upper Arm
+Left Arm Actuators: Shoulder, Upper Arm
+Weapons and Ammo Location Critical Heat Tonnage
+Jump Jet CT 1 - 0.5
+ECM Suite RT 2 - 1.5
+2 Jump Jets RT 2 - 1.0
+RISC Advanced Point Defense System Ammo (24) LA 2 - 2.0
+RISC Advanced Point Defense System LA 2 2 3.0
+2 Jump Jets LT 2 - 1.0
+2 Compact Heat Sinks HD 1 - 3.0
+Medium Laser RA 1 3 1.0
+#Permalink
+0
+0
+0
+risc
+art
+republic-of-the-sphere
+Attached Files
+1 Comments
+Prince
+posted this
+26 August 2023
+- Last edited 26 August 2023
+Hornet HNT-199
+Mass: 20 tons
+Chassis: Corean Endo Steel KL-77
+Power Plant: Hermes 100XL
+Cruising Speed: 54 kph
+Maximum Speed: 86.4 kph
+Jump Jets: Pitban LFT-50
+Jump Capacity: 150 meters
+Armor: Krupp Modified Stealth
+Armament:
+1 Medium Laser
+1 RISC Advanced Point Defense System
+Manufacturer: Coalition Armory Inc.
+Primary Factory: Filtvelt
+Communication System: Tri-Word duplex 4880
+Targeting & Tracking System: Dalban HiRez II
+Introduction Year: 3145
+Tech Rating/Availability: E/X-X-X-E
+Cost: 2,390,800 C-bills
+Overview
+The end result of the HNT-181 Hornets that
+were left behind in the Republic after the wall went up, altered by
+Rhode's Foundary tech shop groups into it's best option as a escort
+'mech for high-profile targets and the Ares class Superheavy Tripods.
+Used in Lieu of the Angerona Aquilla suits, the -199 Hornet sees more
+use than the battle armor as it makes use of a maligned chassis and
+frees up the Superheavy Omni's to carry other battle troopers into
+combat.
+Capabilities
+The Rhodes Foundary was apparently
+"requested" to construct an upgrade package for the -181 Hornets, in an
+era where every battlemech was seen as a necessity. Passed to a student
+technical project due to manpower needs for the Ares project (but with
+the requirement that the base structure and armor be kept so it could be
+preformed in-field), methods to alter the Krupp Stealth armors for the
+Omni Bolla tanks were found which happily kept the -199 within existing
+Republic logisitc chains while giving the slow 'mech the option of
+avoiding oncoming fire.
+Using stealth armor and ECM to both
+protect itself from direct hits as well as shroud friendly units under
+overlapping ECM Fields, the -199 is also equipped with a RISC APDS
+system as it's primary mode of function. With a surprising 24 rounds of
+ammo, the -199's purpose is to partner up with assault units as
+supplementary 'machines, providing advanced AMS fire while also keeping
+it's stealth armor functioning at full for several minutes of active
+combat before building heat demands it be deactivated for short spans.
+Deployment
+-199s
+are entirely considered "supplementary" machines and are never
+considered apart of live operations with other battlemechs, added to
+lances or battle groups as supplemental extras and force-multipliers.
+But the other benefit for the -199 is as a trainer 'mech for both pilots
+and technical crews- The 'mech uses difficult RISC technologies but on a
+simple chassis that lacks arms or even a torso ring which means repairs
+are quick, while it's role as a strongpoint defense unit means pilots
+have to focus on evading incoming fire, observing heat generation and
+allowing the PDS to work above all other issues. Because of that
+however, the -199 has an all-new reputation; taking pilots who were poor
+shots but decent pilots and still making functional mechwarriors out of
+them despite their flaws. Other republic pilots see this as a symptom
+of the republic's military losses and not an efficient use of resources.
+History
+Tyler Thompson and "The Silver Shield"
+The
+70 year old Tyler is espoused as a case of the -199 project's
+successes. "Old Man Tyler" had been a mechwarrior for 5 years within the
+Princepes Guards for the Republic during times of peace until his
+family history of Glaucoma damaged his eyesight. Though the sugical
+repair kept him from needing augmentics to see, Tyler could no longer
+pass Republic gunnery tests without mechanical replacements and elected
+to take an honorable discharge pension and work with a construction
+'mech for the remainder of days. He did so for more than 30 years.
+The
+Loss of the HPG grid had other ideas- somehow referred to the program
+as a test pilot, "Old Man Tyler" found that he was a good technical
+advisor and pilot for the program in spite of his disabilities. His old
+charter was reinstated to protect the Ares tripods, and the Old Man soon
+found he had an uncanny knack of being "in the right place" when it
+came to oncoming Wolf and Capellan missile fire- to the point where he
+was directly responsible for the detonation of thousands of tons of wolf
+and capellan munitions without ever damaging their targets. His last
+recoded moment was a public discussion with a Wolf mechwarrior where he
+was seen adimonishing them for their poor behavior with the "Conquored"
+peoples of terra, all while swapping between his two pairs of glasses to
+properly see the Mechwarrior and the documentation of his warrior
+status.
+Tyler "Old Man" Thompson
+Gunnery: 6
+Piloting: 2
+SPAs: Dodge, Lucky, Maneuvering Ace
+Ancient
+by any standard, Tyler is both a display of endurance of the Republic
+but also it's desperation. He can only improve his gunnery skill if he
+agrees to surgery to replace one or both eyes with prosthetics.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

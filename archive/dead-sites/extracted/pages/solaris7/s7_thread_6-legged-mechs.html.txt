@@ -1,0 +1,145 @@
+SOURCE: http://solaris7.com/thread/6-legged-mechs/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_6-legged-mechs.html
+TITLE: 6 Legged mechs
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Fan Fiction
+6 Legged mechs
+6 Legged mechs
+4.9K Views
+Last Post 04 August 2020
+Thunder
+posted this
+02 August 2020
+So I started talking with a friend of mine,  and this started to happen.
+El Basic Fluff:
+With advancements in Quad battle armor allowing the onboard computer to figure out foot placement for the pilot,  More exotic mech configurations became feasible.
+A mech with 6 legs, rule chunks in no particular order...
+A:  6 legged mechs are only 1 level high.
+B: May go prone or stand without movement cost.
+C; Reduces the cost and limits of level changes by 1.  aka  Going up or down 3 levels cost 2 MP.  1 level changes are free, like Wiges.
+D: When determining the direction an attack comes from, use the Vehicle table.  aka more side hits.
+E:  Each leg is limited to the structure and armor of an arm for a given mech's size.
+F:  Hit table, the important bit,  Left and right sides remain the same.  Leg and Arm hit locations are resolved on a special hit table, similar to a tripod mechs leg locations.  On a 1-2 the front leg is hit.  on a 3-4 the middle leg, and a 5-6 the Rear leg.   If an attack comes in from the front apply a -1 modifier,  if the rear a +1 modifier.  (aka, an attack from the front will hit the front leg 3/6 of the time, middle leg 2/6 and rear 1/6 of the time.)
+G: Damage transfers into the side torso.
+H: -2 Piloting roll like quads.
+I: must lose 2 legs to loose that bonus, like a quad losing 1 leg.
+J:  Critically damaged legs can be jettisoned to avoid movement penalties from critical actuator damage.
+K:  Takes half damage from falling due to failed PSR checks.  Takes full damage if it somehow skids off a cliff or something.
+More optional rules...
+L:  Leg crit tables are 12 crits,  but actuators take up twice as many slots.   I think this one is going to be dropped entirely.
+M:  If the mech is prone at a higher level then whatever is shooting at it, Hits on the actual leg location on the hit table are eaten as though the mech had partial cover.  Arm locations still activate the secondary hit location table.
+N:  I'm not planning on changing the construction rules.  Standard structure weight.  Maybe I could see a 10% increase to structure weight, same as a tripod.  But thats still only 1 ton increase in weight at worst.  No big deal.
+O:  Front legs guns shoot forward, Middle can choose front or rear (Must be designated as rear firing.) rear legs shoot rear only.
+Game Balance is mostly compared to a quad.  extra mobility,  extra leg armor, though legs are more fragile individually.  But it looses the ability to fully exploit partial cover and other benefits of being 2 levels tall that a quad has.  Its also going to be prone to having its side torso's blown away due to the changed incoming attack direction.
+#Permalink
+0
+0
+0
+3 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Prince
+posted this
+03 August 2020
+Eh, fun but without being able to take advantage of partial cover it's DOA to me. Personally, I'd go for more specialized quads that make use of turrets as their own critical locations.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+03 August 2020
+Fair enough. Mostly exploring potential rule mechanics.
+The next obvious move is centauroid forms. I have the hit table, its just a matter of game balance. What prevents it from overshadowing biped mechs?
+Extendable "turrets"
+Weapons mounted in turret may fire as though they were 1 level higher. A mech making such an attack may be fired upon as though the location the turret is in is 1 level higher.
+In the event this causes a partial cover situation. Only locations that are within los may be hit.
+Extendo turrets weight 20% of their weapons mass, and take up 2 critical slots.
+#Permalink
+0
+0
+0
+Prince
+posted this
+04 August 2020
+Kinda like the art for the Fire Scorpion- tails are cool, like 'mech based VTOL mast mounts.
+Turreted Quads: middle ground between turreted quads and Quadvees from the Hells Horses for the inner sphere. Side torsos are now 6 crits in total, while the main "turret" body is a full 12 crit space. Cockpit has 2 pilots- one driver and one gunner. Turret acts like torso twisting but can pivot 360 degrees and lacks a critical location to damage, making it always able to turn. A second standard turret can be added onto the major turret.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

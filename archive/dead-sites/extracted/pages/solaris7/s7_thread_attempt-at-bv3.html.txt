@@ -1,0 +1,267 @@
+SOURCE: http://solaris7.com/thread/attempt-at-bv3/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_attempt-at-bv3.html
+TITLE: Attempt at BV3
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+General Battletech Discussions
+Attempt at BV3
+Attempt at BV3
+1.7K Views
+Last Post 12 January 2017
+Yeden
+posted this
+11 January 2017
+We know how Battle Value works, and in some cases, doesn't. I attempted to make a better way to rank/rate 'Mechs to eyeball army matchups. It should serve both to guess who can take who in a straight-up fight, and also a more vague "what each 'Mech brings to the field".
+I'm not posting the actual specific rules yet (to avoid contaminating you test groupies), but I did calculate my BV3 for a few dozen canon Inner Sphere and Clan designs that we're all familiar with. if you have some time, please take a look at the list below and tell me if you personally feel like anything looks hugely out of place. Thanks!
+Sorted by BV:
+NAME       BV
+DireWolf-A    2020
+DireWolf-Pr    1998
+DireWolf-B    1830
+Warhawk-C    1721
+TimberWolf-A    1677
+Warhawk-Pr    1659
+TimberWolf-Pr    1646
+Warhawk-A    1630
+Warhawk-B    1565
+TimberWolf-D    1550
+TimberWolf-C    1511
+Gargoyle-A    1477
+TimberWolf-B    1450
+Gargoyle-C    1392
+AS7-D Atlas    1246 *
+MadDog-B    1246 *
+StormCrow-Pr    1187
+StormCrow-A    1185
+MadDog-Pr    1175
+StormCrow-B    1169
+Gargoyle-B    1148
+MadDog-A    1104
+Hellbringer-A    1068
+StormCrow-C    1058
+MadDog-C    1045
+Hellbringer-Pr    1033
+AWS-8Q Awesome    1020
+Gargoyle-Pr    1011
+StormCrow-D    988
+BLR-1G Bttlmstr    979
+Hellbringer-B    911
+ON1-K Orion    849
+IceFerret-Pr    820
+IceFerret-D    816
+MAD-3R Marauder    769
+CRD-3R Crusader    760
+IceFerret-B    744
+Adder-B        711
+Adder-A        679
+IceFerret-A    642
+Adder-C        637
+IceFerret-C    636
+KitFox-A    629
+Adder-Pr    627
+Adder-D        624
+FireMoth-D    617
+CRB-27 Crab    578
+KitFox-Pr    529
+HBK-4G        507
+KitFox-D    504
+KitFox-C    472
+CN9-A Centurion    465
+KitFox-B    463
+FireMoth-Pr    420
+WLF-1 Wolfhound    386
+FireMoth-B    319
+CDA-2A Cicada    225
+FireMoth-C    213
+FireMoth-A    190
+#Permalink
+0
+0
+0
+6 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Yeden
+posted this
+11 January 2017
+Found and fixed an error already. The Atlas and the Mad Dog are no longer tied, but the new ranking feels correct. They're both about equal at doing their specific thing, and the Mad Dog is probably a little better 1-on-1.
+NAME       BV
+DireWolf-A    2020
+DireWolf-Pr    1998
+DireWolf-B    1830
+Warhawk-C    1721
+TimberWolf-A    1677
+Warhawk-Pr    1659
+TimberWolf-Pr    1646
+Warhawk-A    1630
+Warhawk-B    1565
+TimberWolf-C    1511
+TimberWolf-D    1491
+Gargoyle-A    1477
+TimberWolf-B    1450
+Gargoyle-C    1392
+MadDog-B    1246
+AS7-D Atlas    1226
+StormCrow-Pr    1187
+StormCrow-A    1185
+MadDog-Pr    1175
+StormCrow-B    1169
+Gargoyle-B    1148
+MadDog-A    1104
+Hellbringer-A    1068
+StormCrow-C    1058
+MadDog-C    1045
+Hellbringer-Pr    1033
+AWS-8Q Awesome    1020
+Gargoyle-Pr    1011
+StormCrow-D    988
+BLR-1G Battlemaster    957
+Hellbringer-B    911
+ON1-K Orion    849
+IceFerret-Pr    820
+IceFerret-D    816
+MAD-3R Marauder    769
+CRD-3R Crusader    760
+IceFerret-B    744
+Adder-B        711
+Adder-A        679
+IceFerret-A    642
+Adder-C        637
+IceFerret-C    636
+KitFox-A    629
+Adder-Pr    627
+Adder-D        624
+FireMoth-D    617
+CRB-27 Crab    578
+KitFox-Pr    529
+HBK-4G        507
+KitFox-D    504
+KitFox-C    472
+CN9-A Centurion    465
+KitFox-B    463
+FireMoth-Pr    420
+WLF-1 Wolfhound    386
+FireMoth-B    319
+CDA-2A Cicada    225
+FireMoth-C    213
+FireMoth-A    190
+#Permalink
+0
+0
+0
+Thunder
+posted this
+11 January 2017
+off hand, I think you're undervaluing mobility.  Main points of comparison are the firemoths being undervalued and the stormcrows being a bit undervalued in my estimations.
+Also wondering how this system deals with unbalanced sides.  Would 2 awesome's be considered equal to 1 direwolf with 50% odds of winning in a stand up fight?
+#Permalink
+0
+0
+0
+Yeden
+posted this
+11 January 2017
+For the Stormcrows, do they ALL look undervalued, or just alternate C? One thing I haven't done is give any special bonus to LBX autocannons for their cluster ammo, which would affect that specific one, although certainly not enough to account for that gap. The C really stands out to me here; I always kind of assumed it was roughly equal to the Prime.
+I'm also not accounting for MASC yet, which would give some bonus to the moths. I'll try something tomorrow. Alternates A and C are probably going to stay very low, though, on account of them both mounting almost literally no weapons.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+11 January 2017
+It would be interesting to know how you calculate these BV.
+#Permalink
+0
+0
+0
+Yeden
+posted this
+11 January 2017
+Because they're really good, or because they're really bad?
+#Permalink
+0
+0
+0
+icehellion
+posted this
+12 January 2017
+Just to understand where you put your emphasis and how the system works.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

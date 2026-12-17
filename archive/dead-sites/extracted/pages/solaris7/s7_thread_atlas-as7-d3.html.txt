@@ -1,0 +1,183 @@
+SOURCE: http://solaris7.com/thread/atlas-as7-d3/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_atlas-as7-d3.html
+TITLE: Atlas AS7-D3
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Atlas AS7-D3
+Atlas AS7-D3
+2.5K Views
+Last Post 10 April 2018
+Snowjeepney
+posted this
+24 February 2018
+Atlas AS7-D3
+Mass: 100 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Introductory
+Era: Succession Wars
+Tech Rating/Era Availability: D/X-E-D-A
+Production Year: 3026
+Cost: 9,552,000 C-Bills
+Battle Value: 1,948
+Chassis: Foundation Type 10X Standard
+Power Plant: Vlar 300 Fusion Engine
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Durallex Heavy Special Standard Armor
+Armament:
+1 Defiance Mech Hunter Autocannon/20
+2 Donal PPCs
+1 Thunderstroke SRM-6
+2 Defiance B3M Medium Lasers
+Manufacturer: Defiance Industries
+Primary Factory: Hesperus II
+Communications System: Angst Discom
+Targeting and Tracking System: Angst Accuracy
+Overview:
+Created in the same year as the Banshee BNC-3S, the Atlas AS7-D3 was Defiance
+Industries' attempt at making the venerable battlemech more well-rounded, while
+at the same time, retaining its impressive brawling capability.
+Capabilities:
+Just like the AS7-D model of the Atlas, this variant retains the massive
+Class-20 Autocannon in the right torso, as well as the SRM-6 Launcher on the
+left torso. However, the LRM-20 launcher was dropped,as well as the Medium
+Lasers on each arm, while the rear-mounted Medium Lasers in the center torso
+were turned around and forward-mounted.
+In this variant, each arm was mounted with a PPC, giving the battlemech the
+ability to punch holes at longer ranges; however, the two PPCs also create a
+lot of waste heat, and even with 20 heat sinks, the cooling system could get
+overwhelmed if the energy cannons are used indiscriminately.
+Battle History:
+During the War of 3039, several Lyran units deployed the AS7-D3 Atlas variant
+as part of their forces, which surprised and confounded the Kuritan forces.
+Deployment:
+Defiance Industried produce the Atlas AS7-D3 variant for around 20 years,
+before eventually replacing it with a more advanced AS7-S model.
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard 152 points 10.00
+Engine: Fusion Engine 300 19.00
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: Single Heat Sink 20 10.00
+Heat Sink Locations: 4 LT, 2 LL, 2 RL
+Gyro: Standard 3.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA+H R: SH+UA+LA+H
+Armor: Standard Armor AV - 304 19.00
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 31 47
+Center Torso (rear) 14
+L/R Torso 21 30
+L/R Torso (rear) 12
+L/R Arm 17 34
+L/R Leg 21 41
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+PPC RA 10 3 7.00
+PPC LA 10 3 7.00
+Autocannon/20 RT 7 10 14.00
+SRM-6 LT 4 2 3.00
+2 Medium Lasers CT 6 2 2.00
+@AC/20 (10) RT - 2 2.00
+@SRM-6 (15) LT - 1 1.00
+Free Critical Slots: 16
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 10 Points: 19
+3 4 4 2 0 4 1 Structure: 8
+Special Abilities: SRCH, ES, SEAL, SOA, AC 1/1/0
+#Permalink
+0
+0
+0
+custom-design
+1 Comments
+Headhunter
+posted this
+10 April 2018
+My own variation was the opposite, trading out the SRM 6 and AC/20 for a PPC, medium lasers, a couple of extra heat sinks, and (because I'm weird) Jump Jets.  I might suggest trading the srm for 2 mediums and 2 hs, allowing the Atlas to lay down PPC fire forever, but deal quickly with anyone getting in close.  Then again, managing heat is something any warrior should be experienced in, and the design is fine as is.  Be proud to pilot one.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

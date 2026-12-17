@@ -1,0 +1,306 @@
+SOURCE: http://solaris7.com/thread/gunner-gun-3d/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_gunner-gun-3d.html
+TITLE: Gunner GUN-3D
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Gunner GUN-3D
+Gunner GUN-3D
+2.1K Views
+Last Post 03 October 2019
+Snowjeepney
+posted this
+18 September 2019
+Gunner GUN-3D
+Source of picture: https://cfw.sarna.net/wiki/images/1/18/Shockwave.jpg?timestamp=20101224034132
+Mass: 65 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Succession Wars
+Tech Rating/Era Availability: E/X-F-D-A
+Production Year: 3045
+Cost: 6,029,210 C-Bills
+Battle Value: 1,490
+Chassis: Achernar Special Type 5 Standard
+Power Plant: GM 260 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Starguard CIV Ferro-Fibrous w/ CASE
+Armament:
+1 Exostar ER Large Laser
+1 General Motors Nova-5 Ultra AC/5
+1 Federated 10-shot LRM-10
+3 ChisComp 39 Medium Lasers
+1 Magna 200P Small Pulse Laser
+Manufacturer: Achernar Battlemechs
+Primary Factory: New Avalon
+Communications System: Achernar Electronics HID-9
+Targeting and Tracking System: Federated Hunter Mark II
+Overview:
+Named after the colloquial term for the artillery arm of the British Army, the
+battlemech known as "Gunner" was Achernar Battlemechs' attempt at creating an
+alternate to the Thunderbolt, as well as a complement to the Jagermech. The
+Gunner was also the company's latest attempt at building heavy-class
+battlemechs, having produced the likes of the BattleAxe and the Hammerhands for
+the Federated Suns prior to the formation of the Star League. First produced
+in 3045, the 65-ton Gunner was built using rediscovered "lostech" technology
+from the Helm Memory Core.
+Capabilities:
+In terms of long-range weaponry, the Gunner has a Federated 10-shot LRM-10
+launcher embedded in its right side torso, complemented by a General Motors
+Nova-5 Ultra AC/5 perched on top of the right side torso, and an Exostar ER
+Large Laser embedded in the left side torso. Both the missile launcher and the
+autocannon are each supplied with two tons of CASE-protected ammo, with the
+autocannon ammo located in the left side torso, while the LRM ammo is in the
+right side torso. A trio of ChisComp 39 Medium Lasers provide close-range
+back-up, with one per arm and one in the head, while a Magna 200P Small Pulse
+Laser in the center torso provides anti-infantry defence. Ten double heat
+sinks provide respectable waste heat management.
+The Gunner is powered by a GM 260 standard fusion engine, which provided a
+respectable max speed of 64.8 km/h, while 11 tons of Starguard CIV
+Ferro-Firbrous armor would ensure that the Gunner would be one tough nut to
+crack.
+Deployment:
+The Gunner is primarily deployed by AFFC forces.
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard 104 points 6.50
+Engine: Fusion Engine 260 13.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: Double Heat Sink 10(20) 0.00
+Gyro: Standard 3.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA+H R: SH+UA+LA+H
+Armor: Ferro-Fibrous AV - 197 11.00
+Armor Locations: 1 CT, 7 LT, 2 RT, 2 LL, 2 RL
+CASE Locations: 1 LT, 1 RT 1.00
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 21 30
+Center Torso (rear) 10
+L/R Torso 15 22
+L/R Torso (rear) 8
+L/R Arm 10 20
+L/R Leg 15 24
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Medium Laser RA 3 1 1.00
+Medium Laser LA 3 1 1.00
+LRM-10 RT 4 2 5.00
+Ultra AC/5 RT 1 5 9.00
+ER Large Laser LT 12 2 5.00
+Small Pulse Laser CT 2 1 1.00
+Medium Laser HD 3 1 1.00
+@LRM-10 (24) RT - 2 2.00
+@Ultra AC/5 (40) LT - 2 2.00
+Free Critical Slots: 14
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 7 Points: 15
+4 3 3 2 0 3 1 Structure: 5
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1
+#Permalink
+0
+0
+0
+5 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Prince
+posted this
+19 September 2019
+Decent. I'd prefer an LB-10X over the UAC/5, but I think you could only get one in by dropping all 3 medium lasers and I wouldn't be willing.
+I kinda like how well it fits the picture of the Shockwave .
+#Permalink
+0
+0
+0
+Fabrizo
+posted this
+23 September 2019
+I only have two gripes, and they are both based on my preferences, rather than any concrete criticism.
+1. I would prefer to see the build year a bit later. While it is possible all the rediscovered LosTech (rediscovered all over the Inner Sphere) could have made it onto a production Mech in the FedSuns by 3045, I'd be much happier with 3048-3052. But like I said, that's just me and is extremely minor.
+2. I would drop either one Medium Laser or the Small Pulse for Artemis IV on the LRM-10. Like I said, personal preference.
+Other than that, it's a solid enough design that I could see working quite well alone side JagerMechs and Thunderbolts.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+25 September 2019
+And randomly,  No other stock mech has that mix of weapons.
+Also I'd be tempted to drop the UAC for another large laser.  Damage is about the same,  practical ranges are better.
+#Permalink
+0
+0
+0
+Prince
+posted this
+03 October 2019
+At the risk of making another "Medium laser battery" build... yeah, dropping the UAC/5 for another ER Large, 3 DHS and 3 more medium lasers would be pretty sick.
+#Permalink
+0
+0
+0
+Prince
+posted this
+03 October 2019
+Here's a variant I made for your perusal. It's interesting... but as I mentioned in the fluff, completely looses the Davion flavor of yours. Also probably a little too refined, hard to get it to truly ride the heat curve.
+Gunner GUN-4D
+Mass: 65 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Age of War/Star League
+Tech Rating/Era Availability: E/E-F-D-A
+Production Year: 2750
+Cost: 6,167,810 C-Bills
+Battle Value: 1,566
+Chassis: Unknown Standard
+Power Plant: Unknown 260 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Unknown Ferro-Fibrous w/ CASE
+Armament:
+2 ER Large Lasers
+1 LRM-10
+6 Medium Lasers
+1 Small Pulse Laser
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Overview:
+A Variant of the GUN-3D by Snowjeepney on Solaris 7. A little less armor and
+dropping the UAC/5 for another ER Large, a much bigger heat sink array and
+medium laser spam mans it could deal more damage, but completely looses the
+Davion flavor.
+W-what? I-I-I'm not copying off of the Thunderbolt! Honest!
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard 104 points 6.50
+Engine: Fusion Engine 260 13.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: Double Heat Sink 14(28) 4.00
+Heat Sink Locations: 2 LT, 1 RT, 1 RA
+Gyro: Standard 3.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA+H R: SH+UA+LA+H
+Armor: Ferro-Fibrous AV - 188 10.50
+Armor Locations: 3 LT, 3 RT, 2 LA, 2 RA, 2 LL, 2 RL
+CASE Locations: 1 RT 0.50
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 21 31
+Center Torso (rear) 8
+L/R Torso 15 22
+L/R Torso (rear) 8
+L/R Arm 10 20
+L/R Leg 15 20
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Small Pulse Laser HD 2 1 1.00
+LRM-10 CT 4 2 5.00
+3 Medium Lasers RT 9 3 3.00
+3 Medium Lasers LT 9 3 3.00
+ER Large Laser RA 12 2 5.00
+ER Large Laser LA 12 2 5.00
+@LRM-10 (24) RT - 2 2.00
+Free Critical Slots: 5
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 6 Points: 16
+4 4 4 2 0 3 2 Structure: 5
+Special Abilities: CASE, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

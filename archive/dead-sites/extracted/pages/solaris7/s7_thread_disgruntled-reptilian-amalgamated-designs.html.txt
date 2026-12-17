@@ -1,0 +1,218 @@
+SOURCE: http://solaris7.com/thread/disgruntled-reptilian-amalgamated-designs/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_disgruntled-reptilian-amalgamated-designs.html
+TITLE: Disgruntled Reptilian Amalgamated Designs
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Disgruntled Reptilian Amalgamated Designs
+Disgruntled Reptilian Amalgamated Designs
+4.1K Views
+Last Post 20 December 2025
+Madlizardx
+posted this
+13 September 2018
+- Last edited 14 September 2018
+Taking a page from Prince's book, I decided to make an armory thread to house my designs.  This will be an ongoing work with perma-links to design postings listed in this first post to make finding them easier.
+I'd been playing with introtech designs in an attempt to "game" the BV system.  They aren't by any means good compared to top performing canon designs but are meant to be better than bv "cheap" designs (Jagermech, Centurion, Zeus, etc).  That said, there are a few optimized, dare I say cheezy, designs too.  I've honestly been ignoring advanced tech, just not enough experience with the DA stuff to really get a feel for it.
+BV_WEASELS
+Nogard N-6RD
+#Permalink
+0
+0
+0
+3 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Madlizardx
+posted this
+14 September 2018
+Nogard N-6RD
+Mass: 60 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Age of War/Star League
+Tech Rating/Era Availability: D/C-E-D-A
+Production Year: 2750
+Cost: 4,745,360 C-Bills
+Battle Value: 1,192
+Chassis: Bipenal 60t Standard
+Power Plant: MakeGo 240 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Thick Standard Armor
+Armament:
+1 LRM-10
+1 Autocannon/5
+1 SRM-6
+2 Medium Lasers
+1 Small Laser
+Manufacturer: DRAM
+Primary Factory: N'Wonk'Nu
+Communications System: 2Way
+Targeting and Tracking System: Aimbot
+Overview:
+An ancient design originally produced for House Steiner the Nogard was allowed
+to go extinct during the formation of the Star League. While on paper a useful
+if mediocre design at the time it was plagued by many quality control issues
+and lack of heavy weaponry. Never the less, it served as a garrison and second
+line unit the last was vaporised during the first succession war.
+The design would have remained dead if not for the recovery of the New Dallas
+memory core. The design, flawed as it was, proved be perfect for smaller mech
+garages to assemble. The detailed design notes attached to the Nogard from
+long dead technicians frustrated with fixing QC issues allowed for even
+hobbyist mech mechanics to coble together working frankenmech models of the
+design.
+Now it can be found all over known space, the bane of technicians and the boon
+to cash strapped mercenaries and militas everywhere. Still having targeting
+faults, still jambing knee actuators, and still busting pirate claptraps to
+scrap.
+Capabilities:
+Sitting above mechs like the Dragon and Rifleman but even with the Quickdraw
+on the BV scale, the Nogard's mobility curve places it amongst slower 60
+tonners. Armament wise it is a mix of a QKD and DRG, with an AC/5 and LRM-10
+for long ranged fire, while a pair of medium lasers and a SRM-6 gives it close
+in firepower. It's weapons are well sinked and can easily be bracket fired but
+lack a single heavy “can-opener” type weapon, instead needing to wear down an
+opponent. Low ammunition reserves for the LRM dictates when the mech needs to
+engage in close ranged battle, though 12 tons of armor and the inclusion of
+hand actuator as well as the placement of the long ranged weaponry means that
+it is not a slouch when brawling.
+As typical with “BV-Weasel” type designs it would make for a great mook mech
+but a poor “hero” type unit in a lance.
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard 99 points 6.00
+Engine: Fusion Engine 240 11.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: Single Heat Sink 13 3.00
+Heat Sink Locations: 1 LT, 1 RT, 1 LL, 1 RL
+Gyro: Standard 3.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA+H R: SH+UA+LA+H
+Armor: Standard Armor AV - 192 12.00
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 20 27
+Center Torso (rear) 12
+L/R Torso 14 20
+L/R Torso (rear) 8
+L/R Arm 10 20
+L/R Leg 14 24
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Autocannon/5 RA 1 4 8.00
+LRM-10 LA 4 2 5.00
+2 Medium Lasers LT 6 2 2.00
+SRM-6 CT 4 2 3.00
+Small Laser HD 1 1 0.50
+@SRM-6 (15) RT - 1 1.00
+@AC/5 (20) RT - 1 1.00
+@LRM-10 (12) LT - 1 1.00
+Free Critical Slots: 29
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 6 Points: 12
+4 3 3 2 0 3 0 Structure: 5
+Special Abilities: SRCH, ES, SEAL, SOA, IF 1
+#Permalink
+0
+0
+0
+Headhunter
+posted this
+06 December 2025
+Not a bad machine for the time, sorry you didn't follow up with more, but then the site died pretty quickly after the initial excitement.  Hope you are still having fun wherever you are these days! If I captured one, I might just replace the AC with a PPC and 2 more heat sinks, but that's my usual habit when I can anyway!  It would definitely be a threat to Rifleman mechs, at any rate.  Nice design and fluff.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+20 December 2025
+It has a FrankenMech feeling to it (that was my thought before reading the fluff).
+It is low on ammo for having so many ammo-fed weapons but it has enough armour to get through most battles. Changing the AC/5 for a PPC/Large Laser could be an idea or making the SRM a smaller one.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

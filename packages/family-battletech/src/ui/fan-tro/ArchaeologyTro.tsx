@@ -3,6 +3,8 @@
 import { Fragment } from "react";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import type { ArchaeologyArmorMapping, ArchaeologySite } from "../../data/archaeology-tro";
+import { SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
+import type { Solaris7Work } from "../../data/solaris7-bays";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 
@@ -152,18 +154,122 @@ function SiteCard({ site }: { site: ArchaeologySite }) {
   );
 }
 
+function bayMeta(works: readonly Solaris7Work[]): string {
+  const counts = new Map<string, number>();
+  for (const work of works) {
+    for (const kind of work.kinds) {
+      counts.set(kind, (counts.get(kind) ?? 0) + 1);
+    }
+  }
+  const top = [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, 3);
+  return `${String(works.length)} ${works.length === 1 ? "work" : "works"} · ${top.map(([kind, count]) => `${kind} ${String(count)}`).join(" · ")}`;
+}
+
+function Solaris7WorkEntry({ work }: { work: Solaris7Work }) {
+  return (
+    <details className="ft-entry ft-bay-work">
+      <summary>
+        <span className="ft-entry__name">{work.title}</span>
+        <span className="ft-entry__meta">
+          {`${work.kinds.join(" · ")}${work.postedWhen === "" ? "" : ` · ${work.postedWhen}`}`}
+        </span>
+      </summary>
+      <div className="ft-entry__body">
+        <p>{work.summary}</p>
+        <Fields
+          fields={[
+            { label: "Kinds", value: work.kinds.join(", ") },
+            { label: "Posted", value: work.postedWhen === "" ? "Unknown" : work.postedWhen },
+            { label: "Posts", value: String(work.posts) },
+            { label: "Contributors", value: work.contributors.length === 0 ? "None" : work.contributors.join(", ") },
+            { label: "Original URL", value: work.originalUrl },
+            { label: "Archive file", value: `archive/dead-sites/pages/solaris7/${work.archiveFile}` },
+          ]}
+        />
+        <p className="ft-links">
+          <a className="bt-button bt-button--secondary" href={work.originalUrl} target="_blank" rel="noreferrer">
+            Original thread
+          </a>
+        </p>
+      </div>
+    </details>
+  );
+}
+
+function Solaris7Section() {
+  const workCount = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works.length, 0);
+  return (
+    <details className="ft-entry ft-site ft-solaris7">
+      <summary>
+        <span className="ft-entry__name">{SOLARIS7_META.title}</span>
+        <span className="ft-entry__meta">
+          {`Dead site · ${String(SOLARIS7_BAYS.length)} author bays · ${String(workCount)} works`}
+        </span>
+      </summary>
+      <div className="ft-entry__body">
+        <p className="ft-links">
+          <a className="bt-button bt-button--secondary" href={SOLARIS7_META.url} target="_blank" rel="noreferrer">
+            Original domain
+          </a>
+        </p>
+        <Fields
+          fields={[
+            { label: "Status", value: SOLARIS7_META.status },
+            { label: "Checked", value: SOLARIS7_META.checkedOn },
+            { label: "Archived", value: SOLARIS7_META.archivedOn },
+            { label: "Original URL", value: SOLARIS7_META.url },
+            {
+              label: "What was gathered",
+              value: `${String(workCount)} fan works by ${String(SOLARIS7_BAYS.length)} authors from the surviving forum, plus the old armory and unit indexes.`,
+            },
+            { label: "Rights", value: SOLARIS7_META.rights },
+          ]}
+        />
+        <p>{SOLARIS7_META.note}</p>
+        <h4 className="ft-kind">{`Author bays (${String(SOLARIS7_BAYS.length)})`}</h4>
+        <ul className="ft-bays">
+          {SOLARIS7_BAYS.map((bay) => (
+            <li key={bay.author}>
+              <details className="ft-entry ft-bay">
+                <summary>
+                  <span className="ft-entry__name">{bay.author}</span>
+                  <span className="ft-entry__meta">{bayMeta(bay.works)}</span>
+                </summary>
+                <div className="ft-entry__body">
+                  <ul className="ft-entries">
+                    {bay.works.map((work) => (
+                      <li key={work.id}>
+                        <Solaris7WorkEntry work={work} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </details>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </details>
+  );
+}
+
 export default function ArchaeologyTro() {
+  const workCount = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works.length, 0);
   return (
     <div className="ft-publisher">
       <p>
         Equipment and armor names recovered from dead BattleTech fan sites. The catalog rows are Fan-made (custom), except
         the Ultra PPC, which is Unlimited (the highest level) because it is a 50-damage, range-75 area weapon built as a
-        joke. The two Human Sphere armor names map to canon armor types already in the catalog.
+        joke. The two Human Sphere armor names map to canon armor types already in the catalog; Solaris7 is listed as a
+        dead site with author bays for the works saved from its forum.
       </p>
       <p className="bt-hint">
-        Archived for provenance. Reuse permission was not granted by either site; the rules and text remain their
-        authors'. Each site subcard lists who posted the material, when it was posted or captured, the original and
-        archive links, what was gathered and what was left out.
+        Archived for provenance. Reuse permission was not granted by these sites; the rules, designs and text remain
+        their authors'. Each site subcard lists who posted the material, when it was posted or captured, the original
+        and archive links, what was gathered and what was left out. The Solaris7 subtile opens to {String(SOLARIS7_BAYS.length)}{" "}
+        author bays with {String(workCount)} saved works.
       </p>
       <ul className="ft-entries">
         {ARCHAEOLOGY_SITES.map((site) => (
@@ -172,6 +278,7 @@ export default function ArchaeologyTro() {
           </li>
         ))}
       </ul>
+      <Solaris7Section />
     </div>
   );
 }

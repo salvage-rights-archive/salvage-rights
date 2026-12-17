@@ -1,0 +1,240 @@
+SOURCE: http://solaris7.com/thread/wheeled-heavy-apc-hapc-3070/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_wheeled-heavy-apc-hapc-3070.html
+TITLE: Wheeled Heavy APC HAPC 3070
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Wheeled Heavy APC HAPC 3070
+Wheeled Heavy APC HAPC 3070
+2.7K Views
+Last Post 15 November 2019
+magermh
+posted this
+18 October 2019
+Wheeled Heavy APC HAPC 3070
+Rules Level:
+Advanced Rules
+Technology Base:
+Inner Sphere
+Chassis Config:
+Wheeled
+Production Year:
+3069
+Extinct By:
+Never
+Chassis:
+Standard
+Power Plant:
+180 Fuel Cell Engine
+Cruising Speed:
+108.0 km/h
+Maximum Speed:
+162.0 km/h
+Armor:
+Heavy Ferro-Fibrous
+Armament:
+1 Small Laser
+1 Infantry Compartment (3.0 tons)
+Manufacturer:
+Primary Factory:
+Communications System:
+Targeting and Tracking System:
+Technology Base:
+Inner Sphere
+20.00 tons
+Chassis Config:
+Wheeled
+Cost:
+323,125 C-Bills
+BV2:
+201
+Tech Rating/Era Availability:
+E/X-X-E-D
+Equipment
+Mass
+Internal Structure:
+Fully Amphibious Standard
+4.0
+Engine:
+180
+Fuel-Cell Engine
+8.5
+Cruise MP:
+10
+Flank MP:
+15
+Heat Sinks:
+1 - Single (1 in engine)
+0.0
+Control Equipment:
+1.0
+Lift Equipment:
+Power Amplifier:
+0.50
+Turret:
+0.5
+Armor:
+39 points - Heavy Ferro-Fibrous
+2.00
+Armor
+Factor
+Front:
+10
+Left/Right:
+8/8
+Turret:
+10
+Rear:
+3
+Weapons and Ammo
+Location
+Heat
+Criticals
+Tonnage
+Small Laser
+T
+1
+1
+0.50
+Infantry Compartment (3.0 tons)
+BD
+0
+3
+3.00
+BattleForce Statistics
+MV
+S (+0)
+M (+2)
+L (+4)
+E (+6)
+Wt.
+OV
+Armor: 1
+Points: 2
+10w
+1
+0
+0
+0
+1
+0
+Structure: 1
+Special Abilities: ENE, EE, TUR(1/0/0)
+#Permalink
+0
+0
+0
+apc
+upgrade
+wheeled
+4 Comments
+Order By:
+Standard |
+Newest |
+Votes
+magermh
+posted this
+18 October 2019
+The HTML tables have issues translating to the wiki format. They look fine with post under the source code but after post seem to brake down into this format.
+Looks better other wise. Will continue to play with it to get a desired format.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+20 October 2019
+Laser and turret removed in favor of more armor would be my goto choice.
+#Permalink
+0
+0
+0
+Prince
+posted this
+21 October 2019
+Yeah, I put rear armor and being able to tank a PPC shot as being better than the small. Heck, dumping the turret alone would allow you to get 10 on the sides and 9 rear- with a half ton left over you could upgrade the small laser to a machine gun and get more anti-infantry firepower though you'd only have one facing.
+Ooh! Since we're fully amphibious what about environmental sealing! We got 3 tons of dudes with guns, why not be able to work anywhere?
+#Permalink
+0
+0
+0
+magermh
+posted this
+15 November 2019
+I wanted to reduce a kill chance for ammo explosions. Good think this is just a training for me to start reuploading my designs again. All have made good idea's thank you for making these idea's possible.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

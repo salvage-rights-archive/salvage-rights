@@ -1,0 +1,219 @@
+SOURCE: http://solaris7.com/thread/victor-vtr-9d2/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_victor-vtr-9d2.html
+TITLE: Victor VTR-9D2
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Victor VTR-9D2
+Victor VTR-9D2
+2.7K Views
+Last Post 21 November 2018
+Snowjeepney
+posted this
+25 August 2018
+- Last edited 25 August 2018
+Victor VTR-9D2
+Mass: 80 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Succession Wars
+Tech Rating/Era Availability: E/X-F-D-A
+Production Year: 3045
+Cost: 8,555,520 C-Bills
+Battle Value: 1,918
+Chassis: HildCo Type V Standard
+Power Plant: Pitban 320 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: Swingline X-1000
+Jump Capacity: 120 meters
+Armor: Valiant Scutum Ferro-Fibrous w/ CASE
+Armament:
+1 Poland Main R Gauss Rifle
+3 Magna Mk II Medium Lasers
+1 Holly SRM-4
+1 Starflash Small Pulse Laser
+Manufacturer: Sarao Steelworks
+Primary Factory: Franklin
+Communications System: Opus III Highbeam
+Targeting and Tracking System: Garret D2j (Mendham)
+Overview:
+After losing Independence Weaponry to the DCMS after the War of 3039, the AFFS
+no longer had access to the 80-ton Victor battlemech, which was considered the
+primary assault 'Mech of choice for House Davion forces. As a result, the
+Davions made do with purchasing the new VTR-9D models from the rebuilt HildCo
+factory in the St. Ives Compact and funding the construction of Styk's Tao
+MechWorks.
+However, the AFFS also contracted Sarao Steelworks to produce a limited amount
+of Victor battlemechs as well; the company was relatively small compared to the
+likes of heavyweights like GM and Achernar Battlemechs, but has since grown due
+to the company's success at mass-producing double heat sinks. But rather than
+fully copy the VTR-9D model, the Franklin-based company opted to create their
+own model instead, resulting in the VTR-9D2 model.
+Capabilities:
+Like the VTR-9D model, Sarao Steelworks' VTR-9D2 model of the Victor replaced
+the massive Autocannon with a Johnston Industries' Poland Main R Gauss Rifle,
+supplied with three tons of ammo. However, Sarao Steelworks replaced the 15
+single heat sinks with 10 double heat sinks, freeing up tonnage while improving
+cooling capacity. As a result, besides the two Medium Lasers on the left arm
+and the SRM-4 in the left shoulder, Sarao Steelworks also was able to add
+another Medium Laser in the center torso, as well as a head-mounted Small Pulse
+Laser for anti-infantry duty.
+Protection was also improved, by replacing the original armor with 12.5 tons of
+Ferro-Fibrous armor, as well as adding CASE in both side torsos.
+Electronics was also slightly overhauled, retaining the original Communication
+System, while replacing the Target-and-Tracking system with the Garret D2j
+model produced by Mendham Electronics.
+Deployment:
+Like the VTR-9D, the Victor VTR-9D2 became a favored assault 'Mech of choice
+for Davion forces. At the same time, Sarao Steelworks was further contracted
+to refit and convert any of the AFFS' remaining Victor VTR-9B models into the
+VTR-9D2 version.
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard 122 points 8.00
+Engine: Fusion Engine 320 22.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4 Standard
+Jump Jet Locations: 2 LL, 2 RL 4.00
+Heat Sinks: Double Heat Sink 10(20) 0.00
+Gyro: Standard 4.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA+H R: SH+UA
+Armor: Ferro-Fibrous AV - 224 12.50
+Armor Locations: 7 LT, 7 RT
+CASE Locations: 1 LT, 1 RT 1.00
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 25 34
+Center Torso (rear) 15
+L/R Torso 17 24
+L/R Torso (rear) 10
+L/R Arm 13 25
+L/R Leg 17 24
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Gauss Rifle RA 1 7 15.00
+2 Medium Lasers LA 6 2 2.00
+SRM-4 LT 3 1 2.00
+Medium Laser CT 3 1 1.00
+Small Pulse Laser HD 2 1 1.00
+@Gauss Rifle (24) RT - 3 3.00
+@SRM-4 (25) LT - 1 1.00
+Free Critical Slots: 13
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 7 Points: 19
+4j 4 4 2 0 4 0 Structure: 6
+Special Abilities: CASE, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+3 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Prince
+posted this
+25 August 2018
+It's good!
+I like how you added the SPL, when the old fluff (for some reason) made infantry attacks against Victors such a big deal.
+#Permalink
+0
+0
+0
+Lord Cain
+posted this
+21 November 2018
+I always had a very strong interest in seeing the original 3025 booklet of mechs, the t r o, upgraded with Advanced Technologies that appear later in the game. 3050 Shamed us with terrible upgrades, as if they wanted the Clans to win. Your model adds a few weapons that are desperately needed in that medium range at the expense of costly materials to get them there. This is a perfect machine given a budget.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+21 November 2018
+I always had a very strong interest in seeing the original 3025 booklet of mechs, the t r o, upgraded with Advanced Technologies that appear later in the game. 3050 Shamed us with terrible upgrades, as if they wanted the Clans to win. Your model adds a few weapons that are desperately needed in that medium range at the expense of costly materials to get them there. This is a perfect machine given a budget.
+But it is so easy to make überMechs.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close
