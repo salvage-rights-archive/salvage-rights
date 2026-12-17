@@ -246,6 +246,33 @@ export default function AsTableUnit({ index, unit, member, table, change, modes 
               </p>
             </div>
           )}
+          {card.tmm !== null && !canFly(card) && (
+            <div className="bt-field">
+              <label htmlFor={id("submerged")}>In water</label>{" "}
+              <select
+                id={id("submerged")}
+                value={play.submerged ?? ""}
+                onChange={(event) => {
+                  const v = event.target.value;
+                  const next = { ...play };
+                  if (v === "partial" || v === "full") next.submerged = v;
+                  else delete next.submerged;
+                  change(setPlay(table, index, next));
+                }}
+              >
+                <option value="">Not submerged</option>
+                <option value="partial">Partly submerged</option>
+                <option value="full">Completely submerged</option>
+              </select>
+              {play.submerged !== undefined && (
+                <p className="bt-hint">
+                  {play.submerged === "full"
+                    ? "Completely submerged: every hit is a hull breach check (a critical hit roll); it sinks when its armor is gone, or when motive damage leaves it 0\" of Move. Non-energy weapon damage against it is halved, to at least 1 (ASCE pp. 48-51)."
+                    : `Partly submerged: every hit is a hull breach check unless it rolls ${String((member.skill ?? 4) + 2)}+ on 2D6 (its Skill +2), which the End Phase rolls (ASCE p. 48).`}
+                </p>
+              )}
+            </div>
+          )}
           {card.tmm !== null && (
             <div className="bt-field">
               <label>

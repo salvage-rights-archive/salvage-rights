@@ -147,7 +147,7 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
       </p>
       <AsInitiative key={table.turn} table={table} change={change} roll2d6={roll2d6} />
       <p className="bt-row__actions">
-        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, roll2d6, force.members.map((m) => (m.spas ?? []).map((p) => p.id)))); }}>
+        <button type="button" className="bt-button" onClick={() => { change(endTurn(table, cards, roll2d6, force.members.map((m) => (m.spas ?? []).map((p) => p.id)), force.members.map((m) => m.skill))); }}>
           End the turn
         </button>
         <button type="button" className="bt-button bt-button--secondary" disabled={undo.length === 0} onClick={undoLast}>

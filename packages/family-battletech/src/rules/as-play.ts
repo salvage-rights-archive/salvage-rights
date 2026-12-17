@@ -54,6 +54,8 @@ export interface PlayState {
   hullDown?: boolean;
   /** A VTOL or WiGE in the air (true) or landed (false). Absent: a VTOL is in the air, a WiGE on the ground (see isAirborne). */
   airborne?: boolean;
+  /** In water: partly submerged (a hull breach roll may save it) or completely submerged (ASCE p. 48). Absent: not submerged. */
+  submerged?: "partial" | "full";
 }
 
 /** The Autorotation house rule in play: on, or on with crews trained in water egress (the dunker course). */
@@ -395,7 +397,7 @@ export function motiveResult(mode: string, roll: number): MotiveResult {
 // ---- Applying damage and critical hits -----------------------------------------------------------------------------------
 
 /** What a 2D6 roll is for: a critical hit roll or a Motive Systems Damage roll. */
-export type RollKind = "crit" | "motive" | "crew";
+export type RollKind = "crit" | "motive" | "crew" | "breach";
 
 /** A source of 2D6 results: the app's dice, or what the player rolled and typed. It is told what each roll is for, in the order they are asked. */
 export type Roll2d6 = (kind?: RollKind) => number;
@@ -405,6 +407,8 @@ interface Work {
   card: AsCard;
   variant: PlayVariant;
   roll: Roll2d6;
+  /** The unit's Skill, for its hull breach roll (ASCE p. 48). */
+  skill: number;
   events: PlayEvent[];
 }
 
@@ -416,7 +420,7 @@ const note = (w: Work, id: string, text: string, pages: string): void => {
 export function applyCrit(state: PlayState, card: AsCard, kind: CritKind, variant: PlayVariant = "asce"): { state: PlayState; events: PlayEvent[] } {
   const events: PlayEvent[] = [];
   const s: PlayState = { ...state, crits: { ...state.crits }, moveHits: [...state.moveHits] };
-  critEffect({ s, card, variant, roll: () => 7, events }, kind);
+  critEffect({ s, card, variant, roll: () => 7, skill: 4, events }, kind);
   return { state: s, events };
 }
 
@@ -506,7 +510,27 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
     note(w, "destroyed", "All structure is gone: the unit is destroyed.", "p. 49");
     return;
   }
+  // A completely submerged unit that loses all its armor sinks (ASCE p. 48).
+  if (s.submerged === "full" && toArmor > 0 && s.armor === 0) {
+    s.destroyed = true;
+    note(w, "sunk", "Completely submerged with all its armor gone, the unit sinks: destroyed.", "p. 48");
+    return;
+  }
   let rolls = critRolls(card, points > 0, structureHit, forced);
+  // Hull breach: any damage to a submerged unit is a critical hit chance, two with BAR. Partly submerged, it avoids the breach on
+  // 2D6 at its Skill +2 (ASCE pp. 48-49).
+  if (s.submerged !== undefined) {
+    let breach = has(card, "BAR") ? 2 : 1;
+    if (s.submerged === "partial") {
+      const save = w.roll("breach");
+      if (save >= w.skill + 2) {
+        breach = 0;
+        note(w, "breach-avoided", `Partly submerged: the hull breach roll of ${String(save)} makes ${String(w.skill + 2)}, so no breach check.`, "p. 48");
+      }
+    }
+    if (breach > rolls) note(w, "breach", "Submerged: the damage is a hull breach check, a critical hit roll even without structure damage.", "pp. 48-49");
+    rolls = Math.max(rolls, breach);
+  }
   // Armored Components: the first critical hit chance of the scenario is struck off, and the ability is spent (ASCE p. 76).
   if (rolls > 0 && has(card, "ARM") && s.armSpent !== true) {
     s.armSpent = true;
@@ -516,6 +540,7 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
   for (let i = 0; i < rolls && !s.destroyed; i += 1) critEffect(w, critKind(card.type, w.variant, w.roll("crit")));
   if (follow && isVehicle(card) && points > 0 && !s.destroyed) {
     const flying = flies(s, card, w.variant);
+    const diving = s.submerged === "full" && moving(s, card, w.variant);
     // Armored Motive Systems: -1 on the Motive Systems Damage roll (ASCE p. 76).
     const result = motiveResult(card.move[0]?.mode ?? "", w.roll("motive") - (has(card, "ARS") ? 1 : 0));
     if (result === "minus") s.moveHits.push("motive-2");
@@ -523,8 +548,16 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
     else if (result === "immobile") s.moveHits.push("immobile");
     if (result !== "none") note(w, `motive-${result}`, "The motive system is damaged.", "p. 51");
     if (flying && !flies(s, card, w.variant)) crash(w);
+    // A submerged unit left with 0" of Move sinks to the bottom: 1 point of damage, critical hits as usual, immobilized (ASCE p. 51).
+    if (diving && !moving(s, card, w.variant)) {
+      note(w, "sinks", "Submerged and reduced to 0\" of Move, it sinks to the bottom: 1 point of damage, and it is immobilized.", "p. 51");
+      applyDamage(w, 1, false);
+    }
   }
 }
+
+/** The unit still has some Move, the game's air left out. */
+const moving = (s: PlayState, card: AsCard, variant: PlayVariant): boolean => (currentMove({ ...s, atmosphere: undefined }, card, variant)[0]?.inches ?? 0) > 0;
 
 /** A VTOL (v) or WiGE (g) card: a unit that can be in the air or landed (ASCE pp. 35-36). */
 export const canFly = (card: Pick<AsCard, "move">): boolean => card.move[0]?.mode === "v" || card.move[0]?.mode === "g";
@@ -596,6 +629,8 @@ export interface EndPhaseInput {
   hotDog?: boolean;
   /** It stood in water of depth 1 or more. */
   inWater?: boolean;
+  /** The unit's Skill, for a partly submerged unit's hull breach roll (ASCE p. 48). Absent: 4. */
+  skill?: number;
 }
 
 /**
@@ -607,7 +642,7 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   const events: PlayEvent[] = [];
   const s: PlayState = { ...state, crits: { ...state.crits }, moveHits: [...state.moveHits], staged: [], moved: null };
   if (s.destroyed || s.escaped) return { state: s, events };
-  const w: Work = { s, card, variant: input.variant ?? "asce", roll: input.roll, events };
+  const w: Work = { s, card, variant: input.variant ?? "asce", roll: input.roll, skill: input.skill ?? 4, events };
 
   s.stunned = false;
   let external = 0;
