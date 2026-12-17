@@ -47,7 +47,7 @@ describe("a transformable unit's one record sheet", () => {
     expect(shuttle?.kind).toBe("fighter");
     expect(titles(shuttle!).some((t) => t.startsWith("LAM Fighter Hit Location Table"))).toBe(true);
     const si = shuttle?.modes[0]?.figures.find((f) => f.label === "Structural Integrity");
-    expect(si?.value).toBe("40");
+    expect(si?.value).toBe("45");
   });
 
   it("prints nothing extra for a 'Mech that does not transform, and the other modes of a two-mode vehicle", () => {
