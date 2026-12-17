@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
     kind: "patched",
+    title: "The Archaeology-TRO opens site by site",
+    text: "On the Fan TROs page the Archaeology-TRO is now a card of its own with a tile for each recovered site, and every site has its own page. Solaris7 goes one step further: each of its 29 authors has a bay, and each bay opens to that author's works alone.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "patched",
     title: "High-speed attacks in Alpha Strike space combat",
     text: "A high-speed attack is at +8 with no range modifier, because the target is normally in the same Peripheral Zone. For the rare target at Extreme range there is now a box to tick, and that modifier is added on top.",
   },

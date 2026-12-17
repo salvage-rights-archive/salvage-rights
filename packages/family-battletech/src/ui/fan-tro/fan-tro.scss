@@ -160,23 +160,137 @@
   }
 }
 
-.ft-solaris7 {
-  margin-top: var(--sr-space-2);
+// The Archaeology-TRO: a family card like the landing page's, holding a tile for each site. Solaris7 uses the same tiles
+// for its author bays.
+.ft-family {
+  padding: var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  border-top: 4px solid var(--sr-patina);
+
+  &__name {
+    margin: 0 0 var(--sr-space-2);
+    font-size: 1.75rem;
+  }
+
+  &__blurb {
+    max-width: 60rem;
+    margin: 0 0 var(--sr-space-3);
+  }
+
+  // A few sites fill the card's width; the bays keep to their columns.
+  .ft-tiles {
+    grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  }
 }
 
-.ft-bays {
+.ft-tiles {
   display: grid;
-  gap: var(--sr-space-2);
+  grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+  gap: var(--sr-space-3);
   margin: 0;
   padding: 0;
   list-style: none;
+
+  > li {
+    display: flex;
+  }
 }
 
-.ft-bay {
-  border-left: 4px solid var(--sr-line);
+.ft-tile {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--sr-space-3);
+  min-width: 0;
+  min-height: 5rem;
+  padding: var(--sr-space-3);
+  background: var(--sr-bg);
+  color: var(--sr-ink);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  text-decoration: none;
 
-  > summary {
+  &:hover {
     background: var(--sr-surface-alt);
+    color: var(--sr-ink);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--sr-focus);
+    outline-offset: -5px;
+  }
+
+  &__text {
+    min-width: 0;
+  }
+
+  &__name,
+  &__meta {
+    display: block;
+    overflow-wrap: anywhere;
+  }
+
+  &__name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+
+  &__meta {
+    margin-top: var(--sr-space-1, 0.25rem);
+    color: var(--sr-ink-muted);
+    font-size: 0.9rem;
+  }
+}
+
+// The square mark of a site or an author: the secondary button's colors, which read in both themes.
+.ft-emblem {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: var(--sr-secondary-bg);
+  color: var(--sr-on-secondary);
+
+  &--bay {
+    clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+    font-family: var(--sr-font-tag);
+    font-size: 1.35rem;
+    font-weight: 700;
+  }
+}
+
+.ft-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--sr-space-3);
+  margin: var(--sr-space-3) 0;
+
+  > div {
+    min-width: 0;
+  }
+
+  h1 {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  &__meta {
+    margin: var(--sr-space-1, 0.25rem) 0 0;
+    color: var(--sr-ink-muted);
+  }
+}
+
+.ft-panel {
+  margin-top: var(--sr-space-4);
+  padding: var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line);
+
+  h2 {
+    margin-top: 0;
   }
 }
 

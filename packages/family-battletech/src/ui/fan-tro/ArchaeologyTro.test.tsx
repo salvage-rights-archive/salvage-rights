@@ -1,38 +1,74 @@
-import { cleanup, render, screen } from "@testing-library/react";
-import userEvent from "@testing-library/user-event";
+import { cleanup, render, screen, within } from "@testing-library/react";
+import { createElement } from "react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
+import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
+import { bayHref, initials } from "./archaeology";
+import ArchaeologySitePage from "./ArchaeologySitePage";
 import FanTroHomePage from "./FanTroHomePage";
+import Solaris7BayPage from "./Solaris7BayPage";
+import Solaris7Page from "./Solaris7Page";
 
 afterEach(cleanup);
 
-describe("The Archaeology-TRO tab", () => {
-  it("lists each contributing site as a subcard with its provenance and catalog rows", async () => {
-    const user = userEvent.setup();
-    render(
-      <MemoryRouter>
-        <FanTroHomePage />
-      </MemoryRouter>,
-    );
-    const tab = screen.getByRole("button", { name: /^Archaeology-TRO/ });
-    expect(tab.getAttribute("aria-expanded")).toBe("false");
-    await user.click(tab);
-    expect(tab.getAttribute("aria-expanded")).toBe("true");
-    expect(document.querySelectorAll(".ft-site")).toHaveLength(3);
-    expect(screen.getByText("Sampson Mechanized Industries (Nic's BattleTech Page)")).toBeTruthy();
-    expect(screen.getByText("Pryde Rock Industries / The Human Sphere")).toBeTruthy();
+const show = (page: () => React.JSX.Element, at = "/") => render(<MemoryRouter initialEntries={[at]}>{createElement(page)}</MemoryRouter>);
+
+describe("The Archaeology-TRO", () => {
+  it("is a card of its own on the Fan TROs page, with a tile for each site and none of their contents", () => {
+    show(FanTroHomePage);
+    const card = screen.getByRole("region", { name: "Archaeology-TRO" });
+    expect(within(card).getAllByRole("link").map((link) => link.getAttribute("href"))).toEqual([
+      "/battletech/fan-tros/archaeology/site?id=sampson",
+      "/battletech/fan-tros/archaeology/site?id=pryderock",
+      "/battletech/fan-tros/archaeology/solaris7",
+    ]);
+    expect(within(card).getByRole("link", { name: /Solaris7.*29 author bays · 141 works/ })).toBeTruthy();
+    expect(within(card).queryByText("Ultra PPC")).toBeNull();
+    expect(within(card).queryByText("Snowjeepney")).toBeNull();
+  });
+
+  it("opens each site on its own page with only that site's provenance and rows", () => {
+    show(ArchaeologySitePage, "/?id=sampson");
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Sampson Mechanized Industries (Nic's BattleTech Page)");
     expect(screen.getByText("Ultra PPC")).toBeTruthy();
+    expect(screen.getByText("Posted by")).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Catalog rows (21)" })).toBeTruthy();
+    expect(screen.queryByText("Blazer Armor")).toBeNull();
+    cleanup();
+    show(ArchaeologySitePage, "/?id=pryderock");
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Pryde Rock Industries / The Human Sphere");
     expect(screen.getAllByText("Blazer Armor").length).toBeGreaterThan(0);
-    expect(screen.getAllByText("Glazed Armor").length).toBeGreaterThan(0);
-    expect(screen.getAllByText("Posted by").length).toBe(2);
-    expect(screen.getAllByText("Rights").length).toBe(3);
-    const solaris7 = document.querySelector<HTMLDetailsElement>(".ft-solaris7");
-    expect(solaris7).toBeTruthy();
-    expect(solaris7?.open).toBe(false);
-    expect(solaris7?.querySelectorAll(".ft-bay")).toHaveLength(29);
-    expect(solaris7?.textContent).toContain("Dead site · 29 author bays · 141 works");
-    expect(solaris7?.textContent).toContain("Author bays (29)");
-    expect(solaris7?.textContent).toContain("Snowjeepney");
-    expect(screen.getByText("Author bays (29)")).toBeTruthy();
+    expect(screen.queryByText("Ultra PPC")).toBeNull();
+  });
+
+  it("gives Solaris7 a tile for every author, and no works on that page", () => {
+    show(Solaris7Page);
+    const bays = within(screen.getByRole("list", { name: "Author bays (29)" })).getAllByRole("link");
+    expect(bays.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_BAYS.map((bay) => bayHref(bay.author)));
+    expect(bays).toHaveLength(29);
+    expect(document.querySelectorAll(".ft-bay-work")).toHaveLength(0);
+  });
+
+  it("opens every bay to that author's works alone", () => {
+    for (const bay of SOLARIS7_BAYS) {
+      show(Solaris7BayPage, bayHref(bay.author));
+      expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(bay.author);
+      expect([...document.querySelectorAll(".ft-bay-work > summary .ft-entry__name")].map((name) => name.textContent)).toEqual(
+        bay.works.map((work) => work.title),
+      );
+      cleanup();
+    }
+  });
+
+  it("says so when an address names no site or no bay", () => {
+    show(ArchaeologySitePage, "/?id=nowhere");
+    expect(screen.getByRole("heading", { name: "Site not found" })).toBeTruthy();
+    cleanup();
+    show(Solaris7BayPage, "/");
+    expect(screen.getByRole("heading", { name: "Bay not found" })).toBeTruthy();
+  });
+
+  it("letters an emblem from the parts of a name", () => {
+    expect(["Snowjeepney", "Cmdr_Kronos_Riker", "MajorTom", "Dark-1-2"].map(initials)).toEqual(["SN", "CKR", "MT", "D12"]);
   });
 });
