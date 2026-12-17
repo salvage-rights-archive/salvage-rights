@@ -32,7 +32,7 @@ Equipment:
 - Journeyman, 14 December 2025
 - Bishop, 26 July 2026 (the BSP-1, and the BSP-00 sheet it links)
 - Cavalier, 16 May 2026 (the CAV-3, and the CAV-1 sheet it links)
-- Sparrow, 25 October 2026 (the SPA-1G and the SPA-1J; the rule that swaps their power packs is ours, docs/house-rule-reverse-omnimech.md)
+- Sparrow, 25 October 2026 (the SPA-1G and the SPA-1J; the reverse OmniMech is their idea; docs/house-rule-reverse-omnimech.md only puts it into rules)
 - Pack Huntress, 11 January 2026
 - Atlas Killer, 7 December 2025
 - Sliver, 15 November 2025
@@ -95,9 +95,9 @@ The unit designs are offered as ready-made units by the two current Classic edit
 OFFICIAL. Each keeps the record sheet's figures, and the list shows our credit line with
 every design. Where a sheet does not add up, the design carries a note that says what the
 construction check reports, and the printed figure stays. The
-Glassfish's unused tonnage, the Thagomizer 2's weight (58 tons on a 55-ton frame) and its
-3 single heat sinks with no printed slot, and the Lugger's industrial armor are the sheets
-that do not add up. Four vehicle sheets print no year: the app's year for them (3025) is our choice,
+Glassfish's unused tonnage and the Lugger's industrial armor are the sheets that do not add up.
+Our Battle Value is above the sheet's on the Darts (we count the +1 for an airborne WiGE) and on
+the Merman and the Thagomizers 2 and 2.5 (we count the hatchet doubled by Triple Strength Myomer). Four vehicle sheets print no year: the app's year for them (3025) is our choice,
 said in the design's note and credited to both teams.
 
 The same goes for these: the Piranha IIC Prime prints Clan CASE on an Inner Sphere frame; the

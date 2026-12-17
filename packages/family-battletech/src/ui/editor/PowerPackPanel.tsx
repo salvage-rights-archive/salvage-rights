@@ -43,7 +43,7 @@ export default function PowerPackPanel({ record, catalog, onEdit }: { record: Me
     <section className="bt-panel" aria-labelledby={`${id}-heading`}>
       <h2 id={`${id}-heading`}>Reverse OmniMech</h2>
       <p className="bt-hint">
-        {`The weapons are fixed and the engine pack swaps: the engine, its jump jets and the heat sinks in the torsos. A house rule of the Salvage Rights Archive Team (${level}, never OFFICIAL), from the idea of Pleiades Mechworks' Sparrow.`}
+        {`The weapons are fixed and the engine pack swaps: the engine, its jump jets and the heat sinks in the torsos. The idea is Pleiades Mechworks', from their Sparrow; the Salvage Rights Archive Team only put it into rules so that others can use it. House rule, ${level}, never OFFICIAL.`}
       </p>
       <div id="field-powerPacks" tabIndex={-1}>
         <label className="bt-check">

@@ -36,7 +36,7 @@ export interface PleiadesMechSpec {
   tons: number;
   year: number;
   cost: number;
-  /** The Battle Value the sheet prints. */
+  /** The Battle Value the sheet prints: its "Base" figure where it prints one for a better pilot beside it. */
   bv: number;
   /** The armor factor the sheet prints (the eight locations' points). */
   armorFactor: number;
@@ -47,8 +47,6 @@ export interface PleiadesMechSpec {
   armorType?: "ferro-fibrous" | "ferro-fibrous-clan" | "hardened";
   heatSinkType?: "double" | "double-clan";
   heatSinks: number;
-  /** A second heat-sink kind on the record (the Thagomizer 2's 10 double and 3 single: 23 points of cooling). */
-  heatSinkExtra?: { type: "single"; count: number };
   /** Where the sheet prints the heat sinks outside the engine, the jump jets and the slots of the structure and armor. Absent: the builder finds the room. */
   sinksAt?: Places;
   jetsAt?: Places;
@@ -106,7 +104,12 @@ export const CREDIT_NOTE =
 /** The sheets of these vehicles print no year: the year the record needs is our choice. */
 const YEAR_OURS = " The sheet prints no year; 3025 is our choice (the era of its technology), credited to both teams.";
 
-const SPARROW_PACKS = "Not an OmniMech: the post calls it a \u201creverse omnimech\u201d. The weapons are fixed and the engine is what swaps, a 210 for the SPA-1G and a 180 with six jump jets for the SPA-1J. It is built by our own house rule, Reverse OmniMech (Fan-made), so each carries both power packs and can trade one for the other in the editor or on its record sheet. The post gives the idea, the sheets and the prices; the rule is ours.";
+/** Why our Battle Value is above the sheet's on a 'Mech with Triple Strength Myomer and a hatchet (TechManual p. 317; mordel.net and MegaMek count it the same way). */
+const TSM_HATCHET = "we count the hatchet at the double damage Triple Strength Myomer gives it, as TechManual p. 317 says.";
+/** Why our Battle Value is above the sheet's on the two Darts: without the +1 ours is the printed figure exactly. */
+const WIGE_BV = "an airborne WiGE is harder to hit by 1 (Total Warfare p. 117), and we count that.";
+
+const SPARROW_PACKS = "Not an OmniMech: the post calls it a \u201creverse omnimech\u201d. The weapons are fixed and the engine is what swaps, a 210 for the SPA-1G and a 180 with six jump jets for the SPA-1J. Our house rule Reverse OmniMech (Fan-made) puts that idea into game rules, so each carries both power packs and can trade one for the other in the editor or on its record sheet. The idea, the sheets and the prices are Pleiades Mechworks'; we only wrote the rules down so that others can use it.";
 
 const PIRANHA_OMNI = "An OmniMech with two configurations, the Prime and the L, as the post says. Its sheets print each as a plain 'Mech; the base here is what the two share: frame, armor, engine and heat sinks. Every weapon and other item is a pod.";
 const NO_HANDS = { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } } as const;
@@ -225,14 +228,14 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
     jump: 3, overview: CREDIT_NOTE,
   },
   {
-    family: "mech", book: PLEIADES_THAGOMIZER_2, name: "Thagomizer 2", chassis: "Thagomizer 2", model: "", tons: 55, year: 3132, cost: 15_805_040, bv: 1854, armorFactor: 132, techBase: "mixed", engine: 330, engineType: "xl-clan",
-    structure: "endo-steel-clan", armorType: "hardened", myomer: "tsm", heatSinkType: "double", heatSinks: 10, heatSinkExtra: { type: "single", count: 3 },
+    family: "mech", book: PLEIADES_THAGOMIZER_2, name: "Thagomizer 2", chassis: "Thagomizer 2", model: "", tons: 55, year: 3132, cost: 15_805_040, bv: 1426, armorFactor: 132, techBase: "mixed", engine: 330, engineType: "xl-clan",
+    structure: "endo-steel-clan", armorType: "hardened", myomer: "tsm", heatSinkType: "double", heatSinks: 10, sinksAt: [],
     armor: { HD: 9, CT: { front: 18, rear: 5 }, LT: { front: 17, rear: 5 }, RT: { front: 17, rear: 5 }, LA: 12, RA: 12, LL: 16, RL: 16 },
     mounts: [
       ["partial-wing-clan", "LT"], ["partial-wing-clan", "RT"], ["hatchet-is", "RA"], ["tsm-is", "RA", 4], ["tsm-is", "LT"], ["tsm-is", "RT"],
       ["improved-jump-jet-is", "LT", 3], ["improved-jump-jet-is", "RT", 3], ["improved-jump-jet-is", "CT"], ["improved-jump-jet-is", "LL"], ["improved-jump-jet-is", "RL"],
     ],
-    jump: 0, overview: CREDIT_NOTE,
+    jump: 0, overview: `${CREDIT_NOTE} Our Battle Value is 1,467 against the base 1,426 the sheet prints (1,854 for its 4/3 pilot): ${TSM_HATCHET}`,
     printedSlots: [
       ["hatchet-is", "RA", 4], ["tsm-is", "RA", 8], ["tsm-is", "RA", 9], ["tsm-is", "RA", 10], ["tsm-is", "RA", 11], ["tsm-is", "LT", 11], ["tsm-is", "RT", 11],
       ["partial-wing-clan", "LT", 2], ["partial-wing-clan", "RT", 2],
@@ -240,7 +243,6 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
       ["improved-jump-jet-is", "RT", 5], ["improved-jump-jet-is", "RT", 7], ["improved-jump-jet-is", "RT", 9],
       ["improved-jump-jet-is", "CT", 10], ["improved-jump-jet-is", "LL", 4], ["improved-jump-jet-is", "RL", 4],
     ],
-    slips: ["The sheet's parts add to 58 tons against its 55-ton frame (the 13 heat sinks that give 23 points of cooling, the hardened armor and the nine improved jump jets are the heavy parts), and it prints 10 double and 3 single heat sinks but no sink criticals, so the engine holds 10 and the 3 single sinks have no slot. The print is kept and the checks report the overage and the unplaced sinks."],
   },
   {
     family: "mech", book: PLEIADES_THAGOMIZER_2, name: "Thagomizer 2.5", chassis: "Thagomizer 2.5", model: "", tons: 30, year: 3132, cost: 8_708_440, bv: 832, armorFactor: 56, techBase: "mixed", engine: 270, engineType: "xl-clan",
@@ -252,7 +254,7 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
       ...(["LA", "RA", "LT", "RT", "LL", "RL"] as const).map((at) => ["chameleon-lps-is", at] as const),
     ],
     jump: 9, jetsAt: [["CT", 1], ["LT", 4], ["RT", 4]],
-    overview: `${CREDIT_NOTE} Our Battle Value is 859 against the 832 the sheet prints: we count the hatchet at its doubled damage with Triple Strength Myomer.`,
+    overview: `${CREDIT_NOTE} Our Battle Value is 859 against the 832 the sheet prints: ${TSM_HATCHET}`,
     printedSlots: [
       ["hatchet-is", "RA", 4], ["tsm-is", "RA", 6], ["tsm-is", "RA", 7], ["tsm-is", "RA", 8], ["tsm-is", "RA", 9], ["tsm-is", "LT", 9], ["tsm-is", "RT", 9],
       ["partial-wing-clan", "LT", 2], ["partial-wing-clan", "RT", 2],
@@ -477,10 +479,12 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
   {
     family: "vehicle", book: PLEIADES_DART, name: "Dart SCT", chassis: "Dart", model: "SCT", tons: 10, year: 3025, cost: 168_000, bv: 167, motive: "wige", cruise: 12, engine: "standard", turret: false,
     armor: { f: 15, l: 14, r: 14, b: 13 }, armorTons: 3.5, heatSinks: 0, mounts: [["compartment-infantry-is", "body", 1]],
+    note: `${CREDIT_NOTE} Our Battle Value is 177 against the 167 the sheet prints: ${WIGE_BV}`,
   },
   {
     family: "vehicle", book: PLEIADES_DART, name: "Dart SCT-I", chassis: "Dart", model: "SCT-I", tons: 10, year: 3025, cost: 101_500, bv: 125, motive: "wige", cruise: 12, engine: "ice", turret: false,
     armor: { f: 10, l: 10, r: 10, b: 10 }, armorTons: 2.5, heatSinks: 0, mounts: [["compartment-infantry-is", "body", 1]],
+    note: `${CREDIT_NOTE} Our Battle Value is 132 against the 125 the sheet prints: ${WIGE_BV}`,
   },
   {
     family: "vehicle", book: PLEIADES_CYCLONE, name: "Cyclone", chassis: "Cyclone", model: "", tons: 35, year: 3025, note: CREDIT_NOTE + YEAR_OURS, cost: 859_917, bv: 418, motive: "hover", cruise: 7, engine: "ice", turret: false,

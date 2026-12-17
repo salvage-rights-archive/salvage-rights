@@ -1,5 +1,5 @@
 // The reverse OmniMech (docs/house-rule-reverse-omnimech.md): a BattleMech whose weapons are fixed and whose engine swaps.
-// Fan-made by the Salvage Rights Archive Team, never OFFICIAL, from the idea in Pleiades Mechworks' Sparrow post.
+// The idea is Pleiades Mechworks', from their Sparrow post. The Salvage Rights Archive Team only put it into rules so that others can use it. Fan-made, never OFFICIAL.
 //
 // The record always holds the installed pack in its usual places (engine, heat sinks, mounts), so the sheet, the Battle Value,
 // the cost and the Alpha Strike conversion read it as any other 'Mech. The packs on the shelf keep their own parts in
@@ -12,7 +12,7 @@ import { LOCATION_NAMES, mechTypeOf, structurePoints } from "./mech";
 import type { LocationCode, MechRecord, Mount, PowerPack, PowerPackParts } from "./mech";
 
 export const POWER_PACK_RULE = "Reverse OmniMech";
-export const POWER_PACK_BOOK = "Salvage Rights Archive Team house rule: Reverse OmniMech";
+export const POWER_PACK_BOOK = "Reverse OmniMech, an idea by Pleiades Mechworks; house rule written by the Salvage Rights Archive Team";
 export const POWER_PACK_CITE = { book: POWER_PACK_BOOK, page: 1 } as const;
 /** The rear armor of each torso may not pass its internal structure divided by this, rounded down: the hatch the pack comes out of. */
 export const REAR_HATCH_DIVISOR = 3;

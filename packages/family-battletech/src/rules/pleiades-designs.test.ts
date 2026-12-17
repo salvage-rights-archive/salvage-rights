@@ -18,6 +18,7 @@ import { podSpace, resolveAll, resolveBase } from "./omni";
 import { pleiadesDesignOf, pleiadesOmniOf } from "./pleiades-designs";
 import { pleiadesSuitOf } from "./pleiades-suits";
 import { pleiadesBuilder, readyMadeBuilder } from "./ready-made";
+import { vehicleBv } from "./vehicle/bv";
 import { checkVehicle, vehicleOfficialState } from "./vehicle/checks";
 import type { MechRecord } from "./mech";
 import type { VehicleRecord } from "./vehicle/vehicle";
@@ -81,11 +82,11 @@ describe("the designs as units", () => {
         if (spec.family === "mech") {
           const mech = unit as MechRecord;
           expect([spec.name, mech.tons, mech.chassis.engine.rating]).toEqual([spec.name, spec.tons, spec.engine]);
-          expect([spec.name, totalHeatSinks(mech.chassis.heatSinks)]).toEqual([spec.name, spec.heatSinks + (spec.heatSinkExtra?.count ?? 0)]);
+          expect([spec.name, totalHeatSinks(mech.chassis.heatSinks)]).toEqual([spec.name, spec.heatSinks]);
           const points = Object.values(mech.armor).reduce((sum, plate) => sum + (plate?.front ?? 0) + (plate?.rear ?? 0), 0);
           expect([spec.name, points, spec.armorFactor]).toEqual([spec.name, armorSum(spec), spec.armorFactor]);
           const mounts = mech.mounts.filter((mount) => mount.part === undefined && !/^(double-)?heat-sink-|^jump-jet-/.test(mount.equipmentId ?? "")).map((mount) => mount.equipmentId).sort();
-          const printed = [...spec.mounts.flatMap(([id, , count = 1]) => Array.from({ length: count }, () => id)), ...(spec.heatSinkExtra === undefined ? [] : [])].sort();
+          const printed = spec.mounts.flatMap(([id, , count = 1]) => Array.from({ length: count }, () => id)).sort();
           expect([spec.name, mounts]).toEqual([spec.name, printed]);
         } else {
           const vehicle = unit as VehicleRecord;
@@ -111,18 +112,11 @@ describe("the designs as units", () => {
       }
     }
     expect([...flaggedDesigns].sort()).toEqual([
-      "bcr-tm Blackjack BJ-3XP \"Sandy\"", "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Piranha IIC", "bcr-tm Thagomizer 2", "bcr-tm Thagomizer THA-G",
-      "total-warfare Blackjack BJ-3XP \"Sandy\"", "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Piranha IIC", "total-warfare Thagomizer 2", "total-warfare Thagomizer THA-G",
+      "bcr-tm Blackjack BJ-3XP \"Sandy\"", "bcr-tm Glassfish GFH", "bcr-tm Lugger Repair VTOL", "bcr-tm Piranha IIC", "bcr-tm Thagomizer THA-G",
+      "total-warfare Blackjack BJ-3XP \"Sandy\"", "total-warfare Glassfish GFH", "total-warfare Lugger Repair VTOL", "total-warfare Piranha IIC", "total-warfare Thagomizer THA-G",
     ]);
     // The sheet's own slot layout is kept: no mount shares a cell.
     expect(flagged.filter((line) => line.includes("slots:"))).toEqual([]);
-    // The Thagomizer 2's 10 double and 3 single heat sinks give 23 points of cooling and 58 tons of parts on its 55-ton frame.
-    expect(flagged.filter((line) => line.includes("Thagomizer 2"))).toEqual([
-      "total-warfare Thagomizer 2 weight: The parts weigh 58 tons, over the 55 tons this 'Mech may weigh.",
-      "total-warfare Thagomizer 2 heat-sinks: 0 heat sinks are placed and the engine can hold 10, which makes 10; the chassis lists 13.",
-      "bcr-tm Thagomizer 2 weight: The parts weigh 58 tons, over the 55 tons this 'Mech may weigh.",
-      "bcr-tm Thagomizer 2 heat-sinks: 0 heat sinks are placed and the engine can hold 10, which makes 10; the chassis lists 13.",
-    ]);
     for (const line of flagged.filter((one) => one.includes("Glassfish GFH"))) expect(line).toContain("unused");
     for (const line of flagged.filter((one) => one.includes("Lugger Repair VTOL"))) expect(line).toContain("armor");
     for (const line of flagged.filter((one) => one.includes("Piranha IIC"))) expect(line).toContain("Clan CASE");
@@ -132,9 +126,26 @@ describe("the designs as units", () => {
   });
 
   it("works out the Battle Value the sheets print, which shows that the figures were read right", () => {
-    // The book prices no torpedo (Merman) or special Narc pod (Linnorn), and the sheets of the Thagomizer 2 and the 2.5 count the hatchet without its doubled damage.
+    // The book prices no special Narc pod (Linnorn) or torpedo (Merman). The sheets of the Merman and both Thagomizers count the hatchet without the double
+    // damage of Triple Strength Myomer; mordel.net's own 'Mechs (the Scarabus SCB-9T, 949) and MegaMek count it doubled, as we do.
     const off = MECHS.filter((spec) => battleValue(pleiadesDesignOf(pleiadesDesignId(spec), "total-warfare", catalog) as MechRecord, catalog).baseBv !== spec.bv).map((spec) => spec.name);
     expect(off.sort()).toEqual(["Linnorn LNN-2", "Merman MMN-1", "Thagomizer 2", "Thagomizer 2.5"]);
+    for (const [name, printed] of [["Thagomizer 2", 1426], ["Thagomizer 2.5", 832]] as const) {
+      const spec = MECHS.find((one) => one.name === name);
+      if (spec === undefined) throw new Error(name);
+      const { defensive, offensive } = battleValue(pleiadesDesignOf(pleiadesDesignId(spec), "total-warfare", catalog) as MechRecord, catalog);
+      // The hatchet is the only offensive item: half of it back off gives the sheet's figure.
+      expect([name, spec.bv, Math.round(defensive.rating + (offensive.weaponRating - offensive.equipment / 2) * offensive.speedFactor)]).toEqual([name, printed, printed]);
+    }
+  });
+
+  it("works out the vehicles' printed Battle Values but for the WiGE's +1 and the Lugger's industrial armor", () => {
+    const off = VEHICLES.flatMap((spec) => {
+      const ours = vehicleBv(pleiadesDesignOf(pleiadesDesignId(spec), "total-warfare", catalog) as VehicleRecord, catalog).total;
+      return ours === spec.bv ? [] : [[spec.name, spec.bv, ours]];
+    });
+    // Both Darts come to the printed figure exactly without the +1 for an airborne target. mordel.net's own WiGEs (the Hiryo, 687) and MegaMek count it, as we do.
+    expect(off).toEqual([["Dart SCT", 167, 177], ["Dart SCT-I", 125, 132], ["Lugger Repair VTOL", 90, 112]]);
   });
 
   it("puts every part of a design in a slot, where its sheet prints them all", () => {

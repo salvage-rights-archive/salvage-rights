@@ -7,9 +7,15 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "patched",
+    title: "The Thagomizer 2 loses three heat sinks it never had",
+    text: "We had misread the Thagomizer 2's sheet: its 23 points of cooling are ten double heat sinks and the partial wing, not three more sinks. It now weighs its 55 tons, with nothing to flag. The Thagomizers and both Darts also say why our Battle Value is a little above the sheet's. We count a hatchet doubled by Triple Strength Myomer, and the +1 to hit an airborne WiGE.",
+  },
+  {
+    date: "2026-12-17",
     kind: "added",
     title: "The reverse OmniMech: swap the engine, keep the guns",
-    text: "Pleiades Mechworks' Sparrow pulls its whole engine pack out through the back, jump jets and all, and fits another. Now any BattleMech can. Set the rules level to Fan-made in the editor, tick Swappable power packs, and build as many as you like: the app checks and prices each one, and the sheet, the map board and the Alpha Strike converter offer the 'Mech with every pack. It is our own house rule, never OFFICIAL, and off unless you choose it.",
+    text: "Pleiades Mechworks' Sparrow pulls its whole engine pack out through the back, jump jets and all, and fits another. Now any BattleMech can. Set the rules level to Fan-made in the editor, tick Swappable power packs, and build as many as you like: the app checks and prices each one, and the sheet, the map board and the Alpha Strike converter offer the 'Mech with every pack. The idea is Pleiades Mechworks'; we only wrote it up as rules so others can use it. It is a house rule, never OFFICIAL, and off unless you choose it.",
   },
   {
     date: "2026-12-17",

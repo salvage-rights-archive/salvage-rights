@@ -1,5 +1,5 @@
-// The reverse OmniMech's handling in play: the Salvage Rights Archive Team's house rule for a 'Mech with a swappable power
-// pack (docs/house-rule-reverse-omnimech.md). A house rule, so it is Fan-made, offered only in the current editions, and off
+// The reverse OmniMech's handling in play: the house rule for a 'Mech with a swappable power pack, Pleiades Mechworks' idea
+// put into rules by the Salvage Rights Archive Team (docs/house-rule-reverse-omnimech.md). A house rule, so it is Fan-made, offered only in the current editions, and off
 // until a table switches it on. Building such a 'Mech is the editor's part (rules/power-packs.ts).
 //
 // The pack's jump jets are its own and do not push through the frame, which the Sparrow's post calls slightly harder to
@@ -12,8 +12,8 @@ export const PACK_JUMP_MODIFIER = 1;
 export const REVERSE_OMNIMECH: PlayOption = {
   id: REVERSE_OMNIMECH_ID,
   label: "Reverse OmniMech: a swappable power pack is harder to handle in a jump",
-  note: "A 'Mech built with swappable power packs adds +1 to every Piloting Skill Roll it makes in a turn in which it jumped. Every other 'Mech is untouched. Choose the pack before the game: the list of units offers the 'Mech once for each of its packs.",
-  book: "Salvage Rights Archive Team: Reverse OmniMech, from an idea by Pleiades Mechworks",
+  note: "The reverse OmniMech is Pleiades Mechworks' idea; we only put it into rules so that others can use it. A 'Mech built with swappable power packs adds +1 to every Piloting Skill Roll it makes in a turn in which it jumped. Every other 'Mech is untouched. Choose the pack before the game: the list of units offers the 'Mech once for each of its packs.",
+  book: "Reverse OmniMech, an idea by Pleiades Mechworks; house rule written by the Salvage Rights Archive Team",
   page: 1,
   year: 2026,
   level: "fan-made",
