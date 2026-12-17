@@ -208,6 +208,15 @@ function isWeapon(value: unknown): value is BoardWeapon {
  * least ten. Our reading, not a printed figure: a 'Mech placed from a record carries its own armor and structure by
  * location instead, and only a vehicle, a platoon or a unit kept before that uses this pool.
  */
+/**
+ * True when the unit's damage is kept on a 'Mech sheet: a 'Mech, or a transformable unit built as one in another mode (a
+ * VTOLAM in VTOL mode, a tripod vehicle on its tracks). Such a unit takes damage, criticals and heat by the 'Mech rules in
+ * every mode, as a Land-Air 'Mech and a QuadVee do (IO:AE pp. 104, 127).
+ */
+export const onMechSheet = (unit: Pick<BoardUnit, "locations">): boolean => unit.locations?.CT !== undefined;
+/** True when the 'Mech rules for heat, criticals and the warrior apply: a 'Mech, or a unit on a 'Mech sheet. */
+export const mechRules = (unit: Pick<BoardUnit, "role" | "locations">): boolean => unit.role === "mech" || onMechSheet(unit);
+
 export const armourFor = (tons: number): number => Math.max(10, Math.round(tons * 0.6));
 
 /**
@@ -514,7 +523,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   const pilotHits = count(value.pilotHits);
   if (pilotHits !== undefined && pilotHits > 0) unit.pilotHits = Math.min(6, pilotHits);
   if (value.unconscious === true) unit.unconscious = true;
-  if (value.shutdown === true && unit.role === "mech") unit.shutdown = true;
+  if (value.shutdown === true && mechRules(unit)) unit.shutdown = true;
   const phaseDamage = count(value.phaseDamage);
   if (phaseDamage !== undefined && phaseDamage > 0) unit.phaseDamage = phaseDamage;
   if (Array.isArray(value.pending)) {

@@ -25,7 +25,7 @@
 import { hitLocation } from "../data/tw-tables";
 import { hitColumn, type ShotArc } from "./arcs";
 import { criticalChance, engineDestroyed, vented, type CritEffect } from "./critical";
-import { armourFor, damageOf, type BoardUnit, type LocationState, type PendingRoll } from "./units";
+import { armourFor, damageOf, onMechSheet, type BoardUnit, type LocationState, type PendingRoll } from "./units";
 import { hurtWarrior, warriorDead } from "./warrior";
 import { rollDice } from "@salvage-rights/shared";
 
@@ -106,10 +106,10 @@ const destroyed = (state: LocationState | undefined): boolean => state === undef
  */
 export function isOut(unit: BoardUnit): boolean {
   if (unit.troopers !== undefined) return unit.troopers.left <= 0;
-  if (unit.vehicle !== undefined && unit.locations !== undefined) {
+  if (unit.vehicle !== undefined && unit.locations !== undefined && !onMechSheet(unit)) {
     return unit.vehicle.destroyed === true || Object.values(unit.locations).some((state) => destroyed(state));
   }
-  if (unit.locations !== undefined) return destroyed(unit.locations.HD) || destroyed(unit.locations.CT) || engineDestroyed(unit) || warriorDead(unit);
+  if (unit.locations !== undefined) return destroyed(unit.locations.HD) || destroyed(unit.locations.CT) || engineDestroyed(unit) || warriorDead(unit) || unit.vehicle?.destroyed === true;
   return damageOf(unit) >= (unit.armour ?? armourFor(unit.tons));
 }
 
@@ -285,7 +285,7 @@ function applyDamage(unit: BoardUnit, code: string, points: number, rear: boolea
   let current: BoardUnit = { ...hit.unit, phaseDamage: (unit.phaseDamage ?? 0) + points };
   let next = seed;
   const notes: string[] = [];
-  if (unit.locations === undefined || unit.vehicle !== undefined) return { unit: current, seed: next, notes, line: hit.line };
+  if (unit.locations === undefined || (unit.vehicle !== undefined && !onMechSheet(unit))) return { unit: current, seed: next, notes, line: hit.line };
   // A hit on the head hurts the warrior, even when the armor holds (p. 41).
   if (code === "HD" && options.internal !== true && !destroyed(unit.locations.HD)) {
     const hurt = hurtWarrior(current, 1, next, "the hit to the head");
@@ -315,6 +315,11 @@ function applyDamage(unit: BoardUnit, code: string, points: number, rear: boolea
 }
 
 const capital = (text: string): string => text.charAt(0).toUpperCase() + text.slice(1);
+
+/** One grouping on a named location of a 'Mech sheet, with all that follows (a transformable unit's other mode picks the location, maps/modes.ts). */
+export function damageAt(unit: BoardUnit, code: string, points: number, rear: boolean, seed: number): Applied & { line: string } {
+  return applyDamage(unit, code, points, rear, seed, {});
+}
 
 /** A critical chance on a location, outside a damage roll: the hit location roll of 2 (p. 119, p. 124). */
 export function extraCritical(unit: BoardUnit, code: string, seed: number): Applied {

@@ -10,7 +10,7 @@ import { LARGE_VEHICLE_ENGINE, MOTIVES, SUPER_HEAVY, VEHICLE_RULES } from "../da
 import type { Scenario } from "../scenarios/types";
 import type { SlotKind } from "./critical";
 import type { WeaponRow } from "./weapon-rows";
-import { BODIES, ROLES, WEIGHT_CLASSES, armourFor, type BoardUnit, type LocationState } from "./units";
+import { BODIES, ROLES, WEIGHT_CLASSES, armourFor, mechRules, type BoardUnit, type LocationState } from "./units";
 
 /** The figures a weapon on a unit must share with a row of its name. */
 const FIGURES = ["minimum", "short", "medium", "long", "damage", "heat", "missiles", "group", "streak", "type"] as const;
@@ -127,7 +127,7 @@ function soundSlots(unit: BoardUnit): boolean {
 
 /** What a 'Mech's record decides and play reads: heat sinks, the critical hit table, arm flipping and the turret. */
 function parts(unit: BoardUnit): string | null {
-  const mech = unit.role === "mech";
+  const mech = mechRules(unit);
   if (unit.sinks !== undefined) {
     // Sinks past the engine's own weigh a ton each, and a double sink takes away two points.
     const most = mech ? 2 * (10 + Math.floor(unit.tons / 2)) : 0;
@@ -157,7 +157,7 @@ function fault(unit: BoardUnit, weapons: ReadonlyMap<string, readonly WeaponRow[
 
   if ((unit.armour ?? 0) > armourFor(tons)) return "it carries more armor than its tonnage allows.";
   if (unit.locations !== undefined) {
-    if (unit.role === "mech") {
+    if (mechRules(unit)) {
       const found = mechLocations(unit, unit.locations);
       if (found !== null) return found;
     } else {

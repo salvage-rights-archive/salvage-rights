@@ -24,7 +24,7 @@
  */
 import { centreOf, hexAt, neighbours, type HexCoord, type MapFile } from "./format";
 import { NO_RULES, allowanceWith, groundAt, groundedBy, stepCostWith, type MoveMode, type PlayRules } from "./play-options";
-import { normaliseFacing, unitAt, type BoardUnit, type Facing } from "./units";
+import { mechRules, normaliseFacing, unitAt, type BoardUnit, type Facing } from "./units";
 import { engineHits, jumpLeft, legState, legsOf, sinksLost } from "./critical";
 import { engineHeat, heatMovementLoss } from "../data/tw-damage-tables";
 
@@ -285,7 +285,7 @@ export function payTurn(units: readonly BoardUnit[], unit: BoardUnit): BoardUnit
 
 /** The heat a 'Mech builds by moving this turn (Heat Point Table, p. 159): walking 1, running 2, jumping 1 a hex, at least 3. */
 export function moveHeat(unit: BoardUnit): number {
-  if (unit.role !== "mech") return 0;
+  if (!mechRules(unit)) return 0;
   switch (moveMode(unit)) {
     case "walked":
       return 1;
@@ -324,7 +324,7 @@ export function heatAfter(unit: BoardUnit): number {
 export function endOfTurn(units: readonly BoardUnit[], ending: 0 | 1): BoardUnit[] {
   return units.map((unit) => {
     if (unit.side === ending) {
-      const heat = unit.role === "mech" ? heatAfter(unit) : unit.heat;
+      const heat = mechRules(unit) ? heatAfter(unit) : unit.heat;
       const settled: BoardUnit = {
         ...unit,
         ...(heat === undefined ? {} : { heat }),

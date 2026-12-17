@@ -1555,11 +1555,13 @@ function ModeChange({ held, onChange }: { held: BoardUnit; onChange: (to: string
   const modes = held.modes;
   const others = (modes?.sheets ?? []).map((s) => s.name).filter((name) => name !== modes?.now);
   const [to, setTo] = useState(others[0] ?? "");
-  if (modes?.changing !== undefined) return <span className="bt-hint">{`Changing to ${modes.changing}: it changes in the End Phase unless a critical hit stops it.`}</span>;
-  const problem = modeChangeProblem(held);
+  const rotor = modes?.rotor === undefined ? "" : `Rotor ${String(modes.rotor.armor)} armor, ${String(modes.rotor.structure)} structure (VTOL mode only). `;
+  if (modes?.changing !== undefined) return <span className="bt-hint">{`${rotor}Changing to ${modes.changing}: it changes in the End Phase unless a critical hit stops it.`}</span>;
   const pick = others.includes(to) ? to : (others[0] ?? "");
+  const problem = modeChangeProblem(held, pick);
   return (
     <>
+      {rotor !== "" && <span className="bt-hint">{rotor}</span>}
       {others.length > 1 && (
         <select
           aria-label={`Mode for ${held.name}`}

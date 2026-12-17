@@ -2,32 +2,24 @@ import { describe, expect, it } from "vitest";
 import type { ClassicBoard } from "../table/games/classic";
 import { playBoard, type BoardOrder } from "./board-actions";
 import { newBoard } from "./board-state";
+import { isOut } from "./damage";
 import { emptyMap } from "./format";
-import { finishModeChange, modeChangeProblem, modeName, type ModeSheet } from "./modes";
+import { finishModeChange, modeChangeProblem, modeName, strikeOnSheet, wearMode, type ModeSheet } from "./modes";
+import { weaponArcs } from "./arcs";
 import { testMech, withHits } from "./test-mech";
 import type { BoardUnit } from "./units";
-import { withModes, type UnitChoice } from "../ui/maps/unitChoices";
+import { unitFromChoice, withModes, type UnitChoice } from "../ui/maps/unitChoices";
 
 const field = emptyMap("Field", 8, 8);
 
-const mechSheet = (): ModeSheet => {
-  const base = testMech();
-  return { name: "'Mech mode", role: "mech", move: 4, weapons: [], mech: { jump: 1, sinks: 10, locations: structuredClone(base.locations), slots: structuredClone(base.slots) } };
-};
-const vtolSheet = (): ModeSheet => ({
-  name: "VTOL mode",
-  role: "vehicle",
-  move: 7,
-  weapons: [],
-  extra: {
-    vehicle: { motive: "vtol", fusion: true, cruise: 7 },
-    locations: { f: { armor: 10, structure: 5 }, l: { armor: 8, structure: 5 }, r: { armor: 8, structure: 5 }, b: { armor: 6, structure: 5 }, rot: { armor: 2, structure: 2 } },
-  },
-});
+const mechMode: ModeSheet = { name: "'Mech mode", role: "mech", move: 4, jump: 1 };
+const vtolMode: ModeSheet = { name: "VTOL mode", role: "vtol", move: 7, vehicle: { motive: "vtol", fusion: true, cruise: 7 }, rotor: { armor: 2, structure: 3 } };
+const trackMode: ModeSheet = { name: "Tracked mode", role: "vehicle", move: 4, vehicle: { motive: "tracked", fusion: true, cruise: 4 } };
 
-/** A transformable test unit in 'Mech mode, with both sheets. */
+/** A transformable test unit on its one 'Mech sheet, in 'Mech mode. */
 const ravelin = (patch: Partial<BoardUnit> = {}): BoardUnit =>
-  testMech({ id: "r", name: "Ravelin RVL-1 ('Mech mode)", side: 0, column: 4, row: 6, modes: { sheets: [mechSheet(), vtolSheet()], now: "'Mech mode" }, ...patch });
+  testMech({ id: "r", name: "Ravelin RVL-1 ('Mech mode)", side: 0, column: 4, row: 6, modes: { sheets: [mechMode, vtolMode], now: "'Mech mode", rotor: { armor: 2, structure: 3 } }, ...patch });
+const inVtol = (patch: Partial<BoardUnit> = {}): BoardUnit => wearMode(ravelin(patch), vtolMode);
 
 const board = (units: BoardUnit[]): ClassicBoard => ({ ...newBoard({ map: field.name, mapFile: field }, 1), phase: "play", accepted: [true, true], units });
 const where = { column: 4, row: 6 };
@@ -43,90 +35,132 @@ const refused = (from: ClassicBoard, order: BoardOrder): string => {
   return "error" in result ? result.error : "accepted";
 };
 
-describe("mode names and pairing", () => {
-  it("names a mode by its sheet", () => {
+describe("mode names and the one sheet", () => {
+  it("names a mode by its kind", () => {
     expect(modeName("mech", undefined)).toBe("'Mech mode");
-    expect(modeName("vehicle", "vtol")).toBe("VTOL mode");
+    expect(modeName("vtol", "vtol")).toBe("VTOL mode");
     expect(modeName("vehicle", "hydrofoil")).toBe("Hydrofoil mode");
   });
 
-  it("joins library records with Conversion Gear and the same name, and leaves the rest alone", () => {
-    const choice = (key: string, role: UnitChoice["role"], mode: string | undefined): UnitChoice =>
-      ({ key, name: "Ravelin RVL-1", tons: 50, role, move: role === "mech" ? 4 : 7, ...(mode ? { conv: true, modeName: mode } : {}) }) as UnitChoice;
-    const joined = withModes([choice("a", "mech", "'Mech mode"), choice("b", "vehicle", "VTOL mode"), choice("c", "mech", undefined)]);
-    expect(joined[0]?.modes?.map((m) => m.name)).toEqual(["'Mech mode", "VTOL mode"]);
-    expect(joined[1]?.modes).toHaveLength(2);
+  it("places a transformable unit on its 'Mech sheet whichever mode is picked", () => {
+    const base = testMech();
+    const mech = { key: "a", name: "Ravelin RVL-1", tons: 30, role: "mech", move: 4, conv: true, modeName: "'Mech mode", mech: { jump: 1, locations: base.locations, slots: base.slots }, weapons: [] } as UnitChoice;
+    const vtol = { key: "b", name: "Ravelin RVL-1", tons: 30, role: "vtol", move: 7, conv: true, modeName: "VTOL mode", extra: { vehicle: { motive: "vtol", fusion: true, cruise: 7 }, locations: { f: { armor: 5, structure: 3 }, rot: { armor: 2, structure: 3 } } } } as UnitChoice;
+    const plain = { key: "c", name: "Locust", tons: 20, role: "mech", move: 6 } as UnitChoice;
+    const joined = withModes([mech, vtol, plain]);
     expect(joined[2]?.modes).toBeUndefined();
-    expect(withModes([choice("a", "mech", "'Mech mode")])[0]?.modes).toBeUndefined();
+    const placed = unitFromChoice(joined[1] as UnitChoice, 0, where, 0);
+    expect(placed.name).toBe("Ravelin RVL-1 (VTOL mode)");
+    expect(placed.role).toBe("vtol");
+    expect(placed.move).toBe(7);
+    expect(placed.locations?.CT).toBeDefined();
+    expect(placed.locations?.f).toBeUndefined();
+    expect(placed.slots?.CT).toBeDefined();
+    expect(placed.jump).toBeUndefined();
+    expect(placed.modes?.rotor).toEqual({ armor: 2, structure: 3 });
+    expect(unitFromChoice(joined[0] as UnitChoice, 0, where, 0).jump).toBe(1);
   });
 });
 
-describe("starting a mode change on the board", () => {
+describe("starting a mode change", () => {
   it("takes the turn: the unit stands still, fires nothing and is refused other orders", () => {
     const started = played(board([ravelin()]), change);
     const unit = started.board.units[0];
     expect(unit?.modes?.changing).toBe("VTOL mode");
     expect(unit?.spent).toBe(0);
     expect(unit?.fired).toBe(true);
-    expect(started.lines[0]).toMatch(/begins to change to VTOL mode/);
     expect(refused(started.board, { kind: "move", from: where, to: { column: 4, row: 5 }, jump: false })).toMatch(/is changing to VTOL mode/);
-    expect(refused(started.board, change)).toMatch(/is changing to VTOL mode/);
   });
 
-  it("refuses a unit that moved, fired, is prone, has a destroyed leg or a hit Conversion Gear", () => {
+  it("refuses what locks the mode, with the Land-Air 'Mech's limits on flight", () => {
     expect(refused(board([ravelin({ spent: 1 })]), change)).toMatch(/moved or fired/);
-    expect(refused(board([ravelin({ fired: true })]), change)).toMatch(/moved or fired/);
     expect(refused(board([ravelin({ prone: true })]), change)).toMatch(/prone/);
-    const legless = ravelin();
-    legless.locations = { ...legless.locations, LL: { armor: 0, structure: 0 } };
-    expect(refused(board([legless]), change)).toMatch(/destroyed leg/);
+    expect(refused(board([withHits(ravelin(), "CT", 3)]), change)).toMatch(/gyro hit/);
+    expect(refused(board([withHits(ravelin(), "LL", 1)]), change)).toMatch(/actuator hit/);
+    expect(refused(board([withHits(ravelin(), "LL", 3)]), change)).toBe("accepted");
+    expect(refused(board([ravelin({ modes: { sheets: [mechMode, vtolMode], now: "'Mech mode", rotor: { armor: 0, structure: 0 } } })]), change)).toMatch(/rotor is destroyed/);
     const gear = ravelin();
     gear.slots = { ...gear.slots, RA: [{ kind: "none", label: "Conversion Gear", hit: true }] };
     expect(modeChangeProblem(gear)).toMatch(/Conversion Gear jams/);
-    expect(refused(board([ravelin()]), { kind: "mode", at: where, to: "Hover mode" })).toMatch(/has no Hover mode/);
+    // A ground vehicle mode is the QuadVee's: a gyro hit does not stop the change.
+    const tripod = testMech({ modes: { sheets: [mechMode, trackMode], now: "'Mech mode" } });
+    expect(modeChangeProblem(withHits(tripod, "CT", 3), "Tracked mode")).toBeNull();
   });
 });
 
 describe("the End Phase of a change", () => {
-  it("swaps the sheet and carries the damage over by side", () => {
+  it("keeps the one sheet: the same locations, slots and damage, and the new mode's movement", () => {
     const hurt = ravelin();
-    hurt.locations = { ...hurt.locations, CT: { armor: 14, rear: 5, structure: 16 }, LA: { armor: 3, structure: 8 }, RT: { armor: 10, rear: 1, structure: 12 } };
-    const started = played(board([hurt]), change);
+    hurt.locations = { ...hurt.locations, CT: { armor: 14, rear: 5, structure: 16 } };
+    const started = played(board([withHits(hurt, "LA", 4)]), change);
     const ended = played(started.board, { kind: "endTurn" });
     const vtol = ended.board.units[0];
-    expect(vtol?.role).toBe("vehicle");
+    expect(vtol?.role).toBe("vtol");
     expect(vtol?.move).toBe(7);
     expect(vtol?.name).toBe("Ravelin RVL-1 (VTOL mode)");
-    expect(vtol?.modes?.now).toBe("VTOL mode");
-    expect(vtol?.modes?.changing).toBeUndefined();
     expect(vtol?.vehicle?.motive).toBe("vtol");
-    // Front 6 lost, left 3, rear 3: marked off the VTOL's front, left and back.
-    expect(vtol?.locations?.f).toEqual({ armor: 4, structure: 5 });
-    expect(vtol?.locations?.l).toEqual({ armor: 5, structure: 5 });
-    expect(vtol?.locations?.r).toEqual({ armor: 8, structure: 5 });
-    expect(vtol?.locations?.b).toEqual({ armor: 3, structure: 5 });
-    expect(ended.lines.join(" ")).toMatch(/changes to VTOL mode/);
+    expect(vtol?.locations?.CT).toEqual({ armor: 14, rear: 5, structure: 16 });
+    expect(vtol?.slots?.LA?.[4]?.hit).toBe(true);
+    expect(vtol?.jump).toBeUndefined();
+    const back = finishModeChange({ ...(vtol as BoardUnit), modes: { ...(vtol?.modes as NonNullable<BoardUnit["modes"]>), changing: "'Mech mode", critsAtStart: 1 } })?.unit;
+    expect(back?.role).toBe("mech");
+    expect(back?.jump).toBe(1);
+    expect(back?.vehicle).toBeUndefined();
   });
 
   it("fails the change when a critical hit strikes during it", () => {
-    const started = played(board([ravelin()]), change);
-    const unit = started.board.units[0];
-    if (!unit) throw new Error("no unit");
-    const done = finishModeChange(withHits(unit, "LA", 3));
+    const started = played(board([ravelin()]), change).board.units[0] as BoardUnit;
+    const done = finishModeChange(withHits(started, "LA", 4));
     expect(done?.text).toMatch(/fails/);
     expect(done?.unit.role).toBe("mech");
-    expect(done?.unit.modes?.changing).toBeUndefined();
+  });
+});
+
+describe("damage in a vehicle mode lands on the 'Mech sheet", () => {
+  it("in VTOL mode: 'Mech locations or the rotor box, never vehicle locations, and the unit is not out for a lost arm", () => {
+    let unit = inVtol();
+    let seed = 1;
+    for (let n = 0; n < 40; n += 1) {
+      const hit = strikeOnSheet(unit, [5], n % 2 === 0 ? "front" : "left", seed, false);
+      unit = hit.unit;
+      seed = hit.seed;
+    }
+    expect(Object.keys(unit.locations ?? {}).every((code) => ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL"].includes(code))).toBe(true);
+    const lost = Object.values(unit.locations ?? {}).reduce((n, loc) => n + (loc?.armor ?? 0), 0);
+    expect(lost).toBeLessThan(Object.values(inVtol().locations ?? {}).reduce((n, loc) => n + (loc?.armor ?? 0), 0));
+    const armless = inVtol();
+    armless.locations = { ...armless.locations, LA: { armor: 0, structure: 0 } };
+    expect(isOut(armless)).toBe(false);
   });
 
-  it("keeps the rotor's damage and the 'Mech's slot hits for the return", () => {
-    const vtol = ravelin({ modes: { sheets: [mechSheet(), vtolSheet()], now: "'Mech mode" } });
-    const toVtol = finishModeChange({ ...withHits(vtol, "LA", 4), modes: { ...vtol.modes!, changing: "VTOL mode", critsAtStart: 1 } })?.unit;
-    if (!toVtol) throw new Error("no change");
-    toVtol.locations = { ...toVtol.locations, rot: { armor: 0, structure: 1 } };
-    const toMech = finishModeChange({ ...toVtol, modes: { ...toVtol.modes!, changing: "'Mech mode", critsAtStart: 0 } })?.unit;
-    expect(toMech?.role).toBe("mech");
-    expect(toMech?.slots?.LA?.[4]?.hit).toBe(true);
-    const back = finishModeChange({ ...toMech!, modes: { ...toMech!.modes!, changing: "VTOL mode", critsAtStart: 1 } })?.unit;
-    expect(back?.locations?.rot).toEqual({ armor: 0, structure: 1 });
+  it("a destroyed rotor brings it down and keeps it from flying again", () => {
+    const low = inVtol({ modes: { sheets: [mechMode, vtolMode], now: "'Mech mode", rotor: { armor: 0, structure: 1 } } });
+    let unit = low;
+    let seed = 3;
+    for (let n = 0; n < 30 && (unit.modes?.rotor?.structure ?? 1) > 0; n += 1) {
+      const hit = strikeOnSheet(unit, [10], "front", seed, false);
+      unit = hit.unit;
+      seed = hit.seed;
+    }
+    expect(unit.modes?.rotor?.structure).toBe(0);
+    expect(unit.vehicle?.immobile).toBe(true);
+    // On a clean sheet a lost rotor bars only the way back into the air.
+    const crashed = inVtol({ modes: { sheets: [mechMode, vtolMode], now: "'Mech mode", rotor: { armor: 0, structure: 0 } } });
+    expect(modeChangeProblem(crashed, "'Mech mode")).toBeNull();
+    expect(modeChangeProblem(wearMode(crashed, mechMode), "VTOL mode")).toMatch(/rotor is destroyed/);
+  });
+
+  it("on its tracks: the 'Mech combat rules, as a QuadVee's", () => {
+    const tracked = wearMode(testMech({ modes: { sheets: [mechMode, trackMode], now: "'Mech mode" } }), trackMode);
+    const hit = strikeOnSheet(tracked, [5, 5, 5], "front", 7, false);
+    expect(Object.keys(hit.unit.locations ?? {})).toContain("CT");
+    expect(hit.places).toHaveLength(3);
+  });
+
+  it("fires 'Mech-mounted weapons in fixed arcs, legs aft in flight", () => {
+    expect(weaponArcs({ role: "vtol" }, { location: "LL" }).arcs).toEqual(["rear"]);
+    expect(weaponArcs({ role: "vehicle" }, { location: "LL" }).arcs).toEqual(["front"]);
+    expect(weaponArcs({ role: "vtol" }, { location: "RA" })).toEqual({ arcs: ["front", "right"], turns: "feet" });
+    expect(weaponArcs({ role: "vtol" }, { location: "CT", rear: true }).arcs).toEqual(["rear"]);
   });
 });

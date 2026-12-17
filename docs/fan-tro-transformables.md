@@ -67,9 +67,30 @@ the same way:
 
 - The unit has **one build**. Its base form (the 'Mech) is the build of record and must
   weigh exactly its mass under that form's construction rules.
-- The other mode's record sheet is a **mode sheet** of that build. It keeps the build's
-  armour points, weapons, ammunition and heat sinks for play, and its weight is the
-  build's. The builder does not weigh it on its own (`modeSheetOf` on the record).
+- **One record sheet, one set of criticals.** The unit is played on the build's sheet in
+  every mode, as a LAM and a QuadVee are (Interstellar Operations: Alternate Eras pp. 100-109,
+  127). Armour, structure, critical slots, heat and the crew are marked there whatever the
+  mode, so nothing carries over at a change. The other mode's record gives only how that
+  mode moves (and its Alpha Strike card); it is not weighed on its own (`modeSheetOf` on the
+  record), and the sheet prints it on a modes page with the rules below.
+- **Damage in the other mode** lands on the one sheet, by the LAM rule of the sheet's
+  edition. A ground vehicle mode is played by the 'Mech combat rules, as a QuadVee in
+  Vehicle mode is: the 'Mech Hit Location Table and 'Mech criticals (IO:AE p. 127). A VTOL
+  mode reads the VTOL Hit Location Table and marks the side struck on the 'Mech sheet, as
+  the older books mark a LAM fighter's (the Manual p. 75, the Compendium p. 105): a roll of 2
+  strikes the head with a critical chance; the front strikes a torso (1D6: 1-2 left, 3-4
+  center, 5-6 right); a side its arm, leg or side torso (1-2, 3-4, 5-6); the rear a torso's
+  rear armour; a turret result an arm; a rotor result the rotor box, which the sheet adds for
+  VTOL mode. A shuttle mode uses the LAM Fighter Hit Location Table (IO:AE p. 106).
+- **Criticals by mode** follow the 'Mech rules on the sheet's slots in every mode. Their
+  effect in a flying mode is read from the edition's LAM table (the AirMech column for VTOL
+  mode, the Fighter column for shuttle mode, IO:AE p. 104; the older books' conversion
+  limits otherwise). Leg actuator hits cost no movement in a vehicle mode, as on a QuadVee.
+  A gyro hit, or an arm or leg actuator hit other than the hand or foot, stops a change to
+  or from flight, as on a LAM; a ground mode changes as a QuadVee does, gyro hit or not.
+- **Two vehicle modes** (motive-shift, rotor-wing, dive boat) share one vehicle sheet, the
+  first mode's; its locations, criticals and motive results serve every mode. The rotor box
+  is used only in VTOL mode.
 - The conversion equipment carries what the other mode adds: the rotor of a VTOL, the
   flight drive, wings and landing frame of a shuttle, the tracks of a tripod. No
   vehicle structure, engine shielding or controls are weighed on top, as the LAM pays no
@@ -121,7 +142,8 @@ Each sample is a short Technical Readout entry on the Fan TROs page (data in
 `packages/family-battletech/src/data/fan-tro.ts`). Every type has its own class write-up
 for rules and fluff on the page, and the chassis appear under their type. Every sample,
 including the former prototypes (Redoubt, Palisade and Buttress), now has settled figures
-and a record sheet for each mode.
+and one record sheet: the 'Mech build's, or the first vehicle mode's, with the other modes
+on its modes page (section 1.2).
 
 The names were checked on 15 December 2026 against Sarna, mech.guide and Mordel.Net (all
 public designs, canon and custom). No canon unit uses Ravelin, Redoubt, Palisade, Bartizan
@@ -135,22 +157,22 @@ or Buttress.
 - **'Mech mode:** walk 4, run 6; no jump jets.
 - **Jet booster:** none, so the sheet serves the older rulebooks that offer the Ravelin.
 - **Build:** one build, as a 30-ton biped 'Mech (standard 120 fusion, 11 single heat sinks);
-  the VTOL sheet is its mode sheet (section 1.2).
+  the 'Mech sheet is its one sheet in both modes (section 1.2).
 - **Conversion equipment:** 4.5 tons (15%: rotor 3 tons, gear 1.5 tons), one body slot in VTOL mode and one center
   torso slot in 'Mech mode.
 - **Armament:** 2 medium lasers, 1 SRM-4, 1 machine gun; 1 ton SRM-4, 0.5 ton machine gun.
   The SRM-4 sits in the right torso and its ammunition in the left with the machine gun:
   two tons a side, level in flight.
-- **Armour:** 6.5 tons standard, 104 points on both sheets.
+- **Armour:** 6.5 tons standard, 104 points on its one sheet.
 - **Battle Value and cost:** BV 751 in 'Mech mode, 770 in VTOL mode; 3,341,520 C-bills.
 - **Idea:** the rotor mast folds across the back and locks. In flight it is a scout VTOL. On the ground it is a light 'Mech.
 - **Rules settled:** VTOLAM rules are in section 5.1. The rotor works only in VTOL mode
   and gives no jump MP; a VTOLAM mounts no jump jets.
   Rotor damage applies only in VTOL mode. A forced landing leaves the unit in VTOL mode on
   the ground, where it can change later if its gear works.
-- **Record sheet:** built for both modes (VTOL and 'Mech), using the Classic vehicle and
-  biped 'Mech sheets. The VTOL sheet prints the VTOLAM rules in its notes box, and the Fan
-  TROs entry links to both sheets.
+- **Record sheet:** one, the biped 'Mech sheet, for both modes. Its modes page prints VTOL
+  mode's movement, the rotor box, where VTOL-mode hits land, firing arcs and criticals by
+  mode under the sheet's edition (section 1.2).
 - **Name:** checked; no canon unit uses it. It is not the VTOLAM posted by Bishop Steiner or
   by any other maker.
 
@@ -189,10 +211,10 @@ or Buttress.
   rules, 15% conversion equipment, one build, SI from the build's frame, one power plant for walk
   MP and thrust, four crew (three to run the craft and one gunner), and a turret that
   traverses in 'Mech mode but fires only into the nose arc in shuttle mode. The 'Mech build
-  weighs exactly 150 tons; the shuttle sheet is not weighed on its own.
-- **Record sheet:** built for both modes (Small Craft and superheavy 'Mech), using the
-  Classic aero and superheavy 'Mech sheets. Each sheet prints the shuttle LAM rules in
-  its notes box, and the Fan TROs entry links to both sheets.
+  weighs exactly 150 tons; the shuttle record is not weighed on its own.
+- **Record sheet:** one, the superheavy 'Mech sheet, for both modes. Its modes page prints
+  the shuttle's thrust, SI and fuel, the LAM Fighter Hit Location and Firing Arcs Tables and
+  criticals by mode (section 1.2).
 - **Name:** checked; no canon unit uses it. Canon uses "Redoubt" for fortified sites (such as
   Redoubt Sydney) and has a DropShip named Redoubtable, but no unit is called Redoubt.
 
@@ -214,9 +236,8 @@ or Buttress.
   rated to give both modes' speeds, a shared 10% lift assembly, and 5% conversion gear in
   one body slot. The change takes one full turn on the ground with no move or fire, and a
   gear hit jams the mode.
-- **Record sheet:** built for both modes (hover and WiGE), using the Classic vehicle
-  sheet. Each sheet prints the motive-shift rules in its notes box, and the Fan TROs entry
-  links to both sheets.
+- **Record sheet:** one, the hover vehicle sheet, for both modes; its modes page prints
+  WiGE mode's movement (section 1.2).
 - **Name:** checked; no canon unit uses it.
 
 ### 3.4 Bartizan BTZ-1 (rotor-wing vehicle)
@@ -246,9 +267,8 @@ or Buttress.
   ground and takes one turn with no move or fire. A critical hit on the gear locks the
   current mode, and a destroyed rotor or lift assembly also locks the mode until repaired.
 - **Crew:** one crewman drives and fights in both modes.
-- **Record sheet:** built for both modes (VTOL and WiGE), using the Classic vehicle sheet.
-  Each sheet prints the rotor-wing rules in its notes box, and the Fan TROs entry links to
-  both sheets.
+- **Record sheet:** one, the VTOL vehicle sheet, for both modes; its modes page prints
+  WiGE mode's movement, and the rotor box serves VTOL mode only (section 1.2).
 - **Name:** checked; no canon unit uses it.
 
 ### 3.5 Buttress BTS-1 (tripod vehicle)
@@ -257,8 +277,8 @@ or Buttress.
 - **Mass:** 80 tons in both modes.
 - **'Mech mode:** tripod; walk 4, run 6; 360-degree torso twist; two arms.
 - **Vehicle mode:** tracked; cruise 4, flank 6; no turret.
-- **Build:** one build, as the tripod 'Mech, on the QuadVee model; the vehicle sheet is
-  its mode sheet (section 1.2).
+- **Build:** one build, as the tripod 'Mech, on the QuadVee model; the 'Mech sheet is its
+  one sheet in both modes (section 1.2).
 - **Engine:** 320 XL fusion, 11.5 tons. It gives walk 4 in 'Mech mode and cruise 4 in
   tracked mode. Ten single heat sinks.
 - **Chassis:** 9 tons tripod structure (8 tons plus 10%, rounded up to the half ton),
@@ -281,11 +301,10 @@ or Buttress.
   the center leg folds flat under the nose, and the arms fold forward as a recovery boom.
 - **Rules settled:** tripod vehicle rules are in section 5.5: 55 to 100 tons, 5%
   conversion gear and 10% tracks, each one slot in each leg, one build, 360-degree torso twist
-  in 'Mech mode, no turret in vehicle mode, and a missing leg or destroyed leg actuator
-  prevents a mode change. A gear hit jams the current mode.
-- **Record sheet:** built for both modes (tripod 'Mech and tracked vehicle), using the
-  Classic sheets. The 'Mech sheet is the build; the vehicle sheet is its mode sheet. Each
-  sheet prints the tripod vehicle rules in its notes box, and the Fan TROs entry links to both sheets.
+  in 'Mech mode, no turret in vehicle mode, and a destroyed leg prevents a mode change. A
+  gear hit jams the current mode.
+- **Record sheet:** one, the tripod 'Mech sheet, for both modes, as a QuadVee's. Its modes
+  page prints tracked mode's movement and the QuadVee rules for vehicle mode (section 1.2).
 - **Name:** checked; no canon unit uses it.
 
 ### 3.6 Moat DVB-1 (dive boat)
@@ -310,9 +329,8 @@ or Buttress.
   mode it hides from aircraft and artillery, then surfaces to fight or flee.
 - **Rules settled:** switching modes in water of Depth 1 or more, underwater fire, torpedo
   use and gear damage are in section 4.2.
-- **Record sheet:** built for both modes (hydrofoil and submarine), using the Classic
-  vehicle record sheet. Each sheet prints the dive boat rules in its notes box, and the
-  Fan TROs entry links to both sheets.
+- **Record sheet:** one, the hydrofoil vehicle sheet, for both modes. It prints the dive
+  boat rules in its notes box, and its modes page prints submarine mode's movement.
 - **Name:** checked 15 December 2026; no canon unit called Moat was found on Sarna,
   mech.guide or Mordel.Net.
 
@@ -324,8 +342,8 @@ or Buttress.
 - **'Mech mode:** walk 4, run 6; no jump jets.
 - **Jet booster:** VTOL Jet Booster, 1 ton (a tenth of the 6-ton engine, rounded up),
   center torso; VTOL mode only.
-- **Build:** one build, as a 60-ton biped 'Mech; the VTOL sheet is its mode sheet
-  (section 1.2).
+- **Build:** one build, as a 60-ton biped 'Mech; the 'Mech sheet is its one sheet in both
+  modes (section 1.2).
 - **Engine:** 240 XL fusion, 6 tons. The XL frees the tonnage for the second shield.
 - **Conversion equipment:** 9 tons (15%: rotor 6 tons, gear 3 tons), one body slot in VTOL mode and one center
   torso slot in 'Mech mode. It carries the rotor, flight controls and drive.
@@ -333,7 +351,7 @@ or Buttress.
 - **Armament:** 2 medium lasers, 1 LRM-10, 1 TAG; 3 tons LRM-10 (36 shots) with CASE in
   both side torsos. A small shield on each arm (2 tons, 3 slots each; Experimental
   equipment on this custom design); in VTOL mode they stow against the hull.
-- **Armour:** 11 tons standard, 176 points on both sheets.
+- **Armour:** 11 tons standard, 176 points on its one sheet.
 - **Mass (the build):** 6 structure + 6 engine + 3 gyro + 3 cockpit + 1 jet booster + 9 rotor and gear
   + 11 armour + 2 medium lasers + 5 LRM-10 + 1 TAG + 3 LRM ammo + 1 CASE (two) + 4 shields
   + 5 heat sinks = 60 tons (15 heat sinks, 10 of them free: nine inside the engine, six
@@ -349,9 +367,8 @@ or Buttress.
 - **Rules settled:** VTOLAM rules are in section 5.1 and the super-heavy VTOL limits are
   in section 5.2. At 60 tons the engine gives walk 4 in 'Mech mode and VTOL cruise
   floor((240 + 230) / 60) = 7; flank is ceil(7 x 1.5) = 11.
-- **Record sheet:** built for both modes (VTOL and 'Mech), using the Classic super-heavy
-  VTOL vehicle sheet and the standard biped 'Mech sheet. The VTOL sheet prints the class
-  rules in its notes box, and the Fan TROs entry links to both sheets.
+- **Record sheet:** one, the standard biped 'Mech sheet, for both modes; its modes page
+  prints the super-heavy VTOL mode's movement, the rotor box and the class rules (section 1.2).
 - **Name:** checked 15 December 2026; no canon unit called Glacis was found on Sarna.
 
 ## 4. Wet navy convertibles
@@ -425,8 +442,8 @@ settle the motive-shift vehicle, the tripod vehicle and the shuttle LAM.
   rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment p. 190), so it
   needs Advanced rules. 'Mech mode is always a standard biped 'Mech, never a superheavy
   'Mech: superheavy 'Mechs start at 105 tons.
-- **One build:** the unit is built once, as a standard biped 'Mech (section 1.2). The VTOL
-  record is a mode sheet with the same armour points, weapons, ammunition and heat sinks.
+- **One build:** the unit is built once, as a standard biped 'Mech (section 1.2), and played
+  on that one sheet in both modes. The VTOL record gives VTOL mode's movement.
   No vehicle structure, engine shielding, controls or rotor are weighed: the conversion
   gear carries them, whatever the mass band. Spread the weight evenly for flight.
 - **Conversion equipment:** 15% of mass (section 1.1): the rotor, 10%, and the gear, 5% for a modern two-mode unit (a three-mode VTOLAM pays 10% gear, 20% in all), rounded up
@@ -457,10 +474,10 @@ settle the motive-shift vehicle, the tripod vehicle and the shuttle LAM.
   the turn it is in the new mode in the same hex with the same facing. A forced landing
   leaves the unit in VTOL mode on the ground; it may change later when its gear works.
 - **Crew, heat and fire arcs:** One crewman pilots and fights in both modes, like a LAM.
-  The unit uses the BattleMech heat scale in both modes. Weapons, ammunition and armour
-  are shared; firing arcs and legal locations follow the record sheet of the current mode.
-  In VTOL mode the unit has four vehicle facings plus its rotor; in 'Mech mode it has
-  standard biped 'Mech locations.
+  The unit uses the BattleMech heat scale in both modes. It has one sheet, the 'Mech's: in
+  VTOL mode hits land on it as section 1.2 sets out, with the rotor box added. In VTOL mode
+  the torso does not twist; head, torso and arm weapons fire forward (an arm's also into its
+  side), rear-mounted and leg weapons aft, as a LAM fighter's legs do.
 
 ### 5.2 What the super-heavy VTOL does to the mass limits
 
@@ -522,14 +539,13 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
 - **Rotor, wing and mode damage:** Rotor hits apply only in VTOL mode. A destroyed rotor
   forces a standard VTOL crash. A surviving unit may still change to WiGE mode on the
   ground if its gear works, but it cannot return to VTOL mode until the rotor is repaired.
-  The rotor and wing are one shared assembly: keep its damage marked on both sheets. A
+  The rotor and wing are one shared assembly, marked once on the one sheet. A
   critical hit that destroys the rotor or lift assembly also locks the current mode until
   repaired.
 - **Crew, heat and fire arcs:** One crewman drives and fights in both modes, as on the
-  Bartizan. The unit uses the vehicle heat rules in both modes; weapons, ammunition and
-  armour are shared, and firing arcs and locations follow the record sheet of the current
-  mode. In VTOL mode the unit has four vehicle facings plus its rotor; in WiGE mode it has
-  standard WiGE facings and no rotor hit location.
+  Bartizan. The unit uses the vehicle heat rules in both modes and one vehicle sheet. The
+  rotor box is struck only in VTOL mode; WiGE mode reads the ground hit table, which has no
+  rotor result.
 
 ### 5.4 Motive-shift vehicle rules
 
@@ -561,8 +577,8 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
 - **Mass and rules level:** A tripod vehicle weighs 55 to 100 tons in 5-ton steps and needs
   Advanced rules. BattleMech mode is a standard tripod; vehicle mode is a tracked combat
   vehicle. The unit is built once, as the tripod 'Mech, on the QuadVee model (section
-  1.2); the vehicle record is a mode sheet with the same armour points, weapons,
-  ammunition, heat sinks and gear.
+  1.2), and played on that one sheet in both modes, as a QuadVee is; the vehicle record
+  gives tracked mode's movement.
 - **Chassis, conversion gear and tracks:** The tripod's structure is 10% of mass plus 10%,
   rounded up to the half ton; it has a two-crew tripod cockpit and a standard gyro.
   Conversion gear is 5% of mass (a modern two-mode unit), rounded up to the half ton, and takes one
@@ -582,10 +598,11 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   there is no turret; weapons fire in the arcs printed on the sheet. A lift hoist, cargo bay
   and other support gear work in both modes with the same capacity. The arms fold forward
   as the recovery boom in vehicle mode.
-- **Damage, crew and heat:** Two crew serve in both modes. The unit uses the BattleMech heat
-  scale in both modes. Armour and critical damage carry over; a leg hit in 'Mech mode counts
-  as a motive hit in vehicle mode. A destroyed leg in 'Mech mode immobilises the unit until
-  repaired and prevents a mode change.
+- **Damage, crew and heat:** Two crew serve in both modes. Vehicle mode is played as a
+  QuadVee's (IO:AE p. 127): the 'Mech Hit Location Table and 'Mech criticals on the one
+  sheet, heat as in 'Mech mode, no Jumping MP, no rolls to avoid falls, and leg actuator hits
+  cost no movement. A destroyed leg immobilises the unit until repaired and prevents a mode
+  change.
 
 ### 5.6 Shuttle LAM rules
 
@@ -593,8 +610,8 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a
   superheavy biped BattleMech. Both modes use the same mass.
 - **One build:** The unit is built once, as the superheavy 'Mech, and must weigh exactly
-  its mass (section 1.2). The shuttle record is a mode sheet: the same armour tonnage,
-  weapons, ammunition, heat sinks, crew and gear, not weighed on its own. The shuttle's
+  its mass (section 1.2), and played on that one sheet in both modes, as a LAM is. The
+  shuttle record gives shuttle mode's thrust, SI and fuel, and is not weighed on its own. The shuttle's
   bays, quarters and any fuel beyond the gear's free ton are weighed in the build, each as
   its own item: cargo as the canon cargo item, fuel as canon liquid cargo, and bays and
   quarters as the team's transformable hold items (a BattleMech may not mount the canon ones), at the canon weight
@@ -614,8 +631,9 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
   they work only in 'Mech mode.
 - **Crew, heat and turret:** Four crew serve in both modes (three to run the craft and
   one gunner). The unit uses the BattleMech heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it
-  fires only into the nose arc. Weapons, ammunition and armour are shared, and firing arcs
-  follow the record sheet of the current mode.
+  fires only into the nose arc. In shuttle mode hits land on the one sheet by the LAM
+  Fighter Hit Location Table and weapons fire by the LAM Fighter Firing Arcs Table (IO:AE
+  p. 106).
 - **Mode change and damage:** A scenario starts in either mode. The unit changes mode only
   on the ground; the change takes one full turn with no movement and no fire, using the old
   mode's rules, and ends in the new mode in the same hex and facing. A shuttle cannot change
@@ -796,9 +814,10 @@ and the Aces sample roster.
   no attack, and uses the old mode's card for that whole turn. At the end of the turn it uses
   the new mode's card in the same spot and facing. It cannot sprint, jump or take any other
   action during the change.
-- **Damage and criticals:** carry over all damage points marked off (armor and structure), heat,
-  critical and motive results, and forced withdrawal status. Apply each result using the new
-  card; for example, a rotor hit applies only while in VTOL mode and a jump jet only in 'Mech
+- **Damage and criticals:** the unit has one damage track, as it has one Classic record sheet
+  (section 1.2): the armor and structure marked off, heat, critical and motive results and
+  forced withdrawal status stay with the unit when the card changes. Apply each result using
+  the new card; for example, a rotor hit applies only while in VTOL mode and a jump jet only in 'Mech
   mode. A critical hit taken during the change turn fails the change and leaves the unit in
   its old mode; the turn is spent. A jammed Conversion Gear or a destroyed limb, rotor, lift
   assembly, landing frame or shuttle wing locks the current mode until repaired. A unit
@@ -815,16 +834,17 @@ and the Aces sample roster.
   Phase swaps the card, with damage carried over as at the table and a critical hit failing
   the change. Units the Aces automation runs keep their mode.
 - **On the Classic map board:** a unit placed from a library that holds two or more of its
-  mode records (each with Conversion Gear, under the same name) carries every mode's sheet.
-  "Change to" spends the unit's turn: it stands still, fires nothing and takes no other order.
-  In its side's End Phase it takes the new sheet in the same hex and facing. Damage carries
-  over by side: the armor and structure lost on the front, left, right and rear of one sheet
-  are marked off the same side of the other, location by location ('Mech front: center torso,
-  then head; left and right: torso, arm, leg; rear: the torsos' rear armor). Each mode keeps
-  its own critical slots, and a rotor's or turret's damage waits for the unit's return to a
-  mode that has one. Heat, pilot hits and a vehicle's motive and critical results carry over.
-  A critical hit during the change fails it; a destroyed leg or rotor, an immobile vehicle or
-  a hit on the Conversion Gear locks the mode.
+  mode records (each with Conversion Gear, under the same name) is placed on its one sheet
+  (section 1.2), in the mode picked; the other records give each mode's movement. "Change
+  to" spends the unit's turn: it stands still, fires nothing and takes no other order. In
+  its side's End Phase it takes the new mode in the same hex and facing, with the same
+  sheet and damage. In a vehicle mode a 'Mech-built unit takes hits on its 'Mech sheet: on
+  the ground by the 'Mech combat rules, as a QuadVee; in VTOL mode by the VTOL Hit Location
+  Table and the 1D6 picks of section 1.2, with the rotor box kept with the unit. A destroyed
+  rotor brings it down with falling damage as a 'Mech, and it may not fly again until
+  repaired. A critical hit during the change fails it; a destroyed leg, an immobile vehicle,
+  a hit on the Conversion Gear, and for a flying mode a gyro or arm or leg actuator hit,
+  lock the mode.
 - **Our custom CONV ability:** `CONV` is our own identifier, not a published Alpha Strike code.
   It is accepted by the card editor and findings with no warning, shown with a short note on
   the play aids page, and is included in `special` and printed SPECIAL lines. The unit page

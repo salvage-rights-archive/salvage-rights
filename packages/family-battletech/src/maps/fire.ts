@@ -17,7 +17,8 @@
  * hexes of woods (p. 100).
  */
 import { centreOf, type HexCoord, type MapFile } from "./format";
-import { isImmobile, type BoardUnit } from "./units";
+import { isImmobile, mechRules, onMechSheet, type BoardUnit } from "./units";
+import { flyingMode, strikeOnSheet } from "./modes";
 import { bestWeapon, type BoardWeapon } from "./weapons";
 import { NO_RULES, bracketAt, clusterFor, damageFor, groundAt, reachOf, toHitParts, weaponBarredBy, type PlayRules, type RangeBracket } from "./play-options";
 import { rollDice } from "@salvage-rights/shared";
@@ -120,7 +121,7 @@ export function partialCoverOf(ground: { label: string } | null, target?: Pick<B
  * on a vehicle, not destroyed, jammed or stopped by an engine hit (p. 195).
  */
 export function weaponWorks(unit: BoardUnit, weapon: BoardWeapon): boolean {
-  if (unit.vehicle !== undefined) return vehicleWeaponWorks(unit, weapon);
+  if (unit.vehicle !== undefined && !onMechSheet(unit)) return vehicleWeaponWorks(unit, weapon);
   if (weapon.mounts !== undefined && weapon.mounts.length > 0 && unit.slots !== undefined) return weapon.mounts.some((mount) => !mountLost(unit, mount));
   return weapon.location === undefined || unit.locations === undefined || !locationGone(unit, weapon.location);
 }
@@ -134,7 +135,7 @@ export function weaponAt(unit: BoardUnit, distance: number, target?: HexCoord, r
 export function fireProblem(unit: BoardUnit): string | null {
   if (unit.shutdown === true) return `${unit.name} is shut down and cannot fire (p. 160).`;
   if (unit.unconscious === true) return `The warrior of ${unit.name} is unconscious, so it cannot fire (p. 41).`;
-  if (unit.role === "mech" && hitsOn(unit, "sensors") >= 2) return `${unit.name} has lost both sensors and cannot fire (p. 128).`;
+  if (mechRules(unit) && hitsOn(unit, "sensors") >= 2) return `${unit.name} has lost both sensors and cannot fire (p. 128).`;
   return vehicleFireProblem(unit);
 }
 
@@ -231,8 +232,8 @@ export function toHitTerms(
   const heat = heatModifier(shooter.heat ?? 0);
   if (heat !== 0) terms.push({ label: `heat ${String(shooter.heat ?? 0)}`, value: heat, page: 118 });
   // Damage to the shooter: a sensor hit (+2, p. 128), arm actuators for an arm weapon (pp. 127-128), a vehicle's crew and sensors (pp. 195-198).
-  if (shooter.role === "mech" && hitsOn(shooter, "sensors") === 1) terms.push({ label: "sensor hit", value: 2, page: 128 });
-  const arm = shooter.role === "mech" ? armModifier(shooter, weapon.location) : 0;
+  if (mechRules(shooter) && hitsOn(shooter, "sensors") === 1) terms.push({ label: "sensor hit", value: 2, page: 128 });
+  const arm = mechRules(shooter) ? armModifier(shooter, weapon.location) : 0;
   if (arm !== 0) terms.push({ label: arm === 4 ? "shoulder hit" : "arm actuators hit", value: arm, page: 128 });
   const crew = shooter.vehicle === undefined ? 0 : vehicleFireModifier(shooter.vehicle);
   if (crew !== 0) terms.push({ label: "crew and sensor hits", value: crew, page: 195 });
@@ -265,7 +266,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const weapon = weaponAt(shooter, range, target, rules);
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name} in its arc.` };
   const bracket = bracketOf(weapon, range, rules, shooter);
-  const direction = target.vehicle !== undefined ? vehicleAttackDirection(target, shooter) : attackDirection(target, shooter);
+  const direction = target.vehicle !== undefined && (!onMechSheet(target) || flyingMode(target)) ? vehicleAttackDirection(target, shooter) : attackDirection(target, shooter);
   const where = `${bracket.label} range, ${String(range)} hexes, ${arcLabel(direction)}`;
   // A rack the table prints no column for stops the shot with a sentence, rather than a guess at the missiles that land.
   if (weapon.missiles !== undefined && weapon.streak !== true && clusterHits(7, weapon.missiles) === null) {
@@ -339,7 +340,8 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   // Our reading: a launcher whose grouping is not entered puts each missile on a location of its own.
   const groups = changed.points <= 0 ? [] : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
   const cover = partialCoverOf(facts.targetGround, target) > 0;
-  const struck = target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next) : strike(target, groups, direction, next, cover);
+  const struck =
+    target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next) : strike(target, groups, direction, next, cover);
   next = struck.seed;
   const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? struck.unit : unit));
   const total = groups.reduce((sum, group) => sum + group, 0);

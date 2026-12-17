@@ -101,6 +101,19 @@ export interface WeaponPlace {
 }
 
 const LEGS = new Set(["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"]);
+const MECH_PLACES = new Set(["HD", "CT", "LT", "RT", "LA", "RA", ...LEGS]);
+
+/**
+ * A 'Mech-sheet weapon of a transformable unit in its vehicle mode (docs/fan-tro-transformables.md section 5): the torso
+ * does not twist and the arms do not flip. On the ground it keeps the 'Mech's arcs, as a QuadVee does (IO:AE p. 127). In
+ * flight a leg weapon fires aft, as on a Land-Air 'Mech in fighter mode (IO:AE p. 106).
+ */
+function vehicleModeArcs(role: BoardUnit["role"], weapon: WeaponPlace, where: string): { arcs: readonly ShotArc[]; turns: "feet" } {
+  if (weapon.rear === true) return { arcs: ["rear"], turns: "feet" };
+  if (LEGS.has(where)) return { arcs: [role === "vtol" ? "rear" : "front"], turns: "feet" };
+  if (where === "LA" || where === "RA") return { arcs: ["front", where === "LA" ? "left" : "right"], turns: "feet" };
+  return { arcs: ["front"], turns: "feet" };
+}
 
 /**
  * The arcs a weapon may fire into, read from p. 105 and p. 106.
@@ -128,6 +141,7 @@ export function weaponArcs(
     }
     return { arcs: ["front"], turns: legs ? "feet" : "torso" };
   }
+  if (where !== undefined && MECH_PLACES.has(where)) return vehicleModeArcs(shooter.role, weapon, where);
   switch ((where ?? "").toLowerCase()) {
     case "f":
     case "front":

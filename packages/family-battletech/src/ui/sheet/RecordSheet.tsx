@@ -14,6 +14,7 @@ import { ArmorDiagram, StructureDiagram } from "./Diagrams";
 import CriticalTable from "./CriticalTable";
 import { HeatData, HeatScale } from "./HeatData";
 import LamPage from "./LamPage";
+import TransformPage from "./TransformPage";
 import MechData from "./MechData";
 import QuirkPage, { QuirkLine } from "./QuirkPage";
 import SheetText from "./SheetText";
@@ -138,6 +139,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
       </svg>
       <SheetText facts={facts} record={record} marks={marks} {...(textHeading ? { heading: textHeading } : {})} />
       <LamPage record={record} catalog={catalog} title={name} editionName={editionLine(record.editionId, rulesetOf(record.editionId))} />
+      <TransformPage record={record} catalog={catalog} title={name} />
       {quirksInPlay && facts.quirks && <QuirkPage title={name} quirks={facts.quirks} adjusted={facts.heatKey !== undefined} />}
     </>
   );
