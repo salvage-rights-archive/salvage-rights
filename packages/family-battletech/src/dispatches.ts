@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
     kind: "added",
+    title: "Optional rules: critical rolls and engine explosions",
+    text: "Two optional rules can now be turned on. In Aces, Critical Success and Failure makes a natural 12 always hit and a natural 2 always miss. On the Alpha Strike table, Engine Explosions gives a unit that is destroyed with damage to spare a roll to go up in a fireball, and the End Phase notes tell you how much damage it does within 6 inches.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "added",
     title: "Alpha Strike table: kill scoring",
     text: "The table now keeps score at the bottom of the page. Pick basic kills (points by unit type) or Point Value kills, enter the enemy units you bring down, and your own losses count for the other side. Units that withdraw give nothing away, and one that destroys itself gives half.",
   },
