@@ -28,7 +28,7 @@ SITES = [
      'Fan site adopted as official in 2001; forum hacked in 2011; old 2001 site, 2008 forum index and 2010 forum archive saved.'),
     ('solaris7', 'Solaris7 resource site', 'http://www.solaris7.com/',
      'dead (HTTP 404; HTTP only; HTTPS certificate error; registration and mail dead)', 'archived 2005-2015 and 2026-11-24',
-     'Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory index and unit list pages 1-16 saved (473 custom-unit rows, 472 unique unit IDs, 35 factions, 391 owners).'),
+     'Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory index and unit list pages 1-16 saved (472 recovered custom units: 2007 page 1 plus 2011 pages 2-16; 35 factions, 391 owners). Wayback has no 2011 capture of page 1, so one 2011 page-1 unit is missing.'),
     ('battlecorps', 'BattleCorps official fiction site', 'http://www.battlecorps.com/',
      'offline since 2017', 'archived 2003-2016',
      'Official BattleTech fiction site; offline since 2017; 2003, 2004 and 2016 snapshots saved.'),
@@ -1037,6 +1037,16 @@ def build_solaris7_unit_csvs():
                 'archive_page': f'pages/{site}/{filename}',
                 'capture_timestamp': ts,
             })
+
+    # The 2011 list is the target. Where a unit appears in both the 2007 page 1
+    # capture and the 2011 pages, keep the 2011 row: unit ID 84 moved from page 1
+    # (Unaffiliated) to page 15 (SLDF 2750).
+    newest = {}
+    for row in rows:
+        current = newest.get(row['unit_id'])
+        if current is None or row['capture_timestamp'] > current['capture_timestamp']:
+            newest[row['unit_id']] = row
+    rows = [row for row in rows if newest[row['unit_id']] is row]
 
     with open(os.path.join(ROOT, 'data', 'solaris7_custom_units.csv'), 'w', encoding='utf-8', newline='') as f:
         fieldnames = ['list_page', 'unit_id', 'unit_name', 'faction', 'owner', 'owner_member_id',
