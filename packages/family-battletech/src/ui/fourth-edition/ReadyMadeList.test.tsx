@@ -196,12 +196,12 @@ describe("the designs of BattleTechnology magazine", () => {
     const current = render(<ReadyMadeList ruleset={rulesetOf("total-warfare")} editionId="total-warfare" catalog={catalog} onAdd={add} />);
     // Total Warfare builds every design but the Land-Air Mech, whose book is the Compendium (its own rules ask another build).
     const OFFERED_TW = ALL_MAGAZINE_DESIGNS.filter((spec) => spec.family !== "mech" || spec.configuration !== "lam" || spec.chassis === "Sandman").length;
-    // The two current editions also offer Pleiades Mechworks' 42 units and the Salvage Rights Archive Team's 15 Classic samples, Fan-made and never OFFICIAL.
+    // The two current editions also offer Pleiades Mechworks' 43 units and the Salvage Rights Archive Team's 15 Classic samples, Fan-made and never OFFICIAL.
     const TEAM_CLASSIC = TEAM_SAMPLES.filter((spec) => spec.family !== "aero").length;
     expect(TEAM_CLASSIC).toBe(15);
-    expect(within(current.container).getAllByRole("listitem")).toHaveLength(OFFERED_TW + 42 + TEAM_CLASSIC);
+    expect(within(current.container).getAllByRole("listitem")).toHaveLength(OFFERED_TW + 43 + TEAM_CLASSIC);
     expect(within(current.container).getAllByText(/Licensed non-canon here, not OFFICIAL/)).toHaveLength(OFFERED_TW);
-    expect(within(current.container).getAllByText(/Fan-made, not OFFICIAL/)).toHaveLength(42 + TEAM_CLASSIC);
+    expect(within(current.container).getAllByText(/Fan-made, not OFFICIAL/)).toHaveLength(43 + TEAM_CLASSIC);
     await user.click(within(current.container).getByRole("button", { name: "Add FLC-4N Falcon" }));
     const falcon = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([falcon?.editionId, falcon?.rulesLevel, falcon?.official]).toEqual(["total-warfare", "licensed-noncanon", undefined]);
@@ -213,6 +213,6 @@ describe("the designs of BattleTechnology magazine", () => {
     await user.click(within(current.container).getByRole("button", { name: "Add Thagomizer 2" }));
     const thagomizer = add.mock.calls[2]?.[0] as MechRecord | undefined;
     expect([thagomizer?.editionId, thagomizer?.rulesLevel, thagomizer?.official, thagomizer?.source?.kind === "book" ? thagomizer.source.cite.page : undefined]).toEqual(["total-warfare", "fan-made", undefined, 1]);
-    expect(within(current.container).getAllByText(/Pleiades Mechworks \(u\/PleiadesMechworks\)/)).toHaveLength(42);
+    expect(within(current.container).getAllByText(/Pleiades Mechworks \(u\/PleiadesMechworks\)/)).toHaveLength(43);
   });
 });

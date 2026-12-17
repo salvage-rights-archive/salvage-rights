@@ -104,8 +104,7 @@ export const CREDIT_NOTE =
 /** The sheets of these vehicles print no year: the year the record needs is our choice. */
 const YEAR_OURS = " The sheet prints no year; 3025 is our choice (the era of its technology), credited to both teams.";
 
-const BISHOP_ARMOR_SLIP =
-  "The sheet prints an armor factor of 128; its eight locations add to 125 (head 6, center torso 17 and 6, side torsos 15 and 5, arms 12, legs 16). The rules do not say which points are the slip, so it is undetermined and the print is kept; 125 points still buy the same 8 tons.";
+const SPARROW_PACKS = "Not an OmniMech: the post calls it a \u201creverse omnimech\u201d. The weapons are fixed and the engine is what swaps, a 210 for the SPA-1G and a 180 with six jump jets for the SPA-1J. The rules have no swappable engine, so each is a 'Mech of its own.";
 
 const PIRANHA_OMNI = "An OmniMech with two configurations, the Prime and the L, as the post says. Its sheets print each as a plain 'Mech; the base here is what the two share: frame, armor, engine and heat sinks. Every weapon and other item is a pod.";
 const NO_HANDS = { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } } as const;
@@ -123,9 +122,9 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
   },
   {
     family: "mech", book: PLEIADES_BISHOP, name: "Bishop BSP-1", chassis: "Bishop", model: "BSP-1", tons: 40, year: 2750, cost: 3_633_910, bv: 1026, armorFactor: 128, engine: 240, heatSinks: 12,
-    armor: { HD: 6, CT: { front: 17, rear: 6 }, LT: { front: 15, rear: 5 }, RT: { front: 15, rear: 5 }, LA: 12, RA: 12, LL: 16, RL: 16 },
+    armor: { HD: 9, CT: { front: 17, rear: 6 }, LT: { front: 15, rear: 5 }, RT: { front: 15, rear: 5 }, LA: 12, RA: 12, LL: 16, RL: 16 },
     mounts: [["small-laser-is", "HD"], ["medium-laser-is", "RT"], ["medium-laser-is", "LT"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["medium-laser-is", "CT", 1, true]],
-    jump: 6, slips: [BISHOP_ARMOR_SLIP], overview: CREDIT_NOTE,
+    jump: 6, overview: CREDIT_NOTE,
   },
   {
     family: "mech", book: PLEIADES_CAVALIER, name: "Cavalier CAV-3", chassis: "Cavalier", model: "CAV-3", tons: 60, year: 3025, cost: 4_912_960, bv: 1096, armorFactor: 168, engine: 240, heatSinks: 10,
@@ -135,9 +134,16 @@ export const PLEIADES_DESIGNS: readonly PleiadesSpec[] = [
   },
   {
     family: "mech", book: PLEIADES_SPARROW, name: "Sparrow SPA-1G", chassis: "Sparrow", model: "SPA-1G", tons: 30, year: 2750, cost: 2_420_340, bv: 514, armorFactor: 80, engine: 210, heatSinks: 10,
-    armor: { HD: 6, CT: { front: 10, rear: 6 }, LT: { front: 10, rear: 2 }, RT: { front: 10, rear: 2 }, LA: 7, RA: 7, LL: 10, RL: 10 },
+    armor: { HD: 9, CT: { front: 10, rear: 3 }, LT: { front: 10, rear: 2 }, RT: { front: 10, rear: 2 }, LA: 7, RA: 7, LL: 10, RL: 10 },
     mounts: [["ac-2-is", "LT"], ["ammo-ac-2-is", "LT"]],
-    jump: 0, overview: CREDIT_NOTE,
+    jump: 0, overview: `${CREDIT_NOTE} ${SPARROW_PACKS}`,
+  },
+  {
+    family: "mech", book: PLEIADES_SPARROW, name: "Sparrow SPA-1J", chassis: "Sparrow", model: "SPA-1J", tons: 30, year: 2750, cost: 2_233_140, bv: 496, armorFactor: 80, engine: 180,
+    heatSinks: 10, sinksAt: [["LT", 1], ["CT", 2]],
+    armor: { HD: 9, CT: { front: 10, rear: 3 }, LT: { front: 10, rear: 2 }, RT: { front: 10, rear: 2 }, LA: 7, RA: 7, LL: 10, RL: 10 },
+    mounts: [["ammo-ac-2-is", "LT"], ["ac-2-is", "LT"]],
+    jump: 6, jetsAt: [["LT", 3], ["RT", 3]], overview: `${CREDIT_NOTE} ${SPARROW_PACKS}`,
   },
   {
     family: "mech", book: PLEIADES_PACK_HUNTRESS, name: "Pack Huntress A", chassis: "Pack Huntress", model: "A", tons: 40, year: 3074, cost: 4_145_493, bv: 1488, armorFactor: 80, techBase: "mixed", engine: 280,

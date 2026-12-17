@@ -32,7 +32,7 @@ Equipment:
 - Journeyman, 14 December 2025
 - Bishop, 26 July 2026
 - Cavalier, 16 May 2026
-- Sparrow, 25 October 2026
+- Sparrow, 25 October 2026 (the SPA-1G and the SPA-1J)
 - Pack Huntress, 11 January 2026
 - Atlas Killer, 7 December 2025
 - Sliver, 15 November 2025
@@ -94,7 +94,7 @@ The unit designs are offered as ready-made units by the two current Classic edit
 (Total Warfare / TechManual and the Core Rulebook / TechManual), at Fan-made level and never
 OFFICIAL. Each keeps the record sheet's figures, and the list shows our credit line with
 every design. Where a sheet does not add up, the design carries a note that says what the
-construction check reports, and the printed figure stays. The Bishop's armor factor, the
+construction check reports, and the printed figure stays. The
 Glassfish's unused tonnage, the Thagomizer 2's weight (58 tons on a 55-ton frame) and its
 3 single heat sinks with no printed slot, and the Lugger's industrial armor are the sheets
 that do not add up. Four vehicle sheets print no year: the app's year for them (3025) is our choice,

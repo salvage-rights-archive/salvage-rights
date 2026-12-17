@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "patched",
+    title: "The Sparrow's other half, and two armor corrections",
+    text: "The Pleiades Sparrow, a \"reverse omnimech\" that swaps its engine instead of its guns, now has its jumping SPA-1J beside the SPA-1G. We had also misread two sheets: the Sparrow and the Bishop both carry 9 points of armor on the head, not 6, and the Sparrow has 3 on its rear center torso.",
+  },
+  {
+    date: "2026-12-17",
     kind: "added",
     title: "Twenty more Pleiades Mechworks posts, with record sheets",
     text: "The Pleiades Mechworks collection on the Fan TROs page is caught up: 22 more 'Mechs, from the 25-ton Piranha IIC, an OmniMech with a Prime and an L configuration, to the 100-ton Atlas Killer 2, the BattleLoader vehicle, two Hardsuit battle armor squads, the Assault Smoke Launcher and the SR-1 heat sink, each with its fluff. Every Pleiades design, old and new, now has a Record sheet button.",
