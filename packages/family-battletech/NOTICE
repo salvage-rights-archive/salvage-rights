@@ -10,8 +10,8 @@ warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. The full text i
 The GPL covers this package's code. It does not cover the pictures in src/artwork, which have their own terms (see
 src/artwork/NOTICE.md), and it grants no right in any BattleTech intellectual property.
 
-The Pleiades Mechworks content in src/data/pleiades-mechworks.ts, src/data/pleiades-designs.ts and src/data/pleiades-books.ts
-(the r/NormalBattletech posts by u/PleiadesMechworks) is used with the author's permission under Creative Commons
+The Pleiades Mechworks content in src/data/pleiades-mechworks.ts, src/data/pleiades-designs.ts, src/data/pleiades-books.ts and
+src/data/pleiades-fluff.ts (the r/NormalBattletech posts by u/PleiadesMechworks) is used with the author's permission under Creative Commons
 Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
 The GPL does not relicense it. See src/data/NOTICE.md and THIRD_PARTY.md at the repository root.
 

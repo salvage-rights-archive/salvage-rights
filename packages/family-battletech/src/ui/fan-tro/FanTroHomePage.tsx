@@ -7,7 +7,8 @@ import type { ReactNode } from "react";
 import { Link } from "react-router";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
-import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
+import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
+import { PLEIADES_EQUIPMENT, PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
@@ -16,10 +17,17 @@ import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import GamePicture from "../GamePicture";
 import ArchaeologyTro from "./ArchaeologyTro";
+import { Paragraphs, PostFluff } from "./PostText";
 import "./fan-tro.scss";
 
 /** The homebrew equipment rows, expanded the same way the catalog expands them. */
 const PLEIADES_ROWS = expand(PLEIADES_EQUIPMENT);
+/** The equipment posts, each with the rows it gave the catalog. The Pilot Suit gave a cockpit, not a row. */
+const PLEIADES_EQUIPMENT_POSTS = [...new Set([...PLEIADES_ROWS.map((row) => row.cite.book), PLEIADES_PILOT_SUIT])].map((book) => ({
+  book,
+  title: book.replace(/^Pleiades Mechworks: /, "").replace(/ \(r\/NormalBattletech.*$/, ""),
+  rows: PLEIADES_ROWS.filter((row) => row.cite.book === book),
+}));
 
 const KINDS: Readonly<Record<EquipmentRow["kind"], string>> = {
   weapon: "Weapon",
@@ -101,7 +109,16 @@ function Notes({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec }) {
   );
 }
 
+function PostLink({ name, post }: { name: string; post: string }) {
+  return (
+    <a className="bt-button bt-button--secondary" aria-label={`${name}: Original post`} href={pleiadesPostUrl(post)} target="_blank" rel="noreferrer">
+      Original post
+    </a>
+  );
+}
+
 function DesignEntry({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec }) {
+  const fluff = PLEIADES_FLUFF[spec.book];
   const kind = spec.family === "mech" ? mechKind(spec) : `Vehicle, ${motiveLabel(spec.motive)}`;
   const year = spec.year === undefined ? "" : `, ${String(spec.year)}`;
   const id = encodeURIComponent(pleiadesDesignId(spec));
@@ -121,7 +138,10 @@ function DesignEntry({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec })
           <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={alphaStrikeHref}>
             Alpha Strike card
           </Link>
+          {fluff !== undefined && <PostLink name={spec.name} post={fluff.post} />}
         </p>
+        {fluff !== undefined && <PostFluff name={spec.name} fluff={fluff} />}
+        <h5>Figures</h5>
         <Fields fields={spec.family === "mech" ? mechFields(spec) : vehicleFields(spec)} />
         <Notes spec={spec} />
       </div>
@@ -130,6 +150,7 @@ function DesignEntry({ spec }: { spec: PleiadesMechSpec | PleiadesVehicleSpec })
 }
 
 function EquipmentEntry({ row }: { row: EquipmentRow }) {
+  const story = PLEIADES_ITEM_FLUFF[row.id];
   return (
     <details className="ft-entry">
       <summary>
@@ -137,6 +158,11 @@ function EquipmentEntry({ row }: { row: EquipmentRow }) {
         <span className="ft-entry__meta">{`${KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}`}</span>
       </summary>
       <div className="ft-entry__body">
+        {story !== undefined && (
+          <div className="ft-fluff">
+            <Paragraphs text={story} />
+          </div>
+        )}
         <Fields
           fields={[
             { label: "Kind", value: KINDS[row.kind] },
@@ -146,6 +172,7 @@ function EquipmentEntry({ row }: { row: EquipmentRow }) {
             { label: "Source post", value: row.cite.book },
           ]}
         />
+        {row.printedNote !== undefined && <p>{row.printedNote}</p>}
       </div>
     </details>
   );
@@ -300,7 +327,8 @@ export default function FanTroHomePage() {
             </p>
             <p className="bt-hint">
               Used with permission under CC BY-NC 4.0. The idea and the printed figures are Pleiades Mechworks'; the
-              rules work and any figure a post leaves out are the Salvage Rights Archive Team's. Never OFFICIAL.
+              rules work and any figure a post leaves out are the Salvage Rights Archive Team's. The fluff is quoted from
+              the author's posts and comments, spelling and all. Never OFFICIAL.
             </p>
 
             <h3 id="ft-pleiades-designs">{`Designs (${String(designers)})`}</h3>
@@ -322,13 +350,33 @@ export default function FanTroHomePage() {
             </ul>
 
             <h3 id="ft-pleiades-equipment">{`Equipment (${String(PLEIADES_ROWS.length)})`}</h3>
-            <ul className="ft-entries" aria-labelledby="ft-pleiades-equipment">
-              {PLEIADES_ROWS.map((row) => (
-                <li key={row.id}>
-                  <EquipmentEntry row={row} />
-                </li>
-              ))}
-            </ul>
+            {PLEIADES_EQUIPMENT_POSTS.map(({ book, title, rows }) => {
+              const fluff = PLEIADES_FLUFF[book];
+              return (
+                <section key={book} className="ft-post" aria-label={title}>
+                  <h4 className="ft-kind">{title}</h4>
+                  {fluff !== undefined && (
+                    <>
+                      <p className="ft-links">
+                        <PostLink name={title} post={fluff.post} />
+                      </p>
+                      <PostFluff name={title} fluff={fluff} />
+                    </>
+                  )}
+                  {rows.length === 0 ? (
+                    <p>The Classic editor offers it as a cockpit: Pilot Suit Interface.</p>
+                  ) : (
+                    <ul className="ft-entries">
+                      {rows.map((row) => (
+                        <li key={row.id}>
+                          <EquipmentEntry row={row} />
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </section>
+              );
+            })}
           </div>
         </TroCard>
 

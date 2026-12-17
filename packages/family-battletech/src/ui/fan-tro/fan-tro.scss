@@ -298,6 +298,26 @@
   background: var(--sr-surface);
 }
 
+// Text quoted from a post: the story a maker tells about a design, kept to a readable line.
+.ft-fluff {
+  max-width: 70rem;
+  margin: var(--sr-space-3) 0;
+
+  &__about {
+    font-weight: 700;
+  }
+}
+
+.ft-entry__body h5 {
+  margin: var(--sr-space-3) 0 0;
+}
+
+.ft-post {
+  margin-top: var(--sr-space-4);
+  padding-top: var(--sr-space-2);
+  border-top: var(--sr-border) solid var(--sr-line);
+}
+
 .ft-links {
   display: flex;
   flex-wrap: wrap;

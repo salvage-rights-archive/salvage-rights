@@ -38,3 +38,24 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
     }
   }
 });
+
+test("the Pleiades Mechworks fluff reads in its entries, clean in both themes and at 320 px", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const theme of ["Light", "Dark"]) {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(`${DEV}/settings`);
+    await page.getByRole("radio", { name: theme }).check();
+    await page.goto(`${DEV}/battletech/fan-tros/home`);
+    await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
+    const bumblebee = page.locator("details", { has: page.getByText("Bumblebee BBB-1", { exact: true }) });
+    await bumblebee.locator("summary").click();
+    await expect(page.getByRole("region", { name: "Bumblebee BBB-1 fluff" })).toBeVisible();
+    await page.getByText("Spitfire LRM", { exact: false }).first().click();
+    expect((await new AxeBuilder({ page }).analyze()).violations, theme).toEqual([]);
+    await bumblebee.screenshot({ path: info.outputPath(`fluff-unit-${theme}.png`) });
+    await page.getByRole("region", { name: "Improved Weaponry", exact: true }).screenshot({ path: info.outputPath(`fluff-equipment-${theme}.png`) });
+    await page.setViewportSize({ width: 320, height: 700 });
+    const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+    expect(widths.scroll).toBe(widths.client);
+  }
+});
