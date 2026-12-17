@@ -216,7 +216,26 @@ describe("Multi-mode launchers and special munitions on the sheet", () => {
 describe("Printed sheet conventions", () => {
   const plus = (d: MechRecord, id: string, equipmentId: string, location: "LT" | "RA" | "LA" | "CT", slot: number | null) =>
     void d.mounts.push({ id, equipmentId, name: id, techBase: "inner-sphere", location, slot });
-  const slotsOf = (svg: SVGSVGElement, code: string) => [...svg.querySelectorAll(`[data-location='${code}'] [data-slot='mount']`)].map((g) => g.textContent.replace(/^\d\./, ""));
+  // A wrapped label is one tspan a line: read its lines back as one name.
+  const labelOf = (g: Element): string => {
+    const label = g.querySelectorAll("text")[1];
+    const lines = label ? [...label.querySelectorAll("tspan")] : [];
+    return lines.length > 0 ? lines.map((line) => line.textContent).join(" ") : (label?.textContent ?? "");
+  };
+  const slotsOf = (svg: SVGSVGElement, code: string) => [...svg.querySelectorAll(`[data-location='${code}'] [data-slot='mount']`)].map(labelOf);
+
+  it("wraps a slot label too long for its column onto more lines and pushes the slots under it down", async () => {
+    const record = editRecord(await recordOf(mordelBiped()), (d) => {
+      plus(d, "art", "ammo-artemis-capable-is", "LT", 10);
+    });
+    const svg = (await drawn(record)).svg;
+    const rows = [...svg.querySelectorAll("[data-location='LT'] [data-slot]")];
+    const wrapped = rows.findIndex((g) => (g.querySelectorAll("text")[1]?.querySelectorAll("tspan").length ?? 0) > 1);
+    expect(wrapped).toBeGreaterThanOrEqual(0);
+    const yOf = (g: Element | undefined) => Number(g?.querySelectorAll("text")[1]?.getAttribute("y"));
+    const next = rows[wrapped + 1];
+    if (next && wrapped % 6 !== 5) expect(yOf(next) - yOf(rows[wrapped])).toBeGreaterThan(24);
+  });
 
   it("prints an ammunition slot as Ammo (LRM 10) 12 from the bin's shots, and an Artemis-capable bin with its launcher", async () => {
     const record = editRecord(await recordOf(mordelBiped()), (d) => {
