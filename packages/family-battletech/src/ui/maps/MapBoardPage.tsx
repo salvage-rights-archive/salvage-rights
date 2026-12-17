@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { modeChangeProblem } from "../../maps/modes";
 import type { ChangeEvent } from "react";
 import { TableServerBox, TableServerNotice, readCustomServer, tableJoinAddress } from "@salvage-rights/shared";
 import { Board } from "../../maps/Board";
@@ -42,7 +43,7 @@ import { catalogFigures, loadScenario, scenarioMapOf, type HeldUnit, type Loaded
 import ScenarioCard from "./ScenarioCard";
 import BoardSetup from "./BoardSetup";
 import { armourWords, describe, weaponsLine } from "./unitWords";
-import { infantryChoices, mechChoices, unitFromChoice, vehicleChoices, type UnitChoice } from "./unitChoices";
+import { infantryChoices, mechChoices, withModes, unitFromChoice, vehicleChoices, type UnitChoice } from "./unitChoices";
 
 /** Shown if the list of maps is ever empty, so the page always has a board to draw. */
 const FALLBACK = haldenCrossing();
@@ -324,7 +325,7 @@ export default function MapBoardPage() {
       if (!live) return;
       catalogRef.current = catalog;
       setCatalogReady(catalog !== null);
-      const choices = [...mechChoices(mechs, catalog), ...vehicleChoices(vehicles, catalog), ...infantryChoices(platoons, catalog)].sort((a, b) => a.name.localeCompare(b.name));
+      const choices = withModes([...mechChoices(mechs, catalog), ...vehicleChoices(vehicles, catalog), ...infantryChoices(platoons, catalog)]).sort((a, b) => a.name.localeCompare(b.name));
       setLibrary(choices);
       setLibraryProblem(problems.length === 0 ? null : `We could not read ${problems.join(" or ")} on this device.`);
     })();
@@ -1365,6 +1366,17 @@ export default function MapBoardPage() {
                       </button>{" "}
                     </>
                   )}
+                  {held.modes !== undefined && held.modes.sheets.length > 1 && (
+                    <ModeChange
+                      held={held}
+                      onChange={(to) => {
+                        setMoving(null);
+                        orderFor(held, { kind: "mode", at: { column: held.column, row: held.row }, to }, (lines) => {
+                          setBoardNotice(lines.join(" "));
+                        });
+                      }}
+                    />
+                  )}{" "}
                   <button
                     type="button"
                     className="bt-button bt-button--secondary"
@@ -1535,5 +1547,47 @@ export default function MapBoardPage() {
         </p>
       </section>
     </div>
+  );
+}
+
+/** A transformable unit's mode change (Transformable Units, section 10.1): pick the mode, then spend the turn on it. */
+function ModeChange({ held, onChange }: { held: BoardUnit; onChange: (to: string) => void }) {
+  const modes = held.modes;
+  const others = (modes?.sheets ?? []).map((s) => s.name).filter((name) => name !== modes?.now);
+  const [to, setTo] = useState(others[0] ?? "");
+  if (modes?.changing !== undefined) return <span className="bt-hint">{`Changing to ${modes.changing}: it changes in the End Phase unless a critical hit stops it.`}</span>;
+  const problem = modeChangeProblem(held);
+  const pick = others.includes(to) ? to : (others[0] ?? "");
+  return (
+    <>
+      {others.length > 1 && (
+        <select
+          aria-label={`Mode for ${held.name}`}
+          value={pick}
+          onChange={(e) => {
+            setTo(e.target.value);
+          }}
+        >
+          {others.map((name) => (
+            <option key={name} value={name}>
+              {name}
+            </option>
+          ))}
+        </select>
+      )}{" "}
+      <button
+        type="button"
+        className="bt-button bt-button--secondary"
+        aria-label={`Change ${held.name} to ${pick}`}
+        disabled={problem !== null}
+        title={problem ?? undefined}
+        onClick={() => {
+          onChange(pick);
+        }}
+      >
+        {`Change to ${pick}`}
+      </button>
+      {problem !== null && <span className="bt-hint">{` ${problem}`}</span>}
+    </>
   );
 }

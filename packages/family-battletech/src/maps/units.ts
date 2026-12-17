@@ -14,6 +14,7 @@
  * ground the unit can stand on, and one unit to a hex. It draws nothing and keeps nothing; the board draws a unit and
  * the page keeps the list on the device.
  */
+import type { UnitModes } from "./modes";
 import { inBounds, terrainAt, type MapFile } from "./format";
 import type { BoardWeapon } from "./weapons";
 import type { CritSlot } from "./critical";
@@ -111,6 +112,8 @@ export interface BoardUnit {
   unconscious?: boolean;
   /** True while a 'Mech is shut down by heat (p. 160): it cannot move or fire and is an immobile target. */
   shutdown?: boolean;
+  /** A transformable unit's mode sheets, the mode in play and a change under way (maps/modes.ts). */
+  modes?: UnitModes;
   /** The damage the unit has taken in this phase, for the piloting skill roll at 20 or more (p. 60). */
   phaseDamage?: number;
   /** Piloting skill rolls and automatic falls waiting for the end of the phase (pp. 60, 124-128). */
@@ -487,6 +490,7 @@ function readUnit(map: MapFile, value: unknown): BoardUnit | null {
   const sinks = count(value.sinks);
   if (sinks !== undefined) unit.sinks = sinks;
   if (value.immobile === true) unit.immobile = true;
+  if (isObject(value.modes) && Array.isArray(value.modes.sheets) && typeof value.modes.now === "string" && value.modes.sheets.length > 1) unit.modes = value.modes as unknown as UnitModes;
   if (isObject(value.locations)) {
     const locations: Partial<Record<string, LocationState>> = {};
     for (const [code, state] of Object.entries(value.locations)) {

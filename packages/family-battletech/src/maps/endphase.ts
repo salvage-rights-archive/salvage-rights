@@ -17,6 +17,7 @@
  * for the side whose turn ends, and a warrior knocked out before its side's turn ended tries to wake at that end; the
  * explosion check comes before the shutdown check.
  */
+import { finishModeChange } from "./modes";
 import { rollDice } from "@salvage-rights/shared";
 import { ammoExplosionAvoid, shutdownAvoid } from "../data/tw-damage-tables";
 import { heatExplosion, hitsOn } from "./critical";
@@ -160,5 +161,13 @@ export function endPhase(units: readonly BoardUnit[], ending: 0 | 1, seed: numbe
     if (wake.line !== "") lines.push(wake.line);
     return wake.unit;
   });
-  return { units: woken, seed: next, lines };
+  // 4. A transformable unit's mode change ends (maps/modes.ts): the new sheet, or a failed change after a critical hit.
+  const changed = woken.map((unit) => {
+    if (unit.side !== ending || isOut(unit) || unit.modes?.changing === undefined) return unit;
+    const done = finishModeChange(unit);
+    if (!done) return unit;
+    lines.push(done.text);
+    return done.unit;
+  });
+  return { units: changed, seed: next, lines };
 }

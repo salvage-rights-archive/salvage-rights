@@ -14,6 +14,7 @@
 //   is still settled by its card, which says why it does not fire, and its card is cycled (p. 19).
 // - Emplacements, artillery and Battlefield Support cards attack after the units (pp. 20-21); they are not run here.
 // - Heat is worked out with the damage: crippled never depends on heat, so the order of steps 2 and 3 changes nothing.
+import { carryDamage } from "./as-table";
 import { AS_PHYSICAL_TYPES, AS_HIT_LIMITS, AS_HEAT, asceCite } from "../data/alpha-strike";
 import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { cycle, mulberry32, nextCombat, reveal } from "./aces-deck";
@@ -96,6 +97,7 @@ export function attackBlock(u: GameUnit): string | null {
   if (u.play.shutdown) return "shut down";
   if (u.play.stunned) return "its crew is stunned";
   if (u.play.moved?.mode === "sprint") return "it sprinted";
+  if (u.changing) return "it is changing mode";
   return null;
 }
 
@@ -594,6 +596,32 @@ export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, wha
 
 export const setEndStep = (game: AcesGame, step: number): AcesGame => withEnd(game, (e) => ({ ...e, step }));
 
+const critsTaken = (play: GameUnit["play"]): number => play.crits.engine + play.crits.fireControl + play.crits.weapon + play.moveHits.length;
+
+/** The end of a mode change: a critical hit taken in it fails the change; otherwise the new card comes into play with the damage,
+ * heat and critical hits carried over (rules/as-table.ts carryDamage), and the unit's name shows its new mode. */
+function finishModeChange(game: AcesGame, ended: GameUnit, before: GameUnit, lines: GameLogLine[]): GameUnit {
+  const to = before.changing;
+  const out: GameUnit = { ...ended };
+  delete out.changing;
+  if (!to || ended.play.destroyed || ended.play.escaped) return out;
+  if (critsTaken(ended.play) > critsTaken(before.play)) {
+    lines.push(logLine(game, `${before.name}: the mode change fails; a critical hit during the change leaves it in its old mode.`, MODE_CHANGE_CITE));
+    return out;
+  }
+  const oldName = before.mode ?? before.modes?.find((m) => m.own)?.name ?? "";
+  const newName = to.name;
+  const name = oldName && before.name.includes(`(${oldName})`) ? before.name.replace(`(${oldName})`, `(${newName})`) : newName ? `${before.name} (${newName})` : before.name;
+  const play = carryDamage(ended.play, before.card, to.card);
+  lines.push(logLine(game, `${before.name} changes mode: it now plays as ${name}, with its damage carried over.${play.destroyed ? " The damage carried over leaves it no structure: destroyed." : ""}`, MODE_CHANGE_CITE));
+  const next: GameUnit = { ...out, card: structuredClone(to.card), name, play };
+  if (to.own) delete next.mode;
+  else next.mode = newName;
+  return next;
+}
+
+const MODE_CHANGE_CITE = "Salvage Rights Archive Team: Transformable Units, section 10.1";
+
 /** Step 2 and 3: the staged damage, critical hits and heat are applied to every unit, forced withdrawal is set for crippled units, and the heat report is kept for step 3. */
 export function applyEnd(game: AcesGame): AcesGame {
   const reports = previewEnd(game);
@@ -604,7 +632,8 @@ export function applyEnd(game: AcesGame): AcesGame {
     if (!r) return u;
     const { state } = endOne(game, u);
     const flags = r.withdraws ? { ...u.flags, withdrawing: true as const } : u.flags;
-    return { ...u, play: state, flags };
+    const ended: GameUnit = { ...u, play: state, flags };
+    return u.changing ? finishModeChange(game, ended, u, lines) : ended;
   };
   const sides = { player: { ...game.sides.player, units: game.sides.player.units.map(apply) }, automated: { ...game.sides.automated, units: game.sides.automated.units.map(apply) } };
   for (const r of reports) {

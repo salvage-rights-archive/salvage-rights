@@ -18,6 +18,7 @@ import { groundedBy } from "./play-options";
 import { rulesFor } from "./play-options-registry";
 import { readSelection, type PlayOptionSelection, type PlayRules } from "./play-options";
 import { endTurn, initiativeLine, rollInitiative, startTurn, type BoardTurn } from "./turn";
+import { startModeChange } from "./modes";
 import { addUnit, flipArms, flipProblem, normaliseFacing, placementProblem, rotateTurret, turnUnit, twistUnit, unitAt, withoutUnit, type BoardUnit, type Facing } from "./units";
 
 export type Hex = HexCoord;
@@ -38,11 +39,12 @@ export type BoardOrder =
   | { kind: "turret"; at: Hex; value: -1 | 1 }
   | { kind: "flip"; at: Hex }
   | { kind: "stand"; at: Hex }
+  | { kind: "mode"; at: Hex; to: string }
   | { kind: "fire"; from: Hex; to: Hex };
 
 export type BoardResult = { board: ClassicBoard; lines: string[] } | { error: string };
 
-type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "stand" | "fire" }>;
+type PlayOrder = Extract<BoardOrder, { kind: "initiative" | "endTurn" | "move" | "turn" | "twist" | "turret" | "flip" | "stand" | "mode" | "fire" }>;
 type SetupOrder = Exclude<BoardOrder, PlayOrder>;
 
 /** What a play order reads and changes. */
@@ -115,11 +117,17 @@ function stand({ map, units, turn, rules }: Play, held: BoardUnit): Played {
 function unitOrder(play: Play, order: Exclude<PlayOrder, { kind: "initiative" | "endTurn" }>, held: BoardUnit): Played {
   const { map, units, turn, rules } = play;
   const { column, row } = held;
+  if (held.modes?.changing !== undefined) return { error: `${held.name} is changing to ${held.modes.changing}: it neither moves nor fires this turn (Salvage Rights Archive Team: Transformable Units, section 10.1).` };
   switch (order.kind) {
     case "move":
       return move(play, held, order.to, order.jump);
     case "stand":
       return stand(play, held);
+    case "mode": {
+      const started = startModeChange(units, held, order.to);
+      if (started.problem !== null) return { error: started.problem };
+      return { units: started.units, lines: [`${held.name} begins to change to ${order.to}: it stands still and fires nothing this turn, and changes in the End Phase (Salvage Rights Archive Team: Transformable Units, section 10.1).`] };
+    }
     case "turn": {
       const problem = turnProblem(held, rules);
       if (problem !== null) return { error: problem };

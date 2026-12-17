@@ -2,6 +2,8 @@
 // unit, the command deck and its start card, objectives, waypoints, support cards, the rules switches and the undo snapshots. Pure;
 // nothing here throws on a record it does not understand. Book: the Aces rulebook (printed page = index) pp. 10, 31, 38-39 and the
 // Scouring Sands campaign book p. 20 (printed page = PDF index + 1), all read against the page images 2026-11-25 (checked: "page").
+import { modeChoices } from "./as-modes";
+import type { TableMode } from "./as-table";
 import { ACES_LETTERS } from "../data/aces-vocab";
 import type { CommandLetter } from "../data/aces-vocab";
 import { clampSkill, skillAdjustedPv } from "./as-force";
@@ -62,6 +64,12 @@ export interface GameUnit {
   /** The key of the deck it plays by; absent for a unit without one (an emplacement, a unit on the player's side, a deck not chosen yet). */
   deck?: string;
   play: PlayState;
+  /** A transformable (CONV) unit's modes, its own card first, kept from setup so a saved game needs nothing else. */
+  modes?: TableMode[];
+  /** The mode it plays in now, by name; absent while it is in its own card's mode. */
+  mode?: string;
+  /** A mode change under way this turn (docs/fan-tro-transformables.md section 10.1); the End Phase swaps the card. */
+  changing?: TableMode;
   flags: {
     withdrawing?: true;
     fleeing?: true;
@@ -262,6 +270,8 @@ export interface SetupUnit {
   automated?: boolean;
   /** A deck key the players chose, or null for none. Left out, the default decides. */
   deck?: string | null;
+  /** A transformable unit's modes (rules/as-modes.ts), its own card first. */
+  modes?: TableMode[];
 }
 
 export interface SetupSide {
@@ -297,12 +307,16 @@ export interface GameSetup {
 export function unitsFromForce(force: AsForce, roster: ReadonlyMap<string, AsUnit>): SetupUnit[] {
   return force.members.flatMap((m) => {
     const unit = roster.get(m.unitId);
-    return unit ? [{ unitId: unit.id, name: unitTitle(unit), card: unit.card, skill: m.skill, ...(m.pilot ? { pilot: m.pilot } : {}) }] : [];
+    const modes = unit ? modeChoices(unit, [...roster.values()]) : [];
+    return unit ? [{ unitId: unit.id, name: unitTitle(unit), card: unit.card, skill: m.skill, ...(m.pilot ? { pilot: m.pilot } : {}), ...(modes.length > 0 ? { modes } : {}) }] : [];
   });
 }
 
 /** A roster unit picked on the spot. */
-export const unitFromRoster = (unit: AsUnit, skill: number = unit.skill): SetupUnit => ({ unitId: unit.id, name: unitTitle(unit), card: unit.card, skill });
+export const unitFromRoster = (unit: AsUnit, skill: number = unit.skill, roster: readonly AsUnit[] = []): SetupUnit => {
+  const modes = modeChoices(unit, roster);
+  return { unitId: unit.id, name: unitTitle(unit), card: unit.card, skill, ...(modes.length > 0 ? { modes } : {}) };
+};
 
 /** The card values as a plain copy. The Alpha Strike card holds only the printed figures, so no source mark (such as OFFICIAL) comes with it. */
 const copyCard = (card: AsCard): AsCard => structuredClone(card);
@@ -321,6 +335,7 @@ function gameUnit(side: "player" | "automated", index: number, s: SetupUnit): Ga
     ...(s.pilotId ? { pilotId: s.pilotId } : {}),
     ...(s.edge === undefined ? {} : { edge: s.edge }),
     play: newPlayState(card),
+    ...(s.modes && s.modes.length > 0 && !s.automated ? { modes: structuredClone(s.modes) } : {}),
     flags: s.automated ? { automated: true } : {},
   };
 }

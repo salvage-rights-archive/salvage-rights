@@ -42,6 +42,7 @@ const SHAPES: Record<BoardOrder["kind"], (order: Loose) => boolean> = {
   turret: (order) => hex(order.at) && oneOf(order.value, [-1, 1]),
   flip: (order) => hex(order.at),
   stand: (order) => hex(order.at),
+  mode: (order) => hex(order.at) && text(order.to),
   fire: (order) => hex(order.from) && hex(order.to),
 };
 

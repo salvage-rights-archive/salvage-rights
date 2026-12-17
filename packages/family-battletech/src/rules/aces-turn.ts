@@ -5,6 +5,7 @@
 // Book: Aces rulebook pp. 6, 8, 10-11, 14, 16, 32, 39 (printed page = index) and the Alpha Strike Quick-Start Rules, box set, third
 // printing (p. 13, Sequence of Play: each force rolls 2D6, ties are rolled again, the lower roll moves first; p. 14, the Unequal
 // Number of 'Mechs rule), all read against the page images (checked: "page"); the Quick-Start page numbers are the printed ones.
+import type { TableMode } from "./as-table";
 import { ACES_LOG, ACES_SPECIAL_ORDERS, ACES_VALUES } from "../data/aces-vocab";
 import type { MoveMode } from "../data/aces-vocab";
 import type { AcesCard, CommandCard, SpecialOrderCard, SupportCard } from "./aces-card";
@@ -318,6 +319,18 @@ export function activatables(game: AcesGame, force: ForceName, records: TurnReco
 
 /** Who moves next among a force's automated units (lowest priority; a tie goes to the lower PV, then the players choose, p. 11). */
 export const whoMovesNext = (game: AcesGame, force: ForceName, records: TurnRecords): NextUnit => nextAutomated(activatables(game, force, records));
+
+/** The modes a player unit may change to now: its other modes, none while a change is under way or for an automated unit. */
+export const otherModes = (u: GameUnit): TableMode[] => (u.changing || u.flags.automated ? [] : (u.modes ?? []).filter((m) => (m.own ? u.mode !== undefined : m.name !== u.mode)));
+
+/** A player unit spends its move changing mode: it stands still (TMM 0), makes no attack, and keeps its old card until the End Phase. */
+export function startModeChange(game: AcesGame, unitId: string, to: TableMode): AcesGame {
+  const moved = recordMoved(game, unitId, "standstill");
+  const force = forceOf(moved, unitId);
+  if (!force) return game;
+  const units = moved.sides[force].units.map((u) => (u.id === unitId ? { ...u, changing: to } : u));
+  return { ...moved, sides: { ...moved.sides, [force]: { ...moved.sides[force], units } } };
+}
 
 /** Marks a unit moved by a mode: its TMM is recorded, an automated unit's top card turns to its combat side and its token is discarded (p. 14). */
 export function recordMoved(game: AcesGame, unitId: string, mode: MoveMode): AcesGame {

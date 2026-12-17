@@ -24,8 +24,6 @@ export interface FanTroClass {
   readonly name: string;
   /** The short class code or working name. */
   readonly short: string;
-  /** How settled the class rules are. */
-  readonly status: string;
   readonly summary: string;
   /** The background and fluff of the class, as paragraphs. */
   readonly fluff: readonly string[];
@@ -40,8 +38,6 @@ export interface FanTroUnit {
   readonly name: string;
   /** One line under the name: the unit class, mass, tech base and year. */
   readonly line: string;
-  /** How settled the entry is: a house-rule production unit, or a settled transformable sample. */
-  readonly status: string;
   readonly summary: string;
   readonly fields: readonly FanTroField[];
   readonly sections?: readonly FanTroSection[];
@@ -57,21 +53,17 @@ export interface FanTroPublisher {
   readonly units: readonly FanTroUnit[];
 }
 
-/** The status of a sample whose class rules are settled and whose record sheets are built. */
-const RULES_SETTLED = "Approved class; rules settled. Record sheets are built.";
-
 export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
   name: "Salvage Rights Archive Team",
   intro:
-    "Fan units from the Salvage Rights Archive Team. Each new unit class has its own rules and background write-up, followed by the chassis built under it. The Gabion is an emplacement vehicle for the lockdown artillery house rule. The transformable samples illustrate the transformable classes, and the Barbican shows the tandem-rotor VTOL and the thin-air house rule. These are fan works, not official units.",
+    "Fan units from the Salvage Rights Archive Team. Each new unit class has its own rules and background write-up, followed by the chassis built under it. The Gabion is an emplacement vehicle for the lockdown artillery house rule. The transformable samples illustrate the six transformable classes, and the Barbican shows the tandem-rotor VTOL and the thin-air house rule. These are fan works, not official units.",
   licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
   classes: [
     {
       id: "emplacement-vehicle",
       name: "Emplacement Vehicle (EV)",
       short: "EV",
-      status: "House rule; production unit.",
       summary: "An artillery tube that carries its own spades and supports. It drives to its firing position on tracks or wheels, converts and fires.",
       fluff: [
         "An Emplacement Vehicle is an artillery tube that carries its own spades and supports. Loosely based on the mechanized artillery of the 20th century, these vehicles use their own tracks or wheels to reach the firing position, then convert and fire.",
@@ -91,7 +83,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "vtolam",
       name: "VTOLAM",
       short: "VTOL vehicle to biped 'Mech",
-      status: "Approved class; rules settled.",
       summary: "A VTOL aircraft that lands, folds its rotor mast and stands up as a biped BattleMech.",
       fluff: [
         "A VTOLAM is a VTOL aircraft that lands, folds its rotor mast and stands up as a biped BattleMech. It joins two machines that already work in the same weight class: a rotor craft that can hover and a ground 'Mech that can walk through cover. The class fills the gap below the 55-ton LAM and above the QuadVee's vehicle frame.",
@@ -116,7 +107,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "shuttle-lam",
       name: "Shuttle LAM",
       short: "Assault shuttle to superheavy 'Mech",
-      status: "Approved class; rules settled.",
       summary: "An assault shuttle that lands, folds its wings into its back and stands up as a superheavy BattleMech.",
       fluff: [
         "A Shuttle LAM is an assault shuttle that lands, folds its wings into its back and stands up as a superheavy BattleMech. It uses the one mass band that a Small Craft and a superheavy 'Mech share: 100 to 200 tons. A DropShip is far heavier than any 'Mech, so the Small Craft is the only aerospace craft that can make this change without a new weight class.",
@@ -140,7 +130,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "motive-shift-vehicle",
       name: "Motive-shift vehicle",
       short: "Hover vehicle to WiGE",
-      status: "Approved class; rules settled.",
       summary: "A hover vehicle that lifts its skirts and unfolds stub wings to ride the ground effect as a WiGE.",
       fluff: [
         "A motive-shift vehicle is a hover vehicle that lifts its skirts and unfolds stub wings to ride the ground effect as a WiGE. It keeps the same hull, engine, armour and gun fit in both modes. The class answers a simple problem: a hover tank is fast on open flat ground, but rough ground, woods and water that is too deep or too shallow stop it, while a WiGE clears broken ground and water.",
@@ -161,7 +150,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "rotor-wing-vehicle",
       name: "Rotor-wing vehicle (RWV)",
       short: "VTOL vehicle to WiGE",
-      status: "Approved class; rules settled.",
       summary: "A VTOL whose rotor mast folds flat into a stub wing, so the same hull can hover or skim the ground effect as a WiGE.",
       fluff: [
         "A rotor-wing vehicle is a VTOL that folds its rotor mast flat into a stub wing and skims the ground effect as a WiGE. It joins two ways of flying over the same ground. In VTOL mode it can hover, take off and land almost anywhere, but its rotor is exposed and fragile. In WiGE mode it has no rotor to hit and can skim over rough ground and water, but it cannot hover.",
@@ -185,7 +173,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "tripod-vehicle",
       name: "Tripod vehicle (TV)",
       short: "Tripod BattleMech to tracked vehicle",
-      status: "Approved class; rules settled.",
       summary: "A tripod support BattleMech that folds its legs into track frames and becomes a tracked recovery vehicle.",
       fluff: [
         "A tripod vehicle is a tripod support BattleMech that folds its legs into track frames and becomes a tracked recovery vehicle. It is a working machine, not a line fighter. A recovery crew needs a unit that can walk into a wreck site, lift a load and carry it home, and the tripod vehicle does both jobs with one hull.",
@@ -207,7 +194,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "tandem-rotor-vtol",
       name: "Tandem-rotor VTOL",
       short: "Fore-and-aft twin-rotor VTOL",
-      status: "House rule; rules settled.",
       summary: "A VTOL with two rotors in line, fore and aft, turning opposite ways, so it needs no tail rotor and keeps more of its lift in thin air.",
       fluff: [
         "A tandem-rotor VTOL hangs from two rotors set one ahead of the other and turning opposite ways. Each rotor cancels the other's torque, so the craft needs no tail rotor and all of the engine's power goes into lift. A long hull sits between the two rotor heads, and cargo and troops load through a ramp at the back.",
@@ -225,7 +211,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       id: "dive-boat",
       name: "Dive boat",
       short: "Hydrofoil to submarine",
-      status: "Approved class; rules settled.",
       summary: "A hydrofoil that folds its foils into dive planes and becomes a submarine.",
       fluff: [
         "A dive boat is a hydrofoil that folds its foils into dive planes and becomes a submarine. It joins two wet-navy ideas that already share the same water hexes and the same 20 to 100-ton band. On the surface a hydrofoil runs fast and cannot hide; under the water a submarine hides and cannot run. The dive boat gives one crew both choices.",
@@ -249,7 +234,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "emplacement-vehicle",
       name: "Gabion GBN-2S",
       line: "Emplacement Vehicle (EV), tracked combat vehicle, 80 tons, Inner Sphere, ilClan (3151)",
-      status: "House-rule production unit.",
       summary:
         "A defensive gun that can escort itself. The Gabion drives to its position on tracks, drops four outriggers and two recoil spades, and fires its Sniper as full artillery. On the move it fires the same gun as a reduced-charge direct-fire cannon.",
       fields: [
@@ -304,7 +288,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "vtolam",
       name: "Ravelin RVL-1",
       line: "VTOLAM (VTOL vehicle to light 'Mech), 30 tons, Inner Sphere, ilClan (3152)",
-      status: RULES_SETTLED,
       summary:
         "A 30-ton scout VTOLAM. It flies as a VTOL, lands, folds its rotor mast across its back and stands up as a light biped 'Mech. One 120-rated engine, one weapon fit and one crewman serve both modes.",
       fields: [
@@ -355,7 +338,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "vtolam",
       name: "Glacis GLC-1",
       line: "VTOLAM (VTOL vehicle to heavy 'Mech), 60 tons, Inner Sphere, ilClan (3152)",
-      status: RULES_SETTLED,
       summary:
         "A 60-ton line VTOLAM. It flies as a super-heavy VTOL with a TAG, an LRM-10 and two medium lasers, lands, folds its rotor mast and stands up as a 60-ton biped 'Mech with the same weapons.",
       fields: [
@@ -409,7 +391,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "shuttle-lam",
       name: "Redoubt RDT-1",
       line: "Shuttle LAM (assault shuttle Small Craft to superheavy 'Mech), 150 tons, Inner Sphere, ilClan (3152)",
-      status: RULES_SETTLED,
       summary:
         "A 150-ton assault shuttle that lands, folds its wings into its back and stands up as a superheavy 'Mech. A turreted Sniper, two medium lasers and 18 tons of armour serve both modes.",
       fields: [
@@ -457,7 +438,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "motive-shift-vehicle",
       name: "Palisade PLS-1",
       line: "Motive-shift vehicle (hover to WiGE), 50 tons, Inner Sphere, ilClan (3152)",
-      status: RULES_SETTLED,
       summary:
         "A 50-ton motive-shift vehicle. It runs on a hover cushion, lifts its skirts and spreads stub wings on the ground, and crosses broken ground or water as a WiGE. One hull, one 175-rated engine and one forward gun fit serve both modes.",
       fields: [
@@ -498,7 +478,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "rotor-wing-vehicle",
       name: "Bartizan BTZ-1",
       line: "Rotor-wing vehicle (VTOL vehicle to WiGE), 30 tons, Inner Sphere, ilClan (3152)",
-      status: RULES_SETTLED,
       summary:
         "A 30-ton scout rotor-wing vehicle. It flies and hovers as a VTOL, lands, folds its rotor flat into a stub wing and skims the ground effect as a WiGE. One hull, one 100-rated engine and one crewman serve both modes.",
       fields: [
@@ -547,7 +526,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "tripod-vehicle",
       name: "Buttress BTS-1",
       line: "Tripod vehicle (tripod BattleMech to tracked recovery vehicle), 80 tons, Inner Sphere, ilClan (3152)",
-      status: RULES_SETTLED,
       summary:
         "An 80-ton recovery machine built on the tripod vehicle frame. It walks on three legs, lifts a wrecked 'Mech or cargo container with its hoist, then folds its legs into track frames and rolls home as a tracked recovery vehicle. One 320-rated XL engine, two crew and one support fit serve both modes.",
       fields: [
@@ -600,7 +578,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "tandem-rotor-vtol",
       name: "Barbican BRB-1",
       line: "Tandem-rotor VTOL transport, 60 tons, Inner Sphere, ilClan (3152)",
-      status: "House rule; rules settled. Record sheet built.",
       summary:
         "A 60-ton super-heavy VTOL transport on two tandem rotors. It carries an infantry platoon and 15 tons of cargo, with a medium laser and two machine guns for its own defence.",
       fields: [
@@ -646,7 +623,6 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       classId: "dive-boat",
       name: "Moat DVB-1",
       line: "Dive boat (hydrofoil to submarine), 30 tons, Inner Sphere, ilClan (3152)",
-      status: RULES_SETTLED,
       summary:
         "A 30-ton dive boat. It runs fast on the surface as a hydrofoil, folds its foils into dive planes and submerges as a submarine. One 90-rated engine and one weapon fit serve both modes, with a crew of two.",
       fields: [
