@@ -4,7 +4,8 @@ import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { AS_PLAY_CITES } from "../../data/alpha-strike";
 import type { AsForce } from "../../rules/as-force";
-import { endTurn, fitTable, isTable, newTable, withAtmosphere } from "../../rules/as-table";
+import { endTurn, fitTable, isTable, newTable, withAtmosphere, withAutorotation } from "../../rules/as-table";
+import { AUTOROTATION_CHOICES } from "../../rules/as-play";
 import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import type { TableState } from "../../rules/as-table";
 import { modeChoices } from "../../rules/as-modes";
@@ -128,6 +129,19 @@ function Table({ store, force, units, roster, table: initial }: { store: Store; 
         </select>
         <span className="bt-hint" id="as-table-air-hint">
           {" VTOL, WiGE and hover units: none can move in vacuum or trace air; thin air takes 4\" of Move (2\" for a tandem rotor), and a VTOL left under 6\" cannot take off; high pressure adds 2\". Canon, with the team's thin-air rule."}
+        </span>
+      </p>
+      <p>
+        <label htmlFor="as-table-autorotation">Autorotation (house rule)</label>{" "}
+        <select id="as-table-autorotation" value={table.autorotation ?? "off"} aria-describedby="as-table-autorotation-hint" onChange={(event) => { change(withAutorotation(table, AUTOROTATION_CHOICES.find((choice) => choice.id === event.target.value)?.id)); }}>
+          {AUTOROTATION_CHOICES.map((choice) => (
+            <option key={choice.id} value={choice.id}>
+              {choice.label}
+            </option>
+          ))}
+        </select>
+        <span className="bt-hint" id="as-table-autorotation-hint">
+          {" A VTOL knocked to 0\" of Move in the air crashes for 1 point of damage and is immobilized (canon). With this rule, one that comes down in water ditches and is lost, and the crew of a VTOL shot down rolls 2D6 to walk away: 7 on land, 9 after a ditching, 6 with the dunker course. The team's house rule, off by default."}
         </span>
       </p>
       <p className="bt-row__actions">

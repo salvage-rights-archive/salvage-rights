@@ -585,7 +585,7 @@ export const setEndRoll = (game: AcesGame, unitId: string, slot: number, value: 
   });
 
 /** Edge reroll of a critical hit or motive check: one Edge, one reroll for each check; the new result stands (p. 24). */
-export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage"): AcesGame {
+export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage" | "crew survival"): AcesGame {
   const e = endOf(game);
   if ((e.rerolled[unitId] ?? []).includes(slot)) return game;
   const spent = spendEdge(game, unitId, 1, `reroll a ${what} roll`);

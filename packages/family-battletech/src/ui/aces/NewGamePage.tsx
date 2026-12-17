@@ -10,6 +10,7 @@ import { withoutShadowedSampleUnits, withoutShadowedSamples } from "../../rules/
 import { DEFAULT_RULES, difficultyAids, newAcesGame, recordedDecks, shiftSkill } from "../../rules/aces-game";
 import type { AcesRules } from "../../rules/aces-game";
 import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
+import { AUTOROTATION_CHOICES, type Autorotation } from "../../rules/as-play";
 import type { AsForce } from "../../rules/as-force";
 import type { AsUnit } from "../../rules/as-unit";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -119,6 +120,13 @@ export default function NewGamePage() {
   };
 
   const setRule = <K extends keyof AcesRules>(key: K, value: AcesRules[K]) => { setRules({ ...rules, [key]: value }); };
+  /** The rules with the Autorotation house rule set; "off" leaves it out, so a game saved without it stays the plain game. */
+  const withRule = (held: AcesRules, pick: Autorotation | "off" | undefined): AcesRules => {
+    const next = { ...held };
+    if (pick === undefined || pick === "off") delete next.autorotation;
+    else next.autorotation = pick;
+    return next;
+  };
   const ready = player.rows.length > 0 && automated.rows.length > 0;
 
   return (
@@ -263,6 +271,17 @@ export default function NewGamePage() {
             ))}
           </select>
           <p className="bt-hint" id="ng-air-hint">VTOL, WiGE and hover units cannot move in vacuum or trace air. Thin air takes 4&quot; of Move (2&quot; for a tandem rotor), and a VTOL left under 6&quot; cannot take off. High pressure adds 2&quot;.</p>
+        </div>
+        <div className="bt-field">
+          <label htmlFor="ng-autorotation">Autorotation (house rule)</label>
+          <select id="ng-autorotation" value={rules.autorotation ?? "off"} aria-describedby="ng-autorotation-hint" onChange={(e) => { const pick = AUTOROTATION_CHOICES.find((c) => c.id === e.target.value)?.id; setRules(withRule(rules, pick)); }}>
+            {AUTOROTATION_CHOICES.map((choice) => (
+              <option key={choice.id} value={choice.id}>
+                {choice.label}
+              </option>
+            ))}
+          </select>
+          <p className="bt-hint" id="ng-autorotation-hint">A VTOL that loses power autorotates. One knocked to 0&quot; of Move in the air crashes (1 point of damage, immobile); with this rule one that comes down in water ditches and is lost, and the crew of a VTOL shot down rolls 2D6 to walk away (7 on land; 9 after a ditching, 6 with the dunker course). The team&apos;s house rule, off by default.</p>
         </div>
         <div className="bt-field">
           <label htmlFor="ng-withdraw">Forced withdrawal for crippled units</label>

@@ -43,7 +43,24 @@ export interface PlayState {
   escaped: boolean;
   /** The air of the game, copied onto each unit by the table or the Aces game (rules/atmosphere.ts). Absent: standard. */
   atmosphere?: Atmosphere;
+  /**
+   * The team's optional Autorotation house rule (docs/house-rule-autorotation.md), copied onto each unit by the table or the
+   * Aces game: "on", or "dunker" when crews are trained to get out of a ditched, flooded cabin. Absent: the plain game.
+   */
+  autorotation?: Autorotation;
 }
+
+/** The Autorotation house rule in play: on, or on with crews trained in water egress (the dunker course). */
+export type Autorotation = "on" | "dunker";
+
+export const AUTOROTATION_CHOICES: readonly { id: Autorotation | "off"; label: string }[] = [
+  { id: "off", label: "Off (the plain game)" },
+  { id: "on", label: "On" },
+  { id: "dunker", label: "On, crews trained in water egress (dunker)" },
+];
+
+/** The crew's 2D6 roll to walk away from a VTOL lost in a crash: on land, and after a ditching untrained or dunker-trained. */
+export const AS_CREW_ROLL = { land: 7, ditch: 9, ditchTrained: 6 } as const;
 
 export type MoveMode = "standstill" | "ground" | "jump" | "sprint";
 
@@ -323,7 +340,7 @@ export function motiveResult(mode: string, roll: number): MotiveResult {
 // ---- Applying damage and critical hits -----------------------------------------------------------------------------------
 
 /** What a 2D6 roll is for: a critical hit roll or a Motive Systems Damage roll. */
-export type RollKind = "crit" | "motive";
+export type RollKind = "crit" | "motive" | "crew";
 
 /** A source of 2D6 results: the app's dice, or what the player rolled and typed. It is told what each roll is for, in the order they are asked. */
 export type Roll2d6 = (kind?: RollKind) => number;
@@ -437,12 +454,44 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
   const rolls = critRolls(card, points > 0, structureHit, forced);
   for (let i = 0; i < rolls && !s.destroyed; i += 1) critEffect(w, critKind(card.type, w.variant, w.roll("crit")));
   if (follow && isVehicle(card) && points > 0 && !s.destroyed) {
+    const flying = flies(s, card, w.variant);
     const result = motiveResult(card.move[0]?.mode ?? "", w.roll("motive"));
     if (result === "minus") s.moveHits.push("motive-2");
     else if (result === "half") s.moveHits.push("motive-half");
     else if (result === "immobile") s.moveHits.push("immobile");
     if (result !== "none") note(w, `motive-${result}`, "The motive system is damaged.", "p. 51");
+    if (flying && !flies(s, card, w.variant)) crash(w);
   }
+}
+
+/** True for a VTOL card that can still move: on the table's reading, it is in the air (the table tracks no elevation). The air of the game is left out: a VTOL it grounds has landed, not crashed. */
+const flies = (s: PlayState, card: AsCard, variant: PlayVariant): boolean =>
+  card.move[0]?.mode === "v" && (currentMove({ ...s, atmosphere: undefined }, card, variant)[0]?.inches ?? 0) > 0;
+
+/**
+ * An airborne VTOL reduced to 0" of Move by motive damage crashes into the terrain below: 1 point of damage, critical hits rolled
+ * as usual, and it is immobilized (ASCE p. 51). Our reading: every VTOL on the table is airborne. With the Autorotation house rule
+ * it comes down under control, but one that comes down in water ditches, which the players judge, as the table has no map.
+ */
+function crash(w: Work): void {
+  note(w, "vtol-crash", "Reduced to 0\" of Move in the air, the VTOL crashes: 1 point of damage, and it is immobilized.", "p. 51");
+  if (w.s.autorotation !== undefined) {
+    const ditch = w.s.autorotation === "dunker" ? AS_CREW_ROLL.ditchTrained : AS_CREW_ROLL.ditch;
+    w.events.push({ id: "autorotation-ditch", text: `Autorotation (house rule): it comes down under control. If it came down in water, it ditches: the unit is lost, and the crew rolls 2D6 to get out of the flooded cabin, needing ${String(ditch)} or more.`, cite: AUTOROTATION_CITE });
+  }
+  applyDamage(w, 1, false);
+}
+
+const AUTOROTATION_CITE = "Salvage Rights Archive Team house rule: autorotation";
+
+/** With the Autorotation house rule, the crew of a VTOL just destroyed rolls to walk away (docs/house-rule-autorotation.md). */
+function crewRoll(w: Work): void {
+  if (w.s.autorotation === undefined) return;
+  const value = w.roll("crew");
+  const ditch = w.s.autorotation === "dunker" ? AS_CREW_ROLL.ditchTrained : AS_CREW_ROLL.ditch;
+  const land = value >= AS_CREW_ROLL.land ? "the crew walks away" : "the crew does not get out";
+  const water = value >= ditch ? "gets out" : "does not get out";
+  w.events.push({ id: "autorotation-crew", text: `Autorotation (house rule): crew survival roll ${String(value)}. On land it needs ${String(AS_CREW_ROLL.land)}: ${land}. If it came down in water it needs ${String(ditch)}: the crew ${water}.`, cite: AUTOROTATION_CITE });
 }
 
 // ---- The turn: staging and the End Phase ---------------------------------------------------------------------------------
@@ -479,12 +528,15 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
 
   s.stunned = false;
   let external = 0;
+  const flying = flies(state, card, w.variant);
   for (const hit of state.staged) {
     applyDamage(w, hit.damage, true, hit.critCheck === true);
     external += hit.heat ?? 0;
   }
   if (!tracksHeat(card)) {
     if (external > 0 && !s.destroyed) applyDamage(w, external, true);
+    // A VTOL shot down out of the air: with the Autorotation house rule its crew rolls to walk away.
+    if (flying && s.destroyed) crewRoll(w);
     return { state: s, events };
   }
   external = Math.min(external, AS_HEAT.externalCap);

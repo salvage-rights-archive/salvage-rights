@@ -38,7 +38,7 @@ import QuestionView from "./QuestionView";
 import { afterHref, ACES_HOME } from "./routes";
 import { chipOf } from "./UnitsDrawer";
 
-const ROLL_WORDS = { crit: "critical hit roll", motive: "motive systems damage roll" } as const;
+const ROLL_WORDS = { crit: "critical hit roll", motive: "motive systems damage roll", crew: "crew survival roll" } as const;
 
 function RollRow({ game, report, roll, slot, apply }: Pick<PanelProps, "game" | "apply"> & { report: EndUnitReport; roll: EndRoll; slot: number }) {
   const what = roll.kind ? ROLL_WORDS[roll.kind] : "roll";
@@ -63,7 +63,7 @@ function RollRow({ game, report, roll, slot, apply }: Pick<PanelProps, "game" | 
         }}
       />
       {canReroll && (
-        <button type="button" className="bt-button bt-button--secondary" onClick={() => { apply((g) => rerollWithEdge(g, report.id, slot, roll.kind === "motive" ? "motive systems damage" : "critical hit")); }}>
+        <button type="button" className="bt-button bt-button--secondary" onClick={() => { apply((g) => rerollWithEdge(g, report.id, slot, roll.kind === "motive" ? "motive systems damage" : roll.kind === "crew" ? "crew survival" : "critical hit")); }}>
           {`Spend 1 Edge to reroll (${String(edgeLeft(unit))} left)`}
         </button>
       )}
