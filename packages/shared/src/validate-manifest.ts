@@ -124,7 +124,7 @@ function checkEras(eras: unknown, where: string, out: string[]): void {
   checkDuplicates(eras, where, "era id", out);
 }
 
-const DISPATCH_KINDS: readonly string[] = ["patched", "found", "added"];
+const DISPATCH_KINDS: readonly string[] = ["patched", "found", "added", "news"];
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 /** Dig Dispatches: each a dated, kinded line with a title and its why, newest first. */

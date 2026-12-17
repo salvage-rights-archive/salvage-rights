@@ -50,8 +50,8 @@ export interface UnitTypeManifest {
   ready: boolean;
 }
 
-/** What a dispatch reports: a fix and why, something recovered from an archive, or something new to use. */
-export type DispatchKind = "patched" | "found" | "added";
+/** What a dispatch reports: a fix and why, something recovered from an archive, something new to use, or a word from the team. */
+export type DispatchKind = "patched" | "found" | "added" | "news";
 
 /** One line of a family's Dig Dispatches, the news list on its tile. Written by hand, newest first. */
 export interface Dispatch {

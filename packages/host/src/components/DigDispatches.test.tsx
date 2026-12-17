@@ -1,4 +1,4 @@
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import type { Dispatch } from "@salvage-rights/shared";
@@ -43,6 +43,13 @@ describe("Dig Dispatches on a family tile", () => {
     expect(within(box).queryByText("News 11")).toBeNull();
     // Inside the tile's panel, since this tile is not itself a link.
     expect(screen.getByTestId("family-tile").contains(box)).toBe(true);
+  });
+
+  it("shows the older dispatches on a button press", () => {
+    tile(2, NEWS);
+    fireEvent.click(screen.getByRole("button", { name: "Show 2 older" }));
+    expect(within(screen.getByTestId("dig-dispatches")).getAllByRole("listitem")).toHaveLength(12);
+    expect(screen.queryByRole("button", { name: /older/ })).toBeNull();
   });
 
   it("stands under a tile that is one link, never inside it", () => {
