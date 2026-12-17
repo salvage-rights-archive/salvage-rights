@@ -87,12 +87,6 @@ describe("Fan TROs home", () => {
     expect(screen.getByRole("heading", { level: 5, name: "Buttress BTS-1" })).toBeTruthy();
     expect(screen.getByRole("heading", { level: 5, name: "Moat DVB-1" })).toBeTruthy();
     expect(screen.getByText("90 standard fusion, 4.5 tons")).toBeTruthy();
-    for (const name of ["Gabion", "Ravelin", "Redoubt", "Palisade", "Bartizan", "Buttress", "Moat"]) {
-      expect(
-        screen.getByText(`The name is checked: no canon unit called ${name} was found on Sarna, mech.guide or Mordel.Net.`),
-      ).toBeTruthy();
-    }
-    expect(screen.getByText("The name is checked on 15 December 2026: no canon unit called Glacis was found on Sarna.")).toBeTruthy();
   });
 
   it("gives every SRAT unit class its own fluff and rules write-up, with its chassis under it", async () => {

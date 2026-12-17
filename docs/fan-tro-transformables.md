@@ -803,6 +803,14 @@ and the Aces sample roster.
   its old mode; the turn is spent. A jammed Conversion Gear or a destroyed limb, rotor, lift
   assembly, landing frame or shuttle wing locks the current mode until repaired. A unit
   destroyed or crashed before it can change is destroyed.
+- **At the Alpha Strike table:** a unit with `CONV` offers its other modes (the player's saved
+  cards of the same chassis and model in another mode, else the team's sample cards). "Change
+  mode this turn" records it as standing still with no attack and keeps the old card; the End
+  Phase swaps the card. Armor and structure marked off carry over, armor first with any excess
+  on the structure; heat and critical and motive hits carry over. A critical hit in that End
+  Phase fails the change. Where the unit may change (on the ground, a dive boat in water
+  Depth 1+) and a locked mode are left to the players, since the table has no map. Aces and
+  the Classic map board still field each mode as its own unit.
 - **Our custom CONV ability:** `CONV` is our own identifier, not a published Alpha Strike code.
   It is accepted by the card editor and findings with no warning, shown with a short note on
   the play aids page, and is included in `special` and printed SPECIAL lines. The unit page

@@ -7,6 +7,7 @@ import type { AsForce } from "../../rules/as-force";
 import { endTurn, fitTable, isTable, newTable, withAtmosphere } from "../../rules/as-table";
 import { ATMOSPHERES, isAtmosphere } from "../../rules/atmosphere";
 import type { TableState } from "../../rules/as-table";
+import { modeChoices } from "../../rules/as-modes";
 import { newAsUnit, unitTitle } from "../../rules/as-unit";
 import type { AsCard, AsUnit } from "../../rules/as-unit";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -24,7 +25,7 @@ type Loaded =
   | { state: "loading" }
   | { state: "failed" }
   | { state: "missing" }
-  | { state: "ready"; store: Store; force: AsForce; units: (AsUnit | undefined)[]; table: TableState };
+  | { state: "ready"; store: Store; force: AsForce; units: (AsUnit | undefined)[]; roster: AsUnit[]; table: TableState };
 
 export default function AsTablePage() {
   const id = useSearchParams()[0].get("force") ?? "";
@@ -46,7 +47,7 @@ export default function AsTablePage() {
         const cards = units.map((u) => u?.card ?? newAsUnit("x").card);
         const saved = await store.get<unknown>(KEY(id));
         const table = isTable(saved) ? fitTable(saved, cards) : newTable(id, cards);
-        if (live) setLoaded({ state: "ready", store, force: entry.force, units, table });
+        if (live) setLoaded({ state: "ready", store, force: entry.force, units, roster: [...roster.values()], table });
       } catch {
         if (live) setLoaded({ state: "failed" });
       }
@@ -68,7 +69,7 @@ export default function AsTablePage() {
   );
 }
 
-function Table({ store, force, units, table: initial }: { store: Store; force: AsForce; units: (AsUnit | undefined)[]; table: TableState }) {
+function Table({ store, force, units, roster, table: initial }: { store: Store; force: AsForce; units: (AsUnit | undefined)[]; roster: AsUnit[]; table: TableState }) {
   const [table, setTable] = useState(initial);
   const [undo, setUndo] = useState<TableState[]>([]);
   const [problem, setProblem] = useState("");
@@ -167,7 +168,7 @@ function Table({ store, force, units, table: initial }: { store: Store; force: A
         {force.members.map((member, i) => {
           const unit = units[i];
           return unit ? (
-            <AsTableUnit key={i} index={i} unit={unit} member={member} table={table} change={change} />
+            <AsTableUnit key={i} index={i} unit={unit} member={member} table={table} change={change} modes={modeChoices(unit, roster)} />
           ) : (
             <li key={i} className="as-table__unit">
               This unit is no longer in your roster.

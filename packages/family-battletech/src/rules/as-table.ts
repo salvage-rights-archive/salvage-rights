@@ -2,7 +2,7 @@
 // are given in (`Roll2d6`) so the page can roll for the player or take what was typed. The unit rules are in as-play.ts.
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
 import type { CritKind } from "../data/alpha-strike";
-import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, stage, tracksHeat } from "./as-play";
+import { applyEndPhase, critKind, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
 import type { MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
 import { formatDamage } from "./as-unit";
 import type { Atmosphere } from "./atmosphere";
@@ -18,6 +18,19 @@ export interface TableUnit {
   external: number;
   /** It chooses to spike its heat by 1 in this End Phase ('Mechs, ASCE p. 53). */
   deliberate: boolean;
+  /** A transformable unit (CONV) now in another mode: that mode's card and name, in place of the force member's own card. */
+  mode?: TableMode;
+  /** A mode change under way this turn: the unit stays put, makes no attack and uses its old card; the End Phase swaps the card. */
+  changing?: TableMode;
+}
+
+/** One mode of a transformable unit as the table holds it. */
+export interface TableMode {
+  card: AsCard;
+  /** The mode's name, for example "VTOL mode"; empty for the member's own card. */
+  name: string;
+  /** True when this is the force member's own card, so changing to it clears the stored mode. */
+  own?: true;
 }
 
 export interface TableState {
@@ -32,6 +45,8 @@ export interface TableState {
   /** The air the game is played in (rules/atmosphere.ts). Absent: standard. */
   atmosphere?: Atmosphere;
 }
+
+const MODE_CITE = "Salvage Rights Archive Team: Transformable Units, section 10.1";
 
 const fresh = (card: AsCard): TableUnit => ({ play: newPlayState(card), attacked: false, overheat: 0, external: 0, deliberate: false });
 
@@ -58,6 +73,50 @@ export function withAtmosphere(table: TableState, atmosphere: Atmosphere | undef
   else next.atmosphere = air;
   return next;
 }
+
+/** The card a unit plays with now: its current mode's card, or the force member's own. */
+export const cardInPlay = (table: TableState, index: number, own: AsCard): AsCard => table.units[index]?.mode?.card ?? own;
+
+/** The cards every unit plays with now, in the force's order. */
+export const cardsInPlay = (table: TableState, own: readonly AsCard[]): AsCard[] => own.map((card, index) => cardInPlay(table, index, card));
+
+/**
+ * Start a transformable unit's mode change (docs/fan-tro-transformables.md section 10.1): it takes the whole turn, the unit
+ * stands still and makes no attack, and it keeps the old card until the End Phase. Where it may change (on the ground, or in
+ * water Depth 1+ for a dive boat) is for the players to judge; the table has no map.
+ */
+export function startModeChange(table: TableState, index: number, to: TableMode, own: AsCard): TableState {
+  return withUnit(table, index, (u) => ({
+    ...u,
+    changing: to,
+    attacked: false,
+    overheat: 0,
+    play: recordMove(u.play, cardInPlay(table, index, own), "standstill", "asce"),
+  }));
+}
+
+/** Call off a mode change before the End Phase. */
+export const cancelModeChange = (table: TableState, index: number): TableState =>
+  withUnit(table, index, (u) => {
+    const next = { ...u };
+    delete next.changing;
+    return next;
+  });
+
+/**
+ * The new mode's card at the end of a change: armor and structure lost carry over as points marked off (armor first, any
+ * excess on the structure), and heat, critical and motive hits carry over unchanged. A unit left with no structure is
+ * destroyed.
+ */
+export function carryDamage(play: PlayState, from: AsCard, to: AsCard): PlayState {
+  const armorLost = Math.max(0, from.armor - play.armor);
+  const structureLost = Math.max(0, from.structure - play.structure) + Math.max(0, armorLost - to.armor);
+  const armor = Math.max(0, to.armor - armorLost);
+  const structure = Math.max(0, to.structure - structureLost);
+  return { ...play, armor, structure, ...(structure === 0 ? { destroyed: true } : {}) };
+}
+
+const critsTaken = (play: PlayState): number => play.crits.engine + play.crits.fireControl + play.crits.weapon + play.moveHits.length;
 
 /** Whether a stored value is a table state this code can use. */
 export function isTable(v: unknown): v is TableState {
@@ -135,8 +194,9 @@ export function crippleChecks(play: PlayState, card: AsCard): CrippleCheck[] {
 }
 
 /** The End Phase for every unit, then the next turn: staged damage lands, heat is settled, the per-turn answers are cleared. Every roll made is noted. */
-export function endTurn(table: TableState, cards: readonly AsCard[], roll: Roll2d6, spas: readonly (readonly string[])[] = []): TableState {
+export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6, spas: readonly (readonly string[])[] = []): TableState {
   const last: TableState["last"] = [];
+  const cards = cardsInPlay(table, own);
   const units = table.units.map((u, index): TableUnit => {
     const card = cards[index];
     if (!card) return u;
@@ -149,7 +209,20 @@ export function endTurn(table: TableState, cards: readonly AsCard[], roll: Roll2
     const staged = u.external > 0 ? [...u.play.staged, { damage: 0, heat: u.external }] : u.play.staged;
     const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true });
     for (const event of [...noted, ...result.events]) last.push({ index, event });
-    return { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false };
+    const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}) };
+    const to = u.changing;
+    if (!to || result.state.destroyed || result.state.escaped) return kept;
+    // A critical hit taken during the change fails it: the unit stays in its old mode, and the turn is spent.
+    if (critsTaken(result.state) > critsTaken(u.play)) {
+      last.push({ index, event: { id: "mode-failed", text: `The mode change failed: a critical hit during the change leaves it in its old mode.`, cite: MODE_CITE } });
+      return kept;
+    }
+    const play = carryDamage(result.state, card, to.card);
+    last.push({ index, event: { id: "mode-changed", text: `Changed mode: it now plays with its ${to.name || "own"} card, damage carried over.${play.destroyed ? " The damage carried over leaves it no structure: destroyed." : ""}`, cite: MODE_CITE } });
+    const next: TableUnit = { ...kept, play };
+    if (to.own) delete next.mode;
+    else next.mode = to;
+    return next;
   });
   return { ...table, turn: table.turn + 1, units, last };
 }
