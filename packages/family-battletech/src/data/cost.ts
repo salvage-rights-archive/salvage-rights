@@ -588,6 +588,13 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { supercharger: { perRating: 10_000 }, "void-signature-system": 2_000_000 },
   },
   {
+    // The team's fan-made transformable hold items (data/transformable-gear.ts) take the canon prices of what they stand for: the foot infantry bay
+    // (15,000 a ton of the bay) and steerage quarters (5,000) of TechManual pp. 293-294, the same figures as the rows below.
+    cite: { book: TM, page: 293 },
+    checked: "page",
+    prices: { "transformable-bay-infantry-foot": { perWeight: 15_000 }, "transformable-quarters-steerage": 5_000 },
+  },
+  {
     // TechManual pp.292-293 (Industrial Equipment): searchlight (mounted), ejection seat (IndustrialMech), extended fuel tanks, communications
     // equipment, and the cargo bays a 'Mech may carry, each per ton of the item's weight where the table says "per ton".
     cite: { book: TM, page: 292 },

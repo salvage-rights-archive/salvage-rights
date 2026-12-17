@@ -135,12 +135,16 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
   },
   {
     family: "mech", id: "team-redoubt-rdt-1-mech", unitId: "redoubt-rdt-1", mode: "'Mech mode", name: "Redoubt RDT-1", chassis: "Redoubt", model: "RDT-1",
-    tons: 150, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. In 'Mech mode the Sniper may traverse as a turret as the class rule and fire full artillery when standing still. The 34-ton hold is the shuttle's bays, quarters and 4 tons of fuel; the 4 crew include the gunner. 15% conversion equipment: the flight drive (10%) and the conversion gear (5%: wings, landing frame, avionics and 1 ton of fuel).", engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
+    tons: 150, year: 3152, recordSheet: true, sheetNote: "'Mech mode. Shuttle LAM: change mode only on the ground; takes one full turn with no movement and no fire, using the old mode; ends in the new mode in the same hex and facing. Conversion gear hit jams the current mode; a hit during a change fails it. Destroyed landing frame or shuttle wings locks the mode until repaired. In 'Mech mode the Sniper may traverse as a turret as the class rule and fire full artillery when standing still. The 34-ton hold is the shuttle's, item by item: a foot infantry bay (5 tons, one platoon), steerage quarters for the 4 crew (20 tons; the crew include the gunner), 4 tons of fuel for the flight drive in a liquid cargo bay and a 5-ton cargo bay; the troops and cargo ride in either mode. 15% conversion equipment: the flight drive (10%) and the conversion gear (5%: wings, landing frame, avionics and 1 ton of fuel).", engine: 300, gyro: "superheavy", cockpit: "superheavy", heatSinks: 10,
     armor: { HD: 12, CT: { front: 48, rear: 15 }, LT: { front: 40, rear: 12 }, RT: { front: 40, rear: 12 }, LA: 26, RA: 26, LL: 29, RL: 28 },
     mounts: [
       ["sniper-artillery-is", "RT", 1, undefined, undefined, 0], ["medium-laser-is", "LA", 1, undefined, undefined, 4], ["medium-laser-is", "RA", 1, undefined, undefined, 4],
       ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 0], ["ammo-sniper-artillery-is", "LT", 1, undefined, undefined, 1], [GEAR, "CT", 1, undefined, 10, 5],
-      ["cargo-standard-is", "CT", 1, undefined, 12, 6], ["cargo-standard-is", "LT", 1, undefined, 20, 2], ["cargo-standard-is", "RT", 1, undefined, 2, 10],
+      // The shuttle's hold, item by item: four steerage quarters and a foot infantry bay in the left torso; 4 tons of flight fuel in a liquid cargo bay and the 5-ton cargo bay in the center.
+      ["transformable-quarters-steerage-is", "LT", 1, undefined, undefined, 2], ["transformable-quarters-steerage-is", "LT", 1, undefined, undefined, 3],
+      ["transformable-quarters-steerage-is", "LT", 1, undefined, undefined, 4], ["transformable-quarters-steerage-is", "LT", 1, undefined, undefined, 5],
+      ["transformable-bay-infantry-foot-is", "LT", 1, undefined, undefined, 6],
+      ["cargo-liquid-is", "CT", 1, undefined, 4, 6], ["cargo-standard-is", "CT", 1, undefined, 5, 8],
     ],
     jump: 0,
   },

@@ -165,8 +165,10 @@ or Buttress.
   for 4 (20 tons); 18 tons armour (288 points bought, plus 160 free: a Small Craft adds its
   SI of 40 to each of its four facings, TechManual pp. 190-191; 448 points).
 - **'Mech mode:** walk 2, run 3, superheavy chassis with 30 tons of structure; 10 single
-  heat sinks; 18 tons armour (288 points); a 34-ton hold that carries the shuttle's bays
-  (10 tons), quarters (20 tons) and 4 tons of fuel.
+  heat sinks; 18 tons armour (288 points); the shuttle's hold as separate items (34 tons):
+  a foot infantry bay (5 tons) and four steerage quarters (20 tons) in the left torso, and
+  4 tons of flight fuel in a liquid cargo bay and a 5-ton cargo bay in the center torso. Only the 5 tons of cargo
+  space take cargo; the card shows CT5 and IT5 in both modes.
 - **Conversion equipment:** 15 tons (15%: flight drive 10%, gear 5%), center torso in 'Mech mode and landing
   frame in shuttle mode. It carries the wings, landing frame, avionics, fuel pumps and the
   first ton of fuel, as a LAM's gear does.
@@ -592,8 +594,10 @@ of 185 at 35 to 50 tons and 230 at 55 to 60 tons. The same table still stops sho
 - **One build:** The unit is built once, as the superheavy 'Mech, and must weigh exactly
   its mass (section 1.2). The shuttle record is a mode sheet: the same armour tonnage,
   weapons, ammunition, heat sinks, crew and gear, not weighed on its own. The shuttle's
-  bays, quarters and any fuel beyond the gear's free ton are weighed in the build as hold
-  space.
+  bays, quarters and any fuel beyond the gear's free ton are weighed in the build, each as
+  its own item: cargo as the canon cargo item, fuel as canon liquid cargo, and bays and
+  quarters as the team's transformable hold items (a BattleMech may not mount the canon ones), at the canon weight
+  and price.
 - **Structural Integrity:** The shuttle stays a Small Craft, not a fighter. Its SI is the
   build's internal structure read at the Small Craft rate: SI = structure tons x 200 / tons
   for an aerodyne (x 500 for a spheroid), rounded down, within the Small Craft's SI range.

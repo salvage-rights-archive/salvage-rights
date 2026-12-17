@@ -190,7 +190,7 @@ function builderCanOffer(name: string, editionId: string): boolean {
         canBuildMech(editionId, "biped", 150) &&
         superheavyMechOffered(subject(editionId, "biped", 150)) &&
         typesAt({ editionId: DEFAULT_AERO_EDITION, rulesLevel: "fan-made" }).some((row) => row.type === "small-craft") &&
-        hasAll(["sniper-artillery-is", "medium-laser-is", "ammo-sniper-artillery-is", "cargo-standard-is", "conversion-gear-is"], mechEquipment(editionId, "biped", 150))
+        hasAll(["sniper-artillery-is", "medium-laser-is", "ammo-sniper-artillery-is", "cargo-standard-is", "conversion-gear-is", "transformable-bay-infantry-foot-is", "transformable-quarters-steerage-is", "cargo-liquid-is"], mechEquipment(editionId, "biped", 150))
       );
     default:
       return false;

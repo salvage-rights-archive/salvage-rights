@@ -418,7 +418,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Mass", value: "150 tons in both modes" },
         { label: "Build", value: "One build, as the superheavy 'Mech; the shuttle record is its mode sheet" },
         { label: "Shuttle mode", value: "Thrust 3/5; SI 40; 5 tons of fuel; crew 4 (3 to run, 1 gunner); 5-ton troop bay, 5-ton cargo hold, steerage quarters for 4" },
-        { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis (30 tons of structure); 34-ton hold for the shuttle's bays, quarters and fuel" },
+        { label: "'Mech mode", value: "Walk 2, run 3; superheavy chassis (30 tons of structure); carries the shuttle's infantry bay, quarters, 4 tons of fuel and 5-ton cargo bay as separate items" },
         { label: "Conversion equipment", value: "15 tons (15% of mass: flight drive 10%, conversion gear 5%), landing frame in shuttle mode, center torso in 'Mech mode" },
         { label: "Armament", value: "1 Sniper artillery piece in a turret, 2 medium lasers" },
         { label: "Ammunition", value: "2 tons Sniper (20 rounds)" },
@@ -433,7 +433,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         },
         {
           heading: "Capabilities",
-          text: "The Redoubt is built once, as a 150-ton superheavy 'Mech. In shuttle mode it carries a 5-ton infantry bay (one foot platoon), a 5-ton cargo bay, steerage quarters for four and 5 tons of fuel; in 'Mech mode those ride folded in a 34-ton hold, with the first ton of fuel inside the conversion gear. The superheavy chassis's 30 tons of structure are the shuttle's frame, which gives SI 40 at the Small Craft rate; like any Small Craft it adds that SI to each facing's armour. In 'Mech mode it walks 2 and runs 3. Both modes carry 18 tons of standard armour (288 points, 448 in shuttle mode with the SI bonus), two medium lasers and a Sniper artillery piece in a turret with 2 tons of ammunition (20 rounds) in two 1-ton bins. In shuttle mode all weapons fire only into the nose arc. In 'Mech mode the Sniper may traverse as a turret and can fire full artillery when the 'Mech stands still.",
+          text: "The Redoubt is built once, as a 150-ton superheavy 'Mech. In shuttle mode it carries a 5-ton infantry bay (one foot platoon), a 5-ton cargo bay, steerage quarters for four and 5 tons of fuel; in 'Mech mode the build carries each of them as its own item (a 5-ton infantry bay, four 5-ton steerage quarters, 4 tons of fuel in a liquid cargo bay and the 5-ton cargo bay, 34 tons in all), with the first ton of fuel inside the conversion gear. The superheavy chassis's 30 tons of structure are the shuttle's frame, which gives SI 40 at the Small Craft rate; like any Small Craft it adds that SI to each facing's armour. In 'Mech mode it walks 2 and runs 3. Both modes carry 18 tons of standard armour (288 points, 448 in shuttle mode with the SI bonus), two medium lasers and a Sniper artillery piece in a turret with 2 tons of ammunition (20 rounds) in two 1-ton bins. In shuttle mode all weapons fire only into the nose arc. In 'Mech mode the Sniper may traverse as a turret and can fire full artillery when the 'Mech stands still.",
         },
         {
           heading: "Mode change and damage",
