@@ -73,7 +73,7 @@ battletech.de,http://battletech.de/,200,different live site,Redirects to Ulisses
 battletech.at,http://www.battletech.at/,200,under construction,Placeholder page; old content not archived in this pass.
 battletech-tw.at,http://battletech-tw.at/,200,JavaScript-only page,No readable content; not archived in this pass.
 thudgun.com/BTech/Omnis.html,http://www.thudgun.com/BTech/Omnis.html,000,no response,Old Omnis page; not archived in this pass.
-wolvesau.net,http://www.wolvesau.net/,000,no response,Old Armageddon Unlimited site; not archived in this pass.
+wolvesau.net,http://www.wolvesau.net/,000,dead (no response),Old Armageddon Unlimited site; 11 pages archived from Common Crawl CC-MAIN-2018-05.
 mwuniverse.de,http://www.mwuniverse.de/,000,no response,Checked Wayback capture was empty; not archived in this pass.
 mwrealms.com,http://www.mwrealms.com/,403,blocked (Cloudflare),Not archived in this pass.
 mechground.com,http://www.mechground.com/,508,server resource limit,Not archived in this pass.
@@ -96,3 +96,8 @@ www2.ocn.ne.jp/~sibkin/,http://www2.ocn.ne.jp/~sibkin/,000,dead,Japanese Clan si
 www61.tcup.com/6127/,http://www61.tcup.com/6127/studiokrapp.html,000,dead,Japanese BBS page; not archived in this pass.
 www.kineasblogstop.com,http://www.kineasblogstop.com/,000,dead,No Wayback capture found.
 elarbolblanco.com,https://www.elarbolblanco.com/,200,different live site,Now a bookstore; old BattleTech content not archived.
+clanhall.de,http://www.clanhall.de/,000,dead (DNS fail; 2014 parked/for sale),Wayback copies saved.
+so-net.ne.jp Irregulars,http://www003.upp.so-net.ne.jp/Irregulars/,000,dead (DNS fail),Wayback copies saved.
+btkurgan.narod.ru,http://www.btkurgan.narod.ru/,404,dead (HTTP 404),Wayback copy saved.
+avatorss.narod.ru,https://avatorss.narod.ru/,404,dead (HTTP 404),Wayback copies saved.
+olenegorsk.murman.ru/bt/btech.html,https://olenegorsk.murman.ru/bt/btech.html,200,"live, static legacy site","Copyright 2000-2003, updates end 2004; archived 2026-12-17."

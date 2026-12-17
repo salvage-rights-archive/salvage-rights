@@ -1,0 +1,45 @@
+SOURCE: http://www003.upp.so-net.ne.jp/Irregulars/bt_rule.htm
+WAYBACK CAPTURE: 20210126145932
+FILE: pages/irregulars_jp/irregulars_rules_index_20210126.html
+TITLE: BT_rule - BattleTech Rules Index
+
+バトルメック装備一覧
+英語版の公式資料に出てきたメックの武器を纏めたものです（データやルールは載せていません）
+バトルテクノロジー、スターデート、メックフォース、各シナリオ集のものも含んでいます。
+（注：ここの武器のルール・レベル一覧は、バトルテック・マスタールールまでの概念です。“Total Warfare”ではそれらは廃止され、スタンダードやアドヴァンストという括りに変更されています）
+メック装備データ
+メックの武器データ/ルールの紹介です（基本的に、今現在、流通している資料の装備は扱いません）
+メックデータ
+メックのステータスやテクニカル・リードアウトを紹介したものです。
+気圏戦闘機/降下船/航宙艦データ
+気圏戦闘機等のデータを紹介したものです。エアロテック１とエアロテック２形式データで載せてみました。
+エアロテック２
+エアロテック２について書き綴ったものです。プレイしてみて感じたことなど。
+（プレイヤーに指摘されてから気づいた事が多いです。多謝！）
+サポート・ヴィークル作成ルール
+バトルテック拡張ルールブックの“Combat Equipment”に掲載されたサポート・ヴィークルの作成ルールについて書いたものです（現在、この項目は調整中です）
+バトルテックＱ＆Ａ
+バトルテックのルール・世界上の疑問について、メックフォース、公式掲示板にて回答されたものの訳です。
+（回答者は、現バトルテック・ラインディベロッパーのレイ・アラスティア氏、前バトルテック・ラインディベロッパーのブレント・エヴァンス氏、前々バトルテック・ラインディベロッパーのハーバート・ビーアス氏、前々々バトルテック・ラインディベロッパーのランドール・ビルズ氏、その他スタッフの方々です）
+基本的に、バトルテック・マスタールールやエアロテック２、後にはトータル・ウォーフェアに対応したものなので、日本語版ルールには合致しないものがあります。その場合は、参考程度でお願いします……。
+↓レイ・アラスティア氏への質問掲示板（ 使用上の注意 ）（注：現在、ユーザー登録してログインしないと一部の掲示板の閲覧は不可能になっています）
+http://www.classicbattletech.com/w3t/postlist.php?Cat=&Board=ask
+http://www.classicbattletech.org/SMF/index.php?board=9.0
+http://forums.classicbattletech.com/index.php?board=9.0
+http://forums.classicbattletech.com/index.php/board,9.0.html
+http://www.classicbattletech.com/forums/index.php/board,32.0.html
+https://bg.battletech.com/forums/index.php?board=34.0
+↓バトルテック・ルール質問掲示板
+http://forums.classicbattletech.com/index.php/board,75.0.html
+http://www.classicbattletech.com/forums/index.php/board,26.0.html
+https://bg.battletech.com/forums/index.php?board=83.0
+↓バトルテック製品著作者への質問掲示板
+http://www.classicbattletech.com/w3t/postlist.php?Cat=&Board=authors
+http://www.classicbattletech.org/SMF/index.php?board=10.0
+http://forums.classicbattletech.com/index.php?board=10.0
+http://forums.classicbattletech.com/index.php/board,10.0.html
+http://www.classicbattletech.com/forums/index.php/board,27.0.html
+https://bg.battletech.com/forums/index.php?board=41.0
+オリジナル・ユニット
+私的に設計したオリジナル・ユニットを掲載してみました。
+HOME
