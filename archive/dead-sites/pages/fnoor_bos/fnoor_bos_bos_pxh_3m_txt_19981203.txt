@@ -1,0 +1,84 @@
+PXH-3M Phoenix Hawk
+
+Mass: 45 Tons
+Chassis: Earthwerks PXH II Endo Steel
+Power Plant: Hermes 270 XL
+Cruising Speed:  64.8 kph
+Maximum Speed:  97.2 kph
+Jump Jets: Rawlings 45
+   Jump Capacity: 180 meters
+Armor: Durallex Light with CASE
+Armament:
+  2 Diverse Optics Sunbeam Extended Range Large Lasers
+  2 Martell Medium Pulse Lasers
+  1 Lindblad Shotgun Anti-Missile System
+  1 LFN Lindblad Machine Gun
+Manufacturer:  Earthwerks Incorporated
+  Primary Factory:  Keystone
+Communications System:  Neil 6000
+Targeting and Tracking System:  Octagon Tartrac System C
+
+OVERVIEW
+
+  The Phoenix Hawk, one of the most common designs in the Inner Sphere, was
+an early candidate for recovered technology, with new models in production
+at no less than five factories.  The Free Worlds League model, PXH-3M,
+produced by Earthwerks Incorporated at Keystone, takes advantage of the
+lightweight XL engine and Endo Steel internal structure to upgrade its
+weaponry.  Two extended range large lasers replace the single normal range
+large laser, the medium lasers now incorporate pulse technology, and an
+anti missile system replaces on of the two machine guns.  Furthermore,
+Cellular Ammunition Storage Equipment protects the ammunition from internal
+explosions.
+  The PXH-3D model, produced by Achernar Battlemechs on New Avalon, is
+similar to the FWL mech.  It lacks the CASE and the machine gun, replacing
+them with two heat sinks.  It has much better ability to dissipate heat
+because all twelve heat sinks are double strength.
+  Coventry Metal Works produces the PXH-3S model, which has a single
+Thunderbolt-12 Large Pulse Laser in the right arm instead of the extended
+range large laser in each arm.  It also sticks with the regular medium
+lasers.  Lexington Ltd High Grade Ferro-Fibrous Armor improves its protection
+mostly on the arms and legs.  Its main distinction is its Myomer Accelerator
+Signal Circuitry, allowing a burst of speed to surprise an enemy or helping
+the Mech escape when defeat seeems imminent.
+  Finally, Alshain Weapons on Jarett and the Gorton, Kingsley, and Thorpe
+Enterprises plant on Satalice are gearing up to produce the PXH-3K version
+for the Draconis Combine and Free Rasalhague Republic.  This version will
+employ New Samarkand Royal Ferro-Fibrous Armor, but not Endo Steel
+construction.  It will also have twelve double heat sinks.  Eliminating the
+anti-missile system and machine gun precludes the need for CASE.
+
+
+
+Equipment                                      Mass
+Internal Structure:	Endo Steel		2.25
+Engine			270 XL			7.25
+   Walking MP:		6
+   Running MP:		9
+   Jumping MP:		6
+Heat Sinks:		10 (20)			0
+Gyro:						3
+Cockpit:					3
+Armor Factor:					8
+			Internal	Armor
+			Structure	Value
+Head			3		6
+Center Torso		14		23
+Center Torso (rear)			5
+R/L Torso		11		18
+R/L Torso (rear)			4
+R/L Arm			7		10
+R/L Leg			11		15
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER Large Laser		RA		2		5
+ER Large Laser		LA		2		5
+Medium Pulse Laser	RA		1		2
+Medium Pulse Laser	LA		1		2
+Anti Missile System	RA		1		.5
+Ammo (AMS) 24		LT		2		2
+Machine Gun		LA		1		.5
+Ammo (MG) 200		LT		1		1
+CASE			LT		1		.5
+Jump Jets		RT		3		1.5
+Jump Jets		LT		3		1.5

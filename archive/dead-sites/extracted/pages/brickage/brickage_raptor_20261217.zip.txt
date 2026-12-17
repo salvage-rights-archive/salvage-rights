@@ -1,0 +1,115 @@
+SOURCE: http://brickage.com/LEGO_Raptor.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_raptor_20261217.zip
+TITLE: LEGO model: Raptor
+
+ZIP archive with 11 entries:
+  RaptorLowerLeftLeg.dat (1010 bytes)
+  Raptor.dat (1025 bytes)
+  RaptorFoot.dat (1070 bytes)
+  RaptorLeftGun.dat (798 bytes)
+  MechPilot.dat (654 bytes)
+  RaptorLowerRightLeg.dat (1015 bytes)
+  RaptorPelvet.dat (1191 bytes)
+  RaptorRightGun.dat (800 bytes)
+  RaptorTorso.dat (3796 bytes)
+  RaptorUpperLeftLeg.dat (1041 bytes)
+  RaptorUpperRightLeg.dat (1050 bytes)
+
+--- Preview: RaptorLowerLeftLeg.dat ---
+0 Raptor Lower Left Leg
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: RaptorLowerLeftLeg.dat
+0 Author: MLCad
+1 8 0 -8 -20 -1 0 0 0 1 0 0 0 -1 4287.DAT
+1 8 0 -8 -40 1 0 0 0 1 0 0 0 1 4070.DAT
+0 STEP
+1 0 0 2 -54 1 0 0 0 0 -1 0 1 0 3957.DAT
+1 0 0 2 -150 1 0 0 0 0 1 0 -1 0 3062B.DAT
+1 0 0 2 -126 1 0 0 0 0 1 0 -1 0 3062B.DAT
+0 STEP
+1 8 0 -8 -180 -1 0 0 0 1 0 0 0 -1 4070.DAT
+1 8 0 -8 -200 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 8 0 -32 -90 0 0 1 0 1 0 -1 0 0 3895.DAT
+1 0 0 -22 -190 1 0 0 0 1 0 0 0 1 6558.DAT
+0 STEP
+1 8 0 -40 -150 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 7 0 -40 -90 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 8 0 -56 -20 1 0 0 0 1 0 0 0 1 4286.DAT
+0 STEP
+1 8 0 -56 10 0 0 1 0 1 0 -1 0 0 2458.DAT
+1 8 0 -64 -10 0 0 1 0 1 0 -1 0 0 3023.DAT
+1 8 0 -72 -20 1 0 0 0 1 0 0 0 1 3070.DAT
+0 STEP
+1 8 0 -48 -150 0 0 1 0 1 0 -1 0 0 2431.DAT
+1 7 -10 -22 -100 0 -1 0 0 0 1 -1 0 0 3666.DAT
+0 STEP
+1 7 10 -22 -80 0 1 0 0 0 1 1 0 0 3460.DAT
+1 7 10 -22 10 0 1 0 -1 0 0 0 0 1 4073.DAT
+0
+
+
+--- Preview: Raptor.dat ---
+0 Raptor Battlemech
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: Raptor.dat
+0 Author: MLCad
+1 0 44.641 72 2.67949 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 RaptorTorso.dat
+0 STEP
+1 0 -90.2628 16 -63.6603 0.866025 -0.0348783 -0.498782 0 0.997564 -0.0697565 0.5 0.0604109 0.863916 RaptorRightGun.dat
+1 0 100.263 16 46.3397 0.866025 -0.0348783 -0.498782 0 0.997564 -0.0697565 0.5 0.0604109 0.863916 RaptorLeftGun.dat
+0 STEP
+1 0 0 128 30 1 0 0 0 1 0 0 0 1 RaptorPelvet.dat
+0 STEP
+1 0 70 156.177 3.67949 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 RaptorUpperLeftLeg.dat
+1 0 -71 156.177 3.67949 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 RaptorUpperRightLeg.dat
+0 STEP
+1 0 90 175.058 119.249 1 0 0 0 0.34202 -0.939693 0 0.939693 0.34202 RaptorLowerLeftLeg.dat
+1 0 -92 175 119 1 0 0 0 0.34202 -0.939693 0 0.939693 0.34202 RaptorLowerRightLeg.dat
+0 STEP
+1 0 -92 392 13 1 0 0 0 1 0 0 0 1 RaptorFoot.dat
+1 0 89 392 13 1 0 0 0 1 0 0 0 1 RaptorFoot.dat
+0 STEP
+1 0 165 339 28 1 0 0 0 1 0 0 0 1 MechPilot.dat
+0
+
+
+--- Preview: RaptorFoot.dat ---
+0 Raptor Foot + Claw :)
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: RaptorFoot.dat
+0 Author: MLCad
+1 0 0 0 0 0 0 -1 0 1 0 1 0 0 3666.DAT
+1 0 -20 0 0 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 0 20 0 0 0 0 -1 0 1 0 1 0 0 3710.DAT
+0 STEP
+1 0 0 -8 -60 0 0 1 0 1 0 -1 0 0 3023.DAT
+1 8 0 -8 50 1 0 0 0 1 0 0 0 1 3024.DAT
+0 STEP
+1 8 0 -8 20 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 0 -8 -20 1 0 0 0 1 0 0 0 1 3021.DAT
+0 STEP
+1 0 0 -32 -20 0 0 1 0 1 0 -1 0 0 3004.DAT
+1 1 0 -16 30 1 0 0 0 1 0 0 0 1 3070.DAT
+0 STEP
+1 8 -20 -32 -10 1 0 0 0 1 0 0 0 1 3040.DAT
+1 8 20 -32 -10 1 0 0 0 1 0 0 0 1 3040.DAT
+1 8 -20 -32 20 0 0 1 0 1 0 -1 0 0 3004.DAT
+1 8 20 -32 20 0 0 1 0 1 0 -1 0 0 3004.DAT
+0 STEP
+1 0 0 -32 -50 1 0 0 0 1 0 0 0 1 3040.DAT
+1 8 -20 -40 -10 1 0 0 0 1 0 0 0 1 3024.DAT
+1 8 20 -40 -10 1 0 0 0 1 0 0 0 1 3024.DAT
+0 STEP
+1 8 -20 -56 20 0 0 1 0 1 0 -1 0 0 3700.DAT
+1 8 20 -56 20 0 0 1 0 1 0 -1 0 0 3700.DAT
+1 0 0 -56 -10 1 0 0 0 1 0 0 0 1 4286.DAT
+0 STEP
+1 8 -20 -72 10 1 0 0 0 1 0 0 0 1 6091.DAT
+1 8 20 -72 10 1 0 0 0 1 0 0 0 1 6091.DAT
+0
+

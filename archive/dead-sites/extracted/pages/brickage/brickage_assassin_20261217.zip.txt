@@ -1,0 +1,87 @@
+SOURCE: http://brickage.com/LEGO_Assassin.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_assassin_20261217.zip
+TITLE: LEGO model: Assassin
+
+ZIP archive with 11 entries:
+  asn_lrleg.dat (940 bytes)
+  Mechwarrior.dat (912 bytes)
+  asn_foot.dat (571 bytes)
+  asn_hip.dat (809 bytes)
+  asn_larm.dat (1245 bytes)
+  asn_llleg.dat (970 bytes)
+  asn_x.dat (856 bytes)
+  asn_rarm.dat (1008 bytes)
+  asn_torso.dat (5256 bytes)
+  asn_ulleg.dat (1060 bytes)
+  asn_urleg.dat (1100 bytes)
+
+--- Preview: asn_lrleg.dat ---
+0 Assassin lower right leg
+0 ROTATION CENTER -55 -26 30 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 2 -120 0 30 -1 0 0 0 1 0 0 0 -1 2449.DAT
+1 14 -120 48 10 1 0 0 0 1 0 0 0 1 3005.DAT
+1 14 -120 24 10 1 0 0 0 1 0 0 0 1 3005.DAT
+1 14 -120 0 10 1 0 0 0 1 0 0 0 1 3005.DAT
+1 8 -110 48 -10 1 0 0 0 1 0 0 0 1 30136.DAT
+0 STEP
+1 8 -110 24 -10 1 0 0 0 1 0 0 0 1 30136.DAT
+1 2 -100 0 30 -1 0 0 0 1 0 0 0 -1 2449.DAT
+1 8 -100 0 10 0 0 -1 0 1 0 1 0 0 2449.DAT
+1 8 -110 0 -10 1 0 0 0 1 0 0 0 1 30136.DAT
+0 STEP
+1 8 -80 -8 10 0 0 -1 0 1 0 1 0 0 3024.DAT
+1 2 -110 -8 20 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 2 -110 -32 30 -1 0 0 0 1 0 0 0 -1 3039.DAT
+1 2 -120 -32 -10 1 0 0 0 1 0 0 0 1 2357.DAT
+1 8 -100 -32 10 0 0 -1 0 1 0 1 0 0 3040.DAT
+0 STEP
+1 8 -110 -40 10 0 0 -1 0 1 0 1 0 0 3021.DAT
+0 STEP
+1 8 -100 -48 20 0 0 1 0 1 0 -1 0 0 30383.DAT
+1 8 -120 -48 20 0 0 1 0 1 0 -1 0 0 30383.DAT
+1 2 -110 -64 -10 -1 0 0 0 1 0 0 0 -1 4865.DAT
+0
+
+
+--- Preview: Mechwarrior.dat ---
+0 Mechwarrior
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 44.7286 0.45172 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 15 -0.048 -27 -0.013 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 30171.DAT
+1 32 -3.048 -25 5.183 0.866025 0.353553 -0.353553 0 0.707107 0.707107 0.5 -0.612372 0.612372 2447.DAT
+1 19 -0.048 -27 -0.013 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 3626BPSE.DAT
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 973PS0.DAT
+1 14 0 -3 0 1 0 0 0 1 0 0 0 1 2526.DAT
+1 0 0 32 0 1 0 0 0 1 0 0 0 1 970PS5.DAT
+1 14 -15.552 9 0 0.985 -0.17 0 0.17 0.985 0 0 0 1 982.DAT
+1 14 15.552 9 0 0.985 0.17 0 -0.17 0.985 0 0 0 1 981.DAT
+1 28 -23.8634 26.5956 -10.321 0.985 -0.12019 0.12019 0.17 0.696395 -0.696395 0 0.707 0.707 983.DAT
+1 28 23.8634 26.5956 -10.321 0.985 0.12019 -0.12019 -0.17 0.696395 -0.696395 0 0.707 0.707 983.DAT
+1 15 0 44.277 1.18 1 0 0 0 0 1 0 -1 0 971.DAT
+1 15 0 44.277 1.18 1 0 0 0 0 1 0 -1 0 972.DAT
+0
+
+
+--- Preview: asn_foot.dat ---
+0 Assassin Foot
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 -70 24 10 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 8 -10 24 10 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 8 -40 24 -60 -1 0 0 0 1 0 0 0 -1 3023.DAT
+1 8 -40 24 -80 -1 0 0 0 1 0 0 0 -1 3023.DAT
+1 8 -40 24 10 0 0 -1 0 1 0 1 0 0 3795.DAT
+0 STEP
+1 8 -50 0 10 0 0 1 0 1 0 -1 0 0 3039.DAT
+1 8 -30 0 10 0 0 -1 0 1 0 1 0 0 3039.DAT
+1 2 -40 0 -20 1 0 0 0 1 0 0 0 1 30363.DAT
+1 2 -40 0 40 -1 0 0 0 1 0 0 0 -1 3039.DAT
+0 STEP
+1 8 -40 -24 0 1 0 0 0 1 0 0 0 1 3039.DAT
+1 8 -40 -24 30 1 0 0 0 1 0 0 0 1 3003.DAT
+0
+

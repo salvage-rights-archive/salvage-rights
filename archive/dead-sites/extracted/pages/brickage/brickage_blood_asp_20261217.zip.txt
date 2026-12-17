@@ -1,0 +1,165 @@
+SOURCE: http://brickage.com/LEGO_Blood_Asp.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_blood_asp_20261217.zip
+TITLE: LEGO model: Blood Asp
+
+ZIP archive with 23 entries:
+  BloodAspULLeg.dat (2155 bytes)
+  BloodAsp.dat (1473 bytes)
+  BloodAspFoot.dat (1233 bytes)
+  BloodAspHips.dat (2332 bytes)
+  BloodAspLArm.dat (1280 bytes)
+  BloodAspLGun.dat (3162 bytes)
+  BloodAspLLLegPt1.dat (1694 bytes)
+  BloodAspLLLegPt2.dat (1787 bytes)
+  BloodAspLRLegPt1.dat (1697 bytes)
+  BloodAspLRLegPt2.dat (1788 bytes)
+  BloodAspLShoulderGun.dat (3336 bytes)
+  BloodAspLTorso.dat (1066 bytes)
+  BloodAspRArm.dat (1280 bytes)
+  BloodAspRGun.dat (3146 bytes)
+  BloodAspRShoulderGun.dat (3337 bytes)
+  BloodAspRTorso.dat (1067 bytes)
+  BloodAspToe.dat (721 bytes)
+  BloodAspToe1.dat (729 bytes)
+  BloodAspToe2.dat (729 bytes)
+  BloodAspTorso.dat (6340 bytes)
+  32084.dat (14103 bytes)
+  BloodAspURLeg.dat (2200 bytes)
+  ClanMechwarrior.dat (804 bytes)
+
+--- Preview: BloodAspULLeg.dat ---
+0 Blood Asp upper left leg
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 -30 120 0 1 0 0 0 1 0 0 0 1 3747.DAT
+1 8 -30 120 120 -1 0 0 0 1 0 0 0 -1 3747.DAT
+1 8 -30 120 90 1 0 0 0 1 0 0 0 1 3003.DAT
+1 8 -30 120 40 0 0 1 0 1 0 -1 0 0 3002.DAT
+0 STEP
+1 8 -30 96 -40 1 0 0 0 1 0 0 0 1 3660.DAT
+1 8 -30 96 30 0 0 -1 0 1 0 1 0 0 2456.DAT
+1 8 -30 96 110 1 0 0 0 1 0 0 0 1 6232.DAT
+1 8 -30 96 150 1 0 0 0 1 0 0 0 1 6232.DAT
+0 STEP
+1 8 -30 72 -40 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 15 -30 88 30 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 8 -30 72 80 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 -30 72 130 0 0 -1 0 1 0 1 0 0 3001.DAT
+0 STEP
+1 7 -40 64 50 0 0 -1 0 1 0 1 0 0 32000.DAT
+1 8 -20 48 130 0 0 -1 0 1 0 1 0 0 3660.DAT
+1 8 -20 48 160 0 0 -1 0 1 0 1 0 0 3665.DAT
+1 8 -40 48 140 0 0 -1 0 1 0 1 0 0 3622.DAT
+1 8 -30 48 90 1 0 0 0 1 0 0 0 1 3003.DAT
+1 8 -30 48 -20 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 -30 48 -40 1 0 0 0 1 0 0 0 1 3039.DAT
+0 STEP
+1 0 -20 64 50 0 0 -1 0 1 0 1 0 0 32000.DAT
+1 7 -30 80 10 1 0 0 0 1 0 0 0 1 3022.DAT
+1 1 -10 74 40 1 0 0 0 1 0 0 0 1 4274.DAT
+1 1 -10 74 60 1 0 0 0 1 0 0 0 1 4274.DAT
+0 STEP
+1 7 -30 56 40 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 4 -30 48 40 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 4 -30 72 20 -1 0 0 0 1 0 0 0 -1 3023.DAT
+1 28 -30 64 20 -1 0 0 0 1 0 0 0 -1 3023.DAT
+0 STEP
+1 8 -30 24 0 1 0 0 0 1 0 0 0 1 3298.DAT
+1 8 -20 24 120 -1 0 0 0 1 0 0 0 -1 4161.DAT
+1 8 -30 40 100 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 -30 32 100 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 -40 40 50 0 0 1 0 1 0 -1 0 0 3710.DAT
+1 8 -40 32 50 0 0 1 0 1 0 -1 0 0 3710.DAT
+1 7 14 84 50 0 -1 0 1 0 0 0 0 1 3001.DAT
+0 STEP
+1 8 -20 24 50 0 0 -1 0 1 0 1 0 0 30414.DAT
+1 19 -30 24 100 1 0 0 0 1 0 0 0 1 2412A.DAT
+1 19 -40 24 70 0 0 -1 0 1 0 1 0 0 2412A.DAT
+1 19 -40 24 30 0 0 -1 0 1 0 1 0 0 2412A.DAT
+0 STEP
+1 8 -20 16 50 0 0 -1 0 1 0 1 0 0 2431.DAT
+1 19 14 84 30 0 -1 0 1 0 0 0 0 1 32084.dat
+1 19 22 54 70 0 -1 0 0 0 -1 1 0 0 2431.DAT
+1 19 22 94 70 0 -1 0 0 0 -1 1 0 0 2431.DAT
+1 19 22 114 70 0 -1 0 0 0 -1 1 0 0 2431.DAT
+1 19 22 74 50 0 -1 0 0 0 -1 1 0 0 6636.DAT
+1 19 22 94 10 0 -1 0 0 0 -1 1 0 0 2412B.DAT
+0
+
+
+--- Preview: BloodAsp.dat ---
+0 Blood Asp Omnimech
+0 Author: Burkhard Schloemer with MLCad
+0 WRITE note: this is a beta-version.
+0 WRITE A physical model will require adjustments for balance
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 7 10 248 90 1 0 0 0 1 0 0 0 1 BloodAspHips.dat
+0 STEP
+1 7 118 190 170 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 BloodAspULLeg.dat
+1 7 -98 190 171 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 BloodAspURLeg.dat
+0 STEP
+1 7 188 482 189 1 0 0 0 0.5 -0.866025 0 0.866025 0.5 BloodAspLLLegPt1.dat
+1 7 -148 482 189 1 0 0 0 0.5 -0.866025 0 0.866025 0.5 BloodAspLRLegPt1.dat
+0 STEP
+1 7 188 354 251 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 BloodAspLLLegPt2.dat
+1 7 -148 354 251 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 BloodAspLRLegPt2.dat
+0 STEP
+1 7 198 575 181 1 0 0 0 1 0 0 0 1 BloodAspFoot.dat
+1 7 -138 575 181 1 0 0 0 1 0 0 0 1 BloodAspFoot.dat
+0 STEP
+1 7 -10 -32 0 1 0 0 0 1 0 0 0 1 BloodAspTorso.dat
+0 STEP
+1 7 -18 107 140 0 -1 0 0 0 -1 1 0 0 BloodAspLTorso.dat
+1 7 -13 107 200 0 1 0 0 0 -1 -1 0 0 BloodAspRTorso.dat
+0 STEP
+1 7 217 62 160 0.707107 -0.707107 0 0.707107 0.707107 0 0 0 1 BloodAspLArm.dat
+1 7 -261 62 180 -0.707107 0.707107 0 0.707107 0.707107 0 0 0 -1 BloodAspRArm.dat
+0 STEP
+1 7 279 252 -10 1 0 0 0 1 0 0 0 1 BloodAspLGun.dat
+1 7 -323 252 -10 1 0 0 0 1 0 0 0 1 BloodAspRGun.dat
+0 STEP
+1 7 106 -107 30 1 0 0 0 1 0 0 0 1 BloodAspLShoulderGun.dat
+1 7 -127 -108 30 1 0 0 0 1 0 0 0 1 BloodAspRShoulderGun.dat
+0
+
+
+--- Preview: BloodAspFoot.dat ---
+0 Blood Asp foot
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -50 8 0 0 0 -1 0 1 0 1 0 0 2445.DAT
+1 4 -50 8 130 -1 0 0 0 1 0 0 0 -1 3023.DAT
+0 STEP
+1 4 -50 0 120 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 -50 0 40 0 0 -1 0 1 0 1 0 0 3795.DAT
+0 STEP
+1 4 -50 -24 70 -1 0 0 0 1 0 0 0 -1 30363.DAT
+1 4 -60 -24 50 0 0 1 0 1 0 -1 0 0 6541.DAT
+1 4 -40 -24 50 0 0 1 0 1 0 -1 0 0 6541.DAT
+1 7 -50 -8 0 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 7 -50 -16 0 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 7 -50 -40 -1 1 0 0 0 1 0 0 0 1 6222.DAT
+1 8 -30 -14 50 0 1 0 -1 0 0 0 0 1 4073.DAT
+1 8 -70 -14 50 0 -1 0 -1 0 0 0 0 -1 4073.DAT
+1 7 -50 -48 60 1 0 0 0 1 0 0 0 1 3300.DAT
+0 STEP
+1 0 -50 -46 50 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 314.DAT
+1 0 -50 -46 50 1 0 0 0 1 0 0 0 1 3149.DAT
+1 7 -80 -48 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 7 -20 -48 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+0 STEP
+1 7 -20 -72 0 0 0 -1 0 1 0 1 0 0 3048.DAT
+1 7 -80 -72 0 0 0 1 0 1 0 -1 0 0 3048.DAT
+0 STEP
+1 7 0 0 -100 1 0 0 0 1 0 0 0 1 BloodAspToe.dat
+0 STEP
+1 7 -91 0 -104 0.707107 0 0.707107 0 1 0 -0.707107 0 0.707107 BloodAspToe1.dat
+0 STEP
+1 7 62 0 -33 0.707107 0 -0.707107 0 1 0 0.707107 0 0.707107 BloodAspToe2.dat
+0
+

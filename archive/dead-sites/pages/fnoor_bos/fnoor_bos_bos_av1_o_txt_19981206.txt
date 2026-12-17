@@ -1,0 +1,139 @@
+AV1-0 Avatar
+
+Mass:  70 Tons
+Chassis:  Standard
+Power Plant:  280 XL
+Cruising Speed:  43 kph
+Maximum Speed:   65 kph
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Standard with CASE
+Armament:
+  2 Medium Lasers
+  34 tons of pod space available
+Manufacturer:  Luthien Armor Works
+  Primary Factory:  Luthien
+Communications System:  Unknown
+Targeting and Tracking System:  Unknown
+
+OVERVIEW
+  The Combine victory on Luthien in December of 3051 also won the DCMS
+numerous damaged Clan Omnimechs, many of which ended up at the Luthien Armor
+Works for technical evaluation.  The DCMS also elected to field some of the
+captured Clan 'Mechs, but soon discovered that units composed of Clan
+Omnimechs were excessively prone to problems and breakdowns because the DCMS
+lacked the technological expertise to maintain the complex Clan machines.
+Within two or three months, most DCMS units equipped with captured OmniMechs
+reported at least 50 percent of their 'Mechs unavailable for combat because
+of equipment failures.
+  The DCMS turned to Luthien Armor Works for a solution.  The engineering
+team chose to rebuild the captured Clan 'Mechs using only those components
+that the DCMS could maintain and selected several captured Vultures for the
+first attempt.  The engineers kept the Vulture's leg design, but replaced
+the engine.  That change required them to redesign the 'Mechs uppoer torso
+to fit the bulkier Inner Sphere engine.  The designers also reworked other
+components, and eventually christined their new 'Mech the Avatar.
+
+
+
+CAPABILITIES
+  The Avatar fills the traditional role played by heavy 'Mechs in the
+Combine's new Omnimech force.  Though slightly slower than its likely clan
+opponents, it is better armored and its weapons bays are 25 percent bigger.
+Though the Inner Sphere weapons it carries are less capable than their Clan
+counterparts, the Avatar still has a slight firepower advantage over most
+Clan heavy 'Mechs.
+  The Avatar has two fixed medium lasers, an unusual configuration.  The
+fire-control systems of the weapons pods in the first prototypes were prone
+to short out at inopportune times, and so the designers elected to give the
+'Mech a set of hardwired lasers that the pilot could use in self-defense if
+the weapons pod shorted out in combat.  The fire-control glitch was resolved
+in the production models, but the fixed lasers were never removed.
+
+DEPLOYMENT
+  The Avatar is currently being deployed in DCMS heavy 'Mech lances along
+the Clan border, and has also appeared in limited numbers with Com Star and
+Lyran Alliance forces.
+
+Equipment                                      Mass
+Internal Structure:                             7
+Engine                      280XL               8
+   Walking MP:               4
+   Running MP:               6
+   Jumping MP:               0
+Heat Sinks:                10[20]               0
+Gyro:                                           3
+Cockpit:                                        3
+Armor Factor:               192                 12
+                          Internal         Armor
+                          Structure        Value
+Head                         3               9
+Center Torso                 22              30
+Center Torso (rear)                          9
+R/L Torso                    15              22
+R/L Torso (rear)                             8
+R/L Arm                      11              16
+R/L Leg                      15              26
+
+Weight and Space Allocation
+Location        Fixed              Spaces Remaining
+Head            none               1
+Center Torso    2 Medium lasers    0
+Right Torso     3 Engine           8
+                CASE
+Left Torso      3 Engine           8
+                CASE
+Right Arm       None               8
+Left Arm        None               8
+Right Leg       None               2
+Left Leg        None               2
+
+
+Weapons & Ammo          Location     Critical      Tonnage
+
+Primary Weapons Configuration
+2 Medium Pulse Lasers   LA            2              4
+LB 10-X AC              RA            6              11
+Ammo (LB 10-X) 20       RT            2              2
+LRM 10                  LT            2              5
+Artemis IV FCS          LT            1              1
+Ammo (LRM) 36           LT            3              3
+Machine Gun             LT            1              .5
+Machine Gun             RT            1              .5
+Ammo (MG) 200           RT            1              1
+LRM 10                  RT            2              5
+Artemis IV FCS          RT            1              1
+
+Alternate Configuration A
+ER Large Laser          LA            2              5
+AC/20                   RA            10             14
+Ammo (AC) 15            RT            3              3
+SRM 6                   RT            2              3
+SRM 6                   LT            2              3
+Ammo (SRM) 30           LT            2              2
+2 Jump Jets             RL            2              2
+2 Jump Jets             LL            2              2
+
+Alternate Configuration B
+LRM 15                  RA            3              7
+Artemis IV FCS          RA            1              1
+LRM 15                  LA            3              7
+Artemis IV FCS          LA            1              1
+LRM 10                  LT            2              5
+Artemis IV FCS          LT            1              1
+Ammo (LRM 10) 12        LT            1              1
+Ammo (LRM 15) 16        LT            2              2
+LRM 10                  RT            2              5
+Artemis IV FCS          RT            1              1
+Ammo (LRM 10) 12        RT            1              1
+Ammo (LRM 15) 16        RT            2              2
+
+Alternate Configuration C
+PPC                     LA            3              7
+Ultra AC/5              RA            5              9
+Ammo (AC) 20            RA            1              1
+C3 Computer             LT            5              5
+LRM 10                  LT            2              5
+LRM 10                  RT            2              5
+Ammo (LRM) 24           RT            2              2
+

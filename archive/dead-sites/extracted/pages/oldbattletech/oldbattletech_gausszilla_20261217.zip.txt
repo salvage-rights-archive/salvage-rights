@@ -1,0 +1,94 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/gausszilla.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_gausszilla_20261217.zip
+TITLE: Gausszilla
+
+ZIP archive with 2 entries:
+  Gausszilla.txt (2886 bytes)
+  Gausszilla.hmp (963 bytes)
+
+--- Preview: Gausszilla.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Gausszilla 
+Tech:          Clan / 3050
+Config:        Biped BattleMech
+Rules:         Level 2, Custom design
+
+Mass:          100 tons
+Chassis:       Endo Steel
+Power Plant:   200 Fusion
+Walking Speed: 21.6 km/h
+Maximum Speed: 32.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      
+  5 Gauss Rifles
+  1 ER Medium Laser
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+==Overview:==
+Design by Bryan Nystul
+Umsetzung auf HeavyMetal Pro: Arbeitskreis Technik und Design der Mechforce
+Germany e. V.
+
+
+WICHTIG:
+KEIN offizielles Design.
+
+
+--------------------------------------------------------
+Type/Model:    Gausszilla 
+Mass:          100 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  152 pts Endo Steel            7      5.00
+ (Endo Steel Loc: 6 LT, 1 CT)
+Engine:        200                  6      8.50
+   Walking MP:   2
+   Running MP:   3
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               4       .00
+ (Heat Sink Loc: 1 LA, 1 RA)
+Gyro:                                        4      2.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA    R: Sh+UA             12       .00
+Armor Factor:  184 pts Standard              0     11.50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             31         27      
+   Center Torso (Rear):                  8      
+   L/R Side Torso:           21      20/20      
+   L/R Side Torso (Rear):              6/6      
+   L/R Arm:                  17      18/18      
+   L/R Leg:                  21      26/26      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Gauss Rifle            RA      1   72     15     21.00
+  (Ammo Locations: 2 LA, 2 RA, 1 CT, 2 LL, 2 RL)
+1 Gauss Rifle            LA      1           6     12.00
+2 Gauss Rifles           RT      2          12     24.00
+1 Gauss Rifle            LT      1           6     12.00
+1 ER Medium Laser        HD      5           1      1.00
+--------------------------------------------------------
+TOTALS:                         10          78    100.00
+Crits & Tons Left:                           0       .00
+
+Calculated Factors:
+Total Cost:        9'936'666 C-Bills
+Battle Value:      2'313
+Cost per BV:       4'296.01
+Weapon Value:      3'068 / 3'068 (Ratio = 1.33 / 1.33)
+Damage Factors:    SRDmg = 60;  MRDmg = 58;  LRDmg = 35
+BattleForce2:      MP: 2,  Armor/Structure: 5/8
+                   Damage PB/M/L: 8/8/8,  Overheat: 0
+                   Class: MA;  Point Value: 23
+
+

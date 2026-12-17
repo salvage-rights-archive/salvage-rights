@@ -1,0 +1,103 @@
+SOURCE: http://brickage.com/LEGO_Salamander.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_salamander_20261217.zip
+TITLE: LEGO model: Salamander
+
+ZIP archive with 24 entries:
+  SalamanderLShoulder.dat (987 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  41769.dat (23341 bytes)
+  41770.dat (22031 bytes)
+  41855.dat (649 bytes)
+  41883.dat (33829 bytes)
+  SalamanderLowerLeg.dat (1272 bytes)
+  SalamanderUpperArm.dat (299 bytes)
+  x462.dat (1439 bytes)
+  ComGuardDriver.dat (787 bytes)
+  Salamander.dat (1106 bytes)
+  SalamanderFoot.dat (1122 bytes)
+  SalamanderHips.dat (1247 bytes)
+  SalamanderLLArm.dat (1895 bytes)
+  SalamanderLRArm.dat (2769 bytes)
+  Readme!.txt (306 bytes)
+  SalamanderRShoulder.dat (704 bytes)
+  SalamanderTorso.dat (13087 bytes)
+  SalamanderULLeg.dat (2046 bytes)
+  SalamanderURLeg.dat (2054 bytes)
+  41855s01.dat (7228 bytes)
+  x462s01.dat (21030 bytes)
+  41748s01.dat (17266 bytes)
+
+--- Preview: SalamanderLShoulder.dat ---
+0 Salamander left shoulder
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 8 0 0 30 1 0 0 0 1 0 0 0 1 3403.DAT
+1 8 0 0 30 0.866025 0 0.5 0 1 0 -0.5 0 0.866025 3404.DAT
+0 STEP
+1 8 29.641 -8 1.34 0.866025 0 0.5 0 1 0 -0.5 0 0.866025 30383.DAT
+1 8 39.641 -8 18.66 0.866025 0 0.5 0 1 0 -0.5 0 0.866025 30383.DAT
+1 8 -30.981 -8 36.339 0.866025 0 0.5 0 1 0 -0.5 0 0.866025 4073.DAT
+1 8 -20.981 -8 53.661 0.866025 0 0.5 0 1 0 -0.5 0 0.866025 4073.DAT
+1 8 23.661 -8 50.981 -0.5 0 0.866025 0 1 0 -0.866025 0 -0.5 4073.DAT
+1 8 6.339 -8 60.981 -0.5 0 0.866025 0 1 0 -0.866025 0 -0.5 4073.DAT
+1 8 -23.661 -8 9.019 -0.5 0 0.866025 0 1 0 -0.866025 0 -0.5 4073.DAT
+1 8 -6.339 -8 -0.981 -0.5 0 0.866025 0 1 0 -0.866025 0 -0.5 4073.DAT
+0 STEP
+1 8 0 -8 30 0.866025 0 0.5 0 1 0 -0.5 0 0.866025 30208.DAT
+0 STEP
+1 7 78.199 -38.852 -26.695 0.836516 0.224144 0.5 -0.258819 0.965926 0 -0.482963 -0.12941 0.866025 SalamanderUpperArm.dat
+0
+
+
+--- Preview: 41747.dat ---
+0 Wedge  2 x  6 Double Right
+0 Name: 41747.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 -10 0 -20 -30 20 -20 -30 20 20 -10 0 20
+3 16 -10 0 -20 -30 20 -20 -25 20 -40
+3 16 -10 2 -40 -25 20 -40 -20 20 -60
+3 16 -10 6 -60 -20 20 -60 -15 20 -80
+3 16 -10 12 -80 -15 20 -80 -10 20 -100
+3 16 -10 0 -20 -10 2 -40 -25 20 -40
+3 16 -10 2 -40 -10 6 -60 -20 20 -60
+3 16 -10 6 -60 -10 12 -80 -15 20 -80
+4 16 10 0 -20 10 2 -40 -10 2 -40 -10 0 -20
+4 16 10 2 -40 10 6 -60 -10 6 -60 -10 2 -40
+4 16 10 6 -60 10 12 -80 -10 12 -80 -10 6 -60
+4 16 10 12 -80 10 20 -100 -10 20 -100 -10 12 -80
+0 end of file
+0
+
+
+--- Preview: 41748.dat ---
+0 Wedge  2 x  6 Double Left
+0 Name: 41748.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 10 0 -20 30 20 -20 30 20 20 10 0 20
+3 16 10 0 -20 30 20 -20 25 20 -40
+3 16 10 2 -40 25 20 -40 20 20 -60
+3 16 10 6 -60 20 20 -60 15 20 -80
+3 16 10 12 -80 15 20 -80 10 20 -100
+3 16 10 0 -20 10 2 -40 25 20 -40
+3 16 10 2 -40 10 6 -60 20 20 -60
+3 16 10 6 -60 10 12 -80 15 20 -80
+4 16 -10 0 -20 -10 2 -40 10 2 -40 10 0 -20
+4 16 -10 2 -40 -10 6 -60 10 6 -60 10 2 -40
+4 16 -10 6 -60 -10 12 -80 10 12 -80 10 6 -60
+4 16 -10 12 -80 -10 20 -100 10 20 -100 10 12 -80
+0 end of file
+0
+

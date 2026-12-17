@@ -1,0 +1,109 @@
+SOURCE: http://brickage.com/LEGO_Nexus.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_nexus_20261217.zip
+TITLE: LEGO model: Nexus
+
+ZIP archive with 13 entries:
+  NexusRArm.dat (1248 bytes)
+  NexusFoot.dat (719 bytes)
+  NexusHead.dat (776 bytes)
+  NexusLArm.dat (936 bytes)
+  NexusLLLeg.dat (844 bytes)
+  NexusLRLeg.dat (845 bytes)
+  NexusMedLaser.dat (422 bytes)
+  Nexus.dat (947 bytes)
+  NexusPelvis.dat (423 bytes)
+  ComGuardDriver.dat (594 bytes)
+  NexusTorso.dat (2138 bytes)
+  NexusULLeg.dat (805 bytes)
+  NexusURLeg.dat (807 bytes)
+
+--- Preview: NexusRArm.dat ---
+0 Nexus right arm
+0 Name: NexusRArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 15 0 0 10 -1 0 0 0 1 0 0 0 -1 2654.DAT
+0 STEP
+1 15 0 -24 10 -1 0 0 0 1 0 0 0 -1 4871.DAT
+1 15 0 -16 10 0 0 1 0 1 0 -1 0 0 3956.DAT
+0 STEP
+1 15 0 -32 40 -1 0 0 0 1 0 0 0 -1 3023.DAT
+1 15 0 -32 -20 -1 0 0 0 1 0 0 0 -1 3023.DAT
+1 0 10 -24 0 0 0 -1 0 1 0 1 0 0 4081.DAT
+1 0 10 -24 20 0 0 -1 0 1 0 1 0 0 4081.DAT
+0 STEP
+1 7 0 -32 10 -1 0 0 0 1 0 0 0 -1 3022.DAT
+1 7 0 -40 10 -1 0 0 0 1 0 0 0 -1 3022.DAT
+1 0 10 -48 20 0 0 -1 0 1 0 1 0 0 4081.DAT
+1 0 10 -48 0 0 0 -1 0 1 0 1 0 0 4081.DAT
+1 0 30 -46 -28 1 0 0 0 0 -1 0 1 0 4589.DAT
+1 0 30 -46 32 1 0 0 0 0 1 0 -1 0 4073.DAT
+0 STEP
+1 15 10 -64 20 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 15 -10 -64 20 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 15 -10 -64 0 1 0 0 0 1 0 0 0 1 6091.DAT
+1 15 10 -64 0 1 0 0 0 1 0 0 0 1 6091.DAT
+0 STEP
+1 0 30 -22 -28 1 0 0 0 0 -1 0 1 0 4589.DAT
+1 0 30 -22 32 1 0 0 0 0 1 0 -1 0 4073.DAT
+1 15 0 -64 10 -1 0 0 0 1 0 0 0 -1 3680.DAT
+1 7 0 -64 10 -1 0 0 0 1 0 0 0 -1 3679.DAT
+0 STEP
+1 7 0 -72 10 -1 0 0 0 1 0 0 0 -1 4032.DAT
+1 7 0 -80 10 -1 0 0 0 1 0 0 0 -1 4032.DAT
+0 STEP
+1 15 0 -104 20 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 15 0 -112 0 1 0 0 0 1 0 0 0 1 2432.DAT
+0
+
+
+--- Preview: NexusFoot.dat ---
+0 Nexus foot
+0 Name: NexusFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 8 0 16 40 0 0 -1 0 1 0 1 0 0 3034.DAT
+1 15 0 -8 110 -1 0 0 0 1 0 0 0 -1 3937.DAT
+1 8 0 -5 117 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 3938.DAT
+0 STEP
+1 15 0 -8 30 1 0 0 0 1 0 0 0 1 30363.DAT
+1 15 20 -8 70 1 0 0 0 1 0 0 0 1 6565.DAT
+1 15 -20 -8 70 1 0 0 0 1 0 0 0 1 6564.DAT
+0 STEP
+1 7 0 -16 40 1 0 0 0 1 0 0 0 1 4859.DAT
+1 8 0 -16 70 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 0 -10 123 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 3794.DAT
+0 STEP
+1 8 0 -27 140 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 3062B.DAT
+1 7 0 -40 30 1 0 0 0 1 0 0 0 1 3048.DAT
+1 15 0 -32 90 -1 0 0 0 1 0 0 0 -1 3048.DAT
+0
+
+
+--- Preview: NexusHead.dat ---
+0 Nexus Head
+0 Name: NexusHead.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 15 10 -8 50 0 0 -1 0 1 0 1 0 0 3676.DAT
+1 15 -10 -8 50 -1 0 0 0 1 0 0 0 -1 3676.DAT
+1 15 0 -8 30 1 0 0 0 1 0 0 0 1 4855.DAT
+1 4 0 0 30 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 1 0 -8 20 1 0 0 0 1 0 0 0 1 3022.DAT
+1 15 -10 -32 70 0 0 1 0 1 0 -1 0 0 3040.DAT
+1 15 10 -32 70 0 0 -1 0 1 0 1 0 0 3040.DAT
+0 STEP
+1 15 0 -16 30 0 0 -1 0 1 0 1 0 0 3021.DAT
+1 15 0 -24 40 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 8 10 -32 50 0 0 -1 0 1 0 1 0 0 4081.DAT
+1 8 -10 -32 50 0 0 1 0 1 0 -1 0 0 4081.DAT
+1 15 30 -16 50 1 0 0 0 1 0 0 0 1 3070.DAT
+1 15 -30 -16 50 1 0 0 0 1 0 0 0 1 3070.DAT
+0 STEP
+1 15 0 -56 60 0 0 1 0 1 0 -1 0 0 3300.DAT
+1 15 0 -32 30 1 0 0 0 1 0 0 0 1 6069.DAT
+0
+

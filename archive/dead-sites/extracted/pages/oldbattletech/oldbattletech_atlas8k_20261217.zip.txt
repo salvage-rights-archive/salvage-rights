@@ -1,0 +1,8 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/atlas8k.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_atlas8k_20261217.zip
+TITLE: Atlas-8K
+
+ZIP archive with 2 entries:
+  atlas_8k.dbm (3396 bytes)
+  Atlas-AS8K.doc (69120 bytes)

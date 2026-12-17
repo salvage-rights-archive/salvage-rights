@@ -1,0 +1,11 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/tp345mechs.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_tp345mechs_20261217.zip
+TITLE: Terra Post Mechs 1
+
+ZIP archive with 5 entries:
+  WVR-9S Wolverine.dbm (3164 bytes)
+  AV1-OK Avatar.dbm (3235 bytes)
+  ENF-4X Enforcer.dbm (3516 bytes)
+  JM7-D Jagermech.dbm (3187 bytes)
+  MOS-1Q Mosquito.dbm (3214 bytes)

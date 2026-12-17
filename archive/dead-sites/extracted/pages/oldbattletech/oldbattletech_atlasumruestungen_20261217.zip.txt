@@ -1,0 +1,17 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/atlasumruestungen.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_atlasumruestungen_20261217.zip
+TITLE: Atlas-Pack
+
+ZIP archive with 11 entries:
+  AS-7AAtlas.dbm (4398 bytes)
+  AS-7BAtlas.dbm (4456 bytes)
+  AS-7CAtlas.dbm (4456 bytes)
+  AS-7EAtlas.dbm (4464 bytes)
+  AS-7FAtlas.dbm (3940 bytes)
+  AS-7GAtlas.dbm (4333 bytes)
+  AS-7HAtlas.dbm (4133 bytes)
+  AS-7SAtlas.dbm (4017 bytes)
+  AS-8AAtlas.dbm (4208 bytes)
+  AS-8OMAtlas.dbm (16601 bytes)
+  AS-9AAtlas.dbm (4242 bytes)

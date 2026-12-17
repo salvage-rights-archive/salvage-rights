@@ -1,0 +1,124 @@
+SOURCE: http://members.aol.com/fnoor/BOS/ndk-1k.txt
+WAYBACK CAPTURE: 19981206032033
+FILE: pages/fnoor_bos/fnoor_bos_bos_ndk_1k_txt_19981206.txt
+TITLE: Custom BattleTech design stat file: NDK_1K_TXT
+
+NDK-1K No Dachi
+
+Mass:  70 tons
+Chassis:  Foundation CMRFa7
+Power Plant:  Magna 350 XL
+Cruising Speed:  54 kph
+Maximum Speed:  97 kph
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Starshield A
+Armament:
+  1 Lord's Light 2 Extended-Range Particle Beam Weapon
+  2 Shigunga Medium Range Missile 20-Racks
+  1 Guided Technologies SRM-2
+  1 Telos-4 SRM-4
+  1 Diverse Optics Type 20 Medium Laser
+Manufacturer:  Cosby BattleMech Research Firm
+  Primary Factory:  Vega
+Communications System:  Garret T11-A
+Targeting and Tracking System:  Garret D5j
+
+OVERVIEW
+  The Federated Commonwealth's success with the Hatchetman, and later with
+the Axman, sparked an interest among Draconis Combine BattleMech manufacturers
+in creating a similar close-combat unit.  Attempts to copy the Hatchetman
+design met with failure at every turn, however; security surrounding the
+development of that 'Mech was simply too tight.
+  Abandoning the idea of stealing the Hatchetman, Combine 'Mech manufacturers
+began to create their own hatchet-wielding 'Mech designs.  To their surprise,
+however, prototype hatchet 'Mechs met with a lukewarm reaction among
+Combine test pilots.  The problem seemed to be psychological;  the ideal of
+the samurai was so firmly ingrained in the minds of modern MechWarriors that
+they considered wielding an axe barbaric.  Designers then replaced the bulky
+hatchet with an elegant katana sword, which proved far more succesful.  Early
+Battlemech swords were so fragile, however, that they tended to break on
+their first impact with a target.  Modern construction methods eventually
+solved this problem, but the 'Mech designers needed a good test case.
+  They found one in the Eleventh Legion of Vega, which was arranging the
+manufacture of BattleMechs with its long time business partners, the Cosby
+Myomer Research Firm.  The resulting 'Mech, named the No-Dachi after the
+japanese long sword, turned out to be a literal "cutting-edge" machine
+created with advanced components from across the Draconis Combine.
+
+
+CAPABILITIES
+  The Cosby Myomer Research Firm had been working on perfecting triple-strength
+myomer for more than five years by the time the Eleventh Legion of Vega approached
+them with a proposal to begin BattleMech production.  On the verge of a
+breakthrough in myomer production by the time the DCMS perfected the
+technology that made a 'Mech-mounted sword -- both technologies important
+to effective close-quarters 'Mech combat -- Crosby scientists stepped up
+their schedule and managed to complete their work in time for the improved
+myomer to be included in the assembly of the No-Dachi.
+  Triple-strength myomer and a seven-meter-long katana make the No-Dachi a
+dangerous close-combat fighter.  Its array of short-range weapons and
+exceptional speed for a heavy 'Mech reinforce this role.  The primary
+source of the No-Dachis firepower is a pair of shoulder-mounted medium-range
+missile racks.  These newly developed weapons launch large salvos of
+unguided rockets at ranges of up to 450 meters, though their inherent
+inaccuracy makes them effective against targets closer than 100 meters.
+Few complaints have come from the Eleventh Legion of Vega, as the cash-strapped
+unit can obtain reloads for the weapon easily and inexpesively.
+  A medium  laser, a pair of SRM missile launchers and an extended-range
+PPC round out the 'Mech's weapons.  The PPCs came from the same surplus
+batch that went to Independence Weaponry's assault class Akuma, so they
+cost little to incorporate into the No-Dachi.  Ironically, the PPC-generated
+heat that caused such headaches for Panther pilots is a boon to No-Dachi
+pilots, who must run their machines hot to get the full benefit of the
+triple-strength myomer.
+
+
+DEPLOYMENT
+  Through special arrangement with Cosby, the bulk of No-Dachis in service
+are with the Eleventh Legion of Vega.  Some have been sold to other DCMS units,
+though the majority of No-Dachis not stationed with the Eleventh are posted
+with other Legion of Vega units.  The new 'Mech has yet to be tested in
+combat, but analysts predict that the 'Mech's close-combat attacks
+will prove devastating against Clan opponents.
+
+
+Type:  NDA-1K No-Dachi
+Technology Base:  Inner Sphere
+Tonnage:  70
+Combat Value:  4,194
+
+Equipment                                   Mass
+Internal Structure:      Endo Steel         3.5
+Engine                    350 XL             15
+   Walking MP:               5
+   Running MP:               8
+   Jumping MP:               0
+Heat Sinks:                10[20]            0
+Gyro:                                        4
+Cockpit:                                     3
+Armor Factor:               192             12
+                          Internal         Armor
+                          Structure        Value
+Head                         3               9
+Center Torso                 22              29
+Center Torso (rear)                          10
+R/L Torso                    15              22
+R/L Torso (rear)                             8
+R/L Arm                      11              20
+R/L Leg                      15              22
+
+Weapons & Ammo           Location     Critical       Tonnage
+ER PPC                      LA            3             7
+SRM 2                       LA            1             1
+Ammo (SRM 2) 50             LA            1             1
+Sword                       RA            5            3.5
+MRM 20                      LT            3             7
+Ammo (MRM 20) 12            LT            1             1
+Triple Strength Myomer      LT            3             0
+MRM 20                      RT            3             7
+Ammo (MRM 20) 12            RT            1             1
+Triple Strength Myomer      RT            3             0
+SRM 4                       CT            1             2
+Ammo (SRM 4) 25             CT            1             1
+Medium Laser                H             1             1

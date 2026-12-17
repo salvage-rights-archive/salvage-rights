@@ -1,0 +1,118 @@
+SOURCE: http://brickage.com/LEGO_Thunderbolt.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_thunderbolt_20261217.zip
+TITLE: LEGO model: Thunderbolt
+
+ZIP archive with 22 entries:
+  ThunderboltRHand.dat (868 bytes)
+  X462a.dat (1441 bytes)
+  ComGuardDriver.dat (878 bytes)
+  Thunderbolt.dat (1281 bytes)
+  ThunderboltCanopy.dat (742 bytes)
+  ThunderboltHips.dat (3404 bytes)
+  ThunderboltLargeLaser.dat (1975 bytes)
+  ThunderboltLauncher.dat (614 bytes)
+  ThunderboltLFoot.dat (1144 bytes)
+  ThunderboltLHand.dat (853 bytes)
+  ThunderboltLLArm.dat (1820 bytes)
+  ThunderboltLLLeg.dat (1953 bytes)
+  ThunderboltLRArm.dat (1483 bytes)
+  ThunderboltLRLeg.dat (2162 bytes)
+  ThunderboltRFoot.dat (1145 bytes)
+  Readme!.txt (265 bytes)
+  ThunderboltTorso.dat (6730 bytes)
+  ThunderboltULArm.dat (2621 bytes)
+  ThunderboltULLeg.dat (841 bytes)
+  ThunderboltURArm.dat (2420 bytes)
+  ThunderboltURLeg.dat (838 bytes)
+  X462s01a.dat (20778 bytes)
+
+--- Preview: ThunderboltRHand.dat ---
+0 Thunderbolt right hand
+0 Name: ThunderboltRHand.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 8 30 16 20 1 0 0 0 1 0 0 0 1 2654.DAT
+1 0 20 -8 30 0 0 -1 0 1 0 1 0 0 6541.DAT
+1 0 20 -8 10 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 0 40 -8 30 0 0 1 0 1 0 -1 0 0 4070.DAT
+1 0 40 -8 10 0 0 1 0 1 0 -1 0 0 4070.DAT
+0 STEP
+1 0 50 2 20 0 1 0 0 0 1 1 0 0 970.DAT
+1 8 62 2 20 0 0 1 0 1 0 -1 0 0 972.DAT
+1 8 62 2 20 0 0 1 0 1 0 -1 0 0 971.DAT
+0 STEP
+1 8 61 30 10 1 0 0 0 1 0 0 0 1 4073.DAT
+1 8 61 30 30 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 30 -16 40 1 0 0 0 1 0 0 0 1 3068.DAT
+1 0 30 -16 10 1 0 0 0 1 0 0 0 1 3069.DAT
+0 STEP
+0 ROTSTEP 0 90 0 REL
+1 0 20 -8 50 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 7 34 2 50 0 -1 0 1 0 0 0 0 1 4073.DAT
+0 STEP
+1 8 44 2 50 1 0 0 0 0.258819 -0.965926 0 0.965926 0.258819 32013.DAT
+0
+
+
+--- Preview: X462a.dat ---
+0 Wedge  6 x  8 x  2 Triple
+0 Name: X462a.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team", windscreen, canopy
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s/X462s01a.dat
+4 16 -20 0 -20 20 0 -20 20 1 -40 -20 1 -40
+4 16 -20 1 -40 20 1 -40 20 4 -60 -20 4 -60
+4 16 -20 4 -60 20 4 -60 20 9 -80 -20 9 -80
+4 16 -20 9 -80 20 9 -80 20 16 -100 -20 16 -100
+4 43 -20 16 -100 20 16 -100 20 28 -120 -20 28 -120
+4 43 -20 28 -120 20 28 -120 20 44 -140 -20 44 -140
+4 16 -20 0 -20 -20 0 20 -60 20 20 -60 20 -20
+4 16 20 0 -20 20 0 20 60 20 20 60 20 -20
+3 16 -20 0 -20 -20 1 -40 -60 20 -20
+3 16 20 0 -20 20 1 -40 60 20 -20
+3 16 -20 1 -40 -20 4 -60 -60 20 -20
+3 16 20 1 -40 20 4 -60 60 20 -20
+3 16 -20 4 -60 -60 20 -20 -60 22 -40
+3 16 20 4 -60 60 20 -20 60 22 -40
+3 16 -20 4 -60 -20 9 -80 -60 22 -40
+3 16 20 4 -60 20 9 -80 60 22 -40
+3 16 -20 9 -80 -60 22 -40 -60 26 -60
+3 16 20 9 -80 60 22 -40 60 26 -60
+3 16 -20 9 -80 -20 16 -100 -60 26 -60
+3 16 20 9 -80 20 16 -100 60 26 -60
+3 16 -20 16 -100 -60 26 -60 -60 32 -80
+3 16 20 16 -100 60 26 -60 60 32 -80
+3 43 -20 16 -100 -20 28 -120 -60 32 -80
+3 43 20 16 -100 20 28 -120 60 32 -80
+3 43 -20 28 -120 -60 32 -80 -60 44 -100
+3 43 20 28 -120 60 32 -80 60 44 -100
+3 43 -20 28 -120 -20 44 -140 -60 44 -100
+3 43 20 28 -120 20 44 -140 60 44 -100
+0 end of file
+0
+
+
+--- Preview: ComGuardDriver.dat ---
+0 MechWarrior
+0 Created by Burkhard Schloemer
+0 ROTATION CENTER -22 34.4098 0.542095 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 7 0 -4.234 22.039 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 973P52.DAT
+1 19 0 -25.018 34.039 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 3626BP05.DAT
+1 15 0 -25.885 34.539 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 2446.DAT
+1 0 0 23.478 6.04 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 970.DAT
+1 40 0 -21.153 38.735 1 0 0 0 0.258819 0.965926 0 -0.965926 0.258819 2447.DAT
+1 15 1 2.014 17.265 1 0 0 0 0.500001 0.866026 0 -0.866026 0.500001 976.DAT
+1 15 0 2.514 18.13 1 0 0 0 0.500001 0.866026 0 -0.866026 0.500001 975.DAT
+1 6 23 -1.728 -13.486 0 0 -1 0.258819 0.965925 0 0.965925 -0.258819 0 977.DAT
+1 6 -22 -1.02 -10.86 0 0 -1 0.258819 0.965925 0 0.965925 -0.258819 0 977.DAT
+1 15 1 34.5 -0.5 1 0 0 0 0 1 0 -1 0 971.DAT
+1 15 0 34.5 -0.5 1 0 0 0 0 1 0 -1 0 972.DAT
+0
+

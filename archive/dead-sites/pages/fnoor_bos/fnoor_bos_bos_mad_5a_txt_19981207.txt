@@ -1,0 +1,75 @@
+Mass:  100 Tons
+Chassis:  GM Marauder
+Power Plant:  GM 300 XL
+Cruising Speed: 32 kph
+Maximum Speed:  54 kph
+Jump Jets:  Chilton 00
+   Jump Capacity:  90 Meters
+Armor:  Valiant Lamellor
+Armament:
+  2 Magna Firestar Extended-Range Particle Projector Cannon
+  2 Magna Mk II Medium Lasers
+  1 Mydron Excel LB 10-X Autocannon
+Manufacturer:  General Motors/Blackwell Industries
+  Primary Factory:  New Valencia
+Communications System:  Dalban Micronics
+Targeting and Tracking System:  Dalban HiRez II
+
+
+OVERVIEW
+  Once the exclusive property of the mercanry Wolf's Dragoons, the
+Marauder II has appeared in other units only within the last ten years.  The
+most notable of these is Barber's Marauder IIs, a mercenary unit stationed
+on Rentz.  This unit, formerly called Miller's Marauders, was based on
+layover during the Fourth Succession War under the command of Major Grissom
+Miller.  The unit provided aid and comfort to the Dragoon families
+recuperating on nearby Robinson.  Its most important service, however, was
+the secret loan of Dropships to Zeta Battalion for its climactic rescue of
+the rescue of the Dragoons on Crossing.
+  When the unit's current commander, Major Susan Barber, expressed interest
+in the dragoons' Marauder II 'Mechs, Colonel Jaime Wolf gave Blackwell
+Industries the go-ahead to supply Major Barber with all she needed.  The
+continuing shipments to this unit, now of regiment size, gave Our Blessed
+Order its first glimps of the new model, undoubtedly being deployed by
+Wolf's Dragoons.
+  The MAD-5A uses General Motors 300 Extralight engine to conserve weight
+for heavier weapons.  Two Magna Firestarter Extended-Range Particle
+Projection Cannon replace the older Hellstar models, and a Mydron Excel
+LB 10-X Autocannon replaces the heavy laser in the right torso.
+Interestingly, the right-torso section comes with a CASE configuration,
+even though no ammo is stored there.  This has led many to speculate that
+some projectile weapon field variant is contemplated.
+
+
+
+Equipment                                      Mass
+Internal Structure:				10
+Engine			300XL			9.5
+   Walking MP:		3
+   Running MP:		5
+   Jumping MP:		3
+Heat Sinks:		29			19
+Gyro:						3			
+Cockpit:					3
+Armor Factor:			304		19
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		31		45
+Center Torso (rear)			16
+R/L Torso		21		31
+R/L Torso (rear)			11
+R/L Arm			17		34
+R/L Leg			21		41
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER PPC			RA		3		7
+ER PPC			LA		3		7
+Medium Laser		RA		1		1
+Medium Laser		LA		1		1
+LB 10-X			RT		6		11
+Ammo (LB 10-X) 30	LT		3		3
+CASE			RT		1		0.5
+Jump Jets		LL		1		2
+Jump Jets		RL		1		2
+Jump Jets		CT		1		2

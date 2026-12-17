@@ -1,0 +1,64 @@
+SOURCE: http://members.aol.com/fnoor/BOS/armedcar.txt
+WAYBACK CAPTURE: 19981201193831
+FILE: pages/fnoor_bos/fnoor_bos_bos_armedcar_txt_19981201.txt
+TITLE: Custom BattleTech design stat file: ARMEDCAR_TXT
+
+Vehicle Name: Armed Car
+Level 1
+
+	Armed Car (SRM)		Armed Car (MG)		Armed Car (APC)
+Tons	5			5			5
+IS	.5			.5			.5
+Cruise	9			9			9
+Flank	14			14			14
+Engine	25 ICE			25 ICE			25 ICE
+Control	.5			.5			.5
+Lift	0			0			0
+Turret	.5			.5			.5
+Armor	1 ton	8 pts		1 ton 8 pts		1 ton 8 pts
+
+Front		2		2			2
+Sides		2/2		2/2			2/2
+Rear		1		1			1
+Turret		1		1			1
+
+Weapons		Loc		Weap	Loc		Weap	 Loc
+SRM-2		Turret		MG (3)	Turret		Camera	 Turret
+Ammo SRM-2	Body		Ammo	Body		Sensors	 Turret
+							Com gear Body
+							Cargo (1.25)  Body
+							
+
+
+Overview:
+  With raids by clans above the truce line, and the unwillingness of
+Inner Sphere merchants to bring valuable military mechs and vehicles above
+the truce line, planetary militias looked to arming the citizenry in order
+to repulse clan hostilities.  Conventional civilian vehicles, namely lowly
+wheeled trucks were pressed into service with very little changes to them.
+  Some automobile corporations, glad to see sales skyrocket instead of slump,
+decided to make a vehicle for planetary consumption which would be easily
+hidden in the crowds of other vehicles they produced.  Topping out at the
+heavy end of the civilian truck market, the Armed Car is cheap and reliable.
+It relies on a small ICE engine, easy to build and maintain, and carries
+a manually fed SRM system which makes the unit perfect for instant attacks
+and aerospace defense.
+  Because it looks like every other heavy truck on a planet, these vehicles
+mix in with regular civilian traffic.  The most devastating of these vehicles
+is the SRM version which carries a SRM-2 and 50 missile packs for the
+launcher.  In particular guerrilla attack, 3 SRM trucks painted to be
+vehicles working for a utility company pulled outside of a Jade Falcon prison
+and destroyed all the guard shacks, allowing for 5 of the APC versions to
+load up with prisoners, escape the area, and return to town and hide in all
+the traffic from Jade Falcon warriors who were dispatched to hunt them down.
+  The other attack unit is the MG variant which replaces the SRM with 3
+machines of local manufacture and a half ton box of ammo.  With the ability
+to keep an infantry force down until it can complete its mission or withdraw
+the MG variant performs exactly as planned.  It was meant to mow down
+clanners who were unprotected.
+  While not an attack unit, the last armed car is perhaps the most useful.
+With over 1.25 tons devoted to cargo and passangers, it can act as perhaps
+the most useful APC or commando carrier the border planets have to offer.
+It mounts cameras, remote viewing equipment, and communicatins gear, allowing
+it to coordinate a defense on the fly, scout out buildings by parking in
+front and then deploying a small squad to overtake defenders.

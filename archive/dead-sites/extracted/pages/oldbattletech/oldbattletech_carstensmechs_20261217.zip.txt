@@ -1,0 +1,12 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/carstensmechs.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_carstensmechs_20261217.zip
+TITLE: Assaults
+
+ZIP archive with 6 entries:
+  LOP-1a Lopilus.dbm (3510 bytes)
+  JAM-5K Jambasher.dbm (3273 bytes)
+  1b Betatest-Mod.dbm (4479 bytes)
+  TK-15 Tankkiller.dbm (5146 bytes)
+  TK-16 Tankkiller.dbm (5040 bytes)
+  TK-17 Tankkiller.dbm (4661 bytes)

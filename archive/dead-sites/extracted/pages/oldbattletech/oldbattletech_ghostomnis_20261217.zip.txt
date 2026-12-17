@@ -1,0 +1,240 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/ghostomnis.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_ghostomnis_20261217.zip
+TITLE: Ghost Omnis
+
+ZIP archive with 8 entries:
+  Viper (Dragonfly) Ghost.txt (3389 bytes)
+  Executioner (Gladiator) Ghost.hmp (838 bytes)
+  Executioner (Gladiator) Ghost.txt (2932 bytes)
+  Fire Moth (Dasher) Ghost.hmp (854 bytes)
+  Fire Moth (Dasher) Ghost.txt (3003 bytes)
+  Viper (Dragonfly) Ghost.hmp (989 bytes)
+  Warhawk (Masakari) Ghost.txt (2983 bytes)
+  Warhawk (Masakari) Ghost.hmp (875 bytes)
+
+--- Preview: Viper (Dragonfly) Ghost.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Viper (Dragonfly) Ghost
+Tech:          Clan / 3050
+Config:        Biped OmniMech
+Rules:         Level 2, Standard design
+
+Mass:          40 tons
+Chassis:       Endo Steel
+Power Plant:   320 XL Fusion
+Walking Speed: 86,4 km/h
+Maximum Speed: 129,6 km/h
+Jump Jets:     8 Standard Jump Jets
+Jump Capacity: 240 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  4 ER Medium Lasers
+  2 ER Small Lasers
+  1 ECM Suite
+  1 Flamer
+  1 TAG
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+--------------------------------------------------------
+Type/Model:    Viper (Dragonfly) Ghost
+Mass:          40 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  67 pts Endo Steel             7      2,00
+ (Endo Steel Loc: 3 LT, 3 RT, 1 CT)
+Engine:        320 XL Fusion                10     11,50
+   Walking MP:   8
+   Running MP:  12
+   Jumping MP:   8
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt.:                         5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  134 pts Ferro-Fibrous         7      7,00
+ (Armor Crit Loc: 1 HD, 2 LA, 2 RA, 1 LT, 1 RT)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             12         16      
+   Center Torso (Rear):                  7      
+   L/R Side Torso:           10      13/13      
+   L/R Side Torso (Rear):              7/7      
+   L/R Arm:                   6      12/12      
+   L/R Leg:                  10      19/19      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Medium Laser        RA      5           1      1,00
+1 ER Small Laser         RA      2           1       ,50
+1 ER Medium Laser        LA      5           1      1,00
+1 ER Small Laser         LA      2           1       ,50
+1 ER Medium Laser        RT      5           1      1,00
+1 ECM Suite              RT      0           1      1,00
+1 ER Medium Laser        LT      5           1      1,00
+1 Flamer                 LT      3           1       ,50
+1 TAG                    CT      0           1      1,00
+1 Targeting Computer     LT                  1      1,00
+8 Standard Jump Jets:                        8      4,00
+ (Jump Jet Loc: 2 LT, 2 RT, 2 LL, 2 RL)
+--------------------------------------------------------
+TOTALS:                         27          67     40,00
+Crits & Tons Left:                          11       ,00
+
+Calculated Factors:
+Total Cost:        11.297.532 C-Bills
+Battle Value:      1.929
+Cost per BV:       5.856,68
+Weapon Value:      1.418 / 1.418 (Ratio = ,74 / ,74)
+Damage Factors:    SRDmg = 29;  MRDmg = 19;  LRDmg = 2
+BattleForce2:      MP: 8J,  Armor/Structure: 3/3
+                   Damage PB/M/L: 3/3/-,  Overheat: 2
+                   Class: MM;  Point Value: 19
+                   Specials: omni, ecm, tag
+
+
+
+--- Preview: Executioner (Gladiator) Ghost.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Executioner (Gladiator) Ghost
+Tech:          Clan / 3050
+Config:        Biped OmniMech
+Rules:         Level 2, Standard design
+
+Mass:          95 tons
+Chassis:       Standard
+Power Plant:   380 XL Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 [86,4] km/h
+Jump Jets:     4 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  4 ER Large Lasers
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+--------------------------------------------------------
+Type/Model:    Executioner (Gladiator) Ghost
+Mass:          95 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  145 pts Standard              0      9,50
+Engine:        380 XL Fusion                10     20,50
+   Walking MP:   4
+   Running MP:   6 [8]
+   Jumping MP:   4
+Heat Sinks:     26 Double [52]              22     16,00
+ (Heat Sink Loc: 2 LA, 2 RA, 3 LT, 4 RT)
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+MASC:                                        4      4,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  259 pts Ferro-Fibrous         7     13,50
+ (Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 RT, 2 CT)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             30         37      
+   Center Torso (Rear):                  9      
+   L/R Side Torso:           20      20/20      
+   L/R Side Torso (Rear):            10/10      
+   L/R Arm:                  16      32/32      
+   L/R Leg:                  20      40/40      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+2 ER Large Lasers        RA     24           2      8,00
+2 ER Large Lasers        LA     24           2      8,00
+4 Standard Jump Jets:                        4      8,00
+ (Jump Jet Loc: 2 LL, 2 RL)
+--------------------------------------------------------
+TOTALS:                         48          76     94,50
+Crits & Tons Left:                           2       ,50
+
+Calculated Factors:
+Total Cost:        35.721.239 C-Bills
+Battle Value:      2.762
+Cost per BV:       12.933,11
+Weapon Value:      4.508 / 4.508 (Ratio = 1,63 / 1,63)
+Damage Factors:    SRDmg = 37;  MRDmg = 30;  LRDmg = 18
+BattleForce2:      MP: 4J,  Armor/Structure: 6/5
+                   Damage PB/M/L: 6/4/4,  Overheat: 0
+                   Class: MA;  Point Value: 28
+                   Specials: omni
+
+
+
+--- Preview: Fire Moth (Dasher) Ghost.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Fire Moth (Dasher) Ghost
+Tech:          Clan / 3050
+Config:        Biped OmniMech
+Rules:         Level 2, Standard design
+
+Mass:          20 tons
+Chassis:       Endo Steel
+Power Plant:   200 XL Fusion
+Walking Speed: 108,0 km/h
+Maximum Speed: 162,0 [216,0] km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  10 ER Small Lasers
+  1 Anti-Personnel Pod
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+--------------------------------------------------------
+Type/Model:    Fire Moth (Dasher) Ghost
+Mass:          20 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  33 pts Endo Steel             7      1,00
+ (Endo Steel Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Engine:        200 XL Fusion                10      4,50
+   Walking MP:  10
+   Running MP:  15 [20]
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               4       ,00
+ (Heat Sink Loc: 1 LT, 1 RT)
+Gyro:                                        4      2,00
+Cockpit, Life Supt.:                         5      3,00
+MASC:                                        1      1,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:   38 pts Ferro-Fibrous         7      2,00
+ (Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+
+                          Internal    Armor
+      

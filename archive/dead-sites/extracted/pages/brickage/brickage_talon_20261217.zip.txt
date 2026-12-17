@@ -1,0 +1,109 @@
+SOURCE: http://brickage.com/LEGO_Talon.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_talon_20261217.zip
+TITLE: LEGO model: Talon
+
+ZIP archive with 10 entries:
+  TalonHips.dat (1428 bytes)
+  TalonER-PPC.dat (579 bytes)
+  TalonFoot.dat (689 bytes)
+  ComGuardDriver.dat (661 bytes)
+  TalonLLLeg.dat (994 bytes)
+  TalonLRLeg.dat (995 bytes)
+  TalonTorso.dat (6690 bytes)
+  TalonULLeg.dat (1116 bytes)
+  TalonURLeg.dat (1144 bytes)
+  Talon.dat (790 bytes)
+
+--- Preview: TalonHips.dat ---
+0 Talon hips
+0 Name: TalonHips.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 0 24 40 1 0 0 0 1 0 0 0 1 2654.DAT
+1 8 0 16 50 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 8 0 0 30 1 0 0 0 1 0 0 0 1 4855.DAT
+0 STEP
+1 4 -10 8 50 -1 0 0 0 1 0 0 0 -1 2420.DAT
+1 4 10 8 50 0 0 1 0 1 0 -1 0 0 2420.DAT
+0 STEP
+1 0 0 0 20 -1 0 0 0 1 0 0 0 -1 3956.DAT
+0 STEP
+1 8 0 -8 0 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 4 -30 -16 50 1 0 0 0 1 0 0 0 1 3062B.DAT
+1 4 30 -16 50 1 0 0 0 1 0 0 0 1 3062B.DAT
+0 STEP
+1 0 -30 -24 50 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 30 -24 50 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 30 -24 20 0 0 -1 0 1 0 1 0 0 32064.DAT
+1 0 -30 -24 20 0 0 -1 0 1 0 1 0 0 32064.DAT
+0 STEP
+1 0 0 -32 20 1 0 0 0 1 0 0 0 1 3003.DAT
+1 8 0 -32 -20 1 0 0 0 1 0 0 0 1 3941.DAT
+0 STEP
+1 4 10 -56 50 0 0 -1 0 1 0 1 0 0 6091.DAT
+1 4 -10 -56 50 0 0 1 0 1 0 -1 0 0 6091.DAT
+1 0 -30 -32 10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 0 30 -32 10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 0 30 -32 30 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 -30 -32 30 1 0 0 0 1 0 0 0 1 4073.DAT
+0 STEP
+1 4 0 -56 50 1 0 0 0 1 0 0 0 1 2412.DAT
+1 0 0 -56 30 1 0 0 0 1 0 0 0 1 6069P101.DAT
+0 STEP
+0 ROTSTEP 0 90 0 REL
+1 0 0 -20 56 1 0 0 0 0 1 0 -1 0 3022.DAT
+0 STEP
+1 7 0 -20 64 1 0 0 0 0 1 0 -1 0 3679.DAT
+1 0 0 -20 64 1 0 0 0 0 1 0 -1 0 3680.DAT
+1 4 40 -14 20 1 0 0 0 1 0 0 0 1 32062.DAT
+1 4 -40 -14 20 1 0 0 0 1 0 0 0 1 32062.DAT
+0
+
+
+--- Preview: TalonER-PPC.dat ---
+0 Talon ER-PPC
+0 Name: TalonER-PPC.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 -40 8 60 0 0 -1 0 1 0 1 0 0 3023.DAT
+0 STEP
+1 8 -50 0 60 -1 0 0 0 1 0 0 0 -1 3956.DAT
+0 STEP
+1 383 -50 -20 80 1 0 0 0 0 1 0 -1 0 3941.DAT
+1 383 -50 -20 56 1 0 0 0 0 1 0 -1 0 3941.DAT
+1 383 -50 -20 136 1 0 0 0 0 1 0 -1 0 3941.DAT
+1 383 -50 -20 112 1 0 0 0 0 1 0 -1 0 3941.DAT
+1 14 -50 -20 32 1 0 0 0 0 1 0 -1 0 3941.DAT
+0 STEP
+1 383 -50 -20 160 1 0 0 0 0 1 0 -1 0 553.DAT
+1 383 -50 -20 -1 1 0 0 0 -1 0 0 0 -1 6248.DAT
+0
+
+
+--- Preview: TalonFoot.dat ---
+0 Talon foot
+0 Name: TalonFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -20 24 120 1 0 0 0 1 0 0 0 1 3020.DAT
+1 8 -20 24 170 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 0 -20 0 110 1 0 0 0 1 0 0 0 1 3039.DAT
+1 8 -20 0 130 -1 0 0 0 1 0 0 0 -1 3298.DAT
+0 STEP
+1 8 -50 0 100 0 0 1 0 1 0 -1 0 0 2744.DAT
+1 8 10 0 100 0 0 1 0 1 0 -1 0 0 2744.DAT
+1 0 -10 -8 120 0 0 1 0 1 0 -1 0 0 30383.DAT
+1 0 -30 -8 120 0 0 1 0 1 0 -1 0 0 30383.DAT
+0 STEP
+1 0 10 -24 120 0 0 -1 0 1 0 1 0 0 3048.DAT
+1 0 -50 -24 120 0 0 1 0 1 0 -1 0 0 3048.DAT
+1 8 20 10 100 0 1 0 0 0 1 1 0 0 3794.DAT
+1 8 -60 10 100 0 -1 0 0 0 1 -1 0 0 3794.DAT
+0
+

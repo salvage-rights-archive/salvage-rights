@@ -1,0 +1,111 @@
+SOURCE: http://brickage.com/LEGO_StingerLAM.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_stingerlam_20261217.zip
+TITLE: LEGO model: StingerLAM
+
+ZIP archive with 11 entries:
+  StingerLAMularm.dat (772 bytes)
+  StingerLAMllarm.dat (725 bytes)
+  StingerLAMllleg.dat (1244 bytes)
+  StingerLAMlrarm.dat (805 bytes)
+  StingerLAMlrleg.dat (1256 bytes)
+  StingerLAMTorso.dat (4419 bytes)
+  COMGuard.dat (685 bytes)
+  StingerLAMulleg.dat (755 bytes)
+  StingerLAMurarm.dat (782 bytes)
+  StingerLAMurleg.dat (749 bytes)
+  StingerLAM.dat (836 bytes)
+
+--- Preview: StingerLAMularm.dat ---
+0 Stinger LAM upper left arm
+0 Name: StingerLAMularm.dat
+0 Author: MLCad
+0 Unofficial Model
+1 0 10 16 60 0 -1 0 1 0 0 0 0 1 4459.DAT
+0 STEP
+1 0 10 -8 60 1 0 0 0 1 0 0 0 1 3003.DAT
+1 0 0 -8 30 1 0 0 0 1 0 0 0 1 3024.DAT
+1 0 10 0 30 1 0 0 0 1 0 0 0 1 3023.DAT
+1 0 20 -8 20 0 0 1 0 1 0 -1 0 0 3023.DAT
+0 STEP
+1 0 20 -16 40 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 0 0 -16 50 0 0 -1 0 1 0 1 0 0 3623.DAT
+0 STEP
+1 14 10 -24 70 1 0 0 0 1 0 0 0 1 3023.DAT
+1 0 10 -48 70 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 14 10 -40 50 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+1 14 0 -40 30 1 0 0 0 1 0 0 0 1 4070.DAT
+1 14 10 -40 0 0 0 1 0 1 0 -1 0 0 3831.DAT
+1 14 0 -48 40 0 0 -1 0 1 0 1 0 0 3069.DAT
+0 STEP
+1 8 0 -30 16 1 0 0 0 0 -1 0 1 0 4073.DAT
+1 0 20 -48 40 0 0 1 0 1 0 -1 0 0 2412.DAT
+0
+
+
+--- Preview: StingerLAMllarm.dat ---
+0 Stinger LAM lower left arm
+0 Name: StingerLAMllarm.dat
+0 Author: MLCad
+0 Unofficial Model
+1 0 -10 -8 50 0 0 1 0 1 0 -1 0 0 3830.DAT
+1 0 20 8 0 0 0 -1 0 1 0 1 0 0 2420.DAT
+0 STEP
+1 0 10 -16 0 1 0 0 0 1 0 0 0 1 32000.DAT
+1 0 20 -16 30 0 0 1 0 1 0 -1 0 0 3004.DAT
+1 0 0 -16 30 0 0 1 0 1 0 -1 0 0 3023.DAT
+0 STEP
+1 14 10 -24 30 0 0 1 0 1 0 -1 0 0 3020.DAT
+0 STEP
+1 14 10 -48 10 0 0 1 0 1 0 -1 0 0 3300.DAT
+0 STEP
+1 14 10 -4 -10 -1 0 0 0 0 -1 0 -1 0 3039.DAT
+1 14 10 -3 -34 1 0 0 0 0 1 0 -1 0 970.DAT
+1 8 10 -3.22724 -45.116 -1 0 0 0 0.866025 -0.5 0 -0.5 -0.866025 972.DAT
+1 8 10 -2.93511 -45.5071 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 971.DAT
+0 STEP
+1 8 10 -32 50 1 0 0 0 1 0 0 0 1 4150.DAT
+0
+
+
+--- Preview: StingerLAMllleg.dat ---
+0 Stinger LAM lower left leg
+0 Name: StingerLAMllleg.dat
+0 Author: MLCad
+0 Unofficial Model
+1 8 0 96 30 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 0 96 -90 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 8 0 96 0 1 0 0 0 1 0 0 0 1 2654.DAT
+1 8 0 96 -40 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 0 72 -20 1 0 0 0 1 0 0 0 1 3941.DAT
+1 14 0 72 -50 1 0 0 0 1 0 0 0 1 30363.DAT
+1 14 0 72 10 -1 0 0 0 1 0 0 0 -1 3039.DAT
+0 STEP
+1 8 10 48 -20 0 0 -1 0 1 0 1 0 0 2653.DAT
+1 8 -10 48 -20 0 0 1 0 1 0 -1 0 0 2653.DAT
+0 STEP
+1 0 -10 24 -10 -1 0 0 0 1 0 0 0 -1 3040.DAT
+1 14 -10 24 -40 0 0 1 0 1 0 -1 0 0 30136.DAT
+1 14 10 24 -40 0 0 1 0 1 0 -1 0 0 30136.DAT
+1 0 10 24 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+0 STEP
+1 14 0 0 -10 1 0 0 0 1 0 0 0 1 3004.DAT
+1 14 10 0 10 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 0 10 -24 -10 0 0 -1 0 1 0 1 0 0 2357.DAT
+1 14 10 -32 10 1 0 0 0 1 0 0 0 1 3024.DAT
+1 14 0 -48 -30 1 0 0 0 1 0 0 0 1 3684.DAT
+0 STEP
+1 14 0 -48 -10 1 0 0 0 1 0 0 0 1 3004.DAT
+1 14 -10 -56 -30 1 0 0 0 1 0 0 0 1 2420.DAT
+1 0 10 -64 -10 -1 0 0 0 1 0 0 0 -1 6091.DAT
+0 STEP
+1 14 -10 -64 -10 0 0 1 0 1 0 -1 0 0 2555.DAT
+1 14 10 -64 -10 0 0 1 0 1 0 -1 0 0 2555.DAT
+1 0 0 -64 -30 -1 0 0 0 1 0 0 0 -1 3839.DAT
+0 STEP
+1 14 0 -88 -30 -1 0 0 0 1 0 0 0 -1 4865P06.DAT
+0
+

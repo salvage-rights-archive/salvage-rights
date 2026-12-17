@@ -1,0 +1,81 @@
+SOURCE: http://brickage.com/LEGO_Thorn.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_thorn_20261217.zip
+TITLE: LEGO model: Thorn
+
+ZIP archive with 10 entries:
+  ThornFoot.dat (686 bytes)
+  ComGuardDriver.dat (637 bytes)
+  Thorn.dat (809 bytes)
+  ThornHips.dat (920 bytes)
+  ThornLArm.dat (347 bytes)
+  ThornLHand.dat (824 bytes)
+  ThornLowerLeg.dat (528 bytes)
+  ThornLRM5.dat (1432 bytes)
+  ThornTorso.dat (3687 bytes)
+  ThornUpperLeg.dat (575 bytes)
+
+--- Preview: ThornFoot.dat ---
+0 Thorn foot
+0 Name: ThornFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+1 0 30 16 -20 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 0 -30 16 -20 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 0 0 16 60 -1 0 0 0 1 0 0 0 -1 4859.DAT
+1 0 0 16 0 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 8 0 -8 -10 1 0 0 0 1 0 0 0 1 3039P05.DAT
+1 0 30 -8 -10 1 0 0 0 1 0 0 0 1 4286.DAT
+1 0 0 -8 10 1 0 0 0 1 0 0 0 1 3010.DAT
+1 8 0 -8 30 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 0 -30 -8 -10 1 0 0 0 1 0 0 0 1 4286.DAT
+0 STEP
+1 8 0 -16 20 1 0 0 0 1 0 0 0 1 4032.DAT
+1 8 0 -24 20 1 0 0 0 1 0 0 0 1 4032.DAT
+1 8 0 -32 -10 1 0 0 0 1 0 0 0 1 3048.DAT
+1 0 30 -16 0 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 0 -30 -16 0 0 0 -1 0 1 0 1 0 0 3069.DAT
+0
+
+
+--- Preview: ComGuardDriver.dat ---
+0 MechBabe
+0 Created by Burkhard Schloemer
+1 15 0 34.5 -0.5 1 0 0 0 0 1 0 -1 0 972.DAT
+1 15 1 34.5 -0.5 1 0 0 0 0 1 0 -1 0 971.DAT
+1 0 0 22 -1 1 0 0 0 1 0 0 0 1 970.DAT
+1 7 0 -10 -1 1 0 0 0 1 0 0 0 1 973P52.DAT
+1 14 0 -34 -3 1 0 0 0 1 0 0 0 1 3626BP02.DAT
+1 15 0 -36 -2 1 0 0 0 1 0 0 0 1 x462.dat
+1 40 0 -34 4 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 2447.DAT
+1 15 -1 -2 -1 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 976.DAT
+1 15 0 0 -1 1 0 0 0 0.866025 0.5 0 -0.5 0.866025 975.DAT
+1 0 21 9 -25 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 977.DAT
+1 0 -22 9 -25 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 977.DAT
+0
+
+
+--- Preview: Thorn.dat ---
+0 Thorn Battlemech
+0 Name: Thorn.dat
+0 Author: Burkhard Schloemer with MLCad
+1 7 -20 112 -40 1 0 0 0 1 0 0 0 1 ThornHips.dat
+0 STEP
+1 7 70 148 -40 1 0 0 0 1 0 0 0 1 ThornUpperLeg.dat
+1 7 -50 148 -40 1 0 0 0 1 0 0 0 1 ThornUpperLeg.dat
+0 STEP
+1 7 70 284 -10 -1 0 0 0 -1 0 0 0 1 ThornLowerLeg.dat
+1 7 -50 284 -10 -1 0 0 0 -1 0 0 0 1 ThornLowerLeg.dat
+0 STEP
+1 7 70 372 -30 1 0 0 0 1 0 0 0 1 ThornFoot.dat
+1 7 -50 372 -30 1 0 0 0 1 0 0 0 1 ThornFoot.dat
+0 STEP
+1 7 5 -56 -11 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 ThornTorso.dat
+0 STEP
+1 7 -96 -16 -59 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 ThornLRM5.dat
+0 STEP
+1 7 170 6 23 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 ThornLArm.dat
+0 STEP
+1 7 175 66 -38 0 -0.965926 -0.258819 1 0 0 0 -0.258819 0.965926 ThornLHand.dat
+0
+

@@ -1,0 +1,85 @@
+SOURCE: http://brickage.com/LEGO_Firemoth.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_firemoth_20261217.zip
+TITLE: LEGO model: Firemoth
+
+ZIP archive with 13 entries:
+  FiremothRHand.dat (1088 bytes)
+  FiremothArm.dat (236 bytes)
+  FiremothLFoot.dat (549 bytes)
+  FiremothLHand.dat (1139 bytes)
+  FiremothLLLeg.dat (908 bytes)
+  FiremothLRLeg.dat (910 bytes)
+  FiremothPelves.dat (506 bytes)
+  FiremothRFoot.dat (549 bytes)
+  ClanMechwarrior.dat (677 bytes)
+  FiremothTorso.dat (4525 bytes)
+  FiremothULLeg.dat (1648 bytes)
+  FiremothURLeg.dat (1677 bytes)
+  Firemoth.dat (796 bytes)
+
+--- Preview: FiremothRHand.dat ---
+0 Firemoth right hand
+0 Name: FiremothRHand.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 8 2 14 0 0 -1 0 0 0 -1 1 0 0 30365.DAT
+0 STEP
+1 8 10 14 0 0 -1 0 0 0 1 -1 0 0 2436.DAT
+0 STEP
+1 4 20 0 0 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 0 20 -24 10 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 14 0 -24 -30 -1 0 0 0 1 0 0 0 -1 4070.DAT
+1 14 20 -24 -30 -1 0 0 0 1 0 0 0 -1 4070.DAT
+0 STEP
+1 14 0 -24 -10 1 0 0 0 1 0 0 0 1 2357.DAT
+1 8 10 -14 -40 1 0 0 0 0 1 0 -1 0 970P63.DAT
+1 8 10 -14 -52 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 971.DAT
+1 8 10 -14 -52 -1 0 0 0 0.866025 -0.5 0 -0.5 -0.866025 972.DAT
+1 14 10 -24 30 -1 0 0 0 1 0 0 0 -1 2877.DAT
+0 STEP
+1 0 50 -14 10 0 -1 0 -1 0 0 0 0 -1 4070.DAT
+0 STEP
+1 0 40 -4 0 0 0 -1 1 0 0 0 -1 0 3023.DAT
+1 0 40 -14 -8 0 0 -1 1 0 0 0 -1 0 577.DAT
+1 4 10 -32 20 1 0 0 0 1 0 0 0 1 3068P07.DAT
+1 4 10 -32 -20 1 0 0 0 1 0 0 0 1 3068P07.DAT
+0 STEP
+1 0 40 6 -8 0 0 -1 1 0 0 0 -1 0 577.DAT
+1 0 40 6 8 1 0 0 0 0 1 0 -1 0 4073.DAT
+1 0 40 6 16 1 0 0 0 0 1 0 -1 0 4073.DAT
+0 STEP
+1 0 40 -4 40 0 0 -1 1 0 0 0 -1 0 3048.DAT
+0
+
+
+--- Preview: FiremothArm.dat ---
+0 Firemoth arm
+0 Name: FiremothArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 8 -10 -8 0 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 8 -10 -8 0 0 0 1 0 1 0 -1 0 0 30364.DAT
+1 8 -10 -16 0 0 0 -1 0 1 0 1 0 0 2412.DAT
+0
+
+
+--- Preview: FiremothLFoot.dat ---
+0 Firemoth left foot
+0 Name: FiremothLFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 3020.DAT
+1 0 50 0 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 0 10 0 40 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 0 10 0 -40 0 0 -1 0 1 0 1 0 0 3023.DAT
+0 STEP
+1 4 10 -24 -10 1 0 0 0 1 0 0 0 1 4286.DAT
+1 4 10 -24 10 -1 0 0 0 1 0 0 0 -1 4286.DAT
+1 4 -10 -24 0 0 0 1 0 1 0 -1 0 0 3039.DAT
+1 4 30 -24 0 0 0 -1 0 1 0 1 0 0 3039.DAT
+0 STEP
+1 8 10 -56 0 0 0 -1 0 1 0 1 0 0 2432.DAT
+1 4 -10 -48 0 0 0 1 0 1 0 -1 0 0 3048.DAT
+0
+

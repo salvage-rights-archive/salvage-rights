@@ -1,0 +1,117 @@
+SOURCE: http://brickage.com/LEGO_Whitworth.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_whitworth_20261217.zip
+TITLE: LEGO model: Whitworth
+
+ZIP archive with 12 entries:
+  WhitworthFoot.dat (754 bytes)
+  WhitworthLowerLeg.dat (1079 bytes)
+  WhitworthULLeg.dat (1347 bytes)
+  WhitworthUpperArm.dat (609 bytes)
+  2418y.dat (11882 bytes)
+  30283.dat (7938 bytes)
+  ComGuardDriver.dat (709 bytes)
+  Whitworth.dat (1195 bytes)
+  WhitworthHips.dat (995 bytes)
+  WhitworthLowerArm.dat (1186 bytes)
+  WhitworthTorso.dat (5012 bytes)
+  WhitworthURLeg.dat (1374 bytes)
+
+--- Preview: WhitworthFoot.dat ---
+0 Whitworth foot
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 -70 24 30 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 8 -10 24 30 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 8 -40 24 -70 1 0 0 0 1 0 0 0 1 4859.DAT
+1 8 -40 24 10 0 0 -1 0 1 0 1 0 0 3795.DAT
+1 8 -10 24 -20 1 0 0 0 1 0 0 0 1 4073.DAT
+1 8 -70 24 -20 1 0 0 0 1 0 0 0 1 4073.DAT
+0 STEP
+1 15 -40 8 -20 1 0 0 0 1 0 0 0 1 3023.DAT
+1 15 -40 16 -30 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 15 -50 0 10 0 0 1 0 1 0 -1 0 0 3039.DAT
+1 15 -30 0 10 0 0 -1 0 1 0 1 0 0 3039.DAT
+1 15 -40 0 -20 1 0 0 0 1 0 0 0 1 6069.DAT
+1 15 -30 0 40 0 0 -1 0 1 0 1 0 0 3045.DAT
+1 15 -50 0 40 -1 0 0 0 1 0 0 0 -1 3045.DAT
+0 STEP
+1 15 -40 -24 0 1 0 0 0 1 0 0 0 1 3039.DAT
+1 15 -40 -24 30 1 0 0 0 1 0 0 0 1 3003.DAT
+0
+
+
+--- Preview: WhitworthLowerLeg.dat ---
+0 Whitworth lower leg
+0 ROTATION CENTER -55 -26 30 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 15 -100 0 30 -1 0 0 0 1 0 0 0 -1 2449.DAT
+1 15 -120 0 30 -1 0 0 0 1 0 0 0 -1 2449.DAT
+0 STEP
+1 14 -100 48 0 0 0 1 0 1 0 -1 0 0 2877.DAT
+1 14 -120 48 0 0 0 -1 0 1 0 1 0 0 2877.DAT
+1 14 -100 24 0 0 0 1 0 1 0 -1 0 0 2877.DAT
+1 14 -120 24 0 0 0 -1 0 1 0 1 0 0 2877.DAT
+1 14 -100 0 0 0 0 1 0 1 0 -1 0 0 2877.DAT
+1 14 -120 0 0 0 0 -1 0 1 0 1 0 0 2877.DAT
+0 STEP
+1 14 -110 -24 20 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 8 -110 -32 30 1 0 0 0 1 0 0 0 1 3839B.DAT
+1 8 -110 -40 30 1 0 0 0 1 0 0 0 1 3839B.DAT
+0 STEP
+1 15 -120 -56 30 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 15 -100 -56 30 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 8 -110 -48 10 1 0 0 0 1 0 0 0 1 3004.DAT
+1 14 -110 -32 -10 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 14 -120 -56 -10 1 0 0 0 1 0 0 0 1 4070.DAT
+1 14 -100 -56 -10 1 0 0 0 1 0 0 0 1 4070.DAT
+1 8 -110 -56 20 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 8 -100 -64 20 0 0 1 0 1 0 -1 0 0 30383.DAT
+1 8 -120 -64 20 0 0 1 0 1 0 -1 0 0 30383.DAT
+1 14 -110 -56 -24 1 0 0 0 0 -1 0 1 0 3068.DAT
+0
+
+
+--- Preview: WhitworthULLeg.dat ---
+0 Whitworth upper left leg
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 15 -30 24 20 0 0 -1 0 1 0 1 0 0 2654.DAT
+1 15 -30 24 -40 0 0 -1 0 1 0 1 0 0 2654.DAT
+0 STEP
+1 15 -30 0 30 -1 0 0 0 1 0 0 0 -1 3660.DAT
+1 15 -40 0 -50 1 0 0 0 1 0 0 0 1 4070.DAT
+1 15 -20 0 -50 1 0 0 0 1 0 0 0 1 4070.DAT
+1 15 -30 0 -10 0 0 -1 0 1 0 1 0 0 3002.DAT
+0 STEP
+1 8 -40 -24 40 0 0 -1 0 1 0 1 0 0 32064.DAT
+1 8 -40 -24 -40 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 8 -20 -24 -40 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 8 -40 -24 10 -1 0 0 0 1 0 0 0 -1 3005.DAT
+1 8 -30 -24 -10 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+1 8 -20 -24 20 0 0 -1 0 1 0 1 0 0 3700.DAT
+1 15 -30 10 -64 1 0 0 0 0 -1 0 1 0 3023.DAT
+1 8 -20 -24 50 -1 0 0 0 1 0 0 0 -1 3005.DAT
+0 STEP
+1 8 -40 -32 -20 0 0 -1 0 1 0 1 0 0 3666.DAT
+1 7 -40 -40 10 0 0 -1 0 1 0 1 0 0 3623.DAT
+1 7 -40 -48 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+0 STEP
+1 8 -40 -56 30 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 8 -40 -56 -30 1 0 0 0 1 0 0 0 1 4286.DAT
+0 STEP
+1 15 -20 -48 -30 1 0 0 0 1 0 0 0 1 4286.DAT
+1 15 -20 -48 30 -1 0 0 0 1 0 0 0 -1 3040.DAT
+1 15 -30 10 -72 1 0 0 0 0 -1 0 1 0 2412A.DAT
+1 15 -20 -48 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 1 -10 -14 20 1 0 0 0 1 0 0 0 1 4274.DAT
+0 STEP
+1 8 -2 -14 20 0 -1 0 1 0 0 0 0 1 4740.DAT
+1 8 -40 -56 20 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 8 -40 -56 -10 1 0 0 0 1 0 0 0 1 3070.DAT
+0
+

@@ -1,0 +1,79 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/fighter.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_fighter_20261217.zip
+TITLE: Record Sheets für AeroFighter
+
+ZIP archive with 4 entries:
+  FighterFIS50.vfd (10244 bytes)
+  FighterFIS28.vfd (9776 bytes)
+  FighterClan.vfd (25760 bytes)
+  Readme Fighter.txt (3093 bytes)
+
+--- Preview: Readme Fighter.txt ---
+BITTE BEACHTEN:
+
+- Maschinen, die mit einem "*" oder "Prime" gekennzeichnet sind, sind die Hauptmodelle.
+
+- Bitte denkt dran, dass nur von den Hauptmodellen FIS '28 und 2750, sowie von den
+  Clan-Omnis gesicherte Daten existieren!
+
+  Die Daten der Varianten FIS '28 und alle '50-Jäger wurden aus den Angaben im TR:3025, 
+  bzw. Objective Raids und der Jägerliste der ND e.V. extrapoliert!
+
+  Wenn irgendwas nicht zusammenpasste habe ich mich an die Beschreibung gehalten und
+  nur Komponenten angepasst, welche nicht eindeutig beschrieben wurden (z.B. Panzer-
+  ung oder HeatSinks)!
+
+- Flamet mich bitte nicht wg. Fehlern, ich hab ca. 12 h vorm Monitor gesessen. *g*
+
+--------------------------------------------------------------------------------------------
+
+Anmerkungen zu FIS '28:
+
+- Der TR-10v tauscht alle M-Laser gegen ein Doppelcockpit und Kameras (Aufklärer).
+
+- Beim LCF-20 wird von einer extrem verbesserten Cockpitpanzerung gesprochen.
+  (Anmerkung für Chris und Markus: IIRC konnte man nach den alten Aerotech-Regeln
+  allerdings nur max. 16 Punkte vergeben. Ich habe die Daten einfach so übernommen.)
+
+- STU-K15: Damit das Design stimmt, habe ich die Anzahl der HeatSinks senken müssen.
+  Bei der Menge an S-Lasern würde ich als Produzent auf Kurita tippen. ,-)
+
+--------------------------------------------------------------------------------------------
+
+Anmerungen zu FIS '50:
+
+- SL-15 und SL-17: Beide Jäger behalten ihre alten Bezeichnungen offiziell bei, da nur 
+  "geringe" Änderungen vorgenommen wurden (wahrscheinlicher wollten sie sich nicht mit
+  den Seriennummern ins Gehege kommen *g*). Beim SL-17 wurden die alten HeatSinks durch
+  "Freezer" ersetzt, beim SL-15 sind die Veränderungen allerdings gravierender.
+
+  Beim Standardmodell wurde die AC gegen eine LBX mit mehr Munition ausgetauscht, beim
+  (von mir so genannten) Modell "a" ersetzt man ebenfalls die AC und zusätzlich 3 Heat-
+  Sinks durch eine Gauss (s. auch Objective Raids, S. 120 "...Gauss shipped to DC for
+  Victor, Atlas and Slayer - keine Ahnung ob Typo oder nicht).
+
+- Ironsides, Gotha, Zero: kleinere Änderungen bei der Panzerung.
+
+- CHP-W7: Ich musste einen M-Puls weglassen (kein Platz mehr im Bug) und hab dafür 
+  mehr Panzerung draufgehauen.
+
+- F-700a: lt. Objective 2 LB10-X mit Muni und 8 SRM6 mit Artemis und Muni...so viele
+  Slots hat der Sheet gar nicht, selbst wenn man die Muni nur als jeweils einen Slot
+  zählt. (Anmerkung für Chris und Markus: seh ich das falsch? IIRC wird jedes Artemis
+  einzeln gezählt.)
+
+- AHB-443: 2 Tonnen waren noch übrig, habe dafür die Munition der SRM's verdoppelt. 
+  Interessanterweise haut die Tonnage beim AHB-440 genau hin.
+
+--------------------------------------------------------------------------------------------
+
+Anmerkungen zu Clan:
+
+- Vandal: kleinere Änderungen bei der Panzerung.
+
+- Sabutai B: 0,5 Tonnen übrig.
+
+- Kirghiz Prime: Die Streaks in den Flügeln feuern nach hinten.
+
+--------------------------------------------------------------------------------------------

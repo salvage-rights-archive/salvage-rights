@@ -1,0 +1,28 @@
+SOURCE: https://olenegorsk.murman.ru/bt/files/3D/mar3dmax.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/olenegorsk/olenegorsk_mar3dmax_20261217.zip
+TITLE: Fan 3D model file: mar3dmax
+
+ZIP archive with 22 entries:
+  Mad-3R/ (0 bytes)
+  Mad-3R/Maps/ (0 bytes)
+  Mad-3R/Maps/STUCCO.JPG (44983 bytes)
+  Mad-3R/Maps/mad1.GIF (3471 bytes)
+  Mad-3R/Maps/mad10.GIF (7479 bytes)
+  Mad-3R/Maps/mad11.GIF (3989 bytes)
+  Mad-3R/Maps/mad12.GIF (1036 bytes)
+  Mad-3R/Maps/mad2.GIF (3311 bytes)
+  Mad-3R/Maps/mad3.GIF (5523 bytes)
+  Mad-3R/Maps/mad4.GIF (7674 bytes)
+  Mad-3R/Maps/mad4.tif (1229682 bytes)
+  Mad-3R/Maps/mad5.GIF (1566 bytes)
+  Mad-3R/Maps/mad6.GIF (3262 bytes)
+  Mad-3R/Maps/mad7.GIF (4793 bytes)
+  Mad-3R/Maps/mad8.GIF (8895 bytes)
+  Mad-3R/Maps/mad9.GIF (10019 bytes)
+  Mad-3R/Maps/madhull2.TGA (1228844 bytes)
+  Mad-3R/Maps/mad-thruster.TGA (921644 bytes)
+  Mad-3R/Maps/Shiny_3.gif (8184 bytes)
+  Mad-3R/Maps/Shiny_4.gif (8184 bytes)
+  Mad-3R/Maps/Cruiser1-green.TGA (1228844 bytes)
+  MAD-3R Marauder.max (1190400 bytes)

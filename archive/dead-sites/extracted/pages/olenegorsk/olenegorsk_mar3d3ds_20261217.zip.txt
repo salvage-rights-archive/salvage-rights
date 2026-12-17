@@ -1,0 +1,21 @@
+SOURCE: https://olenegorsk.murman.ru/bt/files/3D/mar3d3ds.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/olenegorsk/olenegorsk_mar3d3ds_20261217.zip
+TITLE: Fan 3D model file: mar3d3ds
+
+ZIP archive with 2 entries:
+  MAR-3D.3DS (674256 bytes)
+  MAR-3D.TXT (294 bytes)
+
+--- Preview: MAR-3D.TXT ---
+04/11/1997
+
+A little Marodeur MAR-3D !
+This is version nuber one off this mech, there is still a little bit work to do (like smouther Legs).
+
+form Thorin
+
+thorin@mail.cww.de
+
+PS: Basicly I did this job with a 3D modeling software for POV,
+    but i brought it to the 3D-Studio format.

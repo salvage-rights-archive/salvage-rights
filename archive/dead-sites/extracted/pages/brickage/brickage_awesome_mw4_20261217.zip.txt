@@ -1,0 +1,85 @@
+SOURCE: http://brickage.com/LEGO_Awesome_MW4.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_awesome_mw4_20261217.zip
+TITLE: LEGO model: Awesome MW4
+
+ZIP archive with 28 entries:
+  43710.dat (343 bytes)
+  43711.dat (345 bytes)
+  1-4chrd.dat (718 bytes)
+  1-8rin18.dat (298 bytes)
+  30363as1.dat (602 bytes)
+  30363bs1.dat (2521 bytes)
+  30363ps1.dat (370 bytes)
+  30363s01.dat (3622 bytes)
+  30535.dat (44221 bytes)
+  4070p01.dat (2556 bytes)
+  4070p02.dat (2577 bytes)
+  45729.dat (852 bytes)
+  45729s01.dat (3210 bytes)
+  AwesomeMW4.dat (1231 bytes)
+  AwesomeMW4-DualLaser.dat (2846 bytes)
+  AwesomeMW4-Foot.dat (2199 bytes)
+  AwesomeMW4-Hips.dat (2057 bytes)
+  AwesomeMW4-LArm.dat (1690 bytes)
+  AwesomeMW4-LLeg.dat (3571 bytes)
+  AwesomeMW4-PPC.dat (1905 bytes)
+  AwesomeMW4-RArm.dat (1682 bytes)
+  AwesomeMW4-Torso.dat (12897 bytes)
+  AwesomeMW4-ULLeg.dat (2783 bytes)
+  AwesomeMW4-ULLegArmor.dat (758 bytes)
+  AwesomeMW4-URLeg.dat (2791 bytes)
+  AwesomeMW4-URLegArmor.dat (762 bytes)
+  Mechwarrior.dat (1305 bytes)
+  wheel.dat (13171 bytes)
+
+--- Preview: 43710.dat ---
+0 Slope Brick  2 x  4 Triple Left
+0 Name: 43710.dat
+0 Author: Orion Pobursky and Guy Vivan
+0 Unofficial Part
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 BFC CERTIFY CCW
+0 // 2005-01-10  Orion Pobursky and GuyVivan  Initial Version
+1 16 0 0 0 0 0 1 0 1 0 -1 0 0 stud.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\43710s01.dat
+0
+
+
+--- Preview: 43711.dat ---
+0 Slope Brick  2 x  4 Triple Right
+0 Name: 43711.dat
+0 Author: Orion Pobursky and Guy Vivan
+0 Unofficial Part
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 BFC CERTIFY CCW
+0 // 2005-01-10  Orion Pobursky and GuyVivan  Initial Version
+1 16 0 0 0 0 0 1 0 1 0 -1 0 0 stud.dat
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\43710s01.dat
+0
+
+
+--- Preview: 1-4chrd.dat ---
+0 Hi-Res Chord 0.25
+0 Name: 48\1-4chrd.dat
+0 Author: Andrew Westrate
+0 Unofficial Primitive
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 BFC CERTIFY CCW
+3 16 1 0 0 0.9914 0 0.1305 0.5 0 0.5
+3 16 0.9914 0 0.1305 0.9659 0 0.2588 0.5 0 0.5
+3 16 0.9659 0 0.2588 0.9239 0 0.3827 0.5 0 0.5
+3 16 0.9239 0 0.3827 0.866 0 0.5 0.5 0 0.5
+3 16 0.866 0 0.5 0.7934 0 0.6088 0.5 0 0.5
+3 16 0.7934 0 0.6088 0.7071 0 0.7071 0.5 0 0.5
+3 16 0.7071 0 0.7071 0.6088 0 0.7934 0.5 0 0.5
+3 16 0.6088 0 0.7934 0.5 0 0.866 0.5 0 0.5
+3 16 0.5 0 0.866 0.3827 0 0.9239 0.5 0 0.5
+3 16 0.3827 0 0.9239 0.2588 0 0.9659 0.5 0 0.5
+3 16 0.2588 0 0.9659 0.1305 0 0.9914 0.5 0 0.5
+3 16 0.1305 0 0.9914 0 0 1 0.5 0 0.5
+0
+

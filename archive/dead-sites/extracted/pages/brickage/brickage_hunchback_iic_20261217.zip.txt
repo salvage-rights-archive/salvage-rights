@@ -1,0 +1,122 @@
+SOURCE: http://brickage.com/LEGO_Hunchback_IIC.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_hunchback_iic_20261217.zip
+TITLE: LEGO model: Hunchback IIC
+
+ZIP archive with 11 entries:
+  HunchbackHips.dat (1458 bytes)
+  HunchbackFoot+Leg.dat (1354 bytes)
+  ComGuard.dat (694 bytes)
+  HunchbackIIC.dat (18192 bytes)
+  HunchbackLLArm.dat (1058 bytes)
+  HunchbackLRArm.dat (781 bytes)
+  HunchbackTorso.dat (6836 bytes)
+  HunchbackULArm.dat (1198 bytes)
+  HunchbackUpperLeftLeg.dat (1112 bytes)
+  HunchbackUpperRightLeg.dat (1115 bytes)
+  HunchbackURArm.dat (1308 bytes)
+
+--- Preview: HunchbackHips.dat ---
+0 WRITE HunchbackIIC Hips
+0 WRITE created by Burkhard Schloemer (BuS1503@muenster.de)
+0 WRITE from a FASA design
+1 7 0 -40 -30 1 0 0 0 1 0 0 0 1 4855.DAT
+1 7 0 -40 0 0 0 1 0 1 0 -1 0 0 4871.DAT
+0 STEP
+1 15 0 -40 -50 1 0 0 0 1 0 0 0 1 3023.DAT
+1 4 0 -32 -10 0 0 -1 0 1 0 1 0 0 3021.DAT
+0 STEP
+1 7 30 -64 -20 0 0 -1 0 1 0 1 0 0 32000.DAT
+1 7 -30 -64 -20 0 0 -1 0 1 0 1 0 0 32000.DAT
+1 7 0 -40 0 -1 0 6.66134e-015 0 1 0 -6.66134e-015 0 -1 3956.DAT
+1 7 -20 -64 -70 1 0 0 0 1 0 0 0 1 6564.DAT
+1 7 20 -64 -70 1 0 0 0 1 0 0 0 1 6565.DAT
+0 STEP
+1 15 0 -64 -10 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 7 -30 -64 10 0 0 1 0 1 0 -1 0 0 3665.DAT
+1 7 30 -64 10 0 0 -1 0 1 0 1 0 0 3665.DAT
+0 STEP
+1 4 0 -72 -40 1 0 0 0 1 0 0 0 1 3022.DAT
+1 15 0 -80 -30 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 0 40 -54 -10 1 0 0 0 1 0 0 0 1 4459.DAT
+1 0 -40 -54 -10 1 0 0 0 1 0 0 0 1 4459.DAT
+1 0 40 -54 -30 1 0 0 0 1 0 0 0 1 4459.DAT
+1 0 -40 -54 -30 1 0 0 0 1 0 0 0 1 4459.DAT
+1 7 0 -88 -30 1 0 0 0 1 0 0 0 1 4858.DAT
+0 STEP
+1 7 0 -88 -30 1 0 0 0 1 0 0 0 1 3023.DAT
+1 7 0 -16 -10 0 0 -1 0 1 0 1 0 0 3021.DAT
+1 7 0 -88 10 1 0 0 0 1 0 0 0 1 3009.DAT
+1 7 0 -88 -10 1 0 0 0 1 0 0 0 1 3010.DAT
+0 STEP
+1 0 30 -96 -20 0 0 1 0 1 0 -1 0 0 2412.DAT
+1 0 -30 -96 -20 0 0 1 0 1 0 -1 0 0 2412.DAT
+1 7 0 -96 -20 1 0 0 0 1 0 0 0 1 3068.DAT
+0 STEP
+1 46 -50 -96 10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 46 50 -96 10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 14 0 -96 10 1 0 0 0 1 0 0 0 1 2431P52.DAT
+0
+
+
+--- Preview: HunchbackFoot+Leg.dat ---
+0 Hunchback IIC Foot + Leg
+0 created by Burkhard Schloemer (BuS1503@muenster.de)
+0 from a FASA design
+0 Author: MLCad
+1 0 0 0 0 0 0 -1 0 1 0 1 0 0 3034.DAT
+1 0 30 0 0 0 0 1 0 1 0 -1 0 0 3666.DAT
+1 0 -30 0 0 0 0 1 0 1 0 -1 0 0 3666.DAT
+0 STEP
+1 8 10 -24 -50 1 0 0 0 1 0 0 0 1 3063.DAT
+1 8 -10 -24 -50 0 0 1 0 1 0 -1 0 0 3063.DAT
+1 8 -10 -24 50 -1 0 0 0 1 0 0 0 -1 3063.DAT
+1 8 10 -24 50 0 0 -1 0 1 0 1 0 0 3063.DAT
+0 STEP
+1 8 0 -24 20 1 0 0 0 1 0 0 0 1 3001.DAT
+1 8 0 -24 -20 1 0 0 0 1 0 0 0 1 3001.DAT
+1 8 0 -48 -40 0 0 1 0 1 0 -1 0 0 6215.DAT
+0 STEP
+1 14 -20 -48 10 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 14 20 -48 10 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 14 -10 -48 50 -1 0 0 0 1 0 0 0 -1 3063.DAT
+1 14 10 -48 50 0 0 -1 0 1 0 1 0 0 3063.DAT
+0 STEP
+1 14 30 -48 -30 1 0 0 0 1 0 0 0 1 3040.DAT
+1 14 -30 -48 -30 1 0 0 0 1 0 0 0 1 3040.DAT
+1 8 0 -72 40 1 0 0 0 1 0 0 0 1 6222.DAT
+0 STEP
+1 7 0 -77 40 1 0 0 0 1 0 0 0 1 30139.DAT
+0 WRITE time for the glue ... sorry, folks :(
+0 STEP
+1 8 0 -182 40 1 0 0 0 1 0 0 0 1 6222.DAT
+1 8 10 -190 40 0 0 1 0 1 0 -1 0 0 30383.DAT
+1 8 -10 -190 40 0 0 1 0 1 0 -1 0 0 30383.DAT
+0 STEP
+1 8 0 -190 70 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 0 -190 10 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 8 0 -222 10 -1 0 0 0 1 0 0 0 -1 2432.DAT
+1 8 0 -198 60 1 0 0 0 1 0 0 0 1 3068.DAT
+1 8 0 -56 -20 1 0 0 0 1 0 0 0 1 3068.DAT
+0
+
+
+--- Preview: ComGuard.dat ---
+0 MechBabe - a female ComGuard Mechwarrior ;)
+0 Created by Burkhard Schloemer
+1 7 0 -10 0 1 0 0 0 1 0 0 0 1 973P52.DAT
+1 14 0 -33 0 1 0 0 0 1 0 0 0 1 3626BP02.DAT
+1 15 0 -35 3 1 0 0 0 1 0 0 0 1 2446.DAT
+1 0 0 22 0 1 0 0 0 1 0 0 0 1 970.DAT
+1 33 0 -32.682 8.49569 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 2447.DAT
+1 15 0 33 0 1 0 0 0 1 0 0 0 1 972.DAT
+1 15 1 33 0 1 0 0 0 1 0 0 0 1 971.DAT
+1 15 -1 -1 0 1 0 0 0 1 0 0 0 1 976.DAT
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 975.DAT
+1 0 0 -8 -2 1 0 0 0 1 0 0 0 1 2524.DAT
+1 7 21.24 18.8768 -13.7052 0 0 -1 -0.707107 0.707107 0 0.707107 0.707107 0 977.DAT
+1 7 -22.76 18.8768 -13.7052 0 0 -1 -0.707107 0.707107 0 0.707107 0.707107 0 977.DAT
+0
+

@@ -1,0 +1,136 @@
+SOURCE: http://brickage.com/LEGO_RabidCoyote.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_rabidcoyote_20261217.zip
+TITLE: LEGO model: RabidCoyote
+
+ZIP archive with 14 entries:
+  RabidCoyoteULArm.dat (1192 bytes)
+  RabidCoyote.dat (1049 bytes)
+  RabidCoyoteFoot.dat (1722 bytes)
+  RabidCoyoteHips.dat (2215 bytes)
+  RabidCoyoteLHand.dat (426 bytes)
+  RabidCoyoteLLArm.dat (1254 bytes)
+  RabidCoyoteLowerLeg.dat (788 bytes)
+  RabidCoyoteLRArm.dat (1265 bytes)
+  RabidCoyoteRHand.dat (427 bytes)
+  RabidCoyoteTorso.dat (7743 bytes)
+  41862.dat (5113 bytes)
+  RabidCoyoteULLeg.dat (1804 bytes)
+  RabidCoyoteURArm.dat (1237 bytes)
+  RabidCoyoteURLeg.ldr (1867 bytes)
+
+--- Preview: RabidCoyoteULArm.dat ---
+0 Rabid Coyote upper left arm
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER -40.0593 -16 -70.2929 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 0 -30 32 -80 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 -30 8 -60 0 0 -1 0 1 0 1 0 0 4871.DAT
+0 STEP
+1 7 -20 16 -50 1 0 0 0 1 0 0 0 1 3024.DAT
+1 7 -30 16 -80 0 0 -1 0 1 0 1 0 0 2430.DAT
+0 STEP
+1 7 -30 8 -60 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 -60 0 -70 1 0 0 0 1 0 0 0 1 3070A.DAT
+1 8 0 0 -70 1 0 0 0 1 0 0 0 1 3070A.DAT
+1 8 0 0 -50 1 0 0 0 1 0 0 0 1 3024.DAT
+1 8 -60 0 -50 1 0 0 0 1 0 0 0 1 3024.DAT
+0 STEP
+1 8 -30 0 -60 1 0 0 0 1 0 0 0 1 3176.DAT
+1 8 -30 0 -20 0 0 -1 0 1 0 1 0 0 4871.DAT
+1 7 -30 8 -20 0 0 -1 0 1 0 1 0 0 3022.DAT
+0 STEP
+1 7 -30 0 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 6 -30 -8 10 -1 0 0 0 1 0 0 0 -1 4855.DAT
+0 STEP
+1 8 -30 -8 -10 1 0 0 0 1 0 0 0 1 3710.DAT
+1 8 -30 -8 10 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 -50 -8 -40 1 0 0 0 1 0 0 0 1 3068B.DAT
+1 8 -10 -8 -40 1 0 0 0 1 0 0 0 1 3068B.DAT
+1 0 -30 -8 -80 1 0 0 0 1 0 0 0 1 4150.DAT
+0 STEP
+1 6 0 -16 0 0 0 1 0 1 0 -1 0 0 3069B.DAT
+1 6 -60 -16 0 0 0 1 0 1 0 -1 0 0 3069B.DAT
+1 6 -30 -16 60 -1 0 0 0 1 0 0 0 -1 4859.DAT
+1 7 -30 -16 10 -1 0 0 0 1 0 0 0 -1 4623.DAT
+0
+
+
+--- Preview: RabidCoyote.dat ---
+0 Rabid Coyote from TRO 3067
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 160 1.85855 100.641 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 7 10 -8 0 1 0 0 0 1 0 0 0 1 RabidCoyoteTorso.dat
+0 STEP
+1 7 0 184 30 1 0 0 0 1 0 0 0 1 RabidCoyoteHips.dat
+0 STEP
+1 7 -60 136 30 1 0 0 0 1 0 0 0 1 RabidCoyoteURLeg.ldr
+1 7 100 136 30 1 0 0 0 1 0 0 0 1 RabidCoyoteULLeg.dat
+0 STEP
+1 7 -70 297 81.282 -1 0 0 0 -0.406737 -0.913545 0 -0.913545 0.406737 RabidCoyoteLowerLeg.dat
+1 7 90 297 81.282 -1 0 0 0 -0.406737 -0.913545 0 -0.913545 0.406737 RabidCoyoteLowerLeg.dat
+0 STEP
+1 7 -70.001 401 80.282 1 0 0 0 1 0 0 0 1 RabidCoyoteFoot.dat
+1 7 90 401 80.282 1 0 0 0 1 0 0 0 1 RabidCoyoteFoot.dat
+0 STEP
+1 7 -120.001 34 130 0 -1 0 0 0 -1 1 0 0 RabidCoyoteURArm.dat
+1 7 160 40.89 79.286 0 1 0 0.258819 0 -0.965926 -0.965926 0 -0.258819 RabidCoyoteULArm.dat
+0 STEP
+1 7 -136 142.675 57.256 0 -1 0 0.707107 0 -0.707107 0.707107 0 0.707107 RabidCoyoteLRArm.dat
+1 7 176 158.264 113.282 0 1 0 -0.5 0 -0.866026 -0.866026 0 0.5 RabidCoyoteLLArm.dat
+0
+
+
+--- Preview: RabidCoyoteFoot.dat ---
+0 Rabid Coyote foot
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 0 10 32 30 1 0 0 0 1 0 0 0 1 3021.DAT
+1 0 -30 32 0 0 0 -1 0 1 0 1 0 0 3623.DAT
+1 0 50 32 0 0 0 -1 0 1 0 1 0 0 3623.DAT
+1 8 10 32 -10 1 0 0 0 1 0 0 0 1 3021.DAT
+1 0 -20 32 -70 1 0 0 0 1 0 0 0 1 41769.DAT
+1 0 40 32 -70 1 0 0 0 1 0 0 0 1 41770.DAT
+0 STEP
+1 8 10 24 40 1 0 0 0 1 0 0 0 1 3024.DAT
+1 8 -20 24 10 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 30 24 10 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 -10 24 -20 1 0 0 0 1 0 0 0 1 3623.DAT
+1 8 40 24 -20 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 8 -20 24 -70 1 0 0 0 1 0 0 0 1 41769.DAT
+1 8 40 24 -70 1 0 0 0 1 0 0 0 1 41770.DAT
+1 8 -10 16 20 -1 0 0 0 1 0 0 0 -1 3024.DAT
+1 8 30 16 20 -1 0 0 0 1 0 0 0 -1 3024.DAT
+1 8 10 16 -20 1 0 0 0 1 0 0 0 1 3024.DAT
+0 STEP
+1 8 -10 0 20 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 8 30 0 20 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 8 10 0 -20 1 0 0 0 1 0 0 0 1 6091.DAT
+0 STEP
+1 8 -10 0 -10 1 0 0 0 1 0 0 0 1 41747.DAT
+1 8 30 0 -10 1 0 0 0 1 0 0 0 1 41748.DAT
+0 STEP
+1 8 -10 -8 20 0 0 1 0 1 0 -1 0 0 6091.DAT
+1 7 10 0 -20 0 0 1 0 1 0 -1 0 0 3024.DAT
+1 8 10 -8 20 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 8 30 -8 20 0 0 -1 0 1 0 1 0 0 6091.DAT
+0 STEP
+1 0 10 -16 -20 1 0 0 0 1 0 0 0 1 6005.DAT
+1 8 10 -8 20 1 0 0 0 1 0 0 0 1 3623.DAT
+0 STEP
+1 8 10 -8 -20 1 0 0 0 1 0 0 0 1 167.DAT
+1 0 -10 -24 0 0 0 1 0 1 0 -1 0 0 6541.DAT
+1 0 10 -14 0 1 0 0 0 1 0 0 0 1 6558.DAT
+0 STEP
+1 0 10 -14 0 -1 0 0 0 0 -1 0 -1 0 32016.DAT
+1 0 30 -24 0 0 0 1 0 1 0 -1 0 0 6541.DAT
+0 STEP
+1 0 10 -41.6765 10.8486 0 -1 0 0.913545 0 0.406737 -0.406737 0 0.913545 32062.DAT
+1 0 -10 -40 0 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 0 30 -40 0 -1 0 0 0 1 0 0 0 -1 6091.DAT
+0
+

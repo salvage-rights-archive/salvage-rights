@@ -1,0 +1,115 @@
+SOURCE: http://brickage.com/LEGO_Crab.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_crab_20261217.zip
+TITLE: LEGO model: Crab
+
+ZIP archive with 11 entries:
+  CrabRArm.dat (415 bytes)
+  CrabFoot.dat (1160 bytes)
+  CrabGun.dat (1428 bytes)
+  CrabHips.dat (1978 bytes)
+  CrabLArm.dat (414 bytes)
+  CrabLeftLeg.dat (2499 bytes)
+  Crab.dat (722 bytes)
+  CrabRightLeg.dat (2522 bytes)
+  CrabTorso.dat (7828 bytes)
+  MechWarrior.dat (995 bytes)
+  slope8.dat (33935 bytes)
+
+--- Preview: CrabRArm.dat ---
+0 Crab right arm
+0 Name: CrabRArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 10 0 0 1 0 0 0 1 0 0 0 1 3941.DAT
+1 0 10 -32 0 1 0 0 0 1 0 0 0 1 3941.DAT
+1 14 10 -8 0 1 0 0 0 1 0 0 0 1 4032.DAT
+0 STEP
+1 0 -10 -72 0 1 0 0 0 1 0 0 0 1 slope8.dat
+0 STEP
+1 0 -30 -52 0 0 -1 0 0 0 1 -1 0 0 3956.DAT
+1 0 -10 -88 0 1 0 0 0 1 0 0 0 1 4150PS3.DAT
+0
+
+
+--- Preview: CrabFoot.dat ---
+0 Crab foot
+0 Name: CrabFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 -10 32 20 1 0 0 0 1 0 0 0 1 2419.DAT
+1 8 -10 32 120 -1 0 0 0 1 0 0 0 -1 2625.DAT
+0 STEP
+1 4 -10 8 100 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 -10 8 70 1 0 0 0 1 0 0 0 1 3001.DAT
+1 8 -10 8 120 -1 0 0 0 1 0 0 0 -1 30363.DAT
+1 8 -40 8 100 -1 0 0 0 1 0 0 0 -1 4286.DAT
+1 8 20 8 100 -1 0 0 0 1 0 0 0 -1 4286.DAT
+0 STEP
+1 8 -10 8 40 1 0 0 0 1 0 0 0 1 30414.DAT
+1 8 40 8 60 0 0 -1 0 1 0 1 0 0 3622.DAT
+1 8 -60 8 60 0 0 -1 0 1 0 1 0 0 3622.DAT
+0 STEP
+1 8 -20 0 50 0 0 -1 0 1 0 1 0 0 30383.DAT
+1 8 0 0 50 0 0 -1 0 1 0 1 0 0 30383.DAT
+1 8 0 18 -18 0 0 -1 -1 0 0 0 1 0 33243.DAT
+1 8 -20 18 -18 0 0 1 1 0 0 0 1 0 33243.DAT
+0 STEP
+1 0 -50 0 80 1 0 0 0 1 0 0 0 1 3069B.DAT
+1 0 30 0 80 1 0 0 0 1 0 0 0 1 3069B.DAT
+1 0 -60 0 50 0 0 -1 0 1 0 1 0 0 3069B.DAT
+1 0 40 0 50 0 0 -1 0 1 0 1 0 0 3069B.DAT
+1 0 -40 0 30 0 0 -1 0 1 0 1 0 0 3069B.DAT
+1 0 20 0 30 0 0 -1 0 1 0 1 0 0 3069B.DAT
+1 0 -10 0 20 1 0 0 0 1 0 0 0 1 32028.DAT
+0 STEP
+1 0 -10 -16 90 1 0 0 0 1 0 0 0 1 3043.DAT
+1 0 -10 -24 30 1 0 0 0 1 0 0 0 1 3300.DAT
+0
+
+
+--- Preview: CrabGun.dat ---
+0 Crab gun
+0 Name: CrabGun.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -30 64 -20 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 0 -30 40 -10 -1 0 0 0 1 0 0 0 -1 3747.DAT
+1 0 -20 40 -30 1 0 0 0 1 0 0 0 1 4070.DAT
+1 0 -40 40 -30 1 0 0 0 1 0 0 0 1 4070.DAT
+0 STEP
+1 0 -30 32 20 0 0 -1 0 1 0 1 0 0 3795.DAT
+0 STEP
+1 0 -30 24 -10 1 0 0 0 1 0 0 0 1 3839B.DAT
+1 0 -30 24 10 -1 0 0 0 1 0 0 0 -1 3839B.DAT
+1 0 -30 24 60 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 0 -30 0 90 -1 0 0 0 1 0 0 0 -1 3039.DAT
+1 0 -30 0 70 -1 0 0 0 1 0 0 0 -1 3004.DAT
+1 14 -30 16 20 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 0 -30 50 -44 1 0 0 0 0 -1 0 1 0 3023.DAT
+0 STEP
+1 0 -30 -8 -10 -1 0 0 0 1 0 0 0 -1 3298P18.DAT
+1 0 -30 -8 50 1 0 0 0 1 0 0 0 1 3048.DAT
+1 0 -30 24 -30 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 14 -30 45 -67 -1 0 0 0 0.5 0.866025 0 0.866025 -0.5 3938.DAT
+1 0 -30 50 -68 -1 0 0 0 0 1 0 1 0 3937.DAT
+1 14 -30 16 -40 0 0 1 0 1 0 -1 0 0 2444.DAT
+0 STEP
+1 0 -20 -8 -30 1 0 0 0 1 0 0 0 1 4070.DAT
+1 0 -40 -8 -30 1 0 0 0 1 0 0 0 1 4070.DAT
+1 0 -30 26 -70 0 0 -1 0 1 0 1 0 0 32054.DAT
+1 0 -30 2 -44 1 0 0 0 0 -1 0 1 0 3023.DAT
+0 STEP
+1 0 -30 2 -68 1 0 0 0 0 -1 0 1 0 3937.DAT
+1 14 -30 7 -67 1 0 0 0 -0.5 -0.866025 0 0.866025 -0.5 3938.DAT
+0 STEP
+1 14 -30 2 -79 1 0 0 0 -0.5 -0.866025 0 0.866025 -0.5 4079.DAT
+1 14 -30 50 -79 -1 0 0 0 0.5 0.866025 0 0.866025 -0.5 4079.DAT
+0
+

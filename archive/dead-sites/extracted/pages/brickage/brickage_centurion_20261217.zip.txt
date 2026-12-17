@@ -1,0 +1,140 @@
+SOURCE: http://brickage.com/LEGO_Centurion.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_centurion_20261217.zip
+TITLE: LEGO model: Centurion
+
+ZIP archive with 17 entries:
+  Centurion.dat (1195 bytes)
+  CenturionAutocannon.dat (1589 bytes)
+  CenturionBackplate.dat (1213 bytes)
+  CenturionChestplate.dat (2065 bytes)
+  CenturionHead.dat (2424 bytes)
+  CenturionHips.dat (1592 bytes)
+  CenturionLeftFoot.dat (818 bytes)
+  CenturionLeftLeg.dat (1916 bytes)
+  CenturionLeftShoulderArmor.dat (748 bytes)
+  CenturionLowerLeftArm.dat (1871 bytes)
+  CenturionRightArm.dat (946 bytes)
+  CenturionRightFoot.dat (818 bytes)
+  CenturionRightLeg.dat (1927 bytes)
+  CenturionRightShoulderArmor.dat (1277 bytes)
+  CenturionUpperLeftArm.dat (1135 bytes)
+  CenturionUpperTorso.dat (2516 bytes)
+  ComGuard.dat (659 bytes)
+
+--- Preview: Centurion.dat ---
+0 Centurion Battlemech
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: Centurion.dat
+0 Author: MLCad
+1 0 0 112 0 1 0 0 0 1 0 0 0 1 CenturionUpperTorso.dat
+1 0 90.5253 -115.332 10 0.866025 0.5 0 -0.5 0.866025 0 0 0 1 CenturionLeftShoulderArmor.dat
+1 0 2 -11 105 1 0 0 0 0 -1 0 1 0 CenturionBackplate.dat
+1 0 0 7.25 -49.25 1 0 0 0 0 -1 0 1 0 CenturionChestplate.dat
+1 0 -75.7119 -115.879 -10 -0.866025 -0.5 0 -0.5 0.866025 0 0 0 -1 CenturionRightShoulderArmor.dat
+1 0 0 -121 44 1 0 0 0 1 0 0 0 1 CenturionHead.dat
+1 0 116 -54 0 0 -1 0 1 0 0 0 0 1 CenturionUpperLeftArm.dat
+1 0 -116 -54 0 0 1 0 1 0 0 0 0 -1 CenturionRightArm.dat
+1 0 -130 24 20 1 0 0 0 -1 0 0 0 -1 CenturionAutocannon.dat
+1 0 -20 200 -40 1 0 0 0 1 0 0 0 1 CenturionHips.dat
+1 0 116.255 85.7453 -40 0 -1 0 1 0 0 0 0 1 CenturionLowerLeftArm.dat
+1 0 80 448 -30 1 0 0 0 1 0 0 0 1 CenturionLeftLeg.dat
+1 0 -80 448 -30 1 0 0 0 1 0 0 0 1 CenturionRightLeg.dat
+1 0 126.024 488 -122.098 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 CenturionLeftFoot.dat
+1 0 -91.387 489 -132.45 0.965926 0 0.258819 0 1 0 -0.258819 0 0.965926 CenturionRightFoot.dat
+1 0 184 434 -16 1 0 0 0 1 0 0 0 1 ComGuard.dat
+0
+
+
+--- Preview: CenturionAutocannon.dat ---
+0 Centurion AC/10
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: CenturionAutocannon.dat
+0 Author: MLCad
+1 0 -10 -8 10 0 0 1 0 1 0 -1 0 0 2357.DAT
+1 0 -10 -8 30 1 0 0 0 1 0 0 0 1 2357.DAT
+0 STEP
+1 0 0 -16 10 -1 0 0 0 1 0 0 0 -1 4276.DAT
+1 0 0 -16 30 -1 0 0 0 1 0 0 0 -1 4276.DAT
+1 0 -10 -16 -10 1 0 0 0 1 0 0 0 1 3024.DAT
+1 0 -10 -16 50 1 0 0 0 1 0 0 0 1 3024.DAT
+0 STEP
+1 0 10 -40 20 0 0 -1 0 1 0 1 0 0 3048.DAT
+1 0 -10 -40 10 1 0 0 0 1 0 0 0 1 3040.DAT
+1 0 -10 -40 30 -1 0 0 0 1 0 0 0 -1 3040.DAT
+0 STEP
+1 0 -10 -64 10 0 0 1 0 1 0 -1 0 0 2341.DAT
+1 0 -10 -64 30 0 0 1 0 1 0 -1 0 0 2341.DAT
+1 0 -30 -88 20 0 0 1 0 1 0 -1 0 0 3700.DAT
+0 STEP
+1 7 -40 -78 20 0 -1 0 0 0 -1 1 0 0 4073.DAT
+0 STEP
+1 0 10 -88 20 0 0 -1 0 1 0 1 0 0 2877.DAT
+1 0 -10 -88 20 0 0 -1 0 1 0 1 0 0 3004.DAT
+0 STEP
+1 0 10 -112 10 1 0 0 0 1 0 0 0 1 3665.DAT
+1 0 10 -112 30 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 0 -20 -112 10 1 0 0 0 1 0 0 0 1 3660.DAT
+1 0 -20 -112 30 -1 0 0 0 1 0 0 0 -1 3660.DAT
+0 STEP
+1 0 -30 -120 20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 0 -10 -120 20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 0 10 -120 20 0 0 1 0 1 0 -1 0 0 3794.DAT
+0 STEP
+1 0 -30 -120 -10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 0 -30 -120 50 1 0 0 0 1 0 0 0 1 3070.DAT
+1 0 0 -120 50 1 0 0 0 1 0 0 0 1 3069.DAT
+1 0 0 -120 -10 1 0 0 0 1 0 0 0 1 3069.DAT
+0 STEP
+1 0 -10 -180 20 0 1 0 0 0 1 1 0 0 30360.DAT
+0 STEP
+1 0 0 -181 20 0 1 0 1 0 0 0 0 -1 3660.DAT
+1 0 -40 -181 20 0 1 0 1 0 0 0 0 -1 3039.DAT
+0 STEP
+1 0 -24 -180 0 0 1 0 1 0 0 0 0 -1 2412.DAT
+0 STEP
+1 0 -10 -224 20 1 0 0 0 1 0 0 0 1 4032.DAT
+0
+
+
+--- Preview: CenturionBackplate.dat ---
+0 Centurion Backplate
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: CenturionBackplate.dat
+0 Author: MLCad
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 4032.DAT
+0 STEP
+1 0 0 -24 -10 1 0 0 0 1 0 0 0 1 4855.DAT
+1 0 0 -24 10 -1 0 0 0 1 0 0 0 -1 4855.DAT
+0 STEP
+1 14 0 -40 -30 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 0 -32 -60 1 0 0 0 1 0 0 0 1 4859.DAT
+1 8 0 -32 -10 1 0 0 0 1 0 0 0 1 3710.DAT
+0 STEP
+1 8 0 -32 40 1 0 0 0 1 0 0 0 1 3031.DAT
+1 8 0 -56 70 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 -30 -56 70 0 0 1 0 1 0 -1 0 0 3665.DAT
+1 8 30 -56 70 0 0 -1 0 1 0 1 0 0 3665.DAT
+0 STEP
+1 8 -30 -56 40 0 0 1 0 1 0 -1 0 0 3747.DAT
+1 8 30 -56 40 0 0 -1 0 1 0 1 0 0 3747.DAT
+1 4 0 -48 -30 1 0 0 0 1 0 0 0 1 3023.DAT
+1 4 0 -56 -30 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 8 0 -56 -40 1 0 0 0 1 0 0 0 1 2626.DAT
+1 15 0 -64 -40 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 0 0 -64 -90 1 0 0 0 1 0 0 0 1 3069.DAT
+1 0 -70 -64 40 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 0 70 -64 40 0 0 -1 0 1 0 1 0 0 3069.DAT
+0 STEP
+1 0 0 -64 70 1 0 0 0 1 0 0 0 1 2431.DAT
+1 0 50 -64 40 0 0 1 0 1 0 -1 0 0 2431.DAT
+1 0 -50 -64 40 0 0 1 0 1 0 -1 0 0 2431.DAT
+1 0 30 -64 -40 0 0 1 0 1 0 -1 0 0 2431.DAT
+1 0 -30 -64 -40 0 0 1 0 1 0 -1 0 0 2431.DAT
+0
+

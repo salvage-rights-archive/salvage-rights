@@ -1,0 +1,100 @@
+SOURCE: http://members.aol.com/fnoor/BOS/kl-3a.txt
+WAYBACK CAPTURE: 19981202102857
+FILE: pages/fnoor_bos/fnoor_bos_bos_kl_3a_txt_19981202.txt
+TITLE: Custom BattleTech design stat file: KL_3A_TXT
+
+KL-3A Yari
+
+
+Overview:
+
+  After the Akira Report in 3002, it became clear that the Combine military
+arm would have to look for a new light fighter to augment or replace the
+existing Sholagars.  Liao commanders, seeing that their Thrushes shared
+similar control characteristics, began to do their own research into a new
+fighter design.  The two projects came together unexpectedly after the treaty
+between Houses Steiner and Davion forced the other houses into signing the
+Concord of Kapteyn.  In one of the few overt displays of coordination between
+the two houses, Liao scientists, frustrated with the constant lack of
+available parts for research, eagerly shared their data with scientists on
+the Combine design team.  These designers were impressed at the speed in
+which the Confederation scientists had progressed on their own design
+program, readily agreed when it was suggested that the two teams coordinate
+their efforts.  After eight years of data compilation, many different
+configurations were tried.  Finally, the Combine scientists settled on the
+KL-3A.  Considering the fondness most Combine pilots have for PPC's, it was
+not surprising that the primary weapon is a nose-mounted Lord's Light PPC.
+Two B3M lasers, fairly reliable, comprise its backup armament.  The designers
+gave it six tons of fuel capacity, 20% more than most heavy fighters.  It was
+also almost, in some cases more, than double the fuel capacity of most light
+fighters.  Eight tons of plexi-steel light armor plate make for a
+respectable, if not overwhelming, amount of protection.  Confederation
+designers, worried that the lack of PPC's would leave many of their new
+planes stranded, have decided to replace the PPC with a Selitex Radionic
+Large Laser and two heat sinks, making swaps with the Transgressor easy.
+
+
+  The result in trial runs was a much longer loitering and combat time.  The
+design does suffer from two drawbacks; lack of heat sinks and speed.  The
+design team neglected to add extra heat sinks, feeling that if the pilot
+could not control his fire rate, the one or two extra that removing some of
+the fuel and armor would allow could not help any.  Also, it was felt that
+high speeds were not as necessary in close combats as it was for interceptor
+roles, which the Sholagars and Thrushes were still filling.  Therefore, a 210
+engine was installed, restricting its top speed, but several tons lighter
+than the engine the older fighters use.  
+
+  Delays due to lack of parts and personnel took their toll on construction.
+The first factory, in Combine space, was finally completed in 3022 on Baldur,
+in the Benjamin Military District.  The fourth Succession War upset
+Confederation plans, but they have resorted in the meantime to purchasing
+half the output of the Combine factory.  As yet, the design has not seen
+service, but is being moved to frontline units to be combat-tested.
+
+Variants:
+  The only variants so far were prototypes.  The KL-3A-LRP adds fuel capacity
+at the expense of one ton of armor and is meant for long-range patrols and
+extended combat roles.  The other sports a Holly LRM-10 rack and two tons of
+ammo in place of the PPC or laser and heat sinks.  This model was only tested
+by pilots who had problems controlling the heat output by the energy weapons.
+There are still jamming problems with the rack, slowing down possible
+production of this variant.
+
+
+Tonnage					35
+Throttle	8  	210GM		9	
+Overthrottle  	12
+SI		8
+Control					3
+Fuel		90			6
+HS		10			0
+Armor		128+10			8
+	CP	16
+	Nose	35
+	Wings	20/20
+	Fuse	25
+	Engine	22
+
+Weapon		Tons		Location
+PPC		7		N
+ML		1		LW
+ML		1		RW
+
+LRM Variant:
+Weapon		Tons		Location
+LRM 10		5		N
+Ammo (24)	2		N
+ML		1		LW
+ML		1		RW
+
+
+Variants:
+KL-3A-LRP
+Fuel		105		7
+Armor		112+10		7
+	CP	15
+	Nose	30
+	Wings	18/18
+	Fuse	22
+	Engine	22
+

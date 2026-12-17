@@ -1,0 +1,122 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/annihilator4ak20.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_annihilator4ak20_20261217.zip
+TITLE: Annihilator 4 AK20
+
+ZIP archive with 2 entries:
+  Annihilator ANH-4AC20.txt (4887 bytes)
+  Annihilator ANH-4AC20.hmp (2826 bytes)
+
+--- Preview: Annihilator ANH-4AC20.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Annihilator ANH-4AC20
+Tech:          Inner Sphere / 3050
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          100 tons
+Chassis:       Star League MN-01 Standard
+Power Plant:   300 GM XL Fusion
+Walking Speed: 32,4 km/h
+Maximum Speed: 54,0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Starshield Special-b Standard
+Armament:      
+  1 Pontiac 100 Autocannon/20
+  1 Deathgiver Autocannon/20
+  1 Defiance 'Mech Hunter Autocannon/20
+  1 Imperator Zeta-a Autocannon/20
+Manufacturer:  Inst-Zug Zeta Batallion
+  Location:    Outreach
+Communications System:  Garret T-19G
+Targeting & Tracking System:  Wasat Aggressor Type 5
+
+------------------------------------------------------------------------------
+==Overview:==
+Bei dem Annihilator mit vier der grössten Autokanonen handelt es sich
+vermutlich um ein Einzelstück. Er steht beim berühmt-berüchtigten Zeta
+Batallion im Dienst. Nach Aussage von Wolfs Dragonern geht dieser Mech auf
+eine Wette von zwei Dragoner-Techs zurück, ob es möglich sei vier! Autokanonen
+der 20er Klasse in einen Mech einzubauen. Zufällig bekam ein Mechkrieger des
+Zeta-Batalions dies mit, als  bei seinem  Annihilator nach schweren
+Gefechtsschäden eine grössere Reparatur anstand. Er bestand darauf, das sein
+Mech auf diese Konfiguration umgebaut wurde.   
+
+==Capabilities:==
+Die DragonerTechs machten sich an die Arbeit.
+Bald zeigte sich, das ein grössere Reaktor,aus der neuen Marauder II-Serie,
+mit mehr internen Wärmetauschern eingebaut werden musste. Dabei stellte man
+das Wärmetauschersystem gleich auf Doppeltechnologie um. Der grössere Reaktor
+bringt auch eine Geschwindigkeitserhöhung um 33%. Die Autokanonen stammten aus
+einem Beutewaffenpool der Dragoner, nur so ist zu erklären, das jede ein
+anderes Fabrikat hat.
+Auf die mittelschweren Laser musste verzichtet werden um Platz und Gewicht für
+die grossen Autokanonen  frei zu machen. Auch mussten die Munitionskammern in
+den Beinen und sogar  im Kopf eingebaut werden. Deshalb wurde auch die
+Panzerung an den Beinen verstärkt.
+
+==Variants:==
+Es wird vermutet, das der Mech bald mit neuen Autokanonen, die jetzt verfügbar
+sind, upgegradet wird . Ein Einbau wertvollen Clantechs in einen solch
+exotischen Mech ist selbst bei Wolfs Dragonern unwahrscheinlich.
+
+==Notable 'Mechs & MechWarriors:==
+Heinrich Müller ist der Pilot dieses Annihilators.
+Er ist einer der Waisen, welche die Dragoner nach dem 4.Nachfolgekrieg
+adoptierten und stammt ursprünglich aus dem Lyranischen Commonwealth.
+
+==Deployment==
+Trotz seiner offensichtlichen konstruktiven Mängeln befindet sich dieser
+Annihilator seit über 10 Jahren im Einsatz bei den Dragonern. Er und sein
+Pilot haben bis jetzt jedes Gefecht überlebt.
+
+--------------------------------------------------------
+Type/Model:    Annihilator ANH-4AC20
+Mass:          100 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  152 pts Standard              0     10,00
+Engine:        300 XL Fusion                12      9,50
+   Walking MP:   3
+   Running MP:   5
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA    R: Sh+UA             12       ,00
+Armor Factor:  213 pts Standard              0     13,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             31         28      
+   Center Torso (Rear):                 10      
+   L/R Side Torso:           21      24/24      
+   L/R Side Torso (Rear):              9/9      
+   L/R Arm:                  17      22/22      
+   L/R Leg:                  21      28/28      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Autocannon/20          RA      7   25     15     19,00
+  (Ammo Locations: 1 HD, 2 LL, 2 RL)
+1 Autocannon/20          LA      7          10     14,00
+1 Autocannon/20          RT      7          10     14,00
+1 Autocannon/20          LT      7          10     14,00
+--------------------------------------------------------
+TOTALS:                         28          78    100,00
+Crits & Tons Left:                           0       ,00
+
+Calculated Factors:
+Total Cost:        22.250.000 C-Bills
+Battle Value:      1.265
+Cost per BV:       17.588,93
+Weapon Value:      1.737 / 1.737 (Ratio = 1,37 / 1,37)
+Damage Factors:    SRDmg = 47;  MRDmg = 7;  LRDmg = 0
+BattleForce2:      MP: 3,  Armor/Structure: 5/4
+                   Damage PB/M/L: 6/5/-,  Overheat: 2
+                   Class: MA;  Point Value: 13
+
+

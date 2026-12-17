@@ -1,0 +1,36 @@
+SOURCE: https://ourbattletech.com/wp-content/uploads/2011/02/renegade_tech.zip
+LIVE FETCH: 20261217224649 UTC
+FILE: pages/ourbattletech/ourbattletech_renegade_tech_first_edition_20261217.zip
+TITLE: Renegade First Edition Zip
+
+ZIP archive with 4 entries:
+  recordsh.pdf (234117 bytes)
+  rentech.pdf (155458 bytes)
+  supp1.pdf (51136 bytes)
+  readme.txt (691 bytes)
+
+--- Preview: readme.txt ---
+Renegade Tech:
+==============
+
+By Francis Greenaway
+
+(fesg@bton.ac.uk)
+(http://www.bus.bton.ac.uk/staff/fesg/games/rtech/renegadetech.html)
+
+An alternate damage system for Battletech, based on the game Centurion - part of the Renegade Legion series of games by FASA.
+
+Included should be:
+
+rentech.pdf					The rules
+recordsh.pdf				Record sheets for the new rules
+supp1.pdf					Additional rules for use with Maximum Tech
+
+The latest version can always be found at the above website.
+
+This is version 1.0b6 and contains all rules except for Buildings and Air Support.
+It has been playtested quite extensively, but any comments should be sent to fesg@bton.ac.uk
+
+
+Enjoy!
+

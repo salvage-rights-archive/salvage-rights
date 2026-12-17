@@ -1,0 +1,10 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/atlas8s.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_atlas8s_20261217.zip
+TITLE: Atlas-8S
+
+ZIP archive with 4 entries:
+  Atlas-AS8S.doc (106496 bytes)
+  atlas_8s.dbm (3346 bytes)
+  atlas_8s2.dbm (3348 bytes)
+  atlas_8sub.dbm (3329 bytes)

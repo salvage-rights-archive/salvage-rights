@@ -1,0 +1,8 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/atlas7f.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_atlas7f_20261217.zip
+TITLE: Atlas-7F
+
+ZIP archive with 2 entries:
+  atlas_7f.dbm (3281 bytes)
+  Atlas-AS7F.doc (34304 bytes)

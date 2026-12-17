@@ -1,0 +1,73 @@
+SOURCE: http://members.aol.com/fnoor/BOS/fle-17.txt
+WAYBACK CAPTURE: 19981201083713
+FILE: pages/fnoor_bos/fnoor_bos_bos_fle_17_txt_19981201.txt
+TITLE: Custom BattleTech design stat file: FLE_17_TXT
+
+FLE-17 Flea
+
+Mass:  20 Tons
+Chassis:  Earthwerk Trooper II Endo Steel
+Power Plant:  GM 120 (MASC)
+Cruising Speed:  64 kph
+Maximum Speed:  97 kph
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Livingston Ceramics
+Armament:
+  2 Martell Medium Pulse Lasers
+  1 Olympian Flamer
+  2 Martell Small Lasers
+Manufacturer:  Earthwerks Incorporated
+  Primary Factory:  Ascuncion, Bernardo
+Communications System:  Neil 2000
+Targeting and Tracking System:  Dalban HiRez-B
+
+OVERVIEW
+  Formerly rare in the Inner Sphere, the Flea has been appearing in increasing
+numbers in the last decade, mostly in the mercenary Wolf's Dragoons
+regiments, which have been rebuilding ever since the devestation of the
+Fourth Succession War and may now exceed their former strength.  The Flea was
+always more common among the Dragoons than in other units, and now Earthwerks
+Incorporated appears to be producing a version incorporating recovered
+Technology, perhaps under exclusive contract to the Dragoons.
+  This model takes advantage of lighter Endo Steel to replace the Flea's
+medium lasers with more potent medium pulse lasers.  Because the Dragoons
+use the flea far more often in a reconnaissance role than in an antipersonnel
+role, Earthwerks dropped the pair of Sperry Browning Machine Guns, replacing
+them with Myomer Accelerator Signal Circuitry.  Though dangerous to use, the
+MASC technology is sometimes the only way for the Flea to escape a bad
+situation because it lacks the speed and jumping ability of many other light
+Mechs.
+  It would seem that the Earthwerks plants on Ascuncion and Bernardo will
+soon complete their production run for the Dragoons.  It is unknown whether
+Earthwerks will produce the Mech for general sale or will cease production
+of the model.
+
+
+Equipment                                      Mass
+Internal Structure:	Endo Steel		1
+Engine			120			4
+   Walking MP:		6[12]
+   Running MP:		9[12]
+   Jumping MP:		0
+Heat Sinks:		10			0
+Gyro:						2
+Cockpit:					3
+Armor Factor:					3
+                               Internal         Armor
+                               Structure        Value
+Head				  3		  5
+Center Torso			  6		  8
+Center Torso (rear)				  3
+R/L Torso					  5
+R/L Torso (rear)				  3
+R/L Arm						  4
+R/L Leg						  4
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Medium Pulse Laser	RA		1		2
+Medium Pulse Laser	LA		1		2
+Flamer			CT		1		1
+Small Laser		LT(R)		1		.5
+Small Laser		RT(R)		1		.5
+MASC			CT		1		1

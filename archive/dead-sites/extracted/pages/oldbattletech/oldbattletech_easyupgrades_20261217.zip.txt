@@ -1,0 +1,495 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/easyupgrades.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_easyupgrades_20261217.zip
+TITLE: Easy Upgrades
+
+ZIP archive with 351 entries:
+  Easy Upgrades by Group Omega/Assault/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Atlas/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Atlas/AS8-GO-D Atlas.dbm (4159 bytes)
+  Easy Upgrades by Group Omega/Assault/Atlas/AS8-GO-S Atlas.dbm (4087 bytes)
+  Easy Upgrades by Group Omega/Assault/Atlas/AS8-GO-L Atlas.dbm (4081 bytes)
+  Easy Upgrades by Group Omega/Assault/Atlas/AS8-GO-M Atlas.dbm (3969 bytes)
+  Easy Upgrades by Group Omega/Assault/Atlas/AS8-GO-K Atlas.dbm (3778 bytes)
+  Easy Upgrades by Group Omega/Assault/Banshee/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Banshee/BNC-5-GO-L Banshee.dbm (3907 bytes)
+  Easy Upgrades by Group Omega/Assault/Banshee/BNC-5-GO-D Banshee.dbm (3844 bytes)
+  Easy Upgrades by Group Omega/Assault/Banshee/BNC-5-GO-M Banshee.dbm (3711 bytes)
+  Easy Upgrades by Group Omega/Assault/Banshee/BNC-5-GO-K Banshee.dbm (3664 bytes)
+  Easy Upgrades by Group Omega/Assault/Banshee/BNC-5-GO-S Banshee.dbm (3654 bytes)
+  Easy Upgrades by Group Omega/Assault/Battlemaster/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Battlemaster/BLR-5-GO-K Battlemaster.dbm (4002 bytes)
+  Easy Upgrades by Group Omega/Assault/Battlemaster/BLR-5-GO-S Battlemaster.dbm (3936 bytes)
+  Easy Upgrades by Group Omega/Assault/Battlemaster/BLR-5-GO-D Battlemaster.dbm (3810 bytes)
+  Easy Upgrades by Group Omega/Assault/Battlemaster/BLR-5-GO-M Battlemaster.dbm (3797 bytes)
+  Easy Upgrades by Group Omega/Assault/Battlemaster/BLR-5-GO-L Battlemaster.dbm (3673 bytes)
+  Easy Upgrades by Group Omega/Assault/Cyclops/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Cyclops/CP-13-GO-D Cyclops.dbm (3855 bytes)
+  Easy Upgrades by Group Omega/Assault/Cyclops/CP-13-GO-L Cyclops.dbm (3854 bytes)
+  Easy Upgrades by Group Omega/Assault/Cyclops/CP-13-GO-M Cyclops.dbm (3739 bytes)
+  Easy Upgrades by Group Omega/Assault/Cyclops/CP-13-GO-S Cyclops.dbm (3607 bytes)
+  Easy Upgrades by Group Omega/Assault/Cyclops/CP-13-GO-K Cyclops.dbm (3605 bytes)
+  Easy Upgrades by Group Omega/Assault/Goliath/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Goliath/GOL-3-GO-D Goliath.dbm (3385 bytes)
+  Easy Upgrades by Group Omega/Assault/Goliath/GOL-3-GO-S Goliath.dbm (3351 bytes)
+  Easy Upgrades by Group Omega/Assault/Goliath/GOL-3-GO-K Goliath.dbm (3300 bytes)
+  Easy Upgrades by Group Omega/Assault/Goliath/GOL-3-GO-L Goliath.dbm (3293 bytes)
+  Easy Upgrades by Group Omega/Assault/Goliath/GOL-3-GO-M Goliath.dbm (3121 bytes)
+  Easy Upgrades by Group Omega/Assault/Longbow/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Longbow/LGB-7-GO-D Longbow.dbm (3973 bytes)
+  Easy Upgrades by Group Omega/Assault/Longbow/LGB-7-GO-S Longbow.dbm (3955 bytes)
+  Easy Upgrades by Group Omega/Assault/Longbow/LGB-7-GO-M Longbow.dbm (3945 bytes)
+  Easy Upgrades by Group Omega/Assault/Longbow/LGB-7-GO-K Longbow.dbm (3829 bytes)
+  Easy Upgrades by Group Omega/Assault/Longbow/LGB-7-GO-L Longbow.dbm (3787 bytes)
+  Easy Upgrades by Group Omega/Assault/Stalker/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Stalker/STK-6-GO-M Stalker.dbm (4019 bytes)
+  Easy Upgrades by Group Omega/Assault/Stalker/STK-6-GO-L Stalker.dbm (3963 bytes)
+  Easy Upgrades by Group Omega/Assault/Stalker/STK-6-GO-K Stalker.dbm (3919 bytes)
+  Easy Upgrades by Group Omega/Assault/Stalker/STK-6-GO-S Stalker.dbm (3885 bytes)
+  Easy Upgrades by Group Omega/Assault/Stalker/STK-6-GO-D Stalker.dbm (3673 bytes)
+  Easy Upgrades by Group Omega/Assault/Streitross/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Streitross/STR-2R7-GO-L Streitross.dbm (3754 bytes)
+  Easy Upgrades by Group Omega/Assault/Streitross/STR-2R7-GO-M Streitross.dbm (3729 bytes)
+  Easy Upgrades by Group Omega/Assault/Streitross/STR-2R7-GO-K Streitross.dbm (3716 bytes)
+  Easy Upgrades by Group Omega/Assault/Streitross/STR-2R7-GO-S Streitross.dbm (3574 bytes)
+  Easy Upgrades by Group Omega/Assault/Streitross/STR-2R7-GO-D Streitross.dbm (3573 bytes)
+  Easy Upgrades by Group Omega/Assault/Todesbote/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Todesbote/TDS-9-GO-D Todesbote.dbm (3829 bytes)
+  Easy Upgrades by Group Omega/Assault/Todesbote/TDS-9-GO-L Todesbote.dbm (3681 bytes)
+  Easy Upgrades by Group Omega/Assault/Todesbote/TDS-9-GO-M Todesbote.dbm (3662 bytes)
+  Easy Upgrades by Group Omega/Assault/Todesbote/TDS-9-GO-K Todesbote.dbm (3594 bytes)
+  Easy Upgrades by Group Omega/Assault/Todesbote/TDS-9-GO-S Todesbote.dbm (3537 bytes)
+  Easy Upgrades by Group Omega/Assault/Victor/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Victor/VTR-10-GO-L Victor.dbm (3708 bytes)
+  Easy Upgrades by Group Omega/Assault/Victor/VTR-10-GO-K Victor.dbm (3646 bytes)
+  Easy Upgrades by Group Omega/Assault/Victor/VTR-10-GO-D Victor.dbm (3644 bytes)
+  Easy Upgrades by Group Omega/Assault/Victor/VTR-10-GO-M Victor.dbm (3585 bytes)
+  Easy Upgrades by Group Omega/Assault/Victor/VTR-10-GO-S Victor.dbm (3521 bytes)
+  Easy Upgrades by Group Omega/Assault/Zeus/ (0 bytes)
+  Easy Upgrades by Group Omega/Assault/Zeus/ZEU-8-GO-D Zeus.dbm (3749 bytes)
+  Easy Upgrades by Group Omega/Assault/Zeus/ZEU-8-GO-L Zeus.dbm (3749 bytes)
+  Easy Upgrades by Group Omega/Assault/Zeus/ZEU-8-GO-M Zeus.dbm (3617 bytes)
+  Easy Upgrades by Group Omega/Assault/Zeus/ZEU-8-GO-S Zeus.dbm (3580 bytes)
+  Easy Upgrades by Group Omega/Assault/Zeus/ZEU-8-GO-K Zeus.dbm (3567 bytes)
+  Easy Upgrades by Group Omega/Heavy/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Cataphract/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Cataphract/CTF-3-GO-D Cataphract.dbm (3803 bytes)
+  Easy Upgrades by Group Omega/Heavy/Cataphract/CTF-3-GO-M Cataphract.dbm (3701 bytes)
+  Easy Upgrades by Group Omega/Heavy/Cataphract/CTF-3-GO-L Cataphract.dbm (3694 bytes)
+  Easy Upgrades by Group Omega/Heavy/Cataphract/CTF-3-GO-K Cataphract.dbm (3681 bytes)
+  Easy Upgrades by Group Omega/Heavy/Cataphract/CTF-3-GO-S Cataphract.dbm (3608 bytes)
+  Easy Upgrades by Group Omega/Heavy/Donnerkeil/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Donnerkeil/DNR-7-GO-L Donnerkeil.dbm (3995 bytes)
+  Easy Upgrades by Group Omega/Heavy/Donnerkeil/DNR-7-GO-S Donnerkeil.dbm (3862 bytes)
+  Easy Upgrades by Group Omega/Heavy/Donnerkeil/DNR-7-GO-D Donnerkeil.dbm (3781 bytes)
+  Easy Upgrades by Group Omega/Heavy/Donnerkeil/DNR-7-GO-M Donnerkeil.dbm (3713 bytes)
+  Easy Upgrades by Group Omega/Heavy/Donnerkeil/DNR-7-GO-K Donnerkeil.dbm (3612 bytes)
+  Easy Upgrades by Group Omega/Heavy/Dracon/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Dracon/DRC-5-GO-L Dracon.dbm (3681 bytes)
+  Easy Upgrades by Group Omega/Heavy/Dracon/DRC-5-GO-S Dracon.dbm (3618 bytes)
+  Easy Upgrades by Group Omega/Heavy/Dracon/DRC-5-GO-D Dracon.dbm (3557 bytes)
+  Easy Upgrades by Group Omega/Heavy/Dracon/DRC-5-GO-K Dracon.dbm (3499 bytes)
+  Easy Upgrades by Group Omega/Heavy/Dracon/DRC-5-GO-M Dracon.dbm (3422 bytes)
+  Easy Upgrades by Group Omega/Heavy/Grashüpfer/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Grashüpfer/GHR-7-GO-S Grashüpfer.dbm (3778 bytes)
+  Easy Upgrades by Group Omega/Heavy/Grashüpfer/GHR-7-GO-D Grashüpfer.dbm (3693 bytes)
+  Easy Upgrades by Group Omega/Heavy/Grashüpfer/GHR-7-GO-M Grashüpfer.dbm (3658 bytes)
+  Easy Upgrades by Group Omega/Heavy/Grashüpfer/GHR-7-GO-L Grashüpfer.dbm (3637 bytes)
+  Easy Upgrades by Group Omega/Heavy/Grashüpfer/GHR-7-GO-K Grashüpfer.dbm (3502 bytes)
+  Easy Upgrades by Group Omega/Heavy/Jägermech/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Jägermech/JM6-GO-M Jägermech.dbm (3711 bytes)
+  Easy Upgrades by Group Omega/Heavy/Jägermech/JM6-GO-D Jägermech.dbm (3703 bytes)
+  Easy Upgrades by Group Omega/Heavy/Jägermech/JM6-GO-L Jägermech.dbm (3595 bytes)
+  Easy Upgrades by Group Omega/Heavy/Jägermech/JM6-GO-S Jägermech.dbm (3375 bytes)
+  Easy Upgrades by Group Omega/Heavy/Jägermech/JM6-GO-K Jägermech.dbm (3329 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kampfschütze/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kampfschütze/KMS-6-GO-D Kampfschütze.dbm (3598 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kampfschütze/KMS-6-GO-S Kampfschütze.dbm (3598 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kampfschütze/KMS-6-GO-M Kampfschütze.dbm (3519 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kampfschütze/KMS-6-GO-K Kampfschütze.dbm (3502 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kampfschütze/KMS-6-GO-L Kampfschütze.dbm (3468 bytes)
+  Easy Upgrades by Group Omega/Heavy/Katapult/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Katapult/KPLT-C7-GO-K Katapult.dbm (3738 bytes)
+  Easy Upgrades by Group Omega/Heavy/Katapult/KPLT-C7-GO-S Katapult.dbm (3736 bytes)
+  Easy Upgrades by Group Omega/Heavy/Katapult/KPLT-C7-GO-D Katapult.dbm (3726 bytes)
+  Easy Upgrades by Group Omega/Heavy/Katapult/KPLT-C7-GO-L Katapult.dbm (3711 bytes)
+  Easy Upgrades by Group Omega/Heavy/Katapult/KPLT-C7-GO-M Katapult.dbm (3483 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kreuzritter/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kreuzritter/KRZ-5-GO-M Kreuzritter.dbm (4111 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kreuzritter/KRZ-5-GO-L Kreuzritter.dbm (3853 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kreuzritter/KRZ-5-GO-D Kreuzritter.dbm (3791 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kreuzritter/KRZ-5-GO-S Kreuzritter.dbm (3767 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kreuzritter/KRZ-5-GO-K Kreuzritter.dbm (3716 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kriegshammer/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kriegshammer/KHM-9-GO-K Kriegshammer.dbm (3806 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kriegshammer/KHM-9-GO-M Kriegshammer.dbm (3751 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kriegshammer/KHM-9-GO-L Kriegshammer.dbm (3743 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kriegshammer/KHM-9-GO-D Kriegshammer.dbm (3659 bytes)
+  Easy Upgrades by Group Omega/Heavy/Kriegshammer/KHM-9-GO-S Kriegshammer.dbm (3629 bytes)
+  Easy Upgrades by Group Omega/Heavy/Marodeur/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Marodeur/MAR-4-GO-L Marodeur.dbm (3640 bytes)
+  Easy Upgrades by Group Omega/Heavy/Marodeur/MAR-4-GO-S Marodeur.dbm (3611 bytes)
+  Easy Upgrades by Group Omega/Heavy/Marodeur/MAR-4-GO-M Marodeur.dbm (3572 bytes)
+  Easy Upgrades by Group Omega/Heavy/Marodeur/MAR-4-GO-D Marodeur.dbm (3558 bytes)
+  Easy Upgrades by Group Omega/Heavy/Marodeur/MAR-4-GO-K Marodeur.dbm (3552 bytes)
+  Easy Upgrades by Group Omega/Heavy/Orion/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Orion/ON3-GO-D Orion.dbm (3813 bytes)
+  Easy Upgrades by Group Omega/Heavy/Orion/ON3-GO-L Orion.dbm (3749 bytes)
+  Easy Upgrades by Group Omega/Heavy/Orion/ON3-GO-M Orion.dbm (3687 bytes)
+  Easy Upgrades by Group Omega/Heavy/Orion/ON3-GO-K Orion.dbm (3680 bytes)
+  Easy Upgrades by Group Omega/Heavy/Orion/ON3-GO-S Orion.dbm (3615 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostroc/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostroc/OSR-5-GO-K Ostroc.dbm (3574 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostroc/OSR-5-GO-S Ostroc.dbm (3524 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostroc/OSR-5-GO-M Ostroc.dbm (3511 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostroc/OSR-5-GO-L Ostroc.dbm (3404 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostroc/OSR-5-GO-D Ostroc.dbm (3386 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostsol/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostsol/OTL-8-GO-M Ostsol.dbm (3536 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostsol/OTL-8-GO-D Ostsol.dbm (3524 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostsol/OTL-8-GO-K Ostsol.dbm (3452 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostsol/OTL-8-GO-L Ostsol.dbm (3340 bytes)
+  Easy Upgrades by Group Omega/Heavy/Ostsol/OTL-8-GO-S Ostsol.dbm (3282 bytes)
+  Easy Upgrades by Group Omega/Heavy/Paladin/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Paladin/PLD-5-GO-K Paladin.dbm (3739 bytes)
+  Easy Upgrades by Group Omega/Heavy/Paladin/PLD-5-GO-L Paladin.dbm (3727 bytes)
+  Easy Upgrades by Group Omega/Heavy/Paladin/PLD-5-GO-S Paladin.dbm (3669 bytes)
+  Easy Upgrades by Group Omega/Heavy/Paladin/PLD-5-GO-D Paladin.dbm (3591 bytes)
+  Easy Upgrades by Group Omega/Heavy/Paladin/PLD-5-GO-M Paladin.dbm (3465 bytes)
+  Easy Upgrades by Group Omega/Heavy/Schütze/ (0 bytes)
+  Easy Upgrades by Group Omega/Heavy/Schütze/ARC-4-GO-S Archer.dbm (4050 bytes)
+  Easy Upgrades by Group Omega/Heavy/Schütze/ARC-4-GO-D Archer.dbm (3843 bytes)
+  Easy Upgrades by Group Omega/Heavy/Schütze/ARC-5-GO-L Archer.dbm (3829 bytes)
+  Easy Upgrades by Group Omega/Heavy/Schütze/ARC-4-GO-M Archer.dbm (3719 bytes)
+  Easy Upgrades by Group Omega/Heavy/Schütze/ARC-5-GO-K Archer.dbm (3595 bytes)
+  Easy Upgrades by Group Omega/Light/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Brandstifter/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Brandstifter/BD-11-GO-D Brandstifter.dbm (3720 bytes)
+  Easy Upgrades by Group Omega/Light/Brandstifter/BD-11-GO-M Brandstifter.dbm (3720 bytes)
+  Easy Upgrades by Group Omega/Light/Brandstifter/BD-11-GO-L Brandstifter.dbm (3657 bytes)
+  Easy Upgrades by Group Omega/Light/Brandstifter/BD-11-GO-S Brandstifter.dbm (3649 bytes)
+  Easy Upgrades by Group Omega/Light/Brandstifter/BD-11-GO-K Brandstifter.dbm (3649 bytes)
+  Easy Upgrades by Group Omega/Light/Heuschreck/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Heuschreck/HSC-6-GO-S Heuschreck.dbm (3543 bytes)
+  Easy Upgrades by Group Omega/Light/Heuschreck/HSC-6-GO-M Heuschreck.dbm (3417 bytes)
+  Easy Upgrades by Group Omega/Light/Heuschreck/HSC-6-GO-L Heuschreck.dbm (3417 bytes)
+  Easy Upgrades by Group Omega/Light/Heuschreck/HSC-6-GO-D Heuschreck.dbm (3374 bytes)
+  Easy Upgrades by Group Omega/Light/Heuschreck/HSC-6-GO-K Heuschreck.dbm (3354 bytes)
+  Easy Upgrades by Group Omega/Light/Hornisse/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Hornisse/HRN-8-GO-M Hornisse.dbm (3445 bytes)
+  Easy Upgrades by Group Omega/Light/Hornisse/HRN-8-GO-L Hornisse.dbm (3438 bytes)
+  Easy Upgrades by Group Omega/Light/Hornisse/HRN-8-GO-K Hornisse.dbm (3438 bytes)
+  Easy Upgrades by Group Omega/Light/Hornisse/HRN-8-GO-S Hornisse.dbm (3438 bytes)
+  Easy Upgrades by Group Omega/Light/Hornisse/HRN-8-GO-D Hornisse.dbm (3395 bytes)
+  Easy Upgrades by Group Omega/Light/Jenner/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Jenner/JR9-GO-L Jenner.dbm (3478 bytes)
+  Easy Upgrades by Group Omega/Light/Jenner/JR9-GO-S Jenner.dbm (3473 bytes)
+  Easy Upgrades by Group Omega/Light/Jenner/JR9-GO-D Jenner.dbm (3449 bytes)
+  Easy Upgrades by Group Omega/Light/Jenner/JR9-GO-K Jenner.dbm (3409 bytes)
+  Easy Upgrades by Group Omega/Light/Jenner/JR9-GO-M Jenner.dbm (3340 bytes)
+  Easy Upgrades by Group Omega/Light/Kommando/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Kommando/KOM-5-GO-K Kommando.dbm (3546 bytes)
+  Easy Upgrades by Group Omega/Light/Kommando/KOM-5-GO-D Kommando.dbm (3503 bytes)
+  Easy Upgrades by Group Omega/Light/Kommando/KOM-5-GO-L Kommando.dbm (3483 bytes)
+  Easy Upgrades by Group Omega/Light/Kommando/KOM-5-GO-S Kommando.dbm (3483 bytes)
+  Easy Upgrades by Group Omega/Light/Kommando/KOM-5-GO-M Kommando.dbm (3483 bytes)
+  Easy Upgrades by Group Omega/Light/Ostscout/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Ostscout/OTT-9-GO-S Ostscout.dbm (3380 bytes)
+  Easy Upgrades by Group Omega/Light/Ostscout/OTT-9-GO-M Ostscout.dbm (3317 bytes)
+  Easy Upgrades by Group Omega/Light/Ostscout/OTT-9-GO-L Ostscout.dbm (3254 bytes)
+  Easy Upgrades by Group Omega/Light/Ostscout/OTT-9-GO-D Ostscout.dbm (3211 bytes)
+  Easy Upgrades by Group Omega/Light/Ostscout/OTT-9-GO-K Ostscout.dbm (3191 bytes)
+  Easy Upgrades by Group Omega/Light/Panther/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Panther/PNT-10-GO-D Panther.dbm (3560 bytes)
+  Easy Upgrades by Group Omega/Light/Panther/PNT-10-GO-L Panther.dbm (3433 bytes)
+  Easy Upgrades by Group Omega/Light/Panther/PNT-10-GO-M Panther.dbm (3432 bytes)
+  Easy Upgrades by Group Omega/Light/Panther/PNT-10-GO-K Panther.dbm (3432 bytes)
+  Easy Upgrades by Group Omega/Light/Panther/PNT-10-GO-S Panther.dbm (3370 bytes)
+  Easy Upgrades by Group Omega/Light/Speerschleuder/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Speerschleuder/SPR-13-GO-D Speerschleuder.dbm (3530 bytes)
+  Easy Upgrades by Group Omega/Light/Speerschleuder/SPR-13-GO-S Speerschleuder.dbm (3496 bytes)
+  Easy Upgrades by Group Omega/Light/Speerschleuder/SPR-13-GO-L Speerschleuder.dbm (3434 bytes)
+  Easy Upgrades by Group Omega/Light/Speerschleuder/SPR-13-GO-M Speerschleuder.dbm (3432 bytes)
+  Easy Upgrades by Group Omega/Light/Speerschleuder/SPR-13-GO-K Speerschleuder.dbm (3432 bytes)
+  Easy Upgrades by Group Omega/Light/Spinne/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Spinne/SPN-7-GO-S Spinne.dbm (3473 bytes)
+  Easy Upgrades by Group Omega/Light/Spinne/SPN-7-GO-L Spinne.dbm (3410 bytes)
+  Easy Upgrades by Group Omega/Light/Spinne/SPN-7-GO-K Spinne.dbm (3347 bytes)
+  Easy Upgrades by Group Omega/Light/Spinne/SPN-7-GO-D Spinne.dbm (3304 bytes)
+  Easy Upgrades by Group Omega/Light/Spinne/SPN-7-GO-M Spinne.dbm (3284 bytes)
+  Easy Upgrades by Group Omega/Light/Stadtkoloss/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Stadtkoloss/ST-60-GO-K Stadtkoloss.dbm (3484 bytes)
+  Easy Upgrades by Group Omega/Light/Stadtkoloss/ST-60-GO-S Stadtkoloss.dbm (3407 bytes)
+  Easy Upgrades by Group Omega/Light/Stadtkoloss/ST-60-GO-L Stadtkoloss.dbm (3343 bytes)
+  Easy Upgrades by Group Omega/Light/Stadtkoloss/ST-60-GO-D Stadtkoloss.dbm (3343 bytes)
+  Easy Upgrades by Group Omega/Light/Stadtkoloss/ST-60-GO-M Stadtkoloss.dbm (3337 bytes)
+  Easy Upgrades by Group Omega/Light/Valkyrie/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Valkyrie/VLK-Q-GO-K Valkyrie.dbm (3417 bytes)
+  Easy Upgrades by Group Omega/Light/Valkyrie/VLK-Q-GO-L Valkyrie.dbm (3417 bytes)
+  Easy Upgrades by Group Omega/Light/Valkyrie/VLK-Q-GO-D Valkyrie.dbm (3374 bytes)
+  Easy Upgrades by Group Omega/Light/Valkyrie/VLK-Q-GO-S Valkyrie.dbm (3359 bytes)
+  Easy Upgrades by Group Omega/Light/Valkyrie/VLK-Q-GO-M Valkyrie.dbm (3354 bytes)
+  Easy Upgrades by Group Omega/Light/Wespe/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Wespe/WSP-4-GO-D Wespe.dbm (3442 bytes)
+  Easy Upgrades by Group Omega/Light/Wespe/WSP-4-GO-S Wespe.dbm (3422 bytes)
+  Easy Upgrades by Group Omega/Light/Wespe/WSP-4-GO-K Wespe.dbm (3366 bytes)
+  Easy Upgrades by Group Omega/Light/Wespe/WSP-4-GO-M Wespe.dbm (3359 bytes)
+  Easy Upgrades by Group Omega/Light/Wespe/WSP-4-GO-L Wespe.dbm (3303 bytes)
+  Easy Upgrades by Group Omega/Light/Wolfshund/ (0 bytes)
+  Easy Upgrades by Group Omega/Light/Wolfshund/WLF-3-GO-D Wolfshund.dbm (3492 bytes)
+  Easy Upgrades by Group Omega/Light/Wolfshund/WLF-3-GO-S Wolfshund.dbm (3458 bytes)
+  Easy Upgrades by Group Omega/Light/Wolfshund/WLF-3-GO-L Wolfshund.dbm (3452 bytes)
+  Easy Upgrades by Group Omega/Light/Wolfshund/WLF-3-GO-M Wolfshund.dbm (3452 bytes)
+  Easy Upgrades by Group Omega/Light/Wolfshund/WLF-3-GO-K Wolfshund.dbm (3451 bytes)
+  Easy Upgrades by Group Omega/Medium/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Attentäter/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Attentäter/ATN-33-GO-S Attentäter.dbm (3464 bytes)
+  Easy Upgrades by Group Omega/Medium/Attentäter/ATN-33-GO-D Attentäter.dbm (3421 bytes)
+  Easy Upgrades by Group Omega/Medium/Attentäter/ATN-33-GO-L Attentäter.dbm (3401 bytes)
+  Easy Upgrades by Group Omega/Medium/Attentäter/ATN-33-GO-K Attentäter.dbm (3401 bytes)
+  Easy Upgrades by Group Omega/Medium/Attentäter/ATN-33-GO-M Attentäter.dbm (3400 bytes)
+  Easy Upgrades by Group Omega/Medium/Ballista/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Ballista/BLT-8-GO-S Ballista.dbm (3718 bytes)
+  Easy Upgrades by Group Omega/Medium/Ballista/BLT-8-GO-M Ballista.dbm (3592 bytes)
+  Easy Upgrades by Group Omega/Medium/Ballista/BLT-8-GO-K Ballista.dbm (3576 bytes)
+  Easy Upgrades by Group Omega/Medium/Ballista/BLT-8-GO-L Ballista.dbm (3576 bytes)
+  Easy Upgrades by Group Omega/Medium/Ballista/BLT-8-GO-D Ballista.dbm (3504 bytes)
+  Easy Upgrades by Group Omega/Medium/Centurion/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Centurion/CN9-GO-D Centurion.dbm (3698 bytes)
+  Easy Upgrades by Group Omega/Medium/Centurion/CN9-GO-L Centurion.dbm (3635 bytes)
+  Easy Upgrades by Group Omega/Medium/Centurion/CN9-GO-K Centurion.dbm (3616 bytes)
+  Easy Upgrades by Group Omega/Medium/Centurion/CN9-GO-M Centurion.dbm (3566 bytes)
+  Easy Upgrades by Group Omega/Medium/Centurion/CN9-GO-S Centurion.dbm (3524 bytes)
+  Easy Upgrades by Group Omega/Medium/Cicada/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Cicada/CDA-5-GO-M Cicada.dbm (3331 bytes)
+  Easy Upgrades by Group Omega/Medium/Cicada/CDA-5-GO-D Cicada.dbm (3324 bytes)
+  Easy Upgrades by Group Omega/Medium/Cicada/CDA-5-GO-K Cicada.dbm (3324 bytes)
+  Easy Upgrades by Group Omega/Medium/Cicada/CDA-5-GO-L Cicada.dbm (3263 bytes)
+  Easy Upgrades by Group Omega/Medium/Cicada/CDA-5-GO-S Cicada.dbm (3261 bytes)
+  Easy Upgrades by Group Omega/Medium/Clint/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Clint/CLNT-5-GO-M Clint.dbm (3400 bytes)
+  Easy Upgrades by Group Omega/Medium/Clint/CLNT-5-GO-D Clint.dbm (3380 bytes)
+  Easy Upgrades by Group Omega/Medium/Clint/CLNT-5-GO-L Clint.dbm (3379 bytes)
+  Easy Upgrades by Group Omega/Medium/Clint/CLNT-5-GO-K Clint.dbm (3324 bytes)
+  Easy Upgrades by Group Omega/Medium/Clint/CLNT-5-GO-S Clint.dbm (3315 bytes)
+  Easy Upgrades by Group Omega/Medium/Derwisch/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Derwisch/DW-9-GO-D Derwisch.dbm (3763 bytes)
+  Easy Upgrades by Group Omega/Medium/Derwisch/DW-9-GO-K Derwisch.dbm (3763 bytes)
+  Easy Upgrades by Group Omega/Medium/Dunkelfalke/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Dunkelfalke/DKF-6-GO-L Dunkelfalke.dbm (3658 bytes)
+  Easy Upgrades by Group Omega/Medium/Dunkelfalke/DKF-6-GO-D Dunkelfalke.dbm (3602 bytes)
+  Easy Upgrades by Group Omega/Medium/Dunkelfalke/DKF-6-GO-S Dunkelfalke.dbm (3546 bytes)
+  Easy Upgrades by Group Omega/Medium/Dunkelfalke/DKF-6-GO-K Dunkelfalke.dbm (3545 bytes)
+  Easy Upgrades by Group Omega/Medium/Dunkelfalke/DKF-6-GO-M Dunkelfalke.dbm (3472 bytes)
+  Easy Upgrades by Group Omega/Medium/Feuerfalke/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Feuerfalke/FFK-4-GO-M Feuerfalke.dbm (3529 bytes)
+  Easy Upgrades by Group Omega/Medium/Feuerfalke/FFK-4-GO-D Feuerfalke.dbm (3380 bytes)
+  Easy Upgrades by Group Omega/Medium/Feuerfalke/FFK-4-GO-S Feuerfalke.dbm (3346 bytes)
+  Easy Upgrades by Group Omega/Medium/Feuerfalke/FFK-4-GO-L Feuerfalke.dbm (3340 bytes)
+  Easy Upgrades by Group Omega/Medium/Feuerfalke/FFK-4-GO-K Feuerfalke.dbm (3333 bytes)
+  Easy Upgrades by Group Omega/Medium/Greif/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Greif/GRF-5-GO-K Greif.dbm (3624 bytes)
+  Easy Upgrades by Group Omega/Medium/Greif/GRF-5-GO-S Greif.dbm (3533 bytes)
+  Easy Upgrades by Group Omega/Medium/Greif/GRF-5-GO-M Greif.dbm (3532 bytes)
+  Easy Upgrades by Group Omega/Medium/Greif/GRF-5-GO-D Greif.dbm (3532 bytes)
+  Easy Upgrades by Group Omega/Medium/Greif/GRF-5-GO-L Greif.dbm (3413 bytes)
+  Easy Upgrades by Group Omega/Medium/Hermes II/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Hermes II/HER-6-GO-M Hermes II.dbm (3521 bytes)
+  Easy Upgrades by Group Omega/Medium/Hermes II/HER-6-GO-D Hermes II.dbm (3452 bytes)
+  Easy Upgrades by Group Omega/Medium/Hermes II/HER-6-GO-L Hermes II.dbm (3450 bytes)
+  Easy Upgrades by Group Omega/Medium/Hermes II/HER-6-GO-S Hermes II.dbm (3387 bytes)
+  Easy Upgrades by Group Omega/Medium/Hermes II/HER-6-GO-K Hermes II.dbm (3331 bytes)
+  Easy Upgrades by Group Omega/Medium/Quasimodo/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Quasimodo/QSM-8-GO-M Quasimodo.dbm (3670 bytes)
+  Easy Upgrades by Group Omega/Medium/Quasimodo/QSM-8-GO-L Quasimodo.dbm (3660 bytes)
+  Easy Upgrades by Group Omega/Medium/Quasimodo/QSM-8-GO-D Quasimodo.dbm (3659 bytes)
+  Easy Upgrades by Group Omega/Medium/Quasimodo/QSM-8-GO-K Quasimodo.dbm (3593 bytes)
+  Easy Upgrades by Group Omega/Medium/Quasimodo/QSM-8-GO-S Quasimodo.dbm (3526 bytes)
+  Easy Upgrades by Group Omega/Medium/Skorpion/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Skorpion/SKP-3-GO-L Skorpion.dbm (3151 bytes)
+  Easy Upgrades by Group Omega/Medium/Skorpion/SKP-3-GO-M Skorpion.dbm (3093 bytes)
+  Easy Upgrades by Group Omega/Medium/Skorpion/SKP-3-GO-D Skorpion.dbm (3088 bytes)
+  Easy Upgrades by Group Omega/Medium/Skorpion/SKP-3-GO-S Skorpion.dbm (3088 bytes)
+  Easy Upgrades by Group Omega/Medium/Skorpion/SKP-3-GO-K Skorpion.dbm (3025 bytes)
+  Easy Upgrades by Group Omega/Medium/Steppenwolf/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Steppenwolf/STP-8-GO-M Steppenwolf.dbm (3667 bytes)
+  Easy Upgrades by Group Omega/Medium/Steppenwolf/STP-8-GO-D Steppenwolf.dbm (3540 bytes)
+  Easy Upgrades by Group Omega/Medium/Steppenwolf/STP-8-GO-L Steppenwolf.dbm (3538 bytes)
+  Easy Upgrades by Group Omega/Medium/Steppenwolf/STP-8-GO-K Steppenwolf.dbm (3472 bytes)
+  Easy Upgrades by Group Omega/Medium/Steppenwolf/STP-8-GO-S Steppenwolf.dbm (3471 bytes)
+  Easy Upgrades by Group Omega/Medium/Tomahawk/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Tomahawk/TMH-5-GO-M Tomahawk.dbm (3572 bytes)
+  Easy Upgrades by Group Omega/Medium/Tomahawk/TMH-5-GO-D Tomahawk.dbm (3568 bytes)
+  Easy Upgrades by Group Omega/Medium/Tomahawk/TMH-5-GO-K Tomahawk.dbm (3516 bytes)
+  Easy Upgrades by Group Omega/Medium/Tomahawk/TMH-5-GO-L Tomahawk.dbm (3508 bytes)
+  Easy Upgrades by Group Omega/Medium/Tomahawk/TMH-5-GO-S Tomahawk.dbm (3507 bytes)
+  Easy Upgrades by Group Omega/Medium/Totschläger/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Totschläger/TG-6-GO-L Totschläger.dbm (3679 bytes)
+  Easy Upgrades by Group Omega/Medium/Totschläger/TG-6-GO-S Totschläger.dbm (3573 bytes)
+  Easy Upgrades by Group Omega/Medium/Totschläger/TG-6-GO-D Totschläger.dbm (3422 bytes)
+  Easy Upgrades by Group Omega/Medium/Totschläger/TG-6-GO-M Totschläger.dbm (3414 bytes)
+  Easy Upgrades by Group Omega/Medium/Totschläger/TG-6-GO-K Totschläger.dbm (3319 bytes)
+  Easy Upgrades by Group Omega/Medium/Verteidiger/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Verteidiger/VTR-6-GO-D Verteidiger.dbm (3584 bytes)
+  Easy Upgrades by Group Omega/Medium/Verteidiger/VTR-6-GO-S Verteidiger.dbm (3549 bytes)
+  Easy Upgrades by Group Omega/Medium/Verteidiger/VTR-6-GO-L Verteidiger.dbm (3548 bytes)
+  Easy Upgrades by Group Omega/Medium/Verteidiger/VTR-6-GO-K Verteidiger.dbm (3542 bytes)
+  Easy Upgrades by Group Omega/Medium/Verteidiger/VTR-6-GO-M Verteidiger.dbm (3517 bytes)
+  Easy Upgrades by Group Omega/Medium/Vollstrecker/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Vollstrecker/VOL-8-GO-D Vollstrecker.dbm (3469 bytes)
+  Easy Upgrades by Group Omega/Medium/Vollstrecker/VOL-8-GO-L Vollstrecker.dbm (3451 bytes)
+  Easy Upgrades by Group Omega/Medium/Vollstrecker/VOL-8-GO-K Vollstrecker.dbm (3444 bytes)
+  Easy Upgrades by Group Omega/Medium/Vollstrecker/VOL-8-GO-M Vollstrecker.dbm (3390 bytes)
+  Easy Upgrades by Group Omega/Medium/Vollstrecker/VOL-8-GO-S Vollstrecker.dbm (3325 bytes)
+  Easy Upgrades by Group Omega/Medium/Vulcan/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Vulcan/VL5-GO-L Vulcan.dbm (3571 bytes)
+  Easy Upgrades by Group Omega/Medium/Vulcan/VL5-GO-S Vulcan.dbm (3509 bytes)
+  Easy Upgrades by Group Omega/Medium/Vulcan/VL5-GO-D Vulcan.dbm (3487 bytes)
+  Easy Upgrades by Group Omega/Medium/Vulcan/VL5-GO-M Vulcan.dbm (3453 bytes)
+  Easy Upgrades by Group Omega/Medium/Vulcan/VL5-GO-K Vulcan.dbm (3452 bytes)
+  Easy Upgrades by Group Omega/Medium/Whitworth/ (0 bytes)
+  Easy Upgrades by Group Omega/Medium/Whitworth/WTH-3-GO-S Whitworth.dbm (3682 bytes)
+  Easy Upgrades by Group Omega/Medium/Whitworth/WTH-3-GO-L Whitworth.dbm (3680 bytes)
+  Easy Upgrades by Group Omega/Medium/Whitworth/WTH-3-GO-K Whitworth.dbm (3630 bytes)
+  Easy Upgrades by Group Omega/Medium/Whitworth/WTH-3-GO-D Whitworth.dbm (3564 bytes)
+  Easy Upgrades by Group Omega/Medium/Whitworth/WTH-3-GO-M Whitworth.dbm (3489 bytes)
+  Easy Upgrades by Group Omega/Readme.txt (2390 bytes)
+  Easy Upgrades by Group Omega/ (0 bytes)
+
+--- Preview: Easy Upgrades by Group Omega/Readme.txt ---
+
+---------------------------- The Group Omega Corp. Presents --------------------
+
+---------------------------------- The Easy Uprades ----------------------------
+
+--------------------------------------------------------------------------------
+
+
+Diese Upgrades bringen folgende 3025-31 Mechs (Tech Level 1) auf denn neuesten 
+Stand der Technik des Jahres 3067.
+
+Assault's
+
+	Atlas
+	Banshee
+	Goliath
+	Kampftitan
+	Longbow
+	Pirscher
+	Streitross
+	Todesbote
+	Victor
+	Zeus
+	Zyclop
+	
+Heavy's
+
+	Cataphract
+	Donnerkeil
+	Dracon
+	Grashüpfer
+	Jägermech
+	Kampfschütze
+	Katapult
+	Kreuzritter
+	Kriegshammer
+	Marodeur
+	Orion
+	Ostroc
+	Ostsol
+	Paladin
+	Schütze
+
+Medium's
+
+	Attentäter
+	Ballista
+	Centurion
+	Cicada
+	Clint
+	Derwisch
+	Dunkelfalke
+	Feuerfalke
+	Greif
+	Hermes II
+	Quasimodo
+	Skorpion
+	Steppenwolf
+	Tomahawk
+	Totschläger
+	Verteidiger
+	Vollstrecker
+	Vulcan
+	Whitworth
+
+Light's
+
+	Brandstifter
+	Heuschreck
+	Hornisse
+	Jenner
+	Kommando
+	Ostscout
+	Panther
+	Speerschleuder
+	Spinne
+	Stadtkoloss
+	Valkyrie
+	Wespe
+	Wolfshund
+
+
+
+Für jeden dieser Mechs sind fünf Varianten verfügbar die die jeweiligen bevorzugten Waffensysteme der fünf großen Häuser verwenden. 
+
+
+
+Diese Umrüstungen können ab dem Jahr 3067 auf folgenden Planeten von der Group Omega Corp. durchgeführt werden. 
+
+
+
+Outreach
+Galatea
+Solaris VII 
+Luthien
+Atreus
+New Avalon
+Tharkad
+Sian
+
+
+Unsere Sevice Center finden sie immer auf dem Haupt-Raumhafen des jeweiligen Planeten. 
+Falls sie fragen zu unseren Produkten oder der Group Omega Corp. haben, wenden sie sich 
+bitte an ihr Örtliches Service Center oder schicken sie eine HPG Mitteilung an folgende
+Adresse.
+
+Region - Peripherie
+System - Shiva
+Planet - Shiva I
+HPG ID - XXX0001XXX
+PO Box - WD-4433-376-M
+
+--------------------------------------------------------------------------------------------
+
+Cooming up new...
+
+Easy Vehicle Upgrades by The Group Omega Corp. 
+
+Easy Aerospace Fighter Upgrades by The Group Omega Corp.
+
+Utility Vehicles by The Group Omega Corp. 
+
+Mechs and Vehicles by the Group Omega Corp.     
+
+The Grimson Core Mercenaries League Omni Mech Configurations
+
+The Grimson Core Mercenaries League Mech Upgrades 
+
+The Grimson Core Mercenaries League Vehicle Upgrades
+
+The Grimson Core Mercenaries League Aerospace Fighter Upgrades
+ 
+
+
+	
+

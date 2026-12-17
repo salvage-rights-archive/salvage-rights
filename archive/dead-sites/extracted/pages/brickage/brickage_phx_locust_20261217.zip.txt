@@ -1,0 +1,62 @@
+SOURCE: http://brickage.com/LEGO_PHX%20Locust.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_phx_locust_20261217.zip
+TITLE: LEGO model: PHX Locust
+
+ZIP archive with 13 entries:
+  Readme!.txt (292 bytes)
+  ComGuardDriver.dat (916 bytes)
+  PHXLocust.dat (838 bytes)
+  PHXLocustFoot.dat (941 bytes)
+  PHXLocustHips.dat (1420 bytes)
+  PHXLocustLLLeg.dat (2876 bytes)
+  PHXLocustLRLeg.dat (2879 bytes)
+  PHXLocustTorso.dat (5945 bytes)
+  PHXLocustULLeg.dat (770 bytes)
+  PHXLocustURLeg.dat (787 bytes)
+  slope8.dat (33935 bytes)
+  X462a.dat (1441 bytes)
+  x464.dat (456 bytes)
+
+--- Preview: Readme!.txt ---
+Put the two sub-parts "X462s01a.dat" and "x464s01.dat" into the "S" subdirectory of "parts" (path: LDraw/Parts/S). You also can put the other unofficial parts into Ldraw's "models" directory for later usage. By having them in the "models"-directory you keep your official partslist "clean".
+
+
+--- Preview: ComGuardDriver.dat ---
+0 MechWarrior
+0 Created by Burkhard Schloemer
+0 ROTATION CENTER -22 18.8624 32.2755 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 7 0 15.198 39.212 1 0 0 0 0.438371 0.898794 0 -0.898794 0.438371 973P52.DAT
+1 19 0 4.678 60.786 1 0 0 0 0.438371 0.898794 0 -0.898794 0.438371 3626BP05.DAT
+1 15 0 4.238 61.684 1 0 0 0 0.438371 0.898794 0 -0.898794 0.438371 2446.DAT
+1 0 0 29.226 10.452 1 0 0 0 0.438371 0.898794 0 -0.898794 0.438371 970.DAT
+1 40 0 10.509 62.518 1 0 0 0 -0.325567 0.945519 0 -0.945519 -0.325567 2447.DAT
+1 15 1 19.021 31.558 1 0 0 0 0.65606 0.754711 0 -0.754711 0.65606 976.DAT
+1 15 0 19.349 32.504 1 0 0 0 0.65606 0.754711 0 -0.754711 0.65606 975.DAT
+1 6 23 21.215 0.66 0 0 -1 0.0697555 0.997564 0 0.997564 -0.0697555 0 977.DAT
+1 6 -22 21.409 3.372 0 0 -1 0.0697555 0.997564 0 0.997564 -0.0697555 0 977.DAT
+1 15 1 34.5 -0.5 1 0 0 0 0 1 0 -1 0 971.DAT
+1 15 0 34.5 -0.5 1 0 0 0 0 1 0 -1 0 972.DAT
+0
+
+
+--- Preview: PHXLocust.dat ---
+0 "Project Phoenix" new Locust Battlemech
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER -40.3109 98.5149 -109.447 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 7 -40 136 -20 1 0 0 0 1 0 0 0 1 PHXLocustHips.dat
+0 STEP
+1 7 30 162.317 -52.235 1 0 0 0 0.788012 0.61566 0 -0.61566 0.788012 PHXLocustULLeg.dat
+1 7 -110 162.317 -52.235 1 0 0 0 0.788012 0.61566 0 -0.61566 0.788012 PHXLocustURLeg.dat
+0 STEP
+1 7 50 209.128 65.532 1 0 0 0 0.62932 -0.777147 0 0.777147 0.62932 PHXLocustLLLeg.dat
+1 7 -130 209.128 65.532 1 0 0 0 0.62932 -0.777147 0 0.777147 0.62932 PHXLocustLRLeg.dat
+0 STEP
+1 7 80 387 -86.468 1 0 0 0 1 0 0 0 1 PHXLocustFoot.dat
+1 7 -100 387 -86.468 1 0 0 0 1 0 0 0 1 PHXLocustFoot.dat
+0 STEP
+1 7 -40.744 -58.495 -59.713 0.965926 0 -0.258819 -0.0669873 0.965926 -0.25 0.25 0.258819 0.933013 PHXLocustTorso.dat
+0
+

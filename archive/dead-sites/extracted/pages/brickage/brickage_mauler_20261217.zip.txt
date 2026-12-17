@@ -1,0 +1,125 @@
+SOURCE: http://brickage.com/LEGO_Mauler.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_mauler_20261217.zip
+TITLE: LEGO model: Mauler
+
+ZIP archive with 11 entries:
+  MaulerFoot.dat (1351 bytes)
+  Mauler.dat (776 bytes)
+  MaulerGun.dat (1258 bytes)
+  MaulerHip.dat (2008 bytes)
+  MaulerLeftArm.dat (3013 bytes)
+  MaulerLowerLeg.dat (3038 bytes)
+  MaulerRightArm.dat (3021 bytes)
+  MaulerTorso.dat (11322 bytes)
+  MaulerULLeg.dat (3371 bytes)
+  MaulerURLeg.dat (3367 bytes)
+  MechwarriorPeer.dat (820 bytes)
+
+--- Preview: MaulerFoot.dat ---
+0 Mauler foot
+1 0 0 16 0 0 0 -1 0 1 0 1 0 0 3832.DAT
+1 0 80 16 0 0 0 -1 0 1 0 1 0 0 3832.DAT
+1 0 0 16 110 1 0 0 0 1 0 0 0 1 3023.DAT
+1 0 80 16 110 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 40252160 40 -8 100 1 0 0 0 1 0 0 0 1 2456.DAT
+1 8 40 -8 60 1 0 0 0 1 0 0 0 1 2456.DAT
+1 8 40 -8 20 1 0 0 0 1 0 0 0 1 2456.DAT
+1 8 40 -8 -20 1 0 0 0 1 0 0 0 1 2456.DAT
+1 40252160 0 -8 -50 1 0 0 0 1 0 0 0 1 3004.DAT
+1 40252160 80 -8 -50 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+1 6 10 -32 70 -1 0 0 0 1 0 0 0 -1 4161.DAT
+1 6 70 -32 70 -1 0 0 0 1 0 0 0 -1 4161.DAT
+0 STEP
+1 6 0 -8 -70 1 0 0 0 1 0 0 0 1 3039.DAT
+1 6 80 -8 -70 1 0 0 0 1 0 0 0 1 3039.DAT
+1 6 80 -32 -30 1 0 0 0 1 0 0 0 1 3298P21.DAT
+1 6 0 -32 -30 1 0 0 0 1 0 0 0 1 3298P21.DAT
+1 6 40 -32 -10 1 0 0 0 1 0 0 0 1 3039.DAT
+0 STEP
+1 8 40 -32 20 1 0 0 0 1 0 0 0 1 3941.DAT
+0 STEP
+1 40252160 80 -32 20 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 40252160 0 -32 20 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 0 40 -32 50 -1 0 0 0 1 0 0 0 -1 3004.DAT
+0 STEP
+1 8 -10 -40 20 0 0 1 0 1 0 -1 0 0 6636.DAT
+1 8 90 -40 20 0 0 1 0 1 0 -1 0 0 6636.DAT
+1 8 10 -40 -30 0 0 1 0 1 0 -1 0 0 3070.DAT
+1 8 70 -40 -30 0 0 1 0 1 0 -1 0 0 3070.DAT
+1 8 40 -40 -10 -1 0 0 0 1 0 0 0 -1 2431.DAT
+1 8 20 -40 60 -1 0 0 0 1 0 0 0 -1 3068.DAT
+1 8 60 -40 60 -1 0 0 0 1 0 0 0 -1 3068.DAT
+0 STEP
+1 8 40 -40 20 -1 0 0 0 1 0 0 0 -1 3709B.DAT
+0
+
+
+--- Preview: Mauler.dat ---
+0 Mauler Battlemech
+0 from a FASA-Design
+0 Author: Peer Risch (peer87@gmx.de) with MLCad
+0 WRITE Edited by Primus BuS
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 MaulerTorso.dat
+0 STEP
+1 0 140 -200 30 1 0 0 0 1 0 0 0 1 MaulerLeftArm.dat
+1 0 -140 -200 10 -1 0 0 0 1 0 0 0 -1 MaulerRightArm.dat
+0 STEP
+1 0 200 -72 40 0 0 -1 0 1 0 1 0 0 MaulerGun.dat
+1 0 -200 -72 40 0 0 -1 0 1 0 1 0 0 MaulerGun.dat
+0 STEP
+1 0 0 64 0 1 0 0 0 1 0 0 0 1 MaulerHip.dat
+0 STEP
+1 0 90 200 0 1 0 0 0 1 0 0 0 1 MaulerULLeg.dat
+1 0 -150 200 0 1 0 0 0 1 0 0 0 1 MaulerURLeg.dat
+0 STEP
+1 0 -100 336 -10 1 0 0 0 1 0 0 0 1 MaulerLowerLeg.dat
+1 0 140 336 -10 1 0 0 0 1 0 0 0 1 MaulerLowerLeg.dat
+0 STEP
+1 0 80 392 10 1 0 0 0 1 0 0 0 1 MaulerFoot.dat
+1 0 -160 392 10 1 0 0 0 1 0 0 0 1 MaulerFoot.dat
+0
+
+
+--- Preview: MaulerGun.dat ---
+0 Mauler gun
+1 6 20 56 0 0 0 1 0 1 0 -1 0 0 3022.DAT
+1 6 0 64 0 -1 0 0 0 1 0 0 0 -1 3020.DAT
+1 6 -20 56 0 0 0 1 0 1 0 -1 0 0 3956.DAT
+0 STEP
+1 4 -219 46 0 -1 0 0 0 1 0 0 0 -1 2341.DAT
+1 4 -239 46 0 -1 0 0 0 1 0 0 0 -1 2341.DAT
+1 0 -119 46 0 -1 0 0 0 1 0 0 0 -1 2341.DAT
+1 0 -99 46 0 -1 0 0 0 1 0 0 0 -1 2341.DAT
+0 STEP
+1 0 -109 36 0 0 0 1 0 1 0 -1 0 0 30360.DAT
+1 0 -229 36 0 0 0 1 0 1 0 -1 0 0 30360.DAT
+0 STEP
+1 4 -229 6 20 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 0 -109 6 20 -1 0 0 0 1 0 0 0 -1 3048.DAT
+0 STEP
+1 0 -109 6 0 1 0 0 0 1 0 0 0 1 3039.DAT
+1 4 -229 6 0 1 0 0 0 1 0 0 0 1 3039.DAT
+1 6 0 8 0 1 0 0 0 1 0 0 0 1 2434.DAT
+0 STEP
+1 6 -10 0 20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 10 0 20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 30 0 20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 30 0 -20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 10 0 -20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 -30 0 20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 -10 0 -20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 -30 0 -20 0 0 1 0 1 0 -1 0 0 3794.DAT
+1 6 0 18 -44 1 0 0 0 0 -1 0 1 0 3297.DAT
+1 6 0 18 44 -1 0 0 0 0 -1 0 -1 0 3297.DAT
+0 STEP
+0 ROTSTEP 16.2766 -59.645 0 ABS
+1 7 -269 36 0 0 1 0 -1 0 0 0 0 1 4032.DAT
+0 STEP
+1 7 -270 36 0 1 0 0 0 1 0 0 0 1 3749.DAT
+0 STEP
+1 0 -285 36 0 0 0 -1 0 1 0 1 0 0 6248.DAT
+0
+

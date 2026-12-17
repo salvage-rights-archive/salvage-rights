@@ -1,0 +1,91 @@
+PLG-3Z Pillager
+
+Mass: 100 Tons
+Chassis: HildCo Heavy Type VIIQT
+Power Plant: Vlar 300XL
+Cruising Speed: 32 kph
+Maximum Speed: 54 kph
+Jump Jets: HildCo Model 13
+   Jump Capacity: 90 Meters
+Armor: Star Slab/9.5 Mk II
+Armament:
+  2 Poland Main Model A Gauss Rifle
+  4 Ceres Arms  Medium Lasers
+  1 Defiance B3L Large Laser 
+Manufacturer: HildCo Interplanetary Inc.
+  Primary Factory: St. Ives
+Communications System: CeresCom Recon Model 12k
+Targeting and Tracking System: C-Apple Churchill
+
+OVERVIEW
+
+  The success of its Victor design led HildCo Interplanetary to devlop a
+larger version of that BattleMech for city assaults and defense either
+standing alone or as part of a lance.  That Mech was the Pillager.  Built
+during the Reunification War, the Pillager enjoyed great success with the
+SLDF and helped turn the tide of that conflict in the Star League’s favor.
+The Pillager is the largest BattleMech ever constructed by HildCo.  The
+destruction of the facilites that made its advanced systems kept the Pillager
+out of production from the end of the Second Succession War, but the decoding
+of the Gray Death memory core provided HildCo's engineers with the knowledge
+their predecessors had lost.  HildCo Interplanetary recently restarted
+production of the Pillager at its plant of St. Ives.
+
+CAPABILITIES
+
+  Build on one of the largest chassis ever designed in the Inner Sphere, the
+Pillager presents an intimidating sight.  The new Vlar 300 XL engine gives
+the Pillager the same top speed as the Atlas but at half the weight, allowing
+for the installation of heavier weapons and armor.  The Pillager’s main
+weapons are its two Gauss rifles, a large laser and four medium lasers.  The
+Pillager's nineteen tons of armor give it excellent protection.  Fourtenn
+double heat sinks keep the modern day Pillager cool-indeed, it is one of the
+coolest running mechs on the battlefield.  The Pillager is also equipped with
+jump jets that allow it to leap to ninety meters.
+  The Pillager has a long and colorful combat history, including action in
+the Reunification War, the Amaris Civil War, and the Succession Wars.
+According to records of those confilcts, enemy forces tended to flee from the
+mere sight of approaching Pillagers.
+
+DEPLOYMENT
+
+  HildCo has already completed four production runs of the Pillager and has
+begun a fifth.  The biggest customer so far has been the St. Ives Compact
+Military.  The St. Ives government has announced plans to sell the Pillager
+to mercenary units in the future.
+
+Equipment                                      Mass
+Internal Structure:				10
+Engine			300 XL			9.5
+   Walking MP:		3
+   Running MP:		5
+   Jumping MP:		0
+Heat Sinks:		14 (28)			4
+Gyro:						3
+Cockpit:					3
+Armor Factor:		307			19.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		31		52
+Center Torso (rear)			10
+R/L Torso		21		32
+R/L Torso (rear)			10
+R/L Arm			17		34
+R/L Leg			21		42
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Gauss Rifle		RT		7		15
+Gauss Rifle		LT		7		15
+Medium Laser		LA		1		1
+Medium Laser		LA		1		1
+Medium Laser		H		1		1
+Medium Laser		CT		1		1
+Large Laser		RA		2		5
+Ammo (Gauss) 16		RT		2		2
+Ammo (Gauss) 16		LT		2		2
+Ammo (Gauss) 8		RL		1		1
+Ammo (Gauss) 8		LL		1		1
+Jump Jet		CT		1		2
+Jump Jet		RL		1		2
+Jump Jet		LL		1		2

@@ -1,0 +1,132 @@
+SOURCE: http://brickage.com/LEGO_Victor.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_victor_20261217.zip
+TITLE: LEGO model: Victor
+
+ZIP archive with 16 entries:
+  VictorRFoot.ldr (1400 bytes)
+  VictorRArm.ldr (1206 bytes)
+  30366.dat (1075 bytes)
+  ComGuardDriver.dat (665 bytes)
+  Victor.dat (948 bytes)
+  VictorAC20.dat (1372 bytes)
+  VictorBelly.dat (884 bytes)
+  VictorHips.dat (1881 bytes)
+  VictorJumpJets.dat (1066 bytes)
+  VictorLArm.dat (1221 bytes)
+  VictorLFoot.dat (1396 bytes)
+  VictorLLArm.dat (2542 bytes)
+  VictorLLeg.dat (4402 bytes)
+  VictorTorso.dat (13097 bytes)
+  VictorULLeg.dat (2845 bytes)
+  VictorURLeg.dat (2863 bytes)
+
+--- Preview: VictorRFoot.ldr ---
+0 Victor right foot
+0 Name: VictorRFoot.ldr
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -20 80 70 0 0 -1 0 1 0 1 0 0 3832.DAT
+1 0 60 80 70 0 0 -1 0 1 0 1 0 0 3832.DAT
+0 STEP
+1 0 20 72 150 1 0 0 0 1 0 0 0 1 3795.DAT
+1 0 20 72 50 0 0 1 0 1 0 -1 0 0 3036.DAT
+0 STEP
+1 0 -10 48 140 -1 0 0 0 1 0 0 0 -1 3045.DAT
+1 0 50 48 140 0 0 -1 0 1 0 1 0 0 3045.DAT
+1 0 20 48 140 -1 0 0 0 1 0 0 0 -1 3039.DAT
+1 0 -10 48 100 0 0 1 0 1 0 -1 0 0 3038.DAT
+1 0 50 48 100 0 0 -1 0 1 0 1 0 0 3038.DAT
+1 0 -10 48 40 0 0 1 0 1 0 -1 0 0 3038.DAT
+1 0 50 48 40 0 0 -1 0 1 0 1 0 0 3038.DAT
+1 0 -10 48 0 0 0 1 0 1 0 -1 0 0 3045.DAT
+1 0 50 48 0 1 0 0 0 1 0 0 0 1 3045.DAT
+1 0 20 48 0 1 0 0 0 1 0 0 0 1 3039.DAT
+0 STEP
+1 320 -10 24 130 0 0 1 0 1 0 -1 0 0 3048.DAT
+1 320 50 24 130 0 0 -1 0 1 0 1 0 0 3048.DAT
+1 320 20 24 140 -1 0 0 0 1 0 0 0 -1 4865.DAT
+1 320 50 40 70 0 0 -1 0 1 0 1 0 0 2431.DAT
+1 1 20 48 120 -1 0 0 0 1 0 0 0 -1 3004.DAT
+1 1 20 48 40 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 320 -10 24 90 0 0 1 0 1 0 -1 0 0 4865.DAT
+1 320 -10 24 50 0 0 1 0 1 0 -1 0 0 4865.DAT
+0 STEP
+1 14 20 24 120 1 0 0 0 1 0 0 0 1 3700.DAT
+1 14 20 24 60 1 0 0 0 1 0 0 0 1 3700.DAT
+1 320 10 24 20 0 0 1 0 1 0 -1 0 0 3045.DAT
+1 320 30 24 20 1 0 0 0 1 0 0 0 1 3045.DAT
+1 320 20 24 40 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+1 320 20 0 30 1 0 0 0 1 0 0 0 1 3300.DAT
+0
+
+
+--- Preview: VictorRArm.ldr ---
+0 Victor right arm
+0 Name: VictorRArm.ldr
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 120 114 90 0 0 1 0 1 0 -1 0 0 3149C01.DAT
+1 7 70 80 100 1 0 0 0 1 0 0 0 1 30137.DAT
+1 7 70 80 80 1 0 0 0 1 0 0 0 1 30137.DAT
+0 STEP
+1 7 70 56 100 1 0 0 0 1 0 0 0 1 30137.DAT
+1 7 70 56 80 1 0 0 0 1 0 0 0 1 30137.DAT
+0 STEP
+1 320 70 32 80 1 0 0 0 1 0 0 0 1 30137.DAT
+1 320 40 32 100 1 0 0 0 1 0 0 0 1 3062B.DAT
+1 320 100 32 100 1 0 0 0 1 0 0 0 1 3062B.DAT
+1 320 70 32 100 -1 0 0 0 1 0 0 0 -1 3660.DAT
+0 STEP
+1 320 70 8 90 1 0 0 0 1 0 0 0 1 3001.DAT
+1 320 60 8 120 0 0 1 0 1 0 -1 0 0 3665.DAT
+1 320 80 8 120 0 0 -1 0 1 0 1 0 0 3665.DAT
+0 STEP
+1 320 40 -16 100 0 0 -1 0 1 0 1 0 0 3622.DAT
+1 320 100 -16 100 0 0 -1 0 1 0 1 0 0 3622.DAT
+1 7 70 0 100 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 320 70 -8 110 0 0 -1 0 1 0 1 0 0 4488.DAT
+0 STEP
+1 320 70 -16 120 1 0 0 0 1 0 0 0 1 3023.DAT
+1 7 70 -16 90 0 0 1 0 1 0 -1 0 0 2444.DAT
+0 STEP
+1 0 70 -6 70 0 0 -1 0 1 0 1 0 0 4459.DAT
+0 STEP
+0 ROTSTEP 0 90 0 REL
+1 320 60 -40 100 0 0 1 0 1 0 -1 0 0 3038.DAT
+1 320 80 -40 100 0 0 -1 0 1 0 1 0 0 3038.DAT
+1 0 70 -3 143 1 0 0 0 1 0 0 0 1 4489.DAT
+0
+
+
+--- Preview: 30366.dat ---
+0 Windscreen  6 x  3 x  5 Rounded Front
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 16 -20 0 0 1 0 0 0 1 0 0 0 1 3068B.DAT
+1 16 20 0 0 1 0 0 0 1 0 0 0 1 3068B.DAT
+1 16 -50 -24 10 1 0 0 0 1 0 0 0 1 3070A.DAT
+1 16 50 -24 10 1 0 0 0 1 0 0 0 1 3070A.DAT
+1 16 -38 -12 0 2 0 0 0 12 0 0 0 20 box.dat
+1 16 38 -12 0 2 0 0 0 12 0 0 0 20 box.dat
+1 16 58 -52 10 2 0 0 0 36 0 0 0 10 box.dat
+1 16 -58 -52 10 2 0 0 0 36 0 0 0 10 box.dat
+1 16 48 -86 10 12 0 0 0 -2 0 0 0 10 box.dat
+1 16 50 -88 10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 -48 -86 10 12 0 0 0 -2 0 0 0 10 box.dat
+1 16 -50 -88 10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 38 -100 10 2 0 0 0 12 0 0 0 10 box.dat
+1 16 -38 -100 10 2 0 0 0 12 0 0 0 10 box.dat
+1 16 30 -112 10 1 0 0 0 1 0 0 0 1 3024.DAT
+1 16 -30 -112 10 1 0 0 0 1 0 0 0 1 3024.DAT
+1 16 0 -112 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 16 0 -52 0 -42.43 0 -42.43 42.43 0 -42.43 0 -20 0 3-4cyli.dat
+1 16 30 -2 -42 1 0 0 0 0 -1 0 1 0 3062B.DAT
+1 16 -30 -2 -42 1 0 0 0 0 -1 0 1 0 3062B.DAT
+1 16 0 -52 -20 -42.43 0 -42.43 42.43 0 -42.43 0 -20 0 4-8sphe.dat
+0
+

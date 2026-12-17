@@ -1,0 +1,90 @@
+SOURCE: http://brickage.com/LEGO_Hankyu.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_hankyu_20261217.zip
+TITLE: LEGO model: Hankyu
+
+ZIP archive with 13 entries:
+  HankyuLRArm.dat (1067 bytes)
+  41855.dat (649 bytes)
+  ClanMechwarrior.dat (772 bytes)
+  HankyuLowerLeg.dat (630 bytes)
+  HankyuUpperLeg.dat (511 bytes)
+  Hankyu.dat (1000 bytes)
+  HankyuFoot.dat (531 bytes)
+  HankyuLLArm.dat (1071 bytes)
+  Readme!.txt (265 bytes)
+  HankyuTorso.dat (6070 bytes)
+  HankyuULArm.dat (1319 bytes)
+  HankyuURArm.dat (1348 bytes)
+  41855s01.dat (7228 bytes)
+
+--- Preview: HankyuLRArm.dat ---
+0 Hankyu lower right arm
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 0 -30 0 10 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 0 -50 0 30 0 0 1 0 1 0 -1 0 0 3710.DAT
+0 STEP
+1 0 -40 -8 10 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 -50 -16 10 0 0 1 0 1 0 -1 0 0 3023.DAT
+0 STEP
+1 0 -30 -16 10 0 0 -1 0 1 0 1 0 0 2540.DAT
+1 383 -10 -14 -6 1 0 0 0 0 1 0 -1 0 577.DAT
+0 STEP
+1 0 -40 -24 -10 0 0 1 0 1 0 -1 0 0 2444.DAT
+1 0 -40 -40 20 -1 0 0 0 1 0 0 0 -1 3048.DAT
+0 STEP
+1 0 -40 -48 -10 0 0 1 0 1 0 -1 0 0 3300.DAT
+1 0 -40 -14 -30 -0.965926 0 -0.258819 0.258819 0 -0.965926 0 -1 0 3794.DAT
+0 STEP
+1 8 -30.34 -16.588 -38 -0.965926 0 -0.258819 0.258819 0 -0.965926 0 -1 0 3040.DAT
+0 STEP
+1 0 -49.66 -11.412 -38 -0.965926 0 -0.258819 0.258819 0 -0.965926 0 -1 0 3005.DAT
+0 STEP
+1 8 -40 -14 -62 -0.965926 0 -0.258819 0.258819 0 -0.965926 0 -1 0 970.DAT
+1 8 -40 -14 -74 -0.965926 0.258819 0 0.258819 0.965926 0 0 0 -1 971.DAT
+1 8 -40 -14 -74 -0.965926 0.25 -0.0669873 0.258819 0.933013 -0.25 0 -0.258819 -0.965926 972.DAT
+0
+
+
+--- Preview: 41855.dat ---
+0 Slope Rounded  2 x  2 x  0.667
+0 Name: 41855.dat
+0 Author: Franklin W. Cain
+0 Unofficial File
+0 KEYWORDS curved, Racers, "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41855s01.dat
+4 16 -10 0 -10 10 0 -10 10 1.5 -20 -10 1.5 -20
+4 16 -10 1.5 -20 10 1.5 -20 10 4 -30 -10 4 -30
+3 16 -10 0 -10 -10 1.5 -20 -20 8.5 -10
+3 16 10 0 -10 10 1.5 -20 20 8.5 -10
+3 16 -10 1.5 -20 -20 8.5 -10 -20 10 -20
+3 16 10 1.5 -20 20 8.5 -10 20 10 -20
+3 16 -10 1.5 -20 -10 4 -30 -20 10 -20
+3 16 10 1.5 -20 10 4 -30 20 10 -20
+3 16 -10 4 -30 -20 10 -20 -20 12 -30
+3 16 10 4 -30 20 10 -20 20 12 -30
+0
+
+
+--- Preview: ClanMechwarrior.dat ---
+0 Clan Mechwarrior
+0 Created by Burkhard Schloemer
+0 ROTATION CENTER 0 34.6019 0.340277 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 6 0 34.5 -0.5 1 0 0 0 0 1 0 -1 0 972.DAT
+1 6 1 34.5 -0.5 1 0 0 0 0 1 0 -1 0 971.DAT
+1 4 0 -9.158 -1.07 1 0 0 0 1 0 0 0 1 973PS1.DAT
+1 19 0 -33 -0.676 1 0 0 0 1 0 0 0 1 3626BP06.DAT
+1 6 0 -34 0.556 1 0 0 0 1 0 0 0 1 30171.DAT
+1 0 0 23.091 -0.924 1 0 0 0 1 0 0 0 1 970.DAT
+1 39 0 -32.014 6.52 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 2447.DAT
+1 6 -1 -0.73 -1.399 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 976.DAT
+1 6 0 -0.864 -0.899 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 975.DAT
+1 0 21 16.1 -22.817 0 0 -1 -0.5 0.866025 0 0.866025 0.5 0 977.DAT
+1 0 -23 16.1 -22.817 0 0 -1 -0.5 0.866025 0 0.866025 0.5 0 977.DAT
+0
+

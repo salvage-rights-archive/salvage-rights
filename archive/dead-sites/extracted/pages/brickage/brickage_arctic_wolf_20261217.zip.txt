@@ -1,0 +1,145 @@
+SOURCE: http://brickage.com/LEGO_Arctic_Wolf.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_arctic_wolf_20261217.zip
+TITLE: LEGO model: Arctic Wolf
+
+ZIP archive with 14 entries:
+  ArcticWolfURArm.dat (1692 bytes)
+  ArcticWolfLLArm.dat (1330 bytes)
+  ArcticWolfLLLeg.dat (1195 bytes)
+  ArcticWolfLRArm.dat (1331 bytes)
+  ArcticWolfLRLeg.dat (1196 bytes)
+  ArcticWolfTorso.dat (9557 bytes)
+  ArcticWolfULArm.dat (1691 bytes)
+  ArcticWolfULLeg.dat (1264 bytes)
+  ArcticWolfULLegPt2.dat (647 bytes)
+  ArcticWolfFoot.dat (835 bytes)
+  ArcticWolfURLeg.dat (1305 bytes)
+  ArcticWolfURLegPt2.dat (648 bytes)
+  ClanMechwarrior.dat (596 bytes)
+  ArcticWolf.dat (769 bytes)
+
+--- Preview: ArcticWolfURArm.dat ---
+0 Arctic Wolf upper right arm
+0 Name: ArcticWolfURArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 0 0 40 -30 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 20 40 10 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 0 40 10 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 20 40 -10 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 0 40 -10 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 20 40 -30 1 0 0 0 1 0 0 0 1 4073.DAT
+0 STEP
+1 0 10 32 -10 0 0 -1 0 1 0 1 0 0 3021.DAT
+1 0 10 24 -10 0 0 -1 0 1 0 1 0 0 3021.DAT
+0 STEP
+1 15 10 16 -60 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 8 10 16 0 -1 0 0 0 1 0 0 0 -1 3956.DAT
+0 STEP
+1 14 20 -8 0 0 0 -1 0 1 0 1 0 0 3700.DAT
+1 15 20 -8 -70 0 0 -1 0 1 0 1 0 0 2357.DAT
+1 15 20 -8 -30 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 0 30 2 0 1 0 0 0 1 0 0 0 1 4459.DAT
+1 15 20 -8 -100 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 15 0 -8 -100 0 0 1 0 1 0 -1 0 0 30365.DAT
+0 STEP
+1 15 0 -8 -20 0 0 -1 0 1 0 1 0 0 3010.DAT
+1 8 10 -4 52 1 0 0 0 0 1 0 -1 0 30165.DAT
+0 STEP
+1 15 0 -16 -20 0 0 1 0 1 0 -1 0 0 2436.DAT
+1 15 10 -16 10 1 0 0 0 1 0 0 0 1 3023.DAT
+1 15 20 -16 -20 0 0 -1 0 1 0 1 0 0 3023.DAT
+0 STEP
+1 0 -30 4 -50 0 1 0 -1 0 0 0 0 1 3023.DAT
+1 0 -22 4 -40 0 1 0 -1 0 0 0 0 1 3022.DAT
+1 8 0 -32 -50 0 0 -1 0 1 0 1 0 0 3040.DAT
+0 STEP
+1 8 10 -16 -80 1 0 0 0 1 0 0 0 1 3068.DAT
+1 8 10 -16 -110 1 0 0 0 1 0 0 0 1 2412.DAT
+1 0 10 -40 -10 0 0 -1 0 1 0 1 0 0 3002.DAT
+0 STEP
+1 4 0 -40 10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 4 20 -40 10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 4 0 -40 -10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 4 20 -40 -10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 4 0 -40 -30 1 0 0 0 1 0 0 0 1 4773.DAT
+1 4 20 -40 -30 1 0 0 0 1 0 0 0 1 4773.DAT
+1 8 -38 4 -50 0 1 0 1 0 0 0 0 -1 6069.DAT
+1 8 0 -40 -50 1 0 0 0 1 0 0 0 1 3070.DAT
+0
+
+
+--- Preview: ArcticWolfLLArm.dat ---
+0 Arctic Wolf lower left arm
+0 Name: ArcticWolfLLArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 8 0 16 -60 1 0 0 0 1 0 0 0 1 2654.DAT
+1 8 0 16 -20 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 15 -10 -8 0 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 15 10 -8 0 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 15 -10 -8 -70 -1 0 0 0 1 0 0 0 -1 4070.DAT
+1 15 10 -8 -70 -1 0 0 0 1 0 0 0 -1 4070.DAT
+1 8 -10 -8 -40 0 0 1 0 1 0 -1 0 0 2877.DAT
+1 8 10 -8 -40 0 0 -1 0 1 0 1 0 0 2877.DAT
+0 STEP
+1 15 0 2 -80 1 0 0 0 0 1 0 -1 0 970.DAT
+1 0 0 2 -92 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 972.DAT
+1 0 0 2 -92 -1 0 0 0 1 0 0 0 -1 971.DAT
+1 0 -10 -32 -50 1 0 0 0 1 0 0 0 1 4070.DAT
+1 0 10 -32 -50 1 0 0 0 1 0 0 0 1 4070.DAT
+0 STEP
+1 0 0 -22 -80 -1 0 0 0 0 1 0 1 0 3937.DAT
+1 0 0 -29 -77 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 6134.DAT
+1 15 0 -32 10 1 0 0 0 1 0 0 0 1 3004.DAT
+1 15 10 -32 -20 0 0 -1 0 1 0 1 0 0 3004P06.DAT
+1 15 -10 -32 -20 0 0 1 0 1 0 -1 0 0 3004P06.DAT
+0 STEP
+1 4 -10 -29 -77 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 4773.DAT
+1 4 10 -43 -62 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 4773.DAT
+1 4 10 -29 -77 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 4773.DAT
+1 4 -10 -43 -62 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 4773.DAT
+1 8 0 -56 -20 0 0 1 0 1 0 -1 0 0 3299.DAT
+0
+
+
+--- Preview: ArcticWolfLLLeg.dat ---
+0 Arctic Wolf lower left leg
+0 Name: ArcticWolfLLLeg.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 8 0 24 -20 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 0 16 -20 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 15 -10 -8 0 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 15 10 -8 0 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 15 10 -8 -40 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 15 -10 -8 -40 0 0 1 0 1 0 -1 0 0 30365.DAT
+0 STEP
+1 8 10 -16 -20 0 0 -1 0 1 0 1 0 0 2436.DAT
+1 8 -10 -16 -20 0 0 1 0 1 0 -1 0 0 2436.DAT
+1 8 0 -16 -50 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 0 -16 10 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 15 0 -24 -20 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 15 0 -32 -40 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 15 0 -32 10 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 15 0 -56 -70 -1 0 0 0 1 0 0 0 -1 30363.DAT
+1 15 0 -40 20 0 0 1 0 1 0 -1 0 0 3068P07.DAT
+0 STEP
+1 8 32 -16 0 0 -1 0 0 0 -1 1 0 0 3795.DAT
+1 8 -32 -16 0 0 1 0 0 0 -1 -1 0 0 3795.DAT
+0 STEP
+1 8 40 -16 -50 0 -1 0 1 0 0 0 0 1 3069.DAT
+1 8 -40 -16 -50 0 1 0 -1 0 0 0 0 1 3069.DAT
+1 8 40 -16 10 0 -1 0 1 0 0 0 0 1 3069.DAT
+1 8 -40 -16 10 0 1 0 -1 0 0 0 0 1 3069.DAT
+1 8 40 -16 -20 0 -1 0 1 0 0 0 0 1 3068P101.DAT
+1 8 -40 -16 -20 0 1 0 1 0 0 0 0 -1 3068P101.DAT
+0
+

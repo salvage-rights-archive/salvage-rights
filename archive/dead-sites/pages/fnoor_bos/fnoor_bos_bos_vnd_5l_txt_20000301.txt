@@ -1,0 +1,138 @@
+VND-5L  VINDICATOR II
+
+Mass:   45 tons
+Chassis:   Ceresplex 4
+Power Plant:  GM 180
+Cruising Speed:  43.2
+Maximum Speed: 64.8
+Jump Jets:  Anderson Propulsion 30
+ Jump Capacity: 121 meters
+Armor:    Starshield II Ferro-Fiberous
+Armament:  1 Ceres Arms Warrior Extended Range Particle Projection Rifle
+   1 Ceres Arms Model W Medium Pulse Laser
+9.5  tons of pod space
+Manufacturer:  Ceres Metals Industries
+ Primary Factory:  Capella, Menke
+Communications System:  CeresComm Model 21-Rs
+Targeting and Tracking System: C-Apple Churchill
+
+
+OVERVIEW
+ The Vindicator mech has been a workhorse for House Liao filling in several
+different roles for many years. The Ceres Metals company realized that the
+Vindicator needed an upgraded to compete against the new omnimechs. Several
+engineers working on the Blackjack Omnimech  switched to the new Vindicator
+design team. Using some omnimech concepts  would greatly enhance the ability
+of the Vindicator to fill several roles in the Capellan Military. The design
+team took several old VND-3L's and VND-1R's to modify. They developed a cost
+effective and fairly easy way to modify the mech. The Vindicator II removed
+the armor, extra double heat sinks and the Jaguar missile system to add
+ferro-fibrous armor, and 9 ½ tons of pod like space. The Vindicator II is
+not an omnimech, but can be reconfigured
+
+CAPABILITIES
+ The new Vindicator II is a very useful cheap mech. The Vindicator can fill
+various roles in medium lances. The Ceres Arms Warrior Extended Range
+Particle Projection Rifle gives the mech a good long range sniper ability.
+The new pod space allows the mechwarrior or mission commanders to tailor the
+mech to mission requirements. The Vindicator is not a true omnimech and
+changing weapons in the pod space can take up 4 hours. The Capellans
+military has installed TAG systems in almost every mech because of the large
+number of ARROW IV missiles in their military.  Ceres Metals obtained the
+license  to produce Semi-guided LRM's from the Free Worlds League. One
+version is currently the test bed for a C3 master system for the Capellan
+military. Current versions would replace Tag systems with a C3 link.
+Sang-jiang-jun Zahn ordered several regiments to begin testing C3 networks
+and the results have been very good. The design team tested several variants
+based on combat need but the pod space in the torso region can be modified
+for weather also.
+
+DEPLOYMENT
+ Vindicator II's are slowly popping up in reserve units such as the 4th
+Confederation Reserve Cavalry Brigade and some high value garrison units.
+All Capellan Vindicator will be upgraded to this standard in a few years.
+New construction is evident at the main plant on Capella with 3 lines
+recently opened. Also of note, the Capellan Hussar's regiments and the
+Warrior House units do not use this mech instead using the BlackJack
+omnimech and the new Thunder omnimech. McCarron's Armored Cavalry is the
+only premier unit to field this mech. Currently the mech has not been sold
+to mercenary units but in the near future units associated with the Capellan
+military should get their hands on this versatile and cheap mech.
+
+
+Equipment			MASS
+Internal Structure		4.5
+Engine  180			7
+ Walk MP:  4
+ Run  MP:  6
+ Jump MP:  4
+Heat Sinks: 10(20)  		0
+Gyro:    			2
+Cockpit:    			3
+Armor Factor: 143  		8
+
+		IS		Armor Value
+ Head:  	3		9
+ Center Torso: 	14		19(9)
+ R/L Torso:	11		16(6)
+ R/L Arm:	7		13
+ R/L Leg:	11		18
+
+PRIMARY WEAPONS
+Weapons & Ammo		Location	Critical	Tonnage
+ER PPC			RA		3		7
+MPL			HD		1		2
+LRM-5			LT		1		2
+LRM-5			LT		1		2
+LRM-5			LT		1		2
+AMM0 (LRM-5)		LT		2		2
+TAG			CT		1		1
+CASE			LT		1		.5
+JJ			LL		2		1
+JJ			RL		2		1
+
+VERSION 2
+Weapons & Ammo		Location	Critical	Tonnage
+ER PPC			RA		3		7
+MPL			HD		1		2
+C3 MASTER		RT		5		5
+LRM-5			LT		1		2
+AMMO			LT		1		1
+CASE			LT		1		.5
+ERML			CT		1		1
+JJ			LL		2		1
+JJ			RL		2		1
+
+VERSION 3
+Weapons & Ammo		Location	Critical	Tonnage
+ER PPC			RA		3		7
+MPL			HD		1		2
+TAG			CT		1		1
+ERML			LT		1		1
+ERML			LT		1		1
+ERML			RT		1		1
+ERML			RT		1		1
+AMS			CT		1		.5
+DHS			RT		3		1
+DHS			LT		3		1
+AMMO (AMS)		LT		2		2
+JJ			LL		2		1
+JJ			RL		2		1
+
+
+
+VERSION 4
+Weapons & Ammo		Location	Critical	Tonnage
+ER PPC			RA		3		7
+MPL			HD		1		2
+TAG			CT		1		1
+SSRM-2			LT		1		1.5
+SSRM-2			LT		1		1.5
+CASE			LT		1		.5
+AMMO (SSRM-2)		LT		1		1
+ML			RT		1		1
+ML			RT		1		1
+ML			RT		1		1
+DHS			RT		3		1
+JJ			LL		2		1
+JJ			RL		2		1

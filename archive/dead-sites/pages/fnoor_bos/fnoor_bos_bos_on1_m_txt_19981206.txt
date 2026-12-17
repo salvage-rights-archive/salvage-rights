@@ -1,0 +1,74 @@
+ON1-M Orion
+
+Mass:  75 Tons
+Chassis:  Kali Yama Chassis
+Power Plant:  Hermes 300XL
+Cruising Speed:  43.2
+Maximum Speed:  64.8
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Valiant Lamellor with CASE
+Armament:
+  1 Kali Yama Weapons Industries LB 10-X Autocannon
+  1 Kali Yama Weapons Industries Type V LRM-20 Missile Rack
+  2 Irian Weapons Works Medium Lasers
+  1 Irian Weapons Works Class 4 S.R. Missile System
+  1 Octagon Missile-Magnet Narc Beacon
+Manufacturer:  Kali Yama/Alphard Trading Corp., Kali Yama Weapon Industries
+  Primary Factory:  Kendell, Kalidasa
+Communications System:  Irian Orator-5K
+Targeting and Tracking System:  Wasat Aggressor Type 5
+
+OVERVIEW
+  The chosen Mech of General Aleksandr Kerensky has been in production only
+in the Free Worlds League for centuries.  With Alphard Trading Company the
+first firm in the Free Worlds League to get access to Star League technology,
+the Mech of Kerensky became the first in the Free Worlds League to use many
+of the secrets the General took with him in the Exodus of the Regular Army.
+  In full production at the Kali Yama/Alphard combine on Kendall and nearing
+production at Kali Yama's main factory on Kalidasa, the ON1-M Orion boasts
+tremendous firepower.  Using double heat sinks, an extra-light engine, and
+Cellular Ammunition Storage Equipment, this model takes full advantage of
+many aspects of Star League Technology.
+  Replacing the tempermental autocannon with the sophisticated LB 10-X
+increases range and accuracy.  The most important change in weapony, however,
+is boosting the long-range missile launcher to a Type V LRM-20 and combining
+it with the Octagon Missile-Magnet Narc Beacon.  Though the new model has not
+yet faced a real enemy, the enthusiasm of the Mechwarriors who have recieved
+them may speed up fate
+
+
+
+Equipment                                      Mass
+Internal Structure:				7.5
+Engine			300XL			9.5
+   Walking MP:		4
+   Running MP:		6
+   Jumping MP:		0
+Heat Sinks:		11[22]			1
+Gyro:						3
+Cockpit:					3
+Armor Factor:		224			14
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		23		36
+Center Torso (rear)			9
+R/L Torso		16		22
+R/L Torso (rear)			10
+R/L Arm			12		21
+R/L Leg			16		32
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+LB 10-X			RT		6		11
+Ammo (LB 10-X) 20	RT		2		2
+CASE			RT		1		.5
+LRM-20			LA		5		10
+Ammo (LRM) 12		LT		2		2
+CASE			LT		1		.5
+SRM 4			LT		1		2
+Ammo (SRM) 50		LT		2		2
+Narc Beacon		CT		2		3
+Narc Pods (12)		LT		2		2
+Medium Laser		RA		1		1
+Medium Laser		LA		1		1

@@ -1,0 +1,295 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/3034.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_3034_20261217.zip
+TITLE: Technical Readout 3034
+
+ZIP archive with 194 entries:
+  ABS-7R Ambusier.dbm (3281 bytes)
+  ABS-7R Ambusier.HST (1481 bytes)
+  AC-AGN-1 Arc Angel.dbm (3264 bytes)
+  AC-AGN-1 Arc Angel.HST (1764 bytes)
+  ARL-5R Azrael.dbm (3078 bytes)
+  ARL-5R Azrael.HST (1248 bytes)
+  BEM-1R Beastmaster.dbm (3218 bytes)
+  BEM-1R Beastmaster.HST (2543 bytes)
+  BK-M-4S Black Man.dbm (3389 bytes)
+  BK-M-4S Black Man.HST (1428 bytes)
+  BR-1 Bär.HST (1923 bytes)
+  BR-1 Bär.dbm (3133 bytes)
+  BRH-5S Betrachter.dbm (3170 bytes)
+  CBN-1S Cerbain.dbm (3393 bytes)
+  CBN-1S Cerbain.HST (1549 bytes)
+  CNS-1R Conquestadores.dbm (3267 bytes)
+  CNS-1R Conquestadores.HST (1144 bytes)
+  FCHS-1R Fuchs.HST (1008 bytes)
+  FCHS-1R Fuchs.dbm (3106 bytes)
+  FCHS-1S Fuchs.dbm (3079 bytes)
+  FMT-1R Fieldmaster.dbm (3299 bytes)
+  FMT-1R Fieldmaster.HST (1838 bytes)
+  GBN-1R Gibon.dbm (3191 bytes)
+  HDH-1R Headhunter.dbm (3143 bytes)
+  HDH-1S Headhunter.hst (1906 bytes)
+  ITR-3R Istari.dbm (2964 bytes)
+  ITR-3R Istari.HST (2491 bytes)
+  JGR-1R Jaguar.dbm (3110 bytes)
+  JGR-1R Jaguar.HST (1367 bytes)
+  KLP-3P Klapperschlange.dbm (3214 bytes)
+  KLP-3P Klapperschlange.HST (1392 bytes)
+  KLP-3Q Klapperschlange.dbm (3214 bytes)
+  KMP-1 Komposit.dbm (3291 bytes)
+  LMM-3R Lammoth.dbm (3242 bytes)
+  LMM-3R Lammoth.HST (2173 bytes)
+  RK-1V Rok.dbm (3109 bytes)
+  SHK-1 Shark.HST (1136 bytes)
+  MEA-1R Meara.dbm (3043 bytes)
+  MEA-1R Meara.HST (1805 bytes)
+  MGT-1R Mugato.dbm (3071 bytes)
+  MGT-1R Mugato.HST (1479 bytes)
+  MIA-5E Maiar.dbm (2946 bytes)
+  MIA-5E Maiar.HST (1773 bytes)
+  MRD-1B Mordred.dbm (3213 bytes)
+  MRD-1B Mordred.HST (2672 bytes)
+  MRS-1R Mars.dbm (3120 bytes)
+  NMT-1R Nightmaster.dbm (3327 bytes)
+  NMT-1R Nightmaster.HST (1701 bytes)
+  PNB-1S Pinball.dbm (3128 bytes)
+  PNB-1S Pinball.HST (1880 bytes)
+  PWR-1R Prowler.dbm (3111 bytes)
+  PWR-1R Prowler.HST (1369 bytes)
+  RNG-3R Ranger.dbm (3187 bytes)
+  SHFK-1 Schlachtfalke.dbm (3335 bytes)
+  SMB-2K Sturmbringer.dbm (3221 bytes)
+  SHK-1 Shark.dbm (3074 bytes)
+  SMB-2K Sturmbringer.HST (1111 bytes)
+  SPW-3S Spawn.dbm (3095 bytes)
+  SPW-3S Spawn.HST (1908 bytes)
+  SRB-1 Straßenräuber.dbm (3435 bytes)
+  RNG-3R Ranger.HST (1342 bytes)
+  VMP-1 Vampire.dbm (3283 bytes)
+  VMP-1 Vampire.HST (1617 bytes)
+  ZET-1R Zetar.dbm (3176 bytes)
+  ZET-1R Zetar.HST (1468 bytes)
+  BC-1R Black Claw.HST (971 bytes)
+  BC-1R Black Claw.dbm (3383 bytes)
+  RNG-3S Ranger.dbm (3137 bytes)
+  MIA-5F Maiar.dbm (2799 bytes)
+  CBN-1K Cerbain.dbm (3279 bytes)
+  ABS-7S Ambusier.dbm (3367 bytes)
+  SCHH-1R Schinderhannes.HST (1177 bytes)
+  SCHH-1R Schinderhannes.dbm (3182 bytes)
+  KMP-1 Komposit.HST (2479 bytes)
+  KMP-2 Komposit.dbm (3347 bytes)
+  ARS-1S Aeros.dbm (3124 bytes)
+  ARS-1S Aeros.hst (1092 bytes)
+  BGH-1R Barghest.dbm (3178 bytes)
+  BRC-1H Brecher.dbm (3308 bytes)
+  BRC-1S Brecher.dbm (3318 bytes)
+  CRL-1S Coreolis.hst (1350 bytes)
+  CRL-1S Coreolis.dbm (3205 bytes)
+  CTT-1R Critter.dbm (2738 bytes)
+  BRT-1R Brutus.HST (1215 bytes)
+  DG1-HT Doghunt.dbm (3168 bytes)
+  BRT-1R Brutus.dbm (3230 bytes)
+  DGG-1R Dagger.dbm (3084 bytes)
+  DGG-1R Dagger.HST (1922 bytes)
+  DMN-1R Dämonist.HST (1562 bytes)
+  EFL-1R Erfüller.dbm (2780 bytes)
+  MN-2A Mana 2.dbm (3219 bytes)
+  FRN-1T Frontier.dbm (3252 bytes)
+  SRB-1 Straßenräuber.HST (1508 bytes)
+  FRN-1T Frontier.HST (1608 bytes)
+  FTT-1R Flitter.HST (866 bytes)
+  FTT-1R Flitter.dbm (3163 bytes)
+  GN-2-U Gunner.dbm (3160 bytes)
+  GNG-1R Ganges.dbm (3152 bytes)
+  GNG-1R Ganges.HST (1327 bytes)
+  KL-1R Kali.HST (2851 bytes)
+  KND-1R Kandar.dbm (3254 bytes)
+  GRN-1L Granit.dbm (3319 bytes)
+  GRN-1L Granit.HST (2101 bytes)
+  GRN-1R Granit.dbm (3299 bytes)
+  EFL-1R Erfüller.hst (1575 bytes)
+  GRN-1S Granit.dbm (3279 bytes)
+  DG1-HT Doghunt.hst (1527 bytes)
+  HL-1-S Helios.dbm (3269 bytes)
+  Gunner.hst (2706 bytes)
+  HRM-1L Hermelin.dbm (3102 bytes)
+  HRM-1R Hermelin.HST (1713 bytes)
+  JM1-BO Jumbo.dbm (3330 bytes)
+  JM1-BO Jumbo.HST (1472 bytes)
+  Paternoster.hst (1759 bytes)
+  SHL-1M Schelm.dbm (3181 bytes)
+  TLK-1R Tolken.dbm (3184 bytes)
+  SKJ-1K Skyjacker.txt (3631 bytes)
+  SGG-1R Shelling Ghost.HST (1705 bytes)
+  SKJ-1K Skyjacker.dbm (3347 bytes)
+  SND-1R Schänder.dbm (3108 bytes)
+  SKJ-1K Skyjacker.HST (1328 bytes)
+  VT-1S Votis.HST (1005 bytes)
+  STR-1H Streethunter.dbm (3269 bytes)
+  STK-1R Steetkiller.dbm (3639 bytes)
+  SND-1R Schänder.HST (1024 bytes)
+  STK-1R Steetkiller.HST (1923 bytes)
+  STR-1H Streethunter.HST (2427 bytes)
+  TCK-1R Tackle.HST (811 bytes)
+  SGG-1R Shelling Ghost.dbm (3386 bytes)
+  TLK-1R Tolken.HST (1243 bytes)
+  TRG-1R Troggle.dbm (3134 bytes)
+  TRG-1R Troggle.HST (883 bytes)
+  ULY-3S Ulysses.dbm (3240 bytes)
+  ULY-3S Ulysses.HST (1795 bytes)
+  ULY-3V Ulysses.dbm (3256 bytes)
+  VSN-1R Visionaer.dbm (3185 bytes)
+  PLT-1T Plotter.dbm (3242 bytes)
+  PLT-1T Plotter.hst (1741 bytes)
+  MSS-1S Missionar.dbm (3059 bytes)
+  MRS-1R Mars.HST (1687 bytes)
+  PTN-1ST Paternoster.dbm (3266 bytes)
+  PTN-1V Paternoster.dbm (3232 bytes)
+  QKL-1R Qwik Killer.dbm (3116 bytes)
+  QKL-1R Qwik Killer.HST (1536 bytes)
+  RB-1R Räuber.dbm (3178 bytes)
+  RB-1R Räuber.hst (1206 bytes)
+  RK-1L Rok.dbm (3079 bytes)
+  RK-1R Rok.dbm (3040 bytes)
+  RK-1R Rok.HST (1510 bytes)
+  TCK-1R Tackle.dbm (3207 bytes)
+  KL-1R Kali.dbm (3219 bytes)
+  KND-1R Kandar.HST (964 bytes)
+  VSN-1R Visionaer.HST (1787 bytes)
+  VT-1S Votis.dbm (3119 bytes)
+  HRM-1R Hermelin.dbm (3156 bytes)
+  GN-1-R Gunner.dbm (3160 bytes)
+  KPT-1S Komposit (3347 bytes)
+  MN-1A Mana.dbm (3168 bytes)
+  MN-1A Mana.HST (1462 bytes)
+  BRH-5S Betrachter.HST (1075 bytes)
+  BLT-1R Bolter.HST (1270 bytes)
+  BLT-1R Bolter.dbm (3114 bytes)
+  BRC-1H Brecher.HST (2867 bytes)
+  CTT-1R Critter.HST (1187 bytes)
+  HL-1-S Helios.hst (931 bytes)
+  KPT-1S Komposit.hst (223 bytes)
+  KTZ-1R Ketzer.dbm (2828 bytes)
+  KTZ-1R Ketzer.HST (1612 bytes)
+  KTZ-1R Klotz.dbm (3246 bytes)
+  KTZ-1R Klotz.HST (2497 bytes)
+  KTZ-1S Klotz.dbm (3270 bytes)
+  KTZ-1T Klotz.dbm (3218 bytes)
+  KTZ-1V Klotz.dbm (3251 bytes)
+  MN-2A Mana 2.HST (256 bytes)
+  MR-1UN Marder.dbm (3248 bytes)
+  MR-1UN Marder.HST (1564 bytes)
+  MSS-1R Missionar.dbm (3057 bytes)
+  MSS-1R Missionar.HST (1533 bytes)
+  MSS-1S Missionar.hst (3016 bytes)
+  NMD-1R Nomade.dbm (3265 bytes)
+  NMD-1R Nomade.HST (1184 bytes)
+  GBN-1R Gibon.HST (1252 bytes)
+  SHL-1M Schelm.HST (1178 bytes)
+  ZMP-1N Zampano.dbm (3124 bytes)
+  BGH-1R Barghest.HST (1065 bytes)
+  BLC-1R Balroc.dbm (3265 bytes)
+  KZB-1N Kurzbogen.dbm (3349 bytes)
+  KZB-1N Kurzbogen.HST (1581 bytes)
+  ZMP-1N Zampano.HST (2802 bytes)
+  DMN-1R Dämonist.dbm (3306 bytes)
+  JN-1 Juno.dbm (3176 bytes)
+  BLC-1R Balroc.HST (158 bytes)
+  SHFK-1 Schlachtfalke.HST (1403 bytes)
+  GBN-2R Gibon.dbm (3218 bytes)
+
+--- Preview: SKJ-1K Skyjacker.txt ---
+SKJ-1K Skyjacker
+
+Chassis: Kallon Type XII
+Power Plant: Nissan 200
+Cruising Speed: 21,5
+Maximum Speed: 32,25
+Jump Jets: none
+   Jump Capacity: none
+Armor: Kallon Royalstar Heavy 
+Armament:
+   4 Mydron Model C Medium Autocannon/5s
+   2 Delta Dart LRM 15s
+   1 Krieger Small Laser
+   1 Krieger Medium Laser
+Manufacturer: Kallon Industries
+   Primary Factory: Talon
+Communications System: Tek BattleCom
+Targeting and Tracking System: Garret D2j
+
+Overview:
+       Das Erklärte Ziel von Kallon war es den Kampfschützen zu 
+   Verbessern.Verschiedene Militärs und Abgesandte von Söldnereinheiten 
+   hatten sich über die mangelhafte Panzerung des Kampfschützen 
+   ausgelassen.
+Also Entschloß man sich 3022 den FlakMech zu 
+   verbessern.Die ersten Skizzen veränderten nur die Bewaffnung,weitere 
+   Planungen erhöhten das Gewicht.Schließlich Entstand der 100 Tonnen 
+   FlakMech der Zukunft.
+
+Capabilities:
+       Mit vier mittleren Autokanonen,zwei 15er Langstreckenlafetten und 
+   zwei Lasern ist der Skyjacker in der Lage,auch die schwertsten Jäger 
+   vom Himmel zu holen.
+Da das Garret D2j vom K-Schütze übernommen 
+   wurde und mit dem Tek BattleCom gekoppelt ist,besitz der Mech 
+   hervorragende Flak Eigenschaften.Zusammen mit dem Funksystem ist das 
+   jetzt ein BefehlsMech für Fluglanzen.
+
+Deployment:
+       Der Skyjacker wird seit 3025 Produziert und hat bereits Einzug in 
+   viele Fronteinheiten Haus Davions gehalten.Auch einige 
+   Söldnereinheiten Haus Davions haben den Mechtyp zugesprochen 
+   bekommen.
+
+
+Battle History:
+       Es sind noch keine Kampfgeschichten bekannt.
+
+Variants:
+       Kallon erlaubt zu diesem Zeitpunkt noch keine Modifikationen an 
+   diesem Mech.
+
+
+
+SKJ-1K Skyjacker
+
+Technology Base: - Inner Sphere - Level 1
+Equipment                                                Mass
+Internal Structure:                                       10
+Engine:                200                               8,5
+    Walking MP:         2
+    Running MP:         3 
+    Jumping MP:         0 
+Heat Sinks:            14                                  4
+Gyro:                                                      2
+Cockpit:                                                   3
+Armor Factor:          288                                18
+
+                     Internal          Armor
+                    Structure          Value
+Head                    3                9
+Center Torso           31               45
+Center Torso(rear)                      16
+R/L Torso              21               30
+R/L Torso(rear)                         12
+R/L Arm                17               34
+R/L Leg                21               33
+
+Weapons and Ammo                     Location   Critical  Tonnage
+Medium Laser                            CT          1        1
+Small Laser                             CT          1      0,5
+Autocannon/5 Ammo (20)                   H          1        1
+Autocannon/5                            LA          4        8
+Autocannon/5                            LA          4        8
+Autocannon/5 Ammo (20)                  LA          1        1
+LRM 15                                  LT          3        7
+LRM 15 Ammo (16)                        LT          2        2
+Autocannon/5                            RA          4        8
+Autocannon/5                            RA          4        8
+Autocannon/5 Ammo (20)                  RA          1        1
+LRM 15                                  RT          3        7
+LRM 15 Ammo (16)                        RT          2        2
+

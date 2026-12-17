@@ -1,0 +1,108 @@
+SOURCE: http://members.aol.com/fnoor/BOS/mcy-98.txt
+WAYBACK CAPTURE: 19981202102905
+FILE: pages/fnoor_bos/fnoor_bos_bos_mcy_98_txt_19981202.txt
+TITLE: Custom BattleTech design stat file: MCY_98_TXT
+
+MCY-98 Mercury
+
+Mass: 20 tons 
+Chassis: Bergan MX II 
+Power Plant: LTV 160 
+Cruising Speed: 86.4 km/h 
+Maximum Speed: 129.6 km/h 
+Jump Jets: None 
+  Jump Capacity: 0 meters 
+Armor: StarSlab 
+Armament: 
+  2 Martell Medium Lasers 
+  2 Hessen IX Small Lasers 
+Manufacturer(s): Mitchell Vehicles 
+Communications System: Datacom 
+Targeting & Tracking System: Scarborough Track 
+    
+    
+Overview: 
+    The unveiling of the Mercury was heralded as the dawn of a new age in
+BattleMech design. Billed as an obvious successor to the aging Stinger and
+Wasp, the Mercury answered many dreams of scout lance pilots.  Initial
+specifications called for the light 'Mech to be faster and better armed than
+any other in its class, all without a reduction in armor.  Deployed for the
+first time in 2742, the Mercury was an electronic marvel, the showpiece of 
+the Star League Defense Forces. At the unveiling, Mitchell Vehicles spokesmen
+described multiple breakthrough systems only in general terms, and none of
+the new 'Mechs was allowed outside the direct control of the Regular Army.
+Up to the time of the Exodus, the new Mercury 'Mechs remianed posted with
+units that were stationed on Terra and at the factory on Graham IV. All these
+units left with General Kerensky. The highest concentration to remain behind
+were with the Eighth Recon Battalion of the Third Regimental Combat Team,
+know as the Eridani Light Horse, which later became a renowned mercenary 
+unit.  The Eighth lost all twelve of its Mercury 'Mechs during
+fighting on Sendai in 2798.
+  Over the years, replacement parts for the Mercury's more exotic electronic
+equipment have become more and more difficult to find. The specialized myomer
+that allowed the Mercury to put on great bursts of speed is no longer 
+availible, nor is the advanced composite armor with which the 'Mech was
+initially equipped. As a result, the remaining operational Mercurys must
+make do with inferior replacement parts.
+
+
+Capabilities: 
+  With its high speed and energy-based weapons, the Mercury is an ideal scout
+and raider, capable of remaining in the field for as long as the pilot is
+able to withstand the stresses of battle.
+     The few critics of the design decry the Mercury's lack of jump jets,
+pointing out that in combat conducted in built-up areas such as a city, the
+ability to jump gives a smart pilot the opportunity to get behind an opponent
+and attack the weaker rear armor. Despite this apparent drawback, the Mercury
+is well accepted by light lance commanders, because urban combat is far less
+common in 3025 than it was during the First and Second Succesion Wars.
+Though comparable in weight to the Stinger or Wasp, the Mercury's heavier
+weapons and armor give it a decided edge in combat, and its superior ground
+speed allows it to quickly withdraw from larger opponents.
+     The Hessen IX small lasers in the head and the center torso are a
+matched pair. The lasers are slipped into place, bolted down and connected in
+three places to the power circuits and cooling feeds. If the lasers are
+damaged or destroyed, the bolts can be removed and the entire system replaced
+usually within minures. This modular replacement system was expecred to
+revolutionize the logistical suport of field units, but the Exodus and First
+Succession War effectively put an end to any radical departures from standard
+military procedure. 
+     Though both Martell medium lasers use the same type of barrel and
+targeting feeds, they feature completely distinct power systems. The right
+arm laser difuses the power all along the upper and lower arm, housing 
+redundant sustems in both sections to procide backup capabilities should one
+part of the arm be damaged. The torso mount, however, clusters the entire
+system into a compact area. Any danage to the torso, other than a direct hit
+on the power system, is likely to pass through, missing the laser entirely.
+
+
+
+ 
+Equipment				Mass
+Internal Structure:				2.0
+Engine:				160 		6.0
+  Walking MP:	8
+  Running MP:	12 
+  Jumping MP:	0
+Heat Sinks:			10		0.0
+Gyro:						2.0
+Cockpit:					3.0
+Armor Factor:			64 		4.0
+				Internal	Armor
+				Structure	Value
+Head:				3		6
+Center Torso:			6		8
+Center Torso (Rear):				4
+R/L Torso:			5		7
+R/L Torso (Rear):				3
+R/L Arm:			3		6
+R/L Leg:			4		7
+    
+Weapons & Ammo		Location	Critical	Mass
+Small Laser		H		1		.5
+Small Laser		CT		1		.5
+Medium Laser		LT		1		1.0
+Medium Laser		RA		1		1.0
+    
+
+

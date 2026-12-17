@@ -1,0 +1,117 @@
+SOURCE: http://brickage.com/LEGO_Anubis.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_anubis_20261217.zip
+TITLE: LEGO model: Anubis
+
+ZIP archive with 14 entries:
+  AnubisULLeg.dat (909 bytes)
+  AnubisGun.dat (779 bytes)
+  AnubisHips.dat (1237 bytes)
+  AnubisLeftFoot.dat (873 bytes)
+  AnubisLLLeg.dat (593 bytes)
+  AnubisLRLeg.dat (594 bytes)
+  AnubisRightFoot.dat (884 bytes)
+  AnubisTorso.dat (4867 bytes)
+  AnubisArm.dat (220 bytes)
+  AnubisULLegPt2.dat (568 bytes)
+  AnubisURLeg.dat (939 bytes)
+  AnubisURLegPt2.dat (570 bytes)
+  ComGuardDriver.dat (671 bytes)
+  Anubis.dat (1104 bytes)
+
+--- Preview: AnubisULLeg.dat ---
+0 Anubis upper left leg
+0 Name: AnubisULLeg.dat
+0 Author: Burkhard Schloemer with MLCad
+1 8 0 40 -20 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 14 -10 -8 -40 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 14 -10 -8 0 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 8 0 16 -30 1 0 0 0 1 0 0 0 1 3660.DAT
+1 8 0 16 -10 -1 0 0 0 1 0 0 0 -1 3660.DAT
+0 STEP
+1 14 10 -8 -20 0 0 -1 0 1 0 1 0 0 32000.DAT
+0 STEP
+1 1 20 2 -10 1 0 0 0 1 0 0 0 1 4274.DAT
+1 1 20 2 -30 1 0 0 0 1 0 0 0 1 4274.DAT
+1 14 10 -8 -50 1 0 0 0 1 0 0 0 1 3005.DAT
+1 14 10 -8 10 -1 0 0 0 1 0 0 0 -1 3665.DAT
+0 STEP
+1 0 0 -32 -10 -1 0 0 0 1 0 0 0 -1 30363.DAT
+1 0 0 -32 -30 1 0 0 0 1 0 0 0 1 3298.DAT
+1 14 44 12 -10 0 -1 0 -1 0 0 0 0 -1 30363.DAT
+1 14 44 12 -30 0 -1 0 1 0 0 0 0 1 3298.DAT
+0 STEP
+1 0 -10 -40 -20 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 14 52 2 -20 0 -1 0 0 0 -1 1 0 0 3069.DAT
+0 STEP
+1 7 10 15 -74 1 0 0 0 0.5 0.866025 0 -0.866025 0.5 AnubisULLegPt2.dat
+0
+
+
+--- Preview: AnubisGun.dat ---
+0 Anubis gun
+0 Name: AnubisGun.dat
+0 Author: Burkhard Schloemer with MLCad
+1 0 0 16 20 1 0 0 0 1 0 0 0 1 2654.DAT
+1 0 0 16 60 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 0 0 8 40 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 0 0 0 40 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 14 0 -8 0 0 0 1 0 1 0 -1 0 0 2444.DAT
+1 0 10 -8 40 0 0 -1 0 1 0 1 0 0 2436.DAT
+1 0 -10 -8 40 0 0 1 0 1 0 -1 0 0 2436.DAT
+1 0 0 -8 80 0 0 -1 0 1 0 1 0 0 2444.DAT
+0 STEP
+1 7 0 2 -20 0 0 1 0 1 0 -1 0 0 3749.DAT
+1 0 0 2 100 0 0 -1 0 1 0 1 0 0 4459.DAT
+1 14 -32 2 40 0 1 0 0 0 -1 -1 0 0 2412.DAT
+1 14 32 2 40 0 -1 0 0 0 1 -1 0 0 2412.DAT
+0 STEP
+1 0 0 -32 90 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 14 0 -32 -10 -1 0 0 0 1 0 0 0 -1 3049.DAT
+1 0 0 -32 40 0 0 -1 0 1 0 1 0 0 3041.DAT
+1 0 0 2 -40 1 0 0 0 1 0 0 0 1 6538.DAT
+0
+
+
+--- Preview: AnubisHips.dat ---
+0 Anubis hips
+0 Name: AnubisHips.dat
+0 Author: Burkhard Schloemer with MLCad
+1 8 0 56 20 1 0 0 0 1 0 0 0 1 4854.DAT
+0 STEP
+1 0 0 64 20 1 0 0 0 1 0 0 0 1 3020.DAT
+1 0 0 56 10 1 0 0 0 1 0 0 0 1 3710.DAT
+1 0 0 56 30 1 0 0 0 1 0 0 0 1 3666.DAT
+1 0 0 32 50 1 0 0 0 1 0 0 0 1 3701.DAT
+0 STEP
+1 0 0 32 20 1 0 0 0 1 0 0 0 1 3001.DAT
+1 8 30 32 -10 1 0 0 0 1 0 0 0 1 3665.DAT
+1 14 0 32 -10 1 0 0 0 1 0 0 0 1 3660.DAT
+1 8 -30 32 -10 1 0 0 0 1 0 0 0 1 3665.DAT
+1 14 0 42 60 1 0 0 0 0 -1 0 1 0 3623.DAT
+0 STEP
+1 14 -50 32 40 0 0 1 0 1 0 -1 0 0 30364.DAT
+1 14 50 32 40 0 0 1 0 1 0 -1 0 0 30364.DAT
+1 0 0 8 30 -1 0 0 0 1 0 0 0 -1 3039.DAT
+0 STEP
+1 8 0 16 -10 1 0 0 0 1 0 0 0 1 3710.DAT
+1 8 0 24 -10 1 0 0 0 1 0 0 0 1 3710.DAT
+1 0 0 8 10 1 0 0 0 1 0 0 0 1 3010.DAT
+0 STEP
+1 14 -10 0 -10 1 0 0 0 1 0 0 0 1 6091.DAT
+1 0 40 8 40 1 0 0 0 1 0 0 0 1 3043.DAT
+1 0 -40 8 40 1 0 0 0 1 0 0 0 1 3043.DAT
+1 8 30 0 -10 1 0 0 0 1 0 0 0 1 6091.DAT
+1 8 -30 0 -10 1 0 0 0 1 0 0 0 1 6091.DAT
+1 14 10 0 -10 1 0 0 0 1 0 0 0 1 6091.DAT
+0 STEP
+1 14 0 0 0 1 0 0 0 1 0 0 0 1 3680.DAT
+1 7 0 0 0 1 0 0 0 1 0 0 0 1 3679.DAT
+1 0 0 0 30 1 0 0 0 1 0 0 0 1 2431.DAT
+1 8 30 0 0 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 8 -30 0 0 0 0 -1 0 1 0 1 0 0 2412.DAT
+0
+

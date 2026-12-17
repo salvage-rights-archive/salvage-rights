@@ -1,0 +1,160 @@
+SOURCE: http://brickage.com/LEGO_PHX_Marauder.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_phx_marauder_20261217.zip
+TITLE: LEGO model: PHX Marauder
+
+ZIP archive with 20 entries:
+  PHXMarauderLLArm.dat (1121 bytes)
+  PHXMarauderURArm.dat (1066 bytes)
+  PHXMarauderURLeg.dat (2139 bytes)
+  2620b.dat (3901 bytes)
+  41862.dat (5113 bytes)
+  ComGuardDriver.dat (913 bytes)
+  m3004p01.dat (1180 bytes)
+  PHXMarauder.dat (1661 bytes)
+  PHXMarauderHips.dat (2110 bytes)
+  PHXMarauderLaserBarrels.dat (2722 bytes)
+  PHXMarauderLFoot.dat (2109 bytes)
+  PHXMarauderLRArm.dat (1170 bytes)
+  PHXMarauderLLLeg.dat (4866 bytes)
+  PHXMarauderRFoot.dat (2200 bytes)
+  PHXMarauderShoulderArmor.dat (1180 bytes)
+  PHXMarauderTorso.dat (13750 bytes)
+  PHXMarauderTorsoGun.dat (692 bytes)
+  PHXMarauderULArm.dat (1105 bytes)
+  PHXMarauderULLeg.dat (2096 bytes)
+  PHXMarauderWeaponsPod.dat (2385 bytes)
+
+--- Preview: PHXMarauderLLArm.dat ---
+0 PHX Marauder lower left arm
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER -70 -5.8756 20 1 "Custom" 
+0 ROTATION CONFIG -2 1
+1 3 -30 8 30 1 0 0 0 1 0 0 0 1 2654.DAT
+1 3 -10 0 50 -1 0 0 0 1 0 0 0 -1 2430.DAT
+0 STEP
+1 3 -20 -8 40 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 -40 -8 40 -1 0 0 0 1 0 0 0 -1 4081B.DAT
+0 STEP
+1 0 -28 -6 60 0 -1 0 1 0 0 0 0 1 4073.DAT
+1 0 -20 -6 60 0 -1 0 1 0 0 0 0 1 4073.DAT
+0 STEP
+1 3 -10 -16 50 -1 0 0 0 1 0 0 0 -1 2430.DAT
+1 3 -40 -16 20 0 0 1 0 1 0 -1 0 0 6541.DAT
+1 3 -20 -16 20 1 0 0 0 1 0 0 0 1 3062B.DAT
+0 STEP
+1 0 -50 -5.876 20.124 1 0 0 0 0 1 0 -1 0 2780.DAT
+1 3 -30 -24 30 1 0 0 0 1 0 0 0 1 4150PS2.DAT
+0 STEP
+1 3 -60 -5.876 30.124 0 0 1 -1 0 0 0 -1 0 3700.DAT
+0 STEP
+0 ROTSTEP 0 90 0 REL
+1 14 -80 -5.876 6 1 0 0 0 0 1 0 -1 0 3021.DAT
+1 3 -90 4.124 30.124 -1 0 0 0 0 -1 0 -1 0 30364.DAT
+1 3 -90 -15.876 30.124 -1 0 0 0 0 -1 0 -1 0 30364.DAT
+0 STEP
+1 14 -60 -5.876 38 0 0 -1 1 0 0 0 -1 0 3794.DAT
+1 14 -80 -5.876 38 0 0 -1 1 0 0 0 -1 0 3794.DAT
+1 14 -100 -5.876 38 0 0 -1 1 0 0 0 -1 0 3794.DAT
+0 STEP
+1 0 -60 -5.876 62 0 0 1 -1 0 0 0 -1 0 4286.DAT
+0
+
+
+--- Preview: PHXMarauderURArm.dat ---
+0 Project Phoenix Marauder upper right arm
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 0 174 -8 250 0 -1 0 1 0 0 0 0 1 4519.DAT
+1 7 174 -8 250 1 0 0 0 0 -1 0 1 0 4185.DAT
+0 STEP
+1 8 174 -38 250 1 0 0 0 1 0 0 0 1 6222.DAT
+1 0 214 -28 250 1 0 0 0 1 0 0 0 1 2780.DAT
+0 STEP
+1 8 234 -38 250 -1 0 0 0 1 0 0 0 -1 2444.DAT
+1 7 174 -54 240 -1 0 0 0 1 0 0 0 -1 4531.DAT
+1 7 174 -54 260 -1 0 0 0 1 0 0 0 -1 4531.DAT
+0 STEP
+1 0 244 -46 240 0 0 -1 0 1 0 1 0 0 4081B.DAT
+1 3 204 -46 240 1 0 0 0 1 0 0 0 1 2420.DAT
+1 3 254 -46 270 -1 0 0 0 1 0 0 0 -1 2430.DAT
+0 STEP
+1 0 264 -44 252 -1 0 0 0 0 -1 0 -1 0 4073.DAT
+1 3 244 -54 250 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 14 214 -54 250 0 0 -1 0 1 0 1 0 0 41862.dat
+0 STEP
+1 3 234 -62 240 1 0 0 0 1 0 0 0 1 3023.DAT
+1 3 204 -62 250 0 0 1 0 1 0 -1 0 0 3023.DAT
+1 3 254 -62 270 -1 0 0 0 1 0 0 0 -1 2430.DAT
+0 STEP
+1 3 214 -70 250 0 0 1 0 1 0 -1 0 0 3068BP51.DAT
+1 3 244 -70 250 0 0 -1 0 1 0 1 0 0 4623.DAT
+0 STEP
+1 7 266 -81 250 1 0 0 0 1 0 0 0 1 2958.DAT
+0
+
+
+--- Preview: PHXMarauderURLeg.dat ---
+0 PHX Marauder upper right leg
+0 Name: PHXMarauderURLeg.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+0 ROTSTEP -45 65 0 ABS
+1 8 10 48 -20 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 8 10 40 -20 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+0 ROTSTEP END
+1 8 -10 16 10 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 8 30 16 -20 0 0 -1 0 1 0 1 0 0 2456.DAT
+1 14 -10 16 -30 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+0 ROTSTEP 25 -45 0 ABS
+1 8 -20 -8 20 0 0 1 0 1 0 -1 0 0 4865.DAT
+1 8 -20 -8 -10 -1 0 0 0 1 0 0 0 -1 6231.DAT
+1 8 20 -8 40 0 0 1 0 1 0 -1 0 0 3701.DAT
+1 8 20 -8 -20 0 0 1 0 1 0 -1 0 0 3004.DAT
+1 8 0 -8 20 0 0 -1 0 1 0 1 0 0 3894.DAT
+1 8 40 -8 20 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 8 10 8 -60 -1 0 0 0 1 0 0 0 -1 2444.DAT
+1 8 40 -8 -40 0 0 -1 0 1 0 1 0 0 3701.DAT
+1 14 -20 8 -30 1 0 0 0 1 0 0 0 1 3024.DAT
+0 STEP
+1 0 10 2 60 1 0 0 0 1 0 0 0 1 3705.DAT
+1 8 -10 18 -60 -1 0 0 0 1 0 0 0 -1 4274.DAT
+1 8 10 0 -60 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 10 -8 -60 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 0 -26 18 -60 0 1 0 1 0 0 0 0 -1 4150.DAT
+1 0 -18 18 -60 0 1 0 1 0 0 0 0 -1 4032.DAT
+1 14 -20 -24 -50 -1 0 0 0 1 0 0 0 -1 6091.DAT
+1 14 -20 -24 -60 0 0 1 0 1 0 -1 0 0 3069B.DAT
+0 STEP
+1 0 0 -32 0 0 0 1 0 1 0 -1 0 0 2653.DAT
+1 8 20 -32 0 0 0 -1 0 1 0 1 0 0 3037.DAT
+1 8 20 -32 -50 1 0 0 0 1 0 0 0 1 4070.DAT
+1 0 0 -32 -50 1 0 0 0 1 0 0 0 1 4070.DAT
+1 8 40 -32 -60 0 0 -1 0 1 0 1 0 0 3048.DAT
+0 STEP
+1 0 20 28 -104 0 0 -1 -1 0 0 0 1 0 6183.DAT
+1 0 0 28 -104 0 0 -1 -1 0 0 0 1 0 6183.DAT
+1 8 10 30 -88 1 0 0 0 0 -1 0 1 0 3022.DAT
+0 STEP
+1 0 10 58 -56 1 0 0 0 0 -1 0 1 0 3660.DAT
+1 8 10 58 -80 1 0 0 0 0 -1 0 1 0 4865.DAT
+0 STEP
+1 14 -20 -24 -70 1 0 0 0 1 0 0 0 1 6091.DAT
+1 14 -20 8 -90 1 0 0 0 1 0 0 0 1 3005.DAT
+1 1 -20 34 -90 0 -1 0 1 0 0 0 0 1 4274.DAT
+1 14 -20 40 -50 -1 0 0 0 1 0 0 0 -1 3665.DAT
+0 STEP
+1 14 -20 66 -70 -1 0 0 0 -1 0 0 0 1 6091.DAT
+1 14 -20 66 -70 1 0 0 0 -1 0 0 0 -1 3070A.DAT
+1 14 -20 50 -70 1 0 0 0 -1 0 0 0 -1 3024.DAT
+0 STEP
+1 0 10 -40 -50 1 0 0 0 1 0 0 0 1 2412B.DAT
+1 0 10 -40 20 1 0 0 0 1 0 0 0 1 3068B.DAT
+1 0 10 -40 -20 1 0 0 0 1 0 0 0 1 3068B.DAT
+0
+

@@ -1,0 +1,165 @@
+SOURCE: http://brickage.com/LEGO_Linebacker.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_linebacker_20261217.zip
+TITLE: LEGO model: Linebacker
+
+ZIP archive with 20 entries:
+  LinebackerLT.dat (2908 bytes)
+  Linebacker.ldr (986 bytes)
+  LinebackerButt.dat (1423 bytes)
+  LinebackerCT.dat (8953 bytes)
+  LinebackerLFoot.dat (1197 bytes)
+  LinebackerLLArm.dat (1472 bytes)
+  LinebackerLLeg.dat (1445 bytes)
+  LinebackerLRArm.dat (1506 bytes)
+  41883.dat (32291 bytes)
+  LinebackerLUArm.dat (2236 bytes)
+  LinebackerLULeg.dat (2360 bytes)
+  LinebackerRFoot.dat (1194 bytes)
+  LinebackerRT.dat (2903 bytes)
+  LinebackerRUArm.dat (2211 bytes)
+  LinebackerRULeg.dat (2355 bytes)
+  Readme!.txt (264 bytes)
+  WolfWarrior.dat (997 bytes)
+  x341.dat (11252 bytes)
+  x464.dat (456 bytes)
+  x464s01.dat (5174 bytes)
+
+--- Preview: LinebackerLT.dat ---
+0 Name: LinebackerLT.dat
+0 WRITE Author: Pablo Gabriel Gómez Albarracín with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 25 110 -48 -70 1 0 0 0 1 0 0 0 1 3665.DAT
+1 25 140 -48 -70 1 0 0 0 1 0 0 0 1 3660.DAT
+1 25 110 -48 50 -1 0 0 0 1 0 0 0 -1 4287.DAT
+1 25 140 -48 50 -1 0 0 0 1 0 0 0 -1 3747.DAT
+0 STEP
+1 6 120 -56 70 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 6 150 -56 70 0 0 1 0 1 0 -1 0 0 3623.DAT
+1 6 120 -72 -70 -1 0 0 0 1 0 0 0 -1 3660.DAT
+1 6 120 -72 -90 1 0 0 0 1 0 0 0 1 3660.DAT
+1 6 150 -72 -90 1 0 0 0 1 0 0 0 1 3665.DAT
+1 6 150 -72 -70 -1 0 0 0 1 0 0 0 -1 3665.DAT
+0 STEP
+1 6 110 -80 -80 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 6 140 -80 -80 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 6 110 -80 50 1 0 0 0 1 0 0 0 1 3665.DAT
+1 6 130 -80 70 -1 0 0 0 1 0 0 0 -1 3622.DAT
+1 6 110 -80 90 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 6 140 -80 90 -1 0 0 0 1 0 0 0 -1 3660.DAT
+1 6 140 -80 50 1 0 0 0 1 0 0 0 1 3660.DAT
+0 STEP
+1 8 110 -104 -20 0 0 -1 0 1 0 1 0 0 3894.DAT
+1 6 150 -104 70 0 0 -1 0 1 0 1 0 0 3622.DAT
+1 6 150 -104 -20 0 0 -1 0 1 0 1 0 0 3009.DAT
+1 8 110 -104 70 0 0 -1 0 1 0 1 0 0 3622.DAT
+0 STEP
+1 8 110 -128 20 0 0 -1 0 1 0 1 0 0 3702.DAT
+1 6 150 -128 -40 0 0 -1 0 1 0 1 0 0 32000.DAT
+1 6 150 -128 40 0 0 -1 0 1 0 1 0 0 3009.DAT
+0 STEP
+1 25 150 -152 20 0 0 -1 0 1 0 1 0 0 3008.DAT
+1 8 110 -152 20 0 0 -1 0 1 0 1 0 0 3008.DAT
+0 STEP
+1 8 110 -152 110 -1 0 0 0 1 0 0 0 -1 2449.DAT
+1 8 130 -152 110 -1 0 0 0 1 0 0 0 -1 2449.DAT
+1 8 150 -152 110 -1 0 0 0 1 0 0 0 -1 2449.DAT
+1 8 110 -160 -60 1 0 0 0 1 0 0 0 1 6044.DAT
+1 8 150 -160 -60 1 0 0 0 1 0 0 0 1 6044.DAT
+1 8 130 -160 -60 1 0 0 0 1 0 0 0 1 6044.DAT
+0 STEP
+1 8 120 -149 -78 0 0 1 0.798636 0.601815 0 -0.601815 0.798636 0 3068WARN.DAT
+1 8 120 -117.055 -102.073 0 0 1 0.798636 0.601815 0 -0.601815 0.798636 0 3068WARN.DAT
+1 8 150 -133.027 -90.036 0 0 1 0.798636 0.601815 0 -0.601815 0.798636 0 2431.DAT
+1 8 120 -93.096 -120.126 -1 0 0 0 0.601815 0.798636 0 0.798636 -0.601815 3069B.DAT
+1 8 150 -93.096 -120.126 -1 0 0 0 0.601815 0.798636 0 0.798636 -0.601815 3070BP06.DAT
+0 STEP
+1 8 110 -184 -10 1 0 0 0 1 0 0 0 1 4286.DAT
+1 8 150 -184 -10 1 0 0 0 1 0 0 0 1 4286.DAT
+1 0 130 -176 -10 1 0 0 0 1 0 0 0 1 4286.DAT
+1 0 130 -184 -10 1 0 0 0 1 0 0 0 1 3024.DAT
+1 8 130 -184 50 1 0 0 0 1 0 0 0 1 3623.DAT
+1 8 130 -184 80 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 130 -184 20 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 150 -160 -30 0 0 -1 0 1 0 1 0 0 3623.DAT
+1 8 110 -160 -30 0 0 -1 0 1 0 1 0 0 3623.DAT
+1 8 110 -176 40 0 0 1 0 1 0 -1 0 0 3010.DAT
+1 8 150 -176 40 0 0 -1 0 1 0 1 0 0 3010P04.DAT
+1 8 130 -176 100 -1 0 0 0 1 0 0 0 -1 3002.DAT
+1 8 130 -176 130 -1 0 0 0 1 0 0 0 -1 3622.DAT
+0 STEP
+1 8 150 -208 80 1 0 0 0 1 0 0 0 1 x464.dat
+1 8 130 -208 80 1 0 0 0 1 0 0 0 1 x464.dat
+1 8 110 -208 80 1 0 0 0 1 0 0 0 1 x464.dat
+1 8 130 -208 110 -1 0 0 0 1 0 0 0 -1 3038.DAT
+1 8 130 -184 120 1 0 0 0 1 0 0 0 1 3021.DAT
+0 STEP
+0
+
+
+--- Preview: Linebacker.ldr ---
+0 Name: Linebacker.ldr
+0 WRITE Author: Pablo Gabriel Gómez Albarracín with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 0 100 151 17 1 0 0 0 1 0 0 0 1 LinebackerLFoot.dat
+1 0 -180 151 17 1 0 0 0 1 0 0 0 1 LinebackerRFoot.dat
+0 STEP
+1 0 140 152 16 1 0 0 0 0 -1 0 1 0 LinebackerLLeg.dat
+1 0 -140 152 16 1 0 0 0 0 -1 0 1 0 LinebackerLLeg.dat
+0 STEP
+1 0 140 122 79 1 0 0 0 0.766044 -0.642788 0 0.642788 0.766044 LinebackerLULeg.dat
+1 0 -140 122 79 1 0 0 0 0.766044 -0.642788 0 0.642788 0.766044 LinebackerRULeg.dat
+0 STEP
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 LinebackerCT.dat
+0 STEP
+1 0 -260 0 0 1 0 0 0 1 0 0 0 1 LinebackerRT.dat
+1 0 0 0 0 1 0 0 0 1 0 0 0 1 LinebackerLT.dat
+1 0 0 0 -1 1 0 0 0 0 1 0 -1 0 LinebackerButt.dat
+0 STEP
+1 0 0 0 -20 1 0 0 0 1 0 0 0 1 LinebackerLUArm.dat
+1 0 -400 0 -20 1 0 0 0 1 0 0 0 1 LinebackerRUArm.dat
+0 STEP
+1 0 220 40 -160 1 0 0 0 1 0 0 0 1 LinebackerLLArm.dat
+1 0 -180 40 -160 1 0 0 0 1 0 0 0 1 LinebackerLRArm.dat
+0
+
+
+--- Preview: LinebackerButt.dat ---
+0 Name: LinebackerButt.dat
+0 WRITE Author: Pablo Gabriel Gómez Albarracín with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 8 -90 -109.001 -84 0 0 -1 0 1 0 1 0 0 3666.DAT
+1 8 0 -109 -44 -1 0 0 0 1 0 0 0 -1 3034.DAT
+1 8 80 -117 -44 1 0 0 0 1 0 0 0 1 3068.DAT
+1 8 -80 -117 -44 1 0 0 0 1 0 0 0 1 3068.DAT
+1 8 90 -109.001 -84 0 0 -1 0 1 0 1 0 0 3666.DAT
+1 8 40 -109 -104.001 -1 0 0 0 1 0 0 0 -1 4213.DAT
+1 8 -40 -109 -104.001 -1 0 0 0 1 0 0 0 -1 4213.DAT
+0 STEP
+1 25 90 -133 -134 0 0 1 0 1 0 -1 0 0 4286.DAT
+1 25 90 -133 -114 -1 0 0 0 1 0 0 0 -1 3675.DAT
+1 25 -90 -133 -134 0 0 -1 0 1 0 1 0 0 4286.DAT
+1 25 -90 -133 -114 0 0 -1 0 1 0 1 0 0 3675.DAT
+1 6 0.001 -116.999 -84 0 0 1 0 1 0 -1 0 0 3032.DAT
+0 STEP
+1 8 10 -125 -104 0 0 1 0 1 0 -1 0 0 2431.DAT
+1 6 30 -125 -104 0 0 1 0 1 0 -1 0 0 2431.DAT
+1 6 -20 -125 -74 1 0 0 0 1 0 0 0 1 3069B.DAT
+1 6 -10 -125 -44 0 0 1 0 1 0 -1 0 0 3069B.DAT
+1 25 -50 -117 -44 0 0 1 0 1 0 -1 0 0 3069B.DAT
+1 8 -90 -141 -124 0 0 1 0 1 0 -1 0 0 3069B.DAT
+1 8 90 -141 -124 0 0 1 0 1 0 -1 0 0 3069B.DAT
+1 25 50 -117 -44 0 0 1 0 1 0 -1 0 0 3069B.DAT
+1 8 -20.001 -125 -94 1 0 0 0 1 0 0 0 1 3794.DAT
+1 8 -20 -125 -124 1 0 0 0 1 0 0 0 1 4150P07.DAT
+1 0 -30 -125 -44 0 0 1 0 1 0 -1 0 0 2412B.DAT
+0 STEP
+1 8 20 -125 -44 1 0 0 0 1 0 0 0 1 4150P01.DAT
+1 36 -20.001 -133 -94 1 0 0 0 1 0 0 0 1 4073.DAT
+0 STEP
+1 8 -20 -156 -94 1 0 0 0 1 0 0 0 1 4589.DAT
+0
+

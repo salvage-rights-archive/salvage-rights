@@ -1,0 +1,79 @@
+SOURCE: http://brickage.com/LEGO_Atlas.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_atlas_20261217.zip
+TITLE: LEGO model: Atlas
+
+ZIP archive with 15 entries:
+  COMGuard.dat (706 bytes)
+  Atl_foot.dat (871 bytes)
+  Atl_gyro.dat (235 bytes)
+  Atl_hips.dat (3975 bytes)
+  Atl_LH.dat (1532 bytes)
+  Atl_LLeg.dat (2279 bytes)
+  Atl_LowA.dat (1275 bytes)
+  Atl_LowRA.dat (1280 bytes)
+  Atl_RH.dat (1540 bytes)
+  Atl_ULeg.dat (1818 bytes)
+  Atlas_x.dat (1122 bytes)
+  AtlTorso.dat (11116 bytes)
+  AtlULarm.dat (1784 bytes)
+  AtlURarm.dat (1849 bytes)
+  Atl_chst.dat (2208 bytes)
+
+--- Preview: COMGuard.dat ---
+0 ComGuard Mechwarrior
+0 Created by Burkhard Schloemer
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 14 0 -33 0 1 0 0 0 1 0 0 0 1 3626BP04.DAT
+1 15 0 -34 0 1 0 0 0 1 0 0 0 1 2446.DAT
+1 0 0 22 0 1 0 0 0 1 0 0 0 1 970.DAT
+1 15 0 -10 0 1 0 0 0 1 0 0 0 1 973P62.DAT
+1 33 0 -32 5 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 2447.DAT
+1 15 0 34.5 -0.5 1 0 0 0 0 1 0 -1 0 972.DAT
+1 15 1 34.5 -0.5 1 0 0 0 0 1 0 -1 0 971.DAT
+1 15 -1 -0.707107 0.707107 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 976.DAT
+1 15 0 0 0 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 975.DAT
+1 6 21.24 3.65687 -25.039 0 0 -1 0 1 0 1 0 0 977.DAT
+1 6 -22.76 3.65687 -25.039 0 0 -1 0 1 0 1 0 0 977.DAT
+0
+
+
+--- Preview: Atl_foot.dat ---
+0 Atlas foot
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 0 0 -8 -20 0 0 1 0 1 0 -1 0 0 3007.DAT
+1 0 40 -8 -80 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 0 -40 -8 -80 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 0 40 -8 -30 1 0 0 0 1 0 0 0 1 3004.DAT
+1 0 -40 -8 -30 1 0 0 0 1 0 0 0 1 3004.DAT
+1 0 -30 -8 20 0 0 1 0 1 0 -1 0 0 3010.DAT
+1 0 30 -8 20 0 0 1 0 1 0 -1 0 0 3010.DAT
+0 STEP
+1 8 0 -32 30 -1 0 0 0 1 0 0 0 -1 3037.DAT
+1 8 0 -32 -70 1 0 0 0 1 0 0 0 1 3039.DAT
+1 8 -40 -32 -70 1 0 0 0 1 0 0 0 1 3298.DAT
+1 8 40 -32 -70 1 0 0 0 1 0 0 0 1 3298.DAT
+1 8 0 -32 -40 1 0 0 0 1 0 0 0 1 2456.DAT
+1 8 0 -32 0 1 0 0 0 1 0 0 0 1 3001.DAT
+0 STEP
+1 8 0 -40 -20 0 0 1 0 1 0 -1 0 0 3032.DAT
+1 8 50 -40 -50 0 0 1 0 1 0 -1 0 0 3623.DAT
+1 8 -50 -40 -50 0 0 1 0 1 0 -1 0 0 3623.DAT
+1 0 0 -64 0 0 0 1 0 1 0 -1 0 0 3001.DAT
+0 STEP
+1 7 0 -70 -49 -1 0 0 0 1 0 0 0 -1 3149.DAT
+0
+
+
+--- Preview: Atl_gyro.dat ---
+0 Atlas gyro cover lower leg
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 7 0 -8 -40 1 0 0 0 1 0 0 0 1 3297.DAT
+1 7 0 -8 -20 -1 0 0 0 1 0 0 0 -1 3297.DAT
+0 STEP
+1 7 0 -16 -30 1 0 0 0 1 0 0 0 1 ImperialLogo.dat
+0
+

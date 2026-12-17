@@ -1,0 +1,84 @@
+SOURCE: http://members.aol.com/fnoor/BOS/novas.txt
+WAYBACK CAPTURE: 19981206175210
+FILE: pages/fnoor_bos/fnoor_bos_bos_novas_txt_19981206.txt
+TITLE: Custom BattleTech design stat file: NOVAS_TXT
+
+Nova-S
+
+Mass:  50
+Chassis:  Standard
+Power Plant:  250 XL
+Cruising Speed:  54.0 km/h
+Maximum Speed:  84.6 km/h
+Jump Jets:  5
+   Jump Capacity:  150 Meters
+Armor:  Standard
+Armament:
+  6 Medium Pulse Lasers
+  1 Active Probe
+  1 Anti-Missle System
+  4 Machine Guns
+Manufacturer:  unknown
+  Primary Factory:  unknown
+Communications System:  unknown
+Targeting and Tracking System:  unknown
+
+OVERVIEW
+  The OmniMech S configurations were designed to battle enemy Mech's and
+Infantry at close range, often in city streets and ruined buildings.  These
+variants gain part of there advantage from pod-mounted jump jets, which
+enable them to leap over buildings and other urban obstacles.  The use of
+Pulse Lasers rather than extended-range types also fit their role as city
+fighters; urban combat most often happens at short range, and the inherent
+accuracy of Pulse lasers helps offset the penalties associated with jumping
+and attacking in the same turn.
+
+CAPABILITIES
+  The Nova S is designed to move into areas occupied by hidden or camouflaged
+troops, locate those units with its active probe, then flush them out with
+its deadly array of Pulse Lasers. It also mounts four Machine Guns to mow
+down unarmored infantry, and an anti-missle system to swat down the swarms
+of SRMs that hidden battle-armor troops favor.
+
+Equipment                                      Mass
+Internal Structure:                            5
+Engine: 250 XL                                6.5
+   Walking MP: 5
+   Running MP: 8
+   Jumping MP: 5
+Heat Sinks: 14 [28]                            4
+Gyro:                                          3
+Cockpit:                                       3
+Armor Factor: 160                             10
+                               Internal         Armor
+                               Structure        Value
+Head                             3                9
+Center Torso                     16               24
+Center Torso (rear)                               8
+R/L Torso                        12               16         
+R/L Torso (rear)                                  8
+R/L Arm                          8                16
+R/L Leg                          12               24
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Medium Pulse Laser    	LA    		1       	2
+Medium Pulse Laser    	LA    		1	        2
+Medium Pulse Laser    	LA    		1 	        2
+Medium Pulse Laser    	RA    		1 	        2
+Medium Pulse Laser    	RA    		1	        2
+Medium Pulse Laser    	RA    		1	        2
+Active Probe          	H     		1	        1
+Anti-Missle System    	CT    		1 	        .5
+Ammo (Anti-Missle) 24 	RT    		1		1
+Machine Gun	      	RT    		1	        .25
+Machine Gun	      	RT    		1	        .25
+Machine Gun	      	LT    		1	        .25
+Machine Gun	      	LT    		1	        .25
+Ammo (MG) 100         	LT    		1	        .5
+Heat Sink             	RT    		2		1
+Heat Sink             	RT    		2	        1
+Heat Sink             	LT    		2	        1
+Heat Sink             	LT    		2	        1
+Jump Jet              	CT    		1	        .5
+Jump Jets (2)         	LL    		2          	1
+Jump Jets (2)         	RL    		2       	1

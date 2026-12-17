@@ -1,0 +1,78 @@
+SOURCE: http://brickage.com/LEGO_Loki.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_loki_20261217.zip
+TITLE: LEGO model: Loki
+
+ZIP archive with 14 entries:
+  Lok_lite.dat (741 bytes)
+  Hvyfoot.dat (617 bytes)
+  hvygyr_g.dat (241 bytes)
+  Hvyhips.dat (6742 bytes)
+  Hvylegp.dat (1544 bytes)
+  Hvylegs.dat (1560 bytes)
+  COMGuard.dat (745 bytes)
+  Loki_x.dat (774 bytes)
+  lokisrm6.dat (1012 bytes)
+  Lokitors.dat (8148 bytes)
+  PPC_g.dat (1582 bytes)
+  ppcarm_g.dat (800 bytes)
+  Srm3p.dat (416 bytes)
+  Srm3s.dat (419 bytes)
+
+--- Preview: Lok_lite.dat ---
+0 Loki searchlight
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 8 30 60 -70 1 0 0 0 1 0 0 0 1 3031.DAT
+1 8 30 12 -50 1 0 0 0 1 0 0 0 1 2434.DAT
+0 STEP
+1 383 30 32 -79 1 0 0 0 0 -1 0 1 0 4032.DAT
+0 WRITE piece used instead of shiny 2x2 disk not yet in LDraw
+0 STEP
+1 46 30 32 -85 1 0 0 0 0 -1 0 1 0 4073.DAT
+0 STEP
+1 47 30 12 -80 1 0 0 0 1 0 0 0 1 3823.DAT
+0 STEP
+1 8 10 4 -60 0 0 -1 0 1 0 1 0 0 3021.DAT
+1 8 50 4 -60 0 0 -1 0 1 0 1 0 0 3021.DAT
+0 STEP
+1 7 30 -4 -80 1 0 0 0 1 0 0 0 1 2412.DAT
+1 8 0 -4 -70 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 8 60 -4 -70 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 8 0 -4 -40 1 0 0 0 1 0 0 0 1 3070.DAT
+1 8 60 -4 -40 1 0 0 0 1 0 0 0 1 3070.DAT
+1 14 30 -20 -50 0 0 -1 0 1 0 1 0 0 3300.DAT
+0
+
+
+--- Preview: Hvyfoot.dat ---
+0 WRITE Heavy Omnimech foot
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 0 0 0 0 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 0 40 0 0 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 0 40 0 110 0 0 1 0 1 0 -1 0 0 3002.DAT
+1 0 0 0 110 0 0 1 0 1 0 -1 0 0 3002.DAT
+0 STEP
+1 0 20 -24 110 -1 0 0 0 1 0 0 0 -1 3037.DAT
+1 8 20 -24 60 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 0 -10 -24 30 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 0 50 -24 30 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 0 -10 -24 90 1 0 0 0 1 0 0 0 1 3665.DAT
+1 0 50 -24 90 1 0 0 0 1 0 0 0 1 3665.DAT
+1 0 20 -24 10 1 0 0 0 1 0 0 0 1 3297.DAT
+0 STEP
+1 8 20 -32 60 0 0 1 0 1 0 -1 0 0 3032.DAT
+0
+
+
+--- Preview: hvygyr_g.dat ---
+0 Heavy Omnimech Gyro cover (green)
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 8 48 -18 -112 0 0 1 0 1 0 -1 0 0 6215.DAT
+0 STEP
+1 8 48 -18 -82 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 8 48 -26 -91 1 0 0 0 1 0 0 0 1 3068.DAT
+0
+

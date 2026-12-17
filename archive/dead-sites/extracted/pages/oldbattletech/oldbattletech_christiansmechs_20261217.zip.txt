@@ -1,0 +1,247 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/christiansmechs.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_christiansmechs_20261217.zip
+TITLE: Christians Mechs
+
+ZIP archive with 118 entries:
+  Achmed.dbm (3251 bytes)
+  8281875.dbm (3249 bytes)
+  a Baneriam-Falcon.dbm (3494 bytes)
+  A BigBang.dbm (3466 bytes)
+  a Deathwalker.dbm (3359 bytes)
+  a EagleMan.dbm (3227 bytes)
+  A Hawkchild.dbm (3321 bytes)
+  a Hitzkopf.dbm (3389 bytes)
+  a MightyMouse.dbm (3362 bytes)
+  a Snow Runner.dbm (3206 bytes)
+  a The Chrisfighter.dbm (3896 bytes)
+  1 Ballermänneken.dbm (3408 bytes)
+  00 EVA00.dbm (3290 bytes)
+  (T3) Green Beret.dbm (3341 bytes)
+  (T2) Green Beret.dbm (3455 bytes)
+  Closed Combat EVA 04.dbm (3405 bytes)
+  Athene.dbm (5202 bytes)
+  Aztek.dbm (3266 bytes)
+  b Snow Runner.dbm (3247 bytes)
+  Bestatter.dbm (3333 bytes)
+  Bigproto.dbm (3182 bytes)
+  Bissmarck.dbm (3362 bytes)
+  Blakhammer.dbm (3515 bytes)
+  Blasphemic mecha.dbm (6226 bytes)
+  BWR-01 Blitzgewitter.dbm (3300 bytes)
+  c Snow Runner.dbm (3251 bytes)
+  Cap Carneveral.dbm (3447 bytes)
+  Caramba.dbm (3339 bytes)
+  Detonator.dbm (3332 bytes)
+  Changer.dbm (3334 bytes)
+  Detritus.dbm (3338 bytes)
+  Chrisfighter Closed Combat.dbm (3397 bytes)
+  Assault Freighter.dbm (3906 bytes)
+  Commander.dbm (3374 bytes)
+  comsys.dat (2101 bytes)
+  Coyote IIC.dbm (3396 bytes)
+  Coyote.dbm (3406 bytes)
+  Cucaracha.dbm (3394 bytes)
+  Dampfwalze.dbm (3365 bytes)
+  Dashman.dbm (3236 bytes)
+  DevastorMKI.dbm (3491 bytes)
+  dubisteinarsch.dbm (3509 bytes)
+  Durchhalter.dbm (3361 bytes)
+  Feuerschlucker.dbm (3150 bytes)
+  Fortune Hunter.dbm (3400 bytes)
+  fracht Fire-wall DX.dbm (3218 bytes)
+  Grenadier.dbm (3335 bytes)
+  Großkotz.dbm (3268 bytes)
+  Harry Potter (kotzkotzkotz).dbm (3264 bytes)
+  Höllenfeuer.dbm (3387 bytes)
+  Hormonschleuder.dbm (3243 bytes)
+  Host II.dbm (3405 bytes)
+  Hunchback alternate.dbm (3334 bytes)
+  Hurricane.dbm (3380 bytes)
+  IIIC Locust.dbm (3325 bytes)
+  Jump Arthus.dbm (3446 bytes)
+  Kampf EVA 04.dbm (3446 bytes)
+  Kampftitan KMT-3M.dbm (3478 bytes)
+  Klatscher.dbm (3152 bytes)
+  Kleiner Pyrotechniker.dbm (3328 bytes)
+  Kleines Machtwort.dbm (3235 bytes)
+  Knisterer.dbm (3320 bytes)
+  Kodiak II.dbm (3380 bytes)
+  Kommando II.dbm (3338 bytes)
+  Kopie von (T2) Green Beret.dbm (3455 bytes)
+  Kurzschreiter.dbm (3356 bytes)
+  Lichtschimmer.dbm (3273 bytes)
+  Little Joe.dbm (3316 bytes)
+  Little Panther.dbm (3135 bytes)
+  LV.1 Klatscher.dbm (3352 bytes)
+  m Crusher.dbm (3403 bytes)
+  Mad Wolf.dbm (3461 bytes)
+  Maestro.dbm (3416 bytes)
+  Marodeur MAR-4D.dbm (3267 bytes)
+  Melitta.dbm (3387 bytes)
+  Milchkuh.dbm (2899 bytes)
+  w Teufelsnachwuchs.dbm (3316 bytes)
+  minimachtwort.dbm (3282 bytes)
+  Mittelsmann.dbm (3486 bytes)
+  mobile EVA 04.dbm (3360 bytes)
+  Moon Dragon a.dbm (4067 bytes)
+  Moorleiche.dbm (3347 bytes)
+  Octavianus.dbm (3414 bytes)
+  Ostscout II.dbm (3297 bytes)
+  Popularman IIFI.dbm (3382 bytes)
+  Popularman.dbm (3348 bytes)
+  Prime Arthus.dbm (3440 bytes)
+  Prime Asassine.dbm (5375 bytes)
+  Project E.dbm (3376 bytes)
+  Randall.dbm (3355 bytes)
+  Rantanplan.dbm (3394 bytes)
+  Raven II.dbm (3247 bytes)
+  Remasurikönig.dbm (3373 bytes)
+  Rifleman IIIC.dbm (3259 bytes)
+  Roadrunner.dbm (3242 bytes)
+  Runabout.dbm (3379 bytes)
+  Satdtmeister.dbm (3434 bytes)
+  Scharlach.dbm (3304 bytes)
+  Scheißkiste.dbm (3230 bytes)
+  Schwarzseher.dbm (3437 bytes)
+  Set2 (Nahkampf) Blasphemic mecha.dbm (3440 bytes)
+  Snow Fox II.dbm (2898 bytes)
+  Sommerschlussverkauf.dbm (3242 bytes)
+  Spawn.dbm (3325 bytes)
+  Sphere Cat.dbm (3300 bytes)
+  Stakatto.dbm (3297 bytes)
+  Stampfer(scheiße).dbm (3423 bytes)
+  Stealth Skull.dbm (3299 bytes)
+  Stier.dbm (3312 bytes)
+  Supernova.dbm (3327 bytes)
+  Thunderstorma.dbm (3444 bytes)
+  Titanic.dbm (3499 bytes)
+  type2X Assasine.dbm (3232 bytes)
+  Underground.dbm (3430 bytes)
+  Minibastardt.dbm (3270 bytes)
+  Willhelm Tell.dbm (3291 bytes)
+  X X-Assassin.dbm (7663 bytes)
+  zero Guerilla.dbm (7284 bytes)
+
+--- Preview: comsys.dat ---
+Achernar Electronics HICS-11
+Achernar Electronics HID-21
+Allet-C308
+Angst Clear Channel 3
+AR-12 Sheathed Directional Beacon
+Army Comm. Class 5
+Barret 4000
+Barret 509p
+Barret Party Line-200
+Basix 200
+Bishop 211 Meridian
+Bishop 400 Holly/Meridian CTC
+Blow 300 SNA Net
+Ceres Metals Model 666
+CeresCom Model 21-Rs
+CeresCom Recon Model 12k
+Colmax 90
+CommuTech Multi-Channel 10
+Corean TransBand-J9
+Cronol PR
+CurtisComm MK
+Cyclops 14
+Dalban Commline
+Dalban Interact
+Dalban Micronics
+Dalban Series K
+Dalban Virtu Talk
+Datacom
+Datacom 26
+Datacom 50
+DataTech 401
+Datcom 18
+Dawson III
+Dornman  Echo II
+Duoteck 195
+Duoteck 65
+Exeter Longscan 200
+Faulk 203 Comset
+Field Ranger Sightseer
+Garret 500A
+Garret 600
+Garret T10 B
+Garret T11-A
+Garret T11-b
+Garret T-11C
+Garret T12-A, Garret/Guardian Interface Model 2B
+Garret T12E
+Garret T14
+Garret T15 B
+Garret T19-G
+Garret T20C
+GRPNTR Groundpainter 5
+Hartford 200S
+Hartford J15 B
+Hartford J25 A
+Hartford JEA-1
+HartfordCo COM 4000
+Hector VII
+Irian E.A.R.
+Irian Orator-5K
+Irian Technologies HMR-35s
+Irian TelStar
+Johnston Wide Band
+JoLex Systems
+Krupp-COMM 500
+Lockheed/CBM Comset 100
+Lynx-shur
+Magestrix Alpha
+Marshall 333
+MultiGab 2000
+Nanshan Quartet Comsy
+Neil 2000
+Neil 6000
+Neil 8000
+Neil 9000
+O/P 300 COMSET
+O/P 3000 COMSET
+O/P 500A
+O/P 900
+O/P COM-21
+O/P COM-211
+O/P COM-22/H47
+O/P COM-500
+O/P COMNET 210A
+Olmstead 30
+Olmstead 840 with SatNav Module
+Omicron 4002 Networking Channel
+OmniComm 3
+ON-5
+Opus I Ultrabeam
+Opus III Highbeam
+Ostmann AMB
+Ostmann-L
+Pauley-Bronson Z
+Raldon R1
+Rand 1200
+Ranger LAF Model 2
+Sipher CommCon CSU-4
+Sipher CommSys 3
+Sipher CommSys 4
+Sipher Security Plus
+Sony MSF-21
+Sony MST-15
+StarLink 955G
+StarLink/Benicia Model AS829G
+Tansech Omni-7
+Tek BattleCom
+Telestar Model XTD-67A1
+TharHes Calliope Hm10
+TharHes Calliope ZE-2
+TharHes Crystal Flower RG-2
+TharHes Euterpe HM-14
+TharHes Hm-10
+TharHes Kr-A P/comm
+TharHes Muse 54-58K
+TharHes Thalia HM-22
+TransComm Alpha
+Tri-World Duplex 4880
+Unknown
+Wilson Silicon Siren
+

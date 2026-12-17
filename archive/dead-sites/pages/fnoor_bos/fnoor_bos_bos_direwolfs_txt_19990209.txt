@@ -1,0 +1,86 @@
+Dire Wolf-S
+
+Mass:  100
+Chassis:  Standard
+Power Plant:  300 XL
+Cruising Speed:  32.4 km/h
+Maximum Speed:  54.0 km/h
+Jump Jets:  3
+   Jump Capacity:  90 Meters
+Armor: Standard
+Armament:
+  1 LB 20-X AC
+  5 Medium Pulse Lasers
+  1 Large Pulse Laser
+  2 Machine Guns
+  2 Streak SRM-4s
+  2 Anit-Personnel Pods
+
+Manufacturer: Unknown
+  Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+
+OVERVIEW
+  The OmniMech S configurations were designed to battle enemy Mech's and
+Infantry at close range, often in city streets and ruined buildings.  These
+variants gain part of there advantage from pod-mounted jump jets, which
+enable them to leap over buildings and other urban obstacles.  The use of
+Pulse Lasers rather than extended-range types also fit their role as city
+fighters; urban combat most often happens at short range, and the inherent
+accuracy of Pulse Lasers helps offset the penalties associated with jumping
+and attacking in the same turn.
+
+CAPABILITIES
+  The centerpiece of the Direwolf S arsenal is a massive LB 20-X AC
+autocannon mounted in the right arm.  When loaded with cluster munitions,
+this weapon excels at decimating armored infantry; when firing solid shot,
+it serves as a potent anti-'Mech weapon.  Five Medium Pulse Lasers and one
+Large Pulse Laser provide additional firepower, as do the 'Mechs Machine 
+Guns and Streak missiles.
+
+
+
+Equipment                                      Mass
+Internal Structure:                            10
+Engine: 300XL                                  9.5
+   Walking MP: 3
+   Running MP: 5
+   Jumping MP: 3
+Heat Sinks: 20 [40]                            10
+Gyro:                                           3
+Cockpit:                                        3
+Armor Factor: 307                              19.5
+                               Internal         Armor
+                               Structure        Value
+Head                             3                9
+Center Torso                     31               48
+Center Torso (rear)                               14
+R/L Torso                        21               32
+R/L Torso (rear)                                  10
+R/L Arm                          17               34
+R/L Leg                          21               42
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+LB 20-X AC          	RA        	9        	12
+Ammo (LB-X) 5       	RA        	1        	1
+Ammo (LB-X) 15      	RT        	3        	3
+Medium Pulse Laser  	RT        	1        	2
+Medium Pulse Laser  	RT        	1        	2
+Machine Gun         	RT        	1       	.25
+Ammo (MG) 100       	RT        	.5        	.5
+Large Pulse Laser   	LA       	2        	4
+Double Heat Sink (4)	LA       	8        	4
+Double Heat Sink    	LT        	2        	1
+Medium Pulse Laser  	LT        	1        	2
+Medium Pulse Laser  	LT        	1        	2
+Machine Gun         	LT        	1       	.25
+Streak SRM-4        	LT        	1        	2
+Ammo (Streak) 25    	LT        	1        	1
+Streak SRM-4        	CT        	1        	2
+Medium Pulse Laser  	H         	1        	2
+A-Pod               	RL        	1       	.5
+A-Pod               	RL        	1       	.5
+Jump Jet            	RT        	1        	2
+Jump Jet            	LT        	1        	2
+Jump Jet            	CT        	1        	2

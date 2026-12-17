@@ -1,0 +1,154 @@
+SOURCE: http://members.aol.com/fnoor/BOS/stn-3l.txt
+WAYBACK CAPTURE: 19991008002941
+FILE: pages/fnoor_bos/fnoor_bos_bos_stn_3l_txt_19991008.txt
+TITLE: Custom BattleTech design stat file: STN_3L_TXT
+
+STN-3L Sentinel
+
+Mass: 40 tons
+Chassis: Defiant V
+Power Plant: Pitban 240
+Cruising Speed: 65 kph
+Maximum Speed: 97 kph
+Jump Jets: None
+   Jump Capacity: None
+Armor: Valiant Lamellor
+Armament:
+   1 KWI AC/5 Ultra Autocannon
+   1 Defiance B-1A Small Laser
+   1 Defiance Streak-2 SRM Launcher
+Manufacturer: Defiance Industries
+Communications System: StarLink/Benicia Model AS829G
+Targeting and Tracking System: Targa 7, Vid-Com-17
+
+Overview:
+    The STN-3L Sentinel is a medium BattleMech, though
+its 40-ton mass puts it at the low end of its class.
+Designed to provide battalion-level BattleMech support
+for infantry and light-armor units, the 'Mech has good
+maneuverability, long-range hitting power, and an
+advanced communications system.  Equipped with the
+powerful VidCom-17 and Targa-7 long-range targeting
+and tracking system, the Sentinel is ideal for use in
+patrols or as a mobile observation post.  The 'Mech
+also carries a StarLink/Benicia Model AS829G communic-
+ations system.  Capable of simultaneous operation on
+multiple frequencies, this system not only allows the
+Sentinel to monitor closely and to command units
+operating under it, but also keeps the 'Mech in close
+contact with rear-area artillery units, calling for
+fire when needed.
+    Defiance Industries first produced the Sentinel in
+2651 for use by House Steiner's private army.  The
+'Mech appeared one year after the Star League Council
+had passed an amendment allowing the Council Lords to
+double their personal household forces.  Originally
+intended for infantry support, the 'Mech soon moved
+on to the role of guarding military installations and
+major land holdings of the Steiner family.  By the
+early 28th Century, the design was also in use by the
+Star League Defense Forces as well as the Davion and
+Marik private armies.
+
+Capabilities:
+    The STN-3L's 40-ton frame is powered by the 11.5-
+ton, Pitban 240 fusion engine, giving the 'Mech a
+walking speed of 65.4 kph and a top running speed of
+97.1 kph.  Shortly after the 'Mech's original 
+deployment, concern arose over the choice of the
+Pitban 240 because of rumors about sheilding problems
+with the Pitban 240s that Defiance Industries was
+producing under license.  After a number of Sentinels
+were pulled from the field because of chronic over-
+heating, an investigation took place.  This 
+investigation found that the heat circulation system
+was at fault, rather than the engine shielding.  The
+faulty components were replaced in most existing
+'Mechs and all later production versions.
+    The Sentinel is well-eqiupped for combat, carrying
+a single KWI-5 Ultra Autocannon, a single Defiance
+Streak-2 SRM Launcher, and a single Defiance B-1A
+Small Laser.  Kawabata Weapons Inc. produced the AC/5
+Ultra especially for Defiance Industries.  The weapon
+gives the 'Mech good long-range fire capability, with
+an effective range exceeding that of LRMs and standard
+AC/5s.  Another special feature of this weapon is its
+ability to fire rounds at double the rate of a
+standard AC/5.  Though this autocannon fire is not as
+accurate as would be a pair of standard AC/5s, the
+Ultra does give an equivalent volume of fire.
+    Unfortunately, besides generating much heat and
+burning through ammunition supplies quickly, the
+extremely high rate of fire has caused some other
+major problems, particularly on the early STN-3Ls.
+When fired at its maximum rate, the weapon vibrates
+violently, causing the internal circuitry in the
+BattleMech's weapon arm to fail.  This often causes a
+total loss of control of the arm, effectively
+rendering the AC/5 useless and cutting the Sentinel's
+combat capabilities almost in half.  Though repairs
+for this problem are simple, the problem keeps the
+'Mech out of combat for half an hour or more during
+repairs.
+    The current STN-3L has been modified to reduce the
+chance of distubances to circuitry.  Even these
+modifications have not solved the problem totally,
+with an estimated 3 percent chance that the problem
+will occur whenever the AC/5 Ultra fires at its
+maximum rate.
+    The Sentinel was not designed to engage in close
+combat, relying instead on its AC/5 Ultra to hold
+off enemy units at long range, but it can defend
+itself if an enemy gets close.  Tucked away inside
+the Sentinel's right torso is its Defiance Streak-2
+SRM Launcher, linked to a Targa-7 fire control system.
+This short-range missile system is designed to
+guarantee a hit against any target onto which the
+pilot can get a lock.  A special feature of this
+system prevents the weapon from firing at a target
+when there is no lock-on.  This saves ammunition by
+preventing shots that would miss anyway.  Unlike a
+standard SRM, whose shotgun effect may result in some
+misses and some hits, the Streak SRM hits with all
+its missiles.  This gives the unit the effective
+average firepowerof the heavier and more wasteful
+SRM-4 system, but with considerably less variation
+in damage effects.
+    When designed, the Sentinel was equipped with a
+Defiance A-1 small laser instead of the B-1A model of
+current designs.  However, the original A-1 small
+laser was prone to problems after extended field
+operations, and so the more rugged B-1A was
+substituted.  In 2678, all Sentinels were refitted
+with the single Defiance B-1A small laser, which is
+mounted in the right torso, just below the Streak-2
+SRM launcher.
+
+Type: STN-3L Sentinel
+
+Equipment                                 Mass
+Internal Structure                          4
+Engine: Pitban 240                        11.5
+   Walking MP:            6
+   Running MP:            9
+   Jumping MP:            0
+Heat Sinks:               10                0
+Gyro:                                       3
+Cockpit:                                    3
+Armor Factor:             88               5.5
+                Internal          Armor
+                Structure         Factor
+   Head            3                9
+   Center Torso    12               10
+   Center Torso (rear)              7
+   R/L Torso       10               8
+   R/L Torso (rear)                 5
+   R/L Arm         6                8
+   R/L Leg         10               10
+
+Weapons and Ammo:    Location  Critical
+AC/5 Ultra              LA         5        9
+Ammo Ultra (20)         LT         1        1
+SRM 2 Streak            RT         1       1.5
+Ammo Streak (50)        RT         1        1
+Small Laser             RT         1       0.5

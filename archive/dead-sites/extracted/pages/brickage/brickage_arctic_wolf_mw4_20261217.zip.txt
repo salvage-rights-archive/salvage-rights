@@ -1,0 +1,133 @@
+SOURCE: http://brickage.com/LEGO_Arctic_Wolf_MW4.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_arctic_wolf_mw4_20261217.zip
+TITLE: LEGO model: Arctic Wolf MW4
+
+ZIP archive with 14 entries:
+  ArcticWolfMW4.dat (1450 bytes)
+  ArcticWolfMW4Foot.dat (1337 bytes)
+  ArcticWolfMW4Hips.dat (1328 bytes)
+  ArcticWolfMW4LeftGun.dat (2166 bytes)
+  ArcticWolfMW4LLauncher.dat (2480 bytes)
+  ArcticWolfMW4LowerLeftLeg.dat (780 bytes)
+  ArcticWolfMW4LowerRightLeg.dat (798 bytes)
+  ArcticWolfMW4MiddleLeftLeg.dat (985 bytes)
+  ArcticWolfMW4MiddleRightLeg.dat (1009 bytes)
+  ArcticWolfMW4RightGun.dat (2140 bytes)
+  ArcticWolfMW4RLauncher.dat (2478 bytes)
+  ArcticWolfMW4Torso.dat (4343 bytes)
+  ArcticWolfMW4UpperLeftLeg.dat (1743 bytes)
+  ArcticWolfMW4UpperRightLeg.dat (1774 bytes)
+
+--- Preview: ArcticWolfMW4.dat ---
+0 Arctic Wolf MW4 Battlemech
+0 Name: ArcticWolfMW4.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 113.121 20.9879 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 7 0 200 20 1 0 0 0 1 0 0 0 1 ArcticWolfMW4Hips.dat
+0 STEP
+1 7 60 195 23 1 0 0 0 0.898795 0.438371 0 -0.438371 0.898795 ArcticWolfMW4UpperLeftLeg.dat
+1 7 -60 195 23 1 0 0 0 0.898795 0.438371 0 -0.438371 0.898795 ArcticWolfMW4UpperRightLeg.dat
+0 STEP
+1 7 100 229.372 131.779 1 0 0 0 0.190809 -0.981627 0 0.981627 0.190809 ArcticWolfMW4MiddleLeftLeg.dat
+1 7 -80 229.372 131.779 1 0 0 0 0.190809 -0.981627 0 0.981627 0.190809 ArcticWolfMW4MiddleRightLeg.dat
+0 STEP
+1 7 120 363 60 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 ArcticWolfMW4LowerLeftLeg.dat
+1 7 -120 363 60 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 ArcticWolfMW4LowerRightLeg.dat
+0 STEP
+1 7 80 402 -63 1 0 0 0 1 0 0 0 1 ArcticWolfMW4Foot.dat
+1 7 -160 402 -63 1 0 0 0 1 0 0 0 1 ArcticWolfMW4Foot.dat
+0 STEP
+1 7 5.432 -16 0.715 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 ArcticWolfMW4Torso.dat
+0 STEP
+1 7 -189.566 100.775 -41.182 0 0.965926 -0.258819 -1 0 0 0 0.258819 0.965926 ArcticWolfMW4RightGun.dat
+1 7 196.088 99.978 62.154 0 -0.965926 -0.258819 1 0 0 0 -0.258819 0.965926 ArcticWolfMW4LeftGun.dat
+0 STEP
+1 7 98.048 -48 118.707 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 ArcticWolfMW4LLauncher.dat
+1 7 -133.773 -48 56.59 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 ArcticWolfMW4RLauncher.dat
+0
+
+
+--- Preview: ArcticWolfMW4Foot.dat ---
+0 Arctic Wolf MW4 Foot
+0 Name: ArcticWolfMW4Foot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 0 0 130 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 80 0 130 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 40 0 90 1 0 0 0 1 0 0 0 1 3795.DAT
+1 0 40 0 30 1 0 0 0 1 0 0 0 1 3795.DAT
+1 0 0 0 -10 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 80 0 -10 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 8 40 -8 70 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 8 40 -8 20 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 0 0 -24 100 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 0 0 -24 80 -1 0 0 0 1 0 0 0 -1 3004.DAT
+1 0 80 -24 100 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 0 80 -24 80 -1 0 0 0 1 0 0 0 -1 3004.DAT
+1 0 0 -24 40 1 0 0 0 1 0 0 0 1 3004.DAT
+1 0 80 -24 40 1 0 0 0 1 0 0 0 1 3004.DAT
+1 0 0 -24 20 1 0 0 0 1 0 0 0 1 3298.DAT
+1 0 80 -24 20 1 0 0 0 1 0 0 0 1 3298.DAT
+0 STEP
+1 8 30 -32 70 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 8 50 -32 70 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 8 40 -32 40 1 0 0 0 1 0 0 0 1 3039.DAT
+0 STEP
+1 0 0 -48 90 -1 0 0 0 1 0 0 0 -1 3300.DAT
+1 0 80 -48 90 -1 0 0 0 1 0 0 0 -1 3300.DAT
+1 0 0 -48 30 1 0 0 0 1 0 0 0 1 3300.DAT
+1 0 80 -48 30 1 0 0 0 1 0 0 0 1 3300.DAT
+1 8 40 -40 80 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 40 -48 80 1 0 0 0 1 0 0 0 1 3794.DAT
+0 STEP
+1 8 40 -32 50 1 0 0 0 1 0 0 0 1 30602.DAT
+1 8 40 -56 80 1 0 0 0 1 0 0 0 1 3070B.DAT
+0
+
+
+--- Preview: ArcticWolfMW4Hips.dat ---
+0 Arctic Wolf MW4 Hips
+0 Name: ArcticWolfMW4Hips.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 -85.314 0.544465 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 0 -8 0 1 0 0 0 1 0 0 0 1 4854.DAT
+1 8 0 0 0 1 0 0 0 1 0 0 0 1 3020.DAT
+1 8 0 -8 0 1 0 0 0 1 0 0 0 1 3020.DAT
+0 STEP
+1 8 0 -32 30 1 0 0 0 1 0 0 0 1 2877.DAT
+1 8 -30 -32 30 -1 0 0 0 1 0 0 0 -1 4287.DAT
+1 8 30 -32 30 -1 0 0 0 1 0 0 0 -1 4287.DAT
+0 STEP
+1 8 0 -32 0 1 0 0 0 1 0 0 0 1 6249.DAT
+1 8 -20 -32 -30 1 0 0 0 1 0 0 0 1 3660.DAT
+1 8 20 -32 -30 1 0 0 0 1 0 0 0 1 3660.DAT
+0 STEP
+1 8 0 -40 60 1 0 0 0 1 0 0 0 1 3020.DAT
+1 8 -20 -40 10 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 8 20 -40 10 0 0 1 0 1 0 -1 0 0 3021.DAT
+0 STEP
+1 8 0 -48 50 1 0 0 0 1 0 0 0 1 3666.DAT
+1 8 -20 -48 10 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 8 20 -48 10 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 0 0 -56 -30 1 0 0 0 1 0 0 0 1 2877.DAT
+0 STEP
+1 8 -30 -56 -30 1 0 0 0 1 0 0 0 1 3040B.DAT
+1 8 30 -56 -30 1 0 0 0 1 0 0 0 1 3040B.DAT
+1 0 0 -64 -50 1 0 0 0 1 0 0 0 1 2432.DAT
+1 8 -20 -64 70 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 8 20 -64 70 -1 0 0 0 1 0 0 0 -1 3048.DAT
+0 STEP
+1 8 0 -56 40 1 0 0 0 1 0 0 0 1 3020.DAT
+1 8 0 -56 10 1 0 0 0 1 0 0 0 1 3710.DAT
+1 8 0 -56 -10 1 0 0 0 1 0 0 0 1 3666.DAT
+0 STEP
+1 8 0 -64 50 1 0 0 0 1 0 0 0 1 2431.DAT
+1 0 0 -80 0 1 0 0 0 1 0 0 0 1 3403C01.DAT
+0
+

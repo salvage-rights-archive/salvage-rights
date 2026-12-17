@@ -1,0 +1,123 @@
+SOURCE: http://brickage.com/LEGO_Nova.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_nova_20261217.zip
+TITLE: LEGO model: Nova
+
+ZIP archive with 12 entries:
+  NovaRArm.dat (981 bytes)
+  NovaLArm.dat (981 bytes)
+  NovaLFoot.dat (1227 bytes)
+  NovaLGunpod.dat (1504 bytes)
+  NovaLLLeg.dat (1931 bytes)
+  NovaLRLeg.dat (1948 bytes)
+  Nova.dat (808 bytes)
+  NovaRFoot.dat (1213 bytes)
+  NovaRGunpod.dat (1517 bytes)
+  NovaTorso.dat (6134 bytes)
+  NovaUpperLeg.dat (1504 bytes)
+  COMGuard.dat (745 bytes)
+
+--- Preview: NovaRArm.dat ---
+0 Nova Right Arm
+0 Name: NovaRArm.dat
+0 created by Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 8 0 -8 0 1 0 0 0 1 0 0 0 1 4871.DAT
+0 STEP
+1 8 0 0 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 10 -8 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 8 -10 -8 0 0 0 1 0 1 0 -1 0 0 2436.DAT
+0 STEP
+1 8 0 -32 0 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 7 0 -40 -30 1 0 0 0 1 0 0 0 1 3069.DAT
+1 7 0 -40 30 1 0 0 0 1 0 0 0 1 3069.DAT
+1 7 0 -40 0 1 0 0 0 1 0 0 0 1 3680.DAT
+1 7 0 -40 0 1 0 0 0 1 0 0 0 1 3679.DAT
+0 STEP
+1 7 -10 -48 0 0 0 1 0 1 0 -1 0 0 3710.DAT
+1 7 10 -48 0 0 0 1 0 1 0 -1 0 0 3710.DAT
+1 8 0 -72 30 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 0 -72 -30 -1 0 0 0 1 0 0 0 -1 2877.DAT
+0 STEP
+1 7 0 -72 0 1 0 0 0 1 0 0 0 1 3941.DAT
+1 8 0 -96 0 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 8 10 -120 0 0 0 1 0 1 0 -1 0 0 32064.DAT
+0 STEP
+1 25 -10 -120 -30 1 0 0 0 1 0 0 0 1 2357.DAT
+1 25 -10 -120 30 0 0 1 0 1 0 -1 0 0 2357.DAT
+1 8 0 -144 30 1 0 0 0 1 0 0 0 1 30363.DAT
+0
+
+
+--- Preview: NovaLArm.dat ---
+0 Nova Left Arm
+0 Name: NovaLArm.dat
+0 created by Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 8 0 -8 0 1 0 0 0 1 0 0 0 1 4871.DAT
+0 STEP
+1 8 0 0 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 -10 -8 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 8 10 -8 0 0 0 -1 0 1 0 1 0 0 2436.DAT
+0 STEP
+1 8 0 -32 0 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 7 0 -40 -30 1 0 0 0 1 0 0 0 1 3069.DAT
+1 7 0 -40 30 1 0 0 0 1 0 0 0 1 3069.DAT
+1 7 0 -40 0 1 0 0 0 1 0 0 0 1 3680.DAT
+1 7 0 -40 0 1 0 0 0 1 0 0 0 1 3679.DAT
+0 STEP
+1 7 -10 -48 0 0 0 1 0 1 0 -1 0 0 3710.DAT
+1 7 10 -48 0 0 0 1 0 1 0 -1 0 0 3710.DAT
+1 8 0 -72 -30 -1 0 0 0 1 0 0 0 -1 2877.DAT
+0 STEP
+1 8 0 -72 30 1 0 0 0 1 0 0 0 1 3004.DAT
+1 7 0 -72 0 1 0 0 0 1 0 0 0 1 3941.DAT
+1 8 0 -96 0 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 8 -10 -120 0 0 0 1 0 1 0 -1 0 0 32064.DAT
+0 STEP
+1 25 10 -120 30 -1 0 0 0 1 0 0 0 -1 2357.DAT
+1 25 10 -120 -30 0 0 -1 0 1 0 1 0 0 2357.DAT
+1 8 0 -144 30 1 0 0 0 1 0 0 0 1 30363.DAT
+0
+
+
+--- Preview: NovaLFoot.dat ---
+0 Nova Left Foot
+0 Name: NovaLFoot.dat
+0 created by Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 0 160 0 0 1 0 0 0 1 0 0 0 1 3020.DAT
+1 0 120 0 40 1 0 0 0 1 0 0 0 1 3034.DAT
+1 0 80 0 -60 0 0 -1 0 1 0 1 0 0 3035.DAT
+0 STEP
+1 0 80 0 -180 1 0 0 0 1 0 0 0 1 4859.DAT
+1 8 80 -24 -130 1 0 0 0 1 0 0 0 1 6069.DAT
+1 8 70 -24 -80 0 0 1 0 1 0 -1 0 0 3037.DAT
+1 8 90 -24 -80 0 0 -1 0 1 0 1 0 0 3037.DAT
+1 8 150 -24 20 0 0 -1 0 1 0 1 0 0 3297.DAT
+0 STEP
+1 8 60 -24 0 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 8 100 -24 0 0 0 1 0 1 0 -1 0 0 3001.DAT
+1 8 130 -24 20 0 0 1 0 1 0 -1 0 0 3010.DAT
+1 8 80 -24 50 -1 0 0 0 1 0 0 0 -1 3010.DAT
+0 STEP
+1 8 110 -48 40 0 0 -1 0 1 0 1 0 0 3298.DAT
+1 8 110 -48 -10 0 0 -1 0 1 0 1 0 0 4286.DAT
+1 8 70 -48 40 1 0 0 0 1 0 0 0 1 3002.DAT
+0 STEP
+1 8 80 -56 40 1 0 0 0 1 0 0 0 1 3020.DAT
+1 8 70 -32 0 1 0 0 0 1 0 0 0 1 3021.DAT
+0 STEP
+1 8 70 -40 0 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 80 -32 -80 0 0 1 0 1 0 -1 0 0 3795.DAT
+1 7 70 -56 -60 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 7 90 -56 -60 0 0 -1 0 1 0 1 0 0 30365.DAT
+0 STEP
+1 7 80 -56 -90 1 0 0 0 1 0 0 0 1 3298.DAT
+1 8 80 -80 50 1 0 0 0 1 0 0 0 1 3039.DAT
+1 7 80 -80 -70 1 0 0 0 1 0 0 0 1 3039.DAT
+0
+

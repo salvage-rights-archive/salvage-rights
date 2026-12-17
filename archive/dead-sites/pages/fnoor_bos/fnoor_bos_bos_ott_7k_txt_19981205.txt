@@ -1,0 +1,62 @@
+OTT-7K Ostscout
+
+Mass: 35 Tons
+Chassis: Kell/S
+Power Plant: VOX 280
+Cruising Speed: 86.4 kph
+Maximum Speed: 129.6 kph
+Jump Jets:  Ostmann Sct-A
+   Jump Capacity: 240 Meters
+Armor: Durallex Light
+Armament:  None
+Manufacturer:  Kong Intestellar Corp
+  Primary Factory:  Connaught
+Communications System:  Barret 4000
+Targeting and Tracking System:  TRSS.2L3 With Garret Mole Target Acqusition
+	gear
+
+OVERVIEW
+  Long in the paradoxical status of being a weak orphan and yet a treasure,
+the Ostscout continues to serve across the Inner Sphere.  The Ostscout, with
+woefully weak weaponry has never served as a front line mech.  What gives
+the Mech value are its great advantages as a scout.  Maneuverable, speedy,
+and able to jump 240 meters, this design can report enemy positions and scoot
+away to the safety of friendly lines.
+  Treasured for its scouting prowess and excellent communications gear, but
+too weak to face combat, the Ostscout has been an orphan since the
+destruction of the Kong Interstellar factory on Connaught in the early
+stages of the Succession Wars.  For centuries, the Successor States have
+hoarded their Ostscouts, saving them for special missions.
+  With no unit willing to send its Ostscout into battle, several have taken
+advantage of the Mech's excellent communications equipment by removing the
+medium laser in favor of Garret Mole Target Acquisition Gear.  Such a
+modified ostscout can find a secure hiding place and report enemy positions
+to friendly vehicles that carry the potent Arrow IV artillery missiles.
+Though this Ostscout is defenseless if cornered, the Mech's speed and
+maneuverability make it difficult to trap.
+
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			280			16
+   Walking MP:		8
+   Running MP:		12
+   Jumping MP:		8
+Heat Sinks:		10			0
+Gyro:						3
+Cockpit:					3
+Armor Factor:		72			4.5
+			Internal	Armor
+			Structure	Value
+Head			3		6
+Center Torso		11		12
+Center Torso (rear)			4
+R/L Torso		8		9
+R/L Torso (rear)			2
+R/L Arm			6		6
+R/L Leg			8		8
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+TAG			CT		1		1
+Jump Jets		RT		4		2
+Jump Jets		LT		4		2

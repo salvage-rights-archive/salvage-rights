@@ -1,0 +1,87 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/icedragon.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_icedragon_20261217.zip
+TITLE: Icedragon
+
+ZIP archive with 3 entries:
+  Ice Dragon IDG-1GB.hmp (921 bytes)
+  IDG.pdf (70186 bytes)
+  Ice Dragon IDG-1GB.txt (2916 bytes)
+
+--- Preview: Ice Dragon IDG-1GB.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Ice Dragon IDG-1GB
+Tech:          Clan / 3053
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          60 tons
+Chassis:       Alshain Type 56-60H Standard
+Power Plant:   360 Clan Type XL Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Compound Alpha Ferro-Fibrous 
+Armament:      
+  1 Clan Mk. XVII ER PPC
+  2 Kolibri Delta Series Medium Pulse Lasers
+  1 Type 20 "Great Bow" LRM 20
+  1 ECM Suite
+Manufacturer:  Ghost Bear  Battlemech Repair Shops
+  Location:    Alshain
+Communications System:  Sipher CommSys 3 w. ECM Suite
+Targeting & Tracking System:  Eagle Eye SY10-10
+
+--------------------------------------------------------
+Type/Model:    Ice Dragon IDG-1GB
+Mass:          60 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  99 pts Standard               0      6.00
+Engine:        360 XL Fusion                10     16.50
+   Walking MP:   6
+   Running MP:   9
+   Jumping MP:   0
+Heat Sinks:     12 Double [24]               0      2.00
+Gyro:                                        4      4.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA     15       .00
+Armor Factor:  201 pts Ferro-Fibrous         7     10.50
+ (Armor Crit Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             20         28      
+   Center Torso (Rear):                 12      
+   L/R Side Torso:           14      20/20      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  10      20/20      
+   L/R Leg:                  14      28/28      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER PPC                 RA     15           2      6.00
+1 Medium Pulse Laser     LA      4           1      2.00
+1 LRM 20                 RT      6   12      6      7.00
+  (Ammo Locations: 2 LT)
+1 Medium Pulse Laser     CT      4           1      2.00
+1 ECM Suite              HD      0           1      1.00
+--------------------------------------------------------
+TOTALS:                         29          52     60.00
+Crits & Tons Left:                          26       .00
+
+Calculated Factors:
+Total Cost:        14'081'280 C-Bills
+Battle Value:      1'987
+Cost per BV:       7'086.7
+Weapon Value:      2'784 / 2'784 (Ratio = 1.40 / 1.40)
+Damage Factors:    SRDmg = 33;  MRDmg = 24;  LRDmg = 12
+BattleForce2:      MP: 6,  Armor/Structure: 5/4
+                   Damage PB/M/L: 5/4/2,  Overheat: 0
+                   Class: MH;  Point Value: 20
+                   Specials: ecm
+
+

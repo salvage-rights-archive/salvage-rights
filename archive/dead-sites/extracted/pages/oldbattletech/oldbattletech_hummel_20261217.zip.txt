@@ -1,0 +1,128 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/hummel.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_hummel_20261217.zip
+TITLE: Hummel
+
+ZIP archive with 4 entries:
+  Hummel HML-1.hmp (3286 bytes)
+  HML-TP.DOC (22528 bytes)
+  Hummel HML-0.hmp (3286 bytes)
+  Hummel HML-1.txt (5224 bytes)
+
+--- Preview: Hummel HML-1.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Hummel HML-1
+Tech:          Inner Sphere / 3064
+Config:        Biped BattleMech
+Rules:         Level 2, Custom design
+
+Mass:          55 tons
+Chassis:       Earthwerk HML Endo Steel
+Power Plant:   275 Pitban XL Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Durallex Ferro-Fibrous 
+Armament:      
+  2 Zeus Slingshot Gauss Rifles
+Manufacturer:  Defiance Industries of Hesperus II
+  Location:    Hesperus II
+Communications System:  Neil 7500
+Targeting & Tracking System:  Angst Accuracy II
+
+==Overview:==
+    Der Hummel HML-1 wurde in der Lyran Alliance entwickelt, mit dem Ziel 
+einen beweglichen Mech zu haben, der schnell an dem Ort ist, wo er benötigt
+wird und von da aus gewaltige Zerstörung über den Gegner bringt. Daher ist 
+mit zwei Gaussgeschützen ausgestattet, die es im erlauben, einen gegnerisch
+Mech, unabhängig von seiner Gewichtsklasse, starken Schaden zuzufügen.
+    Durch sein geringes Gewicht, kann der Hummel HLM 1 leider nur drei Tonn
+Munition mit ins Gefecht nehmen und da er auch nur 5 Tonnen Panzerung besit
+was weit unter den Möglichkeiten eines BattleMechs der Gewichtsklasse sind,
+kann er nicht in vorderster Linie kämpfen.
+    Seinen Namen hat er erhalten, Aufgrund seines Aussehens. Er erinnert mi
+seinen beiden Gauss Geschützen, die leicht aussladen, unter den Schultern, 
+angebracht ist, an den historischen Wasserträger aus Hamburg, der in Hambur
+Hummel genannt wird.
+
+==Capabilities:==
+    Der Hummel HLM-1 wird in Unterstützungslanzen eingesetzt, die in Reserv
+gehalten werden, um Feuerunterstützung zu liefern. Durch seine hohe 
+Beweglichkeit, kann er auch schnell dorthin gelangen, wo er benötigt wird.
+
+==Battle History:==
+   Der Hummel HLM-1 ist in der Lyranischen Allianz im Bürgerkrieg gegen die
+Federated Suns das erstemal im Kampf eingesetzt worden. Hier hat er in den 
+klassischen Feldschlachten sehr gute Arbeit verrichtet. In einem Partisanen
+Feldzug, kannte er nicht sehr gut eingesetzt werden, da er sehr schnell kei
+Munition mehr hat.
+    Bei der Feldschlacht ist es einmal einer gegnerischen Lanze gelungen 
+durchzubrechen. der Hummel HLM-1 konnte zwar zwei der Scout Mechs abschieße
+wurde dann aber selber abgeschossen, da er nicht genügend Panzerung besitzt
+
+==Variants:==
+    Der Hummel HLM-0, eine Variante aus der Testphase, es gibt davon nur dr
+BattleMechs, bei Ihm wurde die Munition für das Gaussgeschütz um eine Tonne
+reduziert und dafür die Panzerung um eine Tonne erhöht. Diese Variante hat 
+Nachteil, das sie zu schnell ohne Munition dasteht.
+
+==Notable 'Mechs & MechWarriors:==
+MechWarrior Vivian Barckmann
+    In einer Feldschlacht zwischen der Lyranischen Allianz und den Federate
+Suns, die hin und her wogte, konnte sie den Durchbruch der Befehlskompanie 
+verhindern, indem sie den Kommandanten ausgeschaltet hat. Die weiterstürmen
+Davion 'Mechs wurden dann gebremmst, als Sie dem stellvertretenden 
+Kommandanten eine Gauss Kugel in den Kopf des BattleMechs jagte. Die damit 
+führerlosen Federated Suns Einheit zog sich von der Schlacht und dann auch 
+Planeten zurück.
+
+--------------------------------------------------------
+Type/Model:    Hummel HML-1
+Mass:          55 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  91 pts Endo Steel            14      3.00
+ (Endo Steel Loc: 4 LT, 4 RT, 2 CT, 2 LL, 2 RL)
+Engine:        275 XL                       12      8.00
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       .00
+Gyro:                                        4      3.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA    R: Sh+UA             12       .00
+Armor Factor:   90 pts Ferro-Fibrous        14      5.00
+ (Armor Crit Loc: 2 LA, 2 RA, 5 LT, 5 RT)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             18         13      
+   Center Torso (Rear):                  4      
+   L/R Side Torso:           13      10/10      
+   L/R Side Torso (Rear):              3/3      
+   L/R Arm:                   9        8/8      
+   L/R Leg:                  13      11/11      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Gauss Rifle            RA      1   24     10     18.00
+  (Ammo Locations: 1 HD, 1 LA, 1 RA)
+1 Gauss Rifle            LA      1           7     15.00
+--------------------------------------------------------
+TOTALS:                          2          78     55.00
+Crits & Tons Left:                           0       .00
+
+Calculated Factors:
+Total Cost:        9'859'291 C-Bills
+Battle Value:      1'374
+Cost per BV:       7'175.61
+Weapon Value:      824 / 824 (Ratio = .60 / .60)
+Damage Factors:    SRDmg = 22;  MRDmg = 22;  LRDmg = 14
+BattleForce2:      MP: 5,  Armor/Structure: 2/2
+                   Damage PB/M/L: 3/3/3,  Overheat: 0
+                   Class: MM;  Point Value: 14
+
+

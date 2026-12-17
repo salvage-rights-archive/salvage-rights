@@ -1,0 +1,93 @@
+SOURCE: http://brickage.com/LEGO_Flea.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_flea_20261217.zip
+TITLE: LEGO model: Flea
+
+ZIP archive with 10 entries:
+  FleaUpperRightLeg.dat (767 bytes)
+  Flea.dat (757 bytes)
+  FleaFoot.dat (967 bytes)
+  FleaLowerLeftLeg.dat (730 bytes)
+  FleaLowerRightLeg.dat (757 bytes)
+  FleaPelvet.dat (966 bytes)
+  FleaTorso.dat (4816 bytes)
+  FleaUpperLeftLeg.dat (758 bytes)
+  COMGuard.dat (685 bytes)
+  MechPilot.dat (654 bytes)
+
+--- Preview: FleaUpperRightLeg.dat ---
+0 Flea Upper Right Leg
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+1 8 0 -32 -30 -1 0 0 0 1 0 0 0 -1 2420.DAT
+1 8 -10 -32 30 1 0 0 0 1 0 0 0 1 3747.DAT
+0 STEP
+1 25 -20 -56 -20 0 0 1 0 1 0 -1 0 0 3700.DAT
+0 STEP
+1 25 0 -56 -50 1 0 0 0 1 0 0 0 1 3005.DAT
+1 25 0 -56 20 0 0 -1 0 1 0 1 0 0 3894.DAT
+1 25 -20 -56 20 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 25 0 -56 90 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 8 0 -80 10 0 0 -1 0 1 0 1 0 0 6541.DAT
+1 8 -20 -88 0 0 0 1 0 1 0 -1 0 0 6191.DAT
+1 8 0 -80 50 -1 0 0 0 1 0 0 0 -1 4286.DAT
+1 8 0 -80 30 1 0 0 0 1 0 0 0 1 3005.DAT
+1 8 0 -80 -10 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 8 0 -88 -30 1 0 0 0 1 0 0 0 1 6091.DAT
+1 8 0 -88 0 0 0 -1 0 1 0 1 0 0 2431.DAT
+1 7 -30 -46 -20 0 -1 0 -1 0 0 0 0 -1 4073.DAT
+0
+
+
+--- Preview: Flea.dat ---
+0 Flea Battlemech
+0 created by Burkhard Schloemer with MLCad
+0 WRITE from a FASA design
+1 0 0 128 30 1 0 0 0 1 0 0 0 1 FleaPelvet.dat
+0 STEP
+1 0 50 159 24 1 0 0 0 0.965925 0.258819 0 -0.258819 0.965925 FleaUpperLeftLeg.dat
+1 0 -51 156.965 -13.071 1 0 0 0 0.707106 0.707107 0 -0.707107 0.707106 FleaUpperRightLeg.dat
+0 STEP
+1 0 70 131 145 1 0 0 0 -0.173648 -0.984808 0 0.984808 -0.173648 FleaLowerLeftLeg.dat
+1 0 -72 205.081 93.093 1 0 0 0 0.573576 -0.819152 0 0.819152 0.573576 FleaLowerRightLeg.dat
+0 STEP
+1 0 -72 387.253 -65.459 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 FleaFoot.dat
+1 0 69 372 162 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 FleaFoot.dat
+0 STEP
+1 8 15 -32 -49 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 FleaTorso.dat
+0
+
+
+--- Preview: FleaFoot.dat ---
+0 Flea foot
+0 created by Burkhard Schloemer
+0 with MLCad
+0 WRITE from a FASA design
+1 0 0 0 0 0 0 -1 0 1 0 1 0 0 3666.DAT
+1 0 -20 0 0 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 0 20 0 0 0 0 -1 0 1 0 1 0 0 3710.DAT
+0 STEP
+1 8 0 -8 -50 1 0 0 0 1 0 0 0 1 3623.DAT
+1 8 0 -8 50 1 0 0 0 1 0 0 0 1 3024.DAT
+1 8 0 -8 20 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 0 -8 -20 1 0 0 0 1 0 0 0 1 3021.DAT
+0 STEP
+1 1 0 -16 30 1 0 0 0 1 0 0 0 1 3070.DAT
+1 25 0 -24 -30 1 0 0 0 1 0 0 0 1 3623.DAT
+1 25 0 -16 -30 1 0 0 0 1 0 0 0 1 3623.DAT
+0 STEP
+1 25 20 -40 -30 1 0 0 0 1 0 0 0 1 6091.DAT
+1 25 20 -32 10 0 0 -1 0 1 0 1 0 0 3622.DAT
+1 25 -20 -32 10 0 0 -1 0 1 0 1 0 0 3622.DAT
+1 25 0 -40 -30 1 0 0 0 1 0 0 0 1 6091.DAT
+1 25 -20 -40 -30 1 0 0 0 1 0 0 0 1 6091.DAT
+0 STEP
+1 8 -20 -56 20 0 0 1 0 1 0 -1 0 0 3700.DAT
+1 8 20 -56 20 0 0 1 0 1 0 -1 0 0 3700.DAT
+1 8 0 -56 -10 1 0 0 0 1 0 0 0 1 3038.DAT
+1 8 20 -64 0 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 8 -20 -64 0 0 0 -1 0 1 0 1 0 0 2412.DAT
+0
+

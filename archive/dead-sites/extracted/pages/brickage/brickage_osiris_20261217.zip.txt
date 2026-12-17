@@ -1,0 +1,134 @@
+SOURCE: http://brickage.com/LEGO_Osiris.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_osiris_20261217.zip
+TITLE: LEGO model: Osiris
+
+ZIP archive with 12 entries:
+  OsirisPelvis.dat (1230 bytes)
+  OsirisLowerRightLeg.dat (1310 bytes)
+  OsirisUpperRightLeg.dat (979 bytes)
+  ComGuardDriver.dat (741 bytes)
+  Osiris.dat (835 bytes)
+  OsirisFoot.dat (1160 bytes)
+  OsirisGunPod.dat (870 bytes)
+  OsirisLowerLeftLeg.dat (1306 bytes)
+  OsirisMissileRack.dat (1512 bytes)
+  OsirisMPD.mpd (17356 bytes)
+  OsirisTorso.dat (6118 bytes)
+  OsirisUpperLeftLeg.dat (960 bytes)
+
+--- Preview: OsirisPelvis.dat ---
+0 Osiris Pelvis
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: OsirisPelvis.dat
+0 Author: MLCad
+1 2 0 -8 0 1 0 0 0 1 0 0 0 1 4854.DAT
+1 2 0 0 0 1 0 0 0 1 0 0 0 1 3020.DAT
+0 STEP
+1 2 0 -8 0 1 0 0 0 1 0 0 0 1 3795.DAT
+1 8 0 -32 -30 1 0 0 0 1 0 0 0 1 3660.DAT
+1 8 0 -32 30 -1 0 0 0 1 0 0 0 -1 3660.DAT
+0 STEP
+1 2 40 -32 -20 1 0 0 0 1 0 0 0 1 6232.DAT
+1 2 40 -32 20 1 0 0 0 1 0 0 0 1 6232.DAT
+1 2 -40 -32 -20 -1 0 0 0 1 0 0 0 -1 6232.DAT
+1 2 -40 -32 20 -1 0 0 0 1 0 0 0 -1 6232.DAT
+0 STEP
+1 8 0 -40 -50 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 0 -40 50 1 0 0 0 1 0 0 0 1 3023.DAT
+1 2 -20 -40 0 0 0 1 0 1 0 -1 0 0 3020.DAT
+1 2 20 -40 0 0 0 1 0 1 0 -1 0 0 3020.DAT
+0 STEP
+1 0 0 -64 10 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 2 30 -64 0 0 0 -1 0 1 0 1 0 0 3010.DAT
+1 2 -30 -64 0 0 0 -1 0 1 0 1 0 0 3010.DAT
+0 STEP
+1 8 0 -72 50 -1 0 0 0 1 0 0 0 -1 2432.DAT
+1 8 -10 -72 -30 1 0 0 0 1 0 0 0 1 6091.DAT
+1 8 10 -72 -30 1 0 0 0 1 0 0 0 1 6091.DAT
+0 STEP
+1 0 0 -88 0 1 0 0 0 1 0 0 0 1 3403.DAT
+1 0 0 -88 0 1 0 0 0 1 0 0 0 1 3404.DAT
+1 8 50 -56 -20 0 0 -1 0 1 0 1 0 0 3048.DAT
+1 8 50 -56 20 0 0 -1 0 1 0 1 0 0 3048.DAT
+1 8 -50 -56 20 0 0 1 0 1 0 -1 0 0 3048.DAT
+1 8 -50 -56 -20 0 0 1 0 1 0 -1 0 0 3048.DAT
+0
+
+
+--- Preview: OsirisLowerRightLeg.dat ---
+0 Osiris Lower Right Leg
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: OsirisLowerRightLeg.dat
+0 Author: MLCad
+1 2 0 16 -140 1 0 0 0 1 0 0 0 1 3665.DAT
+1 2 0 16 -120 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 27 0 -8 -80 -1 0 0 0 1 0 0 0 -1 4287.DAT
+1 27 0 -8 -150 0 0 -1 0 1 0 1 0 0 3009.DAT
+0 STEP
+1 2 0 -32 -90 0 0 1 0 1 0 -1 0 0 3895.DAT
+0 STEP
+1 7 0 -56 -160 -1 0 0 0 1 0 0 0 -1 4286.DAT
+1 7 0 -40 -90 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 27 0 -56 -20 1 0 0 0 1 0 0 0 1 4286.DAT
+0 STEP
+1 27 0 -56 10 0 0 -1 0 1 0 1 0 0 2458.DAT
+1 27 0 -64 -10 0 0 1 0 1 0 -1 0 0 3023.DAT
+1 27 0 -72 -20 1 0 0 0 1 0 0 0 1 3070.DAT
+0 STEP
+1 7 10 -21 10 0 1 0 -1 0 0 0 0 1 4073.DAT
+1 27 0 16 -180 1 0 0 0 1 0 0 0 1 3623.DAT
+1 2 10 -22 -100 0 1 0 0 0 -1 -1 0 0 3666.DAT
+0 STEP
+1 27 -20 -8 -190 0 0 1 0 1 0 -1 0 0 30364.DAT
+1 27 20 -8 -190 0 0 1 0 1 0 -1 0 0 30364.DAT
+0 STEP
+1 8 20 -32 -190 0 0 -1 0 1 0 1 0 0 30136.DAT
+1 8 -20 -32 -190 0 0 -1 0 1 0 1 0 0 30136.DAT
+1 27 0 -40 -190 1 0 0 0 1 0 0 0 1 3021.DAT
+1 27 0 -48 -190 0 0 -1 0 1 0 1 0 0 3023.DAT
+0 STEP
+1 7 0 -56 -190 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 27 20 -48 -190 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 27 -20 -48 -190 0 0 -1 0 1 0 1 0 0 3069.DAT
+0 ROTSTEP 0 -90 0 REL
+1 2 -10 -22 -80 0 -1 0 0 0 -1 1 0 0 3460.DAT
+0 STEP
+0 ROTSTEP END
+0
+
+
+--- Preview: OsirisUpperRightLeg.dat ---
+0 Osiris Upper Right Leg
+0 created by Burkhard Schloemer
+0 WRITE from a FASA design
+0 Name: OsirisUpperRightLeg.dat
+0 Author: MLCad
+1 7 10 -8 -20 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 27 10 -32 -30 1 0 0 0 1 0 0 0 1 3660.DAT
+1 27 10 -32 10 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 27 20 -32 50 -1 0 0 0 1 0 0 0 -1 4287.DAT
+0 STEP
+1 8 0 -56 20 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 8 0 -56 -20 0 0 1 0 1 0 -1 0 0 3700.DAT
+1 8 10 -56 -50 1 0 0 0 1 0 0 0 1 3004.DAT
+1 7 -10 -46 -20 -1 0 0 0 1 0 0 0 -1 3749.DAT
+0 STEP
+1 8 20 -56 20 0 0 -1 0 1 0 1 0 0 3894.DAT
+1 8 20 -56 90 1 0 0 0 1 0 0 0 1 3005.DAT
+1 27 0 -80 -10 -1 0 0 0 1 0 0 0 -1 4286.DAT
+0 STEP
+1 27 20 -80 20 0 0 -1 0 1 0 1 0 0 32000.DAT
+1 27 20 -80 -10 1 0 0 0 1 0 0 0 1 3005.DAT
+1 27 10 -80 -30 1 0 0 0 1 0 0 0 1 3039.DAT
+1 27 20 -80 50 -1 0 0 0 1 0 0 0 -1 4286.DAT
+0 STEP
+1 27 20 -88 0 0 0 -1 0 1 0 1 0 0 2431.DAT
+1 7 -13 -46 -20 0 0 -1 0 1 0 1 0 0 6589.DAT
+0 STEP
+1 7 -25 -46 -20 0 0 -1 0 1 0 1 0 0 4265A.DAT
+0
+

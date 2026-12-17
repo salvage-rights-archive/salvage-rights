@@ -1,0 +1,88 @@
+SOURCE: http://brickage.com/LEGO_Conjurer.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_conjurer_20261217.zip
+TITLE: LEGO model: Conjurer
+
+ZIP archive with 21 entries:
+  ConjurerRHand.dat (1278 bytes)
+  x464.dat (456 bytes)
+  x482.dat (356 bytes)
+  Conjurer.dat (1216 bytes)
+  ConjurerFoot.dat (1103 bytes)
+  ConjurerHips.dat (2827 bytes)
+  ConjurerLHand.dat (1283 bytes)
+  ConjurerLLArm.dat (972 bytes)
+  ConjurerLLLeg.dat (1897 bytes)
+  ConjurerLRArm.dat (1873 bytes)
+  ConjurerLRLeg.dat (1902 bytes)
+  Readme!.txt (298 bytes)
+  ConjurerTorso.dat (6879 bytes)
+  ConjurerULArm.dat (1185 bytes)
+  ConjurerULLeg.dat (1456 bytes)
+  ConjurerURArm.dat (1598 bytes)
+  ConjurerURLeg.dat (1477 bytes)
+  Mechwarrior.dat (847 bytes)
+  x481s01.dat (8245 bytes)
+  x480s02.dat (4395 bytes)
+  x464s01.dat (5174 bytes)
+
+--- Preview: ConjurerRHand.dat ---
+0 Conjurer right hand
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER -62 -6.06111 79.9948 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 8 -80 8 50 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 -80 0 50 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 8 -80 -8 40 1 0 0 0 1 0 0 0 1 2540.DAT
+1 8 -90 -8 60 -1 0 0 0 1 0 0 0 -1 4081B.DAT
+1 8 -70 -8 60 -1 0 0 0 1 0 0 0 -1 4081B.DAT
+0 STEP
+1 8 -80 -16 60 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 8 -70.134 -24 59.956 0.965926 0 0.258819 0 1 0 -0.258819 0 0.965926 4081A.DAT
+0 STEP
+1 8 -65.651 -22 38.05 0 -0.965926 0.258819 1 0 0 0 0.258819 0.965926 4073.DAT
+0 STEP
+1 0 -80 1.89 76.076 0 0 -1 -0.5 -0.866025 0 -0.866025 0.5 0 6246D.DAT
+1 0 -98 2.828 78.469 0 0 -1 -0.258819 -0.965926 0 -0.965926 0.258819 0 6246D.DAT
+1 0 -62 1.806 75.963 0 0 -1 -0.5 -0.866026 0 -0.866026 0.5 0 6246D.DAT
+1 0 -63.996 -20.609 28.075 -0.0669873 0.25 -0.965926 -0.965926 -0.258819 0 -0.25 0.933013 0.258819 6246D.DAT
+0 STEP
+1 0 -80 -25.822 92.076 0 -1 0 0.5 0 -0.866025 0.866025 0 0.5 x482.dat
+1 0 -98 -28.081 86.751 0 -1 0 0.258819 0 -0.965926 0.965926 0 0.258819 x482.dat
+1 0 -62 -25.906 91.961 0 -1 0 0.5 0 -0.866026 0.866026 0 0.5 x482.dat
+1 0 -55.746 -29.15 58.865 0.0669873 -0.965926 0.25 0.965926 0 -0.258819 0.25 0.258819 0.933013 x482.dat
+0
+
+
+--- Preview: x464.dat ---
+0 Slope Rounded  1 x  6
+0 Name: x464.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial File
+0 KEYWORDS curved, rounded, slope, Alpha Team, Racers
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\x464s01.dat
+4 16 -10 0 -20 -10 2 -40 10 2 -40 10 0 -20
+4 16 -10 2 -40 -10 6 -60 10 6 -60 10 2 -40
+4 16 -10 6 -60 -10 12 -80 10 12 -80 10 6 -60
+4 16 -10 12 -80 -10 20 -100 10 20 -100 10 12 -80
+0
+
+
+--- Preview: x482.dat ---
+0 Hinge Arm Locking with 2 Fingers and Axle Hole
+0 Name: x482.dat
+0 Author: Franklin W. Cain
+0 Unofficial File
+0 KEYWORDS click-hinge, Life on Mars, Studio, Technic, Star Wars
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\x480s02.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 -1 s\x481s01.dat
+0 COMMENT end of file
+0
+

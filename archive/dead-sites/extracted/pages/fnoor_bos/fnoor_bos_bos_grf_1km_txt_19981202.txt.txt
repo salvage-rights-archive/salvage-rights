@@ -1,0 +1,111 @@
+SOURCE: http://members.aol.com/fnoor/BOS/grf-1km.txt
+WAYBACK CAPTURE: 19981202181022
+FILE: pages/fnoor_bos/fnoor_bos_bos_grf_1km_txt_19981202.txt
+TITLE: Custom BattleTech design stat file: GRF_1KM_TXT
+
+GRF-1KM Griffin
+
+Mass: 55 tons
+Chassis:  Earthwerks GRF
+Power Plant: Defiance Motors 275 XL
+Cruising Speed:  54.0 kph
+Maximum Speed: 86.4 kph
+Jump Jets: Rawlings 55
+  Jump Capacity: 150 m
+Armor: Starshield A with CASE
+Armament:
+  1 Shigunga MRM-40 Rack
+  1 Diverse Optics Type 30 Large Laser
+  1 Diverse Optics Type 20 Medium Laser
+Manufacturer:
+  Norse BattleMech Works (Marduk)
+Communication System: Neil 6000
+Targeting & Tracking System: RCA Instatrac Mark X
+
+Type:  GRF-1KM Griffin
+Tech. Base: Inner Sphere Level 2 (Modified GRF-1DS 3050)
+Tonnage: 55
+Equipment:                                         Mass
+Internal Structure:    Standard                      5.5
+Engine                 275 XL                        8
+  Walking MP: 5
+  Running MP: 8
+  Jumping MP: 5
+Heat Sinks:   13[26]                                 3
+Gyro:                                                3
+Cockpit:                                             3
+Armor Factor           152                           9.5
+
+Location:             I.S.         A.V.
+Head                   3            9
+CT(R)                 18          20(7)
+L/R T(R)              13          20(6)
+R/L A                  9           14
+R/L L                 13           18
+
+BV:  1367             Cost: 10,055,058
+
+Weapons and Ammunition		Loc.	Crits.		Weight
+Large Laser			RA	2		5
+MRM-40				RT	7 		12
+Ammo(MRM)12			LT	2		2
+CASE				LT	1		0.5
+Medium Laser			LT	1		1
+Jump Jets			LT	2		1
+Jump Jets			RT	2		1
+Jump Jet			CT	1		.5
+
+
+In response to Coordinator Theodore Kurita's expansion
+of the DCMS, many new recruits have flooded it's ranks.
+The need to outfit these new troopers with Battlemechs
+is now the focus of new development within the Combine.
+
+Providing reliable platforms for these newly graduated
+troopers is our goal at Norse BattleMech Works, on Marduk.
+In an effort to accomplish the Kanrei's goals, we are 
+proposing an expansion of our Griffin BattleMech line,
+taking some of the production and converting it to the 
+GRF-1KM.  We currently produce the GRF-1DS here at NBM,
+and can easily integrate the newly designed GRM-1KM into
+our production schedule.
+
+The GRF-1KM starts out it's life as a weaponless -1DS.
+Gone are the Thunderbolt LPL and Doombud LRM-20 Rack.  
+One DHS is also removed, from the left arm assembly to 
+facilitate the installation of other equipment.  First, 
+a massive Shigunga MRM-40 rack is installed in place of
+the LRM-20.  The Shigunga corporation has been a producer
+of the LRM-20 rack on the Atlas, and has incorporated the 
+same rapid reload/firing technology into it's MRM line of
+missiles.  A Diverse Optics Large Laser replaces the LPL 
+on the right arm, and a Diverse Optics Medium Laser is
+installed in the left torso.  Twelve reloads for the -40 sit in the
+CASE equipped left torso, the same as the -1DS.  The -1KM
+model Griffin will have a slight tendency to overheat, but
+is leagues ahead of any 3025 BattleMech.  The 13 DHS can
+cool the great majority of the weaponry's heat output with
+little or no problems.  Again, as with other designs in this
+series of BattleMechs, very little has changed with the basic
+chassis and engine of the donor 'Mech.  Although the -1DS does
+have an XL engine, the costs to begin production on the old
+CoreTek 275 engine with DHS, and ship it to Marduk were too
+great.  Time is also a consideration, as this would push our
+production of the GRF-1KM back at least eight months.  Using
+the same chassis, armor and engine, Norse Battlemech Works
+can easily modify newly produced Griffins to achieve the 
+Kanrei's goals.
+
+As with the other designs in this series, the intention of
+the design is not to give the new trooper a training platform,
+they are intended to provide the new troopers reliable 
+BattleMechs to fight with once they get to thier unit.
+
+Another suggested change is to swap the Left Torso mounted
+Medium Laser with a C3 Slave unit, to allow lighter and faster
+scouting units to spot for the inexperienced trooper, thereby
+partially nullifying the low skills and increased difficulty
+of firing with the MRM system.  'Mechs going to units with
+C3 technology are being refitted on a case-by-case basis.
+
+

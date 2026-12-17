@@ -1,0 +1,23 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/dunkelmechs.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_dunkelmechs_20261217.zip
+TITLE: Mystique und mehr
+
+ZIP archive with 17 entries:
+  AIR-ST5 Airstriker.dbm (3012 bytes)
+  1A Exo Speeder.dbm (3351 bytes)
+  beta1 GT-0001beta.dbm (2864 bytes)
+  EAG-1 Eagle-Killer.dbm (3436 bytes)
+  FJC-5X Fastjack.dbm (3492 bytes)
+  GH-1 Ghost Hunter.dbm (3531 bytes)
+  HELL-1 Hellstriker.dbm (3498 bytes)
+  HELL-1K Hellstriker.dbm (3436 bytes)
+  HELL-2X Hellstriker.dbm (3407 bytes)
+  KNK-1 Knockout.dbm (3357 bytes)
+  Laos 1 Laos-1 Latern Osis.dbm (3569 bytes)
+  LB-1a Lasombra.dbm (3442 bytes)
+  LCM-1Y Lancemaster.dbm (3085 bytes)
+  LOG-1 Logister.dbm (3416 bytes)
+  MGH-2B Megahorn.dbm (3572 bytes)
+  Mystique.dbm (20650 bytes)
+  Prime Dark Phantom.dbm (11938 bytes)

@@ -1,0 +1,87 @@
+SOURCE: http://brickage.com/LEGO_Fire_Ant.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_fire_ant_20261217.zip
+TITLE: LEGO model: Fire Ant
+
+ZIP archive with 8 entries:
+  FireAntULLeg.dat (687 bytes)
+  FireAntFoot.dat (1017 bytes)
+  FireAntGun.dat (532 bytes)
+  FireAntLowerLeg.dat (1201 bytes)
+  FireAntTorso.dat (4107 bytes)
+  ComGuardDriver.dat (657 bytes)
+  FireAntURLeg.dat (715 bytes)
+  FireAnt.dat (693 bytes)
+
+--- Preview: FireAntULLeg.dat ---
+0 Fire Ant upper left leg
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 6 -60 16 30 0 0 -1 0 1 0 1 0 0 3021.DAT
+0 STEP
+1 4 -60 -8 30 1 0 0 0 1 0 0 0 1 3700.DAT
+1 4 -50 -8 60 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 4 -70 -8 60 0 0 -1 0 1 0 1 0 0 30365.DAT
+0 STEP
+1 4 -60 -8 10 1 0 0 0 1 0 0 0 1 32064.DAT
+1 6 -60 24 20 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 -60 2 -20 1 0 0 0 0 -1 0 1 0 6553.DAT
+1 6 -60 -16 60 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 8 -40 12 0 0 1 0 0 0 1 1 0 0 3956.DAT
+0 STEP
+1 4 -32 12 0 0 1 0 -1 0 0 0 0 1 2654.DAT
+1 6 -60 -40 20 0 0 -1 0 1 0 1 0 0 3299.DAT
+1 6 -60 -40 80 0 0 -1 0 1 0 1 0 0 3300.DAT
+0
+
+
+--- Preview: FireAntFoot.dat ---
+0 Fire Ant foot
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -20 8 40 0 0 1 0 1 0 -1 0 0 2429.DAT
+1 0 20 8 40 0 0 -1 0 1 0 1 0 0 2430.DAT
+1 0 -20 8 40 -0.866025 0 0.5 0 1 0 -0.5 0 -0.866025 2430.DAT
+1 0 0 8 5 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 2429.DAT
+1 0 0 8 6 0.866025 0 0.5 0 1 0 -0.5 0 0.866025 2430.DAT
+1 0 20 8 40 -0.866025 0 -0.5 0 1 0 0.5 0 -0.866025 2429.DAT
+0 STEP
+1 6 -53 8 -2 -0.5 0 -0.866025 0 1 0 0.866025 0 -0.5 3023.DAT
+1 6 53 8 -2 0.5 0 -0.866025 0 1 0 0.866025 0 0.5 3023.DAT
+1 6 0 8 100 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 6 0 0 80 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 6 0 -8 90 1 0 0 0 1 0 0 0 1 3023.DAT
+1 6 10 -8 60 0 0 1 0 1 0 -1 0 0 30383.DAT
+1 6 -10 -8 60 0 0 1 0 1 0 -1 0 0 30383.DAT
+0 STEP
+1 6 0 -24 110 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 6 17.99 -16 18.16 0.5 0 -0.866025 0 1 0 0.866025 0 0.5 3298.DAT
+1 6 -18.356 -16 17.794 0.5 0 0.866025 0 1 0 -0.866025 0 0.5 3298.DAT
+1 6 0 -32 80 0 0 -1 0 1 0 1 0 0 3300.DAT
+0
+
+
+--- Preview: FireAntGun.dat ---
+0 Fire Ant gun
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -20 8 50 -1 0 0 0 1 0 0 0 -1 4032.DAT
+0 STEP
+1 8 -20 0 70 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 -20 0 30 0 0 1 0 1 0 -1 0 0 2444.DAT
+0 STEP
+1 8 -20 10 10 1 0 0 0 0 1 0 -1 0 3794.DAT
+1 14 -20 -24 20 0 0 -1 0 1 0 1 0 0 3044.DAT
+1 8 -20 -24 50 0 0 -1 0 1 0 1 0 0 3043.DAT
+1 8 -20 -24 80 -1 0 0 0 1 0 0 0 -1 3048.DAT
+0 STEP
+1 0 -10 10 2 0 0 -1 0 1 0 1 0 0 4274.DAT
+1 0 -30 10 2 0 0 -1 0 1 0 1 0 0 4274.DAT
+0
+

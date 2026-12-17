@@ -1,0 +1,83 @@
+SOURCE: http://brickage.com/LEGO_Firestarter.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_firestarter_20261217.zip
+TITLE: LEGO model: Firestarter
+
+ZIP archive with 13 entries:
+  ComGuardDriver.dat (631 bytes)
+  Firestarter.dat (1106 bytes)
+  FirestarterFoot.dat (399 bytes)
+  FirestarterHead.dat (916 bytes)
+  FirestarterHips.dat (1130 bytes)
+  FirestarterLFlamer.dat (678 bytes)
+  FirestarterLLLeg.dat (1581 bytes)
+  FirestarterLRLeg.dat (1582 bytes)
+  FirestarterRFlamer.dat (680 bytes)
+  FirestarterTorso.dat (2640 bytes)
+  FirestarterULLeg.dat (1055 bytes)
+  FirestarterUpperArm.dat (915 bytes)
+  FirestarterURLeg.dat (1054 bytes)
+
+--- Preview: ComGuardDriver.dat ---
+0 MechBabe
+0 Created by Burkhard Schloemer
+1 7 0 -10 0 1 0 0 0 1 0 0 0 1 973P52.DAT
+1 14 0 -33 0 1 0 0 0 1 0 0 0 1 3626BP02.DAT
+1 15 0 -35 3 1 0 0 0 1 0 0 0 1 2446.DAT
+1 0 0 22 0 1 0 0 0 1 0 0 0 1 970.DAT
+1 33 0 -32.682 8.49569 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 2447.DAT
+1 15 0 34.5 -0.5 1 0 0 0 0 1 0 -1 0 972.DAT
+1 15 1 34.5 -0.5 1 0 0 0 0 1 0 -1 0 971.DAT
+1 15 -1 -1 0 1 0 0 0 1 0 0 0 1 976.DAT
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 975.DAT
+1 7 21.24 18.8768 -13.7052 0 0 -1 -0.707107 0.707107 0 0.707107 0.707107 0 977.DAT
+1 7 -22.76 18.8768 -13.7052 0 0 -1 -0.707107 0.707107 0 0.707107 0.707107 0 977.DAT
+0
+
+
+--- Preview: Firestarter.dat ---
+0 Firestarter Battlemech
+0 created by Burkhard Schloemer
+0 from a FASA design
+0 Author: MLCad
+1 0 0 2 13 1 0 0 0 1 0 0 0 1 FirestarterTorso.dat
+0 STEP
+1 0 1.69631 -135 13.3068 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 FirestarterHead.dat
+0 STEP
+1 0 0 100 -30 1 0 0 0 1 0 0 0 1 FirestarterHips.dat
+0 STEP
+1 0 -83.5 119.135 69.9828 0 0 -1 -0.965926 -0.258819 0 -0.258819 0.965926 0 FirestarterURLeg.dat
+1 0 63 139.001 55.1595 0 0 -1 -0.965926 0.258819 0 0.258819 0.965926 0 FirestarterULLeg.dat
+0 STEP
+1 0 -73 301.088 110.591 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 FirestarterLRLeg.dat
+1 0 72 322 2 1 0 0 0 1 0 0 0 1 FirestarterLLLeg.dat
+0 STEP
+1 0 -73 372.014 115.744 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 FirestarterFoot.dat
+1 0 72 386 -29 1 0 0 0 1 0 0 0 1 FirestarterFoot.dat
+0 STEP
+1 0 100 -6 15 1 0 0 0 1 0 0 0 1 FirestarterUpperArm.dat
+1 0 -101 -6 15 -1 0 0 0 1 0 0 0 -1 FirestarterUpperArm.dat
+0 STEP
+1 0 100 18 15 1 0 0 0 1 0 0 0 1 FirestarterLFlamer.dat
+1 0 -100 18 15 1 0 0 0 1 0 0 0 1 FirestarterRFlamer.dat
+0 STEP
+1 0 0 -12 10 1 0 0 0 1 0 0 0 1 ComGuardDriver.dat
+0
+
+
+--- Preview: FirestarterFoot.dat ---
+0 Firestarter Foot
+0 created by Burkhard Schloemer
+0 from a FASA design
+0 Author: MLCad
+1 8 0 0 0 0 0 -1 0 1 0 1 0 0 3795.DAT
+1 8 0 0 70 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 4 0 -24 -10 1 0 0 0 1 0 0 0 1 3298.DAT
+1 4 0 -24 50 -1 0 0 0 1 0 0 0 -1 3039.DAT
+1 4 0 -24 20 1 0 0 0 1 0 0 0 1 3003.DAT
+0 STEP
+1 8 0 -32 30 0 0 1 0 1 0 -1 0 0 3021.DAT
+1 8 0 -48 -10 1 0 0 0 1 0 0 0 1 3048.DAT
+0
+

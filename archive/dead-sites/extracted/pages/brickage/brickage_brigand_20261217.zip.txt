@@ -1,0 +1,103 @@
+SOURCE: http://brickage.com/LEGO_Brigand.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_brigand_20261217.zip
+TITLE: LEGO model: Brigand
+
+ZIP archive with 18 entries:
+  BrigandLLArm.dat (904 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  41855.dat (649 bytes)
+  BrigandLowerLeg.dat (1005 bytes)
+  m3004p01.dat (1180 bytes)
+  Brigand.dat (1094 bytes)
+  BrigandFoot.dat (618 bytes)
+  BrigandHips.dat (703 bytes)
+  Readme!.txt (293 bytes)
+  BrigandLRArm.dat (926 bytes)
+  BrigandTorso.dat (4086 bytes)
+  BrigandULArm.dat (423 bytes)
+  BrigandULLeg.dat (581 bytes)
+  BrigandURArm.dat (423 bytes)
+  BrigandURLeg.dat (607 bytes)
+  41855s01.dat (7228 bytes)
+  41748s01.dat (17266 bytes)
+
+--- Preview: BrigandLLArm.dat ---
+0 Brigand lower left arm
+0 Name: BrigandLLArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 0 10 112 10 0 0 1 0 1 0 -1 0 0 970.DAT
+1 8 10 124 10 0 -0.866025 0.5 0 0.5 0.866025 -1 0 0 972.DAT
+1 8 10 124 10 0 -0.965926 0.258819 0 0.258819 0.965926 -1 0 0 971.DAT
+0 STEP
+1 0 -10 88 0 1 0 0 0 1 0 0 0 1 3062B.DAT
+1 0 10 88 10 0 0 -1 0 1 0 1 0 0 30136.DAT
+0 STEP
+1 8 -10 112 0 1 0 0 0 1 0 0 0 1 4073.DAT
+1 0 0 80 0 1 0 0 0 1 0 0 0 1 3023.DAT
+1 0 10 80 20 0 0 -1 0 1 0 1 0 0 6019.DAT
+0 STEP
+1 14 10 56 0 0 0 -1 0 1 0 1 0 0 2420.DAT
+1 0 10 64 0 0 0 -1 0 1 0 1 0 0 2420.DAT
+1 14 10 72 0 0 0 -1 0 1 0 1 0 0 2420.DAT
+1 383 30 82 8 1 0 0 0 0 -1 0 1 0 4349.DAT
+0 STEP
+1 0 0 32 0 1 0 0 0 1 0 0 0 1 3937.DAT
+1 0 10 48 20 0 0 1 0 1 0 -1 0 0 2555.DAT
+1 383 30 56 8 1 0 0 0 1 0 0 0 1 298.DAT
+1 383 30 104 8 0 1 0 -1 0 0 0 0 1 4274.DAT
+0
+
+
+--- Preview: 41747.dat ---
+0 Wedge  2 x  6 Double Right
+0 Name: 41747.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 -10 0 -20 -30 20 -20 -30 20 20 -10 0 20
+3 16 -10 0 -20 -30 20 -20 -25 20 -40
+3 16 -10 2 -40 -25 20 -40 -20 20 -60
+3 16 -10 6 -60 -20 20 -60 -15 20 -80
+3 16 -10 12 -80 -15 20 -80 -10 20 -100
+3 16 -10 0 -20 -10 2 -40 -25 20 -40
+3 16 -10 2 -40 -10 6 -60 -20 20 -60
+3 16 -10 6 -60 -10 12 -80 -15 20 -80
+4 16 10 0 -20 10 2 -40 -10 2 -40 -10 0 -20
+4 16 10 2 -40 10 6 -60 -10 6 -60 -10 2 -40
+4 16 10 6 -60 10 12 -80 -10 12 -80 -10 6 -60
+4 16 10 12 -80 10 20 -100 -10 20 -100 -10 12 -80
+0 end of file
+0
+
+
+--- Preview: 41748.dat ---
+0 Wedge  2 x  6 Double Left
+0 Name: 41748.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 10 0 -20 30 20 -20 30 20 20 10 0 20
+3 16 10 0 -20 30 20 -20 25 20 -40
+3 16 10 2 -40 25 20 -40 20 20 -60
+3 16 10 6 -60 20 20 -60 15 20 -80
+3 16 10 12 -80 15 20 -80 10 20 -100
+3 16 10 0 -20 10 2 -40 25 20 -40
+3 16 10 2 -40 10 6 -60 20 20 -60
+3 16 10 6 -60 10 12 -80 15 20 -80
+4 16 -10 0 -20 -10 2 -40 10 2 -40 10 0 -20
+4 16 -10 2 -40 -10 6 -60 10 6 -60 10 2 -40
+4 16 -10 6 -60 -10 12 -80 10 12 -80 10 6 -60
+4 16 -10 12 -80 -10 20 -100 10 20 -100 10 12 -80
+0 end of file
+0
+

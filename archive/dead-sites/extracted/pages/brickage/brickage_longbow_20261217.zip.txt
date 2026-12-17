@@ -1,0 +1,174 @@
+SOURCE: http://brickage.com/LEGO_Longbow.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_longbow_20261217.zip
+TITLE: LEGO model: Longbow
+
+ZIP archive with 19 entries:
+  LongbowLowerLeg.dat (1780 bytes)
+  30562.dat (1945 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  41764.dat (658 bytes)
+  41765.dat (5811 bytes)
+  Longbow.dat (736 bytes)
+  LongbowFoot.dat (969 bytes)
+  LongbowHips.dat (2132 bytes)
+  LongbowLLauncher.dat (3159 bytes)
+  30565.dat (7355 bytes)
+  LongbowRLauncher.dat (2993 bytes)
+  LongbowTorso.dat (9745 bytes)
+  LongbowULLeg.dat (1942 bytes)
+  LongbowURLeg.dat (1971 bytes)
+  Mechwarrior.dat (905 bytes)
+  Readme!.txt (567 bytes)
+  41748s01.dat (17266 bytes)
+  41765s01.dat (9805 bytes)
+
+--- Preview: LongbowLowerLeg.dat ---
+0 Longbow lower leg
+0 Name: LongbowLowerLeg.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 8 10 80 10 1 0 0 0 1 0 0 0 1 4855.DAT
+1 8 -10 80 80 -1 0 0 0 1 0 0 0 -1 41765.dat
+1 8 30 80 80 -1 0 0 0 1 0 0 0 -1 41764.dat
+0 STEP
+1 8 10 72 100 -1 0 0 0 1 0 0 0 -1 4859.DAT
+1 8 -20 72 30 0 0 -1 0 1 0 1 0 0 3623.DAT
+1 8 10 72 -40 1 0 0 0 1 0 0 0 1 4859.DAT
+1 8 40 72 30 0 0 -1 0 1 0 1 0 0 3623.DAT
+1 8 10 72 20 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 8 10 64 100 -1 0 0 0 1 0 0 0 -1 4859.DAT
+1 8 10 64 40 1 0 0 0 1 0 0 0 1 3020.DAT
+1 8 10 64 10 1 0 0 0 1 0 0 0 1 3710.DAT
+1 8 10 64 -40 1 0 0 0 1 0 0 0 1 4859.DAT
+0 STEP
+1 8 0 40 -40 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 8 20 40 -40 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 8 0 40 100 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 8 20 40 100 0 0 -1 0 1 0 1 0 0 30364.DAT
+0 STEP
+1 8 10 40 30 -1 0 0 0 1 0 0 0 -1 2399.DAT
+0 STEP
+1 8 20 40 0 0 0 -1 0 1 0 1 0 0 32000.DAT
+1 8 0 40 0 0 0 -1 0 1 0 1 0 0 32000.DAT
+0 STEP
+1 1 30 50 10 1 0 0 0 1 0 0 0 1 4274.DAT
+1 1 30 50 -10 1 0 0 0 1 0 0 0 1 4274.DAT
+1 1 -10 50 -10 -1 0 0 0 1 0 0 0 -1 4274.DAT
+1 1 -10 50 10 -1 0 0 0 1 0 0 0 -1 4274.DAT
+0 STEP
+1 17 54 50 10 0 -1 0 1 0 0 0 0 1 4286.DAT
+1 17 -34 50 10 0 1 0 -1 0 0 0 0 1 4286.DAT
+0 STEP
+1 8 10 32 -40 1 0 0 0 1 0 0 0 1 4859.DAT
+1 8 -10 32 30 0 0 -1 0 1 0 1 0 0 3021.DAT
+1 8 10 32 100 -1 0 0 0 1 0 0 0 -1 4859.DAT
+1 8 30 32 30 0 0 -1 0 1 0 1 0 0 3021.DAT
+0 STEP
+1 8 20 8 40 -1 0 0 0 1 0 0 0 -1 41747.dat
+1 8 0 8 40 -1 0 0 0 1 0 0 0 -1 41748.dat
+0 STEP
+1 8 10 24 10 1 0 0 0 1 0 0 0 1 3710.DAT
+1 8 10 24 -40 1 0 0 0 1 0 0 0 1 4859.DAT
+0 STEP
+1 8 10 0 40 1 0 0 0 1 0 0 0 1 3068B.DAT
+0 STEP
+1 8 10 0 10 1 0 0 0 1 0 0 0 1 6069.DAT
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0 STEP
+0
+
+
+--- Preview: 30562.dat ---
+0 Panel  4 x  4 x  6 Quarter Round
+0 Name: 30562.DAT
+0 Author: Steve Bliss
+0 Unofficial Element
+0 CATEGORY Panel
+0 KEYWORDS quarter cylinder, wall, corner round
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 BFC CERTIFY CW
+0 Outline - top curves
+1 16 0 0 0 0 0 80 0 1 0 -80 0 0 48\1-4edge.dat
+1 16 0 0 0 0 0 60 0 1 0 -60 0 0 48\1-4edge.dat
+1 16 0 4 0 0 0 60 0 1 0 -60 0 0 48\1-4edge.dat
+1 16 0 4 0 0 0 76 0 1 0 -76 0 0 48\1-4edge.dat
+0 - Z=0 side
+2 24 60 0 0 80 0 0
+2 24 80 0 0 80 144 0
+2 24 80 144 0 60 144 0
+2 24 60 144 0 60 136 0
+2 24 60 136 0 76 136 0
+2 24 76 136 0 76 4 0
+2 24 76 4 0 60 4 0
+2 24 60 4 0 60 0 0
+0 - X=0 side
+2 24 0 0 -60 0 0 -80
+2 24 0 0 -80 0 144 -80
+2 24 0 144 -80 0 144 -60
+2 24 0 144 -60 0 136 -60
+2 24 0 136 -60 0 136 -76
+2 24 0 136 -76 0 4 -76
+2 24 0 4 -76 0 4 -60
+2 24 0 4 -60 0 0 -60
+0 - bottom curves
+1 16 0 144 0 0 0 80 0 1 0 -80 0 0 48\1-4edge.dat
+1 16 0 144 0 0 0 60 0 1 0 -60 0 0 48\1-4edge.dat
+1 16 0 136 0 0 0 60 0 1 0 -60 0 0 48\1-4edge.dat
+1 16 0 136 0 0 0 76 0 1 0 -76 0 0 48\1-4edge.dat
+0 cylinder walls
+1 16 0 0 0 0 0 80 0 144 0 -80 0 0 48\1-4cyli.dat
+0 BFC CERTIFY INVERTNEXT
+1 16 0 0 0 0 0 60 0 4 0 -60 0 0 48\1-4cyli.dat
+0 BFC CERTIFY INVERTNEXT
+1 16 0 4 0 0 0 76 0 132 0 -76 0 0 48\1-4cyli.dat
+0 BFC CERTIFY INVERTNEXT
+1 16 0 136 0 0 0 60 0 8 0 -60 0 0 48\1-4cyli.dat
+0 horizontal surfaces
+1 16 0 0 0 0 0 20 0 1 0 -20 0 0 48\1-4ring3.dat
+1 16 0 4 0 0 0 20 0 -1 0 -20 0 0 48\1-4ring3.dat
+1 16 0 136 0 0 0 20 0 1 0 -20 0 0 48\1-4ring3.dat
+0 straight vertical surfaces
+4 16 0 136 -76 0 144 -80 0 144 -60 0 136 -60
+4 16 0 4 -76 0 0 -80 0 144 -80 0 136 -76
+4 16 0 4 -60 0 0 -60 0 0 -80 0 4 -76
+4 16 60 144 0 80 144 0 76 136 0 60 136 0
+4 16 80 144 0 80 0 0 76 4 0 76 136 0
+4 16 80 0 0 60 0 0 60 4 0 76 4 0
+1 16 70 0 -10 1 0 0 0 1 0 0 0 1 stud2.dat
+1 16 50 0 -50 1 0 0 0 1 0 0 0 1 stud2.dat
+1 16 10 0 -70 1 0 0 0 1 0 0 0 1 stud2.dat
+0
+
+
+--- Preview: 41747.dat ---
+0 Wedge  2 x  6 Double Right
+0 Name: 41747.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 -10 0 -20 -30 20 -20 -30 20 20 -10 0 20
+3 16 -10 0 -20 -30 20 -20 -25 20 -40
+3 16 -10 2 -40 -25 20 -40 -20 20 -60
+3 16 -10 6 -60 -20 20 -60 -15 20 -80
+3 16 -10 12 -80 -15 20 -80 -10 20 -100
+3 16 -10 0 -20 -10 2 -40 -25 20 -40
+3 16 -10 2 -40 -10 6 -60 -20 20 -60
+3 16 -10 6 -60 -10 12 -80 -15 20 -80
+4 16 10 0 -20 10 2 -40 -10 2 -40 -10 0 -20
+4 16 10 2 -40 10 6 -60 -10 6 -60 -10 2 -40
+4 16 10 6 -60 10 12 -80 -10 12 -80 -10 6 -60
+4 16 10 12 -80 10 20 -100 -10 20 -100 -10 12 -80
+0 end of file
+0
+

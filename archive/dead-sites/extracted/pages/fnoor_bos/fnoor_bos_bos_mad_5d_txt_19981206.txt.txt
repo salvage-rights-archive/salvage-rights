@@ -1,0 +1,92 @@
+SOURCE: http://members.aol.com/fnoor/BOS/mad-5d.txt
+WAYBACK CAPTURE: 19981206195958
+FILE: pages/fnoor_bos/fnoor_bos_bos_mad_5d_txt_19981206.txt
+TITLE: Custom BattleTech design stat file: MAD_5D_TXT
+
+MAD-5D Marauder
+
+Mass:  75 Tons
+Chassis:  GM Marauder
+Power Plant:  General Motors 300 Extralight
+Cruising Speed:  43.2 kph
+Maximum Speed:  64.8 kph
+Jump Jets:  Swingline X-1000
+   Jump Capacity:  120 meters
+Armor:  Valiant Lamellor
+Armament:
+  2 Defiance 1001 Particle Projection Cannon
+  2 Sutel Precision Line Medium Pulse Lasers
+  1 Sutel Precision Line Large Pulse Laser
+  1 Federated SuperStreak Dual-SRM Launcher
+Manufacturer:  General Motors, Independence Weaponry
+  Primary Factory:  Kathil (GM), Quentin (Independence)
+Communications System:  Dalban Micronics
+Targeting and Tracking System:  Dalban HiRez
+
+OVERVIEW
+  With the decoding of Star League secrets, one of the first steps taken by
+House Davion was to begin making plans to improve upon the already fearsome
+Marauder.  This eagerness backfired when the Draconis Combine captured the
+Maruader factory on Quentin during the War of 3039.  The identical design is
+beginning to emerge from Kurita's Independence Weaponry factory on Quentin as
+from Davion's General Motors plant on Kathil, prompting the Federated
+Commonwealth to change the configuration somewhat on the Marauders produced
+by Bowie Industries in Steiner space.
+  The shared MAD-5D design, the first to reach the field, employs double heat
+sinks to handle the increased heat generation of a host of new weapons.  The
+extra-light engine saves enough weight for an additional two and one-half
+tons of armor, beefing up mostly the legs and right and left torso.  This
+model also has jump jets, further endearing the design to its pilots.  The
+entirely new weapons aray consists of two extended-range PPCs, two medium
+pulse lasers, a single large pulse laser, and a streak SRM-2 launcher.
+  Bowie Industries' MAD-5S version, at least six months away from production
+because of the switch in plans and redesign work, appears to be an attempt to
+fool House Kurita.  Plans show neither the beefed up armor, nor the jump
+jets, keeping some of the look of the original maruader.  The rude surprise
+for any opposing mechwarrior is the Poland Main Model A Gauss Cannon
+replacing the large pulse laser and streak missiles on the MAD-5D.
+  Also about six months from production is the MAD-5M model of the Free
+Worlds League, expected in quantity from the Ronin Inc. plant on Wallis and
+the Free Worlds Defense Industries facility on Gibson.  It wil combine
+jumping ability, double heat singks, and original armor.  With Cellular
+Ammunition Storage Equipment to protect the shells, it will mount the
+untried Oriente Model O LB 10-X Autocannon.  Its other weapons consist of
+two Tronel PPL-20 Large Pulse Lasers and two Magna 400P Medium Pulse Lasers.
+    Lacking Star League technology, the Taurian Concordat continues to
+produce the MAD-3R at a prodigious rate.  Still producing this model are
+Taurus Territorial Industries on Taurus, Vandenberg Mechanized Industries
+on New Vandenberg, and Pinard Protectorates Limited on Pinard.
+
+
+
+Equipment                                      Mass
+Internal Structure:				7.5
+Engine			300 XL			9.5
+   Walking MP:		4
+   Running MP:		6
+   Jumping MP:		4
+Heat Sinks:		16[32]			6
+Gyro:						3
+Cockpit:					3
+Armor Factor:		224			14
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		23		35
+Center Torso (rear)			10
+R/L Torso		16		24
+R/L Torso (rear)			8
+R/L Arm			12		23
+R/L Leg			16		30
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+ER PPC			RA		3		7
+ER PPC			LA		3		7
+Medium Pulse Laser	RA		1		2
+Medium Pulse Laser	LA		1		2
+Large Pulse Laser	RT		2		7
+SRM 2 Streak		LT		1		1.5
+Ammo (SRM Streak) 50	LT		1		1
+CASE			LT		1		.5
+Jump Jets		RL		2		2
+Jump Jets		LL		2		2

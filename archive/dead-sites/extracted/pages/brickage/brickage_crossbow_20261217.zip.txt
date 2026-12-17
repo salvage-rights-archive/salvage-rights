@@ -1,0 +1,137 @@
+SOURCE: http://brickage.com/LEGO_Crossbow.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_crossbow_20261217.zip
+TITLE: LEGO model: Crossbow
+
+ZIP archive with 19 entries:
+  CrossbowRGun.dat (2051 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  41764.dat (658 bytes)
+  41765.dat (5811 bytes)
+  Crossbow.dat (852 bytes)
+  CrossbowFoot.dat (951 bytes)
+  CrossbowHips.dat (1652 bytes)
+  CrossbowLGun.dat (2038 bytes)
+  CrossbowLowerLeg.dat (1606 bytes)
+  Readme!.txt (300 bytes)
+  CrossbowTorso.dat (6751 bytes)
+  CrossbowULLeg.dat (2585 bytes)
+  CrossbowURLeg.dat (2608 bytes)
+  slope8.dat (33935 bytes)
+  x464.dat (456 bytes)
+  x464s01.dat (5174 bytes)
+  41748s01.dat (17266 bytes)
+  41765s01.dat (9805 bytes)
+
+--- Preview: CrossbowRGun.dat ---
+0 Crossbow right gun
+0 Name: CrossbowRGun.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 1
+0 ROTSTEP 0 -90 0 REL
+1 8 -20 16 30 -1 0 0 0 1 0 0 0 -1 41764.dat
+1 8 -60 16 30 -1 0 0 0 1 0 0 0 -1 41765.dat
+0 STEP
+1 8 -30 8 70 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 -30 0 70 1 0 0 0 1 0 0 0 1 3021.DAT
+1 7 -40 -8 20 0 0 1 0 1 0 -1 0 0 3002.DAT
+0 STEP
+1 8 -70 -8 -10 0 0 1 0 1 0 -1 0 0 3004P05.DAT
+1 8 -10 -8 -10 0 0 -1 0 1 0 1 0 0 3004P05.DAT
+1 0 -10 -8 30 0 0 -1 0 1 0 1 0 0 2877.DAT
+1 0 -70 -8 30 0 0 1 0 1 0 -1 0 0 2877.DAT
+1 15 -40 -8 -20 1 0 0 0 1 0 0 0 1 32064.DAT
+0 STEP
+1 8 -50 -24 70 0 0 1 0 1 0 -1 0 0 3937.DAT
+1 8 -20 -24 70 -1 0 0 0 1 0 0 0 -1 3003.DAT
+1 0 -59 -19 70 0 0.866025 -0.5 0 0.5 0.866025 1 0 0 6134.DAT
+0 STEP
+1 8 0 -4 70 0 1 0 0 0 1 1 0 0 3956.DAT
+1 1 -40 -24 10 0 0 1 0 1 0 -1 0 0 3020.DAT
+1 7 -40 -16 10 0 0 1 0 1 0 -1 0 0 3020.DAT
+0 STEP
+1 8 -30 -40 10 0 0 -1 0 1 0 1 0 0 6081.DAT
+1 8 -50 -40 10 0 0 1 0 1 0 -1 0 0 6081.DAT
+1 4 -40 2 -30 0 0 -1 0 1 0 1 0 0 32062.DAT
+0 STEP
+1 8 -40 -40 60 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 -40 -40 90 1 0 0 0 1 0 0 0 1 3068.DAT
+1 8 -10 -40 70 0 0 -1 0 1 0 1 0 0 3069.DAT
+1 8 -40 -40 30 1 0 0 0 1 0 0 0 1 3068.DAT
+1 8 -40 -40 -10 1 0 0 0 1 0 0 0 1 3068BP07.DAT
+1 8 -71 -14 70 0 0.866025 0.5 0 0.5 -0.866025 -1 0 0 4150PS1.DAT
+0 STEP
+1 8 -40 -48 70 1 0 0 0 1 0 0 0 1 30033.DAT
+1 8 -40 2 -54 1 0 0 0 0 -1 0 1 0 6222.DAT
+0 STEP
+1 1 -40 2 -70 1 0 0 0 0 -1 0 1 0 3960.DAT
+1 8 -39 -56 70 1 0 0 0 1 0 0 0 1 4150.DAT
+1 1 -40 2 -78 1 0 0 0 0 -1 0 1 0 4073.DAT
+1 4 -40 2 -86 1 0 0 0 0 -1 0 1 0 4073.DAT
+0 STEP
+1 8 -40 2 -89 1 0 0 0 -1 0 0 0 -1 2695.DAT
+0 STEP
+0 ROTSTEP 0 90 0 REL
+1 0 8 -20 70 0 1 0 -1 0 0 0 0 1 slope8.dat
+1 7 -30 -32 100 0 -1 0 -1 0 0 0 0 -1 4274.DAT
+1 7 -50 -32 100 0 -1 0 -1 0 0 0 0 -1 4274.DAT
+0 STEP
+1 0 48 -40 70 0 1 0 0 0 1 1 0 0 3176.DAT
+1 8 -40 -6 100 1 0 0 0 -1 0 0 0 -1 30136.DAT
+0 STEP
+1 1 48 -70 70 0 -1 0 -1 0 0 0 0 -1 4073.DAT
+1 8 -40 18 100 1 0 0 0 -1 0 0 0 -1 3048.DAT
+0
+
+
+--- Preview: 41747.dat ---
+0 Wedge  2 x  6 Double Right
+0 Name: 41747.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 -10 0 -20 -30 20 -20 -30 20 20 -10 0 20
+3 16 -10 0 -20 -30 20 -20 -25 20 -40
+3 16 -10 2 -40 -25 20 -40 -20 20 -60
+3 16 -10 6 -60 -20 20 -60 -15 20 -80
+3 16 -10 12 -80 -15 20 -80 -10 20 -100
+3 16 -10 0 -20 -10 2 -40 -25 20 -40
+3 16 -10 2 -40 -10 6 -60 -20 20 -60
+3 16 -10 6 -60 -10 12 -80 -15 20 -80
+4 16 10 0 -20 10 2 -40 -10 2 -40 -10 0 -20
+4 16 10 2 -40 10 6 -60 -10 6 -60 -10 2 -40
+4 16 10 6 -60 10 12 -80 -10 12 -80 -10 6 -60
+4 16 10 12 -80 10 20 -100 -10 20 -100 -10 12 -80
+0 end of file
+0
+
+
+--- Preview: 41748.dat ---
+0 Wedge  2 x  6 Double Left
+0 Name: 41748.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 10 0 -20 30 20 -20 30 20 20 10 0 20
+3 16 10 0 -20 30 20 -20 25 20 -40
+3 16 10 2 -40 25 20 -40 20 20 -60
+3 16 10 6 -60 20 20 -60 15 20 -80
+3 16 10 12 -80 15 20 -80 10 20 -100
+3 16 10 0 -20 10 2 -40 25 20 -40
+3 16 10 2 -40 10 6 -60 20 20 -60
+3 16 10 6 -60 10 12 -80 15 20 -80
+4 16 -10 0 -20 -10 2 -40 10 2 -40 10 0 -20
+4 16 -10 2 -40 -10 6 -60 10 6 -60 10 2 -40
+4 16 -10 6 -60 -10 12 -80 10 12 -80 10 6 -60
+4 16 -10 12 -80 -10 20 -100 10 20 -100 10 12 -80
+0 end of file
+0
+

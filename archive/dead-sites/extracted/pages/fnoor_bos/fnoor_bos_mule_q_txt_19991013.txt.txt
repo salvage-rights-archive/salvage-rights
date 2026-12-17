@@ -1,0 +1,104 @@
+SOURCE: http://members.aol.com/fnoor/mule-q.txt
+WAYBACK CAPTURE: 19991013014304
+FILE: pages/fnoor_bos/fnoor_bos_mule_q_txt_19991013.txt
+TITLE: Fan BattleTech file: mule_q_txt
+
+    Battlespace Dropship Construction System 
+    Class-------->>>      Mule-Q(IS) 
+    Mass                  Mass-->    11200 Clan?(o=y)-->          1 
+    Item                  Num.    Mass     Cost          Integ      Notes 
+    Landing Gear                1        0        112000          0 <--HS Aerodyne-Mil            0 
+    Docking Collar              1        0         10000          0 <--HS Aerodyne-Civ            0 
+    Altitude Thruster           1       31         25000         46 <--HS Spheroid                1 
+    Tug Docking Reinforce       1       29 
+    Thrust Points-safe          5     3640        280000          8 <--Max Thrust 
+    Fuel(tons)                350      350         70000            Min 20*burnday 
+    Fuel Pumps                           7             0          0 <--Max Armor(t) Aero          0 
+    Structure Int-Spheroid     13      291       1300000       46.8 <--Max Armor(t) Sphe          1 
+    Structure Int-Aerodyne               0             0          8 <-Min Int(Max=30xThr) 
+    Bridge                      1       28        312000         80   <-Heat Sink Divisor 
+    Heat Sinks                  0        0             0          0 <-Free: HS on/off->           0 
+    Heat Sinks(DOUBLE)         81       35        210000         46 <-Free:DblHS on/off->         1 
+    Armor Amount(tons)         45       45        720000 
+    Armor factor(Basic)       1.6        0             0         72 <Total Armor points) 
+ 
+                                         0             0        133 <---Total Heat 
+                                                                  6 <Free Armor-Each Arc->        1 
+    ProtoMech Bay (per 5)                0             0 
+    AutoFactory (max tng)                0             0            Armor Location(BS)    Amount    Free   Total 
+                                                                    Fore                         21      1       22 
+    Radar(1)                    1        0         80000            Right                        18      1       19 
+    Mech Bay(# of)                       0             0            Left                         18      1       19 
+    Fighter Bay(# of)           6      900        120000            Aft                          15      1       16 
+    HPG generator                        0             0            Remaining                     0 
+    SC Bay(# of)                6     1200        120000 
+    Mech/Fig/SC Bay Door)       8        0          8000 
+    Hvy Vehicle Bay(# of)                0             0 
+    Lgt Vehicle Bay(# of)                0             0            To Use                Amount    Free   Total    Percent? 
+    Cargo Bay                3582     3582             0            Nose                        216     13      229       30 
+    Officer/Pass Qrtrs.         8       80             0            Right Side/Wing             130     13      143       18 
+    Crew/Pass Qrtrs.           32      224             0            Left Side/Wing(copy)        130     13      143       18 
+    Infantry(foot)/28          75      375             0            Fuselage                    144     13      157       20 
+    Infantry(JUMP)/21                    0             0            Engine                      101     13      114       14 
+    Infantry(motor)/28                   0             0            Total                       721     65      786      100 
+    Elemental(PER 5)                     0             0 
+    Escape pod/mech             5       35         25000 
+    Lifeboat/mech               5       35         25000 
+    Tug Dock/Tow adapter        1      100        100000 
+ 
+ 
+    Computer(1)                 1        0        200000 
+    Engine Cont. Equip.(1)      1        0          1000 
+    Engine Pwr Plnt(Ship)       1        0       3640000 
+    Fire Control(1)             1        0        100000 
+ 
+    RepairBay(Press Max?)                0             0 
+    RepairBay(Unpr max?)                 0             0 
+    Gunry Cont(# of Arcs)       9        0         90000 
+ 
+ 
+    Life Support                         0      10700000 
+    TOTAL                            10987      18248000 774.384320 <---True Cost(MCr) 
+    GRAND TOTAL                      11200      22013000 
+    MCR                                           22.013 
+    Weight diff                          0 
+    Labor cost factor--->       7                154.091 
+  
+    Normal Weapons(IS)    Num     Mass     Cost          Heat       AMMO Tons(INC. CASE)  AMMO COST SHOTS  CASE COST     MPV 
+    LARGE LASER                10       50       1000000         80                               0      0        0      760 
+    MEDIUM LASER                7        7        280000         21                               0      0        0      217 
+    AC10                        8       96       1600000         24                    24    144000    240   400000      752 
+    SRM6                        2        6        160000          8                     3     81000     45   100000      102 
+    TOTAL                      27      159       3040000        133                    54    225000          500000     1831 
+                                                                    Optional 
+    Master MPV Table      Mult    MPV                               Crew Requirements(min)      Min    Avg      Max 
+    Engine----------                                                Marines                       2      3        4 
+    Engine(thrust)              5    18200                          Pilots(flight Crew)          12     12       12 
+                                                                    Repair Technicians            6     12       18 
+                                                                    Secondary Engineers           6     15       35 
+    Life Support          ----      107000                          Cap Gun Crews/Enginers        0      0        0 
+    Total                           125200                          Ship Crew                    11     15       22 
+                                                                    Secondary Wpn Crews           1      1        1 
+    Structure--------                                               Engineers                     2      3        5 
+    Armor + Structure         100    33700                          Total                        40     61       97 
+    Bridge                ----         280                          SP Produced(50 hrs)       68194 104204   167221 
+ 
+                                                                    Optional Crew Sp      #         Avg Sp total 
+                                                                    engineers                         2925        0 
+    Tug Adapter           ----         500                          Sec. Eng. & Repair                1238        0 
+    Cargo Bay             ----       35.82                          Pilots                             563        0 
+    Cargo-Veh/Mek/Fig/SC  ----        2100                          Total                         0               0 
+    Repair Bays                          0 
+    Total                         36615.82 
+ 
+    Weapons--------- 
+    Capital               ----           0 
+    IS weapon             ----        1831 
+    Clan Weapon           ----           0 
+    Heat Sinks            ----         810 
+    Bays(IS)              ----           0 
+    Bays(Clan)            ----           0 
+    Total                             2641 
+ 
+    GRAND TOTAL                   164456.8 
+

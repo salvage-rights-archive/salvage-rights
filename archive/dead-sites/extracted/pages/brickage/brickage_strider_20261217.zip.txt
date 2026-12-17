@@ -1,0 +1,100 @@
+SOURCE: http://brickage.com/LEGO_Strider.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_strider_20261217.zip
+TITLE: LEGO model: Strider
+
+ZIP archive with 13 entries:
+  StriderULLegPt1.dat (896 bytes)
+  Strider.dat (1042 bytes)
+  StriderFoot.dat (632 bytes)
+  StriderGun.dat (927 bytes)
+  StriderLLauncher.dat (1197 bytes)
+  StriderLLLeg.dat (1232 bytes)
+  StriderLRLeg.dat (1250 bytes)
+  StriderRLauncher.dat (1224 bytes)
+  StriderTorso.dat (5948 bytes)
+  ComGuardDriver.dat (694 bytes)
+  StriderULLegPt2.dat (1065 bytes)
+  StriderURLegPt1.dat (925 bytes)
+  StriderURLegPt2.dat (1092 bytes)
+
+--- Preview: StriderULLegPt1.dat ---
+0 Strider upper left leg part 1
+0 Name: StriderULLegPt1.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 8 -30 32 10 1 0 0 0 1 0 0 0 1 2654.DAT
+1 8 -30 32 50 1 0 0 0 1 0 0 0 1 2654.DAT
+1 8 -30 24 0 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 -30 24 60 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 8 -30 24 30 0 0 -1 0 1 0 1 0 0 3956.DAT
+0 STEP
+1 8 -20 0 50 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 8 -40 0 50 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 8 -20 0 10 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 8 -40 0 10 0 0 1 0 1 0 -1 0 0 30365.DAT
+0 STEP
+1 8 -30 -24 30 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 2 6 4 40 0 -1 0 1 0 0 0 0 1 3023.DAT
+0 STEP
+1 17 -30 -32 10 1 0 0 0 1 0 0 0 1 3068.DAT
+1 17 -30 -32 50 1 0 0 0 1 0 0 0 1 3068.DAT
+0 STEP
+1 0 -2 4 -10 0 -1 0 1 0 0 0 0 1 4032.DAT
+1 17 6 4 10 0 -1 0 1 0 0 0 0 1 3068.DAT
+0 STEP
+1 17 22 4 20 0 -1 0 -1 0 0 0 0 -1 6069.DAT
+0
+
+
+--- Preview: Strider.dat ---
+0 Strider Omnimech
+0 Name: Strider.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 7 -10 -16 0 1 0 0 0 1 0 0 0 1 StriderTorso.dat
+0 STEP
+1 7 70 195 203 1 0 0 0 -0.5 -0.866025 0 0.866025 -0.5 StriderULLegPt1.dat
+1 7 -50 195 203 1 0 0 0 -0.5 -0.866025 0 0.866025 -0.5 StriderURLegPt1.dat
+0 STEP
+1 7 -50 288 212 1 0 0 0 0 -1 0 1 0 StriderURLegPt2.dat
+1 7 70 288 232 1 0 0 0 -0.258819 -0.965926 0 0.965926 -0.258819 StriderULLegPt2.dat
+0 STEP
+1 7 70 415 217 1 0 0 0 0.390731 -0.920505 0 0.920505 0.390731 StriderLLLeg.dat
+1 7 -50 391 153 1 0 0 0 0.798635 -0.601815 0 0.601815 0.798635 StriderLRLeg.dat
+0 STEP
+1 7 50 483 132 1 0 0 0 1 0 0 0 1 StriderFoot.dat
+1 7 -70 433 39 1 0 0 0 0.987688 0.156435 0 -0.156435 0.987688 StriderFoot.dat
+0 STEP
+1 7 -10 120 0 1 0 0 0 1 0 0 0 1 StriderGun.dat
+0 STEP
+1 7 150 10 -66 1 0 0 0 0.994522 0.104528 0 -0.104528 0.994522 StriderLLauncher.dat
+1 7 -50 10 -66 1 0 0 0 0.994522 0.104528 0 -0.104528 0.994522 StriderRLauncher.dat
+0
+
+
+--- Preview: StriderFoot.dat ---
+0 Strider foot
+0 Name: StriderFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -10 32 20 0 0 -1 0 1 0 1 0 0 3034.DAT
+1 0 30 32 40 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 -50 32 40 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 8 -10 8 10 1 0 0 0 1 0 0 0 1 30363.DAT
+1 8 -20 8 40 0 0 1 0 1 0 -1 0 0 3298.DAT
+1 8 0 8 40 0 0 -1 0 1 0 1 0 0 3298.DAT
+1 8 -10 8 70 -1 0 0 0 1 0 0 0 -1 3039.DAT
+0 STEP
+1 8 -20 0 60 0 0 -1 0 1 0 1 0 0 30383.DAT
+1 8 0 0 60 0 0 -1 0 1 0 1 0 0 30383.DAT
+0 STEP
+1 17 -10 -24 50 1 0 0 0 1 0 0 0 1 3048.DAT
+1 8 -10 0 20 1 0 0 0 1 0 0 0 1 3068.DAT
+0
+

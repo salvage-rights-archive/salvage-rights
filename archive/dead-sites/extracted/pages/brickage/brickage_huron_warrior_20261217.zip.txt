@@ -1,0 +1,118 @@
+SOURCE: http://brickage.com/LEGO_Huron_Warrior.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_huron_warrior_20261217.zip
+TITLE: LEGO model: Huron Warrior
+
+ZIP archive with 18 entries:
+  HuronWarriorPlate.dat (1600 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  ComGuardDriver.dat (699 bytes)
+  HuronWarrior.dat (1452 bytes)
+  HuronWarriorLowerLeg.dat (1333 bytes)
+  HuronWarriorUpperLeg.dat (1320 bytes)
+  wheel.dat (13171 bytes)
+  HuronWarriorAntenna.dat (1868 bytes)
+  HuronWarriorFoot.dat (959 bytes)
+  HuronWarriorLeftGun.dat (659 bytes)
+  HuronWarriorLRArm.dat (1410 bytes)
+  30034z.dat (6786 bytes)
+  HuronWarriorShoulder.dat (528 bytes)
+  HuronWarriorTorso.dat (5617 bytes)
+  HuronWarriorUpperArm.dat (1006 bytes)
+  Readme!.txt (265 bytes)
+  41748s01.dat (17266 bytes)
+
+--- Preview: HuronWarriorPlate.dat ---
+0 Huron Warrior chest plate
+0 Name: HuronWarriorPlate.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER -10 -16 -8.59649 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 15 -30 8 -70 1 0 0 0 1 0 0 0 1 2419.DAT
+1 4 -110 0 20 1 0 0 0 1 0 0 0 1 3934.DAT
+1 4 50 0 20 1 0 0 0 1 0 0 0 1 3933.DAT
+1 7 -30 0 -20 0 0 -1 0 1 0 1 0 0 3020.DAT
+0 STEP
+1 4 -90 -8 90 1 0 0 0 1 0 0 0 1 3069.DAT
+1 4 30 -8 90 1 0 0 0 1 0 0 0 1 3069.DAT
+1 4 -120 -8 80 0 0 1 0 1 0 -1 0 0 3069.DAT
+1 4 60 -8 80 0 0 1 0 1 0 -1 0 0 3069.DAT
+1 15 -90 -8 70 1 0 0 0 1 0 0 0 1 2412A.DAT
+1 15 30 -8 70 1 0 0 0 1 0 0 0 1 2412A.DAT
+1 4 -110 -8 50 1 0 0 0 1 0 0 0 1 3069.DAT
+1 4 50 -8 50 1 0 0 0 1 0 0 0 1 3069.DAT
+1 1 -80 -8 40 0 0 1 0 1 0 -1 0 0 3069.DAT
+1 1 20 -8 40 0 0 1 0 1 0 -1 0 0 3069.DAT
+1 8 -100 -8 20 0 0 1 0 1 0 -1 0 0 2412A.DAT
+1 8 40 -8 20 0 0 1 0 1 0 -1 0 0 2412A.DAT
+1 4 -30 -8 10 1 0 0 0 1 0 0 0 1 3666.DAT
+0 STEP
+1 4 -40 -8 -10 -1 0 0 0 1 0 0 0 -1 30357.DAT
+1 4 -20 -8 -10 0 0 1 0 1 0 -1 0 0 30357.DAT
+1 15 -40 -16 -80 1 0 0 0 1 0 0 0 1 41747.dat
+1 15 -20 -16 -80 1 0 0 0 1 0 0 0 1 41748.dat
+1 1 -80 -16 10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 1 20 -16 10 1 0 0 0 1 0 0 0 1 3070.DAT
+0 STEP
+1 1 -50 -16 0 0 0 -1 0 1 0 1 0 0 3068BP67.DAT
+1 1 -10 -16 0 -1 0 0 0 1 0 0 0 -1 3068BP67.DAT
+1 15 -80 -16 -10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 15 20 -16 -10 1 0 0 0 1 0 0 0 1 3070.DAT
+1 15 -60 -16 -30 1 0 0 0 1 0 0 0 1 3070.DAT
+1 15 0 -16 -30 1 0 0 0 1 0 0 0 1 3070.DAT
+1 15 -40 -16 -40 0 0 1 0 1 0 -1 0 0 2412B.DAT
+1 15 -20 -16 -40 0 0 1 0 1 0 -1 0 0 2412B.DAT
+1 0 20 -32 -30 1 0 0 0 1 0 0 0 1 4589.DAT
+0
+
+
+--- Preview: 41747.dat ---
+0 Wedge  2 x  6 Double Right
+0 Name: 41747.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 -10 0 -20 -30 20 -20 -30 20 20 -10 0 20
+3 16 -10 0 -20 -30 20 -20 -25 20 -40
+3 16 -10 2 -40 -25 20 -40 -20 20 -60
+3 16 -10 6 -60 -20 20 -60 -15 20 -80
+3 16 -10 12 -80 -15 20 -80 -10 20 -100
+3 16 -10 0 -20 -10 2 -40 -25 20 -40
+3 16 -10 2 -40 -10 6 -60 -20 20 -60
+3 16 -10 6 -60 -10 12 -80 -15 20 -80
+4 16 10 0 -20 10 2 -40 -10 2 -40 -10 0 -20
+4 16 10 2 -40 10 6 -60 -10 6 -60 -10 2 -40
+4 16 10 6 -60 10 12 -80 -10 12 -80 -10 6 -60
+4 16 10 12 -80 10 20 -100 -10 20 -100 -10 12 -80
+0 end of file
+0
+
+
+--- Preview: 41748.dat ---
+0 Wedge  2 x  6 Double Left
+0 Name: 41748.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 10 0 -20 30 20 -20 30 20 20 10 0 20
+3 16 10 0 -20 30 20 -20 25 20 -40
+3 16 10 2 -40 25 20 -40 20 20 -60
+3 16 10 6 -60 20 20 -60 15 20 -80
+3 16 10 12 -80 15 20 -80 10 20 -100
+3 16 10 0 -20 10 2 -40 25 20 -40
+3 16 10 2 -40 10 6 -60 20 20 -60
+3 16 10 6 -60 10 12 -80 15 20 -80
+4 16 -10 0 -20 -10 2 -40 10 2 -40 10 0 -20
+4 16 -10 2 -40 -10 6 -60 10 6 -60 10 2 -40
+4 16 -10 6 -60 -10 12 -80 10 12 -80 10 6 -60
+4 16 -10 12 -80 -10 20 -100 10 20 -100 10 12 -80
+0 end of file
+0
+

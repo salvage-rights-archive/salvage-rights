@@ -1,0 +1,120 @@
+SOURCE: http://members.aol.com/fnoor/BOS/jr7-d.txt
+WAYBACK CAPTURE: 19991116110527
+FILE: pages/fnoor_bos/fnoor_bos_bos_jr7_d_txt_19991116.txt
+TITLE: Custom BattleTech design stat file: JR7_D_TXT
+
+JR7-D Jenner
+
+Mass: 35 Tons
+Chassis: Diplan Scout-A
+Power Plant: 245 Magna
+Cruising Speed: 75.6 kph
+Maximum Speed: 118.8 kph
+Jump Jets: Smithson Lifters
+   Jump Capacity: 150 Meters
+Armor: Starshield
+Armament:
+  4 Argra 3L Medium Lasers
+  1 Thunderstroke SRM-4
+Manufacturer: Diplan Mechyards
+Communications System: Dawson III
+Targeting and Tracking System: Bk-309
+
+OVERVIEW
+  The Jenner is a relatively modern design, first constructed in 2784 by
+Diplan Mechyards of Ozawa under contract to House Kurita.  It was designed as
+a fast, hit-and-run guerrilla fighter.  With a maximum speed of 118.8
+kilometers per hour and a jump capacity of 150 meters, it was hoped that this
+mech would form the foundation for a new, highly mobile lance.
+  The original Jenners mounted two Argra 27C medium lasers and a Diplan HD
+large laser on a central turret, but this configuration could easily be
+disarmed by a direct hit to the turret.  The medium lasers' targeting system
+was also plagued with problems.  However, because the chassis and mobility
+subsystems performed well in trials, designers decided to refit the weapon
+systems instead of scrapping the whole design.  The standard ten heat sinks
+allow the mech to move swiftly and fire without overheating.
+  The Jenner was then modified to its current configuration, mounting four
+Argra 3L medium lasers, two per side, on directionally variable mountings.
+The Argra 3L replaced the older 27C because it had a better spectral purity
+and more rugged focal system.
+  The thunderstroke SRM-4 was installed after additional testing showed the
+need for increased shortrange firepower.  The resulting mech was the pride of
+Kurita forces.  Designed and built in Kurita space, it was the optimum mix
+of speed, jump capacity and firepower.
+
+CAPABILITIES
+  Among the fastest Mechs around, the Jenner packs good firepower at close
+range.  Its optimum range is 30-90 meters, and its speed and jump capacity
+make it hard to hit.  The Jenner can move in quickly, make its attack and
+retreat before it can be seriously damaged.
+  Because the Argra 3L medium lasers are the Jenner's main armarment, the
+mech can operate for long periods without running out of ammunition.  During
+long engagements or on deep raids the twenty-five reloads available to the
+Thunderstroke SRM-4 could run out, and so this missile launcher is mostly
+used for the finishing stroke or to add extra hitting power in a difficult
+moment.
+  Although the Jenner was designed as a close range fighter, it lacks arms
+for punching and other physical attacks.  The Jenner's designers felt that
+because of the mech's low tonnage, it would not be able to make effective
+physical attacks.  The Jenner has done well without arms, except in grab-and
+run raids made on enemy supply depots.  During these, it lays down covering
+fire to allow mechs with hands to gather what they can.
+
+DEPLOYMENT
+  When Diplan Mechyards was completing the first Jenners in September 2784,
+Tensions were running high.  War seemed inevitable, more a question of when
+than of if.  Minoru Kurita took a personal interest in the Jenner, calling it
+the "first of a new line," and he ordered further design and development on
+heavier mechs with the Jenner's mobility.
+  It was only fitting that Minoru Kurita's favored mech should avenge his
+assassination.  Waves of Jenners and other fast mechs entered the cities to
+carry out Jinjiro Kurita's directive to "bathe accursed Kentares in blood."
+The Jenner earned itself a place as the standard light warhorse of the
+Draconis Combine.
+  Despite the oubreak of the First Succession War, construction continued at
+Diplan until 2815, when a shortage of raw materials brought the assembly
+lines to a halt.  However, Diplan continued to produce its mech chassis.
+  In 2823, production of Jenners resumed on Ozawa, and some three thousand
+chassis were shipped to a Diplan subsidiary on Luthien for final fittings and
+assembly.  Although heavily damaged by naval bombardment, the Diplan Luthien
+Corporation retooled its remaining plants for Jenner assembly.  By 2830,
+Diplan of Ozawa and Diplan Luthin had a combined annual output of 1,350
+Jenners.
+  Througout the Second Succession War, the Jenner continued the infamous
+tradition begun during the Kentares Massacre.  Used singly or in groups, the
+Jenner is often sent behind enemy lines to create confusion and havoc.  It
+was during these terror raids that other houses first captured Jenners.
+  By 2840, the Federated Suns and the Lyran Commonwealth both had a number of
+operational Jenners.  By 2845, the Jenner was used by all of the Successor
+States, although it continues to be primarily a Kurita mech.
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			245			12
+   Walking MP:		7
+   Running MP:		11
+   Jumping MP:		5
+Heat Sinks:		10			0
+Gyro:						3
+Cockpit:					3
+Armor Factor:					4
+			Internal	Armor
+			Structure	Value
+Head			3		7
+Center Torso		11		10
+Center Torso (rear)			3
+R/L Torso		8		8
+R/L Torso (rear)			4
+R/L Arm			6		4
+R/L Leg			8		6
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+SRM-4			CT		1		2
+Ammo (SRM) 25		RT		1		1
+Medium Laser		RA		1		1
+Medium Laser		RA		1		1
+Medium Laser		LA		1		1
+Medium Laser		LA		1		1
+Jump Jet		CT		1		.5
+Jump Jets		RT		2		1
+Jump Jets		LT		2		1

@@ -1,0 +1,70 @@
+JR7-K1 Jenner
+
+Mass: 35 Tons
+Chassis: Alshain Class 48
+Power Plant: Magna 245
+Cruising Speed: 75.6 kph
+Maximum Speed:  118.9 kph
+Jump Jets: Lexington Ltd Lifters
+   Jump Capacity: 180 meters
+Armor: New Samarkand Royal Ferro-Fibrous with CASE
+Armament:
+  1 Telos-6 Short Range Missile Delivery System
+  2 Victory 23R Medium Lasers
+Manufacturer: Luthien Armor Works
+  Primary Factory: Luthien
+Communications System: Sipher Security Plus
+Targeting and Tracking System: Matabushi Sentinel
+
+OVERVIEW
+  When the JR7-K model rolled off the production lines, most mechwarriors
+embraced it whole heartedly.  Because the potentially high heat slowed down
+the only advantage the mech has, technicians decided to lower the heat output
+and raise the armor and jumping abilities.  Replacing the SRM-4 pack with a
+SRM-6 proved to be a good idea, as it gave the mech more punch.  In order
+to achieve this change, a medium laser from each arm had to be removed, but
+the weight went to armor upgrades which is something most light mech pilots
+wish to have.
+
+
+CAPABILITIES
+  After using up the adequate amount of ammunition stored onboard, the mech
+must return to base to reload itself with ammunition.  While the medium
+lasers keep the mech honest in a fight, the halfing of the lasers tends to
+mean the mech should avoid a fight once it has run out of ammo.    The added
+armor does offset this disadvantage.
+
+
+DEPLOYMENT
+  The JR7-K1 retains the same body and build as the JR7-K, allowing it to
+perform the same functions.  With the added jumping capability and armor it
+is considered hardier than its slightly older cousin.
+
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:				3.5
+Engine			245			12
+   Walking MP:		7
+   Running MP:		11
+   Jumping MP:		6
+Heat Sinks:		10			0
+Gyro:						3
+Cockpit:					3
+Armor Factor:		81			4.5
+			Internal	Armor
+			Structure	Value
+Head			3		8
+Center Torso		11		11
+Center Torso (rear)			6
+R/L Torso		8		9
+R/L Torso (rear)			5
+R/L Arm			6		6
+R/L Leg			8		8
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+SRM-6			CT		2		3
+Ammo (SRM)		LT		1		1
+Medium Laser		LA		1		1
+Medium Laser		RA		1		1

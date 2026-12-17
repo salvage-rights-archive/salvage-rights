@@ -1,0 +1,158 @@
+SOURCE: http://brickage.com/LEGO_Executioner.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_executioner_20261217.zip
+TITLE: LEGO model: Executioner
+
+ZIP archive with 14 entries:
+  OmnimechLArm.dat (2185 bytes)
+  ExecutionerFoot.dat (841 bytes)
+  ExecutionerHips.dat (1327 bytes)
+  ExecutionerLLLeg.dat (3419 bytes)
+  ExecutionerLRLeg.dat (3420 bytes)
+  ExecutionerRGun.dat (1134 bytes)
+  ExecutionerTorso.dat (13201 bytes)
+  ExecutionerULLeg.dat (2288 bytes)
+  ExecutionerURLeg.dat (2295 bytes)
+  ClanMechwarrior.dat (737 bytes)
+  OmnimechLWeaponsRack.dat (3124 bytes)
+  OmnimechRArm.dat (2243 bytes)
+  OmnimechRHand.dat (2609 bytes)
+  Executioner.dat (897 bytes)
+
+--- Preview: OmnimechLArm.dat ---
+0 Assault Omnimech left arm
+0 Name: OmnimechLArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 8 10 64 0 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 10 40 0 0 0 -1 0 1 0 1 0 0 4871.DAT
+1 8 10 48 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 10 40 0 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 8 10 16 10 1 0 0 0 1 0 0 0 1 3700.DAT
+1 8 -20 16 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 8 -20 -8 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 8 -20 -32 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+0 STEP
+1 8 10 16 -10 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 10 8 0 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 8 10 28 -20 1 0 0 0 0 1 0 -1 0 3956.DAT
+1 8 10 -8 0 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 14 10 -32 10 1 0 0 0 1 0 0 0 1 2877.DAT
+1 14 10 -32 10 1 0 0 0 1 0 0 0 1 2877.DAT
+1 8 40 -32 -10 0 0 -1 0 1 0 1 0 0 2449.DAT
+1 8 40 -32 10 0 0 -1 0 1 0 1 0 0 2449.DAT
+0 STEP
+1 8 -20 -56 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 14 10 -56 10 1 0 0 0 1 0 0 0 1 2877.DAT
+1 8 10 -56 -10 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 10 -32 -10 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+1 8 10 -80 -10 1 0 0 0 1 0 0 0 1 3004.DAT
+1 8 -60 -104 0 0 0 -1 0 1 0 1 0 0 3700.DAT
+1 8 10 -104 10 1 0 0 0 1 0 0 0 1 3700.DAT
+1 14 10 -80 10 1 0 0 0 1 0 0 0 1 2877.DAT
+1 8 -20 -80 0 0 0 1 0 1 0 -1 0 0 3747.DAT
+0 STEP
+1 8 -30 -104 10 -1 0 0 0 1 0 0 0 -1 3004P05.DAT
+1 8 -10 -104 -10 1 0 0 0 1 0 0 0 1 3010.DAT
+1 8 40 -104 0 0 0 -1 0 1 0 1 0 0 3684.DAT
+1 8 30 -112 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 14 -30 -112 0 1 0 0 0 1 0 0 0 1 3020.DAT
+0 STEP
+1 8 30 -120 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 14 -30 -120 0 1 0 0 0 1 0 0 0 1 3020.DAT
+1 8 -60 -144 0 0 0 -1 0 1 0 1 0 0 3700.DAT
+1 8 -10 -144 10 -1 0 0 0 1 0 0 0 -1 2653.DAT
+0 STEP
+1 8 -10 -144 -10 1 0 0 0 1 0 0 0 1 3010.DAT
+1 8 40 -128 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 8 -10 -152 0 1 0 0 0 1 0 0 0 1 3068.DAT
+1 8 -50 -152 0 1 0 0 0 1 0 0 0 1 3068.DAT
+1 14 20 -152 0 0 0 1 0 1 0 -1 0 0 2412.DAT
+1 8 40 -152 0 0 0 -1 0 1 0 1 0 0 3048.DAT
+0 STEP
+0 ROTSTEP 0 90 0 REL
+1 7 10 26 20 0 0 -1 0 1 0 1 0 0 4274.DAT
+1 7 10 -94 20 0 0 -1 0 1 0 1 0 0 4274.DAT
+0 STEP
+1 14 10 -95 28 1 0 0 0 0 1 0 -1 0 4740.DAT
+1 14 10 26 36 1 0 0 0 0 1 0 -1 0 3960.DAT
+0
+
+
+--- Preview: ExecutionerFoot.dat ---
+0 Executioner foot
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 8 0 16 -40 1 0 0 0 1 0 0 0 1 32059.DAT
+1 8 0 16 20 1 0 0 0 1 0 0 0 1 3795.DAT
+1 8 40 16 100 0 0 1 0 1 0 -1 0 0 3795.DAT
+1 8 0 16 170 1 0 0 0 1 0 0 0 1 3710.DAT
+1 8 -40 16 100 0 0 1 0 1 0 -1 0 0 3795.DAT
+0 STEP
+1 8 -40 -8 10 1 0 0 0 1 0 0 0 1 10034.DAT
+1 8 0 -8 150 -1 0 0 0 1 0 0 0 -1 3037.DAT
+0 STEP
+1 8 50 -8 120 0 0 -1 0 1 0 1 0 0 3010.DAT
+1 8 -20 -8 80 0 0 -1 0 1 0 1 0 0 2456.DAT
+1 8 20 -8 80 0 0 -1 0 1 0 1 0 0 2456.DAT
+1 8 -50 -8 120 0 0 -1 0 1 0 1 0 0 3010.DAT
+0 STEP
+1 8 -40 -32 50 1 0 0 0 1 0 0 0 1 10034.DAT
+1 8 50 -32 140 0 0 -1 0 1 0 1 0 0 4865.DAT
+1 8 -50 -32 140 0 0 1 0 1 0 -1 0 0 4865.DAT
+0 STEP
+1 8 0 -32 100 0 0 -1 0 1 0 1 0 0 2356.DAT
+1 8 0 -40 10 1 0 0 0 1 0 0 0 1 2431.DAT
+0
+
+
+--- Preview: ExecutionerHips.dat ---
+0 Executioner Hips
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+1 0 -40 104 0 1 0 0 0 1 0 0 0 1 2654.DAT
+1 0 0 104 -40 1 0 0 0 1 0 0 0 1 2654.DAT
+1 0 40 104 0 1 0 0 0 1 0 0 0 1 2654.DAT
+1 0 0 104 40 1 0 0 0 1 0 0 0 1 2654.DAT
+1 0 0 80 0 1 0 0 0 1 0 0 0 1 6222.DAT
+0 STEP
+1 0 50 80 0 0 0 -1 0 1 0 1 0 0 3660.DAT
+1 0 -50 80 0 0 0 1 0 1 0 -1 0 0 3660.DAT
+1 0 0 80 50 1 0 0 0 1 0 0 0 1 2877.DAT
+0 STEP
+1 0 0 32 50 1 0 0 0 1 0 0 0 1 550.DAT
+1 2 -70 56 0 0 0 -1 0 1 0 1 0 0 32064.DAT
+1 2 70 56 0 0 0 -1 0 1 0 1 0 0 32064.DAT
+0 STEP
+1 0 0 32 0 1 0 0 0 1 0 0 0 1 30373.DAT
+1 0 50 56 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 0 -50 56 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+0 STEP
+1 0 -40 32 0 1 0 0 0 1 0 0 0 1 3001.DAT
+1 0 40 32 0 1 0 0 0 1 0 0 0 1 3001.DAT
+1 0 0 32 -60 1 0 0 0 1 0 0 0 1 30145.DAT
+0 STEP
+1 0 0 24 0 1 0 0 0 1 0 0 0 1 3034.DAT
+1 0 -30 8 -30 0 0 1 0 1 0 -1 0 0 3045.DAT
+1 0 0 8 -30 1 0 0 0 1 0 0 0 1 3298.DAT
+1 0 30 8 -30 1 0 0 0 1 0 0 0 1 3045.DAT
+1 0 30 8 30 0 0 -1 0 1 0 1 0 0 3045.DAT
+1 0 -30 8 30 -1 0 0 0 1 0 0 0 -1 3045.DAT
+0 STEP
+1 0 50 0 0 0 0 -1 0 1 0 1 0 0 3039.DAT
+1 0 0 8 30 -1 0 0 0 1 0 0 0 -1 3039.DAT
+1 0 -50 0 0 0 0 1 0 1 0 -1 0 0 3039.DAT
+0 STEP
+1 0 0 -16 0 1 0 0 0 1 0 0 0 1 3403.DAT
+1 0 0 -16 0 1 0 0 0 1 0 0 0 1 3404.DAT
+0
+

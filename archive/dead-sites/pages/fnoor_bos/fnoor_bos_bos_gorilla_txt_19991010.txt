@@ -1,0 +1,167 @@
+Gorilla
+
+Mass: 50 tons
+Chassis: Omni-50 Endo Steel
+Engine: Light Fusion 350XL
+Cruising Speed: 76kph
+Maximum Speed: 119kph
+Jump Jets: None
+Jump Capacity: N/A
+Armor: Compound FM Ferro-Fibrous
+Armament: 17.5 tons of pod space available
+Manufacturer: Kindraa Sainze Primary Production Facility
+Communication System: JNE Integrated Communications
+Targeting and Tracking System: Mark VII TTS
+
+Overview:
+
+When the Mandrill came out, many thought it to be the new totem mech of the
+Fire Mandrill Clan.  In essence, this much was true.  The production of such
+a mech by Kindraa Payne and its subsequent deployment to all of the other
+Kindraas, brought together the forces of the once united Fire Mandrill's in
+spirit if not in politics.
+
+What few realize is that the Mandrill design was not yet fully developed
+when it was released.  Sensing an impending war between the Kindraa, Kindraa
+Payne released the design prematurely to forestall any such hostilities.
+The act was received well by their peers and Kindraa Payne had the time they
+needed to fully realize the potential of the design.
+
+Originally, the Mandrill called for a heavier structure, much faster maximum
+speed, and better weapons load.  The design was to emply the finest of all
+technologies available to the Kindraa and show that the Fire Mandrills were
+not to be laughed at.
+
+Unfortunately, such technologies do not run cheap and supplies, thanks to
+intra-Clan bickering, kept the Kindraas unable to fully research and produce
+such designs.  The unifying act of releasing the Mandrill provided Kindraa
+Payne with tighter contacts and better trading position and soon, they were
+able to begin research on the mech which would be known as the Gorilla.
+
+Capabilities:
+
+The Gorilla is designed to be a fast medium raider, capable of hitting its
+targets quickly and brutally and then leaving again just as quickly once the
+objective has been achieved.  Toward that end, it was placed on a 50 ton
+chassis and equipped with a monstrous 350XL engine that allows it to achieve
+speeds just under 120kph at full throttle.
+
+Eight tons of ferro fibrous armor provide, with its incredible speed, a
+solid defensive base for the mech which sets it up perfectly for hit and run
+raiding and quick blitzes into enemy formations.
+
+In its primary configuration, it excels at harassing fire and raiding and is
+equipped with an ER PPC, a Streak-6 system, and an ERSL.  An active probe,
+ECM system, and target acquisition gear make this also a top-notch scout.
+Jump jets with a capacity of 210m make this already mobile mech that much
+more so.
+
+Alternate configuration A is designed for fire support and toward that end
+it carries a pair of LRM-20 racks.  For backup firepower, it uses a trio of
+ERMLs.  It has a mission profile similar to the Mandrill, but can move about
+the battlefield much quicker.
+
+Alternate configuration B is designed for extended operations and harassing
+fire.  Two ERLLs give this configuration unmatched range and those are
+backed up by a pair of ERMLs and an anti-infantry flamer.
+
+Alternate congfiguration C was made for quick, crippling strikes on an
+enemy, followed by an equally quick retreat.  Having studied successful
+Inner Sphere tactics in use against their fellow Clanners, this would seem
+to be an effective design but, effective or not, few warriors care to outfit
+their Gorillas like this.  Even now, few Clan warriors would agree to follow
+such a mission plan.
+
+Deployment:
+
+Thus far, the Gorilla has seen only limited deployment within Kindraa Payne.
+They are slowly letting out information leaks regarding the design in order
+to draw interest from their fellow Kindraa.  Kindraa Payne hopes to show
+their peers that if, even with just moderate relations, such a design is
+possible, then Clan Fire Mandrill, once again united, can exceed all
+previous boundaries and become a true power among the Clans.
+
+Type: Gorilla
+Technology Base: Clan OmniMech
+Tonnage: 50
+Battle Values:  Base  (631)
+                Prime (2033)
+                Alt-A (1837)
+                Alt-B (1754)
+                Alt-C (1597)
+
+Equipment                                Mass
+Internal Structure  Endo Steel            2.5
+Engine              350XL                15.0
+    Walking MPs: 7
+    Running MPs: 11
+    Jumping MPs: 0
+Heat Sinks          10(20)                0.0
+Gyro                                      4.0
+Cockpit                                   3.0
+Armor Factor:       154 FF                8.0
+
+                IS   Arm.
+        Head    3    9
+        CT      16   22/9
+        RT/LT   12   17/7
+        RA/LA   8    16
+        RL/LL   12   17
+
+Weight and Space Allocation
+Location        Fixed       Open
+Head            1 FF        0
+Center Torso    1 ES        1
+Right Torso     2 XL        8
+                1 FF
+                1 ES
+Left Torso      2 XL        8
+                1 FF
+                1 ES
+Right Arm       2 FF        8
+Left Arm        2 FF        8
+Right Leg       2 ES        0
+Left Leg        2 ES        0
+
+Primary Weapons Configuration
+Weapons            Loc   Crit Tons
+ER PPC             RA    2    6.0
+Streak SRM-6       LA    2    3.0
+2 ERSL             RT    2    1.0
+Active Probe       LT    1    1.0
+ECM Suite          LT    1    1.0
+Jump Jet           CT    1    0.5
+3 Jump Jets        LT    3    1.5
+3 Jump Jets        RT    3    1.5
+Ammo (Streak) 15   LA    1    1.0
+TAG                LT    1    1.0
+
+Alt. Conf. A
+Weapons            Loc   Crit Tons
+LRM-20             LA    4    5.0
+LRM-20             RA    4    5.0
+ERML               RT    1    1.0
+ERML               CT    1    1.0
+ERML               LT    1    1.0
+Ammo (LRM) 12      LA    2    2.0
+Ammo (LRM) 12      RA    2    2.0
+
+Alt. Conf. B
+Weapons            Loc   Crit Tons
+ERLL               RA    1    4.0
+ERLL               LA    1    4.0
+ERML               RA    1    1.0
+ERML               LA    1    1.0
+Flamer             CT    1    0.5
+DHS                LA    2    1.0
+3 DHS              LT    6    3.0
+DHS                RA    2    1.0
+2 DHS              RT    4    2.0
+
+Alt. Conf. C
+Weapons            Loc   Crit Tons
+Ultra AC/20        RA    8    12.0
+ERML               LA    1    1.0
+ERSL               LA    1    0.5
+Ammo (UAC) 15      RT    3    3.0
+DHS                LT    2    1.0

@@ -1,0 +1,112 @@
+SOURCE: http://brickage.com/LEGO_Great_Wyrm.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_great_wyrm_20261217.zip
+TITLE: LEGO model: Great Wyrm
+
+ZIP archive with 12 entries:
+  GreatWyrmLLLeg.dat (1191 bytes)
+  GreatWyrmAC2.dat (1140 bytes)
+  GreatWyrmFoot.dat (647 bytes)
+  GreatWyrmHips.dat (3696 bytes)
+  GreatWyrmLArm.dat (1029 bytes)
+  GreatWyrmLHand.dat (556 bytes)
+  GreatWyrm.dat (1432 bytes)
+  GreatWyrmShoulder.dat (683 bytes)
+  GreatWyrmTorso.dat (8601 bytes)
+  GreatWyrmULLeg.dat (1273 bytes)
+  GreatWyrmURLeg.dat (1272 bytes)
+  slope8.dat (33935 bytes)
+
+--- Preview: GreatWyrmLLLeg.dat ---
+0 Great Wyrm lower leg
+0 Name: GreatWyrmLLLeg.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 27 10 64 -70 0 0 -1 0 1 0 1 0 0 3021.DAT
+0 STEP
+1 27 10 56 -40 0 0 -1 0 1 0 1 0 0 3795.DAT
+0 STEP
+1 27 0 32 -30 0 0 1 0 1 0 -1 0 0 4070.DAT
+1 27 0 32 -50 0 0 1 0 1 0 -1 0 0 4070.DAT
+1 27 0 32 0 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 27 0 32 -80 0 0 1 0 1 0 -1 0 0 30365.DAT
+0 STEP
+1 27 20 32 -50 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 27 20 32 -30 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 27 20 32 0 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 27 20 32 -80 0 0 1 0 1 0 -1 0 0 30365.DAT
+0 STEP
+1 2 34 42 -40 0 -1 0 0 0 -1 1 0 0 3023.DAT
+1 27 10 24 -40 0 0 -1 0 1 0 1 0 0 3795.DAT
+0 STEP
+1 2 42 42 -40 0 -1 0 0 0 -1 1 0 0 3069B.DAT
+1 27 10 16 -20 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 2 20 16 -80 0 0 -1 0 1 0 1 0 0 4175.DAT
+1 2 0 16 -80 0 0 1 0 1 0 -1 0 0 4175.DAT
+0 STEP
+0 ROTSTEP 0 -90 0 REL
+1 27 10 -8 -90 -1 0 0 0 1 0 0 0 -1 30363.DAT
+1 27 10 8 10 1 0 0 0 1 0 0 0 1 3023.DAT
+1 27 10 8 -10 1 0 0 0 1 0 0 0 1 3069B.DAT
+1 2 -14 42 -40 0 1 0 0 0 1 1 0 0 3023.DAT
+0 STEP
+1 2 10 8 20 1 0 0 0 1 0 0 0 1 30602.DAT
+1 2 -22 42 -40 0 1 0 0 0 1 1 0 0 3069B.DAT
+0
+
+
+--- Preview: GreatWyrmAC2.dat ---
+0 Great Wyrm twin Ultra-AC/2
+0 Name: GreatWyrmAC2.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 19.9109 -21.6356 90 1 "Custom" 
+0 ROTATION CONFIG -2 1
+0 ROTSTEP 0 -90 0 REL
+1 8 10 24 90 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 10 16 100 1 0 0 0 1 0 0 0 1 3839B.DAT
+1 8 10 16 120 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 8 10 0 100 -1 0 0 0 1 0 0 0 -1 41855.DAT
+1 0 0 0 70 1 0 0 0 1 0 0 0 1 30359.DAT
+1 0 20 0 70 1 0 0 0 1 0 0 0 1 30359.DAT
+0 STEP
+1 25 10 10 -70.089 1 0 0 0 0 1 0 -1 0 3023.DAT
+1 8 10 -8 90 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 10 -8 60 1 0 0 0 1 0 0 0 1 3069BP09.DAT
+0 STEP
+1 8 20 -32 90 0 0 1 0 1 0 -1 0 0 3937.DAT
+1 0 13.89 -30.073 90 0 0.587786 -0.809017 0 0.809017 0.587786 1 0 0 6134.DAT
+1 0 10 9.364 -77.636 1 0 0 0 0 1 0 -1 0 30136.DAT
+0 STEP
+1 7 0.275 9 -104.089 0 0 1 0 1 0 -1 0 0 4274.DAT
+1 7 20.275 9 -104.089 0 0 1 0 1 0 -1 0 0 4274.DAT
+1 8 1.099 -30.667 90 0.809017 0.587786 0 -0.587786 0.809017 0 0 0 1 3680.DAT
+1 7 1.099 -30.667 90 0.809017 0.587786 0 -0.587786 0.809017 0 0 0 1 3679.DAT
+0 STEP
+1 8 -12.914 -50.553 90 0.819151 0.573577 0 -0.573577 0.819151 0 0 0 1 3941.DAT
+0
+
+
+--- Preview: GreatWyrmFoot.dat ---
+0 Great Wyrm foot
+0 Name: GreatWyrmFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -20 112 -20 0 0 -1 0 1 0 1 0 0 3035.DAT
+0 STEP
+1 2 -10 88 -70 1 0 0 0 1 0 0 0 1 3045.DAT
+1 2 -30 88 -70 0 0 1 0 1 0 -1 0 0 3045.DAT
+1 2 -30 88 30 -1 0 0 0 1 0 0 0 -1 3045.DAT
+1 2 -10 88 30 0 0 -1 0 1 0 1 0 0 3045.DAT
+1 2 -10 88 -20 0 0 -1 0 1 0 1 0 0 3037.DAT
+1 2 -30 88 -20 0 0 1 0 1 0 -1 0 0 3037.DAT
+0 STEP
+1 8 -30 80 0 0 0 -1 0 1 0 1 0 0 30383.DAT
+1 8 -10 80 0 0 0 -1 0 1 0 1 0 0 30383.DAT
+1 2 -20 64 30 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 8 -20 64 -30 1 0 0 0 1 0 0 0 1 3298.DAT
+0
+

@@ -1,0 +1,126 @@
+SOURCE: http://brickage.com/LEGO_JennerIIC.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_jenneriic_20261217.zip
+TITLE: LEGO model: JennerIIC
+
+ZIP archive with 9 entries:
+  JennerIIC.dat (806 bytes)
+  JennerIIC-Foot.dat (597 bytes)
+  JennerIIC-LeftMissileRack.dat (2063 bytes)
+  JennerIIC-LLLeg.dat (1267 bytes)
+  JennerIIC-LRLeg.dat (1265 bytes)
+  ClanMechwarrior.dat (596 bytes)
+  JennerIIC-RightMissileRack.dat (2065 bytes)
+  JennerIICTorso.dat (5999 bytes)
+  JennerIIC-ULeg.dat (707 bytes)
+
+--- Preview: JennerIIC.dat ---
+0 Jenner IIC Battlemech
+0 Name: JennerIIC-MPD.dat
+0 Author: Burkhard Schloemer with MLCad
+0 Unofficial Model
+1 7 0 8 -100 1 0 0 0 1 0 0 0 1 JennerIICTorso.dat
+0 STEP
+1 7 110 108 52 0 0 -1 0.866025 0.5 0 0.5 -0.866025 0 JennerIIC-ULeg.dat
+1 7 -90 108 52 0 0 -1 0.866025 0.5 0 0.5 -0.866025 0 JennerIIC-ULeg.dat
+0 STEP
+1 7 90 213 70 1 0 0 0 0.5 -0.866025 0 0.866025 0.5 JennerIIC-LLLeg.dat
+1 7 -110 213 70 1 0 0 0 0.5 -0.866025 0 0.866025 0.5 JennerIIC-LRLeg.dat
+0 STEP
+1 7 100 334 0 1 0 0 0 1 0 0 0 1 JennerIIC-Foot.dat
+1 7 -100 334 0 1 0 0 0 1 0 0 0 1 JennerIIC-Foot.dat
+0 STEP
+1 7 160 -4 -26 0 0 1 1 0 0 0 1 0 JennerIIC-LeftMissileRack.dat
+1 7 -160 -4 -26 0 0 1 1 0 0 0 1 0 JennerIIC-RightMissileRack.dat
+0 STEP
+1 7 0 21 -102 1 0 0 0 0.5 0.866025 0 -0.866025 0.5 ClanMechwarrior.dat
+0
+
+
+--- Preview: JennerIIC-Foot.dat ---
+0 Jenner IIC Foot
+0 Name: JennerIIC-Foot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 8 0 0 0 1 0 0 0 1 0 0 0 1 2413.DAT
+0 STEP
+1 7 20 -24 70 1 0 0 0 1 0 0 0 1 30165.DAT
+1 7 -20 -24 70 1 0 0 0 1 0 0 0 1 30165.DAT
+1 8 0 -8 40 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 0 -16 40 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 7 0 -24 40 1 0 0 0 1 0 0 0 1 2399.DAT
+1 7 0 -8 -70 1 0 0 0 1 0 0 0 1 3068.DAT
+1 7 0 -8 -30 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 7 0 -32 -20 1 0 0 0 1 0 0 0 1 3039.DAT
+1 7 -10 -24 10 0 0 -1 0 1 0 1 0 0 30383.DAT
+1 7 10 -24 10 0 0 -1 0 1 0 1 0 0 30383.DAT
+0
+
+
+--- Preview: JennerIIC-LeftMissileRack.dat ---
+0 Jenner IIC left missile rack
+0 Name: JennerIIC-LeftMissileRack.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+1 8 20 88 0 1 0 0 0 1 0 0 0 1 2655.DAT
+1 8 -20 88 0 1 0 0 0 1 0 0 0 1 2655.DAT
+0 STEP
+1 8 0 80 0 1 0 0 0 1 0 0 0 1 3020.DAT
+0 STEP
+1 14 -20 72 0 1 0 0 0 1 0 0 0 1 3022.DAT
+1 14 20 72 0 0 0 -1 0 1 0 1 0 0 3956.DAT
+0 STEP
+1 8 0 64 0 1 0 0 0 1 0 0 0 1 3020.DAT
+0 STEP
+1 8 0 40 -10 1 0 0 0 1 0 0 0 1 3010.DAT
+1 8 0 40 10 -1 0 0 0 1 0 0 0 -1 3010P06.DAT
+0 STEP
+1 8 10 32 0 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 8 -20 32 0 0 0 1 0 1 0 -1 0 0 3956.DAT
+1 8 30 16 10 1 0 0 0 1 0 0 0 1 3005.DAT
+1 15 30 16 -10 1 0 0 0 1 0 0 0 1 6541.DAT
+0 STEP
+1 8 -10 24 0 1 0 0 0 1 0 0 0 1 3021.DAT
+1 8 -10 16 0 1 0 0 0 1 0 0 0 1 3021.DAT
+0 STEP
+1 8 0 -8 -10 1 0 0 0 1 0 0 0 1 3010.DAT
+1 8 0 -8 10 -1 0 0 0 1 0 0 0 -1 3010P06.DAT
+0 STEP
+1 8 -30 -32 10 -1 0 0 0 1 0 0 0 -1 4070.DAT
+1 8 -30 -32 -10 1 0 0 0 1 0 0 0 1 4070.DAT
+0 STEP
+1 14 -30 -22 24 1 0 0 0 0 1 0 -1 0 3070.DAT
+1 14 -30 -22 -24 -1 0 0 0 0 1 0 1 0 3070.DAT
+0 STEP
+1 8 -10 -32 0 0 0 -1 0 1 0 1 0 0 3004.DAT
+1 8 20 -32 0 1 0 0 0 1 0 0 0 1 3003.DAT
+1 14 48 2 0 0 -1 0 1 0 0 0 0 1 3021.DAT
+0 STEP
+1 8 30 -40 0 0 0 1 0 1 0 -1 0 0 3069P09.DAT
+1 8 56 -18 0 0 -1 0 0 0 -1 1 0 0 3794.DAT
+1 8 56 2 0 0 -1 0 0 0 -1 1 0 0 3794.DAT
+1 8 56 62 0 0 -1 0 0 0 -1 1 0 0 3794.DAT
+1 8 56 32 0 0 -1 0 1 0 0 0 0 1 3068.DAT
+0 STEP
+1 8 80 42 0 0 -1 0 0 0 -1 1 0 0 3040.DAT
+1 8 80 2 0 0 -1 0 0 0 1 -1 0 0 3040.DAT
+1 8 80 22 0 0 -1 0 1 0 0 0 0 1 3005.DAT
+0 STEP
+1 0 88 22 0 0 -1 0 1 0 0 0 0 1 3623.DAT
+1 15 10 -32 -10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 15 -30 -32 10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 15 -10 -32 10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 15 -10 -32 -10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 15 -30 -32 -10 1 0 0 0 1 0 0 0 1 4773.DAT
+1 15 10 -32 10 1 0 0 0 1 0 0 0 1 4773.DAT
+0 STEP
+0 ROTSTEP 0 180 0 REL
+1 8 -48 -18 0 0 1 0 0 0 1 1 0 0 32028.DAT
+1 8 -48 72 0 0 1 0 -1 0 0 0 0 1 3022.DAT
+0 STEP
+1 8 -56 32 -10 0 1 0 1 0 0 0 0 -1 6636.DAT
+1 8 -56 32 10 0 1 0 1 0 0 0 0 -1 6636.DAT
+0
+

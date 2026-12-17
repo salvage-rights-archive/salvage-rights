@@ -1,0 +1,96 @@
+ARC-2KM Archer
+
+Mass: 70 tons
+Chassis: (Insert ARC-2K Chassis with Endo-Steel)
+Power Plant: Vox 280
+Cruising Speed: 43.2 KPH
+Maximum Speed: 64.8 KPH
+Jump Jets: none
+         Jump Capacity: none
+Armor: (Insert model name with CASE)
+Armament:
+         2 Diverse Optics Type 30 Large Lasers
+         2 Shigunga Medium Range Missile 20-Racks
+         1 Lindblad Anti-Missile System
+         1 Victory 21r Small Laser
+Manufacturer: Luthien Armor Works
+          Primary Factory: Luthien
+Communications System: (Whatever is standard for the ARC-2K)
+Targeting and Tracking System: (Whatever is standard for the ARC-2K)
+
+Overview: 
+         While the Clans invaded, the Draconis Combine has been designing new
+weapons.  Four of these belong to the MRM series of missile launchers.  House
+Kurita wanted a mech design with which the new MRMs might be tested.  Luthien
+Armor Works won the contract to design and build it.  They turned to the old
+ARC-2K Archer for inspiration.  Based on this model, they designed a new mech
+using some new equipment including CASE, Endo-Steel, DHS, AMS, and of course,
+the MRMs....
+
+Capabilities:
+	The first thing Luthien Armor Works did to the old ARC-2K was to
+exchange the two LRM-15s and four tons of appropriate ammo for two MRM-20s
+and their four tons of ammo.  Next, for extra tonnage, the put Endo-Steel
+into it, making it a poor choice for simple field upgrades, but great for
+Luthien Armor Works paycheck.  Then they switched to Double Heat Sinks, which
+were more efficient and could better dissipate heat.  They needed that.  They
+invested 2.5 tons into an AMS system and two tons of AMS ammo.  After all, it
+saved many a warrior from the problems of missile barrages, yet had a
+tendency of running dry on ammo quickly.  While it still does, it is capable
+of taking down a full LRM-20 salvo without an ammo problem now.  For the
+added protection to the pilots and their mechs, they added CASE to one side
+and had all the ammo placed on that side.  This way, if the ammo hit the fan,
+the Mechwarrior still had a Large Laser.  Seeing that they still had a half
+ton, they invested it in a Small Laser placed in the head for absolute
+emergencies.
+
+Deployment: 
+  This mech has not seen much action, but the tests and little combat the
+design has seen proves promising for the design.  It's expected to replace
+some designs, among them its predecessor, the ARC-2K, for shorter ranged
+Fire-support roles.
+
+Variants:  
+	While it is very early for variants to be put in practice on a wide
+scale, it's been suggested, mainly by critics of the design, that if you
+remove the Small Laser, not only would it be slightly more heat efficient,
+but you'd be able to put a half ton more armor on.  It's a nice idea, though
+it's doubtful a half ton of armor would make a big difference.  Another idea
+is to remove the AMS for another DHS and either a Guardian ECM suite, or a
+Beagle Active Probe.
+
+Type:  Archer - 2KM
+Technology Base: IS
+Tonnage: 70 tons
+
+Equipment:						                       Mass:
+Internal Structure:		Endo-Steel		3.5
+Engine:				Vox 280			16
+     Walking MP:  4
+     Running MP:  6
+     Jumping MP:  0
+Heat Sinks:			12 (24)
+Gyro:							3
+Cocpit:							3
+Armor Factor:			176			11
+	                    Internal		        Armor
+	                   Structure		        Value
+	Head			3			9
+	Center Torso		22			29
+	Center Torso (rear)				8
+	R/L Torso		15			20
+	R/L Torso (rear)				5
+  	R/L Arm			11			18
+   	R/L Leg			15			22
+
+Weapons and Ammo		Location	Critical	 Tonnage
+Large Laser			RA		2		5
+Large Laser			LA		2		5
+MRM-20				RT		3		7
+MRM-20				LT		3		7
+Ammo (MRM)  48			LT		4		4
+CASE				LT		1              .5
+AMS				CT		1	      	.5
+DHS				RT		3   		1
+Ammo (DHS) 24			LA		2	      	2
+Small Laser			H		1     		.5

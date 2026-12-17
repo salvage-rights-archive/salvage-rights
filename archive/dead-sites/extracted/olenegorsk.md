@@ -822,3 +822,646 @@ anubis_z@mail.ru
 15.06.2004
 . |
 
+## Fan 3D model file: arc2rdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_arc2rdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/arc2rdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/arc-2r.dxf (4662494 bytes)
+
+## Fan 3D model file: as7ddxf
+
+- Local file: `pages/olenegorsk/olenegorsk_as7ddxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/as7ddxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/as7-d.dxf (4170424 bytes)
+
+## Fan 3D model file: asn-2dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_asn-2dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/asn-2dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  asn-21.dxf (2631880 bytes)
+
+## Fan 3D model file: bj20dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_bj20dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/bj20dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/bj2-0.dxf (1193449 bytes)
+
+## Fan 3D model file: aws-8dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_aws-8dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/aws-8dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  aws-8q.dxf (2672275 bytes)
+
+## Fan 3D model file: av10dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_av10dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/av10dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/av1-0.dxf (11665283 bytes)
+
+## Fan 3D model file: blr1gdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_blr1gdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/blr1gdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/blr-1g.dxf (2101043 bytes)
+
+## Fan 3D model file: bswx1dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_bswx1dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/bswx1dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/bsw-x1.dxf (2931194 bytes)
+
+## Fan 3D model file: cpltcdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_cpltcdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/cpltcdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/cplt-c3.dxf (2214140 bytes)
+
+## Fan 3D model file: cp10zdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_cp10zdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/cp10zdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  cp10-z.DXF (2932079 bytes)
+
+## Fan 3D model file: brza3dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_brza3dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/brza3dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/brz-a3.dxf (4644971 bytes)
+
+## Fan 3D model file: cpltkdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_cpltkdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/cpltkdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/cplt-k2.dxf (1497857 bytes)
+
+## Fan 3D model file: crb27dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_crb27dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/crb27dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/crb-27.dxf (3980576 bytes)
+
+## Fan 3D model file: fle4dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_fle4dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/fle4dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/fle-4.dxf (2361641 bytes)
+
+## Fan 3D model file: crd3rdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_crd3rdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/crd3rdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/crd-3r.dxf (6289888 bytes)
+
+## Fan 3D model file: ctf1tdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_ctf1tdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/ctf1tdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/ctf-1t.dxf (4212895 bytes)
+
+## Fan 3D model file: fs9h3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_fs9h3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/fs9h3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/fs9-h.3ds (879521 bytes)
+
+## Fan 3D model file: ghr5hdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_ghr5hdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/ghr5hdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/ghr-5h.dxf (2265940 bytes)
+
+## Fan 3D model file: glt3ndxf
+
+- Local file: `pages/olenegorsk/olenegorsk_glt3ndxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/glt3ndxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/glt-3n.dxf (1610902 bytes)
+
+## Fan 3D model file: gol1hdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_gol1hdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/gol1hdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/gol-1h.dxf (1682249 bytes)
+
+## Fan 3D model file: hbk4gdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_hbk4gdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/hbk4gdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/hbk-4g.dxf (2467419 bytes)
+
+## Fan 3D model file: grf1ndxf
+
+- Local file: `pages/olenegorsk/olenegorsk_grf1ndxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/grf1ndxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/grf-1n.dxf (4980602 bytes)
+
+## Fan 3D model file: hct3f3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_hct3f3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/hct3f3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/hct-3f.3ds (867771 bytes)
+
+## Fan 3D model file: hgn73dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_hgn73dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/hgn73dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/HGN-732.dxf (4602120 bytes)
+
+## Fan 3D model file: jm6-sdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_jm6-sdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/jm6-sdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  jm6-s.DXF (1019354 bytes)
+
+## Fan 3D model file: holn3dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_holn3dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/holn3dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/hol-n3.dxf (4172100 bytes)
+
+## Fan 3D model file: jakl1dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_jakl1dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/jakl1dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/ja-kl-1532.dxf (2081607 bytes)
+
+## Fan 3D model file: jr7ddxf
+
+- Local file: `pages/olenegorsk/olenegorsk_jr7ddxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/jr7ddxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/jr7-d.dxf (1595076 bytes)
+
+## Fan 3D model file: kgc-0dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_kgc-0dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/kgc-0dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  kgc-000.dxf (7089770 bytes)
+
+## Fan 3D model file: lct11dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_lct11dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/lct11dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  LOCUST.DXF (1193818 bytes)
+
+## Fan 3D model file: lct1vdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_lct1vdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/lct1vdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/lct-1v.dxf (2673100 bytes)
+
+## Fan 3D model file: lgb0wdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_lgb0wdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/lgb0wdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/lgb-0w.dxf (3130604 bytes)
+
+## Fan 3D model file: mal1rdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_mal1rdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/mal1rdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/mal-1r.dxf (927535 bytes)
+
+## Fan 3D model file: mar3d3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_mar3d3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/mar3d3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 2 entries:
+  MAR-3D.3DS (674256 bytes)
+  MAR-3D.TXT (294 bytes)
+
+--- Preview: MAR-3D.TXT ---
+04/11/1997
+
+A little Marodeur MAR-3D !
+This is version nuber one off this mech, there is still a little bit work to do (like smouther Legs).
+
+form Thorin
+
+thorin@mail.cww.de
+
+PS: Basicly I did this job with a 3D modeling software for POV,
+    but i brought it to the 3D-Studio format.
+
+## Fan 3D model file: ott7jdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_ott7jdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/ott7jdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/ott-7j.dxf (4341534 bytes)
+
+## Fan 3D model file: mar3dmax
+
+- Local file: `pages/olenegorsk/olenegorsk_mar3dmax_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/mar3dmax.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 22 entries:
+  Mad-3R/ (0 bytes)
+  Mad-3R/Maps/ (0 bytes)
+  Mad-3R/Maps/STUCCO.JPG (44983 bytes)
+  Mad-3R/Maps/mad1.GIF (3471 bytes)
+  Mad-3R/Maps/mad10.GIF (7479 bytes)
+  Mad-3R/Maps/mad11.GIF (3989 bytes)
+  Mad-3R/Maps/mad12.GIF (1036 bytes)
+  Mad-3R/Maps/mad2.GIF (3311 bytes)
+  Mad-3R/Maps/mad3.GIF (5523 bytes)
+  Mad-3R/Maps/mad4.GIF (7674 bytes)
+  Mad-3R/Maps/mad4.tif (1229682 bytes)
+  Mad-3R/Maps/mad5.GIF (1566 bytes)
+  Mad-3R/Maps/mad6.GIF (3262 bytes)
+  Mad-3R/Maps/mad7.GIF (4793 bytes)
+  Mad-3R/Maps/mad8.GIF (8895 bytes)
+  Mad-3R/Maps/mad9.GIF (10019 bytes)
+  Mad-3R/Maps/madhull2.TGA (1228844 bytes)
+  Mad-3R/Maps/mad-thruster.TGA (921644 bytes)
+  Mad-3R/Maps/Shiny_3.gif (8184 bytes)
+  Mad-3R/Maps/Shiny_4.gif (8184 bytes)
+  Mad-3R/Maps/Cruiser1-green.TGA (1228844 bytes)
+  MAD-3R Marauder.max (1190400 bytes)
+
+## Fan 3D model file: msk-6dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_msk-6dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/msk-6dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  msk-6s.DXF (6070582 bytes)
+
+## Fan 3D model file: phx-1dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_phx-1dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/phx-1dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  phx-1.dxf (5221479 bytes)
+
+## Fan 3D model file: ptr-413ds
+
+- Local file: `pages/olenegorsk/olenegorsk_ptr-413ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/ptr-413ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  ptr-4d1.3DS (384230 bytes)
+
+## Fan 3D model file: ptr4d3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_ptr4d3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/ptr4d3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/Ptr4d.3ds (320756 bytes)
+
+## Fan 3D model file: rfl3n3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_rfl3n3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/rfl3n3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 11 entries:
+  rfl-10T.GIF (684 bytes)
+  rfl-9T.GIF (1580 bytes)
+  rfl-3T.GIF (617 bytes)
+  rfl-4T.GIF (606 bytes)
+  rfl-6T.GIF (7341 bytes)
+  rfl-7T.GIF (5850 bytes)
+  rfl-8T.GIF (655 bytes)
+  rfl-11T.GIF (864 bytes)
+  rfl-12T.GIF (423 bytes)
+  readme.txt (623 bytes)
+  rfl-3n.3ds (273775 bytes)
+
+--- Preview: readme.txt ---
+This zip file contains the mesh and all texture maps necessary barring 
+commercially available procedural maps which are not freeware.
+
+Unzip the file copying the image files into a directory in your map
+path.
+
+This mesh is freely available for use in all non-commercial purposes.
+
+For the latest copies of all meshes be sure to visit my btech/wh40k
+3d resource at http://www.ice.org/~megalith
+
+G.W.Chapman (megalith@ice.org)
+
+Note, I am in no way, affiliated or recognized by Citadel Miniatures/
+Games Workshop or the FASA corporation.
+
+All copyrights and trademarks are property of their respective owners
+
+## Fan 3D model file: qdr4gdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_qdr4gdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/qdr4gdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/quickdra.dxf (3470801 bytes)
+
+## Fan 3D model file: rjn103ds
+
+- Local file: `pages/olenegorsk/olenegorsk_rjn103ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/rjn103ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  rjn101-a.3DS (955820 bytes)
+
+## Fan 3D model file: rvn1xdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_rvn1xdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/rvn1xdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/rvn-1x.dxf (1214464 bytes)
+
+## Fan 3D model file: scp1ndxf
+
+- Local file: `pages/olenegorsk/olenegorsk_scp1ndxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/scp1ndxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/scp-1n.dxf (2514597 bytes)
+
+## Fan 3D model file: sd10dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_sd10dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/sd10dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/sd1-0.dxf (430750 bytes)
+
+## Fan 3D model file: shd2hdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_shd2hdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/shd2hdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/shd-2h.dxf (2584040 bytes)
+
+## Fan 3D model file: stg3rdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_stg3rdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/stg3rdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/stg-3r.dxf (1438477 bytes)
+
+## Fan 3D model file: tdr7mdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_tdr7mdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/tdr7mdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/tdr-7m.dxf (694916 bytes)
+
+## Fan 3D model file: tdr5sdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_tdr5sdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/tdr5sdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/tdr-5s.dxf (2177471 bytes)
+
+## Fan 3D model file: stk3fdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_stk3fdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/stk3fdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/stk-3f.dxf (4633136 bytes)
+
+## Fan 3D model file: thg11dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_thg11dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/thg11dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/thg-11e.dxf (2287814 bytes)
+
+## Fan 3D model file: trl1l3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_trl1l3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/trl1l3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/trl-1l.3ds (1272239 bytes)
+
+## Fan 3D model file: umr60dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_umr60dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/umr60dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/um-r60.dxf (3204580 bytes)
+
+## Fan 3D model file: vl2tdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_vl2tdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/vl2tdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/vl2-t.dxf (2163231 bytes)
+
+## Fan 3D model file: vtr9bdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_vtr9bdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/vtr9bdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/vtr-9b.dxf (3383766 bytes)
+
+## Fan 3D model file: whm6r3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_whm6r3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/whm6r3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 12 entries:
+  whm-9t.GIF (1730 bytes)
+  whm-8t.GIF (655 bytes)
+  whm-7t.GIF (5850 bytes)
+  whm-6t.GIF (7341 bytes)
+  whm-5t.GIF (950 bytes)
+  whm-4t.GIF (606 bytes)
+  whm-3t.GIF (588 bytes)
+  whm-2t.GIF (2762 bytes)
+  whm-1t.GIF (445 bytes)
+  whm-1b.gif (341 bytes)
+  readme.txt (623 bytes)
+  whm-6r.3ds (304494 bytes)
+
+--- Preview: readme.txt ---
+This zip file contains the mesh and all texture maps necessary barring 
+commercially available procedural maps which are not freeware.
+
+Unzip the file copying the image files into a directory in your map
+path.
+
+This mesh is freely available for use in all non-commercial purposes.
+
+For the latest copies of all meshes be sure to visit my btech/wh40k
+3d resource at http://www.ice.org/~megalith
+
+G.W.Chapman (megalith@ice.org)
+
+Note, I am in no way, affiliated or recognized by Citadel Miniatures/
+Games Workshop or the FASA corporation.
+
+All copyrights and trademarks are property of their respective owners
+
+## Fan 3D model file: wsp1a3ds
+
+- Local file: `pages/olenegorsk/olenegorsk_wsp1a3ds_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/wsp1a3ds.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/wsp-1a.3ds (353539 bytes)
+
+## Fan 3D model file: wth1dxf
+
+- Local file: `pages/olenegorsk/olenegorsk_wth1dxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/wth1dxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/wth-1.dxf (1970689 bytes)
+
+## Fan 3D model file: wvr6rdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_wvr6rdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/wvr6rdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/wvr-6r.dxf (2970953 bytes)
+
+## Fan 3D model file: zeu6sdxf
+
+- Local file: `pages/olenegorsk/olenegorsk_zeu6sdxf_20261217.zip`
+- Source: https://olenegorsk.murman.ru/bt/files/3D/zeu6sdxf.zip
+- Live fetch: 20261217223821 UTC
+
+ZIP archive with 1 entries:
+  www/battle/zeu9s.dxf (2710261 bytes)
+

@@ -1,0 +1,113 @@
+SOURCE: http://members.aol.com/fnoor/BOS/dpt-1x.txt
+WAYBACK CAPTURE: 19981205183640
+FILE: pages/fnoor_bos/fnoor_bos_bos_dpt_1x_txt_19981205.txt
+TITLE: Custom BattleTech design stat file: DPT_1X_TXT
+
+DPT-1X	Deputy
+Mass:   40 tons
+Chassis:   New Foundry Agromech Co. Mil Structure B
+Power Plant:   200
+Cruising Speed:   54 kph
+Maximum Speed:   86 kph
+Jump Jets:   Rawlin
+
+Weapons & Ammo 	Location 	Critical 		Tonnage
+2 Medium Lasers		RT		2		2.0
+Machine Gun		RT		1		0.5				
+2 Machine Guns		LT		2		1.0
+2 LRM-5's		LT		2		4.0
+Ammo (MG) 100		LT		1		0.5
+Ammo (LRM) 24		LT		1		1.0
+Medium Pulse Laser	H		1		2.0
+Flamer			CT		1		1.0
+Jump Jets		LL		2		1.0
+Jump Jets		RL		2		1.0
+Jump Jets		CT		1		0.5
+
+150 meters		
+Armor:   Durallex 
+DPT-1X	Deputy
+Mass:   40 tons
+Chassis:   New Foundry Agromech Co. Mil Structure B			
+Power Plant:   200 			
+Cruising Speed:   54 kph			
+Maximum Speed:   86 kph			
+Jump Jets:   Rawlings 40			
+   Jump Capacity:   150 meters		
+Armor:   Durallex Medium Ferro-Fibrous				
+Armament:
+      2 Diverse Optics Type 18 Medium Lasers	
+      1 Diverse Optics Type 27 Medium Pulse Laser
+      1 Hotshot Flamer
+      2 Delta Dart LRM-5 Racks
+      3 Sperry Browning Machine Guns     			
+Manufacturer:   Taurus Territorial Industries			
+  Primary Factory:   New Vandenberg		
+Communications System:   Neil 9000-A		
+Targeting and Tracking System:   Octagon Tartrac System D	
+
+OVERVIEW
+	After analysis of the MHL-X1 Marshal was completed, the general
+opinion was that the mech was sturdy, very flexible in its duties and easily
+within the capabilities of the Taurian Concordat to maintain and build.
+However the duties of the Marshal were determined to be more efficiently
+carried out among two or more mechs, instead of a multiple of Marshals. As a
+rapid updating of older mechs, with a increase of raw power occurring across
+all of the Concordat, TTI determined they would try to design a mech with the
+odd but useful flexibility of the Marshal with greater cost effectiveness
+(and if possible, speed). The result was to be built on the new, more
+advanced factory on New Vandenberg, the first mech plant built outside the
+Hyades Cluster that uses Star League technology. The design teams quickly
+came up with the DPT-1X Deputy. The two main worries are the double heat
+sinks and the use of case. However, just as the new influx of technology has
+resulted in (relatively) small factories on many worlds being able to produce
+custom made FF armor, the obvious need for double heat sinks and case is
+hoped to spur the same industrial growth. As the majority of design specs
+were released to the Industrial planning office in every Taurian world, this
+seems very likely.        
+
+CAPABILITIES
+	The most obvious characteristic of the Deputy is its flexibility.
+LRM's for long range firepower. flamer, machine guns and freed up arms in
+close, in some cases giving an advantage against infantry and vehicles. 
+Added to the mix two medium lasers and a pulse for mid range punch. Of only
+average speed, slow in fact for its mass, the mech is often forced to rely
+on its jump jets (and medium pulse laser) in battle. 
+	
+DEPLOYMENT
+	Its low cost and similarity in weapon selection to the Marshal, plus
+the greater speed they can be produced resulted in the Concordat
+Constabulary and a few Planetary Militias testing out the first dozen custom
+built at TTI's main assembly. The results were a great surprise. In the
+space of 6 months, 8 raids on systems with the Deputy occurred. In spite of
+the fact that the raiders knew the capabilities of  the new mech, the mech
+was a terror against vehicles and troops, far better than much larger mechs
+in fact, and had surprising staying power against mechs, in most ways
+comparable to other medium mechs. The result was a flood of orders for the
+mech, resulting in the disappearance of light mechs of similar or slower
+speeds in Taurian Space. 
+
+VARIANTS
+	The only known variant is the replacement of the right torso MG being
+replaced by a small laser, due to a lack of MG after a very long, crippling
+battle. 
+
+Equipment                               		Mass
+Internal Structure:					4.0
+Engine			200
+   Walking MP:		5
+   Running MP:		8
+   Jumping MP:		5
+Heat Sinks:		10[20]
+Gyro:							2.0
+Cockpit:						3.0
+Armor Factor:		135				7.5		
+                               	Internal         Armor
+                               	Structure      	Value
+Head				3		9		
+Center Torso			12		17
+Center Torso (rear)				7	
+R/L Torso			10		15
+R/L Torso (rear)				5
+R/L Arm				6		11
+

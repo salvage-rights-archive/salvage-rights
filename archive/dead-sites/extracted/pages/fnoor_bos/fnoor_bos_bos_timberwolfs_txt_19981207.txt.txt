@@ -1,0 +1,84 @@
+SOURCE: http://members.aol.com/fnoor/BOS/timberwolfs.txt
+WAYBACK CAPTURE: 19981207030001
+FILE: pages/fnoor_bos/fnoor_bos_bos_timberwolfs_txt_19981207.txt
+TITLE: Custom BattleTech design stat file: TIMBERWOLFS_TXT
+
+Timber Wolf-S
+
+Mass:  75
+Chassis:  Endo Steel
+Power Plant:  375 XL
+Cruising Speed:  54.0 km/h
+Maximum Speed:  86.4 km/h
+Jump Jets:  5
+   Jump Capacity:  150 Meters
+Armor:  Ferro Fibre
+Armament:
+  1 Large Pulse Laser
+  2 Medium Pulse Lasers
+  2 Machine Guns
+  4 SRM-6s
+  1 ER Small Laser
+Manufacturer:  unknown
+  Primary Factory:  unknown
+Communications System:  unknown
+Targeting and Tracking System:  unknown
+
+OVERVIEW
+  The OmniMech S configurations were designed to battle enemy Mech's and
+Infantry at close range, often in city streets and ruined buildings. These
+variants gain part of there advantage from pod-mounted jump jets, which
+enable them to leap over buildings and other urban obstacles.  The use of
+Pulse Lasers rather than extended-range types also fit their role as city
+fighters; urban combat most often happens at short range, and the inherent
+accuracy of Pulse lasers helps offset the penalties associated with jumping
+and attacking in the same turn.
+
+CAPABILITIES
+  The addition of jump jets make this configuration of the Timber Wolf rare.
+Its main armament consist of four 6-pack SRM launchers, intended to quickly
+destroy opposing battle-armor squads before they can make a swarm attack.
+As is typical with the S configurations, this Timber Wolf also mounts several
+Pulse Lasers and Machine Guns to help get the job done.  
+
+
+Equipment                                      Mass
+Internal Structure:                             7
+Engine: 375 XL                                 19.5
+   Walking MP: 5
+   Running MP: 8
+   Jumping MP: 5
+Heat Sinks: 16 [32]                             6
+Gyro:                                           4
+Cockpit:                                        3
+Armor Factor: 231                              12.5
+                               Internal           Armor
+                               Structure        Value
+Head                             3                9
+Center Torso                     23              37
+Center Torso (rear)                               9
+R/L Torso                        16              25
+R/L Torso (rear)                                  7
+R/L Arm                          12              24
+R/L Leg                          16              32
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+Large Pulse Laser    	LA    		2       	6
+Medium Pulse Laser   	RA    		1       	2
+Medium Pulse Laser   	RA    		1       	2	
+Heat Sink (double)   	RA    		2       	1
+Machine Gun          	LT    		1      		.5
+Machine Gun          	RT    		1      		.5
+Ammo (MG) 100        	LT    		1     		.25
+SRM-6                	LT    		1     		1.5
+SRM-6                	LT    		1     		1.5
+SRM-6                	RT    		1     		1.5
+SRM-6                	RT    		1     		1.5
+Ammo (SRM) 15        	LA    		1       	1
+Ammo (SRM) 15        	LA    		1       	1
+Ammo (SRM) 15        	RA    		1       	1
+Ammo (SRM) 15        	RA    		1       	1
+ER Small Laser       	RT    		1      		.5
+Jump Jet             	CT    		1       	1
+Jump Jets (2)        	RT    		2       	2
+Jump Jets (2)        	LT    		2       	2

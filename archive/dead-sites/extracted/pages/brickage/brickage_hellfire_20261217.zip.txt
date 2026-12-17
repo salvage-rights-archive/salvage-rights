@@ -1,0 +1,147 @@
+SOURCE: http://brickage.com/LEGO_Hellfire.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_hellfire_20261217.zip
+TITLE: LEGO model: Hellfire
+
+ZIP archive with 20 entries:
+  HellfireRGun.dat (2479 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  6069p02.dat (14834 bytes)
+  HellfireLowerLeg.dat (1587 bytes)
+  m3004p01.dat (1180 bytes)
+  ClanMechwarrior.dat (883 bytes)
+  Hellfire.dat (1605 bytes)
+  HellfireArm.dat (496 bytes)
+  HellfireFoot.dat (1575 bytes)
+  HellfireGun.dat (3312 bytes)
+  HellfireHips.dat (965 bytes)
+  HellfireLGun.dat (2527 bytes)
+  HellfireMLLeg.dat (1104 bytes)
+  HellfireMRLeg.dat (1133 bytes)
+  Readme!.txt (265 bytes)
+  HellfireTorso.dat (15698 bytes)
+  HellfireULLeg.dat (1206 bytes)
+  HellfireURLeg.dat (1211 bytes)
+  41748s01.dat (17266 bytes)
+
+--- Preview: HellfireRGun.dat ---
+0 Hellfire right gun
+0 Name: HellfireRGun.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 8 20 72 20 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 8 20 48 30 -1 0 0 0 1 0 0 0 -1 3747.DAT
+1 8 30 48 10 -1 0 0 0 1 0 0 0 -1 4070.DAT
+1 8 10 48 10 -1 0 0 0 1 0 0 0 -1 4070.DAT
+0 STEP
+1 8 20 58 0 1 0 0 0 0 1 0 -1 0 30136.DAT
+1 8 30 24 10 1 0 0 0 1 0 0 0 1 4070.DAT
+1 8 10 24 10 1 0 0 0 1 0 0 0 1 4070.DAT
+1 8 20 24 30 1 0 0 0 1 0 0 0 1 30364.DAT
+1 8 20 24 50 1 0 0 0 1 0 0 0 1 30364.DAT
+1 8 30 24 70 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 0 20 58 -24 -1 0 0 0 0 -1 0 -1 0 970.DAT
+1 12 20 58 -36 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 972.DAT
+1 12 20 58 -36 -1 0 0 0 1 0 0 0 -1 971.DAT
+1 8 10 24 70 -1 0 0 0 1 0 0 0 -1 2462.DAT
+1 8 20 34 -4 1 0 0 0 0 -1 0 1 0 3023.DAT
+0 STEP
+1 14 10 16 40 0 0 -1 0 1 0 1 0 0 2431BP52.DAT
+1 14 30 16 40 0 0 -1 0 1 0 1 0 0 2431BP52.DAT
+1 8 30 16 90 1 0 0 0 1 0 0 0 1 3070BPC2.DAT
+1 8 -10 16 50 1 0 0 0 1 0 0 0 1 3070BP06.DAT
+1 8 -10 34 -14 0 0 1 -1 0 0 0 -1 0 32140.DAT
+0 STEP
+1 8 10 34 -24 1 0 0 0 0 1 0 -1 0 3024.DAT
+1 8 50 34 -24 1 0 0 0 0 1 0 -1 0 3024.DAT
+1 0 50 34 -4 1 0 0 0 0 -1 0 1 0 3062B.DAT
+0 STEP
+1 0 -10 34 -25 0 0 1 0 1 0 -1 0 0 3705.DAT
+1 0 50 14 -74 0 0 -1 0 1 0 1 0 0 3737.DAT
+1 8 30 34 -52 0 0 -1 0 1 0 1 0 0 6587.DAT
+0 STEP
+1 0 50 14 6 1 0 0 0 1 0 0 0 1 3713.DAT
+1 0 50 14 21 1 0 0 0 1 0 0 0 1 4698.DAT
+1 0 30 34 -44 0 0 -1 0 1 0 1 0 0 75535.DAT
+1 0 -10 34 -29 1 0 0 0 1 0 0 0 1 4265C.DAT
+1 0 -10 34 -39 1 0 0 0 1 0 0 0 1 4265C.DAT
+0 STEP
+1 0 -10 34 16 1 0 0 0 1 0 0 0 1 6538.DAT
+1 0 -10 34 -64 1 0 0 0 1 0 0 0 1 6538.DAT
+1 0 30 34 -84 1 0 0 0 1 0 0 0 1 6538.DAT
+0 STEP
+1 0 50 14 -144 1 0 0 0 1 0 0 0 1 3713.DAT
+1 7 50 14 -114 1 0 0 0 1 0 0 0 1 3713.DAT
+1 7 50 14 -94 1 0 0 0 1 0 0 0 1 3713.DAT
+1 0 50 14 -129 1 0 0 0 1 0 0 0 1 4698.DAT
+1 7 50 14 -74 1 0 0 0 1 0 0 0 1 3713.DAT
+1 7 50 14 -54 1 0 0 0 1 0 0 0 1 3713.DAT
+1 7 50 14 -34 1 0 0 0 1 0 0 0 1 3713.DAT
+0 STEP
+1 14 30 34 -104 0 0 -1 0 1 0 1 0 0 3749.DAT
+1 14 -10 34 -84 0 0 -1 0 1 0 1 0 0 3749.DAT
+1 0 50 14 -29 0 0 1 0 1 0 -1 0 0 30028.DAT
+1 0 50 14 -49 0 0 1 0 1 0 -1 0 0 30028.DAT
+1 0 50 14 -69 0 0 1 0 1 0 -1 0 0 30028.DAT
+1 0 50 14 -89 0 0 1 0 1 0 -1 0 0 30028.DAT
+1 0 50 14 -109 0 0 1 0 1 0 -1 0 0 30028.DAT
+0 STEP
+1 0 30 34 -130 1 0 0 0 0 -1 0 1 0 3062B.DAT
+1 0 -10 34 -110 1 0 0 0 0 -1 0 1 0 3062B.DAT
+1 0 50 14 -154 1 0 0 0 0 1 0 -1 0 3941.DAT
+0
+
+
+--- Preview: 41747.dat ---
+0 Wedge  2 x  6 Double Right
+0 Name: 41747.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 -10 0 -20 -30 20 -20 -30 20 20 -10 0 20
+3 16 -10 0 -20 -30 20 -20 -25 20 -40
+3 16 -10 2 -40 -25 20 -40 -20 20 -60
+3 16 -10 6 -60 -20 20 -60 -15 20 -80
+3 16 -10 12 -80 -15 20 -80 -10 20 -100
+3 16 -10 0 -20 -10 2 -40 -25 20 -40
+3 16 -10 2 -40 -10 6 -60 -20 20 -60
+3 16 -10 6 -60 -10 12 -80 -15 20 -80
+4 16 10 0 -20 10 2 -40 -10 2 -40 -10 0 -20
+4 16 10 2 -40 10 6 -60 -10 6 -60 -10 2 -40
+4 16 10 6 -60 10 12 -80 -10 12 -80 -10 6 -60
+4 16 10 12 -80 10 20 -100 -10 20 -100 -10 12 -80
+0 end of file
+0
+
+
+--- Preview: 41748.dat ---
+0 Wedge  2 x  6 Double Left
+0 Name: 41748.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 10 0 -20 30 20 -20 30 20 20 10 0 20
+3 16 10 0 -20 30 20 -20 25 20 -40
+3 16 10 2 -40 25 20 -40 20 20 -60
+3 16 10 6 -60 20 20 -60 15 20 -80
+3 16 10 12 -80 15 20 -80 10 20 -100
+3 16 10 0 -20 10 2 -40 25 20 -40
+3 16 10 2 -40 10 6 -60 20 20 -60
+3 16 10 6 -60 10 12 -80 15 20 -80
+4 16 -10 0 -20 -10 2 -40 10 2 -40 10 0 -20
+4 16 -10 2 -40 -10 6 -60 10 6 -60 10 2 -40
+4 16 -10 6 -60 -10 12 -80 10 12 -80 10 6 -60
+4 16 -10 12 -80 -10 20 -100 10 20 -100 10 12 -80
+0 end of file
+0
+

@@ -1,0 +1,97 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/nightstar1a.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_nightstar1a_20261217.zip
+TITLE: Nightstar 1A
+
+ZIP archive with 2 entries:
+  Nightstar NSR-1A.txt (3160 bytes)
+  Nightstar NSR-1A.hmp (1046 bytes)
+
+--- Preview: Nightstar NSR-1A.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Nightstar NSR-1A
+Tech:          Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules:         Level 1, Standard design
+
+Mass:          95 tons
+Chassis:       Norse-GM HeavyTRQ Standard
+Power Plant:   285 Pitban Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Kallon Royalstar Heavy Type K Standard
+Armament:      
+  2 Mydron Model B Autocannon/10s
+  2 Intek Medium Lasers
+  1 Magna Hellstar PPC
+  1 Exostar Small Laser
+Manufacturer:  GM BattleMechs
+  Location:    Kathil / FC (GM)
+Communications System:  Tek BattleCom
+Targeting & Tracking System:  DLK Type Phased Array Sensor System
+
+---------------------------------------------------------------------------
+==Overview:==
+3025er Variante des Nightstar
+entwickelt von:
+Henning Schramm
+
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+
+--------------------------------------------------------
+Type/Model:    Nightstar NSR-1A
+Mass:          95 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  145 pts Standard              0      9.50
+Engine:        285 Fusion                    6     16.50
+   Walking MP:   3
+   Running MP:   5
+   Jumping MP:   0
+Heat Sinks:     17 Single                    6      7.00
+ (Heat Sink Loc: 3 LT, 1 CT, 1 LL, 1 RL)
+Gyro:                                        4      3.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  293 pts Standard              0     18.50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             30         50      
+   Center Torso (Rear):                 10      
+   L/R Side Torso:           20      32/32      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  16      32/32      
+   L/R Leg:                  20      40/40      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Autocannon/10          RA      3   40     11     16.00
+  (Ammo Locations: 2 LT, 2 RT)
+1 Medium Laser           RA      3           1      1.00
+1 Autocannon/10          LA      3           7     12.00
+1 Medium Laser           LA      3           1      1.00
+1 PPC                    RT     10           3      7.00
+1 Small Laser            HD      1           1       .50
+--------------------------------------------------------
+TOTALS:                         23          61     95.00
+Crits & Tons Left:                          17       .00
+
+Calculated Factors:
+Total Cost:        8'575'028 C-Bills
+Battle Value:      1'426
+Cost per BV:       6'013.34
+Weapon Value:      2'006 / 2'006 (Ratio = 1.41 / 1.41)
+Damage Factors:    SRDmg = 25;  MRDmg = 17;  LRDmg = 4
+BattleForce2:      MP: 3,  Armor/Structure: 7/7
+                   Damage PB/M/L: 5/3/1,  Overheat: 1
+                   Class: MA;  Point Value: 14
+
+

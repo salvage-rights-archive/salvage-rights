@@ -1,0 +1,141 @@
+SOURCE: http://brickage.com/LEGO_Highlander.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_highlander_20261217.zip
+TITLE: LEGO model: Highlander
+
+ZIP archive with 11 entries:
+  HighlanderLArm.dat (2064 bytes)
+  Highlander.dat (977 bytes)
+  HighlanderFoot.dat (1240 bytes)
+  HighlanderGaussRifle.dat (4694 bytes)
+  HighlanderHips.dat (2418 bytes)
+  HighlanderJumpjets.dat (2806 bytes)
+  ComGuardDriver.dat (817 bytes)
+  HighlanderLowerLeg.dat (2176 bytes)
+  HighlanderShoulder.dat (1253 bytes)
+  HighlanderTorso.dat (7656 bytes)
+  HighlanderUpperLeg.dat (1278 bytes)
+
+--- Preview: HighlanderLArm.dat ---
+0 Highlander left arm
+0 Name: HighlanderLArm.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 110 192 30 0 0 -1 0 1 0 1 0 0 970.DAT
+1 0 110 192 -10 0 0 -1 0 1 0 1 0 0 970.DAT
+1 0 50 192 -10 0 0 -1 0 1 0 1 0 0 970.DAT
+1 0 110 204 -10 0 -0.707107 0.707107 0 0.707107 0.707107 -1 0 0 972.DAT
+1 0 110 204 -10 0 -0.5 0.866025 0 0.866025 0.5 -1 0 0 971.DAT
+1 0 89.494 223.092 -20 0.707107 -0.707107 0 0.707107 0.707107 0 0 0 1 4073.DAT
+1 0 95.134 227.749 0 0.866025 -0.5 0 0.5 0.866025 0 0 0 1 4073.DAT
+1 0 110 204 30 0 -0.866025 0.5 0 0.5 0.866025 -1 0 0 972.DAT
+1 0 110 204 30 0 -0.965926 0.258819 0 0.258819 0.965926 -1 0 0 971.DAT
+1 0 85.251 217.134 20 0.5 -0.866025 0 0.866025 0.5 0 0 0 1 4073.DAT
+1 0 82.695 210.281 40 0.258819 -0.965926 0 0.965926 0.258819 0 0 0 1 4073.DAT
+1 0 50 204 -10 0 1 0 0 0 1 1 0 0 972.DAT
+1 0 50 204 -10 0 1 0 0 0 1 1 0 0 971.DAT
+1 0 78 203 -10 0 1 0 0 0 1 1 0 0 3023.DAT
+0 STEP
+1 0 50 168 20 0 0 -1 0 1 0 1 0 0 3676.DAT
+1 0 50 168 -10 0 0 -1 0 1 0 1 0 0 3660.DAT
+1 0 110 168 -10 0 0 1 0 1 0 -1 0 0 3660.DAT
+1 0 110 168 30 0 0 1 0 1 0 -1 0 0 3660.DAT
+0 STEP
+1 8 80 144 10 1 0 0 0 1 0 0 0 1 3404.DAT
+1 8 80 144 10 1 0 0 0 1 0 0 0 1 3403.DAT
+0 STEP
+1 8 90 120 0 1 0 0 0 1 0 0 0 1 3063.DAT
+1 8 90 120 20 0 0 -1 0 1 0 1 0 0 3063.DAT
+1 8 60 120 10 0 0 1 0 1 0 -1 0 0 3001.DAT
+0 STEP
+1 8 80 24 10 0 0 1 0 1 0 -1 0 0 6259.DAT
+1 0 90 96 20 1 0 0 0 1 0 0 0 1 30357.DAT
+1 0 90 96 0 0 0 1 0 1 0 -1 0 0 30357.DAT
+1 0 90 104 20 1 0 0 0 1 0 0 0 1 30357.DAT
+1 0 90 104 0 0 0 1 0 1 0 -1 0 0 30357.DAT
+1 0 90 112 20 1 0 0 0 1 0 0 0 1 30357.DAT
+1 0 90 112 0 0 0 1 0 1 0 -1 0 0 30357.DAT
+0 STEP
+1 8 70 0 -10 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 8 50 0 -10 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 8 70 0 20 -1 0 0 0 1 0 0 0 -1 3063.DAT
+0 STEP
+1 8 80 0 10 0 0 -1 0 1 0 1 0 0 6259.DAT
+1 8 50 -1 -50 0 0 -1 1 0 0 0 -1 0 30383.DAT
+1 8 70 -1 -50 0 0 -1 1 0 0 0 -1 0 30383.DAT
+0 STEP
+1 8 80 0 10 1 0 0 0 1 0 0 0 1 30208.DAT
+1 8 60 -11 -42 1 0 0 0 0 1 0 -1 0 2412.DAT
+0
+
+
+--- Preview: Highlander.dat ---
+0 Highlander Battlemech
+0 Name: Highlander.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 7 140 504 20 1 0 0 0 1 0 0 0 1 HighlanderFoot.dat
+1 7 -60 504 20 1 0 0 0 1 0 0 0 1 HighlanderFoot.dat
+0 STEP
+1 7 100 296 60 1 0 0 0 1 0 0 0 1 HighlanderLowerLeg.dat
+1 7 -100 296 60 1 0 0 0 1 0 0 0 1 HighlanderLowerLeg.dat
+0 STEP
+1 7 110 258 36 1 0 0 0 0 -1 0 1 0 HighlanderUpperLeg.dat
+1 7 -90 258 36 1 0 0 0 0 -1 0 1 0 HighlanderUpperLeg.dat
+0 STEP
+1 7 10 96 -10 1 0 0 0 1 0 0 0 1 HighlanderHips.dat
+0 STEP
+1 7 -10 -24 0 1 0 0 0 1 0 0 0 1 HighlanderTorso.dat
+0 STEP
+1 7 0 -113 137 1 0 0 0 0.258819 0.965926 0 -0.965926 0.258819 HighlanderJumpjets.dat
+0 STEP
+1 7 152 -76 30 0 -1 0 1 0 0 0 0 1 HighlanderShoulder.dat
+1 7 -152 -76 150 0 1 0 1 0 0 0 0 -1 HighlanderShoulder.dat
+0 STEP
+1 7 -125 72 -60 1 0 0 0 1 0 0 0 1 HighlanderGaussRifle.dat
+0 STEP
+1 7 104 98 89 1 0 0 0 0 1 0 -1 0 HighlanderLArm.dat
+0
+
+
+--- Preview: HighlanderFoot.dat ---
+0 Highlander foot
+0 Name: HighlanderFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 10 24 -20 1 0 0 0 1 0 0 0 1 2450.DAT
+1 0 -90 24 -20 0 0 1 0 1 0 -1 0 0 2450.DAT
+1 0 -40 24 130 -1 0 0 0 1 0 0 0 -1 4859.DAT
+1 0 -40 24 50 1 0 0 0 1 0 0 0 1 3031.DAT
+0 STEP
+1 8 -40 16 30 1 0 0 0 1 0 0 0 1 3031.DAT
+1 8 -40 0 110 1 0 0 0 1 0 0 0 1 6222.DAT
+0 STEP
+1 8 -10 8 50 0 0 -1 0 1 0 1 0 0 2436.DAT
+1 8 -70 8 50 0 0 1 0 1 0 -1 0 0 2436.DAT
+1 8 -40 8 10 1 0 0 0 1 0 0 0 1 3020.DAT
+0 STEP
+1 8 -40 0 30 1 0 0 0 1 0 0 0 1 3031.DAT
+1 4 -70 0 -20 1 0 0 0 1 0 0 0 1 3005.DAT
+1 4 -10 0 -20 1 0 0 0 1 0 0 0 1 3005.DAT
+0 STEP
+1 4 -70 0 -10 1 0 0 0 1 0 0 0 1 2463.DAT
+1 4 0 0 0 0 0 -1 0 1 0 1 0 0 2463.DAT
+0 STEP
+1 8 -40 -24 20 1 0 0 0 1 0 0 0 1 3039.DAT
+1 8 -40 -24 60 0 0 1 0 1 0 -1 0 0 3002.DAT
+1 8 -10 -24 50 0 0 -1 0 1 0 1 0 0 3010.DAT
+1 8 -70 -24 50 0 0 -1 0 1 0 1 0 0 3010.DAT
+0 STEP
+1 8 -40 -24 100 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 8 -10 -24 100 -1 0 0 0 1 0 0 0 -1 3040.DAT
+1 8 -70 -24 100 -1 0 0 0 1 0 0 0 -1 3040.DAT
+0 STEP
+1 8 -40 -48 20 1 0 0 0 1 0 0 0 1 3048.DAT
+1 8 28 8 20 0 -1 0 -1 0 0 0 0 -1 30363.DAT
+1 8 -108 8 20 0 1 0 1 0 0 0 0 -1 30363.DAT
+0
+

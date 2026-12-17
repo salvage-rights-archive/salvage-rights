@@ -1,0 +1,99 @@
+SOURCE: http://brickage.com/LEGO_Chameleon.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_chameleon_20261217.zip
+TITLE: LEGO model: Chameleon
+
+ZIP archive with 22 entries:
+  ChameleonRHand.dat (592 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  6069p02.dat (14834 bytes)
+  ChameleonLargeLaser.dat (885 bytes)
+  ChameleonLRArm.dat (634 bytes)
+  wheel.dat (13171 bytes)
+  Chameleon.dat (1435 bytes)
+  ChameleonFoot.dat (565 bytes)
+  ChameleonHips.dat (1655 bytes)
+  ChameleonJumpJets.dat (1017 bytes)
+  ChameleonLHand.dat (699 bytes)
+  ChameleonLLArm.dat (613 bytes)
+  ChameleonLLeg.dat (1551 bytes)
+  Readme!.txt (266 bytes)
+  ChameleonShoulder.dat (741 bytes)
+  ChameleonTorso.dat (6431 bytes)
+  ChameleonULLeg.dat (1621 bytes)
+  ChameleonUpperArm.dat (518 bytes)
+  ChameleonURLeg.dat (1640 bytes)
+  ComGuard.dat (684 bytes)
+  41748s01.dat (17266 bytes)
+
+--- Preview: ChameleonRHand.dat ---
+0 ChameleonRHand.dat
+0 WRITE Chameleon Right Hand
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 1
+0 STEP
+1 0 10 -22 -11 -1 0 0 0 0 -1 0 -1 0 4073.DAT
+0 STEP
+1 8 10 -22 -19 0 0 1 -1 0 0 0 -1 0 3794.DAT
+0 STEP
+1 8 10 -12 -27 1 0 0 0 0 1 0 -1 0 3005.DAT
+1 0 10 -32 -27 0 0 -1 1 0 0 0 -1 0 3040.DAT
+0 STEP
+1 7 90 -72 -83 1 0 0 0 0 1 0 -1 0 ChameleonLargeLaser.dat
+0 STEP
+1 8 10 -22 -51 0 0 -1 1 0 0 0 -1 0 970.DAT
+1 0 10.384 -22 -62.773 0 0.965926 -0.258819 1 0 0 0 -0.258819 -0.965926 972.DAT
+1 0 10 -22 -63 0 0.965926 -0.258819 1 0 0 0 -0.258819 -0.965926 971.DAT
+0
+
+
+--- Preview: 41747.dat ---
+0 Wedge  2 x  6 Double Right
+0 Name: 41747.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 -10 0 -20 -30 20 -20 -30 20 20 -10 0 20
+3 16 -10 0 -20 -30 20 -20 -25 20 -40
+3 16 -10 2 -40 -25 20 -40 -20 20 -60
+3 16 -10 6 -60 -20 20 -60 -15 20 -80
+3 16 -10 12 -80 -15 20 -80 -10 20 -100
+3 16 -10 0 -20 -10 2 -40 -25 20 -40
+3 16 -10 2 -40 -10 6 -60 -20 20 -60
+3 16 -10 6 -60 -10 12 -80 -15 20 -80
+4 16 10 0 -20 10 2 -40 -10 2 -40 -10 0 -20
+4 16 10 2 -40 10 6 -60 -10 6 -60 -10 2 -40
+4 16 10 6 -60 10 12 -80 -10 12 -80 -10 6 -60
+4 16 10 12 -80 10 20 -100 -10 20 -100 -10 12 -80
+0 end of file
+0
+
+
+--- Preview: 41748.dat ---
+0 Wedge  2 x  6 Double Left
+0 Name: 41748.dat
+0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Unofficial Part
+0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\41748s01.dat
+4 16 10 0 -20 30 20 -20 30 20 20 10 0 20
+3 16 10 0 -20 30 20 -20 25 20 -40
+3 16 10 2 -40 25 20 -40 20 20 -60
+3 16 10 6 -60 20 20 -60 15 20 -80
+3 16 10 12 -80 15 20 -80 10 20 -100
+3 16 10 0 -20 10 2 -40 25 20 -40
+3 16 10 2 -40 10 6 -60 20 20 -60
+3 16 10 6 -60 10 12 -80 15 20 -80
+4 16 -10 0 -20 -10 2 -40 10 2 -40 10 0 -20
+4 16 -10 2 -40 -10 6 -60 10 6 -60 10 2 -40
+4 16 -10 6 -60 -10 12 -80 10 12 -80 10 6 -60
+4 16 -10 12 -80 -10 20 -100 10 20 -100 10 12 -80
+0 end of file
+0
+

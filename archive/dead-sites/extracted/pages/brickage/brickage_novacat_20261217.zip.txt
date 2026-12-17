@@ -1,0 +1,168 @@
+SOURCE: http://brickage.com/LEGO_NovaCat.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_novacat_20261217.zip
+TITLE: LEGO model: NovaCat
+
+ZIP archive with 23 entries:
+  NovaCatRLegPt1.dat (1935 bytes)
+  NovaCat.dat (1643 bytes)
+  NovaCatFoot.dat (1320 bytes)
+  NovaCatKneeCap.dat (633 bytes)
+  NovaCatLegPt2.dat (715 bytes)
+  NovaCatLegPt3.dat (1980 bytes)
+  NovaCatLegPt4.dat (1607 bytes)
+  NovaCatLGun.dat (3164 bytes)
+  NovaCatLLegPt1.dat (1931 bytes)
+  NovaCatLShoulder.dat (2265 bytes)
+  NovaCatPelvis.dat (2548 bytes)
+  NovaCatRGun.dat (2681 bytes)
+  COMGuard.dat (745 bytes)
+  NovaCatRShoulder.dat (2244 bytes)
+  NovaCatTorso.dat (8526 bytes)
+  43720.dat (2817 bytes)
+  43721.dat (212 bytes)
+  43722.dat (2841 bytes)
+  43723.dat (2811 bytes)
+  6069l.dat (3831 bytes)
+  6069r.dat (3826 bytes)
+  Mechwarrior.dat (1249 bytes)
+  2418b.dat (11682 bytes)
+
+--- Preview: NovaCatRLegPt1.dat ---
+0 Nova Cat Right Leg Part 1
+0 Name: NovaCatRLegPt1.dat
+0 Author: created by Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 7 0 8 20 -1 0 0 0 1 0 0 0 -1 2654.DAT
+0 STEP
+1 7 0 0 0 -1 0 0 0 1 0 0 0 -1 3022.DAT
+1 7 0 0 40 -1 0 0 0 1 0 0 0 -1 3020.DAT
+0 STEP
+1 7 20 -24 -10 1 0 0 0 1 0 0 0 1 3747.DAT
+1 7 -20 -24 -10 1 0 0 0 1 0 0 0 1 3747.DAT
+0 STEP
+1 7 0 -24 10 -1 0 0 0 1 0 0 0 -1 3010.DAT
+1 7 0 -24 30 -1 0 0 0 1 0 0 0 -1 3004.DAT
+1 7 0 -24 50 -1 0 0 0 1 0 0 0 -1 3660.DAT
+0 STEP
+1 7 30 -24 40 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 7 -30 -24 40 0 0 -1 0 1 0 1 0 0 30365.DAT
+0 STEP
+1 14 0 -32 20 0 0 -1 0 1 0 1 0 0 3032.DAT
+1 7 0 -32 -50 -1 0 0 0 1 0 0 0 -1 3710.DAT
+0 STEP
+1 0 30 -40 20 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 7 -20 -56 -40 -1 0 0 0 1 0 0 0 -1 3003.DAT
+1 7 20 -56 -30 0 0 1 0 1 0 -1 0 0 3002.DAT
+0 STEP
+1 4 -30 -56 0 0 0 1 0 1 0 -1 0 0 2458.DAT
+1 15 -30 -56 50 0 0 1 0 1 0 -1 0 0 6541.DAT
+1 8 40 -50 30 0 -1 0 0 0 1 -1 0 0 4070.DAT
+1 8 40 -50 10 0 -1 0 0 0 1 -1 0 0 4070.DAT
+0 STEP
+1 7 -40 -46 50 -1 0 0 0 1 0 0 0 -1 3749.DAT
+1 8 -20 -56 30 -1 0 0 0 1 0 0 0 -1 3004.DAT
+1 0 30 -64 20 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 7 0 -80 -10 1 0 0 0 1 0 0 0 1 3297.DAT
+0 STEP
+1 7 -20 -56 80 -1 0 0 0 1 0 0 0 -1 3003.DAT
+1 7 20 -56 70 0 0 -1 0 1 0 1 0 0 3002.DAT
+1 7 30 -72 20 0 0 -1 0 1 0 1 0 0 3023.DAT
+1 7 -20 -80 20 -1 0 0 0 1 0 0 0 -1 3003.DAT
+0 STEP
+1 8 -10 -80 50 -1 0 0 0 1 0 0 0 -1 4286.DAT
+1 7 -30 -80 50 -1 0 0 0 1 0 0 0 -1 4286.DAT
+1 7 20 -80 50 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 7 20 -80 20 -1 0 0 0 1 0 0 0 -1 3068B.DAT
+0 STEP
+1 8 -10 -88 20 0 0 -1 0 1 0 1 0 0 2431.DAT
+1 7 -30 -88 20 0 0 -1 0 1 0 1 0 0 2431.DAT
+1 15 48 -40 40 0 -1 0 1 0 0 0 0 1 3022.DAT
+1 15 48 -40 0 0 -1 0 1 0 0 0 0 1 3022.DAT
+0 STEP
+1 1 56 -40 20 0 -1 0 1 0 0 0 0 1 3022.DAT
+0 STEP
+1 7 64 -40 10 0 -1 0 1 0 0 0 0 1 6069.DAT
+1 7 64 -40 30 0 -1 0 -1 0 0 0 0 -1 6069.DAT
+0
+
+
+--- Preview: NovaCat.dat ---
+0 Nova Cat Battlemech
+0 Name: NovaCat.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+0 ROTATION CENTER 100.092 321.419 7.836 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 8 50.812 -80 1.524 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 NovaCatTorso.dat
+0 STEP
+1 8 0 248 50 1 0 0 0 1 0 0 0 1 NovaCatPelvis.dat
+0 STEP
+1 8 100 220 64 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 NovaCatLLegPt1.dat
+1 8 -101 220 64 -1 0 0 0 0.707107 0.707107 0 0.707107 -0.707107 NovaCatRLegPt1.dat
+0 STEP
+1 8 -100 279 44 1 0 0 0 0 -1 0 1 0 NovaCatLegPt2.dat
+1 8 100 279 44 1 0 0 0 0 -1 0 1 0 NovaCatLegPt2.dat
+0 STEP
+1 8 -100 326.935 92.462 1 0 0 0 -0.5 -0.866025 0 0.866025 -0.5 NovaCatLegPt3.dat
+1 8 100 304.483 91.748 1 0 0 0 -0.707107 -0.707106 0 0.707106 -0.707107 NovaCatLegPt3.dat
+0 STEP
+1 8 -100 478.888 58.823 1 0 0 0 0.573576 -0.819153 0 0.819153 0.573576 NovaCatLegPt4.dat
+1 8 100 460.052 97.516 1 0 0 0 0.342019 -0.939693 0 0.939693 0.342019 NovaCatLegPt4.dat
+0 STEP
+1 8 -140 545 -104 1 0 0 0 1 0 0 0 1 NovaCatFoot.dat
+1 8 60 566.053 -42.647 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 NovaCatFoot.dat
+0 STEP
+1 8 80 344.292 -12.096 1 0 0 0 -0.5 -0.866026 0 0.866026 -0.5 NovaCatKneeCap.dat
+1 8 -120 350 -24 1 0 0 0 -0.258819 -0.965926 0 0.965926 -0.258819 NovaCatKneeCap.dat
+0 STEP
+1 8 219.016 -46 110.184 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 NovaCatLShoulder.dat
+1 8 -219.354 -46 -50.534 -0.866025 0 0.5 0 1 0 -0.5 0 -0.866025 NovaCatRShoulder.dat
+0 STEP
+1 8 219.016 -38 110.184 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 NovaCatLGun.dat
+1 8 -229.355 -22 -33.213 0.866025 0 -0.5 0 1 0 0.5 0 0.866025 NovaCatRGun.dat
+0
+
+
+--- Preview: NovaCatFoot.dat ---
+0 Nova Cat Foot
+0 Name: NovaCatFoot.dat
+0 Author: created by Burkhard Schloemer with MLCad
+0 from A FASA design
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+1 0 40 0 80 1 0 0 0 1 0 0 0 1 3795.DAT
+1 0 0 0 20 1 0 0 0 1 0 0 0 1 41769.DAT
+1 0 80 0 20 1 0 0 0 1 0 0 0 1 41770.DAT
+0 STEP
+1 0 0 -8 90 1 0 0 0 1 0 0 0 1 3023.DAT
+1 0 80 -8 90 1 0 0 0 1 0 0 0 1 3023.DAT
+1 0 0 -8 40 1 0 0 0 1 0 0 0 1 41769.DAT
+1 0 80 -8 40 1 0 0 0 1 0 0 0 1 41770.DAT
+1 0 10 -8 -10 1 0 0 0 1 0 0 0 1 3024.DAT
+1 0 70 -8 -10 1 0 0 0 1 0 0 0 1 3024.DAT
+0 STEP
+1 1 0 -16 80 1 0 0 0 1 0 0 0 1 3022.DAT
+1 8 30 -24 80 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 8 50 -24 80 0 0 -1 0 1 0 1 0 0 30364.DAT
+1 1 80 -16 80 1 0 0 0 1 0 0 0 1 3022.DAT
+1 1 0 -16 20 1 0 0 0 1 0 0 0 1 41769.DAT
+1 1 80 -16 20 1 0 0 0 1 0 0 0 1 41770.DAT
+0 STEP
+1 8 40 -32 80 1 0 0 0 1 0 0 0 1 3022.DAT
+1 1 10 -40 80 0 0 1 0 1 0 -1 0 0 3039.DAT
+1 1 70 -40 80 0 0 -1 0 1 0 1 0 0 3039.DAT
+0 STEP
+1 8 40 -40 50 1 0 0 0 1 0 0 0 1 3039.DAT
+1 1 60 -40 50 1 0 0 0 1 0 0 0 1 6069r.dat
+1 1 0 -40 50 1 0 0 0 1 0 0 0 1 6069l.dat
+1 8 40 -40 80 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 7 40 -48 70 0 0 -1 0 1 0 1 0 0 3021.DAT
+1 1 10 -64 80 0 0 1 0 1 0 -1 0 0 3048.DAT
+1 1 70 -64 80 0 0 -1 0 1 0 1 0 0 3048.DAT
+0 STEP
+1 7 40 -72 90 1 0 0 0 1 0 0 0 1 3298.DAT
+0
+

@@ -1,0 +1,7 @@
+SOURCE: http://brickage.com/LEGO_HeavyGate.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_heavygate_20261217.zip
+TITLE: LEGO model: HeavyGate
+
+ZIP archive with 1 entries:
+  HeavyGate.ldr (66072 bytes)

@@ -1,0 +1,7 @@
+SOURCE: http://brickage.com/LEGO_HeavyWall.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_heavywall_20261217.zip
+TITLE: LEGO model: HeavyWall
+
+ZIP archive with 1 entries:
+  HeavyWallSegment.ldr (65747 bytes)

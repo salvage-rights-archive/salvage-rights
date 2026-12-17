@@ -1,0 +1,207 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/mechkonstrukteursmeisterschaft.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_mechkonstrukteursmeisterschaft_20261217.zip
+TITLE: MFG-Konstrukteursmeisterschaft
+
+ZIP archive with 22 entries:
+  RegelnTeilnehmer.pdf (48683 bytes)
+  Assassin ASN-XX1.hmp (3413 bytes)
+  Assassin ASN-XX1.txt (5476 bytes)
+  Assassin ASN-XX2.hmp (3403 bytes)
+  Assassin ASN-XX0.hmp (3342 bytes)
+  HTZ-KBMT.DBM (12218 bytes)
+  Hetzer HTZ-KBMT-1.hmp (9729 bytes)
+  Hetzer HTZ-KBMT-1.txt (12051 bytes)
+  NIGHTWATCH.GIF (17343 bytes)
+  NightwatchDeutsch.pdf (91155 bytes)
+  NightwatchEnglish.pdf (107245 bytes)
+  Nightwatch NTW-1X.hmp (4857 bytes)
+  Nightwatch NTW-2X.hmp (4857 bytes)
+  Nightwatch NTW-3X.hmp (4834 bytes)
+  Prätorianer PTR-KE2.hmp (965 bytes)
+  Prätorianer PTR-KE1.hmp (965 bytes)
+  Prätorianer PTR-KE1.txt (2886 bytes)
+  Shadowwalker.pdf (76869 bytes)
+  Shadowwalker SHW-1M.hmp (862 bytes)
+  VND-2D_Vindicator_II.bmi (776 bytes)
+  Vindicator II VND-2D.hmp (978 bytes)
+  Vindicator II VND-2D.txt (3074 bytes)
+
+--- Preview: Assassin ASN-XX1.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Assassin ASN-XX1
+Tech:          Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          40 tons
+Chassis:       Maltex 40 Endo Steel
+Power Plant:   280 VOX Fusion
+Walking Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets:     7 100AFVTA Standard Jump Jets
+Jump Capacity: 210 meters
+Armor Type:    Lox lift Series 1 Standard
+Armament:      
+  1 Diverse Optics Sunbeam ER Large Laser
+  3 20mm Gatling Gun Machine Guns
+Manufacturer:  Coventry Metal Works
+  Location:    Coventry
+Communications System:  Garret T15B
+Targeting & Tracking System:  Garret 500S
+
+---------------------------------------------------------------------------
+==Overview:==
+Auf der Suche nach einem geeigneten Mechdesign, stiessen die Entwickler auf
+eine Assassinvariante, die FedCom Miliztruppen verwendeten. Bei dieser
+Variante wurde die Bewaffnung durch einen schweren Laser und einen
+zusätzlichen Wärmetauscher ersetzt. Schnell erkannten die Entwickler von
+Coventry Metal Works das grosse Potential in diesem Design. Durch Verwendun
+eines modernen Endostahlgerüst und doppelten Wärmetauschern, konnten noch
+zusätzlich MG`s zur Infanterie und Panzerabwehr eingebaut werden. Der alte
+Large Laser wurde durch einen ER Large Laser ersetzt um dem Modell einen
+zusätzlichen Reichweitevorteil zu geben. Durch die neuen Wärmetauscher ist
+selbst dadurch nicht mit einem Hitzestau zu rechenen. Das Design erfreut si
+durch seine preiswerte Herstellung und durch seine Flexibilität grosser
+Beliebtheit, desweiteren hat Coventry Metal Works bereits angeboten alte
+Assassins preiswert aufzurüsten. 
+Durch seine hohe Bewegungsrate und der Schlagkraft des ER Large Laser sind
+bisher alle Tests zufriedenstellend verlaufen. Das Design entwickelt sowohl
+der Stadt und anderen schwer zugänglichen Geländen als auch auf grossen Ebe
+oder in Wüsten eine hohe Effizenz. Als einziger Schwachpunkt gilt die immer
+noch geringe Panzerung die vom alten Design übernommen wurde. Um diesen
+Schwachpunkt jedoch auszugleichen, wurde ein neuartiges Casesystem
+installiert, um den Mech robuster gegen Munitionsexplusionen zu gestalten. 
+wird erwartet, das das Design spätestens 3061 in Serienproduktion gehen kan
+
+==Capabilities:==
+Besonderer Schwerpunkt wurde bei der Konstruktion darauf gelegt, das das
+Design mit jeder Umgebung zurechtkommt, sowohl Anti-Mech- als auch
+Anti-Infanteriewaffen besitzt. Darüberhinaus kann er notfalls über lange
+Distanzen Feuerschutz geben, und dabei bleibt er hochmobil. Die Schlagkraft
+des Laser macht ihn zu einer grossen Bedrohung für leichtere oder schwach
+gepanzerte Mechs. Und durch seine hohe Sprungreichweite ist er durchaus in 
+Lage gegnerische Scoutmaschinen zu verfolgen und einzuholen.
+
+==Battle History:==
+------------- Noch in der Testphase --------------
+
+==Variants:==
+Die einzige bisher diskutierte Variante wurde speziell für den Stadtkampf
+entwickelt und ersetzt lediglich den Large Laser durch fünf mittelschwere
+Laser. Es ist jedoch anzuzweifeln das diese Variante je in Serie produziert
+wird.
+
+==Deployment==
+Bisher gibt es nur einen Prototypen des Mechmodells, der die Tests auf den
+Coventry Metal Works Testgelände absolviert.
+
+--------------------------------------------------------
+Type/Model:    Assassin ASN-XX1
+Mass:          40 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  67 pts Endo Steel            14      2.00
+ (Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine:        280 Fusion                    6     16.00
+   Walking MP:   7
+   Running MP:  11
+   Jumping MP:   7
+Heat Sinks:     10 Double [20]               0       .00
+Gyro:                                        4      3.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA     15       .00
+Armor Factor:   72 pts Standard              0      4.50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             12         12      
+   Center Torso (Rear):                  4      
+   L/R Side Torso:           10      10/10      
+   L/R Side Torso (Rear):              2/2      
+   L/R Arm:                   6        6/6      
+   L/R Leg:                  10        6/6      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Large Laser         RA     12           2      5.00
+1 Machine Gun            RT      0  200      2      1.50
+  (Ammo Locations: 1 RT)
+2 Machine Guns           LT      0           2      1.00
+CASE Equipment:          RT                  1       .50
+7 Standard Jump Jets:                        7      3.50
+ (Jump Jet Loc: 3 LT, 3 RT, 1 CT)
+--------------------------------------------------------
+TOTALS:                         12          58     40.00
+Crits & Tons Left:                          20       .00
+
+Calculated Factors:
+Total Cost:        4'097'614 C-Bills
+Battle Value:      885
+Cost per BV:       4'630.07
+Weapon Value:      312 / 312 (Ratio = .35 / .35)
+Damage Factors:    SRDmg = 10;  MRDmg = 6;  LRDmg = 2
+BattleForce2:      MP: 7J,  Armor/Structure: 2/3
+                   Damage PB/M/L: 2/1/1,  Overheat: 0
+                   Class: MM;  Point Value: 9
+
+
+
+--- Preview: Hetzer HTZ-KBMT-1.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Hetzer HTZ-KBMT-1
+Tech:          Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          55 tons
+Chassis:       Crucis-ES Endo Steel
+Power Plant:   220 Core Tek Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     4 Northrup 12000 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    StarGuard III w. CASE Standard
+Armament:      
+  1 Magna Firestar ER PPC
+  2 Sutel Precision Line Medium Pulse Lasers
+  2 Machine Guns
+  3 Federated SuperStreak Streak SRM 2s
+  1 Flamer
+Manufacturer:  Kallon Industries
+  Location:    Nanking
+Communications System:  Garret T11-b
+Targeting & Tracking System:  Sync Tracker (39-42071)
+
+---------------------------------------------------------------------------
+==Overview:==
+Der Hetzer wurde 3062 aufgrund einer Ausschreibung des Federated
+Commonwealth,für einen Battlemech speziell für den Einsatzin den Mark-Miliz
+und planetaren Garnisonseinheiten, entwickelt.
+Das private Projektierungsteam "Kohls Battlemech Technologies", um den
+ehemaligen Davion-Mechkrieger Michael Kohl, reichte den Hetzer nach nur
+8-monatiger Entwicklungsarbeit beim Vergabeausschuss ein. Die Entwickler
+hielten sich strikt an den vorgegebenen Kostenrahmen. Dabei hatte man es si
+ursprünglich als Ziel gesetzt, die Kosten für den Mech auf 5 Millionen zu
+begrenzen.
+Als Grundlage wählte man den Wolverine-Battlemech. Dieses Modell war in der
+gesamten Inneren Sphäre weit verbreitet und galt lange Zeit als einer der
+besten mittelschweren Battlemechs. Die Lizenz, um den ursprünglichen
+Wolverine-Entwurf nutzen zu können, erwarb KBMT vom ehemaligen Norsk-Werk a
+Marduk. Vor zehn Jahren wäre es noch unmöglich gewesen, militärische Daten 
+Draconis-Kombinat zu kaufen, doch Dank der langsamen aber bestätigten
+Annährung der Häuser Davion und Kurita war es nun sogar möglich, die
+Wolverine-Daten fast für umsonst zu erhalten.
+
+==Capabilities:==
+Mit einem Gesamtgewicht von 55 Tonnen liegt der Hetzer sicherlich an der
+Obergrenze der Vorgaben. Doch KBMT war der Meinung, dass der höhere möglich
+Panzerungsschutz und die ggf. größere Waffenkapazität die hohe Tonnage
+rechtfertigen würden.
+Da die Vorgaben des Federated Commonwealth den Einbau eines extraleichten
+Reaktors ausschlossen, wurde der 275er Nissan-Reaktor gegen den kleineren,
+leichteren, wenn auch weniger leistungsstarken 220er DSV ersetzt. Die
+Sprungfähigkeit wurde b

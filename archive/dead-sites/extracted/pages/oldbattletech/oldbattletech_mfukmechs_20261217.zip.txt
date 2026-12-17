@@ -1,0 +1,432 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/mfukmechs.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_mfukmechs_20261217.zip
+TITLE: MFUK Mechs
+
+ZIP archive with 241 entries:
+  MFUKMechs/WOTAN A.htm (13739 bytes)
+  MFUKMechs/WOTAN B.htm (12997 bytes)
+  MFUKMechs/WOTAN C.htm (13419 bytes)
+  MFUKMechs/MFUK_Wotan_Prime.jpg (13733 bytes)
+  MFUKMechs/MFUK_Wotan_Prime_small.jpg (1994 bytes)
+  MFUKMechs/MFUK_Wotan_B_and_D.jpg (13998 bytes)
+  MFUKMechs/WOTAN D.htm (13956 bytes)
+  MFUKMechs/WOTAN PRIME.htm (13437 bytes)
+  MFUKMechs/WOTAN RAC.htm (13279 bytes)
+  MFUKMechs/MFUK_Wotan_B_and_D_small.jpg (2091 bytes)
+  MFUKMechs/MFUK_Wotan_C.jpg (14633 bytes)
+  MFUKMechs/MFUK_Wotan_C_small.jpg (2010 bytes)
+  MFUKMechs/IRON BEAR A.htm (11176 bytes)
+  MFUKMechs/IRON BEAR B.htm (12287 bytes)
+  MFUKMechs/IRON BEAR C.htm (13089 bytes)
+  MFUKMechs/IRON BEAR D.htm (12351 bytes)
+  MFUKMechs/MFUK_Ironbear_Prime_and_C.jpg (14185 bytes)
+  MFUKMechs/MFUK_Ironbear_Prime_and_C_small.jpg (2083 bytes)
+  MFUKMechs/IRON BEAR E.htm (12300 bytes)
+  MFUKMechs/IRON BEAR PRIME.htm (13097 bytes)
+  MFUKMechs/MFUK_Ironbear_B_and_D.jpg (14513 bytes)
+  MFUKMechs/MFUK_Ironbear_B_and_D_small.jpg (2126 bytes)
+  MFUKMechs/LYKOPHOS A.htm (14768 bytes)
+  MFUKMechs/LYKOPHOS B.htm (13767 bytes)
+  MFUKMechs/LYKOPHOS C.htm (12951 bytes)
+  MFUKMechs/LYKOPHOS PRIME.htm (13386 bytes)
+  MFUKMechs/MFUK_Lykophos_Prime_B_and_C.jpg (17545 bytes)
+  MFUKMechs/MFUK_Lykophos_Prime_B_and_C_small.jpg (3325 bytes)
+  MFUKMechs/MFUK_Lykophos_A.jpg (17710 bytes)
+  MFUKMechs/MFUK_Lykophos_A_small.jpg (3158 bytes)
+  MFUKMechs/WIND COYOTE A.htm (11885 bytes)
+  MFUKMechs/WIND COYOTE B.htm (11611 bytes)
+  MFUKMechs/WIND COYOTE C.htm (11634 bytes)
+  MFUKMechs/WIND COYOTE D.htm (12410 bytes)
+  MFUKMechs/WIND COYOTE E.htm (11888 bytes)
+  MFUKMechs/WIND COYOTE PRIME.htm (11979 bytes)
+  MFUKMechs/MFUK_Windcoyote_E.jpg (12492 bytes)
+  MFUKMechs/MFUK_Windcoyote_E_small.jpg (1987 bytes)
+  MFUKMechs/MFUK_Windcoyote_Prime_B_C_and_D.jpg (13678 bytes)
+  MFUKMechs/MFUK_Windcoyote_Prime_B_C_and_D_small.jpg (1991 bytes)
+  MFUKMechs/MFUK_Jagermech_IIc.jpg (13345 bytes)
+  MFUKMechs/JAGERMECH IIC.htm (11735 bytes)
+  MFUKMechs/MFUK_Jagermech_IIc_small.jpg (2023 bytes)
+  MFUKMechs/JAGERMECH IIC V2.htm (12492 bytes)
+  MFUKMechs/MFUK_Highlander_IIc_small.jpg (2003 bytes)
+  MFUKMechs/MFUK_Highlander_IIc.jpg (12355 bytes)
+  MFUKMechs/HIGHLANDER IIC  UK.htm (12937 bytes)
+  MFUKMechs/TREE FROG A.htm (12208 bytes)
+  MFUKMechs/TREE FROG B.htm (11850 bytes)
+  MFUKMechs/TREE FROG C.htm (12122 bytes)
+  MFUKMechs/TREE FROG D.htm (12116 bytes)
+  MFUKMechs/TREE FROG PRIME.htm (12279 bytes)
+  MFUKMechs/MFUK_Treefrog_A_and_B.jpg (15089 bytes)
+  MFUKMechs/MFUK_Treefrog_A_and_B_small.jpg (2077 bytes)
+  MFUKMechs/MFUK_Treefrog_Prime_and_D.jpg (15561 bytes)
+  MFUKMechs/MFUK_Treefrog_Prime_and_D_small.jpg (2101 bytes)
+  MFUKMechs/MFUK_Hydra.jpg (18155 bytes)
+  MFUKMechs/MFUK_Hydra_small.jpg (2360 bytes)
+  MFUKMechs/HYDRA.htm (13622 bytes)
+  MFUKMechs/FALCON EYRIE A.htm (13646 bytes)
+  MFUKMechs/FALCON EYRIE B.htm (14934 bytes)
+  MFUKMechs/FALCON EYRIE C.htm (13538 bytes)
+  MFUKMechs/FALCON EYRIE PRIME.htm (13975 bytes)
+  MFUKMechs/MFUK_Falcon_Eyrie.jpg (14944 bytes)
+  MFUKMechs/MFUK_Falcon_Eyrie_small.jpg (2142 bytes)
+  MFUKMechs/MFUK_Highlander_Claymore.jpg (13724 bytes)
+  MFUKMechs/HIGHLANDER II-CLAY.htm (7690 bytes)
+  MFUKMechs/MFUK_Highlander_Claymore_small.jpg (2762 bytes)
+  MFUKMechs/MFUK_Mackie.jpg (14504 bytes)
+  MFUKMechs/MACKIE M5K-10E.htm (12394 bytes)
+  MFUKMechs/MACKIE 5S.htm (13286 bytes)
+  MFUKMechs/MFUK_Mackie_small.jpg (3303 bytes)
+  MFUKMechs/FASA_Mackie.jpg (11874 bytes)
+  MFUKMechs/FASA_Mackie_small.jpg (3146 bytes)
+  MFUKMechs/MFUK_Axeman.jpg (13691 bytes)
+  MFUKMechs/AXMAN AXM-2NA.htm (14089 bytes)
+  MFUKMechs/MFUK_Axeman_small.jpg (2082 bytes)
+  MFUKMechs/TEMPLAR CRD-6T.htm (12626 bytes)
+  MFUKMechs/TEMPLAR CRG-1G.htm (12374 bytes)
+  MFUKMechs/MFUK_Templar.jpg (13009 bytes)
+  MFUKMechs/MFUK_Templar_small.jpg (1898 bytes)
+  MFUKMechs/KATYUSHA 1A.htm (13721 bytes)
+  MFUKMechs/MFUK_Katyusha.jpg (14550 bytes)
+  MFUKMechs/KATYUSHA 1B.htm (13395 bytes)
+  MFUKMechs/MFUK_Katyusha_small.jpg (2985 bytes)
+  MFUKMechs/MFUK_Warhammer.jpg (17098 bytes)
+  MFUKMechs/MFUK_Warhammer_small.jpg (3227 bytes)
+  MFUKMechs/WARHAMMER 6-WDR.htm (14561 bytes)
+  MFUKMechs/WARHAMMER 6-WDR-C3.htm (14466 bytes)
+  MFUKMechs/MFUK_Rifleman_II.jpg (12796 bytes)
+  MFUKMechs/RIFLEMAN II A.htm (12314 bytes)
+  MFUKMechs/RIFLEMAN II B.htm (14226 bytes)
+  MFUKMechs/MFUK_Rifleman_II_small.jpg (1924 bytes)
+  MFUKMechs/HADES A.htm (13502 bytes)
+  MFUKMechs/HADES B.htm (12905 bytes)
+  MFUKMechs/HADES C.htm (12389 bytes)
+  MFUKMechs/HADES D.htm (13070 bytes)
+  MFUKMechs/HADES E.htm (12481 bytes)
+  MFUKMechs/HADES F.htm (14002 bytes)
+  MFUKMechs/HADES G.htm (13433 bytes)
+  MFUKMechs/MFUK_Hades_A_C_and_F.jpg (13867 bytes)
+  MFUKMechs/HADES PRIME.htm (14114 bytes)
+  MFUKMechs/MFUK_Hades_A_C_and_F_small.jpg (3465 bytes)
+  MFUKMechs/MFUK_Hades_B_and_Prime.jpg (19420 bytes)
+  MFUKMechs/MFUK_Hades_D.jpg (21743 bytes)
+  MFUKMechs/MFUK_Hades_B_and_Prime_small.jpg (3595 bytes)
+  MFUKMechs/MFUK_Hades_D_small.jpg (3663 bytes)
+  MFUKMechs/MFUK_Hades_E_and_G.jpg (14571 bytes)
+  MFUKMechs/MFUK_Hades_E_and_G_small.jpg (3349 bytes)
+  MFUKMechs/MFUK_Catapult_K2.jpg (11715 bytes)
+  MFUKMechs/Catapult CPLT-K2.htm (12465 bytes)
+  MFUKMechs/MFUK_Catapult_K2_small.jpg (2965 bytes)
+  MFUKMechs/Centurion CN9-YLW.htm (11764 bytes)
+  MFUKMechs/Centurion CN9-YLW2.htm (18237 bytes)
+  MFUKMechs/MFUK_YLW.jpg (12838 bytes)
+  MFUKMechs/MFUK_YLW_small.jpg (2726 bytes)
+  MFUKMechs/MFUK_Dreadnought.jpg (10954 bytes)
+  MFUKMechs/DREADNOUGHT MK I.htm (12238 bytes)
+  MFUKMechs/IRONCLAD MKII.htm (14077 bytes)
+  MFUKMechs/FULL METAL JACKET MKIII.htm (13188 bytes)
+  MFUKMechs/MFUK_Dreadnought_small.jpg (2893 bytes)
+  MFUKMechs/MFUK_KH_Madcat.jpg (11741 bytes)
+  MFUKMechs/TIMBER WOLF KH.htm (12941 bytes)
+  MFUKMechs/TIMBER WOLF-COMM KH-C.htm (13655 bytes)
+  MFUKMechs/MFUK_KH_Madcat_small.jpg (1989 bytes)
+  MFUKMechs/2stucco.jpg (5626 bytes)
+  MFUKMechs/HADES D.002 (21743 bytes)
+  MFUKMechs/HADES D.003 (40146 bytes)
+  MFUKMechs/HADES E.002 (14571 bytes)
+  MFUKMechs/HADES E.003 (40146 bytes)
+  MFUKMechs/HADES F.002 (13867 bytes)
+  MFUKMechs/HADES F.003 (40146 bytes)
+  MFUKMechs/HADES G.002 (14571 bytes)
+  MFUKMechs/HADES G.003 (40146 bytes)
+  MFUKMechs/HADES PRIME.002 (19420 bytes)
+  MFUKMechs/HADES PRIME.003 (40146 bytes)
+  MFUKMechs/HIGHLANDER IIC  UK.002 (12355 bytes)
+  MFUKMechs/HIGHLANDER IIC  UK.003 (40146 bytes)
+  MFUKMechs/HYDRA.002 (18155 bytes)
+  MFUKMechs/HYDRA.003 (40146 bytes)
+  MFUKMechs/IRON BEAR A.003 (40146 bytes)
+  MFUKMechs/IRON BEAR B.002 (14513 bytes)
+  MFUKMechs/IRON BEAR B.003 (40146 bytes)
+  MFUKMechs/IRON BEAR C.002 (14185 bytes)
+  MFUKMechs/IRON BEAR C.003 (40146 bytes)
+  MFUKMechs/IRON BEAR D.002 (14513 bytes)
+  MFUKMechs/IRON BEAR D.003 (40146 bytes)
+  MFUKMechs/IRON BEAR E.003 (40146 bytes)
+  MFUKMechs/IRON BEAR PRIME.002 (14185 bytes)
+  MFUKMechs/IRON BEAR PRIME.003 (40146 bytes)
+  MFUKMechs/IRONCLAD MKII.003 (40146 bytes)
+  MFUKMechs/JAGERMECH IIC V2.002 (13345 bytes)
+  MFUKMechs/JAGERMECH IIC V2.003 (40146 bytes)
+  MFUKMechs/JAGERMECH IIC.002 (13345 bytes)
+  MFUKMechs/JAGERMECH IIC.003 (40146 bytes)
+  MFUKMechs/KATYUSHA 1A.002 (14550 bytes)
+  MFUKMechs/KATYUSHA 1A.003 (40146 bytes)
+  MFUKMechs/KATYUSHA 1B.002 (14550 bytes)
+  MFUKMechs/KATYUSHA 1B.003 (40146 bytes)
+  MFUKMechs/LYKOPHOS A.002 (17710 bytes)
+  MFUKMechs/LYKOPHOS A.003 (40146 bytes)
+  MFUKMechs/LYKOPHOS B.002 (17545 bytes)
+  MFUKMechs/LYKOPHOS B.003 (40146 bytes)
+  MFUKMechs/LYKOPHOS C.002 (17545 bytes)
+  MFUKMechs/LYKOPHOS C.003 (40146 bytes)
+  MFUKMechs/LYKOPHOS PRIME.002 (17545 bytes)
+  MFUKMechs/LYKOPHOS PRIME.003 (40146 bytes)
+  MFUKMechs/MACKIE 5S.002 (16040 bytes)
+  MFUKMechs/MACKIE 5S.003 (40146 bytes)
+  MFUKMechs/MACKIE M5K-10E.002 (16040 bytes)
+  MFUKMechs/MACKIE M5K-10E.003 (40146 bytes)
+  MFUKMechs/RIFLEMAN II A.002 (12796 bytes)
+  MFUKMechs/RIFLEMAN II A.003 (40146 bytes)
+  MFUKMechs/RIFLEMAN II B.002 (12796 bytes)
+  MFUKMechs/RIFLEMAN II B.003 (40146 bytes)
+  MFUKMechs/TEMPLAR CRD-6T.002 (13009 bytes)
+  MFUKMechs/TEMPLAR CRD-6T.003 (40146 bytes)
+  MFUKMechs/TEMPLAR CRG-1G.002 (13009 bytes)
+  MFUKMechs/TEMPLAR CRG-1G.003 (40146 bytes)
+  MFUKMechs/TIMBER WOLF KH.002 (11741 bytes)
+  MFUKMechs/TIMBER WOLF KH.003 (40146 bytes)
+  MFUKMechs/TIMBER WOLF-COMM KH-C.002 (11741 bytes)
+  MFUKMechs/TIMBER WOLF-COMM KH-C.003 (40146 bytes)
+  MFUKMechs/TREE FROG A.002 (15089 bytes)
+  MFUKMechs/TREE FROG A.003 (40146 bytes)
+  MFUKMechs/TREE FROG B.002 (15089 bytes)
+  MFUKMechs/TREE FROG B.003 (40146 bytes)
+  MFUKMechs/TREE FROG C.003 (40146 bytes)
+  MFUKMechs/TREE FROG D.002 (15561 bytes)
+  MFUKMechs/TREE FROG D.003 (40146 bytes)
+  MFUKMechs/TREE FROG PRIME.002 (15561 bytes)
+  MFUKMechs/TREE FROG PRIME.003 (40146 bytes)
+  MFUKMechs/WARHAMMER 6-WDR.002 (17098 bytes)
+  MFUKMechs/WARHAMMER 6-WDR.003 (40146 bytes)
+  MFUKMechs/WARHAMMER 6-WDR-C3.002 (17098 bytes)
+  MFUKMechs/WARHAMMER 6-WDR-C3.003 (40146 bytes)
+  MFUKMechs/WIND COYOTE A.003 (40146 bytes)
+  MFUKMechs/WIND COYOTE B.002 (13678 bytes)
+  MFUKMechs/WIND COYOTE B.003 (40146 bytes)
+  MFUKMechs/WIND COYOTE C.002 (13678 bytes)
+  MFUKMechs/WIND COYOTE C.003 (40146 bytes)
+  MFUKMechs/WIND COYOTE D.002 (13678 bytes)
+  MFUKMechs/WIND COYOTE D.003 (40146 bytes)
+  MFUKMechs/WIND COYOTE E.002 (12492 bytes)
+  MFUKMechs/WIND COYOTE E.003 (40146 bytes)
+  MFUKMechs/WIND COYOTE PRIME.002 (13678 bytes)
+  MFUKMechs/WIND COYOTE PRIME.003 (40146 bytes)
+  MFUKMechs/WOTAN A.003 (40146 bytes)
+  MFUKMechs/WOTAN B.002 (13998 bytes)
+  MFUKMechs/WOTAN B.003 (40146 bytes)
+  MFUKMechs/WOTAN C.002 (14633 bytes)
+  MFUKMechs/WOTAN C.003 (40146 bytes)
+  MFUKMechs/WOTAN D.002 (13998 bytes)
+  MFUKMechs/WOTAN D.003 (40146 bytes)
+  MFUKMechs/WOTAN PRIME.002 (13733 bytes)
+  MFUKMechs/WOTAN PRIME.003 (40146 bytes)
+  MFUKMechs/WOTAN RAC.003 (40146 bytes)
+  MFUKMechs/AXMAN AXM-2NA.002 (13691 bytes)
+  MFUKMechs/AXMAN AXM-2NA.003 (40146 bytes)
+  MFUKMechs/Catapult CPLT-K2.002 (11610 bytes)
+  MFUKMechs/Catapult CPLT-K2.003 (40146 bytes)
+  MFUKMechs/Centurion CN9-YLW2.002 (12997 bytes)
+  MFUKMechs/Centurion CN9-YLW2.003 (40146 bytes)
+  MFUKMechs/Centurion CN9-YLW.002 (12997 bytes)
+  MFUKMechs/Centurion CN9-YLW.003 (40146 bytes)
+  MFUKMechs/DREADNOUGHT MK I.003 (40146 bytes)
+  MFUKMechs/FALCON EYRIE A.002 (14944 bytes)
+  MFUKMechs/FALCON EYRIE A.003 (40146 bytes)
+  MFUKMechs/FALCON EYRIE B.002 (14944 bytes)
+  MFUKMechs/FALCON EYRIE B.003 (40146 bytes)
+  MFUKMechs/FALCON EYRIE C.002 (14944 bytes)
+  MFUKMechs/FALCON EYRIE C.003 (40146 bytes)
+  MFUKMechs/FALCON EYRIE PRIME.002 (14944 bytes)
+  MFUKMechs/FALCON EYRIE PRIME.003 (40146 bytes)
+  MFUKMechs/FULL METAL JACKET MKIII.003 (40146 bytes)
+  MFUKMechs/HADES A.002 (13867 bytes)
+  MFUKMechs/HADES A.003 (40146 bytes)
+  MFUKMechs/HADES B.002 (19420 bytes)
+  MFUKMechs/HADES B.003 (40146 bytes)
+  MFUKMechs/HADES C.002 (13867 bytes)
+  MFUKMechs/HADES C.003 (40146 bytes)
+
+--- Preview: MFUKMechs/WOTAN A.htm ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+ 
+<html>
+
+<!-- Mirrored from www.flames-of-vengence.co.uk/Battletech/MFUKMechs/WOTAN%20A.htm by HTTrack Website Copier/3.x [XR&CO'2003], Mon, 10 Nov 2003 11:25:53 GMT -->
+<head>
+<title>WOTAN A</title>
+</head>
+<body bgcolor="#000000" text="#FFFFFF" background="2stucco.jpg">
+<font color="#000000">
+<font face="Arial" size ="5">
+<center><b>BattleMech Technical Readout</b></center><br></font>
+<img src="WOTAN%20A.003" align=center width=130>
+</font>
+<font face="Arial" size ="3">
+<table border=0>
+<tr align=left>
+<th><font color="#000000">Type/Model:</font></th>
+<th><font color="#000000">WOTAN A</font> </th>
+<tr>
+<td><b><font color="#000000">Tech:</font></b></td>
+<td><font color="#000000">Clan / 3055</font></td>
+<tr>
+<td><b><font color="#000000">Config:</font></b></td>
+<td><font color="#000000">Biped OmniMech</font></td>
+<tr>
+<td><b><font color="#000000">Rules:</font></b></td>
+<td><font color="#000000">Level 2, Standard design</font></td>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><font color="#000000">&nbsp;</font></td>
+<tr>
+<td><b><font color="#000000">Mass:</font></b></td>
+<td><font color="#000000">60 tons</font></td>
+<tr>
+<td><b><font color="#000000">Chassis:</font></b></td>
+<td><font color="#000000">Endo Steel</font></td>
+<tr>
+<td><b><font color="#000000">Power Plant:</font></b></td>
+<td><font color="#000000">300 XL Fusion</font></td>
+<tr>
+<td><b><font color="#000000">Walking Speed:</font></b></td>
+<td><font color="#000000">54.0 km/h</font></td>
+<tr>
+<td><b><font color="#000000">Maximum Speed:</font></b></td>
+<td><font color="#000000">86.4 [108.0] km/h</font></td>
+<tr>
+<td><b><font color="#000000">Jump Jets:</font></b></td>
+<td><font color="#000000">5 Standard Jump Jets</font></td>
+<tr>
+<td><font color="#000000">&nbsp;&nbsp;&nbsp;<b>Jump Capacity:</b></font></td>
+<td><font color="#000000">150 meters</font></td>
+<tr>
+<td><b><font color="#000000">Armor Type:</font></b></td>
+<td><font color="#000000">Ferro-Fibrous</font> </td>
+</table>
+<dl>
+<dt><b><font color="#000000">Armament:</font></b> </dt>
+<dd><font color="#000000">2 ER Medium Lasers</font></dd>
+<dd><font color="#000000">4 LRM 15s w/ Artemis IV</font></dd>
+<dd><font color="#000000">1 ER Small Laser</font> </dd>
+<dt><font color="#000000"><b>Manufacturer:&nbsp;&nbsp;&nbsp;</b> (Unknown)</font></dt>
+<dt><font color="#000000"><b>&nbsp;&nbsp;&nbsp;Location:&nbsp;&nbsp;&nbsp;</b> (Unknown)</font></dt>
+<dt><font color="#000000"><b>Communications System:&nbsp;&nbsp;&nbsp;</b> (Unknown)</font></dt>
+<dt><font color="#000000"><b>Targeting &amp; Tracking System: </b> (Unknown)</font></dt>
+  <font color="#000000">
+<br><br>
+  </font>
+<hr>
+<table border=0>
+<tr align=left>
+<th width=180><font color="#000000">Type/Model:</font></th>
+<th width=380><font color="#000000">WOTAN A</font></th>
+<tr>
+<td><b><font color="#000000">Mass:</font></b></td>
+<td><font color="#000000">60 tons</font></td>
+</table>
+<table border=0>
+<tr align=center>
+<th width=180 align=left><font color="#000000">Equipment:</font></th>
+<th width=250><font color="#000000">&nbsp;</font></th>
+<th width=60 align=right><font color="#000000">Crits</font></th>
+<th width=70 align=right><font color="#000000">Mass</font></th>
+<tr>
+<td><b><font color="#000000">Internal Structure:</font></b></td>
+<td><font color="#000000">99 pts Endo Steel</font></td>
+<td align=right><font color="#000000">7</font></td>
+<td align=right><font color="#000000">3.00</font></td>
+<tr><td colspan=4><font color="#000000">&nbsp;&nbsp;&nbsp;(Endo Steel Loc: 3 LT, 3 RT, 1 CT)</font></tr>
+<tr>
+<td><b><font color="#000000">Engine:</font></b></td>
+<td><font color="#000000">300 XL</font>      </td>
+<td align=right><font color="#000000">10</font></td>
+<td align=right><font color="#000000">9.50</font></td>
+<tr>
+<td><font color="#000000">&nbsp;&nbsp;&nbsp;<b>Walking MP:</b></font></td>
+<td><font color="#000000">5</font></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<tr>
+<td><font color="#000000">&nbsp;&nbsp;&nbsp;<b>Running MP:</b></font></td>
+<td><font color="#000000">8 [10]</font></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<tr>
+<td><font color="#000000">&nbsp;&nbsp;&nbsp;<b>Jumping MP:</b></font></td>
+<td><font color="#000000">5</font></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<tr>
+<td><b><font color="#000000">Heat Sinks:</font></b></td>
+<td><font color="#000000">12 Double [24]</font> </td>
+<td align=right><font color="#000000">4</font></td>
+<td align=right><font color="#000000">2.00</font></td>
+<tr><td colspan=4><font color="#000000">&nbsp;&nbsp;&nbsp;(Heat Sink Loc: 1 LA, 1 RA)</font></tr>
+<tr>
+<td><b><font color="#000000">Gyro:</font></b></td>
+<td><font color="#000000">&nbsp;</font></td>
+<td align=right><font color="#000000">4</font></td>
+<td align=right><font color="#000000">3.00</font></td>
+<tr><td colspan=2><b><font color="#000000">Cockpit, Life Support, Sensors:</font></b></td>
+<td align=right><font color="#000000">5</font></td>
+<td align=right><font color="#000000">3.00</font></td></tr>
+<tr>
+<td><b><font color="#000000">MASC:</font></b></td>
+<td><font color="#000000">&nbsp;</font></td>
+<td align=right><font color="#000000">2</font></td>
+<td align=right><font color="#000000">2.00</font></td>
+<tr>
+<td><b><font color="#000000">Actuators:</font> </b></td>
+<td><font color="#000000">L: Sh+UA,    R: Sh+UA</font></td>
+<td align=right><font color="#000000">12</font></td>
+<td align=right><font color="#000000">.00</font></td>
+<tr>
+<td><b><font color="#000000">Armor Factor:</font></b></td>
+<td><font color="#000000">192 pts Ferro-Fibrous</font> </td>
+<td align=right><font color="#000000">7</font></td>
+<td align=right><font color="#000000">10.00</font></td>
+<tr><td colspan=4><font color="#000000">&nbsp;&nbsp;&nbsp;(Armor Crit Loc: 3 LA, 4 RA)</font></tr>
+</table>
+<hr>
+<table border=0>
+<th width=30><font color="#000000">&nbsp;</font></th>
+<th width=230><font color="#000000">&nbsp;</font></th>
+<th width=70 align=right><font color="#000000">Internal</font></th>
+<th width=80 align=right><font color="#000000">Armor</font></th>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><font color="#000000">&nbsp;</font></td>
+<td align=right><b><font color="#000000">Structure</font></b></td>
+<td align=right><b><font color="#000000">Value</font></b></td>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><b><font color="#000000">Head:</font></b></td>
+<td align=right><font color="#000000">3</font></td>
+<td align=right><font color="#000000">9</font></td>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><b><font color="#000000">Center Torso:</font></b></td>
+<td align=right><font color="#000000">20</font></td>
+<td align=right><font color="#000000">30</font></td>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><b><font color="#000000">Center Torso (Rear):</font></b></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<td align=right><font color="#000000">9</font></td>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><b><font color="#000000">L/R Side Torso:</font></b></td>
+<td align=right><font color="#000000">14</font></td>
+<td align=right><font color="#000000">21/21</font></td>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><b><font color="#000000">L/R Side Torso (Rear):</font></b></td>
+<td align=right><font color="#000000">&nbsp;</font></td>
+<td align=right><font color="#000000">6/6</font></td>
+<tr>
+<td><font color="#000000">&nbsp;</font></td>
+<td><b><font color="#000000">L/R Arm:</font></b></td>
+<td align=right><font color="#000000">10</font></td>
+<td align=right><font color="#000000">19/19</font></td>
+<tr>
+

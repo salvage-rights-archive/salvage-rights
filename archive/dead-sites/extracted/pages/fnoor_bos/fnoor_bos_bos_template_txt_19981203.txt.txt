@@ -1,0 +1,48 @@
+SOURCE: http://members.aol.com/fnoor/BOS/template.txt
+WAYBACK CAPTURE: 19981203133932
+FILE: pages/fnoor_bos/fnoor_bos_bos_template_txt_19981203.txt
+TITLE: Custom BattleTech design stat file: TEMPLATE_TXT
+
+Mass:
+Chassis:
+Power Plant:
+Cruising Speed:
+Maximum Speed:
+Jump Jets:
+   Jump Capacity:
+Armor:
+Armament:
+Manufacturer:
+  Primary Factory:
+Communications System:
+Targeting and Tracking System:
+
+OVERVIEW
+
+CAPABILITIES
+
+DEPLOYMENT
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:
+Engine
+   Walking MP:
+   Running MP:
+   Jumping MP:
+Heat Sinks:
+Gyro:
+Cockpit:
+Armor Factor:
+                               Internal         Armor
+                               Structure        Value
+Head
+Center Torso
+Center Torso (rear)
+R/L Torso
+R/L Torso (rear)
+R/L Arm
+R/L Leg
+
+Weapons & Ammo 		Location 	Critical 	Tonnage

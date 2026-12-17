@@ -1,0 +1,7 @@
+SOURCE: http://brickage.com/LEGO_HeavyWallCorner.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_heavywallcorner_20261217.zip
+TITLE: LEGO model: HeavyWallCorner
+
+ZIP archive with 1 entries:
+  HeavyWallCornerpiece.ldr (56641 bytes)

@@ -1,0 +1,168 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/blackbear.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_blackbear_20261217.zip
+TITLE: Black Bear
+
+ZIP archive with 4 entries:
+  Black Bear (Trainer).txt (8492 bytes)
+  Black Bear (Trainer) 2.hmp (5977 bytes)
+  Black Bear (Trainer) 3.hmp (6014 bytes)
+  Black Bear (Trainer).hmp (6015 bytes)
+
+--- Preview: Black Bear (Trainer).txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Black Bear (Trainer) 
+Tech:          Clan / 3062
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          70 tons
+Chassis:       Endo Steel
+Power Plant:   280 Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     4 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Standard
+Armament:      
+  1 Model M Ultra AC/5
+  1 Series 7K ER Large Laser
+  2 Kolibri Delta Series Medium Pulse Lasers
+  1 Smartshot Mk.IV Streak SRM 4
+  1 Type X "Short Bow" LRM 10
+  1 Light Active Probe
+  1 "Hellfire" Series II Flamer
+  1 ECM Suite
+Manufacturer:  Factory Refit
+  Location:    Alshain
+Communications System:  Garret L15
+Targeting & Tracking System: Advanced Targeting Computer with Light Active Probe and ECM Suite
+
+------------------------------------------------------------------------------
+==Overview:==
+The analysis of captured Draconis Combine Mechs showed the scientists of Clan
+Ghost Bear, that the technological gap between the Clans and the Inner Sphere
+is closing. Especially the C3-computer system causes worries. The ability to
+share targeting information allows Inner Sphere units to counter the range
+advantage of Clan weapons. Based on the captured equipment Ghost Bear
+scientists concluded, that the development of a Clan C3 computer is within
+their ability, but they also realized, that the warrior caste would not accept
+such a dishonorable equipment. 
+The scientist decided to shelf their proposal, just in case the warriors might
+change their attitude. 
+Only a few months later, the scientist received a call for a new training
+Mech, a design that trains Cadets in using a variety of weapon systems and to
+practice different combat styles. Additionally the design had to fill the role
+of a second line combat Mech for garrison duties. Both assignments required a
+rugged, reliable and inexpensive Mech. 
+Instead of designing a new chassis from scratch, they turned on a proven
+design, the Grizzly. Although not as popular as other heavy Mechs, the Grizzly
+is a reliable design with a very good survival rate. With many Grizzly-Mechs
+phased out in favor of the popular Arcas, the Ghost Bear scientists had an
+excellent platform to test their ideas for a new heavy training Mech - the
+Black Bear.
+
+
+==Capabilities:==
+The most radical step in building the Black Bear was the inclusion of an
+advance electronics suite, including ECM, a light active probe and an advanced
+targeting computer. All these systems work together to provide the cadets with
+a challenging training environment. Based on the C3-technology, the
+electronics suite automatically sends detailed information to the training
+officer and allows the training officer to simulate a vast variety of targets
+and battlefield conditions. When in training mode, the targeting computer may
+even be used to reduce the effectiveness of weapons and sensors in order to
+simulate combat damage or adverse battlefield conditions. There are also
+persistent rumors, that the training officer may simulate the neuro-feedback
+of internal explosions or life support-damage. In combat mode these additional
+features are turned off and the electronics work normally. 
+Weight restrictions and electronic interference required some changes in
+armament. The Grizzly's Gauss Rifle was replaced by a lighter 50 mm rapid-fire
+Autocannon and the Large Pulse Laser was switched to a ER-model. The
+short-range firepower was improved by upgrading the original small pulse laser
+to a medium pulse laser and the inclusion of a Streak SRM-4 Launcher. For
+training purposes, the streak-feature might be switched off. As an
+afterthought, the designers included a flamer that tapes directly into the
+fusion engine. 
+The weapon mix of the Black Bear includes most systems in common use
+throughout the Clans. 
+
+Pilots are cautioned not to overestimate the heat dissipation ability of the
+Mech. Firing a full alpha strike may cause a serious heat spike. The training
+officer has the option to make lessons in heat-management more challenging by
+switching off heat sinks. A security feature prevents orders, that may cause
+dangerous heat levels. 
+Another new feature for a second line Mech is the inclusion of a
+OmniMech-class cockpit. The monitors and controls can easily be reconfigured
+to resemble the most common heavy OmniMechs (e.g. Timberwolf, Mad Dog,
+Summoner and Hellbringer). The controls are programmed to save the settings of
+different pilots. 
+
+Compared to it's parent design and to other heavy clan Mechs, the Black Bear
+falls short in raw firepower and stamina, but as a training and garrison Mech,
+it will always stay near a supply base. 
+With a diverse array of weapons and electronics and the additional mobility of
+it's jump jets, the Black Bear is able to operate in many different
+environments and to engage all types of targets at long an short range. The
+advanced electronics suite helps inexperienced warriors to fight effectively.
+Especially the Light Active Probe is an important feature. Although it has
+only a very limited range, it helps the pilot to avoid traps and hidden
+enemies. This is essential in close terrain like cities or woods. The flamer
+may be used to flush out the enemy and the short-range firepower quickly
+disables light vehicles and Mechs. If the Black Bear finds something, it could
+not handle or is cornered by superior enemy forces, it's ECM suite, armor and
+jump jets will help the pilot to escape unharmed. The ECM suite is also
+included to train young warriors, how to disrupt Inner Sphere C3-networks.
+
+
+==Variants:==
+The designers have build several alternative variants of the Black Bear. The
+first variant removes both missile systems in favor of a single ATM-6 system
+with 3 tons of ammunition. The second variant switches the energy weapons to a
+single Large Pulse Laser and two ER-Medium Lasers.
+
+--------------------------------------------------------
+Type/Model:    Black Bear (Trainer) 
+Mass:          70 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  107 pts Endo Steel            7      3,50
+ (Endo Steel Loc: 3 LT, 3 RT, 1 CT)
+Engine:        280 Fusion                    6     16,00
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   4
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      3,00
+Cockpit, Life Supt.:                         5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  208 pts Standard              0     13,00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             22         31      
+   Center Torso (Rear):                 10      
+   L/R Side Torso:           15      23/23      
+   L/R Side Torso (Rear):              7/7      
+   L/R Arm:                  11      22/22      
+   L/R Leg:                  15      27/27      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Ultra AC/5             RA      1   20      4      8,00
+  (Ammo Locations: 1 RA)
+1 ER Large Laser         LA     12           1      4,00
+2 Medium Pulse Lasers    LA      8           2      4,00
+1 Streak SRM 4           RT      3   25      2      3,00
+  (Ammo Locations: 1 LT)
+1 LRM 10                 LT      4   12      2      3,50
+  (Ammo Locations: 1 LT)
+1 Light Active Probe     LT      0           1       ,50
+1 Flamer                 LT      3           1       ,50
+1 ECM Suite              HD      0           1      1,00
+1 Targeting Computer     LT                  3      3,00
+4 Standard Jump Jets:                        4      4,00
+ (Jump Jet Loc: 2 LL, 2 RL)
+---------------------------------------------------

@@ -1,0 +1,121 @@
+SOURCE: http://brickage.com/LEGO_HollanderII-MW4.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_hollanderii_mw4_20261217.zip
+TITLE: LEGO model: HollanderII-MW4
+
+ZIP archive with 17 entries:
+  MW4HollanderII-RGun.dat (2524 bytes)
+  43710.dat (343 bytes)
+  43711.dat (345 bytes)
+  47456.dat (12787 bytes)
+  50746.dat (2680 bytes)
+  HollanderIIMW4.dat (1283 bytes)
+  MW4HollanderII-Foot.dat (969 bytes)
+  MW4HollanderII-Hips.dat (2541 bytes)
+  MW4HollanderII-LGun.dat (2527 bytes)
+  MW4HollanderII-LLLeg.dat (1391 bytes)
+  MW4HollanderII-LRLeg.dat (1409 bytes)
+  MW4HollanderII-MiddleLeg.dat (658 bytes)
+  30603.dat (33653 bytes)
+  MW4HollanderII-Shoulder.dat (488 bytes)
+  MW4HollanderII-Torso.dat (7257 bytes)
+  MW4HollanderII-ULLeg.dat (1970 bytes)
+  MW4HollanderII-URLeg.dat (1962 bytes)
+
+--- Preview: MW4HollanderII-RGun.dat ---
+0 Hollander II Mektek right gun
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 ROTSTEP 0 -90 0 REL
+1 73814562 -10 16 180 0 0 -1 0 1 0 1 0 0 3021.DAT
+1 73814562 -10 8 180 1 0 0 0 1 0 0 0 1 3023.DAT
+1 73814562 0 8 160 -1 0 0 0 1 0 0 0 -1 2420.DAT
+1 73814562 -10 -8 200 1 0 0 0 1 0 0 0 1 2877.DAT
+0 STEP
+1 73814562 0 0 170 1 0 0 0 1 0 0 0 1 3021.DAT
+1 73814562 10 -8 170 1 0 0 0 1 0 0 0 1 3020.DAT
+1 73814562 0 -16 170 -1 0 0 0 1 0 0 0 -1 3021.DAT
+0 STEP
+1 73814562 -20 -8 200 0 0 -1 0 1 0 1 0 0 50746.dat
+1 73814562 0 -8 200 0 0 -1 0 1 0 1 0 0 50746.dat
+1 1 50 -22 180 1 0 0 0 1 0 0 0 1 4274.DAT
+1 73814562 40 -32 170 0 0 1 0 1 0 -1 0 0 32000.DAT
+1 1 50 -22 160 1 0 0 0 1 0 0 0 1 4274.DAT
+1 73814562 0 -24 170 -1 0 0 0 1 0 0 0 -1 3021.DAT
+0 STEP
+1 73814562 -20 -32 170 0 0 1 0 1 0 -1 0 0 44728.DAT
+1 73814562 58 -32 170 0 -1 0 0 0 1 -1 0 0 3068B.DAT
+1 73814562 10 -32 170 -1 0 0 0 1 0 0 0 -1 3022.DAT
+0 STEP
+1 73814562 -10 -40 170 0 0 -1 0 1 0 1 0 0 3068B.DAT
+1 73814562 30 -40 170 0 0 -1 0 1 0 1 0 0 3680C01.DAT
+0 STEP
+1 73814562 30 -48 170 0 0 -1 0 1 0 1 0 0 4032.DAT
+1 73814562 30 -56 170 0 0 -1 0 1 0 1 0 0 4032.DAT
+1 73814562 -58 -12 170 0 1 0 0 0 1 1 0 0 30603.dat
+0 STEP
+1 0 0 32 110 0 0 -1 0 1 0 1 0 0 3710.DAT
+1 0 0 24 130 0 0 1 0 1 0 -1 0 0 3023.DAT
+1 0 0 24 80 0 0 1 0 1 0 -1 0 0 3623.DAT
+1 0 0 16 110 0 0 1 0 1 0 -1 0 0 3710.DAT
+0 STEP
+1 0 -10 0 60 1 0 0 0 1 0 0 0 1 3660.DAT
+1 4 0 8 80 0 0 1 0 1 0 -1 0 0 4073.DAT
+1 4 0 8 100 0 0 1 0 1 0 -1 0 0 4073.DAT
+1 4 0 8 120 0 0 1 0 1 0 -1 0 0 4073.DAT
+0 STEP
+1 0 0 -16 140 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 4 0 -16 120 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 4 0 -16 100 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 4 0 -16 80 0 0 -1 0 1 0 1 0 0 4070.DAT
+0 STEP
+1 4 -20 -24 60 0 0 1 0 1 0 -1 0 0 4070.DAT
+1 0 0 -24 60 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 0 -10 -24 40 1 0 0 0 1 0 0 0 1 3700.DAT
+1 8 14 -6 110 0 -1 0 0 0 1 -1 0 0 3743.DAT
+0 STEP
+1 0 0 -24 90 0 0 1 0 1 0 -1 0 0 44728.DAT
+1 0 0 -24 130 0 0 1 0 1 0 -1 0 0 44728.DAT
+1 4 -34 -14 60 0 1 0 0 0 -1 -1 0 0 3070B.DAT
+1 0 14 -14 60 0 -1 0 0 0 1 -1 0 0 3070B.DAT
+0 STEP
+1 0 -22 16 110 0 1 0 0 0 -1 -1 0 0 3020.DAT
+1 0 -22 -14 110 0 1 0 0 0 -1 -1 0 0 3710.DAT
+1 383 -10 -14 30 0 0 1 0 1 0 -1 0 0 4274.DAT
+1 0 -20 -32 90 0 0 -1 0 1 0 1 0 0 6636.DAT
+1 0 0 -32 90 0 0 -1 0 1 0 1 0 0 6636.DAT
+0 STEP
+1 0 -46 -14 80 0 1 0 0 0 -1 -1 0 0 4286.DAT
+1 4 -46 -14 100 0 1 0 0 0 -1 -1 0 0 4286.DAT
+1 0 -46 -14 130 0 1 0 0 0 -1 -1 0 0 3298.DAT
+0
+
+
+--- Preview: 43710.dat ---
+0 Slope Brick  2 x  4 Triple Left
+0 Name: 43710.dat
+0 Author: Orion Pobursky and Guy Vivan
+0 Unofficial Part
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 BFC CERTIFY CCW
+0 // 2005-01-10  Orion Pobursky and GuyVivan  Initial Version
+1 16 0 0 0 0 0 1 0 1 0 -1 0 0 stud.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\43710s01.dat
+0
+
+
+--- Preview: 43711.dat ---
+0 Slope Brick  2 x  4 Triple Right
+0 Name: 43711.dat
+0 Author: Orion Pobursky and Guy Vivan
+0 Unofficial Part
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG 0 0
+0 BFC CERTIFY CCW
+0 // 2005-01-10  Orion Pobursky and GuyVivan  Initial Version
+1 16 0 0 0 0 0 1 0 1 0 -1 0 0 stud.dat
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\43710s01.dat
+0
+

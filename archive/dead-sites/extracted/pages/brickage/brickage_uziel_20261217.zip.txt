@@ -1,0 +1,147 @@
+SOURCE: http://brickage.com/LEGO_Uziel.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_uziel_20261217.zip
+TITLE: LEGO model: Uziel
+
+ZIP archive with 31 entries:
+  UzielUpperLeftLeg.dat (1257 bytes)
+  Uziel.dat (1175 bytes)
+  UzielFoot.dat (1548 bytes)
+  UzielLeftGun.dat (854 bytes)
+  UzielLowerLeftLeg.dat (625 bytes)
+  UzielLowerRightLeg.dat (646 bytes)
+  UzielMediumLeftLeg.dat (732 bytes)
+  UzielMediumRightLeg.dat (733 bytes)
+  UzielPelvis.dat (1832 bytes)
+  UzielRightGun.dat (1397 bytes)
+  UzielTorso.dat (2647 bytes)
+  COMGuard.dat (841 bytes)
+  UzielUpperRightLeg.dat (1282 bytes)
+  Subparts/ (0 bytes)
+  Subparts/x464s01.dat (5174 bytes)
+  Subparts/41765s01.dat (9805 bytes)
+  Subparts/41748s01.dat (17266 bytes)
+  Readme.txt (116 bytes)
+  41747.dat (797 bytes)
+  41748.dat (770 bytes)
+  41764.dat (658 bytes)
+  41765.dat (5811 bytes)
+  41769.dat (23341 bytes)
+  41770.dat (22031 bytes)
+  UzielMiddleLeftLeg.dat (797 bytes)
+  UzielMiddleRightLeg.dat (799 bytes)
+  x464.dat (456 bytes)
+  UzielCockpit.dat (733 bytes)
+  UzielLeftTorso.dat (969 bytes)
+  UzielRightTorso.dat (960 bytes)
+  UzielSRM.dat (603 bytes)
+
+--- Preview: UzielUpperLeftLeg.dat ---
+0 Uziel upper left leg
+0 Name: UzielUpperLeftLeg.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+0 ROTATION CENTER 0 -13.79 -50.184 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 0 -10 8 10 0 0 -1 0 1 0 1 0 0 3676.DAT
+1 0 -10 8 -10 1 0 0 0 1 0 0 0 1 3676.DAT
+1 0 0 8 50 -1 0 0 0 1 0 0 0 -1 2540.DAT
+0 STEP
+1 0 0 0 40 0 0 -1 0 1 0 1 0 0 3034.DAT
+1 320 10 -24 100 0 0 1 0 1 0 -1 0 0 3700.DAT
+1 7 -10 -24 0 0 0 1 0 1 0 -1 0 0 32000.DAT
+0 STEP
+1 320 -10 -24 100 0 0 1 0 1 0 -1 0 0 3004.DAT
+1 320 -10 -24 -30 1 0 0 0 1 0 0 0 1 4070.DAT
+1 320 10 -24 -30 1 0 0 0 1 0 0 0 1 4070.DAT
+1 320 10 -24 20 0 0 -1 0 1 0 1 0 0 30137.DAT
+1 320 -10 -24 70 0 0 1 0 1 0 -1 0 0 2357.DAT
+1 7 -10 -24 30 1 0 0 0 1 0 0 0 1 3062B.DAT
+0 STEP
+1 0 0 -48 70 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 0 0 -48 30 1 0 0 0 1 0 0 0 1 30363.DAT
+1 0 0 -48 50 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+1 320 0 -14 -60 1 0 0 0 0 -1 0 1 0 3937.DAT
+1 0 0 -7.668 -58.348 -1 0 0 0 -0.587785 0.809018 0 0.809018 0.587785 6134.DAT
+0 STEP
+1 8 0 6.176 -77.671 -1 0 0 0 -0.587785 0.809018 0 0.809018 0.587785 3048.DAT
+1 8 0 21.764 -65.26 -1 0 0 0 -0.587785 0.809018 0 0.809018 0.587785 3049.DAT
+1 320 -10 -56 60 0 0 -1 0 1 0 1 0 0 2412B.DAT
+1 0 20 -14 100 1 0 0 0 1 0 0 0 1 3673.DAT
+0
+
+
+--- Preview: Uziel.dat ---
+0 Uziel Battlemech
+0 Name: Uziel.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 113.121 20.9879 1 "Custom" 
+0 ROTATION CONFIG 1 1
+1 7 0 200 20 1 0 0 0 1 0 0 0 1 UzielPelvis.dat
+0 STEP
+1 7 60 195 23 1 0 0 0 0.898795 0.438371 0 -0.438371 0.898795 UzielUpperLeftLeg.dat
+1 7 -60 195 23 1 0 0 0 0.898795 0.438371 0 -0.438371 0.898795 UzielUpperRightLeg.dat
+0 STEP
+1 7 100 229.372 131.779 1 0 0 0 0.190809 -0.981627 0 0.981627 0.190809 UzielMiddleLeftLeg.dat
+1 7 -100 229.372 131.779 1 0 0 0 0.190809 -0.981627 0 0.981627 0.190809 UzielMiddleRightLeg.dat
+0 STEP
+1 7 140 412 56 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 UzielLowerLeftLeg.dat
+1 7 -140 412 56 1 0 0 0 0.866025 -0.5 0 0.5 0.866025 UzielLowerRightLeg.dat
+0 STEP
+1 7 100 451 -67 1 0 0 0 1 0 0 0 1 UzielFoot.dat
+1 7 -180 451 -67 1 0 0 0 1 0 0 0 1 UzielFoot.dat
+0 STEP
+1 7 5.432 -24 0.715 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 UzielTorso.dat
+0 STEP
+1 7 158.939 27 103.964 -0.25 -0.933013 -0.258819 0.965926 -0.258819 0 -0.0669873 -0.25 0.965926 UzielLeftGun.dat
+1 7 -179.134 27 13.377 0.258819 0.933013 -0.25 0 -0.258819 -0.965926 -0.965926 0.25 -0.0669873 UzielRightGun.dat
+0
+
+
+--- Preview: UzielFoot.dat ---
+0 Uziel Foot
+0 Name: UzielFoot.dat
+0 Author: Burkhard Schloemer with MLCad
+0 from a FASA design
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 40 0 90 1 0 0 0 1 0 0 0 1 3795.DAT
+1 0 40 0 30 1 0 0 0 1 0 0 0 1 3795.DAT
+1 0 0 0 -10 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 0 0 130 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 80 0 -10 1 0 0 0 1 0 0 0 1 3022.DAT
+1 0 80 0 130 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 0 40 -8 70 0 0 -1 0 1 0 1 0 0 3795.DAT
+0 STEP
+1 0 40 -32 40 1 0 0 0 1 0 0 0 1 3039.DAT
+1 0 50 -32 70 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 0 30 -32 70 0 0 -1 0 1 0 1 0 0 30365.DAT
+0 STEP
+1 0 40 -56 80 1 0 0 0 1 0 0 0 1 3298.DAT
+1 320 80 -8 10 0 0 1 0 1 0 -1 0 0 3020.DAT
+1 320 0 -8 10 0 0 1 0 1 0 -1 0 0 3020.DAT
+1 320 0 -8 110 0 0 1 0 1 0 -1 0 0 3020.DAT
+1 320 80 -8 110 0 0 1 0 1 0 -1 0 0 3020.DAT
+0 STEP
+1 320 80 -16 30 1 0 0 0 1 0 0 0 1 3022.DAT
+1 320 80 -16 90 1 0 0 0 1 0 0 0 1 3022.DAT
+1 320 0 -16 90 1 0 0 0 1 0 0 0 1 3022.DAT
+1 320 0 -16 30 1 0 0 0 1 0 0 0 1 3022.DAT
+1 320 80 -24 30 1 0 0 0 1 0 0 0 1 3022.DAT
+1 320 80 -24 90 1 0 0 0 1 0 0 0 1 3022.DAT
+1 320 0 -24 90 1 0 0 0 1 0 0 0 1 3022.DAT
+1 320 0 -24 30 1 0 0 0 1 0 0 0 1 3022.DAT
+0 STEP
+1 320 80 -8 -10 1 0 0 0 1 0 0 0 1 30602.DAT
+1 320 0 -8 -10 1 0 0 0 1 0 0 0 1 30602.DAT
+1 320 0 -8 130 -1 0 0 0 1 0 0 0 -1 30602.DAT
+1 320 80 -8 130 -1 0 0 0 1 0 0 0 -1 30602.DAT
+0 STEP
+1 320 80 -32 30 1 0 0 0 1 0 0 0 1 3068.DAT
+1 320 80 -32 90 1 0 0 0 1 0 0 0 1 3068.DAT
+1 320 0 -32 90 1 0 0 0 1 0 0 0 1 3068.DAT
+1 320 0 -32 30 1 0 0 0 1 0 0 0 1 3068.DAT
+0
+

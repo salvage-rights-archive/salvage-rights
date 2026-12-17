@@ -1,0 +1,43 @@
+Mass:
+Chassis:
+Power Plant:
+Cruising Speed:
+Maximum Speed:
+Jump Jets:
+   Jump Capacity:
+Armor:
+Armament:
+Manufacturer:
+  Primary Factory:
+Communications System:
+Targeting and Tracking System:
+
+OVERVIEW
+
+CAPABILITIES
+
+DEPLOYMENT
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:
+Engine
+   Walking MP:
+   Running MP:
+   Jumping MP:
+Heat Sinks:
+Gyro:
+Cockpit:
+Armor Factor:
+                               Internal         Armor
+                               Structure        Value
+Head
+Center Torso
+Center Torso (rear)
+R/L Torso
+R/L Torso (rear)
+R/L Arm
+R/L Leg
+
+Weapons & Ammo 		Location 	Critical 	Tonnage

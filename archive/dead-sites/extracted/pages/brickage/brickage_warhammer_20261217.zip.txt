@@ -1,0 +1,98 @@
+SOURCE: http://brickage.com/LEGO_Warhammer.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_warhammer_20261217.zip
+TITLE: LEGO model: Warhammer
+
+ZIP archive with 13 entries:
+  WH-RightArm.dat (922 bytes)
+  Warhammer.dat (635 bytes)
+  WarhammerChest.dat (811 bytes)
+  WarhammerLPPC.dat (1982 bytes)
+  WarhammerRPPC.dat (1982 bytes)
+  WH-LeftArm.dat (918 bytes)
+  WH-LeftLeg.dat (5748 bytes)
+  WH-LowerTorso.dat (1887 bytes)
+  ComGuardDriver.dat (773 bytes)
+  WH-RightLeg.dat (5758 bytes)
+  WH-Searchlite.dat (606 bytes)
+  WH-SRMlauncher.dat (1603 bytes)
+  WH-UpperTorso.dat (11116 bytes)
+
+--- Preview: WH-RightArm.dat ---
+0 Warhammer right arm
+0 Name: PPCRightArm2.dat
+0 created by Burkhard Schloemer with MLCad
+1 8 -30 -16 0 0 0 1 0 1 0 -1 0 0 2419.DAT
+1 8 40 -16 0 1 0 0 0 1 0 0 0 1 3031.DAT
+1 8 90 -16 0 0 0 1 0 1 0 -1 0 0 3710.DAT
+0 STEP
+1 8 50.175 -48 -0.175 0 0 1 0 1 0 -1 0 0 30195.DAT
+0 STEP
+1 8 80 -40 -30 1 0 0 0 1 0 0 0 1 3048.DAT
+1 8 80 -40 30 -1 0 0 0 1 0 0 0 -1 3048.DAT
+1 8 40 -48 -10 1 0 0 0 1 0 0 0 1 3298.DAT
+1 8 40 -48 10 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 8 80 -48 10 1 0 0 0 1 0 0 0 1 30365.DAT
+1 8 80 -48 -10 1 0 0 0 1 0 0 0 1 30365.DAT
+0 STEP
+1 0 10 -56 0 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 0 30 -56 0 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 0 60 -56 0 0 0 -1 0 1 0 1 0 0 3068P101.DAT
+0 STEP
+0 ROTSTEP 180 0 0 REL
+1 0 0 -8 0 1 0 0 0 1 0 0 0 1 6222.DAT
+1 0 50 -8 0 0 0 -1 0 1 0 1 0 0 3747.DAT
+0 STEP
+1 7 0 13 0 0 1 0 -1 0 0 0 0 1 3749.DAT
+1 7 156 -101 -60 0.5 0.866026 0 0.866026 -0.5 0 0 0 -1 WarhammerRPPC.dat
+0
+
+
+--- Preview: Warhammer.dat ---
+0 Warhammer Battlemech
+0 WRITE created by Burkhard Schloemer with MLCad
+0 WRITE from a FASA design
+1 0 0 28 -2 0 0 1 0 1 0 -1 0 0 WH-LowerTorso.dat
+0 STEP
+1 0 -80 382 -52 1 0 0 0 1 0 0 0 1 WH-RightLeg.dat
+0 STEP
+1 0 80 382 -52 1 0 0 0 1 0 0 0 1 WH-LeftLeg.dat
+0 STEP
+1 0 0 -140 -130 1 0 0 0 1 0 0 0 1 WH-UpperTorso.dat
+0 STEP
+1 0 -177 -345 101 1 0 0 0 1 0 0 0 1 WH-SRMlauncher.dat
+0 STEP
+1 0 131 -360 170 1 0 0 0 1 0 0 0 1 WH-Searchlite.dat
+0 STEP
+1 0 156 -186 -1 0 -1 0 0.965926 0 -0.258819 0.258819 0 0.965926 WH-LeftArm.dat
+0 STEP
+1 0 -156 -186 -1 0 1 0 0.965926 0 0.258819 0.258819 0 -0.965926 WH-RightArm.dat
+0
+
+
+--- Preview: WarhammerChest.dat ---
+0 Warhammer chest
+0 Name: WarhammerChest.dat
+0 Author: Burkhard Schloemer with MLCad
+1 0 0 24 -40 1 0 0 0 1 0 0 0 1 4859.DAT
+1 0 0 24 60 0 0 -1 0 1 0 1 0 0 3032.DAT
+0 STEP
+1 0 0 16 -40 1 0 0 0 1 0 0 0 1 4859.DAT
+1 0 0 16 60 0 0 -1 0 1 0 1 0 0 3032.DAT
+0 STEP
+1 0 0 -8 10 1 0 0 0 1 0 0 0 1 6153.DAT
+1 0 -20 -32 90 -1 0 0 0 1 0 0 0 -1 3678.DAT
+1 0 20 -32 90 -1 0 0 0 1 0 0 0 -1 3678.DAT
+1 14 30 -8 70 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 14 -30 -8 70 0 0 1 0 1 0 -1 0 0 4070.DAT
+0 STEP
+1 0 0 -32 50 1 0 0 0 1 0 0 0 1 6069P101.DAT
+1 14 10 -32 70 0 0 -1 0 1 0 1 0 0 3040.DAT
+1 14 -10 -32 70 0 0 1 0 1 0 -1 0 0 3040.DAT
+0 STEP
+1 14 -10 -40 80 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 14 10 -40 80 0 0 -1 0 1 0 1 0 0 2412.DAT
+1 14 44 2 70 0 -1 0 1 0 0 0 0 1 4073.DAT
+1 14 -44 2 70 0 1 0 1 0 0 0 0 -1 4073.DAT
+0
+

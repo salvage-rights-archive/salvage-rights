@@ -1,0 +1,153 @@
+SOURCE: http://members.aol.com/fnoor/BOS/riot-01.txt
+WAYBACK CAPTURE: 19991019004649
+FILE: pages/fnoor_bos/fnoor_bos_bos_riot_01_txt_19991019.txt
+TITLE: Custom BattleTech design stat file: RIOT_01_TXT
+
+Earthwerks RIOT-01 RiotMech
+
+Mass: 20 tons
+Chassis: Earthwerks STG
+Power Plant: VOX 80
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph
+Jump Jets: Chilton 240
+  Jump Capacity: 120m
+Armor: Riese-133
+Armament:
+  1 Omicron 3000 Medium Laser
+  2 LFN Linblad Mechine Guns
+  2 Firestorm Flamers
+Manufacturer: Earthwerks, Inc
+Communication System: Datacom 26
+Targeting and Tracking System: Dynatec 990
+
+Overview: 
+
+The RiotMech project was dreamed up as an alternative to maintaining a
+large "pacification" force inside a city.  Not only did large numbers of
+troops in a city make a populace jumpy, but it also required a great
+deal of money for general upkeep of said troops.
+
+The RiotMech didn't have to be fast, large, or even all that well-armed.
+It just had to be able to take out enemy infantry and help out in the
+case of an enemy mech or vehicle attack.  As such, it could be and had
+to be produced inexpensively.
+
+Capabilities:
+
+Designers looked at the Urbanmech for inspiration, but realized that it
+wasn't all that well-suited for this mech's mission profile.  The
+Urbanmech lacked hands, was not armed properly for such duties, and was
+too slow to move freely about a city.  The only thing that the engineers
+could agree on was that the price was right.
+
+After a little more discussion, the designers settled on the Stinger
+frame as a suitable starting point.  It was lightweight and common
+enough that parts would be readily available almost anywhere in the
+Inner Sphere.  It possessed hands and would be cheap to work with.
+
+The first bits of work were done to the armor, it was increased by one
+ton and greatly improved the pilot's safety by adding armored baffles to
+either side of the cockpit.
+
+Next, the medium laser was moved from the right hand to the right
+shoulder.  This brought a Shadow Hawk look to the mech and allowed it to
+appear less aggressive.
+
+The machine guns were left in place, but the ammunition feed was
+rerouted to the left torso.  Previously, an enemy mech could hit the
+ammunition stored in the center torso and the Stinger would go up in a
+ball of flame.  Now the engine shielding and gyro were better protected
+from just such a strike.
+
+Newly added, one in each arm next to the machine guns, are the
+RiotMech's flamers.  The forearm assembly was carefully modified to
+streamline these as much as possible while providing enough heat
+shielding to keep the flamers from harming the machine guns.
+
+With weapon selection and armor choices made, the only thing left was
+the engine.  The VOX 80 engine was chosen to power the RiotMech, giving
+it twice the mobility of the Urbanmech.
+
+In the end, the Stinger looked like a smaller cousin of the Shadow Hawk
+and performed well within the parameters it was designed to meet.  Best
+of all, the mech came in under budget at just under 1.07 million C-Bills
+to produce.
+
+Battle History:
+
+The RiotMech wasn't received well at first.  After all, who wants to be
+known as the warrior who takes his mech against unarmored opponents all
+the time?  However, once planetary governments and rading forces
+realized how much money they could save by using these instead of
+regular troops, the orders came rolling in and the RiotMech made its way
+into literally thousands of garrison and militia forces.
+
+Due to it's mission profile, few reports of RiotMech use are glowing. 
+It is difficult to praise the shooting down of rioting civilians and the
+burning of buildings.  In short order the RiotMech went from favorite
+new toy to abhorred dispenser of death.  Basically, the RiotMech was too
+good at doing its job.  
+
+When a RiotMech marched through town, people huddled terrified in their
+houses.  RiotMech pilots were threatened, beaten, and often murdered by
+those who were scared into action by the presence of the mahcine.  What
+it had been built to stop, the RiotMech now only fueled.
+
+Earthwerks halted production on the RiotMech in early 3027 after orders
+had slowed to a trickle and sold the backstock at half original price
+just to move them out.  They removed all mention of the mech from their
+publicity and their history and began stressing their other models all
+the more.
+
+Thanks to this quick PR work, the shame of the RiotMech only blighted
+the Earthwerks name for a short while as buyers began to think of them
+once again as the producer of the Griffin and other such heralded
+designs of old.  Now the infamy of the RiotMech lives on only in the
+minds of those who saw first hand it's use.
+
+
+
+Type: RIOT-01 RiotMech			Tons
+--------------------------------------------
+Tonnage			20 tons		20.0
+Internal Structure			2.0
+Engine			80 VOX		2.5
+	Walking MPs: 4
+	Running MPs: 6
+	Jumping MPs: 4
+Heat Sinks		11		1.0
+Gyro					1.0
+Cockpit					3.0
+Armor Factor		64		4.0
+
+			IS	Armor
+		Head	3	8
+		CT	6	8/4
+		RT/LT	5	6/4
+		RA/LA	4	5
+		RL/LL	4	7
+
+Weapons and Ammo:
+--------------------------------------------
+Type			Loc	Crit	Tons
+--------------------------------------------
+Medium Laser		RT	1	1.0
+Flamer			RA	1	1.0
+Flamer			LA	1	1.0
+Machine Gun		RA	1	0.5
+Machine Gun		LA	1	0.5
+Ammo (100) MG		LT	1	0.5
+2 Jump Jets		RT	2	1.0
+2 Jump Jets		LT	2	1.0
+-------------------------------------------
+
+Other Crits:
+---------------------------
+Type			Loc
+---------------------------
+Heat Sink		H
+2 Heat Sink		CT
+Heat Sink		RT
+2 Heat Sink		RL
+2 Heat Sink		LL

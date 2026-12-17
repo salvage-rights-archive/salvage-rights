@@ -1,0 +1,102 @@
+SOURCE: http://brickage.com/LEGO_Cougar.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_cougar_20261217.zip
+TITLE: LEGO model: Cougar
+
+ZIP archive with 12 entries:
+  CougarLRLeg.dat (720 bytes)
+  Cougar.dat (855 bytes)
+  CougarLArm.dat (1128 bytes)
+  CougarLFoot.dat (1381 bytes)
+  CougarLLLeg.dat (716 bytes)
+  ComGuardDriver.dat (631 bytes)
+  CougarPelvis.dat (1186 bytes)
+  CougarRArm.dat (1100 bytes)
+  CougarRFoot.dat (1382 bytes)
+  CougarTorso.dat (7521 bytes)
+  CougarULLeg.dat (749 bytes)
+  CougarURLeg.dat (754 bytes)
+
+--- Preview: CougarLRLeg.dat ---
+0 WRITE Cougar lower right leg
+0 WRITE by Ron Perovich & Primus BuS from a FASA design
+1 7 0 0 0 0 0 1 0 1 0 -1 0 0 3020.dat
+1 7 0 0 110 1 0 0 0 1 0 0 0 1 4855.dat
+1 9 0 0 90 1 0 0 0 1 0 0 0 1 3023.dat
+0 STEP
+1 9 10 -24 20 0 0 1 0 1 0 -1 0 0 3009.dat
+1 9 -10 -24 -20 0 0 1 0 1 0 -1 0 0 3894.dat
+1 9 -10 -24 60 0 0 1 0 1 0 -1 0 0 3004.dat
+1 9 0 -24 90 1 0 0 0 1 0 0 0 1 32000.DAT
+0 STEP
+1 7 0 -48 10 1 0 0 0 1 0 0 0 1 3298.dat
+1 7 0 -48 60 0 0 1 0 1 0 -1 0 0 3041.dat
+0 STEP
+1 7 -10 -14 100 0 0 -1 0 1 0 1 0 0 3749.dat
+1 7 10 -14 100 0 0 -1 0 1 0 1 0 0 3749.dat
+1 8 -11 -14 -60 1 0 0 0 1 0 0 0 1 32054.DAT
+0 STEP
+1 8 -20 -14 -10 0 -1 0 0 0 1 -1 0 0 3710.dat
+1 8 0 24 119 1 0 0 0 1 0 0 0 1 2654.DAT
+0
+
+
+--- Preview: Cougar.dat ---
+0 WRITE Cougar Battlemech
+0 WRITE by Ron Perovich & Primus BuS
+0 WRITE from a FASA design
+1 0 0 40 0 1 0 0 0 1 0 0 0 1 CougarPelvis.dat
+0 STEP
+1 0 -80 80 18 1 0 0 0 0.7 0.71 0 -0.71 0.7 CougarURLeg.dat
+1 0 80 80 18 1 0 0 0 0.7 0.71 0 -0.71 0.7 CougarULLeg.dat
+0 STEP
+1 0 -80 159 32 1 0 0 0 -0.71 0.7 0 -0.7 -0.71 CougarLRLeg.dat
+1 0 80 159 32 1 0 0 0 -0.71 0.7 0 -0.7 -0.71 CougarLLLeg.dat
+0 STEP
+1 0 -50 312 -31 1 0 0 0 1 0 0 0 1 CougarRFoot.dat
+1 0 110 312 -31 1 0 0 0 1 0 0 0 1 CougarLFoot.dat
+0 STEP
+1 0 0 -8 0 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 CougarTorso.dat
+0 STEP
+1 0 204 -110 13 0 -0.965926 -0.258819 1 0 0 0 -0.258819 0.965926 CougarLArm.dat
+1 0 -183 10 -90 0 0.965926 -0.258819 -1 0 0 0 0.258819 0.965926 CougarRArm.dat
+0 STEP
+1 0 17 -62 -65 0.965926 0 -0.258819 0 1 0 0.258819 0 0.965926 ComGuardDriver.dat
+0
+
+
+--- Preview: CougarLArm.dat ---
+0 WRITE Cougar left arm
+0 WRITE by Ron Perovich & Primus BuS from a FASA design
+1 8 40 49 40 1 0 0 0 0 1 0 -1 0 6248.dat
+0 STEP
+1 7 100 40 40 1 0 0 0 1 0 0 0 1 2654.DAT
+1 8 90 16 40 0 0 1 0 1 0 -1 0 0 30363.DAT
+0 STEP
+1 8 120 32 -20 0 0 -1 0 1 0 1 0 0 3795.DAT
+1 8 110 16 50 1 0 0 0 1 0 0 0 1 3062b.dat
+0 STEP
+1 7 110 8 0 0 0 -1 0 1 0 1 0 0 2877.DAT
+1 7 110 8 -40 0 0 -1 0 1 0 1 0 0 2877.DAT
+1 7 110 8 -70 1 0 0 0 1 0 0 0 1 6541.dat
+0 STEP
+1 8 130 8 -30 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 8 130 8 -50 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 7 130 8 -70 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 8 130 8 10 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 8 130 8 -10 0 0 -1 0 1 0 1 0 0 4070.DAT
+1 8 120 24 30 1 0 0 0 1 0 0 0 1 3023.DAT
+1 8 120 16 30 1 0 0 0 1 0 0 0 1 3023.DAT
+0 STEP
+1 7 100 8 40 1 0 0 0 1 0 0 0 1 4150.DAT
+1 0 110 18 -80 1 0 0 0 0 1 0 -1 0 577.DAT
+1 9 120 0 10 1 0 0 0 1 0 0 0 1 2412.DAT
+0 STEP
+1 8 120 0 -60 -1 0 0 0 1 0 0 0 -1 3068P08.DAT
+1 9 130 8 30 1 0 0 0 1 0 0 0 1 4073.DAT
+1 9 120 -16 -20 0 0 -1 0 1 0 1 0 0 3300.DAT
+0 STEP
+1 0 160 18 -60 0 -1 0 1 0 0 0 0 1 30359.DAT
+1 0 160 18 -30 0 -1 0 -1 0 0 0 0 -1 4286.DAT
+0
+

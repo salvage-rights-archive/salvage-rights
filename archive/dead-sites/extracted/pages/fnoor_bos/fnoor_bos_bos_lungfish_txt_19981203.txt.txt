@@ -1,0 +1,82 @@
+SOURCE: http://members.aol.com/fnoor/BOS/lungfish.txt
+WAYBACK CAPTURE: 19981203112442
+FILE: pages/fnoor_bos/fnoor_bos_bos_lungfish_txt_19981203.txt
+TITLE: Custom BattleTech design stat file: LUNGFISH_TXT
+
+Lungfish  (clan)
+
+Mass:  30 Tons
+Chassis:  Endosteel
+Power Plant:  180
+Cruising Speed:  6
+Maximum Speed:   9
+Jump Jets:  None
+   Jump Capacity:  None
+Armor:  Standard
+Armament:
+  1 AC/2
+  2 Medium Laser
+  1 LRM-5 (c)
+Manufacturer:  Clan Wolf
+  Primary Factory:  unknown
+Communications System:  unknown
+Targeting and Tracking System:  unknown
+
+OVERVIEW
+  The Lungfish is an evolutionary design in Clan Wolf.  Since the very
+first omnimechs started being produced only 10 years ago, second line designs
+and scrap was turned into training mechs for the mechwarriors who would soon
+join the legion of Mechwarriors.  The result of this plan uses mostly old
+star league equipment, but one of the new LRM-5 systems recently developed
+by our Clan's scientists has been mounted to teach warriors how to use new
+clan tech being developed.
+
+
+CAPABILITIES
+  The Lungfish is an antiquated design which has ceased being used by Clan
+Wolf a long time ago.  As newer and more technologically advanced designs
+came into production, Clan Khans felt that the warriors should train on the
+mechs which they would eventually use in battle.  It did teach young warriors
+the best use of long range firepower and when and how to close.
+
+DEPLOYMENT
+  The Lungfish was only used as a training mech in Clan Wolf Sibkos.  The
+one exception to this was when Clan Steel Viper fought a trial of possession
+over the factory which produced these designs.  3 Stars of Sibko cadets took
+on a star of Clan Steel Viper light omnimech designs.  After 12 hours of
+fighting, and with 8 of the Lungfish destroyed, the last Steel Viper mech was
+destroyed.
+
+VARIANTS
+  There are no known variants of the Lungfish, except those which later
+mounted the newly developed ER Medium Laser.
+
+
+Equipment                                      Mass
+Internal Structure:		Endo steel	1.5
+Engine				180		7
+   Walking MP:			6
+   Running MP:			9
+   Jumping MP:			0
+Heat Sinks:			10		0
+Gyro:						2
+Cockpit:					3
+Armor Factor:		88			5.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		10		14
+Center Torso (rear)			5
+R/L Torso		7		9
+R/L Torso (rear)			5
+R/L Arm			5		7
+R/L Leg			7		9
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+AC/2			RT		1		6
+Ammo (AC)		RT		1		1
+LRM-5 (C)		LA		1		1
+Ammo (LRM)		LT		1		1
+Medium Laser		RA		1		1
+Medium Laser		RA		1		1
+

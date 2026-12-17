@@ -1,0 +1,93 @@
+SOURCE: http://brickage.com/LEGO_Sunder.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_sunder_20261217.zip
+TITLE: LEGO model: Sunder
+
+ZIP archive with 10 entries:
+  SunderLLLeg.dat (1561 bytes)
+  Hvyfoot.dat (571 bytes)
+  hvygyr_t.dat (181 bytes)
+  Sunder.dat (694 bytes)
+  SunderHips.dat (7196 bytes)
+  SunderLeftArm.dat (943 bytes)
+  COMGuard.dat (685 bytes)
+  SunderLRLeg.dat (1577 bytes)
+  SunderRightGun.dat (1936 bytes)
+  SunderTorso.dat (9983 bytes)
+
+--- Preview: SunderLLLeg.dat ---
+0 lowerleftleg.dat
+0 WRITE Heavy Omni lower right leg
+1 8 0 0 0 1 0 0 0 1 0 0 0 1 3031.dat
+0 STEP
+1 8 40 -8 0 0 0 1 0 1 0 -1 0 0 3020.dat
+1 8 -30 -8 0 0 0 1 0 1 0 -1 0 0 3710.dat
+1 15 0 -6 50 1 0 0 0 1 0 0 0 1 3149.dat
+0 STEP
+1 8 0 -32 30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 8 0 -32 -30 1 0 0 0 1 0 0 0 1 3010.dat
+1 8 50 -32 0 0 0 1 0 1 0 -1 0 0 3010.dat
+1 8 -30 -32 0 0 0 1 0 1 0 -1 0 0 3004.dat
+0 STEP
+1 15 50 -56 20 0 0 -1 0 1 0 1 0 0 2458.dat
+1 8 50 -56 -20 0 0 1 0 1 0 -1 0 0 3004.dat
+1 15 -20 -56 0 0 0 1 0 1 0 -1 0 0 3001.dat
+1 15 20 -56 0 0 0 1 0 1 0 -1 0 0 3001.dat
+0 STEP
+1 15 -20 -64 0 0 0 1 0 1 0 -1 0 0 3020.dat
+1 15 50 -64 0 0 0 1 0 1 0 -1 0 0 3710.dat
+1 15 20 -64 20 1 0 0 0 1 0 0 0 1 3022.dat
+1 15 20 -36 -40 1 0 0 0 0 1 0 -1 0 3956.dat
+0 STEP
+1 8 -30 -88 0 0 0 1 0 1 0 -1 0 0 3010.dat
+1 8 20 -88 -30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 8 20 -88 30 -1 0 0 0 1 0 0 0 -1 3010.dat
+1 8 50 -88 0 0 0 1 0 1 0 -1 0 0 3004.dat
+0 STEP
+1 8 -30 -96 -10 0 0 1 0 1 0 -1 0 0 3623.dat
+1 8 50 -96 -10 0 0 1 0 1 0 -1 0 0 3623.dat
+1 8 -20 -96 30 1 0 0 0 1 0 0 0 1 3023.dat
+1 8 40 -96 30 1 0 0 0 1 0 0 0 1 3023.dat
+1 15 10 -96 0 0 0 1 0 1 0 -1 0 0 3710.dat
+0 STEP
+1 15 0 -120 10 -1 0 0 0 1 0 0 0 -1 3297.dat
+1 15 50 -120 10 -1 0 0 0 1 0 0 0 -1 4286.dat
+1 15 50 -120 -10 1 0 0 0 1 0 0 0 1 3040.dat
+1 15 0 -120 -10 1 0 0 0 1 0 0 0 1 3037.dat
+0 STEP
+1 15 20 -144 0 1 0 0 0 1 0 0 0 1 3299.dat
+0 STEP
+1 14 66 -32 108 0 -1 0 0.707107 0 0.707107 -0.707107 0 0.707107 hvygyr_t.dat
+1 15 -30 -128 0 0 0 1 0 1 0 -1 0 0 3069P09.DAT
+0 STEP
+0
+
+
+--- Preview: Hvyfoot.dat ---
+0 WRITE Heavy Omnimech foot
+1 8 0 0 0 0 0 1 0 1 0 -1 0 0 3001.dat
+1 8 40 0 0 0 0 1 0 1 0 -1 0 0 3001.dat
+1 8 40 0 110 0 0 1 0 1 0 -1 0 0 3002.dat
+1 8 0 0 110 0 0 1 0 1 0 -1 0 0 3002.dat
+0 STEP
+1 15 20 -24 110 -1 0 0 0 1 0 0 0 -1 3037.dat
+1 8 20 -24 60 0 0 -1 0 1 0 1 0 0 3001.DAT
+1 15 -10 -24 30 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 15 50 -24 30 -1 0 0 0 1 0 0 0 -1 3665.DAT
+1 15 -10 -24 90 1 0 0 0 1 0 0 0 1 3665.DAT
+1 15 50 -24 90 1 0 0 0 1 0 0 0 1 3665.DAT
+1 15 20 -24 10 1 0 0 0 1 0 0 0 1 3297.dat
+0 STEP
+1 8 20 -32 60 0 0 1 0 1 0 -1 0 0 3032.dat
+0 STEP
+0
+
+
+--- Preview: hvygyr_t.dat ---
+0 Heavy Omnimech Gyro cover (tan)
+1 15 48 -18 -102 1 0 0 0 1 0 0 0 1 3298.DAT
+1 15 48 -18 -82 -1 0 0 0 1 0 0 0 -1 3298.DAT
+1 15 48 -26 -91 1 0 0 0 1 0 0 0 1 4150.DAT
+0 STEP
+0
+

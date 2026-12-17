@@ -1,0 +1,88 @@
+SOURCE: http://brickage.com/LEGO_Spider.zip
+LIVE FETCH: 20261217223821 UTC
+FILE: pages/brickage/brickage_spider_20261217.zip
+TITLE: LEGO model: Spider
+
+ZIP archive with 11 entries:
+  SpiderLowerLeg.dat (693 bytes)
+  ComGuardDriver.dat (694 bytes)
+  Spider.dat (1344 bytes)
+  SpiderFoot.dat (725 bytes)
+  SpiderLowerArm.dat (832 bytes)
+  32177.dat (68022 bytes)
+  SpiderTorso.dat (4377 bytes)
+  SpiderULLeg.dat (696 bytes)
+  SpiderUpperArm.dat (494 bytes)
+  SpiderURLeg.dat (723 bytes)
+  SpiderWings.dat (975 bytes)
+
+--- Preview: SpiderLowerLeg.dat ---
+0 Spider lower leg
+0 Name: SpiderLowerLeg.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 0 -20 40 -10 1 0 0 0 1 0 0 0 1 2341.DAT
+1 0 0 40 -10 1 0 0 0 1 0 0 0 1 2341.DAT
+1 0 -10 40 -60 1 0 0 0 1 0 0 0 1 2654.DAT
+0 STEP
+1 0 -20 16 0 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 0 0 16 0 0 0 -1 0 1 0 1 0 0 30365.DAT
+1 0 0 16 -60 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 0 -20 16 -60 0 0 1 0 1 0 -1 0 0 30365.DAT
+1 14 -10 16 -30 1 0 0 0 1 0 0 0 1 3004.DAT
+0 STEP
+1 0 -10 8 -20 0 0 -1 0 1 0 1 0 0 3020.DAT
+1 0 -10 8 -70 1 0 0 0 1 0 0 0 1 2540.DAT
+0 STEP
+1 0 -10 -16 -40 0 0 -1 0 1 0 1 0 0 3041.DAT
+1 0 -10 -16 10 1 0 0 0 1 0 0 0 1 3049.DAT
+0
+
+
+--- Preview: ComGuardDriver.dat ---
+0 MechBabe
+0 Created by Burkhard Schloemer
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 7 0 -10 0 1 0 0 0 1 0 0 0 1 973P52.DAT
+1 14 0 -34 0 1 0 0 0 1 0 0 0 1 lukehead.dat
+1 15 0 -34 0 1 0 0 0 1 0 0 0 1 2446.DAT
+1 0 0 22 0 1 0 0 0 1 0 0 0 1 970.DAT
+1 33 0 -32 5 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 2447.DAT
+1 15 0 34.5 -0.5 1 0 0 0 0 1 0 -1 0 972.DAT
+1 15 1 34.5 -0.5 1 0 0 0 0 1 0 -1 0 971.DAT
+1 15 -1 -3 0 1 0 0 0 0.866026 0.5 0 -0.5 0.866026 976.DAT
+1 15 0 -2 -1 1 0 0 0 0.866026 0.5 0 -0.5 0.866026 975.DAT
+1 6 21 8 -22 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 977.DAT
+1 6 -23 8 -22 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 977.DAT
+0
+
+
+--- Preview: Spider.dat ---
+0 Spider Battlemech
+0 Name: Spider.dat
+0 Author: Burkhard Schloemer with MLCad
+0 ROTATION CENTER 0 0 0 1 "Custom" 
+0 ROTATION CONFIG -2 0
+1 7 10 -72 0 1 0 0 0 0.994522 -0.104528 0 0.104528 0.994522 SpiderTorso.dat
+0 STEP
+1 7 -10 -24.89 10.984 1 0 0 0 0.994522 -0.104528 0 0.104528 0.994522 ComGuardDriver.dat
+1 7 -20 107.964 67.179 -1 0 0 0 0.104528 -0.994522 0 -0.994522 -0.104528 SpiderWings.dat
+0 STEP
+1 7 80 160.864 -2.31 1 0 0 0 -0.358368 -0.933581 0 0.933581 -0.358368 SpiderULLeg.dat
+1 7 -80 136.847 2.846 1 0 0 0 0.629321 -0.777146 0 0.777146 0.629321 SpiderURLeg.dat
+0 STEP
+1 7 80 293.239 57.409 1 0 0 0 -0.587785 -0.809017 0 0.809017 -0.587785 SpiderLowerLeg.dat
+1 7 -80 272.14 -69.408 1 0 0 0 -0.104528 -0.994522 0 0.994522 -0.104528 SpiderLowerLeg.dat
+0 STEP
+1 7 70 413.535 89.187 1 0 0 0 0.809017 -0.587785 0 0.587785 0.809017 SpiderFoot.dat
+1 7 -90 392.209 -102.036 1 0 0 0 0.994522 -0.104528 0 0.104528 0.994522 SpiderFoot.dat
+0 STEP
+1 7 40 35.343 -21.124 0 0 1 -0.156435 0.987688 0 -0.987688 -0.156435 0 SpiderUpperArm.dat
+1 7 -60 29.656 45.372 0 0 -1 -0.358368 0.933581 0 0.933581 0.358368 0 SpiderUpperArm.dat
+0 STEP
+1 7 134 102.751 -62.175 1 0 0 0 0.987688 0.156435 0 -0.156435 0.987688 SpiderLowerArm.dat
+1 7 -154 110.757 1.524 -1 0 0 0 -0.933581 -0.358368 0 -0.358368 0.933581 SpiderLowerArm.dat
+0
+

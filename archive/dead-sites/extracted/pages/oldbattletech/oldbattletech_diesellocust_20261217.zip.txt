@@ -1,0 +1,158 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/diesellocust.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_diesellocust_20261217.zip
+TITLE: Diesel Locust
+
+ZIP archive with 5 entries:
+  LCTLocustDiesel.jpg (35394 bytes)
+  Diesel Locust 2.hmp (770 bytes)
+  Diesel Locust 2.txt (2592 bytes)
+  Diesel Locust.hmp (768 bytes)
+  Diesel Locust.txt (2600 bytes)
+
+--- Preview: Diesel Locust 2.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Diesel Locust 2
+Tech:          Inner Sphere / 3050
+Config:        Biped BattleMech
+Rules:         Level 3, Standard design
+
+Mass:          20 tons
+Chassis:       Endo Steel
+Power Plant:   100 I.C.E.
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  8 Rocket Launcher 10 (OS)s
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Diesel Locust 2
+Mass:          20 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  33 pts Endo Steel            14      1,00
+ (Endo Steel Loc: 3 RA, 9 RT, 2 RL)
+Engine:        100 I.C.E.                    6      6,00
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:      1 Double [2]                3      1,00
+ (Heat Sink Loc: 1 RT)
+Gyro:                                        4      1,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA    R: Sh+UA             12       ,00
+Armor Factor:   69 pts Ferro-Fibrous        14      4,00
+ (Armor Crit Loc: 3 LA, 9 LT, 2 LL)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:              6          9      
+   Center Torso (Rear):                  3      
+   L/R Side Torso:            5        8/8      
+   L/R Side Torso (Rear):              2/2      
+   L/R Arm:                   3        6/6      
+   L/R Leg:                   4        8/8      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+3 Rocket Launcher 10 (OS)RA      9           3      1,50
+3 Rocket Launcher 10 (OS)LA      9           3      1,50
+2 Rocket Launcher 10 (OS)CT      6           2      1,00
+--------------------------------------------------------
+TOTALS:                          0          66     20,00
+Crits & Tons Left:                          12       ,00
+
+Calculated Factors:
+Total Cost:        1.103.200 C-Bills
+Battle Value:      467
+Cost per BV:       2.362,31
+Weapon Value:      260 / 260 (Ratio = ,56 / ,56)
+Damage Factors:    SRDmg = 7;  MRDmg = 3;  LRDmg = 1
+BattleForce2:      MP: 5,  Armor/Structure: 2/2
+                   Damage PB/M/L: -/-/-,  Overheat: 0
+                   Class: ML;  Point Value: 5
+
+
+
+--- Preview: Diesel Locust.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Diesel Locust
+Tech:          Inner Sphere / 3050
+Config:        Biped BattleMech
+Rules:         Level 3, Modified design
+
+Mass:          20 tons
+Chassis:       Endo Steel
+Power Plant:   100 I.C.E.
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  7 Machine Guns
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Diesel Locust
+Mass:          20 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  33 pts Endo Steel            14      1,00
+ (Endo Steel Loc: 3 RA, 9 RT, 2 RL)
+Engine:        100 I.C.E.                    6      6,00
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:      1 Double [2]                3      1,00
+ (Heat Sink Loc: 1 RT)
+Gyro:                                        4      1,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA    R: Sh+UA             12       ,00
+Armor Factor:   69 pts Ferro-Fibrous        14      4,00
+ (Armor Crit Loc: 3 LA, 9 LT, 2 LL)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:              6          9      
+   Center Torso (Rear):                  3      
+   L/R Side Torso:            5        8/8      
+   L/R Side Torso (Rear):              2/2      
+   L/R Arm:                   3        6/6      
+   L/R Leg:                   4        8/8      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+3 Machine Guns           RA      0  100      4      2,00
+  (Ammo Locations: 1 CT)
+3 Machine Guns           LA      0           3      1,50
+1 Machine Gun            CT      0           1       ,50
+--------------------------------------------------------
+TOTALS:                          0          66     20,00
+Crits & Tons Left:                          12       ,00
+
+Calculated Factors:
+Total Cost:        1.001.800 C-Bills
+Battle Value:      305
+Cost per BV:       3.284,59
+Weapon Value:      36 / 36 (Ratio = ,12 / ,12)
+Damage Factors:    SRDmg = 4;  MRDmg = 0;  LRDmg = 0
+BattleForce2:      MP: 5,  Armor/Structure: 2/2
+                   Damage PB/M/L: 2/-/-,  Overheat: 0
+                   Class: ML;  Point Value: 3
+
+

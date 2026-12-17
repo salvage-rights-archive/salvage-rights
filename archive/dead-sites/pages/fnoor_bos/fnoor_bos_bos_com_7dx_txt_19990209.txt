@@ -1,0 +1,76 @@
+COM-7DX Commando
+
+Mass: 25 Tons
+Chassis: Coventry
+Power Plant: GM 150
+Cruising Speed:  64.8 km/h
+Maximum Speed:  97.2 km/h
+Jump Jets: None
+   Jump Capacity: 0 Meters
+Armor: NAIS Hardshell
+Armament:
+  1 Arrowlite SRM-6 Rack
+  2 Starflash Medium Lasers
+  1 Olympus Prime Quickgel Flamer
+Manufacturer:  Coventry Metal Works
+  Primary Factory:  Coventry
+Communications System:  Tharhes Crystal Flower RG-2
+Targeting and Tracking System:  Trutrack
+
+OVERVIEW
+  When the Lyran Alliance withdrew from the Federated Commonwealth, the
+Fedcom military was left with over 75 mint condition Commando mechs.  The
+Lyran mech was rebuilt to reflect a change in mission parameters.  With the
+need for cheap recon/strike mechs, the Commando was rebuilt from its 2D
+predecessor, using cheap technology and little else.  Replacing the SRM racks
+in the arm with Medium Lasers, NAIS scientists believed they could increase
+the length and durability of the mech in the field.
+
+
+CAPABILITIES
+  With a selection of weaponry for potent offensive work, as well as retreat
+actions, the 7DX is considered more of a multirole mech than its original
+design parameters called for.  Where the original provided only a quick short
+range attack, the 7DX can now attack and attempt to heat up an enemy mech.
+In a fight against the clans the flamer would prove useless, but do to the
+abundance of unarmored infantry and flammable buildings in the Inner Sphere,
+the change to the weaponload was appropriate.
+
+
+DEPLOYMENT
+  The 7DX is deployed in scout lances in the Federated Commonwealth near
+periphery borders and close to the Chaos March.  It provides much needed
+mobile close firesupport, and it can keep pace with other Davion scout mechs.
+
+
+VARIANTS
+  There are no variants of the 7DX with the exception of replacing the left
+hand flamer with a meduim laser for increased ability in attack range and
+strength.
+
+Equipment                                      Mass
+Internal Structure:				2.5
+Engine				150		5.5
+   Walking MP:			6
+   Running MP:			9
+   Jumping MP:			0
+Heat Sinks:			10		0
+Gyro:						2
+Cockpit:					3
+Armor Factor:			80		5
+				Internal	Armor
+				Structure	Value
+Head				3		8
+Center Torso			8		11
+Center Torso (rear)				5
+R/L Torso			6		8
+R/L Torso (rear)				4
+R/L Arm				4		8
+R/L Leg				6		8
+
+Weapons & Ammo 		Location 	Critical 	Tonnage
+SRM-6			CT		2		3
+Ammo (SRM)		RT		1		1
+Medium Laser		RA		1		1
+Medium Laser		LA		1		1
+Flamer			LA		1		1

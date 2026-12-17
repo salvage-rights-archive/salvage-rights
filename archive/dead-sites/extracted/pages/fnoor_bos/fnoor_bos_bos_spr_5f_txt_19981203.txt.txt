@@ -1,0 +1,109 @@
+SOURCE: http://members.aol.com/fnoor/BOS/spr-5f.txt
+WAYBACK CAPTURE: 19981203163742
+FILE: pages/fnoor_bos/fnoor_bos_bos_spr_5f_txt_19981203.txt
+TITLE: Custom BattleTech design stat file: SPR_5F_TXT
+
+SPR-5F Spector
+(typed up by dave)
+
+Mass: 35 Tons
+Chassis: Norse XT-Light Type AE (Endo)
+Power Plant: GM 245 XL
+Cruising Speed: 75.6 kph
+Maximum Speed: 118.8 kph
+Jump Jets: HildCo Model 11c
+   Jump Capacity: 210 meters
+Armor: Starshield Light
+Armament:
+  1 Nightwind Large Laser
+  2 Defiance B3M Medium Laser
+  1 Defiance B4S Small Laser
+Manufacturer: Norse-Storm Technologies Inc.
+  Primary Factory: Loxley
+Communications System: AR-12 Sheathed Directional Beacon
+Targeting and Tracking System: DLK Type Phased Array Sensor System
+with Norse Guardian ECM Suite
+
+OVERVIEW
+
+  Modeled on the Exterminator BattleMech, the Spector was developed to target
+command 'Mechs and HQ untis attached to Light Mech companies.  As its
+secondary role, the Spector was intended to act as a deep scount and raider.
+In June of 2639, the first Spector rolled off the assembly line at Norse
+Technologies and began six months of intensive testing.  By April of 2640,
+Norse Technologies delivered the first combat-ready Spectors to the SLDF.
+
+CAPABILITIES
+
+  One of the fastest 'Mechs ever produced, the Spector fulfilled all of its
+missions with great success.  The engineering team at Norse Technologies used
+the Magna 245 XL engine to give the Spector a maximum speed of more than 118
+kph and added jump jets that allowed the 'Mech to jump a maximum distance of
+210 meters.  To help the Spector perform its deep recon and raiding missions,
+its the Norse Technologies design team gave it the same advanced stealth
+systems as the Exterminator and added one other.  The Spector's design
+includes a Chameleon Light Polorization Shiled and special heat baffles in
+the 'Mechs feet, making it nearly impossible to detect.  For added
+protection, the design team added a Guaridan ECM sutie that enables the
+Spector to jam the sensor systems of any enemy 'Mech.
+  The Spector's arament is as impressive as its stealth systems.  The
+Northwind large laser is the 'Mechs primary weapon, backed up by two medium
+lasers and a small laser.  Though some critics of the Spector argued that the
+weapons mix was too light to be effective, simulated combat test consistently
+showed that the Spector's laser array was more than adequate to preform the
+job for which the 'Mech had been designed.  To compensate for the intense
+heat of multiple laser weapons, eleven double heat sinks keep the Spector
+cool on the battlefield.
+  Once the Spector joined the arsenal of the SLDF, the covert nature of its
+missions denied it the usual press coverage afforded many other SLDF 'Mechs.
+  All records of the Spector were believed lost with the fall of the Star
+League until September of 3048, when rumors started spreading throughout the
+Inner Sphere that the merceneary unit McCarron's Armored Cavalry had found a
+Star League base and several lostech 'Mechs on its home planet of Menke.  At
+about the same time, the mercenary unit Storm's Metal Thunder began raiding
+Marik border worlds in 'Mechs that a few experts recognized from Star League
+era books.  Neither McCarron's Armored Cavalry nor Storm's Metal Thunder have
+admitted to deploying vintage Star League 'Mechs, including the deadly
+Spector.
+
+DEPLOYMENT
+
+  Norse-Storm Technologies has completed four production runs of the Spector,
+three of which have been sent to the Armed Forces of the Federated
+Commonwealth.  The fourth has been sent to the Armed Forces of the Federated
+Commonwealth.  The fourth run has been sold to various mercenary units
+throughout the Inner Sphere.
+
+VARIANTS
+
+Equipment                                      Mass
+Internal Structure:				1.75
+Engine			245 XL			6
+   Walking MP:		7
+   Running MP:		11
+   Jumping MP:		7
+Heat Sinks:		11 (22)			1
+Gyro:						3
+Cockpit:					3
+Armor Factor:		119			7.5
+			Internal	Armor
+			Structure	Value
+Head			3		9
+Center Torso		11		17
+Center Torso (rear)			5
+R/L Torso		8		12
+R/L Torso (rear)			4
+R/L Arm			6		12
+R/L Leg			8		16
+
+Weapons & Ammo		Location	Critical	Tonnage
+Large Laser		RA		2		5
+Medium Laser		LA		1		1
+Medium Laser		LA		1		1
+Small Laser		H		1		.5
+Guardian ECM		RT		2		1.5
+Jump Jet		CT		1		.5
+Jump Jets		RT		2		1
+Jump Jets		LT		2		1
+Jump Jet		RL		1		.5
+Jump Jet		LL		1		.5

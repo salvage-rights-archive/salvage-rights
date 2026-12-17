@@ -1,0 +1,105 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/turbohunchback.zip
+LIVE FETCH: 20261217224820 UTC
+FILE: pages/oldbattletech/oldbattletech_turbohunchback_20261217.zip
+TITLE: Turbo Hunchback
+
+ZIP archive with 2 entries:
+  Turbo Hunchback HBK-4T.hmp (1811 bytes)
+  Turbo Hunchback HBK-4T.txt (3737 bytes)
+
+--- Preview: Turbo Hunchback HBK-4T.txt ---
+Mechforce Germany e.V.
+
+               BattleMech Technical Readout
+
+Type/Model:    Turbo Hunchback HBK-4T
+Tech:          Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules:         Level 1, Modified design
+
+Mass:          50 tons
+Chassis:       Komiyaba Type VIII Standard
+Power Plant:   250 Magna Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Starshield Standard
+Armament:      
+  1 Tomodzuru Autocannon Mount Type 20 Autocannon/20
+  1 Diverse Optics Type 10 Small Laser
+Manufacturer:  Field Refit
+  Location:    (Unknown)
+Communications System:  Sony MST-15
+Targeting & Tracking System:  Tacticon Tracer 300
+
+------------------------------------------------------------------------------
+==Overview:==
+Mechwarrior`s Famous Last Words Nr.1074:  "Kein Hunchback ist schneller als 65
+km/h."
+
+Die hohe Feuerkraft des Hunchback wurde oftmals durch seine geringe
+Geschwindigkeit negiert. Daher erfreut sich diese Variante grosser
+Beliebtheit. Durch Verzicht auf die mittelschweren Laser und einiger
+Wärmetauscher konnte ein grösserer Reaktor (meist aus Beutemechs) eingebaut
+werden. Erstmals wurde diese Variante von Haus Marik 2868 in der Schlacht um
+Nestor eingesetzt.
+
+
+==Notable 'Mechs & MechWarriors:==
+Josef Drukarczyk
+Drukarczyk ist Mitglied bei den 8. Orloff Grenadieren der Liga Freier Welten.
+Nachdem sein Hunchback bei einer Piratenjagd-Operation schwer beschädigt
+wurde, baute man ihm den Reaktor einer Trebuchet ein. Drukarczyks bevorzugte
+Taktik ist es, mit seiner Geschwindigkeit nicht über das für einen Hunchback
+übliche hinauszugehen, um dann plötzlich mit einem kurzen Sprint in die
+optimale Kampfdistanz für die schwere Autokanone 
+zu kommen und den Gegner mit einer einzigen Salve zu vernichten.
+
+
+--------------------------------------------------------
+Type/Model:    Turbo Hunchback HBK-4T
+Mass:          50 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  83 pts Standard               0      5,00
+Engine:        250 Fusion                    6     12,50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:     10 Single                    0       ,00
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  159 pts Standard              0     10,00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             16         26      
+   Center Torso (Rear):                  5      
+   L/R Side Torso:           12      20/20      
+   L/R Side Torso (Rear):              4/4      
+   L/R Arm:                   8      16/16      
+   L/R Leg:                  12      20/20      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Autocannon/20          RT      7   10     12     16,00
+  (Ammo Locations: 2 LT)
+1 Small Laser            HD      1           1       ,50
+--------------------------------------------------------
+TOTALS:                          8          44     50,00
+Crits & Tons Left:                          34       ,00
+
+Calculated Factors:
+Total Cost:        4.038.874 C-Bills
+Battle Value:      899
+Cost per BV:       4.492,63
+Weapon Value:      505 / 505 (Ratio = ,56 / ,56)
+Damage Factors:    SRDmg = 17;  MRDmg = 2;  LRDmg = 0
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+                   Damage PB/M/L: 3/2/-,  Overheat: 0
+                   Class: MM;  Point Value: 9
+
+
