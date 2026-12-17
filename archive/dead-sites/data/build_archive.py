@@ -128,7 +128,12 @@ SITES = [
     ('battletech_at', 'BattleTech.at', 'http://www.battletech.at/', 'under construction (HTTP 200)', 'not archived in this pass', 'Old Austrian BattleTech site address; now an under-construction page; not archived in this pass.'),
     ('battletech_tw_at', 'BattleTech Austria (battletech-tw.at)', 'http://battletech-tw.at/', 'JavaScript-only page (HTTP 200)', 'not archived in this pass', 'Old Austrian site address; page requires JavaScript and has no readable content; not archived in this pass.'),
     ('thudgun', 'Thudgun BattleTech Omnis', 'http://www.thudgun.com/BTech/Omnis.html', 'dead (no response)', 'not archived in this pass', 'Old OmniMech page; dead; not archived in this pass.'),
-    ('wolvesau', 'Armageddon Unlimited (wolvesau.net)', 'http://www.wolvesau.net/', 'dead (no response)', 'not archived in this pass', 'Old BattleTech fan site by Paul Emerson; dead; not archived in this pass.'),
+    ('wolvesau', 'Armageddon Unlimited (wolvesau.net)', 'http://www.wolvesau.net/', 'dead (no response)', 'archived 2018-01-18 to 2018-01-22 (Common Crawl copy)', 'Old BattleTech fan site by Paul Emerson with the Armageddon Unlimited brigade, battalion TO&Es, timeline, BattleMech threat guide and rank rules; 11 pages saved from Common Crawl CC-MAIN-2018-05.'),
+    ('clanhall', 'Clanhall - The Trueborn Information Center', 'http://www.clanhall.de/', 'dead (DNS fail; 2014 parked/for sale)', 'archived 2004-2008 (Wayback copy)', 'German Clan BattleTech reference site with BattleMech, battle armor, combat vehicle, aerospace fighter, Clan, character and glossary databases; Wayback copies saved.'),
+    ('irregulars_jp', 'Irregulars (Japanese BattleTech site)', 'http://www003.upp.so-net.ne.jp/Irregulars/', 'dead (DNS fail)', 'archived 2003-2021 (Wayback copy)', 'Japanese BattleTech site with BattleMech and equipment data, timelines, faction strength, rankings, fighter/DropShip/JumpShip/WarShip/station data, custom units and product list; Wayback copies saved.'),
+    ('btkurgan', 'Курганский BattleTech (Kurgan BattleTech)', 'http://www.btkurgan.narod.ru/', 'dead (HTTP 404)', 'archived 2007-01-27 (Wayback copy)', 'Abandoned Russian BattleTech site by MechWarrior Vlad with 3067 faction force tables and downloads; Wayback copy saved.'),
+    ('avatorss', 'MechWarrior: Mercenaries (avatorss.narod.ru)', 'https://avatorss.narod.ru/', 'dead (HTTP 404)', 'archived 2018-2024 (Wayback copy)', 'Abandoned Russian MechWarrior: Mercenaries site by Чак Е.А. with Clans, mercenary units and Inner Sphere faction pages; Wayback copies saved.'),
+    ('olenegorsk', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК', 'https://olenegorsk.murman.ru/bt/btech.html', 'live, static (copyright 2000-2003; news ends 2004)', 'archived 2026-12-17 (live copy)', 'Abandoned Russian BattleTech site with history, board-game rules translation, links, news archive and downloads; live static copies saved.'),
     ('mwuniverse', 'MechWarrior Universe (mwuniverse.de)', 'http://www.mwuniverse.de/', 'dead (no response)', 'not archived in this pass', 'Old German MechWarrior site; dead; checked Wayback capture was empty; not archived in this pass.'),
     ('mwrealms', 'MWRealms', 'http://www.mwrealms.com/', 'blocked (HTTP 403 Cloudflare)', 'not archived in this pass', 'MechWarrior community site; live status blocked by Cloudflare; not archived in this pass.'),
     ('mechground', 'Mechground', 'http://www.mechground.com/', 'server error (HTTP 508 resource limit)', 'not archived in this pass', 'Old BattleTech site; live server returns resource limit; not archived in this pass.'),
@@ -603,6 +608,68 @@ PAGES = [
     ('magpage_company_store', 'magpage_bandits_19970802.html', 'http://www.magpage.com/~flynnmj/history/Bandits.html', '19970802205941', 'TCS - BattleTech: Periphery Bandits', 'Periphery Bandit Kingdoms background.'),
     ('magpage_company_store', 'magpage_clans_19970802.html', 'http://www.magpage.com/~flynnmj/history/Clans.html', '19970802210009', 'TCS - BattleTech: Clans', 'Clan background page.'),
     ('magpage_company_store', 'magpage_intro_19970802.html', 'http://www.magpage.com/~flynnmj/history/BTech.Intro.html', '19970802205708', 'TCS - BattleTech: Intro', 'Introduction to BattleTech background.'),
+    ('wolvesau', 'wolvesau_root_20180122.html', 'http://wolvesau.net/', '20180122135406', "This is Paul's Playground - Armageddon Unlimited", "Site root of Paul Emerson's personal and Armageddon Unlimited BattleTech page.", 'commoncrawl'),
+    ('wolvesau', 'wolvesau_brigade_20180118.html', 'http://www.wolvesau.net/AU/AU_Brigade.php', '20180118215647', 'Armageddon Unlimited Brigade by Lance', 'Armageddon Unlimited mercenary brigade organization and lance types.', 'commoncrawl'),
+    ('wolvesau', 'wolvesau_1batt_20180118.html', 'http://www.wolvesau.net/AU/1Batt.php', '20180118215638', '1st Headquarters Battalion TO&E', '1st HQ Battalion TO&E; Star Lord-class JumpShip and Overlord-class DropShip assignments, MechWarrior roster.', 'commoncrawl'),
+    ('wolvesau', 'wolvesau_iat_batt_20180118.html', 'http://www.wolvesau.net/AU/IATBatt.php', '20180118215702', 'Intake, Assessment and Training Battalion (IAT)', 'IAT Battalion command structure and training companies.', 'commoncrawl'),
+    ('wolvesau', 'wolvesau_reserves_20180118.html', 'http://www.wolvesau.net/AU/ResBatt.php', '20180118215655', 'Reserve Battalion TO&E', 'Reserve Battalion table of organization and slots.', 'commoncrawl'),
+    ('wolvesau', 'wolvesau_tactics_20180118.html', 'http://www.wolvesau.net/AU/Tactics.php', '20180118215523', 'Table of Organizations and Equipment - MechWarrior: Tactics', 'MechWarrior: Tactics and Equal Opportunity Destroyers lance/company organization.', 'commoncrawl'),
+    ('wolvesau', 'wolvesau_threat_guide_20180118.html', 'http://www.wolvesau.net/AU/threatmenu.php', '20180118215530', 'BattleMech Threat Guide', 'Index of light, medium, heavy and assault BattleMechs in the MWO Threat Guide.', 'commoncrawl'),
+    ('wolvesau', 'wolvesau_history_20180118.html', 'http://www.wolvesau.net/AU/history.php', '20180118215538', 'Armageddon Unlimited History', "History index for Wolf's Cavaliers, Equal Opportunity Destroyers and Armageddon Unlimited.", 'commoncrawl'),
+    ('wolvesau', 'wolvesau_timeline_20180118.html', 'http://www.wolvesau.net/AU/timeline.php', '20180118215601', 'Wolf Family Mercenary Units Historical Time-Line', 'Timeline of Wolf family mercenary units and Inner Sphere events from 2407 onward.', 'commoncrawl'),
+    ('wolvesau', 'wolvesau_real_history_20180118.html', 'http://www.wolvesau.net/AU/rwhistory.php', '20180118215631', 'Real-World Unit History', "Paul Emerson's real-world history of the Armageddon Unlimited fan unit and BattleTech gaming.", 'commoncrawl'),
+    ('wolvesau', 'wolvesau_rank_20180118.html', 'http://www.wolvesau.net/AU/rank.php', '20180118215624', 'Armageddon Unlimited Rank Structure', 'Fan mercenary rank, brevet and advancement rules.', 'commoncrawl'),
+    ('clanhall', 'clanhall_main_20050515.html', 'http://www.clanhall.de/main.php?lang=de', '20050515050231', 'Clanhall - The Trueborn Information Center', 'German Clan BattleTech reference site front page with Clan news, links and database menu.', 'wayback'),
+    ('clanhall', 'clanhall_mechs_20050315.html', 'http://www.clanhall.de/mechs.php?lang=de&id=&sorts=all', '20050315210241', 'Clanhall - BattleMech Index', 'Index of Clan frontline and second-line BattleMechs.', 'wayback'),
+    ('clanhall', 'clanhall_mech_timberwolf_20050224.html', 'http://www.clanhall.de/mechs_show.php?lang=de&id=5&sorts=all', '20050224180017', 'Clanhall - Waldwolf / Katamaran (Timber Wolf / Mad Cat)', 'BattleMech stat page for the 75-ton Waldwolf / Katamaran (Mad Cat).', 'wayback'),
+    ('clanhall', 'clanhall_battlearmor_20050925.html', 'http://www.clanhall.de/battlearmors.php?lang=de&id=', '20050925023547', 'Clanhall - Battle Armor Index', 'Index of Clan battle armor: Elemental, Gnome, Salamander, Sylph, Undine.', 'wayback'),
+    ('clanhall', 'clanhall_battlearmor_gnome_20050307.html', 'http://www.clanhall.de/battlearmors_show.php?lang=de&id=2', '20050307141637', 'Clanhall - Gnome Battle Armor', 'Battle armor stat page for the Gnome suit.', 'wayback'),
+    ('clanhall', 'clanhall_vehicles_20050316.html', 'http://www.clanhall.de/tanks.php?lang=de&id=', '20050316024545', 'Clanhall - Combat Vehicle Index', 'Index of Clan combat vehicles and tanks.', 'wayback'),
+    ('clanhall', 'clanhall_vehicle_ares_20050316.html', 'http://www.clanhall.de/tanks_show.php?lang=de&id=7', '20050316054000', 'Clanhall - Ares Medium Tank', 'Combat vehicle stat page for the 40-ton Ares Medium Tank.', 'wayback'),
+    ('clanhall', 'clanhall_fighters_20050307.html', 'http://www.clanhall.de/fighter.php?lang=de&id=', '20050307144507', 'Clanhall - Aerospace Fighter Index', 'Index of Clan aerospace fighters.', 'wayback'),
+    ('clanhall', 'clanhall_fighter_avar_20080521.html', 'http://www.clanhall.de/fighter_show.php?lang=de&id=1', '20080521034806', 'Clanhall - Avar Aerospace Fighter', 'Aerospace fighter stat page for the Avar.', 'wayback'),
+    ('clanhall', 'clanhall_clans_20050307.html', 'http://www.clanhall.de/clans.php?lang=de&id=', '20050307142619', 'Clanhall - Clan Index', 'Index of Crusader, Warden, absorbed, annihilated and abjured Clans.', 'wayback'),
+    ('clanhall', 'clanhall_clan_wolf_20041107.html', 'http://www.clanhall.de/clans_show.php?lang=de&id=9', '20041107001039', 'Clanhall - Clan Wolf', 'Clan Wolf faction reference page.', 'wayback'),
+    ('clanhall', 'clanhall_characters_20050307.html', 'http://www.clanhall.de/characters.php?lang=de&id=', '20050307142255', 'Clanhall - Character Index', 'Index of Clan characters and notable MechWarriors.', 'wayback'),
+    ('clanhall', 'clanhall_character_natasha_20050307.html', 'http://www.clanhall.de/characters_show.php?lang=de&id=7&status=nosearch', '20050307142458', 'Clanhall - Natasha Kerensky', 'Character profile for Natasha Kerensky of Clan Wolf.', 'wayback'),
+    ('irregulars_jp', 'irregulars_main_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/', '20210126145930', 'Irregulars - Japanese BattleTech Site', 'Front page of the Japanese Irregulars BattleTech site (since 2000).', 'wayback'),
+    ('irregulars_jp', 'irregulars_history_index_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/bt_history.htm', '20210126145932', 'BT_history - BattleTech History Index', 'Index of BattleMech, technology, fighter and faction history pages.', 'wayback'),
+    ('irregulars_jp', 'irregulars_rules_index_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/bt_rule.htm', '20210126145932', 'BT_rule - BattleTech Rules Index', 'Index of weapons, equipment, BattleMech, ship and custom unit pages.', 'wayback'),
+    ('irregulars_jp', 'irregulars_weapons_list_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/bt_weapon.htm', '20210126145943', 'BT_weapon - BattleMech Equipment List', 'Japanese list of BattleMech weapons and equipment from official and licensed sources.', 'wayback'),
+    ('irregulars_jp', 'irregulars_weapons_data_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/mech_weapon.htm', '20210126145943', 'Mech_Weapon - BattleTech Equipment Data', 'Japanese rules and data for BattleMech weapons.', 'wayback'),
+    ('irregulars_jp', 'irregulars_mech_timeline_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/mech_timeline.htm', '20210126145946', 'Mech_Timeline - BattleMech Development Chronology', 'BattleMech development chronology from 2350 onward with factions and factories.', 'wayback'),
+    ('irregulars_jp', 'irregulars_fighter_timeline_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/fighter_timeline.htm', '20210126145948', 'Fighter_Timeline - Fighter and WarShip Chronology', 'Chronology of aerospace fighters, DropShips, JumpShips and WarShips.', 'wayback'),
+    ('irregulars_jp', 'irregulars_faction_power_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/faction_power.htm', '20210126145949', 'Faction_Power - Faction Military Characteristics', 'Faction military characteristics from Combat Operations, covering Successor States, Clans and Periphery.', 'wayback'),
+    ('irregulars_jp', 'irregulars_military_power_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/military_power.htm', '20210126145949', 'Military_Power - 3025 and 3050 Strength Data', 'Faction-by-faction regiment and battalion strengths for 3025 and 3050.', 'wayback'),
+    ('irregulars_jp', 'irregulars_ranking_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/ranking.htm', '20210126145950', 'Ranking - Notable MechWarriors', 'Notable BattleMech pilots and commanders ranked by gunnery and piloting skill in 3029.', 'wayback'),
+    ('irregulars_jp', 'irregulars_product_list_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/product_list.htm', '20210126145933', 'Battletech product list', 'Japanese BattleTech product list with availability notes for FASA, FanPro and Catalyst releases.', 'wayback'),
+    ('irregulars_jp', 'irregulars_mech_data_index_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Mech_Data/', '20210126145943', 'Mech_Data - BattleMech Data Index', 'Index of BattleMech stat pages including Dark Age, Solaris VII and early FASA designs.', 'wayback'),
+    ('irregulars_jp', 'irregulars_mech_jnr7p_20030419.html', 'http://www003.upp.so-net.ne.jp/Irregulars/jnr-7p.htm', '20030419114607', 'JNR-7P Junior', 'Technical readout and record-sheet data for the 10-ton JNR-7P Junior BattleMech.', 'wayback'),
+    ('irregulars_jp', 'irregulars_fighter_data_index_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/', '20210126145944', 'Fighter_Data - Fighter, DropShip, JumpShip, WarShip and Station Index', 'Index of fighter, DropShip, JumpShip, WarShip and space station stat pages.', 'wayback'),
+    ('irregulars_jp', 'irregulars_fighter_sabre_20031128.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/sb-27.htm', '20031128040134', 'SB-27 Sabre Aerospace Fighter', 'AeroTech data for the 25-ton SB-27 Sabre aerospace fighter.', 'wayback'),
+    ('irregulars_jp', 'irregulars_dropship_avenger_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/avenger_class.htm', '20210126150447', 'Avenger-class DropShip', 'DropShip stats for the Avenger-class assault DropShip.', 'wayback'),
+    ('irregulars_jp', 'irregulars_dropship_leopard_cv_20060821.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/leopard_cv_class.htm', '20060821095827', 'Leopard CV-class DropShip', 'DropShip stats for the Leopard CV-class fighter carrier.', 'wayback'),
+    ('irregulars_jp', 'irregulars_jumpship_invader_20040731.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/invader_class.htm', '20040731054420', 'Invader-class JumpShip', 'JumpShip stats for the 152,000-ton Invader-class JumpShip.', 'wayback'),
+    ('irregulars_jp', 'irregulars_jumpship_starlord_20060821.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/starlord_class.htm', '20060821095634', 'Star Lord-class JumpShip', 'JumpShip stats for the 274,000-ton Star Lord-class JumpShip.', 'wayback'),
+    ('irregulars_jp', 'irregulars_warship_luxor_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/luxor_class.htm', '20210126150453', 'Luxor-class WarShip', 'WarShip stats for the 890,000-ton Luxor-class heavy cruiser.', 'wayback'),
+    ('irregulars_jp', 'irregulars_warship_fox_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/fox_class.htm', '20210126150452', 'Fox-class WarShip', 'WarShip stats for the 240,000-ton Fox-class corvette.', 'wayback'),
+    ('irregulars_jp', 'irregulars_station_bastion_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/bastion_class.htm', '20210126150456', 'Bastion-class Space Station', 'Space station stats for the 150,000-ton Bastion-class system defense station.', 'wayback'),
+    ('irregulars_jp', 'irregulars_station_alliance_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Fighter_Data/alliance_class.htm', '20210126150456', 'Alliance-class Space Station', 'Space station stats for the 100,000-ton Alliance-class repair station.', 'wayback'),
+    ('irregulars_jp', 'irregulars_custom_units_index_20210126.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Custom_Units/', '20210126145945', 'Custom_Units - Original Units Index', 'Index of original fan-designed units.', 'wayback'),
+    ('irregulars_jp', 'irregulars_custom_salvage_mech_20160518.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Custom_Units/salvage_mech.htm', '20160518233139', 'Salvage Mech', 'Fan-designed 50-ton industrial BattleMech for repair and recovery work.', 'wayback'),
+    ('irregulars_jp', 'irregulars_custom_shadowhawk_risc_20160518.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Custom_Units/shadowhawk_risc.htm', '20160518200346', 'Shadow Hawk RISC', 'Fan-designed 55-ton Shadow Hawk RISC sniper BattleMech.', 'wayback'),
+    ('irregulars_jp', 'irregulars_custom_zeus_risc_20160518.html', 'http://www003.upp.so-net.ne.jp/Irregulars/Custom_Units/zeus_risc.htm', '20160518224016', 'Zeus RISC', 'Fan-designed 80-ton Zeus RISC BattleMech loaded with RISC equipment.', 'wayback'),
+    ('btkurgan', 'btkurgan_main_20070127.html', 'http://www.btkurgan.narod.ru/', '20070127131202', 'Курганский BattleTech (Kurgan BattleTech)', 'Abandoned Russian BattleTech site by MechWarrior Vlad with 3067 faction force tables, Excel/PDF downloads and news; 404 now; Wayback copy.', 'wayback'),
+    ('avatorss', 'avatorss_main_20240727.html', 'https://avatorss.narod.ru/stran/Mercenaries4.htm', '20240727114016', 'Mercenaries - MechWarrior Mercenaries', 'Abandoned Russian MechWarrior: Mercenaries fan site by Чак Е.А. (2004) with leagues, unit and clan pages; 404 now; Wayback copy.', 'wayback'),
+    ('avatorss', 'avatorss_clans_20180617.html', 'http://avatorss.narod.ru/stran/klan.htm', '20180617134028', 'klan - Russian Clans', 'List of Russian Clans in MechWarrior: Mercenaries (Nova Cat, Jade Falcons, Steel Viper, Wolverine, Star Adder, Smoke Jaguar, Wolf).', 'wayback'),
+    ('avatorss', 'avatorss_mercenaries_20180617.html', 'http://avatorss.narod.ru/stran/naemniki.htm', '20180617134147', 'mercenariess - Russian Mercenary Units', "List of Russian mercenary units (Black Centurions, BattleTech Russian League, Russian Death Legion, Russian Wolf's Dragoons).", 'wayback'),
+    ('avatorss', 'avatorss_inner_sphere_20180617.html', 'http://avatorss.narod.ru/stran/sfera.htm', '20180617134327', 'sfera - Inner Sphere Territories', 'Inner Sphere factions and Russian units in MechWarrior: Mercenaries (Eridani Light Horse, Draconis Combine, Free Worlds League).', 'wayback'),
+    ('olenegorsk', 'olenegorsk_main_20261217.html', 'https://olenegorsk.murman.ru/bt/btech.html', '20261217205259', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК', 'Abandoned Russian BattleTech site (© 2000-2003, updates end 2004) with history, rules, books, gallery, hangar, links and downloads; live static copy.', 'live'),
+    ('olenegorsk', 'olenegorsk_history_20261217.html', 'https://olenegorsk.murman.ru/bt/btech_hist.html', '20261217205259', 'BATTLETECH MECHWARRIOR :: История :: ОЛЕНЕГОРСК', 'Long Russian BattleTech universe history translation.', 'live'),
+    ('olenegorsk', 'olenegorsk_rules_20261217.html', 'https://olenegorsk.murman.ru/bt/btech_rule.html', '20261217205259', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Правила BattleTech', 'Russian translation of BattleTech board game rules; contents page with weapon and equipment sections.', 'live'),
+    ('olenegorsk', 'olenegorsk_links_20261217.html', 'https://olenegorsk.murman.ru/bt/btech_link.html', '20261217205259', 'BATTLETECH MECHWARRIOR :: Ссылки :: ОЛЕНЕГОРСК', 'Russian BattleTech link directory to clans, forums and resource sites.', 'live'),
+    ('olenegorsk', 'olenegorsk_news_20261217.html', 'https://olenegorsk.murman.ru/bt/btech_arh.html', '20261217205259', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Архив новостей', 'News archive from 2002-2004 showing the site stopped updating.', 'live'),
+    ('olenegorsk', 'olenegorsk_downloads_20261217.html', 'https://olenegorsk.murman.ru/bt/btech_down.html', '20261217205259', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Download', 'Download page listing 3D BattleMech models and other BattleTech files.', 'live'),
 ]
 
 FAN_CONTENT = [
@@ -833,6 +900,68 @@ FAN_CONTENT = [
     ('magpage_company_store', 'Fan faction background', 'TCS - BattleTech: Periphery Bandits', 'Michael J. Flynn', 'magpage_bandits_19970802.html', 'Periphery Bandit Kingdoms background.'),
     ('magpage_company_store', 'Fan faction background', 'TCS - BattleTech: Clans', 'Michael J. Flynn', 'magpage_clans_19970802.html', 'Clan background page.'),
     ('magpage_company_store', 'Fan faction background', 'TCS - BattleTech: Intro', 'Michael J. Flynn', 'magpage_intro_19970802.html', 'Introduction to BattleTech background.'),
+    ('wolvesau', 'Fan site hub', "This is Paul's Playground - Armageddon Unlimited", 'Paul Emerson', 'wolvesau_root_20180122.html', "Site root of Paul Emerson's personal and Armageddon Unlimited BattleTech page."),
+    ('wolvesau', 'Fan mercenary unit organization', 'Armageddon Unlimited Brigade by Lance', 'Paul Emerson', 'wolvesau_brigade_20180118.html', 'Armageddon Unlimited mercenary brigade organization and lance types.'),
+    ('wolvesau', 'Fan mercenary unit organization', '1st Headquarters Battalion TO&E', 'Paul Emerson', 'wolvesau_1batt_20180118.html', '1st HQ Battalion TO&E; Star Lord-class JumpShip and Overlord-class DropShip assignments, MechWarrior roster.'),
+    ('wolvesau', 'Fan mercenary unit organization', 'Intake, Assessment and Training Battalion (IAT)', 'Paul Emerson', 'wolvesau_iat_batt_20180118.html', 'IAT Battalion command structure and training companies.'),
+    ('wolvesau', 'Fan mercenary unit organization', 'Reserve Battalion TO&E', 'Paul Emerson', 'wolvesau_reserves_20180118.html', 'Reserve Battalion table of organization and slots.'),
+    ('wolvesau', 'Fan mercenary unit organization', 'Table of Organizations and Equipment - MechWarrior: Tactics', 'Paul Emerson', 'wolvesau_tactics_20180118.html', 'MechWarrior: Tactics and Equal Opportunity Destroyers lance/company organization.'),
+    ('wolvesau', 'Fan BattleMech reference', 'BattleMech Threat Guide', 'Paul Emerson', 'wolvesau_threat_guide_20180118.html', 'Index of light, medium, heavy and assault BattleMechs in the MWO Threat Guide.'),
+    ('wolvesau', 'Fan faction background', 'Armageddon Unlimited History', 'Paul Emerson', 'wolvesau_history_20180118.html', "History index for Wolf's Cavaliers, Equal Opportunity Destroyers and Armageddon Unlimited."),
+    ('wolvesau', 'Fan faction timeline', 'Wolf Family Mercenary Units Historical Time-Line', 'Paul Emerson', 'wolvesau_timeline_20180118.html', 'Timeline of Wolf family mercenary units and Inner Sphere events from 2407 onward.'),
+    ('wolvesau', 'Fan faction background', 'Real-World Unit History', 'Paul Emerson', 'wolvesau_real_history_20180118.html', "Paul Emerson's real-world history of the Armageddon Unlimited fan unit and BattleTech gaming."),
+    ('wolvesau', 'Fan rules', 'Armageddon Unlimited Rank Structure', 'Paul Emerson', 'wolvesau_rank_20180118.html', 'Fan mercenary rank, brevet and advancement rules.'),
+    ('clanhall', 'Fan Clan site hub', 'Clanhall - The Trueborn Information Center', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_main_20050515.html', 'German Clan BattleTech reference site front page with Clan news, links and database menu.'),
+    ('clanhall', 'Fan reference index', 'Clanhall - BattleMech Index', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_mechs_20050315.html', 'Index of Clan frontline and second-line BattleMechs.'),
+    ('clanhall', 'Fan BattleMech reference', 'Clanhall - Waldwolf / Katamaran (Timber Wolf / Mad Cat)', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_mech_timberwolf_20050224.html', 'BattleMech stat page for the 75-ton Waldwolf / Katamaran (Mad Cat).'),
+    ('clanhall', 'Fan reference page', 'Clanhall - Battle Armor Index', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_battlearmor_20050925.html', 'Index of Clan battle armor: Elemental, Gnome, Salamander, Sylph, Undine.'),
+    ('clanhall', 'Fan battle armor reference', 'Clanhall - Gnome Battle Armor', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_battlearmor_gnome_20050307.html', 'Battle armor stat page for the Gnome suit.'),
+    ('clanhall', 'Fan reference page', 'Clanhall - Combat Vehicle Index', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_vehicles_20050316.html', 'Index of Clan combat vehicles and tanks.'),
+    ('clanhall', 'Fan combat vehicle reference', 'Clanhall - Ares Medium Tank', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_vehicle_ares_20050316.html', 'Combat vehicle stat page for the 40-ton Ares Medium Tank.'),
+    ('clanhall', 'Fan reference page', 'Clanhall - Aerospace Fighter Index', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_fighters_20050307.html', 'Index of Clan aerospace fighters.'),
+    ('clanhall', 'Fan aerospace fighter reference', 'Clanhall - Avar Aerospace Fighter', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_fighter_avar_20080521.html', 'Aerospace fighter stat page for the Avar.'),
+    ('clanhall', 'Fan reference page', 'Clanhall - Clan Index', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_clans_20050307.html', 'Index of Crusader, Warden, absorbed, annihilated and abjured Clans.'),
+    ('clanhall', 'Fan Clan faction reference', 'Clanhall - Clan Wolf', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_clan_wolf_20041107.html', 'Clan Wolf faction reference page.'),
+    ('clanhall', 'Fan reference page', 'Clanhall - Character Index', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_characters_20050307.html', 'Index of Clan characters and notable MechWarriors.'),
+    ('clanhall', 'Fan character profile', 'Clanhall - Natasha Kerensky', 'Sascha Scherhak, Yorck Wolf Gleitzmann, Bermd Kraemer and Alex Boehnisch (Clanhall)', 'clanhall_character_natasha_20050307.html', 'Character profile for Natasha Kerensky of Clan Wolf.'),
+    ('irregulars_jp', 'Fan site hub', 'Irregulars - Japanese BattleTech Site', 'Irregulars (Japan)', 'irregulars_main_20210126.html', 'Front page of the Japanese Irregulars BattleTech site (since 2000).'),
+    ('irregulars_jp', 'Fan reference index', 'BT_history - BattleTech History Index', 'Irregulars (Japan)', 'irregulars_history_index_20210126.html', 'Index of BattleMech, technology, fighter and faction history pages.'),
+    ('irregulars_jp', 'Fan reference index', 'BT_rule - BattleTech Rules Index', 'Irregulars (Japan)', 'irregulars_rules_index_20210126.html', 'Index of weapons, equipment, BattleMech, ship and custom unit pages.'),
+    ('irregulars_jp', 'Fan equipment reference', 'BT_weapon - BattleMech Equipment List', 'Irregulars (Japan)', 'irregulars_weapons_list_20210126.html', 'Japanese list of BattleMech weapons and equipment from official and licensed sources.'),
+    ('irregulars_jp', 'Fan equipment reference', 'Mech_Weapon - BattleTech Equipment Data', 'Irregulars (Japan)', 'irregulars_weapons_data_20210126.html', 'Japanese rules and data for BattleMech weapons.'),
+    ('irregulars_jp', 'Fan timeline', 'Mech_Timeline - BattleMech Development Chronology', 'Irregulars (Japan)', 'irregulars_mech_timeline_20210126.html', 'BattleMech development chronology from 2350 onward with factions and factories.'),
+    ('irregulars_jp', 'Fan timeline', 'Fighter_Timeline - Fighter and WarShip Chronology', 'Irregulars (Japan)', 'irregulars_fighter_timeline_20210126.html', 'Chronology of aerospace fighters, DropShips, JumpShips and WarShips.'),
+    ('irregulars_jp', 'Fan faction reference', 'Faction_Power - Faction Military Characteristics', 'Irregulars (Japan)', 'irregulars_faction_power_20210126.html', 'Faction military characteristics from Combat Operations, covering Successor States, Clans and Periphery.'),
+    ('irregulars_jp', 'Fan faction reference', 'Military_Power - 3025 and 3050 Strength Data', 'Irregulars (Japan)', 'irregulars_military_power_20210126.html', 'Faction-by-faction regiment and battalion strengths for 3025 and 3050.'),
+    ('irregulars_jp', 'Fan character ranking', 'Ranking - Notable MechWarriors', 'Irregulars (Japan)', 'irregulars_ranking_20210126.html', 'Notable BattleMech pilots and commanders ranked by gunnery and piloting skill in 3029.'),
+    ('irregulars_jp', 'Fan product list', 'Battletech product list', 'Irregulars (Japan)', 'irregulars_product_list_20210126.html', 'Japanese BattleTech product list with availability notes for FASA, FanPro and Catalyst releases.'),
+    ('irregulars_jp', 'Fan reference index', 'Mech_Data - BattleMech Data Index', 'Irregulars (Japan)', 'irregulars_mech_data_index_20210126.html', 'Index of BattleMech stat pages including Dark Age, Solaris VII and early FASA designs.'),
+    ('irregulars_jp', 'Fan BattleMech data', 'JNR-7P Junior', 'Irregulars (Japan)', 'irregulars_mech_jnr7p_20030419.html', 'Technical readout and record-sheet data for the 10-ton JNR-7P Junior BattleMech.'),
+    ('irregulars_jp', 'Fan reference index', 'Fighter_Data - Fighter, DropShip, JumpShip, WarShip and Station Index', 'Irregulars (Japan)', 'irregulars_fighter_data_index_20210126.html', 'Index of fighter, DropShip, JumpShip, WarShip and space station stat pages.'),
+    ('irregulars_jp', 'Fan fighter data', 'SB-27 Sabre Aerospace Fighter', 'Irregulars (Japan)', 'irregulars_fighter_sabre_20031128.html', 'AeroTech data for the 25-ton SB-27 Sabre aerospace fighter.'),
+    ('irregulars_jp', 'Fan DropShip data', 'Avenger-class DropShip', 'Irregulars (Japan)', 'irregulars_dropship_avenger_20210126.html', 'DropShip stats for the Avenger-class assault DropShip.'),
+    ('irregulars_jp', 'Fan DropShip data', 'Leopard CV-class DropShip', 'Irregulars (Japan)', 'irregulars_dropship_leopard_cv_20060821.html', 'DropShip stats for the Leopard CV-class fighter carrier.'),
+    ('irregulars_jp', 'Fan JumpShip data', 'Invader-class JumpShip', 'Irregulars (Japan)', 'irregulars_jumpship_invader_20040731.html', 'JumpShip stats for the 152,000-ton Invader-class JumpShip.'),
+    ('irregulars_jp', 'Fan JumpShip data', 'Star Lord-class JumpShip', 'Irregulars (Japan)', 'irregulars_jumpship_starlord_20060821.html', 'JumpShip stats for the 274,000-ton Star Lord-class JumpShip.'),
+    ('irregulars_jp', 'Fan WarShip data', 'Luxor-class WarShip', 'Irregulars (Japan)', 'irregulars_warship_luxor_20210126.html', 'WarShip stats for the 890,000-ton Luxor-class heavy cruiser.'),
+    ('irregulars_jp', 'Fan WarShip data', 'Fox-class WarShip', 'Irregulars (Japan)', 'irregulars_warship_fox_20210126.html', 'WarShip stats for the 240,000-ton Fox-class corvette.'),
+    ('irregulars_jp', 'Fan space station data', 'Bastion-class Space Station', 'Irregulars (Japan)', 'irregulars_station_bastion_20210126.html', 'Space station stats for the 150,000-ton Bastion-class system defense station.'),
+    ('irregulars_jp', 'Fan space station data', 'Alliance-class Space Station', 'Irregulars (Japan)', 'irregulars_station_alliance_20210126.html', 'Space station stats for the 100,000-ton Alliance-class repair station.'),
+    ('irregulars_jp', 'Fan reference index', 'Custom_Units - Original Units Index', 'Irregulars (Japan)', 'irregulars_custom_units_index_20210126.html', 'Index of original fan-designed units.'),
+    ('irregulars_jp', 'Fan custom unit', 'Salvage Mech', 'Irregulars (Japan)', 'irregulars_custom_salvage_mech_20160518.html', 'Fan-designed 50-ton industrial BattleMech for repair and recovery work.'),
+    ('irregulars_jp', 'Fan custom unit', 'Shadow Hawk RISC', 'Irregulars (Japan)', 'irregulars_custom_shadowhawk_risc_20160518.html', 'Fan-designed 55-ton Shadow Hawk RISC sniper BattleMech.'),
+    ('irregulars_jp', 'Fan custom unit', 'Zeus RISC', 'Irregulars (Japan)', 'irregulars_custom_zeus_risc_20160518.html', 'Fan-designed 80-ton Zeus RISC BattleMech loaded with RISC equipment.'),
+    ('btkurgan', 'Fan faction force table', 'Курганский BattleTech (Kurgan BattleTech)', 'MechWarrior Vlad', 'btkurgan_main_20070127.html', 'Abandoned Russian BattleTech site by MechWarrior Vlad with 3067 faction force tables, Excel/PDF downloads and news; 404 now; Wayback copy.'),
+    ('avatorss', 'Fan mercenary site hub', 'Mercenaries - MechWarrior Mercenaries', 'Чак Е.А.', 'avatorss_main_20240727.html', 'Abandoned Russian MechWarrior: Mercenaries fan site by Чак Е.А. (2004) with leagues, unit and clan pages; 404 now; Wayback copy.'),
+    ('avatorss', 'Fan Clan reference', 'klan - Russian Clans', 'Чак Е.А.', 'avatorss_clans_20180617.html', 'List of Russian Clans in MechWarrior: Mercenaries (Nova Cat, Jade Falcons, Steel Viper, Wolverine, Star Adder, Smoke Jaguar, Wolf).'),
+    ('avatorss', 'Fan mercenary unit list', 'mercenariess - Russian Mercenary Units', 'Чак Е.А.', 'avatorss_mercenaries_20180617.html', "List of Russian mercenary units (Black Centurions, BattleTech Russian League, Russian Death Legion, Russian Wolf's Dragoons)."),
+    ('avatorss', 'Fan faction reference', 'sfera - Inner Sphere Territories', 'Чак Е.А.', 'avatorss_inner_sphere_20180617.html', 'Inner Sphere factions and Russian units in MechWarrior: Mercenaries (Eridani Light Horse, Draconis Combine, Free Worlds League).'),
+    ('olenegorsk', 'Fan site hub', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК', 'Зубо Дмитрий (Anubis)', 'olenegorsk_main_20261217.html', 'Abandoned Russian BattleTech site (© 2000-2003, updates end 2004) with history, rules, books, gallery, hangar, links and downloads; live static copy.'),
+    ('olenegorsk', 'Fan history translation', 'BATTLETECH MECHWARRIOR :: История :: ОЛЕНЕГОРСК', 'Зубо Дмитрий (Anubis)', 'olenegorsk_history_20261217.html', 'Long Russian BattleTech universe history translation.'),
+    ('olenegorsk', 'Fan rules translation', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Правила BattleTech', 'Андрей "AshTree" Кувшин (translation); Зубо Дмитрий (Anubis) (site)', 'olenegorsk_rules_20261217.html', 'Russian translation of BattleTech board game rules; contents page with weapon and equipment sections.'),
+    ('olenegorsk', 'Fan link directory', 'BATTLETECH MECHWARRIOR :: Ссылки :: ОЛЕНЕГОРСК', 'Зубо Дмитрий (Anubis)', 'olenegorsk_links_20261217.html', 'Russian BattleTech link directory to clans, forums and resource sites.'),
+    ('olenegorsk', 'Fan site archive', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Архив новостей', 'Зубо Дмитрий (Anubis)', 'olenegorsk_news_20261217.html', 'News archive from 2002-2004 showing the site stopped updating.'),
+    ('olenegorsk', 'Fan downloads index', 'BATTLETECH MECHWARRIOR :: ОЛЕНЕГОРСК :: Download', 'Зубо Дмитрий (Anubis)', 'olenegorsk_downloads_20261217.html', 'Download page listing 3D BattleMech models and other BattleTech files.'),
 ]
 
 _SOLARIS7_PAGES_PATH = os.path.join(ROOT, 'data', 'solaris7_pages.json')
@@ -917,7 +1046,7 @@ CHECKS = [
     ('battletech.at', 'http://www.battletech.at/', '200', 'under construction', 'Placeholder page; old content not archived in this pass.'),
     ('battletech-tw.at', 'http://battletech-tw.at/', '200', 'JavaScript-only page', 'No readable content; not archived in this pass.'),
     ('thudgun.com/BTech/Omnis.html', 'http://www.thudgun.com/BTech/Omnis.html', '000', 'no response', 'Old Omnis page; not archived in this pass.'),
-    ('wolvesau.net', 'http://www.wolvesau.net/', '000', 'no response', 'Old Armageddon Unlimited site; not archived in this pass.'),
+    ('wolvesau.net', 'http://www.wolvesau.net/', '000', 'dead (no response)', 'Old Armageddon Unlimited site; 11 pages archived from Common Crawl CC-MAIN-2018-05.'),
     ('mwuniverse.de', 'http://www.mwuniverse.de/', '000', 'no response', 'Checked Wayback capture was empty; not archived in this pass.'),
     ('mwrealms.com', 'http://www.mwrealms.com/', '403', 'blocked (Cloudflare)', 'Not archived in this pass.'),
     ('mechground.com', 'http://www.mechground.com/', '508', 'server resource limit', 'Not archived in this pass.'),
@@ -940,6 +1069,11 @@ CHECKS = [
     ('www61.tcup.com/6127/', 'http://www61.tcup.com/6127/studiokrapp.html', '000', 'dead', 'Japanese BBS page; not archived in this pass.'),
     ('www.kineasblogstop.com', 'http://www.kineasblogstop.com/', '000', 'dead', 'No Wayback capture found.'),
     ('elarbolblanco.com', 'https://www.elarbolblanco.com/', '200', 'different live site', 'Now a bookstore; old BattleTech content not archived.'),
+    ('clanhall.de', 'http://www.clanhall.de/', '000', 'dead (DNS fail; 2014 parked/for sale)', 'Wayback copies saved.'),
+    ('so-net.ne.jp Irregulars', 'http://www003.upp.so-net.ne.jp/Irregulars/', '000', 'dead (DNS fail)', 'Wayback copies saved.'),
+    ('btkurgan.narod.ru', 'http://www.btkurgan.narod.ru/', '404', 'dead (HTTP 404)', 'Wayback copy saved.'),
+    ('avatorss.narod.ru', 'https://avatorss.narod.ru/', '404', 'dead (HTTP 404)', 'Wayback copies saved.'),
+    ('olenegorsk.murman.ru/bt/btech.html', 'https://olenegorsk.murman.ru/bt/btech.html', '200', 'live, static legacy site', 'Copyright 2000-2003, updates end 2004; archived 2026-12-17.'),
 ]
 
 
@@ -971,7 +1105,13 @@ def read_html(path):
     try:
         return data.decode('utf-8')
     except UnicodeDecodeError:
-        return data.decode('cp1252', errors='replace')
+        fallbacks = ('cp1251', 'cp1252') if os.path.basename(os.path.dirname(path)) == 'btkurgan' else ('cp1252', 'cp1251')
+        for candidate in fallbacks:
+            try:
+                return data.decode(candidate)
+            except UnicodeDecodeError:
+                continue
+        return data.decode(fallbacks[0], errors='replace')
 
 
 def html_text(s):
@@ -1130,7 +1270,12 @@ def main():
         ext_rel = f'extracted/pages/{site}/{filename}.txt'
         ext_path = os.path.join(ROOT, ext_rel)
         os.makedirs(os.path.dirname(ext_path), exist_ok=True)
-        source_line = f'LIVE FETCH: {ts} UTC\n' if capture_source == 'live' else f'WAYBACK CAPTURE: {ts}\n'
+        if capture_source == 'live':
+            source_line = f'LIVE FETCH: {ts} UTC\n'
+        elif capture_source == 'commoncrawl':
+            source_line = f'COMMON CRAWL CAPTURE: {ts}\n'
+        else:
+            source_line = f'WAYBACK CAPTURE: {ts}\n'
         header = (
             f'SOURCE: {source_url}\n'
             + source_line +
@@ -1164,6 +1309,8 @@ def main():
                 f.write(f'- Source: {source_url}\n')
                 if capture_source == 'live':
                     f.write(f'- Live fetch: {ts} UTC\n\n')
+                elif capture_source == 'commoncrawl':
+                    f.write(f'- Common Crawl capture: {ts}\n\n')
                 else:
                     f.write(f'- Wayback capture: {ts}\n\n')
                 f.write(text + '\n\n')
