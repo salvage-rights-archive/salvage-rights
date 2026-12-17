@@ -17,6 +17,8 @@
  *   terrain      maps/format.ts   the ground a hex counts as (read by move.ts and fire.ts)
  *   turnHeat     maps/turn.ts     the heat a unit gains as the turn closes
  *   grounded     maps/move.ts     a reason the unit cannot move at all (read with its allowance)
+ *   forcedLanding maps/vehicles.ts where and how a VTOL whose engine fails in flight may come down
+ *   crewSurvival maps/vehicles.ts the roll a crew needs to walk away from a VTOL lost in a crash
  *
  * A later batch of rules adds a file that exports a `PlayOption` and one line in `play-options-registry.ts`. Nothing in
  * fire.ts, move.ts, weapons.ts or turn.ts changes for a rule that uses a hook which already exists; a rule that needs a
@@ -95,6 +97,26 @@ export interface PlayEffects {
   turnHeat?(unit: BoardUnit, ground: { rule: TerrainRule; kind: TerrainKind | null } | null, settings: Settings): Part[];
   /** Why the rule keeps the unit from moving at all (thin air grounds a VTOL), or null. */
   grounded?(unit: BoardUnit, settings: Settings): string | null;
+  /** How a VTOL whose engine fails in flight may come down over this ground: the plain game's answer, changed by the rule. */
+  forcedLanding?(unit: BoardUnit, landing: ForcedLanding, kind: TerrainKind | null, settings: Settings): ForcedLanding;
+  /** The 2D6 roll the crew of a VTOL lost in a crash needs to walk away, or null for no roll. */
+  crewSurvival?(unit: BoardUnit, cause: CrashCause, settings: Settings): number | null;
+}
+
+/** Why a VTOL came down: its engine failed and the landing failed, its rotor was destroyed, or it ditched in water. */
+export type CrashCause = "engine" | "rotor" | "ditch";
+
+/**
+ * How a VTOL whose engine fails in flight comes down. `allowed` false: it is destroyed with no roll. Otherwise a Driving
+ * Skill Roll with `modifier` added; on a success it lands in the hex, immobile, or ditches in water (the airframe is lost,
+ * and the crew must still get out of a cabin that rolls over and fills).
+ */
+export interface ForcedLanding {
+  allowed: boolean;
+  modifier: number;
+  outcome: "land" | "ditch";
+  /** The ground in words, and the page or rule, for the log line. */
+  why: string;
 }
 
 /** A figure the player may set for an option: a number between two limits, or a switch (0 or 1). */
@@ -272,6 +294,32 @@ export function groundedBy(unit: BoardUnit, rules: PlayRules = NO_RULES): string
   for (const { option, settings } of rulesForUnit(rules, unit)) {
     const why = option.effects.grounded?.(unit, settings) ?? null;
     if (why !== null) return why;
+  }
+  return null;
+}
+
+/**
+ * The ground a flying VTOL may set down on when its engine fails (Total Warfare p. 196): clear, paved, rough or a
+ * building. Our reading: a road, a bridge, rubble, a crater, and sand, snow or ice over clear ground count with them.
+ */
+const LANDABLE: readonly TerrainKind[] = ["clear", "road", "pavement", "bridge", "rough", "building", "rubble", "crater", "sand", "snow", "ice"];
+
+/** How a VTOL whose engine fails over this ground comes down: the plain game, then each rule in force. With no map the ground is open. */
+export function forcedLandingWith(unit: BoardUnit, kind: TerrainKind | null, rules: PlayRules = NO_RULES): ForcedLanding {
+  const word = kind === null ? "open ground" : TERRAIN[kind].label.toLowerCase();
+  let landing: ForcedLanding =
+    kind === null || LANDABLE.includes(kind)
+      ? { allowed: true, modifier: 4, outcome: "land", why: `over ${word} (p. 196)` }
+      : { allowed: false, modifier: 0, outcome: "land", why: `over ${word}, where it cannot set down (p. 196)` };
+  for (const { option, settings } of rulesForUnit(rules, unit)) landing = option.effects.forcedLanding?.(unit, landing, kind, settings) ?? landing;
+  return landing;
+}
+
+/** The roll a VTOL's crew needs to walk away from a crash, or null where no rule in force gives one. */
+export function crewSurvivalWith(unit: BoardUnit, cause: CrashCause, rules: PlayRules = NO_RULES): number | null {
+  for (const { option, settings } of rulesForUnit(rules, unit)) {
+    const target = option.effects.crewSurvival?.(unit, cause, settings) ?? null;
+    if (target !== null) return target;
   }
   return null;
 }

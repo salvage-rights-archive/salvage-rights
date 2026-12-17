@@ -19,9 +19,12 @@
  *
  * Our readings: the board's vehicles carry no cargo or infantry, so a Cargo/Infantry Hit moves down the column; the
  * weapon a Weapon Destroyed or Weapon Malfunction result strikes is drawn at random; a vehicle with its crew killed is
- * out of the fight (p. 194 counts it destroyed for victory); a VTOL is always airborne over open ground, so Engine Damage
- * is a Driving Skill Roll at +4 (pass: it lands, immobile; fail: destroyed). A VTOL's explosion when its structure is
- * struck (p. 198) and a hover vehicle sinking in water (p. 193) are not modeled.
+ * out of the fight (p. 194 counts it destroyed for victory); a VTOL is always airborne, so Engine Damage over clear, paved,
+ * rough or building ground is a Driving Skill Roll at +4 (pass: it lands, immobile; fail: destroyed) and over any other
+ * ground destroys it (p. 196). The ground is the hex under it, read from the map; with no map it is open. The optional
+ * Autorotation house rule (maps/options/autorotation.ts) may let it try woods, mud or water and give the crew a roll to
+ * walk away. A VTOL's explosion when its structure is struck (p. 198) and a hover vehicle sinking in water (p. 193) are
+ * not modeled.
  */
 import { rollDice, rollValue } from "@salvage-rights/shared";
 import {
@@ -35,7 +38,9 @@ import {
 } from "../data/tw-damage-tables";
 import type { ShotArc } from "./arcs";
 import { LOCATION_WORDS, type Strike } from "./damage";
+import type { TerrainKind } from "./format";
 import { pilotPiloting } from "./pilot";
+import { NO_RULES, crewSurvivalWith, forcedLandingWith, type CrashCause, type PlayRules } from "./play-options";
 import type { BoardUnit, LocationState, VehicleState } from "./units";
 import type { BoardWeapon } from "./weapons";
 
@@ -167,8 +172,25 @@ function applicable(unit: BoardUnit, vehicle: VehicleState, result: string, code
   }
 }
 
+/** What a VTOL is flying over when a hit brings it down: the ground of its hex (null with no map) and the rules in force. */
+export interface FlightGround {
+  kind: TerrainKind | null;
+  rules: PlayRules;
+}
+
+const OPEN_GROUND: FlightGround = { kind: null, rules: NO_RULES };
+
+/** The crew's roll to walk away from a crash, where a rule in force gives one: the clause for the line, and the seed. */
+function crewRoll(unit: BoardUnit, cause: CrashCause, ground: FlightGround, seed: number): { note: string; seed: number } {
+  const target = crewSurvivalWith(unit, cause, ground.rules);
+  if (target === null) return { note: "", seed };
+  const roll = rollDice(seed);
+  const out = roll.total >= target ? "the crew walks away" : "the crew does not get out";
+  return { note: `; crew survival roll ${String(roll.total)} against ${String(target)}: ${out} (Autorotation house rule)`, seed: roll.seed };
+}
+
 /** One critical result's effect (pp. 194-198). */
-function critEffect(unit: BoardUnit, result: string, code: string, seed: number): Step {
+function critEffect(unit: BoardUnit, result: string, code: string, seed: number, ground: FlightGround = OPEN_GROUND): Step {
   let vehicle = unit.vehicle as VehicleState;
   let current = unit;
   let next = seed;
@@ -180,10 +202,15 @@ function critEffect(unit: BoardUnit, result: string, code: string, seed: number)
     vehicle = { ...vehicle, destroyed: true, immobile: true };
     notes.push(why);
   };
+  const crash = (why: string, cause: CrashCause): void => {
+    const crew = crewRoll(unit, cause, ground, next);
+    next = crew.seed;
+    kill(`${why}${crew.note}`);
+  };
   switch (result) {
     case "Ammunition": {
       const boom = vehicle.ammo ?? 0;
-      if (boom <= 0) return critEffect(unit, "Weapon Destroyed", code, seed);
+      if (boom <= 0) return critEffect(unit, "Weapon Destroyed", code, seed, ground);
       vehicle = { ...vehicle, ammo: 0 };
       if (vehicle.case === true) {
         const locations = { ...(current.locations ?? {}) };
@@ -240,7 +267,7 @@ function critEffect(unit: BoardUnit, result: string, code: string, seed: number)
       notes.push("engine hit: it cannot move or turn, its energy and pulse weapons stop, and the turret locks (p. 195)");
       break;
     case "Fuel Tank":
-      if (vehicle.fusion) return critEffect(unit, "Engine Hit", code, seed);
+      if (vehicle.fusion) return critEffect(unit, "Engine Hit", code, seed, ground);
       kill("the fuel tank is breached and the vehicle explodes (p. 195)");
       break;
     case "Sensors":
@@ -285,21 +312,29 @@ function critEffect(unit: BoardUnit, result: string, code: string, seed: number)
       notes.push("rotor damage: -1 Cruising MP (p. 198)");
       break;
     case "Rotors Destroyed":
-      kill("the rotors are destroyed, and the VTOL with them (p. 198)");
+      crash("the rotors are destroyed, and the VTOL with them (p. 198)", "rotor");
       break;
     case "Flight Stabilizer Hit":
       vehicle = withCrit(vehicle, "Flight Stabilizer Hit");
       notes.push("flight stabilizer hit: no faster than cruise, +3 to drive and +1 to fire (p. 198)");
       break;
     case "Engine Damage": {
-      // Our reading: every VTOL on the board flies over open ground (p. 196).
-      const target = pilotPiloting(unit) + 4 + drivingModifier(vehicle);
+      // Every VTOL on the board is airborne; the ground under it decides whether it may try to set down (p. 196).
+      const landing = forcedLandingWith(unit, ground.kind, ground.rules);
+      if (!landing.allowed) {
+        crash(`engine damage ${landing.why}: it crashes and is destroyed`, "engine");
+        break;
+      }
+      const target = pilotPiloting(unit) + landing.modifier + drivingModifier(vehicle);
       const roll = rollDice(next);
       next = roll.seed;
-      if (roll.total >= target) {
+      const rolled = `engine damage ${landing.why}: Driving Skill Roll ${String(roll.total)} against ${String(target)}`;
+      if (roll.total < target) crash(`${rolled}, and it crashes`, "engine");
+      else if (landing.outcome === "ditch") crash(`${rolled}, and it ditches: the airframe rolls over and is lost`, "ditch");
+      else {
         vehicle = { ...withCrit(vehicle, "Engine Damage"), immobile: true };
-        notes.push(`engine damage: Driving Skill Roll ${String(roll.total)} against ${String(target)}, and it lands, immobile (p. 196)`);
-      } else kill(`engine damage: Driving Skill Roll ${String(roll.total)} against ${String(target)}, and it crashes (p. 196)`);
+        notes.push(`${rolled}, and it lands, immobile`);
+      }
       break;
     }
     default:
@@ -319,7 +354,7 @@ function critColumn(unit: BoardUnit, code: string): readonly string[] {
 }
 
 /** One roll on the Critical Hits Table for a location (p. 194). */
-export function vehicleCritical(unit: BoardUnit, code: string, seed: number): Step {
+export function vehicleCritical(unit: BoardUnit, code: string, seed: number, ground: FlightGround = OPEN_GROUND): Step {
   if (unit.vehicle === undefined) return { unit, seed, notes: [] };
   const roll = rollDice(seed);
   const where = LOCATION_WORDS[code] ?? code;
@@ -328,7 +363,7 @@ export function vehicleCritical(unit: BoardUnit, code: string, seed: number): St
   for (let step = 0; step < column.length; step += 1) {
     const result = column[(roll.total - 6 + step) % column.length] ?? "";
     if (!applicable(unit, unit.vehicle, result, code)) continue;
-    const effect = critEffect(unit, result, code, roll.seed);
+    const effect = critEffect(unit, result, code, roll.seed, ground);
     return { unit: effect.unit, seed: effect.seed, notes: [`Critical roll ${String(roll.total)} on the ${where}: ${result}${step === 0 ? "" : " (moved down the column)"}: ${effect.notes.join("; ")}.`] };
   }
   return { unit, seed: roll.seed, notes: [`Critical roll ${String(roll.total)} on the ${where}: the column has nothing left to strike (p. 194).`] };
@@ -371,7 +406,7 @@ function motiveRoll(unit: BoardUnit, direction: ShotArc, seed: number): Step {
  * Puts damage on a Combat Vehicle, one grouping at a time, each on its own roll of the vehicle's hit location table in the
  * column of `direction` (front, rear, left or right, by the vehicle's own arcs).
  */
-export function strikeVehicle(target: BoardUnit, groups: readonly number[], direction: ShotArc, seed: number): Strike {
+export function strikeVehicle(target: BoardUnit, groups: readonly number[], direction: ShotArc, seed: number, ground: FlightGround = OPEN_GROUND): Strike {
   let unit = target;
   let next = seed;
   const places: string[] = [];
@@ -394,7 +429,15 @@ export function strikeVehicle(target: BoardUnit, groups: readonly number[], dire
     unit = { ...unit, locations: { ...unit.locations, [code]: after }, ...(rotor ? { move: Math.max(0, unit.move - 1) } : {}) };
     const where = LOCATION_WORDS[code] ?? code;
     places.push(`${String(points)} on the ${where}${rotor ? ` (a tenth of ${String(group)}, and -1 Cruising MP, p. 196)` : ""}${after.structure <= 0 ? `, and the ${where} is destroyed, which destroys the vehicle (p. 128)` : ""}`);
-    if (after.structure <= 0) break;
+    if (after.structure <= 0) {
+      // A VTOL whose rotor is shot away falls; a rule in force may give its crew a roll to walk away.
+      if (rotor) {
+        const crew = crewRoll(unit, "rotor", ground, next);
+        next = crew.seed;
+        if (crew.note !== "") notes.push(`The rotor is gone and ${unit.name} falls${crew.note}.`);
+      }
+      break;
+    }
     if (hit.motive === true && !isVtol(unit)) {
       const motive = motiveRoll(unit, direction, next);
       unit = motive.unit;
@@ -404,7 +447,7 @@ export function strikeVehicle(target: BoardUnit, groups: readonly number[], dire
     // A critical chance for the table's mark, and one for structure struck (pp. 193-194, 196).
     const chances = (hit.critical === true ? 1 : 0) + (onInside > 0 ? 1 : 0);
     for (let n = 0; n < chances; n += 1) {
-      const crit = vehicleCritical(unit, code, next);
+      const crit = vehicleCritical(unit, code, next, ground);
       unit = crit.unit;
       next = crit.seed;
       notes.push(...crit.notes);
