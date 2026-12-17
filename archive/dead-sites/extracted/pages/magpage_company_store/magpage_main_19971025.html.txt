@@ -1,0 +1,86 @@
+SOURCE: http://www.magpage.com/~flynnmj/
+WAYBACK CAPTURE: 19971025075726
+FILE: pages/magpage_company_store/magpage_main_19971025.html
+TITLE: Flynn's Home Page
+
+Michael J. Flynn's Home Page
+This is my obligatory home page, so I can rant and nobody will really
+read. My interests/hobbies include: BattleTech, HTML design, Linux/UNIX,
+Macintosh, Magic: The Gathering, and Perl scripts. My interest in Magic:
+The Gathering is down to collecting common sets for all the expansions
+for the game. Lately, I have been combining my interests into areas that
+overlap each other.
+This animated gif file is a collection of the different images that have
+lead up to my current logo. The first one is just straight lines, which
+stem from my making designs on graph paper. The second design uses
+almost all of the same end point, but was drawn using an arc tool with a
+computer drawing package. The third design converts the second to be
+more like some of the designs I saw in the Book of Kells during my trip
+to Ireland. The fourth design, the current logo I use, was made shortly
+after the third. Photoshop was used to create the streaks that flow from
+the design and then were colored blue. Which is probably one of my
+favorite colors.
+I became active in HTML because I wanted to make some BTech web pages.
+My site, The Company
+Store , ran for over a year on my friend's Macintosh. I had to move
+all the files off the Macintosh server because my friend was changing
+jobs and I couldn't keep my access to the machine. All of the files are
+now located on my ISP's server which makes it easier to maintain. So
+after picking up how to write perl scripts, I decided that I could use
+it to write a couple of CGIs for my web pages.
+I hadn't done to much programming outside of class work in years. (An
+engineering curriculum will do that you know.) Anyway I convinced my
+boss at the time that a perl script was just what we needed to generate
+reports from our database. After the script was finished, we could get
+reports in a fraction of the time it took to get the numbers by hand. I
+abandoned all serious thought of learning the inner workings of C/C++
+when I found a scripting language that does it's own garbage collecting.
+Let me tell you, not having to worry about how much memory your program
+is eating is a good thing.
+I'm at both ends of the spectrums for computing. I've spent over eight
+years using a Macintosh . I think it
+is one of the best personal computing platforms you can buy. I have used
+the Macintosh since MacOS 5 (back then it was just called system 5) and
+am waiting for MacOS 8 .
+I am also eager to for the release of Rhapsody, which will be close to
+the equivalent of Windows NT and set new benchmarks for MicroSoft.
+Rhapsody will have a MACH microkernel at it's core, making it a true
+multitasking OS.
+As much as I believe in the Macintosh, I'm still a degreed Computer
+Engineer. This means I am looking for a powerful OS that can meet my
+server and network needs. Therefore, my quest has made me to turn to the
+dark side of computing and use an Intel based computer for Linux . It a decent OS running on so-so
+computing hardware. (This statment does not apply to the ports for DEC
+Alphas, Sun Sparcs and PPC platforms.) I would have prefered a RISC
+processor and a SCSI bus, but went with the run of the mill shoddy PC
+clone. It provides the following services for my home network: Test Web
+Server, Name Server, internet gateway, AppleTalk File Server (soon to
+include AppleTalk print services), and various other unix type stuff
+that I can't get from my Mac, much less a OS from MicroSoft. I use and
+highly recommend the RedHat
+distribution of Linux because of the package management that is used to
+install and maintain the software versions. I am currently in the
+process of pieceing a Linux system that I can spare. Hopefully, my ISP
+is willing to provide the net connection for free or we will come to
+some arrangement. The I plan to get a domain name and move the TCS site
+to the new box.
+If you want to download a JPEG of to see what I used to look like, then
+click here. Don't expect much, this
+image was taken my a grayscale digital camera and then I modified the
+back ground to give the image some flavor. I got a new job earlier this
+year and had them take another picture
+of me with the digital camera. Of course, I had to use Photoshop to do
+some silly rendering on the rest of the image. And finally, here is the
+latest copy of my Geek Code.
+-----BEGIN GEEK CODE BLOCK-----
+Version: 3.1
+GE d-()? s+: a- C++(+++)$>++++ ULIS+(++)$>++++ P+++(++++)$ L++(+++)>$
+!E--- W++(+++)>$ N+ !o? K? w--(---)$ !O M+(++) V(--) PS+ PE+() Y+ !PGP-
+t+*(++) !5 !X R(+) tv b+(++) DI+ !D--(---) G e++* h(---) r++(+++)
+y+(+++)
+------END GEEK CODE BLOCK------
+Michael J. Flynn
+flynnmj@magpage.com
+Last Modified: Tue, Jun 17, 1997
+These pages brought to you by Team SPAM!
+where we believe there is Information in the noise.
