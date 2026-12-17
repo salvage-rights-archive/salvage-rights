@@ -16,7 +16,7 @@
  * two hex middles and reading the ground it crosses: a building or a cliff (cover 2) stops the line, and so do three
  * hexes of woods (p. 100).
  */
-import { centreOf, type HexCoord, type MapFile } from "./format";
+import { centreOf, hexAt, type HexCoord, type MapFile } from "./format";
 import { isImmobile, mechRules, onMechSheet, type BoardUnit } from "./units";
 import { flyingMode, strikeOnSheet } from "./modes";
 import { bestWeapon, type BoardWeapon } from "./weapons";
@@ -341,7 +341,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const groups = changed.points <= 0 ? [] : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
   const cover = partialCoverOf(facts.targetGround, target) > 0;
   const struck =
-    target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next) : strike(target, groups, direction, next, cover);
+    target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next, { kind: map === undefined ? null : (hexAt(map, target.column, target.row)?.terrain ?? null), rules }) : strike(target, groups, direction, next, cover);
   next = struck.seed;
   const after = units.map((unit) => (unit.column === target.column && unit.row === target.row ? struck.unit : unit));
   const total = groups.reduce((sum, group) => sum + group, 0);

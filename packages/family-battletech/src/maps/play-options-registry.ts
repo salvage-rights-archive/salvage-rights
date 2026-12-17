@@ -12,11 +12,12 @@ import { EXTENDED_RANGE } from "./options/extended-range";
 import { LOW_GRAVITY } from "./options/gravity";
 import { VACUUM } from "./options/vacuum";
 import { ATMOSPHERE } from "./options/atmosphere";
+import { AUTOROTATION } from "./options/autorotation";
 import { CURRENT_EDITIONS } from "../data/editions";
 import { readSelection, resolveSettings, scopeOf, type ActiveOption, type PlayOption, type PlayOptionSelection, type PlayRules } from "./play-options";
 
 /** Every option the app ships, in the order the panel lists them. */
-export const PLAY_OPTIONS: PlayOption[] = [EXTENDED_RANGE, LOW_GRAVITY, VACUUM, ATMOSPHERE];
+export const PLAY_OPTIONS: PlayOption[] = [EXTENDED_RANGE, LOW_GRAVITY, VACUUM, ATMOSPHERE, AUTOROTATION];
 
 /** How an option stands: canon, Licensed non-canon, or the team's own Fan-made house rule. */
 export type PlayOptionStanding = RuleStanding | "fan-made";
