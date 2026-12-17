@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "patched",
+    title: "Record sheets: long critical slot names wrap",
+    text: "Long names in the critical table, like Steerage Quarters (Transformable), used to run into the next column. They now wrap onto a second line and push the slots below them down. The damage transfer diagram moves aside, to the right first, when its own column fills up. The Alpha Strike table also gets an optional Morale rule: shaken units roll, and routed ones withdraw until they recover their nerve.",
+  },
+  {
+    date: "2026-12-17",
     kind: "added",
     title: "Optional rules: critical rolls and engine explosions",
     text: "Two optional rules can now be turned on. In Aces, Critical Success and Failure makes a natural 12 always hit and a natural 2 always miss. On the Alpha Strike table, Engine Explosions gives a unit that is destroyed with damage to spare a roll to go up in a fireball, and the End Phase notes tell you how much damage it does within 6 inches.",
