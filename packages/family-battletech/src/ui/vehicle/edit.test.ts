@@ -1,5 +1,17 @@
 import { describe, expect, it } from "vitest";
-import { readSize, sizeAllowed, turretShare } from "./edit";
+import { TANDEM_VTOL_LAYOUT } from "../doll/vehicle-doll";
+import { dollMotive, readSize, sizeAllowed, turretShare } from "./edit";
+
+describe("the hull the paper doll draws a vehicle with", () => {
+  const mount = (equipmentId: string | null) => ({ id: "m", equipmentId, name: "item", location: "body" });
+  it("is its motive type's, and for a VTOL that mounts the tandem rotor the hull with a rotor fore and aft", () => {
+    expect(dollMotive({ motive: "vtol", mounts: [] })).toBe("vtol");
+    expect(dollMotive({ motive: "vtol", mounts: [mount("medium-laser-is"), mount(null)] })).toBe("vtol");
+    expect(dollMotive({ motive: "vtol", mounts: [mount("tandem-rotor-is")] })).toBe(TANDEM_VTOL_LAYOUT);
+    // The item is a VTOL's only: on any other hull it changes nothing.
+    expect(dollMotive({ motive: "hover", mounts: [mount("tandem-rotor-is")] })).toBe("hover");
+  });
+});
 
 describe("the size an item sold by size may be given", () => {
   const cargo = { unit: "tons", min: 0.5, step: 0.5 };

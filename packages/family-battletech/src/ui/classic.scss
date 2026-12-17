@@ -1322,6 +1322,38 @@ a.bt-button {
   }
 }
 
+// The modes pages (a Land-Air 'Mech's and a transformable unit's) are headings over tables. Each heading stands clear of the table above it; every
+// cell starts at the left of its column and the top of its row, with room between the columns and a hairline under each row, so that an entry
+// long enough to wrap still reads along its own row.
+.bt-lampage {
+  h3 {
+    margin: 0.9rem 0 0.25rem;
+  }
+
+  table {
+    max-width: 100%;
+    margin: 0 0 0.35rem;
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    padding: 0.2rem 1.25rem 0.2rem 0;
+    border-bottom: 1px solid #999;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  thead th {
+    border-bottom-color: #000;
+  }
+
+  th:last-child,
+  td:last-child {
+    padding-right: 0;
+  }
+}
+
 @page bt-sheet {
   margin: 0.35in;
 }

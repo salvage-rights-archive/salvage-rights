@@ -85,6 +85,9 @@ interface IHullSpec {
     bottom: number;
     /** Its highest point, where that is not the bow. */
     top?: number;
+    /** The lowest a label in a front corner of the drawing may reach, where something is drawn there under it: the top of a track or a tire, the
+     * shoulder of a skirt. */
+    shoulder?: number;
     /** What is drawn around and under the deck, left and right. */
     around(pen: IPenStyle, ids: IPenIds, deck: Shape): JSX.Element;
 }
@@ -114,7 +117,7 @@ const HULLS: Record<VehicleMotive, IHullSpec> = {
     // A tank: a slab hull with a chamfered glacis between two tread loops.
     tracked: {
         profile: [[140, 184], [226, 280], [884, 280], [950, 232]],
-        frontTo: 330, rearFrom: 800, column: 134, reach: 346, bottom: 962,
+        frontTo: 330, rearFrom: 800, column: 134, reach: 346, bottom: 962, shoulder: 190,
         around: (pen, ids) => both((side) => (
             <>
                 {joint(sided(pill(284, 196, 346, 938, 18), side), ribs(side * 290, side * 340, 196, 938, 24), pen, ids)}
@@ -126,7 +129,7 @@ const HULLS: Record<VehicleMotive, IHullSpec> = {
     // An armored car: a narrower hood, three tires a side.
     wheeled: {
         profile: [[140, 150], [256, 270], [892, 270], [950, 236]],
-        frontTo: 330, rearFrom: 800, column: 128, reach: 340, bottom: 962,
+        frontTo: 330, rearFrom: 800, column: 128, reach: 340, bottom: 962, shoulder: 230,
         around: (pen, ids) => both((side) => (
             <>
                 {[300, 566, 832].map((y) => (
@@ -143,7 +146,7 @@ const HULLS: Record<VehicleMotive, IHullSpec> = {
     // A hovercraft: a round-bowed hull inside its air skirt, two lift fans astern.
     hover: {
         profile: [...bow("round", 150, 290, 268, 8), [870, 268], [946, 214]],
-        frontTo: 330, rearFrom: 800, column: 130, reach: 318, bottom: 1042, top: 100,
+        frontTo: 330, rearFrom: 800, column: 130, reach: 318, bottom: 1042, top: 100, shoulder: 156,
         around: (pen, _ids, deck) => (
             <>
                 {both((side) => (
@@ -194,12 +197,7 @@ const HULLS: Record<VehicleMotive, IHullSpec> = {
                 {outline("M -18,956 L 18,956 L 12,1008 L -12,1008 Z", pen)}
                 {joint("M 22,936 L 46,936 L 46,956 L 22,956 Z", [], pen, ids)}
                 {outline(pill(44, 884, 58, 1008, 7), pen)}
-                {[45, 135, 225, 315].map((turn) => (
-                    <g key={turn} transform={`translate(0 475) rotate(${turn})`}>
-                        {outline("M -11,-40 L 11,-40 L 16,-410 L 9,-440 L -9,-440 L -16,-410 Z", pen)}
-                        {seams(["M 0,-60 L 0,-428"], pen)}
-                    </g>
-                ))}
+                {[45, 135, 225, 315].map((turn) => <g key={turn} transform={`translate(0 475) rotate(${turn})`}>{blade(440, pen)}</g>)}
                 {both((side) => outline(sided("M 150,640 L 214,654 L 214,676 L 150,676 Z", side), pen))}
             </>
         ),
@@ -264,8 +262,38 @@ const HULLS: Record<VehicleMotive, IHullSpec> = {
     },
 };
 
+/** A rotor blade seen from above, `length` long from the mast it turns on, which is at the origin; it points up the sheet. */
+const blade = (length: number, pen: IPenStyle): JSX.Element => (
+    <>
+        {outline(`M -11,-40 L 11,-40 L 16,${-length + 30} L 9,${-length} L -9,${-length} L -16,${-length + 30} Z`, pen)}
+        {seams([`M 0,-60 L 0,${-length + 12}`], pen)}
+    </>
+);
+
+/** Where the two rotor heads of a tandem-rotor VTOL stand down its deck, and how long their blades are. */
+export const TANDEM_ROTORS = { fore: 375, aft: 745, blade: 400 } as const;
+
+// A tandem-rotor transport helicopter: a long cabin with a rotor head at each end and no tail boom or tail rotor. Each rotor has three blades, one
+// of them over the cabin (under the deck, as every blade's root is drawn): the fore rotor's other two are seen ahead of the cabin's sides and the aft
+// rotor's two behind them, which leaves the middle of each side clear for its name. A fan-made item (docs/house-rule-thin-atmosphere.md).
+const TANDEM: IHullSpec = {
+    profile: [...bow("round", 150, 280, 190, 7), [850, 190], [920, 162], [956, 110]],
+    frontTo: 300, rearFrom: 820, column: 86, reach: 358, bottom: 966,
+    around: (pen) => (
+        <>
+            {([[TANDEM_ROTORS.fore, [60, 180, 300]], [TANDEM_ROTORS.aft, [0, 120, 240]]] as const).map(([y, turns]) => turns.map((turn) => (
+                <g key={`${y}-${turn}`} transform={`translate(0 ${y}) rotate(${turn})`}>{blade(TANDEM_ROTORS.blade, pen)}</g>
+            )))}
+        </>
+    ),
+};
+
 export interface IVehicleHull {
     motive: VehicleMotive;
+    /** A VTOL with a rotor fore and aft: two rotor heads in its column, no tail boom. */
+    tandem?: boolean;
+    /** The lowest a label in a front corner of the drawing may reach (see the hull's spec). */
+    shoulder?: number;
     front: IPart;
     rear: IPart;
     /** The left side; the right side is the same part mirrored. */
@@ -318,8 +346,7 @@ const inset = (shape: Shape, d: number): Shape => {
     }, shape));
 };
 
-const hullOf = (motive: VehicleMotive): IVehicleHull => {
-    const spec = HULLS[motive];
+const hullOf = (motive: VehicleMotive, spec: IHullSpec = HULLS[motive]): IVehicleHull => {
     const deck = deckOf(spec.profile);
     const cut = (x0: number, y0: number, x1: number, y1: number): Shape => inset(distinct(clipShape(deck, box(x0, y0, x1, y1))), INSET);
     const half = (spec.frontTo + spec.rearFrom) / 2;
@@ -333,6 +360,7 @@ const hullOf = (motive: VehicleMotive): IVehicleHull => {
         sideRear: plated(cut(-FAR, half, -spec.column, spec.rearFrom)),
         column: { half: spec.column - INSET, top: spec.frontTo + INSET, bottom: spec.rearFrom - INSET },
         top: spec.top ?? bowY - 6, bowY, sternY, reach: spec.reach, bottom: spec.bottom,
+        ...(spec.shoulder === undefined ? {} : { shoulder: spec.shoulder }),
         shell: {
             bounds: box(-spec.reach, spec.top ?? bowY - 6, spec.reach, spec.bottom),
             draw: (pen, ids) => (
@@ -349,6 +377,9 @@ export const VEHICLE_HULLS: Record<VehicleMotive, IVehicleHull> = {
     tracked: hullOf("tracked"), wheeled: hullOf("wheeled"), hover: hullOf("hover"), wige: hullOf("wige"),
     vtol: hullOf("vtol"), naval: hullOf("naval"), hydrofoil: hullOf("hydrofoil"), submarine: hullOf("submarine"),
 };
+
+/** The hull of a VTOL with a tandem rotor. It is no motive type of its own, so it is not among the hulls above. */
+export const TANDEM_VTOL_HULL: IVehicleHull = { ...hullOf("vtol", TANDEM), tandem: true };
 
 // ---- What stands in the middle column. Each is drawn with its top middle at the origin, pointing up the sheet.
 
@@ -406,6 +437,20 @@ export const rotorHub = (radius: number): IPart => {
         ),
     };
 };
+
+/** The two rotor heads of a tandem-rotor VTOL, `apart` from middle to middle down the deck, drawn around the point halfway between them: one
+ * location, so its points are shared between the two heads. */
+export const tandemRotorHubs = (radius: number, apart: number): IPart => {
+    const hub = rotorHub(radius), heads = [-apart / 2, apart / 2];
+    return {
+        plates: heads.map((y) => circleShape(0, y, radius - MARGIN, 24)),
+        label: [0, 0],
+        draw: (pen, ids) => <>{heads.map((y) => <g key={y} transform={`translate(0 ${y})`}>{hub.draw(pen, ids)}</g>)}</>,
+    };
+};
+
+/** The middle of each of a tandem rotor's heads, in the part's own units: where its points go while there is no more than one a head. */
+export const tandemRotorSpots = (apart: number): BubblePoint[] => [[0, -apart / 2], [0, apart / 2]];
 
 /** The deck of a vehicle with nothing in its middle column: an engine grille and two hatches, `half` wide either side. */
 export const bareDeck = (half: number, top: number, bottom: number): IDecor => {

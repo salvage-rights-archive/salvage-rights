@@ -134,16 +134,21 @@ const stadium = (cx: number, cy: number, w: number, h: number): string => {
 
 const rectShape = (x0: number, y0: number, x1: number, y1: number): Shape => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
 
-/** The pod under a leg seen from the front, centered on its foot point and `width` across at the most. */
-export const frontPod = (kind: "tracks" | "wheels", [fx, fy]: BubblePoint, width: number): IDecor => {
-    const w = round(width + 20), h = round(w * 0.3), top = fy - h * 0.9, cy = top + h / 2;
+/** How wide the pod under a foot `width` across is. */
+export const frontPodWidth = (width: number): number => round(width + 20);
+
+/** The pod under a leg seen from the front, centered on its foot point and `width` across at the most. `shows` is how far from its middle it
+ * is seen, where the pod of the next leg lies over its end: the road wheels of a track unit keep inside that. */
+export const frontPod = (kind: "tracks" | "wheels", [fx, fy]: BubblePoint, width: number, shows = Infinity): IDecor => {
+    const w = frontPodWidth(width), h = round(w * 0.3), top = fy - h * 0.9, cy = top + h / 2;
+    const wheelAt = Math.min(w * 0.3, shows - h * 0.2 - 8);
     return {
         bounds: rectShape(fx - w / 2, top, fx + w / 2, top + h),
         draw: (pen) => kind === "tracks" ? (
             <g>
                 <path d={stadium(fx, cy, w, h)} fill={PAPER} stroke={INK} strokeWidth={pen.contour} strokeLinejoin="round" />
                 {pen.panel > 0 ? <path d={stadium(fx, cy, w - 16, h - 14)} fill="none" stroke={INK} strokeWidth={round(pen.panel * 2.4)} strokeDasharray="4 5" /> : null}
-                {[-0.3, 0, 0.3].map((at) => <circle key={at} cx={round(fx + w * at)} cy={round(cy)} r={round(h * 0.2)} fill={PAPER} stroke={INK} strokeWidth={round(Math.max(pen.panel, pen.contour * 0.5))} />)}
+                {[-1, 0, 1].map((at) => <circle key={at} cx={round(fx + wheelAt * at)} cy={round(cy)} r={round(h * 0.2)} fill={PAPER} stroke={INK} strokeWidth={round(Math.max(pen.panel, pen.contour * 0.5))} />)}
             </g>
         ) : (
             <g>

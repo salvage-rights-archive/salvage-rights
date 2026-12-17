@@ -42,12 +42,16 @@ export interface IFigureLocation {
     label: string[];
     labelAt: BubblePoint;
     labelAnchor: "start" | "middle" | "end";
+    /** The label stands on `labelAt`: its last line's foot is there and its other lines are above, so that it clears what is drawn under it
+     * however small the figure is drawn (the type keeps its size on the sheet). Without it `labelAt` is its first line's baseline. */
+    labelStands?: boolean;
     /** Where the short label (the code and the count, on a figure drawn small) stands, where that is not `labelAt`. */
     shortAt?: BubblePoint;
     /** A short line from the label to the location it names, where the label stands clear of it. */
     leader?: [BubblePoint, BubblePoint];
     /** Points drawn at set places in the part's own units and not packed into its plates: a trooper's one point. On a
-     * figure that shows both counts at once these are the structure points; on a part with no plates, all its points. */
+     * figure that shows both counts at once these are the structure points; on a part with no plates, all its points; on a part
+     * with plates, its points while the places hold them all (a tandem rotor's one point a head), and more are packed into the plates. */
     spots?: { points: BubblePoint[]; pitch: number };
     /** The shapes outlined when the location is selected or focused, in the part's own units, where they are not its plates. */
     ring?: Shape[];
@@ -126,6 +130,13 @@ export const figureLabelLines = (location: IFigureLocation, count: number, short
 
 const labelPoint = (location: IFigureLocation, short: boolean): BubblePoint => (short && location.shortAt ? location.shortAt : location.labelAt);
 
+/** How far over a standing label's foot its last baseline is, as a share of the type size. */
+const LABEL_DROP = 0.25;
+
+/** The first baseline of a location's label of `lines` lines of type `size`, given where its label point lands on the sheet. */
+const firstBaseline = (location: IFigureLocation, short: boolean, y: number, size: number, lines: number): number =>
+    location.labelStands && !(short && location.shortAt) ? y - size * LABEL_DROP - (lines - 1) * (size + 2) : y;
+
 /** The points a use counts in a location: armor, or internal structure. */
 const countOf = (at: IFigureUnitLocation | undefined, use: FigureUse): number => whole(use === "armor" ? at?.armor : at?.structure);
 
@@ -148,7 +159,8 @@ export const figureBubbles = (layout: IFigureLayout, location: IFigureLocation, 
     };
     const packed = (counts: FigureUse) => ({ counts, ...fillPlates(figurePlates(location, frame), countOf(at, counts), counts === "armor" ? ARMOR_PITCH : STRUCTURE_PITCH) });
     if (layout.combined) return [packed("armor"), spotted("structure", countOf(at, "structure"))];
-    return [location.part.plates.length > 0 ? packed(use) : spotted(use, countOf(at, use))];
+    const count = countOf(at, use);
+    return [location.part.plates.length > 0 && !(location.spots && count <= location.spots.points.length) ? packed(use) : spotted(use, count)];
 };
 
 /** The locations of a layout that the unit has, each with the unit's entry for it. */
@@ -192,8 +204,10 @@ export function FigureDoll(props: IFigureDollProps & { layout: IFigureLayout; te
     );
 
     const labels = drawn.flatMap(({ location, at }) => {
-        const [x, y] = toSheet(labelPoint(location, short), frame);
-        return figureLabelLines(location, namedCount(layout, at, use), short).map((line, i) => (
+        const [x, at0] = toSheet(labelPoint(location, short), frame);
+        const lines = figureLabelLines(location, namedCount(layout, at, use), short);
+        const y = firstBaseline(location, short, at0, fontSize, lines.length);
+        return lines.map((line, i) => (
             <text
                 key={`${location.code}-label-${i}`} data-label={location.code}
                 x={round(x)} y={round(y + i * (fontSize + 2))} textAnchor={location.labelAnchor}
@@ -316,7 +330,8 @@ export const figureBox = (layout: IFigureLayout, unit: IFigureUnit, use: FigureU
         // The widest count a label can show has three figures.
         const lines = figureLabelLines(location, Math.max(namedCount(layout, at, use), 100), short);
         const width = Math.max(...lines.map((line) => line.length)) * size * glyph;
-        const [x, y] = toSheet(labelPoint(location, short), frame);
+        const [x, at0] = toSheet(labelPoint(location, short), frame);
+        const y = firstBaseline(location, short, at0, size, lines.length);
         const [from, to] = location.labelAnchor === "start" ? [x, x + width] : location.labelAnchor === "end" ? [x - width, x] : [x - width / 2, x + width / 2];
         xs.push(from, to);
         ys.push(y - size, y + (lines.length - 1) * (size + 2) + size * 0.3);

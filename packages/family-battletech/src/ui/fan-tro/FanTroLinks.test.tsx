@@ -11,6 +11,7 @@ import EditorPage from "../EditorPage";
 import SheetPage from "../SheetPage";
 import AeroSheetPage from "../aero/AeroSheetPage";
 import AsUnitPage from "../as/AsUnitPage";
+import { TANDEM_VTOL_LAYOUT } from "../doll/vehicle-doll";
 import { openAsStorage } from "../as/storage";
 import { openFamilyStorage } from "../storage";
 import VehicleEditorPage from "../vehicle/VehicleEditorPage";
@@ -237,10 +238,13 @@ describe("Pleiades design links", () => {
         expect(doll?.getAttribute("data-layout"), spec.id).toBe(spec.configuration === "tripod" ? "tripod" : "biped");
         if (spec.paperDoll === "vtolam") expect(page.querySelector('[data-decor="rotor"]'), spec.id).not.toBeNull();
         if (spec.id === "team-buttress-bts-1-mech") expect(page.querySelector('[data-loc="cl"]'), spec.id).not.toBeNull();
+        // The Buttress mounts tracks on all three legs: a track unit is drawn under each foot.
+        if (spec.id === "team-buttress-bts-1-mech") expect(page.querySelectorAll('[data-diagram="armor"] [data-decor^="pod-"]'), spec.id).toHaveLength(3);
       } else if (spec.family === "vehicle") {
         const doll = page.querySelector('[data-testid="vehicle-doll"]');
         expect(doll, spec.id).not.toBeNull();
-        expect(doll?.getAttribute("data-layout"), spec.id).toBe(spec.motive);
+        // The Barbican mounts the tandem rotor: its hull has a rotor head fore and aft in place of the helicopter's tail boom.
+        expect(doll?.getAttribute("data-layout"), spec.id).toBe(spec.id === "team-barbican-brb-1" ? TANDEM_VTOL_LAYOUT : spec.motive);
       } else {
         expect(page.querySelector('[data-diagram=""]'), spec.id).not.toBeNull();
       }

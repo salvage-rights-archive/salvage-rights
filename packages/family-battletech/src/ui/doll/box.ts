@@ -36,7 +36,9 @@ export function dollBox(unit: Pick<IDollUnit, "layoutId" | "variant">, use: Doll
     const y = labelPoint(location, short)[1] * scale;
     const [from, to] = location.labelAnchor === "start" ? [x, x + width] : location.labelAnchor === "end" ? [x - width, x] : [x - width / 2, x + width / 2];
     xs.push(from, to);
-    ys.push(y - size, y + labelLines(location, short).length * (size + 2));
+    // A short label that stands on its point reaches up from it; every other label is given room above and below its point.
+    if (short && location.shortStandsOn) ys.push(y - labelLines(location, short).length * (size + 2), y);
+    else ys.push(y - size, y + labelLines(location, short).length * (size + 2));
   }
   for (const extra of layout?.extras ?? []) {
     if (!extra.uses.includes(use)) continue;

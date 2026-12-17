@@ -3,13 +3,16 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-li
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { DEFAULT_EDITION } from "../../data/editions";
 import { loadCatalog } from "../../rules/catalog";
 import { BASE } from "../../rules/omni-core";
 import { quirkOf } from "../../rules/quirks";
 import { hephaestusChassis, hephaestusPrime } from "../../rules/vehicle/fixtures";
 import { newVehicleChassis, vehicleOmni } from "../../rules/vehicle/omni";
+import { teamSampleRecordOf } from "../../rules/team-samples";
 import { newVehicleRecord } from "../../rules/vehicle/vehicle";
-import VehicleSheet from "./VehicleSheet";
+import type { VehicleRecord } from "../../rules/vehicle/vehicle";
+import VehicleSheet, { notesSetting } from "./VehicleSheet";
 import VehicleSheetPage from "./VehicleSheetPage";
 import { VEHICLE_SHEET } from "./routes";
 import { openVehicleStorage } from "./storage";
@@ -190,5 +193,48 @@ describe("design quirks on the vehicle sheet", () => {
     await screen.findByRole("heading", { level: 1 });
     expect(screen.queryByRole("checkbox", { name: "Quirks in play" })).toBeNull();
     localStorage.clear();
+  });
+});
+
+describe("the notes of a vehicle sheet", () => {
+  // About one line of the notes frame at the usual type.
+  const line = "Change mode only on the ground and only at the end of a turn in which the vehicle neither moved nor fired a weapon.";
+  const notes = (count: number): string[] => Array.from({ length: count }, (_, i) => `${String(i + 1)}. ${line}`);
+
+  it("are set in the usual type, in the frame as it is, while six lines hold them", () => {
+    const set = notesSetting(notes(6), 14);
+    expect(set).toMatchObject({ size: 24, lift: 0 });
+    expect(set.lines).toHaveLength(6);
+  });
+
+  it("make their frame taller, into the lines the inventory does not use, before any line is set smaller or left out", () => {
+    // Five inventory lines leave nine unused, 38 units each: three more note lines of 28 units fit there.
+    const set = notesSetting(notes(9), 5);
+    expect(set).toMatchObject({ size: 24, pitch: 28, lift: 3 * 28 });
+    expect(set.lines).toHaveLength(9);
+  });
+
+  it("are set in the sheet's smallest type where the inventory has no line to spare, and lose a line only when that does not hold them either", () => {
+    const small = notesSetting(notes(7), 14);
+    expect(small).toMatchObject({ size: 20, lift: 0 });
+    expect(small.lines.length).toBeGreaterThanOrEqual(7);
+    expect(small.lines.join(" ")).toContain("7. Change mode");
+    const full = notesSetting(notes(30), 14);
+    expect(full).toMatchObject({ size: 20, lift: 0 });
+    expect(full.lines).toHaveLength(7);
+  });
+
+  it("print every line of a team sample with long notes inside the notes frame", () => {
+    for (const id of ["team-bartizan-btz-1-vtol", "team-moat-dvb-1-hydrofoil", "team-barbican-brb-1"]) {
+      const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord;
+      const { container } = render(<VehicleSheet record={record} catalog={catalog} />);
+      const lines = [...container.querySelectorAll("text[data-note-line]")];
+      expect(lines.length, id).toBeGreaterThan(0);
+      // The frame's foot is 2,095 units down the sheet; a line's own foot is a quarter of its size under its baseline.
+      for (const each of lines) expect(Number(each.getAttribute("y")) + Number(each.getAttribute("font-size")) * 0.25, id).toBeLessThan(2095 - 4);
+      // The last line printed is the end of the last note: nothing is left out.
+      expect(lines[lines.length - 1]?.textContent, id).toMatch(/combat vehicle construction\.$/);
+      cleanup();
+    }
   });
 });

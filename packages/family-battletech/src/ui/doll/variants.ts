@@ -1,6 +1,6 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
 import { mapPath, outline, polygonPath, round, slab, type IDecor } from "./parts-kit";
-import { frontPod, FIGHTER_INSET, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
+import { frontPod, frontPodWidth, FIGHTER_INSET, FIXED_WING, FOLDED_WING, ROTOR, SHIELD } from "./parts-variants";
 import { HULL_TOP, STAR_AT, STAR_FACE, topPod } from "./parts-top";
 import { PART_PIVOTS, PARTS, type PartId } from "./parts";
 import { placePoint, type IPlacement } from "./geometry";
@@ -28,6 +28,7 @@ export const mirrored = (left: IDollLocation, loc: string, label: string[], tran
     labelAt: [-left.labelAt[0], left.labelAt[1]],
     labelAnchor: flipAnchor(left.labelAnchor),
     shortHangsFrom: left.shortHangsFrom && [-left.shortHangsFrom[0], left.shortHangsFrom[1]],
+    shortStandsOn: left.shortStandsOn && [-left.shortStandsOn[0], left.shortStandsOn[1]],
     leader: left.leader && [[-left.leader[0][0], left.leader[0][1]], [-left.leader[1][0], left.leader[1][1]]],
     transfersTo,
 });
@@ -38,12 +39,16 @@ export const scaleLocation = (location: IDollLocation, k: number): IDollLocation
     at: { ...location.at, x: location.at.x * k, y: location.at.y * k, scale: (location.at.scale ?? 1) * k },
     labelAt: [location.labelAt[0] * k, location.labelAt[1] * k],
     shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0] * k, location.shortHangsFrom[1] * k],
+    shortStandsOn: location.shortStandsOn && [location.shortStandsOn[0] * k, location.shortStandsOn[1] * k],
     leader: location.leader && [[location.leader[0][0] * k, location.leader[0][1] * k], [location.leader[1][0] * k, location.leader[1][1] * k]],
 });
 
 /** A superheavy is drawn this much larger than a 'Mech of 100 tons, so that its larger counts still fit at a size a bubble
  * can be read. */
 const SUPERHEAVY_SCALE = 1.45;
+/** A superheavy's second shell reaches this much lower under the pelvis than the first (in the biped's own units), and the center torso's label,
+ * which stands under the pelvis, moves down with it. */
+const SUPERHEAVY_PELVIS_DROP = 14;
 
 const SUPERHEAVY_PARTS: Partial<Record<PartId, PartId>> = { head: "head-super", "torso-center": "torso-center-super", "torso-center-trunk": "torso-center-trunk-super", "torso-side": "torso-side-super" };
 
@@ -58,7 +63,12 @@ const scaledMap = (d: string, k: number): string => mapPath(d, ([x, y]) => [x * 
 /** The superheavy's head and broader shells, the whole figure larger. Applies to the biped and the tripod. */
 const superheavy = (layout: IDollLayout): IDollLayout => {
     const swapParts = swapped(SUPERHEAVY_PARTS);
-    const scaled = withParts(layout, (location) => scaleLocation(swapParts(location), SUPERHEAVY_SCALE));
+    const underPelvis = (location: IDollLocation): IDollLocation => location.part !== "torso-center" ? location : {
+        ...location,
+        labelAt: [location.labelAt[0], location.labelAt[1] + SUPERHEAVY_PELVIS_DROP],
+        shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0], location.shortHangsFrom[1] + SUPERHEAVY_PELVIS_DROP],
+    };
+    const scaled = withParts(layout, (location) => scaleLocation(swapParts(underPelvis(location)), SUPERHEAVY_SCALE));
     const guide = layout.guide ?? FRONT_GUIDE;
     return { ...scaled, guide: { armor: scaledMap(guide.armor, SUPERHEAVY_SCALE), other: scaledMap(guide.other, SUPERHEAVY_SCALE), cross: scaledMap(guide.cross, SUPERHEAVY_SCALE) } };
 };
@@ -80,8 +90,21 @@ const pair = (id: string, decor: IDecor, behind: boolean): IDollExtra[] => [
 /** The rotor blades, edge on, across the back behind the head. */
 const rotorBehind = (): IDollExtra => ({ id: "rotor", decor: ROTOR, at: { x: 0, y: 0 }, behind: true, uses: [...ALL_USES] });
 
+/** Under a rotor the names over the shoulders stand this much higher, and their codes (and a shield's, which reads as one row with its arm's)
+ * stand on a line just over the mast head, so that no blade crosses a count however small the figure is drawn. */
+const ROTOR_CLEAR = { raise: 14, stand: 130 } as const;
+const OVER_THE_SHOULDERS = new Set(["la", "ra", "lt", "rt"]);
+
+const clearOfRotor = (location: IDollLocation): IDollLocation => {
+    const [x, y] = location.labelAt;
+    if (OVER_THE_SHOULDERS.has(location.loc) && (location.part === "arm" || location.part === "arm-cap" || location.part === "torso-side")) {
+        return { ...location, labelAt: [x, y - ROTOR_CLEAR.raise], shortStandsOn: [(location.shortHangsFrom ?? location.labelAt)[0], ROTOR_CLEAR.stand] };
+    }
+    return location.part === "shield" && location.shortHangsFrom ? { ...location, shortStandsOn: [location.shortHangsFrom[0], ROTOR_CLEAR.stand] } : location;
+};
+
 /** A VTOLAM: the biped with the folded rotor across its back, keeping the standard head. */
-const vtolam = (layout: IDollLayout): IDollLayout => ({ ...layout, extras: [...(layout.extras ?? []), rotorBehind()] });
+const vtolam = (layout: IDollLayout): IDollLayout => ({ ...withParts(layout, clearOfRotor), extras: [...(layout.extras ?? []), rotorBehind()] });
 
 /** The Land-Air 'Mech family, on the biped: a canopy head, and wings, a rotor or a fighter-mode picture beside the figure.
  * The wings and the rotor stand out above the arms' labels, which move out to leave them room. */
@@ -99,7 +122,7 @@ const landAir = (layout: IDollLayout, kind: NonNullable<IDollVariant["lam"]>): I
         return { ...location, at: { ...location.at, x: location.at.x + dx }, labelAt: [location.labelAt[0] + dx, location.labelAt[1]], shortHangsFrom: hang && [hang[0] + dx, hang[1]] };
     };
     const canopy = swapped({ head: "head-canopy" });
-    const landed = withParts(layout, (location) => canopy(kind === "vtol" ? location : moveShield(moveArmLabels(location))));
+    const landed = withParts(layout, (location) => canopy(kind === "vtol" ? clearOfRotor(location) : moveShield(moveArmLabels(location))));
     // The fighter-mode picture stands right of the figure: beside the leg, under the shield, when the right arm carries one.
     const insetDown = layout.front.some((location) => location.loc === "rsh") ? INSET_UNDER_SHIELD : 0;
     const extras: IDollExtra[] =
@@ -123,12 +146,27 @@ const withPods = (layout: IDollLayout, kind: "tracks" | "wheels"): IDollLayout =
         }
         return location.labelAnchor === "middle" ? { ...location, labelAt: [x, y + POD_CLEARANCE_FRONT], shortHangsFrom: hang && [hang[0], hang[1] + POD_CLEARANCE_FRONT] } : location;
     };
+    // Feet that stand closer together than a pod is wide (a tripod has them): the pod drawn later lies over the end of the one drawn before it,
+    // whose road wheels keep to the part of it that still shows.
+    const stands = layout.front.flatMap((location) => {
+        const part = PARTS[location.part];
+        if (!part.foot) return [];
+        const scale = location.at.scale ?? 1;
+        return [{ x: placePoint(part.foot, location.at)[0], half: frontPodWidth(part.footWidth ?? 150) * scale / 2, scale }];
+    });
+    const shows = (index: number): number => {
+        const own = stands[index];
+        if (!own) return Infinity;
+        return Math.min(own.half, ...stands.slice(index + 1).map((later) => Math.abs(later.x - own.x) - later.half)) / own.scale;
+    };
+    let feet = 0;
     const extras = layout.front.flatMap((location): IDollExtra[] => {
         const part = PARTS[location.part];
         if (!part.foot) return [];
         const decor = layout.view === "top"
             ? topPod(part.foot, part.footDir ?? [0, 1])
-            : frontPod(kind, part.foot, part.footWidth ?? 150);
+            : frontPod(kind, part.foot, part.footWidth ?? 150, shows(feet));
+        feet += 1;
         return [{ id: `pod-${location.loc}`, decor, at: location.at, behind: false, uses: [...ALL_USES] }];
     });
     // Labels moved down make the rear torsos below them move down too.
@@ -137,6 +175,7 @@ const withPods = (layout: IDollLayout, kind: "tracks" | "wheels"): IDollLayout =
         at: { ...location.at, y: location.at.y + POD_CLEARANCE_FRONT },
         labelAt: [location.labelAt[0], location.labelAt[1] + POD_CLEARANCE_FRONT],
         shortHangsFrom: location.shortHangsFrom && [location.shortHangsFrom[0], location.shortHangsFrom[1] + POD_CLEARANCE_FRONT],
+        shortStandsOn: location.shortStandsOn && [location.shortStandsOn[0], location.shortStandsOn[1] + POD_CLEARANCE_FRONT],
     });
     const rear = layout.view === "front" ? layout.rear.map(down) : layout.rear;
     return { ...layout, front: layout.front.map(clear), rear, extras: [...(layout.extras ?? []), ...extras] };
