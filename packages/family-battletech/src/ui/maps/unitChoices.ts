@@ -2,6 +2,8 @@
  * The units a player can put on the map board, read from the saved records: what each record gives the board. The page
  * offers these, and the board's checks (maps/board-check.ts) are tested against what this makes.
  */
+import { modeName } from "../../maps/modes";
+import type { ModeSheet } from "../../maps/modes";
 import { binDamage, slotsFrom } from "../../maps/critical";
 import { locationsFrom } from "../../maps/damage";
 import { vehicleLocations } from "../../maps/vehicles";
@@ -36,7 +38,15 @@ export interface UnitChoice extends UnitKind {
   extra?: Pick<BoardUnit, "vehicle" | "locations" | "troopers">;
   /** A unit a scenario holds off the board: it brings its pilot, damage and side with it. */
   held?: HeldUnit;
+  /** True for a record with Conversion Gear: one mode of a transformable unit, named by `modeName`. */
+  conv?: true;
+  modeName?: string;
+  /** Every mode's sheet of its transformable unit (withModes), when the library holds two or more of them. */
+  modes?: ModeSheet[];
 }
+
+/** Whether a record mounts Conversion Gear (docs/fan-tro-transformables.md): one mode of a transformable unit. A thin record may carry no mounts. */
+const hasConversionGear = (mounts: unknown): boolean => Array.isArray(mounts) && mounts.some((mount: { equipmentId?: unknown }) => mount.equipmentId === "conversion-gear-is");
 
 /** The weapons that make a unit an artillery piece: the four towed pieces, the cannons, the missiles and a battle armor tube. */
 const ARTILLERY = /(^arrow-iv|^thumper|^sniper|^long-tom|^cruise-missile|^mortar|-artillery)/;
@@ -138,6 +148,8 @@ export function mechChoices(entries: readonly SavedEntry[], catalog: Catalog | n
           read?.mech,
         ),
       );
+      const last = choices[choices.length - 1];
+      if (last && hasConversionGear(record.mounts)) Object.assign(last, { conv: true as const, modeName: modeName("mech", undefined) });
       continue;
     }
     const chassis = entry.chassis;
@@ -211,9 +223,31 @@ export function vehicleChoices(entries: readonly VehicleEntry[], catalog: Catalo
         const extra = tryRead(() => vehicleFromRecord(record, catalog));
         return extra === undefined ? {} : { extra };
       })(),
+      ...(hasConversionGear(record.mounts) ? { conv: true as const, modeName: modeName(role, record.motive) } : {}),
     });
   }
   return choices;
+}
+
+/** Joins the modes of each transformable unit (records with Conversion Gear and the same name), so a unit placed on the board carries every mode's sheet. */
+export function withModes(choices: readonly UnitChoice[]): UnitChoice[] {
+  const groups = new Map<string, UnitChoice[]>();
+  for (const choice of choices) if (choice.conv && choice.modeName) groups.set(choice.name, [...(groups.get(choice.name) ?? []), choice]);
+  return choices.map((choice) => {
+    const group = choice.conv ? (groups.get(choice.name) ?? []) : [];
+    if (new Set(group.map((g) => g.modeName)).size < 2) return choice;
+    const sheets: ModeSheet[] = group.map((g) => ({
+      name: g.modeName ?? "",
+      role: g.role,
+      move: g.move,
+      ...(g.weight === undefined ? {} : { weight: g.weight }),
+      ...(g.body === undefined ? {} : { body: g.body }),
+      ...(g.weapons === undefined ? {} : { weapons: g.weapons }),
+      ...(g.mech === undefined ? {} : { mech: g.mech }),
+      ...(g.extra === undefined ? {} : { extra: g.extra }),
+    }));
+    return { ...choice, modes: sheets.filter((s, i) => sheets.findIndex((t) => t.name === s.name) === i) };
+  });
 }
 
 /**
@@ -262,5 +296,6 @@ export function unitFromChoice(unit: UnitChoice, side: 0 | 1, at: { column: numb
     ...(unit.body === undefined ? {} : { body: unit.body }),
     ...(unit.mech ?? {}),
     ...(unit.extra ?? {}),
+    ...(unit.modes && unit.modeName ? { name: `${unit.name} (${unit.modeName})`, modes: { sheets: structuredClone(unit.modes), now: unit.modeName } } : {}),
   };
 }

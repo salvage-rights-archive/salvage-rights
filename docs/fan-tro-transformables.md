@@ -809,8 +809,22 @@ and the Aces sample roster.
   Phase swaps the card. Armor and structure marked off carry over, armor first with any excess
   on the structure; heat and critical and motive hits carry over. A critical hit in that End
   Phase fails the change. Where the unit may change (on the ground, a dive boat in water
-  Depth 1+) and a locked mode are left to the players, since the table has no map. Aces and
-  the Classic map board still field each mode as its own unit.
+  Depth 1+) and a locked mode are left to the players, since the table has no map.
+- **In Aces:** a player-run unit with `CONV` shows a "Change to" control in its movement
+  panel. The change counts as standing still and the unit makes no attack that turn; the End
+  Phase swaps the card, with damage carried over as at the table and a critical hit failing
+  the change. Units the Aces automation runs keep their mode.
+- **On the Classic map board:** a unit placed from a library that holds two or more of its
+  mode records (each with Conversion Gear, under the same name) carries every mode's sheet.
+  "Change to" spends the unit's turn: it stands still, fires nothing and takes no other order.
+  In its side's End Phase it takes the new sheet in the same hex and facing. Damage carries
+  over by side: the armor and structure lost on the front, left, right and rear of one sheet
+  are marked off the same side of the other, location by location ('Mech front: center torso,
+  then head; left and right: torso, arm, leg; rear: the torsos' rear armor). Each mode keeps
+  its own critical slots, and a rotor's or turret's damage waits for the unit's return to a
+  mode that has one. Heat, pilot hits and a vehicle's motive and critical results carry over.
+  A critical hit during the change fails it; a destroyed leg or rotor, an immobile vehicle or
+  a hit on the Conversion Gear locks the mode.
 - **Our custom CONV ability:** `CONV` is our own identifier, not a published Alpha Strike code.
   It is accepted by the card editor and findings with no warning, shown with a short note on
   the play aids page, and is included in `special` and printed SPECIAL lines. The unit page

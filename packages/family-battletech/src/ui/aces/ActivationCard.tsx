@@ -27,8 +27,10 @@ import {
   ordersDone,
   ordersState,
   otherForce,
+  otherModes,
   playerMovers,
   recordMoved,
+  startModeChange,
   rerollTie,
   rollFor,
   setRoll,
@@ -398,6 +400,35 @@ function Choose({ game, records, force, apply }: Omit<PanelProps, "touched"> & {
   );
 }
 
+/** A transformable unit's mode change, in place of a move: it stands still, makes no attack and changes card at the End Phase. */
+function ChangeModeControl({ unit, apply }: { unit: GameUnit; apply: PanelProps["apply"] }) {
+  const others = otherModes(unit);
+  const [pick, setPick] = useState("");
+  if (others.length === 0) return null;
+  const chosen = others.find((m) => m.name === pick) ?? others[0];
+  if (!chosen) return null;
+  const label = (name: string) => name || "its own card";
+  const start = () => {
+    apply((g) => addLog(startModeChange(g, unit.id, chosen), logLine(g, `${unit.name} stands still and changes to ${label(chosen.name)}: no attack this turn, and the new card from the End Phase.`, "Salvage Rights Archive Team: Transformable Units, section 10.1")));
+  };
+  return (
+    <span className="aces-mode-change" role="group" aria-label={`Mode change for ${unit.name}`}>
+      {others.length > 1 && (
+        <select aria-label={`New mode for ${unit.name}`} value={chosen.name} onChange={(event) => { setPick(event.target.value); }}>
+          {others.map((m) => (
+            <option key={m.name} value={m.name}>
+              {label(m.name)}
+            </option>
+          ))}
+        </select>
+      )}
+      <button type="button" className="bt-button bt-button--secondary" onClick={start} title="Only on the ground (a dive boat in water Depth 1+); not with a jammed Conversion Gear or a destroyed rotor, lift, limb, landing frame or wing.">
+        {`Change to ${label(chosen.name)}`}
+      </button>
+    </span>
+  );
+}
+
 function MovementPanel({ game, records, apply, touched }: PanelProps) {
   const ts = turnStateOf(game);
   const progress = currentStep(game);
@@ -450,6 +481,7 @@ function MovementPanel({ game, records, apply, touched }: PanelProps) {
                       <span className="bt-row__credit">{unitFacts(u)}</span>
                     </span>
                     <ModeButtons unit={u} onPick={(m) => { mark(u, m); }} />
+                    <ChangeModeControl unit={u} apply={apply} />
                   </li>
                 ))}
               </ul>
