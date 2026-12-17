@@ -57,7 +57,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
   name: "Salvage Rights Archive Team",
   intro:
-    "Fan units from the Salvage Rights Archive Team. Each new unit class has its own rules and background write-up, followed by the chassis built under it. The Gabion is an emplacement vehicle for the lockdown artillery house rule. The transformable samples illustrate the six transformable classes, and the Barbican shows the tandem-rotor VTOL and the thin-air house rule. These are fan works, not official units.",
+    "Our own units. Each new class gets a write-up of where it came from and the rules to build and play it, then the machines built under it. The Gabion goes with the lockdown artillery house rule. The six transformable classes each have one sample to show how the rules work out on a real hull, and the Barbican is there for the tandem rotor and the thin-air rule. All of it is fan work, not official BattleTech.",
   licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
   classes: [
     {
@@ -66,11 +66,11 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "EV",
       summary: "An artillery tube that carries its own spades and supports. It drives to its firing position on tracks or wheels, converts and fires.",
       fluff: [
-        "An Emplacement Vehicle is an artillery tube that carries its own spades and supports. Loosely based on the mechanized artillery of the 20th century, these vehicles use their own tracks or wheels to reach the firing position, then convert and fire.",
-        "The class changes how one gun is used, not how many guns it carries. On the move, the crew loads a short charge and fires the tube as a direct-fire artillery cannon. On reaching the firing position, the crew spends one turn with no movement and no fire, dropping outriggers and recoil spades and locking any turret to the hull. The gun cannot fire on that turn. From the next turn the same tube throws full artillery into the locked arc, with full range, blast, scatter and flight time. One ammunition bin feeds both modes, and the conversion adds no second barrel or breech.",
-        "The idea is old, but the hardware is new. The Star League built a prototype in 2694 and dropped it. The Word of Blake built another in 3072, followed by a small production run from 3078 to 3085, and that line died with the Word. Clan Hell's Horses made the class practical in 3149 by adapting the QuadVee conversion frame, and the Lyran Commonwealth licensed the Gabion two years later, in 3151.",
-        "Crews fight in two rhythms, which they call rolling and dug in. Rolling gives speed, a short-reach gun and a working turret when the hull has one. Dug in gives full range, blast, scatter and flight time, but the vehicle cannot move, turn, be towed or be carried. Unlocking takes one full turn immobile with no fire. Every direct-fire attack on a locked vehicle gets -4 to hit and may be an aimed shot, so a dug-in crew wants hull-down ground and a friend to watch the flanks. A locked gun caught alone is a dead gun.",
-        "Each chassis carries one tube type: Thumper, Sniper or Long Tom. Each tube has its own hull and record sheet, because the mass of the gun and its ammunition does not balance across a swap. The class never uses Arrow IV, since a rocket has no reduced charge. The Lyran Commonwealth buys the Gabion for repair depots and drop ports, and mercenary commands use it as a fire base that moves between positions without a prime mover.",
+        "Towed artillery has always had the same problem. The gun is only as good as the prime mover that drags it, and the minutes spent unhitching, bracing and laying the tube are minutes the battery is helpless. Self-propelled guns solved the towing but gave up the bracing, and with it most of the gun's reach. The Emplacement Vehicle puts both answers in one hull: it drives itself to the position, then digs itself in.",
+        "Nobody gets a second gun out of it. On the move the crew loads a short charge and uses the tube as a direct-fire cannon, which is enough to keep a hover raid honest. Once they reach the position they spend a turn dropping outriggers and recoil spades and locking the turret to the hull. From then on the same tube throws full artillery at full range. One ammunition bin feeds both, and there is no second barrel or breech hidden anywhere.",
+        "The Star League built a prototype in 2694 and shelved it. The Word of Blake tried again in 3072 and ran a small production line from 3078 until the Word itself went under in 3085. What finally made the idea work was the QuadVee. Clan Hell's Horses adapted its conversion frame in 3149, and the Lyran Commonwealth licensed the pattern for the Gabion two years later.",
+        "Crews call the two states rolling and dug in. Rolling, they have speed and a turret. Dug in, they have the range, but they cannot move or turn, and anyone shooting at them gets a stationary target worth an aimed shot. Experienced batteries pick hull-down ground and never lock without someone watching the flanks. A locked gun caught alone is a dead gun.",
+        "Every hull carries one tube type, Thumper, Sniper or Long Tom, and the tube decides the chassis. The guns and their ammunition differ too much in weight to swap on a common hull. Arrow IV is out entirely, since there is no such thing as a reduced-charge rocket.",
       ],
       rules: [
         "Mass and hull: a tracked or wheeled combat vehicle of 20 to 100 tons. Emplacement gear weighs 5% of mass, rounded up (minimum 1 ton), and takes one critical slot in the body; it cannot be pod-mounted. The unit carries one tube artillery piece (Thumper, Sniper or Long Tom) and one ammunition bin. Arrow IV is not allowed.",
@@ -85,15 +85,14 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "VTOL vehicle to biped 'Mech",
       summary: "A VTOL aircraft that lands, folds its rotor mast and stands up as a biped BattleMech.",
       fluff: [
-        "A VTOLAM is a VTOL aircraft that lands, folds its rotor mast and stands up as a biped BattleMech. It joins two machines that already work in the same weight class: a rotor craft that can hover and a ground 'Mech that can walk through cover. The class fills the gap below the 55-ton LAM and above the QuadVee's vehicle frame.",
-        "The change is mechanical. The rotor mast folds across the back of the hull, the rotor locks, and the same hull stands on two legs. One engine serves both modes, and the crewman who flies the craft also pilots the 'Mech. A VTOLAM mounts no jump jets, since the rotor gives its lift. A VTOL Jet Booster (Tactical Operations: Advanced Units and Equipment p. 162) adds speed in VTOL mode as MASC does for a 'Mech. Weapons, ammunition, armour and heat sinks stay with the hull in both modes.",
-        "The class is built in two bands. A 20 to 30-ton hull uses standard VTOL rules. A 35 to 60-ton hull uses the super-heavy VTOL rules and needs Advanced rules, because a standard VTOL stops at 30 tons. The 'Mech half is always a standard biped 'Mech, never a superheavy. As with a LAM, the unit is built once, as the 'Mech. Its conversion equipment is 15% of mass: the rotor at 10%, as on any VTOL, and the conversion gear at 5% for a modern two-mode unit. That equipment carries what VTOL mode needs, so no vehicle structure, engine shielding or controls are weighed on top.",
-        "The Ravelin RVL-1 is the 30-ton scout and spotter. It flies at cruise 8 and flank 12, lands, and walks at 4 and runs at 6 with no jump jets, since the rotor gives its lift. The crew can fly over a ridge, set down behind cover and walk out as a light 'Mech when a rotor would draw fire. The Glacis GLC-1 is the 60-ton line version, a super-heavy rotor gunship with a TAG, an LRM-10 and two medium lasers. It lands and stands as a 60-ton biped 'Mech with walk 4 and run 6.",
-        "The class pays for its choice. The rotor and conversion gear take 15% of mass and one critical slot, in the body in VTOL mode and in the center torso in 'Mech mode. A critical hit on the gear jams the current mode, and a hit during a change fails the change. A destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if the gear still works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing.",
+        "The Land-Air 'Mech never really went away. It just got too expensive to keep. Fighter-grade avionics, wings, and a conversion system that ate a fifth of the chassis made every LAM a maintenance headache, and after the Star League fell there were fewer and fewer techs who knew how to keep one flying. The VTOLAM is what you get when you ask for most of what a LAM does and give up the speed of a fighter. A rotor is far simpler than a wing, and a light 'Mech tech can learn to keep one turning.",
+        "The machine lands, folds its rotor mast across its back and stands up on two legs. Nothing else moves between modes. The engine, the guns, the ammunition and the armour stay where they are, and the same pilot flies the craft and walks the 'Mech. There are no jump jets, because the rotor already gives it lift. Builds that want more speed in the air can add a VTOL Jet Booster, which does for the rotor what MASC does for a 'Mech's legs.",
+        "Like a LAM, it is designed as a 'Mech first. The rotor and the conversion gear together take 15% of the mass, and that one block of equipment carries everything the VTOL mode needs. Light hulls of 20 to 30 tons fly as ordinary VTOLs. From 35 to 60 tons the airframe is a super-heavy VTOL, which needs Advanced rules. The 'Mech side is always an ordinary biped, never a superheavy.",
+        "That 15% is the price. A VTOLAM carries less armour and fewer guns than a 'Mech of the same weight, and the rotor is as fragile as on any VTOL. Lose the rotor in flight and the machine crashes. If it survives, it can stand up and keep fighting on foot, but it won't fly again until someone replaces the rotor. Changing mode takes a full turn on the ground, and that turn is when VTOLAM crews feel most exposed.",
       ],
       rules: [
         "Mass and rules level: 20 to 60 tons in 5-ton steps. A 20 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy combat vehicle rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment p. 190) and needs Advanced rules. The 'Mech mode is always a standard biped BattleMech, never a superheavy 'Mech.",
-        "One build: the unit is built once, under the BattleMech rules, as a LAM is. The 'Mech record is the build of record and its sheet is the unit's one record sheet in both modes, as a LAM's is: armour, criticals and heat are marked there whatever the mode. The VTOL record gives VTOL mode's movement; its weight is the build's. Nothing VTOL mode needs is weighed apart from the conversion gear: no vehicle structure, engine shielding, controls or second rotor. A super-heavy VTOL has one rotor location, like any VTOL; its rotor rises with mass inside the gear.",
+        "One build: the unit is built once, under the BattleMech rules, as a LAM is. The 'Mech record is the build of record and its sheet is the unit's one record sheet in both modes: armour, criticals and heat are marked there whatever the mode. The VTOL record gives VTOL mode's movement; its weight is the build's. Nothing VTOL mode needs is weighed apart from the conversion gear: no vehicle structure, engine shielding, controls or second rotor. A super-heavy VTOL has one rotor location, like any VTOL; its rotor rises with mass inside the gear.",
         "Balance: a flier carries its weight evenly. Put the same mass in each arm and in each side torso, within half a ton, so the hull hangs level under the rotor.",
         "Conversion equipment: 15% of mass, rounded up to the half ton. It is the rotor (10%, as on any VTOL) and the conversion gear (5% for a modern two-mode unit; 10% for a three-mode one, so 20% in all). It takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
         "Engine and movement: one engine serves both modes. 'Mech walk MP sets the engine rating (tons x walk MP, rounded up to the next 5, cap 400). VTOL cruise is floor((rating + suspension factor) / tons); flank is 1.5 x cruise, rounded up. VTOL suspension is 95 at 20 tons, 140 at 25 to 30 tons, 185 at 35 to 50 tons and 230 at 55 to 60 tons.",
@@ -109,16 +108,15 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "Assault shuttle to superheavy 'Mech",
       summary: "An assault shuttle that lands, folds its wings into its back and stands up as a superheavy BattleMech.",
       fluff: [
-        "A Shuttle LAM is an assault shuttle that lands, folds its wings into its back and stands up as a superheavy BattleMech. It uses the one mass band that a Small Craft and a superheavy 'Mech share: 100 to 200 tons. A DropShip is far heavier than any 'Mech, so the Small Craft is the only aerospace craft that can make this change without a new weight class.",
-        "The class shares one frame across both modes. The wings fold into the back and the same hull stands on two legs, with one power plant serving the shuttle's thrust and the 'Mech's walk. As with a LAM, the unit is built once, as the superheavy 'Mech, and the shuttle remains a true Small Craft with Structural Integrity. Conversion equipment weighs 15% of mass, rounded up to the half ton, and sits in the center torso in 'Mech mode and in the landing frame in shuttle mode. It consists of the flight drive (10%) and the conversion gear (5% for a modern two-mode unit), which carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. Four crew serve in both modes, three to run the craft and one to serve the gun. Heat uses the BattleMech scale in both modes.",
-        "The Redoubt RDT-1 is the class's 150-ton sample. In shuttle mode it flies at thrust 3/5 with SI 45 and carries a five-ton infantry bay, a 5-ton cargo hold and steerage quarters for four. In 'Mech mode it walks 2 and runs 3 and mounts a turreted Sniper artillery piece; the shuttle's bays, quarters and 4 tons of fuel ride in a 34-ton hold. The Sniper fires only into the nose arc in shuttle mode, and in 'Mech mode it may traverse as a turret. Both modes carry the same 18 tons of armour and the same two medium lasers.",
-        "The class is expensive because both halves are expensive. The superheavy chassis is the whole build, its frame doubling as the shuttle's structure, and the flight drive and conversion gear take another 15% of the mass. The reward is independence. The shuttle needs no 'Mech bay, can land beyond the guns, stand up and walk to the fight, or bring supplies and troops forward in its cargo hold.",
-        "The change takes place on the ground. A shuttle cannot change mode in flight, and the change takes one full turn with no movement and no fire. A critical hit on the conversion gear jams the current mode; a hit during a change fails the change. Destroying the landing frame or the shuttle wings locks the unit in its current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it can change.",
+        "Small Craft and superheavy 'Mechs happen to share a weight band, 100 to 200 tons, and sooner or later somebody was going to notice. A DropShip is far too heavy to stand up, and a fighter is too light to carry anything worth landing. A shuttle is the one aerospace hull that can become a ground 'Mech without being a different size in each mode.",
+        "The Shuttle LAM lands, folds its wings into its back and stands up on two legs. One power plant drives both the shuttle's thrust and the 'Mech's walk. The superheavy frame is the shuttle's frame, and the armour that covers the hull in flight is the same plate that covers it standing. Nothing is added or taken away when the wings fold, so the armour is the same in both modes. The flight drive and the conversion gear take 15% of the mass. That gear also carries the wings, the landing frame, the avionics, the fuel pumps and the first ton of fuel.",
+        "Whatever the shuttle carried in its bays, it keeps in the 'Mech's hold. Troops, cargo, quarters and fuel all stay aboard when it stands up, so a Shuttle LAM can land a platoon behind the line and then walk forward with it. Four crew run it in either mode, three for the craft and one on the gun.",
+        "It is not cheap. The superheavy chassis is the whole build, and a sixth of it goes to equipment that only matters in one mode or the other. What the money buys is independence. No 'Mech bay is needed, no DropShip has to come down into the guns, and no lance waits on a landing zone for its supplies. The change happens on the ground and takes a full turn. If the shuttle is shot down before it lands, it is gone.",
       ],
       rules: [
         "Mass and rules level: 100 to 200 tons in 5-ton steps, at Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft; 'Mech mode is a superheavy biped BattleMech. Both modes use the same mass.",
         "One build: the unit is built once, as the superheavy 'Mech, and weighs exactly its mass. It is played on that one 'Mech sheet in both modes, as a LAM is. The shuttle record gives shuttle mode's thrust, SI and fuel and is not weighed on its own. The shuttle's bays, quarters and fuel beyond the gear's free ton are weighed in the build as hold space.",
-        "Structural Integrity: the shuttle stays a Small Craft. Its SI is the build's internal structure read at the Small Craft rate: SI = structure tons x 200 / tons for an aerodyne (x 500 for a spheroid), rounded down. Like any Small Craft it adds its SI to the armour of each facing free.",
+        "Structural Integrity: the shuttle stays a Small Craft, and its SI is the center torso's internal structure, as on a LAM. Because that frame is the 'Mech's own structure, the shuttle takes no free Small Craft armour: each facing carries only the armour bought in the build.",
         "Conversion equipment: 15% of mass, rounded up to the half ton. It is the flight drive (10%, as a VTOLAM's rotor) and the conversion gear (5% for a modern two-mode unit). It takes the center torso slot in 'Mech mode and the landing frame in shuttle mode. It carries the wings, landing frame, avionics, fuel pumps and 1 ton of fuel. A critical hit jams the current mode; a hit during a change fails the change.",
         "Movement: one power plant serves both modes. It gives 1 to 3 Walking MP in 'Mech mode and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5) in shuttle mode; both figures are fixed when the hull is laid down. No jump jets are mounted unless bought as BattleMech equipment, and they work only in 'Mech mode.",
         "Crew, heat and turret: four crew serve in both modes, three to run the craft and one gunner. The unit uses the BattleMech heat scale in both modes. A turreted gun may traverse in 'Mech mode; in shuttle mode it fires only into the nose arc. In shuttle mode hits land on the 'Mech sheet by the LAM Fighter Hit Location Table, and weapons fire by the LAM Fighter Firing Arcs Table.",
@@ -132,18 +130,17 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "Hover vehicle to WiGE",
       summary: "A hover vehicle that lifts its skirts and unfolds stub wings to ride the ground effect as a WiGE.",
       fluff: [
-        "A motive-shift vehicle is a hover vehicle that lifts its skirts and unfolds stub wings to ride the ground effect as a WiGE. It keeps the same hull, engine, armour and gun fit in both modes. The class answers a simple problem: a hover tank is fast on open flat ground, but rough ground, woods and water that is too deep or too shallow stop it, while a WiGE clears broken ground and water.",
-        "The shared lift assembly is 10% of the mass. In hover mode it is the skirts and lift fans that hold the tank on its air cushion. In WiGE mode the same parts become the lift equipment and stub wings. Conversion gear weighs 5% of mass, rounded up to the half ton, and takes one critical slot in the body. The crew is the standard vehicle crew, and the unit uses vehicle heat rules in both modes.",
-        "One engine serves both modes, but the two modes do not get the same speed. Hover mode uses the hover suspension factor and is the faster mode. WiGE mode uses the lower WiGE factor, trading speed for the ability to cross terrain that stops a hover tank. The Palisade PLS-1 shows the trade at 50 tons: its 175-rated engine gives hover cruise 8 and flank 12, and WiGE cruise 6 and flank 9. WiGE mode needs at least 5 cruising MP.",
-        "The Palisade carries a large laser, two medium lasers and an SRM-4, with 10.5 tons of armour. It is a scout and raider, not a line tank. The shared lift assembly and the conversion gear take mass that a pure hover tank would spend on armour or guns. Crews use hover mode on roads and open plains, then switch to WiGE mode to cross a river, a marsh or cratered ground. The change happens only on the ground and takes one full turn with no movement and no fire; a WiGE in flight cannot change mode.",
-        "Damage follows the current mode. Motive hits apply in the mode the vehicle is using. A destroyed lift assembly or motive system locks the current mode until repaired, but a unit on the ground can still change if its conversion gear works. A critical hit on the conversion gear jams the current mode for the rest of the game; a hit during a change fails the change and leaves the old mode.",
+        "Hover tanks are the fastest thing on the ground until the ground stops cooperating. Woods stop them, rough ground stops them, and water of the wrong depth stops them. A WiGE skims over all of that, but it is slower and needs room to work up speed. A motive-shift vehicle is a hover tank that can turn into a WiGE when the map calls for one.",
+        "The trick is that the parts are already there. The skirts and lift fans that hold a hover tank on its cushion are most of what a WiGE needs to ride the ground effect. On a motive-shift hull the skirts lift, a pair of stub wings unfold from the sides, and the same fans push the hull into the air. The lift assembly is a tenth of the mass and does both jobs. The conversion gear adds another 5%.",
+        "The engine doesn't change, but the speed does. A WiGE has a lower suspension factor than a hover tank, so the same engine moves it more slowly. In practice crews run in hover mode on roads and open ground, then change when they reach the river, the marsh or the cratered field. Nobody wants to be halfway through the change when the enemy shows up, so the timing of it is most of what separates a good crew from a lucky one.",
+        "Everything is paid for out of armour and guns. A motive-shift vehicle is a raider and a scout, and it fights like one.",
       ],
       rules: [
         "Mass and rules level: a combat vehicle of 20 to 50 tons in 5-ton steps, at standard rules. Hover mode and WiGE mode share the mass, structure, controls, engine, armour, weapons, ammunition, heat sinks and gear. Structure is 10% of mass and the shared lift assembly is 10% of mass; the hover skirts and lift fans become the WiGE's lift equipment and stub wings.",
         "Conversion gear: 5% of mass, rounded up to the half ton, in one critical slot in the body. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
         "Engine and movement: one engine serves both modes. Its rating gives each mode's cruising MP from that mode's suspension factor: cruising MP is floor((rating + suspension factor) / tons); flank MP is 1.5 x cruising, rounded up. A WiGE needs at least 5 cruising MP. Example: a 50-ton hull with a 175-rated engine has hover cruise 8 and flank 12, and WiGE cruise 6 and flank 9.",
         "Mode change: a scenario starts the unit in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A WiGE in flight cannot change mode.",
-        "Damage, crew and heat: motive hits apply in the current mode. A destroyed lift assembly or motive system locks the current mode until repaired; a unit on the ground can still change if its conversion gear works. The crew is the standard vehicle crew, the unit uses vehicle heat rules in both modes, and firing arcs follow the record sheet of the current mode.",
+        "Damage, crew and heat: motive hits apply in the current mode. A destroyed lift assembly or motive system locks the current mode until repaired; a unit on the ground can still change if its conversion gear works. The crew is the standard vehicle crew, and the unit uses vehicle heat rules in both modes. One vehicle record sheet serves both modes; firing arcs are the same in both.",
       ],
     },
     {
@@ -152,11 +149,10 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "VTOL vehicle to WiGE",
       summary: "A VTOL whose rotor mast folds flat into a stub wing, so the same hull can hover or skim the ground effect as a WiGE.",
       fluff: [
-        "A rotor-wing vehicle is a VTOL that folds its rotor mast flat into a stub wing and skims the ground effect as a WiGE. It joins two ways of flying over the same ground. In VTOL mode it can hover, take off and land almost anywhere, but its rotor is exposed and fragile. In WiGE mode it has no rotor to hit and can skim over rough ground and water, but it cannot hover.",
-        "The rotor and the wing are one assembly. The mast folds flat, the blades lock side by side as a stub wing, and the same 10% lift assembly serves both modes. Conversion gear adds 5% of mass, rounded up to the half ton, in one critical slot in the body. One engine serves both modes, and the crew of one drives and fights in both. The unit uses vehicle heat rules in both modes.",
-        "The class runs from 10 to 60 tons in 5-ton steps. A 10 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy VTOL rules and needs Advanced rules. Above 30 tons the shared frame pays a fifth of mass for structure in both modes. A WiGE can weigh more than the VTOL half, so the VTOL mode sets the ceiling of the class.",
-        "The Bartizan BTZ-1 is the 30-ton scout. Its 100-rated engine gives VTOL cruise 8 and flank 12, and WiGE cruise 6 and flank 9, because a 30-ton WiGE has a lower suspension factor than a 30-ton VTOL. It carries two medium lasers, an SRM-6, a TAG and a Beagle active probe, with 8 tons of armour. Crews fly in as a VTOL, set down, fold the rotor into a wing and skim away over rough ground or water. The crew chooses when to trade the exposed rotor for the ground-effect wing.",
-        "The change happens only on the ground and takes one full turn with no movement and no fire. Rotor hits apply only in VTOL mode, and a destroyed rotor forces a standard VTOL crash. A survivor can change to WiGE mode on the ground if its gear works, but cannot return to VTOL mode until the rotor is repaired. Because the rotor and wing are one assembly, damage stays marked on both sheets, and a destroyed rotor or lift assembly locks the current mode until repaired.",
+        "Every VTOL pilot knows where the weak spot is. The rotor is the reason the machine can hover, and it is also the first thing every gunner aims at. A rotor-wing vehicle gives the crew a way to put it away. On the ground the mast folds flat and the blades lock side by side into a stub wing, and the craft skims off on the ground effect as a WiGE, with nothing overhead to shoot.",
+        "It is one assembly doing two jobs, which is why the class is affordable at all. The tenth of the mass that a VTOL already spends on its rotor becomes the WiGE's wing, and the conversion gear adds 5% on top. The crew of one flies and fights in both modes.",
+        "What the crew gives up in WiGE mode is the hover. A WiGE can't stop in the air, can't climb over woods or hills, and is slower on the same engine. What it gains is a craft that won't fall out of the sky the first time something clips the rotor. Crews tend to fly in, set down behind cover, fold up and skim out low over water or open ground. Deciding when to make that trade is the job.",
+        "Light hulls of 10 to 30 tons are ordinary VTOLs in the air. From 35 to 60 tons they are super-heavy VTOLs under Advanced rules, and the frame costs a fifth of the mass in structure. A WiGE could be heavier still, but the VTOL mode sets the ceiling.",
       ],
       rules: [
         "Mass and rules level: 10 to 60 tons in 5-ton steps. A 10 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy combat vehicle rules for its VTOL mode (Tactical Operations: Advanced Units and Equipment p. 190) and needs Advanced rules. The WiGE mode stays within the WiGE table's limits.",
@@ -164,7 +160,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         "Conversion gear: 5% of mass, rounded up to the half ton, in one critical slot in the body. A critical hit jams the current mode for the rest of the game. A hit during a change fails the change and leaves the old mode.",
         "Engine and movement: one engine serves both modes. Cruising MP is floor((rating + suspension factor) / tons) for the current mode; flank MP is 1.5 x cruising, rounded up. A WiGE needs at least 5 cruising MP. At 35 to 60 tons the VTOL suspension factors are 185 at 35 to 50 tons and 230 at 55 to 60 tons; the WiGE factor comes from the WiGE table.",
         "Mode change: a scenario starts the unit in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A forced landing leaves it on the ground in VTOL mode.",
-        "Rotor, wing and mode damage: rotor hits apply only in VTOL mode; a destroyed rotor forces a standard VTOL crash. A survivor may change to WiGE mode on the ground if its gear works, but cannot return to VTOL mode until repaired. The rotor and wing are one assembly: keep its damage marked on both sheets, and a destroyed rotor or lift assembly locks the current mode until repaired.",
+        "Rotor, wing and mode damage: rotor hits apply only in VTOL mode; a destroyed rotor forces a standard VTOL crash. A survivor may change to WiGE mode on the ground if its gear works, but cannot return to VTOL mode until repaired. The rotor and wing are one assembly, so rotor damage stays marked when the blades fold, and a destroyed rotor or lift assembly locks the current mode until repaired.",
         "Thin air (house rule): no VTOL flies in vacuum or trace atmosphere, and for rotors ground above about 8,000 metres counts as trace. In thin atmosphere (about 3,000 to 8,000 metres) a VTOL loses 2 Cruising MP (-4\" Move in Alpha Strike), as the published rules provide; flank is the new cruise x 1.5, rounded down. If fewer than 3 Cruising MP (6\") are left, it cannot take off, and one in the air must land at once. WiGE mode keeps the published thin-air rules (-2 Cruising MP; a WiGE needs 7 MP to take off in thin atmosphere).",
         "Crew, heat and fire arcs: one crewman drives and fights in both modes. The unit uses vehicle heat rules in both modes and one vehicle sheet; the rotor box is struck only in VTOL mode.",
       ],
@@ -175,11 +171,10 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "Tripod BattleMech to tracked vehicle",
       summary: "A tripod support BattleMech that folds its legs into track frames and becomes a tracked recovery vehicle.",
       fluff: [
-        "A tripod vehicle is a tripod support BattleMech that folds its legs into track frames and becomes a tracked recovery vehicle. It is a working machine, not a line fighter. A recovery crew needs a unit that can walk into a wreck site, lift a load and carry it home, and the tripod vehicle does both jobs with one hull.",
-        "The walking form is a standard tripod BattleMech. Three legs give it a wide, steady stance, the torso twists 360 degrees, and two arms give it room to lift. When the load is ready, the side legs fold back as track frames, the center leg folds flat under the nose and the arms fold forward as a recovery boom. In vehicle mode the unit rolls on tracks, carries its cargo on the bed and has no turret. A lift hoist, cargo bay and other support gear keep their full capacity in both modes.",
-        "The class covers 55 to 100 tons and needs Advanced rules. One engine serves both modes, and the two movement rates match. The Buttress BTS-1 is the 80-ton sample. Its 320-rated XL engine gives walk 4 and run 6 in 'Mech mode and cruise 4 and flank 6 in tracked mode. It carries a lift hoist that can lift up to 40 tons and a 19-ton cargo bay, with two medium lasers and two machine guns for defence.",
-        "The class is built for recovery and logistics. It walks over broken ground and water that would stop a truck, lifts a wrecked 'Mech or a cargo container, then folds and hauls the load on tracks. The wide tripod stance keeps the 'Mech from tipping under a lifted load, and the third leg gives the tracked mode a stable towing platform. QuadVee engineering made the folding leg practical. The class pays for the change with 10% of its mass in tracks, as on a QuadVee, and 5% in conversion gear, the share of a modern two-mode unit, each with one critical slot in each leg.",
-        "The change happens on the ground and takes one full turn with no movement and no fire. Two crew serve in both modes, and the unit uses the BattleMech heat scale in both modes. One record sheet serves both modes, as a QuadVee's does, and vehicle mode is played by the 'Mech combat rules. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode. A destroyed leg in 'Mech mode also immobilizes the unit until repaired and prevents a mode change. A critical hit on any gear slot jams the current mode.",
+        "Recovery crews have two problems. Wrecks end up where the fighting was, which is usually broken ground that a recovery truck can't reach. Then the wreck has to be hauled home, and a 'Mech walking with a load is slow and wears out its own legs. The tripod vehicle is built for both. It walks in, lifts, folds up and drives out on tracks.",
+        "A tripod makes a good crane. Three legs give a wide, steady stance, the torso turns all the way around, and two arms give it something to lift with. When the load is secured, the side legs swing back into track frames, the center leg folds flat under the nose, and the arms fold forward into a recovery boom. The hoist and the cargo bed keep their full capacity in both modes.",
+        "The folding leg comes from the QuadVee. Hell's Horses spent years proving that a 'Mech's legs could carry tracks and survive the change, and the tripod vehicle takes that work and adds a third leg. Tracks cost 10% of the mass, as on a QuadVee, and the conversion gear costs another 5%, with one slot of each in every leg. Like a QuadVee, it plays on one 'Mech record sheet in both modes.",
+        "These are working machines. They carry enough guns to keep the crew alive while they work and not much more, and the legs are the weak point. A tripod that loses a leg is stuck where it fell, and it won't fold until the leg is fixed.",
       ],
       rules: [
         "Mass and rules level: 55 to 100 tons in 5-ton steps, at Advanced rules. BattleMech mode is a standard tripod; vehicle mode is a tracked combat vehicle. The unit is built once, as the tripod 'Mech, on the QuadVee model, and is played on that one 'Mech sheet in both modes. The vehicle record gives tracked mode's movement and is not weighed on its own.",
@@ -196,9 +191,9 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "Fore-and-aft twin-rotor VTOL",
       summary: "A VTOL with two rotors in line, fore and aft, turning opposite ways, so it needs no tail rotor and keeps more of its lift in thin air.",
       fluff: [
-        "A tandem-rotor VTOL hangs from two rotors set one ahead of the other and turning opposite ways. Each rotor cancels the other's torque, so the craft needs no tail rotor and all of the engine's power goes into lift. A long hull sits between the two rotor heads, and cargo and troops load through a ramp at the back.",
-        "The layout is an old one. On Terra, tandem-rotor heavy lifters flew for more than a century and lifted a larger share of their own weight than most single-rotor machines, though the very largest lifters kept one big rotor. The gain is real but small. The tail rotor of a single-rotor craft takes roughly a tenth of the engine's power, and two rotors working together give much of that back.",
-        "Where the layout pays is high ground. A rotor's lift falls with the density of the air, and a craft with no tail rotor to feed keeps a little more of its margin when the air thins. Crews on high plateaus and thin-aired worlds prize tandem lifters for that: they still fly where a single-rotor craft of the same speed is grounded.",
+        "A tandem-rotor VTOL hangs from two rotors, one ahead of the other, turning in opposite directions. Each cancels the other's torque, so there is no tail rotor, and the power a tail rotor would have taken goes into lift. The long hull between the rotor heads makes a good cargo bay, loaded through a ramp at the back.",
+        "The layout is centuries old. Tandem heavy lifters flew on Terra for more than a hundred years and lifted a bigger share of their own weight than most single-rotor machines did. The gain is real but modest. A tail rotor takes roughly a tenth of the engine's power, and a tandem layout gets much of that back.",
+        "Where it really pays off is altitude. Rotor lift falls off as the air thins, and a craft that isn't feeding a tail rotor has a little more margin to lose before it can't take off. Garrisons on high plateaus and thin-aired worlds swear by tandem lifters for that reason. They keep flying after single-rotor craft of the same speed have been grounded.",
       ],
       rules: [
         "Tandem rotor (fan-made, VTOL only): a second rotor head and its sync shaft, 2.5% of the vehicle's mass rounded up to the half ton, on top of the 10% rotor, in one critical slot in the body. The rotor is still one location with one armour value, and rotor hits apply as usual. Fan-made level; Battle Value 0 as an item.",
@@ -213,18 +208,16 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       short: "Hydrofoil to submarine",
       summary: "A hydrofoil that folds its foils into dive planes and becomes a submarine.",
       fluff: [
-        "A dive boat is a hydrofoil that folds its foils into dive planes and becomes a submarine. It joins two wet-navy ideas that already share the same water hexes and the same 20 to 100-ton band. On the surface a hydrofoil runs fast and cannot hide; under the water a submarine hides and cannot run. The dive boat gives one crew both choices.",
-        "The class shares one lift and dive assembly. The 10% assembly that carries the hydrofoil's foils also holds the dive planes and ballast tanks. In hydrofoil mode the hull rides on its foils; in submarine mode the foils fold into dive planes and the ballast tanks take the hull under. Conversion gear adds 5% of mass, rounded up to the half ton, in one critical slot in the body. One engine serves both modes.",
-        "The two modes do not get the same speed. A hydrofoil has a much higher suspension factor than a submarine, so the same engine drives the boat fast on the surface and slowly under the water. The Moat DVB-1 is the 30-ton sample. Its 90-rated engine gives hydrofoil cruise 8 and flank 12, and submarine cruise 4 and flank 6. It carries two medium lasers in a turret, an SRM-4 and an LRM-5, with 8 tons of armour.",
-        "The change happens in water of Depth 1 or more and takes one full turn with no movement and no fire. During that turn the boat counts as a surface vessel. At the end it is in the new mode in the same hex, on the surface as a hydrofoil or at a chosen depth of 1 or more as a submarine. It cannot change on land or in Depth 0 water. A submarine at Depth 1 or more is submerged and uses the standard underwater combat rules; only weapons on the Underwater Weapon Ranges table or torpedoes can fire there.",
-        "The class is a niche, because most maps have little deep water. On a river, lake or coast, though, it runs fast, dives to hide from aircraft and artillery, and surfaces to strike. A dive boat may mount torpedo launchers in place of standard SRM or LRM launchers, with torpedo ammunition. The Moat keeps its standard missiles, so only its medium lasers fire underwater. A critical hit on the conversion gear jams the current mode; a hit during a change fails the change. A critical hit that destroys the lift or dive equipment locks the boat in its current mode until repaired.",
+        "On the surface a hydrofoil is fast and easy to see. Underwater a submarine is hard to find and slow. Wet-navy crews have always had to choose one or the other, and the dive boat lets them change their minds mid-battle. It runs on its foils until it needs to hide, then folds them into dive planes, floods its ballast tanks and goes under.",
+        "As with the other transformables, it works because the parts overlap. The lift and dive assembly is a tenth of the mass. It carries the foils that lift the hull out of the water, and the same struts hold the dive planes and ballast tanks. The conversion gear adds 5%. One engine drives both modes, though a submarine's suspension factor is a fraction of a hydrofoil's, so the boat is far slower underwater.",
+        "Dive boats are a specialist's tool. Most battlefields don't have enough deep water to matter. On a river, a lake or a coastline, though, one can run in fast, dive under artillery and air attack, and come up somewhere else to shoot. Builders may swap standard missile launchers for torpedo launchers at the same weight, and crews who expect to fight submerged usually do.",
       ],
       rules: [
         "Mass and rules level: a hydrofoil combat vehicle of 20 to 100 tons that can become a submarine. Both modes use the same mass, engine, armour, weapons, ammunition, heat sinks and gear. The shared lift and dive assembly is 10% of mass, rounded up to the half ton; conversion gear is 5% of mass in one critical slot in the body.",
         "Mode change: a scenario starts in either mode. The crew changes mode in a water hex of Depth 1 or more. The change takes one full turn with no movement and no fire; during that turn the boat counts as a surface vessel. At the end it is in the new mode in the same hex, on the surface as a hydrofoil or at a chosen depth of 1 or more as a submarine. It cannot change on land or in Depth 0 water.",
         "Underwater combat: a submarine at Depth 1 or more is submerged and uses the standard underwater combat rules (Total Warfare pp. 108-109 and 121). Only weapons on the Underwater Weapon Ranges table or torpedoes can fire underwater. A submerged boat can attack or be attacked only by another unit underwater, except with torpedoes; an attack against a surface vessel can always be made.",
         "Torpedoes: a dive boat may mount torpedo launchers (SRT or LRT) in place of standard SRM or LRM launchers, with torpedo ammunition. Each mount is one or the other, never both, at the same mass and slots. Torpedoes fire only from or into a water hex of Depth 1 or more, with line of sight through water of Depth 1 or more (Total Warfare p. 138).",
-        "Damage and mode lock: a critical hit on the conversion gear jams the current mode; a hit during a change fails the change. The shared lift and dive assembly has no critical slot of its own, but a critical hit that destroys the lift or dive equipment locks the boat in its current mode until repaired.",
+        "Damage and mode lock: a critical hit on the conversion gear jams the current mode; a hit during a change fails the change. The shared lift and dive assembly has no critical slot of its own, but a critical hit that destroys the lift or dive equipment locks the boat in its current mode until repaired. One vehicle record sheet serves both modes.",
       ],
     },
   ],
@@ -235,7 +228,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Gabion GBN-2S",
       line: "Emplacement Vehicle (EV), tracked combat vehicle, 80 tons, Inner Sphere, ilClan (3151)",
       summary:
-        "A defensive gun that can escort itself. The Gabion drives to its position on tracks, drops four outriggers and two recoil spades, and fires its Sniper as full artillery. On the move it fires the same gun as a reduced-charge direct-fire cannon.",
+        "An artillery piece that brings its own escort. The Gabion drives to its position, drops four outriggers and two recoil spades, and fires its Sniper as full artillery. On the move it uses the same gun as a short-charge direct-fire cannon.",
       fields: [
         { label: "Type", value: "Combat vehicle, tracked, Inner Sphere" },
         { label: "Mass", value: "80 tons" },
@@ -254,31 +247,23 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       sections: [
         {
           heading: "Overview",
-          text: "The Gabion GBN-2S is an 80-ton tracked Emplacement Vehicle built by Arcturan Heavy Vehicles on Arcturus. It is a defensive gun that can escort itself: the crew drives it to the firing position, braces it and lets the Sniper speak for the defence. The sales line is simple. It drives there, it digs in, it reaches out.",
+          text: "Arcturan Heavy Vehicles had built tracked chassis for the Lyran armed forces for generations, and when the Commonwealth licensed the Hell's Horses emplacement frame in 3151 it was the obvious choice to build it. The Gabion puts a Sniper on the company's HVT-8 hull. Arcturan's sales staff reduced the pitch to three words, drive, dig, reach, and the troops have been mocking the slogan ever since. They keep the vehicle anyway.",
         },
         {
           heading: "Capabilities",
-          text: "The Gabion carries a 320-rated XL fusion engine (17.5 tons) that gives cruise 4 and flank 6, a 2-ton turret, and 18 tons of standard armour (288 points: front 70, sides 50/50, rear 40, turret 78). Its main gun is a Sniper artillery piece with 4 tons of ammunition (40 rounds) in one bin. In mobile mode the turret traverses and the Sniper fires a short charge: 10 damage out to 12 hexes, with a minimum range of 2. The shot is direct fire and cannot be indirect. To lock, the crew spends 0 MP, keeps its facing and declares at the end of the Movement Phase. The emplacement gear (4 tons, 5% of mass, one critical slot in the body) drops four outriggers and two recoil spades and locks the turret with the hull. The Gabion cannot fire on that turn, and while locked it cannot move, turn, be towed or be carried. From the next turn the Sniper fires as full artillery, at 18 mapsheets, with full blast, scatter and flight time, into the locked arc. Unlocking takes one full turn immobile with no fire. Every direct-fire attack on a locked Gabion gets -4 to hit and may be an aimed shot.",
-        },
-        {
-          heading: "Infantry defence",
-          text: "Three machine guns cover the hull, two forward and one rear, with 100 rounds in a 0.5-ton CASE-protected bin. The rear gun covers the arc the Sniper cannot reach when locked, and the machine guns give the crew a close defence against infantry and light vehicles.",
-        },
-        {
-          heading: "Damage and Battle Value",
-          text: "A motive hit while the Gabion is locked keeps it locked until repaired. Losing the Sniper does not trap the crew; the vehicle may unlock normally. A critical hit on the emplacement gear jams the current mode for the rest of the game. Battle Value is 1046 base, or 1151 with the house rule's +10% gear modifier.",
+          text: "A 320-rated XL engine moves the Gabion at a steady 64 km/h, which is about what an 80-ton tank should manage. Eighteen tons of armour are spread with the turret and nose heaviest, since those face the enemy whether the gun is rolling or dug in. On the move the turret traverses and the Sniper fires a short charge out to twelve hexes. It won't win a duel with a dedicated tank, but it gives raiders a reason to look elsewhere. Once the crew picks a spot, they drop the outriggers and spades and lock the turret to the hull, and the next turn the Sniper can reach out eighteen mapsheets. Forty rounds sit in a single bin under the turret ring. Three machine guns, two forward and one aft, keep infantry off the hull. The rear gun covers the arc the locked Sniper can't.",
         },
         {
           heading: "Deployment",
-          text: "The Lyran Commonwealth has bought the Gabion since 3151 for the static defence of repair depots and drop ports. Mercenary commands use it as a fire base that can move between positions without a prime mover. It works best with spotters and escorts, because a locked gun is easy to hit and easy to silence.",
+          text: "The Lyran Commonwealth fields the Gabion in the static defence of repair depots and drop ports, usually as a pair behind a screen of light armour. Mercenary commands like it for a different reason: it is a fire base that moves itself, which means one less prime mover to buy and maintain. Gunners who survive their first campaign learn to lock on hull-down ground and to keep a spotter close.",
         },
         {
-          heading: "Other hulls",
-          text: "Each chassis carries one tube type and one ammunition bin. The Thumper and Long Tom hulls are separate designs with their own record sheets rather than variants of the Gabion, since the mass of the gun and its ammunition does not balance across a swap. The class never uses Arrow IV; a rocket has no reduced charge.",
+          heading: "Variants",
+          text: "There are no field variants. The Thumper and Long Tom versions are separate designs on their own hulls, since the guns and their ammunition differ too much in weight to share a chassis.",
         },
         {
-          heading: "Notable",
-          text: "Sergeant Vela Ortiz of the 12th Donegal Guards held a river crossing for six hours with two Gabions. She used the short charge at 10 hexes to hold back a hover tank company, then the full charge to break the follow-up. Her crew painted DIG IN, DIG OUT on the barrel.",
+          heading: "Notable Crews",
+          text: "Sergeant Vela Ortiz, 12th Donegal Guards. In 3152 Ortiz held a river crossing for six hours with two Gabions. She kept them rolling on the short charge while a hover company probed the far bank, then locked both guns when the heavier follow-up came in and broke it before it reached the water. Her crew painted DIG IN, DIG OUT on the barrel, and the regiment's other Gabion crews have copied it since.",
         },
       ],
       notes: ["House rule: lockdown artillery vehicles. A record sheet is available for this unit."],
@@ -289,7 +274,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Ravelin RVL-1",
       line: "VTOLAM (VTOL vehicle to light 'Mech), 30 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "A 30-ton scout VTOLAM. It flies as a VTOL, lands, folds its rotor mast across its back and stands up as a light biped 'Mech. One 120-rated engine, one weapon fit and one crewman serve both modes.",
+        "A 30-ton scout that flies in as a VTOL, sets down, folds its rotor mast across its back and walks off as a light 'Mech. One engine, one pilot and one set of guns serve both modes.",
       fields: [
         { label: "Type", value: "VTOLAM: VTOL vehicle to biped 'Mech" },
         { label: "Mass", value: "30 tons in both modes" },
@@ -305,32 +290,32 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armour", value: "6.5 tons standard (104 points)" },
         { label: "Battle Value", value: "VTOL 770; 'Mech 751" },
         { label: "Cost", value: "3,341,520 C-bills" },
+        { label: "Manufacturer", value: "Halloran Rotorcraft, Skye" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Ravelin RVL-1 is the 30-ton scout of the VTOLAM class. In VTOL mode it is a fast scout and spotter. On the ground its rotor mast folds across the back of the hull and the hull stands on two legs as a light 'Mech. One crewman flies the craft and pilots the 'Mech, and one 120-rated engine serves both modes. The class fills the gap below the 55-ton LAM and above the QuadVee's vehicle frame.",
+          text: "Halloran Rotorcraft spent most of a century building scout VTOLs for the Skye militias, and its engineers had long noticed how many of their customers' losses came in the moments after landing. A grounded VTOL is the easiest target on the field. The Ravelin was their answer: a scout that, once on the ground, stands up and walks away. Halloran kept the design deliberately simple, with a standard engine, single heat sinks and no jet booster, so that any light 'Mech tech could keep one running in the field.",
         },
         {
           heading: "Capabilities",
-          text: "In VTOL mode the 120-rated engine gives cruise 8 and flank 12. In 'Mech mode it gives walk 4 and run 6. The Ravelin mounts no jump jets, since the rotor gives its lift, and it carries no jet booster, which keeps it buildable under the older rulebooks as well. It carries two medium lasers, an SRM-4 with 1 ton of ammunition (25 shots) and a machine gun with 0.5 ton of ammunition (100 shots). Six and a half tons of standard armour (104 points) cover the hull, and weapons, ammunition, armour and eleven heat sinks stay with the unit in both modes. The SRM-4 sits in the right torso and its ammunition in the left with the machine gun, two tons a side, so the hull hangs level under the rotor. The unit is built once, as the 'Mech. The 4.5 tons of conversion equipment are the rotor (3 tons, 10%) and the conversion gear (1.5 tons, 5%), and nothing else is weighed for VTOL mode. The unit uses the BattleMech heat scale in both modes. Battle Value is 770 in VTOL mode and 751 in 'Mech mode; the cost is 3,341,520 C-bills.",
-        },
-        {
-          heading: "Mode change and damage",
-          text: "Conversion gear is 1.5 tons (5% of mass, a modern two-mode unit) and, with the 3-ton rotor, makes up the 15% conversion equipment. It takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode for the rest of the game, and a hit during a change fails the change and leaves the old mode. Rotor damage applies only in VTOL mode, and a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if the gear still works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground.",
+          text: "In the air the Ravelin cruises at 8 and flanks at 12, quick enough to scout ahead of a fast company. On its feet it walks at 4 and runs at 6, which is slow for a light 'Mech but plenty to get behind a building or out of a tree line. It mounts no jump jets; the rotor is its lift. Two medium lasers, an SRM-4 and a machine gun let it defend itself without pretending to be a line unit. The SRM launcher is in the right torso and its ammunition in the left with the machine gun, two tons a side, because a flier has to hang level under its rotor. Six and a half tons of armour won't stand up to much, and Ravelin pilots don't plan to stay anywhere long enough to need more.",
         },
         {
           heading: "Deployment",
-          text: "Scout and spotter units use the Ravelin to fly ahead, watch ground, and spot for artillery and the line. When a rotor would draw fire, the crew lands behind cover, folds the mast and walks out as a light 'Mech. The light armour and weapon fit make it a scout, not a line fighter.",
+          text: "Lyran recon lances began receiving Ravelins in 3152, mostly in pairs attached to artillery and fire-support companies. The usual pattern is to fly forward, set down behind a ridge or a building, fold up and walk to a spot where a hovering rotor would draw fire. From there the pilot spots for the guns until it is time to fly home. The weak point is the change itself. A full turn on the ground with the mast half folded is a long time, and crews choose their landing spots with that in mind.",
         },
         {
-          heading: "Class limits",
-          text: "The VTOLAM class covers 20 to 60 tons in 5-ton steps. A 20 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy VTOL rules and needs Advanced rules. The 'Mech mode is always a standard biped 'Mech, never a superheavy 'Mech. The unit is built once, as the 'Mech, and the rotor and conversion gear take 15% of mass, rounded up to the half ton. The LAM tops out at 55 tons and the QuadVee is a quad 'Mech that becomes a vehicle; a VTOL that becomes a biped 'Mech is neither. The Ravelin is a 30-ton standard-rules design.",
+          heading: "Variants",
+          text: "Halloran has shown a jet-booster version to the Lyran procurement office, trading the machine gun and its ammunition for a booster in the center torso. No order has been placed.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Leutnant Ilse Brandauer, 3rd Skye Rangers. Brandauer was flying one of the first operational Ravelins when her lance's spotter VTOL went down over a pass on Glengarry. She landed in the rubble of a collapsed overpass, stood up, and spent the next forty minutes calling in fire from the ground while the enemy's anti-air units searched the sky for her.",
         },
       ],
       notes: [
-        "Record sheets are available for both modes.",
-        "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL movement at Advanced rules. The Ravelin is a 30-ton standard-rules sample.",
+        "One record sheet covers both modes, as a LAM's does.",
       ],
     },
     {
@@ -339,7 +324,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Glacis GLC-1",
       line: "VTOLAM (VTOL vehicle to heavy 'Mech), 60 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "A 60-ton line VTOLAM. It flies as a super-heavy VTOL with a TAG, an LRM-10 and two medium lasers, lands, folds its rotor mast and stands up as a 60-ton biped 'Mech with the same weapons.",
+        "A 60-ton fire-support VTOLAM. It flies as a super-heavy rotor gunship with a TAG, an LRM-10 and two medium lasers, then lands and stands up as a 60-ton 'Mech carrying the same guns behind two sloped arm shields.",
       fields: [
         { label: "Type", value: "VTOLAM: VTOL vehicle to biped 'Mech" },
         { label: "Mass", value: "60 tons in both modes" },
@@ -357,33 +342,32 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armour", value: "11 tons standard (176 points)" },
         { label: "Battle Value", value: "VTOL 1,223; 'Mech 1,335" },
         { label: "Cost", value: "23,166,080 C-bills" },
+        { label: "Manufacturer", value: "Halloran Rotorcraft, Skye" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Glacis GLC-1 is the 60-ton line sample of the VTOLAM class. It is a super-heavy VTOL that lands, folds its rotor assembly into its back and stands up as a 60-ton biped 'Mech. The same hull carries a TAG, an LRM-10 and two medium lasers in both modes. A crew of one flies and fights the machine in both modes.",
+          text: "Once the Ravelin proved the idea, the Lyran procurement office asked Halloran what the same trick could do at twice the weight. The Glacis is the result: the heaviest VTOLAM the class allows, built on a super-heavy rotor frame and meant to fly with the line instead of ahead of it. It is named for the two sloped shields on its arms, which in 'Mech mode give the machine the angled front of an old fortification.",
         },
         {
           heading: "Capabilities",
-          text: "The Glacis is built once, as a 60-ton 'Mech. The 240-rated XL fusion engine (6 tons) gives 'Mech walk 4 and run 6 and VTOL cruise 7 and flank 11. It mounts no jump jets, since the rotor gives its lift, but a 1-ton VTOL Jet Booster in the center torso gives a burst of speed in VTOL mode. The 9 tons of conversion equipment are the rotor (6 tons, 10%) and the conversion gear (3 tons, 5%), and nothing else is weighed for VTOL mode. The Glacis carries two medium lasers, an LRM-10 with 3 tons of ammunition (36 shots) behind CASE and a TAG, with 11 tons of standard armour (176 points) and 15 single heat sinks, one in each leg. The weight hangs level for flight. Each arm holds a small shield and a medium laser, and each side torso holds 6.5 tons: the LRM-10 and a ton of ammunition on the right, the TAG, two tons of ammunition and three heat sinks on the left. In 'Mech mode the two small shields (Damage Absorption 3, Damage Capacity 11 each) are sloped plates, the glacis the machine is named for; in VTOL mode they stow against the hull. Both record sheets carry the same weapons and the same 176 armour points. Battle Value is 1,223 in VTOL mode and 1,335 in 'Mech mode.",
-        },
-        {
-          heading: "Mode change and damage",
-          text: "Conversion gear is 3 tons (5% of mass, a modern two-mode unit) and, with the 6-ton rotor, makes up the 15% conversion equipment. It takes one critical slot: the body in VTOL mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in the air or while prone, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode for the rest of the game, and a hit during a change fails the change. Rotor damage applies only in VTOL mode, and a destroyed rotor forces a crash. A survivor may change to 'Mech mode on the ground if the gear works, but cannot return to VTOL mode until the rotor is repaired. A forced landing leaves the unit in VTOL mode on the ground.",
+          text: "A 240-rated XL engine gives the Glacis cruise 7 in the air and walk 4 on the ground. A one-ton jet booster in the center torso adds a burst of speed when the craft needs to get out of trouble in a hurry. The weapons are built around the TAG. The Glacis marks a target for its own LRM-10 and for any artillery or semi-guided missiles in range, while the two medium lasers handle anything that gets close. Three tons of missile ammunition sit behind CASE in the side torsos. The weight is balanced side to side so the craft hangs level. The LRM and one ton of ammunition ride on the right; the TAG, two tons of ammunition and three heat sinks on the left. In 'Mech mode the small shields lock out in front of the arms. In flight they fold flat against the hull.",
         },
         {
           heading: "Deployment",
-          text: "Line companies use the Glacis as a flying spotter and fire-support gunship. The TAG marks a target for the LRM-10 and for the rest of the line, while the two medium lasers cover close defence. It can set down behind cover and stand up as a 60-ton 'Mech. The XL engine frees the tonnage for the second shield and the third ton of ammunition, at a price: the Glacis costs 23,166,080 C-bills.",
+          text: "Lyran line companies took their first Glacis lances in 3152. They usually fly at the back of an advance, marking targets from altitude, then land behind the line and stand up once the enemy's air defence gets serious. The XL engine is what paid for the shields and the third ton of ammunition, and it is also why the Glacis costs as much as it does. Quartermasters have been known to complain.",
         },
         {
-          heading: "Class limits",
-          text: "The LAM stops at 55 tons. The super-heavy VTOL rules (Tactical Operations: Advanced Units and Equipment p. 190) let a VTOL reach 60 tons at Advanced rules. With the same frame standing as a standard biped 'Mech, the class covers 20 to 60 tons: 20 to 30 tons at standard rules, 35 to 60 tons as super-heavy VTOLs at Advanced rules. The unit is built once, as the 'Mech, with 15% conversion equipment (the rotor 10%, the gear 5%); the super-heavy VTOL rules set only its VTOL movement (suspension factor 230 at 55 to 60 tons). The Glacis is the 60-ton Advanced-rules sample.",
+          heading: "Variants",
+          text: "None in service. Halloran has drawn up a version that trades the jet booster and a ton of missile ammunition for a third medium laser and a heat sink, for buyers who expect to stand and fight more than fly. Nothing has left the plant.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Hauptmann Rudolf Ekwueme, 10th Lyran Guards. Ekwueme commands the Guards' only Glacis lance and is known for landing all four machines in a single hex row, shields out, to form a firing line that the regiment's infantry calls the wall.",
         },
       ],
       notes: [
-        "Record sheets are available for both modes.",
-        "Mass band: 20 to 60 tons. 20 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL movement at Advanced rules. The Glacis is the 60-ton Advanced-rules sample.",
-        "The 'Mech sheet weighs exactly 60 tons and is the build of record. It is the unit's one record sheet in both modes; the VTOL record is not weighed on its own: a super-heavy VTOL has one rotor, sized at 10% of mass, and it is the larger part of the 15% conversion equipment.",
+        "One record sheet covers both modes, as a LAM's does. The 'Mech sheet weighs exactly 60 tons; the super-heavy VTOL's one rotor is the larger part of the 15% conversion equipment.",
       ],
     },
     {
@@ -392,7 +376,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Redoubt RDT-1",
       line: "Shuttle LAM (assault shuttle Small Craft to superheavy 'Mech), 150 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "A 150-ton assault shuttle that lands, folds its wings into its back and stands up as a superheavy 'Mech. A turreted Sniper, two medium lasers and 18 tons of armour serve both modes.",
+        "A 150-ton assault shuttle that lands, folds its wings into its back and stands up as a superheavy 'Mech. The turreted Sniper, the two medium lasers, the 18 tons of armour and everything in the hold come along.",
       fields: [
         { label: "Type", value: "Shuttle LAM: Small Craft (assault shuttle) to superheavy 'Mech" },
         { label: "Mass", value: "150 tons in both modes" },
@@ -405,31 +389,32 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armour", value: "18 tons standard, 288 points, in both modes; the shuttle takes no free Small Craft armour, since its frame is the 'Mech's internal structure" },
         { label: "Battle Value", value: "Shuttle 994; 'Mech 1,782" },
         { label: "Cost", value: "37,700,250 C-bills" },
+        { label: "Manufacturer", value: "Corbett-Laine Shipyards, Robinson" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Redoubt RDT-1 is a 150-ton Shuttle LAM, an aerodyne assault shuttle that does not need a 'Mech bay. It lands on the edge of the fight, folds its wings into its back and stands up on two legs. It then fights as a superheavy 'Mech and walks off under its own power. One power plant gives thrust 3/5 in shuttle mode and walk 2, run 3 in 'Mech mode, with no jump jets. Four crew serve in both modes: three run the craft and one is the gunner. The unit uses the BattleMech heat scale in both modes and carries 10 single heat sinks.",
+          text: "Corbett-Laine built assault shuttles for the Draconis March for eighty years, and in all that time the March's commanders asked for the same thing: a way to put guns on the ground without risking a DropShip to do it. The Redoubt is the yard's first attempt at an answer. It comes down like any assault shuttle, lands short of the defences, folds its wings into its back and stands up as a 150-ton 'Mech with a Sniper on its shoulder. Then it walks the rest of the way.",
         },
         {
           heading: "Capabilities",
-          text: "The Redoubt is built once, as a 150-ton superheavy 'Mech. In shuttle mode it carries a 5-ton infantry bay (one foot platoon), a 5-ton cargo bay, steerage quarters for four and 5 tons of fuel. In 'Mech mode the build carries each of them as its own item (a 5-ton infantry bay, four 5-ton steerage quarters, 4 tons of fuel in a liquid cargo bay and the 5-ton cargo bay, 34 tons in all), with the first ton of fuel inside the conversion gear. The superheavy chassis's structure is the shuttle's frame: its center torso's 45 points are the shuttle's SI, as on a Land-Air 'Mech. In 'Mech mode it walks 2 and runs 3. Both modes carry the same 18 tons of standard armour (288 points): the plating folds with the wings and does not change, two medium lasers and a Sniper artillery piece in a turret with 2 tons of ammunition (20 rounds) in two 1-ton bins. In shuttle mode all weapons fire only into the nose arc. In 'Mech mode the Sniper may traverse as a turret and can fire full artillery when the 'Mech stands still.",
-        },
-        {
-          heading: "Mode change and damage",
-          text: "Conversion equipment is 15 tons (15% of mass: the flight drive, 10%, and the conversion gear, 5%), sited in the landing frame in shuttle mode and the center torso in 'Mech mode. A scenario starts in either mode. The change happens only on the ground, never in flight, and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on the gear jams the current mode; a hit during a change fails it. Destroying the landing frame or the shuttle wings locks the unit in its current mode until repaired. A shuttle that crashes or suffers SI 0 is destroyed before it can change.",
-        },
-        {
-          heading: "Why a shuttle",
-          text: "A Small Craft and a superheavy 'Mech share the 100 to 200 ton band. That overlap makes the Small Craft the one aerospace unit that can become a ground 'Mech without new mass classes. A DropShip is far too heavy. The Shuttle LAM class covers 100 to 200 tons in 5-ton steps at Advanced rules. Shuttle mode is an aerodyne or spheroid Small Craft, and 'Mech mode is a superheavy biped BattleMech. The unit is built once, as the 'Mech, and played on that one sheet in both modes; the shuttle mode is a true Small Craft with SI. One power plant gives 1 to 3 Walking MP and 1 to 3 Safe Thrust (Thrust 1/2 to 3/5), fixed when the hull is laid down. No jump jets are mounted unless bought as BattleMech equipment, and they work only in 'Mech mode.",
+          text: "In the air the Redoubt makes thrust 3/5, which is unhurried but adequate for a shuttle of its size. On the ground it walks at 2 and runs at 3, which is slow even for a superheavy. Neither number is impressive. The point is that it can do both. The superheavy frame doubles as the shuttle's structure, giving it SI 45, and the same 18 tons of plate cover it in either mode: the armour folds with the wings and nothing is added or removed. In shuttle mode the Sniper and both lasers fire through the nose. Standing, the Sniper traverses in its turret and can fire full artillery whenever the Redoubt stays put. The bays come along too. A foot platoon, five tons of cargo and quarters for four ride in a 34-ton hold that doesn't care which way up the machine is.",
         },
         {
           heading: "Deployment",
-          text: "Assault forces use the Redoubt to land beyond the guns, stand up and fight as a slow artillery 'Mech, or to bring supplies and troops forward without a 'Mech bay. The class is rare because the superheavy chassis is expensive, and the flight drive and conversion gear take another 15% of the mass.",
+          text: "The Federated Suns took delivery of the first Redoubts in 3152 for March militia units that defend worlds without much port infrastructure. A typical mission puts the shuttle down a few kilometres from an objective, stands it up and walks it forward with its platoon behind it, while the Sniper shells whatever is in the way. Crews joke that it is the only 'Mech that has to file a flight plan. The price keeps numbers small: the superheavy chassis is the whole build, and the flight drive and conversion gear take another sixth of it.",
+        },
+        {
+          heading: "Variants",
+          text: "Corbett-Laine has proposed a spheroid version for worlds without runways, giving up the infantry bay to carry more fuel. It exists only on paper.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Captain Desmond Aoki and crew, Robinson March Militia. Aoki's Redoubt, the Long Walk, landed eleven kilometres short of a besieged mining town on Kesai IV during a pirate raid in 3152. The crew walked it the rest of the way through a night of rain, and the Sniper broke the siege at first light. The platoon it carried still holds the town.",
         },
       ],
       notes: [
-        "Record sheets are available for both modes. Crew 4: three to run the craft and one gunner.",
+        "One record sheet covers both modes, as a LAM's does. Crew 4: three to run the craft and one gunner.",
         "Beyond the 55-ton LAM limit: the class has its own construction rules for 100 to 200-ton assault shuttles that stand as superheavy 'Mechs.",
       ],
     },
@@ -439,7 +424,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Palisade PLS-1",
       line: "Motive-shift vehicle (hover to WiGE), 50 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "A 50-ton motive-shift vehicle. It runs on a hover cushion, lifts its skirts and spreads stub wings on the ground, and crosses broken ground or water as a WiGE. One hull, one 175-rated engine and one forward gun fit serve both modes.",
+        "A 50-ton raider that runs on a hover cushion, then lifts its skirts, spreads stub wings and crosses rivers and broken ground as a WiGE. One hull, one 175-rated engine and one forward gun fit serve both modes.",
       fields: [
         { label: "Type", value: "Motive-shift combat vehicle: hover to WiGE" },
         { label: "Mass", value: "50 tons" },
@@ -452,26 +437,31 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armour", value: "10.5 tons standard (168 points)" },
         { label: "Battle Value", value: "Hover 1,076; WiGE 954" },
         { label: "Cost", value: "Hover 2,778,333.34; WiGE 4,167,500 C-bills" },
+        { label: "Manufacturer", value: "Brennart Hovercraft, Atreus" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Palisade PLS-1 is the 50-ton sample of the motive-shift vehicle. In hover mode it rides on its air cushion at cruise 8 and flank 12. On the ground the skirts lift and the stub wings unfold, and the same hull flies as a WiGE at cruise 6 and flank 9. One 175-rated standard fusion engine (10.5 tons) and 14 single heat sinks serve both modes. Both modes use the same mass, structure, controls, engine, armour, weapons, ammunition, heat sinks and gear. The crew is the standard vehicle crew, and the unit uses vehicle heat rules in both modes.",
+          text: "Brennart Hovercraft sells to the marsh and river worlds of the old Free Worlds, where a hover tank can outrun anything on the roads and then gets stopped cold by the first stretch of mud. The Palisade is the company's fix. On firm ground it is a 50-ton hover raider. When the ground gives out, the crew sets down, lifts the skirts and unfolds a pair of stub wings, and the same hull skims across on the ground effect.",
         },
         {
           heading: "Capabilities",
-          text: "The Palisade carries one large laser, two medium lasers and an SRM-4 with 1 ton of ammunition (25 shots), all fixed forward in a hull with no turret. Ten and a half tons of standard armour give 168 points: front 52, sides 41/41 and rear 34. The hull shares a 10% lift assembly (5 tons) that is the hover skirts and lift fans in hover mode and the lift equipment and stub wings in WiGE mode. Structure is 10% of mass. One engine serves both modes, but WiGE mode uses the lower WiGE suspension factor and so trades speed for terrain crossing; a WiGE needs at least 5 cruising MP. The class uses standard rules and covers 20 to 50 tons in 5-ton steps.",
-        },
-        {
-          heading: "Mode change and damage",
-          text: "Conversion gear is 2.5 tons (5% of mass) in one critical slot in the body. A scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A WiGE in flight cannot change mode. A critical hit on the conversion gear jams the current mode for the rest of the game; a hit during a change fails the change and leaves the old mode. Motive hits apply in the current mode. A destroyed lift assembly or motive system locks the current mode until repaired, but a unit on the ground can still change if its conversion gear works.",
+          text: "The standard 175-rated engine gives cruise 8 on the cushion and cruise 6 as a WiGE. That is a real loss of speed, but a slower vehicle that can cross a marsh is more useful there than a fast one that can't. A large laser, two medium lasers and an SRM-4 all fire forward from a hull with no turret, so Palisade crews fight by pointing the vehicle. Fourteen single heat sinks keep the lasers firing for longer than the armour will last. The armour is ten and a half tons, heaviest at the front, and that is where the money went. A pure hover tank of this size would carry more.",
         },
         {
           heading: "Deployment",
-          text: "Scout and raider units use the Palisade on roads and open plains in hover mode, then switch to WiGE mode to cross a river, a marsh or cratered ground. It is a scout and raider, not a line tank: the shared lift assembly and conversion gear take mass that a pure hover tank would spend on armour or guns. Crews pick the mode before the battle line closes, because a change takes a full turn and a WiGE in flight cannot make it.",
+          text: "Free Worlds raider companies picked up the first Palisades in 3152 and use them in pairs to strike across water that defenders thought would cover their flanks. The trick is timing the change. A turn sitting on the riverbank with the skirts half up is a long turn, and good crews change well back from the water, out of sight.",
+        },
+        {
+          heading: "Variants",
+          text: "Brennart builds a 40-ton cousin for export that drops the large laser for an LRM-10. The Palisade itself has not been modified.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Corporal Teodor Vass, Marik Militia. Vass's Palisade crossed the Danel estuary on Loyalty three times in one afternoon, each time hitting a different supply point on the far bank before the defenders could shift to meet him.",
         },
       ],
-      notes: ["Record sheets are available for both modes."],
+      notes: ["One vehicle record sheet covers both modes."],
     },
     {
       id: "bartizan-btz-1",
@@ -479,7 +469,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Bartizan BTZ-1",
       line: "Rotor-wing vehicle (VTOL vehicle to WiGE), 30 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "A 30-ton scout rotor-wing vehicle. It flies and hovers as a VTOL, lands, folds its rotor flat into a stub wing and skims the ground effect as a WiGE. One hull, one 100-rated engine and one crewman serve both modes.",
+        "A 30-ton scout that hovers and spots as a VTOL, then lands, folds its rotor into a stub wing and skims away as a WiGE. One hull, one 100-rated engine and one crewman serve both modes.",
       fields: [
         { label: "Type", value: "Rotor-wing vehicle (RWV): VTOL vehicle to WiGE" },
         { label: "Mass", value: "30 tons in both modes" },
@@ -493,32 +483,32 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armour", value: "8 tons standard (128 points)" },
         { label: "Battle Value", value: "VTOL 767; WiGE 661" },
         { label: "Cost", value: "VTOL 2,137,500; WiGE 2,186,250 C-bills" },
+        { label: "Manufacturer", value: "Halloran Rotorcraft, Skye" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Bartizan BTZ-1 is the 30-ton scout of the rotor-wing vehicle class. In VTOL mode it flies, hovers and spots for the line. On the ground the rotor mast folds flat, the blades lock side by side as a stub wing, and the hull rides the ground effect as a WiGE. A crew of one drives and fights in both modes. Both modes use the same mass, engine, armour, weapons, ammunition, heat sinks and gear. The unit uses vehicle heat rules in both modes.",
+          text: "The Bartizan came out of the same Halloran design office as the Ravelin, from the same question asked another way: what if the scout didn't stand up but went low instead? The answer is a 30-ton VTOL whose rotor folds flat into a wing. In the air it hovers and spots. When the sky gets dangerous, it sets down, folds the blades and skims away on the ground effect with nothing overhead for a gunner to aim at.",
         },
         {
           heading: "Capabilities",
-          text: "The Bartizan carries two medium lasers, an SRM-6 with 1 ton of ammunition (15 shots), a TAG and a Beagle active probe. Eight tons of standard armour give 128 points. Its 100-rated standard fusion engine (4.5 tons) gives VTOL cruise 8 and flank 12. In WiGE mode the lower suspension factor (80 against 140 for a 30-ton VTOL) gives cruise 6 and flank 9. The rotor and wing are one shared 3-ton assembly (10% of mass) with no critical slot of its own. A WiGE has no exposed rotor, but it cannot hover or pass through woods and hills. Battle Value is 767 in VTOL mode and 661 in WiGE mode.",
-        },
-        {
-          heading: "Mode change and damage",
-          text: "Conversion gear is 1.5 tons (5% of mass) in one critical slot in the body. A scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A forced landing leaves the unit on the ground in VTOL mode. A critical hit on the conversion gear jams the current mode for the rest of the game; a hit during a change fails the change and leaves the old mode. Rotor hits apply only in VTOL mode, and a destroyed rotor forces a standard VTOL crash. A survivor may change to WiGE mode on the ground if its gear works, but cannot return to VTOL mode until the rotor is repaired. Because the rotor and wing are one assembly, damage is marked on both sheets, and a destroyed rotor or lift assembly locks the current mode until repaired.",
+          text: "The Bartizan is built to find things and point at them. A Beagle probe finds hidden units, and a TAG marks targets for artillery and the line. Two medium lasers and an SRM-6 handle self-defence. Eight tons of armour are generous for a 30-ton scout, and Halloran fitted them on purpose, because a scout that hovers to spot spends more time in the open than one that flies past. The standard 100-rated engine gives cruise 8 in the air. As a WiGE it drops to cruise 6, since a WiGE of this weight has a much lower suspension factor than a VTOL.",
         },
         {
           heading: "Deployment",
-          text: "Scout and spotter units use the Bartizan to fly into a sector, hover behind cover, spot with the Beagle active probe and mark targets with the TAG. On the ground it folds the rotor and skims away as a WiGE, trading the exposed rotor for a wing that cannot hover. It is a scout, not a line fighter. Cost is 2,137,500 C-bills in VTOL mode and 2,186,250 C-bills in WiGE mode.",
+          text: "Lyran and mercenary recon units bought the first Bartizans in 3152. The usual sortie is to fly in to a hover spot behind cover, find what's there with the Beagle, mark it with the TAG for the guns, then land, fold up and skim out low over water or open ground before anyone can get a rotor in their sights. Pilots say the hardest part of the job is giving up the hover on time.",
         },
         {
-          heading: "Class limits",
-          text: "The class covers 10 to 60 tons in 5-ton steps. A 10 to 30-ton hull uses standard VTOL rules; a 35 to 60-ton hull uses super-heavy VTOL rules and needs Advanced rules. Structure is 10% of mass at 10 to 30 tons and a fifth of mass at 35 to 60 tons, counted in both modes. A WiGE can weigh up to 80 tons standard and 160 tons super-heavy, so the VTOL mode sets the ceiling of the class. The rotor and wing are the same 10% assembly, so conversion gear adds 5% of mass. The Bartizan is a 30-ton standard-rules sample.",
+          heading: "Variants",
+          text: "A Clan-tech variant built for export to Hell's Horses swaps the Beagle and TAG for a Clan active probe and a light TAG, saving enough weight for a second ton of SRM ammunition.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Sergeant Mirela Tanaka-Holt, Kingston's Lancers. Tanaka-Holt flew a Bartizan through the canyon country of Glengarry in a 3152 exercise and was not found by the opposing force for the whole of the six-hour problem, despite spotting for three separate artillery strikes.",
         },
       ],
       notes: [
-        "Record sheets are available for both modes.",
-        "Mass band: 10 to 60 tons. 10 to 30 tons use standard VTOL rules; 35 to 60 tons use super-heavy VTOL rules at Advanced rules and a fifth of mass for structure in both modes. The Bartizan is a 30-ton standard-rules sample.",
+        "One vehicle record sheet covers both modes; the rotor box is struck only in VTOL mode.",
       ],
     },
     {
@@ -527,7 +517,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Buttress BTS-1",
       line: "Tripod vehicle (tripod BattleMech to tracked recovery vehicle), 80 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "An 80-ton recovery machine built on the tripod vehicle frame. It walks on three legs, lifts a wrecked 'Mech or cargo container with its hoist, then folds its legs into track frames and rolls home as a tracked recovery vehicle. One 320-rated XL engine, two crew and one support fit serve both modes.",
+        "An 80-ton recovery machine. It walks into a wreck site on three legs and lifts the wreck with its hoist, then folds its legs into track frames and hauls the load home as a tracked vehicle.",
       fields: [
         { label: "Type", value: "Tripod vehicle (TV): tripod BattleMech to tracked recovery vehicle" },
         { label: "Mass", value: "80 tons in both modes" },
@@ -545,31 +535,32 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Heat sinks", value: "10 single" },
         { label: "Battle Value", value: "'Mech 1,135; vehicle 898" },
         { label: "Cost", value: "21,164,700.01 C-bills" },
+        { label: "Manufacturer", value: "Arcturan Heavy Vehicles, Arcturus" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Buttress BTS-1 is the 80-ton sample of the tripod vehicle class, a dedicated recovery machine. In 'Mech mode it stands on three legs, with a 360-degree torso twist and two arms for lifting. It walks over broken ground and water that would stop a truck and lifts a wrecked 'Mech or a cargo container with its lift hoist. It then folds its side legs back as track frames, folds its center leg flat under the nose and folds its arms forward as a boom, and rolls home as an 80-ton tracked recovery vehicle. It is built once, as the tripod 'Mech; the vehicle record is a mode sheet with the same armour, weapons, ammunition, heat sinks and gear.",
+          text: "Arcturan's licence for the Hell's Horses conversion frame came with years of QuadVee leg data, and the company's recovery division saw a use for it the Clan never had. The Buttress is the result. It is an 80-ton tripod 'Mech that walks into a wreck site, lifts whatever needs lifting, then folds its legs into track frames and drives the load home. It is not a fighting machine, and the crews who run it are salvage techs first and MechWarriors a distant second.",
         },
         {
           heading: "Capabilities",
-          text: "One 320-rated XL fusion engine (11.5 tons) serves both modes. It gives walk 4 and run 6 in 'Mech mode, and cruise 4 and flank 6 in tracked mode, as a QuadVee's tracks give cruise equal to walk. The tripod chassis has 9 tons of structure, a 4-ton two-crew cockpit and a 4-ton gyro. The Buttress carries two medium lasers and two machine guns with 0.5 ton of ammunition (100 shots), 14 tons of standard armour (224 points), a lift hoist that can lift up to 40 tons and a 19-ton cargo bay. Ten single heat sinks serve both modes. Four tons of conversion gear and eight tons of tracks, each taking one slot in every leg, make the tracked mode; nothing else is weighed for it. The lift hoist, cargo bay and other support gear work in both modes with the same capacity. In vehicle mode there is no turret and the torso does not twist; in 'Mech mode it twists 360 degrees. One record sheet serves both modes, as a QuadVee's does: hits land on it by the 'Mech Hit Location Table in either mode.",
-        },
-        {
-          heading: "Mode change and damage",
-          text: "Conversion gear is 4 tons (5% of mass, a modern two-mode unit) and takes one critical slot in each leg. A scenario starts in either mode. The change happens only on the ground and takes one full turn with no movement and no fire. During that turn the unit uses its old mode; at the end it is in the new mode in the same hex and facing. A critical hit on any gear slot jams the current mode; a hit during a change fails the change. A tripod with a missing leg or a destroyed hip or leg actuator cannot change mode. A destroyed leg in 'Mech mode immobilizes the unit until repaired and prevents a mode change. Two crew serve in both modes, and the unit uses the BattleMech heat scale in both modes.",
-        },
-        {
-          heading: "Why this class is new",
-          text: "The QuadVee proves that a 'Mech can fold into a tracked vehicle for 10 percent of its mass in conversion equipment and 10 percent in tracks; a modern two-mode design needs only half that gear. A tripod adds a third leg, which gives a stable base for lifting and a 360-degree torso. The support role earns the gear: the machine lifts and carries loads that a tank cannot reach, then hauls them on tracks. The class covers 55 to 100 tons in 5-ton steps at Advanced rules. 'Mech mode is a standard tripod, and vehicle mode is a tracked combat vehicle. The tripod's structure is 10% of mass plus 10%, rounded up to the half ton, and it uses a two-crew tripod cockpit and a standard gyro.",
+          text: "A 320-rated XL engine gives walk 4 on legs and cruise 4 on tracks. The speed is the same either way; what changes is how much the trip home costs the machine. On three legs the Buttress has a stance no biped can match, and the torso turns all the way around, so the hoist can reach a wreck from any side without repositioning. The hoist lifts up to 40 tons and the cargo bay holds 19. When it folds, the side legs swing back into track frames, the center leg tucks flat under the nose and the arms come forward as a boom, with the hoist and bay working as before. Two medium lasers and two machine guns are there to keep scavengers and infantry away while the crew works. Fourteen tons of armour are more than the guns would justify, because a recovery machine spends its working day in places that were recently a battlefield.",
         },
         {
           heading: "Deployment",
-          text: "Recovery crews use the Buttress to walk into a wreck site, lift the load and carry it out under its own power. It is a support machine, not a line fighter: its two medium lasers and two machine guns cover the crew while it works. QuadVee engineering made the folding leg practical, and the third leg gives the tracked mode a stable towing platform while keeping the 'Mech from tipping under a lifted load.",
+          text: "Lyran repair depots received the first Buttresses in 3152 and now attach them to recovery teams behind the line companies. A team usually works with an escort lance and goes in once the shooting has moved on. Its crews take pride in what they bring back. Depots that run Buttresses report recovering more salvage per engagement than they did with trucks, mostly because the machine can reach wrecks a truck can't.",
+        },
+        {
+          heading: "Variants",
+          text: "A Buttress BTS-1E, with a backhoe in place of the two machine guns and their ammunition, is in trials with Lyran combat engineers.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Techs Anika Rhee and Bartholomew Szabo, 4th Arcturan Guards. Rhee and Szabo recovered nine 'Mechs and two tanks from a single battlefield on Freedom in one week of 3152, walking the Buttress across ground still smoking from the fight and hauling each load back on tracks.",
         },
       ],
       notes: [
-        "Record sheets are available for both modes.",
+        "One record sheet covers both modes, as a QuadVee's does.",
         "Built under the core rules for tripod 'Mechs (Interstellar Operations: Alternate Eras), with conversion gear on the QuadVee model.",
       ],
     },
@@ -594,23 +585,24 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Crew", value: "3" },
         { label: "Battle Value", value: "523" },
         { label: "Cost", value: "3,195,000 C-bills" },
+        { label: "Manufacturer", value: "Kestrel Lift Systems, Tamar" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Barbican BRB-1 is a heavy transport VTOL built on the super-heavy VTOL frame, with a rotor at each end of a long hull and a loading ramp at the back. It carries an infantry platoon and 15 tons of cargo. A barbican is the fortified gate in front of a castle, and the Barbican is the gate through which a line unit's supplies and troops pass.",
+          text: "Garrisons on high ground have always had a supply problem. The roads are bad or missing, and the air is too thin for most VTOLs to carry a useful load. Kestrel Lift Systems built the Barbican for exactly those posts. It is a 60-ton transport with a rotor at each end of a long hull and a loading ramp at the back. The name comes from the fortified gate in front of a castle, and that is how its crews see the job: everything a mountain garrison needs comes in through the Barbican.",
         },
         {
           heading: "Capabilities",
-          text: "A 130-rated standard fusion engine gives cruise 6 and flank 9. The two rotors take 7.5 tons in all: the 6-ton rotor every VTOL carries and the 1.5-ton tandem head and sync shaft. Nine tons of standard armour give 144 points, heaviest at the front. A medium laser in the nose and a machine gun at each end keep infantry and light vehicles off the landing zone. The Barbican is not meant to fight.",
-        },
-        {
-          heading: "Thin air",
-          text: "The tandem rotor is why the Barbican exists. In thin atmosphere a single-rotor VTOL loses 2 Cruising MP; the Barbican loses only 1 and keeps cruise 5, flank 7. Under the thin-air house rule, a VTOL left with fewer than 3 Cruising MP cannot take off, so the Barbican still flies on high ground where slower single-rotor transports are grounded. In trace atmosphere or vacuum it cannot fly at all.",
+          text: "A 130-rated engine gives cruise 6, which is slow, but nobody buys a Barbican for speed. The infantry compartment holds a platoon and the hold takes 15 tons of cargo. The two rotors together take seven and a half tons: the six every VTOL of this size carries, plus a tandem head and sync shaft. That extra rotor is why the Barbican exists. In thin air a single-rotor VTOL loses two points of cruise, and the Barbican loses one. It still flies at cruise 5 on plateaus where slower single-rotor transports can't get off the ground at all. A medium laser in the nose and a machine gun at each end keep infantry and light vehicles off the landing zone. The Barbican is not meant to fight. Its nine tons of armour are there to get it through the approach.",
         },
         {
           heading: "Deployment",
-          text: "Garrison and line commands on high plateaus and thin-aired worlds use the Barbican to move infantry and supplies between positions. It lands, drops its platoon or cargo over the ramp, and leaves. Its armour is there to survive the approach.",
+          text: "Lyran garrison commands on high-plateau and thin-aired worlds began taking Barbicans in 3152. A typical run lands at an outpost, drops the platoon or the cargo down the ramp and leaves within a few minutes. Crews fly the same routes for months and know every ridge and landing pad on them.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Flight Sergeant Oren Castellanos, Tamar Garrison. Castellanos flew a Barbican into the Kerrigan Heights relief in 3152 with a full platoon aboard, at an altitude where the garrison's other transports were grounded. He made four round trips before the weather closed in.",
         },
       ],
       notes: [
@@ -624,7 +616,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       name: "Moat DVB-1",
       line: "Dive boat (hydrofoil to submarine), 30 tons, Inner Sphere, ilClan (3152)",
       summary:
-        "A 30-ton dive boat. It runs fast on the surface as a hydrofoil, folds its foils into dive planes and submerges as a submarine. One 90-rated engine and one weapon fit serve both modes, with a crew of two.",
+        "A 30-ton dive boat. It runs fast on its foils, then folds them into dive planes and goes under as a submarine. One 90-rated engine, one weapon fit and a crew of two serve both modes.",
       fields: [
         { label: "Type", value: "Dive boat: hydrofoil combat vehicle to submarine" },
         { label: "Mass", value: "30 tons in both modes" },
@@ -639,39 +631,32 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         { label: "Armour", value: "8 tons standard (128 points)" },
         { label: "Battle Value", value: "Hydrofoil 736; submarine 520 (each with the conversion gear's +10% modifier)" },
         { label: "Cost", value: "Hydrofoil 940,625; submarine 1,075,000 C-bills" },
+        { label: "Manufacturer", value: "Tethys Marine Works, Galatea" },
       ],
       sections: [
         {
           heading: "Overview",
-          text: "The Moat DVB-1 is the 30-ton sample of the dive boat class. In hydrofoil mode it runs on its foils at cruise 8 and flank 12, spots for the line and strikes from the surface. Its 3-ton lift and dive assembly (10% of mass) carries the foils that lift the hull and the dive planes and ballast tanks that take it under. In submarine mode it is a slow, quiet boat at cruise 4 and flank 6. A 90-rated standard fusion engine (4.5 tons) serves both modes, and a crew of two runs both. Both modes use the same mass, engine, armour, weapons, ammunition, heat sinks and gear.",
+          text: "Tethys Marine Works builds patrol boats for the mercenary trade on Galatea, and its customers kept asking for the same thing: something cheap that could guard a river or a harbour and not get blown out of the water by the first aircraft overhead. The Moat is a 30-ton hydrofoil that answers that by leaving. When the sky gets busy, it folds its foils into dive planes, floods its tanks and goes under.",
         },
         {
           heading: "Capabilities",
-          text: "The Moat carries two medium lasers in a 0.5-ton turret, an SRM-4 with 1 ton of ammunition (25 shots) and an LRM-5 with 1 ton of ammunition (24 shots). Eight tons of standard armour give 128 points. The same 90-rated engine gives the two speeds because a 30-ton hydrofoil has suspension factor 150 and a 30-ton submarine has 30. On the surface the Moat scouts and runs past shoals. Under the water it hides from aircraft and artillery, and surfaces to strike. Its standard SRM-4 and LRM-5 cannot fire underwater; only the turret's medium lasers can.",
-        },
-        {
-          heading: "Mode change",
-          text: "A scenario starts the Moat in either mode. The change happens in water of Depth 1 or more and takes one full turn with no movement and no fire. During that turn the boat counts as a surface vessel. At the end it is in the new mode in the same hex, on the surface as a hydrofoil or at a chosen depth of 1 or more as a submarine. It cannot change on land or in Depth 0 water.",
-        },
-        {
-          heading: "Underwater combat",
-          text: "A submarine at Depth 1 or more is submerged and uses the standard underwater combat rules (Total Warfare pp. 108-109 and 121). Only weapons on the Underwater Weapon Ranges table or torpedoes can fire underwater. The Moat's two medium lasers fire there at ranges 0/1-2/3-4/5-6; its standard SRM-4 and LRM-5 cannot. A submerged boat can attack or be attacked only by another unit underwater, except with torpedoes; an attack against a surface vessel can always be made.",
-        },
-        {
-          heading: "Torpedoes",
-          text: "A dive boat may mount torpedo launchers (SRT or LRT) in place of standard SRM or LRM launchers, with torpedo ammunition. Each mount is one or the other, never both, at the same mass and slots. Torpedoes fire only from or into a water hex of Depth 1 or more, with line of sight through water of Depth 1 or more (Total Warfare p. 138). The Moat keeps its standard SRM-4 and LRM-5, so only its medium lasers fire underwater.",
-        },
-        {
-          heading: "Mode lock and damage",
-          text: "Conversion gear is 1.5 tons (5% of mass) in one critical slot in the body. A critical hit on it jams the current mode for the rest of the game; a hit during a mode change fails the change and leaves the boat in its old mode. The shared 3-ton lift and dive assembly has no critical slot of its own. A critical hit that destroys the lift or dive equipment locks the boat in its current mode until repaired. The class covers 20 to 100 tons. Conversion gear adds 5% of mass on top of the shared 10% lift and dive assembly, as on the Palisade.",
+          text: "On its foils the Moat runs at cruise 8 and flank 12, fast enough to patrol a long stretch of river. Submerged it manages cruise 4. It is slow and quiet, which is the point of being underwater. The difference comes from the suspension factors: the same 90-rated engine that lifts a hydrofoil barely pushes a submarine. Two medium lasers ride in a small turret, with an SRM-4 and an LRM-5 in the hull. The missiles are standard launchers, not torpedoes, so once the Moat dives only the lasers can fire, and only at the short underwater ranges. Tethys chose standard launchers because most of its customers spend more time shooting at things on the bank than at other boats. Eight tons of armour are plenty for a boat that plans to dive rather than trade fire.",
         },
         {
           heading: "Deployment",
-          text: "Scouts and raiders use the dive boat on river, lake and coastal maps. It runs fast on the surface, dives to hide from aircraft and artillery, and surfaces to strike. The class is a niche because few maps have deep water, but on the right map it is the one vehicle that can run, hide and strike from the same hull. In hydrofoil mode Battle Value is 669 base, or 736 with the conversion gear's +10% modifier.",
+          text: "Mercenary garrison units hired for river and harbour defence bought the first Moats in 3152. They patrol on the surface, dive when aircraft or artillery come looking, and surface somewhere unexpected to fire. On a map without deep water the Moat is useless. On the right map nothing else does its job as well.",
+        },
+        {
+          heading: "Variants",
+          text: "The DVB-1T swaps the SRM-4 and LRM-5 for an SRT-4 and LRT-5 with torpedo ammunition, at the same weight, for crews that expect to fight underwater. Tethys builds it to order.",
+        },
+        {
+          heading: "Notable Crews",
+          text: "Chief Petty Officer Yusuf Lindqvist, Black Harbour Irregulars. Lindqvist's Moat sat on the bottom of a harbour on Galatea for most of a day in 3152, under a flight of attacking VTOLs. It surfaced at dusk behind the raiders' landing craft and put both lasers into its ramp.",
         },
       ],
       notes: [
-        "Record sheets are available for both modes.",
+        "One vehicle record sheet covers both modes.",
         "Conversion Gear is available at the Fan-made rules level in every edition that prints the hydrofoil and submarine hulls. At 5%, the gear weighs 1.5 tons on the 30-ton hull.",
       ],
     },
