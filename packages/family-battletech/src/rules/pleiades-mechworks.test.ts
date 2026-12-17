@@ -4,7 +4,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { EQUIPMENT_BV, WEAPON_BV } from "../data/bv";
 import {
   PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_CREDIT, PLEIADES_CREDIT_TOGETHER,
-  PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM,
+  PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
 } from "../data/pleiades-mechworks";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
@@ -47,6 +47,8 @@ const ROWS: readonly (readonly [string, number, number, string])[] = [
   ["ammo-light-ac-20-is", 1, 1, PLEIADES_AUTOCANNONS],
   ["ammo-rac-10-is", 1, 1, PLEIADES_AUTOCANNONS],
   ["ammo-rac-20-is", 1, 1, PLEIADES_AUTOCANNONS],
+  ["assault-smoke-launcher-is", 0.5, 1, PLEIADES_SMOKE_LAUNCHER],
+  ["sr1-heat-sink-is", 1, 2, PLEIADES_SR1],
 ];
 
 describe("Pleiades Mechworks equipment", () => {
@@ -116,6 +118,8 @@ describe("Pleiades Mechworks equipment", () => {
     expect(improved && priceOf(improved)?.cite.book).toBe("Interstellar Operations: Alternate Eras");
     expect(clan && priceOf(clan)?.cite.book).toBe("Interstellar Operations: Alternate Eras");
     expect(catalog.byId("blue-saviour-dispersion-field-is") && priceOf(catalog.byId("blue-saviour-dispersion-field-is")!)?.price).toBe(1_500_000);
+    for (const id of ["assault-smoke-launcher-is", "sr1-heat-sink-is"]) expect(priceOf(catalog.byId(id)!)?.price, id).toBe(10_000);
+    expect(catalog.byId("sr1-heat-sink-is")?.locations).toEqual(["CT", "LT", "RT"]);
     expect(catalog.byId("recon-drone-is") && priceOf(catalog.byId("recon-drone-is")!)?.price).toBe(10_000);
   });
 

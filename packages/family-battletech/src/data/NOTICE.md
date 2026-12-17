@@ -1,6 +1,6 @@
 # Pleiades Mechworks content
 
-The files `pleiades-mechworks.ts`, `pleiades-designs.ts`, `pleiades-books.ts` and
+The files `pleiades-mechworks.ts`, `pleiades-designs.ts`, `pleiades-suits.ts`, `pleiades-books.ts` and
 `pleiades-fluff.ts` in this folder hold homebrew equipment, ready-made designs and their fluff from the r/NormalBattletech posts by
 **u/PleiadesMechworks** (Pleiades Mechworks). The author has authorised its use under the
 **Creative Commons Attribution-NonCommercial 4.0 International** licence (CC BY-NC 4.0).
@@ -24,6 +24,8 @@ Equipment:
 - Concept Equipment - Boosted Autocannon Rounds, 10 May 2026
 - Concept Equipment - Pilot Suit and Cockpit, 15 November 2026
 - Concept Equipment - Autocannons, 23 November 2026
+- Concept Equipment - Assault Smoke Launcher, 21 June 2026
+- Concept Equipment - SR1 Jettison-Capable Heat Sink, 2 August 2026
 
 'Mechs:
 
@@ -41,6 +43,22 @@ Equipment:
 - Glassfish Trainer, 13 December 2026
 - Gonfalcon, 8 November 2026
 - Thagomizer 2, 11 October 2026
+- Piranha IIC, 28 December 2025 (the Prime and the L)
+- Hammerhands HMH-3H, 18 January 2026
+- Linnorn, 25 January 2026
+- Huntsman, 8 February 2026
+- Atlas Killer 2, 9 March 2026
+- Gotterdammerung GDM-1, 26 April 2026
+- Rifleman 3P, 3 May 2026
+- Blood Asp P, 24 May 2026
+- Merman, 14 June 2026
+- Blackjack BJ-3P, 28 June 2026
+- Blackbird, 5 July 2026 (and the Jewel Wasp sheet it links)
+- Thagomizer 1, 9 August 2026
+- Hollander P3, 16 August 2026
+- Huntsman 3050 Upgrade, 29 August 2026 (and the first draft it links)
+- Hammerhands 4P, 14 September 2026 (and the 3P sheet it links)
+- Quarterback, 20 September 2026 (the QBK-1 to QBK-4)
 
 Vehicles:
 
@@ -49,6 +67,11 @@ Vehicles:
 - Lugger VTOL, 1 November 2026
 - Weasel Light Weapon Carrier, 18 October 2026
 - Bullseye Strike Tank, 4 October 2026
+- BattleLoader System, 20 July 2026 (the vehicle; the post prints no sheet for its IndustrialMech)
+
+Battle armor:
+
+- Hardsuit, 22 February 2026 (and the VTOL Hardsuit it links)
 
 ## What was changed
 
@@ -76,6 +99,12 @@ Glassfish's unused tonnage, the Thagomizer 2's weight (58 tons on a 55-ton frame
 3 single heat sinks with no printed slot, and the Lugger's industrial armor are the sheets
 that do not add up. Four vehicle sheets print no year: the app's year for them (3025) is our choice,
 said in the design's note and credited to both teams.
+
+The same goes for these: the Piranha IIC Prime prints Clan CASE on an Inner Sphere frame; the
+Blackjack's ten double heat sinks all sit outside its engine; the Thagomizer THA-G is built with
+fractional accounting and weighs 70.5 tons when rounded to the half ton. The years of the
+Thagomizer THA-G (3060) and the Hardsuit (2766) are our choice, and the Rifleman's (2772) is the
+author's own correction of its sheet. Each design's note says so.
 
 ## Attribution
 

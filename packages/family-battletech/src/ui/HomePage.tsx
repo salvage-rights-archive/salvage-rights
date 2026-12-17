@@ -74,6 +74,7 @@ import BuildingShelf from "./building/BuildingShelf";
 import { WEIGHT_CLASSES } from "../data/battlearmor";
 import { newBaRecord } from "../rules/battlearmor/record";
 import { suitOffered, weightClassChoices } from "../rules/battlearmor/availability";
+import { ReadyMadeSuits } from "./battlearmor/ReadyMadeSuits";
 import { SavedBattleArmor } from "./battlearmor/SavedBattleArmor";
 import { editorHref as baEditorHref } from "./battlearmor/routes";
 import { openBaStorage } from "./battlearmor/storage";
@@ -85,7 +86,7 @@ import { imageAlt } from "@salvage-rights/shared";
 import GamePicture from "./GamePicture";
 import ReadyMadeList from "./fourth-edition/ReadyMadeList";
 import { magazineListFor } from "../data/battletechnology-designs";
-import { pleiadesListFor } from "../data/pleiades-designs";
+import { offersPleiadesDesigns, pleiadesListFor } from "../data/pleiades-designs";
 import { teamSampleListFor } from "../data/team-samples";
 
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
@@ -1171,6 +1172,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
         {(type === "mech" || type === "vehicle") && (ruleset.rules?.readyMade !== undefined || magazineListFor(edition).length > 0 || pleiadesListFor(edition).length > 0 || teamSampleListFor(edition).length > 0) && catalog !== undefined && (
           <ReadyMadeList ruleset={ruleset} editionId={edition} catalog={catalog} families={type === "mech" ? ["mech", "omni"] : ["vehicle"]} onAdd={(record) => void addReadyMade(record)} />
         )}
+        {type === "battle-armor" && offersPleiadesDesigns(edition) && <ReadyMadeSuits />}
         {formReady ? (
         <form
           className="bt-new"

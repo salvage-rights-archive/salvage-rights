@@ -94,7 +94,7 @@ describe("the sheet of the base", () => {
     sheetOf(BASE);
     const table = screen.getByRole("table", { name: "Weapons and equipment inventory" });
     const names = within(table).getAllByRole("row").slice(1).map((row) => within(row).getAllByRole("cell")[1]?.textContent);
-    expect(names).toEqual(["active-probe-clan", "cargo-standard-clan"]); // the fixture names its items by their rows
+    expect(names).toEqual(["active-probe-clan", "cargo-standard-clan (4 tons)"]); // the fixture names its items by their rows
   });
 
   it("says its pod space without a turret as tons and items alone", () => {

@@ -1,5 +1,9 @@
 import AxeBuilder from "@axe-core/playwright";
+import type { Page } from "@playwright/test";
 import { DEV, expect, test } from "./fixtures";
+
+/** A design's entry on the Fan TROs page, found by the name in its summary (another entry's fluff may name it too). */
+const entryOf = (page: Page, name: string) => page.locator(".ft-entry", { has: page.locator(".ft-entry__name").getByText(name, { exact: true }) });
 
 // The Archaeology-TRO by its tiles: the Fan TROs page, a site, Solaris7 and one author's bay, each without axe violations in both
 // themes and without a sideways scroll at 320 px.
@@ -51,11 +55,33 @@ test("the Pleiades Mechworks fluff reads in its entries, clean in both themes an
     await bumblebee.locator("summary").click();
     await expect(page.getByRole("region", { name: "Bumblebee BBB-1 fluff" })).toBeVisible();
     await page.getByText("Spitfire LRM", { exact: false }).first().click();
+    const hardsuit = entryOf(page, "VTOL Hardsuit");
+    await hardsuit.locator("summary").click();
     expect((await new AxeBuilder({ page }).analyze()).violations, theme).toEqual([]);
     await bumblebee.screenshot({ path: info.outputPath(`fluff-unit-${theme}.png`) });
     await page.getByRole("region", { name: "Improved Weaponry", exact: true }).screenshot({ path: info.outputPath(`fluff-equipment-${theme}.png`) });
     await page.setViewportSize({ width: 320, height: 700 });
     const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
     expect(widths.scroll).toBe(widths.client);
+  }
+});
+
+test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and their editor preview", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const name of ["Gotterdammerung GDM-1", "Piranha IIC Prime", "BattleLoader", "VTOL Hardsuit"]) {
+    await page.goto(`${DEV}/battletech/fan-tros/home`);
+    await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
+    const entry = entryOf(page, name);
+    await entry.locator("summary").click();
+    await entry.screenshot({ path: info.outputPath(`entry-${name}.png`) });
+    await page.getByRole("link", { name: `${name}: Record sheet` }).click();
+    await expect(page.getByRole("heading", { level: 1, name: /record sheet/i })).toBeVisible();
+    await page.locator("svg").first().waitFor();
+    await page.screenshot({ path: info.outputPath(`sheet-${name}.png`), fullPage: true });
+    await page.goBack();
+    await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
+    await entryOf(page, name).locator("summary").click();
+    await page.getByRole("link", { name: `${name}: Open in Classic` }).click();
+    await expect(page.getByText(/is not saved yet/)).toBeVisible();
   }
 });

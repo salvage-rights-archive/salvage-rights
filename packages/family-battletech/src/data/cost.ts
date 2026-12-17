@@ -12,7 +12,7 @@
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
 import type { Cite, Checked } from "./chassis";
-import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT } from "./pleiades-books";
+import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1 } from "./pleiades-books";
 
 const TM = "TechManual" as const;
 const IO = "Interstellar Operations: Alternate Eras" as const;
@@ -293,10 +293,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
   { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", prices: { "advanced-ammunition-feed": 75_000 } },
   // The Light and Rotary Autocannons: the post's table prints their prices.
   { cite: { book: PLEIADES_AUTOCANNONS, page: 1 }, checked: "text", prices: { "light-ac-10": 250_000, "light-ac-20": 350_000, "rac-10": 400_000, "rac-20": 550_000 } },
-  // Blue Saviour, Alcyone and the Recon Drone: the posts print no price; these prices are ours (the Salvage Rights Archive Team with Pleiades Mechworks).
+  // Blue Saviour, Alcyone, the Recon Drone, the smoke launcher and the SR-1: the posts print no price; these prices are ours (the Salvage Rights Archive Team with Pleiades Mechworks).
   { cite: { book: PLEIADES_BLUE_SAVIOUR, page: 1 }, checked: "text", prices: { "blue-saviour-dispersion-field": 1_500_000 } },
   { cite: { book: PLEIADES_ALCYONE, page: 1 }, checked: "text", prices: { "alcyone-targeting-system": 150_000 } },
   { cite: { book: PLEIADES_GRAB_BAG, page: 1 }, checked: "text", prices: { "recon-drone": 10_000 } },
+  { cite: { book: PLEIADES_SMOKE_LAUNCHER, page: 1 }, checked: "text", prices: { "assault-smoke-launcher": 10_000 } },
+  { cite: { book: PLEIADES_SR1, page: 1 }, checked: "text", prices: { "sr1-heat-sink": 10_000 } },
   {
     // BattleTechnology issue 21 p. 47 (an advertisement): the Arrow IV Miser Missile Artillery System, "ARRM System 450,000 C-bills".
     cite: { book: "BattleTechnology Issue 21", page: 47 },

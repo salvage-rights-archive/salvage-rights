@@ -71,6 +71,8 @@ export interface PlacedMounts {
   engine: number;
   /** The heat sink the sinks outside the engine are. Absent: the single one. */
   sinkId?: string;
+  /** The slots of an item whose row gives a formula instead of a number, as the sheet prints them, by catalog id. */
+  cells?: Readonly<Record<string, number>>;
   /** The engine's slots at the top of each side torso (an XL engine's three). Absent: none. */
   sideEngine?: number;
 }
@@ -84,7 +86,7 @@ export function placedMounts(spec: PlacedMounts): Mount[] {
   const rowOf = (equipmentId: string) => catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
   // An item the book gives no slot (a Clan CASE) takes none; an item sold by size (a claw weighed by the sheet's own tons) takes a slot for each ton; any other takes at least one.
   const slotsOf = (equipmentId: string, amount?: number): number =>
-    rowOf(equipmentId)?.slots === 0 ? 0 : Math.max(1, amount !== undefined && typeof rowOf(equipmentId)?.slots === "string" ? Math.ceil(amount) : Number(rowOf(equipmentId)?.slots ?? 1) || 1);
+    spec.cells?.[equipmentId] ?? (rowOf(equipmentId)?.slots === 0 ? 0 : Math.max(1, amount !== undefined && typeof rowOf(equipmentId)?.slots === "string" ? Math.ceil(amount) : Number(rowOf(equipmentId)?.slots ?? 1) || 1));
   const put = (equipmentId: string, location: LocationCode, rear = false, amount?: number): void => {
     const needed = slotsOf(equipmentId, amount);
     const slot = needed === 0 ? (slots.find(location, 0) ?? 0) : slots.take(location, needed);

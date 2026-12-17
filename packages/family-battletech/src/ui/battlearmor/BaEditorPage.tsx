@@ -15,6 +15,9 @@ import { copyBattleArmorToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import ListedOffer from "../editor/ListedOffer";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
+import { DEFAULT_EDITION } from "../../data/editions";
+import { pleiadesSuitSpecOf } from "../../data/pleiades-suits";
+import { pleiadesSuitOf } from "../../rules/pleiades-suits";
 import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import "../aero/aero.scss";
 import "./ba.scss";
@@ -33,7 +36,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: BaStorage; catalog: Catalog; record: BaRecord };
+  | { state: "ready"; storage: BaStorage; catalog: Catalog; record: BaRecord; unsaved?: boolean };
 
 /** The editor for the unit named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function BaEditorPage() {
@@ -55,7 +58,8 @@ function Loader({ id }: { id: string }) {
         const [storage, catalog] = await Promise.all([openBaStorage(), loadCatalog()]);
         const entry = await storage.get(id);
         if (!live) return;
-        if (!entry) setLoaded({ state: "missing" });
+        // A Pleiades suit opens as a preview when it is not saved on this device yet.
+        if (!entry) setLoaded(pleiadesSuitSpecOf(id) === undefined ? { state: "missing" } : { state: "ready", storage, catalog, record: pleiadesSuitOf(id, DEFAULT_EDITION, catalog), unsaved: true });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, catalog, record: entry.record });
       } catch {
@@ -70,7 +74,7 @@ function Loader({ id }: { id: string }) {
   if (loaded.state === "ready") {
     // An edition whose book lists fixed entries has its own, smaller editor; the construction editor is for every other edition.
     if (listedUnits(rulesetOf(loaded.record.editionId))) return <ListedBaEditor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
-    return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+    return <Editor key={loaded.record.id} initial={loaded.record} unsaved={loaded.unsaved === true} catalog={loaded.catalog} storage={loaded.storage} />;
   }
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
@@ -88,8 +92,8 @@ function Loader({ id }: { id: string }) {
 }
 
 
-function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Catalog; storage: BaStorage }) {
-  const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+function Editor({ initial, unsaved, catalog, storage }: { initial: BaRecord; unsaved: boolean; catalog: Catalog; storage: BaStorage }) {
+  const { record, dirty, neverSaved, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r), unsaved);
   const [weightOpen, setWeightOpen] = useState(false);
   const [alert, setAlert] = useState("");
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -163,7 +167,7 @@ function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Cat
             ))}
           </ul>
         )}
-        {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        {dirty && <p className="bt-hint">{neverSaved ? "This battle armor is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
         <CopyNotes headingRef={headingRef} />
         <ListedOffer save={(r: BaRecord) => storage.save(r)} hrefOf={editorHref} />
         <CapabilitiesNote record={record} catalog={catalog} />

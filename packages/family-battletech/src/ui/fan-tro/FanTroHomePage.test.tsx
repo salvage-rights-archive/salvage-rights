@@ -7,12 +7,15 @@ import { battletechImage } from "../../artwork/images";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import { PLEIADES_BOOKS, PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
+import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import manifest from "../../index";
 import FanTroHomePage from "./FanTroHomePage";
 
 afterEach(cleanup);
+
+const PLEIADES_UNITS = [...PLEIADES_DESIGNS, ...PLEIADES_SUITS];
 
 describe("Fan TROs home", () => {
   it("is a ready game on the BattleTech tile, with its picture and icon", () => {
@@ -44,7 +47,7 @@ describe("Fan TROs home", () => {
     expect(screen.queryByRole("heading", { level: 5, name: "Gabion GBN-2S" })).toBeNull();
     expect(pleiades.getAttribute("aria-controls")).toBe("ft-tro-pleiades-body");
     expect(document.querySelectorAll(".ft-entry")).toHaveLength(
-      PLEIADES_DESIGNS.length + PLEIADES_EQUIPMENT.flatMap((group) => group.items).length,
+      PLEIADES_UNITS.length + PLEIADES_EQUIPMENT.flatMap((group) => group.items).length,
     );
 
     await user.click(team);
@@ -70,8 +73,8 @@ describe("Fan TROs home", () => {
 
     const listed = [...document.querySelectorAll(".ft-entry__name")].map((node) => node.textContent);
     const equipment = PLEIADES_EQUIPMENT.flatMap((group) => group.items);
-    expect(listed).toHaveLength(PLEIADES_DESIGNS.length + equipment.length);
-    for (const spec of PLEIADES_DESIGNS) expect(listed).toContain(spec.name);
+    expect(listed).toHaveLength(PLEIADES_UNITS.length + equipment.length);
+    for (const spec of PLEIADES_UNITS) expect(listed).toContain(spec.name);
     for (const item of equipment) expect(listed).toContain(item.name);
 
     for (const unit of SALVAGE_RIGHTS_PUBLISHER.units) {
@@ -115,7 +118,7 @@ describe("Fan TROs home", () => {
     }
   });
 
-  it("links every Pleiades design to its Classic build and its Alpha Strike card", async () => {
+  it("links every Pleiades design to its Classic build, its record sheet and its Alpha Strike card", async () => {
     const user = userEvent.setup();
     render(
       <MemoryRouter>
@@ -123,12 +126,15 @@ describe("Fan TROs home", () => {
       </MemoryRouter>,
     );
     await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
-    for (const spec of PLEIADES_DESIGNS) {
+    for (const spec of PLEIADES_UNITS) {
       const id = encodeURIComponent(pleiadesDesignId(spec));
+      const kind = spec.family === "mech" ? "" : spec.family === "vehicle" ? "vehicle-" : "battlearmor-";
       const classic = screen.getByRole("link", { name: `${spec.name}: Open in Classic` });
-      expect(classic.getAttribute("href")).toBe(`/battletech/classic/${spec.family === "mech" ? "editor" : "vehicle-editor"}?id=${id}`);
-      const card = screen.getByRole("link", { name: `${spec.name}: Alpha Strike card` });
-      expect(card.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
+      expect(classic.getAttribute("href")).toBe(`/battletech/classic/${kind}editor?id=${id}`);
+      expect(screen.getByRole("link", { name: `${spec.name}: Record sheet` }).getAttribute("href")).toBe(`/battletech/classic/${kind}sheet?id=${id}`);
+      const card = screen.queryByRole("link", { name: `${spec.name}: Alpha Strike card` });
+      if (spec.family === "battlearmor") expect(card).toBeNull();
+      else expect(card?.getAttribute("href")).toBe(`/battletech/alpha-strike/unit?id=${id}`);
     }
   });
 
@@ -143,7 +149,7 @@ describe("Fan TROs home", () => {
       </MemoryRouter>,
     );
     await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
-    for (const spec of PLEIADES_DESIGNS) {
+    for (const spec of PLEIADES_UNITS) {
       const fluff = PLEIADES_FLUFF[spec.book];
       if (fluff === undefined) throw new Error(`${spec.name} has no fluff`);
       const block = screen.getByRole("region", { name: `${spec.name} fluff` });

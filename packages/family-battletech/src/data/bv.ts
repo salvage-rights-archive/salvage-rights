@@ -331,6 +331,8 @@ export const UNFIXED: Record<string, string> = {
   // Pleiades Mechworks homebrew with no figure of its own: the effect is not one the Battle Value tables price.
   "blue-saviour-dispersion-field-is": "the dispersion field (halving energy damage, an anti-missile system and an ECM suite in one) is not an effect the Battle Value tables price, and the post prints no value",
   "alcyone-targeting-system-is": "it changes the cluster roll and the target's movement penalty for the launchers it fits, which the Battle Value tables do not price, and the post prints no value",
+  "assault-smoke-launcher-is": "it lays smoke and does no damage, which the Battle Value tables do not price, and the post prints no value",
+  "sr1-heat-sink-is": "its one jettison of heat is not an effect the Battle Value tables price, and the post prints no value",
   "recon-drone-is": "it has no weapon or defensive effect in the construction game, and the post prints no value",
   "ram-plate-clan": "the scenario rule that introduces it prints no Battle Value (Operational Turning Points: Hanseatic Crusade p. 30)",
   "jump-pack-is": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",

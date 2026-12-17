@@ -14,8 +14,11 @@ import { offersPleiadesDesigns, pleiadesDesignId, pleiadesSpecOf } from "../data
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../data/pleiades-designs";
 
 const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog): MechRecord => {
-  const clan = spec.techBase === "mixed";
+  const clan = spec.techBase === "mixed" || spec.techBase === "clan";
   const sinks = spec.heatSinkType === "double-clan" ? "double-heat-sink-clan" : spec.heatSinkType === "double" ? "double-heat-sink-is" : "heat-sink-is";
+  // Where the sheet places the sinks and jets, they are items like any other and the builder has none left to place.
+  const placed = (id: string, places: PleiadesMechSpec["sinksAt"]) => (places ?? []).map(([location, count]) => [id, location, count] as const);
+  const items = [...spec.mounts, ...placed(spec.techBase === "clan" ? "jump-jet-clan" : "jump-jet-is", spec.jetsAt), ...placed(sinks, spec.sinksAt)];
   const arms = spec.arms === undefined ? {} : { arms: structuredClone(spec.arms) as NonNullable<MechRecord["arms"]> };
   const record = readyMadeMech({
     id: pleiadesDesignId(spec),
@@ -31,8 +34,9 @@ const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog)
     ...arms,
     armor: spec.armor,
     mounts: placedMounts({
-      model: spec.model === "" ? spec.chassis : spec.model, editionId, catalog, items: spec.mounts, jump: spec.jump, heatSinks: spec.heatSinks + (spec.heatSinkExtra?.count ?? 0), engine: spec.engine, sinkId: sinks,
+      model: spec.model === "" ? spec.chassis : spec.model, editionId, catalog, items, jump: spec.jetsAt === undefined ? spec.jump : 0, heatSinks: spec.sinksAt === undefined ? spec.heatSinks + (spec.heatSinkExtra?.count ?? 0) : 0, engine: spec.engine, sinkId: sinks,
       sideEngine: spec.engineType === "xl" ? 3 : spec.engineType === "xl-clan" ? 2 : 0, ...arms,
+      ...(spec.cells === undefined ? {} : { cells: spec.cells }),
     }),
     cite: { book: spec.book, page: 1 },
     official: { book: spec.book, page: 1 },
@@ -54,12 +58,15 @@ const mechRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog)
     }
   }
   // The structure's and the armor's slots go into what the sheet's items leave free; what finds no slot stays unplaced.
-  for (const [part, type] of [["structure", spec.structure], ["armor", spec.armorType]] as const) {
+  for (const [part, type, at] of [["structure", spec.structure, spec.structureAt], ["armor", spec.armorType, spec.armorAt]] as const) {
     if (type === undefined) continue;
     setPartType(record, part, type);
+    const printed = (at ?? []).flatMap(([location, count]) => Array.from({ length: count }, () => location));
     for (const mount of record.mounts.filter((one) => one.part === part)) {
       const { slots } = layout(record, catalog.factsOf);
+      const here = printed.shift();
       for (const [location, cells] of Object.entries(slots) as [NonNullable<MechRecord["mounts"][number]["location"]>, { kind: string }[]][]) {
+        if (here !== undefined && location !== here) continue;
         const free = cells.findIndex((cell) => cell.kind === "empty");
         if (free < 0) continue;
         mount.location = location;

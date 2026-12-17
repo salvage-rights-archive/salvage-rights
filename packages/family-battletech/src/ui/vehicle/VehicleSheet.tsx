@@ -8,7 +8,7 @@ import { bookName, bvLabel, bvWord } from "../../data/editions";
 import { asksLevels, atLevelThree, listedLevel, namesEras, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
 import { mapsheetsText } from "../../rules/catalog";
-import type { Catalog } from "../../rules/catalog";
+import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
 import { quirkedHeat } from "../../rules/quirks";
@@ -19,7 +19,7 @@ import { vehicleCost } from "../../rules/vehicle/cost";
 import { omniLinkOf } from "../../rules/omni-core";
 import { spaceOfBase } from "../../rules/vehicle/omni";
 import { armorLocations, armorTonsByType, crewOf, engineRating, isFlatbed, itemFacts, levelThreeOf, patchworkActive, motiveRowOf, playMovement, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
-import type { VehicleRecord } from "../../rules/vehicle/vehicle";
+import type { VehicleMount, VehicleRecord } from "../../rules/vehicle/vehicle";
 import { own } from "../../rules/walk";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { FIXED_SHADE } from "../sheet/CriticalTable";
@@ -97,6 +97,10 @@ const dash = (n: number | undefined): string => (n === undefined || n === 0 ? "-
 const MAPSHEETS_AT = (1235 + 1650) / 2;
 const MAPSHEETS_WIDTH = 1650 - 1235;
 
+/** What an item sold by the ton holds (a cargo space), as the sheet says it after the name. */
+const sizeText = (m: VehicleMount, row: EquipmentRow | undefined): string =>
+  row?.amount?.unit !== "tons" || m.amount === undefined ? "" : ` (${String(m.amount)} ${m.amount === 1 ? "ton" : "tons"})`;
+
 /** The weapons and equipment inventory, like items in a place together; ammunition is listed apart (`ammoLines`). */
 export function inventoryRows(record: VehicleRecord, catalog: Catalog, quirksInPlay = false): InventoryRow[] {
   const rows = new Map<string, InventoryRow & { count: number }>();
@@ -109,7 +113,8 @@ export function inventoryRows(record: VehicleRecord, catalog: Catalog, quirksInP
     const printed = facts.weapon || facts.heat > 0 ? String(facts.heat) : "-";
     // With quirks in play a weapon whose heat a quirk changes is a line of its own.
     const heat = quirksInPlay ? quirkedHeat(printed, m.quirks) : printed;
-    const key = `${m.equipmentId ?? m.name}|${m.location}|${fixed ? "fixed" : "pod"}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}|${heat}`;
+    const size = sizeText(m, facts.row);
+    const key = `${m.equipmentId ?? m.name}${size}|${m.location}|${fixed ? "fixed" : "pod"}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}|${heat}`;
     const found = rows.get(key);
     if (found) {
       found.count += 1;
@@ -122,7 +127,7 @@ export function inventoryRows(record: VehicleRecord, catalog: Catalog, quirksInP
       count: 1,
       fixed,
       qty: "1",
-      name: nameWithMunition(m.name || row?.name || "Item", row, m.munition, catalog, record.editionId),
+      name: `${nameWithMunition(m.name || row?.name || "Item", row, m.munition, catalog, record.editionId)}${size}`,
       location: vehicleLocationName(m.location),
       heat,
       damage: row?.by?.vehicle?.damage ?? row?.damage ?? "-",
