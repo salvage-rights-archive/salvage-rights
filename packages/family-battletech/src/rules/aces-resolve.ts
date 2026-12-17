@@ -36,7 +36,7 @@ import { renderFilter, renderUse } from "./aces-card";
 import type { AcesCard, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TargetRule, TokenUse } from "./aces-card";
 import { cardAttackFlags, mimeticOf, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackerMove, AttackResult, TargetMove } from "./as-attack";
-import { attackDamage, canUseIf, crippled, currentIf, currentMove, currentOv, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
+import { attackDamage, canFly, canUseIf, crippled, currentIf, currentMove, currentOv, isAirborne, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
 import type { PlayState } from "./as-play";
 import type { AsCard, AsDamage } from "./as-unit";
 
@@ -895,6 +895,7 @@ function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "in
       ...(target.attackFlags ?? []),
       ...cardAttackFlags(u.card),
       ...(target.play.hullDown === true ? (["target-hull-down"] as const) : []),
+      ...(canFly(target.card) && isAirborne(target.play, target.card) ? (["target-vtol"] as const) : []),
       ...(kind === "indirect" ? (["indirect"] as const) : []),
       ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
     ]),

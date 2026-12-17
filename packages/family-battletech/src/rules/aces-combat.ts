@@ -26,7 +26,7 @@ import { attackerMoveOf, damageAt, emptySheet, specialValue, targetMoveOf } from
 import type { CombatContext, StrategyContext, StrategyDecision, TableUnit } from "./aces-resolve";
 import { addLog, deckCards, forceOf, isAlly, logLine, otherForce, toTable, topCard, turnStateOf, withTurnState, currentCommand } from "./aces-turn";
 import type { TurnRecords } from "./aces-turn";
-import { applyEndPhase, crippled, currentIf, currentSpecials, currentRear, escape, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
+import { applyEndPhase, canFly, crippled, currentIf, currentSpecials, currentRear, escape, isAirborne, isLarge, stage, tagRange, tracksHeat, withdraws } from "./as-play";
 import type { PlayEvent, RollKind } from "./as-play";
 import { cardAttackFlags, mimeticOf, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
@@ -304,6 +304,7 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
       ...flags,
       ...cardAttackFlags(attacker.card),
       ...(target.play.hullDown === true ? (["target-hull-down"] as const) : []),
+      ...(canFly(target.card) && isAirborne(target.play, target.card) ? (["target-vtol"] as const) : []),
       ...(kind === "indirect" ? (["indirect"] as const) : []),
       ...(tag > 0 && distance <= tag ? (["tag-spotter"] as const) : []),
     ]),
