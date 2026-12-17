@@ -12,6 +12,7 @@ import json
 import os
 import re
 import subprocess
+from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -27,7 +28,7 @@ SITES = [
      'Fan site adopted as official in 2001; forum hacked in 2011; old 2001 site, 2008 forum index and 2010 forum archive saved.'),
     ('solaris7', 'Solaris7 resource site', 'http://www.solaris7.com/',
      'dead (HTTP 404; HTTP only; HTTPS certificate error; registration and mail dead)', 'archived 2005-2015 and 2026-11-24',
-     'Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory and unit indexes saved.'),
+     'Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory index and unit list pages 1-12 saved (360 custom units, 22 factions, 302 owners).'),
     ('battlecorps', 'BattleCorps official fiction site', 'http://www.battlecorps.com/',
      'offline since 2017', 'archived 2003-2016',
      'Official BattleTech fiction site; offline since 2017; 2003, 2004 and 2016 snapshots saved.'),
@@ -942,23 +943,31 @@ CHECKS = [
 ]
 
 
+def decode_html_bytes(data, enc):
+    """Decode raw HTML. Old Japanese pages such as bcg3025 declare Shift_JIS
+    but contain CP932 extension bytes; try CP932 when strict Shift_JIS fails."""
+    candidates = ('shift_jis', 'cp932') if enc == 'shift_jis' else (enc,)
+    for candidate in candidates:
+        try:
+            return data.decode(candidate)
+        except (UnicodeDecodeError, LookupError):
+            continue
+    return None
+
+
 def read_html(path):
     data = open(path, 'rb').read()
     m = re.search(rb'charset=["\']?\s*([a-zA-Z0-9_-]+)', data[:6000], re.I)
     if m:
         enc = m.group(1).decode('ascii', 'ignore').lower()
         enc = {'x-sjis': 'shift_jis', 'sjis': 'shift_jis', 'shift_jis': 'shift_jis',
+               'windows-31j': 'cp932', 'ms932': 'cp932', 'cp932': 'cp932',
                'euc-jp': 'euc_jp', 'euc_jp': 'euc_jp',
                'windows-1251': 'cp1251', 'cp1251': 'cp1251'}.get(enc)
         if enc:
-            try:
-                return data.decode(enc)
-            except (UnicodeDecodeError, LookupError):
-                if enc == 'shift_jis':
-                    try:
-                        return data.decode('cp932')
-                    except (UnicodeDecodeError, LookupError):
-                        pass
+            decoded = decode_html_bytes(data, enc)
+            if decoded is not None:
+                return decoded
     try:
         return data.decode('utf-8')
     except UnicodeDecodeError:
@@ -980,6 +989,99 @@ def html_text(s):
         if line:
             lines.append(line)
     return '\n'.join(lines)
+
+
+def strip_html_fragment(fragment):
+    return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', fragment)).split())
+
+
+def build_solaris7_unit_csvs():
+    """Parse the saved Solaris7 Unit Technical Readout pages into archive CSVs."""
+    entries = []
+    for entry in PAGES:
+        if entry[0] == 'solaris7' and 'TRO/Unit/UnitList.asp' in entry[2]:
+            m = re.search(r'[?&]page=(\d+)', entry[2])
+            page_no = int(m.group(1)) if m else 1
+            entries.append((page_no, entry))
+    entries.sort(key=lambda item: item[0])
+
+    rows = []
+    for page_no, entry in entries:
+        site, filename, source_url, ts, title, note = entry[:6]
+        raw_path = os.path.join(ROOT, 'pages', site, filename)
+        raw = read_html(raw_path)
+        for tr in re.findall(r'<tr[^>]*class=["\'](?:MainRow|AltRow)["\'][^>]*>(.*?)</tr>', raw, re.S | re.I):
+            cells_html = re.findall(r'<td[^>]*>(.*?)</td>', tr, re.S | re.I)
+            if len(cells_html) != 7:
+                continue
+            unit_match = re.search(r'UnitInfo\.asp\?ID=(\d+)', tr, re.I)
+            if not unit_match:
+                continue
+            owner_match = re.search(r'MemberProfile\.asp\?ID=(\d+)', tr, re.I)
+            cells = [strip_html_fragment(cell) for cell in cells_html]
+            unit_id = unit_match.group(1)
+            owner_id = owner_match.group(1) if owner_match else ''
+            rows.append({
+                'list_page': str(page_no),
+                'unit_id': unit_id,
+                'unit_name': cells[0],
+                'faction': cells[1],
+                'owner': cells[2],
+                'owner_member_id': owner_id,
+                'members': cells[3],
+                'views': cells[4],
+                'reviews': cells[5],
+                'posted': cells[6],
+                'unit_url': f'http://www.solaris7.com/TRO/Unit/UnitInfo.asp?ID={unit_id}',
+                'owner_url': f'http://www.solaris7.com/Members/MemberProfile.asp?ID={owner_id}' if owner_id else '',
+                'archive_page': f'pages/{site}/{filename}',
+                'capture_timestamp': ts,
+            })
+
+    with open(os.path.join(ROOT, 'data', 'solaris7_custom_units.csv'), 'w', encoding='utf-8', newline='') as f:
+        fieldnames = ['list_page', 'unit_id', 'unit_name', 'faction', 'owner', 'owner_member_id',
+                      'members', 'views', 'reviews', 'posted', 'unit_url', 'owner_url',
+                      'archive_page', 'capture_timestamp']
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        w.writerows(rows)
+
+    factions = defaultdict(int)
+    owners = defaultdict(lambda: {'ids': set(), 'count': 0, 'pages': set()})
+    for row in rows:
+        factions[row['faction']] += 1
+        owner = owners[row['owner']]
+        if row['owner_member_id']:
+            owner['ids'].add(row['owner_member_id'])
+        owner['count'] += 1
+        owner['pages'].add(int(row['list_page']))
+
+    faction_rows = [
+        {'faction': name, 'custom_unit_count': count}
+        for name, count in sorted(factions.items(), key=lambda item: (-item[1], item[0].lower()))
+    ]
+    with open(os.path.join(ROOT, 'data', 'solaris7_unit_factions.csv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=['faction', 'custom_unit_count'])
+        w.writeheader()
+        w.writerows(faction_rows)
+
+    owner_rows = []
+    for name, info in sorted(owners.items(), key=lambda item: (-item[1]['count'], item[0].lower())):
+        ids = sorted(info['ids'], key=int)
+        owner_rows.append({
+            'owner': name,
+            'owner_member_ids': '; '.join(ids),
+            'owner_urls': '; '.join(f'http://www.solaris7.com/Members/MemberProfile.asp?ID={owner_id}' for owner_id in ids),
+            'custom_unit_count': info['count'],
+            'list_pages': ', '.join(str(page) for page in sorted(info['pages'])),
+        })
+    with open(os.path.join(ROOT, 'data', 'solaris7_unit_owners.csv'), 'w', encoding='utf-8', newline='') as f:
+        fieldnames = ['owner', 'owner_member_ids', 'owner_urls', 'custom_unit_count', 'list_pages']
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        w.writerows(owner_rows)
+
+    return len(rows), len(faction_rows), len(owner_rows)
 
 
 def extract_pdf_text(path):
@@ -1098,7 +1200,10 @@ def main():
         w.writeheader()
         w.writerows(fan_rows)
 
+    s7_units, s7_factions, s7_owners = build_solaris7_unit_csvs()
+
     print(f'Wrote {len(manifest)} pages, {len(by_site)} site extracts, {len(SITES)} site rows, {len(CHECKS)} check rows, {len(fan_rows)} fan-content rows.')
+    print(f'Wrote {s7_units} Solaris7 custom units across {s7_factions} factions and {s7_owners} owners.')
 
 
 if __name__ == '__main__':

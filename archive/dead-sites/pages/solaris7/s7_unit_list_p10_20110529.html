@@ -1,0 +1,605 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		Unit Technical Readout
+	</title>
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities" />
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game," />
+	<meta name="author" content="George 'Skyhigh' Blouin" />
+
+	<script src="/includes/jquery/jquery-1.3.2.min.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.corner.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery-calendar.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.wresize.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/ui.core.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/ui.tabs.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.fancybox-1.2.6.pack.js" type="text/javascript" language="javascript"></script>
+
+	<script type="text/javascript" src="/includes/js/sidebar.js"></script>
+	<script type="text/javascript" src="/Includes/js/Solaris7.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/mmenudom.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+
+	<link href="/Includes/css/Solaris7.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/jquery-calendar.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/solaris7-ui-theme.css" type="text/css" rel="stylesheet" />
+	<link href="/includes/css/jquery.fancybox-1.2.6.css" type="text/css" rel="Stylesheet" />
+</head>
+
+<body onload="drawMenus(); urchinTracker('/Unit_Technical_Readout.asp');">
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" style="margin: 5px 0 0 0;">
+	<thead id="Site">
+	<tr>
+		<td valign="top">
+			<div class="Left">
+				<form method="post" action="/Search.asp" id="form1" name="form1">
+				<input type="text" id="EngineString" name="SearchString" value="" /><br />
+				<input type="submit" id="EngineBtn" value="Site Search" class="Button" name="EngineBtn" />
+				</form>
+			</div>
+		</td>
+		<td valign="top" width="840">
+			<div style="z-index:10; position:absolute; left:910px;">
+				<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+				<input type="hidden" name="cmd" value="_s-xclick" />
+				<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but11.gif" name="submit" alt="Make payments with PayPal - it's fast, free and secure!" />
+				<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----MIIHFgYJKoZIhvcNAQcEoIIHBzCCBwMCAQExggEwMIIBLAIBADCBlDCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20CAQAwDQYJKoZIhvcNAQEBBQAEgYCIpqjH3PpRJOd+5Ay71teLKg5xo5yjRJhLwG3RVYAqnG6GdjVn8yLOxaYtsetncy1t9g+8vaEZT+V7WUayYhTbniSwX4hf9MBqtByMFZ3QDCeHhJaUfUoa2Oh0QyocxOENxWZdUxDBU8/+nzitvDw64GYYAM2HKHZ1v85FcHpG6DELMAkGBSsOAwIaBQAwgZMGCSqGSIb3DQEHATAUBggqhkiG9w0DBwQIBOryL2D32gCAcBZOvxlt1JiT9aPmJrNoJkRFLOuXyeg/FNgkqLNk/YFryd3XyHiQD8KLoVoYtOqdJxdMF7+cxfZFgGyaGixBh4VWMA6VCCi/2TROEhidkSpYKZehwRqtpbEC+SE4UNc8HtGhl9PaDOde8v/pGxnQalegggOHMIIDgzCCAuygAwIBAgIBADANBgkqhkiG9w0BAQUFADCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wHhcNMDQwMjEzMTAxMzE1WhcNMzUwMjEzMTAxMzE1WjCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAMFHTt38RMxLXJyO2SmS+Ndl72T7oKJ4u4uw+6awntALWh03PewmIJuzbALScsTS4sZoS1fKciBGoh11gIfHzylvkdNe/hJl66/RGqrj5rFb08sAABNTzDTiqqNpJeBsYs/c2aiGozptX2RlnBktH+SUNpAajW724Nv2Wvhif6sFAgMBAAGjge4wgeswHQYDVR0OBBYEFJaffLvGbxe9WT9S1wob7BDWZJRrMIG7BgNVHSMEgbMwgbCAFJaffLvGbxe9WT9S1wob7BDWZJRroYGUpIGRMIGOMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBhbCBJbmMuMRMwEQYDVQQLFApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEcMBoGCSqGSIb3DQEJARYNcmVAcGF5cGFsLmNvbYIBADAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBQUAA4GBAIFfOlaagFrl71+jq6OKidbWFSE+Q4FqROvdgIONth+8kSK//Y/4ihuE4Ymvzn5ceE3S/iBSQQMjyvb+s2TWbQYDwcp129OPIbD9epdr4tJOUNiSojw7BHwYRiPh58S1xGlFgHFXwrEBb3dgNbMUa+u4qectsMAXpVHnD9wIyfmHMYIBmjCCAZYCAQEwgZQwgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNVBAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkBFg1yZUBwYXlwYWwuY29tAgEAMAkGBSsOAwIaBQCgXTAYBgkqhkiG9w0BCQMxCwYJKoZIhvcNAQcBMBwGCSqGSIb3DQEJBTEPFw0wNjAxMTgwNDM0NDZaMCMGCSqGSIb3DQEJBDEWBBQ0fo3k5L9hzUJ5vyto4eY1r5t5GDANBgkqhkiG9w0BAQEFAASBgMB2TqWe/kMwB7rnMSf87j0fpprjaAVChKniVA1LWFcObuhEPY4siqvnPcHYHH6woz5SXaq1GHOWo4KxSTYJD74km78qq7YEi50INKXXQ7nW/ICYjDo3nWlAvm5qZZoJBGEw/lkKsITFE+wWCJgg6o61VsIMqC92bsL2hHjfK4hz-----END PKCS7-----
+				" />
+				<a href="/Donations.asp"><img src="/images/icons/16/help.png" height="16" width="16" alt="Donate" title="Why Donate to Solaris7" border="0" /></a>
+				</form>
+			</div>
+			<a href="/"><img src="/images/website/HeaderLeft1.gif" width="145" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderCenter2.jpg" width="480" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderRight7.gif" width="145" height="100" border="0" alt="" /></a></td>
+	</tr>
+	</thead>
+	<tbody>
+  <tr>
+    <td align="center" valign="top" width="150">
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<!--<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />-->
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" alt="" />
+    <div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=4664">FedSunsFan</a></b> @ 09:14:23</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=3340">Prince of Darkness</a></b> @ 09:10:30</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=3721">Ice_Lion</a></b> @ 09:02:37</div>
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/CBT.gif" border="0" alt="" /></a>
+	<br /><br />
+    <a href="http://www.battlecorps.com/" target="_new"><img src="/Images/Sites/Battlecorps.gif" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.catalystgamelabs.com/" target="_new"><img src="/Images/Sites/catalyst_logo.png" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.spreadfirefox.com/node&id=0&t=305"><img border="0" alt="Firefox 3" title="Firefox 3" src="http://sfx-images.mozilla.org/affiliates/Buttons/firefox3/110x32_best-yet.png"/></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat"></div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/TRO/Unit/UnitList.asp&amp;QS=blank%3D%26page%3D10"><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" alt="" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://www.meebo.com/room/solaris7/" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a name="TopOfPage"></a><br />
+    <img src="/images/website/trans.gif" width="840" height="1" border="0" alt="" />
+<table border="0" width="800" cellpadding="2">
+	<tr>
+		<td align="left" width="150" nowrap="nowrap">
+		
+			<b><a href="UnitList.asp?blank=&page=9"><< Previous 30</a></b>
+		</td>
+		<td width="320" nowrap="nowrap" align="center"><b>
+<form method="POST" action="UnitList.asp?blank=" name="thePageIt">Page
+<select name="page" size="1" 
+	onchange="window.location.href='UnitList.asp?blank=&page='+this[this.selectedIndex].value;" class="DarkSelect">
+	<OPTION VALUE=1>1
+<OPTION VALUE=2>2
+<OPTION VALUE=3>3
+<OPTION VALUE=4>4
+<OPTION VALUE=5>5
+<OPTION VALUE=6>6
+<OPTION VALUE=7>7
+<OPTION VALUE=8>8
+<OPTION VALUE=9>9
+<OPTION VALUE=10 SELECTED>10
+<OPTION VALUE=11>11
+<OPTION VALUE=12>12
+<OPTION VALUE=13>13
+<OPTION VALUE=14>14
+<OPTION VALUE=15>15
+<OPTION VALUE=16>16
+
+</select> of 16</b></td>
+		<td align="right" width="150" nowrap="nowrap">
+		
+			<b><a href="UnitList.asp?blank=&page=11">Next 30>></a></b>
+		</td>
+	</tr>
+</table>
+
+<table border="0" cellpadding="2" cellspacing="1" width="100%" class="S7Table">
+
+  <tr>
+    <td colspan=7 class="Header">Unit Technical Readout</td>
+  </tr>
+  <tr>
+    <td Class="ColumnHeader"><A HREF="UnitList.asp?blank=&Sort=Name&Direction=DESC">Unit Name</td>
+    <td Class="ColumnHeader"><A HREF="UnitList.asp?blank=&Sort=Faction&Direction=DESC">Faction</td>
+    <td Class="ColumnHeader"><A HREF="UnitList.asp?blank=&Sort=Callsign&Direction=DESC">Owner</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="UnitList.asp?blank=&Sort=Members&Direction=DESC">Members</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="UnitList.asp?blank=&Sort=Views&Direction=DESC">Views</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="UnitList.asp?blank=&Sort=ReviewCount&Direction=DESC">Rvw</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="UnitList.asp?blank=&Sort=DateCreated&Direction=DESC">Posted</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=89">The Black Novas =Assault Lance=</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1683">Gambit</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">59</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">5/17/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=91">Grimm Reapers</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1648">Black Adder</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">174</td>
+	<td NOWRAP ALIGN="CENTER">2</td>
+	<td ALIGN="CENTER">5/18/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=93">Barrets Black Wolves</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=741">Barnun</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">64</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">5/19/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=94">Jackson's Jackels</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=741">Barnun</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">53</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">5/19/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=95">Mists of Deception</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1696">Goranagor</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">45</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">5/20/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=122">The St Ives Daredevils</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=408">Ice Hellion</A></td>
+	<td NOWRAP ALIGN="CENTER">20</td>
+	<td NOWRAP ALIGN="CENTER">426</td>
+	<td NOWRAP ALIGN="CENTER">4</td>
+	<td ALIGN="CENTER">8/1/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=126">Last Stand Legion</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1844">D-Day</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">116</td>
+	<td NOWRAP ALIGN="CENTER">2</td>
+	<td ALIGN="CENTER">8/8/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=130">Executive Outcomes</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=144">Axeman89</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">72</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">8/26/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=132">SGC Defense Forces</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1877">Hardcover</A></td>
+	<td NOWRAP ALIGN="CENTER">4</td>
+	<td NOWRAP ALIGN="CENTER">83</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">8/29/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=133">Horizon Watch</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=255">truegrit</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">590</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">8/30/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=135">Tchernov's Legacy</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1117">Darkwolf</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">78</td>
+	<td NOWRAP ALIGN="CENTER">1</td>
+	<td ALIGN="CENTER">9/3/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=137">Slackers of the Inner Sphere: fire-support lance</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1676">User S.D.</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">91</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">9/6/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=149">The Rocket Riders</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=408">Ice Hellion</A></td>
+	<td NOWRAP ALIGN="CENTER">13</td>
+	<td NOWRAP ALIGN="CENTER">323</td>
+	<td NOWRAP ALIGN="CENTER">5</td>
+	<td ALIGN="CENTER">9/19/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=151">Heroes For Hire</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=542">The Ace</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">52</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">9/21/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=152">Demon Hunters</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1183">Dragon's Knight</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">62</td>
+	<td NOWRAP ALIGN="CENTER">1</td>
+	<td ALIGN="CENTER">9/22/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=154">Veronica's Daisey Cutters</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=880">Taurian Bull</A></td>
+	<td NOWRAP ALIGN="CENTER">14</td>
+	<td NOWRAP ALIGN="CENTER">163</td>
+	<td NOWRAP ALIGN="CENTER">2</td>
+	<td ALIGN="CENTER">9/25/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=159">Star's Rangers</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1925">Lycaon</A></td>
+	<td NOWRAP ALIGN="CENTER">4</td>
+	<td NOWRAP ALIGN="CENTER">77</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">10/4/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=162">Horvy's High Command</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1956">Slideways</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">51</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">10/8/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=168">Stormwind's Ironsides</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1952">Stormwind</A></td>
+	<td NOWRAP ALIGN="CENTER">12</td>
+	<td NOWRAP ALIGN="CENTER">157</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">10/27/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=184">Foxmoan Cannon Fodder</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1884">foxmoan elite</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">87</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">11/12/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=188">2nd Daconian Hussars</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2027">Shwagpo</A></td>
+	<td NOWRAP ALIGN="CENTER">4</td>
+	<td NOWRAP ALIGN="CENTER">120</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">11/20/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=192">Gray Knights</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2076">Merlin</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">88</td>
+	<td NOWRAP ALIGN="CENTER">1</td>
+	<td ALIGN="CENTER">12/3/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=195">Black Death Legion</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2114">Hawk Reaper</A></td>
+	<td NOWRAP ALIGN="CENTER">12</td>
+	<td NOWRAP ALIGN="CENTER">258</td>
+	<td NOWRAP ALIGN="CENTER">2</td>
+	<td ALIGN="CENTER">12/20/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=197">Covier's Watchmen</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=1979">XJ90</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">98</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">12/21/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=199">Coyotero's Crew</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2121">Coyotero</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">59</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">12/22/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=201">Stampede Mercenary Unit</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=119">Ramrod</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">142</td>
+	<td NOWRAP ALIGN="CENTER">3</td>
+	<td ALIGN="CENTER">12/30/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=210">Black Death Legion</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2156">priest</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">58</td>
+	<td NOWRAP ALIGN="CENTER">1</td>
+	<td ALIGN="CENTER">1/17/2005</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=211">long strikers</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2161">ammoman</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">87</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">1/18/2005</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td><a HREF="UnitInfo.asp?ID=212">The PanzerKeil Society</a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2175">Clangador</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">64</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">1/19/2005</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td><a HREF="UnitInfo.asp?ID=216">First (Command) Company </a></td>
+	<td NOWRAP>Other Mercenary</td>
+	<td NOWRAP><A HREF="/Members/MemberProfile.asp?ID=2179">PX_homestar-feng</A></td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td NOWRAP ALIGN="CENTER">45</td>
+	<td NOWRAP ALIGN="CENTER">0</td>
+	<td ALIGN="CENTER">1/20/2005</td>
+  </tr>
+
+</table>
+<br />
+
+<table border="0" width="800" cellpadding="2">
+	<tr>
+		<td align="left" width="150" nowrap="nowrap">
+		
+			<b><a href="UnitList.asp?blank=&page=9"><< Previous 30</a></b>
+		</td>
+		<td width="320" nowrap="nowrap" align="center"><b>
+<form method="POST" action="UnitList.asp?blank=" name="thePageIt">Page
+<select name="page" size="1" 
+	onchange="window.location.href='UnitList.asp?blank=&page='+this[this.selectedIndex].value;" class="DarkSelect">
+	<OPTION VALUE=1>1
+<OPTION VALUE=2>2
+<OPTION VALUE=3>3
+<OPTION VALUE=4>4
+<OPTION VALUE=5>5
+<OPTION VALUE=6>6
+<OPTION VALUE=7>7
+<OPTION VALUE=8>8
+<OPTION VALUE=9>9
+<OPTION VALUE=10 SELECTED>10
+<OPTION VALUE=11>11
+<OPTION VALUE=12>12
+<OPTION VALUE=13>13
+<OPTION VALUE=14>14
+<OPTION VALUE=15>15
+<OPTION VALUE=16>16
+
+</select> of 16</b></td>
+		<td align="right" width="150" nowrap="nowrap">
+		
+			<b><a href="UnitList.asp?blank=&page=11">Next 30>></a></b>
+		</td>
+	</tr>
+</table>
+		<br />
+    </td>
+  </tr>
+  </tbody>
+  <tfoot>
+  <tr>
+    <td align="center"><a href="#TopOfPage"><img src="/Boards/images/icon_go_up.gif" border="0" alt="" /></a></td>
+    <td><span class="Copyright">Copyright &copy; 2011 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+    <br /><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+  </tfoot>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>
