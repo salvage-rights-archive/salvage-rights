@@ -198,6 +198,24 @@ test("build a tripod through the form and reach its record sheet", async ({ page
   await expect(sheet.locator("[data-diagram]")).toHaveCount(3);
 });
 
+test("build Thunder's six-legged hexapod at the Fan-made level and reach its record sheet with all six legs", async ({ page }) => {
+  await page.goto(HOME);
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill("Crawler");
+  await form.getByLabel("Tonnage").selectOption("60");
+  await form.getByLabel("Rules level").selectOption("fan-made");
+  await form.getByLabel("Configuration").selectOption({ label: "Hexapod (six-legged)" });
+  await form.getByLabel("Year").fill("3060");
+  await form.getByRole("button", { name: "Start building" }).click();
+  for (const leg of ["Front Left Leg", "Middle Left Leg", "Rear Left Leg", "Front Right Leg", "Middle Right Leg", "Rear Right Leg"]) {
+    await expect(page.getByRole("list", { name: `${leg} slots` })).toBeVisible();
+  }
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  const sheet = page.getByRole("img", { name: /record sheet$/ });
+  await expect(sheet.locator("[data-location='MLL']")).toBeVisible();
+  await expect(sheet.locator("[data-location='MRL']")).toBeVisible();
+});
+
 test("change the rules level in the editor and see the picker and the rules check change", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });

@@ -162,6 +162,14 @@ function BodyMark({ unit, x, y, size }: { unit: BoardUnit; x: number; y: number;
           <path d={`M ${String(x + s * 0.22)} ${String(y + s * 0.2)} l 0 ${String(s * 0.16)}`} />
         </g>
       );
+    case "hexapod":
+      return (
+        <g {...stroke}>
+          {[-0.25, -0.15, -0.05, 0.05, 0.15, 0.25].map((dx) => (
+            <path key={dx} d={`M ${String(x + s * dx)} ${String(y + s * 0.2)} l 0 ${String(s * 0.16)}`} />
+          ))}
+        </g>
+      );
     case "tripod":
       return (
         <g {...stroke}>

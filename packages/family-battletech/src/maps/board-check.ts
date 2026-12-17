@@ -23,7 +23,7 @@ const LEAST_MECH_TONS = 5;
 const PLATOON_MOVE = 3;
 
 /** The slots of each location of a critical hit table: six on the head and on a leg, twelve elsewhere. */
-const SHORT_LOCATIONS = new Set(["HD", "LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"]);
+const SHORT_LOCATIONS = new Set(["HD", "LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"]);
 const SLOT_KINDS: ReadonlySet<string> = new Set<SlotKind>([
   "engine", "gyro", "cockpit", "sensors", "lifeSupport", "shoulder", "upperArm", "lowerArm", "hand", "hip", "upperLeg", "lowerLeg", "foot",
   "weapon", "ammo", "heatSink", "jumpJet", "equipment", "none",

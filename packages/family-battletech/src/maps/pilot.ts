@@ -87,9 +87,17 @@ export function damageTerms(unit: Roller): Term[] {
   const full = unit as BoardUnit;
   const legs = unit.locations === undefined && unit.slots === undefined ? [] : legsOf(full);
   let legLost = false;
+  // A hexapod counts its destroyed legs in pairs, as a quad's single legs (data/hexapod.ts, rules H and I).
+  const hexapod = unit.body === "hexapod";
+  const lost = legs.filter((code) => legState(full, code).destroyed);
+  if (hexapod && lost.length >= 2) {
+    legLost = true;
+    terms.push({ label: `${String(lost.length)} legs destroyed, counted as ${String(Math.floor(lost.length / 2))} (6 Legged mechs, rule I)`, value: 5 * Math.floor(lost.length / 2) });
+  }
   for (const code of legs) {
     const leg = legState(full, code);
     if (leg.destroyed) {
+      if (hexapod) continue;
       legLost = true;
       terms.push({ label: `${LOCATION_WORDS[code] ?? code} destroyed`, value: 5 });
     } else if (leg.hip) terms.push({ label: `${LOCATION_WORDS[code] ?? code} hip`, value: 2 });
@@ -98,6 +106,7 @@ export function damageTerms(unit: Roller): Term[] {
   const gyro = unit.slots === undefined ? null : gyroState(full);
   if (gyro !== null && gyro.hits > 0 && !gyro.destroyed) terms.push({ label: "gyro hit", value: gyro.heavy && gyro.hits === 1 ? 1 : 3 });
   if (unit.body === "quad" && !legLost) terms.push({ label: "four legs, p. 59", value: -2 });
+  if (hexapod && !legLost) terms.push({ label: "six legs (6 Legged mechs, rule H)", value: -2 });
   return terms;
 }
 
@@ -150,12 +159,14 @@ export function fall(unit: BoardUnit, seed: number, levels: number, underwater =
   const die = rollValue(seed, 6);
   const roll = die.value + 1;
   const row = TW_FACING_AFTER_FALL.find((entry) => entry.roll === roll) ?? { roll: 1, turn: 0, column: "front" as const };
-  const points = fallingDamage(unit.tons, levels, underwater);
+  // A hexapod takes half, rounded up, from a fall on a failed roll, which is every fall the board makes (data/hexapod.ts, rule K).
+  const full = fallingDamage(unit.tons, levels, underwater);
+  const points = unit.body === "hexapod" && levels === 0 ? Math.ceil(full / 2) : full;
   const fallen: BoardUnit = { ...unit, facing: turn(unit.facing, row.turn), prone: true, twist: 0, armsFlipped: false };
   const hit = strike(fallen, groupings(points, 5), row.column, die.seed, false);
   const pool = unit.locations === undefined;
   const lines = [
-    `${unit.name} falls: the facing roll is ${String(roll)}, so it lies facing ${facingLabel(fallen.facing)} and takes the fall in the ${row.column} column (p. 68). The fall does ${String(points)} points${underwater ? ", halved under water (p. 57)" : ""}${pool || points === 0 ? "" : `: ${hit.places.join("; ")}`}.`,
+    `${unit.name} falls: the facing roll is ${String(roll)}, so it lies facing ${facingLabel(fallen.facing)} and takes the fall in the ${row.column} column (p. 68). The fall does ${String(points)} points${underwater ? ", halved under water (p. 57)" : ""}${points !== full ? ", halved for six legs (6 Legged mechs, rule K)" : ""}${pool || points === 0 ? "" : `: ${hit.places.join("; ")}`}.`,
     ...hit.notes,
   ];
   // The fall's own damage is not counted toward the 20-point roll: the 'Mech is down already (our reading).

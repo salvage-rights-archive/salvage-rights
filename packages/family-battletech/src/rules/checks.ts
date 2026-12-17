@@ -165,7 +165,7 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   }
   const { lines, total } = weights(record, catalog.factsOf);
   if (!layout.supported) {
-    // The weights are worked out for a biped, a quad or a tripod; any other body has parts this tool does not know, so no over or under figure.
+    // The weights are worked out for every body with a layout (biped, quad, tripod, the fan-made hexapod); any other has parts this tool does not know, so no over or under figure.
     const known = total !== null && Number.isFinite(total) ? ` The parts it knows add up to ${tons(total)}, for information only.` : "";
     out.push(finding("weight", "note", `The weight is not checked for the ${record.configuration} configuration.${known}`, { where }));
     return out;
@@ -564,7 +564,7 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
     // An item that must face the rear on some bodies (a chain drape on a four-legged 'Mech or with a torso-mounted cockpit is a cape).
     const rearOnly = row.rearOnlyOn;
     if (rearOnly && !mount.rear) {
-      const four = rearOnly.quad === true && (configurationOf(record.configuration)?.name === "Quad" || record.configuration === "quad");
+      const four = rearOnly.quad === true && (configurationOf(record.configuration)?.name === "Quad" || record.configuration === "quad" || record.configuration === "hexapod");
       const cockpit = rearOnly.cockpits?.includes(record.chassis.cockpit) === true;
       if (four || cockpit) out.push(finding("placement", "error", `${mount.name} must face the rear on ${four ? "a four-legged 'Mech" : `a 'Mech with the ${partName(COCKPITS, record.chassis.cockpit)} cockpit`}.`, { where, cite: row.cite }));
     }
@@ -821,7 +821,7 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   if (!row) return [];
   const out: Finding[] = [];
   const ruleset = rulesetOf(record.editionId);
-  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
+  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel)) {
     out.push(finding("configuration", "error", notListed(`The ${row.name} body`, ruleset.rules), { where: { field: "configuration" }, cite: constructionCite(ruleset.rules) }));
   }
   if (record.configuration === "tripod" && record.techBase === "clan" && !(lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
@@ -1446,7 +1446,7 @@ function aesCheck({ record, catalog }: CheckInput): Finding[] {
     if (places.has(mount.location)) out.push(finding("aes", "error", `The ${locationName(mount.location)} has more than one AES; the book allows one to a limb.`, { where: { mountId: mount.id, location: mount.location }, cite }));
     places.add(mount.location);
   }
-  const legs = (Object.keys(configurationOf(record.configuration)?.size ?? {}) as LocationCode[]).filter((loc) => ["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"].includes(loc));
+  const legs = (Object.keys(configurationOf(record.configuration)?.size ?? {}) as LocationCode[]).filter((loc) => ["LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"].includes(loc));
   const legAes = aes.filter((a) => a.leg);
   if (legAes.length > 0) {
     const bare = legs.filter((loc) => !legAes.some((a) => a.mount.location === loc));

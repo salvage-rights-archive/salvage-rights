@@ -405,7 +405,8 @@ const shared = (record: MechRecord): IDollUnit => unitOf(fullArmor(underRule(rec
 /** Every layout at a 100-ton 'Mech's points, a sixth of each torso behind. */
 const LAYOUTS_AS_BEFORE: Record<DollLayoutId, string> = {
   biped: "0890b1adf29b7cce", quad: "09d41445761f80c1", tripod: "45497bad8d74c0b6", monoped: "9c24e8b9eb7514dd", legless: "a6c60b1d4e416f8a", pentapod: "0144d80a82bf1dea",
-  hexapod: "af409a819b5181ea", octopod: "cf072a895514dbe0", "micro-biped": "c375fcdadf407421", "micro-quad": "a5c1b3d8d5b67072",
+  // The hexapod's legs became the record's front, middle and rear legs (data/hexapod.ts, 2026-12-17), so its doll reads their armor now.
+  hexapod: "ac91281e419ef656", octopod: "cf072a895514dbe0", "micro-biped": "c375fcdadf407421", "micro-quad": "a5c1b3d8d5b67072",
 };
 
 const AS_BEFORE: [string, () => IDollUnit, string][] = [

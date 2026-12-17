@@ -17,7 +17,7 @@
  * hexes of woods (p. 100).
  */
 import { centreOf, hexAt, type HexCoord, type MapFile } from "./format";
-import { isImmobile, mechRules, onMechSheet, type BoardUnit } from "./units";
+import { armlessBody, isImmobile, mechRules, onMechSheet, type BoardUnit } from "./units";
 import { flyingMode, strikeOnSheet } from "./modes";
 import { bestWeapon, type BoardWeapon } from "./weapons";
 import { NO_RULES, bracketAt, clusterFor, damageFor, groundAt, reachOf, toHitParts, weaponBarredBy, type PlayRules, type RangeBracket } from "./play-options";
@@ -36,7 +36,7 @@ import { arcLabel, attackDirection, vehicleAttackDirection, weaponCovers } from 
 import { armModifier, hitsOn, locationGone, mountLost } from "./critical";
 import { armourLeft, groupings, isOut, strike } from "./damage";
 import { hitPlatoon } from "./infantry";
-import { moveMode } from "./move";
+import { levelOf, moveMode } from "./move";
 import { pilotGunnery } from "./pilot";
 import { stabilizerHit, strikeVehicle, vehicleFireModifier, vehicleFireProblem, vehicleWeaponWorks } from "./vehicles";
 
@@ -107,12 +107,20 @@ export function lineOfSight(map: MapFile, from: HexCoord, to: HexCoord, rules: P
   return { clear: true, woods };
 }
 
+/** A prone hexapod in a higher level than its attacker counts as in partial cover (data/hexapod.ts, rule M): +1, and a leg hit strikes the terrain. */
+export function hexapodProneCover(map: MapFile | undefined, shooter: Pick<BoardUnit, "column" | "row">, target: Pick<BoardUnit, "column" | "row" | "prone" | "body">): number {
+  if (map === undefined || target.body !== "hexapod" || target.prone !== true) return 0;
+  return levelOf(map, target) > levelOf(map, shooter) ? TW_TERRAIN_MODIFIER.partialCover : 0;
+}
+
 /**
  * The partial cover modifier for the ground a target stands on (p. 107): +1 for a standing 'Mech in Depth 1 water.
  * Our reading: the board does not work out cover from a hill or building beside the target, only the water's.
  */
-export function partialCoverOf(ground: { label: string } | null, target?: Pick<BoardUnit, "role" | "prone">): number {
+export function partialCoverOf(ground: { label: string } | null, target?: Pick<BoardUnit, "role" | "prone"> & { body?: BoardUnit["body"] }): number {
   if (target !== undefined && (target.role !== "mech" || target.prone === true)) return 0;
+  // A hexapod is 1 level tall and never takes partial cover from terrain (data/hexapod.ts, rule A); rule M is in hexapodProneCover.
+  if (target?.body === "hexapod") return 0;
   return ground !== null && /partial cover|depth 1|shallow water/i.test(ground.label) ? TW_TERRAIN_MODIFIER.partialCover : 0;
 }
 
@@ -215,7 +223,7 @@ export function toHitTerms(
     if (mode !== "stationary") terms.push({ label: mode, value: TW_ATTACKER_MOVEMENT[mode], page: 117 });
     // A stabilizer hit in the weapon's location doubles the attacker movement modifier (p. 195).
     if (mode !== "stationary" && stabilizerHit(shooter, weapon)) terms.push({ label: "stabilizer hit doubles it", value: TW_ATTACKER_MOVEMENT[mode], page: 195 });
-    if (shooter.prone === true && shooter.body !== "quad") terms.push({ label: "prone", value: TW_ATTACKER_MOVEMENT.prone, page: 117 });
+    if (shooter.prone === true && !armlessBody(shooter.body)) terms.push({ label: "prone", value: TW_ATTACKER_MOVEMENT.prone, page: 117 });
   }
   // T: the hexes the target moved this turn, not its MP (p. 107), +1 more if it jumped (p. 117).
   const moved = targetMovementModifier(target.hexes ?? 0);
@@ -225,8 +233,8 @@ export function toHitTerms(
   if (woodsBetween > 0) terms.push({ label: `${String(woodsBetween)} woods between`, value: woodsBetween * TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
   const ground = groundOf(map, target, rules);
   if (ground !== null && isWoods(ground.label)) terms.push({ label: "woods", value: TW_TERRAIN_MODIFIER.lightWoods, page: 117 });
-  const cover = partialCoverOf(ground, target);
-  if (cover !== 0) terms.push({ label: "partial cover", value: cover, page: 117 });
+  const cover = partialCoverOf(ground, target) || hexapodProneCover(map, shooter, target);
+  if (cover !== 0) terms.push({ label: target.body === "hexapod" && target.prone === true ? "partial cover, prone above the attacker (6 Legged mechs, rule M)" : "partial cover", value: cover, page: 117 });
   if (target.prone === true) terms.push({ label: range <= 1 ? "prone target, adjacent" : "prone target", value: range <= 1 ? -2 : 1, page: 117 });
   if (isImmobile(target)) terms.push({ label: "immobile target", value: TW_TARGET_STATE.immobile, page: 117 });
   const heat = heatModifier(shooter.heat ?? 0);
@@ -266,7 +274,8 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const weapon = weaponAt(shooter, range, target, rules);
   if (weapon === null) return { units: [...units], seed, line: `${shooter.name} has no weapon that reaches ${target.name} in its arc.` };
   const bracket = bracketOf(weapon, range, rules, shooter);
-  const direction = target.vehicle !== undefined && (!onMechSheet(target) || flyingMode(target)) ? vehicleAttackDirection(target, shooter) : attackDirection(target, shooter);
+  // A hexapod takes the vehicle diagram (data/hexapod.ts, rule D).
+  const direction = target.body === "hexapod" || (target.vehicle !== undefined && (!onMechSheet(target) || flyingMode(target))) ? vehicleAttackDirection(target, shooter) : attackDirection(target, shooter);
   const where = `${bracket.label} range, ${String(range)} hexes, ${arcLabel(direction)}`;
   // A rack the table prints no column for stops the shot with a sentence, rather than a guess at the missiles that land.
   if (weapon.missiles !== undefined && weapon.streak !== true && clusterHits(7, weapon.missiles) === null) {
@@ -339,7 +348,7 @@ export function shoot(units: readonly BoardUnit[], shooter: BoardUnit, target: B
   const changeNote = changed.notes.map((note) => ` ${note}`).join("");
   // Our reading: a launcher whose grouping is not entered puts each missile on a location of its own.
   const groups = changed.points <= 0 ? [] : weapon.missiles !== undefined ? groupings(changed.points, weapon.group ?? weapon.damage) : [changed.points];
-  const cover = partialCoverOf(facts.targetGround, target) > 0;
+  const cover = partialCoverOf(facts.targetGround, target) > 0 || (map !== undefined && hexapodProneCover(map, shooter, target) > 0);
   const struck =
     target.vehicle !== undefined && onMechSheet(target) ? strikeOnSheet(target, groups, direction, next, cover) : target.vehicle !== undefined ? strikeVehicle(target, groups, direction, next, { kind: map === undefined ? null : (hexAt(map, target.column, target.row)?.terrain ?? null), rules }) : strike(target, groups, direction, next, cover);
   next = struck.seed;

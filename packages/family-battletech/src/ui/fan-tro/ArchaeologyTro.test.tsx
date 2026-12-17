@@ -60,6 +60,18 @@ describe("The Archaeology-TRO", () => {
     }
   });
 
+  it("shows Thunder's 6 Legged mechs thread in full, then the rules as the team wrote them out, crediting Thunder", () => {
+    show(Solaris7BayPage, bayHref("Thunder"));
+    const thread = screen.getByRole("region", { name: "6 Legged mechs, the thread in full" });
+    // The post has a non-breaking space after "A:", as the archived page does.
+    expect(thread.textContent).toContain("A:\u00a0 6 legged mechs are only 1 level high.");
+    expect(thread.textContent).toContain("Extendable \"turrets\"");
+    const rules = screen.getByRole("region", { name: "Hexapod rules as the team wrote them out" });
+    expect(rules.textContent).toContain("The six-legged 'Mech is Thunder's idea");
+    expect(rules.textContent).toContain("Hit locations (rule F)");
+    expect(document.querySelectorAll(".ft-thread")).toHaveLength(1);
+  });
+
   it("says so when an address names no site or no bay", () => {
     show(ArchaeologySitePage, "/?id=nowhere");
     expect(screen.getByRole("heading", { name: "Site not found" })).toBeTruthy();

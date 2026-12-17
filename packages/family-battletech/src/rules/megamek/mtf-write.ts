@@ -81,6 +81,13 @@ const clanArmor = (type: string, record: MechRecord): boolean => {
   return base === "clan" ? true : base === "inner-sphere" ? false : clanPart(type, record);
 };
 
+/** MegaMek has no hexapod (the team's fan-made six-legged 'Mech, data/hexapod.ts): the file is a quad without the middle legs. */
+function hexapodWarnings(record: MechRecord): string[] {
+  if (record.configuration !== "hexapod") return [];
+  const middle = record.mounts.filter((m) => m.location === "MLL" || m.location === "MRL").map((m) => m.name);
+  return [`MegaMek has no six-legged body, so this hexapod is written as a quad: its middle legs${middle.length > 0 ? ` and what they hold (${middle.join(", ")})` : ""} are left out, and its legs keep a quad's structure in MegaMek.`];
+}
+
 /** The order MegaMek writes the locations in, for each body. */
 const ORDER: Record<string, LocationCode[]> = {
   biped: ["LA", "RA", "LT", "RT", "CT", "HD", "LL", "RL"],
@@ -99,7 +106,8 @@ function fixedLine(label: string): string {
 }
 
 export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string; text: string; warnings: string[] } {
-  const body = ORDER[record.configuration] ? record.configuration : /quad/.test(record.configuration) ? "quad" : "biped";
+  // MegaMek has no six-legged body: a hexapod is written as a quad, and a warning names what is left out.
+  const body = ORDER[record.configuration] ? record.configuration : /quad/.test(record.configuration) || record.configuration === "hexapod" ? "quad" : "biped";
   const locations = ORDER[body] ?? [];
   const omni = record.omni !== undefined;
   const pods = new Set(omni ? record.mounts.filter((m) => !(record.omni?.baseMountIds ?? []).includes(m.id)).map((m) => m.id) : []);
@@ -254,7 +262,7 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced), ...rearArmorWarnings(record), ...powerPackWarnings(record)] };
+  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced), ...rearArmorWarnings(record), ...powerPackWarnings(record), ...hexapodWarnings(record)] };
 }
 
 /** A .mtf holds one engine: the packs on the shelf of a reverse OmniMech (rules/power-packs.ts) stay behind. */

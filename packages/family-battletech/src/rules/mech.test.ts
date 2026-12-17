@@ -143,7 +143,7 @@ describe("layout", () => {
     }
     // does not throw for an unknown configuration or unknown chassis keys
     {
-      const l = layout(bipedRecord({ configuration: "hexapod" }), factsOf);
+      const l = layout(bipedRecord({ configuration: "octopod" }), factsOf);
       expect(l).toMatchObject({ supported: false, locations: [], slots: {} });
       const odd = chassis({ engine: { type: "quantum", rating: 7 }, gyro: "?", cockpit: "?", structure: "?", armorType: "?" }, { tons: 77 });
       expect(() => [layout(odd, factsOf), weights(odd, factsOf), structurePoints(odd), maxArmor(odd), walkMP(odd)]).not.toThrow();
@@ -320,7 +320,7 @@ describe("arm actuator settings", () => {
     // are ignored when a record already saved with them has no arms
     expect(armsOf(quadRecord({ arms }))).toBeUndefined();
     expect(armsOf(lamRecord({ arms }))).toEqual(arms);
-    expect(armsOf(bipedRecord({ configuration: "hexapod", arms }))).toEqual(arms); // a body we do not know: nothing is dropped
+    expect(armsOf(bipedRecord({ configuration: "octopod", arms }))).toEqual(arms); // a body we do not know: nothing is dropped
     expect(armsOf(bipedRecord({ arms, levelThree: { armless: true } }))).toBeUndefined(); // an armless 'Mech buys none (Maximum Tech p. 62)
   });
 });

@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "added",
+    title: "Six legs: Thunder's hexapod walks again",
+    text: "Thunder posted rules for a six-legged 'Mech on the Solaris7 forum in 2020. The thread now sits in full in Thunder's bay under Archaeology-TRO, followed by the rules written out for play. Set the rules level to Fan-made (Custom) in any edition and pick Hexapod (six-legged): six legs with an arm's structure, a 1D6 roll for which leg a hit strikes, one level tall, cheaper climbing, half damage from a fall. The editor, the record sheet and its paper doll, the Classic map board and the Alpha Strike and Aces cards (with the HEX special) all know it. The idea is Thunder's; we only wrote it out so others can use it.",
+  },
+  {
+    date: "2026-12-17",
     kind: "patched",
     title: "The Thagomizer 2 loses three heat sinks it never had",
     text: "We had misread the Thagomizer 2's sheet: its 23 points of cooling are ten double heat sinks and the partial wing, not three more sinks. It now weighs its 55 tons, with nothing to flag. The Thagomizers and both Darts also say why our Battle Value is a little above the sheet's. We count a hatchet doubled by Triple Strength Myomer, and the +1 to hit an airborne WiGE.",

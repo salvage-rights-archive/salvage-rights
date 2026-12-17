@@ -104,7 +104,7 @@ export function roundUpCents(x: number): number {
 const money = (x: number) => String(Math.round(x * 1000) / 1000).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 const LIMBS: { arms: string[]; legs: string[] } = {
   arms: ["LA", "RA"],
-  legs: ["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"],
+  legs: ["LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"],
 };
 
 /** The price of a catalog row in the current books: its own id first, then its id without the tech base ending. */

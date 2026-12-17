@@ -38,7 +38,7 @@ export default function Solaris7BayPage() {
         <ul className="ft-entries">
           {bay.works.map((work) => (
             <li key={work.id}>
-              <Solaris7WorkEntry work={work} />
+              <Solaris7WorkEntry work={work} author={bay.author} />
             </li>
           ))}
         </ul>

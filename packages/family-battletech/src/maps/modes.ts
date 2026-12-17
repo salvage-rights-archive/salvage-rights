@@ -51,7 +51,7 @@ export interface UnitModes {
   rotor?: LocationState;
 }
 
-const LEG_CODES = ["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"];
+const LEG_CODES = ["LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"];
 const sheetOf = (unit: BoardUnit, name: string | undefined): ModeSheet | undefined => unit.modes?.sheets.find((s) => s.name === name);
 
 /** True for a unit in a flying mode (a VTOL mode). */

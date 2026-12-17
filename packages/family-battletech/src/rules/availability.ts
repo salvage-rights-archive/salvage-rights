@@ -320,9 +320,10 @@ function configurationOffered(key: string, record: Subject): RulesLevel | undefi
   if (industrial && !industrial.configurations.includes(key)) return undefined;
   // An OmniMech takes the bodies the books allow: not a Land-Air 'Mech (IO:AE p.108); the tripod's tech base is its own row's.
   if (mechTypeOf(record).omni && !mechOmni.allowed({ ...record, configuration: key } as MechRecord).ok) return undefined;
-  if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's body type: hidden, even with Show everything
+  if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel, row.rulesLevel)) return undefined; // another game's body type: hidden, even with Show everything
   if (!partOffered("configuration", key, record.editionId, record.rulesLevel)) return undefined; // not in the edition's book (and its lists not lifted at the level)
-  const level = partLevel("configuration", key, row, rulesetOf(record.editionId));
+  // A Fan-made body (the hexapod) is at its own level in every edition, listed or not (owner ruling 13, 2026-12-03).
+  const level = row.rulesLevel === "fan-made" ? row.rulesLevel : partLevel("configuration", key, row, rulesetOf(record.editionId));
   return levelAsked(record, level) ? level : undefined;
 }
 

@@ -300,12 +300,12 @@ describe("Land-Air 'Mech", () => {
 });
 
 describe("unsupported", () => {
-  it("gives one note for a hexapod, and nothing from the checks that read the layout", () => {
-    const tripod = editRecord(bipedRecord(), (d) => void (d.configuration = "hexapod"));
+  it("gives one note for a body with no layout (an octopod), and nothing from the checks that read the layout", () => {
+    const tripod = editRecord(bipedRecord(), (d) => void (d.configuration = "octopod"));
     const findings = runChecks(tripod, catalog);
-    expect(findings.filter((f) => f.check === "unsupported")).toMatchObject([{ level: "note", message: expect.stringContaining("hexapod") }]);
+    expect(findings.filter((f) => f.check === "unsupported")).toMatchObject([{ level: "note", message: expect.stringContaining("octopod") }]);
     expect(findings.filter((f) => ["slots", "placement"].includes(f.check))).toEqual([]);
-    expect(findings.filter((f) => f.check === "weight")).toMatchObject([{ level: "note", message: expect.stringMatching(/not checked for the hexapod.*for information only/) }]);
+    expect(findings.filter((f) => f.check === "weight")).toMatchObject([{ level: "note", message: expect.stringMatching(/not checked for the octopod.*for information only/) }]);
     expect(findings.find((f) => f.check === "unsupported")?.message).toContain("weight");
   });
 });

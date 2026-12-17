@@ -48,6 +48,8 @@ export interface PlayState {
   shutdown: boolean;
   destroyed: boolean;
   escaped: boolean;
+  /** True once a HEX unit (the fan-made hexapod, data/hexapod.ts) has shrugged off its first MP critical hit. */
+  hexLegsSpent?: boolean;
   /** The air of the game, copied onto each unit by the table or the Aces game (rules/atmosphere.ts). Absent: standard. */
   atmosphere?: Atmosphere;
   /**
@@ -302,8 +304,9 @@ export function attackDamage(state: PlayState, card: AsCard): AsCard["damage"] {
 
 // ---- Hull down (ASCE p. 38) ------------------------------------------------------------------------------------------------
 
-/** Move a hull down attempt costs: 2" for infantry, else 4" (a Quad or Tripod 'Mech also pays 2", which the card does not show). Leaving costs 4". */
-export const hullDownCost = (card: AsCard): number => (card.type === "BA" || card.type === "CI" ? 2 : 4);
+/** Move a hull down attempt costs: 2" for infantry, else 4" (a Quad or Tripod 'Mech also pays 2", which the card does not show; a HEX hexapod
+ * pays 2", which its special shows). Leaving costs 4". */
+export const hullDownCost = (card: AsCard): number => (card.type === "BA" || card.type === "CI" || card.specials.some((s) => s.code === "HEX") ? 2 : 4);
 
 /** The 2D6 a hull down attempt needs: 7, or 5 in terrain with an extra movement cost or within 2" of an elevation change. */
 export const hullDownTarget = (assisted: boolean): number => (assisted ? 5 : 7);
@@ -589,6 +592,12 @@ function critEffect(w: Work, kind: CritKind): void {
       note(w, "fire-control", "A fire control hit: weapon attacks are 2 harder.", "p. 50");
       return;
     case "mp":
+      // A hexapod's spare legs take its first MP hit of the game (data/hexapod.ts, rule I in Alpha Strike).
+      if (card.specials.some((x) => x.code === "HEX") && s.hexLegsSpent !== true) {
+        s.hexLegsSpent = true;
+        note(w, "mp", "A movement hit on a hexapod: its spare legs take the first one, with no effect (HEX, unofficial).", "p. 50");
+        return;
+      }
       s.moveHits.push("mp");
       note(w, "mp", "A movement hit: Move and TMM are halved.", "p. 50");
       return;

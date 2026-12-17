@@ -1,5 +1,6 @@
 // Unofficial Alpha Strike and Aces conversion rules for the Fan TROs transformable samples
 // (docs/fan-tro-transformables.md section 10). Our own house rules and short notes; nothing here is published wording.
+import { AS_HEXAPOD } from "./hexapod";
 import { TRANSFORMABLE_BOOK } from "./transformable-gear";
 
 export type TransformableClassId = "emplacement" | "vtolam" | "shuttle-lam" | "motive-shift" | "rotor-wing" | "tripod-vehicle" | "dive-boat";
@@ -101,6 +102,7 @@ export const AS_PLAY_NAMES: Readonly<Record<string, string>> = {
   CONV: "Conversion Gear (unofficial)",
   TNDM: "Tandem rotor (unofficial)",
   LCT: "Liquid Cargo Transport, Tons (unofficial)",
+  HEX: AS_HEXAPOD.name,
 };
 
 export const AS_PLAY_GLOSSES: Readonly<Record<string, string>> = {
@@ -108,6 +110,7 @@ export const AS_PLAY_GLOSSES: Readonly<Record<string, string>> = {
   IMMOBILE: "Never moves; counts as an emplacement (Aces p. 6).",
   CONV: "Unofficial transformable unit: use the card of its current mode. Changing mode takes a full turn with no Move or attack, on the ground (dive boats in water Depth 1+). A dive boat operates only in water Depth 1+, on the surface or submerged, never on land. See its Fan TRO page for the class rule.",
   LCT: "Unofficial Liquid Cargo Transport: tons of liquid cargo space (fuel, water, chemicals), kept apart from CT so the card says what the space holds. On a large craft the -D figure is its doors. Like CT it has no rule of its own; use it for scenarios that move cargo.",
+  HEX: AS_HEXAPOD.gloss,
   TNDM: "Unofficial tandem rotor: in thin atmosphere this VTOL takes -2\" Move instead of -4\", and it still cannot take off with under 6\" left. See docs/house-rule-thin-atmosphere.md.",
 };
 

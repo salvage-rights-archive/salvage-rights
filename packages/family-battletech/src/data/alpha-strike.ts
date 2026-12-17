@@ -163,7 +163,7 @@ export const AS_AMMO_SAFE = ["CASEII", "ENE"] as const;
  * p. 6). CONV is our unofficial code for a fan-made transformable unit with Conversion Gear. The books we hold print the ideas but
  * not these codes, so they are kept as our identifiers.
  */
-export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE", "CONV", "TNDM", "LCT"];
+export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE", "CONV", "TNDM", "LCT", "HEX"];
 /** Special-ability codes the Alpha Strike Companion's aerospace conversion prints (pp. 116-133) that the Commander's Edition table does not: kept as written, never reported unknown. */
 export const AS_AERO_SPECIAL_CODES = ["FUEL", "DT", "SPC", "KF", "LF", "ATMO", "SDS", "CAP", "SCAP", "MSL", "TELE", "NC3"];
 // ==== PLAY-2: attack core rows (own block; the table-state and Aces pieces add theirs elsewhere in this file) ==================

@@ -27,11 +27,13 @@ import { hitColumn, type ShotArc } from "./arcs";
 import { criticalChance, engineDestroyed, vented, type CritEffect } from "./critical";
 import { armourFor, damageOf, onMechSheet, type BoardUnit, type LocationState, type PendingRoll } from "./units";
 import { hurtWarrior, warriorDead } from "./warrior";
-import { rollDice } from "@salvage-rights/shared";
+import { rollDice, rollValue } from "@salvage-rights/shared";
+import { HEXAPOD_SIDE_LEGS } from "../data/hexapod";
 
-/** The location code a table entry names, for this body: "Right Arm (Right Front Leg)" is RA on a biped, FRL on a quad. */
+/** The location code a table entry names, for this body: "Right Arm (Right Front Leg)" is RA on a biped, FRL on a quad (and on a hexapod,
+ * before its 1D6 leg roll). */
 export function locationOf(entry: string, body: BoardUnit["body"]): string {
-  const quad = body === "quad";
+  const quad = body === "quad" || body === "hexapod";
   if (/^Head/.test(entry)) return "HD";
   if (/^Center Torso/.test(entry)) return "CT";
   if (/^Left Torso/.test(entry)) return "LT";
@@ -41,6 +43,21 @@ export function locationOf(entry: string, body: BoardUnit["body"]): string {
   if (/^Left Leg/.test(entry)) return quad ? "RLL" : "LL";
   if (/^Right Leg/.test(entry)) return quad ? "RRL" : "RL";
   return "CT";
+}
+
+/**
+ * Which of a hexapod's three legs on a side a limb hit strikes (data/hexapod.ts, rule F): 1D6, 1-2 the front leg, 3-4 the middle, 5-6 the
+ * rear, -1 when the attack comes from the front and +1 from the rear. `code` is the quad leg the table named, which gives the side.
+ */
+export function hexapodLegRoll(code: string, direction: ShotArc, seed: number): { code: string; seed: number; note: string } {
+  const die = rollValue(seed, 6);
+  const roll = die.value + 1;
+  const shift = direction === "front" ? -1 : direction === "rear" ? 1 : 0;
+  const total = roll + shift;
+  const side = code === "FLL" || code === "MLL" || code === "RLL" || code === "LA" || code === "LL" ? HEXAPOD_SIDE_LEGS.left : HEXAPOD_SIDE_LEGS.right;
+  const leg = total <= 2 ? side[0] : total <= 4 ? side[1] : side[2];
+  const words = shift === 0 ? String(roll) : `${String(roll)} ${shift < 0 ? "- 1, front" : "+ 1, rear"} = ${String(total)}`;
+  return { code: leg, seed: die.seed, note: `Hexapod leg roll ${words}: the ${LOCATION_WORDS[leg] ?? leg} (6 Legged mechs, rule F).` };
 }
 
 /** The words the board writes for a location code. */
@@ -56,6 +73,8 @@ export const LOCATION_WORDS: Record<string, string> = {
   CL: "center leg",
   FLL: "front left leg",
   FRL: "front right leg",
+  MLL: "middle left leg",
+  MRL: "middle right leg",
   RLL: "rear left leg",
   RRL: "rear right leg",
   f: "front",
@@ -74,11 +93,13 @@ export function inward(code: string): string | null {
     case "LA":
     case "LL":
     case "FLL":
+    case "MLL":
     case "RLL":
       return "LT";
     case "RA":
     case "RL":
     case "FRL":
+    case "MRL":
     case "RRL":
       return "RT";
     case "CL":
@@ -93,7 +114,7 @@ export function inward(code: string): string | null {
 /** The arm (or front leg) a side torso carries, blown off when the torso is destroyed (p. 121). */
 const LIMB_OF: Record<string, readonly string[]> = { LT: ["LA", "FLL"], RT: ["RA", "FRL"] };
 
-const LEGS = new Set(["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"]);
+const LEGS = new Set(["LL", "RL", "CL", "FLL", "FRL", "MLL", "MRL", "RLL", "RRL"]);
 const HAS_REAR = new Set(["CT", "LT", "RT"]);
 
 /** True when a location's internal structure is gone. */
@@ -349,7 +370,14 @@ export function strike(target: BoardUnit, groups: readonly number[], direction: 
     const pick = rollDice(next);
     next = pick.seed;
     const entry = hitLocation(pick.total, hitColumn(direction)) ?? "Center Torso";
-    const code = locationOf(entry, unit.body);
+    let code = locationOf(entry, unit.body);
+    if (unit.body === "hexapod" && LEGS.has(code)) {
+      // A hexapod's limb result is one of three legs on that side (data/hexapod.ts, rule F).
+      const leg = hexapodLegRoll(code, direction, next);
+      next = leg.seed;
+      code = leg.code;
+      notes.push(leg.note);
+    }
     if (cover && LEGS.has(code)) {
       places.push(`${String(group)} on the ${LOCATION_WORDS[code] ?? code}, which strikes the cover (p. 107)`);
       continue;

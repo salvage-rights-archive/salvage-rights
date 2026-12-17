@@ -281,7 +281,7 @@ const topArms = (layout: IDollLayout, count: ArmCount): IDollLayout => {
         arms.unshift(...armPair(leftArm("la2", "top-arm", lowerAt, [], [lx - 34, ly - 30], "end", [lx - 34, ly - 110]), "lower", count));
     }
     // With four arms the first pair of legs steps back, so that the lower arms do not cross its thighs.
-    const back = (location: IDollLocation): IDollLocation => location.loc === "l1" || location.loc === "r1" ? {
+    const back = (location: IDollLocation): IDollLocation => location.loc === "l1" || location.loc === "r1" || location.loc === "fll" || location.loc === "frl" ? {
         ...location,
         at: { ...location.at, y: location.at.y + 55 },
         labelAt: [location.labelAt[0], location.labelAt[1] + 55],

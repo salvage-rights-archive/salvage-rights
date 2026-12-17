@@ -446,7 +446,12 @@ const starPentapod = (): IDollLayout => {
 };
 
 const PENTAPOD = starPentapod();
-const HEXAPOD = hullLayout("hexapod", 3, legPairs(3, numbered(3)));
+// The hexapod's legs are the record's front, middle and rear legs (data/hexapod.ts), so the doll reads its armor and structure.
+const HEXAPOD = hullLayout("hexapod", 3, legPairs(3, [
+    ["fll", ["FRONT LEFT", "LEG"], "frl", ["FRONT RIGHT", "LEG"]],
+    ["mll", ["MIDDLE LEFT", "LEG"], "mrl", ["MIDDLE RIGHT", "LEG"]],
+    ["rll", ["REAR LEFT", "LEG"], "rrl", ["REAR RIGHT", "LEG"]],
+]));
 const OCTOPOD = hullLayout("octopod", 4, legPairs(4, numbered(4)));
 
 /** The same figure at a smaller scale, for the very small 'Mechs: every part, position and label moved in by `k`, the
@@ -480,6 +485,7 @@ const RECORD_OF: Record<string, { code: LocationCode; rear: boolean }> = {
     rt: { code: "RT", rear: false }, la: { code: "LA", rear: false }, ra: { code: "RA", rear: false },
     ll: { code: "LL", rear: false }, rl: { code: "RL", rear: false }, cl: { code: "CL", rear: false },
     fll: { code: "FLL", rear: false }, frl: { code: "FRL", rear: false }, rll: { code: "RLL", rear: false }, rrl: { code: "RRL", rear: false },
+    mll: { code: "MLL", rear: false }, mrl: { code: "MRL", rear: false },
     ctr: { code: "CT", rear: true }, ltr: { code: "LT", rear: true }, rtr: { code: "RT", rear: true },
 };
 
@@ -510,7 +516,7 @@ export const dollLocationName = (loc: string, arms?: 2 | 4): string => {
     const at = Object.hasOwn(RECORD_OF, loc) ? RECORD_OF[loc] : undefined;
     if (Object.hasOwn(SHIELD_LOCATIONS, loc)) return SHIELD_LOCATIONS[loc]?.name ?? loc;
     if (at) return `${arms === 4 && (loc === "la" || loc === "ra") ? "Upper " : ""}${locationName(at.code)}${at.rear ? " (Rear)" : ""}`;
-    // The legs of a hexapod or octopod are numbered from the front; these are doll codes only, with no record location yet.
+    // The legs of an octopod are numbered from the front; these are doll codes only, with no record location yet.
     if (loc === "la2" || loc === "ra2") return `Lower ${loc === "la2" ? "Left" : "Right"} Arm`;
     const numbered = /^([lr])([1-4])$/.exec(loc);
     if (numbered) return `${numbered[1] === "l" ? "Left" : "Right"} Leg ${numbered[2]}`;
@@ -519,7 +525,7 @@ export const dollLocationName = (loc: string, arms?: 2 | 4): string => {
 };
 
 /** The layout each configuration draws with; none is drawn for the rest yet. */
-const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", lam: "biped", "bimodal-lam": "biped" };
+const LAYOUT_OF_CONFIGURATION: Record<string, DollLayoutId> = { biped: "biped", quad: "quad", quadvee: "quad", tripod: "tripod", hexapod: "hexapod", lam: "biped", "bimodal-lam": "biped" };
 
 /** The Land-Air 'Mech picture (canopy head, folded wings, fighter-mode inset) for the configurations that are one. */
 const LAM_VARIANT: Record<string, IDollVariant["lam"]> = { lam: "lam", "bimodal-lam": "bimodal" };

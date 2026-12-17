@@ -255,7 +255,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   const config = configurationOf(record.configuration);
   if (config) {
     // An edition that gives levels by list asks its list for the body, and an unlisted body is for the configuration check to say (not a second error in another game's levels).
-    const byList = ruleset.rules?.levels === "by-list";
+    // A Fan-made body (the hexapod) is at its own level in every edition, listed or not (owner ruling 13, 2026-12-03).
+    const byList = ruleset.rules?.levels === "by-list" && config.rulesLevel !== "fan-made";
     const level = byList ? listedPartLevel("configuration", record.configuration, ruleset) : config.rulesLevel === DEFAULT_LEVEL ? partLevel("configuration", record.configuration) : config.rulesLevel;
     const bodyUnlisted = byList && listedLevel("part", `configuration:${record.configuration}`, ruleset) === undefined ? { unlisted: true as const } : {};
     const phase = byList ? null : rowPhase(config, record.techBase, window);

@@ -20,6 +20,15 @@
   grid-column: 1 / -1;
 }
 
+// A fieldset keeps its content's width by default; the quirk list's longest name pushed the unit page wider than a 320 px phone.
+.as-quirks {
+  min-inline-size: 0;
+
+  select {
+    max-inline-size: 100%;
+  }
+}
+
 .as-field-note {
   flex: 1 1 100%;
   margin: 0;
