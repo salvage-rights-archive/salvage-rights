@@ -1,5 +1,5 @@
 // The Alpha Strike and BattleForce rules for Land-Air BattleMechs, read from the books (our own words, printed pages): Interstellar Operations: BattleForce (p. 144, the
-// LAM special), Interstellar Operations: Alternate Eras (pp. 198-199, the BattleForce rules), and Alpha Strike: Commander's Edition (pp. 177-178 with its errata v7.01,
+// LAM special), Interstellar Operations: Alternate Eras (pp. 198-199, the BattleForce rules), and Alpha Strike: Commander's Edition (pp. 177-178 with its errata v7.02,
 // which adds a modifier on p. 178), and the Alpha Strike Companion (pp. 120 and 125), which prints how the LAM and BIM specials are worked out (rules/as-convert.ts).
 export interface LamAlphaRule {
   /** What the rule is about. */
@@ -39,8 +39,8 @@ export const LAM_ALPHA_RULES: LamAlphaRule[] = [
   },
   {
     title: "Target movement modifiers",
-    text: "An attack against a LAM uses the target movement modifier of its current mode. Errata v7.01 adds a further +1 to a LAM in AirMech mode. LAMs in Fighter and AirMech mode count as airborne for targeting: an AirMech-mode LAM is attacked as an airborne 'Mech, a Fighter-mode LAM as an airborne aerospace fighter.",
-    cite: "ASCE pp. 177-178 and errata v7.01 (p. 178); IO:AE p. 198",
+    text: "An attack against a LAM uses the target movement modifier of its current mode. Errata v7.02 adds a further +1 to a LAM in AirMech mode. LAMs in Fighter and AirMech mode count as airborne for targeting: an AirMech-mode LAM is attacked as an airborne 'Mech, a Fighter-mode LAM as an airborne aerospace fighter.",
+    cite: "ASCE pp. 177-178 and errata v7.02 (p. 178); IO:AE p. 198",
     game: "both",
   },
   {

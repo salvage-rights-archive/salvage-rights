@@ -34,8 +34,9 @@ function critWords(u: GameUnit): string[] {
 function HandActions({ u, apply }: { u: GameUnit; apply: Apply }) {
   const [amount, setAmount] = useState("");
   const [crit, setCrit] = useState(false);
-  const points = Number.parseInt(amount, 10);
-  const ok = Number.isInteger(points) && points >= 1;
+  const [effect, setEffect] = useState<"" | "jams" | "stops">("");
+  const points = amount.trim() === "" && effect !== "" ? 0 : Number.parseInt(amount, 10);
+  const ok = Number.isInteger(points) && points >= (effect === "" ? 1 : 0);
   return (
     <details className="aces-hand">
       <summary className="aces-summary">{`Damage by hand or left the table: ${u.name}`}</summary>
@@ -47,8 +48,16 @@ function HandActions({ u, apply }: { u: GameUnit; apply: Apply }) {
         <input id={`hand-crit-${u.id}`} type="checkbox" checked={crit} onChange={(e) => { setCrit(e.target.checked); }} />
         It calls for a critical hit check
       </label>
+      <div className="bt-field">
+        <label htmlFor={`hand-effect-${u.id}`}>The hit also</label>
+        <select id={`hand-effect-${u.id}`} value={effect} onChange={(e) => { setEffect(e.target.value as "" | "jams" | "stops"); }}>
+          <option value="">Does nothing more</option>
+          <option value="jams">Jams it: +1 to its attacks next turn (Taser, TSEMP, magnetic pulse)</option>
+          <option value="stops">Shuts it down for the next turn (Taser, TSEMP)</option>
+        </select>
+      </div>
       <p>
-        <button type="button" className="bt-button bt-button--secondary" disabled={!ok} aria-label={`Stage the damage on ${u.name}`} onClick={() => { apply((g) => damageByHand(g, u.id, points, crit)); setAmount(""); setCrit(false); }}>
+        <button type="button" className="bt-button bt-button--secondary" disabled={!ok} aria-label={`Stage the damage on ${u.name}`} onClick={() => { apply((g) => damageByHand(g, u.id, points, crit, effect)); setAmount(""); setCrit(false); setEffect(""); }}>
           Stage the damage
         </button>
         {!isEmplacement(u.card) && (

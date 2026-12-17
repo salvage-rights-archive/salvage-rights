@@ -2,10 +2,11 @@
 // are given in (`Roll2d6`) so the page can roll for the player or take what was typed. The unit rules are in as-play.ts.
 import { AS_BASIC_KILL_VP, AS_CRIT_EFFECTS, AS_CRIT_TABLE_OF, AS_MOTIVE_MODIFIER, AS_MOTIVE_RESULTS } from "../data/alpha-strike";
 import type { CritKind } from "../data/alpha-strike";
-import { applyEndPhase, canFly, critKind, crippled, isAirborne, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
+import { applyCrit, applyEndPhase, applyHitNow, canFly, critOfRoll, critRollModifier, crippled, isAero, isAirborne, currentDamage, currentMove, effectiveHeat, fireControlModifier, motiveResult, newPlayState, recordMove, stage, tracksHeat } from "./as-play";
 import type { Autorotation, MotiveResult, PlayEvent, PlayState, Roll2d6, StagedHit } from "./as-play";
 import { proportionalSchedule } from "./aces-deck";
 import { formatDamage } from "./as-unit";
+import { cleanEnvironment, environmentParts, type Environment } from "./as-environment";
 import type { Atmosphere } from "./atmosphere";
 import type { AsCard } from "./as-unit";
 
@@ -29,6 +30,17 @@ export interface TableUnit {
   routed?: boolean;
   /** Set by the players this turn: it was hit by Inferno ordnance or a cruise missile, which calls for a morale check with +1 or +2. */
   shaken?: "inferno" | "cruise";
+  /** What it stands on as the turn ends, when that matters: fire, magma crust, liquid magma or deep snow (ASCE pp. 56-60, 167). */
+  ground?: "fire" | "crust" | "magma" | "snow";
+  /** It flushes coolant in this End Phase (RHS, ECS; ASCE pp. 88-89). */
+  flush?: boolean;
+  /** Infantry sheltered from a storm this turn (ASCE p. 64). */
+  sheltered?: boolean;
+  /** It used more than its normal Move in low gravity this turn, and how many turns in a row it has (ASCE p. 62). */
+  overMoved?: boolean;
+  overRun?: number;
+  /** A self-destruct: announced for this End Phase, or armed at the last one and due at this one (ASCE p. 162). */
+  selfDestruct?: "announced" | "armed";
 }
 
 /** One mode of a transformable unit as the table holds it. */
@@ -59,6 +71,10 @@ export interface TableState {
   score?: TableScore;
   /** Optional Engine Explosions (ASCE pp. 161-162): a unit destroyed with 3 or more points to spare rolls 2D6 and explodes on a 12. */
   engineExplosions?: boolean;
+  /** The conditions the game is played in (ASCE pp. 58-64). Absent: fair weather, 1 G. */
+  environment?: Environment;
+  /** Optional Ejection and Abandoning Units (ASCE p. 161) and Intentional Engine Explosions (p. 162). */
+  ejection?: boolean;
   /** Optional Morale (ASCE pp. 169-170): morale checks in the End Phase, routed units withdraw until they recover. */
   morale?: boolean;
 }
@@ -73,7 +89,7 @@ export function newTable(forceId: string, cards: readonly AsCard[]): TableState 
 
 /** A saved table kept to the force as it is now: a member added since gets a fresh state, a removed one drops off the end. */
 export function fitTable(table: TableState, cards: readonly AsCard[]): TableState {
-  return withAutorotation(withAtmosphere({ ...table, units: cards.map((card, i) => ({ ...fresh(card), ...table.units[i] })) }, table.atmosphere), table.autorotation);
+  return withEnvironment(withAutorotation(withAtmosphere({ ...table, units: cards.map((card, i) => ({ ...fresh(card), ...table.units[i] })) }, table.atmosphere), table.autorotation), table.environment);
 }
 
 /** The table played with the Autorotation house rule or without it: kept on the table and copied onto every unit's play state. */
@@ -89,6 +105,47 @@ export function withAutorotation(table: TableState, rule: Autorotation | "off" |
   if (on === undefined) delete next.autorotation;
   else next.autorotation = on;
   return next;
+}
+
+/** The table played in these conditions: kept on the table and copied onto every unit's play state, where Move and the End Phase read them. */
+export function withEnvironment(table: TableState, environment: Environment | undefined): TableState {
+  const env = environment === undefined ? undefined : cleanEnvironment(environment);
+  const units = table.units.map((u) => {
+    const play = { ...u.play };
+    if (env === undefined) delete play.environment;
+    else play.environment = env;
+    return { ...u, play };
+  });
+  const next: TableState = { ...table, units };
+  if (env === undefined) delete next.environment;
+  else next.environment = env;
+  return next;
+}
+
+/**
+ * An earthquake before the Movement Phase (ASCE p. 62): its 2D6 strength is added to every attack this turn, halved and rounded down; at 8 or
+ * more every ground unit takes 1 damage at once, with its critical hits. Fissures (a strength of 12) are for the players to place.
+ */
+export function earthquake(table: TableState, own: readonly AsCard[], strength: number, roll: Roll2d6, skills: readonly number[] = []): TableState {
+  const cards = cardsInPlay(table, own);
+  const last: TableState["last"] = [{ index: -1, event: { id: "quake", text: `Earthquake of strength ${String(strength)}: +${String(Math.floor(strength / 2))} to every attack this turn.${strength === 12 ? " Fissures open: roll 2D6 for each ground unit and building; on a 2 the ground within 2\" drops 1D6 inches and turns to rough, and the units there take 1 damage." : ""}`, cite: "ASCE p. 62" } }];
+  const units = table.units.map((u, index) => {
+    const card = cards[index];
+    if (strength < 8 || !card || isAero(card) || u.play.destroyed || u.play.escaped || (canFly(card) && isAirborne(u.play, card))) return u;
+    const hit = applyHitNow(u.play, card, 1, roll, skills[index] ?? 4);
+    last.push({ index, event: { id: "quake-hit", text: "The quake does 1 damage.", cite: "ASCE p. 62" } }, ...hit.events.map((event) => ({ index, event })));
+    return { ...u, play: hit.state };
+  });
+  return withEnvironment({ ...table, units, last }, { ...(table.environment ?? {}), quake: strength });
+}
+
+/** Damage taken outside the attacks (a fall, a skid, a collision, a mine), applied to one unit at once; what it did goes in the notes. */
+export function hitNow(table: TableState, index: number, card: AsCard, damage: number, roll: Roll2d6, skill = 4): TableState {
+  const entry = table.units[index];
+  if (!entry || damage < 1) return table;
+  const hit = applyHitNow(entry.play, card, damage, roll, skill);
+  const last = [{ index, event: { id: "hit-now", text: `${String(damage)} damage applied at once: armor ${String(entry.play.armor)} to ${String(hit.state.armor)}, structure ${String(entry.play.structure)} to ${String(hit.state.structure)}.`, cite: "" } }, ...hit.events.map((event) => ({ index, event }))];
+  return { ...setPlay(table, index, hit.state), last };
 }
 
 /** The table played in this air: kept on the table and copied onto every unit's play state, where Move reads it. */
@@ -169,15 +226,35 @@ export const unstageHit = (table: TableState, index: number): TableState => with
 
 export const setUnit = (table: TableState, index: number, patch: Partial<Omit<TableUnit, "play">>): TableState => withUnit(table, index, (u) => ({ ...u, ...patch }));
 
+/** What the unit stands on as the turn ends; undefined is ordinary ground. */
+export const withUnitGround = (table: TableState, index: number, ground: TableUnit["ground"]): TableState =>
+  withUnit(table, index, (u) => {
+    const next: TableUnit = { ...u };
+    if (ground === undefined) delete next.ground;
+    else next.ground = ground;
+    return next;
+  });
+
+/** A new game with the same units under the same choices: air, conditions and the optional rules. An earthquake ends with the old game. */
+export function resetTable(table: TableState, cards: readonly AsCard[]): TableState {
+  const env: Environment = { ...(table.environment ?? {}) };
+  delete env.quake;
+  const next: TableState = { ...newTable(table.forceId, cards), ...(table.engineExplosions ? { engineExplosions: true } : {}), ...(table.morale ? { morale: true } : {}), ...(table.ejection ? { ejection: true } : {}) };
+  return withEnvironment(withAutorotation(withAtmosphere(next, table.atmosphere), table.autorotation), env);
+}
+
 export const setPlay = (table: TableState, index: number, play: PlayState): TableState => withUnit(table, index, (u) => ({ ...u, play }));
 
-/** Our words for a critical roll and the table row it landed on (ASCE p. 50), for a unit of this type. */
-export function critRow(card: AsCard, roll: number): { roll: number; kind: CritKind; text: string } {
-  const kind = critKind(card.type, "asce", roll);
+/** Our words for a critical roll and the table row it landed on (ASCE p. 50), for a unit of this type; its armor may move the row (CR, IRA). */
+export function critRow(card: AsCard, rolled: number, armored = true): { roll: number; kind: CritKind; text: string } {
+  const kind = critOfRoll(card, "asce", rolled, armored);
+  const modifier = critRollModifier(card, armored);
+  const roll = rolled + modifier;
   const table = AS_CRIT_TABLE_OF[card.type];
   const name = table === "mech" ? "'Mech" : table === "proto" ? "ProtoMech" : table === "vehicle" ? "Vehicle" : table === "aerospace" ? "Aerospace" : table === "dropship" ? "DropShip" : "";
   const row = name ? `row ${String(roll)} of the ${name} table` : "every critical is a Weapon Hit";
-  return { roll, kind, text: `Critical roll ${String(roll)}: ${AS_CRIT_EFFECTS[kind].label} (${row}, p. ${table === "aerospace" || table === "dropship" ? "187" : "50"})` };
+  const rollText = modifier === 0 ? String(rolled) : `${String(rolled)} ${modifier > 0 ? "+" : "-"} ${String(Math.abs(modifier))} for its armor`;
+  return { roll: rolled, kind, text: `Critical roll ${rollText}: ${AS_CRIT_EFFECTS[kind].label} (${row}, p. ${table === "aerospace" || table === "dropship" ? "187" : "50"})` };
 }
 
 /** Our words for a Motive Systems Damage roll: the movement letter's modifier, the total and the row (ASCE p. 51). */
@@ -195,8 +272,10 @@ export function applyMotive(play: PlayState, result: MotiveResult): PlayState {
   return hit ? { ...play, moveHits: [...play.moveHits, hit] } : play;
 }
 
-/** What a weapon attack by this unit adds to its Target Number now: 2 for each Fire Control Hit and its heat level (ASCE pp. 50, 52). */
-export const attackModifier = (play: PlayState, card: AsCard, spas: readonly string[] = []): number => fireControlModifier(play) + (tracksHeat(card) ? effectiveHeat(play, spas) : 0);
+/** What a weapon attack by this unit adds to its Target Number now: 2 for each Fire Control Hit, its heat level, interference from last turn's
+ * hits, and the table's conditions (ASCE pp. 50, 52, 58). A target a light shows up saves the darkness term, which the players judge. */
+export const attackModifier = (play: PlayState, card: AsCard, spas: readonly string[] = []): number =>
+  fireControlModifier(play) + (tracksHeat(card) ? effectiveHeat(play, spas) : 0) + (play.jammed === undefined ? 0 : 1) + environmentParts(play.environment, card, { spas }).reduce((sum, p) => sum + p.value, 0);
 
 export interface CrippleCheck {
   id: "structure" | "damage" | "move";
@@ -235,17 +314,32 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
     const noted: PlayEvent[] = [];
     const logged: Roll2d6 = (kind) => {
       const value = roll(kind);
-      noted.push({ id: `${kind ?? "roll"}-roll`, text: kind === "motive" ? motiveRow(card, value).text : kind === "crew" ? `Crew survival roll: ${String(value)}.` : kind === "breach" ? `Hull breach roll: ${String(value)}.` : critRow(card, value).text, cite: "" });
+      noted.push({ id: `${kind ?? "roll"}-roll`, text: kind === "motive" ? motiveRow(card, value).text : kind === "crew" ? `Crew survival roll: ${String(value)}.` : kind === "breach" ? `Hull breach roll: ${String(value)}.` : kind === "control" ? `Control Roll: ${String(value)}.` : kind === "d6" ? `1D6: ${String(value)}.` : critRow(card, value, u.play.armor > 0).text, cite: "" });
       return value;
     };
     const staged = u.external > 0 ? [...u.play.staged, { damage: 0, heat: u.external }] : u.play.staged;
-    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true, inWater: u.inWater === true, skill: skills[index] ?? 4 });
+    const result = applyEndPhase({ ...u.play, staged }, card, { roll: logged, attacked: u.attacked || u.overheat > 0, overheat: u.overheat, deliberate: u.deliberate, hotDog: spas[index]?.includes("hot-dog") === true, inWater: u.inWater === true, skill: skills[index] ?? 4, spas: spas[index] ?? [], turn: table.turn, ...(u.ground ? { ground: u.ground } : {}), ...(u.flush ? { flush: true } : {}), ...(u.sheltered ? { sheltered: true } : {}) });
     for (const event of [...noted, ...result.events]) last.push({ index, event });
     if (table.engineExplosions === true && !u.play.destroyed && result.state.destroyed && canExplode(card, u.play) && overkill(u.play) >= 3) {
       last.push({ index, event: explosionEvent(card, roll()) });
     }
+    // Low gravity: a third turn in a row past its normal Move is an MP Hit (ASCE p. 62).
+    const overRun = u.overMoved === true ? (u.overRun ?? 0) + 1 : 0;
+    if (overRun >= 3 && !result.state.destroyed) {
+      const strained = applyCrit(result.state, card, "mp");
+      result.state = strained.state;
+      last.push({ index, event: { id: "overmove", text: "A third turn in a row of more than its normal Move in low gravity: an MP Hit.", cite: "ASCE p. 62" } });
+    }
+    // Ejection: the crew of a 'Mech or fighter lost to an Ammo Hit gets out on its own (ASCE p. 161).
+    if (table.ejection === true && result.state.destroyed && result.events.some((e) => e.id === "ammo") && ejects(card)) last.push({ index, event: { id: "auto-eject", text: CREW_TEXT, cite: EJECTION_CITE } });
+    // An armed self-destruct goes off now, unless the unit is already lost (ASCE p. 162).
+    const armed = u.selfDestruct === "announced" && !result.state.destroyed;
+    if (u.selfDestruct === "armed" && !result.state.destroyed && !result.state.escaped && result.state.dead !== true) {
+      result.state = { ...result.state, destroyed: true };
+      last.push({ index, event: { id: "self-destruct", text: `Self-destruct. ${blastText(card)}`, cite: ENGINE_EXPLOSION_CITE } });
+    }
     const routed = table.morale === true ? moraleStep(u, card, result.state, spas[index] ?? [], skills[index] ?? 4, roll, (event) => { last.push({ index, event }); }) : u.routed === true;
-    const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}), ...(routed ? { routed: true } : {}) };
+    const kept: TableUnit = { play: result.state, attacked: false, overheat: 0, external: 0, deliberate: false, ...(u.mode ? { mode: u.mode } : {}), ...(routed ? { routed: true } : {}), ...(overRun > 0 ? { overRun } : {}), ...(armed ? { selfDestruct: "armed" as const } : {}), ...(u.sheltered ? { sheltered: true } : {}) };
     const to = u.changing;
     if (!to || result.state.destroyed || result.state.escaped) return kept;
     // A critical hit taken during the change fails it: the unit stays in its old mode, and the turn is spent.
@@ -262,7 +356,11 @@ export function endTurn(table: TableState, own: readonly AsCard[], roll: Roll2d6
   });
   const next: TableState = { ...table, turn: table.turn + 1, units, last };
   delete next.initiative;
-  return next;
+  // An earthquake lasts one turn (ASCE p. 62).
+  if (next.environment?.quake === undefined) return next;
+  const calm: Environment = { ...next.environment };
+  delete calm.quake;
+  return withEnvironment(next, calm);
 }
 
 // ---- Initiative ----------------------------------------------------------------------------------------------------------------
@@ -395,13 +493,75 @@ export function explosionDamage(card: AsCard, distance: number): number {
 
 function explosionEvent(card: AsCard, value: number): PlayEvent {
   if (value !== 12) return { id: "explosion-roll", text: `Engine explosion roll: ${String(value)}. Destroyed without a fireball.`, cite: ENGINE_EXPLOSION_CITE };
-  const [near, mid, far] = [explosionDamage(card, 2), explosionDamage(card, 4), explosionDamage(card, 6)];
-  return {
-    id: "explosion",
-    text: `Engine explosion roll: 12. The engine explodes: every unit, structure and terrain within 2" takes ${String(near)}, from 2" to 4" ${String(mid)}, from 4" to 6" ${String(far)}, as area-effect damage regardless of cover.`,
-    cite: ENGINE_EXPLOSION_CITE,
-  };
+  return { id: "explosion", text: `Engine explosion roll: 12. ${blastText(card)}`, cite: ENGINE_EXPLOSION_CITE };
 }
+
+/** The blast of an engine, in our words. */
+function blastText(card: AsCard): string {
+  const [near, mid, far] = [explosionDamage(card, 2), explosionDamage(card, 4), explosionDamage(card, 6)];
+  return `The engine explodes: every unit, structure and terrain within 2" takes ${String(near)}, from 2" to 4" ${String(mid)}, from 4" to 6" ${String(far)}, as area-effect damage regardless of cover.`;
+}
+
+// ---- Optional ejection and self-destruct (ASCE pp. 161-162) ----------------------------------------------------------------------
+
+export const EJECTION_CITE = "ASCE p. 161";
+const CREW_TEXT = "The crew ejects. Put a foot infantry unit by the wreck: armor 0, structure 1, Move at most 2\" on the ground.";
+
+/** 'Mechs (an IndustrialMech only with an ejection seat) and fighters eject; every other crew bails out (ASCE p. 161). */
+export const ejects = (card: AsCard): boolean => card.type === "BM" || card.type === "AF" || card.type === "CF" || card.specials.some((s) => s.code === "ES");
+
+/** Why the crew may not leave now, or null: never underwater, and in vacuum only from an aerospace unit (ASCE p. 161). */
+export function crewStays(play: PlayState, card: AsCard): string | null {
+  if (card.type === "CI" || card.type === "BA" || card.type === "BD") return "This unit has no crew to bail out.";
+  if (play.submerged !== undefined) return "The crew cannot leave underwater.";
+  if ((play.atmosphere === "vacuum" || play.atmosphere === "trace") && !isAero(card)) return "The crew cannot leave without air.";
+  return null;
+}
+
+/**
+ * The crew leaves the unit (ASCE p. 161): it stays on the table, immobile and without attacks. With a self-destruct running, 2D6 against the
+ * Skill: on a miss the explosion fails and the unit is shut down for the rest of the game (p. 162).
+ */
+export function leaveUnit(table: TableState, index: number, card: AsCard, skill: number, roll: Roll2d6): TableState {
+  const u = table.units[index];
+  if (!u || crewStays(u.play, card) !== null) return table;
+  const notes: PlayEvent[] = [{ id: "left", text: ejects(card) ? CREW_TEXT : CREW_TEXT.replace("ejects", "bails out"), cite: EJECTION_CITE }];
+  let play: PlayState = { ...u.play, abandoned: true };
+  const unit: TableUnit = { ...u, attacked: false, overheat: 0 };
+  if (u.selfDestruct !== undefined) {
+    const value = roll();
+    const runs = value >= skill;
+    notes.push({ id: "self-destruct-check", text: `Self-destruct after leaving: ${String(value)} against ${String(skill)}, ${runs ? "it runs on" : "it fails, and the unit is shut down for the rest of the game"}.`, cite: ENGINE_EXPLOSION_CITE });
+    if (!runs) {
+      play = { ...play, dead: true, shutdown: true };
+      delete unit.selfDestruct;
+    }
+  }
+  return { ...withUnit(table, index, () => ({ ...unit, play })), last: notes.map((event) => ({ index, event })) };
+}
+
+/** Announces a self-destruct for this End Phase, or takes it back; it goes off in the End Phase after (ASCE p. 162). */
+export const setSelfDestruct = (table: TableState, index: number, on: boolean): TableState =>
+  withUnit(table, index, (u) => {
+    const { selfDestruct: _old, ...rest } = u;
+    void _old;
+    return on ? { ...rest, selfDestruct: "announced" } : rest;
+  });
+
+/** Turns the optional ejection and self-destruct rules on or off; off calls off every self-destruct. */
+export const withEjection = (table: TableState, on: boolean): TableState => {
+  const next: TableState = { ...table };
+  if (on) next.ejection = true;
+  else {
+    delete next.ejection;
+    next.units = table.units.map((u) => {
+      const { selfDestruct: _old, ...rest } = u;
+      void _old;
+      return rest;
+    });
+  }
+  return next;
+};
 
 /** Turns the optional Engine Explosions on or off. */
 export const withEngineExplosions = (table: TableState, on: boolean): TableState => {

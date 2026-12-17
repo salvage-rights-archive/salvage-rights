@@ -14,9 +14,9 @@ export interface SpaSet {
 export const spaHas = (ids: readonly string[] | undefined, id: string): boolean => ids?.includes(id) === true;
 
 /** Range modifiers with no ability: Short, Medium, Long, Extreme (p. 44). */
-const BASE_RANGE: Record<RangeId, number> = { S: 0, M: 2, L: 4, E: 6 };
-/** Sniper's replacement for Medium, Long and Extreme (p. 99); Short is unchanged. */
-const SNIPER_RANGE: Record<RangeId, number> = { S: 0, M: 1, L: 2, E: 3 };
+const BASE_RANGE: Record<RangeId, number> = { S: 0, M: 2, L: 4, E: 6, H: 8 };
+/** Sniper's replacement for Medium, Long and Extreme (p. 99); Short and Horizon are unchanged. */
+const SNIPER_RANGE: Record<RangeId, number> = { S: 0, M: 1, L: 2, E: 3, H: 8 };
 
 /**
  * The range modifier for a bracket with Sniper and Range Master (pp. 98-99). Sniper replaces Medium, Long and Extreme with +1, +2, +3 and

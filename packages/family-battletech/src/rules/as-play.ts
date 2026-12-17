@@ -5,6 +5,7 @@ import { AS_AMMO_SAFE, AS_CRIT_TABLES, AS_CRIT_TABLE_OF, AS_HEAT, AS_MOTIVE_MODI
 import type { CritKind, PlayVariant } from "../data/alpha-strike";
 import { formatSpecial } from "./as-unit";
 import type { AsCard, AsDamage, AsMove } from "./as-unit";
+import { environmentInches, type Environment } from "./as-environment";
 import { asAtmosphereInches, asAtmosphereProblem, hasTandemRotor, type Atmosphere } from "./atmosphere";
 
 export type { CritKind, PlayVariant };
@@ -20,6 +21,10 @@ export interface StagedHit {
   critCheck?: boolean;
   /** Heat from outside attacks (the HT special); the End Phase keeps at most 2 a turn (ASCE p. 52). */
   heat?: number;
+  /** The hit upsets the target for the turn after: a magnetic pulse, Haywire or Taser interference, +1 to its attacks; with "move" 2" less Move as well (ASCE pp. 86, 90, 143-150). */
+  jams?: "attack" | "move";
+  /** A Taser or TSEMP hit that shuts the target down for the next turn (ASCE p. 90). */
+  stops?: boolean;
 }
 
 export interface PlayState {
@@ -56,6 +61,18 @@ export interface PlayState {
   airborne?: boolean;
   /** In water: partly submerged (a hull breach roll may save it) or completely submerged (ASCE p. 48). Absent: not submerged. */
   submerged?: "partial" | "full";
+  /** The table's conditions, copied onto each unit (rules/as-environment.ts). Absent: fair weather, 1 G. */
+  environment?: Environment;
+  /** Interference from last turn's hits, in force until the End Phase: +1 to its attacks, and 2" less Move with "move". */
+  jammed?: "attack" | "move";
+  /** Its crew has bailed out or ejected: it stands where it is, immobile and without attacks, until it is destroyed (ASCE p. 161). */
+  abandoned?: boolean;
+  /** An aerospace unit's altitude over the map: 0 on the ground, 1 Low, 2 Middle, 3 High, 4 Extreme. Absent: not tracked (ASCE p. 180). */
+  altitude?: 0 | 1 | 2 | 3 | 4;
+  /** A coolant flush system (RHS, ECS) that failed and is struck off for the game (ASCE pp. 88-89). */
+  flushSpent?: boolean;
+  /** A self-destruct that failed after the crew got out: shut down for the rest of the game (ASCE p. 162). */
+  dead?: boolean;
 }
 
 /** The Autorotation house rule in play: on, or on with crews trained in water egress (the dunker course). */
@@ -132,7 +149,7 @@ const typeOf = (card: AsCard) => AS_UNIT_TYPES.find((t) => t.code === card.type)
 export const tracksHeat = (card: AsCard): boolean => typeOf(card)?.heat === true;
 const isVehicle = (card: AsCard): boolean => card.type === "CV" || card.type === "SV";
 /** Fighters, small craft and DropShips: the units with Thrust and the aerospace critical tables (ASCE p. 187). */
-const isAero = (card: AsCard): boolean => ["AF", "CF", "SC", "DS", "DA"].includes(card.type);
+export const isAero = (card: Pick<AsCard, "type">): boolean => ["AF", "CF", "SC", "DS", "DA"].includes(card.type);
 const isDropShip = (card: AsCard): boolean => ["SC", "DS", "DA"].includes(card.type);
 
 /**
@@ -169,13 +186,20 @@ function oneLess(d: AsDamage): AsDamage {
 
 const halved = (d: AsDamage): AsDamage => (d === null ? null : { value: d.minimal ? 0 : Math.floor(d.value / 2) });
 
+/** A DropShip's Weapon Hit: every value loses a quarter, rounded down (ASCE p. 184, errata v7.02). */
+const quarterLess = (d: AsDamage): AsDamage => (d === null ? null : { value: d.minimal ? 0 : Math.floor(d.value * 0.75) });
+
+/** A unit with several arcs loses a quarter of every value to a Weapon Hit, not 1 point: DropShips, and any card with arcs (ASCE p. 184, errata v7.02). */
+const manyArcs = (card: AsCard): boolean => card.type === "DS" || card.type === "DA" || card.arcs !== undefined;
+
 /** The damage values now: the Weapon Hits and a vehicle's engine hit (which halves them), in the order they were received (ASCE p. 50; errata v7.02, p. 51). */
 export function currentDamage(state: PlayState, card: AsCard): AsCard["damage"] {
   let d = { ...card.damage };
+  const oneHit = manyArcs(card) ? quarterLess : oneLess;
   const engineAt = isVehicle(card) && state.crits.engine >= 1 ? Math.min(state.engineAfter?.weapon ?? state.crits.weapon, state.crits.weapon) : -1;
   for (let i = 0; i <= state.crits.weapon; i += 1) {
     if (i === engineAt) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l), ...(d.e !== undefined ? { e: halved(d.e) } : {}) };
-    if (i < state.crits.weapon) d = { s: oneLess(d.s), m: oneLess(d.m), l: oneLess(d.l), ...(d.e !== undefined ? { e: oneLess(d.e) } : {}) };
+    if (i < state.crits.weapon) d = { s: oneHit(d.s), m: oneHit(d.m), l: oneHit(d.l), ...(d.e !== undefined ? { e: oneHit(d.e) } : {}) };
   }
   return d;
 }
@@ -342,11 +366,13 @@ export function currentMove(state: PlayState, card: AsCard, variant: PlayVariant
   const tandem = hasTandemRotor(card);
   return card.move.map((m) => {
     // Thrust: the aerospace critical hits act on it, not the ground rules (ASCE p. 187).
-    if (isAero(card) && m.mode === "a") return { ...m, inches: state.shutdown ? 0 : aeroThrust(state, card) };
+    if (isAero(card) && m.mode === "a") return { ...m, inches: state.shutdown ? 0 : aeroThrust(state, card) + (spas.includes("speed-demon") && aeroThrust(state, card) > 0 ? 1 : 0) };
     const damaged = afterCrits(m.inches + (demon && m.inches > 0 ? 2 : 0), used, card, variant, "move");
     // The air acts on what the damage leaves (rules/atmosphere.ts): thin air slows a VTOL, WiGE or hover and may ground a VTOL.
-    const hit = damaged > 0 ? asAtmosphereInches(m.mode, damaged, tandem, state.atmosphere).inches : damaged;
-    if (state.shutdown) return { ...m, inches: 0 };
+    const aired = damaged > 0 ? asAtmosphereInches(m.mode, damaged, tandem, state.atmosphere).inches : damaged;
+    if (state.shutdown || state.abandoned === true) return { ...m, inches: 0 };
+    // Then the conditions (gravity, heat, wind), and 2" less under magnetic pulse interference (ASCE pp. 62-64, 86).
+    const hit = Math.max(0, environmentInches(state.environment, card, m.mode, aired).inches - (state.jammed === "move" ? 2 : 0));
     const level = effectiveHeat(state, spas);
     const heat = tracksHeat(card) && m.mode !== "j" ? AS_HEAT.inchesPerLevel * level : 0;
     // TSM wakes at heat 1+: 2 more inches of ground Move, and at heat 1 the heat costs no Move (ASCE p. 79).
@@ -360,7 +386,7 @@ export const atmosphereProblem = (state: PlayState, card: AsCard): string | null
 
 /** A unit that cannot move now: Move 0 (any cause), shut down, a stunned crew, or an emplacement (ASCE pp. 32, 53; Aces p. 6). */
 export function isImmobile(state: PlayState, card: AsCard, variant: PlayVariant = "asce"): boolean {
-  if (state.shutdown || state.stunned || isBuilding(card) || has(card, "IMMOBILE")) return true;
+  if (state.shutdown || state.abandoned === true || state.stunned || isBuilding(card) || has(card, "IMMOBILE")) return true;
   const move = currentMove(state, card, variant);
   return move.length > 0 && move.every((m) => m.inches === 0);
 }
@@ -408,6 +434,28 @@ export function critKind(type: string, variant: PlayVariant, roll: number): Crit
   return table[Math.min(12, Math.max(2, Math.round(roll))) - 2] ?? "none";
 }
 
+/** What a unit's armor does to its critical hit rolls: -2 with critical-resistant armor (CR), +1 with impact-resistant (IRA) while any
+ * armor is left (ASCE pp. 84, 86). */
+export const critRollModifier = (card: AsCard, armored = true): number => (has(card, "CR") ? -2 : 0) + (has(card, "IRA") && armored ? 1 : 0);
+
+/** The critical hit a roll gives this unit, its armor's modifier counted: 1 or less is no hit, over 12 an Engine Hit (ASCE pp. 84, 86). */
+export function critOfRoll(card: AsCard, variant: PlayVariant, roll: number, armored = true): CritKind {
+  const total = roll + critRollModifier(card, armored);
+  if (total <= 1) return "none";
+  if (total > 12 && card.type !== "CI" && card.type !== "BA") return "engine";
+  return critKind(card.type, variant, total);
+}
+
+/** An aerospace unit's damage threshold: the card's number, else a third of its starting armor, rounded up (ASCE p. 184). */
+export const damageThreshold = (card: AsCard): number => card.threshold ?? Math.ceil(card.armor / 3);
+
+/** The Control Roll a damaged aerospace unit makes in the End Phase (ASCE pp. 180-188): Skill +2 (+1 for a Maneuvering Ace, 0 for a Wind
+ * Walker or with Ride the Wash), +4 with a Thruster Hit, +2 with a Crew Hit. */
+export const controlTarget = (state: PlayState, skill: number, spas: readonly string[] = []): number =>
+  skill + (spas.includes("wind-walker") || spas.includes("ride-the-wash") ? 0 : spas.includes("maneuvering-ace") ? 1 : 2) + ((state.crits.thruster ?? 0) > 0 ? 4 : 0) + ((state.crits.crew ?? 0) > 0 ? 2 : 0);
+
+export const ALTITUDES = ["On the ground", "Low", "Middle", "High", "Extreme"] as const;
+
 export type MotiveResult = "none" | "minus" | "half" | "immobile";
 
 /** The Motive Systems Damage Table: the movement letter's modifier added to 2D6 (ASCE p. 51; Aces p. 4). */
@@ -420,10 +468,10 @@ export function motiveResult(mode: string, roll: number): MotiveResult {
 
 // ---- Applying damage and critical hits -----------------------------------------------------------------------------------
 
-/** What a 2D6 roll is for: a critical hit roll or a Motive Systems Damage roll. */
-export type RollKind = "crit" | "motive" | "crew" | "breach";
+/** What a roll is for. Every kind is 2D6 but "d6", one die: prototype CASE and the coolant flushes. */
+export type RollKind = "crit" | "motive" | "crew" | "breach" | "control" | "d6";
 
-/** A source of 2D6 results: the app's dice, or what the player rolled and typed. It is told what each roll is for, in the order they are asked. */
+/** A source of 2D6 results (1D6 for the kind "d6"): the app's dice, or what the player rolled and typed. It is told what each roll is for, in the order they are asked. */
 export type Roll2d6 = (kind?: RollKind) => number;
 
 interface Work {
@@ -433,6 +481,8 @@ interface Work {
   roll: Roll2d6;
   /** The unit's Skill, for its hull breach roll (ASCE p. 48). */
   skill: number;
+  /** Some armor was left when the End Phase began: impact-resistant armor still counts (ASCE p. 86). */
+  armored: boolean;
   events: PlayEvent[];
 }
 
@@ -444,7 +494,7 @@ const note = (w: Work, id: string, text: string, pages: string): void => {
 export function applyCrit(state: PlayState, card: AsCard, kind: CritKind, variant: PlayVariant = "asce"): { state: PlayState; events: PlayEvent[] } {
   const events: PlayEvent[] = [];
   const s: PlayState = { ...state, crits: { ...state.crits }, moveHits: [...state.moveHits] };
-  critEffect({ s, card, variant, roll: () => 7, skill: 4, events }, kind);
+  critEffect({ s, card, variant, roll: () => 7, skill: 4, armored: state.armor > 0, events }, kind);
   return { state: s, events };
 }
 
@@ -459,7 +509,7 @@ function critEffect(w: Work, kind: CritKind): void {
       const d = currentDamage(s, card);
       if (isZero(d.s) && isZero(d.m) && isZero(d.l)) soak(w, 1);
       else s.crits.weapon += 1;
-      note(w, "weapon", "A weapon hit: every damage value is one lower.", "p. 50");
+      note(w, "weapon", manyArcs(card) ? "A weapon hit: every damage value is a quarter lower." : "A weapon hit: every damage value is one lower.", manyArcs(card) ? "p. 184" : "p. 50");
       return;
     }
     case "fire-control":
@@ -498,6 +548,11 @@ function critEffect(w: Work, kind: CritKind): void {
       return;
     case "ammo":
       if (AS_AMMO_SAFE.some((code) => has(card, code))) return;
+      // Prototype CASE: 1D6, and on 3 or more the hit is ignored (ASCE p. 88).
+      if (has(card, "CASEP") && !has(card, "CASE") && w.roll("d6") >= 3) {
+        note(w, "ammo-casep", "An ammunition hit, vented by prototype CASE: no effect.", "p. 88");
+        return;
+      }
       if (has(card, "CASE")) {
         applyDamage(w, 1, false);
         note(w, "ammo-case", "An ammunition hit, held to 1 point of damage by CASE.", "p. 50");
@@ -561,9 +616,25 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
     return;
   }
   let rolls = critRolls(card, points > 0, structureHit, forced);
+  // An aerospace unit also rolls when one hit beats its damage threshold, armor or not (ASCE p. 184).
+  if (isAero(card) && !structureHit && points > damageThreshold(card)) {
+    rolls += 1;
+    note(w, "threshold", `One hit of ${String(points)} beats its damage threshold of ${String(damageThreshold(card))}: a critical hit roll.`, "p. 184");
+  }
+  // HarJel seals a breach at once (ASCE p. 83).
+  const sealed = ["BHJ", "BHJ2", "BHJ3"].some((code) => has(card, code));
+  // Vacuum and trace air: a damaged ground unit rolls 2D6 for a breach, 8+ or 10+, and then a critical hit (ASCE p. 61).
+  if ((s.atmosphere === "vacuum" || s.atmosphere === "trace") && !isAero(card) && card.type !== "CI" && card.type !== "BA" && !isBuilding(card) && !sealed) {
+    const need = s.atmosphere === "vacuum" ? 8 : 10;
+    const value = w.roll("breach") + (has(card, "IRA") && w.armored ? 1 : 0);
+    if (value >= need) {
+      rolls += 1;
+      note(w, "vacuum-breach", `Hull breach: ${String(value)} makes ${String(need)}, a critical hit roll. An Ammo Hit from it may be rolled again.`, "p. 61");
+    } else note(w, "vacuum-sealed", `Hull breach check: ${String(value)} against ${String(need)}, the hull holds.`, "p. 61");
+  }
   // Hull breach: any damage to a submerged unit is a critical hit chance, two with BAR. Partly submerged, it avoids the breach on
   // 2D6 at its Skill +2 (ASCE pp. 48-49).
-  if (s.submerged !== undefined) {
+  if (s.submerged !== undefined && !sealed) {
     let breach = has(card, "BAR") ? 2 : 1;
     if (s.submerged === "partial") {
       const save = w.roll("breach");
@@ -581,7 +652,7 @@ function applyDamage(w: Work, points: number, follow: boolean, forced = false): 
     rolls -= 1;
     note(w, "arm-spent", "Armored components: this critical hit chance is ignored, and the ability is spent.", "p. 76");
   }
-  for (let i = 0; i < rolls && !s.destroyed; i += 1) critEffect(w, critKind(card.type, w.variant, w.roll("crit")));
+  for (let i = 0; i < rolls && !s.destroyed; i += 1) critEffect(w, critOfRoll(card, w.variant, w.roll("crit"), w.armored));
   if (follow && isVehicle(card) && points > 0 && !s.destroyed) {
     const flying = flies(s, card, w.variant);
     const diving = s.submerged === "full" && moving(s, card, w.variant);
@@ -673,8 +744,106 @@ export interface EndPhaseInput {
   hotDog?: boolean;
   /** It stood in water of depth 1 or more. */
   inWater?: boolean;
-  /** The unit's Skill, for a partly submerged unit's hull breach roll (ASCE p. 48). Absent: 4. */
+  /** The unit's Skill, for a partly submerged unit's hull breach roll (ASCE p. 48) and an aerospace Control Roll. Absent: 4. */
   skill?: number;
+  /** The pilot's abilities, for the Control Roll. */
+  spas?: readonly string[];
+  /** What it stands on as the turn ends: fire or magma crust heats it by 1, liquid magma by 1 and burns a unit with no armor, deep snow
+   * cools it by 1 more (ASCE pp. 56-60, 166-167). */
+  ground?: "fire" | "crust" | "magma" | "snow";
+  /** It flushes coolant with its RHS or ECS (ASCE pp. 88-89). */
+  flush?: boolean;
+  /** The turn now ending, for the damage extreme temperatures do to infantry every fifth turn; and whether it is sheltered from a storm. */
+  turn?: number;
+  sheltered?: boolean;
+}
+
+/** Damage taken outside the attacks, applied at once with its critical and motive rolls: a fall, a skid, a collision, a minefield, an earthquake. */
+export function applyHitNow(state: PlayState, card: AsCard, damage: number, roll: Roll2d6, skill = 4, variant: PlayVariant = "asce"): { state: PlayState; events: PlayEvent[] } {
+  const events: PlayEvent[] = [];
+  const s: PlayState = { ...state, crits: { ...state.crits }, moveHits: [...state.moveHits] };
+  applyDamage({ s, card, variant, roll, skill, armored: state.armor > 0, events }, damage, true);
+  return { state: s, events };
+}
+
+/** The coolant flush (ASCE pp. 88-89): a radical heat sink (RHS) takes 1 heat off from heat 1 up, the emergency system (ECS) 2 at heat 4.
+ * 1D6; on a 1 it fails and is struck off, and a failed ECS is an Engine Hit as well. */
+function flushCoolant(w: Work): void {
+  const { s, card } = w;
+  if (s.flushSpent === true) return;
+  const ecs = has(card, "ECS") && s.heat >= AS_HEAT.max;
+  if (!ecs && !(has(card, "RHS") && s.heat >= 1)) return;
+  const die = w.roll("d6");
+  if (die > 1) {
+    s.heat = Math.max(0, s.heat - (ecs ? 2 : 1));
+    note(w, "flush", `Coolant flush: ${String(die)}, heat drops by ${ecs ? "2" : "1"}.`, ecs ? "p. 89" : "p. 88");
+    return;
+  }
+  s.flushSpent = true;
+  note(w, "flush-failed", "Coolant flush: a 1, it fails and is struck off.", ecs ? "p. 89" : "p. 88");
+  if (ecs) critEffect(w, "engine");
+}
+
+/** An aerospace unit in the air as the turn ends: a Control Roll when it took damage, and a fall of one altitude when it fails, is shut down or
+ * has no Thrust. From Low altitude the fall is a crash (ASCE pp. 180-188). */
+function aeroEnd(w: Work, damaged: boolean, spas: readonly string[]): void {
+  const { s, card } = w;
+  if (s.destroyed || !isAero(card) || s.altitude === undefined || s.altitude === 0) return;
+  let falls = s.shutdown || s.abandoned === true || aeroThrust(s, card) <= 0;
+  if (falls) note(w, "unpowered", "No power in the air: it falls one altitude.", "pp. 180-188");
+  else if (damaged) {
+    const need = controlTarget(s, w.skill, spas);
+    const value = w.roll("control");
+    falls = value < need;
+    note(w, "control", `Control Roll after the damage: ${String(value)} against ${String(need)}, ${falls ? "it falls one altitude" : "it holds its course"}.`, "pp. 180-188");
+  }
+  if (!falls) return;
+  if (s.altitude === 1) {
+    s.altitude = 0;
+    s.destroyed = true;
+    note(w, "aero-crash", "Falling from Low altitude, it crashes and is destroyed.", "pp. 180-188");
+  } else s.altitude = (s.altitude - 1) as 1 | 2 | 3;
+}
+
+/** A Taser or TSEMP hit among this turn's hits shuts the unit down for the next turn (ASCE p. 90). */
+function stopIfHit(w: Work, hits: readonly StagedHit[]): void {
+  if (w.s.destroyed || !hits.some((h) => h.stops === true)) return;
+  w.s.shutdown = true;
+  note(w, "stopped", "The electrical attack shuts it down for the next turn.", "p. 90");
+}
+
+/** What the conditions and the ground do as the turn ends; returns the heat they add to the outside heat (ASCE pp. 59, 62-64, 167). */
+function surroundings(w: Work, input: EndPhaseInput): number {
+  const { s, card } = w;
+  const env = s.environment;
+  if (card.type === "CI" && env !== undefined && !s.destroyed) {
+    if (env.wind === 4 && input.sheltered !== true) {
+      note(w, "storm", "Out in storm winds: 1 damage.", "p. 64");
+      applyDamage(w, 1, true);
+    }
+    if (env.temperature !== undefined && input.turn !== undefined && input.turn % 5 === 0) {
+      note(w, "exposure", `Extreme ${env.temperature === "cold" ? "cold" : "heat"}: 1 damage every fifth turn.`, "pp. 62-63");
+      applyDamage(w, 1, true);
+    }
+  }
+  if (input.ground === "magma" && s.armor === 0 && !s.destroyed) {
+    note(w, "magma", "In liquid magma with no armor left: 1 damage (add 1 for every 2\" it moved through it).", "p. 59");
+    applyDamage(w, 1, true);
+  }
+  // Fire: 1 heat, or 1 damage to a unit with no heat scale; fire resistance and a DropShip's hull ignore it.
+  if (input.ground !== "fire" || s.destroyed || has(card, "FR") || isDropShip(card)) return 0;
+  note(w, "burning", tracksHeat(card) ? "Standing in fire: 1 heat." : "Standing in fire: 1 damage.", "p. 167");
+  return 1;
+}
+
+/** HarJel II and III: 1 or 2 points of armor back while any armor is left (ASCE p. 83). */
+function harjel(w: Work): void {
+  const { s, card } = w;
+  const heals = has(card, "BHJ3") ? 2 : has(card, "BHJ2") ? 1 : 0;
+  if (heals === 0 || s.destroyed || s.armor <= 0 || s.armor >= card.armor) return;
+  const before = s.armor;
+  s.armor = Math.min(card.armor, s.armor + heals);
+  note(w, "harjel", `HarJel repairs ${String(s.armor - before)} armor.`, "p. 83");
 }
 
 /**
@@ -686,9 +855,16 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   const events: PlayEvent[] = [];
   const s: PlayState = { ...state, crits: { ...state.crits }, moveHits: [...state.moveHits], staged: [], moved: null };
   if (s.destroyed || s.escaped) return { state: s, events };
-  const w: Work = { s, card, variant: input.variant ?? "asce", roll: input.roll, skill: input.skill ?? 4, events };
+  const w: Work = { s, card, variant: input.variant ?? "asce", roll: input.roll, skill: input.skill ?? 4, armored: state.armor > 0, events };
 
   s.stunned = false;
+  delete s.jammed;
+  const jams = state.staged.some((h) => h.jams === "move") ? "move" : state.staged.some((h) => h.jams !== undefined) ? "attack" : undefined;
+  if (jams) {
+    s.jammed = jams;
+    note(w, "jammed", `Interference through the next turn: +1 to its attacks${jams === "move" ? " and 2\" less Move" : ""}.`, "pp. 86, 90, 143-150");
+  }
+  const damaged = state.staged.some((h) => h.damage > 0);
   let external = 0;
   const flying = flies(state, card, w.variant);
   for (const hit of state.staged) {
@@ -700,8 +876,14 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
     external = 0;
     note(w, "fire-resistant", "Fire resistant: the heat from the attack has no effect.", "p. 78");
   }
+  external += surroundings(w, input);
+  harjel(w);
   if (!tracksHeat(card)) {
+    const began = s.shutdown && s.dead !== true;
     if (external > 0 && !s.destroyed) applyDamage(w, external, true);
+    aeroEnd(w, damaged, input.spas ?? []);
+    if (began) s.shutdown = false;
+    stopIfHit(w, state.staged);
     // A VTOL shot down out of the air: with the Autorotation house rule its crew rolls to walk away.
     if (flying && s.destroyed) crewRoll(w);
     return { state: s, events };
@@ -714,21 +896,31 @@ export function applyEndPhase(state: PlayState, card: AsCard, input: EndPhaseInp
   const attacked = input.attacked === true;
   h += input.overheat ?? 0;
   if (s.crits.engine >= 1 && attacked) h += 1;
+  const temperature = s.environment?.temperature;
+  // Extreme heat adds 1 whenever Overheat is used (ASCE p. 63).
+  if (temperature === "hot" && (input.overheat ?? 0) > 0) h += 1;
   if (input.inWater) h = Math.max(0, h - 1);
+  if (input.ground === "snow") h = Math.max(0, h - 1);
   if (!attacked) h = 0;
-  if (began) {
+  if (began && s.dead !== true) {
     h = 0;
     s.shutdown = false;
     note(w, "restart", "The unit starts up again with no heat.", "p. 53");
   }
   h += external;
   if (input.deliberate) h += 1;
+  if (input.ground === "crust" || input.ground === "magma") h += 1;
+  // Extreme cold takes 1 off an overheated unit (ASCE pp. 62-63).
+  if (temperature === "cold" && h > 0) h -= 1;
   const top = AS_HEAT.max + (input.hotDog === true ? 1 : 0);
   s.heat = Math.min(top, Math.max(0, h));
-  if (s.heat >= top) {
+  if (input.flush === true) flushCoolant(w);
+  if (s.heat >= top && !s.destroyed) {
     s.shutdown = true;
     note(w, "shutdown", "The unit shuts down.", "p. 53");
   }
+  aeroEnd(w, damaged, input.spas ?? []);
+  stopIfHit(w, state.staged);
   return { state: s, events };
 }
 

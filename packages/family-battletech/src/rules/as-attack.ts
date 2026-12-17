@@ -25,7 +25,7 @@ import { spaHas, spaRangeModifier, SPA_RANGE_CITE } from "./as-spa";
 
 export type AttackerMove = "standstill" | "immobile" | "ground" | "jump" | "sprint";
 export type TargetMove = "standstill" | "ground" | "jump" | "immobile" | "dropped";
-export type RangeId = "S" | "M" | "L" | "E";
+export type RangeId = "S" | "M" | "L" | "E" | "H";
 
 /** The card parts these helpers read: its type code and specials. */
 interface CardFacts {
@@ -93,6 +93,10 @@ export interface AttackInput {
   targetCarriesBa?: boolean;
   /** Extreme range is an option and off by default. */
   extreme?: boolean;
+  /** Horizon range (over 60 inches) is an option too, for ground units only (ASCE p. 163). */
+  horizon?: boolean;
+  /** Terms other rules have worked out: conditions, targeting systems, munitions, shielding and the like. They are added as they are. */
+  extra?: readonly AttackPart[];
   /** Special pilot abilities (ASCE pp. 92-101, errata v7.02) that change the Target Number. */
   spas?: AttackSpas;
 }
@@ -142,9 +146,10 @@ function movementPart(id: string, type: string, move: AttackerMove): AttackPart 
   return part(id, row, row.value);
 }
 
-/** The range bracket of a distance in inches; beyond Long it is Extreme when that option is on, else out of range. */
-export function rangeBracket(distance: number, extreme = false): RangeId | null {
+/** The range bracket of a distance in inches; beyond Long it is Extreme, and beyond that Horizon, when those options are on, else out of range. */
+export function rangeBracket(distance: number, extreme = false, horizon = false): RangeId | null {
   const found = AS_RANGE_BRACKETS.find((b) => distance <= b.upTo);
+  if (!found && horizon) return "H";
   if (!found || (found.id === "E" && !extreme)) return null;
   return found.id;
 }
@@ -180,11 +185,11 @@ export function targetNumber(input: AttackInput): AttackResult {
   }
 
   if (physical === undefined) {
-    range = rangeBracket(flags.has("underwater") ? input.distance * 2 : input.distance, input.extreme);
+    range = rangeBracket(flags.has("underwater") ? input.distance * 2 : input.distance, input.extreme, input.horizon);
     // Artillery attacks (not cannons) are at Long range from 0" to 42" (p. 44 note 12).
     if ((range === "S" || range === "M") && flags.has("artillery-attack")) range = "L";
     if (range === null) return { total: 0, parts: [], range: null, blocked: { id: "out-of-range", cite: AS_RANGE_CITE } };
-    const bracket = AS_RANGE_BRACKETS.find((b) => b.id === range);
+    const bracket = range === "H" ? { label: "Horizon", value: 8 } : AS_RANGE_BRACKETS.find((b) => b.id === range);
     const sniper = spaHas(mine, "sniper") && !flags.has("indirect") && !flags.has("artillery-attack") && spa?.usingIf !== true;
     const master = spaHas(mine, "range-master") ? spa?.rangeMaster : undefined;
     parts.push(sniper || master !== undefined
@@ -192,7 +197,7 @@ export function targetNumber(input: AttackInput): AttackResult {
       : { id: "range", label: bracket?.label ?? "Range", value: bracket?.value ?? 0, cite: AS_RANGE_CITE });
     if (input.stealth) {
       const table = input.targetType === "BA" ? AS_STEALTH.ba : AS_STEALTH.standard;
-      const stealth = table[range === "E" ? "L" : range];
+      const stealth = table[range === "E" || range === "H" ? "L" : range];
       if (stealth) parts.push({ id: "stealth", label: "Target stealth", value: stealth, cite: AS_STEALTH.cite });
     }
     if (input.mimetic && (targetMove === "standstill" || targetMove === "immobile")) {
@@ -234,6 +239,7 @@ export function targetNumber(input: AttackInput): AttackResult {
   }
 
   if (spa) addSpaParts(parts, spa, flags, physical, input.targetType);
+  for (const p of input.extra ?? []) if (p.value !== 0) parts.push({ ...p });
 
   return { total: parts.reduce((sum, p) => sum + p.value, 0), parts, range };
 }

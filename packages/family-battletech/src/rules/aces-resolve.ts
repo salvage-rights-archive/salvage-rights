@@ -35,7 +35,8 @@ import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { renderFilter, renderUse } from "./aces-card";
 import type { AcesCard, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TargetRule, TokenUse } from "./aces-card";
 import { cardAttackFlags, mimeticOf, myomerDamage, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
-import type { AttackerMove, AttackResult, TargetMove } from "./as-attack";
+import type { AttackerMove, AttackPart, AttackResult, TargetMove } from "./as-attack";
+import { environmentParts } from "./as-environment";
 import { attackDamage, canFly, canUseIf, crippled, currentIf, currentMove, currentOv, isAirborne, isImmobile, isLarge, newPlayState, tagRange, tracksHeat } from "./as-play";
 import type { PlayState } from "./as-play";
 import type { AsCard, AsDamage } from "./as-unit";
@@ -884,6 +885,12 @@ export function physicalOptions(c: AsCard): AsPhysicalType[] {
   return [mel ? "melee" : "standard", "charge", "dfa"];
 }
 
+/** The Target Number terms the attacker's surroundings give it: the game's conditions (ASCE pp. 58-64), and interference from last turn's hits. */
+export function conditionParts(attacker: Pick<TableUnit, "card" | "play">, physical: boolean): AttackPart[] {
+  const parts: AttackPart[] = environmentParts(attacker.play.environment, attacker.card, { physical });
+  return attacker.play.jammed === undefined ? parts : [...parts, { id: "jammed", label: "Interference from last turn", value: 1, cite: "ASCE pp. 90, 148-149" }];
+}
+
 /** The Target Number for this unit attacking `target`; `spotter` is the unit that spots an indirect attack (p. 3). */
 function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "indirect", spotter?: TableUnit): AttackResult {
   const u = run.unit;
@@ -918,6 +925,7 @@ function attackTn(run: Run, target: TableUnit, kind: "weapon" | "physical" | "in
     flags,
     ...(kind === "indirect" && spotter ? { spotterMove: attackerMoveOf(spotter), spotterType: spotter.card.type } : {}),
     ...(kind === "physical" ? { physical: physicalKind(u.card) } : {}),
+    extra: conditionParts(u, kind === "physical"),
     targetLarge: isLarge(target.card),
     attackerLarge: isLarge(u.card),
   });

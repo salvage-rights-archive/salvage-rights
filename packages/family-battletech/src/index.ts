@@ -33,6 +33,7 @@ const alphaStrikeRoutes: FamilyRoute[] = [
   { path: "force", label: "Alpha Strike force", section: "workshop", load: () => import("./ui/as/AsForcePage") },
   { path: "table", label: "Alpha Strike table", section: "workshop", load: () => import("./ui/as/AsTablePage") },
   { path: "aids", label: "Alpha Strike play aids", section: "workshop", load: () => import("./ui/as/AsAidsPage") },
+  { path: "battlefield", label: "Alpha Strike battlefield rules", section: "workshop", load: () => import("./ui/as/AsBattlefieldPage") },
   { path: "print", label: "Print Alpha Strike cards", section: "workshop", load: () => import("./ui/as/AsPrintPage") },
   { path: "packs", label: "Alpha Strike Force Packs", section: "workshop", load: () => import("./ui/as/AsPacksPage") },
   { path: "shared-table", label: "Alpha Strike shared table", section: "play", load: () => import("./ui/table/AlphaStrikeTablePage") },

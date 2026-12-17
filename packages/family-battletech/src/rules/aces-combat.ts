@@ -19,7 +19,7 @@ import { AS_PHYSICAL_TYPES, AS_HIT_LIMITS, AS_HEAT, AS_UNIT_TYPES, asceCite } fr
 import type { AsAttackFlag, AsPhysicalType } from "../data/alpha-strike";
 import { cycle, mulberry32, nextCombat, reveal } from "./aces-deck";
 import type { Activatable, Pick as NextUnit } from "./aces-deck";
-import type { AcesGame, CombatState, EndState, ForceName, GameLogLine, GameUnit } from "./aces-game";
+import type { AcesGame, CombatState, EndState, ForceName, GameLogLine, GameUnit, HeatChoice } from "./aces-game";
 import { isEmplacement } from "./aces-game";
 import { releaseFromDestroyed } from "./aces-special";
 import { attackerMoveOf, damageAt, emptySheet, specialValue, targetMoveOf } from "./aces-resolve";
@@ -30,6 +30,7 @@ import { applyEndPhase, canFly, crippled, isImmobile, currentIf, currentSpecials
 import type { PlayEvent, RollKind } from "./as-play";
 import { cardAttackFlags, mimeticOf, myomerDamage, physicalDamage, rangeBracket, targetNumber } from "./as-attack";
 import type { AttackResult, RangeId } from "./as-attack";
+import { conditionParts } from "./aces-resolve";
 import type { AsCard } from "./as-unit";
 
 export const COMBAT_CITE = {
@@ -217,7 +218,7 @@ const figure = (d: AsCard["damage"]["s"]): number => (d === null ? 0 : d.minimal
 
 /** A damage bracket from a REAR special's figures, at the range bracket of a distance. */
 function rearAt(d: AsCard["damage"] | null, bracket: RangeId | null): number {
-  if (!d || !bracket || bracket === "E") return 0;
+  if (!d || !bracket || bracket === "E" || bracket === "H") return 0;
   return figure(bracket === "S" ? d.s : bracket === "M" ? d.m : d.l);
 }
 
@@ -234,7 +235,7 @@ export const flakAt = (u: GameUnit, distance: number): number => specialAt(u, "F
 function specialAt(u: GameUnit, code: string, distance: number): number {
   const special = currentSpecials(u.play, u.card).find((s) => s.code === code);
   const bracket = rangeBracket(distance);
-  if (special === undefined || bracket === null || bracket === "E") return 0;
+  if (special === undefined || bracket === null || bracket === "E" || bracket === "H") return 0;
   const value = Number.parseFloat(special.values[bracket === "S" ? 0 : bracket === "M" ? 1 : 2] ?? "0");
   return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
 }
@@ -337,6 +338,7 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
     flags: allFlags,
     ...(kind === "indirect" && spotter ? { spotterMove: attackerMoveOf(toTable(spotter)), spotterType: spotter.card.type } : {}),
     ...(kind === "physical" ? { physical: physical ?? "standard" } : {}),
+    extra: conditionParts(attacker, kind === "physical"),
     targetLarge: isLarge(target.card),
     attackerLarge: isLarge(attacker.card),
   });
@@ -550,11 +552,11 @@ export function recordAttack(start: AcesGame, r: AttackRecord): AcesGame {
 // ---- Damage by hand and leaving the table --------------------------------------------------------------------------------------
 
 /** Damage from something the page does not run (an emplacement, a support card, indirect fire): staged like any hit, applied in the End Phase (Aces p. 20). */
-export function damageByHand(game: AcesGame, unitId: string, amount: number, critCheck: boolean): AcesGame {
+export function damageByHand(game: AcesGame, unitId: string, amount: number, critCheck: boolean, effect: "" | "jams" | "stops" = ""): AcesGame {
   const u = [...game.sides.player.units, ...game.sides.automated.units].find((x) => x.id === unitId);
-  if (!u || !inPlay(u) || !Number.isInteger(amount) || amount < 1) return game;
-  const next = mapUnit(game, unitId, (x) => ({ ...x, play: stage(x.play, { damage: amount, ...(critCheck ? { critCheck: true } : {}) }) }));
-  return addLog(next, logLine(game, `${u.name} takes ${String(amount)} damage entered by hand${critCheck ? ", with a critical hit check" : ""}, staged until the End Phase.`, COMBAT_CITE.support.cite));
+  if (!u || !inPlay(u) || !Number.isInteger(amount) || amount < (effect === "" ? 1 : 0)) return game;
+  const next = mapUnit(game, unitId, (x) => ({ ...x, play: stage(x.play, { damage: amount, ...(critCheck ? { critCheck: true } : {}), ...(effect === "jams" ? { jams: "attack" as const } : effect === "stops" ? { stops: true } : {}) }) }));
+  return addLog(next, logLine(game, `${u.name} takes ${String(amount)} damage entered by hand${critCheck ? ", with a critical hit check" : ""}${effect === "jams" ? ", with interference for the next turn" : effect === "stops" ? ", with a shutdown for the next turn" : ""}, staged until the End Phase.`, COMBAT_CITE.support.cite));
 }
 
 /** A unit leaves the table by an escape edge: it is out of play, no longer scheduled to move, no longer a target, and counts toward a side having no units left (Aces pp. 16, 32). */
@@ -655,7 +657,8 @@ function endOne(game: AcesGame, u: GameUnit): { state: GameUnit["play"]; events:
   const roll = (kind?: RollKind): number => {
     const slot = rolls.length;
     const typed = set[String(slot)];
-    const value = typed ?? dice2d6(game, slot, hashOf(u.id));
+    // One die for prototype CASE and the coolant flushes, 2D6 for everything else.
+    const value = kind === "d6" ? Math.min(6, typed ?? dice1d6(game, slot + (hashOf(u.id) % 9973))) : Math.max(2, typed ?? dice2d6(game, slot, hashOf(u.id)));
     rolls.push({ kind, value, set: typed !== undefined });
     return value;
   };
@@ -669,6 +672,8 @@ function endOne(game: AcesGame, u: GameUnit): { state: GameUnit["play"]; events:
     overheat: done?.ov ?? 0,
     ...(choice.inWater === true ? { inWater: true } : {}),
     ...(choice.deliberate === true && canOverheatOnPurpose(u) ? { deliberate: true } : {}),
+    ...(choice.flush === true ? { flush: true } : {}),
+    turn: game.turn,
   });
   return { state: result.state, events: result.events, rolls };
 }
@@ -677,12 +682,15 @@ function endOne(game: AcesGame, u: GameUnit): { state: GameUnit["play"]; events:
 export const canOverheatOnPurpose = (u: Pick<GameUnit, "card" | "play">): boolean =>
   (u.card.type === "BM" || u.card.type === "IM") && tracksHeat(u.card) && !u.play.shutdown && !u.play.destroyed;
 
-/** Sets a unit's End Phase heat choice (water, deliberate overheat) before the damage and heat are applied. */
-export function setHeatChoice(game: AcesGame, unitId: string, choice: { inWater?: boolean; deliberate?: boolean }): AcesGame {
+/** A unit that can still flush coolant: it has RHS or ECS and the system has not failed (ASCE pp. 88-89). */
+export const canFlush = (u: Pick<GameUnit, "card" | "play">): boolean => u.play.flushSpent !== true && u.card.specials.some((s) => s.code === "RHS" || s.code === "ECS");
+
+/** Sets a unit's End Phase heat choice (water, deliberate overheat, coolant flush) before the damage and heat are applied. */
+export function setHeatChoice(game: AcesGame, unitId: string, choice: HeatChoice): AcesGame {
   return withEnd(game, (e) => {
     const was = e.heatChoices?.[unitId] ?? {};
     const next = { ...was, ...choice };
-    const clean = { ...(next.inWater === true ? { inWater: true } : {}), ...(next.deliberate === true ? { deliberate: true } : {}) };
+    const clean = { ...(next.inWater === true ? { inWater: true } : {}), ...(next.deliberate === true ? { deliberate: true } : {}), ...(next.flush === true ? { flush: true } : {}) };
     const rest = { ...(e.heatChoices ?? {}) };
     if (Object.keys(clean).length === 0) delete rest[unitId];
     else rest[unitId] = clean;
@@ -721,18 +729,18 @@ export function previewEnd(game: AcesGame): EndUnitReport[] {
 export const setEndRoll = (game: AcesGame, unitId: string, slot: number, value: number | undefined): AcesGame =>
   withEnd(game, (e) => {
     const unitRolls = { ...(e.rolls[unitId] ?? {}) };
-    if (value !== undefined && Number.isInteger(value) && value >= 2 && value <= 12) unitRolls[String(slot)] = value;
+    if (value !== undefined && Number.isInteger(value) && value >= 1 && value <= 12) unitRolls[String(slot)] = value;
     else delete unitRolls[String(slot)];
     return { ...e, rolls: { ...e.rolls, [unitId]: unitRolls } };
   });
 
 /** Edge reroll of a critical hit or motive check: one Edge, one reroll for each check; the new result stands (p. 24). */
-export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage" | "crew survival" | "hull breach"): AcesGame {
+export function rerollWithEdge(game: AcesGame, unitId: string, slot: number, what: "critical hit" | "motive systems damage" | "crew survival" | "hull breach" | "Control" | "1D6"): AcesGame {
   const e = endOf(game);
   if ((e.rerolled[unitId] ?? []).includes(slot)) return game;
   const spent = spendEdge(game, unitId, 1, `reroll a ${what} roll`);
   if (spent === game) return game;
-  const value = dice2d6(game, e.drawn, hashOf(`${unitId}:${String(slot)}`));
+  const value = what === "1D6" ? dice1d6(game, e.drawn + (hashOf(`${unitId}:${String(slot)}`) % 9973)) : dice2d6(game, e.drawn, hashOf(`${unitId}:${String(slot)}`));
   return withEnd(spent, (x) => ({ ...x, drawn: x.drawn + 1, rolls: { ...x.rolls, [unitId]: { ...(x.rolls[unitId] ?? {}), [String(slot)]: value } }, rerolled: { ...x.rerolled, [unitId]: [...(x.rerolled[unitId] ?? []), slot] } }));
 }
 

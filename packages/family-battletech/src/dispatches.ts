@@ -7,6 +7,18 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "added",
+    title: "Alpha Strike: the rest of the battlefield rules",
+    text: "A new Battlefield rules page works out what the to-hit calculator could not: alternate munitions, special armor, terrain costs, bogging down, skidding, buildings, fire and minefields, artillery on and off the table, Battlefield Support, bombs, dogfights, landings, drops, cargo, boarding, drones and more, with every command ability in short words. Answer its questions, roll or press Roll, and read the result with its page. The optional rules show from Advanced up.",
+  },
+  {
+    date: "2026-12-17",
+    kind: "patched",
+    title: "Weather, darkness and gravity in Alpha Strike and Aces",
+    text: "Set the conditions once and the Alpha Strike table, the to-hit calculator and a new Aces game count them in Target Numbers, Move and the End Phase. The table also rolls earthquakes, applies a fall or a mine at once, remembers Taser and magnetic pulse hits, makes Control Rolls for damaged aircraft, and has optional ejection and self-destruct. Reset game now keeps your conditions and optional rules.",
+  },
+  {
+    date: "2026-12-17",
     kind: "patched",
     title: "Redoubt conversion gear fixed; optional REAR trade in Aces",
     text: "The Redoubt was carrying only 10 percent of its mass in conversion gear when the team rule asks for 15. It now carries the full 22.5 tons, paid for by dropping its 5-ton cargo bay and 2.5 tons of armor, and its cards, record sheets and Fan TRO entry match. In Aces, a new optional rule lets a unit with REAR fire it in the same turn as its forward weapons, with its forward damage cut by the REAR value at that range (Alpha Strike Companion p. 19). Turn it on when you start a game; leave it off to play the usual way, one attack or the other.",

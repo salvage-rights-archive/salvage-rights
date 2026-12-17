@@ -77,7 +77,7 @@ describe("multiple attack rolls", () => {
   });
 
   it("splits damage between two targets from the value at the second range", () => {
-    const byRange = { S: 3, M: 3, L: 2, E: 0 };
+    const byRange = { S: 3, M: 3, L: 2, E: 0, H: 0 };
     expect([splitDamage(byRange, 2, "L").secondary, splitDamage(byRange, 2, "M").secondary]).toEqual([0, 1]);
     expect(tn({ flags: ["secondary"] })).toBe(4 + 2 + 1);
   });
