@@ -124,10 +124,23 @@ export const FORMULAS: Record<string, Formula> = {
     for (const other of record.mounts) {
       if (other.linkedTo !== mount.id || other.id === mount.id) continue;
       const row = other.equipmentId === null ? undefined : catalog.byId(other.equipmentId);
-      if (row?.tons === "turret-tons" || row?.tons === "armored-component-tons") continue;
+      if (row?.tons === "turret-tons" || row?.tons === "extendable-turret-tons" || row?.tons === "armored-component-tons") continue;
       held += catalog.factsOf(other, record)?.tons ?? 0;
     }
     return ceilHalf(held / 10) || 0; // an empty turret is 0, not -0
+  },
+  // Extendable turret (Thunder's idea, data/extendable-turret.ts rule B): a fifth of the weight of the weapons linked to it, rounded up to the half ton
+  // (the rounding is ours). Another turret linked to it is not counted, as in "turret-tons".
+  "extendable-turret-tons": (_row, record, catalog, mount) => {
+    if (!mount) return 0;
+    let held = 0;
+    for (const other of record.mounts) {
+      if (other.linkedTo !== mount.id || other.id === mount.id) continue;
+      const row = other.equipmentId === null ? undefined : catalog.byId(other.equipmentId);
+      if (row?.tons === "turret-tons" || row?.tons === "extendable-turret-tons" || row?.tons === "armored-component-tons") continue;
+      held += catalog.factsOf(other, record)?.tons ?? 0;
+    }
+    return ceilHalf(held / 5) || 0;
   },
   // Hand-held weapon (Maximum Tech pp. 79-80): the weight of everything it holds (its weapons, single heat sinks and ammunition), and of the armor it mounts, a sixteenth of a ton a point up to the half ton
   // (our reading of p. 79: the armor is weighed as a 'Mech's is). What it holds is every mount whose `heldIn` is the weapon's id.

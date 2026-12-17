@@ -12,6 +12,7 @@ import { DEFAULT_UNITS } from "../data/units";
 import { MASTER_RULES_REVISED_ONLY_ROWS, ROW_CHANGES_BY_EDITION } from "../data/equipment/master-rules";
 import { PLEIADES_EQUIPMENT } from "../data/pleiades-mechworks";
 import { TRANSFORMABLE_EQUIPMENT } from "../data/transformable-gear";
+import { EXTENDABLE_TURRET_EQUIPMENT } from "../data/extendable-turret";
 import { ARCHAEOLOGY_EQUIPMENT } from "../data/archaeology-tro";
 import { SHEET_ALIASES, sheetNameVariants } from "../data/equipment/names";
 import { PHYSICAL_BV } from "../data/bv";
@@ -459,7 +460,7 @@ export function loadCatalog(): Promise<Catalog> {
       import("../data/equipment/maximum-tech"),
       import("../data/equipment/battletechnology"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS, ...battletechnology.BATTLETECHNOLOGY_NEW_ROWS, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...ARCHAEOLOGY_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS, ...battletechnology.BATTLETECHNOLOGY_ROWS, ...battletechnology.BATTLETECHNOLOGY_NEW_ROWS, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT, ...ARCHAEOLOGY_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;

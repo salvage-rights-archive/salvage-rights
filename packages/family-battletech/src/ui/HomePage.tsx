@@ -17,7 +17,7 @@ import { newAeroRecord } from "../rules/aero";
 import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
-import { toMtf } from "../rules/megamek/mtf-write";
+import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
 import { DEFAULT_LEVEL } from "../rules/levels";
@@ -112,7 +112,7 @@ function Configurations({ chassis, catalog, onDownload }: { chassis: OmniChassis
       sheetRoute="/battletech/classic/sheet"
       actions={(id, name) => {
         const record = records.get(id);
-        if (!record) return null;
+        if (!record || mtfBlocked(record) !== undefined) return null;
         return (
           <button
             type="button"
@@ -1059,16 +1059,18 @@ function ClassicHome({ type }: { type: ClassicType }) {
                     >
                       Export
                     </button>
-                    <button
-                      type="button"
-                      className="bt-button bt-button--secondary"
-                      aria-label={`Download for MegaMekLab (.mtf): ${name}`}
-                      onClick={() => {
-                        void downloadMtf(record);
-                      }}
-                    >
-                      Download for MegaMekLab (.mtf)
-                    </button>
+                    {mtfBlocked(record) === undefined && (
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Download for MegaMekLab (.mtf): ${name}`}
+                        onClick={() => {
+                          void downloadMtf(record);
+                        }}
+                      >
+                        Download for MegaMekLab (.mtf)
+                      </button>
+                    )}
                     <button
                       type="button"
                       className="bt-button bt-button--secondary"

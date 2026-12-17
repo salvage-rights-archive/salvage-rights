@@ -50,14 +50,15 @@ describe("a Fan-made row", () => {
     expect(offered("gothic", "standard")).toContain("plain-gothic-is");
     expect(offered(MR, "unlimited")).toContain("licensed-gun-is");
   });
-  it("is the Pleiades Mechworks, transformable and Archaeology-TRO rows in today's catalog, and no other", async () => {
+  it("is the Pleiades Mechworks, transformable, extendable turret and Archaeology-TRO rows in today's catalog, and no other", async () => {
     const { loadCatalog } = await import("./catalog");
     const { PLEIADES_EQUIPMENT } = await import("../data/pleiades-mechworks");
     const { TRANSFORMABLE_EQUIPMENT } = await import("../data/transformable-gear");
     const { ARCHAEOLOGY_EQUIPMENT } = await import("../data/archaeology-tro");
+    const { EXTENDABLE_TURRET_EQUIPMENT } = await import("../data/extendable-turret");
     const fanMade = (groups: EquipmentGroup[]) =>
       groups.flatMap((group) => group.items.filter((item) => (item.rulesLevel ?? group.defaults.rulesLevel) === "fan-made").map((item) => item.id));
-    const expected = [...fanMade(PLEIADES_EQUIPMENT), ...fanMade(TRANSFORMABLE_EQUIPMENT), ...fanMade(ARCHAEOLOGY_EQUIPMENT)].sort();
+    const expected = [...fanMade(PLEIADES_EQUIPMENT), ...fanMade(TRANSFORMABLE_EQUIPMENT), ...fanMade(ARCHAEOLOGY_EQUIPMENT), ...fanMade(EXTENDABLE_TURRET_EQUIPMENT)].sort();
     expect((await loadCatalog()).all().filter((r) => r.rulesLevel === "fan-made").map((r) => r.id).sort()).toEqual(expected);
   });
   it("is not refused by the availability check at Fan-made and is refused below it, and the level it asks is Fan-made, not Unlimited", () => {

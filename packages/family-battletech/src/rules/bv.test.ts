@@ -6,6 +6,7 @@ import { OTHER } from "../data/equipment/other";
 import { WEAPONS } from "../data/equipment/weapons";
 import { PLEIADES_EQUIPMENT } from "../data/pleiades-mechworks";
 import { TRANSFORMABLE_EQUIPMENT } from "../data/transformable-gear";
+import { EXTENDABLE_TURRET_EQUIPMENT } from "../data/extendable-turret";
 import { battleValue, skillMultiplier, speedFactor } from "./bv";
 import { priceOf } from "./cost";
 import { createCatalog, expand } from "./catalog";
@@ -14,7 +15,7 @@ import { bipedRecord, mount } from "./fixtures";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { stemOf } from "./walk";
 
-const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER, ...GOTHIC_EQUIPMENT, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT]));
+const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER, ...GOTHIC_EQUIPMENT, ...PLEIADES_EQUIPMENT, ...TRANSFORMABLE_EQUIPMENT, ...EXTENDABLE_TURRET_EQUIPMENT]));
 
 let n = 0;
 /** A mount of a catalog row; the placement does not matter to Battle Value, only the location does. */

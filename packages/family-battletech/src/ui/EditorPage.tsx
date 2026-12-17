@@ -66,7 +66,7 @@ import { mordelPicture, readPicture } from "./picture";
 import RecordBoundary from "./RecordBoundary";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadMech, downloadOmni, downloadText, isMechRecord, openFamilyStorage } from "./storage";
 import { conversionAlert } from "../rules/megamek/export-notes";
-import { toMtf } from "../rules/megamek/mtf-write";
+import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
 import { setPartType, syncArmorMounts } from "../rules/part-mounts";
 import type { FamilyStorage } from "./storage";
 import { useGothicTheme } from "./gothic/theme";
@@ -849,7 +849,8 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
             </button>
           )}
           {/* The configuration on screen as a MegaMekLab file; an OmniMech configuration marks its pods. MegaMekLab builds no Gothic units. */}
-          {!gothic && (
+          {!gothic && mtfBlocked(record) !== undefined && <p className="bt-hint">{mtfBlocked(record)}</p>}
+          {!gothic && mtfBlocked(record) === undefined && (
             <button
               type="button"
               className="bt-button bt-button--secondary"

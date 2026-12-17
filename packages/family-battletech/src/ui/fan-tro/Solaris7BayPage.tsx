@@ -1,6 +1,6 @@
 // One author's bay from Solaris7: that author's space, with every work of theirs saved from the forum.
 import { Link, useSearchParams } from "react-router";
-import { SOLARIS7_HOME, bayByAuthor, bayMeta } from "./archaeology";
+import { SOLARIS7_HOME, bayBuilt, bayByAuthor, bayMeta } from "./archaeology";
 import { Solaris7WorkEntry } from "./ArchaeologyEntries";
 import { BayEmblem } from "./ArchaeologyTiles";
 import "../classic.scss";
@@ -27,7 +27,7 @@ export default function Solaris7BayPage() {
     <div className="sr-page ft-page">
       {back}
       <div className="ft-banner">
-        <BayEmblem author={bay.author} />
+        <BayEmblem author={bay.author} built={bayBuilt(bay)} />
         <div>
           <h1>{bay.author}</h1>
           <p className="ft-banner__meta">{bayMeta(bay.works)}</p>

@@ -1,6 +1,6 @@
-// The hexapod: Thunder's six-legged 'Mech, posted on the Solaris7 forum ("6 Legged mechs", 2 August 2020). The idea and the first rules
-// are Thunder's; the team only writes them out in full and builds them into the app so that others can use them. Thunder's own post is
-// kept word for word in data/solaris7-bays.ts (`rulesPost`), and docs/house-rule-hexapod.md is this file for players.
+// The hexapod: Thunder's six-legged 'Mech, posted on the Solaris7 forum ("6 Legged mechs", 2 August 2020). The idea and its game mechanics
+// are Thunder's; the wording here, the rules as written out and the fluff are the team's own. Thunder's post is linked, not copied: the bay
+// entry carries the original address and the Internet Archive's copy (data/solaris7-bays.ts). docs/house-rule-hexapod.md is this file for players.
 // Each rule keeps the letter of Thunder's rule it comes from. Where we fill a gap or choose between Thunder's options, `ours` says so.
 import type { Cite } from "./chassis";
 
@@ -9,7 +9,23 @@ export const HEXAPOD_BOOK: `Solaris7: ${string}` = "Solaris7: 6 Legged mechs, an
 export const HEXAPOD_CITE: Cite = { book: HEXAPOD_BOOK, page: 1 };
 
 export const HEXAPOD_CREDIT =
-  "The six-legged 'Mech is Thunder's idea, posted on the Solaris7 forum on 2 August 2020 (http://solaris7.com/thread/6-legged-mechs/). We only write the rules out in full and build them into the app, so that others can use them.";
+  "The six-legged 'Mech and its game mechanics are Thunder's idea, posted on the Solaris7 forum on 2 August 2020. We only write the rules out in full, in our own words, and build them into the app so that others can use them. The fluff, the fixes where a rule left a gap (marked \"Our part\") and the Alpha Strike and Aces rules are ours.";
+
+/** Our fluff for the hexapod, in Technical Readout style. Thunder's post gave the idea of a computer that places the feet; the telling is ours. */
+export const HEXAPOD_FLUFF: readonly { heading: string; text: string }[] = [
+  {
+    heading: "Overview",
+    text: "For most of the Succession Wars a 'Mech with more than four legs was a joke told in design bureaus. Every extra limb was one more thing for the pilot to think about, and the neurohelmet could only carry so much. The answer came from an unlikely place: the gait computers built for four-legged battle armor, which work out where each foot goes so the trooper never has to. Scaled up and wired into a 'Mech's gyro, the same software walks six legs as easily as two. The result is the hexapod: low, wide and very hard to knock over.",
+  },
+  {
+    heading: "Capabilities",
+    text: "A hexapod stands about half as tall as a biped of the same weight. That keeps it out of sight behind cover a biped would only crouch behind, but it also means it can never lean over a ridge and fire with its legs hidden. Six feet make it sure-footed: it climbs and drops ledges that would stop a quad, and when it does fall it lands on its belly rather than its back. Each leg is lighter than a quad's and carries less armor, but the 'Mech can lose one and walk on as if nothing happened, and crews in the field have learned to cut away a crippled leg rather than drag it along. The wide body has a price: its flanks face more of the battlefield, and its side torsos take a beating.",
+  },
+  {
+    heading: "Deployment",
+    text: "No great House has adopted the hexapod in numbers. It turns up where its strengths count most: in mountain garrisons, on broken ground where wheels and quads bog down, and in the arenas of Solaris VII, where a 'Mech that will not stay down is worth its weight in betting slips. Engineers who build one tend to praise its balance; pilots who fight one tend to aim for the sides.",
+  },
+];
 
 /** The six legs, front to rear, left before right. */
 export const HEXAPOD_LEGS = ["FLL", "FRL", "MLL", "MRL", "RLL", "RRL"] as const;

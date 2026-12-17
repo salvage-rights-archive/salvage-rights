@@ -67,6 +67,8 @@ function partLines(edition: string): string[] {
 // Rows added after the checksums were taken, each held by a test of its own: the chain drape (megamek/mtf-write.test.ts) and the current rules'
 // Artemis V-capable rounds, which were a Master Rules, Revised row alone (artemis-v-ammo.test.ts).
 const ADDED_SINCE = new Set([
+  // The extendable turret (Thunder's idea, data/extendable-turret.ts), held by rules/extendable-turret.test.ts and rules/fan-made-rows.test.ts.
+  "extendable-turret-is", "extendable-turret-clan",
   // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).
   "ba-srm-1-os-is", "ba-srm-2-os-is", "ba-srm-3-os-is", "ba-srm-4-os-is", "ba-srm-5-os-is", "ba-srm-6-os-is", "ba-lrm-2-os-is", "ba-srm-1-os-clan", "ba-srm-2-os-clan", "ba-srm-3-os-clan", "ba-srm-5-os-clan", "ba-lrm-2-os-clan", "ba-lrm-5-os-clan", "ba-advanced-srm-2-os-clan", "ba-advanced-srm-4-os-clan", "ba-ap-mount-is", "ba-ap-mount-clan", "ba-mission-equipment-is", "ba-mission-equipment-clan", "ba-apds-is",
   // The hand-held searchlight (TM p. 237), held by rules/support-vehicle/blk.test.ts.

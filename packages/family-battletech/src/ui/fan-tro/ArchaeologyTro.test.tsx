@@ -60,16 +60,40 @@ describe("The Archaeology-TRO", () => {
     }
   });
 
-  it("shows Thunder's 6 Legged mechs thread in full, then the rules as the team wrote them out, crediting Thunder", () => {
+  it("links Thunder's 6 Legged mechs thread and its archive.org copy, then gives our fluff and rules, crediting Thunder", () => {
     show(Solaris7BayPage, bayHref("Thunder"));
-    const thread = screen.getByRole("region", { name: "6 Legged mechs, the thread in full" });
-    // The post has a non-breaking space after "A:", as the archived page does.
-    expect(thread.textContent).toContain("A:\u00a0 6 legged mechs are only 1 level high.");
-    expect(thread.textContent).toContain("Extendable \"turrets\"");
+    expect(screen.getByRole("link", { name: "Archive.org copy" }).getAttribute("href")).toBe("https://web.archive.org/web/20260516075618/http://solaris7.com/thread/6-legged-mechs/");
     const rules = screen.getByRole("region", { name: "Hexapod rules as the team wrote them out" });
-    expect(rules.textContent).toContain("The six-legged 'Mech is Thunder's idea");
+    expect(rules.textContent).toContain("game mechanics are Thunder's idea");
     expect(rules.textContent).toContain("Hit locations (rule F)");
-    expect(document.querySelectorAll(".ft-thread")).toHaveLength(1);
+    expect(rules.textContent).toContain("Capabilities");
+    // Thunder's own words are linked, not copied.
+    expect(document.body.textContent).not.toContain("El Basic Fluff");
+  });
+
+  it("shows the extendable turret, our write-up of the other idea in the same thread", () => {
+    show(Solaris7BayPage, bayHref("Thunder"));
+    const rules = screen.getByRole("region", { name: "Extendable turret rules as the team wrote them out" });
+    expect(rules.textContent).toContain("extendable turret and its game mechanics are Thunder's idea");
+    expect(rules.textContent).toContain("Being fired on (rule E)");
+  });
+
+  it("puts a green check on every entry that is built and in the game, and on a family once all of it is", () => {
+    show(Solaris7BayPage, bayHref("Thunder"));
+    const built = screen.getAllByRole("img", { name: "Built and in the game" });
+    expect(built).toHaveLength(1);
+    expect(built[0]?.closest("summary")?.textContent).toContain("6 Legged mechs");
+    cleanup();
+    show(FanTroHomePage);
+    const card = screen.getByRole("region", { name: "Archaeology-TRO" });
+    const sampson = within(card).getByRole("link", { name: /Sampson/ });
+    expect(within(sampson).getByRole("img", { name: "Built and in the game" })).toBeTruthy();
+    expect(sampson.querySelector(".ft-emblem--built")).not.toBeNull();
+    const solaris7 = within(card).getByRole("link", { name: /Solaris7/ });
+    expect(within(solaris7).queryByRole("img", { name: "Built and in the game" })).toBeNull();
+    cleanup();
+    show(ArchaeologySitePage, "/?id=sampson");
+    expect(screen.getAllByRole("img", { name: "Built and in the game" }).length).toBeGreaterThan(0);
   });
 
   it("says so when an address names no site or no bay", () => {

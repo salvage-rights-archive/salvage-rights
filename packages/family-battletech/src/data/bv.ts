@@ -856,6 +856,8 @@ export const EQUIPMENT_BV: BvGroup[] = [
   // Conversion gear adds nothing as an item: its share of the unit's base BV is applied in rules/bv.ts and rules/vehicle/bv.ts.
   // The VTOLAM Jet Booster is the VTOL booster as the 'Mech build carries it: it does nothing in 'Mech mode, so the 'Mech sheet values it at 0.
   { cite: { book: "Salvage Rights Archive Team: Transformable Units", page: 1 }, checked: "text", rows: [["conversion-gear-is", 0], ["vtolam-jet-booster-is", 0], ["tandem-rotor-is", 0], ["transformable-bay-infantry-foot-is", 0], ["transformable-quarters-steerage-is", 0]] },
+  // The extendable turret adds no Battle Value of its own (data/extendable-turret.ts rule B, our ruling); its weapons count as usual.
+  { cite: { book: "Solaris7: Extendable turret, an idea by Thunder; house rule written by the Salvage Rights Archive Team", page: 1 }, checked: "text", rows: [["extendable-turret-is", 0], ["extendable-turret-clan", 0]] },
   {
     cite: { book: TM, page: 317 },
     checked: "page",

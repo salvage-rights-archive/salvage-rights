@@ -2,7 +2,7 @@
 // The emblems are drawn here in plain shapes, so no site's or author's own artwork is used.
 import type { ReactNode } from "react";
 import { Link } from "react-router";
-import { initials } from "./archaeology";
+import { BUILT_TEXT, initials } from "./archaeology";
 
 const MARKS: Readonly<Record<string, ReactNode>> = {
   // A gear, for the mechanized industries.
@@ -30,9 +30,20 @@ const MARKS: Readonly<Record<string, ReactNode>> = {
   ),
 };
 
-export function SiteEmblem({ id }: { id: string }) {
+/** The green check of a built entry or family. */
+export function BuiltMark() {
   return (
-    <span className="ft-emblem" aria-hidden="true">
+    <span className="ft-built" role="img" aria-label={BUILT_TEXT} title={BUILT_TEXT}>
+      <svg viewBox="0 0 16 16" width="16" height="16" focusable="false" aria-hidden="true">
+        <path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
+  );
+}
+
+export function SiteEmblem({ id, built = false }: { id: string; built?: boolean }) {
+  return (
+    <span className={built ? "ft-emblem ft-emblem--built" : "ft-emblem"} aria-hidden="true">
       <svg viewBox="0 0 48 48" width="48" height="48" focusable="false">
         {MARKS[id]}
       </svg>
@@ -40,9 +51,9 @@ export function SiteEmblem({ id }: { id: string }) {
   );
 }
 
-export function BayEmblem({ author }: { author: string }) {
+export function BayEmblem({ author, built = false }: { author: string; built?: boolean }) {
   return (
-    <span className="ft-emblem ft-emblem--bay" aria-hidden="true">
+    <span className={built ? "ft-emblem ft-emblem--bay ft-emblem--built" : "ft-emblem ft-emblem--bay"} aria-hidden="true">
       {initials(author)}
     </span>
   );
@@ -54,6 +65,8 @@ export interface TileItem {
   readonly name: string;
   readonly meta: string;
   readonly emblem: ReactNode;
+  /** Everything in it is built and in the game. */
+  readonly built?: boolean;
 }
 
 export function Tiles({ items, labelledBy }: { items: readonly TileItem[]; labelledBy: string }) {
@@ -64,7 +77,11 @@ export function Tiles({ items, labelledBy }: { items: readonly TileItem[]; label
           <Link className="ft-tile" to={item.to}>
             {item.emblem}
             <span className="ft-tile__text">
-              <span className="ft-tile__name">{item.name}</span> <span className="ft-tile__meta">{item.meta}</span>
+              <span className="ft-tile__name">
+                {item.name}
+                {item.built === true && <BuiltMark />}
+              </span>{" "}
+              <span className="ft-tile__meta">{item.meta}</span>
             </span>
           </Link>
         </li>
