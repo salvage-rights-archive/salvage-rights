@@ -1,0 +1,437 @@
+<html>
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=x-sjis">
+		<meta name="generator" content="Adobe GoLive 4">
+		<title>IMPERIAL DOG-BATTLETECH CONTENTS/What`s BATTLETECH?</title>
+		<csactionitem name="B89DA5897"></csactionitem>
+		<csscriptdict>
+			<script><!--
+CSInit = new Array;
+function CSScriptInit() {
+if(typeof(skipPage) != "undefined") { if(skipPage) return; }
+idxArray = new Array;
+for(var i=0;i<CSInit.length;i++)
+	idxArray[i] = i;
+CSAction2(CSInit, idxArray);}
+CSAg = window.navigator.userAgent; CSBVers = parseInt(CSAg.charAt(CSAg.indexOf("/")+1),10);
+function IsIE() { return CSAg.indexOf("MSIE") > 0;}
+function CSIEStyl(s) { return document.all.tags("div")[s].style; }
+function CSNSStyl(s) { return CSFindElement(s,0); }
+function CSFindElement(n,ly) { if (CSBVers < 4) return document[n];
+	var curDoc = ly ? ly.document : document; var elem = curDoc[n];
+	if (!elem) { for (var i=0;i<curDoc.layers.length;i++) {
+		elem = CSFindElement(n,curDoc.layers[i]); if (elem) return elem; }}
+	return elem;
+}
+
+function CSClickReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return true; // dont follow link
+	else return false; // dont follow link
+}
+
+function CSButtonReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return false; // follow link
+	else return true; // follow link
+}
+
+CSIm = new Object();
+function CSIShow(n,i) {
+	if (document.images) {
+		if (CSIm[n]) {
+			var img = (!IsIE()) ? CSFindElement(n,0) : document[n];
+			if (img && typeof(CSIm[n][i].src) != "undefined") {img.src = CSIm[n][i].src;}
+			if(i != 0)
+				self.status = CSIm[n][3];
+			else
+				self.status = " ";
+			return true;
+		}
+	}
+	return false;
+}
+function CSILoad(action) {
+	im = action[1];
+	if (document.images) {
+		CSIm[im] = new Object();
+		for (var i=2;i<5;i++) {
+			if (action[i] != '') { CSIm[im][i-2] = new Image(); CSIm[im][i-2].src = action[i]; }
+			else CSIm[im][i-2] = 0;
+		}
+		CSIm[im][3] = action[5];
+	}
+}
+CSStopExecution = false;
+function CSAction(array) { 
+	return CSAction2(CSAct, array);
+}
+function CSAction2(fct, array) { 
+	var result;
+	for (var i=0;i<array.length;i++) {
+		if(CSStopExecution) return false; 
+		var actArray = fct[array[i]];
+		if (actArray == null) return false;
+		var tempArray = new Array;
+		for(var j=1;j<actArray.length;j++) {
+			if((actArray[j] != null) && (typeof(actArray[j]) == "object") && (actArray[j].length == 2)) {
+				if(actArray[j][0] == "VAR") {
+					tempArray[j] = CSStateArray[actArray[j][1]];
+				}
+				else {
+					if(actArray[j][0] == "ACT") {
+						tempArray[j] = CSAction(new Array(new String(actArray[j][1])));
+					}
+				else
+					tempArray[j] = actArray[j];
+				}
+			}
+			else
+				tempArray[j] = actArray[j];
+		}			
+		result = actArray[0](tempArray);
+	}
+	return result;
+}
+CSAct = new Object;
+
+
+function CSFixFct() {
+	var d = document; var w = window;
+	if (d.cs.csFix.w != w.innerWidth || d.cs.csFix.h != w.innerHeight) {
+		d.location = d.location; }
+}
+function CSNSFix(action) { 
+	var d = document; var w = window;
+	if ((navigator.appName == 'Netscape') && (parseInt(navigator.appVersion) == 4)) {
+		if (typeof d.cs == 'undefined') { 
+			d.cs = new Object;
+			d.cs.csFix = new Object; 
+		} else if (CSIsFrame (w) == true) CSFixFct();
+		d.cs.csFix.w = w.innerWidth;
+		d.cs.csFix.h = w.innerHeight; 
+		window.onresize = CSFixFct;
+	  }
+}
+function CSIsFrame (window) {
+	var rootWindow = window.parent;
+	if (rootWindow == 'undefined') return false;
+	for (i = 0; i < rootWindow.frames.length; i++)
+		if (window == rootWindow.frames[i]) return true;
+	return false;
+}
+
+// --></script>
+		</csscriptdict>
+		<csactiondict>
+			<script><!--
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button15',/*URL*/'../media/headtab/toptab1.gif',/*URL*/'../media/headtab/toptab2.gif',/*URL*/'../media/headtab/toptab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button12',/*URL*/'../media/headtab/btrtab1.gif',/*URL*/'../media/headtab/btrtab2.gif',/*URL*/'../media/headtab/btrtab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button9',/*URL*/'../media/headtab/btptab1.gif',/*URL*/'../media/headtab/btptab2.gif',/*URL*/'../media/headtab/btptab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button10',/*URL*/'../media/headtab/btctab1.gif',/*URL*/'../media/headtab/btctab2.gif',/*URL*/'../media/headtab/btctab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button11',/*URL*/'../media/headtab/zdstab1.gif',/*URL*/'../media/headtab/zdstab2.gif',/*URL*/'../media/headtab/zdstab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button8',/*URL*/'../media/headtab/histab1.gif',/*URL*/'../media/headtab/histab2.gif',/*URL*/'../media/headtab/histab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button13',/*URL*/'../media/headtab/lintab1.gif',/*URL*/'../media/headtab/lintab2.gif',/*URL*/'../media/headtab/lintab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button14',/*URL*/'../media/headtab/bbstab1.gif',/*URL*/'../media/headtab/bbstab2.gif',/*URL*/'../media/headtab/bbstab3.gif','');
+CSInit[CSInit.length] = new Array(CSNSFix);
+
+// --></script>
+		</csactiondict>
+		<csactions>
+			<csaction name="B89DA5897" class="Netscape CSS Fix" type="onload">
+		</csactions>
+	</head>
+
+	<body bgcolor="white" background="../media/back02.gif" link="#666600" vlink="#999966" onload="CSScriptInit();" leftmargin="5" marginwidth="5" topmargin="0" marginheight="0">
+		<font color="black">
+		<table border="0" cellpadding="0" cellspacing="0" width="100%">
+			<tr>
+				<td colspan="3" bgcolor="black" nowrap>
+					<center>
+						<img height="22" width="25" src="../media/headtab/lefttab.gif"><csobj w="73" h="22" t="Button" ht="../media/headtab/toptab2.gif" cl="../media/headtab/toptab3.gif"><a href="../index.html" onmouseover="return CSIShow(/*CMP*/'button15',1)" onmouseout="return CSIShow(/*CMP*/'button15',0)" onclick="CSIShow(/*CMP*/'button15',2);return CSButtonReturn()"><img src="../media/headtab/toptab1.gif" width="73" height="22" name="button15" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../media/headtab/btrtab2.gif" cl="../media/headtab/btrtab3.gif"><a href="rule/rulehead.html" onmouseover="return CSIShow(/*CMP*/'button12',1)" onmouseout="return CSIShow(/*CMP*/'button12',0)" onclick="CSIShow(/*CMP*/'button12',2);return CSButtonReturn()"><img src="../media/headtab/btrtab1.gif" width="73" height="22" name="button12" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../media/headtab/btptab2.gif" cl="../media/headtab/btptab3.gif"><a href="bti/btihead.html" onmouseover="return CSIShow(/*CMP*/'button9',1)" onmouseout="return CSIShow(/*CMP*/'button9',0)" onclick="CSIShow(/*CMP*/'button9',2);return CSButtonReturn()"><img src="../media/headtab/btptab1.gif" width="73" height="22" name="button9" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../media/headtab/btctab2.gif" cl="../media/headtab/btctab3.gif"><a href="comic/comhead.html" onmouseover="return CSIShow(/*CMP*/'button10',1)" onmouseout="return CSIShow(/*CMP*/'button10',0)" onclick="CSIShow(/*CMP*/'button10',2);return CSButtonReturn()"><img src="../media/headtab/btctab1.gif" width="73" height="22" name="button10" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../media/headtab/zdstab2.gif" cl="../media/headtab/zdstab3.gif"><a href="http://www007.upp.so-net.ne.jp/IDZoids/" onmouseover="return CSIShow(/*CMP*/'button11',1)" onmouseout="return CSIShow(/*CMP*/'button11',0)" onclick="CSIShow(/*CMP*/'button11',2);return CSButtonReturn()"><img src="../media/headtab/zdstab1.gif" width="73" height="22" name="button11" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../media/headtab/histab2.gif" cl="../media/headtab/histab3.gif"><a href="hist.html" onmouseover="return CSIShow(/*CMP*/'button8',1)" onmouseout="return CSIShow(/*CMP*/'button8',0)" onclick="CSIShow(/*CMP*/'button8',2);return CSButtonReturn()"><img src="../media/headtab/histab1.gif" width="73" height="22" name="button8" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../media/headtab/lintab2.gif" cl="../media/headtab/lintab3.gif"><a href="link.html" onmouseover="return CSIShow(/*CMP*/'button13',1)" onmouseout="return CSIShow(/*CMP*/'button13',0)" onclick="CSIShow(/*CMP*/'button13',2);return CSButtonReturn()"><img src="../media/headtab/lintab1.gif" width="73" height="22" name="button13" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../media/headtab/bbstab2.gif" cl="../media/headtab/bbstab3.gif"><a href="http://www61.tcup.com/6127/studiokrapp.html" onmouseover="return CSIShow(/*CMP*/'button14',1)" onmouseout="return CSIShow(/*CMP*/'button14',0)" onclick="CSIShow(/*CMP*/'button14',2);return CSButtonReturn()"><img src="../media/headtab/bbstab1.gif" width="73" height="22" name="button14" border="0"></a></csobj><img height="22" width="25" src="../media/headtab/rightab.gif"></center>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3" align="left" valign="middle"><font color="black">-</font></td>
+			</tr>
+			<tr>
+				<td width="140" rowspan="5" align="left" valign="middle">
+					<div align="left">
+						<img height="169" width="133" src="../media/emblem.gif"></div>
+				</td>
+				<td bgcolor="black" colspan="2" align="center" valign="middle">
+					<center>
+						<b><font color="white" face="Osaka,ＭＳ ゴシック">Sachi Presents</font></b></center>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="2" align="center" valign="middle">
+					<center>
+							<b><font size="5" face="Osaka,ＭＳ ゴシック">「バトルテック」とは?</font></b></center>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="2" align="center" valign="middle" bgcolor="black">
+					<center>
+						<b><font color="white" size="2" face="Osaka,ＭＳ ゴシック">IMPERIAL DOG - What`s BATTLETECH?</font></b></center>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="2"><font color="white">-</font></td>
+			</tr>
+			<tr>
+				<td colspan="2" align="left" valign="middle">
+					<div align="left">
+						<font color="black" size="2" face="Osaka,ＭＳ ゴシック">ここでは「バトルテック」を知らない方のために、「バトルテック」とは何なのか、極力簡単に説明しています。</font><font face="Osaka,ＭＳ ゴシック"><br>
+						</font><font size="2" face="Osaka,ＭＳ ゴシック">All Text : Sachi,</font><font size="2" face="Osaka,ＭＳ ゴシック" color="white"> </font><font size="1" face="Osaka,ＭＳ ゴシック"><csobj w="123" h="12" t="DateTime" format="LongDate" region="0">Sunday, December 8, 2002</csobj></font></div>
+				</td>
+			</tr>
+			<tr height="20">
+				<td height="20" colspan="3"><font color="black">-</font></td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td bgcolor="black" height="20" colspan="2"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><b><font color="white" size="2" face="Osaka,ＭＳ ゴシック">What`s BATTLETECH?</font></b></td>
+			</tr>
+			<tr valign="bottom">
+				<td width="140"></td>
+				<td valign="top" colspan="2">
+					<div align="left">
+						<font face="Osaka,ＭＳ ゴシック"><b><br>
+									バトルテックとは？</b></font></div>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="2">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="2"><font face="Osaka,ＭＳ ゴシック" size="2">80年代初頭からアメリカのFASA社がリリースし続けているSFシミュレーション・ゲームシリーズの総称です。プレイヤーは戦場の支配者であるロボット（この世界ではバトルメックと言います）のパイロット（同じように、この世界では騎士のように尊敬を込めてメック戦士と呼ばれます）となり、勝敗と生命をかけた戦いを繰り広げるのです。 </font>
+						<p><font size="2">ここまででしたらごく普通の、何の変哲もないSFシミュレーション・ゲームなのでしょうが…このバトルテックがひと味違ったのは、ゲームに登場してくるロボットが「○クロス」「ダグラ○」「ク○ッシャージョウ」といった日本のロボットアニメのメカをそのまま使ったことです！！</font></p>
+						<p><font size="2">その後“如何なる”事情によるものか（笑）、これらロボットは姿を消しましたがゲーム自体は発展し続け、本家アメリカを中心としてイギリス、ドイツ等では未だ根強い人気を誇っています。日本では1992年、ロボットのデザインを河森正治氏が書き直すことにより富士見書房からリリースされました。幾つかのルールとサプリメントが翻訳され、さらに日本オリジナルのサプリメントの展開がされましたが…現在では絶滅状態です（笑）。刊行予定であったテクニカルリードアウト3025も中止され、ルールブックも現在では入手がたいへん困難な状態です。</font></p>
+						<p><font size="2">さらに追い打ちをかけるように2001年、本家FASA社がゲーム業界から撤退（倒産？）しました。最後のサプリメントを出版後、この魅力的な世界は終演の幕を下ろしたものと思われました…</font></p>
+						<p><font size="2">しかし、バトルテックはまもなく復活します。現在、バトルテックはドイツにあるFantasy Product社へ移っており、同社では新たなバトルテックのシリーズ展開に向けて精力的に活動しているようです。さらにWIZKIZ社でもカードゲームorボードゲームにおいてバトルテックを展開するという話を聞いております。</font></p>
+						<p><font size="2">同じ事が日本においても起こらないとは言い切れません。現状ではバトルテックを楽しむには苦しい状況と思いますが、この魅力的な世界に多くの人が手を触れることを願って止みません…</font></p>
+					</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20">-</td>
+				<td height="20" colspan="2"></td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td bgcolor="black" height="20" colspan="2"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><b><font color="white" size="2" face="Osaka,ＭＳ ゴシック">The World History...</font></b></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="2"><font face="Osaka,ＭＳ ゴシック"><b><br>
+					その世界観...</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="2">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="2"><font size="2" face="Osaka,ＭＳ ゴシック">バトルテックは日本ロボットアニメの影響を受けたのか、背景世界にも力を入れました。舞台は３１世紀、人類が銀河系中にその版図を広げている時代です。冷戦終結後、西欧同盟を中心として宇宙に手を伸ばした人類は恒星間飛行を可能にしてその領域を拡大してゆきました（コロニーを多数建設して一つの星系内に住み着くよりもその方が簡単、かつ安価だったようです）。</font>
+					<p><font size="2" face="Osaka,ＭＳ ゴシック">しかし急激に膨張した結果、遠い地球による遠隔地の統治が破綻して人類は分裂の時代を経験します。更に惑星間コミュニケーションの不在は人類の文明を退化させ、民主主義は消滅して昔ながらの封建制度・・・、即ち貴族制が人々を統治するようになっていきました。その後人類は一度は地球を中心とする帝国の下に統一されるものの、反乱による王族の滅亡から貴族達が跡目を巡って内乱を勃発させ、度重なる恒星間戦争により人類の文化、技術力は大きく退行しました。宇宙を舞台に戦闘を繰り広げながらそれら兵器を作る技術は既に無く、せいぜい２１世紀の技術水準にまで退化しているのです。</font></p>
+					<p><font size="2" face="Osaka,ＭＳ ゴシック">それでも帝国の跡目を争う貴族達（継承王家と呼ばれます）は戦いを止めず・・・時は３０２５年まで歩を進めました。そうした世界で時代の帰趨を決める・・・、即ち戦いで勝利を収めるのに必須な兵器が「バトルメック」です。通常の戦車や航空機を遙かに上回る力を発揮するバトルメックはそれ１機で形成を逆転することも可能な陸戦兵器であり、それゆえバトルメックを手足のように操るパイロット・・・「メック戦士」は３１世紀の騎士として戦場に君臨するのです。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20">-</td>
+				<td height="20" colspan="2"></td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td bgcolor="black" height="20" colspan="2"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><b><font color="white" size="2" face="Osaka,ＭＳ ゴシック">The Royal Family...</font></b></td>
+			</tr>
+			<tr valign="bottom">
+				<td width="140"></td>
+				<td valign="top" colspan="2"><font face="Osaka,ＭＳ ゴシック"><b><br>
+					継承王家</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="2">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="2"><font size="2" face="Osaka,ＭＳ ゴシック">３１世紀の人類を統治するのは５つに分裂した帝国・・・、継承国家です。それら王家を統治する王族は継承王家と呼ばれ、かつての帝国の領域（中央領域と呼ばれます）の支配権を巡って争っています。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="bottom" colspan="2">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" align="left" nowrap width="150">
+					<div align="left">
+						<b><font face="Osaka,ＭＳ ゴシック">恒星連邦</font></b><font size="2" face="Osaka,ＭＳ ゴシック"><br>
+						（ダヴィオン家）</font></div>
+				</td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">人類の領域で最も多大な領域を支配し、最も強力な軍隊を持っているのがダヴィオン家の統治する恒星連邦です。惑星間の経済格差が激しいものの、賢明な（狐のように狡猾な、とも評される）王、ハンス＝ダヴィオンの統治の下安定した国運を見せています。イメージとしてはアメリカ合衆国です。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="2">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" align="left" nowrap width="150"><b><font face="Osaka,ＭＳ ゴシック">ドラコ連合</font></b><font size="2" face="Osaka,ＭＳ ゴシック"><br>
+					（クリタ家）</font></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">軍事力では強大ながら、その独特の文化のため中央領域中の人々から恐れられているのが彼らドラコ連合です。古えの地球時代の“武士道”を標榜する彼らは精悍な戦士でありますがそれゆえ国際政治は苦手とし、度々恒星連邦に煮え湯を飲まされています。現在の統治者はタカシ＝クリタ、体面を重視する余り優秀とは言えない王です。イメージは戦前の軍が台頭していた頃の日本です（これだけで、彼らが悪役を割り振られているのがご理解頂けますか・・・）。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="2">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" nowrap width="150"><b><font face="Osaka,ＭＳ ゴシック">ライラ共和国</font></b><font size="2" face="Osaka,ＭＳ ゴシック"><br>
+					（シュタイナー家）</font></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">女性支配者の下、経済的に最強なのがライラ共和国、シュタイナー王家です。地球帝国時代から経済的に裕福だった地域を支配している彼らはこれまでの恒星間戦争（帝国の跡目を争う戦争ということから、継承権戦争と呼ばれます）で幾たびか酷い敗北を喫しますが、その経済力を背景として多くの傭兵部隊を雇用することによって戦力を建て直しました。現在ではドラコ連合に対する反抗を計画しています。統治者は執政官カトリーナ＝シュタイナー、政治力に長けた女性で密かに恒星連邦と同盟を結んでいます。イメージはヨーロッパです。なお、このライラ共和国が最も民主的です。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="2">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" nowrap width="150"><b><font face="Osaka,ＭＳ ゴシック">自由世界同盟</font></b><font size="2" face="Osaka,ＭＳ ゴシック"><br>
+					（マーリック家）</font></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">かつては経済的に成功しながら緩やかな統治体制が災いして内乱の絶えない継承国家、それがマーリック家の統治する自由世界同盟です。領土的にはかなり広いのですが国内の貴族に大きな自治権が付与されているため、王家が直接支配するのはその４０パーセントとかなり不安定な国家です。現在の支配者はヤノス＝マーリック、既に６７歳と継承王家の中で最も高齢ですが、未だに跡目が決まっていないことは大きな不安材料です。イメージは中近東でしょう。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" nowrap width="150"><b><font face="Osaka,ＭＳ ゴシック">カペラ大連邦国</font><font color="white" face="Osaka,ＭＳ ゴシック">-</font></b><font size="2" face="Osaka,ＭＳ ゴシック"><br>
+					（リャオ家）</font></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">元々小規模な星系国家が乱立していた宙域が、他の継承国家に組み込まれそうになって急遽作り上げた国家がカペラ大連邦国です。当初は政治的に不安定であったものの、歴代の王が国内の貴族達に王家に連なる一員を次々送り込むことによって国内の統治体制を一枚岩にしました。しかし国内は安定しているものの国力は継承国家中最弱で、いつ滅亡してもおかしくない国家です。この危機に立ち向かう王がマクシミリアン＝リャオ。サンタクロースの存在を信じている、とまで揶揄される頼りない人物です。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3"><font color="black">-</font></td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td height="20" colspan="2" bgcolor="black"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><b><font color="white" size="2" face="Osaka,ＭＳ ゴシック">The Other...</font></b></td>
+			</tr>
+			<tr valign="bottom">
+				<td width="140"></td>
+				<td colspan="2"><font face="Osaka,ＭＳ ゴシック"><b><br>
+					その他の勢力</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2" valign="top">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" nowrap width="150"><b><font face="Osaka,ＭＳ ゴシック">コムスター</font></b></td>
+				<td><font size="2" face="Osaka,ＭＳ ゴシック">地球帝国時代に確立した星と星とを繋ぐ通信技術（超光速通信網）、これを独占しているのが奇怪な宗教集団、コムスターです。元は地球帝国崩壊時に人類の遺産である超光速通信網を絶やさまいと設立された中立勢力だったのですが、時が経つにつれ設立者を予言者とあがめる宗教組織へと変貌してしまいました。現在の継承権戦争には一切かかわらないと中立を標榜する彼らですが、裏では辺境の惑星や旧地球帝国時代の廃墟を探索するなど、色々と怪しい行動を行っているようです。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" nowrap width="150"><b><font face="Osaka,ＭＳ ゴシック">辺境</font></b></td>
+				<td><font size="2" face="Osaka,ＭＳ ゴシック">中央領域と呼ばれる旧地球帝国の領域外にも人類は居住しています。そこは海賊や蛮王と呼ばれるならず者達が群雄割拠する混沌地帯です。この一帯は水資源にもことかくほど貧しく、彼らはことあるごとに中央領域に略奪行為をおこなってきます。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3"><font color="black">-</font></td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td height="20" colspan="2" bgcolor="black"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><b><font color="white" size="2" face="Osaka,ＭＳ ゴシック">BattleMech...</font></b></td>
+			</tr>
+			<tr valign="bottom">
+				<td width="140"></td>
+				<td colspan="2"><font face="Osaka,ＭＳ ゴシック"><b><br>
+					バトルメック</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2" valign="top">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2"><font size="2" face="Osaka,ＭＳ ゴシック">このバトルテック世界を彩るのが、最強の陸戦兵器であるバトルメックです。通常の戦車や航空機などではメックにかすり傷程度しか与えることができません。バトルメックは核融合動力炉によって動力を得る大型歩行兵器で、その機動性と火力、戦術的柔軟性によって３１世紀の戦場を支配します。</font>
+					<p><font size="2" face="Osaka,ＭＳ ゴシック">現在その製造技術はほぼ失われており、バトルメックを所有するメック戦士は騎士のように、これを一子相伝の家宝として跡継ぎに受け渡して行くのです。当然、メックを失ったメック戦士一族はメック戦士としての特権を全て奪い取られ、浪人のように落剥した生活を送ることになります。</font></p>
+					<p><font size="2" face="Osaka,ＭＳ ゴシック">バトルテックを遊ぶプレイヤーは通常このメック戦士となり、対抗勢力のバトルメックと勝敗をかけて争うことになります。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3"><font color="black">-</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="2"><b><font size="2" face="Osaka,ＭＳ ゴシック">Copyright:</font></b><font size="2" face="Osaka,ＭＳ ゴシック">Sachi. All right reserved.<b><br>
+					All Text &amp; Special Thanks:</b>Sachi</font>
+					<p><a href="../index.html"><font size="2" face="Osaka,ＭＳ ゴシック"><b>&lt;-TOPへ戻る</b></font></a></td>
+			</tr>
+		</table>
+		</font>
+	</body>
+
+</html>

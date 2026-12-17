@@ -1,0 +1,884 @@
+<html>
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=x-sjis">
+		<meta name="generator" content="Adobe GoLive 4">
+		<title>IMPERIAL DOG-BATTLETECH CONTENTS/RULE TOP</title>
+		<csactionitem name="B89DA5DB8"></csactionitem>
+		<csscriptdict>
+			<script><!--
+CSInit = new Array;
+function CSScriptInit() {
+if(typeof(skipPage) != "undefined") { if(skipPage) return; }
+idxArray = new Array;
+for(var i=0;i<CSInit.length;i++)
+	idxArray[i] = i;
+CSAction2(CSInit, idxArray);}
+CSAg = window.navigator.userAgent; CSBVers = parseInt(CSAg.charAt(CSAg.indexOf("/")+1),10);
+function IsIE() { return CSAg.indexOf("MSIE") > 0;}
+function CSIEStyl(s) { return document.all.tags("div")[s].style; }
+function CSNSStyl(s) { return CSFindElement(s,0); }
+function CSFindElement(n,ly) { if (CSBVers < 4) return document[n];
+	var curDoc = ly ? ly.document : document; var elem = curDoc[n];
+	if (!elem) { for (var i=0;i<curDoc.layers.length;i++) {
+		elem = CSFindElement(n,curDoc.layers[i]); if (elem) return elem; }}
+	return elem;
+}
+
+function CSClickReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return true; // dont follow link
+	else return false; // dont follow link
+}
+
+function CSButtonReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return false; // follow link
+	else return true; // follow link
+}
+
+CSIm = new Object();
+function CSIShow(n,i) {
+	if (document.images) {
+		if (CSIm[n]) {
+			var img = (!IsIE()) ? CSFindElement(n,0) : document[n];
+			if (img && typeof(CSIm[n][i].src) != "undefined") {img.src = CSIm[n][i].src;}
+			if(i != 0)
+				self.status = CSIm[n][3];
+			else
+				self.status = " ";
+			return true;
+		}
+	}
+	return false;
+}
+function CSILoad(action) {
+	im = action[1];
+	if (document.images) {
+		CSIm[im] = new Object();
+		for (var i=2;i<5;i++) {
+			if (action[i] != '') { CSIm[im][i-2] = new Image(); CSIm[im][i-2].src = action[i]; }
+			else CSIm[im][i-2] = 0;
+		}
+		CSIm[im][3] = action[5];
+	}
+}
+CSStopExecution = false;
+function CSAction(array) { 
+	return CSAction2(CSAct, array);
+}
+function CSAction2(fct, array) { 
+	var result;
+	for (var i=0;i<array.length;i++) {
+		if(CSStopExecution) return false; 
+		var actArray = fct[array[i]];
+		if (actArray == null) return false;
+		var tempArray = new Array;
+		for(var j=1;j<actArray.length;j++) {
+			if((actArray[j] != null) && (typeof(actArray[j]) == "object") && (actArray[j].length == 2)) {
+				if(actArray[j][0] == "VAR") {
+					tempArray[j] = CSStateArray[actArray[j][1]];
+				}
+				else {
+					if(actArray[j][0] == "ACT") {
+						tempArray[j] = CSAction(new Array(new String(actArray[j][1])));
+					}
+				else
+					tempArray[j] = actArray[j];
+				}
+			}
+			else
+				tempArray[j] = actArray[j];
+		}			
+		result = actArray[0](tempArray);
+	}
+	return result;
+}
+CSAct = new Object;
+
+
+function CSFixFct() {
+	var d = document; var w = window;
+	if (d.cs.csFix.w != w.innerWidth || d.cs.csFix.h != w.innerHeight) {
+		d.location = d.location; }
+}
+function CSNSFix(action) { 
+	var d = document; var w = window;
+	if ((navigator.appName == 'Netscape') && (parseInt(navigator.appVersion) == 4)) {
+		if (typeof d.cs == 'undefined') { 
+			d.cs = new Object;
+			d.cs.csFix = new Object; 
+		} else if (CSIsFrame (w) == true) CSFixFct();
+		d.cs.csFix.w = w.innerWidth;
+		d.cs.csFix.h = w.innerHeight; 
+		window.onresize = CSFixFct;
+	  }
+}
+function CSIsFrame (window) {
+	var rootWindow = window.parent;
+	if (rootWindow == 'undefined') return false;
+	for (i = 0; i < rootWindow.frames.length; i++)
+		if (window == rootWindow.frames[i]) return true;
+	return false;
+}
+
+// --></script>
+		</csscriptdict>
+		<csactiondict>
+			<script><!--
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button15',/*URL*/'../../media/headtab/toptab1.gif',/*URL*/'../../media/headtab/toptab2.gif',/*URL*/'../../media/headtab/toptab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button16',/*URL*/'../../media/headtab/whatab1.gif',/*URL*/'../../media/headtab/whatab2.gif',/*URL*/'../../media/headtab/whatab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button9',/*URL*/'../../media/headtab/btptab1.gif',/*URL*/'../../media/headtab/btptab2.gif',/*URL*/'../../media/headtab/btptab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button10',/*URL*/'../../media/headtab/btctab1.gif',/*URL*/'../../media/headtab/btctab2.gif',/*URL*/'../../media/headtab/btctab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button11',/*URL*/'../../media/headtab/zdstab1.gif',/*URL*/'../../media/headtab/zdstab2.gif',/*URL*/'../../media/headtab/zdstab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button8',/*URL*/'../../media/headtab/histab1.gif',/*URL*/'../../media/headtab/histab2.gif',/*URL*/'../../media/headtab/histab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button13',/*URL*/'../../media/headtab/lintab1.gif',/*URL*/'../../media/headtab/lintab2.gif',/*URL*/'../../media/headtab/lintab3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button14',/*URL*/'../../media/headtab/bbstab1.gif',/*URL*/'../../media/headtab/bbstab2.gif',/*URL*/'../../media/headtab/bbstab3.gif','');
+CSInit[CSInit.length] = new Array(CSNSFix);
+
+// --></script>
+		</csactiondict>
+		<csactions>
+			<csaction name="B89DA5DB8" class="Netscape CSS Fix" type="onload">
+		</csactions>
+	</head>
+
+	<body bgcolor="white" background="../../media/back02.gif" link="#666600" vlink="#999966" onload="CSScriptInit();" leftmargin="5" marginwidth="5" topmargin="0" marginheight="0">
+		<font color="black">
+		<table border="0" cellpadding="0" cellspacing="0" width="100%">
+			<tr>
+				<td colspan="4" bgcolor="black" nowrap>
+					<center>
+						<img height="22" width="25" src="../../media/headtab/lefttab.gif"><csobj w="73" h="22" t="Button" ht="../../media/headtab/toptab2.gif" cl="../../media/headtab/toptab3.gif"><a href="../../index.html" onmouseover="return CSIShow(/*CMP*/'button15',1)" onmouseout="return CSIShow(/*CMP*/'button15',0)" onclick="CSIShow(/*CMP*/'button15',2);return CSButtonReturn()"><img src="../../media/headtab/toptab1.gif" width="73" height="22" name="button15" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../../media/headtab/whatab2.gif" cl="../../media/headtab/whatab3.gif"><a href="../whats.html" onmouseover="return CSIShow(/*CMP*/'button16',1)" onmouseout="return CSIShow(/*CMP*/'button16',0)" onclick="CSIShow(/*CMP*/'button16',2);return CSButtonReturn()"><img src="../../media/headtab/whatab1.gif" width="73" height="22" name="button16" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../../media/headtab/btptab2.gif" cl="../../media/headtab/btptab3.gif"><a href="../bti/btihead.html" onmouseover="return CSIShow(/*CMP*/'button9',1)" onmouseout="return CSIShow(/*CMP*/'button9',0)" onclick="CSIShow(/*CMP*/'button9',2);return CSButtonReturn()"><img src="../../media/headtab/btptab1.gif" width="73" height="22" name="button9" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../../media/headtab/btctab2.gif" cl="../../media/headtab/btctab3.gif"><a href="../comic/comhead.html" onmouseover="return CSIShow(/*CMP*/'button10',1)" onmouseout="return CSIShow(/*CMP*/'button10',0)" onclick="CSIShow(/*CMP*/'button10',2);return CSButtonReturn()"><img src="../../media/headtab/btctab1.gif" width="73" height="22" name="button10" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../../media/headtab/zdstab2.gif" cl="../../media/headtab/zdstab3.gif"><a href="http://www007.upp.so-net.ne.jp/IDZoids/" onmouseover="return CSIShow(/*CMP*/'button11',1)" onmouseout="return CSIShow(/*CMP*/'button11',0)" onclick="CSIShow(/*CMP*/'button11',2);return CSButtonReturn()"><img src="../../media/headtab/zdstab1.gif" width="73" height="22" name="button11" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../../media/headtab/histab2.gif" cl="../../media/headtab/histab3.gif"><a href="../hist.html" onmouseover="return CSIShow(/*CMP*/'button8',1)" onmouseout="return CSIShow(/*CMP*/'button8',0)" onclick="CSIShow(/*CMP*/'button8',2);return CSButtonReturn()"><img src="../../media/headtab/histab1.gif" width="73" height="22" name="button8" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../../media/headtab/lintab2.gif" cl="../../media/headtab/lintab3.gif"><a href="../link.html" onmouseover="return CSIShow(/*CMP*/'button13',1)" onmouseout="return CSIShow(/*CMP*/'button13',0)" onclick="CSIShow(/*CMP*/'button13',2);return CSButtonReturn()"><img src="../../media/headtab/lintab1.gif" width="73" height="22" name="button13" border="0"></a></csobj><csobj w="73" h="22" t="Button" ht="../../media/headtab/bbstab2.gif" cl="../../media/headtab/bbstab3.gif"><a href="http://www61.tcup.com/6127/studiokrapp.html" onmouseover="return CSIShow(/*CMP*/'button14',1)" onmouseout="return CSIShow(/*CMP*/'button14',0)" onclick="CSIShow(/*CMP*/'button14',2);return CSButtonReturn()"><img src="../../media/headtab/bbstab1.gif" width="73" height="22" name="button14" border="0"></a></csobj><img height="22" width="25" src="../../media/headtab/rightab.gif"></center>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="4" align="left" valign="middle">-</td>
+			</tr>
+			<tr>
+				<td width="140" rowspan="5" align="left" valign="middle">
+					<div align="left">
+						<img height="169" width="133" src="../../media/emblem.gif"></div>
+				</td>
+				<td bgcolor="black" colspan="3" align="center" valign="middle">
+					<center>
+						<font color="white" face="Osaka,ＭＳ ゴシック"><b>Sachi Presents</b></font></center>
+				</td>
+			</tr>
+			<tr height="35">
+				<td colspan="3" align="center" valign="middle" height="35">
+					<center>
+						<font size="5" face="Osaka,ＭＳ ゴシック"><b>バトルテック・サプリメントルール</b></font></center>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3" align="center" valign="middle" bgcolor="black">
+					<center>
+						<font color="white" size="2" face="Osaka,ＭＳ ゴシック"><b>IMPERIAL DOG - BATTLETECH SUPPLEMENT RULE</b></font></center>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3"><font color="white">-</font></td>
+			</tr>
+			<tr>
+				<td colspan="3" align="left" valign="middle">
+					<div align="left">
+						<font color="black" size="2" face="Osaka,ＭＳ ゴシック">ここでは日本未発表の海外版バトルテック追加ルールや資料集を独自に翻訳し、掲載してあります。皆様のよりよいプレイの為に是非ともお役立て下さい。</font><font size="2" face="Osaka,ＭＳ ゴシック"><br>
+						All Text : Sachi,</font><font size="2" face="Osaka,ＭＳ ゴシック" color="white"> </font><font size="1" face="Osaka,ＭＳ ゴシック"><csobj w="119" h="12" t="DateTime" format="LongDate" region="0">Saturday, August 9, 2003</csobj></font></div>
+				</td>
+			</tr>
+			<tr height="20">
+				<td height="20" colspan="4">-</td>
+			</tr>
+			<tr height="21">
+				<td width="140" height="21"></td>
+				<td bgcolor="black" height="21" colspan="3"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><font color="white" size="2" face="Osaka,ＭＳ ゴシック"><b>Attention!!</b></font></td>
+			</tr>
+			<tr valign="bottom">
+				<td width="140"></td>
+				<td valign="middle" colspan="3">
+					<div align="left">
+						<font face="Osaka,ＭＳ ゴシック"><b><br>
+						注意！！</b></font><font size="2" face="Osaka,ＭＳ ゴシック">（必ずお読み下さい）</font></div>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="3">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="3"><font size="2" face="Osaka,ＭＳ ゴシック">当ホームページに掲載された、全ての翻訳文は個人的な趣味のための物であり、営利目的での転載を固く禁じます。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td colspan="4">-</td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td bgcolor="black" height="20" colspan="3"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><font color="white" size="2" face="Osaka,ＭＳ ゴシック"><b>Request</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="3"><font face="Osaka,ＭＳ ゴシック"><b><br>
+					おねがい</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="3">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="3"><font size="2" face="Osaka,ＭＳ ゴシック">当ホームページに掲載された、全ての翻訳文はご自由にお使いいただいて構いませんが、需要把握の為、お手数ですが<a href="mailto:e-mail-removed">メール</a>か<a href="http://www61.tcup.com/6127/studiokrapp.html">掲示板</a>にてお知らせ下さい。お願いいたします。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3"><font size="2" face="Osaka,ＭＳ ゴシック">ご一読、もしくはご利用の際は、<a href="mailto:e-mail-removed">メール</a>か<a href="http://www61.tcup.com/6127/studiokrapp.html">掲示板</a>にて、是非ともご感想をお聞かせ下さい。今後の参考にさせていただきます。また誤植等ありましたら、お手数ですが合わせてお知らせ下さい。</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20">-</td>
+				<td height="20" colspan="3"></td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td bgcolor="black" height="20" colspan="3"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><font color="white" size="2" face="Osaka,ＭＳ ゴシック"><b>World...</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="3"><font face="Osaka,ＭＳ ゴシック"><b><br>
+					世界設定資料集</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="top" colspan="3">
+					<hr size="2">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" align="left" width="200" nowrap>
+					<div align="left">
+						<font size="2" face="Osaka,ＭＳ ゴシック">資料名</font></div>
+				</td>
+				<td valign="middle" align="center">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">内容／備考</font></center>
+				</td>
+				<td width="40" align="center" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">翻訳</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="3">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" align="left" width="200" nowrap><a href="rule01.html"><font size="2" face="Osaka,ＭＳ ゴシック">Free Rasalhague Republic／<br>
+					自由ラサルハグ共和国</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 YEAR UPDATE」より。リプレイで度々名前の出てくるラサルハグ。その歴史・成立の経緯・文化等について。</font></td>
+				<td width="40" align="center" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="3">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" width="200" nowrap align="left"><a href="rule02.html"><font size="2" face="Osaka,ＭＳ ゴシック">Morgraine's Valkyrate／<br>
+					モーグレイン・ヴァルキリー領</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「THE PERIPHERY」より。メックウォリアーリプレイで強烈な印象を与えた辺境のアマゾネス国家モーグレイン・ヴァルキリー領、その解説です。原著にも余り記載は無いようで・・・。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" colspan="3">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" width="200" nowrap align="left"><a href="rule03.html"><font size="2" face="Osaka,ＭＳ ゴシック">St. Ives Compact／<br>
+					聖アイヴズ協定</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLETECH COMPENDIUM THE RULES OF WARFARE」より。よくわかる本に名前だけ出てくる小国家、聖アイヴズ協定についての解説です。本文短いです・・・。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td valign="middle" width="200" nowrap align="left"><a href="rule09.html"><font size="2" face="Osaka,ＭＳ ゴシック">Prelude To War／<br>
+					戦争への序曲</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLE PACK」より。人類に多大な損害を与えることになる第４次継承権戦争、その発生に至る経緯です。リプレイの背後で、戦争への準備が整えられていたということがよく分かります。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule10.html"><font size="2" face="Osaka,ＭＳ ゴシック">Historical Overview／</font></a><a href="rule10.html"><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">歴史の概観</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 YEAR UPDATE」より。第４次継承権戦争集結の3030からクラン侵攻直前の3050年までの中心領域の歴史の概観を表したものです。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule20.html"><font size="2" face="Osaka,ＭＳ ゴシック">A History Of The InnerSphere／</font><font color="white" face="Osaka,ＭＳ ゴシック">-</font><font face="Osaka,ＭＳ ゴシック"><br>
+							</font><font size="2" face="Osaka,ＭＳ ゴシック">中央領域の歴史 </font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「SHATTERD SPHERE」より。人類が宇宙に飛び出してからクランとの戦争が膠着状態に陥った3060年までの歴史を大まかに記したものです。一つの参考までに。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule19.html"><font size="2" face="Osaka,ＭＳ ゴシック">History Of Naval Warefare／</font><font face="Osaka,ＭＳ ゴシック"><br>
+							</font><font size="2" face="Osaka,ＭＳ ゴシック">海軍戦闘史</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLE SPACE」より。海軍、及び空軍、宇宙軍の立場から見た戦争の歴史です。中心領域で継承権戦争が繰り広げられている間のクランの状況なども記されており、興味深いものがあります。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule13.html"><font size="2" face="Osaka,ＭＳ ゴシック">Federated Commonwealth／</font></a><a href="rule13.html"><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">連邦／共和国</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。ついに統一された恒星連邦／ライラ共和国、その統一後の国情です。ライラ共和国新執政官、メリッサ＝シュタイナーが予想もされていなかった政治的手腕とカリスマ性を発揮します…</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule14.html"><font size="2" face="Osaka,ＭＳ ゴシック">Draconis Combine／</font></a><a href="rule14.html"><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">ドラコ連合</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。第四次継承権戦争において敗北を喫したドラコ連合ですが、優秀な指導者セオドア＝クリタを迎えて国威を挽回します…なお、本文にはありませんがこの時代、傭兵はドラコ連合より追放されています。</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule21.html"><font size="2" face="Osaka,ＭＳ ゴシック">Free World League／</font><font face="Osaka,ＭＳ ゴシック"><br>
+							</font><font size="2" face="Osaka,ＭＳ ゴシック">自由世界同盟</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。老いた指導者、ヤノス＝マーリックからトーマス＝マーリックへの継承の過程の他、キャサリン＝ハンフリーズ（アンデュリエン公国）の反乱の結末も記されています。</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule22.html"><font size="2" face="Osaka,ＭＳ ゴシック">Capellan Confederation／</font><font face="Osaka,ＭＳ ゴシック"><br>
+							</font><font size="2" face="Osaka,ＭＳ ゴシック">カペラ大連邦国</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。第四次継承権戦争において滅亡の瀬戸際まで追い込まれたカペラ大連邦国。マクシミリアン＝リャオは発狂し、一族から裏切り者まで出す中、この国を継承したのは…？</font></td>
+				<td width="40" valign="middle">
+					<center>
+							<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule25.html"><font size="2" face="Osaka,ＭＳ ゴシック">Comstar／</font><font face="Osaka,ＭＳ ゴシック"><br>
+							</font><font size="2" face="Osaka,ＭＳ ゴシック">コムスター</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。コムスターは中立的な立場にあることをやめ、積極的に中央領域の政治に介入してくるようになりました。COMガードの白いバトルメックは、果たして誰の味方でしょうか？</font></td>
+				<td width="40" valign="middle">
+					<center>
+							<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule27.html"><font size="2" face="Osaka,ＭＳ ゴシック">Periphery／</font><font face="Osaka,ＭＳ ゴシック"><br>
+							</font><font size="2" face="Osaka,ＭＳ ゴシック">辺境</font></a></td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。辺境にも時代の波は押し寄せ、幾つかの蛮王国において世代交代が行われます。また、蛮王国の中には中央領域と積極的な交易を行うものも現れ出しました…</font></td>
+				<td width="40" valign="middle">
+					<center>
+							<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule16.html"><font size="2" face="Osaka,ＭＳ ゴシック">War of 3039／</font></a><a href="rule16.html"><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">3039戦争</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。連邦／共和国は、両国にとって長年の仇敵であったドラコ連合を歴史上の存在とするため、５つ叉の槍をもって侵攻を開始。迎え撃つ管領、セオドア＝クリタは！？</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule18.html"><font size="2" face="Osaka,ＭＳ ゴシック">Military Technology Review／</font><font face="Osaka,ＭＳ ゴシック"><br>
+							</font><font size="2" face="Osaka,ＭＳ ゴシック">技術の進歩</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「20 Years Updates」より。グレイデス・メモリーコアの発見により中央領域各国において遺失技術の再建が始まり、新規バトルメックの生産もスタート。更に新たな技術の開発も始まります…</font></td>
+				<td width="40" valign="middle">
+					<center>
+							<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule15.html"><font size="2" face="Osaka,ＭＳ ゴシック">Medals and Decorations／</font></a><a href="rule15.html"><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">メダルと勲章～星間連盟～</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「StarLeague」より。かつて中央領域を統べていた星間連盟～地球帝国。その、消え去った帝国の主だった勲章です。プレイのアクセントに…</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック"><a href="rule28.html">Medals and Decorations／<br>
+								
+							メダルと勲章～ドラコ連合～</a></font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「House Kurita」より。ドラコ連合の主立った勲章です。「名誉」がドラコにとってどれほど重い価値を持っているか、勲章にも現れています…</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">Medals and Decorations／<br>
+							メダルと勲章～恒星連邦～<br>
+						</font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「House Davion」より。恒星連邦の主立った勲章です。恒星連邦は勲章を個人ではなく、部隊に与えることが多いようです。</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">予定</font></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">Medals and Decorations／<br>
+							メダルと勲章～ライラ共和国～</font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「House Steiner」より。ライラ共和国の主立った勲章です。実は、既に当ＨＰのイラストでこれら勲章の名前を出しています。</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">予定</font></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">Medals and Decorations／<br>
+							メダルと勲章～自由世界同盟～</font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「House Marik」より。自由世界同盟の主立った勲章です。ダイヤモンド・ブロンズ・リーフ勲章を取るのは至難の業かと…</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">予定</font></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">Medals and Decorations／<br>
+							メダルと勲章～カペラ大連邦国～</font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「House Liao」より。カペラ大連邦国の主立った勲章です。英雄的な働きを見せた民間人にも勲章が振る舞われるようです。</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">予定</font></div>
+					</td>
+				</tr>
+				<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3">-</td>
+				<td width="40"></td>
+			</tr>
+			<tr height="20">
+				<td width="140" height="20"></td>
+				<td height="20" colspan="3" bgcolor="black"><font color="black" size="2" face="Osaka,ＭＳ ゴシック"><b>-</b></font><font color="white" size="2" face="Osaka,ＭＳ ゴシック"><b>Supplement Rule...</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" align="left" valign="middle"><font face="Osaka,ＭＳ ゴシック"><b><br>
+					追加ルール</b></font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="top">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" align="left" nowrap><font size="2" face="Osaka,ＭＳ ゴシック">資料名</font></td>
+				<td>
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">内容／備考</font></center>
+				</td>
+				<td width="40" align="center" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">翻訳</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle" align="center">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule06.html"><font size="2" face="Osaka,ＭＳ ゴシック">Hostile Environments／<br>
+								敵対的な自然環境</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLETECH COMPENDIUM」より。例えメックとはいえ、劣悪な環境下ではその実力を発揮することは難しくなります。その状況を再現するためのルールです。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule04.html"><font size="2" face="Osaka,ＭＳ ゴシック">Night Combat／<br>
+					夜間戦闘</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLETECH MANUAL」より。ウォーハンマーやライフルマン、ギロチンといったサーチライト装備のバトルメックがその隠された真価を発揮できる戦場です。トールヴァルド将軍のように袋叩きにされないように・・・（笑）。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule07.html"><font size="2" face="Osaka,ＭＳ ゴシック">Anti BatleMech Infantry／<br>
+					対バトルメック歩兵</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLETECH COMPENDIUM」より。これでラメジ軍曹のように、バトルメックの脚に爆弾を引っかけることが出来ます。なお、原著出版のときには既にバトルアーマーが登場しているため、本文にはバトルアーマーでの内容も含まれています。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule05.html"><font size="2" face="Osaka,ＭＳ ゴシック">MineFields／<br>
+					地雷原</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLETECH COMPENDIUM」より。対メックにおいて費用対効果の高い地雷についてのルールです。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle">
+					<div align="left">
+						<a href="rule08.html"><font size="2" face="Osaka,ＭＳ ゴシック">Infernos／<br>
+						インフェルノ</font></a></div>
+				</td>
+				<td valign="top"><font size="2" face="Osaka,ＭＳ ゴシック">「BATTLETECH COMPENDIUM」より。メックの発熱状態に多大な影響を与える焼夷弾頭、インフェルノ。これをバトルメックに搭載して扱う際のルールです。</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle" nowrap align="left"><a href="rule11.html"><font size="2" face="Osaka,ＭＳ ゴシック">Star League Technology／<br>
+					星間連盟テクノロジー</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「TR2750」「BATTLETECH COMPEMDIUM」「MAXIMUM TECH」からの翻訳です。失われた星間連盟期の技術（ロスト・テック）です。グレイデス・メモリーコアの発見により第四次継承権戦争以降（３０３９戦争など）、次第に姿を見せるようになります。</font></td>
+				<td width="40" align="center" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><a href="rule12.html"><font size="2" face="Osaka,ＭＳ ゴシック">New Equipment／</font></a><a href="rule12.html"><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">新兵器</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BattleTech Compemdium」より。クランの侵攻までに、中央領域において開発された新兵器です。とりあえず２つ…（笑）</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">Under Water Combat／</font><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">水面下での行動</font></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BattleTech Compemdium」より。万能であるバトルメックは、それ故に時として水面下での行動を行うことがあります…そうした水中戦闘の際のルールです。</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">予定</font></center>
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+					<hr size="3">
+				</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td width="200" valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック"><a href="rule17.html">Dropship Combat／</a></font><a href="rule17.html"><font face="Osaka,ＭＳ ゴシック"><br>
+					</font><font size="2" face="Osaka,ＭＳ ゴシック">降下船との戦闘</font></a></td>
+				<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「AeroTech」「DropShips and JumpShips」より。地上に降りた降下船は強力な砲<br>
+					台／地上指揮所／簡易修理設備となります。しかし、それだけに襲撃の対象ともなり得ます…このルールは、地上における降下船の戦闘ルールです。</font></td>
+				<td width="40" valign="middle">
+					<center>
+						<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></center>
+				</td>
+			</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">VTOL／<br>
+							VTOL</font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BattleTech Compemdium」より。ヘリコプターを初めとするＶＴＯＬ機だけでなく、ＬＡＭメックによる飛行もこのルールで扱われます。</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">予定</font></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">Aero Space Support／<br>
+							航空支援</font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BattleTech Compemdium」より。簡易な機体作成ルールを使用することによる対地航空攻撃のルールです。<br>
+						</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">予定</font></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック"><a href="rule26.html">Four Legged BattleMech／<br>
+								
+							四脚型バトルメックルール</a></font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「BattleTech Compemdium」「Tactical Handbook」より。基本ルールにも名前のある四脚メック「スコーピオン」「ゴリアテ」を四脚メックに相応しい特別ルールで扱う際のルールです。</font></td>
+					<td valign="middle">
+						<div align="center">
+							<font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック"><a href="rule23.html">Artificial Limb／<br>
+								義手／義足</a></font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「Technical Readout3026」より。バトルテック界のキャラクターもまた、何らかの事情により手足を失う事態が生じ得ます。そうした際の手足の代わりとなる義手／義足に関するルールです。</font></td>
+					<td valign="middle" align="center"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle" colspan="3">
+						<hr size="3">
+					</td>
+				</tr>
+				<tr>
+					<td width="140"></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック"><a href="rule24.html">FDISENGAGING PPC<br>
+								FIELD INHIBITORS／<br>
+								ＰＰＣフィールドインヒビター<br>
+								（力場抑制器）の解除</a></font></td>
+					<td valign="middle"><font size="2" face="Osaka,ＭＳ ゴシック">「TACTICAL HANDBOOK」より。ＰＰＣには危険な粒子の逆流を防ぐため安全装置が取り付けられていますが、メック戦士がそのロックを解除して近距離で放つことも可能です…そう、小説中でサモンジ中尉が行ったような行動が可能となるのです。（但しこのルールはＬｖ３相当のルール（選択ルール）であり、導入にはＧＭ及び他のプレイヤーの同意が不可欠と考えます）</font></td>
+					<td valign="middle" align="center"><font size="2" face="Osaka,ＭＳ ゴシック">公開中</font></td>
+				</tr>
+				<tr>
+				<td width="140"></td>
+				<td colspan="3" valign="middle">
+						<hr size="3">
+					</td>
+			</tr>
+			<tr>
+				<td colspan="4">-</td>
+			</tr>
+			<tr>
+				<td width="140"></td>
+				<td colspan="3"><font size="2" face="Osaka,ＭＳ ゴシック"><b>Copyright:</b></font><font size="2" face="Osaka,ＭＳ ゴシック">Sachi. All right reserved.<b><br>
+					All Text &amp; Special Thanks:</b>Sachi</font>
+					<p><a href="../../index.html"><font size="2" face="Osaka,ＭＳ ゴシック"><b>&lt;-TOPへ戻る</b></font></a></td>
+			</tr>
+		</table>
+		</font>
+	</body>
+
+</html>
