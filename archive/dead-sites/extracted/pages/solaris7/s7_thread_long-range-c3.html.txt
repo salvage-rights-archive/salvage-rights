@@ -1,0 +1,188 @@
+SOURCE: http://solaris7.com/thread/long-range-c3/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_long-range-c3.html
+TITLE: Long range c3
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+General Battletech Discussions
+Long range c3
+Long range c3
+2.4K Views
+Last Post 28 February 2018
+Donteras
+posted this
+01 June 2017
+I'm thinking about a c3 lance with a LAM for a spotter.  LAMs are sooooo damn fast, tho.  I think I need super-long range attacks.
+I like ELRMs, but they do so little damage.  Would Arrow IV be better?
+#Permalink
+0
+0
+0
+10 Comments
+Order By:
+Standard |
+Newest |
+Votes
+icehellion
+posted this
+01 June 2017
+- Last edited 01 June 2017
+Tag is your friend because you don't need a full network of it to keep it operational.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+01 June 2017
+Artillery doesnt benefit from c3. Nor do indirrect attacks.
+#Permalink
+0
+0
+0
+Donteras
+posted this
+03 June 2017
+- Last edited 03 June 2017
+I took your advice and swapped some weaponry for Angel ECM on the LAM. It seems like a good idea.
+The Master carrier is going to have 3 ELRM-10s.
+The secondary 'mech is going to have an Arrow IV, an ER PPC, a c3 slave and an emergency c3 master.
+A bodyguard 'mech is going to be prowling around with 9 ER medium lasers aided by a targeting computer and a c3 slave.  It uses some special effects in order to remain heat neutral.
+And then there's the LAM.  It's going to have an ER medium laser, an ER flamer, TAG, a c3 slave and an Angel ECM.  With a WiGE movement potential of 24/36, I don't think there's much fear of getting hit by attacks, lest they are attacks that target hexes.  Flak might also possibly be painful.  I'm not sure how I'm going to deal with those.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+05 June 2017
+Artillery doesnt benefit from c3. Nor do indirrect attacks.
+But Arrow IV does, doesn't it?
+#Permalink
+0
+0
+0
+Thunder
+posted this
+06 June 2017
+Nope.
+Put it this way, what are the range bands of arrow IV? Or, when is range included for an arrow IV's to hit number?
+#Permalink
+0
+0
+0
+icehellion
+posted this
+07 June 2017
+Nope. Put it this way, what are the range bands of arrow IV? Or, when is range included for an arrow IV's to hit number?
+What about Arrow IV Homing Missiles?
+#Permalink
+0
+0
+0
+Thunder
+posted this
+07 June 2017
+C3 helps the TAG hit.
+Homing rounds hit on a 4+ on anything that has been tagged
+#Permalink
+0
+0
+0
+Donteras
+posted this
+07 June 2017
+Yeah, but since the fastest unit would be the one with TAG, c3 would not help much at all.
+Unless there was an ambush.
+#Permalink
+0
+0
+0
+magermh
+posted this
+21 February 2018
+- Last edited 21 February 2018
+An LAM as a spotter? A Recon Camera does the same task but does not work with C3. The Recon Camera is good for spotting with rang and no need to lock-on for guidance but works great for indirect fire (IDF). They are also .5 tons and are lighter then tag and may be used from air. I would never risk an LAM for spotting with C3 slave or TAG anymore but would take advantage of the PPC or ER PPC or some other long ranged direct fire weapon with C3 Slave for sniping. C3 would only be used in Airmech or mech mode. But light strike and low intensity units with TAG or C3 Slave are fine. From my understanding of construction roles I am unable to read C3 as a option for LAMs. TAG, Recon Camera's, Communications Equipment, ECM, Active Probes, and Bomb Bays are on the list. I approve of your choices for your LAM. I would have the flamer removed for an medium laser located in the center torso. That speed is awesome.
+#Permalink
+0
+0
+0
+Prince
+posted this
+28 February 2018
+You can have C3 on a LAM, but it's more of a question if its worth the cost in BV. Personally, I would rather have a 5-on bomb bay on a LAM for the sole purpose of a tactical Nuke.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

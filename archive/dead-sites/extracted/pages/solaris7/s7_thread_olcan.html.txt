@@ -1,0 +1,381 @@
+SOURCE: http://solaris7.com/thread/olcan/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_olcan.html
+TITLE: Olcan
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Olcan
+Olcan
+3.4K Views
+Last Post 30 May 2017
+Snowjeepney
+posted this
+13 May 2017
+- Last edited 18 January 2018
+Olcan
+Mass: 70 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3061
+Cost: 18,577,458 C-Bills
+Battle Value: 984
+Chassis: Type W5 Endo-Steel
+Power Plant: Light Force 350 Fusion XL Engine
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Royal-7a Ferro-Fibrous
+Armament:
+29.5 tons of pod space.
+Manufacturer: WC Site 3
+Primary Factory: Arc-Royal
+Communications System: HWLR Designation ComSys
+Targeting and Tracking System: Hunter (7) Dedicated TTS
+========================================================================
+"Olcan" was the Celtic name for "wolf".
+========================================================================
+Overview:
+First produced in early 3062, the Olcan was a 70-ton Omnimech that was intended to be one of Clan Wolf-in-Exile's five flagship designs, resulting from the Clan's rebuilding plan known as "Project Chihuahua", as well as a testament of the Exiled Wolves' steadily improving industrial and military strength.  The Olcan is built on a lightweight Endo Steel chassis, and is powered by a 350XL Fusion Engine, giving the 'Mech a top speed of 86.4 km/h, and is protected by eleven tons of Ferro Fibrous Armor.  Fourteen double heat sinks are integrated in its base chassis, and 29.5 tons of pod space allows the 'Mech to carry a variety of effective payloads.
+The Olcan was based on the tried-and-true Woodsman chassis, though it shares the same reverse-jointed (chicken-walker) legs as the Linebacker and the Timber Wolf.
+Capabilities:
+In its primary configuration, the Olcan has a pair of ER PPCs for long-ranged combat.  However, it is just as formidable in mid-to-closerange, courtesy of three ER Medium Lasers, two Medium Pulse Lasers, and a pair of SRM-6 launchers.  Eighteen total double heat sinks help keep the heat load within reasonable levels, while an Anti-Missile System provides additional protection.
+Configuration A was based on the old Woodsman Prime, with a pair of ER Large Lasers and a pair of LRM-15 launchers for long-range combat.  Four Medium Pulse Lasers are meant for close-combat situations, and a Micro Pulse Laser was included for anti-infantry work.
+A dedicated fire-support design, Configuration B was armed with a Gauss Rifle,an ER PPC, and an Artemis-guided LRM-15 launcher.  Two ER Medium Lasers rounds out this variant's armament.
+Intended for urban/jungle warfare, Configuration C was fitted with five jump jets, allowing it to jump up to one hundred and fifty meters.  Mounted weapons consists of a pair of Large Pulse Lasers, backed up by a trio of Medium Pulse Lasers, a Small Pulse Laser, and a pair of SRM-4 launchers.  An ECM Suite and a Light Active Probe helps minimize any tactical advantage the enemy may have.
+Configuration D is a generalist design, featuring a pair of ER Large Lasers and an LRM-15 for long-range combat.  These are backed up by an LB 10-X autocannon, a pair of ER Medium Lasers, and a Medium Pulse Laser for mid-to-close range combat.
+Configuration E features the newest in Clan technology, featuring a pair of ATM-6 launchers as its centerpiece weapons, which provides flexible multi-range firepower.  These are supported by a pair of ER PPCs for long-range combat, and a pair of Heavy Medium Lasers for close-range combat.  To help deal with the heavy heat load, three more double heat sinks were added, for a total of 17.
+Battle History:
+The Olcan's first notable action was during Operation Audacity, when it was deployed by Clan Wolf-in-Exile's 1st Wolf Legion against the 7th Talon Cluster in Blue Hole.  The Olcans would also be present amongst the Wolf-in-Exile forces in Crimond, Dustball, and Melissia.
+Deployment:
+The deployment of the Olcan is primarily limited within the Clan Wolf-in-Exile.
+#Permalink
+0
+0
+0
+omnimech
+project-chihuahua
+7 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Snowjeepney
+posted this
+13 May 2017
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   107 points                3.50
+Internal Locations: 2 LT, 1 RT, 2 LL, 2 RL
+Engine:             XL Fusion Engine             350                      15.00
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             14(28)                    4.00
+Gyro:               Standard                                               4.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Ferro-Fibrous                AV - 211                 11.00
+Armor Locations: 1 LT, 2 RT, 2 LA, 2 RA
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     22           29
+Center Torso (rear)                  15
+L/R Torso     15           20
+L/R Torso (rear)                  10
+L/R Arm     11           22
+L/R Leg     15           27
+================================================================================
+Loadout Name: Prime                                          Cost: 21,433,458
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,883
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             18(36)                    4.00
+Heat Sink Locations: 1 LT, 1 RT, 1 LA, 1 RA
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+ER Medium Laser                              RA        5         1         1.00
+ER PPC                                       LA        15        2         6.00
+ER Medium Laser                              LA        5         1         1.00
+SRM-6                                        RT        4         1         1.50
+Medium Pulse Laser                           RT        4         1         2.00
+SRM-6                                        LT        4         1         1.50
+Medium Pulse Laser                           LT        4         1         2.00
+Anti-Missile System                          LT        1         1         0.50
+ER Medium Laser                              CT        5         1         1.00
+@SRM-6 (15)                                  RT        -         1         1.00
+@Anti-Missile System (24)                    RT        -         1         1.00
+@SRM-6 (15)                                  LT        -         1         1.00
+Free Critical Slots: 10
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 29
+5          6       6       2       0      3     2   Structure:  4
+Special Abilities: OMNI, AMS, CASE, SRCH, ES, SEAL, SOA, SRM 1/1/0
+================================================================================
+Loadout Name: A                                              Cost: 20,960,646
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,616
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             16(32)                    2.00
+Heat Sink Locations: 1 LT, 1 RT
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Laser                               RA        12        1         4.00
+Medium Pulse Laser                           RA        4         1         2.00
+ER Large Laser                               LA        12        1         4.00
+Medium Pulse Laser                           LA        4         1         2.00
+LRM-15                                       RT        5         2         3.50
+Medium Pulse Laser                           RT        4         1         2.00
+LRM-15                                       LT        5         2         3.50
+Medium Pulse Laser                           LT        4         1         2.00
+Micro Pulse Laser                            CT        1         1         0.50
+@LRM-15 (16)                                 RT        -         2         2.00
+@LRM-15 (16)                                 LT        -         2         2.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 26
+5          5       5       3       0      3     1   Structure:  4
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, LRM 1/1/1, IF 1
+================================================================================
+Loadout Name: B                                              Cost: 20,996,771
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,774
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA+LA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Gauss Rifle                                  RA        1         6        12.00
+LRM-15                                       LA        5         2         3.50
+Artemis IV FCS                           LA        -         1         1.00
+ER Medium Laser                              RT        5         1         1.00
+ER Medium Laser                              LT        5         1         1.00
+ER PPC                                       CT        15        2         6.00
+@LRM-15 (Artemis) (16)                       LA        -         2         2.00
+@Gauss Rifle (24)                            RT        -         3         3.00
+Free Critical Slots: 14
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 28
+5          6       6       5       0      3     0   Structure:  4
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1
+================================================================================
+Loadout Name: C                                              Cost: 21,425,383
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,717
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LT, 2 RT                                   5.00
+Heat Sinks:         Double Heat Sink             15(30)                    1.00
+Heat Sink Locations: 1 RT
+CASE Locations: LT                                                     0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Large Pulse Laser                            RA        10        2         6.00
+Large Pulse Laser                            LA        10        2         6.00
+Medium Pulse Laser                           RT        4         1         2.00
+SRM-4                                        RT        3         1         1.00
+ECM Suite                                    RT        0         1         1.00
+Medium Pulse Laser                           LT        4         1         2.00
+SRM-4                                        LT        3         1         1.00
+Light Active Probe                           LT        0         1         0.50
+Medium Pulse Laser                           CT        4         1         2.00
+Small Pulse Laser                            HD        2         1         1.00
+@SRM-4 (25)                                  LT        -         1         1.00
+Free Critical Slots: 9
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 27
+5j         5       5       2       0      3     2   Structure:  4
+Special Abilities: OMNI, ECM, LPRB, RCN, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: D                                              Cost: 21,368,008
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,500
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Laser                               RA        12        1         4.00
+ER Large Laser                               LA        12        1         4.00
+LRM-15                                       RT        5         2         3.50
+LB 10-X AC                                   LT        2         5        10.00
+2 ER Medium Lasers                           CT        10        2         2.00
+Medium Pulse Laser                           HD        4         1         2.00
+@LRM-15 (16)                                 RT        -         2         2.00
+@LB 10-X (Slug) (10)                         LT        -         1         1.00
+@LB 10-X (Cluster) (10)                      LT        -         1         1.00
+Free Critical Slots: 13
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 25
+5          4       4       3       0      3     2   Structure:  4
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1, FLK 0/0/0
+================================================================================
+Loadout Name: E                                              Cost: 21,083,365
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,704
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             17(34)                    3.00
+Heat Sink Locations: 1 CT, 1 LA, 1 RA
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+Heavy Medium Laser                           RA        7         2         1.00
+ER PPC                                       LA        15        2         6.00
+Heavy Medium Laser                           LA        7         2         1.00
+ATM-6                                        RT        4         3         3.50
+ATM-6                                        LT        4         3         3.50
+ER Small Laser                               HD        2         1         0.50
+@ATM-6 (10)                                  RT        -         1         1.00
+@ATM-6 (ER) (10)                             RT        -         1         1.00
+@ATM-6 (HE) (10)                             RT        -         1         1.00
+@ATM-6 (10)                                  LT        -         1         1.00
+@ATM-6 (HE) (10)                             LT        -         1         1.00
+Free Critical Slots: 7
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 27
+5          6       5       3       0      3     3   Structure:  4
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+13 May 2017
+- Last edited 13 May 2017
+I actually wanted to create an armory similar to Lycaon's Operation Wolf Reborn; but that was before the old website went down.  So I'll just post those designs individually, I guess.
+Also, here's where I got the picture:
+http://www.sarna.net/wiki/File:Blood_Reaper.jpg
+#Permalink
+0
+0
+0
+Prince
+posted this
+24 May 2017
+Clan wolf is just Battletech's version of the Space Wolves. I mean for god's sakes, over a quarter of their Touman has a 'mech with the suffix "-wolf" in it!
+Now as for your's- it's a fine 'mech, but it's unnecessary, as the Timberwolf does the same things and all this "Olcan"-s pods can be done on that chassis. Why fix what ain't broken?
+#Permalink
+0
+0
+0
+icehellion
+posted this
+24 May 2017
+Clan wolf is just Battletech's version of the Space Wolves. I mean for god's sakes, over a quarter of their Touman has a 'mech with the suffix "-wolf" in it!
+But they don't have axes.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+25 May 2017
+Side comment.
+Didnt we already have a forum war about mechs with this name? (One I won with the dire wolly dire olcan. 200 tons of steiner made dire wolf.)
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+25 May 2017
+@Prince:  I see your point; basically, for this TRO, the Olcan is Clan Wolf-in-Exile's slightly smaller version of the Timberwolf, but it trades in some armor and built-in cooling capacity in favor of more pod tonnage.
+@Thunder:  Cowboy's "Dire Olcan" was were I got the name from.  Jadewolf would later make his own version of said "Dire Olcan", and a pissing match between those two would ensue.  The rest of us joined in on the fun later for the heck of it.
+#Permalink
+0
+0
+0
+Lycaon
+posted this
+30 May 2017
+I approve of your idea for an armory.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

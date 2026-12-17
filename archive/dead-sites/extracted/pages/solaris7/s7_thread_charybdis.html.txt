@@ -1,0 +1,355 @@
+SOURCE: http://solaris7.com/thread/charybdis/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_charybdis.html
+TITLE: Charybdis
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Charybdis
+Charybdis
+3.1K Views
+Last Post 18 October 2020
+Snowjeepney
+posted this
+18 October 2020
+Charybdis
+Mass: 100 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: F/X-X-E-A
+Production Year: 3064
+Dry Cost: 32,594,167 C-Bills
+Total Cost: 32,594,167 C-Bills
+Battle Value: 1,217
+Chassis: Viper NK14 Endo-Steel
+Power Plant: New Kent Type 50 400 Fusion XL Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Compound V6 Standard Armor
+Armament:
+38.0 tons of pod space.
+Manufacturer: Novy Minsk Armaments Plant
+Primary Factory: New Kent
+Communications System: Bishop 211 Meridian
+Targeting and Tracking System: Spanke 112-A
+Overview:
+First making its debut in 3064, the Charybdis was a 100-ton Assault Omnimech
+created by Clan Steel Viper, as they intend to expand the Clan's holdings
+within the Kerensky Cluster. Like the Scylla, the Charybdis was based on the
+Storm Giant battlemech, a design from the Golden Century Era, albeit modified
+to make use of Omni-technology. Like its contemporaries, the Charybdis makes
+use of Endo-Steel and a 400 XL Fusion Engine to save weight, allowing the 'mech
+to move at a max speed of 64.8 km/h (which is fairly swift for its size),
+while running cool due to having 16 double heat sinks in its base chassis, with
+all of them housed inside the engine. The 'mech is also well-protected,
+courtesy of 17.5 of standard armor. However, the Charybdis' mobility comes
+with a price, with the Omnimech only able to carry up to 38 tons of pod space
+for weapons and equipment.
+Capabilities:
+In its Prime Configuration, the Charybdis is primarily a long-range combatant,
+with an Artemis-guided LRM-20 launcher on each arm, a Gauss Rifle in the right
+side torso, and an ER Large Laser in the center torso as its main weapons. Two
+ER Medium Lasers in the left side torso and an ER Medium Laser on each arm
+provide close-range back-up. Four tons of LRM ammo and two tons of Gauss Rifle
+ammo are considered adequate enough for any trial.
+Configuration A for the Charybdis is a generalist design, with an ER PPC in the
+center torso and an LRM-15 launcher in the left torso as its main weapons,
+while an LB 20-X autocannon on the right arm and a quartet of Medium Pulse
+Lasers on the left arm provide close-range punch. The autocannon was supplied
+with three tons of ammo (2 tons for slug rounds, one ton for cluster rounds),
+while the LRM has two tons of ammo to draw from. Two more double heat sinks
+(for a total of 18) helps with heat dissipation, while an anti-missile system
+in the right side torso helps protect against enemy missiles.
+Configuration B is a close-range brawler, ideal for urban or jungle combat.
+Each arm sports a Streak SRM-6 paired with a Medium Pulse Laser, while the
+right side torso sports a massive Ultra AC/20; the Streak SRMs were supplied
+with two tons of ammo, while the autocannon has a three-ton ammo bin to draw
+from. An ER Large Laser in the center torso is the only long-range weapon.
+The left side torso has a Micro Pulse Laser to deal with any soft targets,
+while a Light Active Probe help protects against any surprises. This
+configuration also has three jump jets to help maneuver around the tight
+confines of the urban or jungle terrain, with one in each leg, and one in the
+center torso.
+Configuration C is a missile boat, with each side torso fitted with an
+Artemis-guided LRM-20 launcher, while each arm has paired Streak SRM-6
+launchers; both the LRMs and the Streak SRMs were supplied with four tons of
+ammo to draw from. Backing up all of these missile launchers is an ER PPC in
+the center torso.
+Configuration D has a Gauss Rifle on the right arm, a pair of Large Pulse
+Lasers on the left arm, another Large Pulse Laser in the center torso, and a
+Streak SRM-4 launcher in each side torso. The Streaks share a one-ton ammo
+bin, while the Gauss Rifle has two tons of ammo to draw from.
+Configuration E features the newest in Clan-tech weaponry, with each arm fitted
+with an ATM-12 launcher, and a Heavy Large Laser in the right side torso. An
+ER PPC in the center torso and a pair of ER Medium Lasers in the left side
+torso round out the armament. A three-ton targeting computer improves
+direct-fire, while three more double heat sinks, for a total of 19 overall,
+help dissipate waste heat.
+Deployment:
+The Charybdis was primarily deployed by Clan Steel Viper, mainly for their
+Krait Stars. The formation of the Snake Alliance eventually led to the
+omnimech being deployed by the toumans of Clan Cloud Cobra and Clan Star Adder
+as well. With the annihilation of the Clan Steel Viper in 3075, the remaining
+functional Charybdis omnimechs were either relegated to 2nd-line formations,
+mothballed, or outright destroyed.
+#Permalink
+0
+0
+0
+custom-mech
+1 Comments
+Snowjeepney
+posted this
+18 October 2020
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel 152 points 5.00
+Internal Locations: 1 HD, 2 LT, 2 RT, 1 LA, 1 RA
+Engine: XL Fusion Engine 400 26.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: Double Heat Sink 16(32) 6.00
+Gyro: Standard 4.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA R: SH+UA
+Armor: Standard Armor AV - 280 17.50
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 31 40
+Center Torso (rear) 15
+L/R Torso 21 30
+L/R Torso (rear) 12
+L/R Arm 17 34
+L/R Leg 21 32
+================================================================================
+Loadout Name: Prime Cost: 37,074,167
+Tech Rating/Era Availability: F/X-X-E-A BV2: 3,079
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+CASE Locations: RT, LA, RA 0.00
+Actuators: L: SH+UA+LA R: SH+UA+LA
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+LRM-20 RA 6 4 5.00
+Artemis IV FCS RA - 1 1.00
+ER Medium Laser RA 5 1 1.00
+LRM-20 LA 6 4 5.00
+Artemis IV FCS LA - 1 1.00
+ER Medium Laser LA 5 1 1.00
+Gauss Rifle RT 1 6 12.00
+2 ER Medium Lasers LT 10 2 2.00
+ER Large Laser CT 12 1 4.00
+@LRM-20 (Artemis) (12) RA - 2 2.00
+@LRM-20 (Artemis) (12) LA - 2 2.00
+@Gauss Rifle (16) RT - 2 2.00
+Free Critical Slots: 11
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 9 Points: 31
+4 7 7 5 0 4 2 Structure: 5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 2
+================================================================================
+Loadout Name: A Cost: 36,530,167
+Tech Rating/Era Availability: F/X-X-E-A BV2: 2,776
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT, RT 0.00
+Actuators: L: SH+UA+LA R: SH+UA
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+LB 20-X AC RA 6 9 12.00
+4 Medium Pulse Lasers LA 16 4 8.00
+Anti-Missile System RT 1 1 0.50
+LRM-15 LT 5 2 3.50
+ER PPC CT 15 2 6.00
+@LB 20-X (Slug) (10) RT - 2 2.00
+@LB 20-X (Cluster) (5) RT - 1 1.00
+@Anti-Missile System (24) RT - 1 1.00
+@LRM-15 (16) LT - 2 2.00
+Free Critical Slots: 15
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 9 Points: 28
+4 6 6 2 0 4 1 Structure: 5
+Special Abilities: OMNI, AMS, CASE, SRCH, ES, SEAL, SOA, IF 1, FLK 1/1/0
+================================================================================
+Loadout Name: B Cost: 36,368,417
+Tech Rating/Era Availability: F/X-X-E-A BV2: 2,899
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Jumping MP: 3 (Standard)
+Jump Jet Locations: 1 CT, 1 LL, 1 RL 6.00
+CASE Locations: LT, LA, RA 0.00
+Actuators: L: SH+UA+LA R: SH+UA+LA
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Streak SRM-6 RA 4 2 3.00
+Medium Pulse Laser RA 4 1 2.00
+Streak SRM-6 LA 4 2 3.00
+Medium Pulse Laser LA 4 1 2.00
+Ultra AC/20 RT 7 8 12.00
+Micro Pulse Laser LT 1 1 0.50
+Light Active Probe LT 0 1 0.50
+ER Large Laser CT 12 1 4.00
+@Streak SRM-6 (15) RA - 1 1.00
+@Streak SRM-6 (15) LA - 1 1.00
+@Ultra AC/20 (15) LT - 3 3.00
+Free Critical Slots: 13
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 9 Points: 29
+4/2j 7 7 1 0 4 1 Structure: 5
+Special Abilities: OMNI, LPRB, RCN, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: C Cost: 37,275,167
+Tech Rating/Era Availability: F/X-X-E-A BV2: 2,987
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT, RT, LA, RA 0.00
+Actuators: L: SH+UA+LA R: SH+UA+LA
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+2 Streak SRM-6s RA 8 4 6.00
+2 Streak SRM-6s LA 8 4 6.00
+LRM-20 RT 6 4 5.00
+Artemis IV FCS RT - 1 1.00
+LRM-20 LT 6 4 5.00
+Artemis IV FCS LT - 1 1.00
+ER PPC CT 15 2 6.00
+@Streak SRM-6 (30) RA - 2 2.00
+@Streak SRM-6 (30) LA - 2 2.00
+@LRM-20 (Artemis) (12) RT - 2 2.00
+@LRM-20 (Artemis) (12) LT - 2 2.00
+Free Critical Slots: 10
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 9 Points: 30
+4 8 8 4 0 4 2 Structure: 5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 3
+================================================================================
+Loadout Name: D Cost: 35,483,167
+Tech Rating/Era Availability: F/X-X-E-A BV2: 2,789
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT, RA 0.00
+Actuators: L: SH+UA+LA R: SH+UA
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Gauss Rifle RA 1 6 12.00
+2 Large Pulse Lasers LA 20 4 12.00
+Streak SRM-4 RT 3 1 2.00
+Streak SRM-4 LT 3 1 2.00
+Large Pulse Laser CT 10 2 6.00
+@Gauss Rifle (24) RA - 3 3.00
+@Streak SRM-4 (25) LT - 1 1.00
+Free Critical Slots: 21
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 9 Points: 28
+4 6 6 5 0 4 1 Structure: 5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: E Cost: 36,964,167
+Tech Rating/Era Availability: F/X-X-E-A BV2: 3,111
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Heat Sinks: Double Heat Sink 19(38) 3.00
+Heat Sink Locations: 1 RT, 1 LL, 1 RL
+CASE Locations: LA, RA 0.00
+Actuators: L: SH+UA+LA R: SH+UA+LA
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+ATM-12 RA 8 5 7.00
+ATM-12 LA 8 5 7.00
+Heavy Large Laser RT 18 3 4.00
+2 ER Medium Lasers LT 10 2 2.00
+Targeting Computer LT - 3 3.00
+ER PPC CT 15 2 6.00
+@ATM-12 (5) RA - 1 1.00
+@ATM-12 (ER) (5) RA - 1 1.00
+@ATM-12 (HE) (5) RA - 1 1.00
+@ATM-12 (5) LA - 1 1.00
+@ATM-12 (ER) (5) LA - 1 1.00
+@ATM-12 (HE) (5) LA - 1 1.00
+Free Critical Slots: 6
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 9 Points: 31
+4 8 6 3 0 4 3 Structure: 5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

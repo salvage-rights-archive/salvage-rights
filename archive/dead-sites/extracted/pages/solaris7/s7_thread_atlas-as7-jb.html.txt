@@ -1,0 +1,170 @@
+SOURCE: http://solaris7.com/thread/atlas-as7-jb/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_atlas-as7-jb.html
+TITLE: Atlas AS7-JB
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Atlas AS7-JB
+Atlas AS7-JB
+2K Views
+Last Post 02 July 2018
+Snowjeepney
+posted this
+02 July 2018
+- Last edited 02 July 2018
+Atlas AS7-JB
+Mass: 100 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-D-A
+Production Year: 3050
+Cost: 10,918,000 C-Bills
+Battle Value: 2,357
+Chassis: Foundation Type 10X Standard
+Power Plant: Vlar 300 Fusion Engine
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Glasgow Limited Primo Ferro-Fibrous w/ CASE
+Armament:
+1 Poland Main Model A Gauss Rifle
+1 Coventry Surefire LRM-15 w/ Artemis IV FCS
+2 Cyclops XII ER Large Lasers
+1 SureShot Mk VI SRM-6 w/ Artemis IV FCS
+2 Defiance B3M Medium Lasers
+Manufacturer: Defiance Industries
+Primary Factory: Hesperus II
+Communications System: Angst Discom
+Targeting and Tracking System: Angst Accuracy
+Overview:
+The AS7-JB variant of the Atlas was Defiance Industries' attempt at countering
+the DCMS' new Atlas model, the AS7-K, which debut in 3049.  Like the Kuritan
+version, the AS7-JB was meant to pummel enemies at long-range.  Though a
+respectable design of its own, the Clan Invasion and a series of bureaucratic
+blunders ruined this variant from gaining any traction.  At the same time, it
+is believed that certain "Social Generals" that still festered within the LCAF
+used their influence to keep the Atlas as a "brawler" by design, not wanting it
+to become nothing more than a slower version of the Zeus battlemech.
+Capabilities:
+Defiance Industries did not want to sacrifice the durability of the Atlas by
+using an XL Engine, something that the Kuritans did with the AS7-K model, in
+order to free up space for the changes in weaponry.  Instead, the company
+retained the original standard engine, and opted to replace the 20 single heat
+sinks with 13 double heat sinks, and replaced the standard armor with
+Ferro-Fibrous.  This ensured that the AS7-JB is still just as durable as
+before, while improving the 'mech's cooling capacity.
+Like the AS7-K, the Atlas AS7-JB has an ER Large Laser on each arm, and a Gauss
+Rifle on the right torso in for long-range attacks.  Unlike the Kuritan
+variant, the LRM-20 was reduced to an LRM-15.  However, this Atlas variant did
+retain the SRM-6 on the left torso, and the two medium lasers in the center
+torso, although both are now facing forward.  Furthermore, the missile
+launchers were mated to an Artemis IV guiding system for better accuracy.  As
+for ammunition, both the LRM launcher and the Gauss Rifle have two tons of ammo
+each, while the SRM launcher has a one-ton bin to draw from.
+For additional protection, CASE was installed in each side torso, to help
+protect against missile ammo explosions, or if the Gauss Rifle itself gets hit
+and explodes.
+Battle History:
+Despite its limited deployment, the Atlas AS7-JB did gain certain degree of
+notoriety in the Solaris Gaming Circuits.  Jason Bloch, a veteran Solaris Games
+Mechwarrior, would use this Atlas variant in his championship run in 3050,
+winning the Grand Tournament in that year.  He would continue to find success
+using the AS7-JB in the Class Five Circuit, including winning the 3054 Grand
+Tournament as well.
+Notable 'Mechs & MechWarriors:
+-Jason Bloch
+A member of the Blackstar Stables, Jason Bloch is notable for his conservative
+fighting style, favoring on wearing down his opponents with long-range fire,
+prefering to avoid close combat until he considers his enemy is damaged and in
+heat trouble.  However, this approach is not always foolproof; in 3051, he lost
+to Elizabeth O'Bannon in a crucial match, ending his attempt at a repeat
+championship run.
+#Permalink
+0
+0
+0
+custom-design
+1 Comments
+Snowjeepney
+posted this
+02 July 2018
+================================================================================ Equipment           Type                         Rating                   Mass  -------------------------------------------------------------------------------- Internal Structure: Standard                     152 points               10.00 Engine:             Fusion Engine                300                      19.00     Walking MP: 3     Running MP: 5     Jumping MP: 0 Heat Sinks:         Double Heat Sink             13(26)                    3.00     Heat Sink Locations: 1 RT Gyro:               Standard                                               3.00 Cockpit:            Standard                                               3.00     Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H Armor:              Ferro-Fibrous                AV - 304                 17.00     Armor Locations: 1 LT, 1 RT, 5 LA, 5 RA, 2 LL     CASE Locations: 1 LT, 1 RT                                             1.00                                                       Internal       Armor                                                            Structure      Factor                                                     Head     3            9                                                 Center Torso     31           45                                         Center Torso (rear)                  16                                                   L/R Torso     21           30                                            L/R Torso (rear)                  12                                                     L/R Arm     17           34                                                     L/R Leg     21           41        ================================================================================ Equipment                                 Location    Heat    Critical    Mass  -------------------------------------------------------------------------------- ER Large Laser                               RA        12        2         5.00 ER Large Laser                               LA        12        2         5.00 Gauss Rifle                                  RT        1         7        15.00 SRM-6                                        LT        4         2         3.00     Artemis IV FCS                           LT        -         1         1.00 LRM-15                                       LT        5         3         7.00     Artemis IV FCS                           LT        -         1         1.00 2 Medium Lasers                              CT        6         2         2.00 @LRM-15 (Artemis) (16)                       LT        -         2         2.00 @SRM-6 (Artemis) (15)                        LT        -         1         1.00 @Gauss Rifle (16)                            RL        -         2         2.00                                             Free Critical Slots: 3 BattleForce Statistics MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 24 3          4       5       3       0      4     2   Structure:  8 Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

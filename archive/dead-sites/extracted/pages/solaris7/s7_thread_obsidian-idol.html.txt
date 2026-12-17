@@ -1,0 +1,562 @@
+SOURCE: http://solaris7.com/thread/obsidian-idol/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_obsidian-idol.html
+TITLE: Obsidian Idol
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Obsidian Idol
+Obsidian Idol
+2.6K Views
+Last Post 08 August 2018
+Thunder
+posted this
+26 July 2018
+Obsidian Idol OKS-O
+Mass: 100 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: E/X-E-E-A
+Production Year: 0
+Cost: 25,142,500 C-Bills
+Battle Value: 1,253
+Chassis: Unknown Endo-Steel
+Power Plant: Unknown 300 Fusion XL Engine
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: Unknown
+Jump Capacity: 0 meters
+Armor: Unknown Standard Armor
+Armament:
+59.0 tons of pod space.
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+#Permalink
+0
+0
+0
+7 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Thunder
+posted this
+26 July 2018
+Overview:
+In the wake of the Battle for Katyusha it became apparent that the Ebon Keshik
+needed Battlemech support to insure the integrity of the Svoboda Zemyla and
+Hall of Khans.  Given that the Ebon Keshik is a special unit composed from all
+clans yet owing allegiance only to the ilKhan and Grand Council (despite any
+official statements to the contrary) it seemed appropriate to use a mech built
+specially for the Ebon Keshik and used by no clan.  Though no clan was to use
+the new mech, input from all clans was solicited to create a mech of
+unsurpassed lethality.
+Capabilities:
+At first glance the Obsidian Idol is a fairly typical assault mech.
+Maneuverability is on par with almost every 100 ton mech ever made.  Armor
+coverage is actually lighter then average with only 18.5 tons of standard armor
+covering the chassis.  What truly makes this mech is the weapons capacity.  59
+tons of available pod space allows the Obsidian Idol to carry an unmatched
+bite.
+The primary configuration comes out strong mounting twin Gauss Rifles and Twin
+ERPPC's.  An LB-10x autocannon rounds out the weapons mix offering a means to
+exploit the holes created by the primary weapons.  Configuration A is extremely
+similar to the primary configuration.  Instead of an LB-10x a third Gauss rifle
+is added neglecting any finesse over more raw firepower.  The B configuration
+retains the arm mounted Gauss rifles and completes the configuration with a
+trio of large pulse lasers enhanced with a targeting computer.  The Continued
+use of Gauss rifles actually prompted one of the few snafus in the Obsidian
+Idol's design phase.  A Wolf scientist suggested making these weapons fixed
+since they were in every configuration to date, and making them fixed would
+ease construction and maintance requirements.  Fortunately for the Obsidian
+Idol this idea was quickly snuffed out and the Wolf scientist was forced to
+watch combat records of the now defunct Naga.
+After the first three configurations of the Obsidian Idol comes the second
+generation of configuration, produced after the Obsidian Idol entered service
+with the Ebon Keshik.  The C configuration is similar to the Prime in that it
+uses weapons with highly concentrated damage to punch holes into a target and
+follows up this damage with a Trio of LB-10x's firing cluster munitions to chew
+up the vitals.  The C configuration is also the first configuration to mount
+significant secondary weapons and to overheat to any great degree.  There is
+one flaw in this configuration that makes few Mech Warriors choice it.  With
+only 3 tons of ammo for the LBx's its utility in heavy fighting is limited.
+The next configuration, D, shares the C configurations Ammo deficiency, at its
+maximum rate of fire it will deplete its ammo in less then two minutes.
+Despite that, this configuration is quickly becoming one of the favored
+configurations of the Obsidian Idol.  A Trio of Ultra AC-10's with 6 tons of
+ammo are tied into a Targeting computer.  Backing up these weapons are five
+Streak-4 Missile racks used with the idea of savaging any holes opened up by
+the autocannon.  The combination has proven devastating.
+Configuration E was created at a warrior's request.  She had a natural knack
+for using Gauss rifles over any other weapon, and this configuration serves her
+capabilities well.  Backing up the quad of Gauss rifles are two pairs of Medium
+lasers offering medium range firepower, and short range punch respectively.
+Despite being designed for one Mechwarrior use of this configuration is not
+singular.  Others who choice to use this configuration often state that they
+feel this configuration is more aesthetically pleasing then other
+configurations, its simple weapon symmetry offering some indefinable quality
+that improves their own performance.
+The final official configuration attempts to address the issue of ammo
+dependency, a fact of life for all the configurations.  Multiple clusters of
+Medium Pulse lasers backed by a targeting computer give this configuration a
+dangerous edge in close combat.  The nearly ubiquitous Gauss Rifles are found
+once again in this configuration, but with three tons of ammo available to each
+one the chance of running dry is remote.  Refinement of this configuration
+changed its mission profile from simple attrition based endurance to close
+assault, including the introduction of heavy lifters and ECM.  In a close
+quarters environment the F configuration is not to be trifled with.
+Battle History:
+The Battle for Katyusha was the first strike in the Dark Caste war.  During
+this attack United Freemen entered the space of Strana Mechty using merchant
+caste codes.  With surprise on their side, their dropships descended upon
+Katyusha, while their aerospace forces cleared the Orbits notably destroying
+the McKenna's Pride.  The ships descending upon the city, included several
+ships making landfall within the Hall of Khans complex, the parks around the
+Hall the Khans known as the Svoboda Zemyla, and even worse from most Clansmen's
+point of view, the Master Genetic Repository itself was threatened by landings.
+The multi-Clan police force responsible for Katyusha responded vigorously and
+to great effect, but ultimately was unable to contest the landing.  Within the
+area of responsibility of the Ebon Keshik much the same story played out, but
+the Ebon Keshik is not to be taken lightly.  At great cost the Ebon Keshik
+Battlearmor was able to regain control of the Hall of Khans Complex, or at
+least the ruins of it.  Shortly there after Battlemech forces were able to drop
+into the parks around the Hall of Khans complex and pin the Dark Caste Bandits
+against the anvil of the Ebon Keshik.  At the Master Genetic Repository however
+things were not going as well.  The United Freemen were well dug in, and were
+using the Clans absolute need to reclaim their most holy shrine to lure them in
+and grind them up.  The Clan forces within the city understood this, but Honor
+is a strange thing and allowing their Master Repository to remain in Dark Caste
+Hands was unthinkable.  This stalemate was broken when the Ebon Keshik received
+orders from the surviving members of the Grand Council to go on the offensive.
+The use of underground tunnels and a massive cratering charge allowed the Ebon
+Keshik to deploy behind enemy lines and quickly swarm over the dug in
+defenders.  The Clan forces were then able to drive a wedge into the defenders
+lines and proceed to roll down their flank until finally the perimeter broke as
+the United Freemen attempted to flee to their dropships.  A number of the Dark
+Caste Bandits escaped only to die in space when Ebon Keshik squads taken aboard
+during the confusion of their rout destroyed the dropships from within.
+The Clan victory for the Battle of Katyusha was pyrrhic.  Though the attacking
+Dark Caste forces were forced off planet, their kill ratio was decidedly in
+their favor.  For several Months the Dark Caste war was one sided with United
+Freemen forces attacking with near impunity and the Clans only capable of
+defending where they were weak.  It was during this period that the Obsidian
+Idol was commissioned.  The Break for the Clans occurred when they finally
+discovered a Dark Caste world beyond their periphery.  Finally able to attack,
+bidding between the clans commenced for the right to take the world.  The Star
+Adders won.  Surprisingly a trial of possession bid was put forth by the new
+Ebon Keshik commander with the blessings of the Grand Council and IlKhan to
+replace a portion of the winning clans force with the Ebon Keshik.  The Star
+Adder Khan accepted the batchal bidding a single unaugmented warrior to defend
+in a 5 meter wide circle of equals.  The trial was simple and to the point with
+the defending warrior stating, "The Honor is yours" and stepping out of the
+ring.  This pattern continued for the rest of the war with Ebon Keshik forces
+participating in every major offense first as elite Battlearmor formations and
+later in nova's as the Obsidian Idol entered the ranks of the Ebon Keshik.
+Deployment:
+Today, years after the Dark Caste war, The Ebon Keshik still uses the Obsidian
+Idol to guard the new Hall of Khans.  These mechs stand silent guard around the
+Hall, and in small groups within the Svoboda Zemyla.  The majority of the Ebon
+Keshik's Battlemech force is of course housed in the great underground bunkers
+beneath the Svoboda Zemyla awaiting the unlikely event of another attack on
+Katyusha.
+Variants:
+Beyond any official configurations are personal tweaking done by individual
+pilots.  Changes caused by this tend to be extremely limited however since the
+greatest advantage of the Obsidian Idol, the massive weapons tonnage available
+is limited by the limited volume available, which explains the prolific use of
+Gauss Rifles, a heavy weapon that does not take up to much space once heat
+sinks and ammo is taken into account.
+Beyond individual customization, research into additional configurations still
+continues.  The desire to incorporate ATM's into at least one configuration is
+still being looked into. To date however no potential configuration
+incorporating ATM's has reached a level of firepower that would do justice to
+the Idea of this mech.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+26 July 2018
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   152 points                5.00
+Internal Locations: 1 HD, 2 LT, 2 LL, 2 RL
+Engine:             XL Fusion Engine             300                       9.50
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             12(24)                    2.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Standard Armor               AV - 296                 18.50
+Internal       Armor
+Structure      Factor
+Head     3            8
+Center Torso     31           45
+Center Torso (rear)                  15
+L/R Torso     21           32
+L/R Torso (rear)                  10
+L/R Arm     17           34
+L/R Leg     21           38
+================================================================================
+Loadout Name: Prime                                          Cost: 29,607,500
+Tech Rating/Era Availability: F/X-E-E-A                       BV2: 3,103
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             18(36)                    6.00
+Heat Sink Locations: 1 CT, 3 RT, 1 LA, 1 RA
+CASE Locations: LT, LA, RA                                             0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+LB 10-X AC                                   LT        2         5        10.00
+Gauss Rifle                                  RA        1         6        12.00
+ER PPC                                       RA        15        2         6.00
+Gauss Rifle                                  LA        1         6        12.00
+ER PPC                                       LA        15        2         6.00
+@Gauss Rifle (32)                            RT        -         4         4.00
+@Gauss Rifle (8)                             LT        -         1         1.00
+@LB 10-X (Cluster) (10)                      LT        -         1         1.00
+@LB 10-X (Slug) (10)                         LT        -         1         1.00
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 31
+3          7       7       7       0      4     0   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, FLK 1/1/1
+================================================================================
+Loadout Name: A                                              Cost: 29,342,500
+Tech Rating/Era Availability: F/X-E-E-A                       BV2: 3,277
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             17(34)                    5.00
+Heat Sink Locations: 3 LT, 1 LA, 1 RA
+CASE Locations: RT, LA, RA                                             0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       CT        15        2         6.00
+Gauss Rifle                                  RT        1         6        12.00
+ER PPC                                       LT        15        2         6.00
+Gauss Rifle                                  RA        1         6        12.00
+Gauss Rifle                                  LA        1         6        12.00
+@Gauss Rifle (32)                            RT        -         4         4.00
+@Gauss Rifle (8)                             RA        -         1         1.00
+@Gauss Rifle (8)                             LA        -         1         1.00
+Free Critical Slots: 2
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 33
+3          7       8       8       0      4     0   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: B                                              Cost: 28,490,000
+Tech Rating/Era Availability: F/X-E-E-A                       BV2: 3,207
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             16(32)                    4.00
+Heat Sink Locations: 2 LT, 1 LA, 1 RA
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Large Pulse Laser                            CT        10        2         6.00
+Targeting Computer                           RT        -         9         9.00
+2 Large Pulse Lasers                         LT        20        4        12.00
+Gauss Rifle                                  RA        1         6        12.00
+Gauss Rifle                                  LA        1         6        12.00
+@Gauss Rifle (16)                            RA        -         2         2.00
+@Gauss Rifle (16)                            LA        -         2         2.00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 32
+3          7       7       7       0      4     0   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: C                                              Cost: 30,947,500
+Tech Rating/Era Availability: F/X-E-E-A                       BV2: 2,929
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             19(38)                    7.00
+Heat Sink Locations: 1 CT, 2 RT, 1 LA, 3 RA
+CASE Locations: LT, LA                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+LB 10-X AC                                   RT        2         5        10.00
+ECM Suite                                    RT        0         1         1.00
+LB 10-X AC                                   LT        2         5        10.00
+Medium Pulse Laser                           LT        4         1         2.00
+2 ER PPCs                                    RA        30        4        12.00
+LB 10-X AC                                   LA        2         5        10.00
+2 Medium Pulse Lasers                        LA        8         2         4.00
+@LB 10-X (Cluster) (20)                      LT        -         2         2.00
+@LB 10-X (Cluster) (10)                      LA        -         1         1.00
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 29
+3          6       6       4       0      4     2   Structure:  5
+Special Abilities: OMNI, ECM, CASE, SRCH, ES, SEAL, SOA, FLK 2/2/2
+================================================================================
+Loadout Name: D                                              Cost: 29,877,500
+Tech Rating/Era Availability: F/X-E-E-A                       BV2: 2,685
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             16(32)                    4.00
+Heat Sink Locations: 1 CT, 1 LT, 1 LA, 1 RA
+CASE Locations: LT, RT, LA, RA                                         0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Streak SRM-4                                 RT        3         1         2.00
+ECM Suite                                    RT        0         1         1.00
+Targeting Computer                           RT        -         6         6.00
+Ultra AC/10                                  LT        3         4        10.00
+Ultra AC/10                                  RA        3         4        10.00
+2 Streak SRM-4s                              RA        6         2         4.00
+Ultra AC/10                                  LA        3         4        10.00
+2 Streak SRM-4s                              LA        6         2         4.00
+@Streak SRM-4 (25)                           RT        -         1         1.00
+@Ultra AC/10 (10)                            RT        -         1         1.00
+@Ultra AC/10 (20)                            LT        -         2         2.00
+@Ultra AC/10 (20)                            RA        -         2         2.00
+@Streak SRM-4 (25)                           LA        -         1         1.00
+@Ultra AC/10 (10)                            LA        -         1         1.00
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 27
+3         10      10       5       0      4     0   Structure:  5
+Special Abilities: OMNI, ECM, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: E                                              Cost: 29,822,500
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 3,135
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             14(28)                    2.00
+Heat Sink Locations: 1 LT, 1 RT
+CASE Locations: LT, RT, LA, RA                                         0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Gauss Rifle                                  RT        1         6        12.00
+Gauss Rifle                                  LT        1         6        12.00
+Gauss Rifle                                  RA        1         6        12.00
+Imp. Hvy Medium Laser                        RA        7         2         1.00
+ER Medium Laser                              RA        5         1         1.00
+Gauss Rifle                                  LA        1         6        12.00
+Imp. Hvy Medium Laser                        LA        7         2         1.00
+ER Medium Laser                              LA        5         1         1.00
+@Gauss Rifle (8)                             CT        -         1         1.00
+@Gauss Rifle (16)                            RT        -         2         2.00
+@Gauss Rifle (8)                             RA        -         1         1.00
+@Gauss Rifle (8)                             LA        -         1         1.00
+Free Critical Slots: 1
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 31
+3          9      10       6       0      4     0   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: F                                              Cost: 28,972,500
+Tech Rating/Era Availability: F/X-E-E-A                       BV2: 3,672
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 3  (Standard)
+Jump Jet Locations: 1 CT, 1 LT, 1 RT                                   6.00
+Heat Sinks:         Double Heat Sink             14(28)                    2.00
+Heat Sink Locations: 2 LT
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ECM Suite                                    CT        0         1         1.00
+Targeting Computer                           RT        -         8         8.00
+Gauss Rifle                                  RA        1         6        12.00
+3 Medium Pulse Lasers                        RA        12        3         6.00
+Gauss Rifle                                  LA        1         6        12.00
+3 Medium Pulse Lasers                        LA        12        3         6.00
+@Gauss Rifle (8)                             RT        -         1         1.00
+@Gauss Rifle (24)                            LT        -         3         3.00
+@Gauss Rifle (8)                             RA        -         1         1.00
+@Gauss Rifle (8)                             LA        -         1         1.00
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 37
+3j         8       9       4       0      4     0   Structure:  5
+Special Abilities: OMNI, ECM, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: G                                              Cost: 32,077,500
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 3,246
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             16(32)                    4.00
+Heat Sink Locations: 1 CT, 2 LT, 1 RT
+CASE Locations: LT, RT, LA, RA                                         0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+2 Streak LRM-5s                              RT        4         2         4.00
+3 Streak LRM-15s                             RA        15        9        21.00
+3 Streak LRM-15s                             LA        15        9        21.00
+@Streak LRM-15 (24)                          RT        -         3         3.00
+@Streak LRM-5 (24)                           RT        -         1         1.00
+@Streak LRM-15 (24)                          LT        -         3         3.00
+@Streak LRM-15 (8)                           RA        -         1         1.00
+@Streak LRM-15 (8)                           LA        -         1         1.00
+Free Critical Slots: 3
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 32
+3         10      10      10       0      4     0   Structure:  5
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: H                                              Cost: 30,567,500
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 3,534
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: RT, LA, RA                                             0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+HAG-30                                       RT        6         8        13.00
+Plasma Cannon                                LT        7         1         3.00
+HAG-40                                       RA        8         10       16.00
+HAG-40                                       LA        8         10       16.00
+@HAG-40 (3)                                  CT        -         1         1.00
+@HAG-30 (4)                                  CT        -         1         1.00
+@HAG-40 (3)                                  RT        -         1         1.00
+@HAG-30 (4)                                  RT        -         1         1.00
+@HAG-40 (15)                                 LT        -         5         5.00
+@HAG-30 (4)                                  LT        -         1         1.00
+@Plasma Cannon (10)                          LT        -         1         1.00
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 35
+3          8       7       7       0      4     1   Structure:  5
+Special Abilities: OMNI, CASE, HT1, SRCH, ES, SEAL, SOA, FLK 7/6/6
+#Permalink
+0
+0
+0
+Thunder
+posted this
+26 July 2018
+- Last edited 26 July 2018
+Alpha Strike... Lots of Alpha Strike.   Also, the B has the same stats as the Prime minus the flak.
+#Permalink
+0
+0
+0
+Attached Files
+Prince
+posted this
+01 August 2018
+I remember this thing so fondly. Really shows how OP the original clans were, and that every weapon added to their arsenal seems almost like a downgrade in comparison. Still, G and H show that Streak LRMs and HAGs have some good uses- when you boat the ever-loving shit out of them. Seriously, 6 FLK? You might as well reach across the table and swat aerofighters off of it.
+Gotta love G as being a mini-Bane tho. And would Prime be better if it's LB-10 was a HAG 20? Less critical chances and (arguably) a little worse against vehicles, but would be more damage, more ammo and have better range symmetry with other guns.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+02 August 2018
+G and H are new editions, and though yes they're boring in their boating, I made them with more of an eye towards alpha strike stats.  Also, the Tomahawk pisses me off.  Also a guy on the CBT forums named Idea Weenie keeps mentioning the Obsidian Idol ever year or so.  I posted it so he could reference it if he wanted to.
+A HAG-20 could work, though you'll loose a Heat sink to get the crits to work our right.  And then you start thinking about secondary weapons...
+Hell this design is over 20 years old now.  It took awhile for them all to consolidate into an Omni-mech but the initial few configurations are themes and variations on some of the original designs I made.  When Gauss rifles were the bestest and overheating at all was bad.  Hmmmm  Need something with more LRM-10 or SRM-6.  Smoke rounds as a means to control the battlefield happened awhile ago, but was never applied to this mech...
+#Permalink
+0
+0
+0
+Prince
+posted this
+08 August 2018
+Also, the Tomahawk pisses me off.  Also a guy on the CBT forums named Idea Weenie keeps mentioning the Obsidian Idol ever year or so.  I posted it so he could reference it if he wanted to.
+Funny enough, I think I have the files and custom artwork he comissioned of a 'mech he built off this one- the "Aries"?
+Yeah, to hell with the Tomahawk . It could be mega-killy and full of dakka, and thus be interesting. It could have faults, but still be cool. Instead it's just average, never explaining why the Wolves would make that instead of more Dire Wolf s, which they already did.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+08 August 2018
+Share if you would.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

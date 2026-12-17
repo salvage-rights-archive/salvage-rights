@@ -1,0 +1,238 @@
+SOURCE: http://solaris7.com/thread/bolo-fluff/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_bolo-fluff.html
+TITLE: Bolo fluff
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Bolo fluff
+Bolo fluff
+5.4K Views
+Last Post 02 May 2024
+Thunder
+posted this
+14 March 2024
+So the Mordel site is being a bit jank. So I'm copying fluff over here in case it decides to delete my configurations
+===============================================================================================
+Overview:
+A: First posting. Partially learning the system to post. May edit this one into the prime
+depending on how the site deals with omni units. Also figuring out how ammo is supposed to
+be added.
+B: Base chassis for the main production run of Bolos.
+Capabilities:
+The Bolo, named after the fictional super tanks crested by Keith Laumar, was initially
+conceived on the observation that you could transport 3 light units of upto 50 tons each for
+every mech that could be transported. Picking firepower and armor from the holy trinity of
+unit design the Bolo ended up with 20 tons of pod space in interchangeable turrets and 12
+tons of ferro fibrous armor. (Which just happened to exactly match the maximum armor limits
+for vehicles introduced with total warfare. Fortuitious.)
+Deployment:
+In practice, the vulnerability of tanks to motive and critical damage negated much of the
+potential for offensive operations. The relatively cheap price tag however did lend itself
+to a unit that can be used to fill defensive depth, giving close coverage to vulnerable
+locales.
+Variants:
+The 20 ton omni turret concept spawned entirely too many configurations, a number of them
+more because they could rather then they actually gave tactical advantage. There was also
+a phase where nearly every motive system received its own chassis to mount the turrets.
+Which you know is getting ridiculous when there is a submarine variant. Even mechs were
+designed around 20 ton omni load outs. And to be fair future designs will no doubt pay
+attention to the idea, if only because it gives experienced commanders a short cut in
+knowing what capabilities are at their disposal.
+Past silliness aside. The Bolo is being phased out for more modern and expensive mark III
+and III-c variants which offer greater battlefield survivability at the cost of greater
+expense. Old Bolos meanwhile are being refurbished into "Dragon's Teeth" drone platforms
+where they aren't simply being recycled.
+#Permalink
+0
+0
+0
+11 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Thunder
+posted this
+14 March 2024
+Overview:
+The Bolo Prime. Despite a plethora of other variants to pick from, this one gets picked
+the most. It's almost as if throwing a bunch of hypersonic rocks tends to make problems go
+away.
+Capabilities:
+It's a gauss rifle. Above average punch going out to above average range. 3 tons of ammo
+gives above average duration of fire, or let's you take pot shots. Twin ER medium lasers
+give just a touch of backup firepower out to medium ranges.
+Deployment:
+This configuration is perfectly happy finding some nice cover and laying down fire.
+Admittedly most configuration feel the same way. The only question is how close is the
+cover to the enemy, and how hard is the cover they can hide behind.
+Variants:
+Sub configurations are not commonly seen. The most common change may be to replace a ton of
+ammo with electronics be it a c3 slave or TAG.
+Notable MechWarriors:
+A recent action saw a company of Bolo III Primes supported by a company of mechanized
+Tsunami mrk II battle armor face down a company of modern heavy mechs. In a reversal from
+the norm it was the infantry who got stuck in, triggering the Tanks rescue reflex. They
+were too slow to save the infantry, but did handily shatter the surviving mechs with massed
+fire. They Suffered minimal casualties and only a single lost tank in the mopping up.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+14 March 2024
+Wonder if Stolen Thunder ever comes around.  Him and his massive fleet of I think battleships he called his hyper sonic crowbar.  Was reminded of that when writing this fluff.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+06 April 2024
+How much does it weight?
+#Permalink
+0
+0
+0
+Thunder
+posted this
+14 April 2024
+Bolo's are 50 ton vehicles. 3/5 2 ton turret, 20 tons of omni space.  Lots of armor.  By happy coincidence when they added limits to how much armor a vehicle could have in total warfare, the bolo was exactly on that line.
+They were my flagship design for quite awhile.  Though use has fallen off greatly.  Vehicles are just too vulnerable.
+Still they can get the job done if they're able to be deployed against mechs at the 3 to 1 ratio they were intended to take advantage of strategically.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+16 April 2024
+I did something similar at 48 tons, 3/5 and a 1.5 tons turret (not an OmniTank) and "lots" of armor (as much as I can with an ICE).
+#Permalink
+0
+0
+0
+Thunder
+posted this
+23 April 2024
+Ok, but Why 48 tons?
+#Permalink
+0
+0
+0
+icehellion
+posted this
+23 April 2024
+Good question.
+I wanted something under the 55 tons so it could be transported in Light Vehicle Bays unlike the Tiger. And since I was making a competitor for this tank, I went for the name Panther and tried to stick with the weight of the German tank.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+23 April 2024
+- Last edited 23 April 2024
+I have also tried to make the T-34 and the Centurion but only the first one would have a not classical weight.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+29 April 2024
+https://store.catalystgamelabs.com/products/battletech-experimental-technical-readout-1945-pdf
+Good odds there are already official versions of some of those units.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+29 April 2024
+T34 was there but I wanted to make them more efficient and not Support Vehicle.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+02 May 2024
+Battletech fluff issue.  Stuff in the future is supposed to be tougher then what we had then.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

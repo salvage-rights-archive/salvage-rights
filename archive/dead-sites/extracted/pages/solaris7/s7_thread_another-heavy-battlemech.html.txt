@@ -1,0 +1,241 @@
+SOURCE: http://solaris7.com/thread/another-heavy-battlemech/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_another-heavy-battlemech.html
+TITLE: Another Heavy battlemech
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Another Heavy battlemech
+Another Heavy battlemech
+1.7K Views
+Last Post 06 November 2017
+Original_Lucho
+posted this
+31 October 2017
+- Last edited 31 October 2017
+I've got the art- this is the first render- of a new ḿech. The idea is yet another IS attempt to emulate the iconic clan heavy omnimechs. Mixing elements of the Loki , Thor , and Nova Cat the Dark Age mech does show how far the IS has advanced technologically.
+No official name (although I'm leaning toward HN-001 Hyena ) nor fluff, but I do have some initial stats:
+Hyena HN-001
+IS TW non-box set
+65 tons
+BV: 1,535
+Cost: 15,177,250 C-bills
+Movement: 5/8
+Engine: 325 XL
+Heat Sinks: 10 [20]
+Gyro: XL Gyro
+Internal: 104 (Reinforced)
+Armor: 208/211 (Heavy Ferro-Fibrous)
+Internal    Armor
+--------------------------------------
+Center Torso               21       30
+Center Torso (rear)                  9
+Right Torso                15       24
+Right Torso (rear)                   6
+Left Torso                 15       24
+Left Torso (rear)                    6
+Right Arm                  10       20
+Left Arm                   10       20
+Right Leg                  15       30
+Left Leg                   15       30
+Weapon                         Loc  Heat
+----------------------------------------
+Snub-Nose PPC                   RA    10
+Rotary AC/2                     LA     1
+SRM 4                           LT     3
+SRM 4                           HD     3
+SRM 4                           RT     3
+Ammo                           Loc Shots
+----------------------------------------
+Rotary AC/2 Ammo                LA    45
+Rotary AC/2 Ammo                LA    45
+SRM 4 Ammo                      LT    25
+SRM 4 Inferno Ammo              LT    25
+Equipment                      Loc
+----------------------------------
+Reinforced                     None
+CASE                            LT
+How would you stat this ḿech based on the art?
+#Permalink
+0
+0
+0
+Attached Files
+7 Comments
+Order By:
+Standard |
+Newest |
+Votes
+icehellion
+posted this
+31 October 2017
+Or 4 Machine Guns together?
+I have a problem with the arms: they seem much more fragile than the rest of your 'Mech.
+#Permalink
+0
+0
+0
+Original_Lucho
+posted this
+31 October 2017
+- Last edited 31 October 2017
+Look at the original Loki , MadCat , or Marauder : all of them have spindly gunpods for arms. You might say that the IS copied the clan mech to the letter
+Here's another possibility for the stats. This keeps the same weapon array, but on a faster, lighter, albeit flimsier chassis
+Hyena HN-002 (lightweight)
+IS TW non-box set
+60 tons
+BV: 1,448
+Cost: 14,300,000 C-bills
+Movement: 6/9
+Engine: 360 XL
+Heat Sinks: 10 [20]
+Gyro: XL Gyro
+Internal: 99 (Endo-Steel)
+Armor: 197/201 (Ferro-Fibrous)
+Internal    Armor
+--------------------------------------
+Center Torso               20       30
+Center Torso (rear)                  8
+Right Torso                14       22
+Right Torso (rear)                   6
+Left Torso                 14       22
+Left Torso (rear)                    6
+Right Arm                  10       20
+Left Arm                   10       20
+Right Leg                  14       27
+Left Leg                   14       27
+Weapon                         Loc  Heat
+----------------------------------------
+SRM 4                           LT     3
+SRM 4                           HD     3
+SRM 4                           RT     3
+Rotary AC/2                     LA     1
+Snub-Nose PPC                   RA    10
+Ammo                           Loc Shots
+----------------------------------------
+SRM 4 Ammo                      LT    25
+SRM 4 Inferno Ammo              LT    25
+Rotary AC/2 Ammo                LA    45
+Rotary AC/2 Ammo                LA    45
+Equipment                      Loc
+----------------------------------
+CASE                            LT
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+01 November 2017
+How do you upload the pictures?
+#Permalink
+0
+0
+0
+Original_Lucho
+posted this
+01 November 2017
+I link from another site (deviant art, to be exact). It's still kind of a pain, the formatting isn't easy...
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+01 November 2017
+Thanks.  I tried it on my Linebacker III submission,... and it worked; just had to add a model release form.
+Sadly, I cannot make original designs just like; just modified designs.
+#Permalink
+1
+0
+0
+Liked by
+Original_Lucho
+posted this
+02 November 2017
+- Last edited 02 November 2017
+Here's another render with different gunpods.
+#Permalink
+0
+0
+0
+Original_Lucho
+posted this
+06 November 2017
+- Last edited 06 November 2017
+Another shot, with some extra work on a few areas
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

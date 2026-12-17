@@ -1,0 +1,208 @@
+SOURCE: http://solaris7.com/thread/king-cobra/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_king-cobra.html
+TITLE: King Cobra
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+King Cobra
+King Cobra
+3.6K Views
+Last Post 23 September 2020
+Snowjeepney
+posted this
+20 September 2020
+King Cobra
+Mass: 100 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: F/X-X-D-A
+Production Year: 3070
+Dry Cost: 29,267,333 C-Bills
+Total Cost: 29,507,333 C-Bills
+Battle Value: 3,123
+Chassis: Cobra Kai Endo-Steel
+Power Plant: Type 79 400 Fusion XL Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Forging ZK11 Standard Armor
+Armament:
+1 Type DDS "Kingston" ER PPC
+1 Series 4D-2 Heavy Large Laser
+2 Type XX "Great Bow" LRM-20s w/ Artemis IV FCS
+2 Series 2b ER Medium Lasers
+Manufacturer: Constantin Assembly Plant M27 A-E
+Primary Factory: Homer
+Communications System: Build 1800-2 Tacticom
+Targeting and Tracking System: System XXXIII Multitrack
+Overview:
+Created with the help of Clan Steel Viper and Clan Star Adder as part of the
+"Snake Alliance" during the Wars of Reaving, the King Cobra first made its
+appearance in 3070 in the Clan Cloud Cobra's touman. Based on the now-extinct
+Storm Giant, the King Cobra was a powerful, yet mobile battlemech capable of
+engaging targets effectively at any range.
+Capabilities:
+Weighing in at 100 tons, the King Cobra is mobile for its size, due to the use
+of the Type 79 400XL Fusion Engine as its main powerplant. The use of
+Endo-Steel chassis helps further save weight, while 18.5 tons of Forging ZK11
+Standard Armor would allow the 'mech to withstand a great deal of punishment.
+In terms of long-range firepower, each arm has an Artemis-guided Type XX "Great
+Bow" LRM-20s, with each launcher supplied with two tons of ammunition; these
+are complemented by a Type DDS "Kingston" ER PPC mounted in the center torso.
+A Series 4D-2 Heavy Large Laser in the right side torso, complemented by a pair
+of Series 2b ER Medium Lasers, provide additional mid-to-close-range firepower.
+A three-ton Targeting Computer improves direct-fire accuracy (and compensates
+for the Heavy Laser's inherent inaccuracy) while a whopping twenty-two double
+heat sinks provide great cooling capacity for the 'mech, although overheating
+could still be an issue.
+Deployment:
+The King Cobra is primarily deployed by Clan Cloud Cobra, although it has seen
+use in Clan Star Adder and Clan Steel Viper, until the latter was destroyed in
+a Trial of Annihilation in 3075. Outside of those factions, the Clan Stone
+Lion is the only other faction to deploy the King Cobra battlemechs as part of
+their forces.
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel 152 points 5.00
+Internal Locations: 1 HD, 2 LT, 2 RT, 1 LA, 1 RA
+Engine: XL Fusion Engine 400 26.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: Double Heat Sink 22(44) 12.00
+Heat Sink Locations: 3 LT, 1 RT, 1 LL, 1 RL
+Gyro: Standard 4.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA R: SH+UA+LA
+Armor: Standard Armor AV - 296 18.50
+CASE Locations: LA, RA 0.00
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 31 42
+Center Torso (rear) 15
+L/R Torso 21 30
+L/R Torso (rear) 12
+L/R Arm 17 33
+L/R Leg 21 40
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+LRM-20 RA 6 4 5.00
+Artemis IV FCS RA - 1 1.00
+LRM-20 LA 6 4 5.00
+Artemis IV FCS LA - 1 1.00
+Heavy Large Laser RT 18 3 4.00
+Targeting Computer RT - 3 3.00
+2 ER Medium Lasers LT 10 2 2.00
+ER PPC CT 15 2 6.00
+@LRM-20 (Artemis) (12) RA - 2 2.00
+@LRM-20 (Artemis) (12) LA - 2 2.00
+Free Critical Slots: 2
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 10 Points: 31
+4 7 7 5 0 4 2 Structure: 5
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 3
+#Permalink
+1
+0
+0
+custom-mech
+Liked by
+2 Comments
+Order By:
+Standard |
+Newest |
+Votes
+icehellion
+posted this
+20 September 2020
+An experiment on making a Scylla OmniMech?
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+23 September 2020
+Not really; but that is a good idea.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

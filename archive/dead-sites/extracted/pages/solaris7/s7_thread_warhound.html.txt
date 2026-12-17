@@ -1,0 +1,417 @@
+SOURCE: http://solaris7.com/thread/warhound/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_warhound.html
+TITLE: Warhound
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Warhound
+Warhound
+3.3K Views
+Last Post 26 September 2017
+Snowjeepney
+posted this
+23 September 2017
+- Last edited 27 January 2018
+Warhound
+Mass: 40 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3061
+Cost: 8,044,167 C-Bills
+Battle Value: 673
+Chassis: DSAM 5 Endo-Steel
+Power Plant: Light Force 280 Fusion XL Engine
+Walking Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Royal-7a Ferro-Fibrous
+Armament:
+17.0 tons of pod space.
+Manufacturer: WC Site 3
+Primary Factory: Arc-Royal
+Communications System: HWLR Designation ComSys
+Targeting and Tracking System: Hunter (7) Dedicated TTS
+Another design for my "Project Chihuahua" armory.
+The inspiration for the design:
+http://1.bp.blogspot.com/-lCKazwDymxg/VfClhy27t7I/AAAAAAAAAko/hf6HdDL592k/s1600/CanisPraetor5.jpg
+#Permalink
+0
+0
+0
+ominmech
+project-chihuahua
+5 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Snowjeepney
+posted this
+23 September 2017
+Overview:
+After participating in Operation Bulldog, which led to the destruction of all
+Clan Smoke Jaguar elements in the Inner Sphere, Clan Wolf-in-Exile returned to
+the task of rebuilding their society.  The rebuilding plan, codenamed "Project
+Chihuahua", not only involved improving their trade ties and infrastructure,
+but also the creation of five flagship designs that would not only provide
+replacements for material losses, but also to provide a morale boost for the
+exiled Warden faction.  The first of these five designs, the 40-ton Warhound,
+would make its debut in mid-3061.
+Clan Wolf-in-Exile scientists based the Warhound off the Coyotl, the Omnimech
+that had the honor of being the first of its kind.  However, they also used the
+Artic Wolf's leg assembly and XL Fusion Engine, as well as moulds from the
+Pouncer, in order to give the Warhound a sleeker look.  As a result, they were
+able to create an Omnimech that was not only fast, but has a low target aspect
+ratio, all done in a relatively short time.  Furthermore, the Warhound provided
+the template for how the other four flagship "Project Chihuahua" designs would
+be created.
+Capabilities:
+The Warhound utilizes an a Light Force Type-280 XL Engine as its main
+powerplant, which it shares with the Arctic Wolf, allowing the Omnimech to
+reach a top speed of 118 km/h, while accomodating 10 double heat sinks.  To
+further save weight, the Warhound was built with an Endo-Steel  chassis, while
+using 7 tons of Ferro-Fibrous armor for protection.  Finally, the Warhound's 17
+tons of pod space would allow it to carry a great variety of weapons and
+equipment.
+In its Primary configuration, the Warhound is a capable all around 'Mech. For
+long ranges, it has a pair of ER Large Lasers, backed up by a trio of ER Medium
+Lasers and two SRM-4 launchers for mid-to-close range combat.  Three extra
+double heat sinks help keep waste heat at reasonable levels.
+Configuration A is tailored for short-range engagements, with its weapons
+consisting of two Streak SRM-6 launchers and a trio of Medium Pulse Lasers.
+This configuration also has an Active Probe and an ECM Suite for
+anti-electronics warfare.  Heat issues are mitigated by the addition of an
+extra Double Heat Sink.
+Configuration B of the Warhound is meant for fire support, with an ER PPC and
+an LRM-15 launchers as its main long-range weapons.  These are backed up by
+four ER Medium Lasers and a Micro Pulse Laser.  An additional Double Heat Sink
+helps keep waste heat under control.
+Inspired by the Coyotl A, the Warhound's Configuration C is meant for urban
+fighting.  This configuration has seven jump jets, further improving its
+mobility.  A Large Pulse Laser is the primary weapon, supported by a pair of ER
+Medium Lasers, a pair of SRM-4 launchers, and a Micro Pulse Laser.  An Active
+Probe detects hidden enemies, while an additional Double Heat Sinks helps
+mitigate heat issues.
+Configuration D is a dedicated long-range combatant, as its weapons set include
+an ER Large Laser, an Ultra-AC/5, and a pair of LRM-5 launchers.  A
+center-torso mounted ER Medium Laser is included for close-range defense.
+Configuration E serves as a test-bed for Heavy Laser technology, with each arm
+sporting a Heavy Medium Laser.  These are complemented by an SRM-6 launcher on
+each side torso, and an ER PPC on the center torso provides a powerful
+long-range bite.  A targeting computer was also installed to further improve
+direct-fire accuracy.  Due to the high waste heat produced, two more double
+heat sinks were added as well.
+An extremely flexible configuration, Configuration F has an ER Large Laser as
+its primary long range weapon. This is backed up by an ATM-6 launcher on each
+arm, which are capable of firing ammunition for long, medium, and short ranges,
+which have increasing warhead payloads as the ranges close.
+Battle History:
+The Warhound's first known deployment was in late 3063, in the planet of New
+Exford.  The 2nd Wolf Guardians fought against the 3rd Falcon Jaegers, a
+Cluster created by Khan Marthe Pryde primarily from "Hatchlings" that survived
+after the Jade Falcon's 3058 incursion into the Lyran space.  Despite being
+experienced in battle, the Falcon Cluster was decimated by the 2nd Wolf
+Guardians, who deployed several Warhounds during their battles against the
+Falcons.  The  3rd Falcon Jaegers were virtually destroyed as a unit, and the
+survivors were taken as bondsmen by the victorious Wolf-in-Exile Cluster.
+Deployment:
+As the Warhound was to be one of their Totem Omnimechs, the Warhound would
+become mainstay within the Clan Wolf-in-Exile touman, where it is used as
+either a replacement or alternate to the Fenris and Phantom Omnimechs that they
+currently field as well.
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+23 September 2017
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                    67 points                2.00
+Internal Locations: 2 LT, 2 RT, 1 LA, 1 RA, 1 RL
+Engine:             XL Fusion Engine             280                       8.00
+Walking MP: 7
+Running MP: 11
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Ferro-Fibrous                AV - 134                  7.00
+Armor Locations: 1 LT, 1 RT, 1 LA, 1 RA, 2 LL, 1 RL
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     12           15
+Center Torso (rear)                  8
+L/R Torso     10           12
+L/R Torso (rear)                  8
+L/R Arm     6            12
+L/R Leg     10           19
+================================================================================
+Loadout Name: Prime                                          Cost: 9,500,167
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,099
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             13(26)                    3.00
+Heat Sink Locations: 1 CT, 1 LT, 1 RT
+CASE Locations: RT                                                     0.00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Laser                               RA        12        1         4.00
+ER Medium Laser                              RA        5         1         1.00
+ER Large Laser                               LA        12        1         4.00
+ER Medium Laser                              LA        5         1         1.00
+SRM-4                                        RT        3         1         1.00
+SRM-4                                        LT        3         1         1.00
+ER Medium Laser                              HD        5         1         1.00
+@SRM-4 (25)                                  RT        -         1         1.00
+Free Critical Slots: 17
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 21
+7          4       4       2       0      2     2   Structure:  2
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: A                                              Cost: 9,682,867
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,829
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             11(22)                    1.00
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Medium Pulse Laser                           RA        4         1         2.00
+Medium Pulse Laser                           LA        4         1         2.00
+Streak SRM-6                                 RT        4         2         3.00
+ECM Suite                                    RT        0         1         1.00
+Streak SRM-6                                 LT        4         2         3.00
+Active Probe                                 LT        0         1         1.00
+Medium Pulse Laser                           HD        4         1         2.00
+@Streak SRM-6 (15)                           RT        -         1         1.00
+@Streak SRM-6 (15)                           LT        -         1         1.00
+Free Critical Slots: 16
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 18
+7          5       5       0       0      2     0   Structure:  2
+Special Abilities: OMNI, PRB, RCN, ECM, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: B                                              Cost: 9,558,792
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,341
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             11(22)                    1.00
+CASE Locations: LA                                                     0.00
+Actuators:      L: SH+UA+LA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+LRM-15                                       LA        5         2         3.50
+2 ER Medium Lasers                           RT        10        2         2.00
+2 ER Medium Lasers                           LT        10        2         2.00
+Micro Pulse Laser                            HD        1         1         0.50
+@LRM-15 (16)                                 LA        -         2         2.00
+Free Critical Slots: 19
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 23
+7          4       3       2       0      2     3   Structure:  2
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1
+================================================================================
+Loadout Name: C                                              Cost: 10,008,892
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,977
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 7  (Standard)
+Jump Jet Locations: 1 CT, 3 LT, 3 RT                                   3.50
+Heat Sinks:         Double Heat Sink             11(22)                    1.00
+CASE Locations: RT                                                     0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Large Pulse Laser                            RA        10        2         6.00
+2 ER Medium Lasers                           LA        10        2         2.00
+SRM-4                                        RT        3         1         1.00
+SRM-4                                        LT        3         1         1.00
+Micro Pulse Laser                            CT        1         1         0.50
+Active Probe                                 HD        0         1         1.00
+@SRM-4 (25)                                  RT        -         1         1.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 20
+7j         3       3       1       0      2     1   Structure:  2
+Special Abilities: OMNI, PRB, RCN, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: D                                              Cost: 9,167,667
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,773
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT, RA                                                 0.00
+Actuators:      L: SH+UA+LA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Ultra AC/5                                   RA        1         3         7.00
+ER Large Laser                               LA        12        1         4.00
+LRM-5                                        RT        2         1         1.00
+LRM-5                                        LT        2         1         1.00
+ER Medium Laser                              CT        5         1         1.00
+@Ultra AC/5 (40)                             RA        -         2         2.00
+@LRM-5 (24)                                  LT        -         1         1.00
+Free Critical Slots: 22
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 18
+7          3       3       3       0      2     1   Structure:  2
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1
+================================================================================
+Loadout Name: E                                              Cost: 9,437,167
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,042
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Heat Sinks:         Double Heat Sink             12(24)                    2.00
+Heat Sink Locations: 1 LT, 1 RT
+CASE Locations: LT, RT                                                 0.00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Heavy Medium Laser                           RA        7         2         1.00
+Heavy Medium Laser                           LA        7         2         1.00
+SRM-6                                        RT        4         1         1.50
+Targeting Computer                           RT        -         2         2.00
+SRM-6                                        LT        4         1         1.50
+ER PPC                                       CT        15        2         6.00
+@SRM-6 (15)                                  RT        -         1         1.00
+@SRM-6 (15)                                  LT        -         1         1.00
+Free Critical Slots: 15
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 20
+7          4       4       2       0      2     1   Structure:  2
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, SRM 1/1/0
+================================================================================
+Loadout Name: F                                              Cost: 9,013,667
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 1,754
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ATM-6                                        RA        4         3         3.50
+ATM-6                                        LA        4         3         3.50
+ER Large Laser                               CT        12        1         4.00
+@ATM-6 (10)                                  RA        -         1         1.00
+@ATM-6 (HE) (10)                             RA        -         1         1.00
+@ATM-6 (ER) (10)                             RA        -         1         1.00
+@ATM-6 (10)                                  LA        -         1         1.00
+@ATM-6 (HE) (10)                             LA        -         1         1.00
+@ATM-6 (ER) (10)                             LA        -         1         1.00
+Free Critical Slots: 18
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 18
+7          4       3       2       0      2     0   Structure:  2
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+Thunder
+posted this
+24 September 2017
+Off hand, its a Lupus.  Wonder if I can find an old file to compare it against.
+#Permalink
+0
+0
+0
+Luxan
+posted this
+25 September 2017
+Fast, fully armored, plenty of space for it's payload. Can't ask for much more in an omnimech.
+#Permalink
+0
+0
+0
+Prince
+posted this
+26 September 2017
+I like it, but if the Exiles make the Pouncer... why make this? The Pouncer is already an omni that trades this one's speed for jumping and a ton and a half of pod space.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

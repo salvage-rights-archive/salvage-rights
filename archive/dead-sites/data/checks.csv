@@ -2,7 +2,9 @@ site,url,http_status,result,notes
 battletechuniverse.org,https://www.battletechuniverse.org/,401,locked,Forum locked; Wayback copy saved.
 lordsofthebattlefield.com,http://lordsofthebattlefield.com/,200,parked lander,Domain expired; old forum only in Wayback.
 classicbattletech.com,http://www.classicbattletech.com/,403,different live site,Old domain now serves a different independent site; old forum only in Wayback.
-solaris7.com,http://solaris7.com/,200,live forum,Old resource site gone; forum still live.
+solaris7.com,http://solaris7.com/,404,dead (HTTP 404; http only),Old resource site and modern forum root now return HTTP 404; HTTPS has a certificate name mismatch; site is HTTP only.
+solaris7.com/members/register/,http://solaris7.com/members/register/,404,dead (registration closed),Registration page returns HTTP 404; mailing system mostly dead; new accounts cannot be made.
+https://solaris7.com/,https://solaris7.com/,000,TLS certificate error,HTTPS fails with a certificate name mismatch; site is HTTP only.
 battlecorps.com,http://www.battlecorps.com/,000,no response,Offline since 2017.
 bg.battletech.com,http://bg.battletech.com/,000,no response,Old official site dead.
 mechwarrior4.com,http://www.mechwarrior4.com/,000,no response,Old official game site dead.

@@ -1,0 +1,134 @@
+SOURCE: http://solaris7.com/thread/physics-fun/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_physics-fun.html
+TITLE: Physics Fun
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+General Battletech Discussions
+Physics Fun
+Physics Fun
+2.3K Views
+Last Post 30 January 2017
+Captain
+posted this
+30 January 2017
+I found that, thanks to Historical: Reunification War, one could calculate the full kinetic energy and, therefore, impact velocities of every kinetic-kill weapon in BattleTech. In kilotons of TNT-equivalent and meters-per-second, respectively, here is the full list:
+> Mass Drivers
+>> Heavy:
+>>> 70 Kilotons
+>>> 80,675 m/s
+>> Medium:
+>>> 50 kilotons
+>>> 83,506.5 m/s
+>>Light:
+>>> 30 Kilotons
+>>> 91,476.75 m/s
+> Gauss Rifles
+>> Naval
+>>> Heavy:
+>>>> 15 Kilotons
+>>>> 501,038.9 m/s
+>>> Medium:
+>>>> 12.5 Kilotons
+>>>> 511,370.7 m/s
+>>> Light:
+>>>> 7.5 Kilotons
+>>>> 560,178.5 m/s
+>> Ground
+>>> Standard:
+>>>> 0.75 Kiloton
+>>>> 224,071.4 m/s
+>>> Heavy:
+>>>> (Short/Medium/Long Range) 1.25/1/0.5 Kilotons
+>>>> (Short/Medium/Long Range) 204,548.3/182,953.5/129,367.7 m/s
+>>> Light:
+>>>> 0.4 Kiloton
+>>>> 231,420 m/s
+>>> Improved Heavy:
+>>>> 1.1 Kilotons
+>>>> 191,883.3 m/s
+>>> Magshot:
+>>>> 0.1 Kiloton
+>>>> 204,548.3
+>>> Anti-Personnel:
+>>>> 0.15 Kiloton
+>>>> 224,071.4 m/s
+>>> Hyper-Assault Gauss Rifle 20/30/40
+>>>> 1/1.5/2 Kilotons
+>>>> 224,071.4/224,071.4/224,071.4 m/s
+#Permalink
+0
+0
+0
+scientific-calculations
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

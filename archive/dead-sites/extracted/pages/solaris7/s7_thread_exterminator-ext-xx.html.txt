@@ -1,0 +1,193 @@
+SOURCE: http://solaris7.com/thread/exterminator-ext-xx/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_exterminator-ext-xx.html
+TITLE: Exterminator EXT-XX
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Exterminator EXT-XX
+Exterminator EXT-XX
+1K Views
+Last Post 31 July 2017
+Prince
+posted this
+31 July 2017
+This is one of the most fun designs i've made in awhile. I'm kind of upset that the Republic isn't full of mixtech monsters like this.
+Exterminator EXT-XX
+Mass: 60 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: Dark Ages
+Tech Rating/Era Availability: F/X-X-X-A
+Production Year: 3100
+Cost: 25,481,760 C-Bills
+Battle Value: 2,619
+Chassis: Unknown Endo-Composite
+Power Plant: Unknown 360 Fusion XL Engine
+Walking Speed: 64.8 km/h (75.6 km/h)
+Maximum Speed: 97.2 km/h (140.4 km/h)
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: Unknown Hardened
+Armament:
+6 ER Medium Lasers
+1 Angel ECM
+1 Remote Sensor Dispenser
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Composite 99 points 4.50
+Internal Locations: 1 HD, 1 LT, 1 RT, 2 LA, 2 RA
+Engine: XL Fusion Engine 360 16.50
+Walking MP: 6 (7)
+Running MP: 9 (13)
+Jumping MP: 4 Standard
+Jump Jet Locations: 2 LT, 2 RT 4.00
+Heat Sinks: Double Heat Sink 10(20) 0.00
+Gyro: Standard 4.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA+H R: SH+UA+LA+H
+TSM Locations: 3 LA, 3 RA
+Armor: Hardened AV - 140 17.50
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 20 21
+Center Torso (rear) 6
+L/R Torso 14 18
+L/R Torso (rear) 5
+L/R Arm 10 13
+L/R Leg 14 16
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Supercharger CT - 1 2.00
+2 ER Medium Lasers RT 10 2 2.00
+Angel ECM RT 0 2 2.00
+2 ER Medium Lasers LT 10 2 2.00
+Remote Sensor Dispenser LT 0 1 0.50
+ER Medium Laser RA 5 1 1.00
+ER Medium Laser LA 5 1 1.00
+Null Signature System * 10 7 0.00
+Chameleon LPS * 6 6 0.00
+Free Critical Slots: 1
+* The Null Signature System occupies 1 slot in every location except the HD.
+* The Chameleon LPS occupies 1 slot in every location except the HD and CT.
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 9 Points: 26
+8/3j 2 2 0 0 3 1 Structure: 1
+Special Abilities: TSM, ECM, STL, AECM, ENE, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+1 Comments
+Prince
+posted this
+31 July 2017
+Quick fluff.
+Overview:
+Mechwarrior Vonderharr used the new Exterminator to full effect against the
+Warrior House Dai Da Chi in recent conquests to assist the Republic Remnants.
+Vonderharr had inserted himself days before into the combat theater and had
+layed low in the Gehring valley, and had positively identified the commander's
+Tian Zong within the first 15 minutes of contact. Zwang Zi-shou was a noted
+supporter of Daoshen Liao was found to be a high-priority target for the
+Republic, and it was believed that his death or capture would cause a great
+political rift to form.
+Moving though the treeline to disguise his movement, Zwang did not expect the
+battlemech to strike and was nearly decapitated within the first minute of
+contact. Vonderharr had other desires- with a skillful activation of his
+Null-sig system to escape, he laced the valley with passive remote sensors as
+he used his incredible speed to hem them in. Zwang's command lance believed
+they were under assault from a full lance of battlemechs, and for several
+minutes ECCM cut their contact with friendlies who were bogged by republic
+units.
+Vonderharr's action occured as he laid his final 15th sensor- activating them
+all simultaneously, Zwang realized he had been trapped in a caldera so thick
+with beacons they could be seen from space. Barely 30 seconds later his command
+lance was vaporized by artillery, and lacking any command structure the
+Warrior-house backed forces soon fell with Vonderharr assaulting the rear in a
+similar fashion. When he returned his Exterminator required nearly a full
+rebuild- but in total he had 3 "true" kills and another command lance under his
+belt.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

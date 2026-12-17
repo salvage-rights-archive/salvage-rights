@@ -9,6 +9,7 @@ import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs"
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
+import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { teamSamplesForUnit } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
@@ -22,6 +23,7 @@ import "./fan-tro.scss";
 /** The homebrew equipment rows, expanded the same way the catalog expands them. */
 const PLEIADES_ROWS = expand(PLEIADES_EQUIPMENT);
 const ARCHAEOLOGY_ROWS = expand(ARCHAEOLOGY_EQUIPMENT);
+const SOLARIS7_WORK_COUNT = SOLARIS7_BAYS.reduce((total, bay) => total + bay.works.length, 0);
 
 const KINDS: Readonly<Record<EquipmentRow["kind"], string>> = {
   weapon: "Weapon",
@@ -350,7 +352,7 @@ export default function FanTroHomePage() {
         <TroCard
           id="archaeology"
           title="Archaeology-TRO"
-          meta={`${String(ARCHAEOLOGY_SITES.length)} sites, ${String(ARCHAEOLOGY_ROWS.length)} catalog rows`}
+          meta={`${String(ARCHAEOLOGY_SITES.length + 1)} sites, ${String(SOLARIS7_WORK_COUNT)} Solaris7 works, ${String(ARCHAEOLOGY_ROWS.length)} catalog rows`}
         >
           <ArchaeologyTro />
         </TroCard>

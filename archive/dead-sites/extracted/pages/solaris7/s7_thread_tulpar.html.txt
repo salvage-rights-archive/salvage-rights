@@ -1,0 +1,408 @@
+SOURCE: http://solaris7.com/thread/tulpar/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_tulpar.html
+TITLE: Tulpar
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Tulpar
+Tulpar
+11K Views
+Last Post 31 March 2018
+Snowjeepney
+posted this
+31 March 2018
+- Last edited 31 March 2018
+Tulpar
+Mass: 55 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3066
+Cost: 11,624,677 C-Bills
+Battle Value: 857
+Chassis: Star League XTA II Standard
+Power Plant: Model SF-3 275 Fusion XL Engine
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Clan Standard Type A2
+Jump Capacity: 150 meters
+Armor: Compound H17/2 Ferro-Fibrous
+Armament:
+23.5 tons of pod space.
+Manufacturer: Niles Industrialplex Alpha, Niles Industrialplex Epsilon, Drennan Industrialplex
+Primary Factory: Niles, Tamaron (Drennan)
+Communications System: CHB3
+Targeting and Tracking System: Tokasha B-4 T&T
+Overview:
+************************
+The source of the picture:
+https://d1u5p3l4wpay3k.cloudfront.net/mwo_gamepedia/b/ba/NVA-Prime.png?version=0cc47f5dfabc7d4f8839260ecb53dff9
+************************
+After gaining the Khanship of Clan Hell's Horses from Malavai Fletcher in late
+3064, James Cobb focused on rebuilding his Clan's military, as the conflicts
+that his mad predecessor had led the Clan into resulted in much glory, but
+heavily battered the Horse's touman and its integrity; with the help of saKhan
+Tanya DeLaurel, the new Khan also purged the leadership of Horses of all
+Crusader-aligned warriors who disgraced the Clan during the Wars of Possession.
+Khan Cobb also restarted production of the Hephaestus Omni-Hovertank, a design
+which was based off the SLDF-era's Kanga, minus the jump jets.
+Khan James Cobb also planned on producing a new 'mech to not only rebuild his
+touman, but also to raise its morale.  Rather than start from scratch, he asked
+his Scientist Caste to base the new design off the Nova, a medium Omnimech that
+was was no longer in production.  Cobb also partnered with Clan Coyote, the
+inventors of the Omnimech, to help with the Omnimech's development, in exchange
+for production rights.
+After one year, the efforts of the Scientist Caste from both Clans bore fruit,
+and soon had the new design ready for production.  The Hell's Horses were given
+the honor of naming the new Omnimech; thus Khan James Cobb bestowed it the name
+"Tulpar", naming it after a winged/swift horse in Turkic mythology.  The first
+Tulpar Omnimechs rolled off the Niles Industrialplex Alpha and Epsilon assembly
+lines in January 3066, with the Coyotes' Drennan Industrialplex beginning
+production three months after.
+#Permalink
+0
+0
+0
+omnimech
+2 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Snowjeepney
+posted this
+31 March 2018
+Capabilities: Designed as the successor to the Nova, the designers initially planned the Tulpar to be mostly similar to its predecessor, but with one key difference; the Talpur could twist its torso, whereas the Nova's torso was fixed.  This was done by using technical schematics and components from the Stormcrow's gyro .  Changes in plans later led to the Tulpar becoming heavier by 5 tons, and given 9.5 tons of  ferro-fibrous armor for protection; this gave the Tulpar a bulkier body, while still retaining its the same low-profile silhouette as its predecessor.  Finally, unlike the Nova, the Tulpar doesn't have any built-in double heat sinks besides the minimum requirement, to make the Tulpar as flexible as possible.  Overall, these changes left that the Tulpar with 23.5 tons of podspace for use. The Prime Configuration primarily features a direct all-energy loadout.  An ER Large Laser in each side torso are the main long-range weapons, while a trio of ER Medium Lasers on each arm are meant for close-combat.  An Anti-Missile System is also included to help protect against enemy missiles, while a Targeting Computer increases the weapons' accuracy .  Even with 15 double heat sinks, this configuration is capable of producing almost twice as much heat as it can dissipate. Just like the Nova A, the Tulpar's Configuration A has an ER PPC on each arm for long-range combat, backed up by a Medium Pulse Laser.  For additional protection, this configuration has an Anti-Missile System and an ECM Suite, while 17 double heat sinks keeps the waste heat under control. A semi-long to mid-ranged brawler, Configuration B has an Ultra AC/10 on the right arm as the main weapon, supplied with three tons of ammo.  This is supported by a Large Pulse Laser on the left arm, and an ER Medium Laser in each side torso.   Twelve double heat sinks help keep the heat manageable, while a Micro Pulse Laser is intended to deal with soft targets. Configuration C is a cool-running fire-support design, featuring a Gauss Rifle on the left arm, and an LRM-15 launcher on the right arm, with each weapon supplied by two tons of ammo.  A Medium Pulse Laser in each side torso provides close-combat back-up. Capable of engaging the enemy at any range, Configuration D features an ER PPC on the right arm as its primary long-range weapon, supported by a flexible  LB-X Autocannon/10 on the other arm.  A pair of ER Medium Lasers and an SRM-6 launcher provide close-range firepower, while an additional double heat sinks helps dissipate waste heat. Configuration E features a Heavy Large Laser and a pair of ER Medium Lasers as the primary weapons, supported by a pair of Heavy Medium Lasers for close-range combat, and an LRM-10 for long-range attacks.  A Targeting Computer was also included to help counter the Heavy Lasers' notorious inaccuracy.  Even with 20 double heat sinks, this configuration is still considered a heat hog. Configuration F has an ATM-6 on each arm, which are capable of firing ammunition for long, medium, and short ranges, which have increasing warhead payloads as the ranges close.  Backing up these weapons are an ER Large Laser and a pair of Medium Pulse Lasers. Two more double heat sinks help keep waste heat under control, while a Light Active Probe helps detect hidden enemies. Featuring the latest in Gauss technology, Configuration G features a HAG-20 and an LRM-20 missile launcher for long-range combat.  These are backed up by a pair of ER Medium Lasers, while an AP Gauss Rifle protects against enemy battlearmor. Solely used for urban combat, the Talpur's Configuration S is almost similar to the Nova S.  Seven Medium Pulse Lasers are its main weapons, with three per arm, and one on the head.  These are backed up by a Plasma Cannon and a Micro Pulse Laser, and an Active Probe helps detect hidden enemies.  Fourteen total double heat sinks keep waste heat within reasonable levels. Battle History: The Tulpar was first sighted during the initial stages of the Clan Hell's Horses' invasion of Clan Wolf space in 3070, where its appearance confused the Clan Wolf forces.  Initially designating the new 'mech as the "Storm Nova", it was not until late 3072 that the Wolves finally learned of the 55-ton 'mech's true name; by that time, the Horses have taken a big chunk of territory from the Wolves. Deployment: As a workhorse design, the Tulpar has seen widespread use in Hell's Horses touman.  Besides the Horses, Clan Coyote and Clan Stone Lion are the other major users of the Tulpar Omnimech.
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+31 March 2018
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                      91 points                5.50
+Engine:             XL Fusion Engine             275                       8.00
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5 Standard
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   2.50
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Ferro-Fibrous                AV - 182                  9.50
+Armor Locations: 1 CT, 1 LT, 1 RT, 2 LA, 2 RA
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     18           23
+Center Torso (rear)                  12
+L/R Torso     13           17
+L/R Torso (rear)                  9
+L/R Arm     9            18
+L/R Leg     13           25
+================================================================================
+Loadout Name: Prime                                          Cost: 13,764,258
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,969
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+Heat Sinks:         Double Heat Sink             15(30)                    5.00
+Heat Sink Locations: 2 LT, 3 RT
+CASE Locations: RT                                                     0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+3 ER Medium Lasers                           RA        15        3         3.00
+3 ER Medium Lasers                           LA        15        3         3.00
+ER Large Laser                               RT        12        1         4.00
+ER Large Laser                               LT        12        1         4.00
+Targeting Computer                           LT        -         3         3.00
+Anti-Missile System                          HD        1         1         0.50
+@Anti-Missile System (24)                    RT        -         1         1.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 30
+5j         4       4       2       0      2     3   Structure:  3
+Special Abilities: OMNI, AMS, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: A                                              Cost: 13,662,927
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,652
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+Heat Sinks:         Double Heat Sink             17(34)                    7.00
+Heat Sink Locations: 3 LT, 4 RT
+CASE Locations: LT                                                     0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+ER PPC                                       LA        15        2         6.00
+Anti-Missile System                          LT        1         1         0.50
+ECM Suite                                    LT        0         1         1.00
+Medium Pulse Laser                           HD        4         1         2.00
+@Anti-Missile System (24)                    LT        -         1         1.00
+Free Critical Slots: 13
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 27
+5j         4       4       3       0      2     0   Structure:  3
+Special Abilities: OMNI, AMS, ECM, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: B                                              Cost: 13,051,936
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,221
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+Heat Sinks:         Double Heat Sink             12(24)                    2.00
+Heat Sink Locations: 1 LT, 1 RT
+CASE Locations: RA                                                     0.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Ultra AC/10                                  RA        3         4        10.00
+Large Pulse Laser                            LA        10        2         6.00
+ER Medium Laser                              RT        5         1         1.00
+ER Medium Laser                              LT        5         1         1.00
+Micro Pulse Laser                            HD        1         1         0.50
+@Ultra AC/10 (30)                            RA        -         3         3.00
+Free Critical Slots: 17
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 22
+5j         4       4       3       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: C                                              Cost: 12,985,093
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,314
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+LRM-15                                       RA        5         2         3.50
+Gauss Rifle                                  LA        1         6        12.00
+Medium Pulse Laser                           RT        4         1         2.00
+Medium Pulse Laser                           HD        4         1         2.00
+@LRM-15 (16)                                 RA        -         2         2.00
+@Gauss Rifle (16)                            LT        -         2         2.00
+Free Critical Slots: 19
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 23
+5j         4       4       3       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1
+================================================================================
+Loadout Name: D                                              Cost: 13,651,302
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,354
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+Heat Sinks:         Double Heat Sink             11(22)                    1.00
+CASE Locations: RT, LA                                                 0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+LB 10-X AC                                   LA        2         5        10.00
+SRM-6                                        RT        4         1         1.50
+ER Medium Laser                              RT        5         1         1.00
+ER Medium Laser                              LT        5         1         1.00
+@LB 10-X (Cluster) (10)                      LA        -         1         1.00
+@LB 10-X (Slug) (10)                         LA        -         1         1.00
+@SRM-6 (15)                                  RT        -         1         1.00
+Free Critical Slots: 20
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 24
+5j         3       3       2       0      2     2   Structure:  3
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, FLK 1/1/1
+================================================================================
+Loadout Name: E                                              Cost: 13,262,833
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,420
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+Heat Sinks:         Double Heat Sink             20(40)                   10.00
+Heat Sink Locations: 3 LT, 3 RT, 2 LA, 2 RA
+CASE Locations: LT                                                     0.00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Medium Laser                              RA        5         1         1.00
+Heavy Medium Laser                           RA        7         2         1.00
+ER Medium Laser                              LA        5         1         1.00
+Heavy Medium Laser                           LA        7         2         1.00
+Heavy Large Laser                            RT        18        3         4.00
+Targeting Computer                           LT        -         2         2.00
+LRM-10                                       HD        4         1         2.50
+@LRM-10 (12)                                 LT        -         1         1.00
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 24
+5j         6       6       1       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1
+================================================================================
+Loadout Name: F                                              Cost: 13,053,583
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,338
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+Heat Sinks:         Double Heat Sink             12(24)                    2.00
+Heat Sink Locations: 1 LT, 1 RT
+CASE Locations: LA, RA                                                 0.00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ATM-6                                        RA        4         3         3.50
+Medium Pulse Laser                           RA        4         1         2.00
+ATM-6                                        LA        4         3         3.50
+Medium Pulse Laser                           LA        4         1         2.00
+Light Active Probe                           LT        0         1         0.50
+ER Large Laser                               HD        12        1         4.00
+@ATM-6 (10)                                  RA        -         1         1.00
+@ATM-6 (ER) (10)                             RA        -         1         1.00
+@ATM-6 (HE) (10)                             RA        -         1         1.00
+@ATM-6 (10)                                  LA        -         1         1.00
+@ATM-6 (ER) (10)                             LA        -         1         1.00
+@ATM-6 (HE) (10)                             LA        -         1         1.00
+Free Critical Slots: 13
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 23
+5j         5       4       2       0      2     1   Structure:  3
+Special Abilities: OMNI, LPRB, RCN, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: G                                              Cost: 13,517,905
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,406
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+CASE Locations: LT, LA, RA                                             0.00
+Actuators:      L: SH+UA    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+LRM-20                                       RA        6         4         5.00
+HAG-20                                       LA        4         6        10.00
+ER Medium Laser                              RT        5         1         1.00
+AP Gauss Rifle                               LT        1         1         0.50
+ER Medium Laser                              HD        5         1         1.00
+@LRM-20 (12)                                 RA        -         2         2.00
+@HAG-20 (18)                                 LT        -         3         3.00
+@AP Gauss Rifle (40)                         LT        -         1         1.00
+Free Critical Slots: 14
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 24
+5j         4       4       3       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, LRM 1/1/1, IF 1, FLK 1/1/1
+================================================================================
+Loadout Name: S                                              Cost: 13,544,352
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,489
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 5  (Standard)
+Jump Jet Locations: 1 CT, 2 LL, 2 RL                                   0.00
+Heat Sinks:         Double Heat Sink             14(28)                    4.00
+Heat Sink Locations: 2 LT, 2 RT
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+3 Medium Pulse Lasers                        RA        12        3         6.00
+3 Medium Pulse Lasers                        LA        12        3         6.00
+Active Probe                                 RT        0         1         1.00
+Micro Pulse Laser                            RT        1         1         0.50
+Plasma Cannon                                LT        7         1         3.00
+Medium Pulse Laser                           HD        4         1         2.00
+@Plasma Cannon (10)                          LT        -         1         1.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 25
+5j         6       5       1       0      2     2   Structure:  3
+Special Abilities: OMNI, PRB, RCN, ENE, HT1, SRCH, ES, SEAL, SOA
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

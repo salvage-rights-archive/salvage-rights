@@ -8,6 +8,7 @@ This script writes extracted text, per-site combined text, and CSV manifests.
 """
 import csv
 import html
+import json
 import os
 import re
 import subprocess
@@ -25,8 +26,8 @@ SITES = [
      'old domain dead; now a different live site (curl HTTP 403)', 'archived 2001-2010',
      'Fan site adopted as official in 2001; forum hacked in 2011; old 2001 site, 2008 forum index and 2010 forum archive saved.'),
     ('solaris7', 'Solaris7 resource site', 'http://www.solaris7.com/',
-     'old resource site gone; forum still live', 'archived 2005-2015',
-     'Resource site active 1998-2016; old site gone; 2007 snapshot is the fullest; forum still live.'),
+     'dead (HTTP 404; HTTP only; HTTPS certificate error; registration and mail dead)', 'archived 2005-2015 and 2026-11-24',
+     'Resource site active 1998-2016; old armory database gone; root now 404 and HTTPS has a certificate mismatch; registration page 404 and mailing system mostly dead. 141 fan works by 29 authors saved from the 2026-11-24 forum scrape; old armory and unit indexes saved.'),
     ('battlecorps', 'BattleCorps official fiction site', 'http://www.battlecorps.com/',
      'offline since 2017', 'archived 2003-2016',
      'Official BattleTech fiction site; offline since 2017; 2003, 2004 and 2016 snapshots saved.'),
@@ -833,11 +834,20 @@ FAN_CONTENT = [
     ('magpage_company_store', 'Fan faction background', 'TCS - BattleTech: Intro', 'Michael J. Flynn', 'magpage_intro_19970802.html', 'Introduction to BattleTech background.'),
 ]
 
+_SOLARIS7_PAGES_PATH = os.path.join(ROOT, 'data', 'solaris7_pages.json')
+if os.path.exists(_SOLARIS7_PAGES_PATH):
+    with open(_SOLARIS7_PAGES_PATH, encoding='utf-8') as _s7_file:
+        _s7_data = json.load(_s7_file)
+    PAGES.extend(_s7_data['pages'])
+    FAN_CONTENT.extend(_s7_data['fan'])
+
 CHECKS = [
     ('battletechuniverse.org', 'https://www.battletechuniverse.org/', '401', 'locked', 'Forum locked; Wayback copy saved.'),
     ('lordsofthebattlefield.com', 'http://lordsofthebattlefield.com/', '200', 'parked lander', 'Domain expired; old forum only in Wayback.'),
     ('classicbattletech.com', 'http://www.classicbattletech.com/', '403', 'different live site', 'Old domain now serves a different independent site; old forum only in Wayback.'),
-    ('solaris7.com', 'http://solaris7.com/', '200', 'live forum', 'Old resource site gone; forum still live.'),
+    ('solaris7.com', 'http://solaris7.com/', '404', 'dead (HTTP 404; http only)', 'Old resource site and modern forum root now return HTTP 404; HTTPS has a certificate name mismatch; site is HTTP only.'),
+    ('solaris7.com/members/register/', 'http://solaris7.com/members/register/', '404', 'dead (registration closed)', 'Registration page returns HTTP 404; mailing system mostly dead; new accounts cannot be made.'),
+    ('https://solaris7.com/', 'https://solaris7.com/', '000', 'TLS certificate error', 'HTTPS fails with a certificate name mismatch; site is HTTP only.'),
     ('battlecorps.com', 'http://www.battlecorps.com/', '000', 'no response', 'Offline since 2017.'),
     ('bg.battletech.com', 'http://bg.battletech.com/', '000', 'no response', 'Old official site dead.'),
     ('mechwarrior4.com', 'http://www.mechwarrior4.com/', '000', 'no response', 'Old official game site dead.'),

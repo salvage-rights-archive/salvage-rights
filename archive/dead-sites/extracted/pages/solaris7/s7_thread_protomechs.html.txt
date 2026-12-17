@@ -1,0 +1,762 @@
+SOURCE: http://solaris7.com/thread/protomechs/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_protomechs.html
+TITLE: Protomechs!
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Protomechs!
+Protomechs!
+5.2K Views
+Last Post 16 February 2020
+Prince
+posted this
+20 January 2018
+Man, ultraheavy protos are complete BS. Allow me to show you why!
+Svartalfa 3 Superheavy Protomech
+Mass: 15 Tons
+Chassis: Glider
+Power Plant: 105 Fusion
+Cruising Speed: 6 kph
+Maximum Speed: 9 kph
+Jump Jets: None
+Jump Jet Capacity: 0 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+The Svartalfa 3 is the product of Clan Hell's Horses salvaging and taking back several Sprite protomechs, mainly the Sprite 1 and 2.
+The Sprite 2 is fantasticly powerful, but the Hell's Horses knew that such a tainted design would not show well with the clan. The Svartalfa
+Came from this problem- origionally, it was merely a Sprite that was visually redesigned.
+The Svartalfa 3 took the longest to design, simply because of balancing problems witth flight and the weight of the gun. Hells horses
+wanted a glider not only because tthey could use the same chassis- it also made tactical sense, as it allowed fire from all angles without
+worry aboutt intervening terrain as well as impressive speed. Notably, it uses a larger engine and very specific armor loads- it can still
+fly after some successful hits from flak, and its armor is made to take specific hits from HAG20s which are becoming commonplace.
+Type: Svartalfa 3 (Glider)
+Technology Base: Clan (Wars of Reaving)
+Tonnage: 15
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 1500 KG
+Engine: 105 3500 KG
+Walking MP: 1
+Running MP: 0
+WiGE Cruise MP: 6
+WiGE Flank MP: 9
+Heat Sinks: 12 3000 KG
+Cockpit: 750 KG
+Armor Factor: 45 2250 KG
+Internal Armor
+Structure Value
+Head 4 5
+Torso 15 15
+R/L Arm 4/4 5/5
+Legs 8 10
+Main Gun 2 5
+All Weapons and Ammo Location Mass(KG)
+ER Large Laser(1) MG 4000
+#Permalink
+0
+0
+0
+ultra-heavy
+protomech
+overpowered
+21 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Prince
+posted this
+20 January 2018
+Minotaur P3 Assualt Protomech
+Mass: 9 Tons
+Chassis: Bipedal
+Power Plant: 55 Fusion
+Cruising Speed: 4 kph
+Maximum Speed: 6 kph
+Jump Jets: Standard Jump Jets
+Jump Jet Capacity: 90 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Built to replace the P2, and considered by pilots to be better than the origional. While the P3 makes some comprimises- largely splitting
+the SRM4 into twin-packs where the Improved smalls existed- the use of a single ER medium laser improved range massively. Even better, the
+engine was replaced for a larger model with an additional jump pack, allowing the P3 Minotaur the ability to keep up with heavy battlemechs
+and scale small buildings.
+Type: Minotaur P3 Standard Jump Jets
+Technology Base: Clan Advanced
+Tonnage: 9
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 900 KG
+Engine: 55 1500 KG
+Walking MP: 4
+Running MP: 6
+Jumping MP: 3
+Heat Sinks: 5 1250 KG
+Cockpit: 500 KG
+Armor Factor: 41 1900 KG
+Internal Armor
+Structure Value
+Head 2 5
+Torso 9 15
+R/L Arm 2/2 4/4
+Legs 5 10
+Main Gun 1 3
+All Weapons and Ammo Location Mass(KG)
+ER Medium Laser T1 1000
+Magnetic Clamps T2 500
+SRM 2 RA 500
+SRM 1ammo (8) T 80
+SRM 2 RA 500
+SRM 1ammo (7) T 70
+#Permalink
+0
+0
+0
+icehellion
+posted this
+21 January 2018
+Man, ultraheavy protos are complete BS. Allow me to show you why!
+Could you elaborate a little more?
+#Permalink
+0
+0
+0
+Prince
+posted this
+21 January 2018
+Sure!
+Superheavy Protomechs can replace many canon light 'mechs in the 20-25 ton range.
+Outside of extreme speed cases like the Firemoth, the calculations for protomech builds favor heavier weights- and ultraheavies made this even worse. Both the Commando and Locust can be reproduced as protomechs and only "loose" in the sense they have to use chemical lasers instead of broken clan ER.
+Canonically, ultraheavy protomechs can use any failed warrior.
+Ultraheavies use a larger system of control that the Wars of Reaving book directly states can be used by mechwarriors and even smaller elementals- without those artificial height limits imposed a clan can use cast-off warriors from other failed areas and shuffle them into protomechs instead of being forced to use aerotype pilots.
+Ultraheavy protos have "more" armor than contemporary lights, thanks to near miss rules.
+With all 3s and 11s hitting nothing (outside of gliders, which ill get to) and since the torso concentrates all armor in one location, an ultraheavy protomech can take more damage than many common lights.
+Quad protos and gliders game the movement system.
+From the "Wars of Reaving", page 207:
+Quadruped and
+Glider ProtoMechs receive an efficiency bonus due to their
+unique designs, enabling them to get more MPs out of a
+given Engine Rating. To reflect this, subtract 2 from the desired Running/WiGE Flank MPs for ProtoMech Quads and
+Glider ProtoMechs. (Glider ProtoMechs must also receive
+a minimum WiGE Flank MP of 4; ProtoQuads must have a
+minimum Running MP of 3.)
+Gliders- while glass cannons- are balls-out hard to hit.
+Gliders are treated as jumping 'mechs when being shot at, and have an additional +1 to-hit at cruise MP and +2 when using flank.
+The Boggart 2.
+A canon design, the 2 runs 5/8/7, can tank a gauss rifle to its torso and legs, and carries a single Clan Medium pulse laser in it's turret. If you can't find a use for that I have no faith in you.
+#Permalink
+0
+0
+0
+Prince
+posted this
+21 January 2018
+Commando II-P Superheavy Protomech
+Mass: 15 Tons
+Chassis: Bipedal
+Power Plant: 135 Fusion
+Cruising Speed: 6 kph
+Maximum Speed: 9 kph
+Jump Jets: None
+Jump Jet Capacity: 0 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Type: Commando II-P None
+Technology Base: Clan (Wars of Reaving)
+Tonnage: 15
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 1500 KG
+Engine: 135 4500 KG
+Walking MP: 6
+Running MP: 9
+Heat Sinks: 0 KG
+Cockpit: 750 KG
+Armor Factor: 64 3200 KG
+Internal Armor
+Structure Value
+Head 4 6
+Torso 15 30
+R/L Arm 4/4 6/6
+Legs 8 16
+All Weapons and Ammo Location Mass(KG)
+SRM 4 LA 1000
+SRM 1ammo (11) LA 440
+Medium Chemical Laser(1) RA 1000
+Medium Chemical Laserammo(15) RA 500
+SRM 6 T 1500
+SRM 1ammo (10) T 600
+#Permalink
+0
+0
+0
+Prince
+posted this
+21 January 2018
+Locust II-P Superheavy Protomech
+Mass: 14 Tons
+Chassis: Bipedal
+Power Plant: 170 Fusion
+Cruising Speed: 8 kph
+Maximum Speed: 12 kph
+Jump Jets: None
+Jump Jet Capacity: 0 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Type: Locust II-P None
+Technology Base: Clan (Wars of Reaving)
+Tonnage: 14
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 1400 KG
+Engine: 170 6000 KG
+Walking MP: 8
+Running MP: 12
+Heat Sinks: 0 KG
+Cockpit: 750 KG
+Armor Factor: 64 3200 KG
+Internal Armor
+Structure Value
+Head 4 9
+Torso 14 27
+R/L Arm 4/4 6/6
+Legs 8 16
+All Weapons and Ammo Location Mass(KG)
+Machine Gun(1) LA 250
+Machine Gunammo (25) LA 125
+Machine Gun(1) RA 250
+Machine Gunammo (25) RA 125
+Medium Chemical Laser(1) T 1000
+Medium Chemical Laserammo (27) T 900
+#Permalink
+0
+0
+0
+Thunder
+posted this
+25 January 2018
+Gliders use WiGE movement rules.  Thus they get +1 TMM for being in the air,  but can also be engaged by Flak attacks.  Other things apply like they have to move at least 4 hexes per turn or else land IIRC
+Where are you getting the code to post these units?
+#Permalink
+0
+0
+0
+magermh
+posted this
+05 September 2019
+New tech new problems.
+#Permalink
+0
+0
+0
+Prince
+posted this
+12 September 2019
+Yeah, after Greekfire did an article on the Svartalfa , my opinion on gliders has changed. It's not that WiGE movement is poor- but it definitely has it's niche uses, and the Base Svart just isn't fast enough to make proper use of it. This one I think is just fast enough, but that's just because of the range it can play with.
+#Permalink
+0
+0
+0
+Prince
+posted this
+16 September 2019
+I've been trying to build a sort of near-perfect "generalist" protomech for a society-like force to some success; one of the major caveats being that unless it has a high movement speed it has to use Mag Clamps to be ferried.
+Mag clamps for protos are awesome, but personally the greatest reason is because they change the meta. Before, protomechs got better the heavier they were, since engine weights work on a bell curve and several of the smaller fusion plants don't increase in weight at all- further hurt by the fact that proto's could not function like battle armor and sacrifice speed to be transported via omni. But with mag clamps, that goes out the window entirely- a proto can be a heavy gun carrier more terrifying than a battlesuit and move into buildings with impunity at far better speeds and armor levels. Some now say that proto's are near perfect vehicle counters, and I think I agree.
+But there's another great thing- mag clamps suddenly give smaller proto's reason to exist despite the awesome potential of ultraheavies, as they fall under the "carried loads" rules- if your proto using the clamps weighs 10% of a carrier 'mech it still moves full speed, and is considered to weigh 3 tons LESS if the carrier is an omni- so a 8 ton proto with clamps being carried like a baby by an omni is considered 5 tons, making things like Stormcrow's just as fast.
+So here's what I came up with. 4/6/3 saves ~200KG over 3/5/5 while still keeping *some* ground speed (could save another 500KG by going 3/5/3, but that seems too little) and another ~700KG over being 7 tons. The 8 ton range also allows us to hit some awesome targets for armor distribution- it's no mean feat to have one tank a cERPPC to the chest without internal damage, though I wonder if it would be better to move 2 points of armor from the head to the arms so they can't be clipped by medium lasers.
+All variants are self-explanatory, through the Jump-pack version is a production variant and I'm not happy with it. Sure, it moves like 4/6/7 which is cool, but it really needs more accuracy- but with only 1350KG left for guns there's not a lot I can use. The LRM variant is also hobbled a bit by my own need to have it mount those Mag Clamps- 500KG would go a LONG way to bumping up to an LRM 11 to game the cluster table for a similar amount of ammo like the almighty Gorgon . Alt. D could also be mildly improved by using an SRM 1 instead of the LMG for alternate ammo, but it would really be loosing 50% of your ammo for infernos.
+It still needs a little tweaking, but I think it's real close to being a near 5/5 proto. Any opinions?
+#Permalink
+0
+0
+0
+Prince
+posted this
+16 September 2019
+Eos General Combat Protomech
+Mass: 8 Tons
+Chassis: Bipedal
+Power Plant: 50 Modular Consolidated Fusion Pile
+Cruising Speed: 42 kph
+Maximum Speed: 64 kph
+Jump Jets: Standard Jump Jets
+Jump Jet Capacity: 90 meters
+Armor: Standard Composite Proto armor
+Armament:
+Manufacturer: The Reclaimers/The Titans, unknown Advanced Pirate Faction
+Primary Factory: Unknown, possible Asteroid or Warship-based manufacturing
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Type: Eos Generalist Protomech
+Technology Base: Clan (Tech Manual)
+Tonnage: 8
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 800 KG
+Engine: 50 1500 KG
+Walking MP: 4
+Running MP: 6
+Jumping MP: 3
+Jump Jets: 300 KG
+Heat Sinks: 0 000 KG
+Cockpit: 500 KG
+Armor Factor: 37 1850 KG
+Internal Armor
+Structure Value
+Head 2 3
+Torso 8 15
+R/L Arm 2/2 3/3
+Legs 5 10
+Main Gun 1 3
+3,050KG total
+Prime Configuration:
+All Weapons and Ammo Location Mass(KG)
+Medium Chemical Laser(1) MG 1000
+Medium Chemical Laserammo (15) MG 510
+Protomech magnetic Clamps T 500
+SRM 3 T 750
+SRM 3ammo (9 rouds, 27 missiles) T 270
+20KG left over
+Alternate Configuration A
+All Weapons and Ammo Location Mass(KG)
+Medium Chemical Lasers(2) MG 2000
+Protomech Magnetic Clamps T 500
+Medium Chemical Laser Ammo (16) T 544
+6KG left over
+Alternate Configuration B
+All Weapons and Ammo Location Mass(KG)
+Light TAG MG 500
+Nova CEWS T 1500
+2 Heat Sinks T 500
+Protomech Magnetic Clamps T 500
+50KG left over
+Alternate Configuration C
+All Weapons and Ammo Location Mass(KG)
+LRM 9 MG 1,800
+Protomech Magnetic Clamps T 500
+LRM Ammo (9 rounds- 729 missiles) T 729
+21KG left over
+Alternate Configuration D
+All Weapons and Ammo Location Mass(KG)
+Clan ER Medium Laser MG 1000
+5 Heat Sinks T 1250
+Protomech Magnetic Clamps T 500
+Light Machine Gun MG 250
+Ammo Light Machine Gun (10 Rounds) T 50
+Alternate Configuration E
+All Weapons and Ammo Location Mass(KG)
+Protomech Magnetic Clamps T 500
+SRM 4 MG 1000
+SRM 4 T 1000
+Ammo SRM 4 (13 rounds- 52 missiles) T 520
+Alternate Configuration F
+All Weapons and Ammo Location Mass(KG)
+Protomech Magnetic Clamps T 500
+4 AP Gauss Rifles MG 2000
+Ammo AP gauss (22 rounds) T 550
+Custom 'Jump Pack' Configuration
+All Weapons and Ammo Location Mass(KG)
++1 Jump Jet T 100
+Protomech Partial Wing System T 1600
+SRM 4 MG 1000
+Ammo SRM 4 (8 rounds-
+1350
+#Permalink
+0
+0
+0
+Prince
+posted this
+16 September 2019
+Let's continue the idea with an *actual* Society protomech- or sorta Society protomech- the Basilisk biped. Remember that spiel about Mag clamps and weight, and 7 tons and all? If we do a 7 ton proto a 40 ton omni can carry one no problem- and oh look the Society uses Vipers and Ice Ferrets above a roll of 11, where everything is an omni! How about that!
+The Society has bipedal Basilisks for their use, but let's crank up the cheese since we're using mag clamps and don't worry about speed except for tactical situations. The weight tables for proto engines basically *end* below the 40 point fusion mark, requiring you to multiply the rate of the engine by 25 KG. By using a 7 tonner at 3/5 movement, we use a 35-point engine but because of that rule , save 125KG out of the gate instead of having to pay 1 full ton for it. We also resist the urge to go down further to 2/3/2- saving 450KG just isn't worth it in my opinion but your mileage may vary.
+We keep jump jets- 300kg is nothing for the benefit- and start slapping armor on this bastard to meet the base targets. With it able to tank a stray gauss hit to the chest and an AC/20 unable to core one with an arm hit, it'll stick around for quite some time to provide some real cheese.
+Gaming the cluster table, we equip an LRM 11 (LRM missiles are 8.33Kg each, not 9 like I thought so I'll redo the earlier proto) and a whole 10 rounds of fire. Forget any other gun, save the leftover 8KG for snacks and after-combat treats. I haven't done the calculations yet, but I know for a fact that this proto now has a BV to LRM ratio similar to the Bane 3- you know, the one that can throw over 100 LRMs a turn?- but far cheaper in bulk and more accessible and mobile. If your RAT gives you a Viper (which is dead average for a roll) you carry one at 8/12; go drop him in a corner somewhere and let him go wild. With 3/5/3 he can still move to better spots, and with his armor he's able to take some hits. This isn't the greatest proto i've made, but for what he is I don't see much of a way to improve him- except NOT using it on it's factory world of Homer, where the gravity is 1.4g and it goes 2/3/2.
+#Permalink
+0
+0
+0
+Prince
+posted this
+16 September 2019
+- Last edited 16 September 2019
+Basilisk 3 Society Biped Heavy Protomech
+Mass: 7 Tons
+Chassis: Bipedal Standard
+Power Plant: 35 Fusion
+Cruising Speed: 32 kph
+Maximum Speed: 54 kph
+Jump Jets: Standard Jump Jets
+Jump Jet Capacity: 90 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Complex H-6 CCC Contraband
+Primary Factory: Homer, Clan Cloud Cobra Complex H-6
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Type: Basilisk 3 Society Biped Standard Jump Jets
+Technology Base: Clan (Tech Manual)
+Tonnage: 7
+Battle Value: 289
+Equipment: Mass
+Internal Structure: 700 KG
+Engine: 35 875 KG
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 0 0 KG
+Cockpit: 500 KG
+Armor Factor: 30 1500 KG
+Internal Armor
+Structure Value
+Head 2 2
+Torso 7 10
+R/L Arm 2/2 4/4
+Legs 4 7
+Main Gun 1 3
+All Weapons and Ammo Location Mass(KG)
+LRM 11 MG 2200
+Protomech Magnetic Clamps T 500
+10 Rounds LRM 11 Ammo (110 missiles) T 917
+8KG left over for beer and snacks.
+Defensive BV:
+armor factor: 30 x 2.5= 75
+Internals: 18 x 1.5= 27
+Gyro: 0
+MagClamp: 1
+103 x (0.1 + 1.2) = DBR of 133.9
+Offensive BV:
+LRM 11: 139
+Ammo: 917/1000= 0.917 x 18= 16.5
+Speed factor of 1
+155.5 x 1= OBR of 155.5
+Total BV of 289
+#Permalink
+0
+0
+0
+Prince
+posted this
+04 February 2020
+- Last edited 04 February 2020
+Hell with it; Urbanmech Proto
+Urbanmech Proto Superheavy Protomech
+Mass: 15 Tons
+Chassis: Bipedal
+Power Plant: 75 Fusion
+Cruising Speed: 3 kph
+Maximum Speed: 5 kph
+Jump Jets: Standard Jump Jets
+Jump Jet Capacity: 90 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Type: Urbanmech Proto Standard Jump Jets
+Technology Base: Clan (Wars of Reaving)
+Tonnage: 15
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 1500 KG
+Engine: 75 2000 KG
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 1 250 KG
+Cockpit: 750 KG
+Armor Factor: 61 3050 KG
+Internal Armor
+Structure Value
+Head 4 5
+Torso 15 26
+R/L Arm 4/4 5/5
+Legs 8 15
+Main Gun 2 5
+All Weapons and Ammo Location Mass(KG)
+ProtoMech AC/8(1) MG 5500
+ProtoMech AC/8ammo (10) MG 1000
+Micro Pulse Laser(1) T 500
+Needs more thought to get better- likely doesn't need that level of armor and could do with some funny advanced/mixed tech bits, like a vehicular grenade launcher for smoke or some rocket launchers in exchange for armor, which I decided to really crank up to use up weight. While the PAC/8 isn't really a straight replacement for the AC/10 due to it's short range, it is completely mitigated (imo) by the fact protomechs are only 1 level in height, making them perfectly able to move between buildings and use them for cover while setting up shots. I think my next version should cut back on armor heavily- you have skyscraper concrete to absorb damage- and add more one-shots to really max out damage.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+06 February 2020
+IHeavy Medium laser.
+Same range profile. More damage. No ammo.
+The PAC-8 is a lost cause for me. Would rather have the range of the lighter PACs, or the improved efficiency of medium lasers.
+#Permalink
+0
+0
+0
+Prince
+posted this
+06 February 2020
+That's true- It's just fun to show how far ahead of the curve a protomech can be now.
+Urbanmech Proto Superheavy Protomech
+Mass: 12 Tons
+Chassis: Bipedal
+Power Plant: 75 Fusion
+Cruising Speed: 4 kph
+Maximum Speed: 6 kph
+Jump Jets: Standard Jump Jets
+Jump Jet Capacity: 120 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Total cost: $1,533,515 cbills
+Type: Urbanmech Proto Standard Jump Jets
+Technology Base: Clan (Wars of Reaving)
+Tonnage: 12
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 1200 KG
+Engine: 75 2000 KG
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 7 1750 KG
+Cockpit: 750 KG
+Armor Factor: 51 2550 KG
+Internal Armor
+Structure Value
+Head 3 5
+Torso 12 16
+R/L Arm 3/3 5/5
+Legs 7 14
+Main Gun 2 6
+All Weapons and Ammo Location Mass(KG)
+Medium Improved Heavy Laser(1) MG 1000
+Light Machine Gun(1) T 250
+Light Machine Gunammo (15) T 75
+Light Machine Gun(1) T 250
+Light Machine Gunammo (15) T 75
+IS Rocket Launcher 20(1) T 1500
+One of the few moments where an RL20 may be better than banks of RL10s- it can't fire the laser in the main gun if it's arms and torso were full of rockets you want to shoot too, and you want to be able to fire as much as you can if you run into a tank you need to crit out. It's really down to personal preference if you prize more range and potential damage over being able to fire the iHML at the same time. You could also put the MGs into the arms as well, though you run into the same problems but add onto difficulties if you have infantry you need to clear.
+Armor was smartly used to pass most checks from AC/20s and the like.
+I thought about trying to get it to 5/8/3 but that would "cost" another 1000KG or so. Doable if you drop to a standard ER Medium and loose a machine gun, which isn't a bad idea but you have to ask how much MP you *need* in a city. At that point, you'd probably be better off just going 6/9 and taking advantage of Proto's lack of PSRs.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+07 February 2020
+That one is gonna need fluff.  Rocket Launchers are just a bad Idea when you have clan missiles available.
+Urbanmech Proto
+15 tons.
+3/5/3
+ER LL
+LMG
+Full armor everywhere but the head which only gets 2 points.  Put the guns in the torso.
+Gets the full power of the Urbanmechs AC-10 at better range. And is as survivability tough as you can make it.
+#Permalink
+0
+0
+0
+Prince
+posted this
+09 February 2020
+- Last edited 09 February 2020
+Hard to make more one-shot damage even with the godly clan LRM. An LRM 5 with 12 rounds is doable, but I envisioned the Rocket Launcher to be a kind of OH SHIT weapon for the armor troopers in a double-blind whom stumble onto something like a Demolisher .
+So your looks like this:
+thunder Superheavy Protomech
+Mass: 15 Tons
+Chassis: Bipedal
+Power Plant: 75 Fusion
+Cruising Speed: 3 kph
+Maximum Speed: 5 kph
+Jump Jets: Standard Jump Jets
+Jump Jet Capacity: 90 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Type: thunder Standard Jump Jets
+Technology Base: Clan (Wars of Reaving)
+Tonnage: 15
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 1500 KG
+Engine: 75 2000 KG
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 12 3000 KG
+Cockpit: 750 KG
+Armor Factor: 66 3300 KG
+Internal Armor
+Structure Value
+Head 4 8
+Torso 15 30
+R/L Arm 4/4 6/6
+Legs 8 16
+All Weapons and Ammo Location Mass(KG)
+ER Large Laser(1) T 4000
+Light Machine Gun(1) T2 500
+Light Machine gun Ammo (10) 50
+It's great, but I really think it needs a main gun for the heavy laser so it can aim it better.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+14 February 2020
+So So.  being able to get to the rear arc is nice I guess.  But 5 out of 6 arcs isn't bad.
+Personally I'd make it a quad.
+#Permalink
+0
+0
+0
+Prince
+posted this
+16 February 2020
+IF you drop the speed to 5/8 you can free 500KG for anti-infantry weapons- but I feel like the high speed and the armor level makes it "superior" enough to where there's no real replacement battlemech wise.
+Thunder Quad Superheavy Protoquad
+Mass: 15 Tons
+Chassis: Quad
+Power Plant: 105 Fusion
+Cruising Speed: 6 kph
+Maximum Speed: 9 kph
+Jump Jets: None
+Jump Jet Capacity: 0 meters
+Armor: Standard Proto armor
+Armament:
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Type: Thunder Quad (Quad)
+Technology Base: Clan (Wars of Reaving)
+Tonnage: 15
+Battle Value: Incomplete
+Equipment: Mass
+Internal Structure: 1500 KG
+Engine: 105 3500 KG
+Walking MP: 6
+Running MP: 9
+Heat Sinks: 12 3000 KG
+Cockpit: 750 KG
+Armor Factor: 45 2250 KG
+Internal Armor
+Structure Value
+Head 4 5
+Torso 15 20
+R/L Arm 0/0 0/0
+Legs 16 20
+All Weapons and Ammo Location Mass(KG)
+ER Large Laser(1) T 4000
+#Permalink
+0
+0
+0
+Thunder
+posted this
+16 February 2020
+Ton for ton, a cougar would give it a run for it's money.
+Point for point.  5 ERLL in 75 tons moving at 5/8 plus is hard to beat.
+I'd use a chunk of that 500kg for heavier armor,  and add a turret.  Borrow head armor to give the turret coverage.  Reinforce the legs and torso with remaining tonnage.  Then again, I'd probably make it 3/5 with maxed armor.  But thats just my taste in units.
+#Permalink
+0
+0
+0
+Show More Posts
+Loading Posts...
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close

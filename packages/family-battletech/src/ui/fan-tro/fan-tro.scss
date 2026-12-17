@@ -160,6 +160,30 @@
   }
 }
 
+.ft-solaris7 {
+  margin-top: var(--sr-space-2);
+}
+
+.ft-bays {
+  display: grid;
+  gap: var(--sr-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ft-bay {
+  border-left: 4px solid var(--sr-line);
+
+  > summary {
+    background: var(--sr-surface-alt);
+  }
+}
+
+.ft-bay-work {
+  background: var(--sr-surface);
+}
+
 .ft-links {
   display: flex;
   flex-wrap: wrap;

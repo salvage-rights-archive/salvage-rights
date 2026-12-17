@@ -1,0 +1,145 @@
+SOURCE: http://solaris7.com/thread/self-balancing-scooter/
+LIVE FETCH: 20261124175908 UTC
+FILE: pages/solaris7/s7_thread_self-balancing-scooter.html
+TITLE: Self-balancing Scooter
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Unit Design and Development
+Self-balancing Scooter
+Self-balancing Scooter
+1.3K Views
+Last Post 06 February 2017
+Luxan
+posted this
+04 February 2017
+- Last edited 04 February 2017
+I was playing around and testing the lower limits of the support vehicle construction rules and had a silly idea. By stretching the rules just a bit I could make something like a Segway. So, just for giggles:
+Type: Self-balancing Scooter
+Technology Base: Inner Sphere
+Movement Type: Wheeled (Small)
+Cruise Speed: 10.8 km/h
+Flanking Speed: 21.6 km/h
+Equipment Rating: D/C-E-D
+Cost: 40 C-bills
+Mass (with rider): 107 kg
+=======================================================
+Equipment Type Mass
+-------------------------------------------------------
+Chassis/Controls: 4
+Engine: Electric (Battery) 2
+Cruise MP: 1
+Flank MP: 2
+Fuel (Battery): 1,000 km 1
+Armor: 0 0
+Internal Armor
+Structure Factor
+Front 1 0
+R/L Side 1/1 0/0
+Rear 1 0
+=======================================================
+Equipment Location Spaces Mass
+-------------------------------------------------------
+None - - -
+Crew: 1
+Cargo: 100 kg standard
+Notes: Features the Monocycle and Ultra-Light Chassis Modifications. Seating was not
+installed as the rider simply stands on the device. The cargo capacity represents the
+weight of the rider, so the device itself only masses 7 kg.
+#Permalink
+0
+0
+0
+2 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Thunder
+posted this
+06 February 2017
+Its the battery that is most terrifying.  50 hours continuous operation one 1 charge.  Weights only 1 kg.  I kinda want to know how high its energy density is.
+#Permalink
+0
+0
+0
+Luxan
+posted this
+06 February 2017
+- Last edited 06 February 2017
+It is a bit absurd. Mainly because the battery size needed to travel a given range is proportional to the square of the Cruise MP. I don't think that's consistent with actual physics.
+Although, the same battery could give you about 20 shots with a standard laser rifle. So, it might be internally consistent at least.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close
