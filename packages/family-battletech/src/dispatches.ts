@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-17",
+    kind: "patched",
+    title: "High-speed attacks in Alpha Strike space combat",
+    text: "A high-speed attack is at +8 with no range modifier, because the target is normally in the same Peripheral Zone. For the rare target at Extreme range there is now a box to tick, and that modifier is added on top.",
+  },
+  {
+    date: "2026-12-17",
     kind: "added",
     title: "Campaign play is open",
     text: "The Campaign play tile now opens, with a card for Alpha Strike and a card for Aces. The Alpha Strike campaign follows the Companion's expanded repair and salvage rules: start from a saved force, play each scenario on the table with the damage your units still carry, then roll for the crews and the wrecks and spend support points and man-hours on repairs, healing, rearming, salvage, replacements and training. You can also put in the result of a game you played without the app.",

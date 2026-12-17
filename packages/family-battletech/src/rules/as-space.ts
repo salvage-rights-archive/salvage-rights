@@ -230,6 +230,7 @@ const longShots: Calculator = {
     number("screens", "Screen launchers used (SCR#)", 0, 0, 9, (v) => v.how === "missile"),
     number("thrust", "Attacker's Thrust", 4, 0, 30, (v) => v.how === "speed"),
     number("thrustB", "Target's Thrust", 4, 0, 30, (v) => v.how === "speed"),
+    check("far", "The target is at Extreme range (rare: it is normally in the attacker's own Peripheral Zone)", (v) => v.how === "speed"),
     check("drift", "The target is crippled or drifting"),
     number("hits", "Fire control and crew hits", 0, 0, 9),
     roll2("roll", "2D6"),
@@ -242,7 +243,7 @@ const longShots: Calculator = {
     const terms: [string, number][] = [
       ["Skill", num(v, "skill")],
       ...(speed
-        ? ([["high-speed attack", 8], ["fire control and crew hits", 2 * num(v, "hits")]] as [string, number][])
+        ? ([["high-speed attack", 8], ["Extreme range", on(v, "far") ? BAND_MODIFIER.E : 0], ["fire control and crew hits", 2 * num(v, "hits")]] as [string, number][])
         : ([["Extreme range", BAND_MODIFIER.E], ["next sector", on(v, "next") ? 2 : 0], ["point defense", num(v, "pnt") === 1 ? 1 : 0], ...shipTerms(v)] as [string, number][])),
       ["drifting target", on(v, "drift") ? -2 : 0],
     ];
@@ -253,7 +254,7 @@ const longShots: Calculator = {
     const side = die === undefined ? "Roll 1D6 for the side, as artillery scatters: 1 is the front and 4 the rear." : `It strikes the ${FACING[die - 1] ?? "front"}.`;
     return [
       targetLine(terms),
-      ...(speed ? ["We read the +8 as taking the place of the range modifier. Point defense and screens do nothing here."] : []),
+      ...(speed ? ["The +8 stands alone, without a range modifier, unless the target really is at Extreme range. Point defense and screens do nothing here."] : []),
       ...(roll !== undefined && roll < tn ? [`${s(roll)}: it misses.`] : [`${roll === undefined ? "A hit does" : `${s(roll)}:`} ${s(damage)} damage in the End Phase.`, side]),
       ...(speed ? [] : ["If the ship is drawn into a fight later this turn, this counts as one of its attacks, and that arc's missiles are spent."]),
     ];
