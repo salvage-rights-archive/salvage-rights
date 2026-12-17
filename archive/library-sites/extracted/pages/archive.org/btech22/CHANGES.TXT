@@ -1,0 +1,31 @@
+Version 2.2:
+   Added a zoom, print, and exit button to the print preview window.  Allowed
+weapons to fire in the rear arc from the legs.  Added the ability to add
+multiple tons of ammo at once in the same location.  Enabled the cursor keys
+as a scrolling mechanism in the print preview box.  Enabled the page up and
+page down keys in the print preview box.  Now uses two fonts for the main
+edit box and the equipment box so that the program should work well within the
+confines of the screen in 640x480 through 1024x768 resolutions.  Added LAM
+support.  Added 4 leg mech support.  Added ability to use standard system
+colors instead of default colors.
+
+Version 2.1b:
+   Fixed a hatchet problem with version 2.1.
+
+Version 2.1:
+   Added the ability to split AC/20 and artillery weapons between adjacent
+locations.  Changes necessary to make this possible also reduced the size of
+mec files by a large factor.  Please see the read.me file for a description
+of how to convert your mec files.  Also, this version allows different
+actuators in each arm.  Cosmetic changes were made to the equipment box and
+a button was added there to take you directly to the print preview screen
+which is new to this version.  Print preview is also available from the main
+editing screen via the print button.  It gives the choice of print preview or
+hard copy print.
+
+Version 2.0:
+   Original release of the mech editor.
+
+Version 1.0:
+   Very pre-release versions only used for alpha and beta testing.  This version
+was never released to the public.
